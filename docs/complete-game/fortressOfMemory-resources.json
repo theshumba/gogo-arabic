@@ -1,0 +1,781 @@
+{
+  "version": 1,
+  "destination": "fortress_of_secrets",
+  "publicName": "Fortress of Secrets",
+  "sourceNamespace": "fortressOfMemory",
+  "sourceOnly": true,
+  "registered": false,
+  "status": "frozen-isolated-source-preparation; root-integration-player-qualified-native-human-owner-acceptance-pending",
+  "counts": {
+    "maps": 5,
+    "castRows": 6,
+    "optionalNewDefinitions": 0,
+    "campaignRequirementAdded": 0,
+    "originalVersionsRetained": 3,
+    "changedDetails": 1,
+    "finitePhysicalSupports": 3,
+    "conversations": 5,
+    "turnsPerConversation": 3,
+    "readings": 4,
+    "individualReturns": 6,
+    "finiteOptionalFollowupBranches": 2,
+    "sourceDemoPresets": 28,
+    "completeModels": 76,
+    "newOriginalModels": 75,
+    "newDevelopmentClips": 75,
+    "exactCanonicalDecodedReuses": 13,
+    "privateAudioBindings": 88,
+    "actualBrowserMediaEnded": 0,
+    "actualPlayerJourneys": 0
+  },
+  "fictionFrame": {
+    "label": "Fortress of Secrets, original fictional evidence and inscription work",
+    "sources": [
+      "docs/complete-game/route-plan.json:fortress_of_secrets",
+      "src/data/zones.js:canonical24-zone IDs",
+      "src/data/oasis/fortressOfMemoryLines.js"
+    ],
+    "notice": "All accounts, witnesses, inscriptions and physical layouts are original teaching fiction. No recovered historical text, folklore, psychological diagnosis, deity or supernatural secret is asserted. Fully vowelled fusha/MSA drafts require qualified/native review.",
+    "authoredFiction": true,
+    "period": null,
+    "approvedPurpose": "Solve an inscription puzzle by explaining evidence rather than guessing",
+    "exactMapIds": [
+      "fortress_of_secrets:gate-court",
+      "fortress_of_secrets:clue-gallery",
+      "fortress_of_secrets:record-room",
+      "fortress_of_secrets:workshop",
+      "fortress_of_secrets:answer-court"
+    ],
+    "approvedRoute": {
+      "path": "docs/complete-game/route-plan.json",
+      "sha256": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25"
+    },
+    "routeGenerator": {
+      "path": "scripts/build-complete-route-plan.py",
+      "sha256": "e917495359403df9a1d8b5241c9c80f32d83b29e57c8765d043e07f9afcb49a5"
+    },
+    "canonicalZoneManifest": {
+      "path": "src/data/zones.js",
+      "sha256": "729034a68caec8b92bc756d704854fcfa31b3151a061b204e0534fb8eceb6277"
+    },
+    "historicalReconstruction": false,
+    "verifiedHistoricalClaims": [],
+    "folkloreQuotationOrScripture": false
+  },
+  "cast": [
+    {
+      "id": "fortressOfMemorysafa",
+      "name": "Safiya",
+      "role": "Asks for an evidence-based inscription answer and acknowledges the final explanation",
+      "existingFacelessStandInKey": "hana_copyist",
+      "nativeHumanAcceptance": "pending"
+    },
+    {
+      "id": "fortressOfMemoryzayd",
+      "name": "Nabil",
+      "role": "Keeps the unfolded original account at its supported archive bay",
+      "existingFacelessStandInKey": "salwa_binder",
+      "nativeHumanAcceptance": "pending"
+    },
+    {
+      "id": "fortressOfMemorynada",
+      "name": "Amal",
+      "role": "Compares two separately witnessed records without inferring motives",
+      "existingFacelessStandInKey": "muna_dryer",
+      "nativeHumanAcceptance": "pending"
+    },
+    {
+      "id": "fortressOfMemoryhuda",
+      "name": "Qasim",
+      "role": "Retains the correction beside all three original versions",
+      "existingFacelessStandInKey": "basil_indexer",
+      "nativeHumanAcceptance": "pending"
+    },
+    {
+      "id": "fortressOfMemoryrami",
+      "name": "Ruba",
+      "role": "Asks which detail changed and requests source clarification",
+      "existingFacelessStandInKey": "rafiq_apprentice",
+      "nativeHumanAcceptance": "pending"
+    },
+    {
+      "id": "fortressOfMemorylayla",
+      "name": "Musa",
+      "role": "Guides the less-supported assisted retelling and return to the correction",
+      "existingFacelessStandInKey": "leen_reader",
+      "nativeHumanAcceptance": "pending"
+    }
+  ],
+  "arc": {
+    "original": "Recover and actually hear the supported original before either witness version. Two authored variants place yellow cloth/Sami or green cloth/Mariam, then reading a card.",
+    "witnesses": "Both witnessed versions describe separately watching the fictional scene. The first keeps the original colour; the second retained retelling names blue or red. All three exact line identities remain in separate original/first/second save slots. No motive, accusation, diagnosis or cause of the discrepancy is inferred.",
+    "correction": "Acknowledge the original colour beside the unchanged witness versions and retained first mistaken assumption. Model choices must actually end before matching.",
+    "physical": "Reserve the three existing supports once, unfold the original at the gallery archive bay, secure both witness versions side by side at the workshop comparison surface and retain the correction at the answer-court surface. Available plus completed supports always equals three; wrong choices change neither physical results nor retained sources. No fetch loop, currency, inventory or campaign reward.",
+    "retelling": "At the answer surface, initially hide model meanings, hear both complete retelling choices, retain wrong/correct assisted selections and allow explicit meaning restoration. This remains supported selection, never independent recall, speaking or transfer evidence.",
+    "return": "After retelling, physically return to the record room. Current correction texture/proximity, both ended models and matching acknowledgement are mandatory before the answer-court final record can finish.",
+    "returns": "Four contextual readings and six separate people retain their individual contribution, followed by one bounded source-attribution or original-review question and an optional brief rest. No repeat work or grind."
+  },
+  "learning": {
+    "register": "Original fully vowelled fusha/MSA drafts, qualified/native review pending",
+    "beginner": "Listen-led, actual-ended prompt and every answer choice, original and both witnesses. No mandatory reading or writing. Repeat, clarification and meaning support remain available.",
+    "lettersReader": "Letter-aware/read support plus listening; optional writing only an already taught and correctly practised familiar model. Retelling remains selected and assisted.",
+    "supportAwards": {
+      "taught": false,
+      "mastery": false,
+      "speaking": false,
+      "transfer": false
+    },
+    "callbackGuards": [
+      "failed",
+      "cancelled",
+      "audio replaced",
+      "learner profile changed",
+      "moved away",
+      "revision stale",
+      "map changed",
+      "unmounted"
+    ],
+    "speaking": "Optional and unassessed; no microphone or speaking evidence.",
+    "save": "Exact-field additive leaf; distinct original/witness identities, ordered physical completion, finite support conservation, bounded assisted correction history, retelling receipts and later correction review, dependent readings/returns and demo-only presets/skips/reset."
+  },
+  "lexicon": {
+    "newDefinitions": 0,
+    "registeredImportedWordsChecked": 567,
+    "sourceInventory": {
+      "path": ".local/fortressOfMemory/lexical.json",
+      "sha256": "a4dec27ea602eb92f519f5940e7e442b2482cfbe26a6ad945a7f73a58f330f35"
+    },
+    "exactLocalDictionary": {
+      "path": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+      "sha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549"
+    },
+    "frozenBankFilesChecked": 98,
+    "frozenLexiconsChecked": 13,
+    "canonicalReuses": [
+      {
+        "id": "asl",
+        "ar": "أَصْلٌ",
+        "registeredDefinition": {
+          "ar": "أَصْلٌ",
+          "tr": "aṣl",
+          "en": "original",
+          "icon": "archives-original",
+          "source": "local Kaikki/Wiktionary Arabic extract, lemma أصل; original teaching form and gloss; docs/complete-game/library-archives.md",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "asl",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/asl.wav",
+          "sha256": "391852089b77da0826a54f06b41aabb27e3f48a45d8b3a2ac16bdacd1c1f929f"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/asl.wav",
+          "sourceSHA256": "391852089b77da0826a54f06b41aabb27e3f48a45d8b3a2ac16bdacd1c1f929f",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/asl.wav",
+          "decodedSHA256": "391852089b77da0826a54f06b41aabb27e3f48a45d8b3a2ac16bdacd1c1f929f",
+          "sampleBytes": 28636,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 24561,
+          "seconds": 0.6493424036281179,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "dalil",
+        "ar": "دَلِيلٌ",
+        "registeredDefinition": {
+          "ar": "دَلِيلٌ",
+          "tr": "dalīl",
+          "en": "evidence",
+          "icon": "archives-evidence",
+          "source": "local Kaikki/Wiktionary Arabic extract, lemma دليل; original teaching form and gloss; docs/complete-game/library-archives.md",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "dalil",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/dalil.wav",
+          "sha256": "30520cd793878e60e3413563e98664866d0e0cc2acab1f53e2fd4163701b06dd"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/dalil.wav",
+          "sourceSHA256": "30520cd793878e60e3413563e98664866d0e0cc2acab1f53e2fd4163701b06dd",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/dalil.wav",
+          "decodedSHA256": "30520cd793878e60e3413563e98664866d0e0cc2acab1f53e2fd4163701b06dd",
+          "sampleBytes": 36692,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 20294,
+          "seconds": 0.8320181405895691,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "sijill",
+        "ar": "سِجِلٌّ",
+        "registeredDefinition": {
+          "ar": "سِجِلٌّ",
+          "tr": "sijill",
+          "en": "register",
+          "icon": "archives-register",
+          "source": "local Kaikki/Wiktionary Arabic extract, lemma سجل; original teaching form and gloss; docs/complete-game/library-archives.md",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "sijill",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/sijill.wav",
+          "sha256": "9ce429056cafd9ad71e130f36df2abdd59ca74cf743b6622bf8515cbcfbb8cec"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/sijill.wav",
+          "sourceSHA256": "9ce429056cafd9ad71e130f36df2abdd59ca74cf743b6622bf8515cbcfbb8cec",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/sijill.wav",
+          "decodedSHA256": "9ce429056cafd9ad71e130f36df2abdd59ca74cf743b6622bf8515cbcfbb8cec",
+          "sampleBytes": 36072,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 20499,
+          "seconds": 0.8179591836734694,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "shahid",
+        "ar": "شَاهِدٌ",
+        "registeredDefinition": {
+          "ar": "شَاهِدٌ",
+          "tr": "šāhidun",
+          "en": "witness",
+          "icon": "camp-stories-account-witness",
+          "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "shahid",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/shahid.wav",
+          "sha256": "94ed81f31f105ad9a7b52efcef344f49c8eb7b1d46d959354299e448e020eb6b"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/shahid.wav",
+          "sourceSHA256": "94ed81f31f105ad9a7b52efcef344f49c8eb7b1d46d959354299e448e020eb6b",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/shahid.wav",
+          "decodedSHA256": "94ed81f31f105ad9a7b52efcef344f49c8eb7b1d46d959354299e448e020eb6b",
+          "sampleBytes": 40462,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 18499,
+          "seconds": 0.9175056689342403,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "tafsil",
+        "ar": "تَفْصِيلٌ",
+        "registeredDefinition": {
+          "ar": "تَفْصِيلٌ",
+          "tr": "tafṣīlun",
+          "en": "detail",
+          "icon": "camp-stories-detail-stripes",
+          "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "tafsil",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/tafsil.wav",
+          "sha256": "be968799bf16f2d1390ef97e4ce97ce928f49f2792e5009ef19bcfcc2fb729f0"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/tafsil.wav",
+          "sourceSHA256": "be968799bf16f2d1390ef97e4ce97ce928f49f2792e5009ef19bcfcc2fb729f0",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/tafsil.wav",
+          "decodedSHA256": "be968799bf16f2d1390ef97e4ce97ce928f49f2792e5009ef19bcfcc2fb729f0",
+          "sampleBytes": 39368,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 19951,
+          "seconds": 0.8926984126984127,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "sual",
+        "ar": "سُؤَالٌ",
+        "registeredDefinition": {
+          "ar": "سُؤَالٌ",
+          "tr": "suʾāl",
+          "en": "question",
+          "icon": "observatory-question",
+          "source": "local Kaikki/Wiktionary Arabic extract, lemma سؤال; lexical check, original gloss and nominative teaching form",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "sual",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/sual.wav",
+          "sha256": "108dd803e1653df9fbc271f39962eb01b61b342cffb15f484d6a6124c3e1fef0"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/sual.wav",
+          "sourceSHA256": "108dd803e1653df9fbc271f39962eb01b61b342cffb15f484d6a6124c3e1fef0",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/sual.wav",
+          "decodedSHA256": "108dd803e1653df9fbc271f39962eb01b61b342cffb15f484d6a6124c3e1fef0",
+          "sampleBytes": 39656,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 19028,
+          "seconds": 0.8992290249433107,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "qumash",
+        "ar": "قُمَاشٌ",
+        "registeredDefinition": {
+          "ar": "قُمَاشٌ",
+          "tr": "qumāsh",
+          "en": "cloth",
+          "icon": "souk-cloth",
+          "source": "src/data/vocabulary.json#cloth_w42; authored nominative teaching form",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "qumash",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/qumash.wav",
+          "sha256": "36a8c8c9b8d9cfc6158651b9c10035a2a13ff3aa3089b92f1acb7739144a4250"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/qumash.wav",
+          "sourceSHA256": "36a8c8c9b8d9cfc6158651b9c10035a2a13ff3aa3089b92f1acb7739144a4250",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/qumash.wav",
+          "decodedSHA256": "36a8c8c9b8d9cfc6158651b9c10035a2a13ff3aa3089b92f1acb7739144a4250",
+          "sampleBytes": 35520,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 18949,
+          "seconds": 0.8054421768707483,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "lawn",
+        "ar": "لَوْنٌ",
+        "registeredDefinition": {
+          "ar": "لَوْنٌ",
+          "tr": "lawn",
+          "en": "colour",
+          "icon": "spring-colours",
+          "source": "docs/learning-journey/letter-path.json:steps[15]",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "lawn",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/lawn.wav",
+          "sha256": "2b7b1c7d5dc2393ab17336ebd18d8f41c7d53e99341edebb33b951e5dea14d20"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/lawn.wav",
+          "sourceSHA256": "2b7b1c7d5dc2393ab17336ebd18d8f41c7d53e99341edebb33b951e5dea14d20",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/lawn.wav",
+          "decodedSHA256": "2b7b1c7d5dc2393ab17336ebd18d8f41c7d53e99341edebb33b951e5dea14d20",
+          "sampleBytes": 31996,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 21433,
+          "seconds": 0.7255328798185942,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "tartib",
+        "ar": "تَرْتِيبٌ",
+        "registeredDefinition": {
+          "ar": "تَرْتِيبٌ",
+          "tr": "tartīb",
+          "en": "order, arrangement",
+          "icon": "binder-order",
+          "source": "local Kaikki/Wiktionary Arabic extract, lemma ترتيب; lexical check, original gloss and nominative teaching form",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "tartib",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/tartib.wav",
+          "sha256": "69e58c838d1c30e226c73f4d750b6a1ff93fe699c78980dee4274770186c8ab1"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/tartib.wav",
+          "sourceSHA256": "69e58c838d1c30e226c73f4d750b6a1ff93fe699c78980dee4274770186c8ab1",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/tartib.wav",
+          "decodedSHA256": "69e58c838d1c30e226c73f4d750b6a1ff93fe699c78980dee4274770186c8ab1",
+          "sampleBytes": 40360,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 20131,
+          "seconds": 0.9151927437641724,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "tawdih",
+        "ar": "تَوْضِيحٌ",
+        "registeredDefinition": {
+          "ar": "تَوْضِيحٌ",
+          "tr": "tawḍīḥun",
+          "en": "clarification",
+          "review": "pending-qualified-review",
+          "icon": "pass-word-tawdih",
+          "source": "docs/complete-game/mountain-pass-content-draft.json:words.tawdih",
+          "teachingFormAdaptation": "None. Exact local indefinite nominative singular form.",
+          "teachingContext": "The planner explains which of the two needs each stopping place serves."
+        },
+        "canonicalAudioId": "tawdih",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/mountain-pass-tawdih.wav",
+          "sha256": "d7a6574f76e5a6f5e7eaa630a1f7cf16bb40296c698e8cfe1a5918ce424f55b4"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/mountain-pass-tawdih.wav",
+          "sourceSHA256": "d7a6574f76e5a6f5e7eaa630a1f7cf16bb40296c698e8cfe1a5918ce424f55b4",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/tawdih.wav",
+          "decodedSHA256": "d7a6574f76e5a6f5e7eaa630a1f7cf16bb40296c698e8cfe1a5918ce424f55b4",
+          "sampleBytes": 40872,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 22014,
+          "seconds": 0.9268027210884354,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "tasheeh",
+        "ar": "تَصْحِيحٌ",
+        "registeredDefinition": {
+          "ar": "تَصْحِيحٌ",
+          "tr": "taṣḥīḥun",
+          "en": "correction",
+          "icon": "camp-stories-shared-revised-stripes",
+          "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "tasheeh",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/tasheeh.wav",
+          "sha256": "91157121499e30d3f9d6cb3eb3aa762e28a4f692110f6e0bcafd9593096a12e6"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/tasheeh.wav",
+          "sourceSHA256": "91157121499e30d3f9d6cb3eb3aa762e28a4f692110f6e0bcafd9593096a12e6",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/tasheeh.wav",
+          "decodedSHA256": "91157121499e30d3f9d6cb3eb3aa762e28a4f692110f6e0bcafd9593096a12e6",
+          "sampleBytes": 44456,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 21706,
+          "seconds": 1.0080725623582767,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      },
+      {
+        "id": "dhikra",
+        "ar": "ذِكْرَى",
+        "registeredDefinition": {
+          "ar": "ذِكْرَى",
+          "tr": "ḏikrā",
+          "en": "memory",
+          "icon": "camp-stories-personal-first",
+          "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+          "review": "pending-native-review"
+        },
+        "canonicalAudioId": "dhikra",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/dhikra.wav",
+          "sha256": "4f47cee1c94fdc1eaa4fabd6de6ed5afcbb74044b3ed2909b20b9cd7f4266b4c"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/dhikra.wav",
+          "sourceSHA256": "4f47cee1c94fdc1eaa4fabd6de6ed5afcbb74044b3ed2909b20b9cd7f4266b4c",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/dhikra.wav",
+          "decodedSHA256": "4f47cee1c94fdc1eaa4fabd6de6ed5afcbb74044b3ed2909b20b9cd7f4266b4c",
+          "sampleBytes": 28230,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 20167,
+          "seconds": 0.6401360544217687,
+          "sourceUnchanged": true
+        },
+        "contextReview": "pending-qualified/native-review"
+      }
+    ],
+    "canonicalCompleteModelReuses": [
+      {
+        "sourceId": "maFirstHelp",
+        "canonicalId": "maFirstHelp",
+        "ar": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+        "canonicalMedia": {
+          "path": "public/assets/opening/audio/maFirstHelp.wav",
+          "sha256": "93d35684f033de920ef65a3526eb02c6ff1df3a945c0841549530b027aa36b54"
+        },
+        "independentDecode": {
+          "sourcePath": "public/assets/opening/audio/maFirstHelp.wav",
+          "sourceSHA256": "93d35684f033de920ef65a3526eb02c6ff1df3a945c0841549530b027aa36b54",
+          "decodedPath": ".local/fortressOfMemory/audio/reused-decoded/maFirstHelp.wav",
+          "decodedSHA256": "93d35684f033de920ef65a3526eb02c6ff1df3a945c0841549530b027aa36b54",
+          "sampleBytes": 91408,
+          "sampleRate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "peak": 23329,
+          "seconds": 2.0727437641723356,
+          "sourceUnchanged": true
+        }
+      }
+    ],
+    "aliasRows": 0,
+    "duplicateClips": 0,
+    "campaignWordsAdded": 0
+  },
+  "nativeArt": {
+    "originalArtEntries": 37,
+    "sourceFixtureStates": 8,
+    "views": 120,
+    "ownedArtSource": {
+      "path": "scripts/fortressOfMemory-native-study.py",
+      "sha256": "0b94fdfc1453bb1bce9ba40f7f42414774ce3d9cb58f17093a1447e03c79fc1e"
+    },
+    "compositionEvidence": {
+      "path": ".local/fortressOfMemory/construction.json",
+      "sha256": "869a3497c9619623c7dc9a33751c23be30c2e6943343c739ff864786ef16c1fc"
+    },
+    "thingsIndex": {
+      "path": ".local/fortressOfMemory/things.json",
+      "sha256": "ce520510b3632b20b35a9830c310bea66a08ad4b08417634d6d655238c34c553"
+    },
+    "compiledSource": {
+      "path": ".local/fortressOfMemory/source.json",
+      "sha256": "43ab9d0b783477723679b0ac1cf93842ffed50195b4332868e37c9f3f15db6d4"
+    },
+    "compiledMaps": 236,
+    "compiledCastRows": 223,
+    "compiledCastKeys": 215,
+    "physicalTargets": 32,
+    "bareSupportTables": 11,
+    "actualCompilerUsed": "buildOpeningPlacements",
+    "safeSupports": "All cards fit their real two-tile table width; bare-table bounds route into the child activity. Original/witness work uses an integrated raised structure. Every static/dynamic physical target opens the actual scoped connected screen across three profiles, all 28 presets and three partial recovery/witness states.",
+    "carry": "Records stay on fixed native supports; no inventory-icon carry or floor-paper art is used. Future actual native work animation and reservations still need player evidence.",
+    "inspection": "Five phone compositions and opened/compared record states were actually viewed. The first colour-token mismatch was corrected to the existing clothYellow token; no owner or human taste acceptance is inferred.",
+    "peopleSheetBefore": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "peopleSheetAfter": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "ownerHumanReview": "pending"
+  },
+  "media": {
+    "voice": "Already-installed macOS Majed, file-only generated development placeholder",
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "manifest": {
+      "path": ".local/fortressOfMemory/audio/manifest.json",
+      "sha256": "e3de7145ef99e891378137517d0c035a2fc29b00fc1d1bdefb7bbc26d0ef8c38"
+    },
+    "overlay": {
+      "path": ".local/fortressOfMemory/audio/overlay.json",
+      "sha256": "e2f33d87df4c33cd90d4ecd6df39270ddbb642ca356e0099cef43590aa4d467b"
+    },
+    "reusedDecodes": {
+      "path": ".local/fortressOfMemory/audio/reuse-decodes.json",
+      "sha256": "a88d10d30fb253d561cc4d87afc601b575dc2bc89c7d55273169b6fe576be4f7"
+    },
+    "newClips": 75,
+    "independentlyDecodedNewClips": 75,
+    "canonicalDecodedReuses": 13,
+    "bindings": 88,
+    "canonicalEarlierRowsPreserved": 1816,
+    "actualFirefoxBindingsEnded": 0,
+    "actualPlayerJourneys": 0,
+    "fileOnly": true,
+    "speakers": false,
+    "networkVoice": false,
+    "paidCalls": false,
+    "productionImports": 0,
+    "generationProcess": "completed, exit 0"
+  },
+  "checks": {
+    "scoped": {
+      "scopedFiles": 8,
+      "passed": 278,
+      "failed": 0,
+      "skipped": 0,
+      "output": ".local/fortressOfMemory/tests-final.txt",
+      "outputSHA256": "b7b34ad1f3c44dc18b2c972986b169caa159b3daf300d85b90d2cab66a0d5360",
+      "futureHelpersImported": true,
+      "actualBrowserLaunched": false
+    },
+    "syntax": {
+      "tool": "installed esbuild single-file transform",
+      "version": "0.27.3",
+      "parsed": [
+        "src/data/oasis/fortressOfMemory.js",
+        "src/data/oasis/fortressOfMemoryActions.js",
+        "src/data/oasis/fortressOfMemoryAudio.js",
+        "src/data/oasis/fortressOfMemoryCommands.js",
+        "src/data/oasis/fortressOfMemoryCurriculum.js",
+        "src/data/oasis/fortressOfMemoryDemo.js",
+        "src/data/oasis/fortressOfMemoryDevelopmentAudio.js",
+        "src/data/oasis/fortressOfMemoryIntegration.js",
+        "src/data/oasis/fortressOfMemoryLearning.js",
+        "src/data/oasis/fortressOfMemoryLines.js",
+        "src/data/oasis/fortressOfMemoryPlaces.js",
+        "src/data/oasis/fortressOfMemoryPlayerCommands.js",
+        "src/data/oasis/fortressOfMemoryProjection.js",
+        "src/data/oasis/fortressOfMemoryReadiness.js",
+        "src/data/oasis/fortressOfMemoryScene.js",
+        "src/data/oasis/fortressOfMemoryTargets.js",
+        "src/data/oasis/fortressOfMemoryTeaching.js",
+        "src/components/Opening/FortressOfMemoryCallback.test.jsx",
+        "src/components/Opening/FortressOfMemoryConnectedMoment.jsx",
+        "src/components/Opening/FortressOfMemoryExchange.jsx",
+        "src/components/Opening/FortressOfMemoryMatch.jsx",
+        "src/components/Opening/FortressOfMemoryMoment.jsx",
+        "src/components/Opening/FortressOfMemoryMoment.test.jsx",
+        "src/components/Opening/FortressOfMemoryReading.jsx",
+        "src/components/Opening/FortressOfMemoryRecall.jsx",
+        "src/components/Opening/FortressOfMemoryRecall.test.jsx",
+        "src/components/Opening/FortressOfMemoryRetell.jsx",
+        "src/components/Opening/FortressOfMemoryRetell.test.jsx",
+        "src/components/Opening/FortressOfMemoryTargets.test.jsx",
+        "src/components/Opening/FortressOfMemoryVisit.jsx",
+        "scripts/fortressOfMemory-browser-evidence.mjs",
+        "scripts/fortressOfMemory-canonical-bank.mjs",
+        "scripts/fortressOfMemory-development-media.mjs",
+        "scripts/fortressOfMemory-firefox-listening-proof.mjs",
+        "scripts/fortressOfMemory-interface-guards.mjs",
+        "scripts/fortressOfMemory-media-overlay.mjs",
+        "scripts/fortressOfMemory-normal-journey.mjs",
+        "scripts/fortressOfMemory-normal-preflight.mjs",
+        "scripts/fortressOfMemory-public-evidence.mjs",
+        "scripts/fortressOfMemory-reuse-decode.mjs",
+        "scripts/fortressOfMemory-shared-proposal.mjs",
+        "scripts/fortressOfMemory-silent-firefox.mjs",
+        "scripts/fortressOfMemory-source-study.mjs",
+        "scripts/fortressOfMemory-source-syntax.mjs",
+        "scripts/fortressOfMemory-verify-source.mjs"
+      ],
+      "privateCandidates": 5,
+      "productionBuild": false,
+      "sharedWrites": 0
+    },
+    "finalToolReceipt": {
+      "path": ".local/fortressOfMemory/final-tool-receipt.txt",
+      "sha256": "07ebae4c534d4dcf5ee5e61b25280fc288f5d605230cd9cd29059e7317ec2716"
+    },
+    "sourceFixturesNeverAcceptance": true,
+    "actualReduxImmerCandidateHandlers": true,
+    "actualPublicBackupCodec": "buildBackup/readBackup. Candidate journey validation retains the leaf; current registered importer omits it. Root must apply the additive journey/save candidate before any real backup acceptance.",
+    "earlierOwnedFilesPreserved": 638,
+    "earlierReceipt": {
+      "path": ".local/fortressOfMemory/earlier-frozen-check.json",
+      "sha256": "2a135214dc8ab23ced0bddc93ea6c71ccdafbbe22afcdd22049a1ed0dd3981fa"
+    },
+    "sharedPins": 23,
+    "sharedPinReceipt": {
+      "path": ".local/fortressOfMemory/shared-pins-check.json",
+      "sha256": "a74ab16fdb63ffd0a9f21f0d00ebd4d8b78e83a3a7745a1fd4a371b1241190eb"
+    },
+    "rootConcurrentInformation": {
+      "path": ".local/fortressOfMemory/root-concurrent-information.json",
+      "sha256": "0f53fad00e641e349ee8f3da23a93b4e5926269b88c09a7cb65d9ad36c4ff917"
+    }
+  },
+  "access": {
+    "normalPredecessorSatisfied": false,
+    "required": "Genuine same-profile normal state/result/public backup-export/exit-zero receipts, eight distinct earned canonical pages, actually played ending and eight actual per-page evidence receipts.",
+    "preflight": {
+      "path": ".local/fortressOfMemory/normal-preflight-rejections.json",
+      "sha256": "905b70ad957a184ba044c3f3bc196994f64187cec3ff3ebedf551ad0628b8bee"
+    },
+    "profilesRejectedBeforeBrowserNetworkListeningOutput": 3,
+    "fixturePagesOrEndingAwarded": false,
+    "browserLaunched": false
+  },
+  "retainedFailures": [
+    {
+      "evidence": {
+        "path": ".local/fortressOfMemory/tests-first.txt",
+        "sha256": "91b17e1063beb37c2f38dfa169d41c490bd437337f297a9cc4a1de84e5519bee"
+      },
+      "observed": "One check could not find construction.json before the composition generator completed; three media checks initially skipped before files existed."
+    },
+    {
+      "evidence": {
+        "path": ".local/fortressOfMemory/codec-checks.txt",
+        "sha256": "9ea6bbe1aa193ac7330ccf0a60737ffec74d04348ef0bbdfef0873978c11d6ca"
+      },
+      "observed": "Two candidate codec checks attempted a Vitest http import URL; corrected to read-only file URLs."
+    },
+    {
+      "evidence": {
+        "path": ".local/fortressOfMemory/tests-third-failed.txt",
+        "sha256": "0816f3571339eb09752cc46928de55a40cff45aa8517e1d1f71eda975cc8729b"
+      },
+      "observed": "One recheck component test clicked during a transient disabled state with a newly replaced test audio object. Stable test audio and an actual enabled-control wait corrected the test. The first final receipt guard rejected this failed run."
+    },
+    {
+      "evidence": {
+        "path": ".local/fortressOfMemory/media-first.txt",
+        "sha256": "f710ef5c075f588ec7b381b232a3e2d57f7ca4e71cf71dd919be07b1bf99f1a2"
+      },
+      "observed": "Sandbox first-clip PCM header/nonempty-data validation failed. Authorized silent file-only generation then decoded all 75 clips."
+    }
+  ],
+  "integration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "privateCandidates": 5,
+    "proposal": {
+      "path": "docs/complete-game/fortressOfMemory-shared-proposal.json",
+      "sha256": "19c9db4efb2a5394057ff97c5a65d1c38d7b457a5f3a043ef98b4d3d7c980af7"
+    },
+    "guards": {
+      "path": "docs/complete-game/fortressOfMemory-shared-guards.json",
+      "sha256": "b5adbff530a02f8d58e008658be08a514fd30d6518026e532bb19b1d6cd77c0b"
+    },
+    "rejectDrift": "Reject any pinned shared byte or candidate before-hash change. Recompose against root idle source and review all after hashes. Never silently apply stale candidates.",
+    "remaining": [
+      "Root review and application at an idle checkpoint",
+      "Qualified/native language and voice review; development clips remain private",
+      "Native art/cast/work animation materialisation; preserve original people sheet and unimported root atlas work",
+      "Ordinary demo scope/presets/check/reset/travel selectors",
+      "Genuine eight-page ending predecessors and all three normal/public silent Firefox journeys",
+      "Actual native/player/human/owner acceptance"
+    ],
+    "applicationOrder": [
+      "Reject drift and review candidate hashes",
+      "Materialise reviewed native art/cast and exact canonical media without aliases or campaign count changes",
+      "Apply journey/save and reducer leaf together, then placements/projection, connected screen and scene preload/camera/entry guards",
+      "Wire ordinary demo and public backup/import/reset/isolation controls",
+      "Obtain real ending receipts before browser/output, then allocated silent Firefox and qualified/native/player/human acceptance"
+    ]
+  },
+  "noSharedProductionOwnerWrites": true,
+  "noBuild": true,
+  "noCommitOrPublication": true
+}

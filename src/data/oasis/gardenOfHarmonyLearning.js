@@ -1,0 +1,4 @@
+import {wordModality} from '../opening/learning.js';import {normalizeModelReply} from '../opening/modelReply.js';import {GARDEN_OF_HARMONY_WORD_IDS as W} from './gardenOfHarmonyWords.js';import {GARDEN_OF_HARMONY_LINES as L} from './gardenOfHarmonyContent.js';
+export const gardenOfHarmonyTaught=o=>W.every(id=>o.words?.[id]?.taughtAt&&o.words[id].modalities?.[wordModality(o,id)]?.taughtAt);
+export const gardenOfHarmonyCanWrite=(o,l,c,demo=false)=>Boolean(c?.turns[l.turn]?.familiarWrite&&(demo||['reader','letters'].includes(o.profile)&&W.every(id=>o.words?.[id]?.modalities?.read?.taughtAt)&&c.turns[l.turn].choices.every(id=>l.practised.includes(id))));
+export const gardenOfHarmonyWritten=(c,turn,text)=>typeof text==='string'&&text.length<=500?c?.turns[turn]?.choices.find(id=>normalizeModelReply(L[id].ar)===normalizeModelReply(text))||null:null;

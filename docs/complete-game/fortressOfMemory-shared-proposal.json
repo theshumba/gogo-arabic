@@ -1,0 +1,51 @@
+{
+  "destination": "fortress_of_secrets",
+  "sharedWrites": 0,
+  "applied": false,
+  "sourceOnly": true,
+  "rootMustReview": true,
+  "normalPredecessorSatisfied": false,
+  "candidates": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "beforeSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+      "afterSHA256": "af47a8a1a07a196a6c60927c1264343a7bdf788993d44ee5ef70a6fce1bf4bbf",
+      "privateCandidate": ".local/fortressOfMemory/integration/src/data/oasis/journey.js"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+      "afterSHA256": "008620d1b3915c0c4f23da82f3f9c421785101ce43bb4d6e2b90d337ae42c4f1",
+      "privateCandidate": ".local/fortressOfMemory/integration/src/store/slices/oasisJourneySlice.js"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "afterSHA256": "331d7adb2cb7a41898298b0297adf8d4646bb76ebd957fd05fe904b3c79d5422",
+      "privateCandidate": ".local/fortressOfMemory/integration/src/data/opening/placements.js"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "b0a0bb5c5fd192ca61bfbba079fb7ef1d0e9e35f03d5a65f0f17780e59d6b1be",
+      "privateCandidate": ".local/fortressOfMemory/integration/src/components/Opening/OpeningWorld.jsx"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "ef0c274c66dfc6d295109a22b4f75dacc8a3cf58254758d78c26e9e55bbab4ed",
+      "privateCandidate": ".local/fortressOfMemory/integration/src/game/scenes/OpeningScene.js"
+    }
+  ],
+  "remaining": [
+    "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+    "Qualified/native review and production media materialisation",
+    "No new dictionary rows or word-image assets; preserve exact canonical reuses",
+    "NativeWord.jsx known demo letter-prefix list and ordinary FortressOfMemory demo check/reset/selector registration",
+    "Native cast-sheet materialisation and animated work/held-support player evidence",
+    "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+    "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+    "Human taste/player acceptance"
+  ],
+  "rejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+}

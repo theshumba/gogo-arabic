@@ -2414,3 +2414,12 @@ A saved harbour account can reopen the same address as the screen that was alrea
 Focus stories and Merchants' Island have frozen local source handoffs. Source text stays separate from teaching, Quran recitation clearance remains pending, and the island conserves its finite goods and agreed terms. The future native cast sheet adds six Boatyard people under a separate filename while keeping every original row and pixel. These preparations change no running world and earn no played destination. Nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Three private harbour journeys and one fresh public journey remain running. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, with optional life, systems and qualified/native/human/owner requirements still in the full active goal.
+
+
+## 232. The session count settles before departure
+
+The campaign writes its new session after the last pictures arrive. The harbour traveller had captured the normal save before that write, making a later demo comparison fail. A real silent handoff now shows exactly where the count changes and where it stops changing. The normal record remains byte-exact after that point. Fresh travellers begin from their earned six pages with the corrected wait, while every earlier failed journey stays on record.
+
+Sea of Ink and Fortress of Secrets have frozen source handoffs. A finite edition retains drafts, witnessed signs and corrected proof; the fortress keeps an original record beside two independent accounts and an acknowledged correction. Their own source exercises conserve material and preserve earlier work, but neither becomes a played destination. Garden of Remembered Stories also has a frozen source handoff, conserving the garden stock and keeping an earlier account beside its correction. Its player route still requires the earned ending. The future Boatyard carries the same save wait and preserves the original cast sheet under a separate expanded filename. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Three new silent normal harbour journeys and one compiled public journey remain running. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus the continuing world, systems and qualified/native/human/owner requirements. The full goal stays active.

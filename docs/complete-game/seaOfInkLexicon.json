@@ -1,0 +1,368 @@
+{
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "sourceBytes": 521119644,
+  "licence": "Wiktionary contributors via Kaikki, CC BY-SA 4.0/GFDL, see retained SOURCE.txt.",
+  "words": {
+    "matbaa": {
+      "lemma": "مطبعة",
+      "ar": "مَطْبَعَةٌ",
+      "sourceLine": 65811,
+      "sourceLineSHA256": "7af0b4d1c835423c1466c368d3c4cd7a040286067697b4856ace9d174872c5fb",
+      "exactSourceForm": {
+        "form": "مَطْبَعَةٌ",
+        "tags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "source": "declension",
+        "roman": "maṭbaʕatun",
+        "links": [
+          [
+            "مَطْبَعَةٌ",
+            "مطبعة#Arabic"
+          ]
+        ]
+      },
+      "exactSense": {
+        "links": [
+          [
+            "printery",
+            "printery"
+          ],
+          [
+            "printing press",
+            "printing press"
+          ],
+          [
+            "print shop",
+            "print shop"
+          ]
+        ],
+        "glosses": [
+          "printery, printing press, print shop, any place that prints"
+        ],
+        "wikipedia": [
+          "French campaign in Egypt and Syria"
+        ],
+        "id": "en-مطبعة-ar-noun-j1YllWKS",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns of place",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root ط ب ع",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          }
+        ]
+      },
+      "gloss": "printery, printing press, print shop, any place that prints",
+      "adaptation": "None in the Arabic teaching form. Context narrows the retained sense; qualified/native review pending."
+    },
+    "tabaa": {
+      "lemma": "طبعة",
+      "ar": "طَبْعَةٌ",
+      "sourceLine": 67035,
+      "sourceLineSHA256": "d164a7045df1f08eb00a547e3f61eac1830f8664716ce48913a7af7e2443e1df",
+      "exactSourceForm": {
+        "form": "طَبْعَةٌ",
+        "tags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "source": "declension",
+        "roman": "ṭabʕatun",
+        "links": [
+          [
+            "طَبْعَةٌ",
+            "طبعة#Arabic"
+          ]
+        ]
+      },
+      "exactSense": {
+        "links": [
+          [
+            "edition",
+            "edition"
+          ]
+        ],
+        "glosses": [
+          "edition"
+        ],
+        "id": "en-طبعة-ar-noun-ajvnYQNl",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root ط ب ع",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 2 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Gulf Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "80 8 12"
+          },
+          {
+            "name": "Gulf Arabic terms belonging to the root ط ب ع",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "86 10 5"
+          },
+          {
+            "name": "Pages with 2 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "92 6 2"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "94 5 2"
+          }
+        ]
+      },
+      "gloss": "edition",
+      "adaptation": "None in the Arabic teaching form. Context narrows the retained sense; qualified/native review pending."
+    },
+    "tibaa": {
+      "lemma": "طباعة",
+      "ar": "طِبَاعَةٌ",
+      "sourceLine": 72441,
+      "sourceLineSHA256": "91c32ba40886d76303b488535313f3864c10eb084e6f4d88364f5a605c4aba78",
+      "exactSourceForm": {
+        "form": "طِبَاعَةٌ",
+        "tags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "source": "declension",
+        "roman": "ṭibāʕatun",
+        "links": [
+          [
+            "طِبَاعَةٌ",
+            "طباعة#Arabic"
+          ]
+        ]
+      },
+      "exactSense": {
+        "links": [
+          [
+            "printing",
+            "printing"
+          ]
+        ],
+        "glosses": [
+          "printing"
+        ],
+        "id": "en-طباعة-ar-noun-quVXDiT8",
+        "categories": [
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "32 35 33"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "11 49 40"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "17 45 38"
+          }
+        ]
+      },
+      "gloss": "printing",
+      "adaptation": "None in the Arabic teaching form. Context narrows the retained sense; qualified/native review pending."
+    }
+  },
+  "canonicalEarlierRows": 955,
+  "canonicalEarlierSourceHashes": {
+    "src/data/oasis/animalCareCurriculum.js": "8e67bb406b8ab5e7782b16342b64c2096d63c607f4f422c4b53b9c7398e82887",
+    "src/data/oasis/archivesCurriculum.js": "d92402f8dcaa8cf518c49f83d42be1a2bf91391569f1311f3509dff828a5e218",
+    "src/data/oasis/baghdadCurriculum.js": "39e2807cb8abeff5211e42808d4ee0ace478b49961d3ccbd1dbfe8dd03d8f6df",
+    "src/data/oasis/bedouinDepartureCurriculum.js": "b05930934d680b77f2ee5fded9fef2b45c30686b41ae158ca217a0a15bee1920",
+    "src/data/oasis/bedouinHerdsCurriculum.js": "5042da2347bd63feb715555cd223a0a0f26ce748798205f4ed4dda325885bda9",
+    "src/data/oasis/bedouinStarsCurriculum.js": "99730949b2480311da234ee8bfa5343dacff8b1de60cf27a52f8504e5c07365c",
+    "src/data/oasis/bedouinStoriesCurriculum.js": "38777d3de1ee6fce540988405dfa3abea155b77be2ee85f65245e6a6ab72c2bc",
+    "src/data/oasis/bedouinWeaversCurriculum.js": "3b1df3fde2d6dc7c1893e499fb99c293a6b158f22a297940b16cd0bd3dc4f042",
+    "src/data/oasis/bedouinWelcomeCurriculum.js": "8e54786c28bacdc635f14937d4dff1a39fbb794b1c40d7c621d2a99fb731a30d",
+    "src/data/oasis/bedouinWorldCurriculum.js": "0e455d693bcaaae639e50232a4ef1c04bd6f917ed4d4315a8438247d3a3837e9",
+    "src/data/oasis/bindersCurriculum.js": "4b7ae89c26cf1e4da69b198a7c90118151a3222cb1427ba6a8e1747518bd60fd",
+    "src/data/oasis/cairoCurriculum.js": "e4c598abf0456755d6282caeecfd8c3a3b396b12297c245369720adb523f6500",
+    "src/data/oasis/canalJunctionCurriculum.js": "a5852846112249113a4778847d3d64d1b59ddd20cba1a0019152658de750803c",
+    "src/data/oasis/caravanCurriculum.js": "47e44e79905da74e35403d936a49e8ed4003e05fa7db5cced40ccee1ecffe995",
+    "src/data/oasis/catalogueCurriculum.js": "124aea1e4f1bae65d65f83fbafe1b88ece901bf23e60f3b2b6c7d037566c3fa4",
+    "src/data/oasis/coastalArrivalCurriculum.js": "2b98521ac0c04ef226b844e937bab9b6bdfe3c5960429316453ef556414f5115",
+    "src/data/oasis/coastalArrivalWords.js": "e892b01b33207868465d9725309077fb29c0c7bbd94a910119073b198fc5568b",
+    "src/data/oasis/coastalBoatyardCurriculum.js": "5daac4878288390a3b6d73c1650b7ce5faed03c2571f2200682d0f4ccaa32d03",
+    "src/data/oasis/coastalBoatyardWords.js": "95bcc8f434a491e78d115baa31e83251b364b66a75a6591513b109641a3665ad",
+    "src/data/oasis/coastalDeliveriesCurriculum.js": "2c143e7401a09f4f205e80013089c4f2e07f02192cd369b9240bb513faed0018",
+    "src/data/oasis/coastalDeliveriesWords.js": "1bcf36439ec74e93e97d32f6a0f06adbf3ab78164e4820270d9b5f95a264ea6c",
+    "src/data/oasis/coastalIsletsCurriculum.js": "8287b3c09be0e5e4a23fdf70fb46ec0f98668c9cfb5586992ce39d568ef88ef6",
+    "src/data/oasis/coastalIsletsWords.js": "dc594af3f5bea9dc12274bc6ff7ee2587c1a96ab80b5c70666b26cfc780e51dd",
+    "src/data/oasis/coastalPlayerIntegrationWords.js": "c5b89be8b203ee3ab999058eba1253c0abf9ed9a39e056b255e7d9f15a4ea396",
+    "src/data/oasis/coastalScholarCurriculum.js": "0ca54f328f7e01a12c796a0b12adc67c965b0a69ef142a231c7078b5f9ac64f2",
+    "src/data/oasis/coastalTravelCurriculum.js": "4fe609873c9219b44d34ed8bd504e9e238921c1dfafd3f3c15d578b1033bb7d3",
+    "src/data/oasis/coastalTravelWords.js": "783fbfa51bb4c0c4d27026625ad312e7234d52ceae48e99b7063268c86a48342",
+    "src/data/oasis/coastalVoyageCurriculum.js": "f32c59912fcad998d10b268fda0fe895ac5706208c330f6879007b29a6650b24",
+    "src/data/oasis/coastalVoyageWords.js": "a8bd6524025c7c8dd602ef950c33677e5ec97e106463e48f0d021de3bc44bae9",
+    "src/data/oasis/cordobaCurriculum.js": "377d94e7c7978e8abaac66f75ac72caa7916665778632907d6e415d892b0f044",
+    "src/data/oasis/councilCurriculum.js": "8d94ca63641c22c2b55883ee748feb7e8fcc24c7118aef8ddf33fb3120af7123",
+    "src/data/oasis/damascusCurriculum.js": "5f5664859dc549e0ecb662aa1c4fa7564ac21d8c8b7540cf1a14ea21838d0b93",
+    "src/data/oasis/desertOfSilenceCurriculum.js": "3ee55d4ee09cd64471529e88075e5ccb1a599a86d1ea7f4a67fb59fee299fedc",
+    "src/data/oasis/eveningCurriculum.js": "8d093bea1cb3753f031681723330af60f051946bb0d60d50861c4d5a7ad28377",
+    "src/data/oasis/exchangeCurriculum.js": "c7a5715c9e4b6275143bd2b8bd77025dc86957f2b4148280a8b3cbfe76bfe57d",
+    "src/data/oasis/farmVillageCurriculum.js": "f1583adf0d73849410c4dabd7d9ffef0e3bd61aff4f549f042d2233084634058",
+    "src/data/oasis/farmWorkshopsCurriculum.js": "65c9c548f629c11143e83331b7bb41191387f4c4b679cb6450e64d3b9ebdf2d4",
+    "src/data/oasis/farmlandWorldCurriculum.js": "6fb75495202c0fc39386b5821203409786f7a0e6bf1e91d999a3b71738618b87",
+    "src/data/oasis/fezCurriculum.js": "be9cd92c84da0e8f66df5f50968b663c57529df690d7757df9b0d7af4e0f624b",
+    "src/data/oasis/forestOfTalesCurriculum.js": "35d36e5f439e2db0173221e36db15faeeba776477a15e7d132855adbedca7390",
+    "src/data/oasis/fortressOfMemoryCurriculum.js": "6d2374828aa7921bf2ca964cc33f3caa82110678cf6c8f38b2f078df624aaaf2",
+    "src/data/oasis/gardenOfHarmonyWords.js": "eb1d51fe4c3bc4efc87e4a6f5ea9c9dd8d2a414cc850e8c81ab0d4848294064b",
+    "src/data/oasis/granadaCurriculum.js": "0ab0d55ffddb4a20f18cd8f6f1db99df3bcdbdf553a7693b1f7318d41936e622",
+    "src/data/oasis/groveCurriculum.js": "8a01fe6d3d6d39511b2ecfaf8d703829ddfb89ca7d2e34e0ee80649473f0f098",
+    "src/data/oasis/harvestCurriculum.js": "f3cb628db75e52cceabc37571bf9db7d73eb15c1b5c10d8e59aaa6709734fa80",
+    "src/data/oasis/libraryEntranceCurriculum.js": "d28599474ad1c408b6bdbd1f5e94c8de4d6eb37c78071118b600293d97b26ac5",
+    "src/data/oasis/libraryWorldCurriculum.js": "af42d3f813198c288e8edf4f8eb881276a4575cf3196f551d8186118357da7f9",
+    "src/data/oasis/makersCurriculum.js": "d3128276780d7975055121d987919daa4c72a659d2a09d18fbdb5ef9caac4647",
+    "src/data/oasis/marketArrivalCurriculum.js": "3571a64dbe78404f209cf39bfd3bf28a87ffdb22051211395473c908d4f92ba0",
+    "src/data/oasis/marketWorldCurriculum.js": "5a99803c106b6bb8384845eb3d668af73f6685d172d00d9e12886e681c4be136",
+    "src/data/oasis/merchantsIslandCurriculum.js": "0b516fed8160e035ed7bb5fa4b1e6aa08a441c58bb0f9a6d3113955c4081e00a",
+    "src/data/oasis/mountainArrivalCurriculum.js": "188bdfbded07a2c6b244d5dd657da205daad035ce928fd8b218425407d54a201",
+    "src/data/oasis/mountainHealerCurriculum.js": "4b5ac0453ca1fa6c55b01f70691613addf5a923ddc72e4d1c8c23a053cc5da85",
+    "src/data/oasis/mountainHearthCurriculum.js": "b430367d39f9b2e44527210582fd63233c97dcca8f8e2d754d0220169fa5fdbd",
+    "src/data/oasis/mountainOfWords.js": "371c7e028ca53e4488e1c5fd6b64acd7fc1a1d62d888350570702cf21523b399",
+    "src/data/oasis/mountainOfWordsCurriculum.js": "fb9d0b7a5c4b9386d37cd9b813848595a64e6e93b3d35d1de35fd7be86b86f5e",
+    "src/data/oasis/mountainPassCurriculum.js": "0d5c1c40ce1c8b5d5f9c732c3be6734a56791965f652d78a756018a12ec454e9",
+    "src/data/oasis/mountainScholarCurriculum.js": "8bd4956731ff9e9bd1ef98084ed3d71958d0cfa0c8ea7094b5a927435c122c71",
+    "src/data/oasis/mountainShelterCurriculum.js": "aa20ea2bb72e0ebcd44e111d912ae8b6346613065eacf7f66d48c25306a94d8d",
+    "src/data/oasis/mountainWeatherCurriculum.js": "ed248cdaf0bb9716e0842d0a2c66d8b25f33385d94a5763de2ef0410ebd266af",
+    "src/data/oasis/observatoryCurriculum.js": "43f7ab313a7fac8ebb75f01c027599750d7a288776b707b0d307d79a10581bcd",
+    "src/data/oasis/orchardCurriculum.js": "59f8142876e8d6e5a94c067c84e98293ea6d1965296ea8aea3b43f579d62a08a",
+    "src/data/oasis/palaceArrivalCurriculum.js": "56ad5e1da536b79d595a938bd02310aeb59ca38e8a359918402dc0067ed81ae8",
+    "src/data/oasis/palaceArrivalWords.js": "b94684a2f5afda463b79f184f5ffb512ee04e0477dfecfc194273285e74442ab",
+    "src/data/oasis/palaceAudienceCurriculum.js": "e0fe6a2b3879ff6159ca7ae9c1d95892a6e5f29aa6cfb0c8503e07c8ed85090f",
+    "src/data/oasis/palaceAudienceWords.js": "85c3f0ea65af21c874f792daf27478a2ff33f014a15b924528e299b455ea54e6",
+    "src/data/oasis/palaceChanceryCurriculum.js": "2a6521d2b50f8cd17026959673491b07a67dd07d52f042152e2874ec0ac36a03",
+    "src/data/oasis/palaceChanceryWords.js": "1109a16a37a4f89613e59967eddd1392c2db4b06e98ded60a3c0771b2659b8a6",
+    "src/data/oasis/palaceCouncilCurriculum.js": "334989a12af9b0f705877a3a7c26a6aa78369eff6c49da90411f3fcf63016b2a",
+    "src/data/oasis/palaceCouncilWords.js": "e52aed95d13b1541b346730bfe53f4143b3712070c07d378c11d5587d837a110",
+    "src/data/oasis/palaceGalleryCurriculum.js": "c9dd23d762956e23ca09ce7b5fa728f888cadb2674ef7de6ea992c03863987ec",
+    "src/data/oasis/palaceGalleryWords.js": "a8d361dd53afeaec4db75d32c33f8d666617d5198391cf51b37aa460e991c54c",
+    "src/data/oasis/palaceGardensCurriculum.js": "9ecf349085fc126be875539fb218ea89c0727b0380117c62044200f009f432e4",
+    "src/data/oasis/palaceGardensWords.js": "9782bbbebda23dcad309967aa6966dcb361c488185b92924094036ae8429409c",
+    "src/data/oasis/palaceScholarCurriculum.js": "8dd313aa1c6795a32171d68e252afde7987eee21a046d26a87562f32daaa3db9",
+    "src/data/oasis/provisionsCurriculum.js": "8d29b1fc9f9dedc7e42162d93824bd72b9623d1bfa673b55ce0af001e0267233",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/data/oasis/samarkandCurriculum.js": "c5b7faab81dc44e0c6d5cdf0e7b367d1d5416484893563eacf30624ee11c4d4e",
+    "src/data/oasis/scholarsCurriculum.js": "4d672e3ae0d428b64578eceb702d4911c3f94cd9746257b19b793d2c6ddc0124",
+    "src/data/oasis/scriptSchoolCurriculum.js": "f406f54bb990c1db5ebd5cea47de58833a837fea1be504091e35f990304e3b4a",
+    "src/data/oasis/soukCurriculum.js": "656e3e2a05b0f26f55b033380d882d311668e662ea71a4edaceb9f6f186081a4",
+    "src/data/oasis/springCurriculum.js": "4531cd2f2f9d89afb7cb3dd7b9b7d03d6b2b978b1d71381271bce41ee0a6d6b4",
+    "src/data/oasis/starOasisCurriculum.js": "1cd876734cd8e1cba0861bb4add6e57e1193313fcb40a44c86b0bd3ceaae99e9",
+    "src/data/oasis/timbuktuCurriculum.js": "ced1f568991089911ca0fc082039072f2991efca1acec978893186dece8f4d6b"
+  },
+  "reuses": [
+    "hibr",
+    "nuskha",
+    "waraqa",
+    "tasheeh",
+    "palaceAudienceBooklet",
+    "palaceChanceryDraft",
+    "palaceChanceryScrutiny"
+  ],
+  "campaignAllocation": 0,
+  "optionalDefinitions": 3,
+  "coastalUnion": 140,
+  "newCampaignWords": 0,
+  "review": "pending-qualified-native-review",
+  "releaseReady": false
+}

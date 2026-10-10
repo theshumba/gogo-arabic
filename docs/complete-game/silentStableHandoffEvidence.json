@@ -1,0 +1,138 @@
+{
+  "recordedUTC": "2026-10-10T23:25:19.174646+00:00",
+  "aggregateDistricts": 36,
+  "aggregatePages": 6,
+  "mainPiecesRemaining": 31,
+  "arrivalAccepted": false,
+  "currentCompiledBuild": "2c5fb41a08aa",
+  "swSHA256": "5947618808cc422b45e63388daec4362161886b247d769c7dad1d555cfe2ef60",
+  "fourRejectedActualWholeTerminals": {
+    "actualNormalTerminals": {
+      "reader": {
+        "session": 12159,
+        "actualExitCode": 1
+      },
+      "letters": {
+        "session": 44622,
+        "actualExitCode": 1
+      },
+      "beginner": {
+        "session": 45380,
+        "actualExitCode": 1
+      }
+    },
+    "actualPublicTerminal": {
+      "session": 44411,
+      "actualExitCode": 1
+    },
+    "accepted": false,
+    "sourceCopiesPreserved": true
+  },
+  "actualSaveHandoffDiagnosis": {
+    "actualSession": 82634,
+    "actualToolExitCode": 0,
+    "sourceReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/restore-commit-repair/store-handoff-diagnostic/actual-comparison.json",
+    "sourceReceiptSHA256": "0b176a2aa9da157aea8ca3f2f245c76a1d5474b8878bdd493effb36bf8844bcf",
+    "beforeCampaignPreloadFinished": {
+      "normalStatsSessionsPlayed": 1
+    },
+    "afterCampaignPreloadFinished": {
+      "normalStatsSessionsPlayed": 2
+    },
+    "onlyChangedNormalField": "stats.sessionsPlayed",
+    "normalWebStorageAndIndexedDBByteExactAcrossDemoAfterDrain": true,
+    "failedRequests": 0,
+    "districtAccepted": false
+  },
+  "appliedDriverDelta": {
+    "file": "scripts/coastalArrival-browser-driver.mjs",
+    "beforeSHA256": "8bb40ad709333366afc1251067f4af7be586ff8880b076f1b39e69a78673a688",
+    "afterSHA256": "f308ac2d09cb8ebbd1110f3751394d8bc73ba8ffa2a51c29605086374957c71d",
+    "normalAndPublicSentinelsTakenAfterCampaignResourcesComplete": true,
+    "noFailuresRelabelled": true
+  },
+  "freshPrivateNormals": {
+    "actualNormalStarts": {
+      "reader": 32891,
+      "letters": 42515,
+      "beginner": 21468
+    },
+    "actualNormalTerminalExitCodes": null,
+    "actualPrivateServerSession": 98591,
+    "privatePort": 3194,
+    "actualSourcePreparationExitCode": 0,
+    "actualSourcePreflightExitCode": 0,
+    "actualGenuineParents": 3,
+    "copiedGenuineParentDirectories": 6,
+    "privateSourceFiles": 3271,
+    "actualPrivateChanges": 3,
+    "silent": true,
+    "accepted": false
+  },
+  "freshPublic": {
+    "actualToolSession": 57056,
+    "actualTerminalExitCode": null,
+    "compiledVersion": "2c5fb41a08aa",
+    "actualStoreDiagnosticSession": 82634,
+    "actualStoreDiagnosticExitCode": 0,
+    "silent": true,
+    "accepted": false
+  },
+  "freshActualMutePreferences": {
+    "receipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/actual-silent-preferences.json",
+    "sha256": "db8a7ca8c65081755c5f88ecd19083ae5bb020b5592c3b61eca40b34cc03f4a5",
+    "actualDistinctProfiles": 4,
+    "allMediaVolumeScales": "0.0",
+    "ownerBrowserOrSystemVolumeChanged": false
+  },
+  "frozenPreparedPackages": {
+    "seaOfInk": {
+      "files": 46,
+      "allowlist": "docs/complete-game/seaOfInkOwnedFiles.json",
+      "allowlistSHA256": "db54e1b8928e5cf44352f0d768dfb244314e67db739ee84af0db74d1a9bffbe3",
+      "ownedChecks": 10,
+      "guardedReducerCommands": 774,
+      "sourceBackupRoundTrips": 234,
+      "dynamicActivityRoutes": 1782,
+      "fileOnlyOriginalPCMClips": 56,
+      "privateInventory": ".local/seaOfInk/frozen-private-artifacts.json",
+      "privateInventorySHA256": "2257c8719d59691d7a4f4dcada0ab59b04fe726ecaa7086d331bd89574421ad1",
+      "actualPlayerJourneys": 0
+    },
+    "fortressOfSecrets": {
+      "sourceNamespace": "fortressOfMemory",
+      "files": 55,
+      "allowlist": "docs/complete-game/fortressOfMemory-owned-files.json",
+      "allowlistSHA256": "fa7e8a4102cc2cc631406a785ef72bf1266b1365730ce71cef29b26559d20c54",
+      "scopedChecks": 278,
+      "receipt": ".local/fortressOfMemory/ready-source-hashes.json",
+      "receiptSHA256": "07b7097545e08f61700b0a64b23a08a3a5e6fc3092c6481d3d754813aa874e5d",
+      "actualPlayerJourneys": 0
+    },
+    "gardenOfRememberedStories": {
+      "sourceNamespace": "gardenOfHarmony",
+      "files": 34,
+      "allowlist": "docs/complete-game/gardenOfHarmonyOwnedFiles.json",
+      "allowlistSHA256": "79510e66b2a4dd5279cc9cd14b847f060be3dd19fbdd0ff282dfcf43759e5a91",
+      "receipt": ".local/gardenOfHarmony/source-evidence.json",
+      "receiptSHA256": "555b0e7f7975329c2a7f4594961d7bb6a57771d7788e8664dcfb1106bbd9608c",
+      "scopedChecks": 38,
+      "fileOnlyOriginalPCMClips": 97,
+      "syntheticNativeCompositions": 263,
+      "actualPlayerJourneys": 0,
+      "genuineEightPageEndingParents": 0
+    }
+  },
+  "ownerMixedFilePins": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false,
+  "checkpointRecordedUTC": "2026-10-10T23:29:13.801627+00:00"
+}

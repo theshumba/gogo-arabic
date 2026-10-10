@@ -1,0 +1,47 @@
+{
+  "sourceOnly": true,
+  "applied": false,
+  "actualPlayerJourneys": 0,
+  "proposal": ".local/complete-game-evidence/coastalBoatyard-stable-handoff-registration/browser-proposals.json",
+  "proposalSHA256": "0ce55d5155ee1c85d569bcc66d4ada43f4b7dbf1534c72cbd9a66ae979875d61",
+  "guardedFutureFiles": [
+    {
+      "file": "scripts/coastalBoatyardBrowserEvidence.mjs",
+      "beforeSHA256": "9fc49f018b795c9b996627901e309178d83a16808bb99e0949264aad1d0d4889",
+      "afterSHA256": "25db5a14bda1f6a5f68164a2b0bc099045b216ac8c1c27d358eeb5a79e88d05e"
+    },
+    {
+      "file": "scripts/coastalBoatyardFirefoxDriver.mjs",
+      "beforeSHA256": "f2a4fac597d8fa4eea03a77665a126e48c2aaf63c944145f837351e5e2945bef",
+      "afterSHA256": "125af58fbc56afb08cb53b6c996ff0601e0a3b61c7bda46fa90e0185379ea756"
+    },
+    {
+      "file": "scripts/coastalBoatyardBrowserHelpers.mjs",
+      "beforeSHA256": "d23e5de503997b62827082b54c3274dbbd5330bbbfdfce68b1eb5bcc99358fab",
+      "afterSHA256": "72f8a8078c64e30afb2c97d59079893598a54f281922906d3e265bddde4c7af5"
+    },
+    {
+      "file": "scripts/coastalBoatyardNormalJourney.mjs",
+      "beforeSHA256": "3cecde481e487f699594a6472d8c4cc1c9fc4d94064d5cab91456c8c3b30bf96",
+      "afterSHA256": "83b6f0e0812dde1029926f46c373bd91a0118bca0248aa3e302050e524e5a25d"
+    }
+  ],
+  "sourceGateProof": ".local/complete-game-evidence/coastalBoatyard-stable-handoff-registration/source-gate-result.json",
+  "sourceGateProofSHA256": "4a5303480e4b2794d563408a4fbda8715e8938350cb29334eedaaba67e1fc9fe",
+  "sourceSyntaxTransforms": 4,
+  "actualIncompleteParentRejections": 3,
+  "actualBrowserLaunches": 0,
+  "outputDirectoriesCreated": 0,
+  "freshMainFrameRestoreCommitRequired": true,
+  "oldAndRestoredDocumentResourcesDrained": true,
+  "normalStoreBaselineAfterCampaignPreload": true,
+  "strictFaultOnlyCampaignImageRecovery": true,
+  "separateExpandedCastSheetRequired": true,
+  "originalPeoplePNGByteExactRequired": true,
+  "frozenEarlierBrowserProposalsPreserved": true,
+  "earlierDerivedPrototypeProofPreserved": ".local/complete-game-evidence/coastalBoatyard-silent-continuation-registration/source-gate-result.json",
+  "realWholeArrivalParentStillRequired": true,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false,
+  "releaseReady": false
+}

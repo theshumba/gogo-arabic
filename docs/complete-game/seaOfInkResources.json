@@ -1,0 +1,382 @@
+{
+  "preparationFrozen": true,
+  "sourceOnly": true,
+  "stableId": "sea_of_ink",
+  "actualAcceptanceReportedByRoot": {
+    "districts": 36,
+    "pages": 6,
+    "newSeaOfInkAcceptance": false
+  },
+  "guardedIntegration": "docs/complete-game/seaOfInkIntegration.json",
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "builds": 0,
+  "firefoxJobs": 0,
+  "speakerPlayback": 0,
+  "externalServices": 0,
+  "spending": 0,
+  "campaignNewWords": 0,
+  "optionalNewDefinitions": 3,
+  "earlierCanonicalRows": 955,
+  "dictionary": "docs/complete-game/seaOfInkLexicon.json",
+  "canonicalFamiliarReuses": [
+    "hibr",
+    "nuskha",
+    "waraqa",
+    "tasheeh",
+    "palaceAudienceBooklet",
+    "palaceChanceryDraft",
+    "palaceChanceryScrutiny"
+  ],
+  "maps": 5,
+  "cast": 6,
+  "art": {
+    "sourceFixtureOnly": true,
+    "maps": 5,
+    "states": 167,
+    "views": 339,
+    "nativeOriginalPieces": 51,
+    "contextualDiagrams": 3,
+    "newSeaCastRows": 6,
+    "explicitEndingSourceCastRows": 1,
+    "nativeCastSize": [
+      16,
+      24
+    ],
+    "originalRowsRetained": 217,
+    "protectedFiles": 5271,
+    "protectedChanged": [],
+    "carryDirections": 4,
+    "walkFrames": 4,
+    "supportedHeldPixelMasksExact": 3,
+    "bindingSupportDuplicatesHeldPair": false,
+    "finiteWorkActions": 24,
+    "editions": 3,
+    "sheets": 6,
+    "inkPortions": 3,
+    "cords": 3,
+    "actualFirefoxJourneys": 0,
+    "qualifiedNativeOwnerReview": "pending",
+    "releaseReady": false
+  },
+  "audio": {
+    "newWordClips": 3,
+    "newModelClips": 53,
+    "newDevelopmentClips": 56,
+    "independentPCMDecoded": 56,
+    "registeredEarlierBankRows": 1816,
+    "privateSeaOverlayRows": 1872,
+    "exactEarlierModelReuses": 0,
+    "aliasRows": 0,
+    "productionRegisteredSeaRows": 0,
+    "fileOnlyInstalledMajed": true,
+    "nativeHumanRecording": false,
+    "nativeQualifiedReview": "pending",
+    "actualMediaEnds": 0
+  },
+  "sourceTools": [
+    {
+      "name": "source-exercise",
+      "command": [
+        "/usr/local/bin/node",
+        "scripts/seaOfInkSourceExercise.mjs"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/seaOfInk/check-source-exercise.log",
+      "outputSHA256": "7e8af2dad3a8507adc1ef62d78ff3f9ff1df113e81bebc8b140e56da4e30e67f",
+      "sourceOnly": true,
+      "actualBrowser": false
+    },
+    {
+      "name": "native-player-source",
+      "command": [
+        "/usr/local/bin/node",
+        "scripts/seaOfInkPlayerProof.mjs"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/seaOfInk/check-native-player-source.log",
+      "outputSHA256": "2aa74e91b5b536cef883c5565c422b1e3b328eac49d273b9e344b6dd416ae61d",
+      "sourceOnly": true,
+      "actualBrowser": false
+    },
+    {
+      "name": "physical-source",
+      "command": [
+        "/usr/local/bin/node",
+        "scripts/seaOfInkPhysicalProof.mjs"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/seaOfInk/check-physical-source.log",
+      "outputSHA256": "06bcfbaec16fc95ea31a2c59032082707c4a7af59c84388ead27bf9a6fee7345",
+      "sourceOnly": true,
+      "actualBrowser": false
+    },
+    {
+      "name": "independent-pcm",
+      "command": [
+        "python3",
+        "scripts/seaOfInkPCM.py"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/seaOfInk/check-independent-pcm.log",
+      "outputSHA256": "dfb3a862fec24e3c8c1ea3f954342575bf08cd37dfad43c13a7a001ae1afea6c",
+      "sourceOnly": true,
+      "actualBrowser": false
+    },
+    {
+      "name": "owned-tests",
+      "command": [
+        "/usr/local/bin/node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "src/data/oasis/seaOfInk.test.js",
+        "src/components/Opening/SeaOfInkMoment.test.jsx",
+        "--maxWorkers=1"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/seaOfInk/check-owned-tests.log",
+      "outputSHA256": "51b47118d8a27d1e86ec9db6c6e8d45b57548dc8c8567bcec16b3a9397eb076d",
+      "sourceOnly": true,
+      "actualBrowser": false
+    }
+  ],
+  "playerSourceProof": {
+    "sourceFixtureOnly": true,
+    "branches": 6,
+    "nativeReducerCommands": 774,
+    "actualPublicBackupSourceRoundTrips": 234,
+    "compiledDemoContexts": 34,
+    "freshCompilers": 34,
+    "projectedMaps": 170,
+    "connectedActivityRoutes": 1122,
+    "optionalNativeModalityExercises": 18,
+    "definitionContexts": {
+      "tibaa": {
+        "ar": "طِبَاعَةٌ",
+        "tr": "ṭibāʿa",
+        "en": "printing",
+        "lemma": "طباعة",
+        "pos": "noun",
+        "sense": "printing",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:72441",
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "review": "pending-qualified-native-review",
+        "icon": "seaOfInk-word-tibaa",
+        "teachingContext": "A copied proof produces a finite three-booklet edition in the supported printing workshop."
+      },
+      "tabaa": {
+        "ar": "طَبْعَةٌ",
+        "tr": "ṭabʿa",
+        "en": "edition",
+        "lemma": "طبعة",
+        "pos": "noun",
+        "sense": "edition",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:67035",
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "review": "pending-qualified-native-review",
+        "icon": "seaOfInk-word-tabaa",
+        "teachingContext": "Three finished booklets share one acknowledged proof, while the original draft stays distinct."
+      },
+      "matbaa": {
+        "ar": "مَطْبَعَةٌ",
+        "tr": "maṭbaʿa",
+        "en": "print shop",
+        "lemma": "مطبعة",
+        "pos": "noun",
+        "sense": "printery, printing press, print shop, any place that prints",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:65811",
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "review": "pending-qualified-native-review",
+        "icon": "seaOfInk-word-matbaa",
+        "teachingContext": "The workshop contains the supported copying bench, fixed paper stock and actual copying work."
+      }
+    },
+    "nativeSourceGraphs": [
+      {
+        "entry": "src/components/Opening/SeaOfInkMoment.jsx",
+        "sourceInputs": 126,
+        "compiledSourceSHA256": "b0930da36eae0c1464e0448549e1bff4e8e2010dc17b9abaa989744c9ce292ca",
+        "actualBuild": false
+      },
+      {
+        "entry": "src/components/Opening/SeaOfInkConnectedMoment.jsx",
+        "sourceInputs": 128,
+        "compiledSourceSHA256": "da7109b39758afd541b88c3a36a773dbf214da41331f61887056ddfdb9a8f577",
+        "actualBuild": false
+      },
+      {
+        "entry": "src/components/Opening/SeaOfInkNativeConnectedMoment.jsx",
+        "sourceInputs": 556,
+        "compiledSourceSHA256": "7b5724264d660cf8f2e9f354523d234863922b4fc567dd5ce8a5f08c8afdc2a2",
+        "actualBuild": false
+      },
+      {
+        "entry": "src/components/Opening/SeaOfInkDemoControls.jsx",
+        "sourceInputs": 129,
+        "compiledSourceSHA256": "c7f84081afd6845a6b9ac50d41dcf2d27495b3c5bd6b289be0f6171ef9049b23",
+        "actualBuild": false
+      },
+      {
+        "entry": ".local/seaOfInk/candidate/NativeWord.jsx",
+        "sourceInputs": 325,
+        "compiledSourceSHA256": "d9389ec15aa86fafd290c31c90cb12d49cee07ed8933eb41f0f883f96ec58caf",
+        "actualBuild": false
+      },
+      {
+        "entry": ".local/seaOfInk/candidate/openingAudio.js",
+        "sourceInputs": 10,
+        "compiledSourceSHA256": "9a10395530766a82eec579662f047ff16d2c0452b6da1c916589861f55903dd1",
+        "actualBuild": false
+      }
+    ],
+    "earlierRegisteredAudioRows": 1816,
+    "privateAppendedRows": 56,
+    "aliasRows": 0,
+    "actualFirefoxJobs": 0,
+    "actualModelsEnded": false,
+    "actualPlayedEnding": false,
+    "actualPlayerAcceptance": false,
+    "qualifiedNativeOwnerAcceptance": "pending",
+    "releaseReady": false
+  },
+  "physicalSourceProof": {
+    "sourceFixtureOnly": true,
+    "reachability": {
+      "seaOfInkDeparture": {
+        "reachableWalkTiles": 1077,
+        "purposefulTargets": 5
+      },
+      "seaOfInkWorkshop": {
+        "reachableWalkTiles": 729,
+        "purposefulTargets": 7
+      },
+      "seaOfInkIslet": {
+        "reachableWalkTiles": 1033,
+        "purposefulTargets": 3
+      },
+      "seaOfInkCharts": {
+        "reachableWalkTiles": 729,
+        "purposefulTargets": 7
+      },
+      "seaOfInkArrival": {
+        "reachableWalkTiles": 1096,
+        "purposefulTargets": 11
+      }
+    },
+    "reachablePurposefulTargets": 33,
+    "finiteDynamicStateCompilers": 54,
+    "freshProjectedMapComparisons": 270,
+    "connectedRoutesAcrossDynamicStates": 1782,
+    "renderedSceneWorkModelInterfaceFixtures": 48,
+    "finiteWorkTypes": [
+      "supply",
+      "copy",
+      "lift-wet",
+      "seat-wet",
+      "dry",
+      "lift-dry",
+      "bind",
+      "shelve"
+    ],
+    "uniquePhysicalWorkAnchors": [
+      "seaOfInk-paper-stock",
+      "seaOfInk-copy-bench",
+      "seaOfInk-drying-rack",
+      "seaOfInk-binding-bench",
+      "seaOfInk-edition-stand"
+    ],
+    "actualNativeBrowserJourneys": 0,
+    "nativeQualifiedOwnerReview": "pending",
+    "releaseReady": false
+  },
+  "retainedFailures": [
+    {
+      "actualExit": 1,
+      "receipt": ".local/seaOfInk/audio-failure-empty-pcm/receipt.json",
+      "reason": "Sandbox voice service produced empty PCM, rejected and original bytes retained."
+    },
+    {
+      "actualExit": 1,
+      "log": ".local/seaOfInk/player-proof-tool-first.log",
+      "sha256": "48684c66d7ce262911a0e1e0c25efd35e3c466c8f3eae5dccbc4e3118d5fa638",
+      "reason": "Wrong scene snapshot import",
+      "scope": "Owned preparation failure corrected before final checks, never an actual player journey."
+    },
+    {
+      "actualExit": 1,
+      "log": ".local/seaOfInk/player-proof-tool-second.log",
+      "sha256": "c4b6a03b3045418997b1e8950c57cb9315cac2cb3536935567278bb49d47cac3",
+      "reason": "Minimal source predecessor lacked legacy road leaf",
+      "scope": "Owned preparation failure corrected before final checks, never an actual player journey."
+    },
+    {
+      "actualExit": 1,
+      "log": ".local/seaOfInk/player-proof-tool-third.log",
+      "sha256": "6a277ec0d9b759920623c366c7063cdca05fd0dee6bb7e39f0da4597beda023f",
+      "reason": "Native FSRS answer fixture lacked token",
+      "scope": "Owned preparation failure corrected before final checks, never an actual player journey."
+    },
+    {
+      "actualExit": 1,
+      "log": ".local/seaOfInk/player-proof-tool-fourth.log",
+      "sha256": "ed6a5c0a2b2033b471edcdcb508088c214194b921106d80745c7255639830510",
+      "reason": "Write-false source graph needed CSS output path",
+      "scope": "Owned preparation failure corrected before final checks, never an actual player journey."
+    },
+    {
+      "actualExit": 1,
+      "log": ".local/seaOfInk/study-tool-final-first.log",
+      "sha256": "05a3000d84e620a19c6290637bda68b7200f42c9b0fa0e8184ad5d1b31c1b662",
+      "reason": "Supported wet mask differed from held paper mask",
+      "scope": "Owned preparation failure corrected before final checks, never an actual player journey."
+    },
+    {
+      "actualExit": 1,
+      "log": ".local/seaOfInk/physical-proof-tool-first.log",
+      "sha256": "06bcfbaec16fc95ea31a2c59032082707c4a7af59c84388ead27bf9a6fee7345",
+      "reason": "Static native atlas frame incorrectly treated as local display frame",
+      "scope": "Owned preparation failure corrected before final checks, never an actual player journey."
+    }
+  ],
+  "otherToolRenderedFailures": [
+    {
+      "actualExit": 1,
+      "reason": "Planned-purpose prefix mismatch, corrected to exact approved route purpose"
+    },
+    {
+      "actualExit": 1,
+      "reason": "Guard proposal assumed nonexistent store/index.js, corrected to actual store/store.js"
+    },
+    {
+      "actualExit": 1,
+      "reason": "Root audio absent from candidate receipt, fixed with explicit exact source/bank guards"
+    }
+  ],
+  "otherFailureCapture": "Tool-rendered conversation output only, no separate raw file claimed",
+  "receiptHashes": {
+    ".local/seaOfInk/check-tools.json": "d6b1d26c5c354c382dad6662fff9d72c2ba18b5954b38abdcc6a6356ddefe90f",
+    ".local/seaOfInk/proof/player-source.json": "2ef2e639cca1efe4e9a009f153644e60fcb15b75e6b6a129b569b9584c35d90e",
+    ".local/seaOfInk/proof/physical-source.json": "dbe7a11b7be66aada5501fe3380e456014bdd4c189b005759e8d86ad991cabdf",
+    ".local/seaOfInk/study/construction.json": "c4aae36d58dc9cf71964e7b13b8e82020e321b5f8d2381162e6ea4db13e4f048",
+    ".local/seaOfInk/audio/manifest.json": "bd130125b7deb89eb827b3671f8619600fbff32f23b4324f9a8ba24098f53b15",
+    ".local/seaOfInk/audio/python-pcm.json": "38d68bead69678c8c466f9699c52b571d6c59d08bd1f498dc00f007cc7ec4993",
+    ".local/seaOfInk/candidate-source.json": "0a136b20b1f8d3054a9f899b65f77322f87c3274cea02e7350180aa10c4e3ec7",
+    ".local/seaOfInk/source-interval-original-before.json": "964c287c8a70521469aed8ad65ec3d9ca48a6839e35318a159165f855a902ca4",
+    ".local/seaOfInk/source-interval-after.json": "425c2b0c4b8cfd9518e3f49a0098ea92f352167b916d355e2673c05279f0a366",
+    ".local/seaOfInk/word-guard.json": "8a81ea62d0c686c7b1654cc3fa33dd12ad40681957534143ed6304d9c58e31d3"
+  },
+  "normalPreflight": "Genuine same-profile eight-page and played-ending state/result/public-backup/actual-exit-0, retaining each source/media cohort; rejects all source fixtures before launch",
+  "pending": [
+    "Actual eight-page and completed Palace ending parents",
+    "Future registered-source guard refresh and source/audio/art application",
+    "Root-authorized silent Firefox journeys and real media-ended events",
+    "Qualified native language/audio review",
+    "Human learning and owner visual/player acceptance"
+  ],
+  "releaseReady": false
+}

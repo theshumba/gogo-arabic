@@ -1,0 +1,15 @@
+Sea of Ink is an original fictional printing and reading workshop, using the approved sea_of_ink stable ID and five planned place suffixes. Its purpose remains reading and writing instructions that link the islets. It is a metaphor, with no deity, magic, scripture, historical reconstruction or delivery substitution.
+
+Nadia keeps the first draft at departure-quay. Lina reads a separately supported sign at reading-islet, with one of two actual instruction orders. The first draft deliberately disagrees with that sign. At chart-room the player compares the witnessed order, requests repetition and records a correction. Nadia acknowledges that proof while the earlier draft remains visible beside it.
+
+Mazin supplies six sheets and three ink portions at letter-workshop. The player takes two sheets, copies one acknowledged proof and carries that wet pair to Salim's drying rack in chart-room. The pair dries for a short bounded interval. Huda binds the dry pair with one cord at arrival-quay, and the player places its finished booklet on a separate edition stand. Three repetitions consume exactly six sheets, three ink portions and three cords. Drying, held sheets, copy bench and completed edition remain separate physical states. No supplies refill in normal play.
+
+Rana reads the finished edition. Four contextual readings distinguish draft, proof, drying order and three-copy edition. Six people remember a different part of the work. A rest bench, version-mark discovery and optional reading-partner or comparison choice follow the finished task. None awards a campaign page or spoken-language certificate.
+
+All three learner profiles hear actual models before assisted reply choices. Beginners may remain sound-first; letter-aware and reader profiles can follow Arabic and restore meanings. Writing is offered only for already practised models and genuinely read-taught words. Optional new printing vocabulary is separate from campaign requirements and must be deduplicated against actual and frozen banks.
+
+Normal entry requires eight retained distinct campaign pages, validated Palace scholar/page and the actually completed ending contract. A future browser also requires same-profile actual Firefox result, exit 0, public backup and each genuine page receipt, with exact retained source/media hashes. Explicit source fixtures may exercise mechanics but never become actual parents.
+
+Demo presets, skips, reset and profile choice remain scoped and cannot modify normal words, letters, trial history, ending, pages or earlier destinations. Physical commands require current native pose, facing, supported target, walking-actor positions and reservation snapshots; stale models and work revisions are rejected.
+
+All new source, private native drawings, file-only Majed audio and receipts stay under seaOfInk/SeaOfInk ownership. Existing player sources, assets, owner reviews, frozen Coastal files, root home/focus work and build remain untouched. Actual player, native, qualified, human and owner review stay pending.

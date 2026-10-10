@@ -1,0 +1,316 @@
+{
+  "unapplied": true,
+  "name": "Garden of Remembered Stories",
+  "guardedHashes": {
+    "docs/complete-game/route-plan.json": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/data/oasis/campaignJourney.js": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700",
+    "src/data/oasis/journey.js": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "src/data/oasis/nativePlaceTools.js": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e",
+    "src/data/oasis/boundedNativeDialogue.js": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee",
+    "src/data/oasis/palaceEnding.js": "66672e6f6a02696498a289664bdaf4befcda621fddee2fcec61164131937edc7",
+    "src/data/oasis/palaceEndingCommands.js": "448611b4f0bf480d23f0e4659cab630e26b97d8f466d56006acfff316a0338ea",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/store/store.js": "218cb4042953e4f9420d2bb4ab9729644af3bfb2484505f6913e9df31a7f594a",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/components/Opening/NativeWord.jsx": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+    "src/components/Opening/OpeningLesson.jsx": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "docs/stills/opening.py": "5eafc7e4f326fe032339c0a3aa105eb6be2a7d609df12b14c9fa4ab44cc940f5",
+    "docs/stills/sprites.py": "ee3b1a780efdb25f1b8a5b21590725d3a50645d37faaba2d426218641c7ac063"
+  },
+  "applicationOrder": [
+    "Compare guarded source and production hashes, retain announced concurrent deltas",
+    "Append canonical five map IDs and six cast rows after current atlas prefix, original art and exact dynamic preload",
+    "Register garden leaf normal/demo validators, candidate codecs/reducer and reset isolation without changing campaign totals",
+    "Route every enumerated table, person, bed, bread/water support, bench and discovery to GardenOfHarmonyPlayerMoment",
+    "Connect native word teaching unchanged for normal, isolated public familiar-word panels, exact qualified models to actual audio.play",
+    "Bind native projection, compound carry and physical rendered actor snapshot, safe door arrivals and reserved motion",
+    "Guard actual ending-to-entry/return route, expose chapter/reset/travel only in demo",
+    "Run read-only genuine eight-page ending preflight before any three-profile normal continuation, retain old words/pages/ending",
+    "Perform actual silent native/public runs and separate qualified/native/human/owner review, source fixtures remain unaccepted"
+  ],
+  "actualCompiledActionTargets": [
+    {
+      "map": "gardenOfHarmonyEntry",
+      "id": "gardenOfHarmony-original-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-original"
+    },
+    {
+      "map": "gardenOfHarmonyEntry",
+      "id": "gardenOfHarmony-original",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-original"
+    },
+    {
+      "map": "gardenOfHarmonyEntry",
+      "id": "gardenOfHarmony-seed-bed",
+      "kind": "native-art",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-seed-bed"
+    },
+    {
+      "map": "gardenOfHarmonyEntry",
+      "id": "gardenOfHarmony-young-bed",
+      "kind": "native-art",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-young-bed"
+    },
+    {
+      "map": "gardenOfHarmonyEntry",
+      "id": "gardenOfHarmony-entry-bench",
+      "kind": "native-art",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-entry-bench"
+    },
+    {
+      "map": "gardenOfHarmonyEntry",
+      "id": "gardenOfHarmonyIbtihal",
+      "kind": "person",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmonyIbtihal"
+    },
+    {
+      "map": "gardenOfHarmonyWater",
+      "id": "gardenOfHarmony-water-allocation-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-water-allocation"
+    },
+    {
+      "map": "gardenOfHarmonyWater",
+      "id": "gardenOfHarmony-water-allocation",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-water-allocation"
+    },
+    {
+      "map": "gardenOfHarmonyWater",
+      "id": "gardenOfHarmony-water-store-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-water-store"
+    },
+    {
+      "map": "gardenOfHarmonyWater",
+      "id": "gardenOfHarmony-water-store",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-water-store"
+    },
+    {
+      "map": "gardenOfHarmonyWater",
+      "id": "gardenOfHarmony-bank-bench",
+      "kind": "native-art",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-bank-bench"
+    },
+    {
+      "map": "gardenOfHarmonyWater",
+      "id": "gardenOfHarmonyShakir",
+      "kind": "person",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmonyShakir"
+    },
+    {
+      "map": "gardenOfHarmonySeed",
+      "id": "gardenOfHarmony-materials-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-materials"
+    },
+    {
+      "map": "gardenOfHarmonySeed",
+      "id": "gardenOfHarmony-materials",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-materials"
+    },
+    {
+      "map": "gardenOfHarmonySeed",
+      "id": "gardenOfHarmony-seed-reading-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-seed-reading"
+    },
+    {
+      "map": "gardenOfHarmonySeed",
+      "id": "gardenOfHarmony-seed-reading",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-seed-reading"
+    },
+    {
+      "map": "gardenOfHarmonySeed",
+      "id": "gardenOfHarmony-discovery-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-discovery"
+    },
+    {
+      "map": "gardenOfHarmonySeed",
+      "id": "gardenOfHarmony-discovery",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-discovery"
+    },
+    {
+      "map": "gardenOfHarmonySeed",
+      "id": "gardenOfHarmonyYumna",
+      "kind": "person",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmonyYumna"
+    },
+    {
+      "map": "gardenOfHarmonyStory",
+      "id": "gardenOfHarmony-story-source-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-story-source"
+    },
+    {
+      "map": "gardenOfHarmonyStory",
+      "id": "gardenOfHarmony-story-source",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-story-source"
+    },
+    {
+      "map": "gardenOfHarmonyStory",
+      "id": "gardenOfHarmony-plan-pair-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-plan-pair"
+    },
+    {
+      "map": "gardenOfHarmonyStory",
+      "id": "gardenOfHarmony-plan-pair",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-plan-pair"
+    },
+    {
+      "map": "gardenOfHarmonyStory",
+      "id": "gardenOfHarmony-story-bench",
+      "kind": "native-art",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-story-bench"
+    },
+    {
+      "map": "gardenOfHarmonyStory",
+      "id": "gardenOfHarmonyNasira",
+      "kind": "person",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmonyNasira"
+    },
+    {
+      "map": "gardenOfHarmonyPavilion",
+      "id": "gardenOfHarmony-presentation-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-presentation"
+    },
+    {
+      "map": "gardenOfHarmonyPavilion",
+      "id": "gardenOfHarmony-presentation",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-presentation"
+    },
+    {
+      "map": "gardenOfHarmonyPavilion",
+      "id": "gardenOfHarmony-bread-table",
+      "kind": "table",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-bread"
+    },
+    {
+      "map": "gardenOfHarmonyPavilion",
+      "id": "gardenOfHarmony-bread",
+      "kind": "on-surface",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-bread"
+    },
+    {
+      "map": "gardenOfHarmonyPavilion",
+      "id": "gardenOfHarmony-guest-bench",
+      "kind": "native-art",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-guest-bench"
+    },
+    {
+      "map": "gardenOfHarmonyPavilion",
+      "id": "gardenOfHarmony-reader-bench",
+      "kind": "native-art",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmony-reader-bench"
+    },
+    {
+      "map": "gardenOfHarmonyPavilion",
+      "id": "gardenOfHarmonyFawwaz",
+      "kind": "person",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmonyFawwaz"
+    },
+    {
+      "map": "gardenOfHarmonyPavilion",
+      "id": "gardenOfHarmonyMuayyad",
+      "kind": "person",
+      "activity": "garden-remembered-stories",
+      "screen": "GardenOfHarmonyPlayerMoment",
+      "screenTarget": "gardenOfHarmonyMuayyad"
+    }
+  ],
+  "screen": "GardenOfHarmonyPlayerMoment",
+  "newLeaf": "gardenOfHarmony",
+  "demoLeaf": "demo.gardenOfHarmony",
+  "activity": "garden-remembered-stories",
+  "futureCompatibility": {
+    "earlierWorld": "palaceEndingRoom",
+    "requiresActualEndingRegistration": true,
+    "normalRequires": "eight distinct actual pages, Royal scholar and played ending",
+    "campaignBankAdded": 0,
+    "pagesAdded": 0
+  },
+  "sharedMutationCount": 0
+}
