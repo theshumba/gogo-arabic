@@ -54,6 +54,17 @@ def main(result_path=None,output='docs/stills-mountain-hearth-study'):
         proof['normalBrowserJourneys']=work['normalBrowserJourneys']
         proof['publicBrowserJourneys']=work['publicBrowserJourneys']
         proof['workSourceHashes']=work['sourceHashes']
+    if 'sourceEvidence' in result:
+        source=result['sourceEvidence']
+        for path,digest in source['sourceHashes'].items():assert sha(ROOT/path)==digest,path
+        proof['sourceStoryOnly']=True
+        proof['storyBranches']=[{k:(len(v) if k in ('events','snapshots','restores') else v) for k,v in branch.items()} for branch in source['branches']]
+        proof['sourceStoryStates']=[name for name,state in states.items() if state.get('sourceStoryOnly') or state.get('sourceDemoChapterOnly')]
+        proof['sourceDemoContinuations']=len(source['demoEvidence'])
+        proof['consecutiveSourceSkipRoutes']=source['consecutiveRoutes']
+        for key in ('unregisteredDefinitions','unregisteredCoreWords','unregisteredRegionalWords','unregisteredModelDrafts','sourceDemoChapters','sourceDemoSkips','mainSaveCodecRegistration','normalBrowserJourneys','publicBrowserJourneys'):
+            proof[key]=source[key]
+        proof['storySourceHashes']=source['sourceHashes']
     paths=['src/data/oasis/mountainHearthPlaces.js','scripts/mountain-hearth-construction.mjs','scripts/build-mountain-hearth-assets.py','scripts/study-mountain-hearth.py','docs/stills/sprites.py','docs/stills/opening.py','src/data/opening/placements.js']
     proof['sourceHashes']={p:sha(ROOT/p) for p in paths}
     (out/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(out/'protected-hashes.json').write_text(json.dumps(protected,indent=2)+'\n');print(json.dumps(proof))

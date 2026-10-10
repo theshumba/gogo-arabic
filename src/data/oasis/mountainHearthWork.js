@@ -1,11 +1,12 @@
 // Finite source work. Task prefixes derive conserved supplies; no learning or reward is granted.
 import {MOUNTAIN_HEARTH_SPACES as spaces,MOUNTAIN_HEARTH_MEAL_TABLE as table} from './mountainHearthPlaces.js';
 import {nativeSpaceBlocked} from './nativePlaceTools.js';
-export const MOUNTAIN_HEARTH_ACTORS={cook:{person:'hearthharuncook',home:{map:'hearthkitchen',x:10,y:11,dir:'right'}},baker:{person:'hearthrashidbaker',home:{map:'hearthbakery',x:17,y:15,dir:'up'}}};
+const home=(map,id)=>{const p=spaces[map].people.find(p=>p.id===id);return {map,x:p.x,y:p.y,dir:p.dir};};
+export const MOUNTAIN_HEARTH_ACTORS={cook:{person:'hearthharuncook',home:home('hearthkitchen','hearthharuncook')},baker:{person:'hearthrashidbaker',home:home('hearthbakery','hearthrashidbaker')}};
 const task=(id,map,x,y,dir='up',duration=0)=>({id,goal:{map,x,y,dir},duration});
 const meal=spaces.hearthkitchen.objects.find(o=>o.id==='hearth-kitchen-meal-table');
 export const MOUNTAIN_HEARTH_TASKS={
- cook:[task('collect-portions','hearthpantry',5,14),task('fill-pot','hearthkitchen',11,10),task('cook','hearthkitchen',8,10,'up',3600),task('collect-tray','hearthkitchen',25,15),task('fill-tray','hearthkitchen',8,10,'up',700),task('collect-bread','hearthbakery',24,11),...table.portionSlots.map((slot,i)=>task('serve-'+i,'hearthkitchen',meal.x+Math.floor(slot.x/16),meal.y+meal.h,'up',600)),task('return-tray','hearthkitchen',25,15),task('return-home','hearthkitchen',10,11,'right')],
+ cook:[task('collect-portions','hearthpantry',5,14),task('fill-pot','hearthkitchen',11,10),task('cook','hearthkitchen',8,10,'up',3600),task('collect-tray','hearthkitchen',25,15),task('fill-tray','hearthkitchen',8,10,'up',700),task('collect-bread','hearthbakery',24,11),...table.portionSlots.map((slot,i)=>task('serve-'+i,'hearthkitchen',meal.x+Math.floor(slot.x/16),meal.y+meal.h,'up',600)),task('return-tray','hearthkitchen',25,15),task('return-home','hearthkitchen',MOUNTAIN_HEARTH_ACTORS.cook.home.x,MOUNTAIN_HEARTH_ACTORS.cook.home.y,MOUNTAIN_HEARTH_ACTORS.cook.home.dir)],
  baker:[task('collect-flour','hearthbakery',11,10),task('knead','hearthbakery',17,14,'up',2400),task('load-oven','hearthbakery',8,10),task('bake','hearthbakery',8,10,'up',3600),task('rack-bread','hearthbakery',24,11),task('return-home','hearthbakery',17,15)],
 };
 export const HEARTH_DYNAMIC_IDS=Object.values(MOUNTAIN_HEARTH_ACTORS).map(a=>a.person);

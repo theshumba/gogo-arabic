@@ -1107,7 +1107,7 @@
         }
       },
       "nativeHearthPreparation": {
-        "status": "Six unregistered native places and finite conserved meal/bread work. Changing story/curriculum/player/public-save integration pending.",
+        "status": "Six unregistered places, finite kitchen/bread work, changing household story, curriculum and source demo. Actual player/root/public-save/audio connection pending.",
         "contentDraft": "docs/complete-game/mountain-hearth-content-draft.json",
         "brief": "docs/complete-game/mountain-hearth-next-addition.md",
         "newNounCandidates": 24,
@@ -1124,12 +1124,12 @@
         "places": 6,
         "cast": 6,
         "originalArtEntries": 45,
-        "isolatedStates": 25,
-        "isolatedViews": 106,
-        "inspectedCurrentPhoneViews": 13,
+        "isolatedStates": 40,
+        "isolatedViews": 166,
+        "inspectedCurrentPhoneViews": 8,
         "registeredMapsUnchanged": 200,
         "earlierCastRowsUnchanged": 186,
-        "protectedFilesUnchanged": 9722,
+        "protectedFilesUnchanged": 9893,
         "constructionChecks": {
           "reachablePurposes": 45,
           "checkedDoors": 13,
@@ -1137,13 +1137,28 @@
           "allSixPlacesConnected": true
         },
         "evidence": "docs/complete-game/mountain-hearth-construction-evidence.json",
-        "next": "Connect changing household conversations and sourced curriculum to this bounded work, then strict normal/public saves, audio/player/demo integration and all three actual normal journeys.",
+        "next": "Connect the actual shared player and strict normal/public save systems, isolated development audio and all three actual normal/public Firefox routes before district acceptance.",
         "workBranches": 12,
         "workLeafRestores": 480,
         "normalBrowserJourneys": 0,
         "publicBrowserJourneys": 0,
         "mainSaveCodecRegistration": false,
-        "workEvidence": "docs/complete-game/mountain-hearth-work-evidence.json"
+        "workEvidence": "docs/complete-game/mountain-hearth-work-evidence.json",
+        "storyBranches": {
+          "normal": 12,
+          "answeredDemo": 12
+        },
+        "storyLeafRestores": {
+          "normal": 936,
+          "answeredDemo": 900
+        },
+        "sourceSentenceDrafts": 78,
+        "sourceDemoChapters": 17,
+        "sourceDemoSkips": 15,
+        "sourceDemoContinuations": 128,
+        "sourceDemoContinuationRestores": 5928,
+        "sequentialSourceSkipRoutes": 4,
+        "storyEvidence": "docs/complete-game/mountain-hearth-story-demo-evidence.json"
       }
     },
     {

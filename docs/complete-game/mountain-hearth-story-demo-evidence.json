@@ -1,0 +1,2634 @@
+{
+  "registeredMaps": 200,
+  "registeredDefinitions": 442,
+  "unregisteredDefinitions": 24,
+  "unregisteredCoreWords": 20,
+  "unregisteredRegionalWords": 32,
+  "unregisteredModelDrafts": 78,
+  "sourceDemoChapters": 17,
+  "sourceDemoSkips": 15,
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "mainSaveCodecRegistration": false,
+  "releaseReady": false,
+  "status": "Unregistered source story/curriculum/demo definitions, not an accepted playable district.",
+  "sourceOnly": true,
+  "branches": [
+    {
+      "profile": "reader",
+      "variant": "breakfast",
+      "order": "cook-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-reader/trial-state.json",
+      "actualPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "reader",
+      "variant": "breakfast",
+      "order": "cook-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-reader/trial-state.json",
+      "actualPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "reader",
+      "variant": "breakfast",
+      "order": "baker-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-reader/trial-state.json",
+      "actualPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "reader",
+      "variant": "breakfast",
+      "order": "baker-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-reader/trial-state.json",
+      "actualPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "reader",
+      "variant": "lunch",
+      "order": "cook-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-reader/trial-state.json",
+      "actualPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "reader",
+      "variant": "lunch",
+      "order": "cook-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-reader/trial-state.json",
+      "actualPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "reader",
+      "variant": "lunch",
+      "order": "baker-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-reader/trial-state.json",
+      "actualPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "reader",
+      "variant": "lunch",
+      "order": "baker-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-reader/trial-state.json",
+      "actualPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "letters",
+      "variant": "breakfast",
+      "order": "cook-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-letters/trial-state.json",
+      "actualPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "letters",
+      "variant": "breakfast",
+      "order": "cook-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-letters/trial-state.json",
+      "actualPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "letters",
+      "variant": "breakfast",
+      "order": "baker-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-letters/trial-state.json",
+      "actualPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "letters",
+      "variant": "breakfast",
+      "order": "baker-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-letters/trial-state.json",
+      "actualPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "letters",
+      "variant": "lunch",
+      "order": "cook-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-letters/trial-state.json",
+      "actualPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "letters",
+      "variant": "lunch",
+      "order": "cook-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-letters/trial-state.json",
+      "actualPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "letters",
+      "variant": "lunch",
+      "order": "baker-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-letters/trial-state.json",
+      "actualPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "letters",
+      "variant": "lunch",
+      "order": "baker-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-letters/trial-state.json",
+      "actualPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "beginner",
+      "variant": "breakfast",
+      "order": "cook-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-beginner/trial-state.json",
+      "actualPredecessorSha256": "29096dcd46c2a434db12a715f1a30e3be4d7eeaab18d28e2aa0cdfd3c75afad6",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "beginner",
+      "variant": "breakfast",
+      "order": "cook-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-beginner/trial-state.json",
+      "actualPredecessorSha256": "29096dcd46c2a434db12a715f1a30e3be4d7eeaab18d28e2aa0cdfd3c75afad6",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "beginner",
+      "variant": "breakfast",
+      "order": "baker-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-beginner/trial-state.json",
+      "actualPredecessorSha256": "29096dcd46c2a434db12a715f1a30e3be4d7eeaab18d28e2aa0cdfd3c75afad6",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "beginner",
+      "variant": "breakfast",
+      "order": "baker-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-beginner/trial-state.json",
+      "actualPredecessorSha256": "29096dcd46c2a434db12a715f1a30e3be4d7eeaab18d28e2aa0cdfd3c75afad6",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "beginner",
+      "variant": "lunch",
+      "order": "cook-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-beginner/trial-state.json",
+      "actualPredecessorSha256": "29096dcd46c2a434db12a715f1a30e3be4d7eeaab18d28e2aa0cdfd3c75afad6",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "beginner",
+      "variant": "lunch",
+      "order": "cook-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-beginner/trial-state.json",
+      "actualPredecessorSha256": "29096dcd46c2a434db12a715f1a30e3be4d7eeaab18d28e2aa0cdfd3c75afad6",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "beginner",
+      "variant": "lunch",
+      "order": "baker-first",
+      "demo": false,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-beginner/trial-state.json",
+      "actualPredecessorSha256": "29096dcd46c2a434db12a715f1a30e3be4d7eeaab18d28e2aa0cdfd3c75afad6",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 34,
+      "wrong": 3,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 875,
+      "restores": 78,
+      "snapshots": 59,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": false,
+      "noLearningTrialOrPageConsequence": true
+    },
+    {
+      "profile": "beginner",
+      "variant": "lunch",
+      "order": "baker-first",
+      "demo": true,
+      "actualPredecessorPath": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-healer-beginner/trial-state.json",
+      "actualPredecessorSha256": "29096dcd46c2a434db12a715f1a30e3be4d7eeaab18d28e2aa0cdfd3c75afad6",
+      "priorTaught": 442,
+      "priorTrials": 16,
+      "pages": 5,
+      "correct": 0,
+      "wrong": 0,
+      "written": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "events": 872,
+      "restores": 75,
+      "snapshots": 56,
+      "priorOpeningAndJourneyRecordsUnchanged": true,
+      "afterWorkAndMorningRestRetained": true,
+      "normalLearningUnchangedBySourceDemo": true,
+      "noLearningTrialOrPageConsequence": true
+    }
+  ],
+  "fixtureLimitations": "New noun teaching/modality, model ends and adjacent player approaches are explicit source fixtures. Actual bounded workers run measured NativeGridWalker movement, authored portals and real work timers. Whole story-leaf JSON round trips are not main/public backup migration. Demo chapters/skips are authored consequences, not walked or earned learning. Selected/written replies are not speech. No decoded voice, runtime registration, actual normal/public browser, trial or human outcome is inferred.",
+  "conservedFinalLedger": {
+    "rawReserve": 4,
+    "rawCarried": 0,
+    "potRaw": 0,
+    "potCooked": 0,
+    "trayFood": 0,
+    "served": 4,
+    "flourReserve": 1,
+    "flourCarried": 0,
+    "dough": 0,
+    "ovenDough": 0,
+    "bakerBread": 0,
+    "rackBread": 0,
+    "trayBread": 0,
+    "woodReserve": 0,
+    "woodUsed": 2,
+    "tray": "table"
+  },
+  "normalStoryLeafRestores": 936,
+  "answeredDemoStoryLeafRestores": 900,
+  "demoSourceContinuations": [
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "welcome",
+      "phase": "welcome-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 76,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "family",
+      "phase": "family-talk",
+      "safePose": {
+        "map": "hearthcourtyard",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 74,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "family-clarify",
+      "phase": "family-clarify-talk",
+      "safePose": {
+        "map": "hearthcourtyard",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 71,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "household",
+      "phase": "household-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 69,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "household-clarify",
+      "phase": "household-clarify-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 66,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "record",
+      "phase": "record-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 64,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "revision",
+      "phase": "revision-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 61,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "plan",
+      "phase": "plan-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 58,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "neighbour",
+      "phase": "neighbour-talk",
+      "safePose": {
+        "map": "hearthterrace",
+        "position": {
+          "x": 39,
+          "y": 28,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 55,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "cook-start",
+      "phase": "cook-start-talk",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 52,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "baker-start",
+      "phase": "baker-start-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 50,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "working",
+      "phase": "working",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 48,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "meal-ready",
+      "phase": "find-meal",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "meal",
+      "phase": "meal-talk",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "report",
+      "phase": "report-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 9,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "reported",
+      "phase": "reported",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 6,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "chapter": "remembered",
+      "phase": "reported",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 2,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "welcome",
+      "storyLeafRestores": 74,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "family",
+      "storyLeafRestores": 71,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "family-clarify",
+      "storyLeafRestores": 69,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "household",
+      "storyLeafRestores": 66,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "household-clarify",
+      "storyLeafRestores": 64,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "record",
+      "storyLeafRestores": 61,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "revision",
+      "storyLeafRestores": 58,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "plan",
+      "storyLeafRestores": 55,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "neighbour",
+      "storyLeafRestores": 52,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "cook-start",
+      "storyLeafRestores": 50,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "baker-start",
+      "storyLeafRestores": 48,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "meal",
+      "storyLeafRestores": 9,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "report",
+      "storyLeafRestores": 6,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "meal-ready",
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "skip": "reading",
+      "storyLeafRestores": 2,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "welcome",
+      "phase": "welcome-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 76,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "family",
+      "phase": "family-talk",
+      "safePose": {
+        "map": "hearthcourtyard",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 74,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "family-clarify",
+      "phase": "family-clarify-talk",
+      "safePose": {
+        "map": "hearthcourtyard",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 71,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "household",
+      "phase": "household-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 69,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "household-clarify",
+      "phase": "household-clarify-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 66,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "record",
+      "phase": "record-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 64,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "revision",
+      "phase": "revision-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 61,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "plan",
+      "phase": "plan-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 58,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "neighbour",
+      "phase": "neighbour-talk",
+      "safePose": {
+        "map": "hearthterrace",
+        "position": {
+          "x": 39,
+          "y": 28,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 55,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "cook-start",
+      "phase": "cook-start-talk",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 50,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "baker-start",
+      "phase": "baker-start-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 52,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "working",
+      "phase": "working",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 48,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "meal-ready",
+      "phase": "find-meal",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "meal",
+      "phase": "meal-talk",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "report",
+      "phase": "report-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 9,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "reported",
+      "phase": "reported",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 6,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "chapter": "remembered",
+      "phase": "reported",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 2,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "welcome",
+      "storyLeafRestores": 74,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "family",
+      "storyLeafRestores": 71,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "family-clarify",
+      "storyLeafRestores": 69,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "household",
+      "storyLeafRestores": 66,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "household-clarify",
+      "storyLeafRestores": 64,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "record",
+      "storyLeafRestores": 61,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "revision",
+      "storyLeafRestores": 58,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "plan",
+      "storyLeafRestores": 55,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "neighbour",
+      "storyLeafRestores": 52,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "cook-start",
+      "storyLeafRestores": 48,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "baker-start",
+      "storyLeafRestores": 50,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "meal",
+      "storyLeafRestores": 9,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "report",
+      "storyLeafRestores": 6,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "meal-ready",
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "skip": "reading",
+      "storyLeafRestores": 2,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "welcome",
+      "phase": "welcome-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 76,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "family",
+      "phase": "family-talk",
+      "safePose": {
+        "map": "hearthcourtyard",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 74,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "family-clarify",
+      "phase": "family-clarify-talk",
+      "safePose": {
+        "map": "hearthcourtyard",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 71,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "household",
+      "phase": "household-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 69,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "household-clarify",
+      "phase": "household-clarify-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 66,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "record",
+      "phase": "record-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 64,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "revision",
+      "phase": "revision-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 61,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "plan",
+      "phase": "plan-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 58,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "neighbour",
+      "phase": "neighbour-talk",
+      "safePose": {
+        "map": "hearthterrace",
+        "position": {
+          "x": 39,
+          "y": 28,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 55,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "cook-start",
+      "phase": "cook-start-talk",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 52,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "baker-start",
+      "phase": "baker-start-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 50,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "working",
+      "phase": "working",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 48,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "meal-ready",
+      "phase": "find-meal",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "meal",
+      "phase": "meal-talk",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "report",
+      "phase": "report-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 9,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "reported",
+      "phase": "reported",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 6,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "chapter": "remembered",
+      "phase": "reported",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 2,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "welcome",
+      "storyLeafRestores": 74,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "family",
+      "storyLeafRestores": 71,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "family-clarify",
+      "storyLeafRestores": 69,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "household",
+      "storyLeafRestores": 66,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "household-clarify",
+      "storyLeafRestores": 64,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "record",
+      "storyLeafRestores": 61,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "revision",
+      "storyLeafRestores": 58,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "plan",
+      "storyLeafRestores": 55,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "neighbour",
+      "storyLeafRestores": 52,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "cook-start",
+      "storyLeafRestores": 50,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "baker-start",
+      "storyLeafRestores": 48,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "meal",
+      "storyLeafRestores": 9,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "report",
+      "storyLeafRestores": 6,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "meal-ready",
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "skip": "reading",
+      "storyLeafRestores": 2,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "welcome",
+      "phase": "welcome-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 76,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "family",
+      "phase": "family-talk",
+      "safePose": {
+        "map": "hearthcourtyard",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 74,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "family-clarify",
+      "phase": "family-clarify-talk",
+      "safePose": {
+        "map": "hearthcourtyard",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 71,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "household",
+      "phase": "household-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 69,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "household-clarify",
+      "phase": "household-clarify-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 66,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "record",
+      "phase": "record-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 64,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "revision",
+      "phase": "revision-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 61,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "plan",
+      "phase": "plan-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 58,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "neighbour",
+      "phase": "neighbour-talk",
+      "safePose": {
+        "map": "hearthterrace",
+        "position": {
+          "x": 39,
+          "y": 28,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 55,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "cook-start",
+      "phase": "cook-start-talk",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 50,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "baker-start",
+      "phase": "baker-start-talk",
+      "safePose": {
+        "map": "hearthbakery",
+        "position": {
+          "x": 16,
+          "y": 15,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 52,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "working",
+      "phase": "working",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 48,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "meal-ready",
+      "phase": "find-meal",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "meal",
+      "phase": "meal-talk",
+      "safePose": {
+        "map": "hearthkitchen",
+        "position": {
+          "x": 16,
+          "y": 18,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "report",
+      "phase": "report-talk",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 9,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "reported",
+      "phase": "reported",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 6,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "chapter": "remembered",
+      "phase": "reported",
+      "safePose": {
+        "map": "hearthlane",
+        "position": {
+          "x": 42,
+          "y": 35,
+          "dir": "right"
+        }
+      },
+      "storyLeafRestores": 2,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "welcome",
+      "storyLeafRestores": 74,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "family",
+      "storyLeafRestores": 71,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "family-clarify",
+      "storyLeafRestores": 69,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "household",
+      "storyLeafRestores": 66,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "household-clarify",
+      "storyLeafRestores": 64,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "record",
+      "storyLeafRestores": 61,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "revision",
+      "storyLeafRestores": 58,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "plan",
+      "storyLeafRestores": 55,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "neighbour",
+      "storyLeafRestores": 52,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "cook-start",
+      "storyLeafRestores": 48,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "baker-start",
+      "storyLeafRestores": 50,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "meal",
+      "storyLeafRestores": 9,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "report",
+      "storyLeafRestores": 6,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "meal-ready",
+      "storyLeafRestores": 12,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "skip": "reading",
+      "storyLeafRestores": 2,
+      "continuedToReportAndFourReadings": true,
+      "normalOpeningAndEarlierJourneysUnchanged": true,
+      "attempts": 0
+    }
+  ],
+  "demoContinuationStoryLeafRestores": 5928,
+  "consecutiveSourceSkipRoutes": [
+    {
+      "variant": "breakfast",
+      "order": "cook-first",
+      "steps": [
+        "welcome",
+        "family",
+        "family-clarify",
+        "household",
+        "household-clarify",
+        "record",
+        "revision",
+        "plan",
+        "neighbour",
+        "cook-start",
+        "baker-start",
+        "meal-ready",
+        "meal",
+        "report",
+        "reading"
+      ],
+      "restoredAfterEverySkip": true,
+      "conservedFinalLedger": {
+        "rawReserve": 4,
+        "rawCarried": 0,
+        "potRaw": 0,
+        "potCooked": 0,
+        "trayFood": 0,
+        "served": 4,
+        "flourReserve": 1,
+        "flourCarried": 0,
+        "dough": 0,
+        "ovenDough": 0,
+        "bakerBread": 0,
+        "rackBread": 0,
+        "trayBread": 0,
+        "woodReserve": 0,
+        "woodUsed": 2,
+        "tray": "table"
+      },
+      "morningRest": true,
+      "afterWorkRest": true,
+      "attempts": 0,
+      "practised": 0
+    },
+    {
+      "variant": "breakfast",
+      "order": "baker-first",
+      "steps": [
+        "welcome",
+        "family",
+        "family-clarify",
+        "household",
+        "household-clarify",
+        "record",
+        "revision",
+        "plan",
+        "neighbour",
+        "baker-start",
+        "cook-start",
+        "meal-ready",
+        "meal",
+        "report",
+        "reading"
+      ],
+      "restoredAfterEverySkip": true,
+      "conservedFinalLedger": {
+        "rawReserve": 4,
+        "rawCarried": 0,
+        "potRaw": 0,
+        "potCooked": 0,
+        "trayFood": 0,
+        "served": 4,
+        "flourReserve": 1,
+        "flourCarried": 0,
+        "dough": 0,
+        "ovenDough": 0,
+        "bakerBread": 0,
+        "rackBread": 0,
+        "trayBread": 0,
+        "woodReserve": 0,
+        "woodUsed": 2,
+        "tray": "table"
+      },
+      "morningRest": true,
+      "afterWorkRest": true,
+      "attempts": 0,
+      "practised": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "cook-first",
+      "steps": [
+        "welcome",
+        "family",
+        "family-clarify",
+        "household",
+        "household-clarify",
+        "record",
+        "revision",
+        "plan",
+        "neighbour",
+        "cook-start",
+        "baker-start",
+        "meal-ready",
+        "meal",
+        "report",
+        "reading"
+      ],
+      "restoredAfterEverySkip": true,
+      "conservedFinalLedger": {
+        "rawReserve": 4,
+        "rawCarried": 0,
+        "potRaw": 0,
+        "potCooked": 0,
+        "trayFood": 0,
+        "served": 4,
+        "flourReserve": 1,
+        "flourCarried": 0,
+        "dough": 0,
+        "ovenDough": 0,
+        "bakerBread": 0,
+        "rackBread": 0,
+        "trayBread": 0,
+        "woodReserve": 0,
+        "woodUsed": 2,
+        "tray": "table"
+      },
+      "morningRest": true,
+      "afterWorkRest": true,
+      "attempts": 0,
+      "practised": 0
+    },
+    {
+      "variant": "lunch",
+      "order": "baker-first",
+      "steps": [
+        "welcome",
+        "family",
+        "family-clarify",
+        "household",
+        "household-clarify",
+        "record",
+        "revision",
+        "plan",
+        "neighbour",
+        "baker-start",
+        "cook-start",
+        "meal-ready",
+        "meal",
+        "report",
+        "reading"
+      ],
+      "restoredAfterEverySkip": true,
+      "conservedFinalLedger": {
+        "rawReserve": 4,
+        "rawCarried": 0,
+        "potRaw": 0,
+        "potCooked": 0,
+        "trayFood": 0,
+        "served": 4,
+        "flourReserve": 1,
+        "flourCarried": 0,
+        "dough": 0,
+        "ovenDough": 0,
+        "bakerBread": 0,
+        "rackBread": 0,
+        "trayBread": 0,
+        "woodReserve": 0,
+        "woodUsed": 2,
+        "tray": "table"
+      },
+      "morningRest": true,
+      "afterWorkRest": true,
+      "attempts": 0,
+      "practised": 0
+    }
+  ],
+  "render": {
+    "maps": 6,
+    "states": 40,
+    "renderedViews": 166,
+    "originalArtEntries": 45,
+    "preservedCastRows": 186,
+    "registeredMapsUnchanged": 200,
+    "constructionChecks": {
+      "reachablePurposes": 45,
+      "checkedDoors": 13,
+      "supportedItems": 16,
+      "allSixPlacesConnected": true
+    },
+    "protectedFiles": 9893,
+    "protectedChanged": []
+  },
+  "inspectedCurrentPhoneStates": [
+    "breakfast-meal-complete",
+    "breakfast-carrying",
+    "lunch-family-wrong",
+    "lunch-neighbour-complete",
+    "breakfast-reading-portion-ledger",
+    "breakfast-reading-bakery-note",
+    "breakfast-reading-terrace-account",
+    "demo-lunch-meal-ready"
+  ],
+  "presentationCorrection": "Chef home and return goal now derive from the shared cast placement beside the meal table. The rejected original phone showed only the table edge. The current confirmation phone shows all four supported servings. The carried-tray render uses an explicitly adjusted clear player approach, rather than the parked simulation player.",
+  "ownerMixedProtection": "Five owner-mixed scene/media files match the current Hearth snapshot; the old audio manifest, outside study protection, matches the earlier Arrival hash. An older Arrival snapshot correctly differs after the historical Court additions and is not used as current scene/media baseline.",
+  "targetedTests": {
+    "success": true,
+    "numTotalTests": 26,
+    "numPassedTests": 26,
+    "numFailedTests": 0
+  },
+  "regression": {
+    "success": true,
+    "numTotalTests": 7028,
+    "numPassedTests": 7017,
+    "numFailedTests": 0,
+    "numPendingTests": 11,
+    "files": 454
+  },
+  "sourceHashes": {
+    "src/data/oasis/mountainHearthPlaces.js": "7f4efee7787046073197058018e7e5285d489598edc51accab30a28c173b001b",
+    "src/data/oasis/mountainHearth.js": "851accff94b2ec870f07f6468afe8e308a281b2a4d78d83738f407c0bf62e71b",
+    "src/data/oasis/mountainHearthCommands.js": "87ed8b5baaa1606553a3849dd6f82512539189ce55316f566690ebb0039bd982",
+    "src/data/oasis/mountainHearthCurriculum.js": "515c4c2ccba5f822004e506bff508f98537a314681848b7f3ca60357d74fa7f8",
+    "src/data/oasis/mountainHearthLines.js": "240da8f55e32cce27a92bf1a7269093ee45ab88b3afe7180e3aca54b864ceddb",
+    "src/data/oasis/mountainHearthReadiness.js": "93e8d822b0dd263f42f0835a0c09e16aacbf65ae4151495ae21c65e3174e91b2",
+    "src/data/oasis/mountainHearthDemo.js": "bdd1c5152d52854e5b14821d3450129469ae4afdc9ab58ef0d922d8f6fbff07b",
+    "src/data/oasis/mountainHearthWork.js": "ae7df093f3a7a8cd2718357f094c975b456b53fddfbe7673558b44f76e1d5c51",
+    "src/data/oasis/mountainHearthWorkCommands.js": "be8a42d7f27023948b7cc24372bb400f7b40c5a29e9e57c764d950edff6bd681",
+    "src/data/oasis/mountainHearthProjection.js": "d8c6a33088c056ddf51488158fd7ad31fe13bc97b42fb825bfa81e19f6ccdc34",
+    "src/game/systems/MountainHearthWorkers.js": "8f22577259894b0e3e822b5bad79b49478cc2847534c75e4f8bb6a467dc629d2",
+    "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+    "src/data/oasis/boundedNativeDialogue.js": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee",
+    "scripts/mountain-hearth-construction.mjs": "30f34841fe7e977e2ce2333f2f194f6e98ff084531a45fc73a8c34c870e4c3d5",
+    "scripts/mountain-hearth-story-exercise.mjs": "927a833bcebee732407c47d6d6c8c10278cc40869b9e006c650518f08c8f1111",
+    "scripts/verify-mountain-hearth-story.mjs": "84700db13ed52bcef155530e5a36140844ca0be8ac0126d66e132179a6980559",
+    "scripts/study-mountain-hearth.py": "e4d99a58e72f7507bbed6f973158cddf0ee7f93b8a092d5954ec2586200464c7"
+  },
+  "verificationFileHashes": {
+    "src/data/__tests__/mountainHearth.test.js": "a684b3550eea2cc22eaa3d85ef9f64f398e8e6b731bf160d59de2f99595c17ff",
+    "src/data/__tests__/mountainHearthWork.test.js": "9bab9e7e8bb1146a54a57e9f7fd7bcc3ed6a92154ad2b5cfa8cf750136ac8baa"
+  },
+  "humanLanguageVoiceOwnerReview": "pending",
+  "runtimeBuildAndBrowserJourneys": "Not run for this unregistered source checkpoint. Actual player, root/public backup, audio and all three normal/public Firefox routes remain pending.",
+  "localAcceptance": {
+    "districts": 32,
+    "totalDistricts": 48,
+    "pages": 5,
+    "totalPages": 8
+  },
+  "wholeGoal": "active, local and unpublished"
+}

@@ -32,7 +32,7 @@ export const MOUNTAIN_HEARTH_SPACES={
   ...cards('hearth-kitchen-pot',11,9,'hearth-pot','hearth-pot-support'),...cards('hearth-kitchen-plan',24,8,'hearth-changed-plan','hearth-meal-reading'),
   art('hearth-kitchen-meal-table','hearth-meal-table',14,14,6,2,{activity:'hearth-serving-place',...MOUNTAIN_HEARTH_MEAL_TABLE,look:'Four empty settings share one supported table. Serving has not happened yet.'}),
   ...cards('hearth-kitchen-tray',25,14,'hearth-tray-empty','hearth-serving-tray'),...study('hearthkitchen',7,20),art('hearth-kitchen-rest-bench','ridge-arrival-bench',24,20,3,1,{activity:'hearth-rest'}),door('hearth-kitchen-return',18,25,'hearthlane',37,23),
- ],[person('hearthharuncook',10,11,'hearth-cook','right')]),
+ ],[person('hearthharuncook',17,18,'hearth-cook','left')]),
  hearthpantry:room('hearthpantry',28,24,[
   art('hearth-pantry-reserve-left','hearth-pantry-shelf',5,8,4,1),art('hearth-pantry-reserve-right','hearth-pantry-shelf',19,8,4,1),
   ...cards('hearth-pantry-count',12,11,'hearth-portion-ledger','hearth-portion-reading'),...cards('hearth-pantry-batch',5,13,'hearth-portion-ledger','hearth-measured-batch'),...study('hearthpantry',18,15),
