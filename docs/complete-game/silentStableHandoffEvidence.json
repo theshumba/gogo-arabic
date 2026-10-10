@@ -71,12 +71,18 @@
   },
   "freshPublic": {
     "actualToolSession": 57056,
-    "actualTerminalExitCode": null,
+    "actualTerminalExitCode": 0,
     "compiledVersion": "2c5fb41a08aa",
     "actualStoreDiagnosticSession": 82634,
     "actualStoreDiagnosticExitCode": 0,
     "silent": true,
-    "accepted": false
+    "accepted": false,
+    "actualWholeTerminalReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/public-stable-handoff-rerun/actual-whole-terminal.json",
+    "actualWholeTerminalReceiptSHA256": "fb36e38c3369328720d4cb8a1aa3759fad450a7fda77d53f0e16c1bd4219331f",
+    "actualWholeResultSHA256": "d8eba87ccb1a4fa4f2cffd10a5a111927a8103d308660d544f84cd58127519a2",
+    "actualMutedRegisteredDecodes": 77,
+    "actualChapterPictures": 56,
+    "normalJobsStillRequired": 3
   },
   "freshActualMutePreferences": {
     "receipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/actual-silent-preferences.json",
@@ -121,6 +127,17 @@
       "syntheticNativeCompositions": 263,
       "actualPlayerJourneys": 0,
       "genuineEightPageEndingParents": 0
+    },
+    "worldContentPacks": {
+      "files": 24,
+      "allowlist": "docs/complete-game/worldContentPacksOwnedFiles.json",
+      "allowlistSHA256": "5ae7bf44e29513f9db722ef591ab976538c3e9c49256816c9b226540f6a43f1c",
+      "privateInventory": ".local/worldContentPacks/frozen-private-artifacts.json",
+      "privateInventorySHA256": "2fa0b99b48354295d2a89dedd82ca1752e21dcab9466f358e1b789af1a898e51",
+      "scopedChecks": 20,
+      "scopedCommandsActualExitCode": 0,
+      "actualFirefoxOfflineOrPerformanceAcceptance": false,
+      "sharedApplication": false
     }
   },
   "ownerMixedFilePins": {
@@ -134,5 +151,6 @@
   "qualifiedNativeHumanOwnerAcceptance": "pending",
   "releaseReady": false,
   "published": false,
-  "checkpointRecordedUTC": "2026-10-10T23:29:13.801627+00:00"
+  "checkpointRecordedUTC": "2026-10-10T23:29:13.801627+00:00",
+  "recordedPublicCompletionUTC": "2026-10-10T23:35:34.867222+00:00"
 }

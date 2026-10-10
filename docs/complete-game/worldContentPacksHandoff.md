@@ -1,0 +1,13 @@
+The frozen addition prepares a guided download for the current district and selected canonical teaching models. It preserves picture meanings, the full original native cast atlas and scene geometry. Nothing is registered or applied to the shared game.
+
+Verified file bytes persist in a separate IndexedDB store. One transaction commits verified data and progress; an active edition changes only after every file is complete. Pause, resume, retry and explicit cancellation keep the old complete edition. Web Locks coordinate concurrent documents. Bounded managed storage and explicit unused-pack removal preserve saves and unrelated legacy caches.
+
+The loader selects actual current-map, dynamic, supported, held and teaching pictures. It stages decoded textures before scene entry, pins the previous scene and rejects stale gates, unknown pictures and wrong source cohorts. The prepared model player resolves only a real media ended event; no actual playback occurred here. Existing account-free public backup bytes and restore interfaces are reused.
+
+All five scoped commands ended 0, including 20 source/component/cache-transaction fixture tests. Actual registered-byte checks cover 38 source groups, 231 maps, 13,482 sprite bindings and 3,648 native frame bindings. These counts are source coverage, not accepted journeys. Sea of Ink 46 and Coastal bridge 34 remain byte exact. Concurrent root/other-agent deltas remain explicit in the resource receipt.
+
+The read-only compiled shell currently contains 217 selected JavaScript, CSS and font files, 13,824,487 bytes. Its current static content imports remain. The Arrival sample contains 40 picture/audio assets, 369,956 bytes and two selected canonical models. These are measured file inventories, not performance improvements. Existing remote Google Font references remain an offline typography gap. Legacy caches stay outside the new managed bound.
+
+Earlier failed test and formatter logs are retained. Real Firefox, service worker, offline, interruption, quota, device, performance, native, qualified, player and owner acceptance remain pending. Existing cloud configuration is unchanged and has no new service proof. No browser, playback, build, shared application, publication or spending occurred.
+
+Use worldContentPacksIntegration.json for exact source guards and incremental application order. The private scene candidate uses absolute imports for source-only compilation; apply its semantic delta through root integration, never copy it directly into production. worldContentPacksOwnedFiles.json pins the exact owned allowlist; the private artifact inventory retains all source snapshots, candidates, logs and tool receipts.

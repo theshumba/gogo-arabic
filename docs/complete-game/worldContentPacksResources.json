@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "installedPrimaryResources": {
+    "node_modules/phaser/package.json": "2761e48ade77d19cbe2560cbec3cc2c52a4c666fdaae7fe39d6949f7e1738993",
+    "node_modules/phaser/src/textures/TextureManager.js": "936321645a8c277757be93628d5d9b6e3eb48017c83a6ad371b715a3567cb4bc",
+    "node_modules/phaser/src/loader/LoaderPlugin.js": "dd0027b014acedc70355064ca2dc26080a43286b21082b3cae51d4e82c13c388",
+    "node_modules/vite/package.json": "116af0821317eea464b9e69afda7c68b70b1caf51abe3218001b0e2175d3bed6",
+    "node_modules/vite/README.md": "223635a2336dd42ac73ec67bbea116086875f640bc28fceb8846c572a496d673",
+    "node_modules/react/package.json": "e60b92f6031f023907bbfab8f96e63e44307776ec1488f310ba61d41b8cda8cc",
+    "node_modules/react/README.md": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+    "node_modules/react/cjs/react.development.js": "aea3404ac4d87323ff72f8ee176454d94bcd13a4a4947c5288dca174dbbd17db",
+    "node_modules/fake-indexeddb/package.json": "399966a1e2ed0a9ea31436530f51f5d9c5bea0834e7e502352b9a2ec096e747c",
+    "node_modules/fake-indexeddb/README.md": "4be8f55e75a999776b27e570affa8f2f970fe9689145de6258d6079d08b7c871",
+    "node_modules/fake-indexeddb/build/esm/FDBFactory.js": "0b931d22ca105d25270bb99e8198900de4b67f48f8bdc2dbb20baffcb777b8c7"
+  },
+  "networkCalls": 0,
+  "paidCalls": 0,
+  "voiceGeneration": 0,
+  "playback": 0,
+  "browserLaunches": 0,
+  "actualToolReceipts": [
+    {
+      "name": "manifest",
+      "command": [
+        "/usr/local/bin/node",
+        "scripts/worldContentPacksManifest.mjs"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/worldContentPacks/check-manifest.log",
+      "sha256": "93ba023dd12fffadc62f309c6d8bb24bd35064d7efddbc68ecee2eda562a79c9",
+      "sourceFixturesOnly": true,
+      "actualBrowser": false,
+      "actualGameBuild": false
+    },
+    {
+      "name": "shell",
+      "command": [
+        "/usr/local/bin/node",
+        "scripts/worldContentPacksShell.mjs"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/worldContentPacks/check-shell.log",
+      "sha256": "1ada57988da9f5b03a400812b43dd21c602aba585c5484911b4366e61f723ad5",
+      "sourceFixturesOnly": true,
+      "actualBrowser": false,
+      "actualGameBuild": false
+    },
+    {
+      "name": "candidates",
+      "command": [
+        "/usr/local/bin/node",
+        "scripts/worldContentPacksCandidates.mjs"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/worldContentPacks/check-candidates.log",
+      "sha256": "1a3371997a2d38e97474287533abbc777a29b55179d3502f469118eeaeee93d3",
+      "sourceFixturesOnly": true,
+      "actualBrowser": false,
+      "actualGameBuild": false
+    },
+    {
+      "name": "registered-source",
+      "command": [
+        "/usr/local/bin/node",
+        "scripts/worldContentPacksSourceProof.mjs"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/worldContentPacks/check-registered-source.log",
+      "sha256": "ab4419f68687cfeba317190f3e5c1cd21c9ca153e4f8890f9d94410f7ad761bd",
+      "sourceFixturesOnly": true,
+      "actualBrowser": false,
+      "actualGameBuild": false
+    },
+    {
+      "name": "owned-tests",
+      "command": [
+        "/usr/local/bin/node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "src/services/worldContentPacks.test.js",
+        "src/components/Opening/WorldContentPacksDownload.test.jsx",
+        "--maxWorkers=1"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/worldContentPacks/check-owned-tests.log",
+      "sha256": "7bf988391a586e11e94c6d4829d00ad97ca404c3438e410702a92628e677d96d",
+      "sourceFixturesOnly": true,
+      "actualBrowser": false,
+      "actualGameBuild": false
+    }
+  ],
+  "ownedTestsPassed": 20,
+  "registeredSource": {
+    "groups": 38,
+    "maps": 231,
+    "spriteBindings": 13482,
+    "nativeFrameBindings": 3648
+  },
+  "sourceProof": ".local/worldContentPacks/source-proof.json",
+  "sourceProofSHA256": "0493aeb10ae5dc057435c88fecfe3b91a11665f848cb97dca3124c4b27957b5e",
+  "concurrentDeltas": [
+    {
+      "file": "src/components/Opening/GardenOfHarmonyMoment.jsx",
+      "before": "4473f21cfd95ee4d047b4ad38ec29b20efa07300ca5ad30096665110badfb945",
+      "current": "35d68f4ce7f6696fc9c79e50f3763a821a18173ec947ebafdd72cd157546732b",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/components/Opening/GardenOfHarmonyPlayerMoment.jsx",
+      "before": "64e5eb0cf141c6fff7d6cad11690744c27e0e5968069601f231e039fce67d8c2",
+      "current": "1011d7dfe9a97b416ef32437bcd71aa761249d5ea0282c508d8ead8db396a8ce",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/gardenOfHarmonyObjectives.js",
+      "before": "f2e3a13599ac14c84ac4694f141f81203473b9a5ff109dde0f5441a42a126da1",
+      "current": "33849164413ec46655df7aeadc5b9b140de7c4ca2cb4a8d5aed738e99b41fc9d",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/gardenOfHarmonyDemo.js",
+      "before": "f4e37b70f1394c6432c701f94842e68f3c03dc797dd3c172742385b7c133f26f",
+      "current": "ef602f01543fc3d207972f9bd0c1c91ae96e1f7a1c1aa0b97d0a56225e277689",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/gardenOfHarmonyScene.js",
+      "before": "1f3cc2bc8c745e1da75c613381d75f4f63d66d7baf480f896fa9782716f97182",
+      "current": "b587f1ff4a5f99b5bb86c52ea7cdd6e6422f0e5329fec14ffe8af8974ee5bfe9",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/gardenOfHarmonyPhysical.js",
+      "before": "52031baab71118e5d5f4549b99bb83fa08e9ffc4ea2ccdc6a15bc3c2f9205712",
+      "current": "6664195d41a65b0a8f625ebbcddf63c61fa59641d6bc45d38dc7180873e49adf",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/gardenOfHarmonyArt.js",
+      "before": "28652b821690c3654a7bec403afefb3d088faa3aed5f642a7483f32ce9589d8e",
+      "current": "37573000c9567fd33f0ce5c2b56370cb0a9634a5a22fa6311e117ea4e49ebbb0",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/gardenOfHarmonyState.js",
+      "before": "87056e072396ab68b6c24d19fd6f414d9d756145bfa8ba63643221321c41b301",
+      "current": "10a246f7f54df304c8cd7eafe0aab2af5a1a26f1593c44e1f2aaa2638401e18a",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/gardenOfHarmonyPlaces.js",
+      "before": "4de00e9b7b77f395b146282c53383f775f2ca279eb82bb246baebc34b94b9904",
+      "current": "9420af9e6c5940a2762d3cfe4987a4f0eef4e94a3790bc9334da5a9dc47db9bf",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/continuingLife.js",
+      "before": "a2769ddda89bf045b944384e0db03f7f5019ce54e4b2d9d8d31e634b617ac757",
+      "current": "401d6affbc7e5b150ca571a521abbcf676fa125a8e567a88c6e0e9df775e2f6d",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/gardenOfHarmonyAudio.js",
+      "before": "8c9562ef22f79fda38657910653cfcf4497ccf16e9a2e77849518fc817687a29",
+      "current": "aecd78d606c86753136dcbc26eb4929f7e458bd6bb5815080f8371bfd8ba6127",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/continuingLifeLines.js",
+      "before": "f5102da2ccb2beace8eec4f1b8b8a6d6ce8f42ef5db8c7f3e4bca2e8b2f9c982",
+      "current": "0b0da180f2ff26b8724b62d2d1b9b3177de3c5b0379bb4928eaf1374a6cbb2b4",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/continuingLifeLearning.js",
+      "before": "fcf0c0d32bc05f00b1003d5246c502e226ca6b61a712897b3a9b5d99d7ad4de7",
+      "current": "6f1af4a13a8d1a42423a4541b6c4b5136b459b64874a208648d124afe2e0c8ab",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/continuingLifeRecords.js",
+      "before": "78a77e5c3f1d5ed5b8b4a76373bd105fa508e6180f657a5f59d806dd89bf56a4",
+      "current": "dc945f3b4039c75640346ed773fa8f43bf86e616a83d4c4b7879001413f56186",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/oasis/gardenOfHarmonyRenderer.js",
+      "before": "df8ed76286b2dfd02e250ac2b49d679b68ff6cefd5de6c380f8d13420cca748e",
+      "current": "d7d434ddb4a30937e868c3298604befb281dfe7d632e1ff644b0a154fc193c9f",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "src/data/__tests__/gardenOfHarmony.test.js",
+      "before": "3409b15dc082eb4f019764c1507b55f2d4243dd3ef3c93acdd3e254c19c58b8c",
+      "current": "c093dcfe012d78ff26ad8d00a043cf7b1ec23900855b4318a3a50a05b33de357",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "docs/complete-game/progress.md",
+      "before": "810cff23a706e93e26d2e7abd1e19656b901e8a31769a68783b11bf631b7507b",
+      "current": "fbf35714278cd475ee0b29ceb77e5dfb8c433dfa38d6c9d3affee323491cbf95",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    },
+    {
+      "file": "docs/complete-game/coverage.json",
+      "before": "90dbe6b265c4f0f813e1fa2aff513bf55d56c1478784e01c1cfc1ac70f008548",
+      "current": "7aa9df8986e267ef64c170b10a109696cf1fd7dedfac8f79d3a5465ae453bf48",
+      "authorship": "Concurrent owner/root/other-agent work, never silently refreshed"
+    }
+  ],
+  "retainedFailureLogs": {
+    ".local/worldContentPacks/tests-first.log": "3d91e4f183a6085d4b5cb44c31c323a4550a062812c2133953ad48562ea3918c",
+    ".local/worldContentPacks/tests-second.log": "12431da510f2b031f958fb71c51310746e17dd56497f8d924f020d2ff1008cbc",
+    ".local/worldContentPacks/tests-final.log": "15ee6396f8dc37ef698c7a8f93662ee5c53f3383c27d6f5fdea9515f2e220718",
+    ".local/worldContentPacks/tests-final-second.log": "cb50781366589a06cbfdeb1e45c839d8998bed5ff51a68168e7a78301bf4ced1",
+    ".local/worldContentPacks/format.log": "8bb729ce20954771383e2163ea1da5c971b49d14ebc6311302c0a236de88b813"
+  },
+  "failureMeaning": {
+    "tests-first.log": "Fake timers blocked fake-indexeddb; manually stopped, actual exit 130.",
+    "tests-second.log": "Undefined shell signal reference; actual failure retained and source corrected.",
+    "tests-final.log": "Invalid test JSX brace; actual failure retained and corrected.",
+    "tests-final-second.log": "Fresh backup timestamp compared across separate calls; actual failure retained, exact captured real backup bytes now tested.",
+    "format.log": "Formatter rejected the invalid test JSX; retained."
+  },
+  "sampleSelectedPack": {
+    "district": "coastal_port:arrival_quay",
+    "assets": 40,
+    "bytes": 369956,
+    "models": [
+      "caRepeatMale",
+      "mhUnderstood"
+    ]
+  },
+  "readOnlyCurrentShell": {
+    "files": 217,
+    "bytes": 13824487,
+    "version": "6197afce68a474e3088d551d5431143b49e9c5819178eecbefad6c460b63a469",
+    "actualGameBuild": false
+  },
+  "bounds": {
+    "contentBytes": 201326592,
+    "contentFiles": 4096,
+    "packs": 64,
+    "perPackBytes": 67108864,
+    "perPackFiles": 512,
+    "perFileBytes": 16777216,
+    "shellCohorts": 3,
+    "perShellBytes": 33554432,
+    "perShellFiles": 256,
+    "legacyCachesCounted": false
+  },
+  "actualEvidenceLimits": {
+    "browser": false,
+    "CacheStorage": false,
+    "offline": false,
+    "hardware": false,
+    "performance": false,
+    "nativeReview": false,
+    "qualifiedReview": false,
+    "humanLearning": false,
+    "ownerAcceptance": false,
+    "cloudService": false
+  }
+}

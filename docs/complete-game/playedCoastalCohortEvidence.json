@@ -1,0 +1,25 @@
+{
+  "sourceOnly": true,
+  "script": "scripts/playedCoastalCohort.mjs",
+  "scriptSHA256": "91d0d95de084897a6697bc56a577dfb7edbb6e1ed364c99e51d6036ce0869781",
+  "actualSourceGateExitCode": 0,
+  "sourceGateReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/played-cohort-source-gate-final.json",
+  "sourceGateReceiptSHA256": "c968ba7c263c251d5d8922c2a0c0cb4e281e3fe06bbf8ddf9e92947da6925214",
+  "actualFourRejectedWholeTerminalReceiptSHA256": "133a4ebb07513bbedbf8b090cf265de74e95f3cfdbf9d2f0e35a404bd7d6c21e",
+  "actualPlayedSnapshotCreated": false,
+  "requiredWholeNormalProfiles": [
+    "reader",
+    "letters",
+    "beginner"
+  ],
+  "requiredCompiledPublic": true,
+  "currentPublicActualExitCode": 0,
+  "currentNormalTerminals": null,
+  "freshOutputOnly": true,
+  "allSnapshotFilesCopiedIndependently": true,
+  "publicSnapshotRequiresRealDirectory": true,
+  "actualStateBackupSourceMediaHashesRequired": true,
+  "humanAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

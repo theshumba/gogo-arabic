@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "status": "frozen-unapplied-source-preparation",
+  "automaticallyApplied": false,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "builds": 0,
+  "actualBrowser": false,
+  "guards": {
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/main.jsx": "d74fd8111461577f481c9acc10a1591300420c1c9d8f775f5bb2be046754a395",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/services/swRegistration.js": "296b24709511b901451c5e1fec68ff41c3e14b78b00aad66f1551ab7f9fcc197",
+    "public/sw.js": "fc25225eea892e2d281872e73d04929db0690cfca0fea6a1c5e8d99cf1172e60",
+    "scripts/generate-precache.mjs": "423f71dd6207e0384ad059400e68a856fd8ea6814e527d69a0c338a9a77e2c65",
+    "vite.config.js": "abe815a35d5df15889d4c52c50d045f1374157da7960cab47bf9f5f6bd4601eb",
+    "src/data/oasis/nativePeopleAtlas.js": "623cf6dbf265b3c499d7177f83b0f58b275d418529001ff1404c351e57e7e8c0",
+    "src/data/oasis/nativePeopleAtlasBaseline.json": "5630b70c560619d86ab4dfc90ef8f32b105d30c9b535519591464801f2571b5a",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "src/services/api.js": "7412f10b316c7315659681b36fcc11bc4626133d84f211880d7225eb0cd4e529"
+  },
+  "candidatesReceipt": ".local/worldContentPacks/candidates.json",
+  "candidatesReceiptSHA256": "e6441b9bc8371483eabfb1b752e2249be98d0b60a5759cea54b87fc1017e66f3",
+  "requiredHostBindings": [
+    "Prepare selected district before Phaser scene.start; pass worldContentPacksGate explicitly as scene data, never async preload.",
+    "Select exact manifest by actual mapId, gate genuine normal access with current registered guards, fixed demo mode separate.",
+    "Supply actual projected/dynamic/held/teaching picture keys to requiredSelection. Keep current textures pinned until safe original enter body commits.",
+    "Render WorldContentPacksDownload with controller progress state and actual public backup/import callbacks.",
+    "Bundle worker as module with pinned shell manifest and sourceCohort; replace old bulk precache stamping explicitly. Never coinstall old eager install handler.",
+    "Carry forward exact prior shell manifests and retain old app cohorts for failed or changed-source updates. Apply waiting update only after complete verification, then reload new shell.",
+    "Cloud endpoint, sync queue and configuration remain unchanged; no actual cloud service claim."
+  ],
+  "applicationOrder": [
+    "Wait for root to close actual browser cohorts; retain their original bytes/results and this historical guarded source snapshot.",
+    "Recheck every shared guard. If source changes, create an explicit new delta and regenerate source manifests and private candidates without rewriting old receipts.",
+    "Keep root nativePeopleAtlas and full original frame rows. Select registered map pictures, projected dynamic/held/support/teaching pictures and exact canonical teaching models; reject missing paths, duplicate model IDs and changed SHA bytes.",
+    "Connect the guided download screen and public account-free backup/restore callbacks before Phaser scene.start; pass the gate explicitly in scene data. Check actual normal guards before and after loading; keep demo isolation.",
+    "Apply the guarded OpeningScene semantic delta, retaining the exact original enter body, geometry, pose/save logic and native frame addressing. Pin the old scene until verified new textures are ready.",
+    "Bundle the module worker with the matching verified shell/source cohort. Replace the eager BUILD.files install through an explicit precache-generator/Vite delta; retain the exact existing review queue/message tail and cloud configuration.",
+    "Retain the old usable shell and legacy caches. Adopt only selected SHA-verified legacy bytes. Make waiting updates explicit after complete verification; cancel or retry unfinished changes without replacing active downloads.",
+    "Run root-owned actual silent Firefox integration, offline/reload/update/quota/cancel/resume/save restoration and device checks. Keep native, qualified, player and owner acceptance pending until actually observed."
+  ],
+  "legacyCaches": "Retained read-only, outside the new managed bound. No global deletion or automatic migration.",
+  "scopeLimits": [
+    "Current app content definitions remain statically imported in compiled JavaScript.",
+    "Existing compiled HTML references remote Google Fonts. Local shell fonts are included, but actual offline typography remains unaccepted.",
+    "Web Locks are required for safe cross-document downloads; absence rejects changes and preserves active content.",
+    "A source-cohort change requires the matching shell, not mixing previous pictures with new scene code.",
+    "Existing cloud setup is untouched and is not verified as a working service."
+  ],
+  "actualPlayerAcceptance": false,
+  "actualOfflineAcceptance": false,
+  "performanceMeasured": false
+}

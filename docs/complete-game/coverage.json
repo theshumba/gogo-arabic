@@ -10732,6 +10732,16 @@
     "countsUnchanged": true,
     "published": false,
     "sourceOnlyFrozenGardenFiles": 34,
-    "gardenPublicName": "Garden of Remembered Stories"
+    "gardenPublicName": "Garden of Remembered Stories",
+    "actualPublicWholeTerminalExitCode": 0,
+    "actualNormalWholeTerminals": null,
+    "actualMutedPublicRegisteredDecodes": 77,
+    "actualPublicChapterPictures": 56,
+    "playedCohortSnapshotReceipt": "docs/complete-game/playedCoastalCohortEvidence.json",
+    "additivePrivateBoatyardMediaFiles": 160,
+    "sourceOnlyFrozenWorldContentPackFiles": 24,
+    "sourceOnlyContentPackChecks": 20,
+    "actualContentPackOfflineAcceptance": false,
+    "combinedPrivateBoatyardSourceAndJSONFiles": 22
   }
 }
