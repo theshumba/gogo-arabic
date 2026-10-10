@@ -1,0 +1,13 @@
+import {professionDepthJob} from './professionDepthDefinitions.js';
+// Finite work checks use authored game samples, never real cooking/medical/engineering advice.
+// Selection/collation remains available to beginners, handwriting and rhythm are optional.
+export function professionDepthWorkChallenge(state,id){const p=state.paths[id];if(p.phase!=='work')return null;const variant=(p.index+p.step)%2;
+ const bank={
+  calligrapher:{purpose:'Collate the sample with its retained original; correct only the marked position.',samples:variant?['hibr','qalam','waraqa']:['waraqa','qalam','hibr'],action:'Place the three canonical labels in the shown order.'},
+  cook:{purpose:'Follow the shown preparation order, using bounded portions rather than a timed guess.',samples:variant?['maa','daqiq','khubz']:['daqiq','maa','khubz'],action:'Arrange the three preparation cards.'},
+  blacksmith:{purpose:'Fit two sample fastenings to their two measured slots.',samples:variant?[2,1]:[1,2],action:'Choose the fitting lengths matching the shown slots.'},
+  herbalist:{purpose:'Keep both labelled sample portions separate and match the current bed plan.',samples:variant?['maa','badhra']:['badhra','maa'],action:'Match the two shown seed/water positions.'},
+  weaver:{purpose:'Cross the thread in the sample order; the next sample changes that order.',samples:variant?['khayt','qumash','qumash','khayt']:['qumash','khayt','khayt','qumash'],action:'Match the four-cell crossing pattern.'},
+  builder:{purpose:'Keep two supports under the sample span before fitting its contents.',samples:variant?['left','centre','right']:['left','right','centre'],action:'Collate the support/span card order shown in the sample.'},
+ };let d=bank[id];const step=professionDepthJob(id,p.index)?.steps[p.step];if(step?.kind?.startsWith('fish-'))d={purpose:'One permitted fish, actual dry-bank facing, and a separate bite cue.',samples:step.kind==='fish-cast'?['maa','samaka']:['samaka','maa'],action:'Compare the fish allowance with the water boundary.'};if(['mount','ride-stop','dismount'].includes(step?.kind))d={purpose:'Read the horse/route sample and physically complete the next stopped survey position.',samples:step.kind==='mount'?['hisan','masar']:['masar','hisan'],action:'Compare the route sample before the actual mounted action.'};return {id:`${id}:${p.index}:${p.step}`,kind:id,...d,solution:[...d.samples],alternative:[d.samples[1],d.samples[0],...d.samples.slice(2)],optionalWriting:id==='calligrapher',noTimer:true,authoredGameSample:true};}
+export function professionDepthWorkMatches(challenge,solution){return Boolean(challenge&&Array.isArray(solution)&&JSON.stringify(solution)===JSON.stringify(challenge.solution));}

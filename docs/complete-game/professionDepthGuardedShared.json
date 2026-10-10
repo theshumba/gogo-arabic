@@ -1,0 +1,26 @@
+{
+  "unapplied": true,
+  "guardedHashes": {
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/data/professions.js": "e937366f853393c96dad093b7682809d903eae0bb744982a07f052576022cd59",
+    "src/data/recipes.js": "84458d2e7b754d6c10c36018dd9fd6de986854355ae52eb666bc5bb2ebc28a5e",
+    "src/data/resources.js": "dc2ba311bdebe4b529b1582817739bad34dc7e0e4a9ede0a25f82c852074f320",
+    "src/data/npcProfessionTeaching.js": "baa71d718f4750d9570ca42c06978a91ff218b07dea1a893bc0f19fdb0c0edb6",
+    "src/store/slices/craftingSlice.js": "adf51b032cd4f30aa6d063c1d00bab5c80bf4ddf8911075bc385cc519aec380c",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/store/store.js": "218cb4042953e4f9420d2bb4ab9729644af3bfb2484505f6913e9df31a7f594a"
+  },
+  "candidates": {
+    "unapplied": true,
+    "registry": "The44 compiled support/object activities route to ProfessionDepthMoment with professionDepthPath. Earlier activities/people remain exact.",
+    "store": "Append normal professionDepth and demo.professionDepth, use the fixed-mode adapter after the existing root reducer. Preserve all native crafting/inventory/currency/learning/ending facts.",
+    "audio": "Bind24 exact familiar word models and144 original fictional request/clarification/price/report turns. New clips are generated privately to files only; no new voice is played or registered.",
+    "assets": "Copy seven native10x7 original world props, one native20x20 held rod and the128x160 compound sheet from private evidence only after shared registration. Preload dynamic outputs as well as initial record cards.",
+    "renderer": "Bind owned rigs after playerArt exists, draw after native player/object synchronization on every frame and state/map reload, destroy rigs before scene shutdown. Projection always starts from the full compiled candidate so newly earned outputs reappear. Apply beforeStep and mounted warp guards to the actual native movement paths.",
+    "mount": "Connect the owned32x40 native compound,16 measured frames using unchanged Kenmi horse-only pixels and unchanged faceless16x24 Amal torso; preserve widened mounted movement collision and forbid mounted map warps.",
+    "save": "Use the current public backup codec unchanged, validate the new extension atomically before restore; keep the fixed normal/demo modes.",
+    "normalEntry": "Existing learned profession/rank and canonical same-modality taught/independent/delayed recall records remain required. No fabricated campaign predecessor, new words, trial or page is created."
+  },
+  "preserve": "All earlier namespaces and production bytes. No production build or shared source write."
+}

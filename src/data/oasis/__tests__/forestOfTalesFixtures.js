@@ -1,0 +1,12 @@
+// Structural test fixtures only. They never issue predecessor pages or an ending to a player.
+import {FOREST_OF_TALES_PAGES,FOREST_OF_TALES_READINGS} from '../forestOfTales.js';
+import {FOREST_OF_TALES_TALK_WORDS} from '../forestOfTalesCurriculum.js';
+import {forestOfTalesDemoMoment,forestOfTalesDemoPose} from '../forestOfTalesDemo.js';
+import {FOREST_OF_TALES_SPACES} from '../forestOfTalesPlaces.js';
+import {nativeSpaceBlocked} from '../nativePlaceTools.js';
+import {forestOfTalesNear} from '../forestOfTalesCommands.js';
+import {forestOfTalesCommandAdapter} from '../forestOfTalesIntegration.js';
+export const forestOfTalesCampaignShapeFixture=()=>({pages:[...FOREST_OF_TALES_PAGES],ending:{id:'manuscript-ending',version:1,completed:true,pagesObserved:[...FOREST_OF_TALES_PAGES]}});
+export function forestOfTalesFixture(phase='idle',variant='bench-tale',profile='reader',demo=false){const state=forestOfTalesDemoMoment(phase,variant);if(!demo){state.demoSkips=[];state.replies=state.replies.map(r=>({...r,demo:false}));}const mode=profile==='beginner'?'listen':'read',ids=[...new Set([...Object.values(FOREST_OF_TALES_TALK_WORDS).flat(),...FOREST_OF_TALES_READINGS.flatMap(r=>r.words),'jiha','layl','masar'])],words=Object.fromEntries(ids.map(id=>[id,{taughtAt:1,primary:mode,context:'retained-earlier-fixture',modalities:{[mode]:{taughtAt:1,delayedRecallAt:99,retainedEarlierField:'exact'}}}]));return {sourceOnly:true,opening:{...forestOfTalesDemoPose(phase,variant),profile,words},demo:{opening:forestOfTalesDemoPose(phase,variant),profile},oasisJourney:{forestOfTales:state,campaign:demo?{pages:[]}:forestOfTalesCampaignShapeFixture()},time:{isPaused:false}};}
+export function forestOfTalesMove(root,id,demo=false){for(const[map,space]of Object.entries(FOREST_OF_TALES_SPACES)){const actor=[...space.people,...space.objects].find(o=>o.id===id);if(!actor)continue;const o=demo?root.demo.opening:root.opening;o.map=map;for(let y=actor.y-1;y<=actor.y+(actor.h||1);y++)for(let x=actor.x-1;x<=actor.x+(actor.w||1);x++){if(nativeSpaceBlocked(space,x,y))continue;o.position={x,y,dir:'up'};if(forestOfTalesNear(root,id,demo))return;}throw new Error('No safe ForestOfTales approach');}throw new Error('Unknown ForestOfTales target');}
+export const forestOfTalesFire=(root,event,demo=false)=>forestOfTalesCommandAdapter(root,{...event,revision:event.revision??root.oasisJourney.forestOfTales.revision},demo);

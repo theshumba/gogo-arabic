@@ -9899,17 +9899,19 @@
     ]
   },
   "localAcceptance": {
-    "campaignDistricts": 35,
-    "scholarsAndPages": 5,
+    "campaignDistricts": 36,
+    "scholarsAndPages": 6,
     "basis": "Controlled normal fixtures and actual disposable Firefox routes, with inherited earlier campaign/letter fixtures explicit. This is not human review or release completion.",
-    "remainingCampaignDistricts": 13,
-    "remainingScholarsAndPages": 3,
+    "remainingCampaignDistricts": 12,
+    "remainingScholarsAndPages": 2,
     "postStoryDestinationsRemaining": 16,
     "endingRemaining": true,
     "allHumanAndSystemReleaseRequirements": "pending",
     "releaseReady": false,
     "currentRuntimeBuild": "09bf6956c93c",
-    "currentRuntimeBrowserAcceptance": "pending for repaired scholar/new Arrival/current Pass public coverage"
+    "currentRuntimeBrowserAcceptance": "pending for repaired scholar/new Arrival/current Pass public coverage",
+    "mainPiecesRemaining": 31,
+    "latestReceipt": "docs/complete-game/quiet-mountain-acceptance-evidence.json"
   },
   "latestSilentContinuation": {
     "build": "12dff2d0a40c",
@@ -10669,6 +10671,16 @@
     "majorPiecesRemaining": 33,
     "acceptanceRequiresCurrentCompletedPassNormalAndContinuousSkipEvidence": true,
     "wholeGameGoal": "active",
+    "releaseReady": false
+  },
+  "latestSilentMountainAcceptance": {
+    "evidence": "docs/complete-game/quiet-mountain-acceptance-evidence.json",
+    "sha256": "1d7f8fd4403e70279e7d06677cf2788af366ca6c0a22db6e3ae8718572283319",
+    "acceptedDistricts": 36,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 31,
+    "activeArrivalJourneys": 3,
+    "published": false,
     "releaseReady": false
   }
 }

@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "destination": "forest_of_tales",
+  "sourceNamespace": "forestOfTales",
+  "sourceOnly": true,
+  "registered": false,
+  "status": "isolated-source-ready-for-root-local-checkpoint-pending-integration-player-qualified-native-and-human-acceptance",
+  "counts": {
+    "maps": 5,
+    "castRows": 6,
+    "optionalNewWords": 2,
+    "campaignRequirementAdded": 0,
+    "conversations": 5,
+    "turnsPerConversation": 3,
+    "readings": 4,
+    "individualReturns": 6,
+    "sourceDemoPresets": 28,
+    "completeModels": 72,
+    "newOriginalCompleteModels": 71,
+    "canonicalCompleteModelReuses": 1,
+    "newDevelopmentClips": 73,
+    "canonicalDecodedReuses": 11,
+    "privateAudioBindings": 84,
+    "actualBrowserMediaEnded": 0,
+    "actualPlayerJourneys": 0
+  },
+  "fictionFrame": {
+    "period": null,
+    "authoredFiction": true,
+    "approvedRoute": {
+      "path": "docs/complete-game/route-plan.json",
+      "sha256": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25"
+    },
+    "routeGenerator": {
+      "path": "scripts/build-complete-route-plan.py",
+      "sha256": "e917495359403df9a1d8b5241c9c80f32d83b29e57c8765d043e07f9afcb49a5"
+    },
+    "verifiedScope": "The approved destination forest_of_tales has five exact map suffixes and the purpose Compare different accounts and retell their common events.",
+    "scope": "Every person, place layout, tale, narrator detail, meeting/reading/garden scene, panel and dialogue is original teaching fiction. No folklore source, historical tale, quotation, factual cultural report, deity or spell claim.",
+    "historicalReconstruction": false,
+    "historicalQuotedSpeech": false,
+    "linguisticReview": "pending-qualified-native-review"
+  },
+  "arc": {
+    "purpose": "Compare different accounts and retell their common events.",
+    "maps": [
+      "forest_of_tales:story-clearing",
+      "forest_of_tales:forest-route",
+      "forest_of_tales:record-house",
+      "forest_of_tales:listening-shelter",
+      "forest_of_tales:return-garden"
+    ],
+    "cast": [
+      "Dina",
+      "Salim",
+      "Tariq",
+      "Amal",
+      "Nawal",
+      "Yusra"
+    ],
+    "variants": [
+      "bench-tale",
+      "tree-tale"
+    ],
+    "account": "Both complete original narrator accounts must actually end before the common-event interpretation. The complete accounts and first similarity observation remain beside the retained common-event summary. Bench accounts retain yellow cloth and quiet details separately; tree accounts retain shade and green cloth separately. Three existing panels are seated beside matching meeting, reading and garden models. The bench ending is one visitor resting alone; the tree ending is two friends resting together. Different details are preserved without being falsely asserted as shared events.",
+    "conservation": "Exactly three fictional scene panels, available plus marked equals three. The selected account pair and three ordered context observations remain. Wrong dialogue and physical choices remain without changing panels or observations.",
+    "completed": "Five three-turn conversations, both full narrator accounts, supported interpretation and summary checks, three ended-model physical context checks and report. Four readings and six individual returns unlock discovery and one finite companion-detail or shared-event-order follow-up. Optional garden rest follows report.",
+    "physicalResultGuard": "Current visible native model/meeting/reading/garden texture and position, safe player pose, revision and actor reservations must agree before canonical physical commands. Authored source is never a live pose.",
+    "carry": "Existing panels remain on native supported scene tables. No unsupported floor notes, cargo delivery or inventory icons.",
+    "saveContextKeys": {
+      "arch": "native bench/tree meeting example",
+      "water": "shared reading example in listening shelter, no water task",
+      "shelter": "alone/together ending example in return garden"
+    }
+  },
+  "compiledTargetRouting": {
+    "connectedScreen": "ForestOfTalesConnectedMoment",
+    "actionTargets": 32,
+    "bareSupportTables": 11,
+    "projectedPresets": 28,
+    "profilesRendered": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "exhaustive": "Every compiled person and activity object resolves to the owned connected screen in both variants and all14 source phases. Bare tables resolve to their actual supported child identity. All32 targets render through the real connected component in all3 profiles. Projected native appearances preserve target identity. Every safe reading-table edge keeps canonical model commands usable.",
+    "rejections": [
+      "foreign map",
+      "missing ID",
+      "unknown target",
+      "forged activity",
+      "activity/source mismatch"
+    ],
+    "actualBrowserRoutingAccepted": false
+  },
+  "learning": {
+    "register": "Original fully vowelled fusha/MSA teaching, qualified/native review pending.",
+    "profiles": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "beginner": "Actual ended prompt, both complete narrator accounts and every answer choice before selection. Repeat, clarification and meaning support remain usable. No mandatory writing.",
+    "letterReader": "Joined Arabic, restorable support and optional writing only an earlier correctly practised familiar model after teaching.",
+    "guards": [
+      "actual current model end",
+      "both full accounts heard",
+      "all choices heard",
+      "mounted component",
+      "unchanged profile/audio/context/revision",
+      "current proximity",
+      "unpaused state",
+      "actual displayed static cast",
+      "native safe pose",
+      "actor reservations",
+      "current visible positioned native texture"
+    ],
+    "unsupportedProgressRejected": [
+      "failed/cancelled/replaced playback",
+      "stale/moved/unmounted callbacks",
+      "support as teaching/mastery",
+      "selection/writing as speaking/transfer",
+      "normal demo-skip history",
+      "invented/reordered checkpoint outcomes",
+      "missing or wrong-variant full-account models"
+    ],
+    "speaking": "Optional and unassessed, no speaking evidence awarded.",
+    "save": "Exact-field additive leaf with bounded correction history, panel conservation, ordered context observations, complete original accounts and common-event summary beside the first similarity observation, dependent readings/returns and finite follow-up. Explicit demo presets/bypasses/reset remain isolated."
+  },
+  "lexicon": {
+    "receipt": {
+      "path": ".local/forestOfTales/lexical.json",
+      "sha256": "cf52ad6a0ff836ee92f9c5947f1e7e8b8021cb9e74029a1eaac38d6b70ff83c0"
+    },
+    "corpus": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "corpusSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "exactCandidates": {
+      "mushtarak": {
+        "ar": "مُشْتَرَكٌ",
+        "lemma": "مشترك",
+        "line": 66147,
+        "lineSHA256": "333f2c95881e78798b6787019a22f76f7a7a6d16efcfe2fd2d3854fe91aecab3",
+        "sense": "shared",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "talkhis": {
+        "ar": "تَلْخِيصٌ",
+        "lemma": "تلخيص",
+        "line": 59722,
+        "lineSHA256": "86438c0ad9a416f619379fca76da6642128f37b436acffccfa6c002616f26f72",
+        "sense": "summarisation",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "registeredActualWORDS": 567,
+    "candidateModules": 94,
+    "dictionaryExports": 77,
+    "lexiconDocuments": 12,
+    "inventoryFiles": 107,
+    "dedup": "Actual registered WORDS including JSON-backed imports, every available scoped Words/Curriculum bank, all frozen destinations and Palace/Coastal lexicons, canonical IDs and normalized forms.",
+    "newDefinitions": [
+      "mushtarak مُشْتَرَكٌ, adjective, exact local sense shared, line66147",
+      "talkhis تَلْخِيصٌ, noun, exact local sense summarisation, line59722"
+    ],
+    "canonicalAliasesAdded": 0,
+    "campaignWordsAdded": 0,
+    "familiarCanonicalReuses": [
+      "hikaya",
+      "rawi",
+      "masar",
+      "tafsil",
+      "sual",
+      "hadath",
+      "tartib",
+      "ishara",
+      "tawdih",
+      "natija"
+    ],
+    "qualifiedNativeReview": "pending"
+  },
+  "audio": {
+    "manifest": {
+      "path": ".local/forestOfTales/audio/manifest.json",
+      "sha256": "58b30895b2a33ee44c9921935b9b6e36028fe10a5ba06e6a80285ff39c43105d"
+    },
+    "overlay": {
+      "path": ".local/forestOfTales/audio/overlay.json",
+      "sha256": "36950fc2f16efa2a87df3ba9c38fc8a5f8184680c9bf8c5beef234f1fa63e26e"
+    },
+    "canonicalDecodeReceipt": {
+      "path": ".local/forestOfTales/audio/reuse-decodes.json",
+      "sha256": "a7350754a8586dfb819b8b064d650ae773d47dfcb894c75126ec620ddf81b7e7"
+    },
+    "voice": "Already-installed Majed, generated development placeholder",
+    "fileOnly": true,
+    "speakerOutput": false,
+    "networkSynthesis": false,
+    "newClipsIndependentlyDecoded": 73,
+    "canonicalReusesIndependentlyDecoded": 11,
+    "nonempty16BitPCM": true,
+    "baseProductionRowsPreserved": 1816,
+    "aliasRows": 0,
+    "duplicateClips": 0,
+    "canonicalCompleteModelReused": "maFirstHelp, exact existing Arabic and production file retained without alias or duplicate clip.",
+    "actualBrowserBindingsEnded": 0,
+    "browserReasonPending": "No Forest of Tales Firefox slot authorized. Future private proof requires GOGO_FOREST_OF_TALES_MEDIA_SLOT=authorized before output/browser.",
+    "futureSilentControls": {
+      "media.volume_scale": "0.0",
+      "elementsMuted": true,
+      "elementVolume": 0,
+      "webAudioGain": 0
+    },
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "releaseReady": false,
+    "productionImports": 0
+  },
+  "composition": {
+    "source": {
+      "path": ".local/forestOfTales/source.json",
+      "sha256": "7d137b4850de504cdfb49554b5fc25e56f80a660e5168ccdc0bebbb737047858"
+    },
+    "construction": {
+      "path": ".local/forestOfTales/construction.json",
+      "sha256": "4bc7b833449a75aff0ea8517afb57c0494ca421f6fca40c1012ad55bec9f3c79"
+    },
+    "scalePixels": 16,
+    "originalArtEntries": 35,
+    "states": 4,
+    "views": 60,
+    "phoneInspected": [
+      "forestOfTalescourt-idle-phone",
+      "forestOfTalesroute-remembered-phone",
+      "forestOfTaleschart-remembered-phone",
+      "forestOfTaleswater-remembered-phone",
+      "forestOfTalesshelter-remembered-phone"
+    ],
+    "registeredInputPlaces": 231,
+    "registeredInputCastRows": 217,
+    "privateCompiledPlaces": 236,
+    "privateCompiledCastRows": 223,
+    "privateCanonicalCastKeys": 215,
+    "cast": "Six original fictional people with existing original faceless native stand-ins.",
+    "support": "Story clearing with two reachable fronts, native bench/tree route scenes, retained accounts and panel supports in record house, two complete narrator model supports and shared reading scene in listening shelter, and alone/together garden supports with rest. Reading cards fit two-tile tables and matching interaction bounds. Every activity and doorway has a safe reachable approach. Sparse original compositions still require native animated work and actual player-camera/taste acceptance.",
+    "peopleSheetUnchanged": true,
+    "nativeWorkAnimationAccepted": false,
+    "actualPlayerCameraAccepted": false,
+    "romesteadDepthHumanAccepted": false,
+    "ownerAcceptance": "pending"
+  },
+  "normalGate": {
+    "actualEightPageEndingSatisfied": false,
+    "requirements": [
+      "genuine same-profile actual state and result",
+      "eight distinct canonical earned-page receipts",
+      "actually played completed manuscript ending",
+      "exact state/result/export/public backup hashes and exit zero",
+      "public backup/reset/isolation evidence",
+      "no fixture/demo markers"
+    ],
+    "rejectionReceipt": {
+      "path": ".local/forestOfTales/normal-preflight-rejections.json",
+      "sha256": "12564e8015b61894e5adfeaccb64f99ebd3c3197b3473f52cf42eb6beecb42d4"
+    },
+    "missingPredecessorProfilesRejected": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "rejectedBefore": [
+      "browser",
+      "network",
+      "listening",
+      "output"
+    ],
+    "futureDrivers": "Ordinary-control normal/public helpers imported only. Root must wire a disposable launcher after genuine predecessors exist. Fixtures never write actual saves or award predecessor pages/ending."
+  },
+  "sharedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "pins": 23,
+    "privateCandidates": 6,
+    "guardFile": {
+      "path": "docs/complete-game/forestOfTales-shared-guards.json",
+      "sha256": "84d6d43d7019a38f0f90414f5fbbd28f4dde773cc57fd8b2f9bf8b2c95fa4b3b"
+    },
+    "proposalFile": {
+      "path": "docs/complete-game/forestOfTales-shared-proposal.json",
+      "sha256": "a81ed4db1e31819d7207631718f0dbe4d5a358215528431361147d97b22bd80e"
+    },
+    "remaining": [
+      "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+      "Qualified/native review and production media materialisation",
+      "Word-image materialisation from the two original contextual source images",
+      "NativeWord.jsx known demo letter-prefix list and ordinary ForestOfTales demo check/reset/selector registration",
+      "Native cast-sheet materialisation and animated work/held-support player evidence",
+      "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+      "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+      "Human taste/player acceptance"
+    ],
+    "driftRejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+  },
+  "earlierFrozen": {
+    "receipt": {
+      "path": ".local/forestOfTales/earlier-frozen-check.json",
+      "sha256": "49665d955f9cce58105845a4833896eded6ed4c2f08c13f3018bea9bcd2ba3e7"
+    },
+    "byteExactFiles": 475
+  },
+  "sourceChecks": {
+    "receipt": {
+      "path": ".local/forestOfTales/source-tests.json",
+      "sha256": "286612ecb1554f10c9b29757de9db11b838ae19863348ae34a1a3f7d520da87c"
+    },
+    "files": 7,
+    "passed": 215,
+    "failed": 0,
+    "skipped": 0,
+    "ownedSyntaxFiles": 43,
+    "privateCandidateSyntaxFiles": 6,
+    "productionBuild": false
+  },
+  "resourceLimits": [
+    "Source fixtures, private compositions and PCM checks do not establish actual play.",
+    "No actual Forest of Tales browser playback or normal/demo/public journey, native human voice, qualified Arabic acceptance or owner review.",
+    "Production media/shared integration, ordinary demo/public controls, animated native work/held support and three actual learner-profile journeys remain pending."
+  ],
+  "skillsRead": [
+    "gogo-world-look",
+    "closed-doors",
+    "definition-of-done",
+    "do-not-cross"
+  ]
+}

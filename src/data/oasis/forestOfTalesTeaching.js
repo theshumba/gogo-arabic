@@ -1,0 +1,4 @@
+import {FOREST_OF_TALES_WORDS} from './forestOfTalesCurriculum.js';
+export const FOREST_OF_TALES_CONTEXTS={mushtarak:{context:'Shared events heard in both complete original accounts remain beside each narrator’s distinct details.',wordImage:'forestOfTales-word-mushtarak'},talkhis:{context:'Three ordered supported scenes form a concise retelling while preserving both original accounts.',wordImage:'forestOfTales-word-talkhis'}};
+export function forestOfTalesTeachingDefinition(id,row){const expected=FOREST_OF_TALES_WORDS[id],context=FOREST_OF_TALES_CONTEXTS[id];if(!expected||!context||row&&row.ar!==expected.ar)return null;return {...expected,teachingContext:context.context,wordImage:context.wordImage};}
+export const FOREST_OF_TALES_WORD_ART=Object.fromEntries(Object.values(FOREST_OF_TALES_CONTEXTS).map(c=>[c.wordImage,{w:32,h:24,original:'scripts/forestOfTales-native-study.py',review:'private-original-pending-owner-review'}]));

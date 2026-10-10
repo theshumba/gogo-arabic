@@ -15,7 +15,7 @@
       "readings": 4,
       "returns": 6,
       "restores": 32,
-      "workSamples": 681,
+      "workSamples": 680,
       "threeSeparatePhysicalChecks": true,
       "ledger": {
         "route": "shelter-first",
@@ -56,7 +56,7 @@
           "to": "mountainroad"
         }
       ],
-      "actualTrialCheckpointSha256": "891b04e7fbee323e864baa970e7e96a2ac68708ff6efca78cff896b69ac010ab"
+      "actualTrialCheckpointSha256": "08c908d07203b6f70bb68378d4247aa27dd15c9d8d16ee01f0c99c417500b0c1"
     },
     {
       "profile": "letters",
@@ -113,12 +113,12 @@
           "to": "mountainroad"
         }
       ],
-      "actualTrialCheckpointSha256": "cb5fb857e00178fa77944271fdb585c29d9a2322a467d276ecd423362edc8260"
+      "actualTrialCheckpointSha256": "bad5145693c3428160d0ea55c0b3932a51abe4aa0ce5226ed7813c7a452b2e18"
     },
     {
       "profile": "beginner",
       "route": "shelter-first",
-      "variant": "wrong-need",
+      "variant": "wrong-time",
       "weatherVariant": "west-wet",
       "shelterVariant": "rana-quiet",
       "newLessons": 39,
@@ -170,10 +170,11 @@
           "to": "mountainroad"
         }
       ],
-      "actualTrialCheckpointSha256": "40981c68dd52654094e23d307daaf82d75daff51d6e6a2deed04d4f6d16a9baa"
+      "actualTrialCheckpointSha256": "51be000f0b40cb43e940826cb66dd4e47423416a41c6083e15e29375a526d983"
     }
   ],
   "sourceHashes": {
+    "scripts/silent-firefox.mjs": "63e3f756e793f0f89e51a0c1d47757282c256f693e910a26d575788c8f31cfa9",
     "src/data/opening/questionChoices.js": "1d2a2c220396d7329c391ccb3d65a4671986d3b6da2f321595ad43ac11937fc4",
     "src/components/Opening/OpeningLesson.jsx": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
     "src/data/oasis/mountainPassWork.js": "ca54f4f3f654d8e450d0b42e236fdfef0aca756498d3a7ba74f67734b8baffda",
@@ -181,62 +182,61 @@
     "src/data/oasis/mountainPass.js": "13cfeae72b7ed0c811d60e5428e47134307ec9be2040796f5b0a60d9e7b0c085",
     "src/data/oasis/mountainPassCurriculum.js": "0d5c1c40ce1c8b5d5f9c732c3be6734a56791965f652d78a756018a12ec454e9",
     "src/data/oasis/mountainPassPlaces.js": "5a9e5c63f8a7d10974f34cb3574547a0b99dfc17ae400b47cd2c35603f8bfd3f",
-    "src/data/opening/placements.js": "eed90f77614c1221e4b16a01afa6c1ea077876c2565d7705f874978da3089b67",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
     "src/data/opening/mountainPassAudioModels.json": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963",
     "src/components/Opening/MountainPassMoment.jsx": "bcf5ad62e08d8ec351b624d9a0a2c8916ea4708c1175642e610c8340649bb6ea",
     "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
-    "src/components/Opening/OpeningWorld.jsx": "deb2c14262cd063317a0e5088bf484b06a3be364a8d32ebe0950e197e781de2b",
-    "src/game/scenes/OpeningScene.js": "9ec2f7bf2b7efab6c06da0879d38861950725283303bd883d00cf6766cccd5f7",
-    "src/store/slices/oasisJourneySlice.js": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b",
-    "src/store/slices/openingSlice.js": "740ed85456c572a30886f080bce9cbaf8f9c955c422ba02785f4ad8fa341b77e",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
     "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
     "src/data/oasis/mountainPassReadiness.js": "873fb38d904aa5d662cbc9accf74feb3d06389c738ec28790ac06662d1dd5d36",
     "src/game/systems/MountainPassGuide.js": "2ab648ced2e4d67a6148c805404831137218399a0409583c2649cb82a16b1d90",
     "src/data/oasis/mountainPassProjection.js": "47b70231f47879d42c8ef6358f987b6f3b4e0b893e5f669faea73596242a5f45",
     "src/data/oasis/mountainPassCommands.js": "1010fd617cb235f5183b2f1918b01c6f5374e575cf0a1240ac79345af415c663",
     "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
-    "scripts/verify-mountain-pass.mjs": "4bffda930968a565548dd6ac23fd234b14f93fd06163d3386391259d038d9315",
+    "scripts/verify-mountain-pass.mjs": "3809e664e0f7b5b8475766fb9f4ef388e185a9a4d6c8778125308ecf6b767ce8",
     "scripts/mountain-pass-normal-journey.mjs": "aa984406efe9c412b87cd336390908ec195e73aa91d4f23f9a6658ff66ac458c",
     "scripts/mountain-pass-art-fault-server.mjs": "90470250a6eb4da8bd1fd7ff6ce2314a48f6654f455850abda702951eb96f1dd",
     "scripts/record-mountain-pass-normal.mjs": "5f99a3d42d0029b4e62df21d7d1b1d2d0aca7e96fdc973caa21325a2f54094df",
     "scripts/record-mountain-pass-normal-evidence.mjs": "844c404ee7abb4eb2f0d10f3acc6fd9877af868c2c50e252f2a572eb7541d91b"
   },
-  "publicReceiptSha256": "f3863d2a9af1a9f1aec21d8827bb16f02e7200071fa6ca2130abc87845251a0b",
-  "compiledBuild": "4ebfcf2bb475",
+  "publicReceiptSha256": "7b8fe2815a565ddbb2ef3027711027dccb9034f9143b52cc4f24ddc650b7a174",
+  "compiledBuild": "12dff2d0a40c",
   "rawEvidenceSha256": {
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/result.json": "d602ff96f3bcf744410d1745977d0ed1c1a6c689eec50388146e1db9ba2db8af",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/trial-state.json": "891b04e7fbee323e864baa970e7e96a2ac68708ff6efca78cff896b69ac010ab",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/taught-state.json": "1c8469c87536f4c97cef5cf24bb4632fb4487cc698c1f9d6905f76119ad53d55",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/http-art-fault.json": "0dc296bde180ce7219c8d4a3b521a321622defd237bed45e69e96a99a4378370",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/earlier-camp-world-return/result.json": "0c88e431b6f368d42a8a72eab619137a70616743b482619c7d8906a6a2709ba7",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/earlier-camp-world-return/state.json": "72bf52d7a6106942a95586700ce4fa52da33a1a3175d0e99a0510a5fb6070cf6",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-letters/result.json": "b9a35755b01759589b179188e40dd6857a38b315560d0f6af4432c742c4d345c",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-letters/trial-state.json": "cb5fb857e00178fa77944271fdb585c29d9a2322a467d276ecd423362edc8260",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-letters/taught-state.json": "40cf42a6386444d989ed66a161d0bbafc9d4a555f0062d55f16f9da8bf3fac9a",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-letters/http-art-fault.json": "0dc296bde180ce7219c8d4a3b521a321622defd237bed45e69e96a99a4378370",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-letters/earlier-camp-world-return/result.json": "8b8e3f82911056ea03fb941f7540cc3938005af31f242d43af74b41a3bdf3c58",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-letters/earlier-camp-world-return/state.json": "141a026e77a87bb2ac7394c43b1cbf310dbfadf32d5bb4d65ae7f81aab7bc2b9",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-beginner/result.json": "44b26c73d933844caeb1d48c9ebd8955e3c407639429b0c0a6ff634c0b9c44d7",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-beginner/trial-state.json": "40981c68dd52654094e23d307daaf82d75daff51d6e6a2deed04d4f6d16a9baa",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-beginner/taught-state.json": "23315e94ded901f84bb4e08f4cdc0abad3f402629a1ea6fb70f0de3082bcb215",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-beginner/http-art-fault.json": "0dc296bde180ce7219c8d4a3b521a321622defd237bed45e69e96a99a4378370",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-beginner/earlier-camp-world-return/result.json": "ad6bb9c651437bb109ad048dc06aaeeb47376152551bd5f4b2deb311d3b75dfd",
-    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-beginner/earlier-camp-world-return/state.json": "0b91a213ed310e986c8cad35c4693e1be797f9abc4f2b685b314f9e5a120b176"
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-reader/result.json": "35b0a2afae400936984c0e34ac64c79929fbcfd021253137a56981e62a3f886f",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-reader/trial-state.json": "08c908d07203b6f70bb68378d4247aa27dd15c9d8d16ee01f0c99c417500b0c1",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-reader/taught-state.json": "28d03a5fd22612154fff155dbdfa84e05bbbe2aaee4663ba6834e324f812e1d8",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-reader/http-art-fault.json": "0dc296bde180ce7219c8d4a3b521a321622defd237bed45e69e96a99a4378370",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-reader/earlier-camp-world-return/result.json": "47ba736b04a739cb05004f1c19c62cf1ff7cd006ddecbef14ee877ff6fc457a3",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-reader/earlier-camp-world-return/state.json": "7822abdb0d701261baa54297184a80b9f35d9aaf7d59bdcf24449be31e1f316b",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-letters/result.json": "d8402cb4206614bcd4e70f0f0b302fccf188662e3cf81235c4890bead2e5de38",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-letters/trial-state.json": "bad5145693c3428160d0ea55c0b3932a51abe4aa0ce5226ed7813c7a452b2e18",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-letters/taught-state.json": "d77823128813e6c1c6178beed20f926d653c3af39b5027702793ec5b952a03d7",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-letters/http-art-fault.json": "0dc296bde180ce7219c8d4a3b521a321622defd237bed45e69e96a99a4378370",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-letters/earlier-camp-world-return/result.json": "8332af47ee2bca05c3203b22da0d3adfef74bac1ff1c68f09a3c8c3fedd9eed7",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-letters/earlier-camp-world-return/state.json": "6798450259faab7622a3e86748cd8036a200239b04c989156e9609b0d0247ece",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-beginner/result.json": "237f07ce70e4f798c8c607a6f539ed38e0aeaa4708cb88824cf6a080ba19338a",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-beginner/trial-state.json": "51be000f0b40cb43e940826cb66dd4e47423416a41c6083e15e29375a526d983",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-beginner/taught-state.json": "f381055bfbbf2b604106659137ea99f38c27ca8e935aa02ffe1431b1922996e2",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-beginner/http-art-fault.json": "0dc296bde180ce7219c8d4a3b521a321622defd237bed45e69e96a99a4378370",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-beginner/earlier-camp-world-return/result.json": "e1cd5c79514d9070e378e871a65a356a4b26b5e65d4fc709182cf92e3c9fba43",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/evidence/gogo-mountain-pass-beginner/earlier-camp-world-return/state.json": "c6fa14e40f8e91fa160a6c2ac3853fd31d3aae0ba9c6242f3667d646ec6ea8d5"
   },
-  "compiledSourcesCurrent": false,
-  "sharedChoicesCurrent": false,
-  "fullPublic": false,
+  "compiledSourcesCurrent": true,
+  "sharedChoicesCurrent": true,
+  "fullPublic": true,
   "acceptance": {
-    "acceptedDistricts": 35,
+    "acceptedDistricts": 36,
     "acceptedManuscriptPages": 5,
-    "passDistrictAccepted": false,
+    "passDistrictAccepted": true,
     "actualNormalPassBrowserJourneys": 3,
     "wholeGameGoal": "active",
     "published": false
   },
   "fixtures": "Actual same-profile Shelter predecessors, controlled model ends and delayed-recall clock, suppressed background review prompts and existing Run control. Physical pointer movement, measured guide and three separate supported checks execute normally. Real HTTP art failure and earlier-world return are retained. Actual decoded development audio is separate explicit evidence.",
   "pending": [
-    "Remaining normal journeys or current complete public chapter/skip evidence before district acceptance",
     "Qualified/native Arabic and voice review",
     "Owner scene judgement and learner/device/controller/offline/duration/retention/transfer checks",
     "The remaining campaign, scholars/pages, sixteen post-story destinations, ending, optional and continuing-life systems and full release requirements"

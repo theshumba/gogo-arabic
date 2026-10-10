@@ -1,0 +1,13 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {MOUNTAIN_OF_WORDS_SPACES,MOUNTAIN_OF_WORDS_IDS,MOUNTAIN_OF_WORDS_CAST,MOUNTAIN_OF_WORDS_ART,MOUNTAIN_OF_WORDS_PERIOD} from '../src/data/oasis/mountainOfWordsPlaces.js';
+import {MOUNTAIN_OF_WORDS_WORD_ART} from '../src/data/oasis/mountainOfWordsTeaching.js';
+import {mountainOfWordsDemoMoment} from '../src/data/oasis/mountainOfWordsDemo.js';
+import {projectMountainOfWordsMap} from '../src/data/oasis/mountainOfWordsProjection.js';
+const out='.local/mountainOfWords';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:MOUNTAIN_OF_WORDS_SPACES,ids:MOUNTAIN_OF_WORDS_IDS,cast:MOUNTAIN_OF_WORDS_CAST,assets:{...MOUNTAIN_OF_WORDS_ART,...MOUNTAIN_OF_WORDS_WORD_ART}}),maps=Object.fromEntries(Object.keys(MOUNTAIN_OF_WORDS_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(MOUNTAIN_OF_WORDS_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','arch','crossing','remembered'].map(phase=>{const state=mountainOfWordsDemoMoment(phase,'single-ascent');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectMountainOfWordsMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/mountainOfWords.js','src/data/oasis/mountainOfWordsPlaces.js','src/data/oasis/mountainOfWordsLines.js','src/data/oasis/mountainOfWordsCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:MOUNTAIN_OF_WORDS_PERIOD,palette:built.palette,art:{...MOUNTAIN_OF_WORDS_ART,...MOUNTAIN_OF_WORDS_WORD_ART},assets:built.assets,spaces:MOUNTAIN_OF_WORDS_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

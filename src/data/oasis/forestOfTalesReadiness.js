@@ -1,0 +1,7 @@
+import {forestOfTalesAvailable,validateForestOfTales} from './forestOfTales.js';
+import {FOREST_OF_TALES_SPACES,FOREST_OF_TALES_IDS,FOREST_OF_TALES_ART,FOREST_OF_TALES_ARRIVAL} from './forestOfTalesPlaces.js';
+import {nativeSpaceBlocked} from './nativePlaceTools.js';
+// A destination’s optional stock does not expand campaign or scholar requirements.
+export function forestOfTalesEntryPlan(root,demo=false){if(!forestOfTalesAvailable(root,demo))return {ready:false,reason:'genuine-eight-page-ending-required'};try{validateForestOfTales(root?.oasisJourney?.forestOfTales,{demo:demo===true});}catch{return {ready:false,reason:'invalid-owned-save'};}return {ready:true,destination:'forest_of_tales',arrival:structuredClone(FOREST_OF_TALES_ARRIVAL),sourceOnly:true,playerAccepted:false};}
+export function forestOfTalesSafePose(map,position,physical){const s=FOREST_OF_TALES_SPACES[map];return Boolean(s&&position&&!nativeSpaceBlocked(s,position.x,position.y)&&!s.people.some(p=>p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.entityTargets)&&!physical.entityTargets.some(p=>p.map===map&&p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.people)&&!physical.people.some(p=>p.map===map&&p.x===position.x&&p.y===position.y));}
+export const forestOfTalesRegistrationRequirements=()=>({destination:'forest_of_tales',ids:FOREST_OF_TALES_IDS,assets:Object.keys(FOREST_OF_TALES_ART),sharedApplied:false,normalPredecessorSatisfied:false,productionMediaMaterialised:false,playerJourneys:0,nativeLanguageAccepted:false,humanAccepted:false});

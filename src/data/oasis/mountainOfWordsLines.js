@@ -1,0 +1,90 @@
+// Original fictional fully vowelled fusha; qualified/native review pending. One locally evidenced word family, no universal derivation or supernatural claim.
+const line=(ar,en)=>({ar,en,source:'Original fictional teaching draft, src/data/oasis/mountainOfWordsLines.js',review:'pending-qualified-native-review'});
+export const MOUNTAIN_OF_WORDS_LINES={
+ mwInvitation:line("مَاذَا نُرِيدُ أَنْ نَشْرَحَ؟","What do we want to explain?"),
+ mwToShelter:line("نُرِيدُ أَنْ نَشْرَحَ الصُّعُودَ.","We want to explain the ascent."),
+ mwToCourt:line("نُرِيدُ أَنْ نَمْحُوَ الْكَلِمَاتِ.","We want to erase the words."),
+ mwModelQuestion:line("هَلْ هٰذَا صُعُودٌ فِي تَمْرِينِنَا؟","Is this an ascent in our exercise?"),
+ mwModelOnly:line("نَعَمْ، نَصِفُ مَا نَفْعَلُهُ فِي التَّمْرِينِ.","Yes, we describe what we do in the exercise."),
+ mwRealSky:line("نَصِفُ مَا لَمْ نَفْعَلْهُ.","We describe what we did not do."),
+ mwRepeatGoal:line("أَعِدْ مَا نُرِيدُ أَنْ نَشْرَحَهُ.","Repeat what we want to explain."),
+ mwEarlierClue:line("هٰذِهِ الْكَلِمَاتُ مُتَشَابِهَةٌ.","These words look similar."),
+ mwWatchSingle:line("صَعِدْتُ، وَهٰذَا صُعُودٌ، وَأَنَا صَاعِدٌ.","I went up, this is an ascent, and I am ascending."),
+ mwWatchShared:line("صَعِدْنَا، وَهٰذَا صُعُودٌ، وَنَحْنُ صَاعِدُونَ.","We went up, this is an ascent, and we are ascending."),
+ mwClarify:line("مَا الَّذِي تَدُلُّ عَلَيْهِ كُلُّ كَلِمَةٍ؟","What does each word indicate?"),
+ mwAskDetail:line("أَسْأَلُ عَنِ الْفِعْلِ وَالصُّعُودِ وَالشَّخْصِ.","I ask about the action, the ascent and the person."),
+ mwGuessDetail:line("أَقُولُ إِنَّ الْكَلِمَاتِ تَعْنِي الشَّيْءَ نَفْسَهُ دَائِمًا.","I say the words always mean the same thing."),
+ mwKeptQuestion:line("هَلْ نُبْقِي الْمُلَاحَظَةَ الْأُولَى؟","Do we retain the first observation?"),
+ mwKeepClue:line("نَعَمْ، نُبْقِيهَا مَعَ تَوْضِيحِ الْمَعَانِي.","Yes, we retain it beside the clarification of the meanings."),
+ mwEraseClue:line("لَا، نَمْحُوهَا بَعْدَ السُّؤَالِ.","No, we erase it after asking."),
+ mwRepeatQuestion:line("هَلْ تَطْلُبُ إِعَادَةَ الْأَمْثِلَةِ؟","Do you ask for the examples again?"),
+ mwRepeatYes:line("نَعَمْ، أَطْلُبُ إِعَادَتَهَا قَبْلَ الشَّرْحِ.","Yes, I ask for them again before explaining."),
+ mwRepeatNo:line("لَا، أَقُولُ إِنَّ الْمَعَانِي وَاحِدَةٌ.","No, I say the meanings are one."),
+ mwPlanSingle:line("أَصْعَدُ، ثُمَّ أَصِفُ الصُّعُودَ، ثُمَّ أَقُولُ إِنَّنِي صَاعِدٌ.","I ascend, then describe the ascent, then say that I am ascending."),
+ mwPlanShared:line("نَصْعَدُ، ثُمَّ نَصِفُ الصُّعُودَ، ثُمَّ نَقُولُ إِنَّنَا صَاعِدُونَ.","We ascend, then describe the ascent, then say that we are ascending."),
+ mwRouteQuestion:line("كَيْفَ نَصِفُ الْفِعْلَ؟","How do we describe the action?"),
+ mwUseLandmark:line("نَسْتَعْمِلُ مِثَالًا يَطَابِقُ مَا فَعَلْنَاهُ.","We use an example matching what we did."),
+ mwUseAny:line("نَسْتَعْمِلُ مِثَالًا لَا يَطَابِقُ الْفِعْلَ.","We use an example that does not match the action."),
+ mwPlaqueQuestion:line("أَيْنَ نَضَعُ لَوْحَةَ الشَّرْحِ؟","Where do we put the explanation panel?"),
+ mwOnSupport:line("نَضَعُهَا عَلَى حَامِلِهَا عِنْدَ الْمِثَالِ.","We put it on its support beside the example."),
+ mwOnFloor:line("نَتْرُكُهَا عَلَى الْأَرْضِ بَعِيدًا عَنِ الْمِثَالِ.","We leave it on the ground away from the example."),
+ mwRepeatRoute:line("أَعِدْ كَيْفَ نَصِفُ الْفِعْلَ.","Repeat how we describe the action."),
+ mwStepSingle:line("صَعِدْتُ هٰذِهِ الدَّرَجَاتِ.","I went up these steps."),
+ mwStepShared:line("صَعِدْنَا هٰذِهِ الدَّرَجَاتِ.","We went up these steps."),
+ mwWaterQuestion:line("هَلْ نَصِفُ الْحَدَثَ أَمِ الشَّخْصَ؟","Are we describing the event or the person?"),
+ mwProcessSingle:line("هٰذَا صُعُودِي فِي التَّمْرِينِ.","This is my ascent in the exercise."),
+ mwProcessShared:line("هٰذَا صُعُودُنَا فِي التَّمْرِينِ.","This is our ascent in the exercise."),
+ mwWaterLandmarkQuestion:line("هَلْ نُبْقِي وَصْفَ الْحَدَثِ؟","Do we retain the event description?"),
+ mwKeepWater:line("نَعَمْ، نُبْقِيهِ مَعَ مِثَالِ الْفِعْلِ.","Yes, we retain it beside the action example."),
+ mwDropWater:line("لَا، نَقُولُ إِنَّهُ اسْمُ شَخْصٍ.","No, we say it is the name of a person."),
+ mwRepeatWater:line("أَعِدْ وَصْفَ الصُّعُودِ.","Repeat the description of the ascent."),
+ mwPersonSingle:line("أَنَا صَاعِدٌ فِي هٰذَا التَّمْرِينِ.","I am ascending in this exercise."),
+ mwPersonShared:line("نَحْنُ صَاعِدُونَ فِي هٰذَا التَّمْرِينِ.","We are ascending in this exercise."),
+ mwOutcome:line("هَلْ بَقِيَتْ أَمْثِلَةُ الْمَعَانِي؟","Did the examples of the meanings remain?"),
+ mwDescriptionsKept:line("نَعَمْ، بَقِيَتْ مَعَ لَوْحَاتِ الشَّرْحِ.","Yes, they remained beside the explanation panels."),
+ mwDescriptionsLost:line("لَا، نَسِينَا مَا شَرَحْنَاهُ.","No, we forgot what we explained."),
+ mwArrivedQuestion:line("هَلْ تَطَابَقُ الْأَمْثِلَةُ مَعَ صُعُودِنَا؟","Do the examples match our ascent?"),
+ mwArrivedYes:line("نَعَمْ، وَالْمَعَانِي مُتَّصِلَةٌ وَلَيْسَتْ وَاحِدَةً.","Yes, and the meanings are related rather than identical."),
+ mwArrivedAny:line("نَقُولُ إِنَّ جَمِيعَ الْكَلِمَاتِ لَهَا مَعْنًى وَاحِدٌ.","We say all words have one meaning."),
+ mwReportQuestion:line("مَاذَا نَقُولُ عِنْدَ شَرْحِ الصُّعُودِ؟","What do we say when explaining the ascent?"),
+ mwReportRoute:line("نَذْكُرُ الْفِعْلَ وَالْحَدَثَ وَالشَّخْصَ مَعَ أَمْثِلَتِهَا.","We mention the action, event and person with their examples."),
+ mwReportGuess:line("نُكَرِّرُ كَلِمَةً وَاحِدَةً بِلَا مِثَالٍ.","We repeat one word without an example."),
+ mwReadClue:line("الْمُلَاحَظَةُ الْأُولَى بَاقِيَةٌ مَعَ الشَّرْحِ.","The first observation remains beside the explanation."),
+ mwReadClueWrong:line("الْمُلَاحَظَةُ الْأُولَى مَمْحُوَّةٌ.","The first observation is erased."),
+ mwReadModel:line("صَعِدَ وَصُعُودٌ وَصَاعِدٌ مِنْ هٰذِهِ الْأُسْرَةِ.","Went up, ascent and ascending belong to this family."),
+ mwReadModelWrong:line("كُلُّ كَلِمَةٍ عَرَبِيَّةٍ مِنْ هٰذِهِ الْأُسْرَةِ.","Every Arabic word belongs to this family."),
+ mwReadRoute:line("ثَلَاثُ لَوْحَاتٍ عَلَى حَوَامِلِهَا عِنْدَ الْأَمْثِلَةِ.","Three panels are on supports beside the examples."),
+ mwReadRouteWrong:line("اللَّوْحَاتُ بَعِيدَةٌ عَنِ الْأَمْثِلَةِ.","The panels are away from the examples."),
+ mwReadArrival:line("نَصِفُ الشَّخْصَ بِكَلِمَةِ صَاعِدٍ.","We describe the person with the word ascending."),
+ mwReadArrivalWrong:line("كَلِمَةُ صَاعِدٍ تَعْنِي الْمَكَانَ فَقَطْ.","The word ascending means only the place."),
+ mwReturnSafa:line("نَشْرَحُ الصُّعُودَ بِأَمْثِلَةٍ مُتَّصِلَةٍ.","We explain the ascent with related examples."),
+ mwReturnZayd:line("بَقِيَ مِثَالُ الْفِعْلِ عِنْدَ الدَّرَجَاتِ.","The action example remains beside the steps."),
+ mwReturnNada:line("الصُّعُودُ يَدُلُّ عَلَى الْحَدَثِ فِي هٰذَا الْمِثَالِ.","Ascent indicates the event in this example."),
+ mwReturnHuda:line("ثَلَاثُ لَوْحَاتٍ مَوْجُودَةٌ، وَلَمْ نَزِدْ عَلَيْهَا.","Three panels are present, and we did not add more."),
+ mwReturnRami:line("الْجَذْرُ مُشْتَرَكٌ، وَالْمَعَانِي نَشْرَحُهَا فِي السِّيَاقِ.","The root is shared, and we explain the meanings in context."),
+ mwReturnLayla:line("يُمْكِنُ وَصْفُ الشَّخْصِ الَّذِي يَصْعَدُ.","We can describe the person who ascends."),
+ mwDiscovery:line("أَجِدُ سُؤَالًا عَنْ أُسْرَةِ كَلِمَاتٍ أُخْرَى.","I find a question about another word family."),
+ mwDiscoveryWrong:line("لَا نَحْتَاجُ إِلَى أَمْثِلَةٍ لِأَيِّ كَلِمَةٍ.","We never need examples for any word."),
+ mwFocusPartner:line("سَأَسْأَلُ رَفِيقِي عَنْ مِثَالٍ مِنْ أُسْرَةٍ أُخْرَى.","I will ask my companion for an example from another family."),
+ mwFocusOrder:line("سَأُقَارِنُ مِثَالَ الْفِعْلِ بِوَصْفِ الشَّخْصِ.","I will compare the action example with the person description."),
+ mwRest:line("أَسْتَرِيحُ قَلِيلًا فِي مَلْجَإِ الْقِمَّةِ.","I rest briefly in the summit shelter."),
+ maFirstHelp:{ar:'مَاذَا نَفْعَلُ أَوَّلًا؟',en:'What do we do first?',canonicalAudioId:'maFirstHelp',source:'src/data/opening/audioModels.json:maFirstHelp, exact existing complete model',review:'canonical-existing-model-reused'},
+};
+const turn=(prompt,answer,other,extra={})=>({prompt,answer,choices:[answer,other],...extra});
+export const mountainOfWordsReference=variant=>variant==='shared-ascent'?'shared':'single';
+export const mountainOfWordsResult=(variant,id)=>id==='arch'?mountainOfWordsReference(variant):id==='water'?(variant==='shared-ascent'?'shared':'single'):id==='shelter'?(variant==='shared-ascent'?'shared':'single'):null;
+export const mountainOfWordsWatchModels=()=>['mwWatchSingle','mwWatchShared'];
+export const mountainOfWordsAgreementModels=()=>['mwPlanSingle','mwPlanShared'];
+export const mountainOfWordsPlan=variant=>variant==='shared-ascent'?'mwPlanShared':'mwPlanSingle';
+export const mountainOfWordsRouteModels=id=>({arch:['mwStepSingle','mwStepShared'],water:['mwProcessSingle','mwProcessShared'],shelter:['mwPersonSingle','mwPersonShared']}[id]||[]);
+export const mountainOfWordsRouteAnswer=(variant,id)=>mountainOfWordsRouteModels(id)[variant==='shared-ascent'?1:0];
+export const mountainOfWordsWorkActor=(variant,id)=>id==='watch'?'mountainOfWords-watch-model':id==='arch'?'mountainOfWords-arch-'+mountainOfWordsReference(variant):id==='water'?'mountainOfWords-water-'+(variant==='shared-ascent'?'shared':'single')+'-route':id==='shelter'?'mountainOfWords-shelter-'+(variant==='shared-ascent'?'shared':'single'):null;
+export function mountainOfWordsTalks(variant){const shared=variant==='shared-ascent';return{
+ invitation:{person:'mountainOfWordssafa',next:'watch',turns:[turn('mwInvitation','mwToShelter','mwToCourt'),turn('mwModelQuestion','mwModelOnly','mwRealSky'),turn('mwRepeatGoal','mwToShelter','mwToCourt',{familiarWrite:true})]},
+ clarify:{person:'mountainOfWordsrami',next:'agreement',turns:[turn('mwClarify','mwAskDetail','mwGuessDetail',{clarification:true}),turn('mwKeptQuestion','mwKeepClue','mwEraseClue'),turn('mwRepeatQuestion','mwRepeatYes','mwRepeatNo')]},
+ route:{person:'mountainOfWordszayd',next:'arch',turns:[turn('maFirstHelp','mwUseLandmark','mwUseAny'),turn('mwPlaqueQuestion','mwOnSupport','mwOnFloor'),turn('mwRepeatRoute','mwUseLandmark','mwUseAny',{familiarWrite:true})]},
+ water:{person:'mountainOfWordsnada',next:'crossing',turns:[turn('mwWaterQuestion',shared?'mwProcessShared':'mwProcessSingle',shared?'mwProcessSingle':'mwProcessShared',{clarification:true}),turn('mwWaterLandmarkQuestion','mwKeepWater','mwDropWater'),turn('mwRepeatWater',shared?'mwProcessShared':'mwProcessSingle',shared?'mwProcessSingle':'mwProcessShared',{familiarWrite:true})]},
+ outcome:{person:'mountainOfWordslayla',next:'report',turns:[turn('mwOutcome','mwDescriptionsKept','mwDescriptionsLost'),turn('mwArrivedQuestion','mwArrivedYes','mwArrivedAny'),turn('mwReportQuestion','mwReportRoute','mwReportGuess')]},
+};}
+export const MOUNTAIN_OF_WORDS_READINGS=[{id:'clue',map:'mountainOfWordschart',object:'mountainOfWords-clue-reading',words:['jadhr','tawdih'],models:['mwReadClue','mwReadClueWrong'],answer:'mwReadClue',notice:'The initial similarity observation remains beside its supported explanation.'},{id:'model',map:'mountainOfWordswater',object:'mountainOfWords-model-reading',words:['jadhr','suud'],models:['mwReadModel','mwReadModelWrong'],answer:'mwReadModel',notice:'This one family has source-backed related forms; no universal root rule is asserted.'},{id:'route',map:'mountainOfWordsroute',object:'mountainOfWords-route-reading',words:['ishara','suud'],models:['mwReadRoute','mwReadRouteWrong'],answer:'mwReadRoute',notice:'The finite three examples and raised explanation panels remain together.'},{id:'arrival',map:'mountainOfWordsshelter',object:'mountainOfWords-arrival-reading',words:['malja','saaid'],models:['mwReadArrival','mwReadArrivalWrong'],answer:'mwReadArrival',notice:'The person description matches the ascent demonstration.'}];
+export const MOUNTAIN_OF_WORDS_RETURNS={mountainOfWordssafa:'mwReturnSafa',mountainOfWordszayd:'mwReturnZayd',mountainOfWordsnada:'mwReturnNada',mountainOfWordshuda:'mwReturnHuda',mountainOfWordsrami:'mwReturnRami',mountainOfWordslayla:'mwReturnLayla'};

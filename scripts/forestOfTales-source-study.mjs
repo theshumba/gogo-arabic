@@ -1,0 +1,13 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {FOREST_OF_TALES_SPACES,FOREST_OF_TALES_IDS,FOREST_OF_TALES_CAST,FOREST_OF_TALES_ART,FOREST_OF_TALES_PERIOD} from '../src/data/oasis/forestOfTalesPlaces.js';
+import {FOREST_OF_TALES_WORD_ART} from '../src/data/oasis/forestOfTalesTeaching.js';
+import {forestOfTalesDemoMoment} from '../src/data/oasis/forestOfTalesDemo.js';
+import {projectForestOfTalesMap} from '../src/data/oasis/forestOfTalesProjection.js';
+const out='.local/forestOfTales';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:FOREST_OF_TALES_SPACES,ids:FOREST_OF_TALES_IDS,cast:FOREST_OF_TALES_CAST,assets:{...FOREST_OF_TALES_ART,...FOREST_OF_TALES_WORD_ART}}),maps=Object.fromEntries(Object.keys(FOREST_OF_TALES_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(FOREST_OF_TALES_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','arch','crossing','remembered'].map(phase=>{const state=forestOfTalesDemoMoment(phase,'bench-tale');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectForestOfTalesMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/forestOfTales.js','src/data/oasis/forestOfTalesPlaces.js','src/data/oasis/forestOfTalesLines.js','src/data/oasis/forestOfTalesCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:FOREST_OF_TALES_PERIOD,palette:built.palette,art:{...FOREST_OF_TALES_ART,...FOREST_OF_TALES_WORD_ART},assets:built.assets,spaces:FOREST_OF_TALES_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

@@ -1,0 +1,5 @@
+import {PROFESSION_DEPTH_DIALOGUE} from './professionDepthDialogue.js';
+import {PROFESSION_DEPTH_WORDS} from './professionDepthDefinitions.js';
+// Binding verifies existing exact text/file, generation and native review remain separate.
+export function professionDepthAudioBindings(manifest){return Object.fromEntries(Object.entries({...PROFESSION_DEPTH_WORDS,...PROFESSION_DEPTH_DIALOGUE}).map(([id,w])=>{const c=manifest[id];if(!c||c.ar!==w.ar||typeof c.file!=='string'||!(PROFESSION_DEPTH_DIALOGUE[id]?c.file.endsWith('.wav'):/\.(wav|m4a)$/.test(c.file))||c.file.includes('..')||c.file.includes('/'))throw Error('Missing exact canonical model '+id);return[id,{id,ar:w.ar,file:c.file,source:w.source,review:c.review||'pending-native-review',nativeHumanRecording:c.nativeHumanRecording===true}];}));}
+export function professionDepthAudioAdapter(nativeAudio,bindings){if(!nativeAudio?.play)throw Error('Connect the actual native model service first');return {play(id){return bindings[id]?nativeAudio.play(id):Promise.reject(Error('Unbound profession model '+id));},stop(){nativeAudio.stop?.();}};}

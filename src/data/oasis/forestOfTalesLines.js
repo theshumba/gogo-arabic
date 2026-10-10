@@ -1,0 +1,95 @@
+// Original authored fiction and fully vowelled fusha; qualified/native review pending. No folklore, historical quotation, factual tale or supernatural claim.
+const line=(ar,en)=>({ar,en,source:'Original fictional teaching draft, src/data/oasis/forestOfTalesLines.js',review:'pending-qualified-native-review'});
+export const FOREST_OF_TALES_LINES={
+ ftInvitation:line("مَاذَا نُرِيدُ أَنْ نَرْوِيَ؟","What do we want to retell?"),
+ ftToShelter:line("نُرِيدُ أَنْ نَرْوِيَ الْأَحْدَاثَ الْمُشْتَرَكَةَ.","We want to retell the shared events."),
+ ftToCourt:line("نُرِيدُ أَنْ نُضِيفَ أَحْدَاثًا لَمْ نَسْمَعْهَا.","We want to add events we did not hear."),
+ ftModelQuestion:line("هَلْ هٰذِهِ حِكَايَةٌ مُؤَلَّفَةٌ لِلتَّمْرِينِ؟","Is this a story authored for the exercise?"),
+ ftModelOnly:line("نَعَمْ، هِيَ حِكَايَةٌ مُؤَلَّفَةٌ لِهٰذَا التَّمْرِينِ.","Yes, it is a story authored for this exercise."),
+ ftRealSky:line("نَقُولُ إِنَّهَا خَبَرٌ تَارِيخِيٌّ بِلَا مَصْدَرٍ.","We call it a historical report without a source."),
+ ftRepeatGoal:line("أَعِدْ مَا نُرِيدُ أَنْ نَرْوِيَهُ.","Repeat what we want to retell."),
+ ftEarlierClue:line("الْحِكَايَتَانِ مُتَشَابِهَتَانِ.","The two stories are similar."),
+ ftAccountBenchA:line("اِلْتَقَى زَائِرٌ بِصَدِيقِهِ عِنْدَ الْمَقْعَدِ. لَاحَظَ الزَّائِرُ قُمَاشًا أَصْفَرَ. قَرَأَ مَعَ صَدِيقِهِ حِكَايَةً. ثُمَّ جَلَسَ الزَّائِرُ وَحْدَهُ فِي الْحَدِيقَةِ.","A visitor met a friend beside the bench. The visitor noticed yellow cloth. They read a story together. Then the visitor sat alone in the garden."),
+ ftAccountBenchB:line("اِنْتَظَرَ صَدِيقٌ عِنْدَ الْمَقْعَدِ حَتَّى جَاءَ الزَّائِرُ. قَرَآ حِكَايَةً مَعًا. أَحَبَّ الصَّدِيقُ هُدُوءَ الْمَكَانِ. وَبَعْدَ الْقِرَاءَةِ ذَهَبَ الزَّائِرُ إِلَى الْحَدِيقَةِ وَجَلَسَ وَحْدَهُ.","A friend waited at the bench until the visitor arrived. They read a story together. The friend liked the quiet place. After reading, the visitor went to the garden and sat alone."),
+ ftAccountTreeA:line("اِلْتَقَى صَدِيقَانِ عِنْدَ الشَّجَرَةِ. لَاحَظَ الْأَوَّلُ ظِلَّهَا. قَرَآ مَعًا حِكَايَةً. ثُمَّ جَلَسَا مَعًا فِي الْحَدِيقَةِ.","Two friends met beside the tree. The first noticed its shade. They read a story together. Then they sat together in the garden."),
+ ftAccountTreeB:line("جَاءَ صَدِيقٌ إِلَى الشَّجَرَةِ وَوَجَدَ صَدِيقَهُ. قَرَآ حِكَايَةً مَعًا. لَاحَظَ الثَّانِي قُمَاشًا أَخْضَرَ. ثُمَّ عَادَ الصَّدِيقَانِ إِلَى الْحَدِيقَةِ وَجَلَسَا مَعًا.","A friend came to the tree and found the other friend. They read a story together. The second noticed green cloth. Then both friends returned to the garden and sat together."),
+ ftWatchBench:line("اِلْتَقَيَا عِنْدَ الْمَقْعَدِ، وَقَرَآ مَعًا، ثُمَّ جَلَسَ الزَّائِرُ وَحْدَهُ فِي الْحَدِيقَةِ.","They met at the bench, read together, then the visitor sat alone in the garden."),
+ ftWatchTree:line("اِلْتَقَيَا عِنْدَ الشَّجَرَةِ، وَقَرَآ مَعًا، ثُمَّ جَلَسَا مَعًا فِي الْحَدِيقَةِ.","They met at the tree, read together, then both sat together in the garden."),
+ ftClarify:line("أَيُّ تَفْصِيلٍ ذَكَرَهُ كُلُّ رَاوٍ؟","Which detail did each narrator mention?"),
+ ftAskDetail:line("أَسْأَلُ عَنِ التَّفَاصِيلِ وَالْأَحْدَاثِ الْمُشْتَرَكَةِ.","I ask about the details and shared events."),
+ ftGuessDetail:line("أَقُولُ إِنَّ كُلَّ تَفْصِيلٍ ذَكَرَهُ الرَّاوِيَانِ.","I say both narrators mentioned every detail."),
+ ftKeptQuestion:line("هَلْ نُبْقِي الْحِكَايَتَيْنِ؟","Do we retain both stories?"),
+ ftKeepClue:line("نَعَمْ، نُبْقِيهِمَا مَعَ تَلْخِيصِ الْمُشْتَرَكِ.","Yes, we retain both beside a summary of what is shared."),
+ ftEraseClue:line("لَا، نَمْحُو إِحْدَاهُمَا بَعْدَ السُّؤَالِ.","No, we erase one after asking."),
+ ftRepeatQuestion:line("هَلْ تَطْلُبُ إِعَادَةَ الْحِكَايَتَيْنِ؟","Do you ask for both stories again?"),
+ ftRepeatYes:line("نَعَمْ، أَطْلُبُ إِعَادَتَهُمَا قَبْلَ التَّلْخِيصِ.","Yes, I ask for both again before summarising."),
+ ftRepeatNo:line("لَا، أُضِيفُ تَفْصِيلًا مِنْ عِنْدِي.","No, I add a detail of my own."),
+ ftPlanBench:line("نُرَتِّبُ اللِّقَاءَ عِنْدَ الْمَقْعَدِ، ثُمَّ الْقِرَاءَةَ مَعًا، ثُمَّ جُلُوسَ الزَّائِرِ وَحْدَهُ.","We order the meeting at the bench, then reading together, then the visitor sitting alone."),
+ ftPlanTree:line("نُرَتِّبُ اللِّقَاءَ عِنْدَ الشَّجَرَةِ، ثُمَّ الْقِرَاءَةَ مَعًا، ثُمَّ جُلُوسَ الصَّدِيقَيْنِ مَعًا.","We order the meeting at the tree, then reading together, then both friends sitting together."),
+ ftRouteQuestion:line("كَيْفَ نَبْدَأُ إِعَادَةَ الْحِكَايَةِ؟","How do we begin the retelling?"),
+ ftUseLandmark:line("نَبْدَأُ بِالْحَدَثِ الَّذِي ذَكَرَهُ الرَّاوِيَانِ أَوَّلًا.","We begin with the event both narrators mentioned first."),
+ ftUseAny:line("نَبْدَأُ بِحَدَثٍ لَمْ يَذْكُرْهُ أَيُّ رَاوٍ.","We begin with an event neither narrator mentioned."),
+ ftPlaqueQuestion:line("أَيْنَ نَضَعُ لَوْحَةَ الْحَدَثِ؟","Where do we put the event panel?"),
+ ftOnSupport:line("نَضَعُهَا عَلَى حَامِلِهَا فِي مَوْضِعِ الْحَدَثِ.","We put it on its support at the event scene."),
+ ftOnFloor:line("نَتْرُكُهَا عَلَى الْأَرْضِ بَعِيدًا عَنِ الْمَشْهَدِ.","We leave it on the ground away from the scene."),
+ ftRepeatRoute:line("أَعِدْ كَيْفَ نَبْدَأُ إِعَادَةَ الْحِكَايَةِ.","Repeat how we begin the retelling."),
+ ftStepBench:line("اِلْتَقَى الزَّائِرُ بِصَدِيقِهِ عِنْدَ الْمَقْعَدِ.","The visitor met the friend beside the bench."),
+ ftStepTree:line("اِلْتَقَى الصَّدِيقَانِ عِنْدَ الشَّجَرَةِ.","The two friends met beside the tree."),
+ ftWaterQuestion:line("مَاذَا حَدَثَ بَعْدَ اللِّقَاءِ؟","What happened after the meeting?"),
+ ftProcessBench:line("قَرَأَ الزَّائِرُ مَعَ صَدِيقِهِ عِنْدَ الْمَقْعَدِ.","The visitor read with the friend beside the bench."),
+ ftProcessTree:line("قَرَأَ الصَّدِيقَانِ مَعًا عِنْدَ الشَّجَرَةِ.","The two friends read together beside the tree."),
+ ftWaterLandmarkQuestion:line("هَلْ نَجْعَلُ التَّفْصِيلَ حَدَثًا مُشْتَرَكًا؟","Do we make a detail into a shared event?"),
+ ftKeepWater:line("لَا، نُمَيِّزُ التَّفْصِيلَ عَنِ الْحَدَثِ الْمُشْتَرَكِ.","No, we distinguish the detail from the shared event."),
+ ftDropWater:line("نَعَمْ، نَجْعَلُ كُلَّ تَفْصِيلٍ مُشْتَرَكًا.","Yes, we make every detail shared."),
+ ftRepeatWater:line("أَعِدْ الْحَدَثَ الَّذِي جَاءَ بَعْدَ اللِّقَاءِ.","Repeat the event after the meeting."),
+ ftPersonBench:line("جَلَسَ الزَّائِرُ وَحْدَهُ فِي الْحَدِيقَةِ.","The visitor sat alone in the garden."),
+ ftPersonTree:line("جَلَسَ الصَّدِيقَانِ مَعًا فِي الْحَدِيقَةِ.","The two friends sat together in the garden."),
+ ftOutcome:line("هَلْ بَقِيَتِ الْحِكَايَتَانِ مَعَ التَّلْخِيصِ؟","Did both stories remain beside the summary?"),
+ ftDescriptionsKept:line("نَعَمْ، بَقِيَتَا مَعَ لَوْحَاتِ الْأَحْدَاثِ.","Yes, both remained beside the event panels."),
+ ftDescriptionsLost:line("لَا، أَخْفَيْنَا إِحْدَاهُمَا.","No, we hid one of them."),
+ ftArrivedQuestion:line("هَلْ رَتَّبْنَا الْأَحْدَاثَ الْمُشْتَرَكَةَ؟","Did we order the shared events?"),
+ ftArrivedYes:line("نَعَمْ، وَأَبْقَيْنَا تَفَاصِيلَ كُلِّ رَاوٍ.","Yes, and we retained each narrator’s details."),
+ ftArrivedAny:line("نَسِينَا تَرْتِيبَ الْأَحْدَاثِ.","We forgot the event order."),
+ ftReportQuestion:line("مَاذَا نَقُولُ عِنْدَ إِعَادَةِ الْحِكَايَةِ؟","What do we say when retelling?"),
+ ftReportRoute:line("نَرْوِي الْمُشْتَرَكَ بِتَرْتِيبِهِ، وَلَا نَخْلِطُ التَّفَاصِيلَ.","We retell the shared events in order without mixing the details."),
+ ftReportGuess:line("نَرْوِي مَا لَمْ نَسْمَعْهُ.","We retell what we did not hear."),
+ ftReadClue:line("الْحِكَايَتَانِ بَاقِيَتَانِ مَعَ التَّلْخِيصِ.","Both stories remain beside the summary."),
+ ftReadClueWrong:line("إِحْدَى الْحِكَايَتَيْنِ مَمْحُوَّةٌ.","One of the stories is erased."),
+ ftReadModel:line("نَقَارِنُ حِكَايَتَيْنِ مُؤَلَّفَتَيْنِ لِلتَّمْرِينِ.","We compare two stories authored for the exercise."),
+ ftReadModelWrong:line("نَدَّعِي أَنَّ الْحِكَايَتَيْنِ مِنْ مَصْدَرٍ تَارِيخِيٍّ.","We claim the two stories come from a historical source."),
+ ftReadRoute:line("ثَلَاثُ لَوْحَاتٍ عَلَى حَوَامِلِهَا بِتَرْتِيبِ الْأَحْدَاثِ.","Three supported panels preserve the event order."),
+ ftReadRouteWrong:line("لَا تَرْتِيبَ لِلْأَحْدَاثِ عَلَى اللَّوْحَاتِ.","The panels have no event order."),
+ ftReadArrival:line("نُبْقِي تَفَاصِيلَ الرَّاوِيَيْنِ مَعَ الْمُشْتَرَكِ.","We retain both narrators’ details beside what is shared."),
+ ftReadArrivalWrong:line("نَجْعَلُ كُلَّ التَّفَاصِيلِ مُشْتَرَكَةً.","We make every detail shared."),
+ ftReturnSafa:line("نَرْوِي الْمُشْتَرَكَ وَلَا نُضِيفُ حَدَثًا.","We retell what is shared without adding an event."),
+ ftReturnZayd:line("بَقِيَ مَشْهَدُ اللِّقَاءِ أَوَّلًا.","The meeting scene remains first."),
+ ftReturnNada:line("الْقِرَاءَةُ مَعًا جَاءَتْ بَعْدَ اللِّقَاءِ.","Reading together came after the meeting."),
+ ftReturnHuda:line("ثَلَاثُ لَوْحَاتٍ مَوْجُودَةٌ، وَالْحِكَايَتَانِ بَاقِيَتَانِ.","Three panels are present, and both stories remain."),
+ ftReturnRami:line("لِكُلِّ رَاوٍ تَفْصِيلٌ نَحْفَظُهُ فِي حِكَايَتِهِ.","Each narrator has a detail retained in that account."),
+ ftReturnLayla:line("نُمَيِّزُ مَا سَمِعْنَاهُ عَمَّا نُؤَلِّفُهُ.","We distinguish what we heard from what we author."),
+ ftDiscovery:line("أَجِدُ سُؤَالًا عَنْ وَجْهَةِ نَظَرِ رَاوٍ آخَرَ.","I find a question about another narrator’s viewpoint."),
+ ftDiscoveryWrong:line("لَا نَحْتَاجُ إِلَى سَمَاعِ أَيِّ رَاوٍ.","We never need to hear a narrator."),
+ ftFocusPartner:line("سَأَسْأَلُ رَفِيقِي أَيَّ تَفْصِيلٍ يَتَذَكَّرُهُ.","I will ask which detail my companion remembers."),
+ ftFocusOrder:line("سَأُعِيدُ الْمُشْتَرَكَ مَعَ بَيَانِ التَّفَاصِيلِ.","I will retell the shared events while identifying the details."),
+ ftRest:line("أَسْتَرِيحُ قَلِيلًا فِي حَدِيقَةِ الْعَوْدَةِ.","I rest briefly in the return garden."),
+ maFirstHelp:{ar:'مَاذَا نَفْعَلُ أَوَّلًا؟',en:'What do we do first?',canonicalAudioId:'maFirstHelp',source:'src/data/opening/audioModels.json:maFirstHelp, exact existing complete model',review:'canonical-existing-model-reused'},
+};
+const turn=(prompt,answer,other,extra={})=>({prompt,answer,choices:[answer,other],...extra});
+export const forestOfTalesReference=variant=>variant==='tree-tale'?'tree':'bench';
+export const forestOfTalesResult=(variant,id)=>id==='arch'?forestOfTalesReference(variant):id==='water'?(variant==='tree-tale'?'tree':'bench'):id==='shelter'?(variant==='tree-tale'?'tree':'bench'):null;
+export const forestOfTalesWatchModels=()=>['ftWatchBench','ftWatchTree'];
+export const forestOfTalesAgreementModels=()=>['ftPlanBench','ftPlanTree'];
+export const forestOfTalesPlan=variant=>variant==='tree-tale'?'ftPlanTree':'ftPlanBench';
+export const forestOfTalesRouteModels=id=>({arch:['ftStepBench','ftStepTree'],water:['ftProcessBench','ftProcessTree'],shelter:['ftPersonBench','ftPersonTree']}[id]||[]);
+export const forestOfTalesRouteAnswer=(variant,id)=>forestOfTalesRouteModels(id)[variant==='tree-tale'?1:0];
+export const forestOfTalesWorkActor=(variant,id)=>id==='watch'?'forestOfTales-watch-model':id==='arch'?'forestOfTales-arch-'+forestOfTalesReference(variant):id==='water'?'forestOfTales-water-'+(variant==='tree-tale'?'tree':'bench')+'-route':id==='shelter'?'forestOfTales-shelter-'+(variant==='tree-tale'?'tree':'bench'):null;
+export function forestOfTalesTalks(variant){const tree=variant==='tree-tale';return{
+ invitation:{person:'forestOfTalessafa',next:'watch',turns:[turn('ftInvitation','ftToShelter','ftToCourt'),turn('ftModelQuestion','ftModelOnly','ftRealSky'),turn('ftRepeatGoal','ftToShelter','ftToCourt',{familiarWrite:true})]},
+ clarify:{person:'forestOfTalesrami',next:'agreement',turns:[turn('ftClarify','ftAskDetail','ftGuessDetail',{clarification:true}),turn('ftKeptQuestion','ftKeepClue','ftEraseClue'),turn('ftRepeatQuestion','ftRepeatYes','ftRepeatNo')]},
+ route:{person:'forestOfTaleszayd',next:'arch',turns:[turn('maFirstHelp','ftUseLandmark','ftUseAny'),turn('ftPlaqueQuestion','ftOnSupport','ftOnFloor'),turn('ftRepeatRoute','ftUseLandmark','ftUseAny',{familiarWrite:true})]},
+ water:{person:'forestOfTalesnada',next:'crossing',turns:[turn('ftWaterQuestion',tree?'ftProcessTree':'ftProcessBench',tree?'ftProcessBench':'ftProcessTree',{clarification:true}),turn('ftWaterLandmarkQuestion','ftKeepWater','ftDropWater'),turn('ftRepeatWater',tree?'ftProcessTree':'ftProcessBench',tree?'ftProcessBench':'ftProcessTree',{familiarWrite:true})]},
+ outcome:{person:'forestOfTaleslayla',next:'report',turns:[turn('ftOutcome','ftDescriptionsKept','ftDescriptionsLost'),turn('ftArrivedQuestion','ftArrivedYes','ftArrivedAny'),turn('ftReportQuestion','ftReportRoute','ftReportGuess')]},
+};}
+export const FOREST_OF_TALES_READINGS=[{id:'clue',map:'forestOfTaleschart',object:'forestOfTales-clue-reading',words:['mushtarak','talkhis'],models:['ftReadClue','ftReadClueWrong'],answer:'ftReadClue',notice:'The two complete authored accounts stay beside the shared-event summary.'},{id:'model',map:'forestOfTaleswater',object:'forestOfTales-model-reading',words:['hikaya','rawi'],models:['ftReadModel','ftReadModelWrong'],answer:'ftReadModel',notice:'Both accounts are authored fiction, with no folklore or historical source claim.'},{id:'route',map:'forestOfTalesroute',object:'forestOfTales-route-reading',words:['hadath','tartib'],models:['ftReadRoute','ftReadRouteWrong'],answer:'ftReadRoute',notice:'The finite three native scene supports preserve meeting, reading and garden order.'},{id:'arrival',map:'forestOfTalesshelter',object:'forestOfTales-arrival-reading',words:['tafsil','mushtarak'],models:['ftReadArrival','ftReadArrivalWrong'],answer:'ftReadArrival',notice:'Distinct cloth, shade or quiet details remain with their narrator, without being asserted as shared events.'}];
+export const FOREST_OF_TALES_RETURNS={forestOfTalessafa:'ftReturnSafa',forestOfTaleszayd:'ftReturnZayd',forestOfTalesnada:'ftReturnNada',forestOfTaleshuda:'ftReturnHuda',forestOfTalesrami:'ftReturnRami',forestOfTaleslayla:'ftReturnLayla'};
+export const forestOfTalesAccountModels=variant=>variant==='tree-tale'?['ftAccountTreeA','ftAccountTreeB']:['ftAccountBenchA','ftAccountBenchB'];

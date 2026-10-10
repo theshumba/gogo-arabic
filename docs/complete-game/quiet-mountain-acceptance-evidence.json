@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "observedUTC": "2026-10-10T22:39:12.499064+00:00",
+  "currentBuild": "12dff2d0a40c",
+  "actualPassPublicChapterToolExit": 0,
+  "actualPassPublicChapterSession": 76297,
+  "actualPassContinuousSkipToolExit": 0,
+  "actualPassContinuousSkipSession": 45438,
+  "compiledChapterProbes": 432,
+  "continuousContexts": 16,
+  "continuousSkipSteps": 432,
+  "actualNormalPassAndCampReturnProfiles": 3,
+  "actualNormalScholarProfiles": 3,
+  "acceptedDistricts": 36,
+  "acceptedPages": 6,
+  "remainingCampaignDistricts": 12,
+  "remainingPages": 2,
+  "remainingPostStoryDestinations": 16,
+  "endingRemaining": true,
+  "mainPiecesRemaining": 31,
+  "receiptHashes": {
+    "docs/complete-game/mountain-pass-normal-evidence.json": "772b062d87781291f1cef5e008b9042e0896e6ffb3c4090b038315b4caa1dbea",
+    "docs/complete-game/mountain-pass-player-evidence.json": "7b8fe2815a565ddbb2ef3027711027dccb9034f9143b52cc4f24ddc650b7a174",
+    "docs/complete-game/mountainScholar-normal-evidence.json": "dfd38de4157382e1c233b92045465240512a45a189a8f383d9e877d2b73ebaa2",
+    ".local/complete-game-evidence/quiet-mountain-local-acceptance/actual-pass-skip-terminal.json": "4f7b1418dbeb444dbb0e87cbfcc629d983911870e4c821b5fea46c7f12829369",
+    ".local/complete-game-evidence/mountain-pass-current-normal-reruns/actual-terminal-receipts.json": "f10458e4708a68841ea04d866b574373666018d8dcd8bc0178991d29e0319fb2",
+    ".local/complete-game-evidence/mountain-scholar-same-player-compatibility/actual-terminal-receipts.json": "0db364bdf5bf394b217b42c53c43296ced8c3465fe93ad331f695a11280af59d"
+  },
+  "activeArrivalRuntime": "Separate copied local game, with exact two-table activity delta; no completed Arrival accepted",
+  "activeArrivalSessions": [
+    92742,
+    65874,
+    92519
+  ],
+  "actualFourBrowserSilentPreferenceReceipt": {
+    "file": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/actual-active-silent-preferences.json",
+    "sha256": "b06a3d026019049bb8a097fed3d4280f48cea83d3e5c48809c5a0ea9f6e0279d"
+  },
+  "protectedOwnerMixedFiles": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "controlledLearningLimit": "Normal model-ended callbacks and delayed recall clocks are explicit fixtures, with actual separate muted compiled development-media playback. This is not human language or speaking assessment.",
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "wholeGameGoal": "active",
+  "published": false,
+  "releaseReady": false
+}

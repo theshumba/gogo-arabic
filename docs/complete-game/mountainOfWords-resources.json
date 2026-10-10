@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "destination": "mountain_of_words",
+  "sourceNamespace": "mountainOfWords",
+  "sourceOnly": true,
+  "registered": false,
+  "status": "isolated-source-pending-integration-media-browser-qualified-native-and-human-acceptance",
+  "counts": {
+    "maps": 5,
+    "castRows": 6,
+    "optionalNewWords": 2,
+    "campaignRequirementAdded": 0,
+    "conversations": 5,
+    "turnsPerConversation": 3,
+    "readings": 4,
+    "individualReturns": 6,
+    "sourceDemoPresets": 28,
+    "completeModels": 68,
+    "newOriginalCompleteModels": 67,
+    "canonicalCompleteModelReuses": 1,
+    "newDevelopmentClips": 69,
+    "canonicalDecodedReuses": 8,
+    "privateAudioBindings": 77,
+    "actualBrowserMediaEnded": 0,
+    "actualPlayerJourneys": 0
+  },
+  "fictionFrame": {
+    "period": null,
+    "authoredFiction": true,
+    "approvedRoute": {
+      "path": "docs/complete-game/route-plan.json",
+      "sha256": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25"
+    },
+    "routeGenerator": {
+      "path": "scripts/build-complete-route-plan.py",
+      "sha256": "e917495359403df9a1d8b5241c9c80f32d83b29e57c8765d043e07f9afcb49a5"
+    },
+    "verifiedScope": "The approved stable destination is mountain_of_words with five listed map suffixes and the purpose Use related roots in different situations to explain an ascent.",
+    "scope": "Every person, place layout, step demonstration, explanation panel and dialogue is original teaching fiction. The one related word family is locally evidenced.",
+    "universalArabicRootDerivationClaim": false,
+    "scientificHeightDistanceOrTimeClaims": false,
+    "deityOrSpellClaims": false,
+    "historicalReconstruction": false,
+    "historicalQuotedSpeech": false,
+    "rootEvidence": {
+      "verb": {
+        "lemma": "صعد",
+        "form": "صَعِدَ",
+        "line": 14765,
+        "sense": "to go up, to ascend, to rise",
+        "lineSHA256": "cc50a15a06bf63c2f7240245d34afaad178ec0b30f4d9db9df85e2a0b1df26e9",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:14765"
+      },
+      "verbalNoun": {
+        "canonicalId": "suud",
+        "form": "صُعُودٌ",
+        "line": 17132,
+        "sense": "verbal noun of صَعِدَ (ṣaʕida) (form I)",
+        "lineSHA256": "68bf928b701d7a321a9656acee37c48a0b95d6644fc406a039d1bccee258c4a8",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:17132"
+      },
+      "activeParticiple": {
+        "canonicalId": "saaid",
+        "form": "صَاعِدٌ",
+        "line": 76709,
+        "sense": "active participle of صَعِد (ṣaʕid)",
+        "lineSHA256": "484a48529781623141bc26876d1204281453041c45a7d76243803ff96378cdc8",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:76709"
+      }
+    },
+    "linguisticReview": "pending-qualified-native-review"
+  },
+  "arc": {
+    "purpose": "Use related roots in different situations to explain an ascent.",
+    "maps": [
+      "mountain_of_words:trail-court",
+      "mountain_of_words:root-gallery",
+      "mountain_of_words:climb-route",
+      "mountain_of_words:word-workshop",
+      "mountain_of_words:summit-shelter"
+    ],
+    "variants": [
+      "single-ascent",
+      "shared-ascent"
+    ],
+    "account": "An actually heard first similarity observation remains beside two supported single/shared models. Questions distinguish action, event and person meanings. A complete explanation is retained. Three existing panels are prepared once and seated at the matching step-action, supported terrace-event and summit-person examples. Their singular/plural descriptions match the chosen demonstration.",
+    "conservation": "Exactly three fictional explanation panels, available plus marked equals three. A family reference and three ordered context observations remain. Wrong dialogue and physical choices are retained without changing panels or observations.",
+    "completed": "Five three-turn conversations, a supported two-model family check, a retained explanation, three ended-model physical context checks and report. Four readings and six individual returns unlock discovery and one finite companion example or action/person comparison follow-up. Optional summit rest follows report.",
+    "physicalResultGuard": "Current visible native model/steps/terrace/summit texture and position, safe player pose, revision and actor reservations must agree before canonical physical commands. Authored source is never a live pose.",
+    "carry": "Existing panels remain seated on native context supports, with no unsupported floor notes, cargo delivery or inventory icons.",
+    "saveContextKeys": {
+      "arch": "action example at native steps",
+      "water": "event example on a supported climb-route terrace, no water task",
+      "shelter": "person description in summit shelter"
+    }
+  },
+  "compiledTargetRouting": {
+    "connectedScreen": "MountainOfWordsConnectedMoment",
+    "actionTargets": 32,
+    "bareSupportTables": 11,
+    "projectedPresets": 28,
+    "profilesRendered": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "exhaustive": "Every compiled person and activity object resolves to the owned connected screen in both variants and all14 source phases. Bare tables resolve to their actual supported child identity. All32 targets rendered through the real connected component in all3 profiles. Projected native appearances preserve target identity. Every safe reading-table edge keeps canonical model commands usable.",
+    "rejections": [
+      "foreign map",
+      "missing ID",
+      "unknown target",
+      "forged activity",
+      "activity/source mismatch"
+    ],
+    "actualBrowserRoutingAccepted": false
+  },
+  "learning": {
+    "register": "Original fully vowelled fusha/MSA teaching. Qualified/native review pending.",
+    "profiles": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "beginner": "Actual ended prompt and every complete choice before selection, including the first similarity observation, family models, complete explanation and physical context checks. Repeat, clarification and meaning support remain usable. No mandatory writing.",
+    "letterReader": "Joined Arabic, restorable support and optional writing only an earlier correctly practised familiar model after teaching.",
+    "guards": [
+      "actual current model end",
+      "all choices heard",
+      "mounted component",
+      "unchanged profile/audio/context/revision",
+      "current proximity",
+      "unpaused state",
+      "actual displayed static cast",
+      "native safe pose",
+      "actor reservations",
+      "current visible positioned native texture"
+    ],
+    "unsupportedProgressRejected": [
+      "failed/cancelled/replaced playback",
+      "stale/moved/unmounted callbacks",
+      "support as teaching/mastery",
+      "selection/writing as speaking/transfer",
+      "normal demo-skip history",
+      "invented/reordered checkpoint outcomes"
+    ],
+    "speaking": "Optional and unassessed. No speaking evidence awarded.",
+    "save": "Exact-field additive leaf with bounded correction history, plaque conservation, ordered context observations and complete explanation beside the first similarity observation, dependent readings/returns and finite follow-up. Explicit demo presets/bypasses/reset remain isolated."
+  },
+  "lexicon": {
+    "receipt": {
+      "path": ".local/mountainOfWords/lexical.json",
+      "sha256": "ede1f5290e2ffca54023a984570da05a373da84b69e40049ba5d3fcbbc7692ff"
+    },
+    "corpus": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "corpusSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "exactCandidates": {
+      "jadhr": {
+        "ar": "جَذْرٌ",
+        "lemma": "جذر",
+        "line": 2381,
+        "lineSHA256": "670996e63b30ea0e68a0b2726730ae3a3fd3b783955c4a3f6cc176a9ff5f1b23",
+        "sense": "root (of a word)",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "saaid": {
+        "ar": "صَاعِدٌ",
+        "lemma": "صاعد",
+        "line": 76709,
+        "lineSHA256": "484a48529781623141bc26876d1204281453041c45a7d76243803ff96378cdc8",
+        "sense": "ascending, mounting, rising, proceeding",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "registeredActualWORDS": 567,
+    "candidateModules": 77,
+    "dictionaryExports": 76,
+    "lexiconDocuments": 12,
+    "inventoryFiles": 90,
+    "dedup": "Actual registered WORDS including JSON-backed imports, every available scoped Words/Curriculum bank, all frozen destinations and Palace/Coastal lexicons, canonical IDs and normalized forms.",
+    "canonicalSuudReuse": "Actual registered suud صُعُودٌ and its exact existing production voice; no alias or duplicate definition.",
+    "canonicalAliasesAdded": 0,
+    "campaignWordsAdded": 0,
+    "familiarCanonicalReuses": [
+      "suud",
+      "masar",
+      "malja",
+      "sual",
+      "ishara",
+      "tawdih",
+      "natija"
+    ],
+    "qualifiedNativeReview": "pending",
+    "partsOfSpeech": {
+      "jadhr": "noun",
+      "saaid": "adjective"
+    }
+  },
+  "audio": {
+    "manifest": {
+      "path": ".local/mountainOfWords/audio/manifest.json",
+      "sha256": "8ad35a187c29aeb1be5a2c0101692d59853e11baecbdd13c7fb2d63ded075e6c"
+    },
+    "overlay": {
+      "path": ".local/mountainOfWords/audio/overlay.json",
+      "sha256": "803e90fae1f51d366c3858b37363eb911311786f744b627046941b0b8cdcd3f0"
+    },
+    "canonicalDecodeReceipt": {
+      "path": ".local/mountainOfWords/audio/reuse-decodes.json",
+      "sha256": "de6caabc482b968cb883b960ef4178c51c1bf666b9a005fcfaa8a2199af19774"
+    },
+    "voice": "Already-installed Majed, generated development placeholder",
+    "fileOnly": true,
+    "speakerOutput": false,
+    "networkSynthesis": false,
+    "newClipsIndependentlyDecoded": 69,
+    "canonicalReusesIndependentlyDecoded": 8,
+    "nonempty16BitPCM": true,
+    "baseProductionRowsPreserved": 1816,
+    "aliasRows": 0,
+    "duplicateClips": 0,
+    "canonicalCompleteModelReused": "maFirstHelp, exact existing Arabic and production file retained without alias or duplicate clip.",
+    "actualBrowserBindingsEnded": 0,
+    "browserReasonPending": "No Mountain of Words Firefox slot authorized. Future private proof requires GOGO_MOUNTAIN_OF_WORDS_MEDIA_SLOT=authorized before output/browser.",
+    "futureSilentControls": {
+      "media.volume_scale": "0.0",
+      "elementsMuted": true,
+      "elementVolume": 0,
+      "webAudioGain": 0
+    },
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "releaseReady": false,
+    "productionImports": 0,
+    "retainedFailure": "The first generation preflight rejected unavailable canonical IDs jabal and khatwa before creating audio. Context requirements were corrected to actual registered canonical reuses. File-only generation then produced independently decoded nonempty clips. No playback occurred.",
+    "generationExit": 0,
+    "activeOwnedGenerationProcess": false
+  },
+  "composition": {
+    "source": {
+      "path": ".local/mountainOfWords/source.json",
+      "sha256": "60900bb1eb2c263eb124be31d6d1b96dc4da1f142d8ec47c4ae4a90c42cc65e3"
+    },
+    "construction": {
+      "path": ".local/mountainOfWords/construction.json",
+      "sha256": "8c369d60169c3e83a782e4dd057cdb5f5e5396851ce3f34721411c67c36af031"
+    },
+    "scalePixels": 16,
+    "originalArtEntries": 35,
+    "states": 4,
+    "views": 60,
+    "phoneInspected": [
+      "mountainOfWordscourt-idle-phone",
+      "mountainOfWordsroute-remembered-phone",
+      "mountainOfWordschart-remembered-phone",
+      "mountainOfWordswater-remembered-phone",
+      "mountainOfWordsshelter-remembered-phone"
+    ],
+    "registeredInputPlaces": 231,
+    "registeredInputCastRows": 217,
+    "privateCompiledPlaces": 236,
+    "privateCompiledCastRows": 223,
+    "privateCanonicalCastKeys": 215,
+    "cast": "Six original fictional people with existing original faceless native stand-ins.",
+    "support": "Two court fronts, a supported family gallery, an explanation workshop, native step and event examples, and a summit shelter with person-description supports. Reading cards fit raised table widths and retain matching two-tile interaction bounds. Every activity and doorway has a safe reachable approach. These sparse original compositions require native animated work and actual player-camera/taste acceptance.",
+    "peopleSheetUnchanged": true,
+    "nativeWorkAnimationAccepted": false,
+    "actualPlayerCameraAccepted": false,
+    "romesteadDepthHumanAccepted": false,
+    "ownerAcceptance": "pending"
+  },
+  "normalGate": {
+    "actualEightPageEndingSatisfied": false,
+    "requirements": [
+      "genuine same-profile actual state and result",
+      "eight distinct canonical earned-page receipts",
+      "actually played completed manuscript ending",
+      "exact state/result/export/public backup hashes and exit zero",
+      "public backup/reset/isolation evidence",
+      "no fixture/demo markers"
+    ],
+    "rejectionReceipt": {
+      "path": ".local/mountainOfWords/normal-preflight-rejections.json",
+      "sha256": "78cc49cdd69286354b4adba78b9f6803c598642824e069d15943079fe6b82e2f"
+    },
+    "missingPredecessorProfilesRejected": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "rejectedBefore": [
+      "browser",
+      "network",
+      "listening",
+      "output"
+    ],
+    "futureDrivers": "Ordinary-control normal/public helpers imported only. Root must wire a disposable launcher after genuine predecessors exist. Fixtures never write actual saves or award predecessor pages/ending."
+  },
+  "sharedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "pins": 23,
+    "privateCandidates": 6,
+    "guardFile": {
+      "path": "docs/complete-game/mountainOfWords-shared-guards.json",
+      "sha256": "b835851f155ab7d641b1a89d4df98d839d33060143f4c1717a00c4536005de8a"
+    },
+    "proposalFile": {
+      "path": "docs/complete-game/mountainOfWords-shared-proposal.json",
+      "sha256": "24567c2e2b6ed7b101a1f0f8ab7518c3c9989072057f198d0a95a6c30d473dc5"
+    },
+    "remaining": [
+      "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+      "Qualified/native review and production media materialisation",
+      "Word-image materialisation from the two original contextual source images",
+      "NativeWord.jsx known demo letter-prefix list and ordinary MountainOfWords demo check/reset/selector registration",
+      "Native cast-sheet materialisation and animated work/held-support player evidence",
+      "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+      "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+      "Human taste/player acceptance"
+    ],
+    "driftRejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+  },
+  "earlierFrozen": {
+    "receipt": {
+      "path": ".local/mountainOfWords/earlier-frozen-check.json",
+      "sha256": "e65f897ae439fc5cfbad56b2c974651a0fc047eb6ff74c32d378e40def1e389d"
+    },
+    "byteExactFiles": 422
+  },
+  "sourceChecks": {
+    "receipt": {
+      "path": ".local/mountainOfWords/source-tests.json",
+      "sha256": "85cb2e268dc39692b56436b17b03aac19d7d230d40511c22c244160a79445f09"
+    },
+    "files": 7,
+    "passed": 202,
+    "failed": 0,
+    "skipped": 0,
+    "ownedSyntaxFiles": 43,
+    "privateCandidateSyntaxFiles": 6,
+    "productionBuild": false
+  },
+  "resourceLimits": [
+    "Source fixtures, private compositions and PCM checks do not establish actual play.",
+    "No actual Mountain of Words browser playback or normal/demo/public journey, native human voice, qualified Arabic acceptance or owner review.",
+    "Production media/shared integration, ordinary demo/public controls, animated native work/held support and three actual learner-profile journeys remain pending."
+  ],
+  "skillsRead": [
+    "gogo-world-look",
+    "closed-doors",
+    "definition-of-done",
+    "do-not-cross"
+  ]
+}

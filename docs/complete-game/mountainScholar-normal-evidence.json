@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "Three actual completed normal scholar visits, awaiting whole current Pass acceptance",
+  "status": "Three actual completed normal scholar visits and sixth pages with current Pass acceptance",
   "currentBuild": "12dff2d0a40c",
   "normalProfiles": [
     {
@@ -283,9 +283,9 @@
   },
   "actualSixthPageHeldByAllThreeProfiles": true,
   "aggregateAcceptance": {
-    "acceptedDistricts": 35,
-    "acceptedPages": 5,
-    "sixthPageAccepted": false,
+    "acceptedDistricts": 36,
+    "acceptedPages": 6,
+    "sixthPageAccepted": true,
     "wholeGameGoal": "active",
     "published": false
   },

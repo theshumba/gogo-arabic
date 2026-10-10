@@ -1,0 +1,4 @@
+import {readFileSync} from 'node:fs';import {createHash} from 'node:crypto';import assert from 'node:assert/strict';import {FOREST_OF_TALES_CANDIDATE_REUSES} from '../src/data/oasis/forestOfTalesCurriculum.js';
+export const forestOfTalesHash=b=>createHash('sha256').update(b).digest('hex');
+export function forestOfTalesCanonicalBank(){const names=['audioModels','mountainHealerAudioModels','mountainHearthAudioModels','mountainWeatherAudioModels','mountainShelterAudioModels','mountainPassAudioModels','coastalArrivalAudioModels'],paths=names.map(n=>'src/data/opening/'+n+'.json'),rows=Object.assign({},...paths.map(p=>JSON.parse(readFileSync(p)))),guards=Object.fromEntries(paths.map(p=>[p,forestOfTalesHash(readFileSync(p))])),files={};for(const[id,row]of Object.entries(rows))files[id]='public/assets/opening/audio/'+row.file;
+return {rows,files,guards,candidateRows:[],productionRegistration:false};}

@@ -2383,3 +2383,14 @@ The current Departure story finishes every authored variation, and its actual de
 The Coastal voyage and seventh scholar, Star Oasis and Palace player bridge now have frozen source handoffs. The boatyard's two working supports receive explicit private connections, while its finite kit, measured cloth, repaired hull and retained account keep their original geometry. No prepared route becomes a played journey, and no fixture awards a page or ending. Nothing is published.
 
 Where the story stands: thirty-five districts and five manuscript pages have controlled local acceptance. Three actual travellers hold the sixth page, full current Departure chapter coverage is complete, and four silent player journeys remain running. Thirty-three major pieces remain alongside the wider activities, continuing world, systems and human review. The full game goal stays active.
+
+
+## 229. The sixth page has its whole Departure
+
+Every current Departure exploration route now reaches its report, keeps the three separate checks and returns to the earlier world. Three normal travellers finish the same journey and the word trial, then revisit Camp with the retained route book. Their exact current source and saved work complete the local district evidence.
+
+The reader, letter-aware and beginner each hold the sixth manuscript page after the Mountain scholar and a separate folio visit. Its repeated collection grants nothing twice. Controlled recall and model callbacks remain visible in the record; silent actual development recordings remain separate from human assessment. The original earned parents are preserved for the harbour.
+
+The three harbour journeys use a separate local copy with the two missing delivery activities. Their current browsers are actually muted. Mountain of Words and Forest of Tales have frozen source handoffs, while profession depth and a bounded personal-home arrangement continue privately. No prepared story, source fixture or display reference becomes an earned reward. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces. Optional activities, continuing life, systems and qualified/native/human/owner requirements remain in the full active goal.

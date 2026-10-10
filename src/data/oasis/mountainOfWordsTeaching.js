@@ -1,0 +1,4 @@
+import {MOUNTAIN_OF_WORDS_WORDS} from './mountainOfWordsCurriculum.js';
+export const MOUNTAIN_OF_WORDS_CONTEXTS={jadhr:{context:'Three related ascent forms have a shared sourced root, with different action/event/person examples.',wordImage:'mountainOfWords-word-jadhr'},saaid:{context:'The supported person description stays beside the observed fictional ascent demonstration.',wordImage:'mountainOfWords-word-saaid'}};
+export function mountainOfWordsTeachingDefinition(id,row){const expected=MOUNTAIN_OF_WORDS_WORDS[id],context=MOUNTAIN_OF_WORDS_CONTEXTS[id];if(!expected||!context||row&&row.ar!==expected.ar)return null;return {...expected,teachingContext:context.context,wordImage:context.wordImage};}
+export const MOUNTAIN_OF_WORDS_WORD_ART=Object.fromEntries(Object.values(MOUNTAIN_OF_WORDS_CONTEXTS).map(c=>[c.wordImage,{w:32,h:24,original:'scripts/mountainOfWords-native-study.py',review:'private-original-pending-owner-review'}]));

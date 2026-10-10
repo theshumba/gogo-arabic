@@ -1,0 +1,12 @@
+// Structural test fixtures only. They never issue predecessor pages or an ending to a player.
+import {MOUNTAIN_OF_WORDS_PAGES,MOUNTAIN_OF_WORDS_READINGS} from '../mountainOfWords.js';
+import {MOUNTAIN_OF_WORDS_TALK_WORDS} from '../mountainOfWordsCurriculum.js';
+import {mountainOfWordsDemoMoment,mountainOfWordsDemoPose} from '../mountainOfWordsDemo.js';
+import {MOUNTAIN_OF_WORDS_SPACES} from '../mountainOfWordsPlaces.js';
+import {nativeSpaceBlocked} from '../nativePlaceTools.js';
+import {mountainOfWordsNear} from '../mountainOfWordsCommands.js';
+import {mountainOfWordsCommandAdapter} from '../mountainOfWordsIntegration.js';
+export const mountainOfWordsCampaignShapeFixture=()=>({pages:[...MOUNTAIN_OF_WORDS_PAGES],ending:{id:'manuscript-ending',version:1,completed:true,pagesObserved:[...MOUNTAIN_OF_WORDS_PAGES]}});
+export function mountainOfWordsFixture(phase='idle',variant='single-ascent',profile='reader',demo=false){const state=mountainOfWordsDemoMoment(phase,variant);if(!demo){state.demoSkips=[];state.replies=state.replies.map(r=>({...r,demo:false}));}const mode=profile==='beginner'?'listen':'read',ids=[...new Set([...Object.values(MOUNTAIN_OF_WORDS_TALK_WORDS).flat(),...MOUNTAIN_OF_WORDS_READINGS.flatMap(r=>r.words),'jiha','layl','masar'])],words=Object.fromEntries(ids.map(id=>[id,{taughtAt:1,primary:mode,context:'retained-earlier-fixture',modalities:{[mode]:{taughtAt:1,delayedRecallAt:99,retainedEarlierField:'exact'}}}]));return {sourceOnly:true,opening:{...mountainOfWordsDemoPose(phase,variant),profile,words},demo:{opening:mountainOfWordsDemoPose(phase,variant),profile},oasisJourney:{mountainOfWords:state,campaign:demo?{pages:[]}:mountainOfWordsCampaignShapeFixture()},time:{isPaused:false}};}
+export function mountainOfWordsMove(root,id,demo=false){for(const[map,space]of Object.entries(MOUNTAIN_OF_WORDS_SPACES)){const actor=[...space.people,...space.objects].find(o=>o.id===id);if(!actor)continue;const o=demo?root.demo.opening:root.opening;o.map=map;for(let y=actor.y-1;y<=actor.y+(actor.h||1);y++)for(let x=actor.x-1;x<=actor.x+(actor.w||1);x++){if(nativeSpaceBlocked(space,x,y))continue;o.position={x,y,dir:'up'};if(mountainOfWordsNear(root,id,demo))return;}throw new Error('No safe MountainOfWords approach');}throw new Error('Unknown MountainOfWords target');}
+export const mountainOfWordsFire=(root,event,demo=false)=>mountainOfWordsCommandAdapter(root,{...event,revision:event.revision??root.oasisJourney.mountainOfWords.revision},demo);
