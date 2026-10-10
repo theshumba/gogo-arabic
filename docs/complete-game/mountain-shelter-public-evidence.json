@@ -1,7 +1,7 @@
 {
   "status": "Compiled public owner-demo chapter probes and four continuous skip routes accepted locally. Normal learner journeys and human review remain required.",
   "browser": "disposable Firefox",
-  "build": "4a1a4597d61d",
+  "build": "b9ad30174853",
   "precacheFiles": 5493,
   "publicControlsOnly": true,
   "developmentHooksAbsent": true,
@@ -701,7 +701,9 @@
     "sami-quiet-cloth-first-inspect-dry"
   ],
   "sourceHashes": {
-    "scripts/verify-mountain-shelter-build.mjs": "cf20c86ae9d534f133e2d66644be4ee9b7c2b0a6d8fcf6b49302ab72d182a3c8",
+    "src/data/opening/questionChoices.js": "1d2a2c220396d7329c391ccb3d65a4671986d3b6da2f321595ad43ac11937fc4",
+    "src/components/Opening/OpeningLesson.jsx": "2a2f114f2b430913dc7df95e05952daebf46e94c4d5b8785fffd347653f4a01a",
+    "scripts/verify-mountain-shelter-build.mjs": "99dd6c100772056453cbadb19055869ef843cb474cdafb8b8fc4db802fa61411",
     "scripts/bedouin-stories-public-helpers.mjs": "341671cec86901f1f126d9f362ec9027ac419e8f639fa071b799d91dec9daefe",
     "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
     "src/components/Opening/MountainShelterMoment.jsx": "95d14509ef9e11ed163ad28112ea66b1478dab53a1f7924d131ddc7fd71e7fd3",
@@ -718,13 +720,13 @@
     "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db",
     "src/data/oasis/mountainShelterProjection.js": "0c7590626b327a07c913170bf2a32bf1c1a44f881ff6827dce0bb1af926f9f71",
     "src/game/systems/MountainShelterWorkers.js": "4415e5163748ca8fc08be4523b726947c27589ccd746e5efe5126f04a7807fe7",
-    "scripts/verify-mountain-shelter-public-skips.mjs": "c9097b3772a92a493fbce9cef0c8af0c41e3c60235d81ee014486755a112c2a3",
+    "scripts/verify-mountain-shelter-public-skips.mjs": "f7a942b5e1499248ded1f1cbab34660544bae0029f582bf45ee49e2cc33b8979",
     "src/data/oasis/mountainShelter.js": "4d1aeb18053faa69d377b1f72751ad41a6a753e527aec9083b988cb211ec0863",
-    "scripts/collect-mountain-shelter-public.py": "3788d8ea9cb492dda6935d518d5a571b63ae5d1857336b8fec28ddb8f7cf8225"
+    "scripts/collect-mountain-shelter-public.py": "ea5554faf79c34b162d39797b92c669e8a57a9aa08c23cb5c07ab36c99df5418"
   },
   "retainedProofHashes": {
-    ".local/complete-game-evidence/gogo-mountain-shelter-public/result.json": "e0f4d58398de66d8c017f7a58a30bf74f4409bf5edd7856950b8520242035678",
-    ".local/complete-game-evidence/gogo-mountain-shelter-public-skips/result.json": "c0f257c6b0a3de5d5d4d87bbabaf0a700a7756fba71ce14c4e66474c2b274241"
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-public/result.json": "12cc1b5baafe7e37a9d2b51655353619dc063999933f3b75e9273849b90c871c",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-public-skips/result.json": "e7fd45bb1e80688451025457167dade1eca14c726eafc72e56d4691fe2c19801"
   },
   "acceptedDistricts": 34,
   "scholarsAndPages": 5,

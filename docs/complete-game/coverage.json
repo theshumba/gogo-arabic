@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "Four accepted Mountain districts; current reader/beginner Shelter and Camp routes pass, letter-aware refresh running and rebuilt public evidence pending. Unregistered Pass source story/demo/readiness, contextual teaching diagrams and isolated development audio are prepared; sixth scholar/page still required.",
+      "sourceStatus": "Five Mountain districts accepted with controlled local normal/public evidence. Pass remains source/prepared media awaiting main-save and player integration; sixth scholar/page still required.",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -1291,7 +1291,7 @@
         ]
       },
       "nativeShelterPreparation": {
-        "status": "All three repaired-source normal Shelter routes and Camp returns accepted. Corrected Pages-base public chapter proof active; current skip proof still pending.",
+        "status": "Shelter accepted at the repaired-source checkpoint: all three actual normal continuations/Camp returns, 84 compiled chapter probes and four complete public skip routes.",
         "newSourceMaps": 6,
         "sourceCastRowsAdded": 6,
         "originalArtEntries": 63,
@@ -1304,7 +1304,7 @@
         "normalBrowserJourneys": 3,
         "publicBrowserJourneys": 4,
         "releaseReady": false,
-        "next": "Finish current compiled public chapter/skip proofs and full Shelter acceptance. Apply guarded Pass root/save proposals, register contextual teaching/audio/player/trial/demo controls, then actual normal/public routes, sixth scholar/page and the whole remaining scope.",
+        "next": "Pass Departure main saves, contextual teaching/audio/player/trial/demo registration, actual normal/public journeys, sixth scholar/page and the whole remaining game. Later source changes retain this accepted milestone without claiming old receipts describe new bytes.",
         "evidence": "docs/complete-game/mountain-shelter-work-evidence.json",
         "sourceStoryBranches": 24,
         "sourceStoryAcceptedEvents": 32652,
@@ -1370,12 +1370,12 @@
           "files": 464
         },
         "currentCompiledBuild": "b9ad30174853",
-        "currentPublicChapterActiveSession": 13038,
+        "currentPublicChapterActiveSession": null,
         "currentPublicPreviewActiveSession": 53270,
         "registeredFirefoxClipsDecodedAndEnded": 111,
-        "publicChapterResult": "Corrected Pages-base build b9ad30174853 has decoded all 111 development clips and continues chapter probes. No full outcome inferred.",
-        "currentPublicChapterAcceptedSession": null,
-        "currentPublicChapterExit": null,
+        "publicChapterResult": "Corrected Pages-base build b9ad30174853 passes all 84 chapters, 152 replies, 12 repetitions and 111 decoded/ended clips. Four full 19-step skip routes pass.",
+        "currentPublicChapterAcceptedSession": 13038,
+        "currentPublicChapterExit": 0,
         "compiledChapterProbes": 84,
         "compiledCorrectReplies": 152,
         "compiledRepetitionRequests": 12,
@@ -1383,8 +1383,8 @@
         "compiledDecodedEndedClips": 111,
         "completePublicSkipRoutes": 4,
         "publicSkipStepsPerRoute": 19,
-        "currentPublicSkipAcceptedSession": null,
-        "currentPublicSkipExit": null,
+        "currentPublicSkipAcceptedSession": 26286,
+        "currentPublicSkipExit": 0,
         "publicEvidence": "docs/complete-game/mountain-shelter-public-evidence.json",
         "currentNormalReaderActiveSession": null,
         "currentNormalDevelopmentServerSession": 78211,
@@ -1492,7 +1492,7 @@
         "currentLettersCampReturnExit": 0,
         "currentNormalBeginnerActiveSession": null,
         "lettersNormalEvidence": "docs/complete-game/mountain-shelter-normal-letters-evidence.json",
-        "currentCombinedNormalEvidence": "docs/complete-game/mountain-shelter-normal-reader-beginner-evidence.json",
+        "currentCombinedNormalEvidence": "docs/complete-game/mountain-shelter-normal-evidence.json",
         "lettersWorkSamples": 1004,
         "rejectedNormalBeginnerSession": 26131,
         "rejectedNormalBeginnerExit": 1,
@@ -1519,7 +1519,7 @@
         "rejectedCurrentReaderReason": "Development hot update during asset build resets controlled review suppression; review panel pauses workers.",
         "currentCompiledBuildSession": 38489,
         "currentCompiledBuildExit": 0,
-        "currentPublicChoiceDependencyProofAccepted": false,
+        "currentPublicChoiceDependencyProofAccepted": true,
         "historicalNormalReaderAcceptedSession": 1684,
         "historicalReaderCampReturnAcceptedSession": 73526,
         "historicalNormalLettersAcceptedSession": 89368,
@@ -1534,7 +1534,9 @@
         "rejectedCurrentPublicChapterEvidence": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-public-rejected-root-base",
         "rejectedCurrentCompiledBuild": "4c0e13a11f47",
         "currentLettersNormalRawEvidence": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters",
-        "lettersCurrentDryBayPhoneInspected": true
+        "lettersCurrentDryBayPhoneInspected": true,
+        "shelterDistrictAccepted": true,
+        "currentPublicPhonesInspected": 3
       }
     },
     {
@@ -9650,10 +9652,10 @@
     ]
   },
   "localAcceptance": {
-    "campaignDistricts": 34,
+    "campaignDistricts": 35,
     "scholarsAndPages": 5,
     "basis": "Controlled normal fixtures and actual disposable Firefox routes, with inherited earlier campaign/letter fixtures explicit. This is not human review or release completion.",
-    "remainingCampaignDistricts": 14,
+    "remainingCampaignDistricts": 13,
     "remainingScholarsAndPages": 3,
     "postStoryDestinationsRemaining": 16,
     "endingRemaining": true,

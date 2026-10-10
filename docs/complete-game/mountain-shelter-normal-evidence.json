@@ -1,0 +1,245 @@
+{
+  "checkpoint": "Shelter 3 actual same-profile normal journeys and earlier Camp-world returns",
+  "profiles": [
+    {
+      "profile": "reader",
+      "order": "cloth-first",
+      "variant": "sami-quiet",
+      "newLessons": 26,
+      "correctReplies": 38,
+      "wrongRecoveries": 3,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "restores": 20,
+      "workSamples": 1009,
+      "observedDedicatedCarryOutputs": {
+        "curtain": true,
+        "cover": true,
+        "bench": true,
+        "shelf": true
+      },
+      "separatePhysicalBayChecks": true,
+      "ledger": {
+        "clothStock": 1,
+        "patchStock": 1,
+        "boardStock": 2,
+        "fastenerStock": 2,
+        "clothAllocated": 2,
+        "boardsAllocated": 2,
+        "curtain": "quiet-bay",
+        "cover": "dry-bay",
+        "bench": "quiet-bay",
+        "shelf": "dry-bay",
+        "patch": "cover",
+        "benchFasteners": "bench",
+        "shelfFasteners": "shelf",
+        "sewingTools": "table",
+        "carpentryTools": "table",
+        "quietPrepared": true,
+        "dryPrepared": true,
+        "quietVisitor": "sami",
+        "dryVisitor": "rana",
+        "oldAssignment": {
+          "quiet": "rana",
+          "dry": "sami"
+        },
+        "assignment": {
+          "quiet": "sami",
+          "dry": "rana"
+        },
+        "oldAssignmentKept": true
+      },
+      "earlierCampWorldReturn": [
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        }
+      ],
+      "actualTrialCheckpointSha256": "71b63b2c63e8436eb0a00a531ebfffd854da64956e57dff490ed355655104d33"
+    },
+    {
+      "profile": "letters",
+      "order": "carpentry-first",
+      "variant": "sami-quiet",
+      "newLessons": 26,
+      "correctReplies": 38,
+      "wrongRecoveries": 3,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "restores": 20,
+      "workSamples": 1004,
+      "observedDedicatedCarryOutputs": {
+        "curtain": true,
+        "cover": true,
+        "bench": true,
+        "shelf": true
+      },
+      "separatePhysicalBayChecks": true,
+      "ledger": {
+        "clothStock": 1,
+        "patchStock": 1,
+        "boardStock": 2,
+        "fastenerStock": 2,
+        "clothAllocated": 2,
+        "boardsAllocated": 2,
+        "curtain": "quiet-bay",
+        "cover": "dry-bay",
+        "bench": "quiet-bay",
+        "shelf": "dry-bay",
+        "patch": "cover",
+        "benchFasteners": "bench",
+        "shelfFasteners": "shelf",
+        "sewingTools": "table",
+        "carpentryTools": "table",
+        "quietPrepared": true,
+        "dryPrepared": true,
+        "quietVisitor": "sami",
+        "dryVisitor": "rana",
+        "oldAssignment": {
+          "quiet": "rana",
+          "dry": "sami"
+        },
+        "assignment": {
+          "quiet": "sami",
+          "dry": "rana"
+        },
+        "oldAssignmentKept": true
+      },
+      "earlierCampWorldReturn": [
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        }
+      ],
+      "actualTrialCheckpointSha256": "ede0fee5f18ebf57ffad0a6321de1c066303dadf0117aee418a5f3456be11e68"
+    },
+    {
+      "profile": "beginner",
+      "order": "cloth-first",
+      "variant": "rana-quiet",
+      "newLessons": 26,
+      "correctReplies": 38,
+      "wrongRecoveries": 3,
+      "familiarWrites": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "restores": 20,
+      "workSamples": 1010,
+      "observedDedicatedCarryOutputs": {
+        "curtain": true,
+        "cover": true,
+        "bench": true,
+        "shelf": true
+      },
+      "separatePhysicalBayChecks": true,
+      "ledger": {
+        "clothStock": 1,
+        "patchStock": 1,
+        "boardStock": 2,
+        "fastenerStock": 2,
+        "clothAllocated": 2,
+        "boardsAllocated": 2,
+        "curtain": "quiet-bay",
+        "cover": "dry-bay",
+        "bench": "quiet-bay",
+        "shelf": "dry-bay",
+        "patch": "cover",
+        "benchFasteners": "bench",
+        "shelfFasteners": "shelf",
+        "sewingTools": "table",
+        "carpentryTools": "table",
+        "quietPrepared": true,
+        "dryPrepared": true,
+        "quietVisitor": "rana",
+        "dryVisitor": "sami",
+        "oldAssignment": {
+          "quiet": "sami",
+          "dry": "rana"
+        },
+        "assignment": {
+          "quiet": "rana",
+          "dry": "sami"
+        },
+        "oldAssignmentKept": true
+      },
+      "earlierCampWorldReturn": [
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        }
+      ],
+      "actualTrialCheckpointSha256": "470336a0b3a3720d5f9b5d26bcbad2be81ae17fc44833fbc04fe50699eec30c8"
+    }
+  ],
+  "sourceHashes": {
+    "src/data/opening/questionChoices.js": "1d2a2c220396d7329c391ccb3d65a4671986d3b6da2f321595ad43ac11937fc4",
+    "src/components/Opening/OpeningLesson.jsx": "2a2f114f2b430913dc7df95e05952daebf46e94c4d5b8785fffd347653f4a01a",
+    "src/data/oasis/mountainShelterWork.js": "d491d1b5909f003e6b0c79b83ac325c4517f739326d2abf0905af6d874f84cd2",
+    "src/data/oasis/mountainShelterWorkCommands.js": "ab5146ffc809dd6c550219560d59bb0a3bc2e44c93800c6d1c0a3c38e4647e56",
+    "src/data/oasis/mountainShelter.js": "4d1aeb18053faa69d377b1f72751ad41a6a753e527aec9083b988cb211ec0863",
+    "src/data/oasis/mountainShelterCurriculum.js": "aa20ea2bb72e0ebcd44e111d912ae8b6346613065eacf7f66d48c25306a94d8d",
+    "src/data/oasis/mountainShelterPlaces.js": "f5a7fb6e1302ba2e606b5bfcafd3dad44b3a39c3d4db55744112e47939b5ae6b",
+    "src/data/opening/placements.js": "54649458115cc4c64b8f5583128b50e1093fac08c1e6d9740532b340b7e2a272",
+    "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db",
+    "src/components/Opening/MountainShelterMoment.jsx": "95d14509ef9e11ed163ad28112ea66b1478dab53a1f7924d131ddc7fd71e7fd3",
+    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+    "src/components/Opening/OpeningWorld.jsx": "60d179bf12b4ee56fe1a76bec7a302a430db0f2ecd1b68a187e96a6397659191",
+    "src/game/scenes/OpeningScene.js": "6383d4a79f803f189e0e434acaed04706798a815f6f2791c1b47df4ec1bf256e",
+    "src/store/slices/oasisJourneySlice.js": "6523085c4b5ac1472b1441bf80f6003739f4cee7d61147fc55a8c8b8c68b58db",
+    "src/store/slices/openingSlice.js": "6e819fd46db58e9ec9204f20180326ca97c3984ff795a027208de1c7e6a340a0",
+    "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+    "src/data/oasis/mountainShelterReadiness.js": "491db325115e255d93a92aa9955984701a2f8cb91446075b91321f0c6a10cd4f",
+    "src/game/systems/MountainShelterWorkers.js": "4415e5163748ca8fc08be4523b726947c27589ccd746e5efe5126f04a7807fe7",
+    "src/data/oasis/mountainShelterProjection.js": "0c7590626b327a07c913170bf2a32bf1c1a44f881ff6827dce0bb1af926f9f71",
+    "src/data/oasis/mountainShelterCommands.js": "20587ede39e284f7d2bce1b8426516c130d4dcef8d588cdd9d647058601e3a1f",
+    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+    "scripts/verify-mountain-shelter.mjs": "b409b1cf12ccd3577fb27fa04bfaf14382cb6117ec411844a7ab8f65e7321961",
+    "scripts/mountain-shelter-normal-journey.mjs": "b2ee694a1f5b1e44ca8611fadf9a7572ff6e6aaebe195e592d66f64df71c92ee",
+    "scripts/mountain-shelter-art-fault-server.mjs": "589d2553c9e9c5fdb41a69ad3fa654ff1900c40bfa526034ae6af056664a2da7",
+    "scripts/record-mountain-shelter-normal.mjs": "e3cfeb163ab9ed86072f9b1efc27787891a6248694e6ab39ae5cb6743f669f9e"
+  },
+  "publicReceiptSha256": "1f4f3e24e2db22d54772701c41c9d834b86d0c814ff8bd5aaa54719dbf58913f",
+  "compiledBuild": "b9ad30174853",
+  "rawEvidenceSha256": {
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-reader/result.json": "dad69f0205a86045cb2f8e0351993cac5277054df22fd1086500411a65e2db9f",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-reader/trial-state.json": "71b63b2c63e8436eb0a00a531ebfffd854da64956e57dff490ed355655104d33",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-reader/taught-state.json": "2dbdd7a88084e288bf8a2b79615aada4512e0a6d666fee237794f73328824875",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-reader/http-art-fault.json": "eea8510e449870284b7d2ff0fa65c4ee5bd9727876c46f1e14ee7243f24e997c",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-reader/earlier-camp-world-return/result.json": "25dadbdd618c06305db8eb61d0894f7ca88b18a39c93ca73f6bd612a27e73ede",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-reader/earlier-camp-world-return/state.json": "cdca7f69cd7a38730aef0440f9a9d9441cb35090407a8c0194b16fbdfc78b4ef",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/result.json": "784f9c5e2f970f7faa025687241182db7050bf0fb7319aa49e5cdbdadbc1f8ee",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/trial-state.json": "ede0fee5f18ebf57ffad0a6321de1c066303dadf0117aee418a5f3456be11e68",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/taught-state.json": "58db84b20b7bc2c08e76ffaae7d63e5543d792812b046ee41a8f41dc0605bc27",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/http-art-fault.json": "eea8510e449870284b7d2ff0fa65c4ee5bd9727876c46f1e14ee7243f24e997c",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/earlier-camp-world-return/result.json": "88b7ff7db1166cbe00238a113b763bb9234c96bfd4399a9a206360753424b41f",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/earlier-camp-world-return/state.json": "4303baef117c665ea2f1d64934738dce126b5ddf30aff617d365f5242916b14f",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-beginner/result.json": "97affed71603d8a4f5d6c6188d948c4b517a0d41f3a6b6f01f1439912e63e41d",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-beginner/trial-state.json": "470336a0b3a3720d5f9b5d26bcbad2be81ae17fc44833fbc04fe50699eec30c8",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-beginner/taught-state.json": "79240b7110bfb44bc944951500e5d129f79b8c7e410c34c10022c1ebecedb6ed",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-beginner/http-art-fault.json": "eea8510e449870284b7d2ff0fa65c4ee5bd9727876c46f1e14ee7243f24e997c",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-beginner/earlier-camp-world-return/result.json": "b9baccf87ee169fca13b5be296f8d1e69f685215b5c187368c79a126e372f93c",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-beginner/earlier-camp-world-return/state.json": "edbc3c44a2013ed45d684ae379875abeefc93f6ac85844b4f6f31fbecf022723"
+  },
+  "acceptance": {
+    "acceptedDistricts": 35,
+    "acceptedManuscriptPages": 5,
+    "shelterDistrictAccepted": true,
+    "actualNormalShelterBrowserJourneys": 3,
+    "wholeGameGoal": "active",
+    "published": false
+  },
+  "fixtures": "Same-profile accepted Weather saves, controlled model ends and delayed-recall clock, suppressed background review prompts, existing Run control, real HTTP art fault. Physical pointer movement and both finite repair routines execute normally. Actual development-clip decoding and owner-demo chapters/skips are separate compiled proofs.",
+  "pending": [
+    "Qualified/native Arabic and voice review",
+    "Owner scene judgement and learner/device/controller/offline/duration/retention/transfer checks",
+    "The remaining 13 districts, beginning with Pass Departure, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and full-game release requirements"
+  ],
+  "releaseReady": false,
+  "compiledSharedChoiceDependenciesCurrent": true,
+  "compiledPublicSourcesCurrent": true
+}
