@@ -594,7 +594,21 @@
       "expandedMapsComplete": 0,
       "releaseReady": false,
       "humanLanguageReview": "not recorded",
-      "humanSceneReview": "not inferred from source"
+      "humanSceneReview": "not inferred from source",
+      "nativeArrivalSource": {
+        "status": "unregistered construction and guarded source work, not playable",
+        "places": 6,
+        "cast": 6,
+        "originalArtEntries": 26,
+        "sourceProfileDestinationBranches": 6,
+        "isolatedViews": 170,
+        "inspectedCurrentViews": 10,
+        "protectedFilesUnchanged": 7554,
+        "addedRuntimeWordsPlacesTrialsPages": 0,
+        "qualifiedLanguageVoiceOwnerReview": "pending",
+        "evidence": "docs/complete-game/mountain-arrival-source-evidence.json",
+        "next": "bounded dialogue/source curriculum and strict parent saves, then demo/player/audio/trial and actual normal/public journeys"
+      }
     },
     {
       "id": "coastal_port",

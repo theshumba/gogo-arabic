@@ -1,0 +1,277 @@
+{
+  "status": "Unregistered Mountain Arrival construction and guarded source work only. No playable district or earned learning added.",
+  "runtime": {
+    "places": 188,
+    "developmentDefinitions": 403,
+    "districts": 30,
+    "scholarsAndPages": 5,
+    "releaseReady": false
+  },
+  "construction": {
+    "constructionOnly": true,
+    "registeredMapsUnchanged": 188,
+    "maps": 6,
+    "states": 41,
+    "renderedViews": 170,
+    "castRows": 180,
+    "preservedCastRows": 174,
+    "newOriginalArtEntries": 26,
+    "protectedFiles": 7554,
+    "protectedChanged": [],
+    "runtimeWordsVoicesTrialsPagesAdded": 0,
+    "humanOwnerLanguageReview": "pending",
+    "releaseReady": false,
+    "sourceWorkOnly": true,
+    "sourceBranches": 6,
+    "fixtures": "Dialogue flags and saved player/following approaches are explicit source fixtures; real measured traveller movement, no browser learning or human outcome."
+  },
+  "actualReceipts": {
+    "sixProfileDestinationSourceBranches": {
+      "toolChunk": "fcdb22",
+      "exitCode": 0,
+      "path": ".local/complete-game-evidence/mountain-arrival-work-source.json",
+      "sha256": "065c61f80ef3267a1a509a37593f121cd0cdd7cb40b94b327c64df505d644fdd"
+    },
+    "render": {
+      "session": 98784,
+      "terminalChunk": "d03cc1",
+      "exitCode": 0,
+      "proofPath": "docs/stills-mountain-arrival-work-study/construction.json",
+      "proofSha256": "164b65903052c25858e3af36b27a2c674687eff17833d2eb1b44837c7290e72f",
+      "protectedHashesSha256": "8b2f3e5b9ce0e79fb5bb11b91905ecdda97b20b370a02a95f0136de97d75d686"
+    },
+    "affectedTests": {
+      "session": 96910,
+      "terminalChunk": "a6270a",
+      "exitCode": 0,
+      "passed": 16,
+      "failed": 0,
+      "files": 2,
+      "log": ".local/complete-game-evidence/mountain-arrival-work-final-tests.log"
+    },
+    "fullRegression": {
+      "session": 1537,
+      "terminalChunk": "bf4435",
+      "exitCode": 0,
+      "passed": 6897,
+      "failed": 0,
+      "existingSkips": 11,
+      "files": 437,
+      "path": ".local/complete-game-evidence/mountain-arrival-work-full.json",
+      "sha256": "cdda9a2b058a667acc5416327dc4b6e224562a2a8143029b11de6a9a040fadb1"
+    }
+  },
+  "branches": [
+    {
+      "profile": "reader",
+      "destination": "shade",
+      "actualPredecessorSha256": "31dc0e31400b360643876ddf5e16557b0810ff2113b750dd21700966e8a11428",
+      "priorTaught": 403,
+      "priorTrials": 14,
+      "pages": 5,
+      "events": 148,
+      "sourceJsonRestores": [
+        "await-clarification",
+        "await-confirmation",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-rest",
+        "await-account",
+        "returning",
+        "returning",
+        "returning",
+        "returning",
+        "await-report",
+        "reported"
+      ],
+      "earlierOpeningAndJourneyRecordsUnchanged": true,
+      "fixtures": "Request/dialogue completion flags and actual saved player approaches/following positions are explicit source fixtures. Traveller movement uses the real measured native grid walker. No runtime registration, audio, teaching, learning, browser journey or human outcome is inferred."
+    },
+    {
+      "profile": "reader",
+      "destination": "inside",
+      "actualPredecessorSha256": "31dc0e31400b360643876ddf5e16557b0810ff2113b750dd21700966e8a11428",
+      "priorTaught": 403,
+      "priorTrials": 14,
+      "pages": 5,
+      "events": 56,
+      "sourceJsonRestores": [
+        "await-clarification",
+        "await-confirmation",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-rest",
+        "await-account",
+        "returning",
+        "returning",
+        "returning",
+        "returning",
+        "await-report",
+        "reported"
+      ],
+      "earlierOpeningAndJourneyRecordsUnchanged": true,
+      "fixtures": "Request/dialogue completion flags and actual saved player approaches/following positions are explicit source fixtures. Traveller movement uses the real measured native grid walker. No runtime registration, audio, teaching, learning, browser journey or human outcome is inferred."
+    },
+    {
+      "profile": "letters",
+      "destination": "shade",
+      "actualPredecessorSha256": "80e2421c8239b40f2c3a56036b4311d9351d26837072990fc38473928ddb9f88",
+      "priorTaught": 403,
+      "priorTrials": 14,
+      "pages": 5,
+      "events": 148,
+      "sourceJsonRestores": [
+        "await-clarification",
+        "await-confirmation",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-rest",
+        "await-account",
+        "returning",
+        "returning",
+        "returning",
+        "returning",
+        "await-report",
+        "reported"
+      ],
+      "earlierOpeningAndJourneyRecordsUnchanged": true,
+      "fixtures": "Request/dialogue completion flags and actual saved player approaches/following positions are explicit source fixtures. Traveller movement uses the real measured native grid walker. No runtime registration, audio, teaching, learning, browser journey or human outcome is inferred."
+    },
+    {
+      "profile": "letters",
+      "destination": "inside",
+      "actualPredecessorSha256": "80e2421c8239b40f2c3a56036b4311d9351d26837072990fc38473928ddb9f88",
+      "priorTaught": 403,
+      "priorTrials": 14,
+      "pages": 5,
+      "events": 56,
+      "sourceJsonRestores": [
+        "await-clarification",
+        "await-confirmation",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-rest",
+        "await-account",
+        "returning",
+        "returning",
+        "returning",
+        "returning",
+        "await-report",
+        "reported"
+      ],
+      "earlierOpeningAndJourneyRecordsUnchanged": true,
+      "fixtures": "Request/dialogue completion flags and actual saved player approaches/following positions are explicit source fixtures. Traveller movement uses the real measured native grid walker. No runtime registration, audio, teaching, learning, browser journey or human outcome is inferred."
+    },
+    {
+      "profile": "beginner",
+      "destination": "shade",
+      "actualPredecessorSha256": "a25ae8a7ff790906bd540e1d0cdc1741745040fc7eee678bcba92585a39b7fab",
+      "priorTaught": 403,
+      "priorTrials": 14,
+      "pages": 5,
+      "events": 148,
+      "sourceJsonRestores": [
+        "await-clarification",
+        "await-confirmation",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-rest",
+        "await-account",
+        "returning",
+        "returning",
+        "returning",
+        "returning",
+        "await-report",
+        "reported"
+      ],
+      "earlierOpeningAndJourneyRecordsUnchanged": true,
+      "fixtures": "Request/dialogue completion flags and actual saved player approaches/following positions are explicit source fixtures. Traveller movement uses the real measured native grid walker. No runtime registration, audio, teaching, learning, browser journey or human outcome is inferred."
+    },
+    {
+      "profile": "beginner",
+      "destination": "inside",
+      "actualPredecessorSha256": "a25ae8a7ff790906bd540e1d0cdc1741745040fc7eee678bcba92585a39b7fab",
+      "priorTaught": 403,
+      "priorTrials": 14,
+      "pages": 5,
+      "events": 56,
+      "sourceJsonRestores": [
+        "await-clarification",
+        "await-confirmation",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-rest",
+        "await-account",
+        "returning",
+        "returning",
+        "returning",
+        "returning",
+        "await-report",
+        "reported"
+      ],
+      "earlierOpeningAndJourneyRecordsUnchanged": true,
+      "fixtures": "Request/dialogue completion flags and actual saved player approaches/following positions are explicit source fixtures. Traveller movement uses the real measured native grid walker. No runtime registration, audio, teaching, learning, browser journey or human outcome is inferred."
+    }
+  ],
+  "sourceHashes": {
+    "src/data/oasis/mountainArrivalPlaces.js": "3c574ad2d8543f41c2683ac81cb3915779aa22bbc6537c28fc62c5d75b9ac093",
+    "src/data/oasis/mountainArrivalWork.js": "f29b11cec3c9ce17dfe625fb3a4bb2dc4ab6e4408847f0c09f37a674070e077e",
+    "src/data/oasis/mountainArrivalWorkCommands.js": "7cdc459376da808c8a25fc56d55aa3c3327ab16ac4df9e0b5c71bd4a5ef619c2",
+    "src/data/oasis/mountainArrivalProjection.js": "12be1108baf9707d89f9dc337da4219eb79b87978e531d0bf91481ea063c0490",
+    "src/game/systems/MountainArrivalTraveller.js": "a077ce2806b25375a873476f37ff7eb3e0641ecc725ce055e4b1ac42c916ac67",
+    "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+    "scripts/mountain-arrival-construction.mjs": "d3c4933206a485360b052c3ecc8c9cf7c6887490d566bac3ec8a1b57555dcab2",
+    "scripts/mountain-arrival-work-exercise.mjs": "92bdab9c9530c5c92a34684d4b8d3021513197f32535f54463e3a0e50817563b",
+    "scripts/verify-mountain-arrival-work.mjs": "e965e19d3b84cf8aed55a688a8798d1e5eec1ea71b90520d2ddcb670f02dfd8d",
+    "scripts/study-mountain-arrival.py": "0b1b0a38dad92fb49271712bafe55b2eb90b6990672bea3fff6da1c835120c85",
+    "scripts/study-mountain-arrival-work.py": "e4b1a403712d77040baa06afeccee5ee6c3f66fee8d11aba3a99c2f58dede35e",
+    "scripts/build-mountain-arrival-assets.py": "919d143d9c4dc3c69fbf971e6e45620663e3f71aaa3a8dccdcfbc061eddf05db",
+    "docs/stills/sprites.py": "5b8c514e287e73a501b0875e610857552aa1263dde0bbcd6e2ebfb60c49c2c3d",
+    "src/data/__tests__/mountainArrivalConstruction.test.js": "6304c10e8d7ad06b6eef7340c3edfd068d56f05662ac6125cbbc905ec6c84443",
+    "src/data/__tests__/mountainArrivalWork.test.js": "a69c14f62883f5717f9baa536cc70855d22a10e03dd123d22628a9725196ddd1"
+  },
+  "inspectedViews": {
+    "docs/stills-mountain-arrival-study/png/ridgeentry-phone.png": "71e63faff023ed64d394539fa510f9862db697170d36d0b08c055146ba188e3d",
+    "docs/stills-mountain-arrival-study/png/ridgesquare-laptop.png": "942b281ca8419a6c602301e1f731587c9e7b47de0ecc44d06900effcb3bc56a5",
+    "docs/stills-mountain-arrival-study/png/restcourtyard-phone.png": "3bfe265d25238928745a516f4201d532a58ba2854d073c81cd311542bcbc9a01",
+    "docs/stills-mountain-arrival-study/png/ridge-lodge-door-phone.png": "4143c8623ec531407d6e62e170fe22b5cdce36d1ad85f1d73881a24621c1ad28",
+    "docs/stills-mountain-arrival-study/png/lowerlookout-phone.png": "4ab6f2172282fe1373bdd524c6e34b7399cac646316fe8f950b024e8ee802da6",
+    "docs/stills-mountain-arrival-study/png/ridgeguidehouse-phone.png": "44b0af9d3f083b07b7572c815e607bf49b967999d6625ffc0d778a635f391810",
+    "docs/stills-mountain-arrival-work-study/png/shade-rest-arrival-phone.png": "0eb834f93113c5603d0d7dbee4499bb9e4fcc4d7b83d764a9fb922f9e399f0ef",
+    "docs/stills-mountain-arrival-work-study/png/inside-rest-arrival-phone.png": "defeef05f313862fc3d85943ca4f7a289d5f74ae23c4da0b5f53f1c10ac02f09",
+    "docs/stills-mountain-arrival-work-study/png/shade-partial-walking:1-phone.png": "ec99babd7a3932edfe5013d206b654cc30f8b31880b2105f47e9148c62c27668",
+    "docs/stills-mountain-arrival-work-study/png/inside-restConfirmed-phone.png": "84771bd08d94d2a12aebebc7183bdfef730d3d17a903cdd20e326b740a2851fa"
+  },
+  "retainedFailures": [
+    {
+      "toolChunk": "baa6a5",
+      "exitCode": 1,
+      "reason": "TypeError: 'list' object is not callable; costume-list name shadowed existing drawing helper; corrected to _ridge_extras."
+    },
+    {
+      "toolChunk": "2b4ea5",
+      "exitCode": 1,
+      "reason": "ERR_MODULE_NOT_FOUND after extraction to scripts; corrected relative imports to ../src."
+    }
+  ],
+  "limits": [
+    "Traveller arrives standing beside the requested seat; no seated animation is claimed.",
+    "Source dialogue flags and actual saved player/following positions are explicit fixtures. Restores concern the isolated source work record, not the public backup parser.",
+    "No Mountain runtime registration, dialogue model, played voice, new word teaching, strict district save, normal/demo browser journey, trial or page is claimed.",
+    "References used for relationships only, with three inspected pictures still unreviewed; no external reference pixels enter game art.",
+    "Native/qualified language, audio, owner, learner, offline/cloud/device/controller/duration/retention/transfer outcomes remain pending."
+  ],
+  "next": "Implement bounded Mountain Arrival dialogue, source curriculum and strict additive parent saves, then demo/player/audio/trial connection and actual normal/public journeys. Complete the entire remaining game."
+}

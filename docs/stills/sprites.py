@@ -1083,3 +1083,14 @@ for _new,_old,_skin,_head,_departure_extras,_cloth,_shade,_wrap,_wrap_shade in [
     ('departure_hafsa','stars_lamis','tan','shayla',['tail','pin'],(166,130,141),(109,78,90),(142,167,118),(83,107,65)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_departure_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
+
+# Isolated Ridge Arrival costumes. No registered row is appended by this source list.
+for _new,_old,_skin,_head,_ridge_extras,_cloth,_shade,_wrap,_wrap_shade in [
+    ('ridge_zayna','departure_aziza','deep','khimar',['khimar','pin'],(116,135,148),(63,80,96),(207,183,133),(134,107,69)),
+    ('ridge_kamal','departure_murad','medium','turban',['imamah_tail','belt'],(145,116,95),(90,65,49),(185,174,143),(118,105,75)),
+    ('ridge_hana','departure_nuha','tan','hijab',['pattern','pin'],(135,103,135),(82,56,86),(181,159,131),(118,97,69)),
+    ('ridge_ruba','departure_hafsa','light','shayla',['tail','pin'],(110,145,129),(60,93,79),(146,173,185),(85,112,125)),
+    ('ridge_latifa','departure_aziza','dark','wrap',['pattern','pin'],(160,135,93),(100,80,46),(175,153,177),(108,86,111)),
+    ('ridge_mahir','departure_sufyan','tan','kufi',['front','belt'],(133,144,108),(78,93,56),(198,185,151),(127,114,81)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_ridge_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
