@@ -1,0 +1,172 @@
+{
+  "status": "Unregistered source demo chapter and skip preparation, not playable Mountain Arrival.",
+  "previousCheckpoint": "1294a786434b8d542458ed5691f5b7e2f10a09ed",
+  "previousGoalTurn": "No progress: status-only remaining count. Current worktree revalidated before implementing the next source demo work.",
+  "registeredRuntime": {
+    "places": 188,
+    "developmentDefinitions": 403,
+    "districts": 30,
+    "scholarsAndPages": 5,
+    "newArrivalPlacesWordsVoicesTrialsPages": 0
+  },
+  "sourceDemo": {
+    "chapters": 34,
+    "chapterChoices": 17,
+    "situations": [
+      "heat",
+      "cold"
+    ],
+    "skips": 12,
+    "continuationBranches": 12,
+    "actualCampProfiles": [
+      "reader",
+      "letters",
+      "beginner"
+    ],
+    "earlierOpeningAndJourneyRecordsExact": true,
+    "attempts": 0,
+    "practised": 0,
+    "onceOnlyConsequences": true,
+    "forwardOnlySkips": true,
+    "chosenDestinationPreserved": true,
+    "activeQuestionsStartUnheard": true,
+    "collisionValidChapterPoses": true
+  },
+  "normalSourceRegression": {
+    "branches": 6,
+    "correctPerBranch": 26,
+    "wrongPerBranch": 2,
+    "partialParentCodecRestores": 144,
+    "earlierCampOpeningBookmarkAndLearningRecordsExact": true
+  },
+  "construction": {
+    "constructionOnly": true,
+    "registeredMapsUnchanged": 188,
+    "maps": 6,
+    "states": 43,
+    "renderedViews": 178,
+    "castRows": 180,
+    "preservedCastRows": 174,
+    "newOriginalArtEntries": 36,
+    "protectedFiles": 8064,
+    "protectedChanged": [],
+    "runtimeWordsVoicesTrialsPagesAdded": 0,
+    "humanOwnerLanguageReview": "pending",
+    "releaseReady": false,
+    "sourceStoryOnly": true,
+    "sourceBranches": 12,
+    "fixtures": "New-word teaching/modality, model ends and saved player approaches are explicit source fixtures; no browser learning or played voice."
+  },
+  "receipts": {
+    "sourceDemo": {
+      "toolChunk": "9b6742",
+      "exitCode": 0
+    },
+    "normalSourceReplay": {
+      "toolChunk": "5aae1a",
+      "exitCode": 0
+    },
+    "parentSourceCodec": {
+      "session": 17040,
+      "terminalChunk": "df6b62",
+      "exitCode": 0
+    },
+    "render": {
+      "session": 59364,
+      "terminalChunk": "172c85",
+      "exitCode": 0
+    },
+    "fullRegression": {
+      "session": 24488,
+      "terminalChunk": "df9e95",
+      "exitCode": 0,
+      "passed": 6924,
+      "failed": 0,
+      "existingSkips": 11,
+      "files": 440,
+      "scope": "All behavior/save tests before the final lodge demo arrival pose changes from behind Kamal to beside him. Final 43 affected checks and source render/replays repeat after that pose correction."
+    },
+    "finalAffectedTests": {
+      "session": 22538,
+      "terminalChunk": "897ba0",
+      "exitCode": 0,
+      "passed": 43,
+      "failed": 0,
+      "files": 5
+    },
+    "localBuild": {
+      "session": 1102,
+      "terminalChunk": "7d33b7",
+      "exitCode": 0,
+      "buildKey": "6e5ea63769d0",
+      "precacheFiles": 4638,
+      "protectedFiles": 4003,
+      "protectedChanged": []
+    }
+  },
+  "rawEvidence": {
+    "mountain-arrival-demo-source.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-demo-source.json",
+      "sha256": "651ebd54a2451eee634e3d8ad896c0a957c5cc5e075b63181a4a56ece24fd356"
+    },
+    "mountain-arrival-demo-normal-source.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-demo-normal-source.json",
+      "sha256": "39e0f4a2a5a38aed825be6e276e098647510b45f89edb6d1319964763b1b72a8"
+    },
+    "mountain-arrival-demo-parent-source.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-demo-parent-source.json",
+      "sha256": "77316596cdc3e304db1767f05259aa48a0e10a7e0d0a9ee0e1db14d12bf16978"
+    },
+    "mountain-arrival-demo-full.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-demo-full.json",
+      "sha256": "f5b7b0af51a9ab68ad26f3092587ae74894634fb9bf6d4c14cafac6f85b45d1e"
+    },
+    "mountain-arrival-demo-final-focused.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-demo-final-focused.json",
+      "sha256": "43097a9291450561142f10a14be2fde253a606ceda0ec136d243ab994b2b9812"
+    },
+    "mountain-arrival-demo-build.log": {
+      "path": ".local/complete-game-evidence/mountain-arrival-demo-build.log",
+      "sha256": "c00f418f375e93cf8dc5529677cca6305626f83e0c46d5110b54fd46012e6e0c"
+    },
+    "mountain-arrival-demo-final-study.log": {
+      "path": ".local/complete-game-evidence/mountain-arrival-demo-final-study.log",
+      "sha256": "4ef320e88a967f2c6c4d1beeb1c7a5cb34520cb37a54d2174e0def75ef53ff93"
+    }
+  },
+  "sourceHashes": {
+    "src/data/oasis/mountainArrival.js": "1de6abe685614312cd3a6f2903ece5068928520837ac4f09c3f8280801d0eea5",
+    "src/data/oasis/mountainArrivalCommands.js": "3871f044f94b98a6ebf470bf9c6871f5f472afc95a170d405340732dca568d2a",
+    "src/data/oasis/mountainArrivalDemo.js": "36cf008dc8f948d8caf5432f1396e56b6bb8c8ee700d7f3bf1459d37d0476b5b",
+    "src/data/oasis/mountainArrivalWork.js": "f29b11cec3c9ce17dfe625fb3a4bb2dc4ab6e4408847f0c09f37a674070e077e",
+    "src/data/oasis/mountainArrivalPlaces.js": "73a47e71844e67d4a0a0dcf37c08523cbd9de65f272d96426090dc89b65fdaa5",
+    "src/data/oasis/mountainArrivalProjection.js": "3649f424df29a4d26f06d1ab95fbee49886504a53c93c0b5794c402fb8ab0e50",
+    "src/game/systems/MountainArrivalTraveller.js": "a077ce2806b25375a873476f37ff7eb3e0641ecc725ce055e4b1ac42c916ac67",
+    "src/data/__tests__/mountainArrivalDemo.test.js": "59e942b15f952703540788252a291e4eef77f0069fc2dfc8161ad4e0024b497f",
+    "scripts/mountain-arrival-story-exercise.mjs": "5b31af3b784bcf5ccb844603e10bb039c55c834135a5d1749bd4598bc4c1171a",
+    "scripts/verify-mountain-arrival-demo.mjs": "82fe3d23ae8ff5808c8ebb89de8ca537593e648e5b9ab2b343bac7b3ca7375b3",
+    "src/data/oasis/journey.js": "09ed03f2e1b72cc30e4855ee671ff4cd9e775ce8f367db5997a54473160371f4",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/data/__tests__/mountainArrivalSave.test.js": "54283084dd7a00bd370af066a5d67adb1c73bff710250d1d1746e83cd048ae2a",
+    "scripts/verify-mountain-arrival-parent.mjs": "3f7e4abe13463d424b55390823c45d047e184e2776a19dd844d364f6871d7fa0",
+    "scripts/study-mountain-arrival-demo.py": "165b2e785581f9a5e7d547c682570b75cb4e108dde7ca88cf153ebb442bc42bc"
+  },
+  "inspectedViews": {
+    "docs/stills-mountain-arrival-demo-study/png/heat-rest-phone.png": "87da051043609be8855759aaa082b75502144d64bbfbbd4dc52e076383323a38",
+    "docs/stills-mountain-arrival-demo-study/png/cold-rest-phone.png": "b5c1b4a505995f90cad1d64abc68c2f636221470362a0eab20a6f674d6530314",
+    "docs/stills-mountain-arrival-demo-study/png/heat-weather-phone.png": "d842f7bb30cb0f3e89062246407c5d4ae4e67c540209818a99a96641d90543c1",
+    "docs/stills-mountain-arrival-demo-study/png/cold-weather-phone.png": "d35e5a207a0cf539b021a3fc563618e2fa23b4d05f94a2ef9158515794588928",
+    "docs/stills-mountain-arrival-demo-study/png/heat-remembered-phone.png": "d22768c967b9831636d5df33d3ecfb95220254b3eb977d7a9b31a322b1dd879f",
+    "docs/stills-mountain-arrival-demo-study/png/cold-remembered-phone.png": "cec3c763913c01fec6a98c96e9ffd1e224f49f4fe2cd7daef1518c46ba8648d1"
+  },
+  "limits": [
+    "Chapter positions and skipped routes are explicit authored demo fixtures. Only the remaining source traveller movement uses the real measured walker.",
+    "Model ends, player approaches and supporting source dialogue events are explicit fixtures. No decoded or played audio, FSRS evidence, browser demo storage or human outcome is inferred.",
+    "No player controls, runtime registration, scoped UI reset, trial or Mountain road connection is delivered by this source checkpoint.",
+    "Kamal still stands beside the seat. A seated animation remains required.",
+    "Qualified/native Arabic and voice, owner scene, learner, device/controller, offline/cloud, duration, retention and transfer work remain pending.",
+    "The unchanged build key reflects the still-unregistered source addition, not new playable content. Nothing is pushed, deployed or purchased."
+  ],
+  "next": "Source teaching/trial guards and seated/rest presentation, then scoped demo reset/player controls, audio, registration and actual normal/public continuations.",
+  "releaseReady": false
+}

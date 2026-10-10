@@ -7,7 +7,7 @@ import {freshMountainArrival,validateMountainArrival} from '../src/data/oasis/mo
 const sha=b=>createHash('sha256').update(b).digest('hex'),storage=new Map();
 // Disposable Node memory slots. No owner browser or disk-backed player slot is touched.
 globalThis.window={localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,String(v)),removeItem:k=>storage.delete(k)}};
-const sourcePath='.local/complete-game-evidence/mountain-arrival-story-source.json',sourceBytes=await fs.readFile(sourcePath),source=JSON.parse(sourceBytes),profiles=[];
+const sourcePath=process.argv[2]||'.local/complete-game-evidence/mountain-arrival-story-source.json',sourceBytes=await fs.readFile(sourcePath),source=JSON.parse(sourceBytes),profiles=[];
 const encodedData=state=>JSON.parse(Buffer.from(JSON.parse(buildBackup(state)).data,'base64').toString('utf8'));
 for(const profile of ['reader','letters','beginner']){
  const bytes=await readCompletedNormalCheckpoint('bedouin-scholar',profile,'page-state.json'),prior=JSON.parse(bytes),before=structuredClone(prior),persisted=encodedData(prior),expected={...persisted,oasisJourney:{...persisted.oasisJourney,mountainArrival:freshMountainArrival()}};

@@ -1,13 +1,14 @@
 import {wordModality} from '../opening/learning.js';
 import {normalizeModelReply} from '../opening/modelReply.js';
 import {nativeSpaceBlocked} from './nativePlaceTools.js';
-import {freshMountainArrival,mountainArrivalConversation,mountainArrivalTurn,mountainArrivalReadings,MOUNTAIN_ARRIVAL_LINES,ARRIVAL_RETURNS} from './mountainArrival.js';
+import {freshMountainArrival,mountainArrivalConversation,mountainArrivalTurn,mountainArrivalReadings,MOUNTAIN_ARRIVAL_LINES,ARRIVAL_RETURNS,MOUNTAIN_ARRIVAL_DEMO_SKIPS} from './mountainArrival.js';
 import {projectMountainArrivalSpace} from './mountainArrivalProjection.js';
 import {canonicalMountainArrivalWorkCommand,mountainArrivalAvailable} from './mountainArrivalWorkCommands.js';
 export function mountainArrivalCanWrite(o,s,demo=false){const t=mountainArrivalTurn(s),c=mountainArrivalConversation(s);return Boolean(t?.familiarWrite&&(demo||o.profile!=='beginner'&&t.choices.every(id=>s.practised.includes(id))&&c.words.every(id=>o.words?.[id]?.modalities?.read?.taughtAt)));}
 export const writtenMountainArrivalReply=(s,text)=>mountainArrivalTurn(s)?.choices.find(id=>normalizeModelReply(MOUNTAIN_ARRIVAL_LINES[id]?.ar)===normalizeModelReply(text))||null;
 export function canonicalMountainArrivalCommand(state,e,demo=false,physical={}){
  const o=demo?state.demo?.opening:state.opening,s=state.oasisJourney?.mountainArrival||freshMountainArrival();if(!e||!o?.position||!mountainArrivalAvailable(state,demo))return null;
+ if(e.type==='skip')return demo&&MOUNTAIN_ARRIVAL_DEMO_SKIPS.includes(e.id)&&(e.situation===undefined||['heat','cold'].includes(e.situation))?{type:'skip',id:e.id,situation:s.situation||e.situation||'heat'}:null;
  if(['traveller-step','traveller-warp','traveller-arrived'].includes(e.type))return ['escort','returning'].includes(s.phase)?canonicalMountainArrivalWorkCommand(state,e,demo,physical):null;
  // Dialogue owns these consequences, so callers cannot bypass a response with a work command.
  if(['start-request','clarify-request','confirm-plan','confirm-rest','receive-account','report-arrival'].includes(e.type))return null;

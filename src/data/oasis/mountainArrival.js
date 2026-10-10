@@ -1,6 +1,7 @@
 // Unregistered source journey. Earned learning, registration and voices remain separate.
 import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,validateNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
 import {freshMountainArrivalWork,validateMountainArrivalWork,applyMountainArrivalWorkEvent} from './mountainArrivalWork.js';
+import {MOUNTAIN_ARRIVAL_TRAVELLER as traveller,MOUNTAIN_ARRIVAL_ROUTES as routes} from './mountainArrivalPlaces.js';
 import {MOUNTAIN_ARRIVAL_LINES} from './mountainArrivalLines.js';
 export {MOUNTAIN_ARRIVAL_LINES};
 export const mountainArrivalLine=(id,words={})=>MOUNTAIN_ARRIVAL_LINES[id]||words[id];
@@ -79,6 +80,7 @@ function finish(s,id){
 }
 export function applyMountainArrivalEvent(s,e,{demo=false}={}){
  if(!e)return false;
+ if(demo&&e.type==='skip')return applyArrivalDemoSkip(s,e);
  if(e.type==='start'&&s.phase==='idle'&&['heat','cold'].includes(e.situation)){s.situation=e.situation;s.variant=e.situation;s.destination=arrivalDestination(e.situation);s.weather=arrivalWeather(e.situation);phase(s,'welcome-talk');return true;}
  const meets={'find-guest':['request-talk','ridgekamaltraveller',true],escort:['rest-talk','ridgekamaltraveller',s.work.phase==='await-rest'],'find-watch':['weather-talk','ridgelatifawatcher',true],'find-guide':['guide-talk','ridgemahirteacher',true],'find-coordinator':['report-talk','ridgezaynacoordinator',true]},meet=meets[s.phase];
  if(e.type==='meet'&&meet&&meet[2]&&e.person===meet[1]){phase(s,meet[0]);return true;}
@@ -94,4 +96,32 @@ export function applyMountainArrivalEvent(s,e,{demo=false}={}){
  if(e.type==='discover'&&s.reported){s.discovery=true;return true;}
  if(e.type==='personal'&&s.reported&&['rest','companionship'].includes(e.id)){s.personal=e.id;return true;}
  return false;
+}
+
+export const MOUNTAIN_ARRIVAL_DEMO_SKIPS=['welcome','request','clarification','plan','escort','rest','account','returning','weather','guide','report','reading'];
+const demoTargets={welcome:'find-guest',request:'clarify-talk',clarification:'plan-talk',plan:'escort',escort:'escort',rest:'account-talk',account:'returning',returning:'find-watch',weather:'find-guide',guide:'find-coordinator',report:'reported',reading:'reported'};
+function applyArrivalDemoSkip(s,e){
+ if(!MOUNTAIN_ARRIVAL_DEMO_SKIPS.includes(e.id)||e.situation!==undefined&&!['heat','cold'].includes(e.situation)||s.attempts.length||s.practised.length)return false;
+ if(s.phase==='idle')applyMountainArrivalEvent(s,{type:'start',situation:e.situation||'heat'},{demo:true});
+ const target=ARRIVAL_PHASES.indexOf(demoTargets[e.id]);
+ while(ARRIVAL_PHASES.indexOf(s.phase)<target||e.id==='escort'&&s.phase==='escort'&&s.work.phase==='walking'){
+  const c=mountainArrivalConversation(s);
+  if(c){finish(s,c.id);continue;}
+  const person={'find-guest':traveller.person,'find-watch':'ridgelatifawatcher','find-guide':'ridgemahirteacher','find-coordinator':'ridgezaynacoordinator'}[s.phase];
+  if(person){applyMountainArrivalEvent(s,{type:'meet',person},{demo:true});continue;}
+  if(s.phase==='escort'){
+   // Explicit demo consequence, with no claimed walked route or learning evidence.
+   s.work.traveller={...routes[s.destination].at(-1)};s.work.leg=3;s.work.phase='await-rest';
+   if(e.id==='escort')break;
+   applyMountainArrivalEvent(s,{type:'meet',person:traveller.person},{demo:true});continue;
+  }
+  if(s.phase==='returning'){
+   s.work.traveller={...traveller.home};s.work.leg=3;s.work.phase='await-report';phase(s,'find-watch');continue;
+  }
+  return false;
+ }
+ if(e.id==='reading'){
+  const readings=mountainArrivalReadings(s);s.readings=readings.map(r=>r.id);s.readingModels=Object.fromEntries(readings.map(r=>[r.id,[...r.models]]));
+ }
+ return true;
 }
