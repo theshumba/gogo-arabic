@@ -1189,7 +1189,7 @@
         "districtAcceptedControlledLocally": true
       },
       "nativeWeatherPreparation": {
-        "status": "Unregistered source construction/work/story/curriculum/demo chapters. Qualified/native review and all production connections remain pending.",
+        "status": "Unregistered places/curriculum/story with additive root/public save connection and isolated development clips. Player and normal/public game journeys remain pending.",
         "contentDraft": "docs/complete-game/mountain-weather-content-draft.json",
         "newNounCandidates": 12,
         "coreEarlierReuses": 8,
@@ -1200,7 +1200,7 @@
           "One added short vowel in the measuring-tool draft, explicitly recorded against the exact source form."
         ],
         "newRuntimeWordsPlacesTrialsPages": 0,
-        "next": "Register root/public normal/demo leaves, connect player/teaching/audio/trial/chapter controls, then actual normal/public Firefox journeys and earlier-world returns.",
+        "next": "Register/connect player places, physical travel, teaching, development audio, trial and demo chapter controls. Exercise actual normal/public Firefox journeys and earlier-world returns.",
         "brief": "docs/complete-game/mountain-weather-next-addition.md",
         "correctedMountainNewDefinitionBudget": 140,
         "currentRegisteredMountainNewDefinitions": 63,
@@ -1216,7 +1216,7 @@
         "earlierRegisteredMapsPreserved": 206,
         "earlierCastRowsPreserved": 192,
         "browserJourneys": 0,
-        "mainSaveCodecRegistration": false,
+        "mainSaveCodecRegistration": true,
         "storyDemoEvidence": "docs/complete-game/mountain-weather-story-demo-evidence.json",
         "sourceStoryBranches": 24,
         "sourceStoryLeafRestores": 1860,
@@ -1227,7 +1227,20 @@
         "sourceDemoSkipKinds": 16,
         "sourceDemoContinuations": 136,
         "sourceProtectedViews": 198,
-        "measuringToolAdaptation": "Added fathah on ya; exact source and draft forms unchanged. Qualified review pending."
+        "measuringToolAdaptation": "Added fathah on ya; exact source and draft forms unchanged. Qualified review pending.",
+        "rootNormalBranches": 12,
+        "rootNormalPublicCodecRestores": 10440,
+        "sourceDevelopmentClips": 87,
+        "isolatedFirefoxClipsDecodedAndEnded": 87,
+        "developmentAudioEvidence": "docs/complete-game/mountain-weather-development-audio-evidence.json",
+        "runtimeAudioClipsRegistered": 0,
+        "fullRegressionPassed": 7064,
+        "fullRegressionFailed": 0,
+        "fullRegressionExistingSkips": 11,
+        "rootDemoBranches": 12,
+        "rootDemoPublicCodecRestores": 10404,
+        "rootDemoChapterLeavesRoundTripped": 72,
+        "rootEvidence": "docs/complete-game/mountain-weather-root-evidence.json"
       }
     },
     {

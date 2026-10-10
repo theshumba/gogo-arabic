@@ -1,0 +1,31 @@
+{
+  "scope": "Isolated generated development clips and disposable Firefox media playback, without game registration or learning evidence.",
+  "words": 12,
+  "models": 75,
+  "clips": 87,
+  "voice": "Installed macOS Majed, generated development placeholder",
+  "nativeHumanRecordings": false,
+  "qualifiedLanguageAndNativeVoiceReview": "pending",
+  "protectedProductionFilesUnchanged": 3242,
+  "sourceHashes": {
+    "scripts/build-mountain-weather-audio.mjs": "1cc3f26e0413a93b516a2d1c92713644371d5c7626b01c6b2874927911be65d4",
+    "src/data/oasis/mountainWeatherCurriculum.js": "ef1b718ad1b313df445c8a190199cbca11cbb1243339224f3b8c3b1674b025e9",
+    "src/data/oasis/mountainWeatherLines.js": "3791ce23a83a8088e02fc9eafc6cb51e4d1c6a8cf3145929063cb0f5fcc45752"
+  },
+  "manifestSha256": "7f5662c1d0ff4e21fb1dba2111751929962fbd322eed7ae3abb6a7088e6d396f",
+  "firefoxProofSha256": "e74937f7b1916e555af611e5a0f9c105c9ecc16a8f95820040512d1daaf0e723",
+  "firefoxPlayback": {
+    "decodedAndEnded": 87,
+    "playbackRate": 4,
+    "pageErrors": [],
+    "input": "Local data URLs, without an app save or public audio registration."
+  },
+  "retainedFailure": {
+    "log": ".local/complete-game-evidence/mountain-weather-development-audio-errors.log",
+    "error": "Generated voice needs nonempty 16-bit PCM samples",
+    "sha256": "8f80d9c2f4537828b9afb9353e984cffdd0a205115e54874cce5190e23e5660c"
+  },
+  "runtimeRegisteredClips": 0,
+  "gameBrowserJourneys": 0,
+  "releaseReady": false
+}

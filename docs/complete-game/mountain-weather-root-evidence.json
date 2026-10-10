@@ -1,0 +1,103 @@
+{
+  "scope": "Actual journey/opening/demo reducers, public backup and slot codec; source teaching/model ends, authored writing and nearby player positions are fixtures. Demo uses a separate authored predecessor with no bounded earned dialogue attempts/practised.",
+  "mainJourneySaveRegistered": true,
+  "modes": [
+    {
+      "mode": "normal",
+      "branches": 12,
+      "publicBackupRestores": 10440,
+      "chapterLeavesRoundTripped": 0,
+      "earlierJourneyAndWordRecordsExact": true,
+      "malformedImportLeavesStoreUnchanged": true,
+      "demoSlotAndScopedResetIsolation": false,
+      "correctReplies": [
+        35
+      ],
+      "writtenByProfile": {
+        "reader": [
+          2
+        ],
+        "letters": [
+          2
+        ],
+        "beginner": [
+          0
+        ]
+      },
+      "normalPassAwarded": false
+    },
+    {
+      "mode": "demo",
+      "branches": 12,
+      "publicBackupRestores": 10404,
+      "chapterLeavesRoundTripped": 72,
+      "earlierJourneyAndWordRecordsExact": true,
+      "malformedImportLeavesStoreUnchanged": true,
+      "demoSlotAndScopedResetIsolation": true,
+      "correctReplies": [
+        0
+      ],
+      "writtenByProfile": {
+        "reader": [
+          0
+        ],
+        "letters": [
+          0
+        ],
+        "beginner": [
+          0
+        ]
+      },
+      "normalPassAwarded": false
+    }
+  ],
+  "normalAndDemoRestores": 20844,
+  "sourceReceiptSha256": "f7aeceb1a1228b5d16c78ee8d7909aa598f9ca39483b67b95a664b204d35e643",
+  "rootReceiptSha256": "0c614b5f7a0aa99ebe5484bcc59a0abf645b0aa3a528b1540495362300cb8c5c",
+  "sourceHashes": {
+    "src/data/oasis/mountainWeatherPlaces.js": "8dbb1ae86fb4010ae3febbe7c816d11465fe6589c8ee8b3f1a591256e6955a89",
+    "src/data/oasis/mountainWeather.js": "bb8d1b001e7d03d949f2d547d6f994f1a0f9b7b45894d13d2bbb6664a3469bcd",
+    "src/data/oasis/mountainWeatherCommands.js": "a59a90c0f8c54004b3d8e52b414b0e234cee612e7339076268c86ee6d4046671",
+    "src/data/oasis/mountainWeatherCurriculum.js": "ef1b718ad1b313df445c8a190199cbca11cbb1243339224f3b8c3b1674b025e9",
+    "src/data/oasis/mountainWeatherLines.js": "3791ce23a83a8088e02fc9eafc6cb51e4d1c6a8cf3145929063cb0f5fcc45752",
+    "src/data/oasis/mountainWeatherReadiness.js": "eba36b27497d0bfe5e71e275781fc1dbef2c69265b75ab2c402f8a174697d677",
+    "src/data/oasis/mountainWeatherDemo.js": "6f2fc90440b001eef34907b2c7f97f0623037a817004eb1214a9d06a56f38a5d",
+    "src/data/oasis/mountainWeatherWork.js": "ed4c74a62d20bb66cad7b2149853b963a16e8fb5208a32bded5cdaa9ea353b4d",
+    "src/data/oasis/mountainWeatherWorkCommands.js": "0437e8e5c596905a39d6dc30c85e7b914e2adca94ba4215cbf039bb53fe13dfa",
+    "src/data/oasis/mountainWeatherProjection.js": "50c7ded3572e59f00538143ac14d2960ff3d86ea56871feccaa1547d35932ed2",
+    "src/game/systems/MountainWeatherWorkers.js": "0de48e106fc73743658d6263badc6fa958ee72640097d3feacb743c894404bc2",
+    "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+    "src/data/oasis/boundedNativeDialogue.js": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee",
+    "scripts/mountain-weather-construction.mjs": "2ea4432fead36f1211e1a0647fe1e427cd59066a06d86669781500b75e676e77",
+    "scripts/mountain-weather-story-exercise.mjs": "2c53d63cae49fa1774f67b690d94021fd3e541692ad3af339568c0ebaf724326",
+    "scripts/verify-mountain-weather-story.mjs": "9537c2e77431b86e2932401191b7bb7086343cbb08e70549202b690311fc7c6f",
+    "scripts/study-mountain-weather.py": "185df273cfada12db7ccc719e94ecd226d1f1689493cfb58ab3ba4d25d4a2399",
+    "docs/complete-game/mountain-weather-content-draft.json": "8f5ec3c0912cf15f727f9a5299f8a7a52fbe6279ae541675b409ef55e71f17e5",
+    "src/data/oasis/journey.js": "3c20507afa325f603e86e5b827c8161185eaa3beb19753c7282d0da6d5032cd5",
+    "src/store/slices/oasisJourneySlice.js": "38b0341960d7732a7a8b79e635f18f4b3a535d779264afe239997806382112b9",
+    "src/store/slices/openingSlice.js": "812b3902bcc01b493b408a4207570b6ccea89a1c89d4fe3d9fbfe64f0f114b95",
+    "src/store/slices/demoSlice.js": "84ab6b0cda01a1e2f61c636b14449303d6fa99d8d6fb284f6270d37f390de27b",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/store/demoGuard.js": "638a2dc9c0968bfb95e3cdb37d9c547139dc7d6c43e33d31f6840b40d82b5448",
+    "scripts/verify-mountain-weather-root.mjs": "36f35552cdf3ecd1e883f24b33925a56164174e74289c593a54fa051e946fc3f"
+  },
+  "fullRegression": {
+    "passes": 7064,
+    "failures": 0,
+    "existingSkips": 11,
+    "files": 459,
+    "receiptSha256": "e49049a54908fffdeef18a3c74d979b753aa7d6fe2a057846774d5b3996a2bb5",
+    "saveTestSourceSha256": "0d7a3f3387cfc3f683c1ed33e131daccf6184caffcb38473b20478dd1afdbb6d",
+    "retainedFailedFixtureRuns": [
+      "mountain-weather-save-tests.json",
+      "mountain-weather-save-tests-corrected.json"
+    ]
+  },
+  "runtimeWordsPlacesTrialsClipsAdded": 0,
+  "normalGameBrowserJourneys": 0,
+  "demoGameBrowserJourneys": 0,
+  "qualifiedLanguageNativeVoiceOwnerReview": "pending",
+  "priorAcceptedDistricts": 33,
+  "priorScholarsAndPages": 5,
+  "releaseReady": false
+}

@@ -1,3 +1,9 @@
+import {freshMountainWeather,applyMountainWeatherEvent} from '../../data/oasis/mountainWeather.js';
+import {mountainWeatherDemoMoment} from '../../data/oasis/mountainWeatherDemo.js';
+import {canonicalMountainWeatherCommand} from '../../data/oasis/mountainWeatherCommands.js';
+import {mountainWeatherStoryReady} from '../../data/oasis/mountainWeatherReadiness.js';
+import {mountainWeatherAvailable} from '../../data/oasis/mountainWeatherWorkCommands.js';
+import {rememberMountainWeather} from './openingSlice.js';
 import {freshMountainHearth,applyMountainHearthEvent} from '../../data/oasis/mountainHearth.js';
 import {mountainHearthDemoMoment} from '../../data/oasis/mountainHearthDemo.js';
 import {canonicalMountainHearthCommand} from '../../data/oasis/mountainHearthCommands.js';
@@ -101,6 +107,12 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  mountainWeatherEvent(state,{payload}) {
+    const next=JSON.parse(JSON.stringify(state.mountainWeather||freshMountainWeather()));
+    if(applyMountainWeatherEvent(next,payload,{demo:IS_DEMO}))state.mountainWeather=next;
+  },
+  resetDemoMountainWeather(state) {if(IS_DEMO)state.mountainWeather=freshMountainWeather();},
+  setDemoMountainWeatherMoment(state,{payload}) {if(IS_DEMO){const s=mountainWeatherDemoMoment(payload?.id,payload?.variant,payload?.order);if(s)state.mountainWeather=s;}},
   mountainHearthEvent(state,{payload}) {
     const next=JSON.parse(JSON.stringify(state.mountainHearth||freshMountainHearth()));
     if(applyMountainHearthEvent(next,payload,{demo:IS_DEMO}))state.mountainHearth=next;
@@ -923,4 +935,11 @@ export const startMountainHearthTrial=payload=>(dispatch,getState)=>{
  const state=getState(),o=state.opening,p=o?.position;
  if(IS_DEMO||payload?.district!=='mountainHearth'||!Number.isFinite(payload.at)||!mountainHearthReadiness(state,payload.at).ready||o.map!=='hearthlane'||!p||Math.abs(p.x-43)+Math.abs(p.y-35)>1)return;
  dispatch(startOpeningTrial(payload));
+};
+
+export const {resetDemoMountainWeather,setDemoMountainWeatherMoment}=slice.actions;
+export const mountainWeatherCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalMountainWeatherCommand(getState(),event,IS_DEMO,physical);if(!canonical)return;
+ dispatch(slice.actions.mountainWeatherEvent(canonical));
+ const state=getState();if(!IS_DEMO&&mountainWeatherAvailable(state)&&mountainWeatherStoryReady(state.oasisJourney.mountainWeather))dispatch(rememberMountainWeather());
 };
