@@ -10,7 +10,9 @@ const sceneState = () => page.evaluate(() => {
 });
 async function normalSave() {
   return page.evaluate(async () => {
-    const local = Object.fromEntries(Object.keys(localStorage).filter((key) => !key.startsWith('gogo-demo:')).sort().map((key) => [key, localStorage.getItem(key)]));
+    const keys=[];
+    for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);if(key!==null&&!key.startsWith('gogo-demo:'))keys.push(key);}
+    const local = Object.fromEntries(keys.sort().map((key) => [key, localStorage.getItem(key)]));
     const idb = await new Promise((resolve, reject) => {
       const request = indexedDB.open('gogo-arabic-idb', 1);
       request.onsuccess = () => {

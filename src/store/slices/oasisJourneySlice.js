@@ -2,9 +2,9 @@ import {canonicalBedouinScholarCommand} from '../../data/oasis/bedouinScholar.js
 import {freshMountainArrival,applyMountainArrivalEvent} from '../../data/oasis/mountainArrival.js';
 import {mountainArrivalDemoMoment} from '../../data/oasis/mountainArrivalDemo.js';
 import {canonicalMountainArrivalCommand} from '../../data/oasis/mountainArrivalCommands.js';
-import {mountainArrivalStoryReady} from '../../data/oasis/mountainArrivalReadiness.js';
+import {mountainArrivalStoryReady,mountainArrivalReadiness} from '../../data/oasis/mountainArrivalReadiness.js';
 import {mountainArrivalAvailable} from '../../data/oasis/mountainArrivalWorkCommands.js';
-import {rememberMountainArrival} from './openingSlice.js';
+import {rememberMountainArrival,startOpeningTrial} from './openingSlice.js';
 import {freshBedouinDeparture,applyBedouinDepartureEvent} from '../../data/oasis/bedouinDeparture.js';
 import {bedouinDepartureDemoMoment} from '../../data/oasis/bedouinDepartureDemo.js';
 import {canonicalBedouinDepartureCommand} from '../../data/oasis/bedouinDepartureCommands.js';
@@ -866,6 +866,12 @@ export const mountainArrivalCommand=(event,physical)=>(dispatch,getState)=>{
  if(!canonical)return;
  dispatch(slice.actions.mountainArrivalEvent(canonical));
  const state=getState();if(!IS_DEMO&&mountainArrivalAvailable(state)&&mountainArrivalStoryReady(state.oasisJourney.mountainArrival))dispatch(rememberMountainArrival());
+};
+
+export const startMountainArrivalTrial=payload=>(dispatch,getState)=>{
+ const state=getState(),o=state.opening,p=o?.position;
+ if(IS_DEMO||payload?.district!=='mountainArrival'||!Number.isFinite(payload.at)||!mountainArrivalReadiness(state,payload.at).ready||o.map!=='ridgeguidehouse'||!p||Math.abs(p.x-13)+Math.abs(p.y-10)>1)return;
+ dispatch(startOpeningTrial(payload));
 };
 
 export const {resetDemoBedouinScholar}=slice.actions;

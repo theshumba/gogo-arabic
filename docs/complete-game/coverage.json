@@ -596,7 +596,7 @@
       "humanLanguageReview": "not recorded",
       "humanSceneReview": "not inferred from source",
       "nativeArrivalSource": {
-        "status": "Registered playable Arrival screens and accepted compiled public demo chapters. Normal Arrival journeys and all human/release review remain unproven.",
+        "status": "Normal Arrival trial guard, full lodge body bank, consecutive demo skips and nearby occupied-door arrivals are connected. Both current compiled demo skip routes are accepted. All three complete normal profiles remain pending.",
         "places": 6,
         "cast": 6,
         "originalArtEntries": 37,
@@ -612,7 +612,7 @@
         },
         "qualifiedLanguageVoiceOwnerReview": "pending",
         "evidence": "docs/complete-game/mountain-arrival-story-save-evidence.json",
-        "next": "Connect strict source story/page readiness to actual normal trial start, then exercise all three same-profile Camp parents through lessons, physical escort/return, conversations/readings, delayed recalls, perfect trial, mid-task reload/public backups, earlier-world return, demo isolation and actual asset-failure recovery. Add complete public skip-then-continue routes beyond authored chapter probes.",
+        "next": "Revalidate and finish reader handle 42200 before any restart. Then run letter-aware cold and beginner heat sequentially, complete current compiled answered chapters, record actual current profiles and continue all remaining game scope.",
         "unregisteredDefinitions": 0,
         "unregisteredCoreWords": 0,
         "unregisteredRegionalWords": 0,
@@ -648,7 +648,16 @@
         "publicDemoReplies": 52,
         "publicDemoConversationSkips": 18,
         "publicDemoDecodedClips": 80,
-        "publicDemoBuild": "b7ca7e43b98b"
+        "publicDemoBuild": "b7ca7e43b98b",
+        "normalTrialStartUsesStrictReadiness": true,
+        "lodgeBodyLessonsRemainAfterReading": true,
+        "nearbyOccupiedMountainArrival": true,
+        "olderDistrictArrivalFallbackPreserved": true,
+        "publicCompleteSkipRoutes": 2,
+        "publicCompleteSkipSteps": 24,
+        "publicCompleteSkipBuild": "9fa80d07e2ed",
+        "normalConnectionEvidence": "docs/complete-game/mountain-arrival-normal-connection-evidence.json",
+        "normalReaderActiveSession": 42200
       }
     },
     {

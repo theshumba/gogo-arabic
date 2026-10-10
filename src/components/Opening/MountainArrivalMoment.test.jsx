@@ -23,6 +23,13 @@ function mount(id='welcome',situation='heat',audio=voice(),teach=true){
 }
 const saved=s=>s.getState().oasisJourney.mountainArrival;
 describe('Arrival model screens',()=>{
+ it('keeps the lodge body lessons available after its remembered reading is complete',()=>{
+  const {store,view,audio}=mount('personal','heat',voice(),false);
+  view.rerender(<Provider store={store}><MountainArrivalMoment moment={{id:'ridge-study:travellerslodge-card',map:'travellerslodge',study:'travellerslodge',activity:'ridge-arrival-study'}} audio={audio} onClose={vi.fn()} /></Provider>);
+  expect(screen.getByRole('heading',{name:'The remembered body example'})).toBeTruthy();
+  for(const name of ['body','back','knee','forearm','shoulder'])expect(screen.getAllByRole('button',{name:'Learn '+name,exact:true}).length).toBeGreaterThan(0);
+  fireEvent.click(screen.getByRole('button',{name:'Learn back',exact:true}));expect(screen.getByRole('button',{name:'Learn this word',exact:true})).toBeTruthy();expect(saved(store).readings).toHaveLength(4);
+ });
  it('offers the current conversation words without demanding the whole district bank',()=>{
   const {store}=mount('welcome','heat',voice(),false),c=mountainArrivalConversation(saved(store));
   expect(document.querySelector('[data-arrival-next-word]').getAttribute('data-arrival-next-word')).toBe(c.words[0]);expect(screen.queryByRole('button',{name:'Hear Zayna'})).toBeNull();expect(saved(store).heard).toBe(false);

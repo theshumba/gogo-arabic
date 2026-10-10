@@ -1,4 +1,5 @@
 import {mountainArrivalCommand} from '../../store/slices/oasisJourneySlice.js';
+import {safeOpeningArrival} from '../../data/opening/safeArrival.js';
 import {MountainArrivalTraveller} from '../systems/MountainArrivalTraveller.js';
 import {MOUNTAIN_ARRIVAL_IDS} from '../../data/oasis/mountainArrivalPlaces.js';
 import {bedouinDepartureCommand} from '../../store/slices/oasisJourneySlice.js';
@@ -112,20 +113,9 @@ export class OpeningScene extends Phaser.Scene {
     if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore', 'springpool', 'waterfallledge', 'reedbanks', 'caveentry', 'cavepool'].concat(Object.keys(SOUK_MAP_IDS),Object.keys(SCHOLARS_MAP_IDS)).includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
     const facts = this.openingSave.facts || {};
     const map = getOpeningMap(id, facts, store.getState().oasisLife, store.getState().villageLife, store.getState().oasisJourney);
-    let point = { ...position, dir: directionRows[position?.dir] === undefined ? 'down' : position.dir };
     const spawnBlocked=(x,y)=>openingBlocked(map,x,y)||Boolean(BEDOUIN_HERDS_IDS[id]&&this.herdsWorkers?.occupied(id,x,y))||Boolean(BEDOUIN_WEAVERS_IDS[id]&&this.weaversWorkers?.occupied(id,x,y))||Boolean(BEDOUIN_STORIES_IDS[id]&&this.storiesWorkers?.occupied(id,x,y))||Boolean(BEDOUIN_STARS_IDS[id]&&this.starsGuide?.occupied(id,x,y))||Boolean(BEDOUIN_DEPARTURE_IDS[id]&&this.departureCompanion?.occupied(id,x,y))||Boolean(MOUNTAIN_ARRIVAL_IDS[id]&&this.arrivalTraveller?.occupied(id,x,y));
-    if (spawnBlocked(point.x, point.y)) {
-      const queue = [map.start], seen = new Set();
-      point = null;
-      for (let index = 0; index < queue.length && !point; index++) {
-        const candidate = queue[index], key = `${candidate.x},${candidate.y}`;
-        if (seen.has(key) || candidate.x < 0 || candidate.y < 0 || candidate.x >= map.width || candidate.y >= map.height) continue;
-        seen.add(key);
-        if (!spawnBlocked(candidate.x, candidate.y)) point = { ...candidate, dir: 'down' };
-        else for (const [dx, dy] of Object.values(GRID_DIRECTIONS)) queue.push({ x: candidate.x + dx, y: candidate.y + dy });
-      }
-      if (!point) { EventBus.emit(EVENTS.OPENING_LOAD_FAILED, { message: 'This opening place has no safe arrival. Your previous place is still saved.' }); return; }
-    }
+    const point=safeOpeningArrival(map,position,spawnBlocked,Boolean(MOUNTAIN_ARRIVAL_IDS[id]));
+    if (!point) { EventBus.emit(EVENTS.OPENING_LOAD_FAILED, { message: 'This opening place has no safe arrival. Your previous place is still saved.' }); return; }
     for (const display of this.displays) display.destroy();
     this.displays = []; this.map = map; this.frozen = false; this.nextInteraction = null;
     this.factStamp = JSON.stringify(facts);
