@@ -1189,7 +1189,7 @@
         "districtAcceptedControlledLocally": true
       },
       "nativeWeatherPreparation": {
-        "status": "Unregistered construction and bounded work source, lexical draft pending qualified/native review.",
+        "status": "Unregistered source construction/work/story/curriculum/demo chapters. Qualified/native review and all production connections remain pending.",
         "contentDraft": "docs/complete-game/mountain-weather-content-draft.json",
         "newNounCandidates": 12,
         "coreEarlierReuses": 8,
@@ -1200,7 +1200,7 @@
           "One added short vowel in the measuring-tool draft, explicitly recorded against the exact source form."
         ],
         "newRuntimeWordsPlacesTrialsPages": 0,
-        "next": "Guarded comparison/correction/uncertainty conversation, curriculum, source/demo save validation, then player/audio registration and actual normal/public journeys.",
+        "next": "Register root/public normal/demo leaves, connect player/teaching/audio/trial/chapter controls, then actual normal/public Firefox journeys and earlier-world returns.",
         "brief": "docs/complete-game/mountain-weather-next-addition.md",
         "correctedMountainNewDefinitionBudget": 140,
         "currentRegisteredMountainNewDefinitions": 63,
@@ -1212,11 +1212,22 @@
         "sourceWorkBranches": 12,
         "workLeafRestores": 456,
         "protectedWorkViews": 114,
-        "scopedTestsPassed": 10,
+        "scopedTestsPassed": 27,
         "earlierRegisteredMapsPreserved": 206,
         "earlierCastRowsPreserved": 192,
         "browserJourneys": 0,
-        "mainSaveCodecRegistration": false
+        "mainSaveCodecRegistration": false,
+        "storyDemoEvidence": "docs/complete-game/mountain-weather-story-demo-evidence.json",
+        "sourceStoryBranches": 24,
+        "sourceStoryLeafRestores": 1860,
+        "sourceModelLineDrafts": 75,
+        "sourceCoreWords": 20,
+        "sourceRegionalWords": 30,
+        "sourceDemoChapters": 18,
+        "sourceDemoSkipKinds": 16,
+        "sourceDemoContinuations": 136,
+        "sourceProtectedViews": 198,
+        "measuringToolAdaptation": "Added fathah on ya; exact source and draft forms unchanged. Qualified review pending."
       }
     },
     {

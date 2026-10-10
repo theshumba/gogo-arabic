@@ -1,0 +1,156 @@
+{
+  "status": "Unregistered source story/curriculum/demo chapters. Not an accepted or playable district.",
+  "variants": [
+    "east-wet",
+    "west-wet"
+  ],
+  "orders": [
+    "messenger-first",
+    "observer-first"
+  ],
+  "profiles": [
+    {
+      "profile": "reader",
+      "actualHearthParentSha256": "c16c738cee9e1520935fbf9b9fcd1f4c8db1a4f6f64479d55e6fd7574f382db9",
+      "normalBranches": 4,
+      "demoBranches": 4,
+      "correctPerNormalBranch": 35,
+      "wrongPerNormalBranch": 3,
+      "writtenPerNormalBranch": 2,
+      "repetitionsPerNormalBranch": 3,
+      "readingsPerBranch": 4,
+      "returnsPerBranch": 6,
+      "storyLeafRestores": 620
+    },
+    {
+      "profile": "letters",
+      "actualHearthParentSha256": "30bfecf7ddff0626acdde0c32517cf51b38be960a0ec74979eb7f79654acfd33",
+      "normalBranches": 4,
+      "demoBranches": 4,
+      "correctPerNormalBranch": 35,
+      "wrongPerNormalBranch": 3,
+      "writtenPerNormalBranch": 2,
+      "repetitionsPerNormalBranch": 3,
+      "readingsPerBranch": 4,
+      "returnsPerBranch": 6,
+      "storyLeafRestores": 620
+    },
+    {
+      "profile": "beginner",
+      "actualHearthParentSha256": "f57e7e472608ab74e7d514f2ef6fb24169df65c98a7916fb60e12a6b9bb47a07",
+      "normalBranches": 4,
+      "demoBranches": 4,
+      "correctPerNormalBranch": 35,
+      "wrongPerNormalBranch": 3,
+      "writtenPerNormalBranch": 0,
+      "repetitionsPerNormalBranch": 3,
+      "readingsPerBranch": 4,
+      "returnsPerBranch": 6,
+      "storyLeafRestores": 620
+    }
+  ],
+  "mainBranches": 24,
+  "totalStoryLeafRestores": 1860,
+  "totalCanonicalSourceEvents": 20844,
+  "demo": {
+    "chapterPresets": 18,
+    "skipKinds": 16,
+    "chapterAndSkipContinuations": 136,
+    "consecutiveSkipRoutes": 4,
+    "sourceContinuationLeafRestores": 5176,
+    "continuedToReportAndFourReadings": true,
+    "normalOpeningAndEarlierJourneysUnchanged": true,
+    "attempts": 0,
+    "scope": "Authored source consequences and safe poses, not a production demo save or walked browser route."
+  },
+  "curriculum": {
+    "newUnregisteredDefinitions": 12,
+    "coreWords": 20,
+    "regionalStudyWords": 30,
+    "modelLineDrafts": 75,
+    "registeredDefinitions": 466,
+    "newTeachingVoiceTrialPageRegistration": 0,
+    "sourceLexiconSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "verifiedFormsAndSenses": 12,
+    "measuringToolVowelAdaptation": "The added fathah in the measuring-tool draft is on ya, not qaf. Draft and source forms are unchanged.",
+    "qualifiedReview": "pending"
+  },
+  "storyConservation": [
+    "Both observation stations and vessels are compared before Widad can correct the record.",
+    "Two notes are authored before carrying and delivered once each.",
+    "The older expectation remains alongside its current correction.",
+    "Tomorrow’s uncertainty, covered-route agreement and noon meeting are separate dialogue consequences.",
+    "The visible west/east wetness and frost follow the same saved variant as the notes and replies.",
+    "Six returns, rest, discovery and two personal memories add reasons to revisit."
+  ],
+  "fixtures": "New noun teaching/modality, model ends and adjacent player approaches are explicit source fixtures. Actual bounded workers run measured NativeGridWalker movement, authored portals and real work timers. Whole story-leaf JSON round trips are not main/public backup migration. Demo chapters/skips are authored consequences, not walked or earned learning. Selected/written replies are not speech. No decoded voice, runtime registration, actual normal/public browser, trial or human outcome is inferred.",
+  "render": {
+    "maps": 6,
+    "states": 48,
+    "renderedViews": 198,
+    "protectedFiles": 10592,
+    "protectedChanged": [],
+    "preservedCastRows": 192,
+    "originalArtEntries": 38
+  },
+  "inspectedViews": {
+    "demo-east-wet-work-ready-laptop": "4405c20412af0626f753fedba1ef08569f3c13d1b78bcc57c0036ce2d57fcac3",
+    "demo-west-wet-work-ready-laptop": "0ab48a6c4136e4fee995b964d5b7d578d5341670a5e072f8b4ed3c7c822a99e1",
+    "east-wet-correction-complete-phone": "7b7d943b9eda9fe54344d60a4a42dff6ede03b07a6a5ae35fb8ccbd78183e42a",
+    "west-wet-correction-complete-phone": "7b7d943b9eda9fe54344d60a4a42dff6ede03b07a6a5ae35fb8ccbd78183e42a",
+    "west-wet-reading-fresh-observation-phone": "2551556e25f528a3081b719cf29139bf6bc2219a1ea4033db9e6f4624b650057",
+    "east-wet-reading-initial-account-phone": "070299774b9a82336d57512c7a4bcf6adc6ac64000f7c2f82b091ca8437e3612",
+    "east-wet-reading-revised-route-phone": "e434f56c4344e01a9b25da65f328cd7d6d06c551e8f944e0a23844abad8d51fc",
+    "east-wet-reading-meeting-note-phone": "678a829e1a5b4ce3123576902ac4aab83166ab0fa0ee619d6f474bc178e3b889",
+    "east-wet-carrying-phone": "b2a96826edbadfefb7c85bede9513e9203afbcbda02e87b1a2dbcecd6a76175f",
+    "east-wet-visitor-wrong-phone": "7d1cca9ee25a2106601876eb7f14f495e6bc3ee135bfaf735ab83a82f19ea807",
+    "demo-east-wet-plan-phone": "47d63f5e437de3a946d91d6792186b3da8215602dfcf39f7ba3481aa061cf969",
+    "demo-west-wet-report-phone": "48dfa2a58313b32c83a3b11b869c67535a6b489fbdb254a6ee6ede23abb170a7",
+    "west-wet-reading-initial-account-monitor": "fb12f738b90795e6545f61c15c1354074fa1e19afcce590fe18fc3c83516159a"
+  },
+  "targetedTests": {
+    "passed": 27,
+    "failed": 0,
+    "resultSha256": "d40191f62db01f5ae8703f0093615b1bcb35f7ef6b11eb5cbe99137cd9533b25"
+  },
+  "retainedCorrections": [
+    "The first one-profile driver stopped on a copied organiser ID; the corrected driver reaches the full story.",
+    "The initial source/still run left the ground wetness/frost positions fixed. It is retained locally; current variants update the visible surfaces and are asserted in every source snapshot.",
+    "The measuring-tool adaptation description named the wrong letter. It now correctly names ya. Exact dictionary source and the drafted Arabic form are unchanged."
+  ],
+  "sourceHashes": {
+    "src/data/oasis/mountainWeatherPlaces.js": "8dbb1ae86fb4010ae3febbe7c816d11465fe6589c8ee8b3f1a591256e6955a89",
+    "src/data/oasis/mountainWeather.js": "bb8d1b001e7d03d949f2d547d6f994f1a0f9b7b45894d13d2bbb6664a3469bcd",
+    "src/data/oasis/mountainWeatherCommands.js": "a59a90c0f8c54004b3d8e52b414b0e234cee612e7339076268c86ee6d4046671",
+    "src/data/oasis/mountainWeatherCurriculum.js": "ef1b718ad1b313df445c8a190199cbca11cbb1243339224f3b8c3b1674b025e9",
+    "src/data/oasis/mountainWeatherLines.js": "3791ce23a83a8088e02fc9eafc6cb51e4d1c6a8cf3145929063cb0f5fcc45752",
+    "src/data/oasis/mountainWeatherReadiness.js": "eba36b27497d0bfe5e71e275781fc1dbef2c69265b75ab2c402f8a174697d677",
+    "src/data/oasis/mountainWeatherDemo.js": "6f2fc90440b001eef34907b2c7f97f0623037a817004eb1214a9d06a56f38a5d",
+    "src/data/oasis/mountainWeatherWork.js": "ed4c74a62d20bb66cad7b2149853b963a16e8fb5208a32bded5cdaa9ea353b4d",
+    "src/data/oasis/mountainWeatherWorkCommands.js": "0437e8e5c596905a39d6dc30c85e7b914e2adca94ba4215cbf039bb53fe13dfa",
+    "src/data/oasis/mountainWeatherProjection.js": "50c7ded3572e59f00538143ac14d2960ff3d86ea56871feccaa1547d35932ed2",
+    "src/game/systems/MountainWeatherWorkers.js": "0de48e106fc73743658d6263badc6fa958ee72640097d3feacb743c894404bc2",
+    "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+    "src/data/oasis/boundedNativeDialogue.js": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee",
+    "scripts/mountain-weather-construction.mjs": "2ea4432fead36f1211e1a0647fe1e427cd59066a06d86669781500b75e676e77",
+    "scripts/mountain-weather-story-exercise.mjs": "2c53d63cae49fa1774f67b690d94021fd3e541692ad3af339568c0ebaf724326",
+    "scripts/verify-mountain-weather-story.mjs": "9537c2e77431b86e2932401191b7bb7086343cbb08e70549202b690311fc7c6f",
+    "scripts/study-mountain-weather.py": "185df273cfada12db7ccc719e94ecd226d1f1689493cfb58ab3ba4d25d4a2399",
+    "docs/complete-game/mountain-weather-content-draft.json": "8f5ec3c0912cf15f727f9a5299f8a7a52fbe6279ae541675b409ef55e71f17e5",
+    "src/data/__tests__/mountainWeather.test.js": "1be3802db830bd718b940be22718d8682cd4e61da540acf2838218859491aa7a",
+    "src/data/__tests__/mountainWeatherWork.test.js": "3344f7ad9f5f4d1d6c7c35c4ebf583510ab8b893ea117846368facd35d39168b"
+  },
+  "rawSourceSha256": "f7aeceb1a1228b5d16c78ee8d7909aa598f9ca39483b67b95a664b204d35e643",
+  "lexicalProofSha256": "1d3759d975a356757859c8307e99d1c26139a9abccbe69445465684a0708ac27",
+  "limits": {
+    "rootSaveCodec": false,
+    "publicBackupCodec": false,
+    "normalBrowserJourneys": 0,
+    "publicBrowserJourneys": 0,
+    "decodedNewVoices": 0,
+    "qualifiedNativeOwnerLearnerReview": "pending",
+    "fullRegression": "Not rerun for the unregistered addition; scoped work/story checks pass.",
+    "releaseReady": false
+  },
+  "next": "Register story leaves in root/public normal/demo saves; connect the six places, teaching, trial, generated development model overlay and chapter/skip controls; run actual normal/public Firefox journeys and returns."
+}
