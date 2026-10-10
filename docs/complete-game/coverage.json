@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "legacy exterior/interiors plus registered native Arrival, accepted current controlled normal and public demo routes; Healer is unregistered source preparation",
+      "sourceStatus": "Legacy rooms plus registered native Arrival and Healer Court, both accepted in all three controlled normal profiles and compiled public demo routes. Hearth Lane is source preparation.",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -612,7 +612,7 @@
         },
         "qualifiedLanguageVoiceOwnerReview": "pending",
         "evidence": "docs/complete-game/mountain-arrival-story-save-evidence.json",
-        "next": "Build Healer\u2019s Court: six purposeful places, finite requested help, conversations/studies, strict saves, normal/demo integration and actual profile/public journeys. Continue all later scope.",
+        "next": "Build Healer’s Court: six purposeful places, finite requested help, conversations/studies, strict saves, normal/demo integration and actual profile/public journeys. Continue all later scope.",
         "unregisteredDefinitions": 0,
         "unregisteredCoreWords": 0,
         "unregisteredRegionalWords": 0,
@@ -674,7 +674,7 @@
         "currentPublicSkipAcceptedSession": 16884
       },
       "nativeHealerPreparation": {
-        "status": "Registered player places, work, conversations, teaching, strict trial, development audio and public saves. Compiled chapter probes and four sequential public demo skip routes pass; three actual normal learner journeys remain pending.",
+        "status": "All three controlled normal Court routes and actual earlier Camp-world returns accepted; four compiled public skip routes and 64 chapter variations accepted. Human language/voice/scene review pending.",
         "newNounCandidates": 22,
         "coreNewNouns": 12,
         "coreEarlierReuses": 8,
@@ -708,10 +708,10 @@
           225
         ],
         "mainSaveCodecRegistration": true,
-        "normalBrowserJourneys": 0,
+        "normalBrowserJourneys": 3,
         "publicBrowserJourneys": 4,
         "evidence": "docs/complete-game/mountain-healer-work-evidence.json",
-        "next": "Continue all three actual same-profile Arrival saves through normal learning, physical helper work, readings/returns, delayed recalls and a strict perfect trial, including reload/public backups, older-world return and failed-image Canvas recovery. Then every later campaign, optional, continuing-life and release requirement.",
+        "next": "Build Hearth Lane, then Weather Ridge, Shelter Workshop, Pass Departure and the sixth scholar/page; continue Coastal Port, Royal Palace, sixteen post-story destinations, ending, optional/continuing life and every human/system requirement.",
         "unregisteredDefinitions": 0,
         "unregisteredCoreWords": 0,
         "unregisteredRegionalWords": 0,
@@ -820,6 +820,306 @@
           "missingTextureWarnings": [],
           "successfulOpeningResponses": 17688,
           "limits": "Four sequential public demo skip routes from a selected authored welcome situation. Explicit work bypasses do not establish physically walked help or normal learning. Human scene, language, voice and learner outcomes remain pending."
+        },
+        "normalReaderEvidence": {
+          "status": "accepted controlled normal continuation",
+          "directory": "gogo-mountain-healer-reader",
+          "profile": "reader",
+          "order": "chair-first",
+          "variant": "shade",
+          "correctReplies": 30,
+          "wrongRecoveries": 3,
+          "familiarWrites": 2,
+          "newLessons": 22,
+          "readings": 4,
+          "returns": 6,
+          "actualRestores": 14,
+          "twentyDelayedRecallsAndPerfectTrialAnswers": true,
+          "earlierLearningAndJourneysAndPagesRetained": true,
+          "normalStoresPreservedDuringDemoAndActualImage404Recovery": true,
+          "sourceHashes": {
+            "src/components/Opening/MountainHealerMoment.jsx": "dadef182a4a15755feaf1cbefb0d54b5240612259be4b7bca77503af3030c1e8",
+            "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+            "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+            "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+            "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de",
+            "src/store/slices/openingSlice.js": "ea73780bcb09fb6f134a1d13a1f6a9ed2d611799ad787aa786b5a86179485d8d",
+            "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+            "src/data/oasis/mountainHealerReadiness.js": "6391ec707a95f6d77175a1ab418ab52a6f7a4eb0435a3a53d6bd0f5229cd75da",
+            "src/game/systems/MountainHealerWorkers.js": "b8155284093b1b33b363384fc195f9e0647cdd6c9e9f32f01e89c0f985434719",
+            "src/data/oasis/mountainHealerProjection.js": "ba182b128cec6eafb46113648c183f02044daeb181092bc477ae9d1cf6428a9d",
+            "src/data/oasis/mountainHealerCommands.js": "26719674dc7bdca8ee72c074d67b27fafd139474034f69e59330933b00e3ae02",
+            "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+            "scripts/verify-mountain-healer.mjs": "ffc796049c7b40eca2d77949f57a2c9982723cc7fcce76c867b756800e2aa6f5",
+            "scripts/mountain-healer-normal-journey.mjs": "5f4348173586534ce515d542b1339685607caf57372ea223ecb91f4e12ff8b2b",
+            "scripts/mountain-arrival-art-fault-server.mjs": "2ce7ec58078f374e8892fe3f2a304a95f149ee0a697191b8e3c62ced64f8f430",
+            "scripts/record-mountain-healer-normal.mjs": "14df046f1c03e7678e011b050a2f537db8d435359c666d40a02672cc25f26f6a"
+          },
+          "canvas": {
+            "renderer": 1,
+            "zone": "oasis_village",
+            "usingTiledMap": true,
+            "proceduralGroundTiles": 0,
+            "visibleAuthoredLayers": 2
+          },
+          "wordRecords": 442,
+          "trialRecords": 16,
+          "pages": 5,
+          "fixtures": "Controlled model ends/recall clock, suppressed background reviews, earlier campaign/letter fixtures and an actual image-404 loopback proxy remain explicit. Actual pointer movement, menu backups and helper work are used. This does not establish human outcomes.",
+          "rejectedEarlierRun": "gogo-mountain-healer-reader-rejected-moving-steward"
+        },
+        "normalLettersEvidence": {
+          "status": "accepted controlled normal continuation",
+          "directory": "gogo-mountain-healer-letters",
+          "profile": "letters",
+          "order": "message-first",
+          "variant": "inside",
+          "correctReplies": 30,
+          "wrongRecoveries": 3,
+          "familiarWrites": 2,
+          "newLessons": 22,
+          "readings": 4,
+          "returns": 6,
+          "actualRestores": 13,
+          "twentyDelayedRecallsAndPerfectTrialAnswers": true,
+          "earlierLearningAndJourneysAndPagesRetained": true,
+          "normalStoresPreservedDuringDemoAndActualImage404Recovery": true,
+          "sourceHashes": {
+            "src/components/Opening/MountainHealerMoment.jsx": "dadef182a4a15755feaf1cbefb0d54b5240612259be4b7bca77503af3030c1e8",
+            "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+            "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+            "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+            "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de",
+            "src/store/slices/openingSlice.js": "ea73780bcb09fb6f134a1d13a1f6a9ed2d611799ad787aa786b5a86179485d8d",
+            "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+            "src/data/oasis/mountainHealerReadiness.js": "6391ec707a95f6d77175a1ab418ab52a6f7a4eb0435a3a53d6bd0f5229cd75da",
+            "src/game/systems/MountainHealerWorkers.js": "b8155284093b1b33b363384fc195f9e0647cdd6c9e9f32f01e89c0f985434719",
+            "src/data/oasis/mountainHealerProjection.js": "ba182b128cec6eafb46113648c183f02044daeb181092bc477ae9d1cf6428a9d",
+            "src/data/oasis/mountainHealerCommands.js": "26719674dc7bdca8ee72c074d67b27fafd139474034f69e59330933b00e3ae02",
+            "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+            "scripts/verify-mountain-healer.mjs": "ffc796049c7b40eca2d77949f57a2c9982723cc7fcce76c867b756800e2aa6f5",
+            "scripts/mountain-healer-normal-journey.mjs": "5f4348173586534ce515d542b1339685607caf57372ea223ecb91f4e12ff8b2b",
+            "scripts/mountain-arrival-art-fault-server.mjs": "2ce7ec58078f374e8892fe3f2a304a95f149ee0a697191b8e3c62ced64f8f430",
+            "scripts/record-mountain-healer-normal.mjs": "14df046f1c03e7678e011b050a2f537db8d435359c666d40a02672cc25f26f6a"
+          },
+          "canvas": {
+            "renderer": 1,
+            "zone": "oasis_village",
+            "usingTiledMap": true,
+            "proceduralGroundTiles": 0,
+            "visibleAuthoredLayers": 2
+          },
+          "wordRecords": 442,
+          "trialRecords": 16,
+          "pages": 5,
+          "fixtures": "Controlled model ends/recall clock, suppressed background reviews, earlier campaign/letter fixtures and an actual image-404 loopback proxy remain explicit. Actual pointer movement, menu backups and helper work are used. This does not establish human outcomes."
+        },
+        "campWorldReturnEvidence": {
+          "status": "reader and letters accepted; beginner pending",
+          "script": "scripts/verify-mountain-healer-camp-return.mjs",
+          "results": [
+            {
+              "browser": "Firefox",
+              "profile": "reader",
+              "actualCompletedCourtPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+              "sourceHashes": {
+                "scripts/verify-mountain-healer-camp-return.mjs": "1f14a470c4a688fa7b20e85e905b358bd8c8f4701bf66467f879f2f9df75d575",
+                "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+                "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+                "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+                "src/data/opening/placements.js": "5bb77a7f0c0b0a64ab85ff8568674ccbaf3f00eb2bf3b6ce98a86625ba622d67",
+                "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de"
+              },
+              "steps": [
+                {
+                  "id": "ridge-entry-camp-return",
+                  "to": "mountainroad"
+                }
+              ],
+              "earlierWorld": "bedouin_camp",
+              "destination": "mountainroad",
+              "actualPointerTravelAndReload": true,
+              "earlierLearningLettersTrialsAndJourneysExact": true,
+              "errors": [],
+              "limits": "Supplement to the completed normal Court route. Controlled clock and suppressed background review prompts remain explicit. No human outcomes or release approval inferred.",
+              "releaseReady": false
+            },
+            {
+              "browser": "Firefox",
+              "profile": "letters",
+              "actualCompletedCourtPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+              "sourceHashes": {
+                "scripts/verify-mountain-healer-camp-return.mjs": "1f14a470c4a688fa7b20e85e905b358bd8c8f4701bf66467f879f2f9df75d575",
+                "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+                "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+                "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+                "src/data/opening/placements.js": "5bb77a7f0c0b0a64ab85ff8568674ccbaf3f00eb2bf3b6ce98a86625ba622d67",
+                "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de"
+              },
+              "steps": [
+                {
+                  "id": "ridge-entry-camp-return",
+                  "to": "mountainroad"
+                }
+              ],
+              "earlierWorld": "bedouin_camp",
+              "destination": "mountainroad",
+              "actualPointerTravelAndReload": true,
+              "earlierLearningLettersTrialsAndJourneysExact": true,
+              "errors": [],
+              "limits": "Supplement to the completed normal Court route. Controlled clock and suppressed background review prompts remain explicit. No human outcomes or release approval inferred.",
+              "releaseReady": false
+            }
+          ],
+          "rejectedReaderReviewPrompt": "gogo-mountain-healer-reader-camp-return-rejected-review-prompt"
+        },
+        "normalCampWorldReturn": {
+          "status": "all three profiles accepted",
+          "script": "scripts/verify-mountain-healer-camp-return.mjs",
+          "results": [
+            {
+              "browser": "Firefox",
+              "profile": "reader",
+              "actualCompletedCourtPredecessorSha256": "b59e610cfacca74ddc5d4ee27f67d93216527a0339489355412bdb55e9e2cc6e",
+              "sourceHashes": {
+                "scripts/verify-mountain-healer-camp-return.mjs": "1f14a470c4a688fa7b20e85e905b358bd8c8f4701bf66467f879f2f9df75d575",
+                "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+                "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+                "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+                "src/data/opening/placements.js": "5bb77a7f0c0b0a64ab85ff8568674ccbaf3f00eb2bf3b6ce98a86625ba622d67",
+                "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de"
+              },
+              "steps": [
+                {
+                  "id": "ridge-entry-camp-return",
+                  "to": "mountainroad"
+                }
+              ],
+              "earlierWorld": "bedouin_camp",
+              "destination": "mountainroad",
+              "actualPointerTravelAndReload": true,
+              "earlierLearningLettersTrialsAndJourneysExact": true,
+              "errors": [],
+              "limits": "Supplement to the completed normal Court route. Controlled clock and suppressed background review prompts remain explicit. No human outcomes or release approval inferred.",
+              "releaseReady": false
+            },
+            {
+              "browser": "Firefox",
+              "profile": "letters",
+              "actualCompletedCourtPredecessorSha256": "dcdf3f17ac24e281f1d5ec63f3d76a5b6aa6b0a39822125b0918e8b9e4ee2468",
+              "sourceHashes": {
+                "scripts/verify-mountain-healer-camp-return.mjs": "1f14a470c4a688fa7b20e85e905b358bd8c8f4701bf66467f879f2f9df75d575",
+                "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+                "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+                "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+                "src/data/opening/placements.js": "5bb77a7f0c0b0a64ab85ff8568674ccbaf3f00eb2bf3b6ce98a86625ba622d67",
+                "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de"
+              },
+              "steps": [
+                {
+                  "id": "ridge-entry-camp-return",
+                  "to": "mountainroad"
+                }
+              ],
+              "earlierWorld": "bedouin_camp",
+              "destination": "mountainroad",
+              "actualPointerTravelAndReload": true,
+              "earlierLearningLettersTrialsAndJourneysExact": true,
+              "errors": [],
+              "limits": "Supplement to the completed normal Court route. Controlled clock and suppressed background review prompts remain explicit. No human outcomes or release approval inferred.",
+              "releaseReady": false
+            },
+            {
+              "browser": "Firefox",
+              "profile": "beginner",
+              "actualCompletedCourtPredecessorSha256": "29096dcd46c2a434db12a715f1a30e3be4d7eeaab18d28e2aa0cdfd3c75afad6",
+              "sourceHashes": {
+                "scripts/verify-mountain-healer-camp-return.mjs": "1f14a470c4a688fa7b20e85e905b358bd8c8f4701bf66467f879f2f9df75d575",
+                "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+                "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+                "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+                "src/data/opening/placements.js": "5bb77a7f0c0b0a64ab85ff8568674ccbaf3f00eb2bf3b6ce98a86625ba622d67",
+                "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de"
+              },
+              "steps": [
+                {
+                  "id": "ridge-entry-camp-return",
+                  "to": "mountainroad"
+                }
+              ],
+              "earlierWorld": "bedouin_camp",
+              "destination": "mountainroad",
+              "actualPointerTravelAndReload": true,
+              "earlierLearningLettersTrialsAndJourneysExact": true,
+              "errors": [],
+              "limits": "Supplement to the completed normal Court route. Controlled clock and suppressed background review prompts remain explicit. No human outcomes or release approval inferred.",
+              "releaseReady": false
+            }
+          ],
+          "rejectedReaderReviewPrompt": "gogo-mountain-healer-reader-camp-return-rejected-review-prompt"
+        },
+        "normalBeginnerRun": {
+          "status": "accepted controlled normal continuation",
+          "directory": "gogo-mountain-healer-beginner",
+          "profile": "beginner",
+          "order": "chair-first",
+          "variant": "shade",
+          "correctReplies": 30,
+          "wrongRecoveries": 3,
+          "familiarWrites": 0,
+          "newLessons": 22,
+          "readings": 4,
+          "returns": 6,
+          "actualRestores": 14,
+          "twentyDelayedRecallsAndPerfectTrialAnswers": true,
+          "earlierLearningAndJourneysAndPagesRetained": true,
+          "normalStoresPreservedDuringDemoAndActualImage404Recovery": true,
+          "sourceHashes": {
+            "src/components/Opening/MountainHealerMoment.jsx": "dadef182a4a15755feaf1cbefb0d54b5240612259be4b7bca77503af3030c1e8",
+            "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+            "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+            "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+            "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de",
+            "src/store/slices/openingSlice.js": "ea73780bcb09fb6f134a1d13a1f6a9ed2d611799ad787aa786b5a86179485d8d",
+            "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+            "src/data/oasis/mountainHealerReadiness.js": "6391ec707a95f6d77175a1ab418ab52a6f7a4eb0435a3a53d6bd0f5229cd75da",
+            "src/game/systems/MountainHealerWorkers.js": "b8155284093b1b33b363384fc195f9e0647cdd6c9e9f32f01e89c0f985434719",
+            "src/data/oasis/mountainHealerProjection.js": "ba182b128cec6eafb46113648c183f02044daeb181092bc477ae9d1cf6428a9d",
+            "src/data/oasis/mountainHealerCommands.js": "26719674dc7bdca8ee72c074d67b27fafd139474034f69e59330933b00e3ae02",
+            "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+            "scripts/verify-mountain-healer.mjs": "ffc796049c7b40eca2d77949f57a2c9982723cc7fcce76c867b756800e2aa6f5",
+            "scripts/mountain-healer-normal-journey.mjs": "5f4348173586534ce515d542b1339685607caf57372ea223ecb91f4e12ff8b2b",
+            "scripts/mountain-arrival-art-fault-server.mjs": "2ce7ec58078f374e8892fe3f2a304a95f149ee0a697191b8e3c62ced64f8f430",
+            "scripts/record-mountain-healer-normal.mjs": "14df046f1c03e7678e011b050a2f537db8d435359c666d40a02672cc25f26f6a"
+          },
+          "canvas": {
+            "renderer": 1,
+            "zone": "oasis_village",
+            "usingTiledMap": true,
+            "proceduralGroundTiles": 0,
+            "visibleAuthoredLayers": 2
+          },
+          "wordRecords": 442,
+          "trialRecords": 16,
+          "pages": 5,
+          "fixtures": "Controlled model ends/recall clock, suppressed background reviews, earlier campaign/letter fixtures and an actual image-404 loopback proxy remain explicit. Actual pointer movement, menu backups and helper work are used. This does not establish human outcomes.",
+          "modality": "listen"
+        }
+      },
+      "nativeHearthPreparation": {
+        "status": "24 exact sourced noun candidates only; not registered or playable",
+        "contentDraft": "docs/complete-game/mountain-hearth-content-draft.json",
+        "brief": "docs/complete-game/mountain-hearth-next-addition.md",
+        "newNounCandidates": 24,
+        "coreNewNouns": 12,
+        "coreEarlierReuses": 8,
+        "regionalOnlyCandidates": 12,
+        "qualifiedLanguageVoiceOwnerReview": "pending",
+        "newRuntimeWordsPlacesTrialsPages": {
+          "definitions": 0,
+          "places": 0,
+          "districtTrialContracts": 0,
+          "pages": 0
         }
       }
     },
@@ -1102,7 +1402,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_oasis",
             "label": "Ancient Library",
-            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
+            "labelArabic": "المَكتَبَة القَديمَة"
           }
         ]
       },
@@ -1122,7 +1422,7 @@
             "targetZone": "oasis_village",
             "targetEntry": "from_library",
             "label": "Oasis Village",
-            "labelArabic": "\u0648\u0627\u062d\u064e\u0629 \u0627\u0644\u062d\u064f\u0631\u0648\u0641"
+            "labelArabic": "واحَة الحُروف"
           },
           {
             "id": "library-to-marketplace",
@@ -1134,7 +1434,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_library",
             "label": "Desert Marketplace",
-            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
+            "labelArabic": "سوق الصَّحراء"
           }
         ]
       },
@@ -1155,7 +1455,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_marketplace",
             "label": "Ancient Library",
-            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
+            "labelArabic": "المَكتَبَة القَديمَة"
           },
           {
             "id": "market-to-farmland",
@@ -1167,7 +1467,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_marketplace",
             "label": "Farmland",
-            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
+            "labelArabic": "الأَرض الزِّراعِيَّة"
           }
         ]
       },
@@ -1189,7 +1489,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_farmland",
             "label": "Desert Marketplace",
-            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
+            "labelArabic": "سوق الصَّحراء"
           },
           {
             "id": "farm-to-bedouin",
@@ -1201,7 +1501,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_farmland",
             "label": "Bedouin Camp",
-            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
+            "labelArabic": "مُخَيَّم البَدو"
           }
         ]
       },
@@ -1223,7 +1523,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_bedouin",
             "label": "Farmland",
-            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
+            "labelArabic": "الأَرض الزِّراعِيَّة"
           },
           {
             "id": "bedouin-to-mountain",
@@ -1235,7 +1535,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_bedouin",
             "label": "Mountain Village",
-            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
+            "labelArabic": "قَرية الجَبَل"
           }
         ]
       },
@@ -1257,7 +1557,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_mountain",
             "label": "Bedouin Camp",
-            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
+            "labelArabic": "مُخَيَّم البَدو"
           },
           {
             "id": "mountain-to-port",
@@ -1269,7 +1569,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_mountain",
             "label": "Coastal Port",
-            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
+            "labelArabic": "المِيناء"
           }
         ]
       },
@@ -1291,7 +1591,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_port",
             "label": "Mountain Village",
-            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
+            "labelArabic": "قَرية الجَبَل"
           },
           {
             "id": "port-to-palace",
@@ -1303,7 +1603,7 @@
             "targetZone": "royal_palace",
             "targetEntry": "from_port",
             "label": "Royal Palace",
-            "labelArabic": "\u0627\u0644\u0642\u064e\u0635\u0631 \u0627\u0644\u0645\u064e\u0644\u064e\u0643\u064a"
+            "labelArabic": "القَصر المَلَكي"
           }
         ]
       },
@@ -1325,7 +1625,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_palace",
             "label": "Coastal Port",
-            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
+            "labelArabic": "المِيناء"
           }
         ]
       }
@@ -2423,7 +2723,7 @@
     "sourceSceneCount": 194,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "200 registered native places, 442 development definitions, 1326 model entries, 186 cast rows, 32 district trial contracts and five master trials/pages. Controlled normal acceptance remains 31 districts and five scholars/pages. Healer Court is registered but its complete normal/public journeys are pending. Seventeen districts, three scholars/pages, sixteen post-story destinations, ending, optional/continuing-life and all human/offline/cloud/device/controller/duration/retention/transfer work remain. Local and unpublished.",
+    "runtime": "200 registered native places, 442 development definitions, 1326 model entries, 186 cast rows, 32 district trial contracts and five master trials/pages. Controlled normal acceptance is 32 districts and five scholars/pages. Arrival and Healer Court each have all three normal profiles and compiled public demo evidence. Sixteen districts, three scholars/pages, sixteen post-story destinations, ending, optional/continuing-life and all human/offline/cloud/device/controller/duration/retention/transfer work remain. Local and unpublished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7432,7 +7732,7 @@
     },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars\u2019 Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders\u2019 Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
     "modelVoice": "1,019 registered local development models, including 47 new Stories clips with nonempty WAV sample evidence. Actual Stories muted Firefox ends and all qualified/native voice and language review are pending.",
@@ -8700,6 +9000,14 @@
       "publicBuild": "0525c5726573",
       "normalAcceptance": true,
       "normalConnectionEvidence": "docs/complete-game/mountain-arrival-normal-connection-evidence.json"
+    },
+    "mountainHealerPlayerConnection": {
+      "evidence": "docs/complete-game/mountain-healer-player-evidence.json",
+      "normalBrowserJourneys": 3,
+      "actualEarlierCampWorldReturns": 3,
+      "publicCompleteSkipRoutes": 4,
+      "publicChapterVariations": 64,
+      "releaseReady": false
     }
   },
   "learning": {
@@ -8917,10 +9225,10 @@
     ]
   },
   "localAcceptance": {
-    "campaignDistricts": 31,
+    "campaignDistricts": 32,
     "scholarsAndPages": 5,
     "basis": "Controlled normal fixtures and actual disposable Firefox routes, with inherited earlier campaign/letter fixtures explicit. This is not human review or release completion.",
-    "remainingCampaignDistricts": 17,
+    "remainingCampaignDistricts": 16,
     "remainingScholarsAndPages": 3,
     "postStoryDestinationsRemaining": 16,
     "endingRemaining": true,

@@ -1,0 +1,712 @@
+{
+  "status": "Exact source noun selections only. No registered lesson, voice, art, trial, playable district or qualified review.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; Wiktionary contributors via Kaikki, local SOURCE.txt.",
+  "purpose": "Hearth Lane: tomorrow’s shared meal, people’s stated rest needs, feelings and future intentions. A meal or reply has no diagnosis, treatment or counselling outcome.",
+  "existingDefinitionBaseline": 442,
+  "newDefinitions": 24,
+  "coreWords": [
+    "wajba",
+    "fatur",
+    "ashaa",
+    "ghadaa",
+    "qidr",
+    "milaqa",
+    "farah",
+    "huzn",
+    "amal",
+    "niyya",
+    "takhtit",
+    "hissa",
+    "ghadan",
+    "raha",
+    "haja",
+    "waad",
+    "qarar",
+    "istidad",
+    "ittifaq",
+    "waqt"
+  ],
+  "regionalOnlyWords": [
+    "mighrafa",
+    "tabaq",
+    "tahin",
+    "ajin",
+    "hatab",
+    "mawqid",
+    "mandil",
+    "maida",
+    "sabr",
+    "diyafa",
+    "nuas",
+    "yaqaza"
+  ],
+  "existingReuseForms": {
+    "ghadan": {
+      "ar": "غَدًا",
+      "tr": "ghadan",
+      "en": "tomorrow",
+      "icon": "council-ghadan",
+      "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma غدا; docs/complete-game/trade-council.md",
+      "review": "pending-native-review"
+    },
+    "raha": {
+      "ar": "رَاحَةٌ",
+      "tr": "rāḥatun",
+      "en": "rest",
+      "icon": "ridge-arrival-covered-bench",
+      "review": "pending-native-review",
+      "source": "docs/complete-game/mountain-arrival-content-draft.json:words.raha",
+      "teachingFormAdaptation": "No teaching-form change."
+    },
+    "haja": {
+      "ar": "حَاجَةٌ",
+      "tr": "ḥājatun",
+      "en": "need",
+      "icon": "ridge-arrival-condition-card",
+      "review": "pending-native-review",
+      "source": "docs/complete-game/mountain-arrival-content-draft.json:words.haja",
+      "teachingFormAdaptation": "No teaching-form change."
+    },
+    "waad": {
+      "ar": "وَعْدٌ",
+      "tr": "waʕdun",
+      "en": "promise",
+      "review": "pending-native-review",
+      "icon": "camp-departure-promise",
+      "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+      "teachingFormAdaptation": "No teaching-form change."
+    },
+    "qarar": {
+      "ar": "قَرَارٌ",
+      "tr": "qarārun",
+      "en": "decision",
+      "review": "pending-native-review",
+      "icon": "camp-departure-plan-agreed",
+      "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+      "teachingFormAdaptation": "No teaching-form change."
+    },
+    "istidad": {
+      "ar": "اِسْتِعْدَادٌ",
+      "tr": "istiʕdādun",
+      "en": "preparation",
+      "review": "pending-native-review",
+      "icon": "camp-departure-manifest-loaded",
+      "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+      "teachingFormAdaptation": "No teaching-form change."
+    },
+    "ittifaq": {
+      "ar": "اِتِّفَاقٌ",
+      "tr": "ittifāq",
+      "en": "agreement",
+      "icon": "council-ittifaq",
+      "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma اتفاق; docs/complete-game/trade-council.md",
+      "review": "pending-native-review"
+    },
+    "waqt": {
+      "ar": "وَقْتٌ",
+      "tr": "waqt",
+      "en": "time",
+      "icon": "council-waqt",
+      "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma وقت; docs/complete-game/trade-council.md",
+      "review": "pending-native-review"
+    }
+  },
+  "selectionNotes": [
+    "Cooking pot selects قِدْرٌ and its pot sense; quantity/fate meanings are excluded.",
+    "Breakfast retains exact فَطُورٌ with the breakfast sense, separate from the other verbal-noun entry. Qualified reviewers must assess the teaching choice.",
+    "Patience selects its patience/forbearance sense, separate from ice/aloe entries.",
+    "Hearth, tablecloth, dining table, portion and hospitality retain the specific selected senses; complete sentence inflections are not inferred."
+  ],
+  "overlapMethod": "All 442 current native IDs and harakat-stripped forms checked; exact selected source lines/forms/senses retained.",
+  "rawExtract": ".local/complete-game-evidence/mountain-hearth-lexicon-full.json",
+  "words": {
+    "wajba": {
+      "ar": "وَجْبَةٌ",
+      "tr": "wajbatun",
+      "en": "meal",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "وجبة",
+        "partOfSpeech": "noun",
+        "sourceLine": 60195,
+        "rawLineSha256": "904057c34aca24a060cfe603dc3b8a90126374c5af239867c17656f6996cc6be",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "meal, repast"
+        ],
+        "inspectedForm": "وَجْبَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "fatur": {
+      "ar": "فَطُورٌ",
+      "tr": "faṭūrun",
+      "en": "breakfast",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "فطور",
+        "partOfSpeech": "noun",
+        "sourceLine": 11476,
+        "rawLineSha256": "dd43d27d14e2f5296ad93a7b6c9d8dc2172d953eae64e047a2498272b4ed6cc1",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "breakfast"
+        ],
+        "inspectedForm": "فَطُورٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "ashaa": {
+      "ar": "عَشَاءٌ",
+      "tr": "ʕašāʔun",
+      "en": "supper",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "عشاء",
+        "partOfSpeech": "noun",
+        "sourceLine": 4372,
+        "rawLineSha256": "091928ba2ff55580591e5e939608c2d8176653caece344af1352fffeb9af70d0",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "supper, dinner"
+        ],
+        "inspectedForm": "عَشَاءٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "ghadaa": {
+      "ar": "غَدَاءٌ",
+      "tr": "ḡadāʔun",
+      "en": "lunch",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "غداء",
+        "partOfSpeech": "noun",
+        "sourceLine": 8256,
+        "rawLineSha256": "1c1f4a2d6b0c0c9302302716f085d190ff899e6a17a0f0ba8f10a763dd580495",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "lunch"
+        ],
+        "inspectedForm": "غَدَاءٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "qidr": {
+      "ar": "قِدْرٌ",
+      "tr": "qidrun",
+      "en": "cooking pot",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "قدر",
+        "partOfSpeech": "noun",
+        "sourceLine": 8428,
+        "rawLineSha256": "c8a09be5d0a239dcd37389ba7be4d9f8ed597223c9168a652d09c7842a8041ce",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "pot, kettle, cooking pot"
+        ],
+        "inspectedForm": "قِدْرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "milaqa": {
+      "ar": "مِلْعَقَةٌ",
+      "tr": "milʕaqatun",
+      "en": "spoon",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ملعقة",
+        "partOfSpeech": "noun",
+        "sourceLine": 13822,
+        "rawLineSha256": "a147330d63ab0fc9c8a4fb2ef528000e31acafe7fc5e5e66e03f4b7429c160a5",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "spoon"
+        ],
+        "inspectedForm": "مِلْعَقَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "mighrafa": {
+      "ar": "مِغْرَفَةٌ",
+      "tr": "miḡrafatun",
+      "en": "ladle",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مغرفة",
+        "partOfSpeech": "noun",
+        "sourceLine": 58676,
+        "rawLineSha256": "b782949e453a84059b300e9609237ce822b75c15650058a7af998026f26b24a1",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "ladle"
+        ],
+        "inspectedForm": "مِغْرَفَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "tabaq": {
+      "ar": "طَبَقٌ",
+      "tr": "ṭabaqun",
+      "en": "plate",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "طبق",
+        "partOfSpeech": "noun",
+        "sourceLine": 3776,
+        "rawLineSha256": "552f970aae998a8ba59985e85111691be1d0b7081f7342bc5d1ec07f3c27fea7",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "plate (serving dish)"
+        ],
+        "inspectedForm": "طَبَقٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "tahin": {
+      "ar": "طَحِينٌ",
+      "tr": "ṭaḥīnun",
+      "en": "flour",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "طحين",
+        "partOfSpeech": "noun",
+        "sourceLine": 15066,
+        "rawLineSha256": "9348b0ba12ee444f2c729c65c89c440238d1107671b39eb94352dbcf9e45bcb6",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "flour"
+        ],
+        "inspectedForm": "طَحِينٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "ajin": {
+      "ar": "عَجِينٌ",
+      "tr": "ʕajīnun",
+      "en": "dough",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "عجين",
+        "partOfSpeech": "noun",
+        "sourceLine": 61414,
+        "rawLineSha256": "d7e4bce66a86beb9ebe5899247368109fe619c999de9e08b6611022b2dadc5c9",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "dough"
+        ],
+        "inspectedForm": "عَجِينٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "hatab": {
+      "ar": "حَطَبٌ",
+      "tr": "ḥaṭabun",
+      "en": "firewood",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "حطب",
+        "partOfSpeech": "noun",
+        "sourceLine": 8312,
+        "rawLineSha256": "41946b944d04792aaba29365c94743e4bad244313e6c798b457533eda6146984",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "material for fueling fire, firewood, kindling"
+        ],
+        "inspectedForm": "حَطَبٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "mawqid": {
+      "ar": "مَوْقِدٌ",
+      "tr": "mawqidun",
+      "en": "hearth",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "موقد",
+        "partOfSpeech": "noun",
+        "sourceLine": 60171,
+        "rawLineSha256": "b5c50d2a2af54703dfa33c791690668827e5716625f32b601c7e75f11d28a203",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "fireplace; hearth; stove; boiler"
+        ],
+        "inspectedForm": "مَوْقِدٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "mandil": {
+      "ar": "مَنْدِيلٌ",
+      "tr": "mandīlun",
+      "en": "tablecloth",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "منديل",
+        "partOfSpeech": "noun",
+        "sourceLine": 58680,
+        "rawLineSha256": "de4e8f31b591423a9eebe6c8e211dcb7c0cd7a48ae7e88c005099bc553433fcb",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "various kinds of cloth, textile covering",
+          "tablecloth"
+        ],
+        "inspectedForm": "مَنْدِيلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "maida": {
+      "ar": "مَائِدَةٌ",
+      "tr": "māʔidatun",
+      "en": "dining table",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مائدة",
+        "partOfSpeech": "noun",
+        "sourceLine": 13003,
+        "rawLineSha256": "ae7406fd4183d808c3ceb8712811bc0895c591ce7498049978c4e00ae87e059a",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "dining table"
+        ],
+        "inspectedForm": "مَائِدَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "farah": {
+      "ar": "فَرَحٌ",
+      "tr": "faraḥun",
+      "en": "joy",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "فرح",
+        "partOfSpeech": "noun",
+        "sourceLine": 13044,
+        "rawLineSha256": "eeccfc6657df3598c6e23ef818e4c2b08a9d7c1a9d8a20eea62b0c09c36293c9",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "happiness, gladness, mirth, joy, exultation"
+        ],
+        "inspectedForm": "فَرَحٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "huzn": {
+      "ar": "حُزْنٌ",
+      "tr": "ḥuznun",
+      "en": "sadness",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "حزن",
+        "partOfSpeech": "noun",
+        "sourceLine": 5970,
+        "rawLineSha256": "467670c40080d0cd0e9444bcfe1afa669a71288bd0e316f8de0322336622df16",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "sadness, grief, sorrow"
+        ],
+        "inspectedForm": "حُزْنٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "amal": {
+      "ar": "أَمَلٌ",
+      "tr": "ʔamalun",
+      "en": "hope",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "أمل",
+        "partOfSpeech": "noun",
+        "sourceLine": 684,
+        "rawLineSha256": "d7b3308763e68c13ff7c97d8f5ef53933bf9970d96589a95a3d86e2c14736302",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "hope, expectation"
+        ],
+        "inspectedForm": "أَمَلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "sabr": {
+      "ar": "صَبْرٌ",
+      "tr": "ṣabrun",
+      "en": "patience",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "صبر",
+        "partOfSpeech": "noun",
+        "sourceLine": 1457,
+        "rawLineSha256": "5a32c71ae624cc5d44a3d8318c6c71dfb0cab755c39690ad482d4b46b123659a",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "patience, forbearance"
+        ],
+        "inspectedForm": "صَبْرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "niyya": {
+      "ar": "نِيَّةٌ",
+      "tr": "niyyatun",
+      "en": "intention",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "نية",
+        "partOfSpeech": "noun",
+        "sourceLine": 11680,
+        "rawLineSha256": "6d46a776d6072a0029affdef81c16c83fc59fe9ede7cd8c8469cf82e0f3759ae",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "intention, purpose, resolution"
+        ],
+        "inspectedForm": "نِيَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "takhtit": {
+      "ar": "تَخْطِيطٌ",
+      "tr": "taḵṭīṭun",
+      "en": "planning",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "تخطيط",
+        "partOfSpeech": "noun",
+        "sourceLine": 74206,
+        "rawLineSha256": "f4c4979d4ed8be9ec98cedb1ac5814188dea04bf248ff958bd8c957a4d9ce923",
+        "selectedSenseIndex": 3,
+        "selectedGlosses": [
+          "design, planning"
+        ],
+        "inspectedForm": "تَخْطِيطٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "hissa": {
+      "ar": "حِصَّةٌ",
+      "tr": "ḥiṣṣatun",
+      "en": "portion",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "حصة",
+        "partOfSpeech": "noun",
+        "sourceLine": 61390,
+        "rawLineSha256": "6dd27c9e7ff9d896d487a73f3c6e78bf1954af994683f14120eef4acd79cfb8f",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "share, quota, ration, contingent"
+        ],
+        "inspectedForm": "حِصَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "diyafa": {
+      "ar": "ضِيَافَةٌ",
+      "tr": "ḍiyāfatun",
+      "en": "hospitality",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ضيافة",
+        "partOfSpeech": "noun",
+        "sourceLine": 70390,
+        "rawLineSha256": "1ae13ce6a88fa798c9ea890228c678a4cfbdce1f0c2fab2ba9d479e626fb9934",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "accommodation, having as a guest, hosting, hospitality"
+        ],
+        "inspectedForm": "ضِيَافَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "nuas": {
+      "ar": "نُعَاسٌ",
+      "tr": "nuʕāsun",
+      "en": "drowsiness",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "نعاس",
+        "partOfSpeech": "noun",
+        "sourceLine": 63897,
+        "rawLineSha256": "0f1683115bd21f22cd4cbd4912b2d4c3b3ca584b2d4d6f551cf75acc57e140bd",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "drowsiness"
+        ],
+        "inspectedForm": "نُعَاسٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "yaqaza": {
+      "ar": "يَقَظَةٌ",
+      "tr": "yaqaẓatun",
+      "en": "being awake",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "يقظة",
+        "partOfSpeech": "noun",
+        "sourceLine": 64930,
+        "rawLineSha256": "226bbe57e3e77eb4d11ce94b927e14022e7882279e89181ab2000a8c4bef7f3b",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "the state of being awake, not being asleep; awakeness"
+        ],
+        "inspectedForm": "يَقَظَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    }
+  }
+}

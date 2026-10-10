@@ -33,7 +33,7 @@ export async function runMountainHealerNormal(page,world,{profile,out}={}){
   let s=await entry();
   if(['helping','waiting'].includes(s.phase)){
    // Opening an ordinary panel must pause all three actors without losing their actual position.
-   const actor=s.work.actors.steward;await world.travel(actor.map);await world.approach('courtsihamsteward',true);const held=structuredClone((await entry()).work);await page.waitForTimeout(1200);assert.deepEqual((await entry()).work,held);const partial=await world.state();await world.restore(partial,'actual-partial-Court-helper-work.json');assert.deepEqual((await entry()).work,partial.oasisJourney.mountainHealer.work);restores.push({phase:s.phase,publicBackup:true,panelHoldsAllHelpers:true});
+   await world.travel('healerreception');await world.approach('courtanwarhealer',true);const held=structuredClone((await entry()).work);await page.waitForTimeout(1200);assert.deepEqual((await entry()).work,held);const partial=await world.state();await world.restore(partial,'actual-partial-Court-helper-work.json');assert.deepEqual((await entry()).work,partial.oasisJourney.mountainHealer.work);restores.push({phase:s.phase,publicBackup:true,panelHoldsAllHelpers:true});
    s=await waitFor(v=>!['helping','waiting'].includes(v.phase),'finite helper completion');
   }
   let c=mountainHealerConversation(s);
