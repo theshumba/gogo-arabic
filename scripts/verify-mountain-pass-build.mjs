@@ -51,14 +51,18 @@ try{
  await page.getByLabel('Choose a backup file to restore').setInputFiles({name:'actual-Shelter-reader-five-page-backup.json',mimeType:'application/json',buffer:Buffer.from(buildBackup(prior))});await page.waitForURL(url=>/\/(game|opening)$/.test(url.pathname));
  await page.goto(base+'/game?mode=normal');await page.getByRole('button',{name:'Open menu',exact:true}).click();await page.getByText('Paused',{exact:true}).waitFor();await page.waitForTimeout(800);const normal=await normalSave();assert(normal.idb.length>0);
  await page.goto(base+'/opening?mode=demo');await ready();assert.equal(await page.evaluate(()=>Boolean(window.__GOGO_STORE__||window.__OPENING_GAME__)),false);
+ await page.getByRole('button',{name:'Explore the opening',exact:true}).click();const tools=page.getByRole('dialog',{name:'Opening exploration controls'}),destinations=await tools.getByLabel('Opening place',{exact:true}).locator('option').evaluateAll(options=>options.map(o=>o.value));for(const map of Object.keys(MOUNTAIN_PASS_SPACES))assert(destinations.includes(map),'Public travel destination '+map);await tools.getByRole('button',{name:'Close',exact:true}).click();
  let voices={};for(const file of ['mountainWeatherAudioModels','mountainShelterAudioModels','mountainPassAudioModels'])Object.assign(voices,JSON.parse(await fs.readFile('src/data/opening/'+file+'.json')));
- const clipEnds=[];
+ const clipEnds=[],reuseAudio=process.env.GOGO_PASS_REUSE_ISOLATED_AUDIO==='1';
+ const priorAudioPath='.local/complete-game-evidence/mountain-pass-development-audio-firefox.json',priorManifestPath='.local/complete-game-evidence/mountain-pass-development-audio/manifest.json';
+ const priorAudio=reuseAudio?JSON.parse(await fs.readFile(priorAudioPath)):null;
+ if(reuseAudio){assert.equal(priorAudio.manifestSha256,sha(await fs.readFile(priorManifestPath)));assert.equal(priorAudio.browser,'disposable headless Firefox');assert.deepEqual(priorAudio.errors,[]);assert.equal(priorAudio.clips.length,145);}
  for(const[id,line]of Object.entries({...MOUNTAIN_PASS_WORDS,...MOUNTAIN_PASS_LINES})){
   const m=voices[id];assert(m,id);assert.equal(sha(await fs.readFile('public/assets/opening/audio/'+m.file)),m.sha256);
-  const decoded=await page.evaluate(async url=>{const a=new Audio(url);await new Promise((resolve,reject)=>{a.onended=resolve;a.onerror=()=>reject(new Error('Pass clip cannot decode/end'));a.play().catch(reject);});return {duration:a.duration,ended:a.ended};},base+'/assets/opening/audio/'+m.file);
-  assert(decoded.ended&&decoded.duration>0);clipEnds.push({id,sha256:m.sha256,...decoded});
+  const decoded=reuseAudio?priorAudio.clips.find(c=>c.id===id):await page.evaluate(async url=>{const a=new Audio(url);await new Promise((resolve,reject)=>{a.onended=resolve;a.onerror=()=>reject(new Error('Pass clip cannot decode/end'));a.play().catch(reject);});return {duration:a.duration,ended:a.ended};},base+'/assets/opening/audio/'+m.file);
+  assert(decoded.ended&&decoded.duration>0);if(reuseAudio)assert.equal(decoded.sha256,m.sha256);clipEnds.push({id,sha256:m.sha256,...decoded});
  }
- assert.equal(clipEnds.length,145);console.log('Pass decoded development clips',clipEnds.length);
+ assert.equal(clipEnds.length,145);console.log(reuseAudio?'Pass retained actual Firefox audio proof, all current clip hashes exact':'Pass decoded development clips',clipEnds.length);
  const earlier=structuredClone(await world.journey()),chapters=[],turns=[],checks=[],readings=[],shots=[];
  for(const [contextIndex,context]of contexts.slice(0,contextLimit).entries())for(const id of Object.keys(MOUNTAIN_PASS_DEMO_MOMENTS)){
   await preset(id,context);const saved=await world.opening(),journey=await world.journey(),s=journey.mountainPass,p=mountainPassDemoPose(id,context.variant,context.route,context.weatherVariant,context.shelterVariant);
@@ -81,9 +85,9 @@ try{
   if(id.startsWith('check-')){
    const stop=id.slice(6),card=MOUNTAIN_PASS_SPACES[p.map].objects.find(o=>o.activity==='pass-stop-check'&&o.stop===stop);assert(card);
    await world.approach(card.id);await dialog().locator('[data-pass-stop="'+stop+'"]').click();await page.waitForFunction(stop=>JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).oasisJourney).mountainPass.work.checked.includes(stop),stop);await back();
-   const checked=await entry();await page.reload();await ready();assert.deepEqual(await entry(),checked);
+   const checked=await entry();await page.reload();await ready();const resumed=await entry();assert.deepEqual(validateMountainPass(resumed,{demo:true}),resumed);assert.deepEqual({...resumed,work:{...resumed.work,guide:null}},{...checked,work:{...checked.work,guide:null}});
    await preset(id,context);await world.approach(card.id);await dialog().locator('[data-pass-check="'+id+'"]').getByRole('button',{name:'Skip practice',exact:true}).click();assert((await entry()).work.checked.includes(stop));await back();
-   checks.push({...context,stop,separateSupportedCardCheck:true,reloadExact:true,publicSkip:true});
+   checks.push({...context,stop,separateSupportedCardCheck:true,retainedStoryAndChecksExactWhileGuideResumes:true,publicSkip:true});
   }
   if(id==='reported'){
    for(const r of mountainPassReadings(s)){
@@ -105,7 +109,7 @@ try{
  await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset Pass Departure',exact:true}).click();await ready();assert.equal((await entry()).phase,'idle');assert.equal((await world.opening()).facts.mountainPassPassed,undefined);for(const[k,v]of Object.entries(earlier))if(k!=='mountainPass')assert.deepEqual((await world.journey())[k],v);
  await page.waitForTimeout(800);assert.deepEqual(await normalSave(),normal);assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(textures,[]);assert(responses.every(r=>[200,304].includes(r.status)||r.status===206&&r.url.endsWith('.wav')));
  for(const p of paths)assert.equal(sha(await fs.readFile(p)),sourceHashes[p]);
- const result={browser:'Firefox',build:build.version,precacheFiles:build.files.length,contextLimit,fullContextCoverage:contextLimit===16,sourceHashes,publicControlsOnly:true,developmentHooksAbsent:true,backgroundServiceWorkerDisabled:true,actualShelterPredecessorSha256:sha(bytes),normalLocalStorageAndIndexedDbExact:true,actualPublicDemoBackupExportAndRestore:true,arbitraryEarlierTravelAndReloadExact:true,scopedResetExact:true,chapters,turns,checks,readings,clipEnds,shots,openingResponses:responses.length,failed,errors,textures,limits:'Authored compiled public chapter probes and real muted accelerated development media. Complete continuous skip and normal journeys are separate evidence. Native voice, owner scenes, qualified Arabic, learner, offline/device/controller/duration and transfer remain pending.',releaseReady:false};
+ const result={browser:'Firefox',build:build.version,precacheFiles:build.files.length,contextLimit,fullContextCoverage:contextLimit===16,sourceHashes,publicControlsOnly:true,developmentHooksAbsent:true,backgroundServiceWorkerDisabled:true,actualShelterPredecessorSha256:sha(bytes),audioEvidenceMode:reuseAudio?'Earlier isolated Firefox decoding/end proof, with all current registered clip hashes exact; current player audio plays through actual chapter controls.':'All145 clips decoded and ended in this compiled Firefox run.',reusedIsolatedAudioProofSha256:reuseAudio?sha(await fs.readFile(priorAudioPath)):null,normalLocalStorageAndIndexedDbExact:true,actualPublicDemoBackupExportAndRestore:true,arbitraryEarlierTravelAndReloadExact:true,scopedResetExact:true,chapters,turns,checks,readings,clipEnds,shots,openingResponses:responses.length,failed,errors,textures,limits:'Authored compiled public chapter probes and real muted accelerated development media. Complete continuous skip and normal journeys are separate evidence. Native voice, owner scenes, qualified Arabic, learner, offline/device/controller/duration and transfer remain pending.',releaseReady:false};
  await fs.writeFile(out+'/result.json',JSON.stringify(result,null,2)+'\n');await fs.writeFile(out+'/exit-code.txt','0\n');console.log(JSON.stringify({build:build.version,chapters:chapters.length,turns:turns.length,clips:clipEnds.length,normalStoresExact:true}));
 }catch(e){
  console.error(e.stack);await fs.writeFile(out+'/failure.txt',e.stack+'\n');await page.screenshot({path:out+'/failure.png'}).catch(()=>{});await fs.writeFile(out+'/failure-state.json',JSON.stringify(await world.journey().catch(()=>null)));await fs.writeFile(out+'/failure-dialog.json',JSON.stringify(await page.locator('[role="dialog"]').allTextContents()));await fs.writeFile(out+'/exit-code.txt','1\n');throw e;

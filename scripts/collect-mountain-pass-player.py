@@ -21,9 +21,9 @@ def main():
  assert re.search(r'Tests\s+7194 passed \| 11 skipped',full)
  assert (RAW/'mountain-pass-player-current-focused.exit-code.txt').read_text().strip()=='0'
  focused=(RAW/'mountain-pass-player-current-focused.log').read_text();assert re.search(r'Tests\s+61 passed',focused)
- assert (RAW/'mountain-pass-player-camera-build.exit-code.txt').read_text().strip()=='0'
+ assert (RAW/'mountain-pass-player-travel-build.exit-code.txt').read_text().strip()=='0'
  sw=(ROOT/'dist/sw.js').read_text();build=json.loads(sw[sw.index('{'):sw.index(';\n')])
- public=ROOT/os.environ.get('GOGO_PASS_PUBLIC_EVIDENCE','.local/complete-game-evidence/gogo-mountain-pass-public-camera-fixed')
+ public=ROOT/os.environ.get('GOGO_PASS_PUBLIC_EVIDENCE','.local/complete-game-evidence/gogo-mountain-pass-public-travel-connected')
  p=read(public/'result.json');assert (public/'exit-code.txt').read_text().strip()=='0'
  for path,h in p['sourceHashes'].items():assert sha(ROOT/path)==h,path
  n=p['contextLimit'];assert p['build']==build['version'] and len(p['chapters'])==27*n and len(p['turns'])==47*n
@@ -36,16 +36,26 @@ def main():
   'registeredPassPlaces':6,'registeredPassDefinitions':39,'registeredPassCast':6,'registeredPassWorldArt':20,'registeredPassWordArt':39,
   'earlierPlacesExact':217,'olderCourtObjectsAndQuietLaneExact':True,'earlierDefinitionsExact':504,'earlierTrialsExact':40,'earlier204CastPixelsExact':True,
   'protectedMediaExact':r['protectedMedia'],'strictPassTrialRegistered':True,'normalPassOrSixthPageAwarded':False,
-  'developmentClipsImported':114,'familiarClipsReusedExactly':31,'currentFirefoxClipsDecodedAndEnded':145,
+  'developmentClipsImported':114,'familiarClipsReusedExactly':31,'currentFirefoxClipsDecodedAndEnded':0 if p.get('reusedIsolatedAudioProofSha256') else 145,'previouslyDecodedClipsWithCurrentHashes':145 if p.get('reusedIsolatedAudioProofSha256') else 0,'audioEvidenceMode':p.get('audioEvidenceMode'),
   'registeredWordPixelsMatchPreparation':39,'malformedArtMetadataRejected':True,'build':build['version'],'precacheFiles':len(build['files']),
   'focusedTestsPassed':61,'fullSuiteCheckpointPassed':7194,'fullSuiteCheckpointFailed':0,'fullSuiteCheckpointSkipped':11,
-  'fullSuiteCheckpointScope':'Accepted after teaching fixture and source-exercise repairs, before the later distinct Pass control names and inherited camera spacing. Current compiled browser probes exercise those repairs.',
+  'fullSuiteCheckpointScope':'Accepted after teaching fixture and source-exercise repairs, before later Pass control-name, camera-spacing and travel-menu repairs. Current compiled browser probes exercise those repairs.',
   'publicContextsProbed':n,'allPublicContextsProbed':n==16,'compiledChapterProbes':len(p['chapters']),'compiledCorrectReplies':len(p['turns']),
   'compiledRepetitions':sum(t['repeat'] for t in p['turns']),'separateSupportedCardBranches':len(p['checks']),'retainedReadingBranches':len(p['readings']),
   'arbitraryEarlierTravelReloadExact':True,'publicDemoBackupExportRestoreExact':True,'scopedResetExact':True,'normalWebStorageAndIndexedDbExact':True,
-  'normalBrowserJourneys':0,'continuousPublicSkipJourneys':0,'normalDriverAssessment':'Prepared and syntax checked only.',
+  'normalBrowserJourneys':0,'continuousPublicSkipJourneys':0,'normalDriverAssessment':'Normal reader is running; no completed normal journey is inferred.',
   'sourceHashes':{**r['sourceHashes'],**p['sourceHashes'],'scripts/collect-mountain-pass-player.py':sha(Path(__file__))},
   'proofHashes':{str(path.relative_to(ROOT)):sha(path) for path in [RAW/'mountain-pass-registration-result.json',RAW/'mountain-pass-registered-word-pixels.json',RAW/'mountain-pass-player-full-suite-fixed.log',RAW/'mountain-pass-player-current-focused.log',public/'result.json']},
   'fixtures':p['limits'],'qualifiedNativeVoiceOwnerLearnerReview':'pending','releaseReady':False}
+ skip=ROOT/os.environ.get('GOGO_PASS_SKIP_EVIDENCE','.local/complete-game-evidence/gogo-mountain-pass-public-skips-first')
+ if (skip/'result.json').exists():
+  k=read(skip/'result.json');assert (skip/'exit-code.txt').read_text().strip()=='0'
+  for path,h in k['sourceHashes'].items():assert sha(ROOT/path)==h,path
+  assert k['build']==p['build'] and k['scopedResetExact'] and not k['errors'] and not k['failed'] and not k['textures']
+  assert len(k['routes'])==k['contextLimit']
+  for route in k['routes']:assert len(route['steps'])==27 and route['normalStoresExact'] and route['earlierJourneysExact'] and route['threeIndependentChecks']
+  receipt.update(continuousPublicSkipJourneys=len(k['routes']),continuousPublicSkipSteps=27*len(k['routes']),allContinuousPublicSkipContexts=k['fullContextCoverage'],skipLimits=k['limits'])
+  receipt['sourceHashes'].update(k['sourceHashes'])
+  receipt['proofHashes'][str((skip/'result.json').relative_to(ROOT))]=sha(skip/'result.json')
  target=ROOT/'docs/complete-game/mountain-pass-player-evidence.json';target.write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n');print(str(target.relative_to(ROOT)))
 if __name__=='__main__':main()
