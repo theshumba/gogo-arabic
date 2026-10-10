@@ -1,4 +1,4 @@
-// Unregistered journey: source dialogue, finite help and bounded memories, without earned learning.
+// Court story: finite requested help and bounded memories, separate from earned learning.
 import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,validateNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
 import {freshMountainHealerWork,validateMountainHealerWork,applyMountainHealerWorkEvent,healerHelpComplete} from './mountainHealerWork.js';
 import {MOUNTAIN_HEALER_ACTORS as actors,MOUNTAIN_HEALER_STOPS as stops} from './mountainHealerPlaces.js';

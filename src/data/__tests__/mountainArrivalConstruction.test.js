@@ -18,7 +18,7 @@ describe('Registered Mountain Arrival shared construction',()=>{
   for(const[id,map]of Object.entries(OPENING_PLACEMENTS.maps))expect(data.maps[id]).toEqual(map);
   expect(data.peopleRows.slice(0,OPENING_PLACEMENTS.peopleRows.length)).toEqual(OPENING_PLACEMENTS.peopleRows);
   expect(data.peopleRows).toEqual(OPENING_PLACEMENTS.peopleRows);
-  expect(data.peopleRows.slice(-6)).toEqual(cast.map(([id])=>id));
+  expect(data.peopleRows.slice(174,180)).toEqual(cast.map(([id])=>id));
  });
  for(const id of Object.keys(ids))it(id+' has reachable work, supported cards and safe portals',()=>{
   const map=data.maps[id],found=reachable(map);expect(openingBlocked(map,map.start.x,map.start.y)).toBe(false);

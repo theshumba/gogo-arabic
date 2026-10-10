@@ -1,6 +1,7 @@
 import {afterEach,describe,it,expect,vi} from 'vitest';
 import fs from 'node:fs/promises';
 import models from '../../data/opening/audioModels.json';
+import healerModels from '../../data/opening/mountainHealerAudioModels.json';
 import {openingModelSources} from '../../../scripts/opening-audio-manifest.mjs';
 import {createOpeningAudio} from '../openingAudio.js';
 
@@ -15,7 +16,7 @@ describe('native source voice models',()=>{
   let current;
   vi.stubGlobal('Audio',class{constructor(src){this.src=src;current=this;}play(){return Promise.resolve();}pause(){}});
   const sound=createOpeningAudio();
-  for(const[id,model]of Object.entries(models)){
+  for(const[id,model]of Object.entries({...models,...healerModels})){
    const done=vi.fn(),playing=sound.play(id).then(done);
    expect(current.src.endsWith('/assets/opening/audio/'+model.file)).toBe(true);
    await Promise.resolve();expect(done).not.toHaveBeenCalled();

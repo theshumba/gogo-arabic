@@ -1,0 +1,173 @@
+{
+  "checkpoint": "Healer Court registered player, audio and public save integration",
+  "releaseReady": false,
+  "registration": {
+    "registeredPlaces": 200,
+    "registeredDefinitions": 442,
+    "registeredTrials": 37,
+    "registeredCastRows": 186,
+    "courtPlaces": 6,
+    "courtDefinitions": 22,
+    "courtDevelopmentClips": 95,
+    "courtChapterRecipes": 64,
+    "earlierMapsExactExceptDeliberateRidgeExit": 194,
+    "earlierDefinitionsExact": 420,
+    "earlierTrialsExact": 36,
+    "earlierCastRowsAndPixelsExact": 180,
+    "earlierModelsExact": true,
+    "earlierStillRecipesAndThingsExact": true,
+    "protectedFiles": 2877,
+    "expectedGeneratedChanges": [
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/people.png",
+      "public/assets/opening/placements.json"
+    ],
+    "publicBrowserJourneys": 0,
+    "normalBrowserJourneys": 0,
+    "languageVoiceAndOwnerReview": "pending",
+    "releaseReady": false
+  },
+  "rootReducerAndPublicCodec": {
+    "normalBranches": 12,
+    "normalRestores": 4092,
+    "demoBranches": 12,
+    "demoRestores": 4056,
+    "demoChapters": 64,
+    "malformedImportsLeaveCurrentStoreExact": true,
+    "demoSlotIsolation": true,
+    "earlierNormalLearningAndJourneysExact": true,
+    "limitations": "Source event replays through actual root reducers/public codecs. New teaching, actor/player positions and model endings are fixtures. Demo predecessor is a separate source fixture derived from earlier outcomes with bounded normal attempts/practised omitted, not a normal backup import. No browser normal trial pass is inferred."
+  },
+  "tests": {
+    "passed": 6991,
+    "failed": 0,
+    "existingSkips": 11,
+    "files": 452,
+    "sceneChecks": 6,
+    "source": "mountain-healer-player-current-tests.json"
+  },
+  "compiledPagesBuild": {
+    "version": "7f750aeea1bc",
+    "precacheFiles": 4943,
+    "source": "mountain-healer-player-texture-build.log"
+  },
+  "publicChapterReplay": {
+    "status": "accepted controlled public chapter probes",
+    "directory": "gogo-mountain-healer-public-textures",
+    "build": "7f750aeea1bc",
+    "chapters": 64,
+    "answeredReplies": 120,
+    "actualRepeatEnds": 12,
+    "independentConversationSkips": 44,
+    "decodedAcceleratedDevelopmentClips": 95,
+    "normalLocalAndIndexedDbExact": true,
+    "actualPublicDemoBackupExportAndRestore": true,
+    "errors": [],
+    "failedRequests": [],
+    "missingTextureWarnings": [],
+    "successfulOpeningResponses": 5152,
+    "sourceHashes": {
+      "scripts/verify-mountain-healer-build.mjs": "d9390205f3ddc532375fdbaf906cd2b97aaa0f76acbd9f520c7a6693b337de31",
+      "scripts/bedouin-stories-public-helpers.mjs": "b833de4e5e634f37a8b2cc56ebac229b2c108431174001a99ab3f6aa0e43bb85",
+      "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+      "src/components/Opening/MountainHealerMoment.jsx": "dadef182a4a15755feaf1cbefb0d54b5240612259be4b7bca77503af3030c1e8",
+      "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+      "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+      "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+      "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+      "src/data/opening/placements.js": "5bb77a7f0c0b0a64ab85ff8568674ccbaf3f00eb2bf3b6ce98a86625ba622d67",
+      "src/data/oasis/roadCurriculum.js": "29a2472f91fe776623438bda25f4e11e27c2b82f4a96c8febe2c4414126428aa",
+      "src/data/oasis/districtTrials.js": "bb6165b2d0ad56aa882e31ea9abc7cb08df1a64a26acd3f5131230538a940ad1",
+      "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de",
+      "src/store/slices/demoSlice.js": "86eb5db04c1881a16a36679092c99f2ca4943685e25af51edefa97475c2cf014",
+      "src/services/openingAudio.js": "3dad540392b489d95b7bfedc86874d8aa90b5824a6b48ccf83a246ad077c3335",
+      "src/data/opening/mountainHealerAudioModels.json": "f1330383748b1b9238719d611f4af69399a2c333c394c1e5d8019a7f7d40a62b",
+      "src/data/oasis/mountainHealerProjection.js": "ba182b128cec6eafb46113648c183f02044daeb181092bc477ae9d1cf6428a9d",
+      "src/game/systems/MountainHealerWorkers.js": "b8155284093b1b33b363384fc195f9e0647cdd6c9e9f32f01e89c0f985434719"
+    },
+    "limits": "Authored demo chapter probes, actual public controls and decoded accelerated development media. These probes do not establish a complete normal or demo journey. Real learner outcomes, qualified language/voice, owner scene, offline/device/controller/duration and transfer work remain pending."
+  },
+  "publicSequentialSkipReplay": {
+    "status": "accepted controlled public routes",
+    "directory": "gogo-mountain-healer-public-skips",
+    "build": "7f750aeea1bc",
+    "routes": 4,
+    "skipsPerRoute": [
+      14,
+      13,
+      14,
+      13
+    ],
+    "sourceHashes": {
+      "scripts/verify-mountain-healer-public-skips.mjs": "fb6a60f5ee551cba986c454e19ee7f9036acd8bc8d1d702483bf388e44580b93",
+      "scripts/bedouin-stories-public-helpers.mjs": "b833de4e5e634f37a8b2cc56ebac229b2c108431174001a99ab3f6aa0e43bb85",
+      "src/components/Opening/MountainHealerMoment.jsx": "dadef182a4a15755feaf1cbefb0d54b5240612259be4b7bca77503af3030c1e8",
+      "src/components/Opening/OpeningWorld.jsx": "282cd03ea061b114717969605a65bf845a5cc4f1c81bb5f6c06bbafe087bf353",
+      "src/game/scenes/OpeningScene.js": "5c4e17d72d3918c52130c921a9851c678acb695d29cd1a4f54d993a8ff5948fc",
+      "src/data/oasis/mountainHealer.js": "305981fec927de610bc8e56309a1bc4ba9e31636973fd90d9652b6fad69fa1a8",
+      "src/store/slices/oasisJourneySlice.js": "16d5205178364efbf7191172da84e1f0308784ac7d1ff2d771db9b80964955de",
+      "src/store/slices/demoSlice.js": "86eb5db04c1881a16a36679092c99f2ca4943685e25af51edefa97475c2cf014"
+    },
+    "allElevenConversationsSkippedInActualOrder": true,
+    "fourReadingsRetained": true,
+    "partialAnsweredWelcomeReloadThenSkip": true,
+    "seatedReloads": 4,
+    "arbitraryTravelReloadAndScopedResetExact": true,
+    "normalLocalAndIndexedDbExact": true,
+    "oneTowelAndSameFamilyRecipient": true,
+    "errors": [],
+    "failedRequests": [],
+    "missingTextureWarnings": [],
+    "successfulOpeningResponses": 17688,
+    "limits": "Four sequential public demo skip routes from a selected authored welcome situation. Explicit work bypasses do not establish physically walked help or normal learning. Human scene, language, voice and learner outcomes remain pending."
+  },
+  "normalBrowserJourneys": 0,
+  "review": "All new Arabic lines, translations, models, voice and scenes await qualified/owner review.",
+  "next": "Continue all three actual same-profile Arrival saves through normal learning, physical helper work, readings/returns, delayed recalls and a strict perfect trial, including reload/public backups, older-world return and failed-image Canvas recovery. Then every later campaign, optional, continuing-life and release requirement.",
+  "fullGame": {
+    "acceptedDistricts": 31,
+    "acceptedPages": 5,
+    "remainingDistricts": 17,
+    "remainingPages": 3,
+    "remainingPostStoryDestinations": 16,
+    "ending": "pending",
+    "optionalDepthContinuingLifeAndHumanSystemRequirements": "pending"
+  },
+  "rawEvidenceSha256": {
+    "mountain-healer-registration-result.json": "098a4191c913feda5b8ca1a426a3fb8d55bb038eb0fc136571a8ccfce040f6f2",
+    "mountain-healer-root-normal-result.json": "2148e4739c3e4bf7a8d32cb401d96e72ae20d45ab2c1e56b84e7be67fa6611f1",
+    "mountain-healer-root-demo-result.json": "47d3a5ff49ee6a1a4fc1f55782a7f995866532d56c22bc6ca873bece11664c93",
+    "mountain-healer-player-current-tests.json": "8b7eb807d09b7358269dac1fb97343f924d39ab2a509763695e40c8ce499133d",
+    "gogo-mountain-healer-public-textures/result.json": "a94fc00eb70e0f8076662ae859c29c582f322544bc9ee3fecaf56c8ebad176c4",
+    "gogo-mountain-healer-public-skips/result.json": "dd7cd6b8781ff4b10c4daf3c7424fb3e66e59bb990c11c13b58dcad9dc6f4398"
+  },
+  "inspectedCompiledChapterPhoneViews": [
+    "inside-chair-first-help",
+    "shade-chair-first-prepared",
+    "inside-chair-first-welcome",
+    "inside-message-first-prepared",
+    "inside-message-first-help",
+    "shade-chair-first-help",
+    "inside-chair-first-report",
+    "inside-chair-first-remembered",
+    "shade-message-first-prepared",
+    "shade-message-first-help"
+  ],
+  "inspectedSequentialSkipPhoneViews": [
+    "inside-chair-first-confirmed-panel",
+    "inside-chair-first-seated-world",
+    "inside-message-first-seated-world",
+    "shade-chair-first-seated-world"
+  ],
+  "currentSceneLimits": "The open Badr panel covers his seated figure and shows three general demo work/report skips; the closed world shows the prepared chair and seated Badr. Owner review is pending.",
+  "normalContinuationScripts": {
+    "status": "authored, syntax checked, not run",
+    "files": [
+      "scripts/mountain-healer-normal-journey.mjs",
+      "scripts/verify-mountain-healer.mjs",
+      "scripts/record-mountain-healer-normal.mjs"
+    ],
+    "predecessors": "Three actual accepted same-profile Arrival checkpoints",
+    "fixtures": "Controlled model ends and a recall clock anchored after all earlier records, suppressed background reviews, the existing Run control and an actual loopback image-404 fixture. Movement and menus use real pointers."
+  }
+}

@@ -28,6 +28,9 @@ def generate():
     spec = importlib.util.spec_from_file_location('arrival_assets', ROOT / 'scripts/build-mountain-arrival-assets.py')
     arrival_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(arrival_assets)
     arrival_assets.generate(DATA, ART)
+    spec = importlib.util.spec_from_file_location('healer_assets', ROOT / 'scripts/build-mountain-healer-assets.py')
+    healer_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(healer_assets)
+    healer_assets.generate(DATA, ART)
     spec = importlib.util.spec_from_file_location('stories_assets', ROOT / 'scripts/build-bedouin-stories-assets.py')
     stories_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(stories_assets)
     stories_assets.generate(DATA, ART)
@@ -293,6 +296,7 @@ def generate():
     stars_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:stars'}}, ART)
     departure_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:departure'}}, ART)
     arrival_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='mountain_village:ridge_arrival'}}, ART)
+    healer_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='mountain_village:healers_court'}}, ART)
     print(f"Built {len(DATA['maps'])} native ground layers, four water states, held jug and {len(DATA['peopleRows'])} cast rows.")
 
 if __name__ == '__main__': generate()

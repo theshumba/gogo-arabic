@@ -8,7 +8,7 @@ import {exerciseMountainHealerStory} from '../../../scripts/mountain-healer-stor
 import {MOUNTAIN_HEALER_DEMO_MOMENTS,mountainHealerDemoMoment,mountainHealerDemoPose} from '../oasis/mountainHealerDemo.js';
 import {healerBlocked} from '../oasis/mountainHealerWork.js';
 // Synthetic guard fixtures, never a walked campaign, earned vocabulary or human learning outcome.
-const parent=(profile='reader')=>({opening:{profile,map:'ridgeentry',position:{x:53,y:19,dir:'left'},facts:{campMasterPassed:true,mountainArrivalPassed:true},words:Object.fromEntries(Object.keys(WORDS).map(id=>[id,{taughtAt:1,primary:profile==='beginner'?'listen':'read',modalities:{[profile==='beginner'?'listen':'read']:{taughtAt:1}}}])),letters:{old:{seen:true}},trialHistory:[{district:'earlier'}]},oasisJourney:{campaign:{pages:['bedouin_camp']},mountainArrival:{preserve:true}},time:{isPaused:false},settings:{reducedMotion:false}});
+const parent=(profile='reader')=>({opening:{profile,map:'ridgeentry',position:{x:53,y:19,dir:'left'},facts:{campMasterPassed:true,mountainArrivalPassed:true},words:Object.fromEntries(Object.keys(WORDS).filter(id=>!MOUNTAIN_HEALER_WORDS[id]).map(id=>[id,{taughtAt:1,primary:profile==='beginner'?'listen':'read',modalities:{[profile==='beginner'?'listen':'read']:{taughtAt:1}}}])),letters:{old:{seen:true}},trialHistory:[{district:'earlier'}]},oasisJourney:{campaign:{pages:['bedouin_camp']},mountainArrival:{preserve:true}},time:{isPaused:false},settings:{reducedMotion:false}});
 const played=(options={})=>exerciseMountainHealerStory(parent(options.profile),options);
 const snapshot=(run,label)=>structuredClone(run.snapshots.find(s=>s.label===label).story);
 describe('Healer changing requests and bounded story leaf',()=>{

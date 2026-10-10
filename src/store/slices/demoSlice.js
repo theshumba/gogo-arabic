@@ -26,8 +26,8 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if(['campDeparturePassed','campMasterPassed','mountainArrivalPassed'].includes(action.payload)&&!IS_DEMO)return;
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed','campDeparturePassed','campMasterPassed','mountainArrivalPassed'].includes(action.payload)) return;
+      if(['campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed'].includes(action.payload)&&!IS_DEMO)return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed','campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -40,6 +40,7 @@ const demoSlice = createSlice({
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
     resetDemoMountainArrivalChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainArrival:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainArrivalReady','mountainArrivalPassed'])delete state.opening.facts[key];},
+    resetDemoMountainHealerChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainHealer:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainHealerReady','mountainHealerPassed'])delete state.opening.facts[key];},
     resetDemoBedouinDepartureChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('campDeparture:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campDeparturePassed;},
     resetDemoBedouinStarsChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('campStars:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campStarsPassed;},
     resetDemoBedouinStoriesChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('campStories:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campStoriesPassed;},
@@ -142,3 +143,4 @@ export const {resetDemoBedouinDepartureChecks}=demoSlice.actions;
 
 export const {resetDemoBedouinScholarChecks}=demoSlice.actions;
 export const {resetDemoMountainArrivalChecks}=demoSlice.actions;
+export const {resetDemoMountainHealerChecks}=demoSlice.actions;

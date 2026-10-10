@@ -36,7 +36,7 @@ export function exerciseMountainHealerWork(predecessor,{destination='inside',ord
  assert.equal(work().phase,'await-confirmation');assert.equal(command({type:'confirm-help'}),null);story().helpConfirmed=true;move('healerherbgarden',9,30);assert.equal(command({type:'confirm-help'}),null);approach(work().actors.visitor);assert.equal(command({type:'confirm-help'}),true);save('accepted-help');restore('accepted');
  story().reported=true;assert.equal(command({type:'report-help'}),null);approach(work().actors.steward);assert.equal(command({type:'report-help'}),true);save('reported');restore('reported');
  const done=structuredClone(work());for(const type of ['record-requests','revise-request','confirm-plan','deliver-message','confirm-help','report-help','worker-arrived'])assert.equal(command({type,destination,role:'steward'}),null);assert.deepEqual(work(),done);
- for(const[k,v]of Object.entries(predecessor.oasisJourney))assert.deepEqual(state.oasisJourney[k],v,'Earlier journey '+k);
+ for(const[k,v]of Object.entries(predecessor.oasisJourney))if(k!=='mountainHealer')assert.deepEqual(state.oasisJourney[k],v,'Earlier journey '+k);
  for(const[k,v]of Object.entries(predecessor.opening))if(!['map','position'].includes(k))assert.deepEqual(state.opening[k],v,'Earlier opening '+k);
  assert.equal(events.filter(e=>e.type==='worker-arrived'&&e.role==='steward').length,3);assert(events.some(e=>e.type==='worker-warp'&&e.role==='relative'));assert.equal(new Set(events.filter(e=>e.type==='worker-step').map(e=>e.role)).size,3);
  return {state,events,snapshots,restores,destination,order,sourceFixtures,heldPanelAndPausedClockExact:true,oneTowelConserved:true,separateChangedRequestAndFamilyRecipient:true,noTreatmentOrLearningConsequence:true};

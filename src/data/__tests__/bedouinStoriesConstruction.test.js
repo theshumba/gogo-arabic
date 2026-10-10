@@ -16,7 +16,7 @@ describe('registered Camp Stories construction',()=>{
  it('compiles the six stable places idempotently and appends the six cast rows',()=>{
   expect(Object.values(ids)).toEqual(['story-circle','memory-path','storyteller-tent','record-tent','guest-shelter','quiet-tent'].map(id=>'bedouin_camp:stories:'+id));
   expect(Object.keys(ids).every(id=>OPENING_PLACE_IDS.includes(id))).toBe(true);
-  expect(Object.keys(base.maps)).toHaveLength(194);expect(base.peopleRows).toHaveLength(180);
+  expect(Object.keys(base.maps)).toHaveLength(200);expect(base.peopleRows).toHaveLength(186);
   expect(base.peopleRows.slice(156,162)).toEqual(cast.map(([id])=>id));
   expect(data.peopleRows.slice(0,base.peopleRows.length)).toEqual(base.peopleRows);
   expect(data.peopleRows).toEqual(base.peopleRows);

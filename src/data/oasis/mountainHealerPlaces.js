@@ -1,4 +1,4 @@
-// Unregistered Healer's Court construction. Teaching, story and earned learning stay separate.
+// Healer's Court native placement definitions. Teaching, story and earned learning stay separate.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='mountain_village:healers_court';
 export const MOUNTAIN_HEALER_NAMES={healercourt:'The waiting court',healerreception:'The reception',healerquietroom:'The quiet room',healerherbgarden:'The tended garden',healerfamilyhouse:'The family message house',healerspringwalk:'The spring walkway'};

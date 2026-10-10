@@ -1,4 +1,10 @@
 import {canonicalBedouinScholarCommand} from '../../data/oasis/bedouinScholar.js';
+import {freshMountainHealer,applyMountainHealerEvent} from '../../data/oasis/mountainHealer.js';
+import {mountainHealerDemoMoment} from '../../data/oasis/mountainHealerDemo.js';
+import {canonicalMountainHealerCommand} from '../../data/oasis/mountainHealerCommands.js';
+import {mountainHealerStoryReady,mountainHealerReadiness} from '../../data/oasis/mountainHealerReadiness.js';
+import {mountainHealerAvailable} from '../../data/oasis/mountainHealerWorkCommands.js';
+import {rememberMountainHealer} from './openingSlice.js';
 import {freshMountainArrival,applyMountainArrivalEvent} from '../../data/oasis/mountainArrival.js';
 import {mountainArrivalDemoMoment} from '../../data/oasis/mountainArrivalDemo.js';
 import {canonicalMountainArrivalCommand} from '../../data/oasis/mountainArrivalCommands.js';
@@ -89,6 +95,13 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  mountainHealerEvent(state,{payload}) {
+    // The transactional source validator clones plain records; Immer drafts stay at this boundary.
+    const next=JSON.parse(JSON.stringify(state.mountainHealer||freshMountainHealer()));
+    if(applyMountainHealerEvent(next,payload,{demo:IS_DEMO}))state.mountainHealer=next;
+  },
+  resetDemoMountainHealer(state) {if(IS_DEMO)state.mountainHealer=freshMountainHealer();},
+  setDemoMountainHealerMoment(state,{payload}) {if(IS_DEMO){const s=mountainHealerDemoMoment(payload?.id,payload?.variant,payload?.order);if(s)state.mountainHealer=s;}},
   mountainArrivalEvent(state,{payload}) {applyMountainArrivalEvent(state.mountainArrival??=freshMountainArrival(),payload,{demo:IS_DEMO});},
   resetDemoMountainArrival(state) {if(IS_DEMO)state.mountainArrival=freshMountainArrival();},
   setDemoMountainArrivalMoment(state,{payload}) {if(IS_DEMO){const s=mountainArrivalDemoMoment(payload?.id,payload?.situation);if(s)state.mountainArrival=s;}},
@@ -858,6 +871,18 @@ export const {resetDemoBedouinDeparture,setDemoBedouinDepartureMoment}=slice.act
 export const bedouinDepartureCommand=(event,physical)=>(dispatch,getState)=>{
  const canonical=canonicalBedouinDepartureCommand(getState(),event,IS_DEMO,physical);
  if(canonical){dispatch(slice.actions.bedouinDepartureEvent(canonical));const s=getState().oasisJourney.campDeparture;if(!IS_DEMO&&s.reported&&s.readings.length===5)dispatch(rememberBedouinDeparture());}
+};
+
+export const {resetDemoMountainHealer,setDemoMountainHealerMoment}=slice.actions;
+export const mountainHealerCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalMountainHealerCommand(getState(),event,IS_DEMO,physical);if(!canonical)return;
+ dispatch(slice.actions.mountainHealerEvent(canonical));
+ const state=getState();if(!IS_DEMO&&mountainHealerAvailable(state)&&mountainHealerStoryReady(state.oasisJourney.mountainHealer))dispatch(rememberMountainHealer());
+};
+export const startMountainHealerTrial=payload=>(dispatch,getState)=>{
+ const state=getState(),o=state.opening,p=o?.position;
+ if(IS_DEMO||payload?.district!=='mountainHealer'||!Number.isFinite(payload.at)||!mountainHealerReadiness(state,payload.at).ready||o.map!=='healerreception'||!p||Math.abs(p.x-19)+Math.abs(p.y-11)>1)return;
+ dispatch(startOpeningTrial(payload));
 };
 
 export const {resetDemoMountainArrival,setDemoMountainArrivalMoment}=slice.actions;

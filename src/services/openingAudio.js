@@ -1,4 +1,6 @@
-import manifest from '../data/opening/audioModels.json' with { type: 'json' };
+import earlierManifest from '../data/opening/audioModels.json' with { type: 'json' };
+import healerManifest from '../data/opening/mountainHealerAudioModels.json' with { type: 'json' };
+const manifest={...earlierManifest,...healerManifest};
 // Existing generated Majed clips. Native recordings and review remain required before release.
 export function createOpeningAudio() {
   let current = null, cancel = null;
