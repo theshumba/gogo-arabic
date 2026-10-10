@@ -674,7 +674,7 @@
         "currentPublicSkipAcceptedSession": 16884
       },
       "nativeHealerPreparation": {
-        "status": "source noun selection and next-addition brief only, unregistered and unreviewed",
+        "status": "Six unregistered native places and finite source help, not accepted normal or public demo journeys",
         "newNounCandidates": 22,
         "coreNewNouns": 12,
         "coreEarlierReuses": 8,
@@ -682,7 +682,31 @@
         "contentDraft": "docs/complete-game/mountain-healer-content-draft.json",
         "brief": "docs/complete-game/mountain-healer-next-addition.md",
         "newRuntimeWordsPlacesTrialsPages": 0,
-        "qualifiedLanguageVoiceOwnerReview": "pending"
+        "qualifiedLanguageVoiceOwnerReview": "pending",
+        "places": 6,
+        "cast": 6,
+        "originalArtEntries": 41,
+        "sourceBranches": 12,
+        "isolatedStates": 26,
+        "isolatedViews": 110,
+        "inspectedCurrentPhoneViews": 14,
+        "protectedFilesUnchanged": 8920,
+        "earlierRegisteredMapsUnchanged": 194,
+        "earlierCastRowsUnchanged": 180,
+        "finiteTowel": 1,
+        "sourceWorkJsonRestoresPerBranch": [
+          27,
+          30
+        ],
+        "sourceWorkerEventsPerBranch": [
+          155,
+          225
+        ],
+        "mainSaveCodecRegistration": false,
+        "normalBrowserJourneys": 0,
+        "publicBrowserJourneys": 0,
+        "evidence": "docs/complete-game/mountain-healer-work-evidence.json",
+        "next": "Changing conversations, curriculum/readings/returns, strict save/demo definitions and actual player integration"
       }
     },
     {

@@ -1101,3 +1101,20 @@ def ridge_rest_sprite():
     _paint(out,CAMP_SEATED_BODY,_pal('ridge_kamal'),oy=18)
     out.alpha_composite(cast_sprite('ridge_kamal','up').crop((0,0,16,13)),(0,5))
     return out
+
+# Unregistered Healer's Court adults, preserving all earlier costumes and cast rows.
+for _new,_old,_skin,_head,_extras_healer,_cloth,_shade,_wrap,_wrap_shade in [
+    ('healer_siham','ridge_zayna','tan','hijab',['pin','belt'],(143,159,169),(87,106,120),(199,183,146),(129,112,78)),
+    ('healer_anwar','ridge_mahir','deep','turban',['imamah_tail','belt'],(176,168,134),(116,107,72),(122,151,142),(71,101,92)),
+    ('healer_badr','ridge_kamal','light','kufi',['pattern','front'],(123,138,172),(70,87,122),(196,166,125),(127,99,61)),
+    ('healer_ruqayya','ridge_latifa','medium','khimar',['khimar','pin'],(164,124,134),(108,74,85),(177,188,154),(110,125,88)),
+    ('healer_muna','ridge_ruba','dark','shayla',['tail','pin'],(133,157,115),(79,108,63),(176,145,177),(109,84,113)),
+    ('healer_samar','ridge_hana','deep','wrap',['pattern','pin'],(172,148,106),(113,91,52),(146,176,184),(89,117,128)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_extras_healer,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
+
+def healer_rest_sprite():
+    out=Image.new('RGBA',(16,24))
+    _paint(out,CAMP_SEATED_BODY,_pal('healer_badr'),oy=18)
+    out.alpha_composite(cast_sprite('healer_badr','up').crop((0,0,16,13)),(0,5))
+    return out
