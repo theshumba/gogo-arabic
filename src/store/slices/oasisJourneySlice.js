@@ -1,3 +1,4 @@
+import {canonicalBedouinScholarCommand} from '../../data/oasis/bedouinScholar.js';
 import {freshBedouinDeparture,applyBedouinDepartureEvent} from '../../data/oasis/bedouinDeparture.js';
 import {bedouinDepartureDemoMoment} from '../../data/oasis/bedouinDepartureDemo.js';
 import {canonicalBedouinDepartureCommand} from '../../data/oasis/bedouinDepartureCommands.js';
@@ -148,6 +149,7 @@ const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourne
   libraryEvent(state,{payload}) {applyLibraryEvent(state.libraryEntrance??=freshLibraryEntrance(),payload,IS_DEMO);},
   resetDemoLibraryEntrance(state) {if(IS_DEMO)state.libraryEntrance=freshLibraryEntrance();},
   campaignEvent(state,{payload}) {applyCampaignEvent(state.campaign??=freshCampaignJourney(),payload);},
+  resetDemoBedouinScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='bedouin_camp');c.pages=c.pages.filter(w=>w!=='bedouin_camp');}},
   resetDemoFarmlandScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='farmland');c.pages=c.pages.filter(w=>w!=='farmland');}},
   resetDemoFirstScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='oasis_village');c.pages=c.pages.filter(w=>w!=='oasis_village');c.arrivals=[];}},
   departureEvent(state,{payload}) {applyDepartureEvent((state.caravan??=freshCaravan()).departure??=freshDeparture(),payload,IS_DEMO);},
@@ -464,6 +466,7 @@ export const answerDeparture=(payload)=>(dispatch,getState)=>{
 export const {resetDemoFirstScholar}=slice.actions;
 export const campaignCommand=(event)=>(dispatch,getState)=>{
   const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,c=s.oasisJourney.campaign||freshCampaignJourney();
+  if(event?.world==='bedouin_camp'&&['meet','page'].includes(event.type)){const canonical=canonicalBedouinScholarCommand(s,event,IS_DEMO);if(canonical)dispatch(slice.actions.campaignEvent(canonical));return;}
   if(event?.world==='farmland'&&['meet','page'].includes(event.type)){const canonical=canonicalFarmlandScholarCommand(s,event,IS_DEMO);if(canonical)dispatch(slice.actions.campaignEvent(canonical));return;}
   if(event?.type==='meet'&&event.world==='oasis_village'&&o.map==='libraryborder')dispatch(slice.actions.campaignEvent(event));
   if(event?.type==='page'&&event.world==='oasis_village'&&o.map==='libraryborder'&&(IS_DEMO||o.facts.oasisMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
@@ -847,3 +850,5 @@ export const bedouinDepartureCommand=(event,physical)=>(dispatch,getState)=>{
  const canonical=canonicalBedouinDepartureCommand(getState(),event,IS_DEMO,physical);
  if(canonical){dispatch(slice.actions.bedouinDepartureEvent(canonical));const s=getState().oasisJourney.campDeparture;if(!IS_DEMO&&s.reported&&s.readings.length===5)dispatch(rememberBedouinDeparture());}
 };
+
+export const {resetDemoBedouinScholar}=slice.actions;

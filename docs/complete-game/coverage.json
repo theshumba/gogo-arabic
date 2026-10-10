@@ -2196,7 +2196,7 @@
     "sourceSceneCount": 182,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "182 registered native places, 393 development definitions, 1074 model entries, 168 cast rows, 29 district trials, four master trials and four manuscript pages. Stars now has registered player screens, guarded guide walking, lessons, supported readings, returns, two personal cards, strict trial and isolated demo chapter/travel/reset controls. Local Pages build 0b91a7caa36b contains 4511 precache files. Stars has three accepted normal profile continuations and two public route orders on 0b91a7caa36b; its 28 public chapters and 55 real development clips retain earlier c6ab36236255 evidence. All human/offline/device/controller/duration/transfer reviews remain pending; earlier accepted Stories evidence remains historical and intact. Departure and the fifth Camp scholar/page are still required, followed by the complete remaining game.",
+    "runtime": "188 registered native places, 403 development definitions, 1151 model entries, 174 cast rows and 30 district trials. Four scholars/pages have accepted normal/public journeys. The fifth Camp scholar/page is source-connected in local Pages build b484788f1eb2, with 120 existing Camp words, all six district passes and separate collection. Normal/public Camp proof remains pending. Three remaining campaign worlds, 16 post-story destinations, the ending, optional depth, continuing life and all human/offline/device/controller/duration/transfer review remain required. Work is local and unpublished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -8426,11 +8426,30 @@
       "currentPublicJourneyEvidence": "docs/complete-game/bedouin-departure-public-journeys-evidence.json",
       "publicJourneyNormalSnapshotsByteIdentical": true,
       "publicJourneyPhonesInspected": 10
+    },
+    "bedouinScholar": {
+      "existingRegionalWords": 120,
+      "newWords": 0,
+      "requiredDistrictPasses": 6,
+      "normalStrongThreshold": 0.97,
+      "separateFifthPage": true,
+      "sourceStudyViews": 6,
+      "sourceViewsInspected": 2,
+      "protectedFilesExact": 3990,
+      "protectedBaselineFiles": 3991,
+      "focusedTestsPassed": 63,
+      "build": "b484788f1eb2",
+      "precacheFiles": 4638,
+      "normalBrowserProfiles": "pending",
+      "publicBrowserJourney": "pending",
+      "evidence": "docs/complete-game/bedouin-scholar-source-evidence.json",
+      "humanLanguageAudioOwnerLearnerReview": "pending",
+      "releaseReady": false
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "182 registered native places, 393 development definitions, 1074 model entries, 168 cast rows, 29 district trials, four master trials and four manuscript pages. Stars now has registered player screens, guarded guide walking, lessons, supported readings, returns, two personal cards, strict trial and isolated demo chapter/travel/reset controls. Local Pages build 0b91a7caa36b contains 4511 precache files. Stars has three accepted normal profile continuations and two public route orders on 0b91a7caa36b; its 28 public chapters and 55 real development clips retain earlier c6ab36236255 evidence. All human/offline/device/controller/duration/transfer reviews remain pending; earlier accepted Stories evidence remains historical and intact. Departure and the fifth Camp scholar/page are still required, followed by the complete remaining game.",
+    "campaignIntegration": "188 registered native places, 403 development definitions, 1151 model entries, 174 cast rows and 30 district trials. Four scholars/pages have accepted normal/public journeys. The fifth Camp scholar/page is source-connected in local Pages build b484788f1eb2, with 120 existing Camp words, all six district passes and separate collection. Normal/public Camp proof remains pending. Three remaining campaign worlds, 16 post-story destinations, the ending, optional depth, continuing life and all human/offline/device/controller/duration/transfer review remain required. Work is local and unpublished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,
@@ -8577,14 +8596,11 @@
       "fullRegressionPassed": 6861,
       "fullRegressionFailed": 0,
       "fullRegressionExistingSkipped": 11,
-      "currentNormalAndPublicReplay": "Three normal profile continuations, 56 public chapter variants and both complete public loading journeys accepted. Ten separate older-panel source audits complete; Spring and Souk corrections pending.",
+      "currentNormalAndPublicReplay": "Three normal Departure profile continuations, 56 public chapter variants and both complete public loading journeys accepted on the older build. Spring and Souk saved-turn reply ordering is corrected with two actual-screen red checks and 27 passing affected checks. Current compiled replay after these two edits remains pending.",
       "olderSeparatePanelsNeedingAudit": [],
       "humanComprehensionOutcome": "not inferred",
       "olderPanelAuditEvidence": "docs/complete-game/older-conversation-position-audit.json",
-      "olderSeparatePanelsNeedingCorrection": [
-        "SoukMoment",
-        "SpringRoute"
-      ]
+      "olderSeparatePanelsNeedingCorrection": []
     }
   },
   "activities": {

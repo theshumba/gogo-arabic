@@ -1,0 +1,95 @@
+{
+  "status": "source implementation, normal and public journeys pending",
+  "regionalWords": 120,
+  "newWords": 0,
+  "regionalDistrictPasses": 6,
+  "normalStrongThreshold": 0.97,
+  "normalTrial": "current perfect-answer rule with calm mode",
+  "separateFifthPage": true,
+  "existingScene": "Sufyan and the supported council-tent folio, without moved people or geometry",
+  "sourceStudy": {
+    "builder": "scripts/study-bedouin-scholar.py",
+    "folder": "docs/stills-bedouin-scholar-study",
+    "views": 6,
+    "inspected": [
+      "bedouin-scholar-after-phone.png",
+      "bedouin-scholar-before-laptop.png"
+    ],
+    "compilerExit": 0,
+    "artGenerationExit": 0,
+    "studyExit": 0,
+    "olderFilesByteIdentical": 3990,
+    "baselineFiles": 3991,
+    "onlyChangedBaselineFile": "public/assets/opening/placements.json",
+    "ownerVerdicts": "not changed or inferred"
+  },
+  "focused": {
+    "report": ".local/complete-game-evidence/camp-scholar-focused-current.json",
+    "exit": 0,
+    "passed": 24,
+    "failed": 0
+  },
+  "firstFull": {
+    "report": ".local/complete-game-evidence/camp-scholar-full.json",
+    "exit": 1,
+    "passed": 6877,
+    "failed": 3,
+    "skipped": 11,
+    "failures": "three old campaign validators expect fifth page unavailable; move the unbuilt boundary to Mountain Village"
+  },
+  "normalPredecessors": {
+    "district": "bedouin-departure",
+    "profiles": [
+      "reader",
+      "letters",
+      "beginner"
+    ],
+    "allAcceptedExitZero": true,
+    "all120TaughtInEach": true,
+    "eachSixPassesRetained": true,
+    "eachEarlierPages": 4,
+    "modalities": {
+      "reader": "read",
+      "letters": "read",
+      "beginner": "listen"
+    }
+  },
+  "nativeLanguageAudioSceneOwnerLearnerDeviceOfflineDurationTransfer": "pending",
+  "releaseReady": false,
+  "affectedBoundaryTests": {
+    "passed": 63,
+    "failed": 0,
+    "exit": 0,
+    "report": ".local/complete-game-evidence/camp-scholar-boundaries-green.json"
+  },
+  "build": {
+    "exit": 0,
+    "version": "b484788f1eb2",
+    "precacheFiles": 4638,
+    "log": ".local/complete-game-evidence/camp-scholar-build.log"
+  },
+  "secondFull": {
+    "exit": 1,
+    "passed": 6879,
+    "failed": 1,
+    "skipped": 11,
+    "report": ".local/complete-game-evidence/camp-scholar-full-corrected.json",
+    "failure": "the remaining Farmland sixth-page boundary assertion is now corrected"
+  },
+  "rejectedReader": {
+    "ownedHandle": 10095,
+    "exit": 1,
+    "reason": "driver return target departureroad does not exist; actual built path is mountainroad",
+    "completedBeforeRejection": [
+      "120 delayed recalls",
+      "120 perfect scholar answers",
+      "separate fifth page",
+      "partial trial reload at 48",
+      "public backup at 73",
+      "collected-page backup and viewer"
+    ],
+    "retained": ".local/complete-game-evidence/gogo-bedouin-scholar-reader-return-route-failure",
+    "correctedReaderHandle": 27955,
+    "correctedReaderOutcome": "pending"
+  }
+}

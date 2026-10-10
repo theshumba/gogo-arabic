@@ -9,6 +9,7 @@ import {bedouinDepartureCanWrite,writtenBedouinDepartureReply} from '../../data/
 import {bedouinDepartureCommand} from '../../store/slices/oasisJourneySlice.js';
 import NativeWord from './NativeWord.jsx';
 import DistrictTrial from './DistrictTrial.jsx';
+import BedouinScholarMoment from './BedouinScholarMoment.jsx';
 import ModelledExchange from './ModelledExchange.jsx';
 import OpeningSpeech from './OpeningSpeech.jsx';
 import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
@@ -16,7 +17,7 @@ import styles from './OpeningWorld.module.css';
 const names=Object.fromEntries(BEDOUIN_DEPARTURE_CAST.map(([id,name])=>[id,name]));
 export default function BedouinDepartureMoment({moment,audio,onClose}){
  const dispatch=useDispatch(),opening=useSelector(s=>s.opening),s=useSelector(s=>s.oasisJourney.campDeparture||freshBedouinDeparture());
- const [order,setOrder]=useState('blue'),[word,setWord]=useState(null),[speech,setSpeech]=useState(null),[trial,setTrial]=useState(Boolean(moment.trial));
+ const [scholar,setScholar]=useState(false),[order,setOrder]=useState('blue'),[word,setWord]=useState(null),[speech,setSpeech]=useState(null),[trial,setTrial]=useState(Boolean(moment.trial));
  const [note,setNote]=useState(''),[busy,setBusy]=useState(false),alive=useRef(true),locked=useRef(false),c=bedouinDepartureConversation(s),spec=bedouinDepartureTurn(s);
  useEffect(()=>{alive.current=true;return()=>{alive.current=false;audio.stop();};},[audio]);
  const play=async(id,done)=>{if(locked.current)return;locked.current=true;setBusy(true);setNote('');try{await audio.play(id);if(alive.current)done?.();}catch(e){if(alive.current)setNote(e.message);}finally{locked.current=false;if(alive.current)setBusy(false);}};
@@ -28,17 +29,19 @@ export default function BedouinDepartureMoment({moment,audio,onClose}){
  const skip=(id,answer)=><div data-departure-check={id}><DemoCheckActions checkId={`campDeparture:${id}`} answer={answer} onContinue={()=>call('skip',{id,order:s.order||order})} onSkip={()=>call('skip',{id,order:s.order||order})} /></div>;
  const back=<><p role="status">{note}</p><button disabled={busy} onClick={onClose}>Back to the departure story</button></>;
  const local=BEDOUIN_DEPARTURE_STUDIES[moment.study||moment.map],role=Object.keys(DEPARTURE_RETURNS).find(id=>DEPARTURE_RETURNS[id]===moment.id),objective=<p>{bedouinDepartureObjective(s)}</p>;
+ if(scholar)return <BedouinScholarMoment moment={{...moment,activity:'camp-master',trial:false}} audio={audio} onClose={()=>setScholar(false)} />;
  if(word)return <NativeWord key={word} id={word} scope="campDeparture" map={moment.map} audio={audio} onClose={()=>setWord(null)} />;
  if(speech)return <><h2>Practise this complete reply aloud, if you like</h2><p className={styles.arabic} lang="ar" dir="rtl">{bedouinDepartureLine(speech,WORDS).ar}</p><OpeningSpeech id={speech} audio={audio} onDone={()=>setSpeech(null)} /></>;
  if(trial)return <DistrictTrial district="campDeparture" audio={audio} onClose={()=>setTrial(false)} />;
  if(c&&c.person===moment.id)return <><h2>A conversation with {names[moment.id]}</h2>{objective}
   {!taught(BEDOUIN_DEPARTURE_DISTRICT.words)?needed(BEDOUIN_DEPARTURE_DISTRICT.words):<ModelledExchange key={`${c.id}:${s.revision}:${s.turn}`} state={s} spec={spec} order={c} actor={names[moment.id]} busy={busy} play={play} command={exchange} lineOf={id=>bedouinDepartureLine(id,WORDS)} writtenReply={text=>writtenBedouinDepartureReply(s,text)} canWrite={bedouinDepartureCanWrite(opening,s,IS_DEMO)} onSpeech={setSpeech} onNote={setNote} replyAttribute="data-departure-reply" />}
   {skip(c.id,'Continue this exchange and carry the plan forward for the demo.')}{back}</>;
+ const masterLink=<button onClick={()=>setScholar(true)}>Meet the Camp master scholar</button>;
  const r=bedouinDepartureReadings(s).find(r=>r.object===moment.id);
  if(s.reported&&r)return <><h2>The remembered {r.id} example</h2><p>{r.hint}</p>
   {!taught(r.words)?needed(r.words):<><div className={styles.choices}>{r.models.map((line,i)=><button key={line} disabled={busy} onClick={()=>play(line,()=>call('reading-model',{id:r.id,line}))}>Hear complete model {i+1}</button>)}</div>
    {s.readingModels[r.id]?.length===2&&r.models.map(line=><button key={line} disabled={busy} data-departure-reading={line} onClick={()=>{call('reading',{id:r.id,selected:line});setNote(line===r.answer?'This complete example matches the remembered work and plan.':'Hear both examples and compare them with the picture again.');}}><span lang="ar" dir="rtl">{bedouinDepartureLine(line,WORDS).ar}</span><br />{bedouinDepartureLine(line,WORDS).en}</button>)}<p>{s.readings.length} of 5 supported readings remembered.</p></>}
-  {r.id==='destination'&&<>{!taught(['wijha','masafa'])?needed(['wijha','masafa']):<button data-departure-discover onClick={()=>{call('discover');setNote('The separate onward destination is remembered.');}}>Remember this destination picture</button>}</>}{skip('reading','Remember the five supported Departure examples.')}{study(r.words)}{back}</>;
+  {r.id==='destination'&&<>{!taught(['wijha','masafa'])?needed(['wijha','masafa']):<button data-departure-discover onClick={()=>{call('discover');setNote('The separate onward destination is remembered.');}}>Remember this destination picture</button>}</>}{r.id==='plan-page'&&masterLink}{skip('reading','Remember the five supported Departure examples.')}{study(r.words)}{back}</>;
  if(moment.activity==='camp-departure-study')return <><h2>The plan and loading words</h2><p>{local.why}</p>{objective}{study(local.words)}{back}</>;
  if(moment.activity==='camp-departure-rest')return <><h2>A place to rest</h2><button data-departure-rest onClick={()=>{call('rest');setNote('Your rest beside the shared work is saved.');}}>Rest on the supported bench</button>{objective}{back}</>;
  const expected={'find-companion':'muradcompanion',packing:s.work.phase==='await-report'?'muradcompanion':null,'find-store':'tamimstorekeeper','find-planner':'nuhaplanner','find-council':'sufyanscholar','find-listener':'hafsatraveller'}[s.phase];
@@ -59,5 +62,5 @@ export default function BedouinDepartureMoment({moment,audio,onClose}){
   {moment.id==='nuhaplanner'&&skip('route','Keep the destination distinct from the checked ridge.')}
   {moment.id==='sufyanscholar'&&skip('council','Report the revised time while keeping the council promise.')}
   {moment.id==='hafsatraveller'&&skip('road','Retell the completed work and revised plan.')}
-  {local&&study(local.words)}{back}</>;
+  {moment.id==='sufyanscholar'&&masterLink}{local&&study(local.words)}{back}</>;
 }

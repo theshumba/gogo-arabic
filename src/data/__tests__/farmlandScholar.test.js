@@ -51,9 +51,9 @@ describe('Farmland scholar and fourth page',()=>{
   const s=store(),before=structuredClone(s.getState());s.dispatch(campaignCommand({type:'meet',world:'farmland'}));expect(s.getState().oasisJourney.campaign.met).toEqual([...before.oasisJourney.campaign.met,'farmland']);expect(s.getState().opening).toEqual(before.opening);expect(s.getState().oasisJourney.harvest).toEqual(before.oasisJourney.harvest);
   const o=taught();o.position={x:18,y:7,dir:'left'};const remote=store(o);remote.dispatch(campaignCommand({type:'meet',world:'farmland'}));expect(remote.getState().oasisJourney.campaign).toEqual(earlier().campaign);
  });
- it('accepts additive fourth-page records, rejects unbuilt fifth pages, duplicates and unowned meetings',()=>{
+ it('accepts additive fourth-page records, rejects unbuilt sixth pages, duplicates and unowned meetings',()=>{
   const c=structuredClone(earlier().campaign);applyCampaignEvent(c,{type:'page',world:'farmland'});expect(validateCampaignJourney(c)).toEqual(c);
-  for(const patch of [{met:[...c.met,'bedouin_camp'],pages:[...c.pages,'bedouin_camp']},{pages:[...c.pages,'farmland']},{met:c.met.filter(w=>w!=='farmland')}])expect(()=>validateCampaignJourney({...c,...patch})).toThrow(/invalid/);
+  for(const patch of [{met:[...c.met,'mountain_village'],pages:[...c.pages,'mountain_village']},{pages:[...c.pages,'farmland']},{met:c.met.filter(w=>w!=='farmland')}])expect(()=>validateCampaignJourney({...c,...patch})).toThrow(/invalid/);
  });
  it('round-trips an earlier three-page backup and a partial regional trial with its fourth page',()=>{
   const earlierState={opening:strong(),oasisJourney:earlier()};

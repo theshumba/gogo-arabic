@@ -6,7 +6,7 @@ export const BEDOUIN_DEPARTURE_IDS=Object.fromEntries(['departure-circle','packi
 export const BEDOUIN_DEPARTURE_CAST=[['azizacoordinator','Aziza','departure_aziza'],['muradcompanion','Murad','departure_murad'],['sufyanscholar','Sufyan','departure_sufyan'],['nuhaplanner','Nuha','departure_nuha'],['tamimstorekeeper','Tamim','departure_tamim'],['hafsatraveller','Hafsa','departure_hafsa']];
 export const BEDOUIN_DEPARTURE_ART=Object.fromEntries([
  ['cliff',48,48],['council-frame',96,64],['destination-frame',96,64],['bundle-blue',24,16],['bundle-green',24,16],['held-blue',14,10],['held-green',14,10],['bread-reserve',28,16],
- ...['agreed','delayed','reported'].map(stage=>['council-frame-'+stage,96,64]),['bread-covered',28,16],['morning',32,24],['evening',32,24],['timeline',32,24],['plan-book',32,24],
+ ...['agreed','delayed','reported'].map(stage=>['council-frame-'+stage,96,64]),['bread-covered',28,16],['morning',32,24],['evening',32,24],['timeline',32,24],['plan-book',32,24],['folio-page',32,24],
  ...['plan-open','plan-agreed','plan-delayed','plan-reported','manifest-open','manifest-blue','manifest-green','manifest-loaded','manifest-reported','sequence-before','sequence-after','promise','yesterday','tomorrow','rest','personal'].map(id=>[id,32,24]),
 ].map(([id,w,h])=>['camp-departure-'+id,{w,h,original:'scripts/build-bedouin-departure-assets.py'}]));
 const paths=(w,h,rects)=>nativePaths(w,h,rects).map(row=>row.replaceAll('p','='));

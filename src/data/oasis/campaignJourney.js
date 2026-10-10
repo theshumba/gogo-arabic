@@ -7,7 +7,7 @@ export const CAMPAIGN_WORLDS = [
 export const OASIS_MASTER_WORDS=Object.keys(OASIS_WORDS);
 export const OASIS_MASTER_FACTS=['roadOpen','grovesPassed','springPassed','soukPassed','scholarsPassed','caravanPassed'];
 export const freshCampaignJourney=()=>({met:[],pages:[],arrivals:[]});
-const PAGE_WORLDS=['oasis_village','ancient_library','desert_marketplace','farmland'];
+const PAGE_WORLDS=['oasis_village','ancient_library','desert_marketplace','farmland','bedouin_camp'];
 export function applyCampaignEvent(state,event){
   if(!event)return;
   if(event.type==='meet'&&PAGE_WORLDS.includes(event.world)&&!state.met.includes(event.world))state.met.push(event.world);

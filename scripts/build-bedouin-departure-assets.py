@@ -78,6 +78,11 @@ def generate(data,art_root):
             elif name=='timeline':
                 d.polygon([(3,13),(7,6),(11,13)],fill=p['sandDetail'],outline=p['woodGrain']);line((13,10,18,10),'woodGrain');line((15,7,18,10,15,13),'woodGrain');box((21,7,27,14),'clothGreen','woodInk');line((23,8,24,13),'clothWhite')
                 line((4,19,26,19),'woodLight')
+            elif name=='folio-page':
+                box((1,2,30,21),'woodGrain','woodInk');box((2,3,14,19),'clothWhite','woodInk');box((16,3,29,19),'clothWhite','woodInk')
+                for y in [6,10,14]:line((4,y,11,y),'woodGrain');line((19,y,26,y),'woodGrain')
+                for x in [5,9,13,17,21]:box((x,20,x+1,21),'clothBlue')
+                line((15,4,15,18),'clothRed');tick(19,12)
             elif name=='plan-book':
                 box((1,2,30,21),'woodGrain','woodInk');box((2,3,14,19),'clothWhite','woodInk');box((16,3,29,19),'clothWhite','woodInk')
                 for y in [7,11,15]:line((4,y,11,y),'woodGrain');line((19,y,26,y),'woodGrain')

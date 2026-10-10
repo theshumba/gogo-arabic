@@ -297,7 +297,7 @@ export const OPENING_PLACEMENTS = buildOpeningPlacements();
 export function getOpeningMap(id, facts = {}, life = null, village = freshVillageLife(), journey = freshOasisJourney()) {
   const source = OPENING_PLACEMENTS.maps[id];
   if (!source) return null;
-  if(BEDOUIN_DEPARTURE_IDS[id])return projectBedouinDepartureStoryMap(source,journey.campDeparture||freshOasisJourney().campDeparture,OPENING_PLACEMENTS.maps);
+  if(BEDOUIN_DEPARTURE_IDS[id]){const map=projectBedouinDepartureStoryMap(source,journey.campDeparture||freshOasisJourney().campDeparture,OPENING_PLACEMENTS.maps);if(journey.campaign?.pages.includes('bedouin_camp'))map.sprites=map.sprites.map(s=>s.objectId==='departure-master-folio-card'?{...s,asset:'camp-departure-folio-page'}:s);return map;}
   if(BEDOUIN_STARS_IDS[id])return projectBedouinStarsMap(source,journey.campStars?.work||freshOasisJourney().campStars.work,OPENING_PLACEMENTS.maps,journey.campStars?.personal);
   if(BEDOUIN_STORIES_IDS[id])return projectBedouinStoriesMap(source,journey.campStories?.work||freshOasisJourney().campStories.work,OPENING_PLACEMENTS.maps,journey.campStories?.personal);
   if(BEDOUIN_WEAVERS_IDS[id])return projectBedouinWeaversMap(source,journey.campWeavers?.work||freshOasisJourney().campWeavers.work,OPENING_PLACEMENTS.maps);
