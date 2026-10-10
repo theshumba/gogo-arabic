@@ -1,14 +1,16 @@
-// Source construction only. Meal work, learning and earned progress are added separately.
+// Shared native placements for the registered Hearth district. Owner review remains pending.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='mountain_village:hearth_lane';
 export const MOUNTAIN_HEARTH_NAMES={hearthlane:'Hearth Lane',hearthkitchen:'The shared kitchen',hearthpantry:'The measured pantry',hearthcourtyard:'The household courtyard',hearthbakery:'The baker’s workroom',hearthterrace:'The terrace stair'};
 export const MOUNTAIN_HEARTH_IDS=Object.fromEntries(Object.keys(MOUNTAIN_HEARTH_NAMES).map((id,i)=>[id,district+':'+['lane','kitchen','pantry','family-courtyard','bakery','terrace-stair'][i]]));
 export const MOUNTAIN_HEARTH_CAST=[['hearthnaylaorganiser','Nayla','hearth_nayla'],['hearthharuncook','Harun','hearth_harun'],['hearthfawzikeeper','Fawzi','hearth_fawzi'],['hearthsalwahousehold','Salwa','hearth_salwa'],['hearthrashidbaker','Rashid','hearth_rashid'],['hearthlubnaneighbour','Lubna','hearth_lubna']];
 export const MOUNTAIN_HEARTH_MEAL_TABLE={surface:{x:4,y:7,w:88,h:28},portionSlots:[{x:16,y:19},{x:36,y:19},{x:56,y:19},{x:76,y:19}]};
+export const MOUNTAIN_HEARTH_WORD_IDS=['wajba', 'fatur', 'ashaa', 'ghadaa', 'qidr', 'milaqa', 'mighrafa', 'tabaq', 'tahin', 'ajin', 'hatab', 'mawqid', 'mandil', 'maida', 'farah', 'huzn', 'amal', 'sabr', 'niyya', 'takhtit', 'hissa', 'diyafa', 'nuas', 'yaqaza'];
 export const MOUNTAIN_HEARTH_ART=Object.fromEntries([
  ['kitchen-front',144,112],['pantry-front',96,96],['bakery-front',128,112],['hearth',64,64],['pantry-shelf',64,64],['kneading-bench',64,48],['bread-rack',48,64],['firewood-rack',48,32],['terrace-rail',64,32],['meal-table',96,64],['meal-awning',96,48],
  ['meal-plan',32,24],['changed-plan',32,24],['portion-ledger',32,24],['bakery-note',32,24],['terrace-account',32,24],['tablecloth',32,24],['portion-tray',32,24],['pot',32,24],['flour-bowl',32,24],['dough',32,24],['bread',32,24],['plate',16,16],['spoon',16,16],['held-tray',16,12],
  ['pantry-shelf-empty',64,64],['bread-rack-empty',48,64],['kneading-empty',64,48],['kneading-flour',64,48],['kneading-dough',64,48],['tray-empty',32,24],['held-tray-empty',16,12],['held-ingredients',16,12],['held-pot',16,12],['held-flour',16,12],['held-dough',16,12],['held-bread',16,12],['serving',16,12],['pot-cooked',32,24],['held-tray-1',16,12],['held-tray-2',16,12],['held-tray-3',16,12],['firewood-rack-empty',48,32],['flour-bowl-half',32,24],['hearth-idle',64,64],
+ ...MOUNTAIN_HEARTH_WORD_IDS.map(id=>['word-'+id,32,24]),
 ].map(([id,w,h])=>['hearth-'+id,{w,h,original:'scripts/build-mountain-hearth-assets.py'}]));
 Object.assign(MOUNTAIN_HEARTH_ART['hearth-meal-table'],MOUNTAIN_HEARTH_MEAL_TABLE);
 const person=(id,x,y,activity,dir='down')=>({id,x,y,dir,activity});

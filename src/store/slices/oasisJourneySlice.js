@@ -1,3 +1,9 @@
+import {freshMountainHearth,applyMountainHearthEvent} from '../../data/oasis/mountainHearth.js';
+import {mountainHearthDemoMoment} from '../../data/oasis/mountainHearthDemo.js';
+import {canonicalMountainHearthCommand} from '../../data/oasis/mountainHearthCommands.js';
+import {mountainHearthStoryReady,mountainHearthReadiness} from '../../data/oasis/mountainHearthReadiness.js';
+import {mountainHearthAvailable} from '../../data/oasis/mountainHearthWorkCommands.js';
+import {rememberMountainHearth} from './openingSlice.js';
 import {canonicalBedouinScholarCommand} from '../../data/oasis/bedouinScholar.js';
 import {freshMountainHealer,applyMountainHealerEvent} from '../../data/oasis/mountainHealer.js';
 import {mountainHealerDemoMoment} from '../../data/oasis/mountainHealerDemo.js';
@@ -95,6 +101,12 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  mountainHearthEvent(state,{payload}) {
+    const next=JSON.parse(JSON.stringify(state.mountainHearth||freshMountainHearth()));
+    if(applyMountainHearthEvent(next,payload,{demo:IS_DEMO}))state.mountainHearth=next;
+  },
+  resetDemoMountainHearth(state) {if(IS_DEMO)state.mountainHearth=freshMountainHearth();},
+  setDemoMountainHearthMoment(state,{payload}) {if(IS_DEMO){const s=mountainHearthDemoMoment(payload?.id,payload?.variant,payload?.order);if(s)state.mountainHearth=s;}},
   mountainHealerEvent(state,{payload}) {
     // The transactional source validator clones plain records; Immer drafts stay at this boundary.
     const next=JSON.parse(JSON.stringify(state.mountainHealer||freshMountainHealer()));
@@ -900,3 +912,15 @@ export const startMountainArrivalTrial=payload=>(dispatch,getState)=>{
 };
 
 export const {resetDemoBedouinScholar}=slice.actions;
+
+export const {resetDemoMountainHearth,setDemoMountainHearthMoment}=slice.actions;
+export const mountainHearthCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalMountainHearthCommand(getState(),event,IS_DEMO,physical);if(!canonical)return;
+ dispatch(slice.actions.mountainHearthEvent(canonical));
+ const state=getState();if(!IS_DEMO&&mountainHearthAvailable(state)&&mountainHearthStoryReady(state.oasisJourney.mountainHearth))dispatch(rememberMountainHearth());
+};
+export const startMountainHearthTrial=payload=>(dispatch,getState)=>{
+ const state=getState(),o=state.opening,p=o?.position;
+ if(IS_DEMO||payload?.district!=='mountainHearth'||!Number.isFinite(payload.at)||!mountainHearthReadiness(state,payload.at).ready||o.map!=='hearthlane'||!p||Math.abs(p.x-43)+Math.abs(p.y-35)>1)return;
+ dispatch(startOpeningTrial(payload));
+};

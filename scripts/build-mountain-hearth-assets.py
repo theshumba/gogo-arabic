@@ -23,7 +23,46 @@ def generate(data,art_root):
         def bench(top=15):
             box((2,top,w-3,top+12),'woodTop','woodInk');line((4,top+3,w-5,top+3),'woodLight');box((5,top+13,w-6,h-6),'woodSide','woodInk')
             for x in [7,w-12]:box((x,h-8,x+4,h-1),'woodGrain','woodInk')
-        if name.endswith('-front'):
+        if name.startswith('word-'):
+            noun=name.removeprefix('word-')
+            # Teaching diagrams use native original furniture/material motifs, never held icons.
+            if noun in ['wajba','fatur','ashaa','ghadaa','diyafa']:
+                box((2,7,29,18),'clothWhite','woodInk');bowl(5,9,10,6,'grass');loaf(18,8,9,7)
+                if noun=='fatur':d.ellipse((3,1,9,6),fill=p['woodLight'],outline=p['woodInk'])
+                elif noun=='ashaa':d.ellipse((3,1,9,6),fill=p['clothBlue'],outline=p['woodInk'])
+                elif noun=='ghadaa':d.ellipse((22,1,28,6),fill=p['woodLight'],outline=p['woodInk'])
+                elif noun=='diyafa':bowl(18,2,8,5)
+            elif noun in ['qidr','mawqid']:
+                box((7,7,25,20),'stoneShade','woodInk');d.ellipse((6,4,26,11),fill=p['stone'],outline=p['woodInk'])
+                if noun=='mawqid':d.polygon([(12,20),(11,15),(17,11),(21,20)],fill=p['clothRed'],outline=p['woodInk'])
+                else:line((3,11,7,11),'woodInk',2);line((25,11,29,11),'woodInk',2)
+            elif noun in ['milaqa','mighrafa']:
+                ww=9 if noun=='milaqa' else 15;d.ellipse((3,2,3+ww,9),fill=p['woodTop'],outline=p['woodInk']);line((7+ww//2,8,24,21),'woodGrain',2)
+            elif noun=='tabaq':
+                d.ellipse((3,5,29,20),fill=p['clothWhite'],outline=p['woodInk']);d.ellipse((7,8,25,16),outline=p['clothBlue'])
+            elif noun=='tahin':bowl(3,6,25,14)
+            elif noun=='ajin':
+                d.ellipse((3,8,28,20),fill=p['woodLight'],outline=p['woodInk']);line((7,13,15,10,24,13),'clothWhite')
+            elif noun=='hatab':
+                for y in [5,11,17]:box((3,y,28,y+4),'woodGrain','woodInk');line((5,y+2,25,y+2),'woodLight')
+            elif noun=='mandil':box((4,4,27,20),'clothWhite','woodInk');line((7,7,24,7),'clothBlue');line((7,17,24,17),'clothBlue')
+            elif noun=='maida':
+                box((2,6,29,12),'woodTop','woodInk');box((5,13,8,22),'woodGrain','woodInk');box((23,13,26,22),'woodGrain','woodInk');bowl(11,2,9,6)
+            elif noun=='hissa':bowl(3,8,16,10,'grass');loaf(22,8,7,9)
+            elif noun in ['farah','huzn']:
+                box((3,7,28,20),'clothWhite','woodInk');colour='woodLight' if noun=='farah' else 'clothBlue';d.ellipse((10,3,21,14),fill=p[colour],outline=p['woodInk']);line((7,18,25,18),'woodGrain')
+            elif noun in ['nuas','yaqaza']:
+                box((3,12,28,19),'woodTop','woodInk');box((3,6,12,12),'clothWhite','woodInk')
+                if noun=='yaqaza':d.ellipse((21,2,28,9),fill=p['woodLight'],outline=p['woodInk'])
+                else:line((21,3,27,3,21,8,27,8),'clothBlue')
+            elif noun in ['amal','sabr','niyya','takhtit']:
+                box((4,2,27,21),'clothWhite','woodInk');line((8,7,23,7),'clothBlue');line((8,12,22,12),'woodGrain')
+                if noun=='amal':line((10,18,16,14,22,18),'grassShade')
+                elif noun=='sabr':line((13,15,18,15,15,19,19,19),'clothBlue')
+                elif noun=='niyya':d.ellipse((14,15,19,20),outline=p['clothBlue'])
+                else:line((8,17,23,17),'woodGrain');line((10,5,10,19),'clothBlue')
+            else:raise AssertionError('Missing Hearth teaching diagram '+noun)
+        elif name.endswith('-front'):
             if name!='pantry-front':
                 box((18,6,28,31),'stoneShade','stoneInk');box((16,5,30,9),'stoneLight','stoneInk')
             box((8,34,w-9,h-8),'stoneLight','stoneInk')

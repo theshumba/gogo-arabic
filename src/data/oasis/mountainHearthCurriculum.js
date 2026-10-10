@@ -1,4 +1,4 @@
-// Exact sourced noun forms, unregistered and awaiting qualified/native review.
+// Exact sourced noun forms, registered for development and awaiting qualified/native review.
 export const MOUNTAIN_HEARTH_WORDS={
   "wajba": {
     "ar": "وَجْبَةٌ",

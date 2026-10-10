@@ -1107,7 +1107,7 @@
         }
       },
       "nativeHearthPreparation": {
-        "status": "Six unregistered places, finite kitchen/bread work, changing household story, curriculum and source demo. Actual player/root/public-save/audio connection pending.",
+        "status": "Six places registered with shared player, finite kitchen/bread work, changing household story, curriculum, development audio and strict normal/public saves. Compiled Firefox chapter probes and all four full public demo skip routes pass; actual normal Hearth routes remain pending.",
         "contentDraft": "docs/complete-game/mountain-hearth-content-draft.json",
         "brief": "docs/complete-game/mountain-hearth-next-addition.md",
         "newNounCandidates": 24,
@@ -1116,14 +1116,14 @@
         "regionalOnlyCandidates": 12,
         "qualifiedLanguageVoiceOwnerReview": "pending",
         "newRuntimeWordsPlacesTrialsPages": {
-          "definitions": 0,
-          "places": 0,
-          "districtTrialContracts": 0,
+          "definitions": 24,
+          "places": 6,
+          "districtTrialContracts": 1,
           "pages": 0
         },
         "places": 6,
         "cast": 6,
-        "originalArtEntries": 45,
+        "originalArtEntries": 69,
         "isolatedStates": 40,
         "isolatedViews": 166,
         "inspectedCurrentPhoneViews": 8,
@@ -1137,12 +1137,12 @@
           "allSixPlacesConnected": true
         },
         "evidence": "docs/complete-game/mountain-hearth-construction-evidence.json",
-        "next": "Connect the actual shared player and strict normal/public save systems, isolated development audio and all three actual normal/public Firefox routes before district acceptance.",
+        "next": "Three actual same-profile normal Hearth journeys, independent delayed recall/perfect trial, failed-art recovery and earlier-world returns before district acceptance.",
         "workBranches": 12,
         "workLeafRestores": 480,
         "normalBrowserJourneys": 0,
-        "publicBrowserJourneys": 0,
-        "mainSaveCodecRegistration": false,
+        "publicBrowserJourneys": 4,
+        "mainSaveCodecRegistration": true,
         "workEvidence": "docs/complete-game/mountain-hearth-work-evidence.json",
         "storyBranches": {
           "normal": 12,
@@ -1158,7 +1158,22 @@
         "sourceDemoContinuations": 128,
         "sourceDemoContinuationRestores": 5928,
         "sequentialSourceSkipRoutes": 4,
-        "storyEvidence": "docs/complete-game/mountain-hearth-story-demo-evidence.json"
+        "storyEvidence": "docs/complete-game/mountain-hearth-story-demo-evidence.json",
+        "sourceStudyArtEntries": 45,
+        "currentRegisteredMaps": 206,
+        "earlierMapsPreservedExceptDeliberateCourtExit": 200,
+        "earlierDefinitionsUnchanged": 442,
+        "runtimeConnectionEvidence": "docs/complete-game/mountain-hearth-player-connection-evidence.json",
+        "rootNormalBranches": 12,
+        "rootDemoBranches": 12,
+        "rootNormalRestores": 10500,
+        "rootDemoRestores": 10464,
+        "compiledChapterProbes": 68,
+        "compiledCorrectReplies": 136,
+        "decodedEndedDevelopmentClips": 102,
+        "actualNormalHearthBrowserJourneys": 0,
+        "completePublicSkipRoutes": 4,
+        "publicSkipStepsPerRoute": 15
       }
     },
     {

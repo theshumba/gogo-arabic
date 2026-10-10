@@ -3,10 +3,10 @@ import {buildOpeningPlacements,OPENING_PLACEMENTS,OPENING_PLACE_IDS,openingBlock
 import {MOUNTAIN_HEARTH_SPACES as spaces,MOUNTAIN_HEARTH_IDS as ids,MOUNTAIN_HEARTH_ART as assets,MOUNTAIN_HEARTH_CAST as cast} from '../src/data/oasis/mountainHearthPlaces.js';
 export function mountainHearthConstruction(){
  const full=buildOpeningPlacements({spaces,ids,assets,cast});
- assert(!Object.keys(ids).some(id=>OPENING_PLACE_IDS.includes(id)),'Hearth construction is not registered yet');
+ assert(Object.keys(ids).every(id=>OPENING_PLACE_IDS.includes(id)),'Every Hearth place is registered');
  for(const[id,map]of Object.entries(OPENING_PLACEMENTS.maps))assert.deepEqual(full.maps[id],map,'Preserve registered place '+id);
  const data={...full,maps:Object.fromEntries(Object.keys(ids).map(id=>[id,full.maps[id]]))};
- for(const map of Object.values(data.maps))map.review={composition:'native shared-meal lane, separate cooking/serving, measured pantry, household rest, flour/dough/bread and terrace account; owner review pending',language:'pending-qualified-review',audio:'not-authored'};
+ for(const map of Object.values(data.maps))map.review={composition:'native shared-meal lane, separate cooking/serving, measured pantry, household rest, flour/dough/bread and terrace account; owner review pending',language:'pending-qualified-review',audio:'local-development-placeholder; native review pending'};
  const views={hearthlane:{x:42,y:36,dir:'up'},hearthkitchen:{x:17,y:17,dir:'up'},hearthpantry:{x:15,y:14,dir:'left'},hearthcourtyard:{x:35,y:29,dir:'up'},hearthbakery:{x:18,y:16,dir:'up'},hearthterrace:{x:39,y:29,dir:'right'}};
  const states=Object.fromEntries(Object.entries(data.maps).map(([id,map])=>[id,{map,player:views[id],constructionOnly:true}]));
  states['hearth-kitchen-cooking']={map:data.maps.hearthkitchen,player:{x:11,y:12,dir:'left'},constructionOnly:true};

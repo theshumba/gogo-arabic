@@ -1,3 +1,4 @@
+import {MOUNTAIN_HEARTH_TRIAL} from './mountainHearthReadiness.js';
 import {MOUNTAIN_HEALER_TRIAL} from './mountainHealerReadiness.js';
 import {MOUNTAIN_ARRIVAL_TRIAL} from './mountainArrivalReadiness.js';
 import {BEDOUIN_WORLD_WORDS,BEDOUIN_WORLD_FACTS} from './bedouinWorldCurriculum.js';
@@ -36,6 +37,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  mountainHearth:MOUNTAIN_HEARTH_TRIAL,
   mountainHealer:MOUNTAIN_HEALER_TRIAL,
   mountainArrival:MOUNTAIN_ARRIVAL_TRIAL,
   campMaster:{words:BEDOUIN_WORLD_WORDS,strong:.97,fact:'campMasterPassed',requires:BEDOUIN_WORLD_FACTS,gate:'campDeparturePassed',title:'Sufyan’s Camp scholar challenge',label:'Camp scholar',storyMessage:'Pass all six Camp district trials before meeting this world challenge.',after:'The Camp scholar challenge is passed. Collect the fifth manuscript page from Sufyan’s folio in the council tent. Return to the Camp people and their work whenever you like.'},
@@ -77,6 +79,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  mountainHearth:{id:'hearthnaylaorganiser',activity:'hearth-trial',map:'hearthlane',trial:true},
   mountainHealer:{id:'courtanwarhealer',activity:'healer-trial',map:'healerreception',trial:true},
   mountainArrival:{id:'ridgemahirteacher',activity:'ridge-arrival-trial',map:'ridgeguidehouse',trial:true},
   campMaster:{id:'departure-master-folio-card',activity:'camp-master',map:'counciltent',trial:true},

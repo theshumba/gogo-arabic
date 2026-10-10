@@ -1,0 +1,153 @@
+{
+  "checkpoint": "Hearth shared player, audio, root/public saves and compiled chapter connection",
+  "registration": {
+    "registeredPlaces": 206,
+    "registeredDefinitions": 466,
+    "registeredTrials": 38,
+    "registeredCastRows": 192,
+    "hearthPlaces": 6,
+    "hearthDefinitions": 24,
+    "hearthDevelopmentClips": 102,
+    "hearthChapterRecipes": 68,
+    "earlierMapsExactExceptDeliberateCourtExit": 200,
+    "earlierDefinitionsExact": 442,
+    "earlierTrialsExact": 37,
+    "earlierCastRowsAndPixelsExact": 186,
+    "earlierModelsExact": true,
+    "earlierStillRecipesAndThingsExact": true,
+    "protectedFiles": 3054,
+    "expectedGeneratedChanges": [
+      "docs/stills-complete-opening/states.json",
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/people.png",
+      "public/assets/opening/placements.json"
+    ],
+    "publicBrowserJourneys": 0,
+    "normalBrowserJourneys": 0,
+    "languageVoiceAndOwnerReview": "pending",
+    "releaseReady": false
+  },
+  "root": {
+    "normalBranches": 12,
+    "demoBranches": 12,
+    "normalRestores": 10500,
+    "demoRestores": 10464,
+    "demoChapters": 68,
+    "earlierRecordsExact": true,
+    "malformedImportLeavesStoreUnchanged": true,
+    "demoSlotAndScopedResetIsolation": true,
+    "fixtures": "Disposable in-memory storage and source teaching/model-end/player-position fixtures. Real root reducers and public save codec. No decoded clips or walked browser learning is inferred."
+  },
+  "compiledFirefox": {
+    "build": "96485b3ac9db",
+    "chapters": 68,
+    "correctReplies": 136,
+    "repetitionEnds": 12,
+    "independentConversationSkips": 52,
+    "decodedEndedDevelopmentClips": 102,
+    "normalStoresExact": true,
+    "publicBackupExportAndRestore": true,
+    "developmentHooksAbsent": true,
+    "errors": [],
+    "failed": [],
+    "textureWarnings": [],
+    "limits": "Authored demo chapter probes, actual public controls and decoded accelerated development media. These probes do not establish a complete normal or demo journey. Real learner outcomes, qualified language/voice, owner scene, offline/device/controller/duration and transfer work remain pending."
+  },
+  "tests": {
+    "fullRegression": {
+      "passed": 7029,
+      "failed": 0,
+      "existingSkipped": 11,
+      "files": 456
+    },
+    "laterProfileScreen": {
+      "passed": 8,
+      "includesAdditionalBeginnerTest": true
+    },
+    "earlierRejectedRuns": [
+      {
+        "log": "mountain-hearth-runtime-targeted.log",
+        "reason": "Obsolete source assertion expected Hearth to remain unregistered."
+      },
+      {
+        "log": "mountain-hearth-runtime-full-regression.log",
+        "failed": 28,
+        "reason": "Earlier checks pinned the total registry to 200 maps, 442 words and 186 cast rows."
+      },
+      {
+        "log": "mountain-hearth-public-build.log",
+        "reason": "Restricted-shell Firefox launch ended with SIGABRT before the browser route."
+      }
+    ]
+  },
+  "completePublicSkips": {
+    "routes": 4,
+    "skipsPerRoute": 15,
+    "partialAnsweredWelcomeReload": true,
+    "servedMealReload": true,
+    "arbitraryTravelReload": true,
+    "trialBypass": true,
+    "scopedResetExact": true,
+    "normalStoresExact": true,
+    "earlierJourneysExact": true,
+    "bothRestRequestsRetained": true,
+    "developmentHooksAbsent": true,
+    "sourceHashes": {
+      "scripts/verify-mountain-hearth-public-skips.mjs": "f17ee8bd23b8871b28372172cb27685446bbc80ae378094f1312eecef2d9a341",
+      "scripts/bedouin-stories-public-helpers.mjs": "d1d2c881b48bfdc4bf601856b0ceea9dda3d624c9670471978d66f340a01881a",
+      "src/components/Opening/MountainHearthMoment.jsx": "54fdfb12d82986a690353f97d7a72fba6425c5c180db88d8e23598d42fc263d4",
+      "src/components/Opening/OpeningWorld.jsx": "6cc10d5dafbcab1f76b15c372b152d907f210af6d94016ad34f49c9ed5047d3f",
+      "src/game/scenes/OpeningScene.js": "07ba9842dd0aaa6e2e28241d5208ce5662507727a476a34807081d56fcf15db6",
+      "src/data/oasis/mountainHearth.js": "851accff94b2ec870f07f6468afe8e308a281b2a4d78d83738f407c0bf62e71b",
+      "src/store/slices/oasisJourneySlice.js": "9c8c4495d5a7541a7a63aff3804c5eb527017cbf1c5831c818c50b728fff7381",
+      "src/store/slices/demoSlice.js": "42ea46570a365fe0db19e59596119b9ccb1cdf330fbe1a79008cc5f585dd7049"
+    },
+    "limits": "Four sequential public demo skip routes from a selected authored welcome situation. Explicit work bypasses do not establish physically walked kitchen work or normal learning. Human scene, language, voice and learner outcomes remain pending."
+  },
+  "acceptance": {
+    "acceptedDistricts": 32,
+    "acceptedManuscriptPages": 5,
+    "hearthDistrictAccepted": false,
+    "actualNormalHearthBrowserJourneys": 0,
+    "wholeGameGoal": "active",
+    "published": false
+  },
+  "pending": [
+    "Three actual same-profile normal Hearth routes, independent delayed recall and perfect trial",
+    "Earlier-world returns and failed-art save recovery",
+    "Qualified Arabic and native voice review",
+    "Owner scene judgement, learner outcomes, measured duration and all outstanding whole-game systems"
+  ],
+  "sourceReceiptSha256": "d0dc365216cf187bdacd6f9ea4bedc8d6af5412e822e645ba6f9e699b9ee1343",
+  "sourceHashes": {
+    "src/data/oasis/mountainHearthPlaces.js": "f4310bd5735fc43b823d95bf70e7bde4c15434ce6b74d99829ead420992c0a9d",
+    "src/data/oasis/mountainHearth.js": "851accff94b2ec870f07f6468afe8e308a281b2a4d78d83738f407c0bf62e71b",
+    "src/data/oasis/mountainHearthCommands.js": "87ed8b5baaa1606553a3849dd6f82512539189ce55316f566690ebb0039bd982",
+    "src/data/oasis/mountainHearthCurriculum.js": "b430367d39f9b2e44527210582fd63233c97dcca8f8e2d754d0220169fa5fdbd",
+    "src/data/oasis/mountainHearthLines.js": "240da8f55e32cce27a92bf1a7269093ee45ab88b3afe7180e3aca54b864ceddb",
+    "src/data/oasis/mountainHearthReadiness.js": "93e8d822b0dd263f42f0835a0c09e16aacbf65ae4151495ae21c65e3174e91b2",
+    "src/data/oasis/mountainHearthDemo.js": "bdd1c5152d52854e5b14821d3450129469ae4afdc9ab58ef0d922d8f6fbff07b",
+    "src/data/oasis/mountainHearthWork.js": "ae7df093f3a7a8cd2718357f094c975b456b53fddfbe7673558b44f76e1d5c51",
+    "src/data/oasis/mountainHearthWorkCommands.js": "be8a42d7f27023948b7cc24372bb400f7b40c5a29e9e57c764d950edff6bd681",
+    "src/data/oasis/mountainHearthProjection.js": "d8c6a33088c056ddf51488158fd7ad31fe13bc97b42fb825bfa81e19f6ccdc34",
+    "src/game/systems/MountainHearthWorkers.js": "8f22577259894b0e3e822b5bad79b49478cc2847534c75e4f8bb6a467dc629d2",
+    "src/game/scenes/OpeningScene.js": "07ba9842dd0aaa6e2e28241d5208ce5662507727a476a34807081d56fcf15db6",
+    "src/components/Opening/MountainHearthMoment.jsx": "54fdfb12d82986a690353f97d7a72fba6425c5c180db88d8e23598d42fc263d4",
+    "src/components/Opening/OpeningWorld.jsx": "6cc10d5dafbcab1f76b15c372b152d907f210af6d94016ad34f49c9ed5047d3f",
+    "src/services/openingAudio.js": "4382831025d336d89bffd5f8121a8f7b4f307e27ddcaaab750621fe2e28b0655",
+    "src/data/opening/mountainHearthAudioModels.json": "29743294260c7a44d6d20b8ef1c4658c879d890c385cced9eeb521b03a888d57",
+    "src/store/slices/oasisJourneySlice.js": "9c8c4495d5a7541a7a63aff3804c5eb527017cbf1c5831c818c50b728fff7381",
+    "src/store/slices/openingSlice.js": "efe3b57241be65b7f898072266c4c2df66163904c4df67bded38bcea2e7b6a99",
+    "src/store/slices/demoSlice.js": "42ea46570a365fe0db19e59596119b9ccb1cdf330fbe1a79008cc5f585dd7049",
+    "src/data/oasis/journey.js": "67b082abfce407bfb3c939626b1a910a115bcb10b6c980a5a64a0e5922b130d1",
+    "src/data/opening/placements.js": "6d4afa8e80c7e824fedffce7fbe3afa8a729ccc165fc60ea39d1870d4affe8b4",
+    "scripts/build-opening.mjs": "49c8d33b3cb7d1fb390f529b480d4ebdb157a8713214183a0275488b5ac75cf9",
+    "scripts/build-opening-assets.py": "0a0d575ffa1010788133dcbeeb89487aa1472c0be71aec8991cb1a5726dcb98a",
+    "scripts/register-mountain-hearth-audio.mjs": "691d3607b361a963850550d4b3a540294edbcdfd251ebdc12a55af3d2734a25d",
+    "scripts/verify-mountain-hearth-registration.mjs": "1a583ca686c5de29a37ddaca145e7302f7fa39963bff59309b3db886e099ce49",
+    "scripts/verify-mountain-hearth-root.mjs": "48153145c4593245ee5628d6e33d0e7ef9cc5e4b1b655f6fa79ce847bf8985ad",
+    "scripts/verify-mountain-hearth-build.mjs": "596f004a8d0c0533c69f3d35bc3a951bd15279dac4e945a6718f4f4f83ee57c1",
+    "scripts/record-mountain-hearth-integration.mjs": "0ec474dca8d02448f73c93528452ef97d772baf5467bca1772ba49789cfbfe67"
+  },
+  "releaseReady": false
+}

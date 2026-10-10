@@ -17,8 +17,8 @@ def main(result_path=None,output='docs/stills-mountain-hearth-study'):
         path=art/(name+'.png')
         if not path.exists():path.write_bytes((ROOT/'public/assets/opening'/(name+'.png')).read_bytes())
     sys.path.insert(0,str(ROOT/'docs/stills'));import sprites
-    old=Image.open(ROOT/'public/assets/opening/people.png').convert('RGBA');base_rows=old.height//24;assert base_rows==result['registeredCastRows']==186
-    rows=data['peopleRows'];new=rows[base_rows:];assert len(new)==6
+    old=Image.open(ROOT/'public/assets/opening/people.png').convert('RGBA');base_rows=old.height//24;assert base_rows==result['registeredCastRows'];assert data['peopleRows'][:base_rows]==json.loads((ROOT/'public/assets/opening/placements.json').read_text())['peopleRows']
+    rows=data['peopleRows'];new=rows[base_rows:];assert len(new) in (0,6)
     people=Image.new('RGBA',(256,len(rows)*24));people.alpha_composite(old)
     for index,id in enumerate(new,base_rows):
         key=data['castKeys'][id];assert key.startswith('hearth_')
@@ -62,7 +62,7 @@ def main(result_path=None,output='docs/stills-mountain-hearth-study'):
         proof['sourceStoryStates']=[name for name,state in states.items() if state.get('sourceStoryOnly') or state.get('sourceDemoChapterOnly')]
         proof['sourceDemoContinuations']=len(source['demoEvidence'])
         proof['consecutiveSourceSkipRoutes']=source['consecutiveRoutes']
-        for key in ('unregisteredDefinitions','unregisteredCoreWords','unregisteredRegionalWords','unregisteredModelDrafts','sourceDemoChapters','sourceDemoSkips','mainSaveCodecRegistration','normalBrowserJourneys','publicBrowserJourneys'):
+        for key in ('registeredDistrictDefinitions','districtCoreWords','districtRegionalWords','pendingReviewModelDrafts','sourceDemoChapters','sourceDemoSkips','mainSaveCodecExercisedByThisSourceRun','normalBrowserJourneys','publicBrowserJourneys'):
             proof[key]=source[key]
         proof['storySourceHashes']=source['sourceHashes']
     paths=['src/data/oasis/mountainHearthPlaces.js','scripts/mountain-hearth-construction.mjs','scripts/build-mountain-hearth-assets.py','scripts/study-mountain-hearth.py','docs/stills/sprites.py','docs/stills/opening.py','src/data/opening/placements.js']

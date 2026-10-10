@@ -27,7 +27,7 @@ const finish=s=>{for(const f of [reserve,collect,place,produce,collectOutput,del
 const full=()=>{const s=observed();agree(s);finish(s);agree(s);finish(s);return s;};
 describe('Farm Workshops conserved production groundwork',()=>{
  it('registers ten inspected development forms and keeps ten unchanged reuses',()=>{
-  expect(Object.keys(NATIVE_WORDS)).toHaveLength(442);expect(Object.keys(FARM_WORKSHOPS_WORDS)).toHaveLength(10);
+  expect(Object.keys(NATIVE_WORDS)).toHaveLength(466);expect(Object.keys(FARM_WORKSHOPS_WORDS)).toHaveLength(10);
   expect(FARM_WORKSHOPS_DISTRICT.strong).toBe(.97);expect(new Set(FARM_WORKSHOPS_DISTRICT.words).size).toBe(20);
   for(const [id,w]of Object.entries(FARM_WORKSHOPS_WORDS)){expect(NATIVE_WORDS[id]).toEqual(w);expect(w.review).toBe('pending-native-review');expect(Object.entries(NATIVE_WORDS).some(([key,n])=>key!==id&&n.ar.normalize('NFC')===w.ar.normalize('NFC'))).toBe(false);}
   expect(FARM_WORKSHOPS_DISTRICT.words.filter(id=>!FARM_WORKSHOPS_WORDS[id]).every(id=>NATIVE_WORDS[id])).toBe(true);
