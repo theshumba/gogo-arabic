@@ -1,5 +1,13 @@
 # Complete game progress
 
+## Weather Ridge construction and finite work
+
+Six unregistered places now share native placements, 38 original drawings and six appended faceless people. Construction has eight states and 38 views; finite work adds nineteen states for 114 views. All six whole places, current phones, instrument/record comparisons and carry directions are inspected. Vessels stay on supports or in Lamia’s hand, and the visitor camera keeps the player in a different column. All 206 registered places and 192 earlier cast rows remain exact. Both protected render runs leave older art, stills and owner/reference records unchanged. Evidence: `mountain-weather-construction-evidence.json`.
+
+Three bounded controllers read and return two marked vessels, inspect both stations, write two notes and relay each once. Twelve source branches continue the actual same-profile accepted Hearth saves, covering both wet-side variants and messenger-first/observer-first order. The messenger can arrive before writing begins and waits beside the desk. There are 456 work-leaf restores and 8,400 accepted canonical events; panel/world pauses preserve exact work. Both vessels return, the two notes reach the relay and the older expectation remains beside its correction. Earlier learning, letters, trial history, journeys and five pages remain exact. Ten scoped work checks pass. Evidence: `mountain-weather-work-evidence.json`.
+
+Dialogue flags and adjacent approaches are explicit source fixtures. Weather is not yet registered or playable, and adds no runtime word, voice, trial or page. Next are guarded several-turn comparison/correction/uncertainty exchanges, curriculum, story/save validation and independent demo chapters, then production/audio connection and all normal/public journeys. The whole goal stays active: 33 of 48 districts, five of eight scholars/pages and 35 major items remaining, plus optional/continuing life and every human/system release requirement. Full regression is not rerun for this unregistered addition.
+
 ## Hearth accepted in all three normal profiles
 
 The letter-aware run 6220 and beginner run 29532 both end zero, matching the reader's exact runtime/driver source hashes. Each completes 34 correct replies, three wrong recoveries, three repetitions, 24 new regional lessons, twenty delayed recalls and a perfect calm trial. Readers and letter-aware players make two familiar writes; beginner uses listening and selected replies with no writing evidence. Cook/baker work conserves stock, produces four servings and bread and retains both rest requests. Sixteen reload/public-backup checkpoints, isolated demo skip/reset, one actual image 404 and Canvas recovery preserve normal saves with zero page errors.

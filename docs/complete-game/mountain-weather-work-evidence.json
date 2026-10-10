@@ -1,0 +1,198 @@
+{
+  "status": "Unregistered finite observation/tool/relay work, not a playable or accepted district.",
+  "actualPredecessors": {
+    "reader": {
+      "path": ".local/complete-game-evidence/gogo-mountain-hearth-reader/trial-state.json",
+      "sha256": "c16c738cee9e1520935fbf9b9fcd1f4c8db1a4f6f64479d55e6fd7574f382db9",
+      "taughtWords": 466,
+      "trialHistoryEntries": 17,
+      "pages": 5
+    },
+    "letters": {
+      "path": ".local/complete-game-evidence/gogo-mountain-hearth-letters/trial-state.json",
+      "sha256": "30bfecf7ddff0626acdde0c32517cf51b38be960a0ec74979eb7f79654acfd33",
+      "taughtWords": 466,
+      "trialHistoryEntries": 17,
+      "pages": 5
+    },
+    "beginner": {
+      "path": ".local/complete-game-evidence/gogo-mountain-hearth-beginner/trial-state.json",
+      "sha256": "f57e7e472608ab74e7d514f2ef6fb24169df65c98a7916fb60e12a6b9bb47a07",
+      "taughtWords": 466,
+      "trialHistoryEntries": 17,
+      "pages": 5
+    }
+  },
+  "branches": [
+    {
+      "profile": "reader",
+      "variant": "east-wet",
+      "order": "messenger-first",
+      "actualPredecessorSha256": "c16c738cee9e1520935fbf9b9fcd1f4c8db1a4f6f64479d55e6fd7574f382db9",
+      "restores": 37,
+      "ticks": 2354
+    },
+    {
+      "profile": "reader",
+      "variant": "east-wet",
+      "order": "observer-first",
+      "actualPredecessorSha256": "c16c738cee9e1520935fbf9b9fcd1f4c8db1a4f6f64479d55e6fd7574f382db9",
+      "restores": 39,
+      "ticks": 2586
+    },
+    {
+      "profile": "reader",
+      "variant": "west-wet",
+      "order": "messenger-first",
+      "actualPredecessorSha256": "c16c738cee9e1520935fbf9b9fcd1f4c8db1a4f6f64479d55e6fd7574f382db9",
+      "restores": 37,
+      "ticks": 2354
+    },
+    {
+      "profile": "reader",
+      "variant": "west-wet",
+      "order": "observer-first",
+      "actualPredecessorSha256": "c16c738cee9e1520935fbf9b9fcd1f4c8db1a4f6f64479d55e6fd7574f382db9",
+      "restores": 39,
+      "ticks": 2586
+    },
+    {
+      "profile": "letters",
+      "variant": "east-wet",
+      "order": "messenger-first",
+      "actualPredecessorSha256": "30bfecf7ddff0626acdde0c32517cf51b38be960a0ec74979eb7f79654acfd33",
+      "restores": 37,
+      "ticks": 2354
+    },
+    {
+      "profile": "letters",
+      "variant": "east-wet",
+      "order": "observer-first",
+      "actualPredecessorSha256": "30bfecf7ddff0626acdde0c32517cf51b38be960a0ec74979eb7f79654acfd33",
+      "restores": 39,
+      "ticks": 2586
+    },
+    {
+      "profile": "letters",
+      "variant": "west-wet",
+      "order": "messenger-first",
+      "actualPredecessorSha256": "30bfecf7ddff0626acdde0c32517cf51b38be960a0ec74979eb7f79654acfd33",
+      "restores": 37,
+      "ticks": 2354
+    },
+    {
+      "profile": "letters",
+      "variant": "west-wet",
+      "order": "observer-first",
+      "actualPredecessorSha256": "30bfecf7ddff0626acdde0c32517cf51b38be960a0ec74979eb7f79654acfd33",
+      "restores": 39,
+      "ticks": 2586
+    },
+    {
+      "profile": "beginner",
+      "variant": "east-wet",
+      "order": "messenger-first",
+      "actualPredecessorSha256": "f57e7e472608ab74e7d514f2ef6fb24169df65c98a7916fb60e12a6b9bb47a07",
+      "restores": 37,
+      "ticks": 2354
+    },
+    {
+      "profile": "beginner",
+      "variant": "east-wet",
+      "order": "observer-first",
+      "actualPredecessorSha256": "f57e7e472608ab74e7d514f2ef6fb24169df65c98a7916fb60e12a6b9bb47a07",
+      "restores": 39,
+      "ticks": 2586
+    },
+    {
+      "profile": "beginner",
+      "variant": "west-wet",
+      "order": "messenger-first",
+      "actualPredecessorSha256": "f57e7e472608ab74e7d514f2ef6fb24169df65c98a7916fb60e12a6b9bb47a07",
+      "restores": 37,
+      "ticks": 2354
+    },
+    {
+      "profile": "beginner",
+      "variant": "west-wet",
+      "order": "observer-first",
+      "actualPredecessorSha256": "f57e7e472608ab74e7d514f2ef6fb24169df65c98a7916fb60e12a6b9bb47a07",
+      "restores": 39,
+      "ticks": 2586
+    }
+  ],
+  "ticksScope": "Main work loop only; messenger-first separately runs 2,200 waiting ticks before starting the observer. No real duration claim.",
+  "totalLeafRestores": 456,
+  "totalCanonicalEvents": 8400,
+  "conservation": [
+    "Exactly two marked vessels, each shown on a support or in the keeper hand; one fixed fictional water unit, no production.",
+    "Two observation notes appear only after writing and move from lookout to messenger to relay once each.",
+    "Messenger waits off the writing desk when a source note is not yet available.",
+    "Older expectation stays visible beside its correction; correction and route require separate checks.",
+    "Every earlier learning/letter/trial/journey/page leaf remains exact; no learning or reward event is granted."
+  ],
+  "fixtures": "Comparison/correction/agreement/report dialogue flags and adjacent player approaches are explicit source fixtures. Actual bounded controllers, measured grid movement, authored portals and work timers run. Work-leaf JSON restores do not prove root/public save registration, browser journeys or learner outcomes.",
+  "targetedTests": {
+    "command": "npx vitest run src/data/__tests__/mountainWeatherWork.test.js",
+    "passed": 10,
+    "failed": 0,
+    "rawResultSha256": "ec26d770de62429f6d17eb311dcb180ff5c7742c731f2c3a2bcef0280d36c3e2"
+  },
+  "render": {
+    "maps": 6,
+    "states": 27,
+    "renderedViews": 114,
+    "originalArtEntries": 38,
+    "preservedCastRows": 192,
+    "protectedFiles": 10421,
+    "protectedChanged": []
+  },
+  "inspectedPhoneStates": {
+    "read-west-vessel-working": "ccf6fe952a7bca0e38d3249da7eacfb0d9cc5349c66cfc0a3394203e2d6f424c",
+    "read-east-vessel-working": "e04443ff76ac00c4f8cd21df7792b82923b5f23edf78c216fce6b83b8d59d5f5",
+    "inspect-west-working": "25c40176a0372d5ef471c4ea3b5c99827b913364d6a38b6f435fea0db783c95a",
+    "record-east-working": "23c093b93bc6deb2c811e5c7f797dfa4254d2ee064262c324d59502b4f942809",
+    "note-left": "81eb1f185176c47c6351e427c905c9a6dac2b91eba2290a4733af026637ea5f4",
+    "note-right": "a720128c9ef6c6656b9196f75e85e81e04b180a868e5251ac8c7a6ff8a15e3ff",
+    "deliver-east-note-working": "60c92297aaab75d0fc68050498e4674cab275003579b1ede0064c96216d874db",
+    "delivered-2": "a3a34b8117591fdbaface510a2b647b062f37006e77daa9f0acf2a78408b3e24",
+    "vessel-down": "92068e63eb40f3681f7cb70baf19af0c8e7f8c4f850987c2d6febddf9f0ac19a",
+    "vessel-left": "c3dbf34e5fa57ed51b90a23f09275787b5664583c73cbd603e07bd73ab0f43cb",
+    "vessel-right": "64d1cd3aa16cb3d373d84a2ecdcf55537a2ed65b4d0ffd46feeda88d3a640db8",
+    "vessel-up": "ee4a6bd26d4e9fb8963fa7c2c2e73fb13f51873cd86e442d446879b3655cf21b",
+    "note-up": "1cd62c474b58eb53b740e8d91f4cb4195ef5b1e713cdf7af8fa87c3e1291165a",
+    "note-down": "219ab66c6945a6f57491e367090e39f2018e6d67e5a66cc98da7052538020e17",
+    "reported": "b78debbbcfbe9f83ba3a8f705752d52fb27f92e97aab297797708e2275b19a06"
+  },
+  "sourceHashes": {
+    "src/data/oasis/mountainWeatherPlaces.js": "8dbb1ae86fb4010ae3febbe7c816d11465fe6589c8ee8b3f1a591256e6955a89",
+    "src/data/oasis/mountainWeatherWork.js": "ed4c74a62d20bb66cad7b2149853b963a16e8fb5208a32bded5cdaa9ea353b4d",
+    "src/data/oasis/mountainWeatherWorkCommands.js": "0437e8e5c596905a39d6dc30c85e7b914e2adca94ba4215cbf039bb53fe13dfa",
+    "src/data/oasis/mountainWeatherProjection.js": "6e95a4c9e630a8d44a695614081491f31571ed8a860899623bc90a458aeb7138",
+    "src/game/systems/MountainWeatherWorkers.js": "0de48e106fc73743658d6263badc6fa958ee72640097d3feacb743c894404bc2",
+    "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+    "scripts/mountain-weather-construction.mjs": "2ea4432fead36f1211e1a0647fe1e427cd59066a06d86669781500b75e676e77",
+    "scripts/mountain-weather-work-exercise.mjs": "abc3383aa6451b65d4027858f9f71f6c2d0cd19a7f6a9625737a4e78a6a2084a",
+    "scripts/verify-mountain-weather-work.mjs": "3ed059c33e9dfc51e0f43daa855cd11c6facaed7f94d8da2ec87e1f5564c54be",
+    "scripts/build-mountain-weather-assets.py": "f3b260e5fbe4550dfdc81223321a08ed27d616fa06b8454412c49e448b553564",
+    "scripts/study-mountain-weather.py": "185df273cfada12db7ccc719e94ecd226d1f1689493cfb58ab3ba4d25d4a2399",
+    "src/data/__tests__/mountainWeatherWork.test.js": "3344f7ad9f5f4d1d6c7c35c4ebf583510ab8b893ea117846368facd35d39168b"
+  },
+  "rawSourceSha256": "8ee48f415bb850507486d112867f914c73647a05173f860eff495921f8f2da8f",
+  "retainedCorrections": [
+    "First source launch stopped on a copied uppercase Hearth import; its error log is retained.",
+    "An earlier successful work run is excluded because source changed while it was running. The current waiting/final runs load current source.",
+    "Rounded measuring vessels, separate note supports and an adjacent visitor camera pose are reflected in the final renders."
+  ],
+  "limitations": {
+    "normalBrowserJourneys": 0,
+    "publicBrowserJourneys": 0,
+    "mainSaveCodecRegistration": false,
+    "runtimeWordsVoicesTrialsPagesAdded": 0,
+    "dialogueLearningAudio": "pending",
+    "qualifiedLanguageVoiceOwnerReview": "pending",
+    "fullRegression": "Not run for this unregistered addition; scoped work checks pass.",
+    "releaseReady": false
+  },
+  "next": "Add several-turn observation comparisons, retained-record correction and uncertainty/route exchanges, curriculum, story validation and independent demo chapters before production registration."
+}

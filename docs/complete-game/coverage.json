@@ -1189,7 +1189,7 @@
         "districtAcceptedControlledLocally": true
       },
       "nativeWeatherPreparation": {
-        "status": "Exact-source unregistered lexical draft; qualified/native review pending.",
+        "status": "Unregistered construction and bounded work source, lexical draft pending qualified/native review.",
         "contentDraft": "docs/complete-game/mountain-weather-content-draft.json",
         "newNounCandidates": 12,
         "coreEarlierReuses": 8,
@@ -1200,11 +1200,23 @@
           "One added short vowel in the measuring-tool draft, explicitly recorded against the exact source form."
         ],
         "newRuntimeWordsPlacesTrialsPages": 0,
-        "next": "Construct Weather Ridge from the saved comparison/recordkeeping brief, then its finite work, story, curriculum, isolated audio and actual normal/demo player routes.",
+        "next": "Guarded comparison/correction/uncertainty conversation, curriculum, source/demo save validation, then player/audio registration and actual normal/public journeys.",
         "brief": "docs/complete-game/mountain-weather-next-addition.md",
         "correctedMountainNewDefinitionBudget": 140,
         "currentRegisteredMountainNewDefinitions": 63,
-        "remainingNewDefinitionBudgetAfterDraft": 65
+        "remainingNewDefinitionBudgetAfterDraft": 65,
+        "constructionEvidence": "docs/complete-game/mountain-weather-construction-evidence.json",
+        "workEvidence": "docs/complete-game/mountain-weather-work-evidence.json",
+        "unregisteredPlaces": 6,
+        "originalArtEntries": 38,
+        "sourceWorkBranches": 12,
+        "workLeafRestores": 456,
+        "protectedWorkViews": 114,
+        "scopedTestsPassed": 10,
+        "earlierRegisteredMapsPreserved": 206,
+        "earlierCastRowsPreserved": 192,
+        "browserJourneys": 0,
+        "mainSaveCodecRegistration": false
       }
     },
     {

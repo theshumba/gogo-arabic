@@ -1,0 +1,68 @@
+{
+  "constructionOnly": true,
+  "registeredMapsUnchanged": 206,
+  "maps": 6,
+  "states": 8,
+  "renderedViews": 38,
+  "castRows": 198,
+  "preservedCastRows": 192,
+  "originalArtEntries": 38,
+  "constructionChecks": {
+    "reachablePurposes": 50,
+    "checkedDoors": 13,
+    "supportedItems": 20,
+    "allSixPlacesConnected": true
+  },
+  "protectedFiles": 10496,
+  "protectedChanged": [],
+  "runtimeWordsVoicesTrialsPagesAdded": 0,
+  "humanOwnerLanguageReview": "pending",
+  "releaseReady": false,
+  "sourceHashes": {
+    "src/data/oasis/mountainWeatherPlaces.js": "8dbb1ae86fb4010ae3febbe7c816d11465fe6589c8ee8b3f1a591256e6955a89",
+    "scripts/mountain-weather-construction.mjs": "2ea4432fead36f1211e1a0647fe1e427cd59066a06d86669781500b75e676e77",
+    "scripts/build-mountain-weather-assets.py": "f3b260e5fbe4550dfdc81223321a08ed27d616fa06b8454412c49e448b553564",
+    "scripts/study-mountain-weather.py": "185df273cfada12db7ccc719e94ecd226d1f1689493cfb58ab3ba4d25d4a2399",
+    "docs/stills/sprites.py": "539cc34e2766f3564867f789ab912fab0f6e2fc76b0e690a68b815ca8a7bf22e",
+    "docs/stills/opening.py": "5eafc7e4f326fe032339c0a3aa105eb6be2a7d609df12b14c9fa4ab44cc940f5",
+    "src/data/opening/placements.js": "6d4afa8e80c7e824fedffce7fbe3afa8a729ccc165fc60ea39d1870d4affe8b4"
+  },
+  "status": "Unregistered construction only, not a playable or accepted district.",
+  "referenceEvidence": "docs/complete-game/mountain-weather-reference-brief.md",
+  "referenceInspection": [
+    "1139980-006",
+    "1245560-009"
+  ],
+  "referenceTaste": "Default taste record absent; selected references are unreviewed. Initial weather/mountain searches returned no matches. Broader workplace/interior references supply only supported-tool layout and a clear conversation centre.",
+  "appliedRelationships": [
+    "Tools and observation notes occupy separate supports with working aisles.",
+    "A framed mast, paired lookout positions and covered passage establish different working centres.",
+    "The visitor and player stand in different columns."
+  ],
+  "inspectedViews": {
+    "weatherridge-phone": "4e1fe804c126a11c3416ca0fff2dd1a0bec0ec31bde4fc8232b739446cf81463",
+    "weatherinstruments-phone": "43a68642861f471caef7ad82f315ae246892fabdab4a88d3b92467612f318ab3",
+    "weatherlookout-phone": "3fee5a878b7e82ff68b5df0d68e5e126dd8fe54897b5963993f9da1e18769966",
+    "weather-records-comparison-phone": "838e66d558fb1c6ba34264edcb5c37297c683b73b8ea1582193978e0fc917fa2",
+    "weathercovered-phone": "47d63f5e437de3a946d91d6792186b3da8215602dfcf39f7ba3481aa061cf969",
+    "weatherrelay-phone": "db7ddc3e7f963c3f3254fe389465f607bf711989897c12828e4252ca7e94eb54",
+    "weather-instruments-vessels-phone": "fc1e5135a5d5ffc0ce7d46081b349b4be83d9b4157367ebbd5ba0404aed48db8",
+    "weatherridge-laptop": "1ace3d390a2e9c911900b8ad62ddc8609f6e557b0998abbf3f3fa5a3b2b7429d",
+    "weatherlookout-laptop": "da8b05fda6a837cd2588764c3cad8556c976828bfc7352a417cad1490673e7bf",
+    "weather-records-comparison-monitor": "705e1cb1b4eb0e5a3beb1a585b3672eef895c49ce0504a722e76dca86c5f67fe"
+  },
+  "inspectedFullPlaces": [
+    "weatherridge",
+    "weatherinstruments",
+    "weatherlookout",
+    "weatherrecords",
+    "weathercovered",
+    "weatherrelay"
+  ],
+  "limits": "All six full places, current source phone views and additional laptop/monitor views inspected. Some tools and records lie outside a single phone crop. No new player connection, teaching, voice, trial, codec or browser journey. Owner/language/voice review pending.",
+  "next": "Guarded comparison/correction conversations, future-plan curriculum and separate normal/demo saves.",
+  "referenceImageHashes": {
+    "1139980-006": "fe0836a46300efefb9cfa0d168ae6089e4246f4cec6ae2a58865cd779a5837b2",
+    "1245560-009": "7c9bc21139018ca55439c2168bba6a359dd6beec4b72baf77d6ed0dbc10480b6"
+  }
+}
