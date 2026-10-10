@@ -1189,7 +1189,7 @@
         "districtAcceptedControlledLocally": true
       },
       "nativeWeatherPreparation": {
-        "status": "Registered player connection, all 72 compiled public chapter probes and four consecutive public demo skip routes accepted. Three normal continuations and earlier-world returns remain required.",
+        "status": "Public chapters/four skip routes and complete controlled reader normal continuation with earlier Camp return accepted. Letter-aware normal job running; beginner remains required. Human review pending.",
         "contentDraft": "docs/complete-game/mountain-weather-content-draft.json",
         "newNounCandidates": 12,
         "coreEarlierReuses": 8,
@@ -1260,12 +1260,16 @@
         "actualPublicDemoBackupExportAndRestore": true,
         "normalWebStorageAndIndexedDbExact": true,
         "completePublicSkipRoutes": 4,
-        "normalBrowserJourneys": 0,
+        "normalBrowserJourneys": 1,
         "publicSkipJob": 21822,
         "districtAcceptedControlledLocally": false,
         "publicSkipStepsPerRoute": 16,
         "publicBrowserJourneys": 4,
-        "publicSkipJobExit": 0
+        "publicSkipJobExit": 0,
+        "actualNormalWeatherBrowserJourneys": 1,
+        "normalReaderEvidence": "docs/complete-game/mountain-weather-normal-reader-evidence.json",
+        "normalReaderEarlierCampReturn": true,
+        "normalLettersJob": 37954
       }
     },
     {

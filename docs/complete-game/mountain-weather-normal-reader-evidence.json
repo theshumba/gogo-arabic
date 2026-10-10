@@ -1,0 +1,99 @@
+{
+  "checkpoint": "Weather 1 actual same-profile normal journeys and earlier Camp-world returns",
+  "profiles": [
+    {
+      "profile": "reader",
+      "order": "messenger-first",
+      "variant": "east-wet",
+      "newLessons": 12,
+      "correctReplies": 35,
+      "wrongRecoveries": 3,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "restores": 17,
+      "workSamples": 575,
+      "sawWestVessel": true,
+      "sawEastVessel": true,
+      "sawCarriedNote": true,
+      "ledger": {
+        "westVessel": "table",
+        "eastVessel": "table",
+        "wetSide": "east",
+        "frostSide": "west",
+        "waterUnits": 1,
+        "westRead": true,
+        "eastRead": true,
+        "westObserved": true,
+        "eastObserved": true,
+        "westWritten": true,
+        "eastWritten": true,
+        "westNote": "relay",
+        "eastNote": "relay",
+        "delivered": 2,
+        "oldExpectation": "both-clear",
+        "oldRecordKept": true,
+        "recordCorrected": true
+      },
+      "earlierCampWorldReturn": [
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        }
+      ],
+      "actualTrialCheckpointSha256": "b1b3584db788f1bd47e8b4ffb8f6ec437dc484fdc3d3fa10572dddc51e3682c6"
+    }
+  ],
+  "sourceHashes": {
+    "src/data/oasis/mountainWeatherWork.js": "ed4c74a62d20bb66cad7b2149853b963a16e8fb5208a32bded5cdaa9ea353b4d",
+    "src/data/oasis/mountainWeatherWorkCommands.js": "0437e8e5c596905a39d6dc30c85e7b914e2adca94ba4215cbf039bb53fe13dfa",
+    "src/data/oasis/mountainWeather.js": "bb8d1b001e7d03d949f2d547d6f994f1a0f9b7b45894d13d2bbb6664a3469bcd",
+    "src/data/oasis/mountainWeatherCurriculum.js": "ed248cdaf0bb9716e0842d0a2c66d8b25f33385d94a5763de2ef0410ebd266af",
+    "src/data/oasis/mountainWeatherPlaces.js": "be8c70b79bc357d3843d3cecfa2f44c5a1f8791385107fc0c21426853da8b6db",
+    "src/data/opening/placements.js": "cef6bbb518300711af441808b8c8362c5ab88838d20dae8b52a260ce13a81fa9",
+    "src/data/opening/mountainWeatherAudioModels.json": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a",
+    "src/components/Opening/MountainWeatherMoment.jsx": "01dcc02f9fb104b279793495198df34ce129b97d17a8db4a1d1a6b86fa0fddab",
+    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+    "src/components/Opening/OpeningWorld.jsx": "f1d94b3e56d644b859c609d69fac97f090b30a16f66f17b52f01b804b6e9345f",
+    "src/game/scenes/OpeningScene.js": "a0ccdb39b9fdbb6c0ec9d78d0a343677059e11b8c8de40b1d5533d154f10a153",
+    "src/store/slices/oasisJourneySlice.js": "b8c131a621f20afb7a8c02fcd02fc96351c6c881ac220459a1058a715f6cddd9",
+    "src/store/slices/openingSlice.js": "812b3902bcc01b493b408a4207570b6ccea89a1c89d4fe3d9fbfe64f0f114b95",
+    "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+    "src/data/oasis/mountainWeatherReadiness.js": "eba36b27497d0bfe5e71e275781fc1dbef2c69265b75ab2c402f8a174697d677",
+    "src/game/systems/MountainWeatherWorkers.js": "0de48e106fc73743658d6263badc6fa958ee72640097d3feacb743c894404bc2",
+    "src/data/oasis/mountainWeatherProjection.js": "50c7ded3572e59f00538143ac14d2960ff3d86ea56871feccaa1547d35932ed2",
+    "src/data/oasis/mountainWeatherCommands.js": "a59a90c0f8c54004b3d8e52b414b0e234cee612e7339076268c86ee6d4046671",
+    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+    "scripts/verify-mountain-weather.mjs": "fdaf7aff39b57eb031dfdd2e3e54e8c9428e48d9c1be701955aa563ef4547d6a",
+    "scripts/mountain-weather-normal-journey.mjs": "78e7ba60600d2c5161b8cfbd01d597816837a94d05e1e8ccbb0c3cefe29bf5b7",
+    "scripts/mountain-weather-art-fault-server.mjs": "f33a02d56219603416c158130a5355436723bc3672ae5a588331202f6c3bf73f",
+    "scripts/record-mountain-weather-normal.mjs": "76fa06c54350e4b61f5f76fe0bf90d15c1448e33ffb72981e3edd9fe3a3bfd8e"
+  },
+  "connectionReceiptSha256": "d2b3d9c65e102103eec0fe530e506acaacb0e2ba758e12dc0ffc94552884a5eb",
+  "compiledBuild": "0939a6aa98b0",
+  "rawEvidenceSha256": {
+    "gogo-mountain-weather-reader/result.json": "0e1242ee397ea8d747f5ddeea44b0f420bab0c2c6fc18811ca9102318096db44",
+    "gogo-mountain-weather-reader/trial-state.json": "b1b3584db788f1bd47e8b4ffb8f6ec437dc484fdc3d3fa10572dddc51e3682c6",
+    "gogo-mountain-weather-reader/taught-state.json": "9714c62539103bceb7bf3f0c2446b773fabd137907875f9dbb22ea0026d85883",
+    "gogo-mountain-weather-reader/http-art-fault.json": "81435cbebf30a4f964fea3f432b75ade7789920f18d0eb2fc17fa9606495c9e5",
+    "gogo-mountain-weather-reader/earlier-camp-world-return/result.json": "138b712b097ce75aacab2978ef7df64c6d2027439a6bc9d40822c1565609a1b4",
+    "gogo-mountain-weather-reader/earlier-camp-world-return/state.json": "1c2b14b8bf4b77430547a0253f3d8a1f94c74543cd2074f47a22fff56ba2616a"
+  },
+  "acceptance": {
+    "acceptedDistricts": 33,
+    "acceptedManuscriptPages": 5,
+    "weatherDistrictAccepted": false,
+    "actualNormalWeatherBrowserJourneys": 1,
+    "wholeGameGoal": "active",
+    "published": false
+  },
+  "fixtures": "Same-profile accepted Hearth saves, controlled model ends and delayed-recall clock, suppressed background review prompts, existing Run control, real HTTP art fault. Physical pointer movement and finite observation/messenger work execute normally. Actual development-clip decoding is proved separately by the compiled receipt.",
+  "pending": [
+    "The other two actual same-profile normal journeys and earlier Camp-world returns before Weather district acceptance",
+    "Qualified/native Arabic and voice review",
+    "Owner scene judgement and learner/device/controller/duration/retention/transfer checks",
+    "The remaining 15 districts, beginning with Weather normal acceptance, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and full-game release requirements"
+  ],
+  "releaseReady": false
+}
