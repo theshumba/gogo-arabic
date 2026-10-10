@@ -537,20 +537,43 @@
         "publicConversationSkips": 28,
         "publicClipsActuallyDecodedAndEnded": 77,
         "publicNormalStoresExact": true,
-        "normalBrowserJourneys": 0,
+        "normalBrowserJourneys": 3,
         "completePublicBrowserJourneys": 0,
         "newMasterPages": 0,
-        "build": "d510bf289c23",
+        "build": "2e4d87caf7f9",
         "precacheFiles": 4637,
         "registeredStaticViews": 192,
         "staticPhoneViewsInspected": 6,
         "browserPhoneViewsInspected": 8,
-        "fullRegressionPassed": 6856,
+        "fullRegressionPassed": 6861,
         "fullRegressionFailed": 0,
         "fullRegressionExistingSkipped": 11,
         "evidence": "docs/complete-game/bedouin-departure-player-evidence.json",
         "humanLanguageAudioOwnerReview": "pending",
-        "releaseReady": false
+        "releaseReady": false,
+        "normalProfiles": {
+          "reader": "accepted current controlled Firefox continuation",
+          "letters": "accepted current controlled Firefox continuation",
+          "beginner": "accepted current controlled Firefox continuation"
+        },
+        "normalReaderEvidence": "docs/complete-game/bedouin-departure-reader-evidence.json",
+        "normalReaderTaughtRecords": 403,
+        "normalReaderTrialRecords": 13,
+        "normalReaderPages": 4,
+        "normalInitialReaderEvidence": "docs/complete-game/bedouin-departure-reader-initial-evidence.json",
+        "normalInitialLettersEvidence": "docs/complete-game/bedouin-departure-letters-initial-evidence.json",
+        "conversationCorrectReplyPositions": "actual varied positions recorded in all three current normal continuations",
+        "normalEvidence": {
+          "reader": "docs/complete-game/bedouin-departure-reader-evidence.json",
+          "letters": "docs/complete-game/bedouin-departure-letters-evidence.json",
+          "beginner": "docs/complete-game/bedouin-departure-beginner-evidence.json"
+        },
+        "normalTaughtRecords": 403,
+        "normalOriginalTrials": 13,
+        "normalManuscriptPages": 4,
+        "allCurrentRuntimeAndDriverHashSetsIdentical": true,
+        "normalStoreSnapshotBytesIdentical": true,
+        "currentPublicChapterEvidence": "docs/complete-game/bedouin-departure-public-chapters-evidence.json"
       }
     },
     {
@@ -8360,20 +8383,43 @@
       "publicConversationSkips": 28,
       "publicClipsActuallyDecodedAndEnded": 77,
       "publicNormalStoresExact": true,
-      "normalBrowserJourneys": 0,
+      "normalBrowserJourneys": 3,
       "completePublicBrowserJourneys": 0,
       "newMasterPages": 0,
-      "build": "d510bf289c23",
+      "build": "2e4d87caf7f9",
       "precacheFiles": 4637,
       "registeredStaticViews": 192,
       "staticPhoneViewsInspected": 6,
       "browserPhoneViewsInspected": 8,
-      "fullRegressionPassed": 6856,
+      "fullRegressionPassed": 6861,
       "fullRegressionFailed": 0,
       "fullRegressionExistingSkipped": 11,
       "evidence": "docs/complete-game/bedouin-departure-player-evidence.json",
       "humanLanguageAudioOwnerReview": "pending",
-      "releaseReady": false
+      "releaseReady": false,
+      "normalProfiles": {
+        "reader": "accepted current controlled Firefox continuation",
+        "letters": "accepted current controlled Firefox continuation",
+        "beginner": "accepted current controlled Firefox continuation"
+      },
+      "normalReaderEvidence": "docs/complete-game/bedouin-departure-reader-evidence.json",
+      "normalReaderTaughtRecords": 403,
+      "normalReaderTrialRecords": 13,
+      "normalReaderPages": 4,
+      "normalInitialReaderEvidence": "docs/complete-game/bedouin-departure-reader-initial-evidence.json",
+      "normalInitialLettersEvidence": "docs/complete-game/bedouin-departure-letters-initial-evidence.json",
+      "conversationCorrectReplyPositions": "actual varied positions recorded in all three current normal continuations",
+      "normalEvidence": {
+        "reader": "docs/complete-game/bedouin-departure-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-departure-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-departure-beginner-evidence.json"
+      },
+      "normalTaughtRecords": 403,
+      "normalOriginalTrials": 13,
+      "normalManuscriptPages": 4,
+      "allCurrentRuntimeAndDriverHashSetsIdentical": true,
+      "normalStoreSnapshotBytesIdentical": true,
+      "currentPublicChapterEvidence": "docs/complete-game/bedouin-departure-public-chapters-evidence.json"
     }
   },
   "learning": {
@@ -8516,7 +8562,30 @@
         "availablePracticeWords": 0,
         "releaseReady": false
       }
-    ]
+    ],
+    "conversationReplyPositionWork": {
+      "sharedPanel": "src/components/Opening/ModelledExchange.jsx",
+      "sharedPanelUsers": 17,
+      "ordering": "saved conversation/variant/revision/turn; correct-answer key unused; stable reload",
+      "affectedTestsPassed": 26,
+      "fullRegressionPassed": 6861,
+      "fullRegressionFailed": 0,
+      "fullRegressionExistingSkipped": 11,
+      "currentNormalAndPublicReplay": "Three normal profile continuations and 56 public chapter variants accepted; full public routes and ten separate older-panel audits remain pending.",
+      "olderSeparatePanelsNeedingAudit": [
+        "ArchivesMoment",
+        "BindersMoment",
+        "CaravanDepartureMoment",
+        "CatalogueMoment",
+        "MarketArrivalMoment",
+        "ObservatoryMoment",
+        "ScriptSchoolMoment",
+        "SoukMoment",
+        "SpringRoute",
+        "TownRecordsMoment"
+      ],
+      "humanComprehensionOutcome": "not inferred"
+    }
   },
   "activities": {
     "professionDepth": "pending",

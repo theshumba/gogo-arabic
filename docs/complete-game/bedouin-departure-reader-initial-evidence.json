@@ -1,0 +1,377 @@
+{
+  "backgroundServiceWorkerDisabled": true,
+  "browser": "Firefox",
+  "profile": "reader",
+  "sourceHashes": {
+    "src/components/Opening/BedouinDepartureMoment.jsx": "4fce82bdd1c25e914bae596d990777ad14194d535aa2ebcd71f7c2bb634d2edb",
+    "src/components/Opening/OpeningWorld.jsx": "3b383497f88306010a28d0db38fd751ea5527948d4384cd0d6c8acd7918943e6",
+    "src/data/oasis/bedouinDeparture.js": "bdb4b9cd93cd711bf167eaecf1cf8392e1227a9f88991b0f4b428ee2b32a21fe",
+    "src/data/oasis/bedouinDepartureDemo.js": "449f094c937b08b7a326777d74f61a27290637b7f06ddfd4350a01481972ad6a",
+    "src/data/oasis/bedouinDepartureCommands.js": "7a1700e74581d18fa51dd08fdca18b8c4fc415c08857698715050896165e0fe1",
+    "src/data/oasis/bedouinDepartureWork.js": "f154dec6c26b1dd9cb30c76774daf36683976dc322cc6e038159bac68ccc728d",
+    "src/data/oasis/bedouinDepartureWorkCommands.js": "1f61cba24eb145b2ba5f878c310e703074c3a8ddf3d20593f1df485af208a3fb",
+    "src/game/systems/BedouinDepartureCompanion.js": "2e7b6a2b2bc305e30a48820557274dd0064802c3c745237d7922a66d0bf8f3a5",
+    "src/game/scenes/OpeningScene.js": "a50257c988cc75d3305561ce6958b7e7150a2ce6f8ffe3485dd2a539ea87549b",
+    "src/store/slices/oasisJourneySlice.js": "921aca2bfe315243370cd58ad62008630d47dbce2011b5e0bd4ecc273706c5f7",
+    "src/store/slices/openingSlice.js": "a2e7bf95505ba0b9c0d9116339b6ef7a89d438bb582067b8ab3f555953492580",
+    "src/data/opening/placements.js": "5a2882a85af0c94bb7dcd506d67f518d433fd6644ad654ed529eba192edd4f41",
+    "src/data/oasis/districtTrials.js": "410e7d8ccbb471a4ce4993122f7d24a1afff82ee9e004f5caba30216a1679cac",
+    "scripts/verify-bedouin-departure.mjs": "bb542ab85c47c15342b32fa89a6756b21bdfd4fec43fd0bb58fcda0d6a5f946e",
+    "scripts/bedouin-departure-normal-journey.mjs": "4a6d915706a5117798eb513bf4c3c229af36c369bd5c773724972bc510c3a472",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+    "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+    "scripts/departure-art-fault-server.mjs": "4d782cb489398e749e47d11922d75a12829a4b20547a051963eab518d2eea12d",
+    "scripts/record-bedouin-departure-normal.mjs": "31a01a51204a87c1cfea84805cff607d7e3e826732812121ef26995555e124a9"
+  },
+  "actualPublicBuildJourney": "pending",
+  "actualSameProfileStarsAndFourPageCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-stars-reader/trial-state.json",
+  "actualPredecessorSha256": "acdc6dfcc2bb67c33f383a2d8c1ef22e6f9c8e119fcc3eafb0ce42829229d30f",
+  "earlierCampaignAndLetterFixturesInherited": true,
+  "initialPlayerSquareAndRemovedPagePassAreExplicitGateFixtures": true,
+  "tenNewLessonVisitsAndTenEarlierTaughtReuses": true,
+  "twentyCurrentDelayedRecallsAndPerfectTrialAnswers": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "modality": "read",
+  "turns": [
+    {
+      "role": "plan",
+      "turn": 0,
+      "answer": "dpTomorrowMorning",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "plan",
+      "turn": 1,
+      "answer": "dpMuradCompanion",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "plan",
+      "turn": 2,
+      "answer": "dpCarryBlue",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "plan",
+      "turn": 3,
+      "answer": "dpReportAfter",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "brief",
+      "turn": 0,
+      "answer": "dpYouGreen",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "brief",
+      "turn": 1,
+      "answer": "dpRepeatMale",
+      "repeat": "dpYouGreen",
+      "mode": "selected"
+    },
+    {
+      "role": "brief",
+      "turn": 2,
+      "answer": "dpCarryBlue",
+      "repeat": null,
+      "mode": "written"
+    },
+    {
+      "role": "loading",
+      "turn": 0,
+      "answer": "dpBothLoaded",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "loading",
+      "turn": 1,
+      "answer": "dpICarriedBlue",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "loading",
+      "turn": 2,
+      "answer": "dpReportAfter",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "store",
+      "turn": 0,
+      "answer": "dpBreadAfterRest",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "store",
+      "turn": 1,
+      "answer": "dpWaitBread",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "store",
+      "turn": 2,
+      "answer": "dpTomorrowEvening",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "store",
+      "turn": 3,
+      "answer": "dpMessageNotebook",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "route",
+      "turn": 0,
+      "answer": "dpLastValley",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "route",
+      "turn": 1,
+      "answer": "dpMountainDestination",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "route",
+      "turn": 2,
+      "answer": "dpDifferentDestination",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "route",
+      "turn": 3,
+      "answer": "dpTomorrowEvening",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "council",
+      "turn": 0,
+      "answer": "dpKeepPromise",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "council",
+      "turn": 1,
+      "answer": "dpTimeChanged",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "council",
+      "turn": 2,
+      "answer": "dpRepeatMale",
+      "repeat": "dpTomorrowEvening",
+      "mode": "selected"
+    },
+    {
+      "role": "council",
+      "turn": 3,
+      "answer": "dpTomorrowEvening",
+      "repeat": null,
+      "mode": "written"
+    },
+    {
+      "role": "road",
+      "turn": 0,
+      "answer": "dpCheckedThenLoaded",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "road",
+      "turn": 1,
+      "answer": "dpCouncilTold",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "road",
+      "turn": 2,
+      "answer": "dpRepeatFemale",
+      "repeat": "dpTomorrowEvening",
+      "mode": "selected"
+    },
+    {
+      "role": "road",
+      "turn": 3,
+      "answer": "dpRestThenLeave",
+      "repeat": null,
+      "mode": "selected"
+    }
+  ],
+  "restores": [
+    {
+      "role": "plan",
+      "turn": 1,
+      "reload": true
+    },
+    {
+      "role": "brief",
+      "turn": 1,
+      "reload": true
+    },
+    {
+      "phase": "working",
+      "workerStage": "fetching",
+      "publicBackup": true
+    },
+    {
+      "playerCarrying": true,
+      "reload": true
+    },
+    {
+      "phase": "await-report",
+      "reload": true
+    },
+    {
+      "role": "loading",
+      "turn": 1,
+      "reload": true
+    },
+    {
+      "role": "store",
+      "turn": 1,
+      "reload": true
+    },
+    {
+      "role": "route",
+      "turn": 1,
+      "reload": true
+    },
+    {
+      "role": "council",
+      "turn": 1,
+      "reload": true
+    },
+    {
+      "role": "council",
+      "turn": 1,
+      "publicBackup": true
+    },
+    {
+      "role": "road",
+      "turn": 1,
+      "reload": true
+    }
+  ],
+  "shots": [
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-player-carrying.png",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-caravanstore.png",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-maptent.png",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-counciltent.png",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-mountainroad.png"
+  ],
+  "panelHoldsCompanion": true,
+  "actualPlayerAndReservedCompanionLoading": true,
+  "inspectedBeforeSeparateConversationReport": true,
+  "storyLearningRecordsUnchanged": true,
+  "reportedPublicBackupRestored": true,
+  "trialReloadAfterEightAndPublicBackupAfterTwelve": true,
+  "onePassNoFifthPage": true,
+  "actualDepartureRoadGatesAndStarsReturn": true,
+  "allEarlierJourneysAndFourPagesRetained": true,
+  "demoSkipsResetAndFailedArtPreserveNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "controlledModelEndsAndRecallClock": true,
+  "normalClockHeldByPublicWordBookBeforeIsolationSnapshot": true,
+  "optionalMicrophone": "configured denial, not invoked",
+  "errors": [],
+  "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+  "releaseReady": false,
+  "ownedRun": {
+    "handle": 33242,
+    "terminalChunk": "64cfd2",
+    "exit": 0
+  },
+  "rawResult": {
+    "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/result.json",
+    "sha256": "2ed8c6298537dff74ffb63050d8a4d316d9edb592b34485eb66d7f79720b8fe8"
+  },
+  "retainedCheckpoint": {
+    "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/trial-state.json",
+    "sha256": "f70259655a8ea7d9d9998d1a6439e7fa6e976dc42b75b9ddde4b7d01ead8d9e4",
+    "taughtDevelopmentRecords": 403,
+    "originalTrialRecords": 13,
+    "manuscriptPages": [
+      "oasis_village",
+      "ancient_library",
+      "desert_marketplace",
+      "farmland"
+    ]
+  },
+  "earlierTrialHistoryPrefixAndLetterRecordsExact": true,
+  "earlierJourneyLeavesExact": true,
+  "actualHttp404": {
+    "actualHttp404ImageRequests": [
+      "/assets/opening/camp-departure-plan-open.png"
+    ]
+  },
+  "normalStoreSnapshots": [
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/normal-before-demo.json",
+      "sha256": "5446d32afa8ea2614cff4231e89284ce8e5cded52976b3b9b7d2e77d955cf15a"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/normal-after-demo.json",
+      "sha256": "5446d32afa8ea2614cff4231e89284ce8e5cded52976b3b9b7d2e77d955cf15a"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/normal-after-recovery.json",
+      "sha256": "5446d32afa8ea2614cff4231e89284ce8e5cded52976b3b9b7d2e77d955cf15a"
+    }
+  ],
+  "actualPhoneImages": [
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-player-carrying.png",
+      "sha256": "2efe03031279e5985cb799437c94ce831d8e743b0a7b1df0c500aec4c44f8ac8",
+      "inspected": true
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-caravanstore.png",
+      "sha256": "206bb106eca34b33b301078c83420736693a908f14893c8ac2f18ddace739cc2",
+      "inspected": true
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-maptent.png",
+      "sha256": "413aa8d943cab95be5aa73f32473d3049a4fd9ebc27b2e137b0e31960a27e2cb",
+      "inspected": true
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-counciltent.png",
+      "sha256": "6e69b45b66b68c1229cd1b15a313cff956317e3e5ee2dea314e5a0a8cda21da0",
+      "inspected": true
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-reader-initial/actual-mountainroad.png",
+      "sha256": "af6b15035f87a30b61e0c8897c04ad4f6dfb0a7f522dc54624157bf16098ec7f",
+      "inspected": true
+    }
+  ],
+  "sceneLimits": "The carrying panel crops the player below the held bundle; standing north of the player produces some vertical cast overlap. No owner approval inferred.",
+  "qualifiedHumanLanguageAudioSceneLearnerDeviceDurationRetentionTransfer": "pending",
+  "scope": "Actual same-profile source-build Firefox normal continuation. Media ends and independent recall clock are controlled; earlier campaign/letter fixtures are inherited. Not a complete public journey, fifth page or learning/speaking outcome.",
+  "snapshot": "Historical accepted journey before varying conversation choice positions. Current replay acceptance remains separate."
+}

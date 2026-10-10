@@ -1,0 +1,109 @@
+{
+  "scope": "Shared reply-position correction and three actual normal Departure continuations; current public chapter acceptance is separate from complete route acceptance. Entire game remains active.",
+  "sharedPanel": "src/components/Opening/ModelledExchange.jsx",
+  "orderingSource": "src/data/opening/modelledReplyChoices.js",
+  "sharedStoryScreens": 17,
+  "usesCorrectAnswerKey": false,
+  "savedTurnContextMakesOrderStable": true,
+  "normalProfiles": {
+    "reader": {
+      "evidence": "docs/complete-game/bedouin-departure-reader-evidence.json",
+      "handle": 15236,
+      "exit": 0,
+      "correctReplies": 26,
+      "wrongReplies": 2,
+      "repetitions": 3,
+      "restores": 11,
+      "familiarWrites": 2,
+      "taughtDevelopmentRecords": 403,
+      "originalTrials": 13,
+      "manuscriptPages": 4,
+      "independentReviewAndTrialModality": "read"
+    },
+    "letters": {
+      "evidence": "docs/complete-game/bedouin-departure-letters-evidence.json",
+      "handle": 31185,
+      "exit": 0,
+      "correctReplies": 26,
+      "wrongReplies": 2,
+      "repetitions": 3,
+      "restores": 11,
+      "familiarWrites": 2,
+      "taughtDevelopmentRecords": 403,
+      "originalTrials": 13,
+      "manuscriptPages": 4,
+      "independentReviewAndTrialModality": "read"
+    },
+    "beginner": {
+      "evidence": "docs/complete-game/bedouin-departure-beginner-evidence.json",
+      "handle": 24808,
+      "exit": 0,
+      "correctReplies": 26,
+      "wrongReplies": 2,
+      "repetitions": 3,
+      "restores": 11,
+      "familiarWrites": 0,
+      "taughtDevelopmentRecords": 403,
+      "originalTrials": 13,
+      "manuscriptPages": 4,
+      "independentReviewAndTrialModality": "listen"
+    }
+  },
+  "allCurrentRuntimeAndDriverHashSetsIdentical": true,
+  "normalStoreSnapshotBytesIdenticalForEachProfile": true,
+  "earlierWordsOutsideTwentyExact": 383,
+  "earlierTwelveTrialRecordsLettersJourneysAndPagesExact": true,
+  "fullRegression": {
+    "handle": 37810,
+    "terminalChunk": "f0ed1a",
+    "exit": 0,
+    "passed": 6861,
+    "failed": 0,
+    "existingSkipped": 11,
+    "files": 433,
+    "path": ".local/complete-game-evidence/departure-vary-replies-full-tests.json",
+    "sha256": "f79690a338fd1bf2f52f1dc8b27c5ac5912e345f7449170d25e0fb704ad64537"
+  },
+  "affectedTests": {
+    "handle": 59183,
+    "terminalChunk": "32be05",
+    "exit": 0,
+    "passed": 26,
+    "files": 4
+  },
+  "pagesBuild": {
+    "handle": 36868,
+    "terminalChunk": "a0cd71",
+    "exit": 0,
+    "version": "2e4d87caf7f9",
+    "precacheFiles": 4637,
+    "command": "GH_PAGES=true npm run build"
+  },
+  "publicChapters": {
+    "handle": 71262,
+    "terminalChunk": "896fd3",
+    "exit": 0,
+    "variants": 56,
+    "clipsActuallyDecodedEnded": 77,
+    "normalStoresExact": true,
+    "evidence": "docs/complete-game/bedouin-departure-public-chapters-evidence.json"
+  },
+  "historicalInitialJourneys": [
+    "docs/complete-game/bedouin-departure-reader-initial-evidence.json",
+    "docs/complete-game/bedouin-departure-letters-initial-evidence.json"
+  ],
+  "rejectedCurrentReaderCapture": {
+    "handle": 79951,
+    "exit": 1,
+    "reason": "Sampled reply nodes before their asynchronous callback rendered them. Only driver timing was corrected.",
+    "rawFolder": ".local/complete-game-evidence/gogo-bedouin-departure-reader-early-position-capture"
+  },
+  "pending": [
+    "Both complete public route orders, real media/microphone fallback and packing restore",
+    "Position audit of ten separate older reply panels",
+    "Fifth Camp master scholar and manuscript page",
+    "Entire remaining full-game scope",
+    "All qualified/native/owner/learner/device/controller/offline/duration/retention/transfer review"
+  ],
+  "releaseReady": false
+}
