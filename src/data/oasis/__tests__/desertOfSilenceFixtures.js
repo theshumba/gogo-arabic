@@ -1,0 +1,12 @@
+// Structural test fixtures only. They never issue predecessor pages or an ending to a player.
+import {DESERT_OF_SILENCE_PAGES,DESERT_OF_SILENCE_READINGS} from '../desertOfSilence.js';
+import {DESERT_OF_SILENCE_TALK_WORDS} from '../desertOfSilenceCurriculum.js';
+import {desertOfSilenceDemoMoment,desertOfSilenceDemoPose} from '../desertOfSilenceDemo.js';
+import {DESERT_OF_SILENCE_SPACES} from '../desertOfSilencePlaces.js';
+import {nativeSpaceBlocked} from '../nativePlaceTools.js';
+import {desertOfSilenceNear} from '../desertOfSilenceCommands.js';
+import {desertOfSilenceCommandAdapter} from '../desertOfSilenceIntegration.js';
+export const desertOfSilenceCampaignShapeFixture=()=>({pages:[...DESERT_OF_SILENCE_PAGES],ending:{id:'manuscript-ending',version:1,completed:true,pagesObserved:[...DESERT_OF_SILENCE_PAGES]}});
+export function desertOfSilenceFixture(phase='idle',variant='arch-route',profile='reader',demo=false){const state=desertOfSilenceDemoMoment(phase,variant);if(!demo){state.demoSkips=[];state.replies=state.replies.map(r=>({...r,demo:false}));}const mode=profile==='beginner'?'listen':'read',ids=[...new Set([...Object.values(DESERT_OF_SILENCE_TALK_WORDS).flat(),...DESERT_OF_SILENCE_READINGS.flatMap(r=>r.words),'hudu','masar'])],words=Object.fromEntries(ids.map(id=>[id,{taughtAt:1,primary:mode,context:'retained-earlier-fixture',modalities:{[mode]:{taughtAt:1,delayedRecallAt:99,retainedEarlierField:'exact'}}}]));return {sourceOnly:true,opening:{...desertOfSilenceDemoPose(phase,variant),profile,words},demo:{opening:desertOfSilenceDemoPose(phase,variant),profile},oasisJourney:{desertOfSilence:state,campaign:demo?{pages:[]}:desertOfSilenceCampaignShapeFixture()},time:{isPaused:false}};}
+export function desertOfSilenceMove(root,id,demo=false){for(const[map,space]of Object.entries(DESERT_OF_SILENCE_SPACES)){const actor=[...space.people,...space.objects].find(o=>o.id===id);if(!actor)continue;const o=demo?root.demo.opening:root.opening;o.map=map;for(let y=actor.y-1;y<=actor.y+(actor.h||1);y++)for(let x=actor.x-1;x<=actor.x+(actor.w||1);x++){if(nativeSpaceBlocked(space,x,y))continue;o.position={x,y,dir:'up'};if(desertOfSilenceNear(root,id,demo))return;}throw new Error('No safe DesertOfSilence approach');}throw new Error('Unknown DesertOfSilence target');}
+export const desertOfSilenceFire=(root,event,demo=false)=>desertOfSilenceCommandAdapter(root,{...event,revision:event.revision??root.oasisJourney.desertOfSilence.revision},demo);

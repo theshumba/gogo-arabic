@@ -1,0 +1,13 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {DESERT_OF_SILENCE_SPACES,DESERT_OF_SILENCE_IDS,DESERT_OF_SILENCE_CAST,DESERT_OF_SILENCE_ART,DESERT_OF_SILENCE_PERIOD} from '../src/data/oasis/desertOfSilencePlaces.js';
+import {DESERT_OF_SILENCE_WORD_ART} from '../src/data/oasis/desertOfSilenceTeaching.js';
+import {desertOfSilenceDemoMoment} from '../src/data/oasis/desertOfSilenceDemo.js';
+import {projectDesertOfSilenceMap} from '../src/data/oasis/desertOfSilenceProjection.js';
+const out='.local/desertOfSilence';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:DESERT_OF_SILENCE_SPACES,ids:DESERT_OF_SILENCE_IDS,cast:DESERT_OF_SILENCE_CAST,assets:{...DESERT_OF_SILENCE_ART,...DESERT_OF_SILENCE_WORD_ART}}),maps=Object.fromEntries(Object.keys(DESERT_OF_SILENCE_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(DESERT_OF_SILENCE_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','arch','crossing','remembered'].map(phase=>{const state=desertOfSilenceDemoMoment(phase,'arch-route');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectDesertOfSilenceMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/desertOfSilence.js','src/data/oasis/desertOfSilencePlaces.js','src/data/oasis/desertOfSilenceLines.js','src/data/oasis/desertOfSilenceCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:DESERT_OF_SILENCE_PERIOD,palette:built.palette,art:{...DESERT_OF_SILENCE_ART,...DESERT_OF_SILENCE_WORD_ART},assets:built.assets,spaces:DESERT_OF_SILENCE_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

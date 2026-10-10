@@ -2394,3 +2394,14 @@ The reader, letter-aware and beginner each hold the sixth manuscript page after 
 The three harbour journeys use a separate local copy with the two missing delivery activities. Their current browsers are actually muted. Mountain of Words and Forest of Tales have frozen source handoffs, while profession depth and a bounded personal-home arrangement continue privately. No prepared story, source fixture or display reference becomes an earned reward. Nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces. Optional activities, continuing life, systems and qualified/native/human/owner requirements remain in the full active goal.
+
+
+## 230. The quay can receive both crates
+
+Both delivery benches now answer the carried crate in the main local harbour. The repaired fields keep their original positions and cast. The older whole build remains intact. An incorrect manuscript target belonged to the public traveller's driver; its failure is kept, and the corrected route uses the existing folio.
+
+Three travellers complete the harbour account and trial, retaining their final saves and backups. Their whole runs still fail when screen changes cancel picture loads, so none earns aggregate acceptance. A separate source copy records exactly which images began during the deliberate failure and requires each cancelled image to return as real picture data. Ordinary failed requests remain failures. Fresh travellers continue from their own earned six-page parents, with sound off.
+
+The remaining Coastal bridge and Desert of Silence have frozen source handoffs. Sea of Ink retains drafts and witnessed corrections, Merchants' Island conserves goods and agreed terms, and five focus stories keep source text distinct from original teaching. Preparation earns no played destination. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces. Optional activities, continuing life, systems and qualified/native/human/owner requirements remain in the full active goal.

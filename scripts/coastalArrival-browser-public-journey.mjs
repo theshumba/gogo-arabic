@@ -5,6 +5,7 @@ import {freshCoastalArrival,coastalArrivalConversation,coastalArrivalTurn,coasta
 import {COASTAL_ARRIVAL_CAST,COASTAL_ARRIVAL_IDS,COASTAL_ARRIVAL_DESTINATIONS} from '../src/data/oasis/coastalArrivalPlaces.js';
 import {COASTAL_ARRIVAL_WORDS,COASTAL_ARRIVAL_STUDIES} from '../src/data/oasis/coastalArrivalCurriculum.js';
 import {COASTAL_ARRIVAL_PREVIOUS_PAGES} from '../src/data/oasis/coastalArrivalConnection.js';
+import {MOUNTAIN_SCHOLAR_MAP,MOUNTAIN_SCHOLAR_FOLIO} from '../src/data/oasis/mountainScholarPlaces.js';
 import {coastalArrivalCargoLocation} from '../src/data/oasis/coastalArrivalWork.js';
 import {WORDS} from '../src/data/opening/learning.js';
 const names=Object.fromEntries(COASTAL_ARRIVAL_CAST.map(([id,n])=>[id,n]));
@@ -28,7 +29,7 @@ export async function runCoastalArrivalPublicJourney(c,{normalSentinel,out,bindi
  assert(['reader','letters','beginner'].includes(profile));await tools();await c.page.getByLabel('Learning support',{exact:true}).selectOption(profile);await c.page.getByRole('button',{name:'Close',exact:true}).click();await c.persisted(async()=>(await c.state()).demo.profile===profile);assert.deepEqual(await c.normalSave(),normalSentinel);
  // Earlier pages are deliberate demo assistance through their existing public controls.
  for(const[map,id]of [['libraryborder','master-folio'],['archivestudy','library-master-folio'],['contractroom','market-master-folio'],['seedlibrary','harvest-scholar-folio']]){await c.at(map,id);await c.click('Skip practice');await c.close();}
- await c.at('counciltent','sufyanscholar',true);await c.click('Meet the Camp master scholar');await c.click('Skip practice');await c.close();await c.at('mountainscholarroom','mountain-scholar-folio');await c.click('Skip practice');await c.close();await c.persisted(async()=>JSON.stringify((await c.state()).oasisJourney.campaign.pages)===JSON.stringify(COASTAL_ARRIVAL_PREVIOUS_PAGES));
+  await c.at('counciltent','sufyanscholar',true);await c.click('Meet the Camp master scholar');await c.click('Skip practice');await c.close();await c.at(MOUNTAIN_SCHOLAR_MAP,MOUNTAIN_SCHOLAR_FOLIO);await c.click('Skip practice');await c.close();await c.persisted(async()=>JSON.stringify((await c.state()).oasisJourney.campaign.pages)===JSON.stringify(COASTAL_ARRIVAL_PREVIOUS_PAGES));
  const earlier=structuredClone((await c.state()).oasisJourney),checks=structuredClone((await c.state()).demo.completedChecks);
  for(const variant of ['warehouse-first','court-first'])for(const[id]of Object.entries(COASTAL_ARRIVAL_DEMO_MOMENTS)){
   await enter(id,variant);const before=await c.leaf(),conv=coastalArrivalConversation(before),action=coastalArrivalPublicChapterAction(id,before),strategy=(chapters.length%2?'reveal':'skip');let completion=action;

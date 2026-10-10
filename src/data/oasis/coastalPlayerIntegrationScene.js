@@ -1,0 +1,10 @@
+import {coastalPlayerIntegrationDistrict,COASTAL_PLAYER_INTEGRATION_IDS,COASTAL_PLAYER_INTEGRATION_ART} from './coastalPlayerIntegrationRegistry.js';
+import {COASTAL_PLAYER_INTEGRATION_WORD_ART} from './coastalPlayerIntegrationWords.js';
+import {coastalVoyagePhysicalSnapshot} from './coastalVoyagePlayerBridge.js';
+import {coastalVoyageDrawCarry} from './coastalVoyageSceneBridge.js';
+import {coastalDeliveriesDrawCarry} from './coastalDeliveriesSceneBridge.js';
+export const COASTAL_PLAYER_INTEGRATION_PRELOAD_KEYS=[...Object.keys(COASTAL_PLAYER_INTEGRATION_ART),...Object.keys(COASTAL_PLAYER_INTEGRATION_WORD_ART),...Object.keys(COASTAL_PLAYER_INTEGRATION_IDS).map(id=>'ground-'+id)];
+export function coastalPlayerIntegrationPhysical(scene,providers=[]){const p=coastalVoyagePhysicalSnapshot(scene,providers);return p?{...p,halted:Boolean(scene.halted)}:null;}
+export function coastalPlayerIntegrationGate(root,target,demo=false){if(demo)return true;for(const[id,flag]of [['coastalTravel','requiresCoastalBoatyardStory'],['coastalIslets','requiresCoastalTravelStory'],['coastalDeliveries','requiresCoastalIsletsStory'],['coastalVoyage','requiresCoastalDeliveriesStory'],['coastalScholar','requiresCoastalVoyageStory']])if(target?.[flag]&&!coastalPlayerIntegrationDistrict(id).available(root,false))return false;return true;}
+export function coastalPlayerIntegrationDrawCarry(scene,sprite,journey){if(!sprite)return false;if(scene.map?.id?.startsWith('coastalVoyage'))return coastalVoyageDrawCarry(scene,sprite,journey.coastalVoyage?.work);if(scene.map?.id?.startsWith('coastalDeliveries'))return coastalDeliveriesDrawCarry(scene,sprite,journey.coastalDeliveries?.work);sprite.setVisible(false);return false;}
+export function coastalPlayerIntegrationDestinationAllowed(root,map,demo=false){const d=['coastalTravel','coastalIslets','coastalDeliveries','coastalVoyage','coastalScholar'].map(coastalPlayerIntegrationDistrict).find(d=>Object.hasOwn(d.ids,map));return !d||demo||Boolean(d.available(root,false));}

@@ -1,0 +1,2423 @@
+{
+  "ids": {
+    "coastalTravelCourt": "coastal_port:records:records-court",
+    "coastalTravelLane": "coastal_port:records:office-lane",
+    "coastalTravelOffice": "coastal_port:records:ticket-office",
+    "coastalTravelLogbook": "coastal_port:records:logbook-room",
+    "coastalTravelCharts": "coastal_port:records:chart-room",
+    "coastalTravelHome": "coastal_port:records:clerk-home",
+    "coastalIsletsFerryStop": "coastal_port:islets:ferry-stop",
+    "coastalIsletsPath": "coastal_port:islets:islet-path",
+    "coastalIsletsWatch": "coastal_port:islets:watch-shelter",
+    "coastalIsletsFisher": "coastal_port:islets:fisher-house",
+    "coastalIsletsStore": "coastal_port:islets:store-shelter",
+    "coastalIsletsCabin": "coastal_port:islets:ferry-cabin",
+    "coastalDeliveriesQuay": "coastal_port:deliveries:delivery-quay",
+    "coastalDeliveriesLane": "coastal_port:deliveries:warehouse-lane",
+    "coastalDeliveriesStore": "coastal_port:deliveries:cargo-store",
+    "coastalDeliveriesOffice": "coastal_port:deliveries:dispatch-office",
+    "coastalDeliveriesShed": "coastal_port:deliveries:repair-shed",
+    "coastalDeliveriesHome": "coastal_port:deliveries:dockworker-home",
+    "coastalVoyageQuay": "coastal_port:voyage:departure-quay",
+    "coastalVoyageRoute": "coastal_port:voyage:boarding-route",
+    "coastalVoyageCouncil": "coastal_port:voyage:council-room",
+    "coastalVoyageCabin": "coastal_port:voyage:captain-cabin",
+    "coastalVoyageOffice": "coastal_port:voyage:departure-office",
+    "coastalVoyageRoad": "coastal_port:voyage:palace-road",
+    "coastalScholarRoom": "coastal_port:scholar:manuscript-room"
+  },
+  "assets": {
+    "coastalTravel-court-arcade": {
+      "w": 128,
+      "h": 96,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-home-front": {
+      "w": 96,
+      "h": 80,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-calendar-wall": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-office-front": {
+      "w": 96,
+      "h": 80,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-directory": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-signpost": {
+      "w": 32,
+      "h": 48,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-shade": {
+      "w": 96,
+      "h": 64,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-post": {
+      "w": 16,
+      "h": 48,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-bench": {
+      "w": 48,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-shelf": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-chart-wall": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-original-plan": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-original-plan-court": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-original-plan-home": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-revision-empty": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-revised-plan": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-calendar": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-evening-account": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-court-stop": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-home-stop": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-logbook-stop": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-route-empty": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-route-left": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-route-right": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-route-straight": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-markers-two": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-markers-one": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-markers-zero": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-court-visited": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-home-visited": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-logbook-visited": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-outcome-empty": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-outcome-court": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-outcome-home": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-map-comparison": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalTravel-study-card": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-jetty": {
+      "w": 128,
+      "h": 96,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-shelter-front": {
+      "w": 96,
+      "h": 80,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-bench": {
+      "w": 48,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-pointer-unset": {
+      "w": 32,
+      "h": 48,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-pointer-left": {
+      "w": 32,
+      "h": 48,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-pointer-right": {
+      "w": 32,
+      "h": 48,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-stone-ledge": {
+      "w": 32,
+      "h": 48,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-notch-landmark": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-net-landmark": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-record-shelf": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-route-wall": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-direction-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-direction-board": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-direction-watch": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-direction-fisher": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-trace-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-trace-ready": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-trace-watch": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-trace-fisher": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-watch-account": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-fisher-account": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-observation-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-observation-watch": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-observation-fisher": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-outcome-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-outcome-watch": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-outcome-fisher": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-return-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-return-watch": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-return-fisher": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-shore-account": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-comparison": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalIslets-study-card": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-crane": {
+      "w": 96,
+      "h": 112,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-warehouse-front": {
+      "w": 96,
+      "h": 80,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-bench": {
+      "w": 48,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-relay-rail": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-stock-rack": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-stock-rack-spares": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-stock-rack-wrapper": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-stock-rack-cord": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-dispatch-shelf": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-tools-rack": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-account-wall": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-station-empty": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-station-stock": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-station-packet-original": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-station-packet-slipped": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-station-packet-wet": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-station-packet-home": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-station-packet-quay": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-packet-held-original": {
+      "w": 10,
+      "h": 10,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-packet-held-home": {
+      "w": 10,
+      "h": 10,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-packet-held-quay": {
+      "w": 10,
+      "h": 10,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-route-card": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-original-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-original-home": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-original-quay": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-correction-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-correction-home": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-correction-quay": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-inspection-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-inspection-cord": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-inspection-wrapper": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-retired-empty": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-retired-cord": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-retired-wrapper": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-outcome-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-outcome-cord": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-outcome-wrapper": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-comparison": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalDeliveries-study-card": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-station-front": {
+      "w": 96,
+      "h": 80,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-cabin-front": {
+      "w": 96,
+      "h": 80,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-moored-boat": {
+      "w": 128,
+      "h": 96,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-road-arch": {
+      "w": 80,
+      "h": 112,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-bench": {
+      "w": 48,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-passage-rail": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-arrangement-wall": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-captain-wall": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-stamp-rack-full": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-stamp-rack-three": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-stamp-rack-two": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-stamp-rack-one": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-stamp-rack-empty": {
+      "w": 80,
+      "h": 64,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-route-card": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-comparison": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-study-card": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-earlier-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-earlier-office": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-earlier-cabin": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-next-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-next-office": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-next-cabin": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-past-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-past-office": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-past-cabin": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-stop-unchecked-office": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-stop-unchecked-cabin": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-stop-checked-office": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-stop-checked-cabin": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-road-unchecked": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-road-checked": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-supported-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-supported-empty": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-supported-original": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-held-original": {
+      "w": 10,
+      "h": 12,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-supported-first-office": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-held-first-office": {
+      "w": 10,
+      "h": 12,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-supported-first-cabin": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-held-first-cabin": {
+      "w": 10,
+      "h": 12,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-supported-two-office": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-held-two-office": {
+      "w": 10,
+      "h": 12,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-supported-two-cabin": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalVoyage-strip-held-two-cabin": {
+      "w": 10,
+      "h": 12,
+      "original": "scripts/coastalVoyageStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalScholar-folio-closed": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalScholarStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalScholar-folio-open": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalScholarStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalScholar-recap-arrival": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalScholarStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalScholar-recap-boatyard": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalScholarStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalScholar-recap-travel": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalScholarStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalScholar-recap-islets": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalScholarStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalScholar-recap-deliveries": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalScholarStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalScholar-recap-voyage": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalScholarStudy.py",
+      "review": "pending-owner-review"
+    },
+    "coastalScholar-door-frame": {
+      "w": 32,
+      "h": 64,
+      "original": "scripts/coastalScholarStudy.py",
+      "review": "pending-owner-review"
+    }
+  },
+  "words": {
+    "coastalTravel-word-mawdi": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-taqwim": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-tawaqquf": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-iyab": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-ittijah": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-iqtirah": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-iltiqa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-dhahabGoing": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-tasjil": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-kharita": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-taghyir": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-tawjih": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-sabil": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-ilan": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-irshad": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-tanaqqul": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-tabur": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-maqsid": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-istifsar": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-rubban": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-mughadara": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-munataf": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-muftaraq": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalTravel-word-tasalsul": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalTravelWordArt.py"
+    },
+    "coastalIslets-word-maalam": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-barrLand": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-bidaya": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-hadba": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-nihaya": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-dawaran": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-inikas": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-uluw": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-khalij": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-maslak": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-tajwif": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-dihliz": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-uqda": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-diffa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-hasaa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-amud": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-dhakira": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-madiq": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-masabb": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-nutu": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-muhadhat": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-inhidar": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalIslets-word-talimat": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalIsletsWordArt.py"
+    },
+    "coastalDeliveries-word-adad": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-lifafa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-infisal": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-taghlif": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-wasla": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-kamiyya": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-rabta": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-iada": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-tawsil": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-hajiz": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-jafaf": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-tawsila": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-ribat": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-muhtawa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-aaiq": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-rafia": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-ibtilal": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-rizma": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-tamazzuq": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-taawid": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-inzilaq": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalDeliveries-word-mulsaq": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalDeliveriesWordArt.py"
+    },
+    "coastalVoyage-word-usbu": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-shahr": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-safar": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-iqrar": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-rukub": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-tasdiq": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-qudum": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-murur": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-rukhsa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-rakib": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-mada": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-tadarruj": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-ibta": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-muhla": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-marsa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-mutataliya": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-ghuduw": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-maal": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-rais": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-mallah": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-qil": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-anjar": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    },
+    "coastalVoyage-word-majaz": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/coastalVoyageWordArt.py"
+    }
+  },
+  "cast": [
+    [
+      "coastalTravelSafiya",
+      "Safiya",
+      "coastalTravel_safiya"
+    ],
+    [
+      "coastalTravelSamir",
+      "Samir",
+      "coastalTravel_samir"
+    ],
+    [
+      "coastalTravelNawal",
+      "Nawal",
+      "coastalTravel_nawal"
+    ],
+    [
+      "coastalTravelLuay",
+      "Luay",
+      "coastalTravel_luay"
+    ],
+    [
+      "coastalTravelBashir",
+      "Bashir",
+      "coastalTravel_bashir"
+    ],
+    [
+      "coastalTravelHind",
+      "Hind",
+      "coastalTravel_hind"
+    ],
+    [
+      "coastalIsletsMays",
+      "Mays",
+      "coastalIslets_mays"
+    ],
+    [
+      "coastalIsletsRafi",
+      "Rafi",
+      "coastalIslets_rafi"
+    ],
+    [
+      "coastalIsletsNadia",
+      "Nadia",
+      "coastalIslets_nadia"
+    ],
+    [
+      "coastalIsletsLayla",
+      "Layla",
+      "coastalIslets_layla"
+    ],
+    [
+      "coastalIsletsUsama",
+      "Usama",
+      "coastalIslets_usama"
+    ],
+    [
+      "coastalIsletsQasim",
+      "Qasim",
+      "coastalIslets_qasim"
+    ],
+    [
+      "coastalDeliveriesAlya",
+      "Alya",
+      "coastalDeliveries_alya"
+    ],
+    [
+      "coastalDeliveriesTaha",
+      "Taha",
+      "coastalDeliveries_taha"
+    ],
+    [
+      "coastalDeliveriesMazen",
+      "Mazen",
+      "coastalDeliveries_mazen"
+    ],
+    [
+      "coastalDeliveriesNisrin",
+      "Nisrin",
+      "coastalDeliveries_nisrin"
+    ],
+    [
+      "coastalDeliveriesSuhaila",
+      "Suhaila",
+      "coastalDeliveries_suhaila"
+    ],
+    [
+      "coastalDeliveriesHani",
+      "Hani",
+      "coastalDeliveries_hani"
+    ],
+    [
+      "coastalVoyageZaki",
+      "Zaki",
+      "coastalVoyage_zaki"
+    ],
+    [
+      "coastalVoyageBasim",
+      "Basim",
+      "coastalVoyage_basim"
+    ],
+    [
+      "coastalVoyageAmira",
+      "Amira",
+      "coastalVoyage_amira"
+    ],
+    [
+      "coastalVoyageSafiya",
+      "Safiya",
+      "coastalVoyage_safiya"
+    ],
+    [
+      "coastalVoyageRashid",
+      "Rashid",
+      "coastalVoyage_rashid"
+    ],
+    [
+      "coastalVoyageAmin",
+      "Amin",
+      "coastalVoyage_amin"
+    ],
+    [
+      "coastalScholarMaryam",
+      "Maryam",
+      "coastalScholar_maryam"
+    ]
+  ],
+  "styles": {
+    "coastalTravel_safiya": {
+      "base": "ridge_hana",
+      "head": "shayla",
+      "skin": "deep",
+      "headTone": "blueCloth",
+      "headShade": "blueShade",
+      "bodyTone": "linen",
+      "bodyShade": "linenShade",
+      "extras": [
+        "tail",
+        "pin"
+      ]
+    },
+    "coastalTravel_samir": {
+      "base": "ridge_kamal",
+      "head": "kufi",
+      "skin": "light",
+      "headTone": "leafCloth",
+      "headShade": "leafShade",
+      "bodyTone": "clayCloth",
+      "bodyShade": "clayShade",
+      "extras": [
+        "belt",
+        "front"
+      ]
+    },
+    "coastalTravel_nawal": {
+      "base": "ridge_zayna",
+      "head": "khimar",
+      "skin": "tan",
+      "headTone": "plumCloth",
+      "headShade": "plumShade",
+      "bodyTone": "leafCloth",
+      "bodyShade": "leafShade",
+      "extras": [
+        "khimar",
+        "pin"
+      ]
+    },
+    "coastalTravel_luay": {
+      "base": "ridge_mahir",
+      "head": "ghutra",
+      "skin": "dark",
+      "headTone": "linen",
+      "headShade": "linenShade",
+      "bodyTone": "blueCloth",
+      "bodyShade": "blueShade",
+      "extras": [
+        "belt",
+        "front"
+      ]
+    },
+    "coastalTravel_bashir": {
+      "base": "ridge_mahir",
+      "head": "turban",
+      "skin": "tan",
+      "headTone": "clayCloth",
+      "headShade": "clayShade",
+      "bodyTone": "linen",
+      "bodyShade": "linenShade",
+      "extras": [
+        "imamah_tail",
+        "belt"
+      ]
+    },
+    "coastalTravel_hind": {
+      "base": "ridge_ruba",
+      "head": "hijab",
+      "skin": "light",
+      "headTone": "leafCloth",
+      "headShade": "leafShade",
+      "bodyTone": "plumCloth",
+      "bodyShade": "plumShade",
+      "extras": [
+        "pin",
+        "front"
+      ]
+    },
+    "coastalIslets_mays": {
+      "base": "ridge_hana",
+      "head": "hijab",
+      "skin": "tan",
+      "headTone": "leafCloth",
+      "headShade": "leafShade",
+      "bodyTone": "linen",
+      "bodyShade": "linenShade",
+      "extras": [
+        "pin",
+        "front"
+      ]
+    },
+    "coastalIslets_rafi": {
+      "base": "ridge_kamal",
+      "head": "ghutra",
+      "skin": "deep",
+      "headTone": "linen",
+      "headShade": "linenShade",
+      "bodyTone": "blueCloth",
+      "bodyShade": "blueShade",
+      "extras": [
+        "belt",
+        "front"
+      ]
+    },
+    "coastalIslets_nadia": {
+      "base": "ridge_zayna",
+      "head": "khimar",
+      "skin": "light",
+      "headTone": "blueCloth",
+      "headShade": "blueShade",
+      "bodyTone": "clayCloth",
+      "bodyShade": "clayShade",
+      "extras": [
+        "khimar",
+        "pin"
+      ]
+    },
+    "coastalIslets_layla": {
+      "base": "ridge_ruba",
+      "head": "shayla",
+      "skin": "dark",
+      "headTone": "plumCloth",
+      "headShade": "plumShade",
+      "bodyTone": "leafCloth",
+      "bodyShade": "leafShade",
+      "extras": [
+        "tail",
+        "pin"
+      ]
+    },
+    "coastalIslets_usama": {
+      "base": "ridge_mahir",
+      "head": "kufi",
+      "skin": "light",
+      "headTone": "clayCloth",
+      "headShade": "clayShade",
+      "bodyTone": "plumCloth",
+      "bodyShade": "plumShade",
+      "extras": [
+        "belt",
+        "front"
+      ]
+    },
+    "coastalIslets_qasim": {
+      "base": "ridge_mahir",
+      "head": "imamah",
+      "skin": "tan",
+      "headTone": "linen",
+      "headShade": "linenShade",
+      "bodyTone": "clayCloth",
+      "bodyShade": "clayShade",
+      "extras": [
+        "imamah_tail",
+        "belt"
+      ]
+    },
+    "coastalDeliveries_alya": {
+      "base": "ridge_hana",
+      "head": "hijab",
+      "skin": "light",
+      "headTone": "blueCloth",
+      "headShade": "blueShade",
+      "bodyTone": "leafCloth",
+      "bodyShade": "leafShade",
+      "extras": [
+        "pin",
+        "front"
+      ]
+    },
+    "coastalDeliveries_taha": {
+      "base": "ridge_kamal",
+      "head": "ghutra",
+      "skin": "tan",
+      "headTone": "linen",
+      "headShade": "linenShade",
+      "bodyTone": "plumCloth",
+      "bodyShade": "plumShade",
+      "extras": [
+        "belt",
+        "front"
+      ]
+    },
+    "coastalDeliveries_mazen": {
+      "base": "ridge_mahir",
+      "head": "kufi",
+      "skin": "deep",
+      "headTone": "leafCloth",
+      "headShade": "leafShade",
+      "bodyTone": "clayCloth",
+      "bodyShade": "clayShade",
+      "extras": [
+        "belt",
+        "front"
+      ]
+    },
+    "coastalDeliveries_nisrin": {
+      "base": "ridge_zayna",
+      "head": "khimar",
+      "skin": "dark",
+      "headTone": "clayCloth",
+      "headShade": "clayShade",
+      "bodyTone": "blueCloth",
+      "bodyShade": "blueShade",
+      "extras": [
+        "khimar",
+        "pin"
+      ]
+    },
+    "coastalDeliveries_suhaila": {
+      "base": "ridge_ruba",
+      "head": "shayla",
+      "skin": "tan",
+      "headTone": "linen",
+      "headShade": "linenShade",
+      "bodyTone": "plumCloth",
+      "bodyShade": "plumShade",
+      "extras": [
+        "tail",
+        "pin"
+      ]
+    },
+    "coastalDeliveries_hani": {
+      "base": "ridge_mahir",
+      "head": "turban",
+      "skin": "light",
+      "headTone": "blueCloth",
+      "headShade": "blueShade",
+      "bodyTone": "linen",
+      "bodyShade": "linenShade",
+      "extras": [
+        "imamah_tail",
+        "belt"
+      ]
+    },
+    "coastalVoyage_zaki": {
+      "base": "ridge_kamal",
+      "head": "ghutra",
+      "skin": "light",
+      "headTone": "leafCloth",
+      "headShade": "leafShade",
+      "bodyTone": "linen",
+      "bodyShade": "linenShade",
+      "extras": [
+        "belt",
+        "front"
+      ]
+    },
+    "coastalVoyage_basim": {
+      "base": "ridge_mahir",
+      "head": "turban",
+      "skin": "dark",
+      "headTone": "clayCloth",
+      "headShade": "clayShade",
+      "bodyTone": "blueCloth",
+      "bodyShade": "blueShade",
+      "extras": [
+        "imamah_tail",
+        "belt"
+      ]
+    },
+    "coastalVoyage_amira": {
+      "base": "ridge_hana",
+      "head": "hijab",
+      "skin": "tan",
+      "headTone": "plumCloth",
+      "headShade": "plumShade",
+      "bodyTone": "linen",
+      "bodyShade": "linenShade",
+      "extras": [
+        "pin",
+        "front"
+      ]
+    },
+    "coastalVoyage_safiya": {
+      "base": "ridge_zayna",
+      "head": "khimar",
+      "skin": "deep",
+      "headTone": "blueCloth",
+      "headShade": "blueShade",
+      "bodyTone": "leafCloth",
+      "bodyShade": "leafShade",
+      "extras": [
+        "khimar",
+        "pin"
+      ]
+    },
+    "coastalVoyage_rashid": {
+      "base": "ridge_mahir",
+      "head": "kufi",
+      "skin": "light",
+      "headTone": "linen",
+      "headShade": "linenShade",
+      "bodyTone": "clayCloth",
+      "bodyShade": "clayShade",
+      "extras": [
+        "belt",
+        "front"
+      ]
+    },
+    "coastalVoyage_amin": {
+      "base": "ridge_mahir",
+      "head": "shemagh",
+      "skin": "tan",
+      "headTone": "plumCloth",
+      "headShade": "plumShade",
+      "bodyTone": "leafCloth",
+      "bodyShade": "leafShade",
+      "extras": [
+        "belt",
+        "front"
+      ]
+    },
+    "coastalScholar_maryam": {
+      "base": "ridge_hana",
+      "head": "khimar",
+      "skin": "dark",
+      "headTone": "plumCloth",
+      "headShade": "plumShade",
+      "bodyTone": "linen",
+      "bodyShade": "linenShade",
+      "extras": [
+        "khimar",
+        "pin",
+        "front"
+      ]
+    }
+  },
+  "palette": {
+    "coastStone": [
+      172,
+      161,
+      134
+    ],
+    "coastLight": [
+      208,
+      196,
+      162
+    ],
+    "coastShade": [
+      121,
+      122,
+      109
+    ],
+    "coastInk": [
+      64,
+      78,
+      78
+    ],
+    "sea": [
+      44,
+      108,
+      128
+    ],
+    "seaLight": [
+      66,
+      145,
+      155
+    ],
+    "seaFoam": [
+      152,
+      193,
+      180
+    ],
+    "sand": [
+      186,
+      175,
+      138
+    ],
+    "grass": [
+      112,
+      138,
+      110
+    ],
+    "roof": [
+      112,
+      94,
+      75
+    ],
+    "roofLight": [
+      158,
+      130,
+      91
+    ],
+    "blueCloth": [
+      80,
+      127,
+      145
+    ],
+    "blueShade": [
+      48,
+      85,
+      104
+    ],
+    "linen": [
+      224,
+      209,
+      173
+    ],
+    "linenShade": [
+      174,
+      155,
+      120
+    ],
+    "clayCloth": [
+      155,
+      103,
+      78
+    ],
+    "clayShade": [
+      105,
+      65,
+      52
+    ],
+    "leafCloth": [
+      115,
+      145,
+      117
+    ],
+    "leafShade": [
+      67,
+      99,
+      76
+    ],
+    "plumCloth": [
+      136,
+      112,
+      140
+    ],
+    "plumShade": [
+      87,
+      68,
+      94
+    ],
+    "gold": [
+      197,
+      158,
+      82
+    ]
+  },
+  "wordPixels": {
+    "coastalTravel-word-mawdi": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-mawdi.png",
+      "sha256": "80f128cc3cf1e9e62eace15245bba83d26bb4a2ed07145d1dbc58c72717c1064"
+    },
+    "coastalTravel-word-taqwim": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-taqwim.png",
+      "sha256": "196ff1e405ef5e4a02d2de13891af4099d68f2a4d772b8b2c813ac38f90bd5c5"
+    },
+    "coastalTravel-word-tawaqquf": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-tawaqquf.png",
+      "sha256": "28624022e915a78e328322f7904f0aa374a3e625e32fd322ebce3f4a75b8120d"
+    },
+    "coastalTravel-word-iyab": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-iyab.png",
+      "sha256": "8bc3ac6c91a0c56c24b815de4a9f4ce871309b58b5e54b8ff817420aa3fbc49e"
+    },
+    "coastalTravel-word-ittijah": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-ittijah.png",
+      "sha256": "c1f1b2a3a78bfcc59ca5b9dc14a621f7494e3054028a68769203999b8f902c5b"
+    },
+    "coastalTravel-word-iqtirah": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-iqtirah.png",
+      "sha256": "0afd8350238402a62853362878aeaaebeef42a02e1e0724ab656db7e1889ff49"
+    },
+    "coastalTravel-word-iltiqa": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-iltiqa.png",
+      "sha256": "5e13e0b0964aa5b6c5a826a4b107674caaa95efbbe6866f45cf91036597e4c9b"
+    },
+    "coastalTravel-word-dhahabGoing": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-dhahabGoing.png",
+      "sha256": "9a7e350841879669f2181cb5a02fd9e5ff96ecaa442d60ed4898df35f64b76e5"
+    },
+    "coastalTravel-word-tasjil": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-tasjil.png",
+      "sha256": "a09ba1f6e3712f10361fd23f5def9e92206f391bd229ff06f5f7f606e4b0be54"
+    },
+    "coastalTravel-word-kharita": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-kharita.png",
+      "sha256": "6ca4e96596f0ef925814ba2f35427fa058451964d0138ee027ac96ab4c52588e"
+    },
+    "coastalTravel-word-taghyir": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-taghyir.png",
+      "sha256": "8cd2546092a89bdd07a5b73ba456407fe3a5c31c46fa78e5ce4a25b3c03d15d2"
+    },
+    "coastalTravel-word-tawjih": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-tawjih.png",
+      "sha256": "5751561f01d3c0d3e9a5160c1d0ab248782e74dd3588cd83fa921120ea146354"
+    },
+    "coastalTravel-word-sabil": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-sabil.png",
+      "sha256": "178204c4acaf5133879e562bc6b93ee5f6bae7a9e2b0b7590f5e1b20e1d8c997"
+    },
+    "coastalTravel-word-ilan": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-ilan.png",
+      "sha256": "763f31177b98cbc6ee609b5c666c9b7f3c98662b60836ed7e950c350b5b9b8e8"
+    },
+    "coastalTravel-word-irshad": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-irshad.png",
+      "sha256": "e70fbc51d9941e7f9184686c4e42087093712f503bb4ef1ff53f8c96b0f53efb"
+    },
+    "coastalTravel-word-tanaqqul": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-tanaqqul.png",
+      "sha256": "501355a444825918991f78dd1034beaed9752a3ac9335900da1dee9ddfaf2c0d"
+    },
+    "coastalTravel-word-tabur": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-tabur.png",
+      "sha256": "a91178ac5bc862d6c36437a736d4443e814a66076e96da8772339a8c3db00bae"
+    },
+    "coastalTravel-word-maqsid": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-maqsid.png",
+      "sha256": "7744e7c211314a14f5f9f38a2430512a3033e5912b5b6b864080db9f30af1599"
+    },
+    "coastalTravel-word-istifsar": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-istifsar.png",
+      "sha256": "782141734e84f839ce28db05d6bbd0a306824d3ee885d1cc09b88c2f05116316"
+    },
+    "coastalTravel-word-rubban": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-rubban.png",
+      "sha256": "fc2b50e62bd777c4089c75226f0bdd443a627ccb73b7a4663e3239745615c99b"
+    },
+    "coastalTravel-word-mughadara": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-mughadara.png",
+      "sha256": "0a0cd6cfc869a1941b046e044915428aa687690cd7d8f70b2b5620701c90dbcc"
+    },
+    "coastalTravel-word-munataf": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-munataf.png",
+      "sha256": "e99d9b9a0bc42571ff07a296afd39853eaa668f935dd3e34310a9d127aeec739"
+    },
+    "coastalTravel-word-muftaraq": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-muftaraq.png",
+      "sha256": "64b87126148cd1ce0dd75c1f4b9005367cb8474da3c26ae202004e9be0eb0864"
+    },
+    "coastalTravel-word-tasalsul": {
+      "source": ".local/coastalTravel/word-art/coastalTravel-word-tasalsul.png",
+      "sha256": "2d0979238bcd3247e03876f2edb1ff857890fbd752f2d9a1a6a7147b10ba6c11"
+    },
+    "coastalIslets-word-maalam": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-maalam.png",
+      "sha256": "e8e62a90c95743986965bd580d73af32aef9484fb976643203ca28c49fafea83"
+    },
+    "coastalIslets-word-barrLand": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-barrLand.png",
+      "sha256": "0992217f46fb4354243b8df1ed9dc46b88d4d27a7003ddd9133848877a173b30"
+    },
+    "coastalIslets-word-bidaya": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-bidaya.png",
+      "sha256": "90bcf91aef21d6c37b7fbb4865f8266584e778076646ccd68fc8db6667bb8b9e"
+    },
+    "coastalIslets-word-hadba": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-hadba.png",
+      "sha256": "a7e8c510ac778bc2e83470c9f67def9a0d662e65fe81dcabf8944a1b95073466"
+    },
+    "coastalIslets-word-nihaya": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-nihaya.png",
+      "sha256": "076a03b25b7d0159379166be229b8339beb7920adef74d756474649becc422f5"
+    },
+    "coastalIslets-word-dawaran": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-dawaran.png",
+      "sha256": "256d51697b17793b8660434ec617457b1c5e0c3f030364467b1b905c019212db"
+    },
+    "coastalIslets-word-inikas": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-inikas.png",
+      "sha256": "a74a43d90fb2d01845337999f2d74cb1be874166d13d33c982035247c2993628"
+    },
+    "coastalIslets-word-uluw": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-uluw.png",
+      "sha256": "5954c5129a55f4b06cd3e5dd67a67f7a382a0f9a4e38f26b3b1758c712840d0f"
+    },
+    "coastalIslets-word-khalij": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-khalij.png",
+      "sha256": "c5c7573ff6b2e68cbb1f07a0b61b443e080dbf67998663bbee747a3110802b7c"
+    },
+    "coastalIslets-word-maslak": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-maslak.png",
+      "sha256": "c0a21217e0e47244c43763171375b2cb65e2843c61f507b0f9b37c8f295bfe68"
+    },
+    "coastalIslets-word-tajwif": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-tajwif.png",
+      "sha256": "1d233b063606a9a49e9b4e8828f9f434716d03f67a48da4cbaf632263f0a286d"
+    },
+    "coastalIslets-word-dihliz": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-dihliz.png",
+      "sha256": "b1cc4e175631c3f485e370ebe0af588fb88b70e294eed3964fbcb5169c4bdde9"
+    },
+    "coastalIslets-word-uqda": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-uqda.png",
+      "sha256": "fcdf3a89fec402cf6c7238a316cd2ac81e09dd4a8328a57cd0a4d77d46766d2a"
+    },
+    "coastalIslets-word-diffa": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-diffa.png",
+      "sha256": "ab4b783a60ad271270bf5700112397f15f05a85898417aab427bbc0baa811bb5"
+    },
+    "coastalIslets-word-hasaa": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-hasaa.png",
+      "sha256": "6502bc67a7fd2cb821cdf4c9bf0bf0bd2924bbd3ef4edb6e97cda676d702f33f"
+    },
+    "coastalIslets-word-amud": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-amud.png",
+      "sha256": "8a8de0661d451cb6ce42c4660e00dd2f2b8f66582660877e654aa881898209bb"
+    },
+    "coastalIslets-word-dhakira": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-dhakira.png",
+      "sha256": "3c60d2e08fa358f8eb65f1e0e02486e10c51ee1adb5d69f6077c4c41cf86e092"
+    },
+    "coastalIslets-word-madiq": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-madiq.png",
+      "sha256": "0e950744d098d7c98dfed3e8c210cb6c37a694c02933057aa6489eba5048a342"
+    },
+    "coastalIslets-word-masabb": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-masabb.png",
+      "sha256": "064e97650347c0477178a3d2a80a369d1ddc49c6e70f476154d6934b93838227"
+    },
+    "coastalIslets-word-nutu": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-nutu.png",
+      "sha256": "38d68a9add63ea4ca7bc44c9a43a86f84d1777abceb0fff969fc412d554a9393"
+    },
+    "coastalIslets-word-muhadhat": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-muhadhat.png",
+      "sha256": "f850660608c4bbcda2e2ecb05a8283d46ab0de6ba719abdcafd06347cfff01af"
+    },
+    "coastalIslets-word-inhidar": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-inhidar.png",
+      "sha256": "6596c0d771f5cd15b3bd13e00a52a127be064d88534ac35ead7a3f7b7fcec6b0"
+    },
+    "coastalIslets-word-talimat": {
+      "source": ".local/coastalIslets/word-art/coastalIslets-word-talimat.png",
+      "sha256": "3f4dc4212778200efca9ae63aca7a4958f5efe3c5da29b8cd77de5fb5e057eec"
+    },
+    "coastalDeliveries-word-adad": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-adad.png",
+      "sha256": "1fad3a6b1c4a21694f7a393063998674490508d7956280b84177fc47d2ecd75e"
+    },
+    "coastalDeliveries-word-lifafa": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-lifafa.png",
+      "sha256": "a8cc693bbb08316e68ba5519bf4bc62419490ec4385b7858869cef3f1345d3f8"
+    },
+    "coastalDeliveries-word-infisal": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-infisal.png",
+      "sha256": "aee02ffbd322e44984d3dc4eb800e8d91e35b325610b17fdf340cc5fcb559e7e"
+    },
+    "coastalDeliveries-word-taghlif": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-taghlif.png",
+      "sha256": "cb1d6966e5a73869aec220cdaa96286af72a6f140365f51ddfdcdb6864ca30c1"
+    },
+    "coastalDeliveries-word-wasla": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-wasla.png",
+      "sha256": "3e6d9bc01e8f4031e795154535554f1d630809a1544b030890934c8895baada6"
+    },
+    "coastalDeliveries-word-kamiyya": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-kamiyya.png",
+      "sha256": "2eae48ae345310cf1f415c06b6557fd29f9033e432309eabf1e264ff57ae8a32"
+    },
+    "coastalDeliveries-word-rabta": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-rabta.png",
+      "sha256": "0568a9b9cf33c39d88586fea15023bea0ad36e7db388e266238f19cd4d9bf39b"
+    },
+    "coastalDeliveries-word-iada": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-iada.png",
+      "sha256": "c4383a597277b3d245b0e4ef703700716bf1ff9b7f78e8c30d46ab7ae85b0c54"
+    },
+    "coastalDeliveries-word-tawsil": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-tawsil.png",
+      "sha256": "656217fd9a7d8591e31c4b6a13c6455dc85f976ad8ae6c779e3931ce94c97086"
+    },
+    "coastalDeliveries-word-hajiz": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-hajiz.png",
+      "sha256": "b238c45bbe30c93cbe48080535947e223e0b1f52553b6bf6d8a9b8db074a4ed4"
+    },
+    "coastalDeliveries-word-jafaf": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-jafaf.png",
+      "sha256": "f3cfbecd1dc90bfcc72228beabb1d8d97660ef5a3ab34bf88f04cac0a9d13591"
+    },
+    "coastalDeliveries-word-tawsila": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-tawsila.png",
+      "sha256": "47ef1dcb3ac14b9f7480adb4be6dd14ab3bd54f1bd5c55979d617c7d1b410117"
+    },
+    "coastalDeliveries-word-ribat": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-ribat.png",
+      "sha256": "620d55d419d8a6baa5af5d54ddafcb59a220e1c41e30cb5f63f1dd3403799c2b"
+    },
+    "coastalDeliveries-word-muhtawa": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-muhtawa.png",
+      "sha256": "e7268bc4c95881f1512b2547f2aa03d43331760c12b6ff2ee4b3bb7d566679ca"
+    },
+    "coastalDeliveries-word-aaiq": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-aaiq.png",
+      "sha256": "194813240286972dbdadd037455820ebba3f8f266b73b129c6391e4e0528b479"
+    },
+    "coastalDeliveries-word-rafia": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-rafia.png",
+      "sha256": "4393297c2801987f7cce6b9f6b6a6e51a3950e1aaeb23ee0075843cc8745c6b9"
+    },
+    "coastalDeliveries-word-ibtilal": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-ibtilal.png",
+      "sha256": "c68e7eeb20ec324b57458488ed987a9fc81afa11b4f8164537bdcb76febd593a"
+    },
+    "coastalDeliveries-word-rizma": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-rizma.png",
+      "sha256": "1971c8a5d14091a0e3b017948c9ffd347d2e5245f1063ec1cfb707c3c1214dc8"
+    },
+    "coastalDeliveries-word-tamazzuq": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-tamazzuq.png",
+      "sha256": "8836a52875f831ac459eddfe68022444aa5af95a66e9050708bb9c7fde87a9e1"
+    },
+    "coastalDeliveries-word-taawid": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-taawid.png",
+      "sha256": "836a31e4712be760dc06dde4a6bb7767b77edcb3d4b77cf31ba08d45ac9f78da"
+    },
+    "coastalDeliveries-word-inzilaq": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-inzilaq.png",
+      "sha256": "1e1fb7215c6a106b002d6005a89292c42007e5e68d6534c578169230adfc8ba8"
+    },
+    "coastalDeliveries-word-mulsaq": {
+      "source": ".local/coastalDeliveries/word-art/coastalDeliveries-word-mulsaq.png",
+      "sha256": "4e6971381e01f9cd1a6be6004eba2d229e9359f738f018adf58b9cf932f69b04"
+    },
+    "coastalVoyage-word-usbu": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-usbu.png",
+      "sha256": "27f7e356bd936e9f6c33d266f9899f951c470780a7bee257812bea08fe93a70e"
+    },
+    "coastalVoyage-word-shahr": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-shahr.png",
+      "sha256": "5016027ad9678e0e54178a9f64e6eaf688347732b24dab9d6d36b220346419bc"
+    },
+    "coastalVoyage-word-safar": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-safar.png",
+      "sha256": "66372d4970ad5a25b9510cedf9fd435165e78472f3bd8533229305937880f626"
+    },
+    "coastalVoyage-word-iqrar": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-iqrar.png",
+      "sha256": "8674a1e69a603866d8334464e4b31d3841ff34894a523c3d1cccff112c3404ea"
+    },
+    "coastalVoyage-word-rukub": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-rukub.png",
+      "sha256": "8288e05e52b7e18b4c7d89a76c2ce67f699f47783ddd4cdc3b25d26a9b63666d"
+    },
+    "coastalVoyage-word-tasdiq": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-tasdiq.png",
+      "sha256": "796e2178ca9dbdff03a623ad3f867c217f9aac8ce6cc36dbf0bd31f940f2fe90"
+    },
+    "coastalVoyage-word-qudum": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-qudum.png",
+      "sha256": "98785cf22b502e2653796633865fa8797da5786b012d97edde7e2ae4db8a0615"
+    },
+    "coastalVoyage-word-murur": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-murur.png",
+      "sha256": "5bd6eb7cfba074b1b7e7788744ce7b21ad077ea7583b3a8c329169350ecff69f"
+    },
+    "coastalVoyage-word-rukhsa": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-rukhsa.png",
+      "sha256": "ec2b87145709caa517ddc419473f9f63a5300c607be123ad39ff74860ac7b37e"
+    },
+    "coastalVoyage-word-rakib": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-rakib.png",
+      "sha256": "c38e9b8ae21616154d6776cf04e4adfca64e0cc752cfe334441c032b68a8b340"
+    },
+    "coastalVoyage-word-mada": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-mada.png",
+      "sha256": "06786b8a9518d971ff80c9c602e51050181662edb5a9d400bdc4bc403dd79243"
+    },
+    "coastalVoyage-word-tadarruj": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-tadarruj.png",
+      "sha256": "55d7a84c1c80c82b6c81d5ea1594dacfec8b3f6b222dd0610f7f9df37dcebd4d"
+    },
+    "coastalVoyage-word-ibta": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-ibta.png",
+      "sha256": "516250c21339be46385e92754a54f5a159569c790a39a3972144722f17c330a1"
+    },
+    "coastalVoyage-word-muhla": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-muhla.png",
+      "sha256": "c79df2d2161b3c9a52f1c1e89a64937b6e78479926cb28b18a3d7a967bc09c33"
+    },
+    "coastalVoyage-word-marsa": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-marsa.png",
+      "sha256": "53e6f6182886df7977ced8fbeffeedf497b820ff7cf654d76832b67db1c837b6"
+    },
+    "coastalVoyage-word-mutataliya": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-mutataliya.png",
+      "sha256": "d86b28bb291f55cb37df81b3222fd85bed2be30104045200f4024f1c45b30a7c"
+    },
+    "coastalVoyage-word-ghuduw": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-ghuduw.png",
+      "sha256": "6469dd27b8dc187bfd4c9f8cc60e41235e537dd852e9b7729bb8b61a44435282"
+    },
+    "coastalVoyage-word-maal": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-maal.png",
+      "sha256": "fe3a1765687229e665c7aa58d584a94ce6edd2dcde5ea810c1e7b1491d463c0f"
+    },
+    "coastalVoyage-word-rais": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-rais.png",
+      "sha256": "f9e23a3bf7e3ab7010117fc273cf7dec6582a61a3b8095e2d86ab9dada5812d8"
+    },
+    "coastalVoyage-word-mallah": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-mallah.png",
+      "sha256": "615af13cc11dd064c0e4c4a37d333de7f426772aaa1223ccafb132d1bf02917b"
+    },
+    "coastalVoyage-word-qil": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-qil.png",
+      "sha256": "3eb7eea5dd3d04a2922736f48ea9533ac75a5c72893420fcf825e27a63072d97"
+    },
+    "coastalVoyage-word-anjar": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-anjar.png",
+      "sha256": "6f163f0bdf5cad686fc76950830188856e322f42eb88ea05ae81fb8d25f66eba"
+    },
+    "coastalVoyage-word-majaz": {
+      "source": ".local/coastalVoyage/word-art/coastalVoyage-word-majaz.png",
+      "sha256": "16fb44de6ffcec962f8391a8d843a6bab3cbcdd3ebda2e3d9c368a1cfda0550e"
+    }
+  },
+  "sourceHashes": {
+    "src/data/oasis/coastalTravelArt.js": "343a11268c6819975560427ff7f10ed6d60542b8e0c8d622c62de37d4c8d623f",
+    "src/data/oasis/coastalTravelPlaces.js": "b3c46b33754d2b217ad159db0da4ceff85e3760ccc5149ecd64320c2fa532939",
+    "scripts/coastalTravelStudy.py": "2ca0e5ff2d1e5be7bffc7250fc9158c2e08537a2b74ca1e5d808066b988ab76b",
+    "src/data/oasis/coastalTravelWords.js": "783fbfa51bb4c0c4d27026625ad312e7234d52ceae48e99b7063268c86a48342",
+    "src/data/oasis/coastalTravelTeaching.js": "f1fec28315ea9323fb47a9f467094b25b9dba0c97fbc817dad6863ecf865d199",
+    "scripts/coastalTravelWordArt.py": "ec7642e4f3ea4df917f8ac076ef6d17793025dc89f39e94f97379d4bb5f1c737",
+    "src/data/oasis/coastalIsletsArt.js": "777dbe39b4d33d825ded992e3517f0e2df2ca9700221150df5f924a4996a74f3",
+    "src/data/oasis/coastalIsletsPlaces.js": "3d0768041578fed54598979c9b068b7ce0421a647671a07eb029021305652561",
+    "scripts/coastalIsletsStudy.py": "c5d0efa6f9916089ad94fff4cf307d9252bda841917d81e07c297ffbbde6eda9",
+    "src/data/oasis/coastalIsletsWords.js": "dc594af3f5bea9dc12274bc6ff7ee2587c1a96ab80b5c70666b26cfc780e51dd",
+    "src/data/oasis/coastalIsletsTeaching.js": "6804019647de698a3235560319dd436100b115fd7dbcbb0334dec8bd5c553156",
+    "scripts/coastalIsletsWordArt.py": "e1d120476fce6809b38714491b54a14ea170ea425c3ae35d5f668cf67a43decf",
+    "src/data/oasis/coastalDeliveriesArt.js": "c7573c45d5ab0a0ad9c65bf95b83d2398481bed9e9ce2a11e4c887b9b616a955",
+    "src/data/oasis/coastalDeliveriesPlaces.js": "7a7958680ab71195ab4ad3d849214670458d9797af6c79added42c2bdbd2255d",
+    "scripts/coastalDeliveriesStudy.py": "7279df6701887f42844edc8b91e22e7cd910983f4eb5bfc5162c7224ef160245",
+    "src/data/oasis/coastalDeliveriesWords.js": "1bcf36439ec74e93e97d32f6a0f06adbf3ab78164e4820270d9b5f95a264ea6c",
+    "src/data/oasis/coastalDeliveriesTeaching.js": "059ed027c5b6b1ad4552c5a3145c6b4c242a093fa7491147bf78d1cbf415916a",
+    "scripts/coastalDeliveriesWordArt.py": "6d06112ceddd8145a2901917bc58eed6e36a705b9c5391b773866710a8bfaee8",
+    "src/data/oasis/coastalVoyageArt.js": "177a4abae4c6eee079a85ca0194dbfb89f31190454fe68fbb832fe766cc96e7f",
+    "src/data/oasis/coastalVoyagePlaces.js": "3331694caa467b8303a09c2dee55e05727c9161800c7db44657e816bb949e9d5",
+    "scripts/coastalVoyageStudy.py": "2e35c22574ce1701524287aaeeecd9970b33afe50ade3d3f248b55b5821e59ce",
+    "src/data/oasis/coastalVoyageWords.js": "a8bd6524025c7c8dd602ef950c33677e5ec97e106463e48f0d021de3bc44bae9",
+    "src/data/oasis/coastalVoyageTeaching.js": "6ab13214099fc8ce71a069a10f7901043793a17de1ce463d1dc5e59cf79f9fe0",
+    "scripts/coastalVoyageWordArt.py": "9493914aad11fb188be4bdd8d28e5286d16eda4343e36fb83208d6471b73adbf",
+    "src/data/oasis/coastalScholarArt.js": "d39920a57dac0f2ceee5914efaa59c1ea85ba39f86905ee21008bc535c67dbad",
+    "src/data/oasis/coastalScholarPlaces.js": "0069657fb8a7e763b43a964d2fc6fa17193293d11046e2bcca7f5d8e25e4bbad",
+    "scripts/coastalScholarStudy.py": "fa99eb7b5587f40e65610b1d98ef73d8659e405b99c9ff424c64f7a00795b56d",
+    "src/data/oasis/coastalArrivalArt.js": "e7e73dc585d9f77e32e84f9be2cb17360460b3a5ec21595fd4ae5025a5264528"
+  },
+  "privateOriginalDiagrams": true,
+  "qualifiedOwnerReview": "pending",
+  "releaseReady": false
+}

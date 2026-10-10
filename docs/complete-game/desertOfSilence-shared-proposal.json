@@ -1,0 +1,57 @@
+{
+  "destination": "desert_of_silence",
+  "sharedWrites": 0,
+  "applied": false,
+  "sourceOnly": true,
+  "rootMustReview": true,
+  "normalPredecessorSatisfied": false,
+  "candidates": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "beforeSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+      "afterSHA256": "d4280b3a959724797f042b01460ca1a2bb7ab13d8d69d2e861b96eec941313ac",
+      "privateCandidate": ".local/desertOfSilence/integration/src/data/oasis/journey.js"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+      "afterSHA256": "8d4a9789249a423ad63ea3fb339d75dfe0280d15cf90cd9a66d6c7db9011dcb5",
+      "privateCandidate": ".local/desertOfSilence/integration/src/store/slices/oasisJourneySlice.js"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "afterSHA256": "8a7f97fd9a3b20ef8a754b597a2444f843266960ef556b407aef3c09aa29c053",
+      "privateCandidate": ".local/desertOfSilence/integration/src/data/opening/placements.js"
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+      "afterSHA256": "0ed727995cac42a3dcda9e82719caebef32394fe9f0cbc5aa44a511fbd65355f",
+      "privateCandidate": ".local/desertOfSilence/integration/src/data/oasis/roadCurriculum.js"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "f66edcbb5176b5efeea3abb7af3b43120bb572f8b2fe22fbbbf4e1c03b750c94",
+      "privateCandidate": ".local/desertOfSilence/integration/src/components/Opening/OpeningWorld.jsx"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "8e82474f5023f7b6ed3849f073d5cea906fe9e31fa670a7cc37fff8430eb9af1",
+      "privateCandidate": ".local/desertOfSilence/integration/src/game/scenes/OpeningScene.js"
+    }
+  ],
+  "remaining": [
+    "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+    "Qualified/native review and production media materialisation",
+    "Word-image materialisation from the two original contextual source images",
+    "NativeWord.jsx known demo letter-prefix list and ordinary DesertOfSilence demo check/reset/selector registration",
+    "Native cast-sheet materialisation and animated work/held-support player evidence",
+    "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+    "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+    "Human taste/player acceptance"
+  ],
+  "rejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+}

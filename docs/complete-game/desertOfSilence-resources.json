@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "destination": "desert_of_silence",
+  "sourceNamespace": "desertOfSilence",
+  "sourceOnly": true,
+  "registered": false,
+  "status": "isolated-source-ready-for-root-local-checkpoint-pending-integration-player-qualified-native-and-human-acceptance",
+  "counts": {
+    "maps": 5,
+    "castRows": 6,
+    "optionalNewWords": 2,
+    "campaignRequirementAdded": 0,
+    "conversations": 5,
+    "turnsPerConversation": 3,
+    "readings": 4,
+    "individualReturns": 6,
+    "sourceDemoPresets": 28,
+    "completeModels": 72,
+    "newOriginalCompleteModels": 71,
+    "canonicalCompleteModelReuses": 1,
+    "newDevelopmentClips": 73,
+    "canonicalDecodedReuses": 11,
+    "privateAudioBindings": 84,
+    "actualBrowserMediaEnded": 0,
+    "actualPlayerJourneys": 0
+  },
+  "fictionFrame": {
+    "period": null,
+    "authoredFiction": true,
+    "approvedRoute": {
+      "path": "docs/complete-game/route-plan.json",
+      "sha256": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25"
+    },
+    "routeGenerator": {
+      "path": "scripts/build-complete-route-plan.py",
+      "sha256": "e917495359403df9a1d8b5241c9c80f32d83b29e57c8765d043e07f9afcb49a5"
+    },
+    "verifiedScope": "The approved destination desert_of_silence has five exact map suffixes and the purpose Read signs and produce directions when the usual guide is absent.",
+    "scope": "Every person, sign, communication request, itinerary, arrow interpretation and layout is original teaching fiction. Quiet is a human preference. There is no deity, magic silence, diagnosis or real desert safety claim. Incorrect safety-generalisation distractors are explicitly wrong choices, not instructions.",
+    "historicalReconstruction": false,
+    "historicalQuotedSpeech": false,
+    "generatedQuranRecitation": false,
+    "linguisticReview": "pending-qualified-native-review"
+  },
+  "arc": {
+    "purpose": "Read signs and produce directions when the usual guide is absent.",
+    "maps": [
+      "desert_of_silence:entry-stop",
+      "desert_of_silence:sign-route",
+      "desert_of_silence:shelter",
+      "desert_of_silence:map-room",
+      "desert_of_silence:return-stop"
+    ],
+    "cast": [
+      "Halim",
+      "Sura",
+      "Ranya",
+      "Basim",
+      "Maysa",
+      "Juman"
+    ],
+    "variants": [
+      "arch-route",
+      "wall-route"
+    ],
+    "account": "One complete written route request and one distinct heard communication request require actual-ended model callbacks. Written text is visible on its support; unheard request text stays hidden until heard or explicitly supported. The exact written/heard line IDs remain in separate save slots. The first uncertain arrow reading remains beside the corrected itinerary and both original requests. Arch requests retain an optional quiet shelter preference; wall requests retain a short heard report on return. Neither preference forces everyone to be silent.",
+    "conservation": "Exactly three existing fictional route panels, available plus marked equals three. Wrong dialogue and physical choices remain without changing panels or observations. The selected requested route, supported map-room recheck and three ordered context observations remain.",
+    "completed": "Five three-turn conversations, both full requests, supported interpretation and corrected itinerary, three ended-model native sign/shelter/return checks and report. An actual-adjacent map-room recheck after shelter must end both itinerary models before the final return check. Four readings and six individual returns unlock discovery and one finite companion communication-preference or sign-order follow-up. Optional rest follows report.",
+    "physicalResultGuard": "Current visible native sign/shelter/return model texture and position, safe player pose, revision and actor reservations must agree before canonical physical commands. The map-room recheck additionally requires the displayed positioned clarified itinerary texture at its actual support. Authored source is never a live pose.",
+    "carry": "Existing panels remain on native supports. No unsupported floor notes, cargo delivery, inventory icons or fetch deliveries. Native held-support and animated work acceptance remain pending.",
+    "saveContextKeys": {
+      "arch": "native arch/wall sign observation on sign route",
+      "water": "supported shelter communication preference and next direction, no water task",
+      "shelter": "retained written or heard return report at return stop"
+    }
+  },
+  "compiledTargetRouting": {
+    "connectedScreen": "DesertOfSilenceConnectedMoment",
+    "actionTargets": 32,
+    "bareSupportTables": 11,
+    "projectedPresets": 28,
+    "profilesRendered": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "exhaustive": "Every compiled person and activity object resolves to the owned connected screen in both variants and all14 source phases. Bare tables resolve to their actual supported child identity. All32 targets render through the real connected component in all3 profiles. Projected native appearances preserve target identity. Every safe reading-table edge keeps canonical model commands usable.",
+    "rejections": [
+      "foreign map",
+      "missing ID",
+      "unknown target",
+      "forged activity",
+      "activity/source mismatch"
+    ],
+    "actualBrowserRoutingAccepted": false
+  },
+  "learning": {
+    "register": "Original fully vowelled fusha/MSA teaching, qualified/native review pending.",
+    "profiles": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "beginner": "Actual ended prompt, both complete written/heard request models and every answer choice before selection. Written text can be heard without mandatory writing. Repeat, clarification and meaning support remain usable.",
+    "letterReader": "Joined Arabic, restorable support and optional writing only an earlier correctly practised familiar model after teaching.",
+    "guards": [
+      "actual current model end",
+      "separate written/heard receipt",
+      "all choices heard",
+      "mounted component",
+      "unchanged profile/audio/context/revision",
+      "current proximity",
+      "unpaused state",
+      "actual displayed static cast",
+      "native safe pose",
+      "actor reservations",
+      "current visible positioned native texture",
+      "supported map-room revisit before final return"
+    ],
+    "unsupportedProgressRejected": [
+      "failed/cancelled/replaced playback",
+      "stale/moved/unmounted callbacks",
+      "support as teaching/mastery",
+      "selection/writing as speaking/transfer",
+      "normal demo-skip history",
+      "invented/reordered checkpoint outcomes",
+      "missing or wrong-variant original request model",
+      "merged written/heard request fields",
+      "unvisited or unmodelled map-room recheck"
+    ],
+    "speaking": "Optional and unassessed, no speaking evidence awarded.",
+    "save": "Exact-field additive leaf with separate written/heard identities, bounded corrections, panel conservation, ordered context observations, map-room model-end receipts, corrected itinerary beside original requests and first assumption, dependent readings/returns and finite follow-up. Explicit demo presets/bypasses/reset remain isolated."
+  },
+  "lexicon": {
+    "receipt": {
+      "path": ".local/desertOfSilence/lexical.json",
+      "sha256": "ddbcd2067b84b5946cf62280bef32a65fa356ad9b64368ee89ad9cd0bef41c11"
+    },
+    "corpus": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "corpusSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "exactCandidates": {
+      "maktub": {
+        "ar": "مَكْتُوبٌ",
+        "lemma": "مكتوب",
+        "line": 5680,
+        "lineSHA256": "ba931475d7ca047c6c4cf8a3faa000ffb08d5c554add4d7bcfd5178226e1c050",
+        "sense": "written, written down, recorded",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "masmu": {
+        "ar": "مَسْمُوعٌ",
+        "lemma": "مسموع",
+        "line": 73807,
+        "lineSHA256": "4ff642a490d722b7871eede6075fa7e43fffa27d1ab0249d7b557cc6cd8d8cf3",
+        "sense": "heard, audible",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "registeredActualWORDS": 567,
+    "candidateModules": 95,
+    "dictionaryExports": 78,
+    "lexiconDocuments": 12,
+    "inventoryFiles": 108,
+    "dedup": "Actual registered WORDS including JSON-backed imports, every available scoped Words/Curriculum bank, all frozen destinations and Palace/Coastal lexicons, canonical IDs and normalized forms.",
+    "newDefinitions": [
+      "maktub مَكْتُوبٌ, adjective, exact local sense written, written down, recorded, line5680",
+      "masmu مَسْمُوعٌ, adjective, exact local sense heard, audible, line73807"
+    ],
+    "canonicalAliasesAdded": 0,
+    "campaignWordsAdded": 0,
+    "familiarCanonicalReuses": [
+      "talab",
+      "dalil",
+      "masar",
+      "sual",
+      "ishara",
+      "tartib",
+      "jidar",
+      "hudu",
+      "tawdih",
+      "tasheeh"
+    ],
+    "qualifiedNativeReview": "pending"
+  },
+  "audio": {
+    "manifest": {
+      "path": ".local/desertOfSilence/audio/manifest.json",
+      "sha256": "a642529a0671402886bbe53adb47641d7dc3f0d46fba8e87d9f40410164a3709"
+    },
+    "overlay": {
+      "path": ".local/desertOfSilence/audio/overlay.json",
+      "sha256": "90786125473172814e182d71ebee02e2ceb2553c3b4b86363124de3dbf6ab026"
+    },
+    "canonicalDecodeReceipt": {
+      "path": ".local/desertOfSilence/audio/reuse-decodes.json",
+      "sha256": "216ce23d265a9908082160dac31948adf61a60b54a89e58167059915d3d457e3"
+    },
+    "voice": "Already-installed Majed, generated development placeholder",
+    "fileOnly": true,
+    "speakerOutput": false,
+    "networkSynthesis": false,
+    "newClipsIndependentlyDecoded": 73,
+    "canonicalReusesIndependentlyDecoded": 11,
+    "nonempty16BitPCM": true,
+    "baseProductionRowsPreserved": 1816,
+    "aliasRows": 0,
+    "duplicateClips": 0,
+    "canonicalCompleteModelReused": "maFirstHelp, exact existing Arabic and production file retained without alias or duplicate clip.",
+    "actualBrowserBindingsEnded": 0,
+    "browserReasonPending": "No Desert of Silence Firefox slot authorized. Future private proof requires GOGO_DESERT_OF_SILENCE_MEDIA_SLOT=authorized before output/browser.",
+    "futureSilentControls": {
+      "media.volume_scale": "0.0",
+      "elementsMuted": true,
+      "elementVolume": 0,
+      "webAudioGain": 0
+    },
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "releaseReady": false,
+    "productionImports": 0,
+    "generationExit": 0,
+    "activeOwnedGenerationProcess": false
+  },
+  "composition": {
+    "source": {
+      "path": ".local/desertOfSilence/source.json",
+      "sha256": "405cf3bf181cf833735add0d3e9fbc121864316206ff758e802aa3c6db443020"
+    },
+    "construction": {
+      "path": ".local/desertOfSilence/construction.json",
+      "sha256": "b6e744cea31af5aa0f6ca5f31d681a51a9fe733be269a1bd6a65a96fb5647325"
+    },
+    "scalePixels": 16,
+    "originalArtEntries": 35,
+    "states": 4,
+    "views": 60,
+    "phoneInspected": [
+      "desertOfSilencecourt-idle-phone",
+      "desertOfSilenceroute-remembered-phone",
+      "desertOfSilencechart-remembered-phone",
+      "desertOfSilencewater-remembered-phone",
+      "desertOfSilenceshelter-remembered-phone"
+    ],
+    "registeredInputPlaces": 231,
+    "registeredInputCastRows": 217,
+    "privateCompiledPlaces": 236,
+    "privateCompiledCastRows": 223,
+    "privateCanonicalCastKeys": 215,
+    "cast": "Six original fictional people with existing original faceless native stand-ins.",
+    "support": "Entry-stop shelter/map fronts, stone arch and low wall with attached supported signs, paired written/heard request stand and shelter direction panels, map-room retained request/correction/three-panel supports, written/heard return-report supports and optional rest seat. Cards fit actual two-tile supports and matching interaction bounds. Every activity and doorway has a safe reachable approach. Sparse original compositions require native animated work and actual player-camera/taste acceptance.",
+    "peopleSheetUnchanged": true,
+    "nativeWorkAnimationAccepted": false,
+    "actualPlayerCameraAccepted": false,
+    "romesteadDepthHumanAccepted": false,
+    "ownerAcceptance": "pending"
+  },
+  "normalGate": {
+    "actualEightPageEndingSatisfied": false,
+    "requirements": [
+      "genuine same-profile actual state and result",
+      "eight distinct canonical earned-page receipts",
+      "actually played completed manuscript ending",
+      "exact state/result/export/public backup hashes and exit zero",
+      "public backup/reset/isolation evidence",
+      "no fixture/demo markers"
+    ],
+    "rejectionReceipt": {
+      "path": ".local/desertOfSilence/normal-preflight-rejections.json",
+      "sha256": "27594a8ee9be6542dc2f628bb67a0ea683f45b34c88317d488677dcb1649e8e8"
+    },
+    "missingPredecessorProfilesRejected": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "rejectedBefore": [
+      "browser",
+      "network",
+      "listening",
+      "output"
+    ],
+    "futureDrivers": "Ordinary-control normal/public helpers imported only. Root must wire a disposable launcher after genuine predecessors exist. Fixtures never write actual saves or award predecessor pages/ending."
+  },
+  "sharedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "pins": 23,
+    "privateCandidates": 6,
+    "guardFile": {
+      "path": "docs/complete-game/desertOfSilence-shared-guards.json",
+      "sha256": "8a1bb99084c21feeabb31cb360797afa072a68fe63f8133790ea7f5a331b1cf0"
+    },
+    "proposalFile": {
+      "path": "docs/complete-game/desertOfSilence-shared-proposal.json",
+      "sha256": "bbd2e94d6f2191f3af240f3a4f6070248a6b41284713148851cd83070c11bf51"
+    },
+    "remaining": [
+      "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+      "Qualified/native review and production media materialisation",
+      "Word-image materialisation from the two original contextual source images",
+      "NativeWord.jsx known demo letter-prefix list and ordinary DesertOfSilence demo check/reset/selector registration",
+      "Native cast-sheet materialisation and animated work/held-support player evidence",
+      "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+      "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+      "Human taste/player acceptance"
+    ],
+    "driftRejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files.",
+    "actualScopedAdapters": "Private compilation uses the actual shared native compiler. Tests execute the exact proposed three leaf reducer handlers through installed Redux/Immer, preserving current shared-save validator output and earlier state. The proposed full journey/store files are unapplied; no actual runtime integration or persistence success is claimed."
+  },
+  "guardedApplicationOrder": [
+    "At an idle root checkpoint, reject any23-pin drift and verify all6 before hashes before reviewing candidate files.",
+    "Materialise locally reviewed native art/cast support mappings and exact contextual word/audio bindings; preserve canonical reuses without aliases and keep unreviewed Majed development-only.",
+    "Apply the reviewed additive journey/save and reducer leaf together, then placements/projection/curriculum, then connected-screen and scene preload/camera/entry guards. No candidate is applied by these scripts.",
+    "Add ordinary demo word-scope/check/reset/preset/selector controls and public backup/reset isolation before considering browser acceptance.",
+    "Allocate a silent disposable Firefox slot only after real same-profile eight-page ending/state/result/export/backup/exit-zero evidence exists. Complete all3 journeys, dynamic routing/reload/media failure checks and qualified/native/human review before release claims."
+  ],
+  "earlierFrozen": {
+    "receipt": {
+      "path": ".local/desertOfSilence/earlier-frozen-check.json",
+      "sha256": "2ecd32842601fb085b1b7543565e09fa1e3af76912a581e426bc2d629f2b2c7d"
+    },
+    "byteExactFiles": 528
+  },
+  "sourceChecks": {
+    "receipt": {
+      "path": ".local/desertOfSilence/source-tests.json",
+      "sha256": "ff78bc6cc65525ecdfc2289c3f0ff7a89843aee3ee9495e1543d8a2fcdac2631"
+    },
+    "files": 7,
+    "passed": 246,
+    "failed": 0,
+    "skipped": 0,
+    "ownedSyntaxFiles": 43,
+    "privateCandidateSyntaxFiles": 6,
+    "productionBuild": false
+  },
+  "retainedErrors": {
+    "receipt": {
+      "path": ".local/desertOfSilence/preparation-failures.json",
+      "sha256": "375caa0864188def44292b4c3d233ae61e9dfbff1024f91e35cab72199889ff5"
+    },
+    "initialSourceFailures": 0,
+    "initialMediaPendingSkips": 3,
+    "finalSkips": 0,
+    "teardownError": "Jsdom teardown: IndexedDB setItem persist:gogo-arabic-magic and Error storing data ReferenceError window is not defined. No actual browser/save persistence was tested."
+  },
+  "resourceLimits": [
+    "Source fixtures, private compositions and PCM checks do not establish actual play.",
+    "No actual Desert of Silence browser playback or normal/demo/public journey, native human voice, qualified Arabic acceptance or owner review.",
+    "Production media/shared integration, ordinary demo/public controls, animated native work/held support and three actual learner-profile journeys remain pending.",
+    "Source-only Redux/save checks do not prove public backup, runtime save persistence or a played ending."
+  ],
+  "skillsRead": [
+    "gogo-world-look",
+    "closed-doors",
+    "definition-of-done",
+    "do-not-cross"
+  ]
+}

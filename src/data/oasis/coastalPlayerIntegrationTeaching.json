@@ -1,0 +1,1222 @@
+{
+  "coastalTravel": {
+    "teaching": {
+      "mawdi": {
+        "map": "coastalTravelCourt",
+        "context": "The marked current position is distinct from the next destination on the supported route board.",
+        "icon": "coastalTravel-word-mawdi",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "taqwim": {
+        "map": "coastalTravelOffice",
+        "context": "The calendar compares the earlier planned morning with the recorded evening meeting.",
+        "icon": "coastalTravel-word-taqwim",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tawaqquf": {
+        "map": "coastalTravelLane",
+        "context": "The pause marker leaves the two route arrows unchanged, rather than claiming another arrival.",
+        "icon": "coastalTravel-word-tawaqquf",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "iyab": {
+        "map": "coastalTravelOffice",
+        "context": "The return arrow brings the completed itinerary account back to the travel office.",
+        "icon": "coastalTravel-word-iyab",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "ittijah": {
+        "map": "coastalTravelLane",
+        "context": "A compass-like direction arrow points from the junction towards the named place.",
+        "icon": "coastalTravel-word-ittijah",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "iqtirah": {
+        "map": "coastalTravelCharts",
+        "context": "The dotted route is a suggestion, while the completed route keeps solid arrival marks.",
+        "icon": "coastalTravel-word-iqtirah",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "iltiqa": {
+        "map": "coastalTravelCourt",
+        "context": "Two people meet at one marked appointment place; this is the remembered meeting.",
+        "icon": "coastalTravel-word-iltiqa",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "dhahabGoing": {
+        "map": "coastalTravelOffice",
+        "context": "The outward arrow leaves the travel office for the first confirmed stop.",
+        "icon": "coastalTravel-word-dhahabGoing",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tasjil": {
+        "map": "coastalTravelOffice",
+        "context": "The dated logbook gains a supported registration mark beside the appointment.",
+        "icon": "coastalTravel-word-tasjil",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "kharita": {
+        "map": "coastalTravelLane",
+        "context": "The map shows connected places and directions, not a completed journey.",
+        "icon": "coastalTravel-word-kharita",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "taghyir": {
+        "map": "coastalTravelLogbook",
+        "context": "The revised destination changes while the first completed stop remains fixed.",
+        "icon": "coastalTravel-word-taghyir",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tawjih": {
+        "map": "coastalTravelLane",
+        "context": "The guide points directly to the route card while explaining which turn reaches the first stop.",
+        "icon": "coastalTravel-word-tawjih",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "sabil": {
+        "map": "coastalTravelLane",
+        "context": "A continuous walkable way links two distinct places, with a supported sign beside it.",
+        "icon": "coastalTravel-word-sabil",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "ilan": {
+        "map": "coastalTravelLogbook",
+        "context": "The announcement has a supported notice board, distinct from the old private appointment sheet.",
+        "icon": "coastalTravel-word-ilan",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "irshad": {
+        "map": "coastalTravelLane",
+        "context": "The guide points to the junction choice before a route marker is placed.",
+        "icon": "coastalTravel-word-irshad",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tanaqqul": {
+        "map": "coastalTravelCharts",
+        "context": "A traveller moves between successive marked places, unlike a map without visited stops.",
+        "icon": "coastalTravel-word-tanaqqul",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tabur": {
+        "map": "coastalTravelLane",
+        "context": "Three waiting figures form a queue beside the office entrance; no new visit is counted.",
+        "icon": "coastalTravel-word-tabur",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "maqsid": {
+        "map": "coastalTravelCharts",
+        "context": "The goal marker is the final intended stop, distinct from the current position.",
+        "icon": "coastalTravel-word-maqsid",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "istifsar": {
+        "map": "coastalTravelCharts",
+        "context": "A question bubble joins a traveller’s question to the guide’s route board.",
+        "icon": "coastalTravel-word-istifsar",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "rubban": {
+        "map": "coastalTravelHome",
+        "context": "The captain is shown at a supported ship’s helm in the remembered meeting diagram.",
+        "icon": "coastalTravel-word-rubban",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "mughadara": {
+        "map": "coastalTravelOffice",
+        "context": "A proposed departure arrow leaves the port, but no departure is recorded in this district.",
+        "icon": "coastalTravel-word-mughadara",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "munataf": {
+        "map": "coastalTravelLane",
+        "context": "A curved road changes direction at one bend.",
+        "icon": "coastalTravel-word-munataf",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "muftaraq": {
+        "map": "coastalTravelLane",
+        "context": "Three roads meet at the junction where the two finite route choices are set.",
+        "icon": "coastalTravel-word-muftaraq",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tasalsul": {
+        "map": "coastalTravelLogbook",
+        "context": "Numbered first and second marks preserve the order of the two confirmed visits.",
+        "icon": "coastalTravel-word-tasalsul",
+        "illustration": "scripts/coastalTravelWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      }
+    },
+    "art": {
+      "coastalTravel-word-mawdi": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-taqwim": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-tawaqquf": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-iyab": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-ittijah": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-iqtirah": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-iltiqa": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-dhahabGoing": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-tasjil": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-kharita": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-taghyir": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-tawjih": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-sabil": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-ilan": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-irshad": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-tanaqqul": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-tabur": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-maqsid": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-istifsar": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-rubban": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-mughadara": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-munataf": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-muftaraq": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      },
+      "coastalTravel-word-tasalsul": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalTravelWordArt.py"
+      }
+    }
+  },
+  "coastalIslets": {
+    "teaching": {
+      "maalam": {
+        "map": "coastalIsletsWatch",
+        "context": "The raised landmark has a distinguishing stone notch or net crossbar that must be observed, not guessed.",
+        "icon": "coastalIslets-word-maalam",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "barrLand": {
+        "map": "coastalIsletsFerryStop",
+        "context": "The dry land footpath stays above the water beside the moored ferry.",
+        "icon": "coastalIslets-word-barrLand",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "bidaya": {
+        "map": "coastalIsletsFerryStop",
+        "context": "The first route mark begins at the ferry stop before the shelter visit.",
+        "icon": "coastalIslets-word-bidaya",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "hadba": {
+        "map": "coastalIsletsWatch",
+        "context": "The low hill rises beside the dry islet path.",
+        "icon": "coastalIslets-word-hadba",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "nihaya": {
+        "map": "coastalIsletsFerryStop",
+        "context": "The final route mark confirms the actual return at the ferry stop.",
+        "icon": "coastalIslets-word-nihaya",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "dawaran": {
+        "map": "coastalIsletsPath",
+        "context": "The mounted direction arrow rotates while its fixed support stays in place.",
+        "icon": "coastalIslets-word-dawaran",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "inikas": {
+        "map": "coastalIsletsFisher",
+        "context": "The water reflects the stationary landmark without adding another physical landmark.",
+        "icon": "coastalIslets-word-inikas",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "uluw": {
+        "map": "coastalIsletsWatch",
+        "context": "The raised stone is higher than the low dry path beside it.",
+        "icon": "coastalIslets-word-uluw",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "khalij": {
+        "map": "coastalIsletsPath",
+        "context": "A curved shore encloses a bay beside the ferry stop.",
+        "icon": "coastalIslets-word-khalij",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "maslak": {
+        "map": "coastalIsletsPath",
+        "context": "A continuous dry path connects the ferry stop and shelter junction.",
+        "icon": "coastalIslets-word-maslak",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tajwif": {
+        "map": "coastalIsletsWatch",
+        "context": "The visible cavity in the stone distinguishes the watch shelter landmark.",
+        "icon": "coastalIslets-word-tajwif",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "dihliz": {
+        "map": "coastalIsletsCabin",
+        "context": "The cabin corridor joins its doorway to the supported route account.",
+        "icon": "coastalIslets-word-dihliz",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "uqda": {
+        "map": "coastalIsletsFisher",
+        "context": "A tied knot joins the net to its supported crossbar.",
+        "icon": "coastalIslets-word-uqda",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "diffa": {
+        "map": "coastalIsletsFerryStop",
+        "context": "The shore separates the dry walking path from the water.",
+        "icon": "coastalIslets-word-diffa",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "hasaa": {
+        "map": "coastalIsletsWatch",
+        "context": "One pebble lies beside the supported stone landmark.",
+        "icon": "coastalIslets-word-hasaa",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "amud": {
+        "map": "coastalIsletsFisher",
+        "context": "Two upright poles support the fisher’s net crossbar.",
+        "icon": "coastalIslets-word-amud",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "dhakira": {
+        "map": "coastalIsletsStore",
+        "context": "The retained instruction remains beside the observed feature in the memory account.",
+        "icon": "coastalIslets-word-dhakira",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "madiq": {
+        "map": "coastalIsletsFerryStop",
+        "context": "A narrow strait separates two shore outlines on the supported route map.",
+        "icon": "coastalIslets-word-madiq",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "masabb": {
+        "map": "coastalIsletsFerryStop",
+        "context": "The river mouth widens where the mapped stream reaches the bay.",
+        "icon": "coastalIslets-word-masabb",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "nutu": {
+        "map": "coastalIsletsWatch",
+        "context": "A stone protrusion projects outward, unlike the inward cavity.",
+        "icon": "coastalIslets-word-nutu",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "muhadhat": {
+        "map": "coastalIsletsPath",
+        "context": "The drawn feature aligns with the observed stone or crossbar.",
+        "icon": "coastalIslets-word-muhadhat",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "inhidar": {
+        "map": "coastalIsletsPath",
+        "context": "A sloping path descends from the hill towards the shore.",
+        "icon": "coastalIslets-word-inhidar",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "talimat": {
+        "map": "coastalIsletsStore",
+        "context": "The supported instruction names the outward direction and the landmark clue.",
+        "icon": "coastalIslets-word-talimat",
+        "illustration": "scripts/coastalIsletsWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      }
+    },
+    "art": {
+      "coastalIslets-word-maalam": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-barrLand": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-bidaya": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-hadba": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-nihaya": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-dawaran": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-inikas": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-uluw": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-khalij": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-maslak": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-tajwif": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-dihliz": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-uqda": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-diffa": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-hasaa": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-amud": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-dhakira": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-madiq": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-masabb": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-nutu": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-muhadhat": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-inhidar": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      },
+      "coastalIslets-word-talimat": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalIsletsWordArt.py"
+      }
+    }
+  },
+  "coastalDeliveries": {
+    "teaching": {
+      "adad": {
+        "map": "coastalDeliveriesQuay",
+        "context": "Exactly one packet holds exactly one document, distinct from the two initial wrapper and binding portions.",
+        "icon": "coastalDeliveries-word-adad",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "lifafa": {
+        "map": "coastalDeliveriesStore",
+        "context": "A wrapper surrounds the document; the wet damaged wrapper is replaced and retained separately.",
+        "icon": "coastalDeliveries-word-lifafa",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "infisal": {
+        "map": "coastalDeliveriesLane",
+        "context": "The separated binding end is visible on the relay packet, while the document remains enclosed.",
+        "icon": "coastalDeliveries-word-infisal",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "taghlif": {
+        "map": "coastalDeliveriesStore",
+        "context": "Wrapping transforms the supported document and one wrapper into the one packet.",
+        "icon": "coastalDeliveries-word-taghlif",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "wasla": {
+        "map": "coastalDeliveriesLane",
+        "context": "A connecting link joins the ribbon ends on the supported repair diagram.",
+        "icon": "coastalDeliveries-word-wasla",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "kamiyya": {
+        "map": "coastalDeliveriesQuay",
+        "context": "The finite quantity board shows initial, active, unused and retired materials without producing more stock.",
+        "icon": "coastalDeliveries-word-kamiyya",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "rabta": {
+        "map": "coastalDeliveriesStore",
+        "context": "The band binds the wrapper around the one packet, rather than creating another packet.",
+        "icon": "coastalDeliveries-word-rabta",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "iada": {
+        "map": "coastalDeliveriesOffice",
+        "context": "A repetition arrow returns to the exact current delivery instruction without adding another delivery.",
+        "icon": "coastalDeliveries-word-iada",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tawsil": {
+        "map": "coastalDeliveriesQuay",
+        "context": "The carried packet reaches the changed receiving support, confirming actual delivering.",
+        "icon": "coastalDeliveries-word-tawsil",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "hajiz": {
+        "map": "coastalDeliveriesLane",
+        "context": "The low railing beside the warehouse path has a clear walkable way around it.",
+        "icon": "coastalDeliveries-word-hajiz",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "jafaf": {
+        "map": "coastalDeliveriesShed",
+        "context": "The dry replacement wrapper is kept distinct from the wet retired wrapper.",
+        "icon": "coastalDeliveries-word-jafaf",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tawsila": {
+        "map": "coastalDeliveriesQuay",
+        "context": "The diagram shows one completed delivery between two supports, unlike a promised future trip.",
+        "icon": "coastalDeliveries-word-tawsila",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "ribat": {
+        "map": "coastalDeliveriesStore",
+        "context": "The ribbon ties the packet; a slipped ribbon is replaced with the one spare and retained.",
+        "icon": "coastalDeliveries-word-ribat",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "muhtawa": {
+        "map": "coastalDeliveriesStore",
+        "context": "One document remains the packet content through preparation, repair, carrying and delivery.",
+        "icon": "coastalDeliveries-word-muhtawa",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "aaiq": {
+        "map": "coastalDeliveriesLane",
+        "context": "A path obstruction has a real gap beside it, rather than making the player walk through the rail.",
+        "icon": "coastalDeliveries-word-aaiq",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "rafia": {
+        "map": "coastalDeliveriesQuay",
+        "context": "The stationary quay crane has a fixed foot and hanging hook; it is not the held packet.",
+        "icon": "coastalDeliveries-word-rafia",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "ibtilal": {
+        "map": "coastalDeliveriesShed",
+        "context": "A dark wet patch appears on the inspected wrapper while its document content remains unchanged.",
+        "icon": "coastalDeliveries-word-ibtilal",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "rizma": {
+        "map": "coastalDeliveriesStore",
+        "context": "One bound packet can be on one support, held by the player or delivered, with one owner at a time.",
+        "icon": "coastalDeliveries-word-rizma",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tamazzuq": {
+        "map": "coastalDeliveriesShed",
+        "context": "A torn outer wrapper edge is shown separately from the undamaged enclosed document.",
+        "icon": "coastalDeliveries-word-tamazzuq",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "taawid": {
+        "map": "coastalDeliveriesOffice",
+        "context": "Only the failed binding or wrapper is replaced; the removed piece remains in the retained-material tray.",
+        "icon": "coastalDeliveries-word-taawid",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "inzilaq": {
+        "map": "coastalDeliveriesLane",
+        "context": "The ribbon end slips away from its previous tie position during the authored relay inspection.",
+        "icon": "coastalDeliveries-word-inzilaq",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "mulsaq": {
+        "map": "coastalDeliveriesOffice",
+        "context": "One corrected destination sticker attaches to the packet while the original dispatch remains on its support.",
+        "icon": "coastalDeliveries-word-mulsaq",
+        "illustration": "scripts/coastalDeliveriesWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      }
+    },
+    "art": {
+      "coastalDeliveries-word-adad": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-lifafa": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-infisal": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-taghlif": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-wasla": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-kamiyya": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-rabta": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-iada": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-tawsil": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-hajiz": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-jafaf": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-tawsila": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-ribat": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-muhtawa": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-aaiq": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-rafia": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-ibtilal": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-rizma": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-tamazzuq": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-taawid": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-inzilaq": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      },
+      "coastalDeliveries-word-mulsaq": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalDeliveriesWordArt.py"
+      }
+    }
+  },
+  "coastalVoyage": {
+    "teaching": {
+      "usbu": {
+        "map": "coastalVoyageCouncil",
+        "context": "A seven-day row supports the fictional arrangement without creating real elapsed waiting.",
+        "icon": "coastalVoyage-word-usbu",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "shahr": {
+        "map": "coastalVoyageCouncil",
+        "context": "One numbered fictional month contains the earlier and current day; no historical date is claimed.",
+        "icon": "coastalVoyage-word-shahr",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "safar": {
+        "map": "coastalVoyageQuay",
+        "context": "The actually traversed land journey stays distinct from future boarding.",
+        "icon": "coastalVoyage-word-safar",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "iqrar": {
+        "map": "coastalVoyageCouncil",
+        "context": "The council confirms the observed stop account after both real stamps.",
+        "icon": "coastalVoyage-word-iqrar",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "rukub": {
+        "map": "coastalVoyageQuay",
+        "context": "The cabin boarding arrangement stays future while the visible boat remains moored.",
+        "icon": "coastalVoyage-word-rukub",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tasdiq": {
+        "map": "coastalVoyageCabin",
+        "context": "A fixed stop stamp confirms passage only at its actual supported station.",
+        "icon": "coastalVoyage-word-tasdiq",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "qudum": {
+        "map": "coastalVoyageQuay",
+        "context": "The palace-road arrival marker changes only after physical arrival.",
+        "icon": "coastalVoyage-word-qudum",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "murur": {
+        "map": "coastalVoyageRoute",
+        "context": "The carried strip records passage through the two actually visited stops.",
+        "icon": "coastalVoyage-word-murur",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "rukhsa": {
+        "map": "coastalVoyageOffice",
+        "context": "The fictional office permit supports its in-world stop without representing legal permission.",
+        "icon": "coastalVoyage-word-rukhsa",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "rakib": {
+        "map": "coastalVoyageQuay",
+        "context": "A passenger position belongs to future boarding, never a fabricated played sea journey.",
+        "icon": "coastalVoyage-word-rakib",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "mada": {
+        "map": "coastalVoyageCouncil",
+        "context": "A bounded duration bar separates the completed account from the next planned period.",
+        "icon": "coastalVoyage-word-mada",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "tadarruj": {
+        "map": "coastalVoyageRoute",
+        "context": "The first stamped stop precedes the second along the observed route.",
+        "icon": "coastalVoyage-word-tadarruj",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "ibta": {
+        "map": "coastalVoyageCouncil",
+        "context": "A small incidental change in the next arrangement does not rewrite the observed stop order.",
+        "icon": "coastalVoyage-word-ibta",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "muhla": {
+        "map": "coastalVoyageCouncil",
+        "context": "An extra period remains part of a named future arrangement, without forcing the player to wait.",
+        "icon": "coastalVoyage-word-muhla",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "marsa": {
+        "map": "coastalVoyageQuay",
+        "context": "The moored boat has a fixed anchorage beside the land departure route.",
+        "icon": "coastalVoyage-word-marsa",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "mutataliya": {
+        "map": "coastalVoyageRoute",
+        "context": "A progression of two observed stamps leads to actual land-road arrival.",
+        "icon": "coastalVoyage-word-mutataliya",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "ghuduw": {
+        "map": "coastalVoyageRoad",
+        "context": "The morning land-journey account uses an authored fictional time rather than the system clock.",
+        "icon": "coastalVoyage-word-ghuduw",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "maal": {
+        "map": "coastalVoyageRoad",
+        "context": "The completed outcome is actual palace-road arrival after both checked stops.",
+        "icon": "coastalVoyage-word-maal",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "rais": {
+        "map": "coastalVoyageCabin",
+        "context": "The faceless captain explains the observed past account and next unplayed embarkation.",
+        "icon": "coastalVoyage-word-rais",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "mallah": {
+        "map": "coastalVoyageQuay",
+        "context": "The sailor’s station belongs to the moored vessel, without claiming an animated sea trip.",
+        "icon": "coastalVoyage-word-mallah",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "qil": {
+        "map": "coastalVoyageQuay",
+        "context": "The sail stays furled on the native moored boat.",
+        "icon": "coastalVoyage-word-qil",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "anjar": {
+        "map": "coastalVoyageQuay",
+        "context": "A fixed anchor supports the boat remaining moored.",
+        "icon": "coastalVoyage-word-anjar",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      },
+      "majaz": {
+        "map": "coastalVoyageRoute",
+        "context": "A clear native passage beside its supported rail joins the two physical stop approaches.",
+        "icon": "coastalVoyage-word-majaz",
+        "illustration": "scripts/coastalVoyageWordArt.py",
+        "review": "pending-qualified-review",
+        "contextSupportOnly": true
+      }
+    },
+    "art": {
+      "coastalVoyage-word-usbu": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-shahr": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-safar": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-iqrar": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-rukub": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-tasdiq": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-qudum": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-murur": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-rukhsa": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-rakib": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-mada": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-tadarruj": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-ibta": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-muhla": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-marsa": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-mutataliya": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-ghuduw": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-maal": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-rais": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-mallah": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-qil": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-anjar": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      },
+      "coastalVoyage-word-majaz": {
+        "w": 32,
+        "h": 24,
+        "original": "scripts/coastalVoyageWordArt.py"
+      }
+    }
+  }
+}

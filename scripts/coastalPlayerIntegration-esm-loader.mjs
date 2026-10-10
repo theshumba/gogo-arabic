@@ -1,0 +1,5 @@
+// Read-only native Node ESM test of guarded candidates, preserving temporal initialization semantics.
+import fs from 'node:fs/promises';import path from 'node:path';import{pathToFileURL,fileURLToPath}from'node:url';
+const root=process.cwd(),receipt=JSON.parse(await fs.readFile(process.env.GOGO_COASTAL_PRIVATE_GRAPH_RECEIPT||'.local/coastalPlayerIntegration/proposals.json')),overrides=new Map(receipt.files.filter(r=>/\.(js|json)$/.test(r.file)).map(r=>[path.resolve(r.file),r.candidate]));
+export async function resolve(specifier,context,next){if(specifier.startsWith('.')&&context.parentURL?.startsWith('file:')){const absolute=path.resolve(path.dirname(fileURLToPath(context.parentURL)),specifier);if(overrides.has(absolute))return{url:pathToFileURL(absolute).href,shortCircuit:true};}return next(specifier,context);}
+export async function load(url,context,next){const file=url.startsWith('file:')?fileURLToPath(url):null;if(overrides.has(file))return{format:file.endsWith('.json')?'json':'module',source:await fs.readFile(overrides.get(file),'utf8'),shortCircuit:true};return next(url,context);}

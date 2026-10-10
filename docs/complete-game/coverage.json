@@ -9908,8 +9908,8 @@
     "endingRemaining": true,
     "allHumanAndSystemReleaseRequirements": "pending",
     "releaseReady": false,
-    "currentRuntimeBuild": "09bf6956c93c",
-    "currentRuntimeBrowserAcceptance": "pending for repaired scholar/new Arrival/current Pass public coverage",
+    "currentRuntimeBuild": "2c5fb41a08aa",
+    "currentRuntimeBrowserAcceptance": "Preserved Departure/sixth-page acceptance uses 12dff2d0a40c. The exact two-table Arrival repair is applied in 2c5fb41a08aa; whole fresh Arrival runs remain pending.",
     "mainPiecesRemaining": 31,
     "latestReceipt": "docs/complete-game/quiet-mountain-acceptance-evidence.json"
   },
@@ -10682,5 +10682,25 @@
     "activeArrivalJourneys": 3,
     "published": false,
     "releaseReady": false
+  },
+  "latestSilentHarbourDeliveryContinuation": {
+    "receipt": "docs/complete-game/coastalArrival-silent-delivery-reruns-evidence.json",
+    "sha256": "0ba8d136640ee1dac74fdc4ca7d9a3c6d99fa689aaa52180e1adf827031903e5",
+    "arrivalAccepted": false,
+    "mainPiecesRemaining": 31,
+    "frozenPreparationFiles": 87,
+    "rejectedActualNormalExitCodes": [
+      1,
+      1,
+      1
+    ],
+    "freshNormalSessions": [
+      12159,
+      44622,
+      45380
+    ],
+    "freshPublicSession": 34684,
+    "silent": true,
+    "published": false
   }
 }

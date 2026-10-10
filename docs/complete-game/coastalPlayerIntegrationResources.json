@@ -1,0 +1,601 @@
+{
+  "status": "Complete isolated source/media/native preparation, no production or player acceptance",
+  "allocation": {
+    "arrival": 24,
+    "boatyard": 24,
+    "travel_records": 24,
+    "islets": 23,
+    "deliveries": 22,
+    "voyage": 23,
+    "total": 140,
+    "remaining": 0,
+    "additionalIntegrationIntroductions": 0,
+    "registeredArrivalDefinitionsAlreadyIncluded": 24,
+    "preparedBoatyardDefinitions": 24,
+    "additionalPreparedDefinitions": 92,
+    "canonicalFamiliarScholarReuses": 43,
+    "exactScholarBank": 183,
+    "earlierTravelRecordsStableIdsPreserved": true
+  },
+  "registeredBaseHistoricalSnapshot": {
+    "maps": 231,
+    "cast": 217,
+    "definitions": 567,
+    "trials": 43,
+    "audioRows": 1816,
+    "sourceBuild": "12dff2d0a40c",
+    "acceptedDistricts": 35,
+    "acceptedPages": 5
+  },
+  "unappliedFullCandidate": {
+    "maps": 262,
+    "cast": 248,
+    "definitions": 683,
+    "trials": 49,
+    "audioRows": 2170,
+    "additionalAudioAfterBoatyard": 281,
+    "newAliasRows": 0
+  },
+  "separateCurrentRootReportedAcceptance": {
+    "districts": 36,
+    "pages": 6,
+    "mainPieces": 31,
+    "source": "Parent report of actual exit-0 Pass/Scholar collectors"
+  },
+  "incrementalStages": {
+    "sourceOnly": true,
+    "applied": false,
+    "order": [
+      "Boatyard",
+      "Travel",
+      "Islets",
+      "Deliveries",
+      "Voyage",
+      "Scholar"
+    ],
+    "stages": [
+      {
+        "through": "Travel",
+        "file": ".local/coastalPlayerIntegration/stages/Travel/stage.json",
+        "sha256": "4ad2ccf1850d76a7825d4ce204652b45707d9304ab4514495c86d9b7d45a99d3",
+        "registered": [
+          "coastalTravel"
+        ],
+        "newAudio": 66,
+        "cumulativeAudio": 66,
+        "expectedParent": "Boatyard"
+      },
+      {
+        "through": "Islets",
+        "file": ".local/coastalPlayerIntegration/stages/Islets/stage.json",
+        "sha256": "48734784db35502b96f29afc6a9bfa68bb62c0bbebc613f4e73dd668c8783925",
+        "registered": [
+          "coastalTravel",
+          "coastalIslets"
+        ],
+        "newAudio": 70,
+        "cumulativeAudio": 136,
+        "expectedParent": "Travel"
+      },
+      {
+        "through": "Deliveries",
+        "file": ".local/coastalPlayerIntegration/stages/Deliveries/stage.json",
+        "sha256": "26ba97cc9a0a7c668e3edb905c61a2c49f6cd0c248ec2c7c677ba4aa6126eafa",
+        "registered": [
+          "coastalTravel",
+          "coastalIslets",
+          "coastalDeliveries"
+        ],
+        "newAudio": 72,
+        "cumulativeAudio": 208,
+        "expectedParent": "Islets"
+      },
+      {
+        "through": "Voyage",
+        "file": ".local/coastalPlayerIntegration/stages/Voyage/stage.json",
+        "sha256": "3b3ae4315531cd68070ee3f34a9349c3369801df8699e20104705bb0e0f3f5d3",
+        "registered": [
+          "coastalTravel",
+          "coastalIslets",
+          "coastalDeliveries",
+          "coastalVoyage"
+        ],
+        "newAudio": 73,
+        "cumulativeAudio": 281,
+        "expectedParent": "Deliveries"
+      },
+      {
+        "through": "Scholar",
+        "file": ".local/coastalPlayerIntegration/stages/Scholar/stage.json",
+        "sha256": "20753f6fd8eb8d01369e99b86f5219a488a7f5a21005fcd48f367ff9babb7bc5",
+        "registered": [
+          "coastalTravel",
+          "coastalIslets",
+          "coastalDeliveries",
+          "coastalVoyage",
+          "coastalScholar"
+        ],
+        "newAudio": 0,
+        "cumulativeAudio": 281,
+        "expectedParent": "Voyage"
+      }
+    ],
+    "preflight": "scripts/coastalPlayerIntegration-cohort.mjs",
+    "actualParents": 0,
+    "actualJourneys": 0,
+    "releaseReady": false
+  },
+  "stageProof": {
+    "sourceOnly": true,
+    "incrementalCandidatesExecuted": true,
+    "stages": [
+      {
+        "through": "Travel",
+        "maps": 243,
+        "cast": 229,
+        "definitions": 615,
+        "trials": 45,
+        "audioRows": 1955,
+        "newAudioCopies": 66,
+        "actualComponentGraphInputs": 658,
+        "missingRealParentsRejected": 3,
+        "nativeESMInitialization": true,
+        "fixtureFreshSaveRoundTrip": true,
+        "futureDemoRejected": true
+      },
+      {
+        "through": "Islets",
+        "maps": 249,
+        "cast": 235,
+        "definitions": 638,
+        "trials": 46,
+        "audioRows": 2025,
+        "newAudioCopies": 70,
+        "actualComponentGraphInputs": 658,
+        "missingRealParentsRejected": 3,
+        "nativeESMInitialization": true,
+        "fixtureFreshSaveRoundTrip": true,
+        "futureDemoRejected": true
+      },
+      {
+        "through": "Deliveries",
+        "maps": 255,
+        "cast": 241,
+        "definitions": 660,
+        "trials": 47,
+        "audioRows": 2097,
+        "newAudioCopies": 72,
+        "actualComponentGraphInputs": 658,
+        "missingRealParentsRejected": 3,
+        "nativeESMInitialization": true,
+        "fixtureFreshSaveRoundTrip": true,
+        "futureDemoRejected": true
+      },
+      {
+        "through": "Voyage",
+        "maps": 261,
+        "cast": 247,
+        "definitions": 683,
+        "trials": 48,
+        "audioRows": 2170,
+        "newAudioCopies": 73,
+        "actualComponentGraphInputs": 658,
+        "missingRealParentsRejected": 3,
+        "nativeESMInitialization": true,
+        "fixtureFreshSaveRoundTrip": true,
+        "futureDemoRejected": true
+      },
+      {
+        "through": "Scholar",
+        "maps": 262,
+        "cast": 248,
+        "definitions": 683,
+        "trials": 49,
+        "audioRows": 2170,
+        "newAudioCopies": 0,
+        "actualComponentGraphInputs": 658,
+        "missingRealParentsRejected": 3,
+        "nativeESMInitialization": true,
+        "fixtureFreshSaveRoundTrip": true,
+        "futureDemoRejected": true
+      }
+    ],
+    "actualParents": 0,
+    "actualJourneys": 0,
+    "actualBrowsers": 0,
+    "sharedWrites": 0,
+    "productionWrites": 0
+  },
+  "proof": {
+    "sourceOnly": true,
+    "applied": false,
+    "privateCandidateReducerExecution": true,
+    "explicitAncestorsAndRecallClockAndModelEndFixtures": true,
+    "browserGraphInputs": 658,
+    "maps": 262,
+    "cast": 248,
+    "definitions": 683,
+    "coastalNewUnion": 140,
+    "exactScholarWords": 183,
+    "branches": [
+      {
+        "id": "coastalTravel",
+        "profile": "beginner",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalIslets",
+        "profile": "beginner",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalDeliveries",
+        "profile": "beginner",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalVoyage",
+        "profile": "beginner",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalScholar",
+        "publicBackupSourceFixtureRoundTrip": true,
+        "forgedPageWithoutPassRejected": true,
+        "profile": "beginner",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 183,
+        "separateFolio": true,
+        "pageOnce": true,
+        "optionalRecapsSkipped": true,
+        "earlierProgressPreserved": true
+      },
+      {
+        "id": "coastalTravel",
+        "profile": "reader",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalIslets",
+        "profile": "reader",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalDeliveries",
+        "profile": "reader",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalVoyage",
+        "profile": "reader",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalScholar",
+        "publicBackupSourceFixtureRoundTrip": true,
+        "forgedPageWithoutPassRejected": true,
+        "profile": "reader",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 183,
+        "separateFolio": true,
+        "pageOnce": true,
+        "optionalRecapsSkipped": true,
+        "earlierProgressPreserved": true
+      },
+      {
+        "id": "coastalTravel",
+        "profile": "letters",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalIslets",
+        "profile": "letters",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalDeliveries",
+        "profile": "letters",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalVoyage",
+        "profile": "letters",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 20,
+        "taughtOnlyRejected": true,
+        "physicalRejections": 4,
+        "timedRejected": true,
+        "normalDemoMutationsRejected": 3,
+        "pagesPreserved": true
+      },
+      {
+        "id": "coastalScholar",
+        "publicBackupSourceFixtureRoundTrip": true,
+        "forgedPageWithoutPassRejected": true,
+        "profile": "letters",
+        "sourceFixture": true,
+        "actualCandidateReducerTrialAnswers": 183,
+        "separateFolio": true,
+        "pageOnce": true,
+        "optionalRecapsSkipped": true,
+        "earlierProgressPreserved": true
+      }
+    ],
+    "compiledStates": 203,
+    "freshCompilerComparisons": 67,
+    "projectionChecks": 1163,
+    "earlierMapsRetained": 231,
+    "physicalWorkTargets": 96,
+    "connectedActivityChecks": 9237,
+    "demoPresets": 203,
+    "strictMissingRealParentRejections": [
+      "coastalTravel:beginner",
+      "coastalTravel:reader",
+      "coastalTravel:letters",
+      "coastalIslets:beginner",
+      "coastalIslets:reader",
+      "coastalIslets:letters",
+      "coastalDeliveries:beginner",
+      "coastalDeliveries:reader",
+      "coastalDeliveries:letters",
+      "coastalVoyage:beginner",
+      "coastalVoyage:reader",
+      "coastalVoyage:letters",
+      "coastalScholar:beginner",
+      "coastalScholar:reader",
+      "coastalScholar:letters"
+    ],
+    "sharedWrites": 0,
+    "productionWrites": 0,
+    "actualBrowsers": 0,
+    "actualJourneys": 0,
+    "acceptedDistricts": 35,
+    "acceptedPages": 5,
+    "review": "pending-qualified-native-owner-player",
+    "releaseReady": false
+  },
+  "nativeArt": {
+    "stageNativeContracts": [
+      {
+        "through": "Travel",
+        "maps": 6,
+        "cast": 6,
+        "pieces": 36,
+        "wordDiagrams": 24,
+        "actualCompiledMetadataBound": true
+      },
+      {
+        "through": "Islets",
+        "maps": 12,
+        "cast": 12,
+        "pieces": 69,
+        "wordDiagrams": 47,
+        "actualCompiledMetadataBound": true
+      },
+      {
+        "through": "Deliveries",
+        "maps": 18,
+        "cast": 18,
+        "pieces": 108,
+        "wordDiagrams": 69,
+        "actualCompiledMetadataBound": true
+      },
+      {
+        "through": "Voyage",
+        "maps": 24,
+        "cast": 24,
+        "pieces": 151,
+        "wordDiagrams": 92,
+        "actualCompiledMetadataBound": true
+      },
+      {
+        "through": "Scholar",
+        "maps": 25,
+        "cast": 25,
+        "pieces": 160,
+        "wordDiagrams": 92,
+        "actualCompiledMetadataBound": true
+      }
+    ],
+    "privateSourceOnly": true,
+    "originalPieces": 160,
+    "distinctContextDiagrams": 92,
+    "newCastRowsExact": 25,
+    "earlierCastRowsExact": 217,
+    "nativeCast": [
+      16,
+      24
+    ],
+    "nativeScale": 1,
+    "groundLayers": 25,
+    "malformedMetadataRejected": [
+      "coastalTravel-court-arcade",
+      "coastalTravel-word-mawdi"
+    ],
+    "protectedFiles": 3956,
+    "protectedChanged": [],
+    "productionWrites": 0,
+    "actualBrowsers": 0,
+    "actualJourneys": 0,
+    "ownerNativeQualifiedReview": "pending",
+    "releaseReady": false
+  },
+  "compositions": {
+    "states": 34,
+    "views": 68,
+    "visuallyInspected": [
+      "coastalScholar-open-folio-phone.png",
+      "coastalVoyage-held-down-phone.png"
+    ],
+    "actualRuntimeScreens": 0
+  },
+  "audio": {
+    "sourceOnly": true,
+    "actualIndependentFilePCMDecodes": 281,
+    "newRecordings": 0,
+    "audiblePlayback": 0,
+    "actualFirefoxDecodes": 0,
+    "reusedBindingsRemainCanonical": true,
+    "nativeVoiceReview": "pending",
+    "releaseReady": false
+  },
+  "earlierFrozen": {
+    "frozenEarlierAllowlistInputs": [
+      {
+        "file": "docs/complete-game/coastalBoatyardOwnedFiles.json",
+        "sha256": "c5bea76aeb57291b83d4bcc705628423b4d6b8a2a3a907612818033996fbb621",
+        "owned": 46
+      },
+      {
+        "file": "docs/complete-game/coastalTravelOwnedFiles.json",
+        "sha256": "6083c929c8c4a7c655dc666eea0a75ae536825e0d6ed44316eeecbef377e7e84",
+        "owned": 39
+      },
+      {
+        "file": "docs/complete-game/coastalIsletsOwnedFiles.json",
+        "sha256": "4846075d4b0a259391b013485c43410d8eeed21648a1b9b7db672ad76dfefd19",
+        "owned": 40
+      },
+      {
+        "file": "docs/complete-game/coastalDeliveriesOwnedFiles.json",
+        "sha256": "718a39685765f2171c9cb1b6f6a638c1533de61d357735241efb3ce4d16ddcc9",
+        "owned": 41
+      },
+      {
+        "file": "docs/complete-game/coastalVoyageOwnedFiles.json",
+        "sha256": "ed22b01971338729938b7573f8762bacbeb2d662c1493ae80c2a7f5331700cc0",
+        "owned": 40
+      },
+      {
+        "file": "docs/complete-game/coastalScholarOwnedFiles.json",
+        "sha256": "4884a1615ab2587d60ee258874c56f55245af15680d066af94da8b1180fdf60b",
+        "owned": 29
+      }
+    ],
+    "earlierAuthoredFiles": 235,
+    "allowedExplicitRootDeltas": [
+      {
+        "file": "scripts/coastalBoatyardWordArt.py",
+        "originalSHA256": "2ac0ac05b006c6d872a1581c08ce759bd95a20f98db0847963f290bbb92bd2dc",
+        "currentSHA256": "ed28256e9ea9e7345411f0b15332ccd9511a9fe69796465c618d5b1c00788115",
+        "documentedRootReceipt": "docs/complete-game/coastalBoatyard-runtime-art.json"
+      },
+      {
+        "file": "scripts/coastalTravelStudy.py",
+        "originalSHA256": "6e76eb1f75a1ae1f60a3aaf1c13884de1c357bf5abd7de7dd2fbe93608407a62",
+        "currentSHA256": "2ca0e5ff2d1e5be7bffc7250fc9158c2e08537a2b74ca1e5d808066b988ab76b",
+        "documentedRootReceipt": "docs/complete-game/coastalTravel-root-source-delta.json"
+      }
+    ],
+    "newSilentTaskChangedEarlierFiles": [],
+    "noSharedWrites": true,
+    "noProductionWrites": true
+  },
+  "tests": {
+    "files": 1,
+    "passed": 8,
+    "sourceOnly": true
+  },
+  "nativeESM": {
+    "sourceOnly": true,
+    "actualNativeESM": true,
+    "bundler": false,
+    "exactDefinitionBindings": 92,
+    "interfaces": 5,
+    "definitions": 683,
+    "freshValidatedJourneyLeaves": 46,
+    "actualBrowsers": 0,
+    "actualJourneys": 0
+  },
+  "privateEvidenceSHA256": {
+    ".local/coastalPlayerIntegration/proposals.json": "7c8c1a9056cf325afc02b760e5bb6644bfd4feef05f8e779aa4239795d903e97",
+    ".local/coastalPlayerIntegration/proof.json": "3c819a9509cf9516c4517c04ae5c22e7bd8d9f7d6cda39bd4c06ff31f7dd057f",
+    ".local/coastalPlayerIntegration/art-proof.json": "48db572c64e9dda8c6dd70b5d5dbaf40f714b6213906818fea217d1661f73bf8",
+    ".local/coastalPlayerIntegration/pcm-proof.json": "44008964977df885a4f3fe4694fdfca9fcf567202b98f3e296dba533476b27bc",
+    ".local/coastalPlayerIntegration/composition-proof.json": "d69f93f770eda827fb2ed4f61021ddfbeef48ad5f90f9593e493c8ce427a97e8",
+    ".local/coastalPlayerIntegration/frozen-proof.json": "26357e5cbee5ade788ebcf93a3688c0d5be91decf53021fff22a2bf7b6093a89",
+    ".local/coastalPlayerIntegration/native-esm-proof.json": "70fe7588df2b2fe5a3b1ed7547803c0efa6eb336065f5065f5c7f69c0e62daa5",
+    ".local/coastalPlayerIntegration/application-plan.json": "e96991a1439f8c4b766c92847a5cffb8a58a33d17046e93157f777a111b4559c",
+    ".local/coastalPlayerIntegration/physical-targets.json": "8994c115f8b8e7bf0990e0457860f7b2e3cf352891f550036b49a82f81b8dda8",
+    ".local/coastalPlayerIntegration/browser-metafile.json": "3dd352e6cc825c9ec2ae92806348c8bb0a37204b6b2ba50f4b8e076b224da3ca",
+    ".local/coastalPlayerIntegration/final-proof.log": "4a557c90fb6ec44371f3f8cd7ce27ba153f92ff8932f8c59f0d03df98034e9a7",
+    ".local/coastalPlayerIntegration/test.log": "9642b50658068beed98bafe0136e31aa091e7d671115dcf0bcbd28ecbb30e55f",
+    ".local/coastalPlayerIntegration/stages.json": "17b8f06da8cebd4643d0aa7aa829eb26cc50744b2f2dbfd989293a272adec29d",
+    ".local/coastalPlayerIntegration/stage-proof.json": "fd41c170c941badf8accc64c665e64cc6a7987d2ae49f00046d0b0912a8ba758",
+    ".local/coastalPlayerIntegration/final-stage-proof.log": "c62b1ee89b7c41f7e2974f2c5fa0c45d831376b804d41f9c1cb9a3dc47065f6d",
+    ".local/coastalPlayerIntegration/final-art-proof.log": "4503b96e483b533f790e2621ff2ddce3a4c4beaa175d1acddcecc2611c9e6cdb"
+  },
+  "ownedFirefoxProcesses": 0,
+  "audiblePlayback": 0,
+  "newVoiceGeneration": 0,
+  "newSpending": 0,
+  "publication": false,
+  "qualifiedNativeOwnerPlayerReview": "pending",
+  "releaseReady": false
+}

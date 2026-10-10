@@ -1,0 +1,97 @@
+{
+  "recordedUTC": "2026-10-10T22:57:25.117022+00:00",
+  "scope": "Local harbour delivery and driver repairs, frozen source preparation and strict silent reruns.",
+  "aggregateDistricts": 36,
+  "aggregatePages": 6,
+  "mainPiecesRemaining": 31,
+  "arrivalAccepted": false,
+  "appliedTwoTableRepair": {
+    "file": "src/data/oasis/coastalArrivalPlaces.js",
+    "beforeSHA256": "8b5ad6948bc571ef932de8ed0cb194c0cf0bc24009de05c7a41cb82559224ffc",
+    "afterSHA256": "cf43d6162b8608cae52340687469c4eedb236f07a31e0b370ebc002208b09509",
+    "activity": "coastal-arrival-delivery",
+    "targets": [
+      "quay-warehouse-delivery",
+      "quay-court-delivery"
+    ],
+    "geometryChanged": false
+  },
+  "currentCompiledBuild": {
+    "version": "2c5fb41a08aa",
+    "swSHA256": "5947618808cc422b45e63388daec4362161886b247d769c7dad1d555cfe2ef60",
+    "earlierWholeBuildRetained": ".local/complete-game-evidence/coastal-arrival-delivery-registration/before-original-application/dist"
+  },
+  "publicDriverRepair": {
+    "file": "scripts/coastalArrival-browser-public-journey.mjs",
+    "beforeSHA256": "249d8b523e0be6310ae5bb47cb0f8b2a7f37e21e077e41c8bdfdfe2e6014fd6d",
+    "afterSHA256": "3376858e5d798de1f33d4d214416cf964a9e3c87a36f07127e43fc7f739887d5",
+    "existingTarget": "mountain-scholar-folio-card",
+    "rejectedActualSession": 63960,
+    "rejectedActualExitCode": 1,
+    "freshActualSession": 34684,
+    "freshTerminal": null
+  },
+  "rejectedNormalSessions": {
+    "reader": 92742,
+    "letters": 65874,
+    "beginner": 92519
+  },
+  "rejectedNormalActualExitCodes": [
+    1,
+    1,
+    1
+  ],
+  "freshNormalSessions": {
+    "reader": 12159,
+    "letters": 44622,
+    "beginner": 45380
+  },
+  "freshNormalTerminals": null,
+  "privateCohortSourceFiles": 3271,
+  "privateCohortChanges": [
+    "scripts/firefox-art-recovery-requests.mjs",
+    "scripts/coastalArrival-browser-driver.mjs",
+    "scripts/coastalArrival-browser-public-journey.mjs"
+  ],
+  "strictControlledImageSourceGuardChecks": 10,
+  "rootRequestHelperChanged": false,
+  "actualDistinctMutedTemporaryProfiles": 4,
+  "actualMediaVolumeScale": "0.0",
+  "ownerBrowserOrSystemVolumeChanged": false,
+  "rawReceipts": {
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/actual-three-rejected-normal-terminals.json": "886478e824668c6cc155ef50b0c58dea2aa3fbcf412de7ba8c5a7bd456933274",
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/public-folio-card-rerun/actual-active-silent-preferences.json": "1db4c1dca2699596bf453346b72a18c948636b43082a73cdd499d0214db2a939",
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/controlled-image-reruns/actual-launch-receipt.json": "926bd144e485d6f71830accce9512af873eafbdf8f38066a9f23bb2ecefc6564",
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/controlled-image-reruns/source-guard-result.json": "3fcdb61a58aff558357559be6b66e5f514e2bc7f89412f9579a980b7d96adc87",
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/public-rejected-missing-folio-card/actual-terminal.json": "892859b6f594abf110e7c68268471bcb00cf3ec8978aaeb839d9cebf847195e0"
+  },
+  "frozenPreparation": {
+    "coastalPlayerIntegration": {
+      "files": 34,
+      "allowlistSHA256": "d04bcfcca9de9e6e0c64a5cb9df3998d670754e1896db3852cd4d39fa025017e",
+      "playedAccepted": false
+    },
+    "desertOfSilence": {
+      "files": 53,
+      "allowlistSHA256": "4160ebaec5df295d933f65cd9aba44ed6ea9c8f06305eabd894e0fcac46ea76e",
+      "readyReceiptSHA256": "14e6abf8f06a4d9886389293c7b1fd5cf1149c2441b03ad16ec48e8086d70c50",
+      "playedAccepted": false
+    }
+  },
+  "ownerMixedFilePins": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "nativeQualifiedHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false,
+  "limits": "Prepared source, controlled model ends, clocks, assisted answers and silent development voices do not prove human learning or native/owner acceptance. Whole fresh runs remain required; none is inferred from a failed or running job.",
+  "retainedCheckpointPreparationFailure": {
+    "actualToolExitCode": 1,
+    "cause": "An incomplete manually transcribed audioModels SHA was rejected before any file write. All six actual owner pins were then confirmed exact."
+  }
+}
