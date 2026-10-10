@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "Legacy rooms plus registered native Arrival and Healer Court, both accepted in all three controlled normal profiles. Hearth Lane has shared player, finite work, audio, public saves and accepted compiled demo routes; its three normal continuations remain pending.",
+      "sourceStatus": "Legacy rooms plus registered native Arrival and Healer Court, both accepted in all three controlled normal profiles. Hearth has shared player, finite work, audio, public saves and accepted compiled demo routes; its reader normal journey and earlier Camp return pass, with letters and beginner still required.",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -1137,10 +1137,10 @@
           "allSixPlacesConnected": true
         },
         "evidence": "docs/complete-game/mountain-hearth-construction-evidence.json",
-        "next": "Three actual same-profile normal Hearth journeys, independent delayed recall/perfect trial, failed-art recovery and earlier-world returns before district acceptance.",
+        "next": "Complete letter-aware and beginner actual normal continuations, delayed recall/perfect trials, failed-art recovery and earlier-world returns before district acceptance.",
         "workBranches": 12,
         "workLeafRestores": 480,
-        "normalBrowserJourneys": 0,
+        "normalBrowserJourneys": 1,
         "publicBrowserJourneys": 4,
         "mainSaveCodecRegistration": true,
         "workEvidence": "docs/complete-game/mountain-hearth-work-evidence.json",
@@ -1171,11 +1171,13 @@
         "compiledChapterProbes": 68,
         "compiledCorrectReplies": 136,
         "decodedEndedDevelopmentClips": 102,
-        "actualNormalHearthBrowserJourneys": 0,
+        "actualNormalHearthBrowserJourneys": 1,
         "completePublicSkipRoutes": 4,
         "publicSkipStepsPerRoute": 15,
         "normalReaderPartialEvidence": "docs/complete-game/mountain-hearth-reader-partial-evidence.json",
-        "normalReaderStatus": "Rejected full run after eight saved trial answers; complete replay pending."
+        "normalReaderStatus": "Accepted complete controlled reader continuation and earlier Camp-world return; two earlier rejected full runs are retained.",
+        "normalReaderEvidence": "docs/complete-game/mountain-hearth-normal-reader-evidence.json",
+        "normalReaderEarlierCampReturn": true
       },
       "nativeWeatherPreparation": {
         "status": "Exact-source unregistered lexical draft; qualified/native review pending.",
@@ -9082,7 +9084,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "200 registered native places, 442 development definitions, 1326 model entries, 186 cast rows, 32 district trial contracts and five master trials/pages. Controlled normal acceptance remains 31 districts and five scholars/pages. Healer Court is registered but its complete normal/public journeys are pending. Seventeen districts, three scholars/pages, sixteen post-story destinations, ending, optional/continuing-life and all human/offline/cloud/device/controller/duration/retention/transfer work remain. Local and unpublished.",
+    "campaignIntegration": "206 registered native places, 466 development definitions, 1428 model entries, 192 cast rows and 38 trial contracts: 33 district contracts and five master trials. Controlled local normal acceptance remains 32 districts and five scholars/pages; the reader Hearth normal journey and earlier Camp return pass, with letters and beginner still required. Teaching and model audio remain pending qualified/native review.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

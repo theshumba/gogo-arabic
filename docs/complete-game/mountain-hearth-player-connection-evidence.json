@@ -108,13 +108,12 @@
     "acceptedDistricts": 32,
     "acceptedManuscriptPages": 5,
     "hearthDistrictAccepted": false,
-    "actualNormalHearthBrowserJourneys": 0,
+    "actualNormalHearthBrowserJourneys": 1,
     "wholeGameGoal": "active",
     "published": false
   },
   "pending": [
-    "Three actual same-profile normal Hearth routes, independent delayed recall and perfect trial",
-    "Earlier-world returns and failed-art save recovery",
+    "Letter-aware and beginner actual same-profile Hearth journeys, delayed recall/perfect trial, failed-art recovery and earlier Camp-world returns",
     "Qualified Arabic and native voice review",
     "Owner scene judgement, learner outcomes, measured duration and all outstanding whole-game systems"
   ],
@@ -149,5 +148,7 @@
     "scripts/verify-mountain-hearth-build.mjs": "596f004a8d0c0533c69f3d35bc3a951bd15279dac4e945a6718f4f4f83ee57c1",
     "scripts/record-mountain-hearth-integration.mjs": "0ec474dca8d02448f73c93528452ef97d772baf5467bca1772ba49789cfbfe67"
   },
-  "releaseReady": false
+  "releaseReady": false,
+  "normalReaderEvidence": "docs/complete-game/mountain-hearth-normal-reader-evidence.json",
+  "normalReaderEarlierCampReturn": true
 }

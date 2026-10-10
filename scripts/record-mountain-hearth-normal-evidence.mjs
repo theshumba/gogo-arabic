@@ -1,4 +1,4 @@
-// Retain compact receipts only after all three actual routes and earlier-world returns finish.
+// Retain compact receipts only after every requested actual route and earlier-world return finishes.
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -6,8 +6,9 @@ import {normalEvidenceDir,normalCheckpointPath} from './normal-evidence-paths.mj
 import {MOUNTAIN_HEARTH_DISTRICT} from '../src/data/oasis/mountainHearthCurriculum.js';
 import {hearthLedger} from '../src/data/oasis/mountainHearthWork.js';
 const read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex');
-const profiles=[],rawEvidenceSha256={},root='.local/complete-game-evidence/';let sharedHashes;
-for(const profile of ['reader','letters','beginner']){
+const requested=process.argv.slice(2);assert(requested.length===0||(requested.length===1&&['reader','letters','beginner'].includes(requested[0])));
+const selected=requested.length?requested:['reader','letters','beginner'],profiles=[],rawEvidenceSha256={};let sharedHashes;
+for(const profile of selected){
  const dir=normalEvidenceDir('mountain-hearth',profile),priorPath=normalCheckpointPath('mountain-healer',profile),prior=read(priorPath);
  assert.equal(fs.readFileSync(dir+'/exit-code.txt','utf8').trim(),'0');
  const result=read(dir+'/result.json'),taught=read(dir+'/taught-state.json'),trial=read(dir+'/trial-state.json'),s=trial.oasisJourney.mountainHearth;
@@ -19,7 +20,7 @@ for(const profile of ['reader','letters','beginner']){
  assert(result.panelHoldsBothWorkers&&result.actualFiniteCookAndBakerWork&&result.fourSupportedServingsAndOneCook&&result.correctReplyPositionVaries);
  assert(result.twentyCurrentDelayedRecallsAndPerfectTrialAnswers&&result.trialReloadAfterEightAndPublicBackupAfterTwelve&&result.demoSkipResetAndActualFailedArtPreserveNormalLocalAndIndexedDbBytes);
  assert.equal(taught.opening.facts.mountainHearthReady,true);assert.equal(trial.opening.facts.mountainHearthPassed,true);assert.equal(trial.opening.trialHistory.length,prior.opening.trialHistory.length+1);
- assert.deepEqual(trial.opening.trialHistory.slice(0,-1),prior.opening.trialHistory);assert.equal(trial.opening.trialHistory.at(-1).district,'mountainHearth');assert.deepEqual(trial.opening.letters,prior.opening.letters);
+ assert.deepEqual(trial.opening.trialHistory.slice(0,-1),prior.opening.trialHistory);assert.equal(trial.opening.trialHistory.at(-1).district,'mountainHearth');assert.equal(trial.opening.trialHistory.at(-1).status,'passed');assert.deepEqual(trial.opening.trialHistory.at(-1).missed,[]);for(const id of MOUNTAIN_HEARTH_DISTRICT.words){const m=trial.opening.words[id].modalities[profile==='beginner'?'listen':'read'];assert(m.taughtAt&&m.delayedRecallAt&&m.independent>=2&&m.lastCorrect);assert.equal(m.lastKind,'trial');}assert.deepEqual(trial.opening.letters,prior.opening.letters);
  assert.deepEqual(trial.oasisJourney.campaign.pages,prior.oasisJourney.campaign.pages);assert.equal(trial.oasisJourney.campaign.pages.length,5);
  for(const[k,v]of Object.entries(prior.oasisJourney))if(k!=='mountainHearth')assert.deepEqual(trial.oasisJourney[k],v);
  for(const[id,w]of Object.entries(prior.opening.words)){assert.deepEqual(taught.opening.words[id],w);if(!MOUNTAIN_HEARTH_DISTRICT.words.includes(id))assert.deepEqual(trial.opening.words[id],w);}
@@ -36,5 +37,6 @@ for(const profile of ['reader','letters','beginner']){
 const connectionPath='docs/complete-game/mountain-hearth-player-connection-evidence.json',connection=read(connectionPath);
 assert.equal(connection.compiledFirefox.chapters,68);assert.equal(connection.compiledFirefox.decodedEndedDevelopmentClips,102);assert.equal(connection.completePublicSkips.routes,4);
 for(const[path,hash]of Object.entries(connection.sourceHashes))assert.equal(sha(path),hash,path);
-const receipt={checkpoint:'Hearth three actual same-profile normal journeys and earlier Camp-world returns',profiles,sourceHashes:sharedHashes,connectionReceiptSha256:sha(connectionPath),compiledBuild:connection.compiledFirefox.build,rawEvidenceSha256,acceptance:{acceptedDistricts:33,acceptedManuscriptPages:5,hearthDistrictAccepted:true,actualNormalHearthBrowserJourneys:3,wholeGameGoal:'active',published:false},fixtures:'Same-profile accepted Court saves, controlled model ends and delayed-recall clock, suppressed background review prompts, existing Run control, real HTTP art fault. Physical pointer movement and finite cook/baker work execute normally. Actual development-clip decoding is proved separately by the compiled receipt.',pending:['Qualified/native Arabic and voice review','Owner scene judgement and learner/device/controller/duration/retention/transfer checks','The remaining fifteen districts, beginning with Weather Ridge, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and full-game release requirements'],releaseReady:false};
-fs.writeFileSync('docs/complete-game/mountain-hearth-normal-evidence.json',JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify({normalJourneys:3,earlierCampReturns:3,acceptedDistricts:33,acceptedPages:5,releaseReady:false}));
+const full=profiles.length===3;
+const receipt={checkpoint:`Hearth ${profiles.length} actual same-profile normal journeys and earlier Camp-world returns`,profiles,sourceHashes:sharedHashes,connectionReceiptSha256:sha(connectionPath),compiledBuild:connection.compiledFirefox.build,rawEvidenceSha256,acceptance:{acceptedDistricts:full?33:32,acceptedManuscriptPages:5,hearthDistrictAccepted:full,actualNormalHearthBrowserJourneys:profiles.length,wholeGameGoal:'active',published:false},fixtures:'Same-profile accepted Court saves, controlled model ends and delayed-recall clock, suppressed background review prompts, existing Run control, real HTTP art fault. Physical pointer movement and finite cook/baker work execute normally. Actual development-clip decoding is proved separately by the compiled receipt.',pending:[...(full?[]:['The other two actual same-profile normal journeys and earlier Camp-world returns before Hearth district acceptance']),'Qualified/native Arabic and voice review','Owner scene judgement and learner/device/controller/duration/retention/transfer checks','The remaining fifteen districts, beginning with Weather Ridge, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and full-game release requirements'],releaseReady:false};
+fs.writeFileSync('docs/complete-game/mountain-hearth-normal'+(full?'':'-'+selected[0])+'-evidence.json',JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify({normalJourneys:profiles.length,earlierCampReturns:profiles.length,acceptedDistricts:full?33:32,acceptedPages:5,releaseReady:false}));

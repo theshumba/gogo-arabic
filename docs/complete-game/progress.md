@@ -1,5 +1,13 @@
 # Complete game progress
 
+## Hearth reader normal journey accepted
+
+Reader replay 75030 ends zero: 34 correct replies, three wrong recoveries, two familiar writes, three repetitions, 24 actual new word lessons, twenty delayed recalls and a perfect trial. Finite cook/baker work has 317 observed state samples, retained raw/flour stock, two used fuel units, four supported servings and the table tray. Sixteen story/trial reload and public-backup checkpoints complete, including explicit trial reopening after eight answers and import after twelve. One actual HTTP 404 recovers to the Canvas campaign with exact normal localStorage/IndexedDB and zero page errors. Five earlier pages, earlier journeys, letters and original trials remain exact.
+
+Earlier Camp-world return 1225 also ends zero through the physical door and reload, preserving all learning, letters, trial history and journeys. The actual meal and Camp phones are inspected. Camp Departure's old guidance still mentions practising before its already passed trial; its pass and route remain exact, and that shared guidance correction remains open. No owner judgement or human outcome is inferred. Evidence: `mountain-hearth-normal-reader-evidence.json`.
+
+Letter-aware Hearth run 6220 is live, using its own accepted Court checkpoint, breakfast request and baker-first order. Beginner and the remaining two Camp-world returns follow. Hearth remains uncounted until all three profiles pass, so acceptance stays 32 districts and five scholars/pages. The full goal stays active, local and unpublished.
+
 ## Hearth normal continuation and Weather Ridge preparation
 
 The first normal reader attempt stopped at an inherited word-review interruption before Hearth. The retained retry completed all 34 correct replies, three wrong recoveries, two familiar writes, three repetitions, finite cooking/baking, four readings, six returns, rest and discovery. It taught all 24 new regional words, completed twenty delayed recalls and saved eight correct trial answers. The owned run ended one waiting for automatic trial reopening after reload, so it is rejected. Both failure directories remain local. `mountain-hearth-reader-partial-evidence.json` records only this partial evidence.
