@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
 import {firefox} from 'playwright';
+import {silentFirefoxPrefs,silenceFirefoxPage} from './silent-firefox.mjs';
 import {bedouinStoriesProduction} from './bedouin-stories-public-helpers.mjs';
 import {openingBrowser} from './opening-browser-helpers.mjs';
 import {buildBackup} from '../src/services/saveManager.js';
@@ -17,8 +18,8 @@ export async function runMountainScholarPublic({upstream=process.env.GOGO_MOUNTA
  const predecessor=await mountainScholarPreflight('reader'),sourceHashes=await mountainScholarSourceHashes(),assetHashes=await mountainScholarAssetHashes();await fs.mkdir(out,{recursive:true});await fs.writeFile(out+'/source-hashes-at-start.json',JSON.stringify(sourceHashes,null,2)+'\n');
  const localSW=await fs.readFile('dist/sw.js','utf8'),build=text=>JSON.parse(text.slice(text.indexOf('{'),text.indexOf(';\n'))),expectedBuild=build(localSW);
  return withMountainScholarArtFault(async({base,control,hits})=>{
-  const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true,'dom.serviceWorkers.enabled':false}}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],failed=[],textures=[],responses=[];
-  page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(/texture.*(not found|missing)|missing.*texture/i.test(m.text()))textures.push(m.text());});
+  const browser=await firefox.launch({headless:true,firefoxUserPrefs:silentFirefoxPrefs({'webgl.disabled':true,'dom.serviceWorkers.enabled':false})}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],failed=[],textures=[],responses=[];
+  await silenceFirefoxPage(page);page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(/texture.*(not found|missing)|missing.*texture/i.test(m.text()))textures.push(m.text());});
   page.on('response',r=>{if(r.url().includes('/assets/opening/'))responses.push({url:r.url(),status:r.status()});});page.on('requestfailed',r=>{if(r.url().includes('/assets/opening/'))failed.push({url:r.url(),reason:r.failure()?.errorText});});
   // Actual decode/end events remain intact. Muting/rate changes are explicit media fixtures.
   await page.addInitScript(()=>{const OriginalAudio=window.Audio;window.Audio=function(src){const a=new OriginalAudio(src);a.muted=true;a.playbackRate=4;return a;};});

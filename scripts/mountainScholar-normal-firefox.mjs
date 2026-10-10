@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
 import {firefox} from 'playwright';
+import {silentFirefoxPrefs,silenceFirefoxPage} from './silent-firefox.mjs';
 import {openingBrowser} from './opening-browser-helpers.mjs';
 import {normalEvidenceDir} from './normal-evidence-paths.mjs';
 import {withMountainScholarArtFault} from './mountainScholar-art-fault-server.mjs';
@@ -20,8 +21,8 @@ export async function runMountainScholarNormal({profile=process.env.GOGO_PROFILE
  await fs.mkdir(out,{recursive:true});await fs.writeFile(out+'/source-hashes-at-start.json',JSON.stringify(sourceHashes,null,2)+'\n');
  const times=[...prior.opening.trialHistory.map(t=>t.completedAt),...Object.values(prior.opening.words).flatMap(w=>[w.taughtAt,...Object.values(w.modalities||{}).flatMap(m=>[m.taughtAt,m.lastSupportAt,m.lastIndependentAt])])].filter(Number.isFinite),clockStart=Math.max(1700000000000,...times)+120000;
  return withMountainScholarArtFault(async({base,control,hits})=>{
-  const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true,'dom.serviceWorkers.enabled':false}}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],failed=[],responses=[],textures=[];
-  page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(/texture.*(not found|missing)|missing.*texture/i.test(m.text()))textures.push(m.text());});
+  const browser=await firefox.launch({headless:true,firefoxUserPrefs:silentFirefoxPrefs({'webgl.disabled':true,'dom.serviceWorkers.enabled':false})}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],failed=[],responses=[],textures=[];
+  await silenceFirefoxPage(page);page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(/texture.*(not found|missing)|missing.*texture/i.test(m.text()))textures.push(m.text());});
   page.on('response',r=>{if(r.url().includes('/assets/opening/'))responses.push({url:r.url(),status:r.status()});});page.on('requestfailed',r=>{if(r.url().includes('/assets/opening/'))failed.push({url:r.url(),error:r.failure()?.errorText});});
   await page.addInitScript(at=>{
    Date.now=()=>Number(sessionStorage.getItem('mountainScholar-clock')||at);

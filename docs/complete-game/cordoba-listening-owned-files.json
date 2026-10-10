@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "destination": "cordoba",
+  "continuation": "private-listening-and-connected-player-preparation",
+  "files": [
+    "docs/complete-game/cordoba-listening-handoff.md",
+    "docs/complete-game/cordoba-listening-owned-files.json",
+    "docs/complete-game/cordoba-listening-resources.json",
+    "docs/complete-game/cordoba-listening-shared-proposal.json",
+    "scripts/cordoba-browser-controls.mjs",
+    "scripts/cordoba-browser-evidence.mjs",
+    "scripts/cordoba-development-media.mjs",
+    "scripts/cordoba-firefox-listening-proof.mjs",
+    "scripts/cordoba-firefox-player-driver.mjs",
+    "scripts/cordoba-listening-shared-proposal.mjs",
+    "scripts/cordoba-media-overlay.mjs",
+    "scripts/cordoba-normal-firefox.mjs",
+    "scripts/cordoba-normal-journey.mjs",
+    "scripts/cordoba-public-firefox.mjs",
+    "scripts/cordoba-reuse-decode.mjs",
+    "scripts/cordoba-silent-firefox.mjs",
+    "src/components/Opening/CordobaConnectedMoment.jsx",
+    "src/components/Opening/CordobaTravelControls.jsx",
+    "src/data/oasis/__tests__/cordobaListeningPreparation.test.js",
+    "src/data/oasis/cordobaActions.js",
+    "src/data/oasis/cordobaCanonicalAudio.js",
+    "src/data/oasis/cordobaDevelopmentAudio.js",
+    "src/data/oasis/cordobaPlayerCommands.js"
+  ],
+  "frozenEarlierFiles": 26,
+  "earlierSourceFilesIncluded": 0,
+  "excluded": [
+    "All private .local media, decoded files, browser profiles, source fixtures, receipts and candidates",
+    "Shared/global source and production media",
+    "Owner records and completed Baghdad",
+    "The frozen 26-file initial Córdoba checkpoint"
+  ]
+}

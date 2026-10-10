@@ -1,5 +1,6 @@
 // Compiled public controls and real media, kept separate from normal learning evidence.
 import {firefox} from 'playwright';
+import {silentFirefoxPrefs,silenceFirefoxPage} from './silent-firefox.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {createHash} from 'node:crypto';
@@ -17,13 +18,13 @@ const out=process.env.GOGO_PASS_PUBLIC_OUT||'.local/complete-game-evidence/gogo-
 const contextLimit=Number(process.env.GOGO_PASS_CONTEXT_LIMIT||16);
 assert(Number.isInteger(contextLimit)&&contextLimit>=1&&contextLimit<=16);
 await fs.mkdir(out,{recursive:true});
-const paths=['scripts/verify-mountain-pass-build.mjs','scripts/bedouin-stories-public-helpers.mjs','scripts/opening-browser-helpers.mjs','src/components/Opening/MountainPassMoment.jsx','src/components/Opening/ModelledExchange.jsx','src/data/opening/questionChoices.js','src/components/Opening/OpeningLesson.jsx','src/components/Opening/OpeningWorld.jsx','src/game/scenes/OpeningScene.js','src/data/opening/placements.js','src/data/oasis/roadCurriculum.js','src/data/oasis/districtTrials.js','src/data/oasis/mountainPass.js','src/data/oasis/mountainPassCommands.js','src/data/oasis/mountainPassDemo.js','src/data/oasis/mountainPassProjection.js','src/game/systems/MountainPassGuide.js','src/store/slices/oasisJourneySlice.js','src/store/slices/demoSlice.js','src/services/openingAudio.js'];
+const paths=['scripts/silent-firefox.mjs','scripts/verify-mountain-pass-build.mjs','scripts/bedouin-stories-public-helpers.mjs','scripts/opening-browser-helpers.mjs','src/components/Opening/MountainPassMoment.jsx','src/components/Opening/ModelledExchange.jsx','src/data/opening/questionChoices.js','src/components/Opening/OpeningLesson.jsx','src/components/Opening/OpeningWorld.jsx','src/game/scenes/OpeningScene.js','src/data/opening/placements.js','src/data/oasis/roadCurriculum.js','src/data/oasis/districtTrials.js','src/data/oasis/mountainPass.js','src/data/oasis/mountainPassCommands.js','src/data/oasis/mountainPassDemo.js','src/data/oasis/mountainPassProjection.js','src/game/systems/MountainPassGuide.js','src/store/slices/oasisJourneySlice.js','src/store/slices/demoSlice.js','src/services/openingAudio.js'];
 const sha=b=>createHash('sha256').update(b).digest('hex'),sourceHashes={};
 for(const p of paths)sourceHashes[p]=sha(await fs.readFile(p));
 await fs.writeFile(out+'/source-hashes-at-start.json',JSON.stringify(sourceHashes,null,2));
-const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true,'dom.serviceWorkers.enabled':false}});
+const browser=await firefox.launch({headless:true,firefoxUserPrefs:silentFirefoxPrefs({'webgl.disabled':true,'dom.serviceWorkers.enabled':false})});
 const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],failed=[],responses=[],textures=[];
-page.setDefaultTimeout(30000);
+await silenceFirefoxPage(page);page.setDefaultTimeout(30000);
 await page.addInitScript(()=>{const OriginalAudio=window.Audio;window.Audio=function(src){const a=new OriginalAudio(src);a.muted=true;a.playbackRate=4;return a;};});
 page.on('pageerror',e=>errors.push(e.message));
 page.on('console',m=>{if(/texture.*(not found|missing)|missing.*texture/i.test(m.text()))textures.push(m.text());});

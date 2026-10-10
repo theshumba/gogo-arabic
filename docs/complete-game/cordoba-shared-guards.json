@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "destination": "cordoba",
+  "status": "read-only-integration-interface-pins-not-a-patch",
+  "sharedWrites": 0,
+  "candidateFiles": 0,
+  "guards": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "observedSHA256": "314962a6865fb28ef7b4335366be45c7e07fec15d237cadbe9d0f5f677eb3df6"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "observedSHA256": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "observedSHA256": "eed90f77614c1221e4b16a01afa6c1ea077876c2565d7705f874978da3089b67"
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "observedSHA256": "5d611bc85b08a5053e19fb5a39f8637c8daf357f58316545aef8cb821f24aecf"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "observedSHA256": "deb2c14262cd063317a0e5088bf484b06a3be364a8d32ebe0950e197e781de2b"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "observedSHA256": "9ec2f7bf2b7efab6c06da0879d38861950725283303bd883d00cf6766cccd5f7"
+    },
+    {
+      "path": "src/services/openingAudio.js",
+      "observedSHA256": "1cd832a37f60e8cb2b643cc65c3d52cbdb38a1d36f3f2f5cf424002f851371f4"
+    },
+    {
+      "path": "src/data/oasis/campaignJourney.js",
+      "observedSHA256": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700"
+    },
+    {
+      "path": "src/data/oasis/mountainScholar.js",
+      "observedSHA256": "54f81db4f791744518c069c5167e9a56fd00f1bd9aa8bd7e85ecd9b82158a174"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarActions.js",
+      "observedSHA256": "0f90ba8a41a2b985110de480ef0796ec5dd76d0d1cd91603dd1c0b6feab8a29a"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarCommands.js",
+      "observedSHA256": "afa03c67cf3ee5cdf572336d28e566a7cd90f714722e5d63bc6a5b9551a06800"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarCurriculum.js",
+      "observedSHA256": "8bd4956731ff9e9bd1ef98084ed3d71958d0cfa0c8ea7094b5a927435c122c71"
+    },
+    {
+      "path": "src/services/saveManager.js",
+      "observedSHA256": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902"
+    },
+    {
+      "path": "src/store/demoGuard.js",
+      "observedSHA256": "638a2dc9c0968bfb95e3cdb37d9c547139dc7d6c43e33d31f6840b40d82b5448"
+    },
+    {
+      "path": "src/data/opening/camera.js",
+      "observedSHA256": "9e5c217a9708be28b85fa2f004c0944a4735385e6ca69b6c80bdcae8d7c8be8f"
+    },
+    {
+      "path": "src/components/Opening/NativeWord.jsx",
+      "observedSHA256": "2e82b233d03b5835c358edea1858eeb0eb06b7deec8ffe4f48fd473ab47e1186"
+    },
+    {
+      "path": "src/components/Opening/OpeningLesson.jsx",
+      "observedSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c"
+    },
+    {
+      "path": "src/data/oasis/nativePlaceTools.js",
+      "observedSHA256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e"
+    },
+    {
+      "path": "src/data/opening/modelReply.js",
+      "observedSHA256": "dcf0accf07481346c5a3ad7e8630c21d700e034c043cd2a9a7fb998465b1f839"
+    },
+    {
+      "path": "public/assets/opening/people.png",
+      "observedSHA256": "2b6391b4e0372249b68cd3a2a040bf95a61e82b80dce7e364fd09c256a541b83"
+    },
+    {
+      "path": "docs/review-tool/data/review.json",
+      "observedSHA256": "f6ed4ce8e83dec5beea5111e7dabb94b244d80577b8d51526d87f28691efe968"
+    },
+    {
+      "path": "docs/review-tool/data/taste.md",
+      "observedSHA256": "2c4dee454fa8419f235d09eca1f3bc25b94e4c83d00a5e0630a08e385c8acdf6"
+    },
+    {
+      "path": "docs/review-tool/data/fix-list.md",
+      "observedSHA256": "081cdc98da256caaf022bac98f238c33ee60bb6e2818f61e50ac7e5944690a74"
+    }
+  ],
+  "normalEntry": {
+    "currentlySatisfied": false,
+    "currentPagesSupported": 6,
+    "currentEndingRetained": false,
+    "requires": "Genuine eight-page normal campaign ending before any normal destination registration. No fixture may award it."
+  },
+  "limits": [
+    "No shared integration candidates were prepared or applied.",
+    "A changed interface needs a newly reviewed root-owned proposal. These pins cannot refresh themselves.",
+    "No production media, native recording, player journey or human acceptance."
+  ]
+}

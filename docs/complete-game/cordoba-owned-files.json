@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "destination": "cordoba",
+  "status": "isolated-source-ready-for-root-local-commit",
+  "files": [
+    "docs/complete-game/cordoba-handoff.md",
+    "docs/complete-game/cordoba-owned-files.json",
+    "docs/complete-game/cordoba-resources.json",
+    "docs/complete-game/cordoba-shared-guards.json",
+    "scripts/cordoba-native-study.py",
+    "scripts/cordoba-shared-guards.mjs",
+    "scripts/cordoba-source-study.mjs",
+    "scripts/cordoba-verify-source.mjs",
+    "src/components/Opening/CordobaExchange.jsx",
+    "src/components/Opening/CordobaMoment.jsx",
+    "src/components/Opening/CordobaMoment.test.jsx",
+    "src/components/Opening/CordobaReading.jsx",
+    "src/data/oasis/__tests__/cordoba.test.js",
+    "src/data/oasis/__tests__/cordobaFixtures.js",
+    "src/data/oasis/__tests__/cordobaLearning.test.js",
+    "src/data/oasis/__tests__/cordobaPreparation.test.js",
+    "src/data/oasis/cordoba.js",
+    "src/data/oasis/cordobaAudio.js",
+    "src/data/oasis/cordobaCommands.js",
+    "src/data/oasis/cordobaCurriculum.js",
+    "src/data/oasis/cordobaDemo.js",
+    "src/data/oasis/cordobaIntegration.js",
+    "src/data/oasis/cordobaLearning.js",
+    "src/data/oasis/cordobaLines.js",
+    "src/data/oasis/cordobaPlaces.js",
+    "src/data/oasis/cordobaProjection.js"
+  ],
+  "excluded": [
+    ".local/complete-game-evidence/cordoba/",
+    "private audio/art/source snapshots",
+    "shared/global files",
+    "production assets",
+    "owner records",
+    "completed Baghdad files"
+  ]
+}

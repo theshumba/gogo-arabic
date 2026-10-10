@@ -3332,10 +3332,10 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "sourceSceneCount": 218,
+    "sourceSceneCount": 231,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "218 registered native places, 504 development definitions, 1626 development model/word entries, 204 cast rows and 40 trial contracts. Controlled local acceptance remains 34 districts and five scholars/pages. Shelter is connected but not yet accepted. All human review and full-game release requirements remain pending.",
+    "runtime": "231 registered native places, 567 development definitions, 1816 development model/word entries, 217 cast rows and 43 trial contracts. Controlled local acceptance remains 35 districts and five scholars/pages. Mountain Pass and scholar current browser coverage and Coastal Arrival actual journeys remain pending. Every human and full-game release requirement remains pending.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -8347,7 +8347,7 @@
     "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "1626 local development model/word entries. Shelter registers 111 separate generated placeholders. Native recordings and qualified review remain pending.",
+    "modelVoice": "1816 registered development rows, including 76 new Arrival clips and one exact canonical reuse. Human native recordings and qualified review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -9620,11 +9620,62 @@
       "publicCompleteSkipRoutes": 4,
       "publicChapterVariations": 64,
       "releaseReady": false
+    },
+    "mountainPassCurrentCheckpoint": {
+      "normalProfilesCompleted": [
+        "reader",
+        "letters",
+        "beginner"
+      ],
+      "actualCampReturns": 3,
+      "normalCohortBuild": "99819c606186",
+      "publicSkipContextsCompletedAtThatBuild": 16,
+      "publicSkipSteps": 432,
+      "fullPublicChaptersAtThatBuild": "interrupted for owner silence request, tool observed exit130",
+      "exactHistoricalSourceBytesRetained": true,
+      "laterSilentCurrentBuildCoverage": "active, no acceptance inferred",
+      "districtAccepted": false,
+      "receipt": "docs/complete-game/mountain-pass-normal-evidence.json"
+    },
+    "mountainScholarCurrentCheckpoint": {
+      "registered": true,
+      "normalFirstReviewRejectedProfiles": 3,
+      "normalPhoneApproachRejectedProfiles": 3,
+      "realCameraRepairApplied": true,
+      "actualSixthPageAwarded": false,
+      "currentSilentNormalAndPublic": "active, outcome pending",
+      "humanAcceptance": false
+    },
+    "coastalArrival": {
+      "registeredMaps": 6,
+      "registeredCast": 6,
+      "newDefinitions": 24,
+      "newDevelopmentAudioRows": 76,
+      "exactCanonicalEarlierAudioReuse": 1,
+      "registeredWorldAndWordPieces": 39,
+      "currentBuild": "09bf6956c93c",
+      "sixPageAndEarnedScholarDoor": true,
+      "demoChapterAccountCombinations": 56,
+      "affectedChecksPassed": 94,
+      "actualNormalJourneys": 0,
+      "districtAccepted": false,
+      "nativeQualifiedOwnerLearnerReview": "pending",
+      "releaseReady": false,
+      "initialRootBasePreviewFailed": true,
+      "correctedPagesCompilationPassed": true,
+      "fullIntegratedCampaign": {
+        "firstPassed": 7280,
+        "firstFailed": 9,
+        "firstExistingSkipped": 11,
+        "failures": "one obsolete543count assertion plus eight5000ms timeouts",
+        "failedFilesRerun": "pending, two workers",
+        "acceptance": false
+      }
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "218 registered native places, 504 development definitions, 1626 development model/word entries, 204 cast rows and 40 trial contracts. Controlled local acceptance remains 34 districts and five scholars/pages. Shelter is connected but not yet accepted. All human review and full-game release requirements remain pending.",
+    "campaignIntegration": "231 registered native places, 567 development definitions, 1816 development model/word entries, 217 cast rows and 43 trial contracts. Controlled local acceptance remains 35 districts and five scholars/pages. Mountain Pass and scholar current browser coverage and Coastal Arrival actual journeys remain pending. Every human and full-game release requirement remains pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,
@@ -9856,6 +9907,8 @@
     "postStoryDestinationsRemaining": 16,
     "endingRemaining": true,
     "allHumanAndSystemReleaseRequirements": "pending",
-    "releaseReady": false
+    "releaseReady": false,
+    "currentRuntimeBuild": "09bf6956c93c",
+    "currentRuntimeBrowserAcceptance": "pending for repaired scholar/new Arrival/current Pass public coverage"
   }
 }

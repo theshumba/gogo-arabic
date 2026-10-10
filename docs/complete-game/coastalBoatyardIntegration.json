@@ -1,0 +1,262 @@
+{
+  "status": "Isolated connected candidates and private media, not applied or played",
+  "observedAt": "2026-10-10T20:32:13.029582+00:00",
+  "observedSourceHashes": {
+    "src/data/oasis/journey.js": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "src/data/oasis/save.js": "d31c1b53b7f5e23d889721b4e344d129355acdb60c76e3292b4bd2bee857ebf7",
+    "src/data/oasis/campaignJourney.js": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/store/slices/demoSlice.js": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/game/scenes/OpeningScene.js": "f71d2a3a2abab734faa4fc16e370e20685df8f05b0c27e29c6926980e2849731",
+    "src/data/oasis/coastalArrivalPlaces.js": "8b5ad6948bc571ef932de8ed0cb194c0cf0bc24009de05c7a41cb82559224ffc",
+    "src/data/oasis/coastalArrivalCommands.js": "dc657f3d881ddf4eeb9a55b96fd53a2b8a641b3cb277c713464bcc3650350f9d",
+    "src/data/oasis/coastalArrivalReadiness.js": "2d9b0a54cd3eaade87f9f550f73c613ebf1f89aef78e9945a0284385e2c87b1e"
+  },
+  "refreshRule": "Observed hashes refreshed after root reported completed Arrival/camera build 195b624c8323, 231 places and 217 cast. Hashes authorize no writes. Read the shared implementation at integration, preserve all earlier rows and refresh if any source changes again.",
+  "normalGate": {
+    "symbol": "coastalBoatyardAvailable",
+    "source": "src/data/oasis/coastalBoatyardCommands.js",
+    "requires": [
+      "coastalArrivalAvailable(state)",
+      "opening.facts.coastalArrivalPassed === true",
+      "coastalArrivalStoryReady(normal oasisJourney.coastalArrival)"
+    ],
+    "inheritedGate": "Actual Mountain master and six distinct earlier campaign pages",
+    "noEarnedFixtures": true
+  },
+  "journey": {
+    "leaf": "oasisJourney.coastalBoatyard",
+    "fresh": "freshCoastalBoatyard",
+    "validate": "validateCoastalBoatyard(raw, {demo:false})",
+    "adapter": "withCoastalBoatyardLeaf",
+    "command": "coastalBoatyardCommandResult(state,event,{demo,physical})",
+    "rule": "Run canonical current-state command validation and replace only the validated own leaf atomically. Preserve all earlier journey/opening/profile/campaign/trial/letter/word/save metadata. Keep demo registration separate."
+  },
+  "maps": {
+    "source": "src/data/oasis/coastalBoatyardPlaces.js",
+    "exports": [
+      "COASTAL_BOATYARD_SPACES",
+      "COASTAL_BOATYARD_IDS",
+      "COASTAL_BOATYARD_CAST"
+    ],
+    "appendMaps": 6,
+    "appendCast": 6,
+    "mapIds": [
+      "coastalBoatyardGate",
+      "coastalBoatyardSlip",
+      "coastalBoatyardTimber",
+      "coastalBoatyardLoft",
+      "coastalBoatyardRecords",
+      "coastalBoatyardLaunch"
+    ],
+    "rule": "Append against the current complete registry. Preserve existing cast rows and all earlier maps, source assets and player grids."
+  },
+  "projection": {
+    "source": "src/data/oasis/coastalBoatyardProjection.js",
+    "exports": [
+      "projectCoastalBoatyardSpace",
+      "coastalBoatyardPlayerCarry",
+      "coastalBoatyardCradleSupport"
+    ],
+    "rule": "Project actual validated current work before compiling. Derive kit, cloth, spool and remnant placement from actual support. After compilation apply the actual sprite-derived native cradle support. Use the 16x16 world carry drawings with four direction/front-behind grips at native scale, not inventory icons."
+  },
+  "art": {
+    "source": "src/data/oasis/coastalBoatyardArt.js",
+    "exports": [
+      "COASTAL_BOATYARD_ART",
+      "COASTAL_BOATYARD_PALETTE",
+      "COASTAL_BOATYARD_CAST_STYLE"
+    ],
+    "privateOnly": ".local/coastalBoatyard/study/assets",
+    "ownerReview": "pending",
+    "productionAssetRegistration": "Not prepared or applied. Preserve original private drawings and existing cast/player pixels."
+  },
+  "teaching": {
+    "source": "src/data/oasis/coastalBoatyardTeaching.js",
+    "exports": [
+      "COASTAL_BOATYARD_TEACHING",
+      "COASTAL_BOATYARD_WORD_ART",
+      "validateCoastalBoatyardTeaching",
+      "coastalBoatyardTeachingDefinition"
+    ],
+    "newNouns": 24,
+    "rule": "Register canonical exact-form IDs once, preserve source ar/en/tr/review/adaptation fields, retain each own study purpose, validate metadata, and pass the contextual definition plus actual word voice to existing NativeWord. Diagrams are private pending review.",
+    "nativeImageRegistration": "Register each private contextual diagram both as coastalBoatyard-word-ID metadata and public word-ID.png because the existing NativeWord image uses the canonical public filename. Preserve dictionary form and purpose; do not change shared NativeWord."
+  },
+  "component": {
+    "source": "src/components/Opening/CoastalBoatyardMoment.jsx",
+    "props": [
+      "moment",
+      "state",
+      "opening",
+      "demo",
+      "audio",
+      "command",
+      "onStudyWord",
+      "onTrial",
+      "onClose"
+    ],
+    "rule": "Supply actual current normal/demo leaf and central validated command adapter. audio.play(lineId) must resolve only on successful actual model end; missing/failed/unmounted playback grants nothing. Route study to actual existing NativeWord with exact bound definition. Selection is recognition, not speech."
+  },
+  "trial": {
+    "source": "src/data/oasis/coastalBoatyardReadiness.js",
+    "exports": [
+      "COASTAL_BOATYARD_TRIAL",
+      "coastalBoatyardStoryReady",
+      "coastalBoatyardReadiness"
+    ],
+    "fact": "coastalBoatyardPassed",
+    "derivedReadyFact": "coastalBoatyardReady",
+    "district": "coastal_port:shipwrights",
+    "coreWords": 20,
+    "strong": 0.97,
+    "rule": "Use actual normal story, modality teaching and existing progress scheduling. Do not infer readiness from source fixtures, diagrams or heard models; no automatic trial/page grants."
+  },
+  "demo": {
+    "source": "src/data/oasis/coastalBoatyardDemo.js",
+    "exports": [
+      "COASTAL_BOATYARD_DEMO_MOMENTS",
+      "coastalBoatyardDemoMoment",
+      "coastalBoatyardDemoPose"
+    ],
+    "presets": 58,
+    "rule": "29 moments in each two-piece/three-piece variant. Explicit skips and no normal attempts/practice; source helper pose is not movement evidence. Never copy demo tags or save into normal progression."
+  },
+  "externalRoutes": {
+    "unresolvedId": "coastalBoatyard-arrival-return",
+    "target": "arrival-route-integration-pending",
+    "requiresIntegration": true,
+    "rule": "Replace with deliberate validated earned Arrival connection and real clear foot tiles only after Arrival is registered. Until then omit or block unresolved warp. No outgoing later-district route exists or is claimed."
+  },
+  "requiredPlayerEvidence": [
+    "Actual earned Arrival predecessor, six earlier pages and unmodified earlier journey",
+    "Firefox normal beginner, reader and letter journeys with correct teaching modality",
+    "Actual ended word/models, mandatory repeats, recoverable mistakes and written familiar turns",
+    "Both finite work variants, old and revised retained accounts, four readings and six physical returns",
+    "Live stock, supports, cradle, collision, four-direction walk carrying and distinct visible repair stages",
+    "Refresh and public backup/restore of work, attempts, returns and all earlier journey state",
+    "Trial eligibility from actual reviewed practice and qualified Arabic/native/owner review"
+  ],
+  "applied": false,
+  "playerAccepted": false,
+  "releaseReady": false,
+  "voicePlan": {
+    "status": "73 private Majed development files and three exact canonical earlier reuses; 76 independent PCM decodes and silent disposable Firefox actual-end receipts. Native and qualified review pending.",
+    "sourceCount": 76,
+    "wordBindings": 24,
+    "modelBindings": 52,
+    "exactEarlierModelReuses": {
+      "cbRepeatMale": {
+        "existingModelId": "caRepeatMale",
+        "canonicalAudioId": "caRepeatMale",
+        "ar": "هَلْ تُعِيدُ ذٰلِكَ مِنْ فَضْلِكَ؟",
+        "en": "Could you repeat that, please?",
+        "earlierSource": "Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.",
+        "file": "caRepeatMale.wav",
+        "sha256": "ecfbda4c0a8aa0b7e39d92195c603f0cc7fc2232b5cb61ca76acae6be50f3fc8",
+        "reusedSource": null,
+        "rule": "Recheck exact prior source and clip-byte hash when integrating. Reuse canonical prior audio ID, generate no duplicate.",
+        "sourceManifest": ".local/coastalArrival/audio/manifest.json",
+        "fileRelativeToManifest": true,
+        "currentByteHashMatches": true
+      },
+      "cbRepeatFemale": {
+        "existingModelId": "caRepeatFemale",
+        "canonicalAudioId": "caRepeatFemale",
+        "ar": "هَلْ تُعِيدِينَ ذٰلِكَ مِنْ فَضْلِكِ؟",
+        "en": "Could you repeat that, please?",
+        "earlierSource": "Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.",
+        "file": "caRepeatFemale.wav",
+        "sha256": "24e3f46c2209c5e67ab59a3b7f61fac2e9a693c0a6c86da27e1136ce5d72b777",
+        "reusedSource": null,
+        "rule": "Recheck exact prior source and clip-byte hash when integrating. Reuse canonical prior audio ID, generate no duplicate.",
+        "sourceManifest": ".local/coastalArrival/audio/manifest.json",
+        "fileRelativeToManifest": true,
+        "currentByteHashMatches": true
+      },
+      "cbUnderstood": {
+        "existingModelId": "caUnderstood",
+        "canonicalAudioId": "mhUnderstood",
+        "ar": "فَهِمْتُ.",
+        "en": "I understood.",
+        "earlierSource": "Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.",
+        "file": "../../../public/assets/opening/audio/mountain-healer-mhUnderstood.wav",
+        "sha256": "d8c8bc32723d845e5db639914188f18387696388a384d68983e0eca3b987ceae",
+        "reusedSource": "Original fictional Healer Court exchange; qualified review pending.",
+        "rule": "Recheck exact prior source and clip-byte hash when integrating. Reuse canonical prior audio ID, generate no duplicate.",
+        "sourceManifest": ".local/coastalArrival/audio/manifest.json",
+        "fileRelativeToManifest": true,
+        "currentByteHashMatches": true
+      }
+    },
+    "newCandidateClips": 73,
+    "sourceHash": "e96f4be00bc7e7f601e6e392bc9cc97e85e5466c44d428644b862916f8f45725",
+    "earlierManifestHash": "bb20f8276b4f987be2804855fcb86987dc42cea8e5754d52b5c467105f496106",
+    "requires": "Current byte/source guard, actual ended events, qualified/native voice review. Private development placeholders are not native recordings.",
+    "manifest": ".local/coastalBoatyard/audio/manifest.json",
+    "overlay": ".local/coastalBoatyard/audio/overlay.json",
+    "firefoxReceipt": ".local/coastalBoatyard/audio/firefox.json",
+    "earlierBank": "1740 registered rows plus 76 prepared Arrival rows, all 1816 retained by the private overlay",
+    "appendedRows": 73,
+    "aliasRows": 0,
+    "generatedNewWords": 24,
+    "generatedNewModels": 49,
+    "independentlyDecoded": 76,
+    "silentActualEndedBindings": 76,
+    "productionImports": 0
+  },
+  "connectedCandidates": {
+    "component": "src/components/Opening/CoastalBoatyardConnectedMoment.jsx",
+    "action": "src/data/oasis/coastalBoatyardPlayerBridge.js",
+    "projection": "src/data/oasis/coastalBoatyardSceneBridge.js",
+    "twoWaySource": "src/data/oasis/coastalBoatyardConnection.js",
+    "rule": "Inject current Redux validated-leaf replacement, actual scene walker/native worker reservations, actual model-end audio promise, exact registered NativeWord, actual trial thunk and optional existing Speech component. No direct state, pose, completion or practice fabrication. Compile against registered Arrival first and apply cradle support. Gate checks actual Arrival story, fact and inherited six pages."
+  },
+  "futureFirefox": {
+    "normal": "scripts/coastalBoatyardNormalFirefox.mjs",
+    "public": "scripts/coastalBoatyardPublicFirefox.mjs",
+    "checkpointContract": "scripts/coastalBoatyardBrowserEvidence.mjs",
+    "environment": [
+      "GOGO_BOATYARD_PREDECESSOR",
+      "GOGO_PROFILE",
+      "GOGO_BOATYARD_VARIANT",
+      "GOGO_BOATYARD_BASE_URL"
+    ],
+    "status": "Prepared, never run after real Arrival preflight; missing predecessor rejection tested before browser creation",
+    "publicLabels": [
+      "Boatyard moment",
+      "Boatyard measured patch",
+      "Enter boatyard moment",
+      "Reset boatyard"
+    ],
+    "requires": "Actual completed normal same-profile Arrival checkpoint under .local/complete-game-evidence, exact public backup, passed actual trial history and receipt hashes; no source fixture. Verify runtime/source/assets/service-worker before browser.",
+    "silence": {
+      "firefoxUserPrefs": {
+        "media.volume_scale": "0.0"
+      },
+      "elements": "muted true and volume 0",
+      "webAudio": "zero gain"
+    },
+    "limits": "Future pointer/save/preset/recall/trial selectors are unplayed preparation. No owner/browser acceptance. Prior bank and clip guards must remain current."
+  },
+  "priorObservedSourceHashes": {
+    "src/data/oasis/journey.js": "314962a6865fb28ef7b4335366be45c7e07fec15d237cadbe9d0f5f677eb3df6",
+    "src/data/oasis/save.js": "d31c1b53b7f5e23d889721b4e344d129355acdb60c76e3292b4bd2bee857ebf7",
+    "src/data/oasis/campaignJourney.js": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700",
+    "src/data/oasis/roadCurriculum.js": "5d611bc85b08a5053e19fb5a39f8637c8daf357f58316545aef8cb821f24aecf",
+    "src/data/opening/placements.js": "eed90f77614c1221e4b16a01afa6c1ea077876c2565d7705f874978da3089b67",
+    "src/store/slices/oasisJourneySlice.js": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b",
+    "src/store/slices/openingSlice.js": "740ed85456c572a30886f080bce9cbaf8f9c955c422ba02785f4ad8fa341b77e",
+    "src/store/slices/demoSlice.js": "67cd81a254bd9a0ee12f9b8908fea0f567fcd8b6f2ac1d5ccc2ee44d8cdce0b3",
+    "src/components/Opening/OpeningWorld.jsx": "deb2c14262cd063317a0e5088bf484b06a3be364a8d32ebe0950e197e781de2b",
+    "src/game/scenes/OpeningScene.js": "9ec2f7bf2b7efab6c06da0879d38861950725283303bd883d00cf6766cccd5f7",
+    "src/data/oasis/coastalArrivalPlaces.js": "8b5ad6948bc571ef932de8ed0cb194c0cf0bc24009de05c7a41cb82559224ffc",
+    "src/data/oasis/coastalArrivalCommands.js": "24cf1dada8ef27fcff097d26747d124067ce76cdd76681168531031013d82b21",
+    "src/data/oasis/coastalArrivalReadiness.js": "2d9b0a54cd3eaade87f9f550f73c613ebf1f89aef78e9945a0284385e2c87b1e"
+  },
+  "currentRegisteredAudioRows": 1816
+}

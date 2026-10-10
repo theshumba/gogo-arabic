@@ -1,0 +1,119 @@
+{
+  "checkpoint": "Pass 1 actual same-profile normal journeys and earlier Camp-world returns",
+  "profiles": [
+    {
+      "profile": "reader",
+      "route": "shelter-first",
+      "variant": "wrong-need",
+      "weatherVariant": "east-wet",
+      "shelterVariant": "sami-quiet",
+      "newLessons": 39,
+      "correctReplies": 47,
+      "wrongRecoveries": 3,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "restores": 32,
+      "workSamples": 681,
+      "threeSeparatePhysicalChecks": true,
+      "ledger": {
+        "route": "shelter-first",
+        "stops": [
+          "shelter",
+          "station",
+          "pass"
+        ],
+        "earlierRetellingRetained": true,
+        "correctedRetelling": true,
+        "conditionalPlan": true,
+        "reported": true,
+        "routeBook": "guide"
+      },
+      "earlierCampWorldReturn": [
+        {
+          "id": "shelter-court-weather-return",
+          "to": "weatherridge"
+        },
+        {
+          "id": "weather-ridge-hearth-return",
+          "to": "hearthterrace"
+        },
+        {
+          "id": "hearth-terrace-lane-return",
+          "to": "hearthlane"
+        },
+        {
+          "id": "hearth-lane-court-return",
+          "to": "healercourt"
+        },
+        {
+          "id": "healer-court-arrival-return",
+          "to": "ridgeentry"
+        },
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        }
+      ],
+      "actualTrialCheckpointSha256": "891b04e7fbee323e864baa970e7e96a2ac68708ff6efca78cff896b69ac010ab"
+    }
+  ],
+  "sourceHashes": {
+    "src/data/opening/questionChoices.js": "1d2a2c220396d7329c391ccb3d65a4671986d3b6da2f321595ad43ac11937fc4",
+    "src/components/Opening/OpeningLesson.jsx": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+    "src/data/oasis/mountainPassWork.js": "ca54f4f3f654d8e450d0b42e236fdfef0aca756498d3a7ba74f67734b8baffda",
+    "src/data/oasis/mountainPassWorkCommands.js": "28ad41107001dbbdea67bc48a75c732e1c424ca91398121bd260fd80ee69eb97",
+    "src/data/oasis/mountainPass.js": "13cfeae72b7ed0c811d60e5428e47134307ec9be2040796f5b0a60d9e7b0c085",
+    "src/data/oasis/mountainPassCurriculum.js": "0d5c1c40ce1c8b5d5f9c732c3be6734a56791965f652d78a756018a12ec454e9",
+    "src/data/oasis/mountainPassPlaces.js": "5a9e5c63f8a7d10974f34cb3574547a0b99dfc17ae400b47cd2c35603f8bfd3f",
+    "src/data/opening/placements.js": "eed90f77614c1221e4b16a01afa6c1ea077876c2565d7705f874978da3089b67",
+    "src/data/opening/mountainPassAudioModels.json": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963",
+    "src/components/Opening/MountainPassMoment.jsx": "bcf5ad62e08d8ec351b624d9a0a2c8916ea4708c1175642e610c8340649bb6ea",
+    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+    "src/components/Opening/OpeningWorld.jsx": "deb2c14262cd063317a0e5088bf484b06a3be364a8d32ebe0950e197e781de2b",
+    "src/game/scenes/OpeningScene.js": "9ec2f7bf2b7efab6c06da0879d38861950725283303bd883d00cf6766cccd5f7",
+    "src/store/slices/oasisJourneySlice.js": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b",
+    "src/store/slices/openingSlice.js": "740ed85456c572a30886f080bce9cbaf8f9c955c422ba02785f4ad8fa341b77e",
+    "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+    "src/data/oasis/mountainPassReadiness.js": "873fb38d904aa5d662cbc9accf74feb3d06389c738ec28790ac06662d1dd5d36",
+    "src/game/systems/MountainPassGuide.js": "2ab648ced2e4d67a6148c805404831137218399a0409583c2649cb82a16b1d90",
+    "src/data/oasis/mountainPassProjection.js": "47b70231f47879d42c8ef6358f987b6f3b4e0b893e5f669faea73596242a5f45",
+    "src/data/oasis/mountainPassCommands.js": "1010fd617cb235f5183b2f1918b01c6f5374e575cf0a1240ac79345af415c663",
+    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+    "scripts/verify-mountain-pass.mjs": "4bffda930968a565548dd6ac23fd234b14f93fd06163d3386391259d038d9315",
+    "scripts/mountain-pass-normal-journey.mjs": "aa984406efe9c412b87cd336390908ec195e73aa91d4f23f9a6658ff66ac458c",
+    "scripts/mountain-pass-art-fault-server.mjs": "90470250a6eb4da8bd1fd7ff6ce2314a48f6654f455850abda702951eb96f1dd",
+    "scripts/record-mountain-pass-normal.mjs": "5f99a3d42d0029b4e62df21d7d1b1d2d0aca7e96fdc973caa21325a2f54094df",
+    "scripts/record-mountain-pass-normal-evidence.mjs": "844c404ee7abb4eb2f0d10f3acc6fd9877af868c2c50e252f2a572eb7541d91b"
+  },
+  "publicReceiptSha256": "f3863d2a9af1a9f1aec21d8827bb16f02e7200071fa6ca2130abc87845251a0b",
+  "compiledBuild": "4ebfcf2bb475",
+  "rawEvidenceSha256": {
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/result.json": "d602ff96f3bcf744410d1745977d0ed1c1a6c689eec50388146e1db9ba2db8af",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/trial-state.json": "891b04e7fbee323e864baa970e7e96a2ac68708ff6efca78cff896b69ac010ab",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/taught-state.json": "1c8469c87536f4c97cef5cf24bb4632fb4487cc698c1f9d6905f76119ad53d55",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/http-art-fault.json": "0dc296bde180ce7219c8d4a3b521a321622defd237bed45e69e96a99a4378370",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/earlier-camp-world-return/result.json": "0c88e431b6f368d42a8a72eab619137a70616743b482619c7d8906a6a2709ba7",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/earlier-camp-world-return/state.json": "72bf52d7a6106942a95586700ce4fa52da33a1a3175d0e99a0510a5fb6070cf6"
+  },
+  "compiledSourcesCurrent": false,
+  "sharedChoicesCurrent": false,
+  "fullPublic": false,
+  "acceptance": {
+    "acceptedDistricts": 35,
+    "acceptedManuscriptPages": 5,
+    "passDistrictAccepted": false,
+    "actualNormalPassBrowserJourneys": 1,
+    "wholeGameGoal": "active",
+    "published": false
+  },
+  "fixtures": "Actual same-profile Shelter predecessors, controlled model ends and delayed-recall clock, suppressed background review prompts and existing Run control. Physical pointer movement, measured guide and three separate supported checks execute normally. Real HTTP art failure and earlier-world return are retained. Actual decoded development audio is separate explicit evidence.",
+  "pending": [
+    "Remaining normal journeys or current complete public chapter/skip evidence before district acceptance",
+    "Qualified/native Arabic and voice review",
+    "Owner scene judgement and learner/device/controller/offline/duration/retention/transfer checks",
+    "The remaining campaign, scholars/pages, sixteen post-story destinations, ending, optional and continuing-life systems and full release requirements"
+  ],
+  "releaseReady": false
+}

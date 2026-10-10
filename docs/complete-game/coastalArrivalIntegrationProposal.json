@@ -1,6 +1,6 @@
 {
   "status": "UNAPPLIED guarded source proposal. This script writes only this owned proposal JSON.",
-  "generatedAt": "2026-10-10T19:49:18.409Z",
+  "generatedAt": "2026-10-10T20:20:28.394Z",
   "expectedBaseHead": "ce29d7f8db11fd93d3be4a36016d5c253ccb9ac7",
   "expectedFiles": {
     "src/data/oasis/journey.js": "314962a6865fb28ef7b4335366be45c7e07fec15d237cadbe9d0f5f677eb3df6",

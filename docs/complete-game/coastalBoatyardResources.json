@@ -1,0 +1,211 @@
+{
+  "observedAt": "2026-10-10T20:33:03.506992+00:00",
+  "status": "Isolated source, private original compositions and private development media only",
+  "ownedSources": {
+    "scripts/coastalBoatyardAudio.mjs": "e84efcb23524244c892daad239114663c1577bd7a87c1b7279e2231ad1cd460e",
+    "scripts/coastalBoatyardAudioFirefox.mjs": "ba9edbc39692b5a8add916c10ea2402e82dbbb2a11bc51e7f3f8d70dad78004f",
+    "scripts/coastalBoatyardBrowserEvidence.mjs": "9fc49f018b795c9b996627901e309178d83a16808bb99e0949264aad1d0d4889",
+    "scripts/coastalBoatyardBrowserHelpers.mjs": "d23e5de503997b62827082b54c3274dbbd5330bbbfdfce68b1eb5bcc99358fab",
+    "scripts/coastalBoatyardConstruction.mjs": "f9e2bd75c8dc328e0b48b9d3642246f07229358f6439e9eecb333621da48ff4a",
+    "scripts/coastalBoatyardEvidence.py": "bfa1d89efc915ad262e83515098a140861ab53b73116cff2520e45b7426bb9af",
+    "scripts/coastalBoatyardFirefoxDriver.mjs": "f2a4fac597d8fa4eea03a77665a126e48c2aaf63c944145f837351e5e2945bef",
+    "scripts/coastalBoatyardIntegrationGuard.mjs": "028e8715951c55d2fcd38990fe365f8893df2bcb1817714c63182dfa3221c78b",
+    "scripts/coastalBoatyardLexicon.py": "cb9697d5732f490f2609e5f89cc8df9c1dd5d3a5f749b9a0add770a9fa24f68e",
+    "scripts/coastalBoatyardNormalFirefox.mjs": "d83963bea3cff84762dc70cd6178b0c1316cd5086bf90a81c8ed850cd6238e20",
+    "scripts/coastalBoatyardNormalJourney.mjs": "3cecde481e487f699594a6472d8c4cc1c9fc4d94064d5cab91456c8c3b30bf96",
+    "scripts/coastalBoatyardPublicFirefox.mjs": "af20e05ebb6ae882f8c911ef4b8d31af4ba279d0355f79c6a2a891971e0fe808",
+    "scripts/coastalBoatyardSourceExercise.mjs": "a553b7c8797b50074a85e9f02ee797a78348d2636dccfdc562fc197736e582f6",
+    "scripts/coastalBoatyardStudy.py": "27fc4c0280c7f845ec79299f7cfebd56d8e59e742353f78eff78b62b1ef8db89",
+    "scripts/coastalBoatyardWordArt.py": "2ac0ac05b006c6d872a1581c08ce759bd95a20f98db0847963f290bbb92bd2dc",
+    "src/components/Opening/CoastalBoatyardConnectedMoment.jsx": "27910a0a9f8d2495f074f31a61e7a2bb68690ff43d08d0b797296fc7974a8f8f",
+    "src/components/Opening/CoastalBoatyardConnectedMoment.test.jsx": "e0e75415b234c2d5b552cd2d3fd15c2d38a10f6bdabe35081fe40879f6dd097d",
+    "src/components/Opening/CoastalBoatyardMoment.jsx": "902c341f2aa3a3d07b7135e387e2cd7074a437460181eaa94d2b4dcc90da7f81",
+    "src/components/Opening/CoastalBoatyardMoment.test.jsx": "3715ef78386f177ee858a67c07e33a10f88e28810846b4c376749c428aa6801c",
+    "src/data/__tests__/coastalBoatyardAudio.test.js": "184a273ebb2c713308c591f971eaead99312c0a7212030c2702424d0d17947d8",
+    "src/data/__tests__/coastalBoatyardBrowserPreflight.test.js": "a7582fcf9fbc0e0460e2e3331baec05a8ee2edbfe390ec1d0dc93130c53b2e37",
+    "src/data/__tests__/coastalBoatyardPlayerBridge.test.js": "8845a3014c33758d3698f4da27becba469ec545acde3b86352d4b1de8daaa61b",
+    "src/data/__tests__/coastalBoatyardSource.test.js": "dc84222ba6026017461a3c64923669d52a8074e5cbff36681aa0047f75b1c1f3",
+    "src/data/__tests__/coastalBoatyardTeaching.test.js": "110196299b445a1f50cef892b86ddecbcc48bcf9dd27b7e70c3cbf708441acfa",
+    "src/data/oasis/coastalBoatyard.js": "cc0e9c1c7279cdbcfd06e4e6e52ba2058dc80fef44e249151a1034b2b8d2d697",
+    "src/data/oasis/coastalBoatyardArt.js": "daf1360a9d74964bdebcef92eed955e5dc086395736de51957afb0ebb74d4c61",
+    "src/data/oasis/coastalBoatyardAudio.js": "90dd42167d59de03721738700e1b8bf54cbe6f79e71c30bac4ec1672bc215d78",
+    "src/data/oasis/coastalBoatyardCommands.js": "48b2b14528deb0fa9ed8be89ab0e66f05d56dfd962c60f944c5cab315d939240",
+    "src/data/oasis/coastalBoatyardConnection.js": "d3bbf2e3f10be854e3c79cfb5e4c2be5d2c97c00291e324e3377d9e222059960",
+    "src/data/oasis/coastalBoatyardCurriculum.js": "5daac4878288390a3b6d73c1650b7ce5faed03c2571f2200682d0f4ccaa32d03",
+    "src/data/oasis/coastalBoatyardDemo.js": "7fd7a64483f80dd4ca2e6a8bf0a64d02f65d3bf0111c91afc23b517c5e5a2eb4",
+    "src/data/oasis/coastalBoatyardLines.js": "e96f4be00bc7e7f601e6e392bc9cc97e85e5466c44d428644b862916f8f45725",
+    "src/data/oasis/coastalBoatyardPlaces.js": "a6b25e8bf968044a4c86b2bee0924f1024a414d9708ae64df1fe7710d6ffde87",
+    "src/data/oasis/coastalBoatyardPlayerBridge.js": "8a4ba9046c367d08da82126609ac9d52fd13bf80535d2f223de726020a6328af",
+    "src/data/oasis/coastalBoatyardProjection.js": "d0d53366d2ec98869867bba0df85650eba49382509ae42c81b28f9d9b54244a9",
+    "src/data/oasis/coastalBoatyardReadiness.js": "62ce467d697a96e72cb1375ff3633534e7201cd0d2924126980fe4d9499acf7c",
+    "src/data/oasis/coastalBoatyardSave.js": "d1f555997cf95411edeca6e200232b724a8a5415b22bb262e9686af63ab3fb42",
+    "src/data/oasis/coastalBoatyardSceneBridge.js": "72e600a2a9b9541edbc1c55400d30729d055fa4f36cbc4791b6efa12b736a6ee",
+    "src/data/oasis/coastalBoatyardTeaching.js": "ede50e875e40430a8ec84db85820a64807913b614aae1a39bbd77b9f631b774b",
+    "src/data/oasis/coastalBoatyardWords.js": "95bcc8f434a491e78d115baa31e83251b364b66a75a6591513b109641a3665ad",
+    "src/data/oasis/coastalBoatyardWork.js": "aaddd9e81bc427d0ddd40bd99f2fb258165e67fa3343d9f98a6ffa2e67762d3c"
+  },
+  "ownedRecords": {
+    "coastalBoatyardHandoff.md": {
+      "path": "docs/complete-game/coastalBoatyardHandoff.md",
+      "sha256": "ebd40383b0a5832f1043da33714d7bfe67a3610d6b940bffd16537746a83567a"
+    },
+    "coastalBoatyardIntegration.json": {
+      "path": "docs/complete-game/coastalBoatyardIntegration.json",
+      "sha256": "91f42a14fcb17b400573acf9865990a338796cbe8f41c854adde5fc013010a1d"
+    },
+    "coastalBoatyardLexicon.json": {
+      "path": "docs/complete-game/coastalBoatyardLexicon.json",
+      "sha256": "cc0194a4017970357c01d32448e73279d3108dc4a6cc2793ec2fb5087b154732"
+    }
+  },
+  "receipts": {
+    "source": {
+      "path": ".local/coastalBoatyard/source-evidence.json",
+      "sha256": "c8815e16eac599ca9ac573203d2aeaa8217d75695a87b143921ce0005f458a02"
+    },
+    "tests": {
+      "path": ".local/coastalBoatyard/tests.json",
+      "sha256": "4e55f501de951180eb8b695e7b896c3995b39ebae34d995ac14f8cd6459bcd8b"
+    },
+    "construction": {
+      "path": ".local/coastalBoatyard/study/construction.json",
+      "sha256": "f971f0bd01f567d63a885dcae7c0c0e11088decdcbee506da7c43411f1219a81"
+    },
+    "protectedAtConstruction": {
+      "path": ".local/coastalBoatyard/study/protected-hashes.json",
+      "sha256": "0a81e581325d3caf48b77623ac700ddfb71a0ec169d0ce90a851b8b0154d4a87"
+    },
+    "wordArt": {
+      "path": ".local/coastalBoatyard/word-art/result.json",
+      "sha256": "f134830b47818d1ad36b922d7e0589894870808c9e36e0edd0e4244b7c30a1a5"
+    },
+    "audio": {
+      "path": ".local/coastalBoatyard/audio/manifest.json",
+      "sha256": "88058693c9d23ce7d8408d61ee8ae4abee5a24f37e5601490f1cbe55bc7db344"
+    },
+    "audioOverlay": {
+      "path": ".local/coastalBoatyard/audio/overlay.json",
+      "sha256": "eadde3931c6b59a2dc2af72fa57d8fce7c450d1fa8dcf333878a88ccfd39965b"
+    },
+    "silentFirefox": {
+      "path": ".local/coastalBoatyard/audio/firefox.json",
+      "sha256": "e4d9933be368451a910302e6cf6e55c6fa8090bf45f09e2c52f50aa512186336"
+    }
+  },
+  "dictionary": {
+    "retainedSourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "exactNouns": 24,
+    "licence": "Wiktionary contributors via Kaikki, CC BY-SA 4.0/GFDL. See retained SOURCE.txt.",
+    "adaptationReview": "pending qualified/native review"
+  },
+  "budget": {
+    "coastal": 140,
+    "arrival": 24,
+    "boatyard": 24,
+    "remaining": 92,
+    "futureAllocations": [
+      24,
+      23,
+      23,
+      22
+    ]
+  },
+  "sourceChecks": {
+    "passed": 63,
+    "failed": 0,
+    "normalProfileBranches": 6,
+    "eventsAndRestoresPerBranch": 148,
+    "totalEvents": 888,
+    "totalRestores": 888,
+    "wrongRecoveriesPerBranch": 8,
+    "demoLeaves": 58,
+    "taughtOnlyLearningReady": false,
+    "fixturesAreActualJourneys": false
+  },
+  "construction": {
+    "maps": 6,
+    "states": 160,
+    "renderedViews": 326,
+    "originalPieces": 32,
+    "newCastRows": 6,
+    "preservedCastRows": 211,
+    "registeredMapsUnchanged": 225,
+    "protectedFiles": 5126,
+    "protectedChanged": []
+  },
+  "carry": {
+    "poses": 48,
+    "minimumVisiblePixels": 49,
+    "frontHeadOverlaps": 0
+  },
+  "wordDiagrams": {
+    "count": 24,
+    "unique": 24,
+    "sheetSha256": "9b1888583df142b4dcc5473ba075fce19da238a588e5946f1e3c02ebad2721ce",
+    "dictionaryFormPreserved": true,
+    "contextSupportOnly": true
+  },
+  "audio": {
+    "newWordClips": 24,
+    "newModelClips": 49,
+    "newDevelopmentClips": 73,
+    "exactEarlierBindings": 3,
+    "canonicalReuses": {
+      "cbRepeatMale": "caRepeatMale",
+      "cbRepeatFemale": "caRepeatFemale",
+      "cbUnderstood": "mhUnderstood"
+    },
+    "independentlyDecoded": 76,
+    "actualSilentFirefoxEnds": 76,
+    "generatedVoice": "installed Majed to files, never speakers",
+    "nativeHumanRecording": false,
+    "registeredBankDuringGeneration": 1740,
+    "preparedArrivalRowsDuringGeneration": 76,
+    "currentRegisteredBankRows": 1816,
+    "privateEarlierRowsPreserved": 1816,
+    "privateAppendedRows": 73,
+    "aliasRows": 0,
+    "productionImports": 0,
+    "protectedFilesDuringCompletedAudioIntervals": 3822,
+    "protectedChangedDuringCompletedIntervals": [],
+    "silent": {
+      "firefoxPreference": {
+        "media.volume_scale": "0.0"
+      },
+      "elementsMuted": true,
+      "elementVolume": 0,
+      "webAudioGain": 0
+    },
+    "qualifiedNativeOwnerReview": "pending"
+  },
+  "futurePlayer": {
+    "normalEntry": "scripts/coastalBoatyardNormalFirefox.mjs",
+    "publicEntry": "scripts/coastalBoatyardPublicFirefox.mjs",
+    "realArrivalRequiredBeforeBrowser": true,
+    "missingPredecessorRejectionTested": true,
+    "actualNormalPublicRuns": 0,
+    "selectorsPlayed": false,
+    "fixturesUsedForAcceptance": false
+  },
+  "limits": "Construction and audio protected receipts cover completed historical intervals only. Root is now permitted to change shared files/build. Counts are never insertion indexes. Private silent decode/end proof is not native pronunciation, learner recognition, registered player or owner acceptance. Shared proposal hashes were refreshed after reported Arrival/camera build 195b624c8323; refresh after further changes. Historical generator deliberately rejects changed prior production row metadata and must be re-read/adapted before regeneration.",
+  "resources": {
+    "writes": "Only coastalBoatyard-prefixed owned source/tests/scripts/records and .local/coastalBoatyard",
+    "referencePixelsCopied": false,
+    "paidCalls": 0,
+    "networkVoiceCalls": 0,
+    "voiceClipsPrepared": 73,
+    "productionWrites": 0,
+    "builds": 0,
+    "commits": 0,
+    "published": false
+  },
+  "pending": [
+    "Actual earned same-profile Arrival checkpoint",
+    "Shared game, public save, demo, native art and audio registration",
+    "Actual normal/public Firefox journeys for both repair variants and all profiles",
+    "Actual collision/reservation/four-direction carry/refresh/public backup/earlier world preservation",
+    "Qualified Arabic, native voice, dictionary context and owner composition review"
+  ],
+  "playerAccepted": false,
+  "releaseReady": false
+}

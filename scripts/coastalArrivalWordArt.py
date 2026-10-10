@@ -5,16 +5,17 @@ import hashlib,json,subprocess
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'.local/coastalArrival/word-art'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def main():
+def word_data():
  data=json.loads(subprocess.check_output(['node','--input-type=module','-e',"import {COASTAL_ARRIVAL_WORDS as words} from './src/data/oasis/coastalArrivalWords.js';import {COASTAL_ARRIVAL_TEACHING as teaching,COASTAL_ARRIVAL_WORD_ART as assets,coastalArrivalTeachingDefinition as bind,validateCoastalArrivalTeaching as valid} from './src/data/oasis/coastalArrivalTeaching.js';import {COASTAL_ARRIVAL_PALETTE as palette} from './src/data/oasis/coastalArrivalArt.js';if(!valid())throw Error('Invalid metadata');console.log(JSON.stringify({words,teaching,assets,palette,bindings:Object.fromEntries(Object.entries(words).map(([id,w])=>[id,bind(id,w)]))}));"],cwd=ROOT,text=True))
- folders=['docs/review-tool/data','docs/reference-library/data']
- protected={str(p.relative_to(ROOT)):sha(p) for folder in folders for p in (ROOT/folder).rglob('*') if p.is_file()}
- # Earlier production art is observed, never rewritten. Root may add new build files concurrently.
- protected.update({str(p.relative_to(ROOT)):sha(p) for p in (ROOT/'public/assets/opening').glob('*.png') if p.is_file()})
- OUT.mkdir(parents=True,exist_ok=True);(OUT/'assets').mkdir(exist_ok=True)
+ return data
+def generate(data,art_root):
+ target=Path(art_root);target.mkdir(parents=True,exist_ok=True)
  p={k:tuple(v) for k,v in data['palette'].items()};images={}
  for id,word in data['words'].items():
-  meta=data['assets']['coastalArrival-word-'+id];assert meta=={'w':32,'h':24,'original':'scripts/coastalArrivalWordArt.py'}
+  key='coastalArrival-word-'+id;meta=data['assets'][key]
+  assert set(meta) in ({'w','h','original'},{'w','h','original','path'}),key
+  assert {k:meta[k] for k in ('w','h','original')}=={'w':32,'h':24,'original':'scripts/coastalArrivalWordArt.py'},key
+  assert 'path' not in meta or meta['path']=='assets/opening/'+key+'.png',key
   im=Image.new('RGBA',(32,24));d=ImageDraw.Draw(im)
   def box(b,t='linen',edge='coastInk'):d.rectangle(b,fill=p[t],outline=p[edge] if edge else None)
   def line(b,t='coastInk',w=1):d.line(b,fill=p[t],width=w)
@@ -72,10 +73,18 @@ def main():
    for x,t in [(2,'blueCloth'),(12,'clayCloth'),(22,'leafCloth')]:person(x,2,t)
   elif id=='hammal':person(5,3,'clayCloth');crate(13,7,11);line((10,11,13,11),'linen',2);line((11,14,13,14),'linen',2);line((2,23,28,23),'coastLight')
   else:raise AssertionError(id)
-  assert im.getbbox();file='assets/coastalArrival-word-'+id+'.png';im.save(OUT/file)
+  assert im.getbbox();file='assets/coastalArrival-word-'+id+'.png';im.save(target/Path(file).name)
   binding=data['bindings'][id];assert {k:binding[k] for k in word}==word
-  images[id]={'file':file,'sha256':sha(OUT/file),'size':[32,24],**data['teaching'][id]}
+  images[id]={'file':file,'sha256':sha(target/Path(file).name),'size':[32,24],**data['teaching'][id]}
  assert len(images)==24 and len({v['sha256'] for v in images.values()})==24
+ return images
+def main():
+ data=word_data()
+ folders=['docs/review-tool/data','docs/reference-library/data']
+ protected={str(p.relative_to(ROOT)):sha(p) for folder in folders for p in (ROOT/folder).rglob('*') if p.is_file()}
+ protected.update({str(p.relative_to(ROOT)):sha(p) for p in (ROOT/'public/assets/opening').glob('*.png') if p.is_file()})
+ OUT.mkdir(parents=True,exist_ok=True)
+ images=generate(data,OUT/'assets');p={k:tuple(v) for k,v in data['palette'].items()}
  sheet=Image.new('RGB',(640,756),p['linen']);d=ImageDraw.Draw(sheet);font=ImageFont.load_default()
  for i,(id,word) in enumerate(data['words'].items()):
   x=i%4*160;y=i//4*126;im=Image.open(OUT/images[id]['file']);large=im.resize((128,96),Image.Resampling.NEAREST);sheet.paste(large,(x+16,y+3),large);d.text((x+6,y+103),word['en'],font=font,fill=p['coastInk'])

@@ -1,0 +1,63 @@
+{
+  "destination": "cordoba",
+  "continuation": "private-listening-and-unapplied-player-preparation",
+  "frozenSourceFiles": 26,
+  "frozenSourceDrift": [],
+  "newPrivateClips": 69,
+  "newOptionalWordClips": 4,
+  "newOriginalCompleteModelClips": 65,
+  "existingCompleteModelReuse": [
+    {
+      "sourceId": "coOlder",
+      "canonicalId": "wwOldRecord"
+    }
+  ],
+  "familiarCanonicalWordReuses": [
+    "qumash",
+    "num_3",
+    "tawdih",
+    "khayt",
+    "qutn",
+    "nawl",
+    "sibgh",
+    "maa",
+    "jaaf",
+    "mawid"
+  ],
+  "independentlyDecodedNewClips": 69,
+  "independentlyDecodedExistingCanonicalClips": 11,
+  "canonicalEarlierRowsPreserved": 1740,
+  "aliasRows": 0,
+  "duplicateGeneratedClips": 0,
+  "actualSilentFirefoxBindingsEnded": 80,
+  "actualPlayerJourneys": 0,
+  "actualPublicPlayerJourneys": 0,
+  "normalEndingGateSatisfied": false,
+  "generatedDevelopmentVoice": true,
+  "nativeHumanRecording": false,
+  "nativeReview": "pending",
+  "humanAcceptance": "pending",
+  "sharedApplied": false,
+  "productionImports": 0,
+  "productionBuilt": false,
+  "sourceScopedChecks": 16,
+  "silence": {
+    "firefoxPreference": "'media.volume_scale':'0.0'",
+    "elementsMuted": true,
+    "elementsVolume": 0,
+    "webAudioUsedByPrivateProof": false,
+    "zeroGainWebAudioGuardForFuturePlayers": true,
+    "ownedBrowserClosed": true,
+    "ownerBrowserTouched": false
+  },
+  "evidenceHashes": {
+    "audio/manifest.json": "5916450fe88ed8aaa43c732de750eff7db9c2c8c8362e3db31bb78a3df065208",
+    "audio/overlay.json": "6b92be46c24cb6a8335fc406049a7db26be8e8d4885f75745f46fc0946b81a9f",
+    "audio/reuse-decodes.json": "d5fe7afa1a06af1d57c50596510786ab1fd2d1a96a148735af40982f4d70fac3",
+    "audio-browser/result.json": "ddf2b8946e8a56a12e123f080c8cc7d9264811c8f33ec80169c9c5ee0570dcf4",
+    "audio-browser/exit-code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "listening-tests.txt": "3124f2ce6eda04d407c2e9763e9b94ec3060f92d67d35c7809ba48e1b8a6a705",
+    "listening-integration/receipt.json": "1206ac14cbf82bb3c8432f4f698c0e9ca5d8dd499599160f39066eaeffd4eb6c",
+    "listening-integration/syntax.json": "b66f258ba8e47106050ae0d393b6021e0e4d9856fa355ff5991b6359ce64e423"
+  }
+}

@@ -1,0 +1,7 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {resolve} from 'node:path';
+const root=fileURLToPath(new URL('../',import.meta.url));
+export function assertCordobaSharedGuards(base=root){const config=JSON.parse(readFileSync(resolve(base,'docs/complete-game/cordoba-shared-guards.json'),'utf8'));if(config.destination!=='cordoba'||config.status!=='read-only-integration-interface-pins-not-a-patch')throw new Error('Wrong Córdoba interface receipt');const checked=config.guards.map(g=>{if(!/^(src|public|docs)\/[a-zA-Z0-9_./-]+$/.test(g.path)||g.path.includes('..')||!/^[a-f0-9]{64}$/.test(g.observedSHA256))throw new Error('Unsafe Córdoba guard');const actual=createHash('sha256').update(readFileSync(resolve(base,g.path))).digest('hex');if(actual!==g.observedSHA256)throw new Error('Córdoba interface drift, root review required: '+g.path);return {...g,currentSHA256:actual,unchanged:true};});return {destination:'cordoba',proposalOnly:true,sharedWrites:0,candidateFiles:0,checked};}
+if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){const receipt=assertCordobaSharedGuards();const out=resolve(root,'.local/complete-game-evidence/cordoba/integration');mkdirSync(out,{recursive:true});writeFileSync(out+'/shared-guards.json',JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify({readOnlyGuards:receipt.checked.length,sharedWrites:0,candidateFiles:0}));}

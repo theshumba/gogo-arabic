@@ -1,3 +1,4 @@
+import {COASTAL_ARRIVAL_TRIAL} from './coastalArrivalReadiness.js';
 import {MOUNTAIN_SCHOLAR_TRIAL} from './mountainScholarCurriculum.js';
 import {MOUNTAIN_SCHOLAR_TRIAL_MOMENT} from './mountainScholarPlaces.js';
 import {MOUNTAIN_PASS_TRIAL} from './mountainPassReadiness.js';
@@ -42,6 +43,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  coastalArrival:COASTAL_ARRIVAL_TRIAL,
   mountainShelter:MOUNTAIN_SHELTER_TRIAL,
   mountainPass:MOUNTAIN_PASS_TRIAL,
   mountainMaster:MOUNTAIN_SCHOLAR_TRIAL,

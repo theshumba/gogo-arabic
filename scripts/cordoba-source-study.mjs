@@ -1,0 +1,12 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {CORDOBA_SPACES,CORDOBA_IDS,CORDOBA_CAST,CORDOBA_ART,CORDOBA_PERIOD} from '../src/data/oasis/cordobaPlaces.js';
+import {cordobaDemoMoment} from '../src/data/oasis/cordobaDemo.js';
+import {projectCordobaMap} from '../src/data/oasis/cordobaProjection.js';
+const out='.local/complete-game-evidence/cordoba';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:CORDOBA_SPACES,ids:CORDOBA_IDS,cast:CORDOBA_CAST,assets:CORDOBA_ART}),maps=Object.fromEntries(Object.keys(CORDOBA_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'not-recorded'}}]));
+const originalRows=Object.fromEntries(CORDOBA_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','dyecheck','dry','remembered'].map(phase=>{const state=cordobaDemoMoment(phase,'changed-place');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectCordobaMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/cordoba.js','src/data/oasis/cordobaPlaces.js','src/data/oasis/cordobaLines.js','src/data/oasis/cordobaCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,period:CORDOBA_PERIOD,palette:built.palette,art:CORDOBA_ART,assets:built.assets,spaces:CORDOBA_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

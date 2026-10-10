@@ -12,6 +12,8 @@ export function mountainScholarNormalControls(page,h,{base,out,profile}){
   await h.ready(map);await page.waitForTimeout(100);
   // Explicit development fixture: suppress unrelated scheduled review popups.
   await page.evaluate(()=>{window.__OPENING_GAME__.scene.getScene('OpeningScene').nextReviewAt=Infinity;});
+  const review=dialog().filter({has:page.locator('[data-opening-question]')});
+  if(await review.isVisible())await review.getByRole('button',{name:'Close',exact:true}).click();
   const run=page.getByRole('button',{name:'Run',exact:true});if(await run.count())await run.click();
  }
  async function restore(value,name){
@@ -23,7 +25,12 @@ export function mountainScholarNormalControls(page,h,{base,out,profile}){
   const from=(await h.sceneState()).map,q=[[from,[]]],seen=new Set([from]);let route;
   for(let n=0;n<q.length;n++){const[map,path]=q[n];if(map===target){route=path;break;}for(const door of OPENING_PLACEMENTS.maps[map].interactions.filter(o=>o.warp))if(!seen.has(door.warp.to)){seen.add(door.warp.to);q.push([door.warp.to,[...path,{id:door.id,to:door.warp.to}]]);}}
   assert(route,'An authored physical route reaches '+target);
-  for(const step of route){await h.approach(step.id);if((await h.sceneState()).map!==step.to)await h.approach(step.id);await ready(step.to);}
+  for(const step of route){
+   for(let attempt=0;attempt<24&&(await h.sceneState()).map!==step.to;attempt++){
+    await h.approach(step.id);if(await dialog().isVisible())await h.close();await page.waitForTimeout(150);
+   }
+   assert.equal((await h.sceneState()).map,step.to,'The physical door reaches '+step.to);await ready(step.to);
+  }
   return route;
  }
  async function scholar(trial=false){await walkTo(MOUNTAIN_SCHOLAR_MAP);await h.approach(MOUNTAIN_SCHOLAR_PERSON,true);await h.moment();if(trial)await click('Try the Mountain scholar challenge');}

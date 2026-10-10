@@ -25,7 +25,7 @@ describe('Pass Departure earns its linked account through bounded conversation',
   for(const modify of [s=>s.weatherVariant='forged',s=>s.shelterVariant='forged',s=>s.agreed=true,s=>s.stopReplies=['pass'],s=>s.work.reported=true,s=>s.completedTalks=['weather'],s=>s.extra=true,s=>s.turn=99,s=>s.attempts=[{mode:'spoken'}]]){const bad=structuredClone(s);modify(bad);expect(()=>validateMountainPass(bad)).toThrow();const before=structuredClone(bad);expect(applyMountainPassEvent(bad,{type:'rest'})).toBe(false);expect(bad).toEqual(before);}
  });
  it('registers contextual teaching without changing the exact-source nouns or familiar reuses',()=>{
-  expect(Object.keys(MOUNTAIN_PASS_WORDS)).toHaveLength(39);expect(MOUNTAIN_PASS_CORE).toHaveLength(20);expect(Object.keys(WORDS)).toHaveLength(543);
+  expect(Object.keys(MOUNTAIN_PASS_WORDS)).toHaveLength(39);expect(MOUNTAIN_PASS_CORE).toHaveLength(20);expect(Object.keys(WORDS)).toHaveLength(567);
   for(const [id,word] of Object.entries(MOUNTAIN_PASS_WORDS))expect(WORDS[id]).toEqual(mountainPassTeachingDefinition(id,word));
   const all={...WORDS,...MOUNTAIN_PASS_WORDS},study=new Set(Object.values(MOUNTAIN_PASS_STUDIES).flatMap(s=>s.words));
   expect(study.size).toBe(63);for(const id of Object.keys(MOUNTAIN_PASS_WORDS))expect(study.has(id)).toBe(true);

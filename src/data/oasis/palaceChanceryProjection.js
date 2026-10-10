@@ -1,0 +1,6 @@
+import {PALACE_CHANCERY_SPACES} from './palaceChanceryPlaces.js';
+// Originals remain on their supports; no letter becomes a carried inventory object.
+export function projectPalaceChancerySpace(id,work){const source=PALACE_CHANCERY_SPACES[id];if(!source||!work)return source;
+ const asset=o=>o.id==='palaceChancery-amendment-card'?(work.amended?'palaceChancery-amendment':'palaceChancery-blank'):o.id==='palaceChancery-library-receipt-card'?(work.one.acknowledged?'palaceChancery-received':'palaceChancery-blank'):o.id==='palaceChancery-garden-receipt-card'?(work.two.acknowledged?'palaceChancery-received':'palaceChancery-blank'):['one','two'].includes(o.letter)?work[o.letter].collated?'palaceChancery-sealed':work[o.letter].parts.length?'palaceChancery-written':'palaceChancery-blank':o.asset;
+ return {...source,objects:source.objects.map(o=>({...o,...(o.asset?{asset:asset(o)}:{})}))};}
+export function projectPalaceChanceryMap(map,story){if(!PALACE_CHANCERY_SPACES[map?.id]||!story?.work)return map;const replacements=Object.fromEntries(projectPalaceChancerySpace(map.id,story.work).objects.filter(o=>o.asset).map(o=>[o.id,o.asset]));return {...map,sprites:map.sprites.map(s=>replacements[s.objectId]?{...s,asset:replacements[s.objectId]}:s)};}

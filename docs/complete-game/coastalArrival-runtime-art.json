@@ -1,0 +1,218 @@
+{
+  "unregistered": true,
+  "productionWrites": 0,
+  "originalPieces": 15,
+  "wordDiagrams": 24,
+  "groundLayers": 6,
+  "nativeCastRowsAdded": 6,
+  "earlierCastRowsExact": 211,
+  "newCardinalWalkPixelsExact": true,
+  "exactPixels": {
+    "coastal-arrival-quay-edge": {
+      "sha256": "be4799edb77aced0640c244d916220d7e219fa30eb6d0b072b988f51a4167890",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-ship": {
+      "sha256": "a129ed6b773726598bece4978b5a2f873c6c7e1d2ae00fa1e9a4ba9cc51e0a34",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-house": {
+      "sha256": "8cd84a4cddcd76bec9f7a4736ecc89b60466be04b404663dcb936e6628558100",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-lighthouse": {
+      "sha256": "041ed35469284122397dd50b3e24e52bf5a070a38bbbcf99b4239690278ec049",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-crate": {
+      "sha256": "dab674c9fdc20ae578978317647dea9b747aae2d4bfa97df3bea29f84be47c34",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-empty-rack": {
+      "sha256": "53d4c56611748c24d43b89c180f4bf2378eed3096bb7e2d12f1552109521cc5b",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-bag": {
+      "sha256": "75d30b5c079788bd2488e037dbd5f6f2cf05d95544c3cd3ad8a44900da1f3781",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-arrival-account": {
+      "sha256": "67d36b279e48fbf6324bf33b7d97436d196c66c55ec79aac5e6e0367ffc29a96",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-old-manifest": {
+      "sha256": "6db70371fe4b986c7f784334d6ee6b38b1e73be8a2a5bad91b840839b9538dd7",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-revised-manifest": {
+      "sha256": "e6921da3cd341e6b0c76df69cd51996f7175066b728efb780d28f89d451acd03",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-receipt": {
+      "sha256": "577e9d0a407c5f8dd0305b2fde25ccd87314dd30a1f7fb7575a8ebeab4aedd92",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-coast-card": {
+      "sha256": "ab99e11cd2ca5e5757588c048707ed2870c4eeb34ca2c1ab5ed45e35319397b2",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-compass-card": {
+      "sha256": "72585ac2074da90386181a641c023d6646c48d0eeca60caad2bc3a1801542cdf",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-gate-canopy": {
+      "sha256": "e6efafadff1c4d8db1d21f274d9342f3ef3d8c8650ba2d4aefd21a5b3af33894",
+      "authoredPixelsExact": true
+    },
+    "coastal-arrival-canopy-post": {
+      "sha256": "bc1c4704d045dfc9a2c18812493bb9322452599f9abd5ff4ee3bd5474b30a395",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-mina": {
+      "sha256": "1fce07f4c30c3ebf18af0064b441f712798cede06ce4285db3614b30ec1ae82f",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-rasif": {
+      "sha256": "665fbea02dcf0e456b49eabd538df363b6d9f95ea02eb78d5660218f961353c2",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-safina": {
+      "sha256": "5dc60cf22aa90142abd4724790c7aa1d5bdca5b8d19439346e677edc73d663fa",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-qarib": {
+      "sha256": "16c6e2ef94a571a0aa789d13c9cc40006e4931964b0ca6765976c88edb26c0e3",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-mirsat": {
+      "sha256": "4a261a17db2681eaebda16fb130fb2f1413a90adaa2a288c79a32f19f958a679",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-bahhar": {
+      "sha256": "9a317eb38c74739a1ff0cf2cd4c3aabd8c085280fe3a275c6b7d5c85a5ee8c1c",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-tadhkira": {
+      "sha256": "83fe2b37ad68a58db46db95a5208e59615274756a31e5bc4ea09ea8690823fc8",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-haqiba": {
+      "sha256": "09bf3dac69bdbec2f010cfb4e5a07840049151c4b119a3d975628dea7eb3347f",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-bawwaba": {
+      "sha256": "dda8046ca1a8050b3985ccca82ec4926b5a098b317b0146e8e38be9456920652",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-abbara": {
+      "sha256": "e388449f58bc4b067792b509cd0519f45951e08ca4777580ca1eaca44ac81ce4",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-shiraa": {
+      "sha256": "917829418666be176e21d1bf1e576142d9da0ee49cb3c9349f526627f7c17046",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-jawaz": {
+      "sha256": "cf119b8ae1fd76e89e35c0283bdafe88fee522115d1a9165d7f67a0524be7124",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-tashira": {
+      "sha256": "99f630213a4e5c33dbea05becf8ab649f3ae22a5d7d70c74f3f5a8fc09811c5a",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-shihna": {
+      "sha256": "e6b2d6eee748b0a4abfaeb65d14b111b22326d5486e008983ea40a67a6e5ad2e",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-makhzan": {
+      "sha256": "81a71ce79c400795add19cf3ac64754db4255d54b41c292933568cca8cc610d8",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-sahil": {
+      "sha256": "25f7c3746fe2eec434d29a4b8cac67a7fc110a5b6e429e98306a2eeeedde05cf",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-jazira": {
+      "sha256": "a23fde4d71621af362f97947a88a5bf6122f9ece15932ea5100c7c8b4773b77d",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-mawj": {
+      "sha256": "7256e9a346bfca8663f939fc6d719f59f7c3d58be231e01b3dd3d5781ef88514",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-madd": {
+      "sha256": "51be6e7ded44b4179b2e26ba97aa9d7e64e17e1cf08af7c26872297af275439a",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-shati": {
+      "sha256": "a2405dddf68ae83cc88fdd7683c72074c956023fda64f8bd5783ceb1ee0518f5",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-manara": {
+      "sha256": "e8dd0a1af6894f3f936d0105e6b58201c7fb16bb83cdb8b62797282e618022c1",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-busula": {
+      "sha256": "98699d23f8b1768a17d722ae6d5cad33ac862f68fbd0d8b15ac38ae28435a807",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-taqim": {
+      "sha256": "eaa02b0e75069a173fb1f3b91ea47db22449b1450592218f22cb7f75d6fd7782",
+      "authoredPixelsExact": true
+    },
+    "coastalArrival-word-hammal": {
+      "sha256": "c5fb37900715ff0215f2a9c48f7408c78ac13c6e3e378dd6a5336b94ba40ba73",
+      "authoredPixelsExact": true
+    },
+    "ground-harbourarrival": {
+      "sha256": "123931f7e24474f6718bed72856e2e5dc4ab5664332c04281acdf28ef0490d46",
+      "authoredPixelsExact": true
+    },
+    "ground-arrivalquay": {
+      "sha256": "8af14369ca9a7792f2f592aeae42e1d1193577bc604cdc2a419fcb189521e0ba",
+      "authoredPixelsExact": true
+    },
+    "ground-quaywarehouse": {
+      "sha256": "8dae9086703e6798e27f65a030575cd41a9a00f4e89a182eb266bca64f1f55c9",
+      "authoredPixelsExact": true
+    },
+    "ground-receiptroom": {
+      "sha256": "8dae9086703e6798e27f65a030575cd41a9a00f4e89a182eb266bca64f1f55c9",
+      "authoredPixelsExact": true
+    },
+    "ground-sailorrest": {
+      "sha256": "ab84f3cfb71b656e00325e0405be026746241a17e3dbe14ba99880cccd2b48f7",
+      "authoredPixelsExact": true
+    },
+    "ground-harbourlookout": {
+      "sha256": "8b46ea3a1384719d8b48ca13888e6ce2cb7be0d13031bdd9d273b4fede0bc998",
+      "authoredPixelsExact": true
+    }
+  },
+  "compiledCanonicalPathsSamePixels": true,
+  "malformedMetadataRejected": [
+    "coastal-arrival-quay-edge:path",
+    "coastal-arrival-quay-edge:w",
+    "coastal-arrival-quay-edge:original",
+    "coastal-arrival-quay-edge:unexpected",
+    "coastalArrival-word-mina:path",
+    "coastalArrival-word-mina:w",
+    "coastalArrival-word-mina:original",
+    "coastalArrival-word-mina:unexpected",
+    "missing-world-asset"
+  ],
+  "protectedFiles": 5079,
+  "protectedChanged": [],
+  "sourceHashes": {
+    "scripts/coastalArrival-runtime-art.py": "4601e7e0bbfbf5ec74ff9be9389efe74f7cd12acba4009af5e14659611ee6311",
+    "scripts/coastalArrival-runtime-art-proof.py": "ced1146897b36f1c24dbc2bcf1280b035d1103c805708717ec0e79bc83770227",
+    "scripts/coastalArrivalWordArt.py": "b40e99587b043b596c57dd0e528ae9f588bfa153003fd9f08a014d0cbd1ad19d",
+    "scripts/coastalArrivalStudy.py": "2cb387e542f24e74e4e90131c4d6c6b1dc782cb53b83ae6e1eb011902e694ca3",
+    "src/data/oasis/coastalArrivalArt.js": "e7e73dc585d9f77e32e84f9be2cb17360460b3a5ec21595fd4ae5025a5264528",
+    "src/data/oasis/coastalArrivalPlaces.js": "8b5ad6948bc571ef932de8ed0cb194c0cf0bc24009de05c7a41cb82559224ffc",
+    "src/data/oasis/coastalArrivalTeaching.js": "b05363df859bb24f05d9f3ddb165716428750da68eb75296c1c6db4f6adaa0a8"
+  },
+  "ownerQualifiedNativeReview": "pending",
+  "releaseReady": false,
+  "limits": "Private execution of the production-ready drawing interface. No shared build edits, production registration, actual player routes or human verdicts."
+}

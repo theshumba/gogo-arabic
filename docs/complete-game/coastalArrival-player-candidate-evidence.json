@@ -1,0 +1,48 @@
+{
+  "privateCandidateExecution": true,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "registeredPlacesBefore": 225,
+  "candidatePlaces": 231,
+  "oldMapsExactExceptSeparateMountainPassage": true,
+  "earlierCastRowsExact": 211,
+  "candidateCastRows": 217,
+  "oldDefinitionsExact": 543,
+  "candidateDefinitions": 567,
+  "oldTrialsExact": 42,
+  "candidateTrials": 43,
+  "backups": [
+    {
+      "profile": "reader",
+      "actualPassParentSHA256": "891b04e7fbee323e864baa970e7e96a2ac68708ff6efca78cff896b69ac010ab",
+      "normalPublicBackupRoundTrip": true,
+      "actualFivePagesRetained": true,
+      "arrivalRemainsFresh": true
+    },
+    {
+      "profile": "letters",
+      "actualPassParentSHA256": "cb5fb857e00178fa77944271fdb585c29d9a2322a467d276ecd423362edc8260",
+      "normalPublicBackupRoundTrip": true,
+      "actualFivePagesRetained": true,
+      "arrivalRemainsFresh": true
+    },
+    {
+      "profile": "beginner",
+      "actualPassParentSHA256": "40981c68dd52654094e23d307daaf82d75daff51d6e6a2deed04d4f6d16a9baa",
+      "normalPublicBackupRoundTrip": true,
+      "actualFivePagesRetained": true,
+      "arrivalRemainsFresh": true
+    }
+  ],
+  "initialTwoSupportedCrates": true,
+  "allNewPortalDestinationsResolved": true,
+  "proposalSHA256": "bacec32f9ee5c1b5d1337f0589cc794cac1c55e897d1491233719f79b168b289",
+  "bundleSHA256": "28d930c1336b752f3acdda0613d29d53ab783baaefa9cf06bf2d7ef4ecd0a25d",
+  "sourceSHA256": "f5a411ecdb8d49807f7dec1582e1e4e0c667663a1345edd0461b46731fece7a1",
+  "actualArrivalJourneys": 0,
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "humanReview": "pending",
+  "releaseReady": false,
+  "limits": "Executed pure candidates in an isolated module graph. Only actual completed Pass checkpoints are restored, retaining five pages and fresh Arrival state. This does not earn the sixth page, register production or execute a player journey."
+}

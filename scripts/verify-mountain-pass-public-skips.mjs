@@ -1,4 +1,5 @@
 import {firefox} from 'playwright';
+import {silentFirefoxPrefs,silenceFirefoxPage} from './silent-firefox.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {createHash} from 'node:crypto';
@@ -8,9 +9,9 @@ import {mountainPassConversation,mountainPassTurn,mountainPassReadings,passTalkO
 import {MOUNTAIN_PASS_SPACES} from '../src/data/oasis/mountainPassPlaces.js';
 const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3167/gogo-arabic',out=process.env.GOGO_PASS_SKIP_OUT||'.local/complete-game-evidence/gogo-mountain-pass-public-skips';
 const contextLimit=Number(process.env.GOGO_PASS_CONTEXT_LIMIT||16);assert(Number.isInteger(contextLimit)&&contextLimit>=1&&contextLimit<=16);await fs.mkdir(out,{recursive:true});
-const paths=['scripts/verify-mountain-pass-public-skips.mjs','scripts/bedouin-stories-public-helpers.mjs','src/components/Opening/MountainPassMoment.jsx','src/components/Opening/OpeningWorld.jsx','src/game/scenes/OpeningScene.js','src/data/oasis/mountainPass.js','src/store/slices/oasisJourneySlice.js','src/store/slices/demoSlice.js'],sourceHashes={},sha=b=>createHash('sha256').update(b).digest('hex');
+const paths=['scripts/silent-firefox.mjs','scripts/verify-mountain-pass-public-skips.mjs','scripts/bedouin-stories-public-helpers.mjs','src/components/Opening/MountainPassMoment.jsx','src/components/Opening/OpeningWorld.jsx','src/game/scenes/OpeningScene.js','src/data/oasis/mountainPass.js','src/store/slices/oasisJourneySlice.js','src/store/slices/demoSlice.js'],sourceHashes={},sha=b=>createHash('sha256').update(b).digest('hex');
 for(const p of paths)sourceHashes[p]=sha(await fs.readFile(p));await fs.writeFile(out+'/source-hashes-at-start.json',JSON.stringify(sourceHashes,null,2));
-const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true,'dom.serviceWorkers.enabled':false}}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],failed=[],textures=[];page.setDefaultTimeout(30000);
+const browser=await firefox.launch({headless:true,firefoxUserPrefs:silentFirefoxPrefs({'webgl.disabled':true,'dom.serviceWorkers.enabled':false})}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],failed=[],textures=[];await silenceFirefoxPage(page);page.setDefaultTimeout(30000);
 await page.addInitScript(()=>{const OriginalAudio=window.Audio;window.Audio=function(src){const a=new OriginalAudio(src);a.muted=true;a.playbackRate=4;return a;};});
 page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(/texture.*(not found|missing)|missing.*texture/i.test(m.text()))textures.push(m.text());});page.on('requestfailed',r=>{if(r.url().includes('/assets/opening/'))failed.push({url:r.url(),error:r.failure()?.errorText});});
 const world=bedouinStoriesProduction(page,{interactionRetryMs:3000}),normalSave=openingBrowser(page).normalSave,dialog=()=>page.getByRole('dialog',{name:'Opening moment'}),click=name=>dialog().getByRole('button',{name,exact:true}).click(),back=()=>click('Back to the Departure story'),entry=async()=>(await world.journey()).mountainPass;

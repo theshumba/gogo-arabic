@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "destination": "cordoba",
+  "status": "isolated-original-source-pending-integration-and-human-review",
+  "classification": {
+    "maps": 5,
+    "castRoles": 6,
+    "privateOriginalArtStateEntries": 24,
+    "conversationTurns": 20,
+    "readingMoments": 4,
+    "returnPeople": 6,
+    "variants": 2,
+    "profiles": 3,
+    "sourceTests": 110,
+    "campaignUniqueWordsAdded": 0,
+    "normalBrowserJourneys": 0,
+    "demoBrowserJourneys": 0,
+    "humanAcceptances": 0
+  },
+  "historicalFrame": {
+    "label": "Tenth-century Córdoba after 929",
+    "primarySources": [
+      {
+        "url": "https://whc.unesco.org/en/list/313",
+        "publisher": "UNESCO World Heritage Centre",
+        "consulted": "2026-10-10",
+        "usedClaim": "Córdoba became the headquarters of the independent Caliphate in 929.",
+        "section": "Outstanding Universal Value, Brief synthesis",
+        "scope": "Period frame only. No statistics, quotations or archaeological reconstruction."
+      },
+      {
+        "url": "https://www.alhambra-patronato.es/en/elemento-del-mes/nasrid-silk",
+        "publisher": "Patronato de la Alhambra y Generalife, official museum authority",
+        "consulted": "2026-10-10",
+        "usedClaim": "The museum account traces Córdoba’s royal textile tradition to the ninth century.",
+        "scope": "Broad textile context only. Its later Nasrid artifact, decoration and dye process are not transplanted to this tenth-century fictional household workshop."
+      }
+    ],
+    "fiction": "All six people, requests, maps, labels, work counters, east/west samples, time correction and dialogue are original fictional teaching design.",
+    "register": "Vowelled MSA/fusha drafts, not historical everyday-speech reconstruction or manuscript quotations.",
+    "review": "Historical/language human review pending"
+  },
+  "lexicon": {
+    "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "sourceSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL. Original English teaching glosses.",
+    "exactOptionalWords": {
+      "sadaa": {
+        "ar": "سَدَاةٌ",
+        "tr": "sadāh",
+        "en": "warp",
+        "lemma": "سداة",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:4759",
+        "sense": "warp (of a fabric)",
+        "icon": "journal",
+        "review": "pending-native-review",
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss"
+      },
+      "nasij": {
+        "ar": "نَسِيجٌ",
+        "tr": "nasīj",
+        "en": "textile",
+        "lemma": "نسيج",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:62216",
+        "sense": "textile, fabric, material",
+        "icon": "journal",
+        "review": "pending-native-review",
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss"
+      },
+      "mighzal": {
+        "ar": "مِغْزَلٌ",
+        "tr": "miḡzal",
+        "en": "spindle",
+        "lemma": "مغزل",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:62201",
+        "sense": "spindle",
+        "icon": "journal",
+        "review": "pending-native-review",
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss"
+      },
+      "makkuk": {
+        "ar": "مَكُّوكٌ",
+        "tr": "makkūk",
+        "en": "weaver’s shuttle",
+        "lemma": "مكوك",
+        "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:63836",
+        "sense": "weaver’s shuttle",
+        "icon": "journal",
+        "review": "pending-native-review",
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss"
+      }
+    },
+    "existingCanonicalContextReuses": [
+      "qumash",
+      "num_3",
+      "tawdih",
+      "khayt",
+      "qutn",
+      "nawl",
+      "sibgh",
+      "maa",
+      "jaaf",
+      "mawid"
+    ],
+    "localReceipt": ".local/complete-game-evidence/cordoba/lexical.json",
+    "noCampaignRequirementInflation": true,
+    "nativeReview": "pending"
+  },
+  "teaching": {
+    "models": 66,
+    "authorship": "Original fictional vowelled MSA drafts",
+    "qualifiedNativeReview": "pending",
+    "nativeHumanRecordings": "not-recorded",
+    "developmentClips": "not-generated",
+    "productionAudioImports": 0,
+    "privateModelBank": ".local/complete-game-evidence/cordoba/model-sources.json",
+    "supportedReadingTeachingAward": false,
+    "speakingAssessment": false,
+    "writing": "Only an exact familiar previously practised correct reply, with established read teaching. Raw text is normalised to the model ID and not persisted.",
+    "callbackGuard": "Prompt and every answer choice require actual local media end. Playback failure, stop, stale revision, moved player or unmounted moment cannot advance."
+  },
+  "visual": {
+    "nativeScale": {
+      "tilePx": 16,
+      "facelessActorPx": [
+        16,
+        24
+      ]
+    },
+    "authoring": "Own Python raster primitives using the existing semantic palette; no copied external pixels.",
+    "source": "scripts/cordoba-native-study.py",
+    "privateRoot": ".local/complete-game-evidence/cordoba/",
+    "views": 60,
+    "fixtureStates": [
+      "idle",
+      "dyecheck",
+      "dry",
+      "remembered"
+    ],
+    "sourceOnly": true,
+    "cast": "Six reused existing original faceless sprite designs are private stand-ins, not six new accepted portraits.",
+    "humanTaste": "pending; no owner choices or review records written",
+    "inspectedPhoneFiles": [
+      "cordobacourt-idle-phone.png",
+      "cordobaspinroom-idle-phone.png",
+      "cordobaloomroom-idle-phone.png",
+      "cordobadyeyard-dry-phone.png",
+      "cordobadryingcourt-remembered-phone.png"
+    ],
+    "limits": [
+      "Sparse outdoor activity; no Romestead-depth acceptance.",
+      "Native grounds are private compositional renders, not production materialisation.",
+      "No measured work/carrying or NPC animation evidence.",
+      "Empty and 1/2/3-panel rack states preserve the finite work account."
+    ],
+    "reference": {
+      "inspected": "docs/reference-library/media/1139980-013.jpg",
+      "sha256": "82e2e3068977bb2511c3868952e53cc37efcbc8789f2b5509fa52ea09eb22aef",
+      "game": "Travellers Rest",
+      "source": "https://store.steampowered.com/app/1139980/",
+      "ownerStatus": "unreviewed",
+      "usedObservation": "Wares grouped around a perimeter and a clear central passage.",
+      "notReused": "No external pixels, statues, deities or face motifs.",
+      "searchedButNotInspected": [
+        "1393750-001",
+        "1585180-001"
+      ],
+      "searchReceipt": ".local/complete-game-evidence/cordoba-reference-brief.md"
+    },
+    "tasteInputs": [
+      "docs/review-tool/data/taste.md",
+      "docs/review-tool/data/fix-list.md",
+      "docs/review-tool/data/crops/stills__03-downstairs-with-mum__cmuqnr2bj__cc245a.png"
+    ],
+    "tasteResponse": "Spindle, shuttle, samples, panels and accounts stand on raised supports; vats have legs. Passage remains clear."
+  },
+  "maps": {
+    "cordobacourt": {
+      "name": "The shared cloth court",
+      "size": [
+        42,
+        30
+      ],
+      "interior": false,
+      "people": [
+        "cordobalayla",
+        "cordobahind"
+      ]
+    },
+    "cordobaspinroom": {
+      "name": "The winding room",
+      "size": [
+        30,
+        26
+      ],
+      "interior": true,
+      "people": [
+        "cordobazayn"
+      ]
+    },
+    "cordobaloomroom": {
+      "name": "The loom workroom",
+      "size": [
+        30,
+        26
+      ],
+      "interior": true,
+      "people": [
+        "cordobasara"
+      ]
+    },
+    "cordobadyeyard": {
+      "name": "The supported dye yard",
+      "size": [
+        46,
+        32
+      ],
+      "interior": false,
+      "people": [
+        "cordobahakim"
+      ]
+    },
+    "cordobadryingcourt": {
+      "name": "The drying and account court",
+      "size": [
+        42,
+        30
+      ],
+      "interior": false,
+      "people": [
+        "cordobamuna"
+      ]
+    }
+  },
+  "cast": [
+    [
+      "cordobalayla",
+      "Layla",
+      "hana_copyist"
+    ],
+    [
+      "cordobazayn",
+      "Zayn",
+      "rafiq_apprentice"
+    ],
+    [
+      "cordobasara",
+      "Sara",
+      "salwa_binder"
+    ],
+    [
+      "cordobahakim",
+      "Hakim",
+      "basil_indexer"
+    ],
+    [
+      "cordobamuna",
+      "Muna",
+      "muna_dryer"
+    ],
+    [
+      "cordobahind",
+      "Hind",
+      "leen_reader"
+    ]
+  ],
+  "readings": [
+    {
+      "id": "stock",
+      "map": "cordobaspinroom",
+      "object": "cordoba-stock-reading",
+      "words": [
+        "mighzal"
+      ],
+      "models": [
+        "coReadStock",
+        "coReadFloor"
+      ],
+      "answer": "coReadStock",
+      "notice": "Original supported tool-placement label."
+    },
+    {
+      "id": "warp",
+      "map": "cordobaloomroom",
+      "object": "cordoba-warp-reading",
+      "words": [
+        "sadaa",
+        "nawl"
+      ],
+      "models": [
+        "coReadWarp",
+        "coReadWrongWarp"
+      ],
+      "answer": "coReadWarp",
+      "notice": "Original joined-word label beside the supported loom."
+    },
+    {
+      "id": "water",
+      "map": "cordobadyeyard",
+      "object": "cordoba-water-reading",
+      "words": [
+        "maa"
+      ],
+      "models": [
+        "coReadWater",
+        "coReadNoWater"
+      ],
+      "answer": "coReadWater",
+      "notice": "The fictional work ledger keeps all six used exercise units."
+    },
+    {
+      "id": "correction",
+      "map": "cordobadryingcourt",
+      "object": "cordoba-correction-reading",
+      "words": [
+        "tawdih"
+      ],
+      "models": [
+        "coReadBoth",
+        "coReadOnly"
+      ],
+      "answer": "coReadBoth",
+      "notice": "The old draft stays with its correction; these are not historical documents."
+    }
+  ],
+  "completionLimits": {
+    "sourceFixtures": true,
+    "normalGateSatisfied": false,
+    "sharedRegistered": false,
+    "sharedIntegrationApplied": false,
+    "productionBuildRun": false,
+    "commitPerformedByAgent": false,
+    "published": false,
+    "playerAccepted": false,
+    "humanAccepted": false,
+    "endingPagesIssued": false
+  },
+  "evidence": {
+    "tests": ".local/complete-game-evidence/cordoba/tests.txt",
+    "composition": ".local/complete-game-evidence/cordoba/construction.json",
+    "source": ".local/complete-game-evidence/cordoba/source.json",
+    "things": ".local/complete-game-evidence/cordoba/things.json",
+    "guards": "docs/complete-game/cordoba-shared-guards.json"
+  }
+}

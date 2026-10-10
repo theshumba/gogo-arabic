@@ -14,9 +14,10 @@ import {COASTAL_ARRIVAL_ART} from '../oasis/coastalArrivalArt.js';
 import {COASTAL_ARRIVAL_IDS} from '../oasis/coastalArrivalPlaces.js';
 import {nativeSpaceBlocked} from '../oasis/nativePlaceTools.js';
 import {NATIVE_WORDS} from '../oasis/roadCurriculum.js';
+import {coastalArrivalTeachingDefinition} from '../oasis/coastalArrivalTeaching.js';
 import {runCoastalArrivalSource,coastalArrivalSourceFixture,coastalArrivalApproach} from '../../../scripts/coastalArrivalSourceExercise.mjs';
 const copy=x=>JSON.parse(JSON.stringify(x));
-describe('unregistered Arrival Quay source',()=>{
+describe('Arrival Quay source and registered definitions',()=>{
  for(const profile of ['beginner','reader','letters'])for(const variant of ['warehouse-first','court-first'])it(`retains actual two deliveries, correction, readings and earlier records: ${profile}/${variant}`,()=>{
   const r=runCoastalArrivalSource({profile,variant});expect(r.events).toBe(137);expect(r.restores).toBe(r.events);expect(r.wrongRecoveries).toBe(9);expect(r.writes).toBe(profile==='beginner'?0:3);expect(r.state.oasisJourney.coastalArrival.readings).toHaveLength(4);expect(r.state.oasisJourney.coastalArrival.returns).toHaveLength(6);expect(r.state.oasisJourney.coastalArrival.retainedOld).toBe(true);expect(r.state.oasisJourney.coastalArrival.work.tasks).toEqual(['take-one','deliver-one','take-two','deliver-two']);expect(coastalArrivalReadiness(r.state,5000).ready).toBe(false);
  });
@@ -27,6 +28,7 @@ describe('unregistered Arrival Quay source',()=>{
   const r=runCoastalArrivalSource();expect(coastalArrivalStoryReady(r.state.oasisJourney.coastalArrival)).toBe(true);const p=coastalArrivalReadiness(r.state,5000);expect(p.taught).toBe(20);expect(p.strong).toBe(0);expect(p.ready).toBe(false);
  });
  it('blocks normal demo commands even at a physically valid pose',()=>{const s=coastalArrivalSourceFixture();expect(canonicalCoastalArrivalCommand(s,{type:'skip',id:'report'})).toBeNull();expect(coastalArrivalCommandResult(s,{type:'skip',id:'reading'})).toBeNull();expect(applyCoastalArrivalEvent(s.oasisJourney.coastalArrival,{type:'skip',id:'report'})).toBe(false);});
+ it('preserves the story while the world clock or physical player is halted',()=>{const state=coastalArrivalSourceFixture(),event={type:'start',variant:'warehouse-first'},before=copy(state.oasisJourney);expect(canonicalCoastalArrivalCommand(state,event,false,{halted:true})).toBeNull();state.time={isPaused:true};expect(coastalArrivalCommandResult(state,event)).toBeNull();expect(state.oasisJourney).toEqual(before);});
  it('blocks remote, occupied, in-flight, untaught and stale exchanges without changing input',()=>{
   const state=coastalArrivalSourceFixture(),begin=coastalArrivalCommandResult(state,{type:'start',variant:'warehouse-first'});state.oasisJourney.coastalArrival=begin;
   const c=coastalArrivalConversation(begin),e={type:'hear',id:c.id,turn:0,revision:begin.revision};expect(canonicalCoastalArrivalCommand(state,e)).not.toBeNull();
@@ -87,7 +89,7 @@ describe('unregistered Arrival Quay source',()=>{
  });
  it('retains exact local Kaikki evidence and separates 24 new definitions from existing reuses',()=>{
   const evidence=JSON.parse(readFileSync('docs/complete-game/coastalArrivalLexicon.json','utf8'));expect(evidence.sourceSha256).toBe('21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549');expect(Object.keys(evidence.words)).toHaveLength(24);expect(Object.keys(evidence.verbFormEvidence)).toHaveLength(6);for(const v of Object.values(evidence.verbFormEvidence))expect(v.sourceForms.some(f=>f.form===v.exactSelectedForm)).toBe(true);expect(Object.keys(COASTAL_ARRIVAL_WORDS)).toHaveLength(24);expect(COASTAL_ARRIVAL_REGIONAL_ALLOCATION.reduce((n,s)=>n+s.newDefinitions,0)).toBe(140);
-  for(const [id,w]of Object.entries(COASTAL_ARRIVAL_WORDS)){expect(NATIVE_WORDS[id]).toBeUndefined();expect(w.ar).toBe(evidence.words[id].canonicalForm+'ٌ');expect(w.review).toBe('pending-native-review');expect(Object.values(NATIVE_WORDS).some(q=>q.ar.normalize('NFD').replace(/\p{Mark}/gu,'')===w.ar.normalize('NFD').replace(/\p{Mark}/gu,''))).toBe(false);expect(w).not.toHaveProperty('audio');}
+  for(const [id,w]of Object.entries(COASTAL_ARRIVAL_WORDS)){expect(NATIVE_WORDS[id]).toEqual(coastalArrivalTeachingDefinition(id,w));expect(w.ar).toBe(evidence.words[id].canonicalForm+'ٌ');expect(w.review).toBe('pending-native-review');expect(Object.entries(NATIVE_WORDS).some(([otherId,q])=>otherId!==id&&q.ar.normalize('NFD').replace(/\p{Mark}/gu,'')===w.ar.normalize('NFD').replace(/\p{Mark}/gu,''))).toBe(false);expect(w).not.toHaveProperty('audio');}
   for(const id of COASTAL_ARRIVAL_REUSES)expect(NATIVE_WORDS[id],id).toBeTruthy();for(const study of Object.values(COASTAL_ARRIVAL_STUDIES))for(const id of study.words)expect(COASTAL_ARRIVAL_WORDS[id]||NATIVE_WORDS[id],id).toBeTruthy();
  });
 });

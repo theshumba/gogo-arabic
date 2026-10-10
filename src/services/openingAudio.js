@@ -1,10 +1,11 @@
+import coastalArrivalManifest from '../data/opening/coastalArrivalAudioModels.json' with { type: 'json' };
 import passManifest from '../data/opening/mountainPassAudioModels.json' with { type: 'json' };
 import earlierManifest from '../data/opening/audioModels.json' with { type: 'json' };
 import healerManifest from '../data/opening/mountainHealerAudioModels.json' with { type: 'json' };
 import hearthManifest from '../data/opening/mountainHearthAudioModels.json' with { type: 'json' };
 import weatherManifest from '../data/opening/mountainWeatherAudioModels.json' with { type: 'json' };
 import shelterManifest from '../data/opening/mountainShelterAudioModels.json' with { type: 'json' };
-const manifest={...earlierManifest,...healerManifest,...hearthManifest,...weatherManifest,...shelterManifest,...passManifest};
+const manifest={...earlierManifest,...healerManifest,...hearthManifest,...weatherManifest,...shelterManifest,...passManifest,...coastalArrivalManifest};
 // Existing generated Majed clips. Native recordings and review remain required before release.
 export function createOpeningAudio() {
   let current = null, cancel = null;
@@ -12,6 +13,8 @@ export function createOpeningAudio() {
   return {
     stop,
     play(id) {
+      // The exact familiar model retains its earlier audio ID and clip bytes.
+      if(id==='caUnderstood')id='mhUnderstood';
       stop();
       if (!manifest[id]) return Promise.reject(new Error('This model voice is not available.'));
       return new Promise((resolve, reject) => {

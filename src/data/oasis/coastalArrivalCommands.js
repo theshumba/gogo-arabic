@@ -14,6 +14,7 @@ export function canonicalCoastalArrivalCommand(state,e,demo=false,physical={}){
  const o=demo?state.demo?.opening:state.opening,s=state.oasisJourney?.coastalArrival||freshCoastalArrival();
  if(!e||!o?.position||!coastalArrivalAvailable(state,demo))return null;
  if(e.type==='skip')return demo&&COASTAL_ARRIVAL_DEMO_SKIPS.includes(e.id)&&(e.variant===undefined||COASTAL_ARRIVAL_VARIANTS.includes(e.variant))&&(!s.variant||!e.variant||e.variant===s.variant)?{type:'skip',id:e.id,variant:s.variant||e.variant||'warehouse-first'}:null;
+ if(state.time?.isPaused||physical.halted)return null;
  const map=projectCoastalArrivalSpace(o.map,s.work);
  if(!map||nativeSpaceBlocked(map,o.position.x,o.position.y)||map.people.some(p=>p.x===o.position.x&&p.y===o.position.y)||physical.playerTarget&&physical.playerTarget.map===o.map&&(physical.playerTarget.x!==o.position.x||physical.playerTarget.y!==o.position.y)||physical.entityTargets?.some(p=>p.map===o.map&&p.x===o.position.x&&p.y===o.position.y))return null;
  const near=t=>{const b=t?.on?map.objects.find(x=>x.id===t.on):t;if(!b)return false;const p=o.position;return Math.max(b.x-p.x,0,p.x-b.x-(b.w||1)+1)+Math.max(b.y-p.y,0,p.y-b.y-(b.h||1)+1)<=1;};

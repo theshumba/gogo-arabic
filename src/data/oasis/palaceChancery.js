@@ -1,0 +1,89 @@
+import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,validateNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
+import {freshPalaceChanceryWork,validatePalaceChanceryWork,applyPalaceChanceryWorkEvent,PALACE_CHANCERY_VARIANTS,palaceChanceryOriginalBody,palaceChanceryRevisedBody,palaceChanceryParts,PALACE_CHANCERY_ATTACHMENTS,PALACE_CHANCERY_RECIPIENTS} from './palaceChanceryWork.js';
+import {PALACE_CHANCERY_RETURNS} from './palaceChanceryPlaces.js';
+export {PALACE_CHANCERY_LINES,palaceChanceryLine} from './palaceChanceryLines.js';
+export const PALACE_CHANCERY_PHASES=['idle','welcome-talk','find-address-clerk','address-talk','find-writer','opening-talk','body-talk','closing-talk','find-collator','attachments-talk','first-writing','first-despatch','find-first-recipient','first-receipt-talk','find-editor','correction-talk','clarification-talk','second-writing','second-despatch','find-second-recipient','second-receipt-talk','find-collator-again','account-talk','find-coordinator','report-talk','reported'];
+const TASK='two-letters-fixed-addresses-ordered-parts-exact-attachments-retained-time-amendment-separate-receipts';
+const rank=s=>PALACE_CHANCERY_PHASES.indexOf(s.phase),phase=(s,p)=>{s.phase=p;s.revision=PALACE_CHANCERY_PHASES.indexOf(p);s.turn=0;clearNativeDialogue(s);};
+export const freshPalaceChancery=()=>({version:1,phase:'idle',variant:null,revision:0,...freshNativeDialogue(),readingModels:{},readings:[],returns:[],rested:false,personal:null,demoSkips:[],work:freshPalaceChanceryWork()});
+const turn=(prompt,answer,other,extra={})=>({prompt,answer,choices:[answer,other],...extra});
+const talkPhases={welcome:'welcome-talk',address:'address-talk',opening:'opening-talk',body:'body-talk',closing:'closing-talk',attachments:'attachments-talk','first-receipt':'first-receipt-talk',correction:'correction-talk',clarification:'clarification-talk','second-receipt':'second-receipt-talk',account:'account-talk',report:'report-talk'};
+export const PALACE_CHANCERY_TALK_WORDS={welcome:['risala','mustalim','palaceChanceryCorrespondence'],address:['unwan','mustalim','maktaba','hadiqa','palaceArrivalRespect'],opening:['palaceArrivalOpening','palaceChanceryGreeting','palaceChanceryExpression'],body:['palaceChanceryBody','palaceChanceryText','palaceArrivalParagraph','sabahTime','masa','maktaba','hadiqa'],closing:['palaceArrivalConclusion','palaceArrivalRespect','palaceChanceryGreeting'],attachments:['palaceArrivalAttachment','palaceChanceryScrutiny','unwan','palaceChanceryBody'],'first-receipt':['palaceChanceryNotification','risala','jawab','palaceArrivalAttachment'],correction:['palaceChanceryDraft','palaceArrivalAmendment','sabahTime','masa'],clarification:['palaceChanceryDraft','palaceArrivalAmendment','sabahTime','masa'],'second-receipt':['palaceChanceryNotification','risala','jawab','palaceArrivalAttachment'],account:['palaceChanceryDespatch','palaceChanceryNotification','mustalim','nuskha'],report:['palaceChanceryDespatch','palaceChanceryDraft','palaceChanceryNotification','risala','mustalim']};
+export function palaceChanceryConversation(s){
+ if(!PALACE_CHANCERY_VARIANTS.includes(s.variant))return null;
+ const old=palaceChanceryOriginalBody(s.variant),revised=palaceChanceryRevisedBody(s.variant);
+ const spec=(id,map,person,turns,brief)=>({id,map,person,turns,words:PALACE_CHANCERY_TALK_WORDS[id],brief});
+ const court='palaceChanceryCourt',writing='palaceChanceryWriting',collation='palaceChanceryCollation';
+ switch(s.phase){
+ case 'welcome-talk':return spec('welcome',court,'palaceChanceryMaha',[turn('pcStart','pcTwo','pcSame'),turn('pcAddressKeep','pcKeepAddresses','pcChangeAddresses')],'Maha introduces two formal letters for different recipients. Keep both addresses fixed.');
+ case 'address-talk':return spec('address','palaceChanceryAddresses','palaceChanceryRaif',[turn('pcFirstAddress','pcLibraryAddress','pcGardenAddress'),turn('pcSecondAddress','pcGardenAddress','pcLibraryAddress'),turn('pcAddressKeep','pcKeepAddresses','pcChangeAddresses')],'Raif checks the library and garden addresses before any letter is written.');
+ case 'opening-talk':return spec('opening',writing,'palaceChanceryJumana',[turn('pcOpeningQuestion','pcOpening','pcClosing'),turn('pcOrderQuestion','pcOrder','pcWrongOrder')],'Jumana models the complete opening and the body’s place between opening and closing.');
+ case 'body-talk':return spec('body',writing,'palaceChanceryJumana',[turn('pcReadingQuestion','pcReadingMorning',old),turn('pcGardenQuestion',old,revised),turn('pcOrderQuestion','pcOrder','pcWrongOrder')],'The reading invitation and the original garden invitation have different purposes.');
+ case 'closing-talk':return spec('closing',writing,'palaceChanceryJumana',[turn('pcClosingQuestion','pcClosing','pcOpening'),turn('pcAddressKeep','pcKeepAddresses','pcChangeAddresses')],'Finish with the modelled closing, keeping each address unchanged.');
+ case 'attachments-talk':return spec('attachments',collation,'palaceChanceryTalal',[turn('pcAttachmentQuestion','pcOneAttachment','pcTwoAttachments'),turn('pcSecondAttachmentQuestion','pcTwoAttachments','pcOneAttachment'),turn('pcCollateQuestion','pcCollate','pcOnlyEnvelope')],'Talal compares one reading map with the garden plan and time card. Collation checks the actual document and count.');
+ case 'first-receipt-talk':return spec('first-receipt','palaceChanceryLibrary','palaceChanceryMarwa',[turn('pcReceivedQuestion','pcLibraryReceipt','pcGardenReceipt'),turn('pcMeetingQuestion','pcReceiptOnly','pcMeetingDone')],'Marwa acknowledges the despatched reading letter and its one attachment. This is receipt, not a completed meeting.');
+ case 'correction-talk':return spec('correction',writing,'palaceChanceryJumana',[turn('pcChangedQuestion',revised,old),turn('pcKeepQuestion','pcKeepOriginal','pcEraseOriginal')],'Only the second invitation’s time changes. Keep its complete original body beside the amendment.');
+ case 'clarification-talk':return spec('clarification',writing,'palaceChanceryJumana',[turn(revised,'pcRepeat','pcUnderstood',{repeat:revised}),turn('pcChangedQuestion',revised,old)],'Ask for the amended body again before composing the second letter.');
+ case 'second-receipt-talk':return spec('second-receipt','palaceChanceryGarden','palaceChanceryRiyad',[turn('pcReceivedQuestion','pcGardenReceipt','pcLibraryReceipt'),turn('pcMeetingQuestion','pcReceiptOnly','pcMeetingDone')],'Riyad acknowledges the amended garden letter and its two attachments.');
+ case 'account-talk':return spec('account',collation,'palaceChanceryTalal',[turn('pcSummaryQuestion','pcSummary','pcSummaryWrong',{familiarWrite:true}),turn('pcEvidenceQuestion','pcEvidence','pcNoEvidence',{familiarWrite:true}),turn('pcMeetingQuestion','pcReceiptOnly','pcMeetingDone')],'Give Talal a bounded summary from both actual recipient notifications.');
+ case 'report-talk':return spec('report',court,'palaceChanceryMaha',[turn('pcSummaryQuestion','pcSummary','pcSummaryWrong',{familiarWrite:true}),turn('pcKeepQuestion','pcKeepOriginal','pcEraseOriginal'),turn('pcAddressKeep','pcKeepAddresses','pcChangeAddresses')],'Report both letters, their separate recipients and the retained original.');
+ default:return null;
+ }
+}
+export const palaceChanceryTurn=s=>palaceChanceryConversation(s)?.turns[s.turn]||null;
+export const palaceChanceryNextPerson=s=>({'find-address-clerk':'palaceChanceryRaif','find-writer':'palaceChanceryJumana','find-collator':'palaceChanceryTalal','find-first-recipient':'palaceChanceryMarwa','find-editor':'palaceChanceryJumana','find-second-recipient':'palaceChanceryRiyad','find-collator-again':'palaceChanceryTalal','find-coordinator':'palaceChanceryMaha'}[s.phase]);
+const meets={'find-address-clerk':'address-talk','find-writer':'opening-talk','find-collator':'attachments-talk','find-first-recipient':'first-receipt-talk','find-editor':'correction-talk','find-second-recipient':'second-receipt-talk','find-collator-again':'account-talk','find-coordinator':'report-talk'};
+export function palaceChanceryReadings(s){return [
+ {id:'original',map:'palaceChanceryWriting',object:'palaceChancery-original-card',models:['pcGardenMorning','pcGardenEvening'],answer:palaceChanceryOriginalBody(s.variant),words:['palaceChanceryDraft','sabahTime','masa'],hint:'Read the original body, whose time remains visible after amendment.'},
+ {id:'amendment',map:'palaceChanceryWriting',object:'palaceChancery-amendment-card',models:['pcGardenMorning','pcGardenEvening'],answer:palaceChanceryRevisedBody(s.variant),words:['palaceArrivalAmendment','sabahTime','masa'],hint:'Read the revised body. The address and attachments are unchanged.'},
+ ...['library','garden'].map(id=>({id,map:id==='library'?'palaceChanceryLibrary':'palaceChanceryGarden',object:'palaceChancery-'+id+'-receipt-card',models:['pcLibraryReceipt','pcGardenReceipt'],answer:id==='library'?'pcLibraryReceipt':'pcGardenReceipt',words:['palaceChanceryNotification','risala','palaceArrivalAttachment'],hint:'Read this recipient’s actual notification of receipt.'})),
+ ];}
+export function palaceChanceryObjective(s){return palaceChanceryConversation(s)?.brief||{idle:'Speak to Maha beside the despatch desk.','find-address-clerk':'Meet Raif at the address desk.','find-writer':'Meet Jumana in the writing room.','find-collator':'Meet Talal in the collation room.','first-writing':'Compose the library letter’s opening, body and closing. Add its reading map and collate its address and count.','first-despatch':'Despatch the collated library letter at the court mail desk.','find-first-recipient':'Obtain Marwa’s acknowledgement in the library.','find-editor':'Return to Jumana to clarify the garden invitation’s changed time.','second-writing':'Compose the amended garden letter, add its plan and time card, and collate its fixed address and count.','second-despatch':'Despatch the collated garden letter at the court mail desk.','find-second-recipient':'Obtain Riyad’s acknowledgement in the garden.','find-collator-again':'Present both actual notifications to Talal.','find-coordinator':'Report both letters to Maha.',reported:s.readings.length<4?'Read the four supported original, amendment and receipt accounts.':'The letters are remembered. Practise before Talal’s twenty-word trial.'}[s.phase]||'Return to the letters.';}
+const specFor=(variant,id)=>{const s=freshPalaceChancery();s.variant=variant;s.phase=talkPhases[id];return palaceChanceryConversation(s);};
+function finish(s,id){
+ const next={welcome:'find-address-clerk',address:'find-writer',opening:'body-talk',body:'closing-talk',closing:'find-collator',attachments:'first-writing','first-receipt':'find-editor',correction:'clarification-talk',clarification:'second-writing','second-receipt':'find-collator-again',account:'find-coordinator',report:'reported'};
+ const event={address:{type:'check-addresses',one:'library',two:'garden'},'first-receipt':{type:'acknowledge',letter:'one'},correction:{type:'amend-body',line:palaceChanceryRevisedBody(s.variant)},clarification:{type:'retain-original'},'second-receipt':{type:'acknowledge',letter:'two'},report:{type:'report'}}[id];
+ if(event&&!applyPalaceChanceryWorkEvent(s.work,event))throw Error('Actual letter work must precede its acknowledgement or report.');phase(s,next[id]);
+}
+export function validatePalaceChancery(v,{demo=false}={}){
+ if(v===undefined)return freshPalaceChancery();const fail=()=>{throw Error('Invalid Letter Chancery save. Your current game has not changed.');};
+ if(!v||typeof v!=='object'||Array.isArray(v)||Object.keys(v).sort().join('|')!==Object.keys(freshPalaceChancery()).sort().join('|')||v.version!==1||!PALACE_CHANCERY_PHASES.includes(v.phase)||v.revision!==rank(v)||typeof v.rested!=='boolean'||![null,'read','write'].includes(v.personal))fail();
+ const r=rank(v),w=validatePalaceChanceryWork(v.work);if(r===0?v.variant!==null:!PALACE_CHANCERY_VARIANTS.includes(v.variant))fail();
+ if(w.variant!==v.variant||w.addressesChecked!==(r>=4)||w.amended!==(r>=16)||w.retainedOriginal!==(r>=17)||w.one.collated!==(r>=11)||w.one.sent!==(r>=12)||w.one.acknowledged!==(r>=14)||w.two.collated!==(r>=18)||w.two.sent!==(r>=19)||w.two.acknowledged!==(r>=21)||w.reported!==(r===25)||r<10&&w.one.parts.length||r<17&&w.two.parts.length)fail();
+ const choices=[...new Set(PALACE_CHANCERY_VARIANTS.flatMap(variant=>Object.keys(talkPhases).flatMap(id=>specFor(variant,id).turns.flatMap(t=>t.choices))))],c=palaceChanceryConversation(v);
+ const dialogue=validateNativeDialogue(v,c,{demo,fail,allChoices:choices,task:TASK,specForAttempt:a=>specFor(a?.variant,a?.id),attemptAllowed:a=>a.variant===v.variant&&a.revision===PALACE_CHANCERY_PHASES.indexOf(talkPhases[a.id])&&a.revision<=r&&(a.revision<r||a.id===c?.id&&(a.turn<v.turn||a.turn===v.turn&&!a.correct))});
+ const list=(a,allowed)=>{if(!Array.isArray(a)||new Set(a).size!==a.length||a.some(x=>!allowed.includes(x)))fail();return [...a];};
+ if(!v.readingModels||typeof v.readingModels!=='object'||Array.isArray(v.readingModels))fail();
+ const specs=palaceChanceryReadings(v),readings=list(v.readings,specs.map(s=>s.id)),returns=list(v.returns,Object.keys(PALACE_CHANCERY_RETURNS)),demoSkips=list(v.demoSkips,PALACE_CHANCERY_DEMO_SKIPS),readingModels=Object.fromEntries(Object.entries(v.readingModels).map(([id,a])=>{const spec=specs.find(x=>x.id===id);if(!spec)fail();return [id,list(a,spec.models)];}));
+ if(!demo&&demoSkips.length||r===0&&(dialogue.practised.length||dialogue.attempts.length||dialogue.repetitions)||r<25&&(readings.length||returns.length||Object.keys(readingModels).length||v.personal!==null)||readings.some(id=>readingModels[id]?.length!==2))fail();
+ return {...v,...dialogue,work:w,readingModels,readings,returns,demoSkips};
+}
+export function applyPalaceChanceryEvent(s,e,{demo=false}={}){
+ if(!e)return false;if(e.type==='skip')return demo?demoSkip(s,e):false;
+ if(e.type==='start'&&s.phase==='idle'&&PALACE_CHANCERY_VARIANTS.includes(e.variant)){s.variant=e.variant;applyPalaceChanceryWorkEvent(s.work,{type:'begin',variant:e.variant});phase(s,'welcome-talk');return true;}
+ if(e.type==='meet'&&e.person===palaceChanceryNextPerson(s)&&meets[s.phase]){phase(s,meets[s.phase]);return true;}
+ const letter=s.phase==='first-writing'||s.phase==='first-despatch'?'one':s.phase==='second-writing'||s.phase==='second-despatch'?'two':null;
+ if(['compose-part','attach','collate','despatch'].includes(e.type)&&e.letter===letter&&(e.type==='despatch'?s.phase.endsWith('-despatch'):s.phase.endsWith('-writing'))&&applyPalaceChanceryWorkEvent(s.work,e)){
+  if(e.type==='collate')phase(s,letter==='one'?'first-despatch':'second-despatch');if(e.type==='despatch')phase(s,letter==='one'?'find-first-recipient':'find-second-recipient');return true;
+ }
+ const c=palaceChanceryConversation(s),result=applyNativeDialogue(s,e,c,{demo,task:TASK});if(result.changed){if(result.finished)finish(s,c.id);return true;}
+ const reading=palaceChanceryReadings(s).find(r=>r.id===e.id);
+ if(e.type==='reading-model'&&s.phase==='reported'&&reading&&reading.models.includes(e.line)){s.readingModels[e.id]??=[];add(s.readingModels[e.id],e.line);return true;}
+ if(e.type==='reading'&&s.phase==='reported'&&reading&&s.readingModels[e.id]?.length===2&&e.selected===reading.answer){add(s.readings,e.id);return true;}
+ if(e.type==='return'&&s.phase==='reported'&&Object.hasOwn(PALACE_CHANCERY_RETURNS,e.id)){add(s.returns,e.id);return true;}
+ if(e.type==='rest'){s.rested=true;return true;}
+ if(e.type==='personal'&&s.phase==='reported'&&['read','write'].includes(e.id)){s.personal=e.id;return true;}
+ return false;
+}
+export const PALACE_CHANCERY_DEMO_SKIPS=[...Object.keys(talkPhases),'first-writing','first-despatch','second-writing','second-despatch','reading'];
+const targets={welcome:'find-address-clerk',address:'find-writer',opening:'body-talk',body:'closing-talk',closing:'find-collator',attachments:'first-writing','first-receipt':'find-editor',correction:'clarification-talk',clarification:'second-writing','second-receipt':'find-collator-again',account:'find-coordinator',report:'reported','first-writing':'first-despatch','first-despatch':'find-first-recipient','second-writing':'second-despatch','second-despatch':'find-second-recipient',reading:'reported'};
+function demoSkip(s,e){
+ if(!PALACE_CHANCERY_DEMO_SKIPS.includes(e.id)||e.variant!==undefined&&!PALACE_CHANCERY_VARIANTS.includes(e.variant)||s.practised.length||s.attempts.length||s.variant&&e.variant&&s.variant!==e.variant)return false;
+ if(s.phase==='idle')applyPalaceChanceryEvent(s,{type:'start',variant:e.variant||PALACE_CHANCERY_VARIANTS[0]},{demo:true});
+ const target=PALACE_CHANCERY_PHASES.indexOf(targets[e.id]);if(rank(s)>target)return false;
+ while(rank(s)<target){const c=palaceChanceryConversation(s);if(c){finish(s,c.id);continue;}if(meets[s.phase]){phase(s,meets[s.phase]);continue;}
+  const id=s.phase.startsWith('first-')?'one':'two';if(s.phase.endsWith('-writing')){for(const line of palaceChanceryParts(s.work,id)){if(s.work[id].parts.includes(line))continue;applyPalaceChanceryEvent(s,{type:'compose-part',letter:id,slot:['opening','body','closing'][s.work[id].parts.length],line},{demo:true});}for(const attachment of PALACE_CHANCERY_ATTACHMENTS[id])if(!s.work[id].attachments.includes(attachment))applyPalaceChanceryEvent(s,{type:'attach',letter:id,attachment},{demo:true});applyPalaceChanceryEvent(s,{type:'collate',letter:id,recipient:PALACE_CHANCERY_RECIPIENTS[id],attachmentCount:s.work[id].attachments.length},{demo:true});continue;}
+  if(s.phase.endsWith('-despatch')){applyPalaceChanceryEvent(s,{type:'despatch',letter:id,recipient:PALACE_CHANCERY_RECIPIENTS[id]},{demo:true});continue;}return false;
+ }
+ add(s.demoSkips,e.id);if(e.id==='reading'){s.readings=palaceChanceryReadings(s).map(r=>r.id);s.readingModels=Object.fromEntries(palaceChanceryReadings(s).map(r=>[r.id,[...r.models]]));}return true;
+}

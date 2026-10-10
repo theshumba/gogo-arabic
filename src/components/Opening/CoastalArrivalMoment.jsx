@@ -9,7 +9,7 @@ import {COASTAL_ARRIVAL_WORDS,COASTAL_ARRIVAL_STUDIES} from '../../data/oasis/co
 import {WORDS,wordModality} from '../../data/opening/learning.js';
 const names=Object.fromEntries(COASTAL_ARRIVAL_CAST.map(([id,name])=>[id,name]));
 const bank={...WORDS,...COASTAL_ARRIVAL_WORDS};
-export default function CoastalArrivalMoment({moment,state,opening,demo=false,audio,command,onStudyWord,onTrial,onClose}){
+export default function CoastalArrivalMoment({moment,state,opening,demo=false,audio,command,onStudyWord,onTrial,onSpeech,renderDemoCheck,onClose}){
  const [variant,setVariant]=useState('warehouse-first'),[busy,setBusy]=useState(false),[note,setNote]=useState('');
  const alive=useRef(false),locked=useRef(false),s=state,c=coastalArrivalConversation(s),t=coastalArrivalTurn(s);
  useEffect(()=>{alive.current=true;return()=>{alive.current=false;audio?.stop?.();};},[audio]);
@@ -20,9 +20,9 @@ export default function CoastalArrivalMoment({moment,state,opening,demo=false,au
  const needed=ids=>{const next=ids.find(id=>!taught([id]));return next&&<><p>Learn the next word, then return to this conversation.</p><button disabled={busy||!onStudyWord} data-coastal-next-word={next} onClick={()=>onStudyWord(next)}>Learn {bank[next]?.en||next}</button></>;};
  const study=COASTAL_ARRIVAL_STUDIES[moment.study||moment.map],r=coastalArrivalReadings(s).find(x=>x.object===moment.id),role=Object.keys(COASTAL_ARRIVAL_RETURNS).find(k=>COASTAL_ARRIVAL_RETURNS[k]===moment.id);
  const nextPerson={'find-sailor':'quayadilsailor','find-keeper':'quaybasmakeeper','find-clerk':'quayfadilclerk','find-recipient':s.current==='court'?'quaysalwatraveller':'quaybasmakeeper','find-mentor':'quayaminmentor','find-coordinator':'quayhudacoordinator'}[s.phase];
- const skip=(id)=>demo&&<button disabled={busy} data-coastal-skip={id} onClick={()=>call('skip',{id,variant:s.variant||variant})}>Continue the {id} story in demo</button>;
+ const skip=(id)=>demo&&(renderDemoCheck?renderDemoCheck(id,()=>call('skip',{id,variant:s.variant||variant}),busy):<button disabled={busy} data-coastal-skip={id} onClick={()=>call('skip',{id,variant:s.variant||variant})}>Continue the {id} story in demo</button>);
  return <><h2>{names[moment.id]||'The Arrival Quay account'}</h2><p>{coastalArrivalObjective(s)}</p>
-  {c?.person===moment.id&&(!taught(c.words)?needed(c.words):<ModelledExchange key={`${c.id}:${s.revision}:${s.turn}`} state={s} spec={t} order={c} actor={names[moment.id]} busy={busy} play={play} command={exchange} lineOf={coastalArrivalLine} writtenReply={text=>writtenCoastalArrivalReply(s,text)} canWrite={coastalArrivalCanWrite(opening,s,demo)} onSpeech={()=>setNote('Rehearse the complete reply aloud. This source screen does not assess speaking.')} onNote={setNote} replyAttribute="data-coastal-reply" />)}
+  {c?.person===moment.id&&(!taught(c.words)?needed(c.words):<ModelledExchange key={`${c.id}:${s.revision}:${s.turn}`} state={s} spec={t} order={c} actor={names[moment.id]} busy={busy} play={play} command={exchange} lineOf={coastalArrivalLine} writtenReply={text=>writtenCoastalArrivalReply(s,text)} canWrite={coastalArrivalCanWrite(opening,s,demo)} onSpeech={id=>onSpeech?onSpeech(id):setNote('Practise the complete reply aloud, if you like.')} onNote={setNote} replyAttribute="data-coastal-reply" />)}
   {c?.person===moment.id&&skip(c.id)}
   {s.phase==='idle'&&moment.id==='quayhudacoordinator'&&<><label>Arrival account <select aria-label="Arrival account" value={variant} onChange={e=>setVariant(e.target.value)}><option value="warehouse-first">Morning arrival, storehouse first</option><option value="court-first">Evening arrival, travellers’ court first</option></select></label><button disabled={busy} onClick={()=>call('start',{variant})}>Ask about the arrival</button></>}
   {nextPerson===moment.id&&<button disabled={busy} onClick={()=>call('meet',{person:moment.id})}>Speak to {names[moment.id]}</button>}
@@ -36,6 +36,6 @@ export default function CoastalArrivalMoment({moment,state,opening,demo=false,au
   {s.phase==='reported'&&moment.id==='quayaminmentor'&&['listen','recount'].map(id=><button key={id} disabled={busy||!taught(['rihla','sijill'])} onClick={()=>call('personal',{id})}>Remember my preference to {id}</button>)}
   {moment.activity==='coastal-arrival-rest'&&<button disabled={busy} onClick={()=>call('rest')}>Rest on the supported bench</button>}
   {moment.id==='quayaminmentor'&&<button disabled={busy||!onTrial} onClick={onTrial}>Try the Arrival Quay word trial</button>}
-  {moment.activity==='coastal-arrival-study'&&study&&<><p>{study.purpose}</p>{study.words.map(id=><button key={id} disabled={busy||!onStudyWord} onClick={()=>onStudyWord(id)}>Learn {bank[id]?.en||id}</button>)}</>}
+  {moment.activity==='coastal-arrival-study'&&study&&<><p>{study.purpose}</p>{study.words.map(id=><button key={id} data-coastal-study-word={id} disabled={busy||!onStudyWord} onClick={()=>onStudyWord(id)}>Learn {bank[id]?.en||id}</button>)}</>}
   <p role="status">{note}</p><button disabled={busy} onClick={onClose}>Back to the quay</button></>;
 }

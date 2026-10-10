@@ -1,3 +1,6 @@
+import {COASTAL_ARRIVAL_IDS} from '../../data/oasis/coastalArrivalPlaces.js';
+import {coastalArrivalPlayerCarry} from '../../data/oasis/coastalArrivalProjection.js';
+import {MOUNTAIN_SCHOLAR_IDS} from '../../data/oasis/mountainScholarPlaces.js';
 import {mountainPassCommand} from '../../store/slices/oasisJourneySlice.js';
 import {MountainPassGuide} from '../systems/MountainPassGuide.js';
 import {MOUNTAIN_PASS_IDS,MOUNTAIN_PASS_GUIDE,PASS_HELD_GRIPS} from '../../data/oasis/mountainPassPlaces.js';
@@ -173,6 +176,8 @@ export class OpeningScene extends Phaser.Scene {
     if(MOUNTAIN_HEARTH_IDS[id])for(const role of Object.keys(MOUNTAIN_HEARTH_ACTORS)){const art=this.add.image(0,0,'opening:hearth-held-tray-empty').setOrigin(0).setVisible(false);this.hearthCargoArts.set(role,art);this.displays.push(art);}
     this.healerTowelArt=MOUNTAIN_HEALER_IDS[id]?this.add.image(0,0,'opening:healer-held-towel').setOrigin(0).setVisible(false):null;
     if(this.healerTowelArt)this.displays.push(this.healerTowelArt);
+    this.coastalArrivalCargoArt=COASTAL_ARRIVAL_IDS[id]?this.add.image(0,0,'opening:coastal-arrival-crate').setOrigin(0).setVisible(false):null;
+    if(this.coastalArrivalCargoArt)this.displays.push(this.coastalArrivalCargoArt);
     this.departurePlayerCargoArt=BEDOUIN_DEPARTURE_IDS[id]?this.add.image(0,0,'opening:camp-departure-held-blue').setOrigin(0).setVisible(false):null;
     this.departureCompanionCargoArt=BEDOUIN_DEPARTURE_IDS[id]?this.add.image(0,0,'opening:camp-departure-held-green').setOrigin(0).setVisible(false):null;
     if(this.departurePlayerCargoArt)this.displays.push(this.departurePlayerCargoArt,this.departureCompanionCargoArt);
@@ -392,6 +397,9 @@ export class OpeningScene extends Phaser.Scene {
     const display = this.walker.display, direction = this.walker.position.dir;
     const x = Math.round(display.x * 16), groundY = Math.round(display.y * 16) - 8, y = groundY - display.lift;
     this.playerArt.setPosition(x, y).setFrame(directionRows[direction] * 4 + display.frame).setDepth(groundY + 24);
+    const coastalCarry=COASTAL_ARRIVAL_IDS[this.map.id]?coastalArrivalPlayerCarry(store.getState().oasisJourney.coastalArrival?.work,direction):null;
+    this.coastalArrivalCargoArt?.setVisible(Boolean(coastalCarry));
+    if(coastalCarry){const g=coastalCarry.carryGrip;this.coastalArrivalCargoArt.setTexture('opening:'+coastalCarry.carryAsset).setPosition(x+g.x,y+g.y).setDepth(this.playerArt.depth+(g.layer==='front'?1:-1));}
     const departure=store.getState().oasisJourney.campDeparture?.work;
     const carried=departure&&BEDOUIN_DEPARTURE_IDS[this.map.id]?departureCarry(departure,'player',direction,display.frame):{};
     this.departurePlayerCargoArt?.setVisible(Boolean(carried.carryAsset));
@@ -421,7 +429,7 @@ export class OpeningScene extends Phaser.Scene {
     this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasWorkshop && !hasOrchard && !hasFarm && !hasBread && !town?.bag.water && store.getState().oasisJourney.spring?.supply !== 'carrying' && store.getState().oasisJourney.groves?.harvest.carried));
     const honeyGrip=OPENING_PLACEMENTS.honeyGrips[direction][display.frame];
     this.honeyArt.setPosition(x+honeyGrip.x,y+honeyGrip.y).setDepth(this.playerArt.depth+(honeyGrip.layer==='front'?1:-1)).setVisible(Boolean(!hasWorkshop && !hasOrchard&&!hasFarm&&!hasBread&&!this.waterArt.visible&&!this.harvestArt.visible&&store.getState().oasisJourney.souk?.phase==='carrying'));
-    const camera=this.cameras.main,inset=MOUNTAIN_PASS_IDS[this.map.id]||BEDOUIN_WELCOME_IDS[this.map.id]||BEDOUIN_HERDS_IDS[this.map.id]||BEDOUIN_WEAVERS_IDS[this.map.id]||BEDOUIN_STORIES_IDS[this.map.id]||BEDOUIN_STARS_IDS[this.map.id]||BEDOUIN_DEPARTURE_IDS[this.map.id]||MOUNTAIN_SHELTER_IDS[this.map.id]||MOUNTAIN_WEATHER_IDS[this.map.id]||MOUNTAIN_HEARTH_IDS[this.map.id]||MOUNTAIN_ARRIVAL_IDS[this.map.id]||MOUNTAIN_HEALER_IDS[this.map.id]?this.guidanceInsetBottom||0:0;
+    const camera=this.cameras.main,inset=COASTAL_ARRIVAL_IDS[this.map.id]||MOUNTAIN_SCHOLAR_IDS[this.map.id]||MOUNTAIN_PASS_IDS[this.map.id]||BEDOUIN_WELCOME_IDS[this.map.id]||BEDOUIN_HERDS_IDS[this.map.id]||BEDOUIN_WEAVERS_IDS[this.map.id]||BEDOUIN_STORIES_IDS[this.map.id]||BEDOUIN_STARS_IDS[this.map.id]||BEDOUIN_DEPARTURE_IDS[this.map.id]||MOUNTAIN_SHELTER_IDS[this.map.id]||MOUNTAIN_WEATHER_IDS[this.map.id]||MOUNTAIN_HEARTH_IDS[this.map.id]||MOUNTAIN_ARRIVAL_IDS[this.map.id]||MOUNTAIN_HEALER_IDS[this.map.id]?this.guidanceInsetBottom||0:0;
     const focus=openingCameraFocus(this.map,display,this.scale.width,this.scale.height,camera.zoom,inset);
     camera.centerOn(focus.x,focus.y);
   }

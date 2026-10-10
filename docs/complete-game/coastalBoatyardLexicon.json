@@ -1,0 +1,2073 @@
+{
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "Wiktionary contributors via Kaikki, CC BY-SA 4.0/GFDL. See retained SOURCE.txt.",
+  "review": "pending-qualified-native-review",
+  "words": {
+    "sumk": {
+      "lemma": "سمك",
+      "canonicalForm": "سُمْك",
+      "sourceForms": [
+        {
+          "form": "سُمْك",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "thickness",
+      "sourceSense": {
+        "links": [
+          [
+            "thickness",
+            "thickness"
+          ]
+        ],
+        "glosses": [
+          "thickness"
+        ],
+        "id": "en-سمك-ar-noun-JgwKrIuC",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "15 33 27 25"
+          },
+          {
+            "name": "Arabic terms belonging to the root س م ك",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "8 35 27 30"
+          },
+          {
+            "name": "Pages with 5 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "6 24 19 20 6 24"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "6 24 19 20 6 24"
+          },
+          {
+            "name": "Arabic verbs with defaulted passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "54 46"
+          },
+          {
+            "name": "Arabic verbs with full passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "54 46"
+          }
+        ]
+      },
+      "sourceLine": 80,
+      "sourceLineSha256": "a18345123a35dbf0f181f1950850e8124ebbbb497b51f20913142e1d416320ec",
+      "ar": "سُمْكٌ",
+      "en": "thickness",
+      "tr": "sumkun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "qitran": {
+      "lemma": "قطران",
+      "canonicalForm": "قَطْرَان",
+      "sourceForms": [
+        {
+          "form": "قَطْرَان",
+          "tags": [
+            "canonical"
+          ]
+        }
+      ],
+      "selectedGloss": "tar",
+      "sourceSense": {
+        "links": [
+          [
+            "tar",
+            "tar"
+          ]
+        ],
+        "glosses": [
+          "tar"
+        ],
+        "id": "en-قطران-ar-noun-kK664xVn",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "19 38 44"
+          }
+        ]
+      },
+      "sourceLine": 654,
+      "sourceLineSha256": "0ec94db3ca17ae6d58c38d8c4cd7ac672077d8ad01a96b0f90779cc9dcaf8571",
+      "ar": "قَطْرَانٌ",
+      "en": "tar",
+      "tr": "qaṭrānun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "dihan": {
+      "lemma": "دهان",
+      "canonicalForm": "دِهَان",
+      "sourceForms": [
+        {
+          "form": "دِهَان",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "paint, varnish",
+      "sourceSense": {
+        "links": [
+          [
+            "paint",
+            "paint"
+          ],
+          [
+            "varnish",
+            "varnish"
+          ]
+        ],
+        "glosses": [
+          "paint, varnish"
+        ],
+        "id": "en-دهان-ar-noun-P4ODcr-E",
+        "categories": [
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "32 18 17 32"
+          },
+          {
+            "name": "Arabic nouns with sound masculine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "32 18 17 32"
+          }
+        ]
+      },
+      "sourceLine": 1409,
+      "sourceLineSha256": "8db8f53be44c5e3de4d437aa3d8bc26fb3a79198e82c9af1e8dace0984d11019",
+      "ar": "دِهَانٌ",
+      "en": "paint",
+      "tr": "dihānun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "tul": {
+      "lemma": "طول",
+      "canonicalForm": "طُول",
+      "sourceForms": [
+        {
+          "form": "طُول",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "length",
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "وَلَا تَمْشِ فِي ٱلْأَرْضِ مَرَحًا ۖ إِنَّكَ لَن تَخْرِقَ ٱلْأَرْضَ وَلَنْ تَبْلُغَ ٱلْجِبَالَ طُولًا",
+            "ref": "609–632 CE, Qur'an, 17:37:",
+            "roman": "wa-lā tamši fī l-ʔarḍi maraḥan ʔinnaka lan taḵriqa l-ʔarḍa wa-lan tabluḡa l-jibāla ṭūlan",
+            "type": "quotation",
+            "bold_text_offsets": [
+              [
+                95,
+                101
+              ]
+            ]
+          }
+        ],
+        "links": [
+          [
+            "length",
+            "length"
+          ]
+        ],
+        "glosses": [
+          "length"
+        ],
+        "id": "en-طول-ar-noun-D4Kspmr5",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "26 14 19 14 26"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "26 14 19 14 27"
+          }
+        ]
+      },
+      "sourceLine": 2058,
+      "sourceLineSha256": "93dc007be71233a7bd46ddbe812e084a185e849091fbed8b5a760980b313c2b4",
+      "ar": "طُولٌ",
+      "en": "length",
+      "tr": "ṭūlun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "bakara": {
+      "lemma": "بكرة",
+      "canonicalForm": "بَكَرَة",
+      "sourceForms": [
+        {
+          "form": "بَكَرَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        }
+      ],
+      "selectedGloss": "pulley, block, wheel in a simple machine",
+      "sourceSense": {
+        "links": [
+          [
+            "pulley",
+            "pulley"
+          ],
+          [
+            "block",
+            "block"
+          ],
+          [
+            "wheel",
+            "wheel"
+          ],
+          [
+            "simple machine",
+            "simple machine"
+          ]
+        ],
+        "glosses": [
+          "pulley, block, wheel in a simple machine"
+        ],
+        "id": "en-بكرة-ar-noun-cioCIjC8",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "4 11 85"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "13 38 49"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "13 38 49"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "13 38 49"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "26 28 46"
+          },
+          {
+            "name": "Arabic terms belonging to the root ب ك ر",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "11 33 55"
+          },
+          {
+            "name": "Simple machines",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "orig": "ar:Simple machines",
+            "langcode": "ar",
+            "_dis": "2 5 93"
+          }
+        ]
+      },
+      "sourceLine": 8343,
+      "sourceLineSha256": "217f998cb3cc84e06276618aea25e7ffc08d7a0fa2137c61c61db432e34a8f92",
+      "ar": "بَكَرَةٌ",
+      "en": "pulley",
+      "tr": "bakaratun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "qiyas": {
+      "lemma": "قياس",
+      "canonicalForm": "قِيَاس",
+      "sourceForms": [
+        {
+          "form": "قِيَاس",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "size, dimension, measurement",
+      "sourceSense": {
+        "links": [
+          [
+            "size",
+            "size"
+          ],
+          [
+            "dimension",
+            "dimension"
+          ],
+          [
+            "measurement",
+            "measurement"
+          ]
+        ],
+        "glosses": [
+          "size, dimension, measurement"
+        ],
+        "id": "en-قياس-ar-noun-cAyyPaZy"
+      },
+      "sourceLine": 13804,
+      "sourceLineSha256": "7bb53299a714a4f6cad384c622c2e46c0febae5b20c51ca3ec3428d06bc48ebf",
+      "ar": "قِيَاسٌ",
+      "en": "measurement",
+      "tr": "qiyāsun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "arida": {
+      "lemma": "عارضة",
+      "canonicalForm": "عَارِضَة",
+      "sourceForms": [
+        {
+          "form": "عَارِضَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        }
+      ],
+      "selectedGloss": "a cross-piece of wood, beam, lintel, girder and the like",
+      "sourceSense": {
+        "links": [
+          [
+            "cross",
+            "cross"
+          ],
+          [
+            "wood",
+            "wood"
+          ],
+          [
+            "beam",
+            "beam"
+          ],
+          [
+            "lintel",
+            "lintel"
+          ],
+          [
+            "girder",
+            "girder"
+          ]
+        ],
+        "glosses": [
+          "a cross-piece of wood, beam, lintel, girder and the like"
+        ],
+        "id": "en-عارضة-ar-noun-NfEAJTNB",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "11 46 16 5 22"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "5 60 7 5 23"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "5 61 7 4 23"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "11 35 18 10 25"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "4 58 5 5 28"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "4 59 5 5 27"
+          }
+        ]
+      },
+      "sourceLine": 17512,
+      "sourceLineSha256": "5ec84ecce42518f4b53823f2e00e13829202db4b8faaa281b04f139a1e9a591d",
+      "ar": "عَارِضَةٌ",
+      "en": "beam",
+      "tr": "ʕāriḍatun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "siqala": {
+      "lemma": "سقالة",
+      "canonicalForm": "سِقَالَة",
+      "sourceForms": [
+        {
+          "form": "سِقَالَة",
+          "head_nr": 1,
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        }
+      ],
+      "selectedGloss": "scaffolding",
+      "sourceSense": {
+        "head_nr": 2,
+        "links": [
+          [
+            "scaffolding",
+            "scaffolding"
+          ]
+        ],
+        "glosses": [
+          "scaffolding"
+        ],
+        "id": "en-سقالة-ar-noun-Tbpaugnw",
+        "categories": [
+          {
+            "name": "Arabic entries referencing pages with etymology sections missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic entries with etymology texts",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic entries with etymology trees",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic entries with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages using etymon with no ID",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 3 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with etymology trees",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          }
+        ]
+      },
+      "sourceLine": 58843,
+      "sourceLineSha256": "8d625d6b206484006bea595dface8ed2e7e8e60ebd21c994eae342fc16a0cf73",
+      "ar": "سِقَالَةٌ",
+      "en": "scaffolding",
+      "tr": "siqālatun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "itar": {
+      "lemma": "إطار",
+      "canonicalForm": "إِطَار",
+      "sourceForms": [
+        {
+          "form": "إِطَار",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "frame, framework (also from doors and eyewear, and about things that are called hoop or tire in English, and likewise figuratively)",
+      "sourceSense": {
+        "links": [
+          [
+            "frame",
+            "frame"
+          ],
+          [
+            "framework",
+            "framework"
+          ],
+          [
+            "hoop",
+            "hoop"
+          ],
+          [
+            "tire",
+            "tire"
+          ]
+        ],
+        "glosses": [
+          "frame, framework (also from doors and eyewear, and about things that are called hoop or tire in English, and likewise figuratively)"
+        ],
+        "id": "en-إطار-ar-noun-w2nTfnsC",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "48 2 50"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "60 9 31"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "51 17 32"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "60 8 31"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 18 32"
+          },
+          {
+            "name": "Arabic terms belonging to the root ء ط ر",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "65 10 25"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "64 4 32"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "66 4 30"
+          }
+        ]
+      },
+      "sourceLine": 59954,
+      "sourceLineSha256": "c9a0d7b66f3e0c2183d9394017b5f9e1cb6bef73efe22f5a18e603a31d8f90af",
+      "ar": "إِطَارٌ",
+      "en": "frame",
+      "tr": "ʔiṭārun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "tarmim": {
+      "lemma": "ترميم",
+      "canonicalForm": "تَرْمِيم",
+      "sourceForms": [
+        {
+          "form": "تَرْمِيم",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "reconstruction, reparation, restoration, rebuilding",
+      "sourceSense": {
+        "links": [
+          [
+            "reconstruction",
+            "reconstruction"
+          ],
+          [
+            "reparation",
+            "reparation"
+          ],
+          [
+            "restoration",
+            "restoration"
+          ],
+          [
+            "rebuilding",
+            "rebuilding"
+          ]
+        ],
+        "glosses": [
+          "reconstruction, reparation, restoration, rebuilding"
+        ],
+        "id": "en-ترميم-ar-noun-PuJYCdMB",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root ر م م",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          }
+        ],
+        "derived": [
+          {
+            "roman": "tarmīmī",
+            "english": "reconstructive",
+            "translation": "reconstructive",
+            "word": "تَرْمِيمِي"
+          }
+        ]
+      },
+      "sourceLine": 60908,
+      "sourceLineSha256": "fdecd79cbcd6fefd3c876df8433280c5624bdd5654f8cc850b37761dcc7e5b0d",
+      "ar": "تَرْمِيمٌ",
+      "en": "restoration",
+      "tr": "tarmīmun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "watad": {
+      "lemma": "وتد",
+      "canonicalForm": "وَتَد",
+      "sourceForms": [
+        {
+          "form": "وَتَد",
+          "tags": [
+            "canonical"
+          ]
+        }
+      ],
+      "selectedGloss": "wood peg, wedge, picket, stake, brad",
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "وَفِرْعَوْنَ ذِي ٱلْأَوْتَادِ",
+            "ref": "609–632 CE, Qur'an, 89:10:",
+            "english": "And [with] Pharaoh, owner of the stakes?",
+            "roman": "wafirʕawna ḏī l-ʔawtādi",
+            "type": "quotation",
+            "bold_text_offsets": [
+              [
+                17,
+                29
+              ]
+            ],
+            "translation": "And [with] Pharaoh, owner of the stakes?",
+            "bold_translation_offsets": [
+              [
+                33,
+                39
+              ]
+            ]
+          },
+          {
+            "text": "فَدَخَلْتُ فَكَمَنْتُ، فَلَمَّا دَخَلَ النَّاسُ أَغْلَقَ الْبَابَ، ثُمَّ عَلَّقَ الأَغَالِيقَ عَلَى وَتَدٍ قَالَ فَقُمْتُ إِلَى الأَقَالِيدِ، فَأَخَذْتُهَا فَفَتَحْتُ الْبَابَ.",
+            "ref": "7th century CE, Ṣaḥīḥ al-Buḵāriyy, 64:86:",
+            "english": "So I went in (the castle) and hid myself. When the people got inside, the gate-keeper closed the gate and hung the keys on a fixed wooden peg. I got up and took the keys and opened the gate.",
+            "roman": "fadaḵaltu fakamantu, falammā daḵala n-nāsu ʔaḡlaqa l-bāba, ṯumma ʕallaqa l-ʔaḡālīqa ʕalā watadin qāla faqumtu ʔilā l-ʔaqālīdi, faʔaḵaḏtuhā fafataḥtu l-bāba.",
+            "type": "quotation",
+            "translation": "So I went in (the castle) and hid myself. When the people got inside, the gate-keeper closed the gate and hung the keys on a fixed wooden peg. I got up and took the keys and opened the gate.",
+            "bold_translation_offsets": [
+              [
+                131,
+                141
+              ]
+            ]
+          }
+        ],
+        "links": [
+          [
+            "peg",
+            "peg"
+          ],
+          [
+            "wedge",
+            "wedge"
+          ],
+          [
+            "picket",
+            "picket"
+          ],
+          [
+            "stake",
+            "stake"
+          ],
+          [
+            "brad",
+            "brad"
+          ]
+        ],
+        "glosses": [
+          "wood peg, wedge, picket, stake, brad"
+        ],
+        "id": "en-وتد-ar-noun-bqt7CsSE",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "43 39 9 9"
+          },
+          {
+            "name": "Arabic verbs needing passive checked",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "42 47 5 5"
+          },
+          {
+            "name": "Arabic verbs with defaulted passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "44 42 7 7"
+          },
+          {
+            "name": "Arabic verbs with full passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "44 42 7 7"
+          },
+          {
+            "name": "Tools",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "orig": "ar:Tools",
+            "langcode": "ar",
+            "_dis": "40 38 11 11"
+          }
+        ]
+      },
+      "sourceLine": 61296,
+      "sourceLineSha256": "dd9d3476d32463b89fa1fc403e54f462f226849ecdcafee96221af4acdc70dc0",
+      "ar": "وَتَدٌ",
+      "en": "wooden peg",
+      "tr": "watadun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "isfin": {
+      "lemma": "إسفين",
+      "canonicalForm": "إِسْفِين",
+      "sourceForms": [
+        {
+          "form": "إِسْفِين",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "wedge (in many senses, including in wedge-writing and as a simple machine)",
+      "sourceSense": {
+        "links": [
+          [
+            "wedge",
+            "wedge"
+          ],
+          [
+            "wedge-writing",
+            "wedge-writing"
+          ],
+          [
+            "simple machine",
+            "simple machine"
+          ]
+        ],
+        "glosses": [
+          "wedge (in many senses, including in wedge-writing and as a simple machine)"
+        ],
+        "wikipedia": [
+          "René Just Haüy"
+        ],
+        "id": "en-إسفين-ar-noun-iScsgMRq",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Shapes",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Shapes",
+            "langcode": "ar"
+          },
+          {
+            "name": "Simple machines",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Simple machines",
+            "langcode": "ar"
+          }
+        ],
+        "derived": [
+          {
+            "roman": "ʔisfīniyy",
+            "word": "إِسْفِينِيّ"
+          }
+        ]
+      },
+      "sourceLine": 64651,
+      "sourceLineSha256": "99d03ccb38c096f8d0fede187fe8f86c405d7038bdcf242c908dcacace06ec46",
+      "ar": "إِسْفِينٌ",
+      "en": "wedge",
+      "tr": "ʔisfīnun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "daffa": {
+      "lemma": "دفة",
+      "canonicalForm": "دَفَّة",
+      "sourceForms": [
+        {
+          "form": "دَفَّة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        }
+      ],
+      "selectedGloss": "helm, rudder of a ship",
+      "sourceSense": {
+        "examples": [
+          {
+            "tags": [
+              "collocation"
+            ],
+            "text": "مَرْكَبٌ مَعَ صَارٍ وَشُرُعٍ وَدَفَّةٍ",
+            "bold_text_offsets": [
+              [
+                31,
+                38
+              ]
+            ],
+            "roman": "markabun maʕa ṣārin wašuruʕin wadaffatin",
+            "bold_roman_offsets": [
+              [
+                32,
+                40
+              ]
+            ],
+            "translation": "a boat with a mast, sails and a rudder",
+            "english": "a boat with a mast, sails and a rudder",
+            "bold_translation_offsets": [
+              [
+                32,
+                38
+              ]
+            ],
+            "type": "example"
+          }
+        ],
+        "links": [
+          [
+            "helm",
+            "helm"
+          ],
+          [
+            "rudder",
+            "rudder"
+          ],
+          [
+            "ship",
+            "ship"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "سُكَّان"
+          }
+        ],
+        "glosses": [
+          "helm, rudder of a ship"
+        ],
+        "id": "en-دفة-ar-noun-ufYxxxGo",
+        "categories": [
+          {
+            "name": "Arabic terms with collocations",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Ship parts",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Ship parts",
+            "langcode": "ar"
+          },
+          {
+            "name": "Arabic entries referencing missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "31 53 16"
+          },
+          {
+            "name": "Arabic entries referencing pages with etymology sections missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 55 15"
+          },
+          {
+            "name": "Arabic entries with etymology texts",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "25 59 16"
+          },
+          {
+            "name": "Arabic entries with etymology trees",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "25 59 16"
+          },
+          {
+            "name": "Arabic entries with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "39 33 28"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "21 70 10"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 46 25"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 46 24"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 44 26"
+          },
+          {
+            "name": "Arabic terms suffixed with ة",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "22 61 17"
+          },
+          {
+            "name": "Pages using etymon with no ID",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "18 65 18"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "18 65 18"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "10 80 10"
+          },
+          {
+            "name": "Pages with etymology trees",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "9 83 7"
+          },
+          {
+            "name": "Pages with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "6 87 6"
+          }
+        ]
+      },
+      "sourceLine": 70221,
+      "sourceLineSha256": "07d867c655e9af8f071c8d82dff9f4df0f69cef0a05df2e3c46e772e1826c95a",
+      "ar": "دَفَّةٌ",
+      "en": "rudder",
+      "tr": "daffatun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "mishbak": {
+      "lemma": "مشبك",
+      "canonicalForm": "مِشْبَك",
+      "sourceForms": [
+        {
+          "form": "مِشْبَك",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "clip, clamp, peg, brooch etc.",
+      "sourceSense": {
+        "links": [
+          [
+            "clip",
+            "clip"
+          ],
+          [
+            "clamp",
+            "clamp"
+          ],
+          [
+            "peg",
+            "peg"
+          ],
+          [
+            "brooch",
+            "brooch"
+          ]
+        ],
+        "glosses": [
+          "clip, clamp, peg, brooch etc."
+        ],
+        "id": "en-مشبك-ar-noun-ivKCfYjh",
+        "categories": [
+          {
+            "name": "Fasteners",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Fasteners",
+            "langcode": "ar"
+          },
+          {
+            "name": "Jewelry",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Jewelry",
+            "langcode": "ar"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "24 38 34 3"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "24 37 33 6"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "23 34 30 13"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "24 37 33 5"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "22 32 28 18"
+          },
+          {
+            "name": "Arabic terms belonging to the root ش ب ك",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "18 33 37 12"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "25 39 34 2"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "25 39 33 2"
+          }
+        ]
+      },
+      "sourceLine": 70227,
+      "sourceLineSha256": "53040acc06dd2ecb94cacf8baab09647764e0fe7707e209463a541c6451af976",
+      "ar": "مِشْبَكٌ",
+      "en": "clamp",
+      "tr": "mišbakun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "nijara": {
+      "lemma": "نجارة",
+      "canonicalForm": "نِجَارَة",
+      "sourceForms": [
+        {
+          "form": "نِجَارَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        }
+      ],
+      "selectedGloss": "carpentry, woodworking, cabinetmaking",
+      "sourceSense": {
+        "links": [
+          [
+            "carpentry",
+            "carpentry"
+          ],
+          [
+            "woodworking",
+            "woodworking"
+          ],
+          [
+            "cabinetmaking",
+            "cabinetmaking"
+          ]
+        ],
+        "glosses": [
+          "carpentry, woodworking, cabinetmaking"
+        ],
+        "id": "en-نجارة-ar-noun-hWCt5Zw7",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          }
+        ]
+      },
+      "sourceLine": 74469,
+      "sourceLineSha256": "1bb3d4592cd378dae43a6b6fac0f1134a9a6f1021d9a05a04e6b61fd2e1b7c4c",
+      "ar": "نِجَارَةٌ",
+      "en": "carpentry",
+      "tr": "nijāratun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "sham": {
+      "lemma": "شمع",
+      "canonicalForm": "شَمْع",
+      "sourceForms": [
+        {
+          "form": "شَمْع",
+          "tags": [
+            "canonical"
+          ]
+        }
+      ],
+      "selectedGloss": "wax",
+      "sourceSense": {
+        "links": [
+          [
+            "wax",
+            "wax"
+          ]
+        ],
+        "glosses": [
+          "wax"
+        ],
+        "tags": [
+          "collective"
+        ],
+        "id": "en-شمع-ar-noun-V6v6-jVA",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "20 40 40"
+          },
+          {
+            "name": "Arabic nouns with basic triptote collective",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "20 41 39"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "20 40 40"
+          },
+          {
+            "name": "Arabic nouns with sound feminine paucal",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "20 40 40"
+          },
+          {
+            "name": "Arabic nouns with triptote singulative in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "20 41 39"
+          }
+        ]
+      },
+      "sourceLine": 1857,
+      "sourceLineSha256": "b8384fcc017403d922c0060c1be13b405627c7a66cfcf097cd6ec8895b4fcec1",
+      "ar": "شَمْعٌ",
+      "en": "wax",
+      "tr": "šamʕun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "mafsil": {
+      "lemma": "مفصل",
+      "canonicalForm": "مَفْصِل",
+      "sourceForms": [
+        {
+          "form": "مَفْصِل",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "joint",
+      "sourceSense": {
+        "topics": [
+          "anatomy",
+          "medicine",
+          "sciences"
+        ],
+        "links": [
+          [
+            "anatomy",
+            "anatomy"
+          ],
+          [
+            "joint",
+            "joint"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "مَوْصِل"
+          }
+        ],
+        "raw_glosses": [
+          "(anatomy) joint"
+        ],
+        "glosses": [
+          "joint"
+        ],
+        "id": "en-مفصل-ar-noun-8KYT7W7r",
+        "categories": [
+          {
+            "name": "Anatomy",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Anatomy",
+            "langcode": "ar"
+          },
+          {
+            "name": "Arabic adjectives with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "35 14 22 29"
+          },
+          {
+            "name": "Arabic adjectives with sound masculine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "35 14 22 29"
+          },
+          {
+            "name": "Arabic terms belonging to the root م ف ص ل",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "29 41 30"
+          }
+        ]
+      },
+      "sourceLine": 3603,
+      "sourceLineSha256": "22e9317f71619591dec9143243fc29b7eabea59a933f14c8d232cd98037a019f",
+      "ar": "مَفْصِلٌ",
+      "en": "joint",
+      "tr": "mafṣilun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "siyana": {
+      "lemma": "صيانة",
+      "canonicalForm": "صِيَانَة",
+      "sourceForms": [
+        {
+          "form": "صِيَانَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        }
+      ],
+      "selectedGloss": "maintenance (keeping a machine in operation)",
+      "sourceSense": {
+        "links": [
+          [
+            "maintenance",
+            "maintenance"
+          ]
+        ],
+        "glosses": [
+          "maintenance (keeping a machine in operation)"
+        ],
+        "id": "en-صيانة-ar-noun-1jRpmvv-",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "2 2 66 26 2 2"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "15 8 45 14 8 9"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "2 2 81 9 2 3"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "2 2 83 7 2 3"
+          }
+        ]
+      },
+      "sourceLine": 13880,
+      "sourceLineSha256": "56bdb497b7bfa87803742cc6105657e69e90324bcbf43598e4e93aa197cc1d13",
+      "ar": "صِيَانَةٌ",
+      "en": "maintenance",
+      "tr": "ṣiyānatun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "qaaBottom": {
+      "lemma": "قاع",
+      "canonicalForm": "قَاع",
+      "sourceForms": [
+        {
+          "form": "قَاع",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "bottom (the lowest part of a container)",
+      "sourceSense": {
+        "links": [
+          [
+            "bottom",
+            "bottom"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "قَعْر"
+          }
+        ],
+        "glosses": [
+          "bottom (the lowest part of a container)"
+        ],
+        "id": "en-قاع-ar-noun-wb6zewcs"
+      },
+      "sourceLine": 14707,
+      "sourceLineSha256": "04e1296203323e126180deaa05a86f71a758fa50791f4f5f6ae10926fbe1d824",
+      "ar": "قَاعٌ",
+      "en": "bottom",
+      "tr": "qāʕun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "tilaa": {
+      "lemma": "طلاء",
+      "canonicalForm": "طِلَاء",
+      "sourceForms": [
+        {
+          "form": "طِلَاء",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "tar, pitch, paint, liniment, oil, ointment, varnish, plaster, etc. (anything used for smearing, painting, varnishing, anointing, etc.)",
+      "sourceSense": {
+        "links": [
+          [
+            "tar",
+            "tar"
+          ],
+          [
+            "pitch",
+            "pitch"
+          ],
+          [
+            "paint",
+            "paint"
+          ],
+          [
+            "liniment",
+            "liniment"
+          ],
+          [
+            "oil",
+            "oil"
+          ],
+          [
+            "ointment",
+            "ointment"
+          ],
+          [
+            "varnish",
+            "varnish"
+          ],
+          [
+            "plaster",
+            "plaster"
+          ],
+          [
+            "smearing",
+            "smearing#English"
+          ],
+          [
+            "painting",
+            "painting#English"
+          ],
+          [
+            "varnishing",
+            "varnishing#English"
+          ],
+          [
+            "anointing",
+            "anointing#English"
+          ]
+        ],
+        "glosses": [
+          "tar, pitch, paint, liniment, oil, ointment, varnish, plaster, etc. (anything used for smearing, painting, varnishing, anointing, etc.)"
+        ],
+        "raw_tags": [
+          "normally uncountable"
+        ],
+        "id": "en-طلاء-ar-noun-cCzlwtL3"
+      },
+      "sourceLine": 14936,
+      "sourceLineSha256": "29fe7ad1311b6700ba07f055b45f91e4e9224cd562591a990924e2951ed9ab5c",
+      "ar": "طِلَاءٌ",
+      "en": "coating",
+      "tr": "ṭilāʔun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "izmil": {
+      "lemma": "إزميل",
+      "canonicalForm": "إِزْمِيل",
+      "sourceForms": [
+        {
+          "form": "إِزْمِيل",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "chisel, scraper, shoe-knife",
+      "sourceSense": {
+        "links": [
+          [
+            "chisel",
+            "chisel"
+          ],
+          [
+            "scraper",
+            "scraper"
+          ],
+          [
+            "shoe-knife",
+            "shoe-knife"
+          ]
+        ],
+        "glosses": [
+          "chisel, scraper, shoe-knife"
+        ],
+        "wikipedia": [
+          "ar:"
+        ],
+        "id": "en-إزميل-ar-noun-dIqQMhBX",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Knives",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Knives",
+            "langcode": "ar"
+          },
+          {
+            "name": "Shoemaking",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Shoemaking",
+            "langcode": "ar"
+          }
+        ]
+      },
+      "sourceLine": 63754,
+      "sourceLineSha256": "83e7055922c5b2b698d19287a3f2f3bb8ed8c9ae7f44584aba2ff89727fb7e41",
+      "ar": "إِزْمِيلٌ",
+      "en": "chisel",
+      "tr": "ʔizmīlun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "burghi": {
+      "lemma": "برغي",
+      "canonicalForm": "بُرْغِيّ",
+      "sourceForms": [
+        {
+          "form": "بُرْغِيّ",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "screw, bolt, a threaded metal fastener",
+      "sourceSense": {
+        "links": [
+          [
+            "screw",
+            "screw"
+          ],
+          [
+            "bolt",
+            "bolt"
+          ],
+          [
+            "threaded",
+            "threaded"
+          ],
+          [
+            "metal",
+            "metal"
+          ],
+          [
+            "fastener",
+            "fastener"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "قَلَاوُوظ"
+          }
+        ],
+        "glosses": [
+          "screw, bolt, a threaded metal fastener"
+        ],
+        "id": "en-برغي-ar-noun-ow4R~6pE",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic relative nouns (nisba)",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Ottoman Turkish links with redundant wikilinks",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Fasteners",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Fasteners",
+            "langcode": "ar"
+          }
+        ]
+      },
+      "sourceLine": 65143,
+      "sourceLineSha256": "7a443a57b00715a96f4352616b434705bb2597ff2c10b1d04095cb349da383c5",
+      "ar": "بُرْغِيٌّ",
+      "en": "screw",
+      "tr": "burġiyyun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "bursham": {
+      "lemma": "برشام",
+      "canonicalForm": "بُرْشَام",
+      "sourceForms": [
+        {
+          "form": "بُرْشَام",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "rivet",
+      "sourceSense": {
+        "links": [
+          [
+            "rivet",
+            "rivet"
+          ]
+        ],
+        "glosses": [
+          "rivet"
+        ],
+        "id": "en-برشام-ar-noun-mSlSqWb4",
+        "categories": [
+          {
+            "name": "Fasteners",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Fasteners",
+            "langcode": "ar"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "40 2 28 11 19"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "23 7 22 25 24"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "62 2 14 11 10"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "63 2 11 9 15"
+          }
+        ]
+      },
+      "sourceLine": 66429,
+      "sourceLineSha256": "000ab61c26250de01ff8247b4be5496b1a948ddd97478bc3c3e996c22991d506",
+      "ar": "بُرْشَامٌ",
+      "en": "rivet",
+      "tr": "buršāmun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    },
+    "nushara": {
+      "lemma": "نشارة",
+      "canonicalForm": "نُشَارَة",
+      "sourceForms": [
+        {
+          "form": "نُشَارَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        }
+      ],
+      "selectedGloss": "sawdust",
+      "sourceSense": {
+        "links": [
+          [
+            "sawdust",
+            "sawdust"
+          ]
+        ],
+        "raw_glosses": [
+          "(uncountable) sawdust"
+        ],
+        "glosses": [
+          "sawdust"
+        ],
+        "tags": [
+          "uncountable"
+        ],
+        "id": "en-نشارة-ar-noun-eSmLAUBo",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Arabic terms belonging to the root ن ش ر",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          }
+        ]
+      },
+      "sourceLine": 70822,
+      "sourceLineSha256": "2377430338341be62e16f9a0b2e3ec5955e59be5471e4f2d06e3551124fe574d",
+      "ar": "نُشَارَةٌ",
+      "en": "sawdust",
+      "tr": "nušāratun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical form; contextual gloss narrowed from the retained sense. Qualified/native review pending."
+    }
+  },
+  "budget": {
+    "regional": 140,
+    "arrival": 24,
+    "boatyard": 24,
+    "remaining": 92,
+    "futureAllocations": [
+      24,
+      23,
+      23,
+      22
+    ]
+  },
+  "limits": "Exact noun evidence, not sentence quotations, native grammar approval, historical reconstruction or maritime repair advice."
+}

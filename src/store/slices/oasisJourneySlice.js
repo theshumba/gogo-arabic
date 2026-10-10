@@ -1,3 +1,9 @@
+import {validateCoastalArrival,freshCoastalArrival} from '../../data/oasis/coastalArrival.js';
+import {coastalArrivalCommandResult} from '../../data/oasis/coastalArrivalSave.js';
+import {coastalArrivalDemoMoment} from '../../data/oasis/coastalArrivalDemo.js';
+import {coastalArrivalReadiness,coastalArrivalStoryReady} from '../../data/oasis/coastalArrivalReadiness.js';
+import {coastalArrivalAvailable} from '../../data/oasis/coastalArrivalCommands.js';
+import {rememberCoastalArrival} from './openingSlice.js';
 import {freshMountainScholar,applyMountainScholarEvent} from '../../data/oasis/mountainScholar.js';
 import {canonicalMountainScholarCommand} from '../../data/oasis/mountainScholarCommands.js';
 import {freshMountainPass,applyMountainPassEvent} from '../../data/oasis/mountainPass.js';
@@ -121,6 +127,9 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  setCoastalArrivalState(state,{payload}) {state.coastalArrival=validateCoastalArrival(payload,{demo:IS_DEMO});},
+  resetDemoCoastalArrival(state) {if(IS_DEMO)state.coastalArrival=freshCoastalArrival();},
+  setDemoCoastalArrivalMoment(state,{payload}) {if(IS_DEMO){const s=coastalArrivalDemoMoment(payload?.id,payload?.variant);if(s)state.coastalArrival=s;}},
   mountainScholarEvent(state,{payload}) {
     const next=JSON.parse(JSON.stringify(state.mountainScholar||freshMountainScholar()));
     if(applyMountainScholarEvent(next,payload))state.mountainScholar=next;
@@ -995,6 +1004,17 @@ export const startMountainShelterTrial=payload=>(dispatch,getState)=>{
  dispatch(startOpeningTrial(payload));
 };
 
+export const {resetDemoCoastalArrival,setDemoCoastalArrivalMoment}=slice.actions;
+export const coastalArrivalCommand=(event,physical)=>(dispatch,getState)=>{
+ const next=coastalArrivalCommandResult(getState(),event,{demo:IS_DEMO,physical});if(!next)return;
+ dispatch(slice.actions.setCoastalArrivalState(next));
+ const state=getState();if(!IS_DEMO&&coastalArrivalAvailable(state)&&coastalArrivalStoryReady(state.oasisJourney.coastalArrival))dispatch(rememberCoastalArrival());
+};
+export const startCoastalArrivalTrial=payload=>(dispatch,getState)=>{
+ const state=getState(),o=state.opening,p=o?.position;
+ if(IS_DEMO||payload?.district!=='coastalArrival'||!Number.isFinite(payload.at)||!coastalArrivalReadiness(state,payload.at).ready||o.map!=='harbourlookout'||!p||Math.abs(p.x-30)+Math.abs(p.y-29)>1)return;
+ dispatch(startOpeningTrial(payload));
+};
 export const {resetDemoMountainPass,setDemoMountainPassMoment}=slice.actions;
 export const mountainPassCommand=(event,physical)=>(dispatch,getState)=>{
  const canonical=canonicalMountainPassCommand(getState(),event,IS_DEMO,physical);if(!canonical)return;

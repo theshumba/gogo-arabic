@@ -5,7 +5,7 @@ import {COASTAL_ARRIVAL_ART} from '../oasis/coastalArrivalArt.js';
 import {MOUNTAIN_SCHOLAR_SPACES,MOUNTAIN_SCHOLAR_MAP} from '../oasis/mountainScholarPlaces.js';
 import {coastalArrivalConnectedSourceSpaces,coastalArrivalConnectedInitialSpaces,COASTAL_ARRIVAL_MOUNTAIN_PASSAGE,COASTAL_ARRIVAL_PREVIOUS_PAGES} from '../oasis/coastalArrivalConnection.js';
 
-describe('Prepared earned Coastal passage, unregistered',()=>{
+describe('Registered earned Coastal passage',()=>{
  it('keeps original source spaces and the earlier manuscript-room exit exact',()=>{
   const before=structuredClone({coastal:COASTAL_ARRIVAL_SPACES,scholar:MOUNTAIN_SCHOLAR_SPACES}),spaces=coastalArrivalConnectedSourceSpaces();
   expect(COASTAL_ARRIVAL_SPACES).toEqual(before.coastal);expect(MOUNTAIN_SCHOLAR_SPACES).toEqual(before.scholar);
@@ -18,10 +18,10 @@ describe('Prepared earned Coastal passage, unregistered',()=>{
   expect(door.requiresMasterPages).toEqual(COASTAL_ARRIVAL_PREVIOUS_PAGES);expect(new Set(door.requiresMasterPages).size).toBe(6);
  });
  it('compiles clear two-way arrivals without replacing any earlier place or functional object',()=>{
-  const spaces=coastalArrivalConnectedSourceSpaces(),built=buildOpeningPlacements({spaces,ids:COASTAL_ARRIVAL_IDS,assets:COASTAL_ARRIVAL_ART,cast:COASTAL_ARRIVAL_CAST});
+  const spaces=coastalArrivalConnectedInitialSpaces(),built=buildOpeningPlacements({spaces,ids:COASTAL_ARRIVAL_IDS,assets:COASTAL_ARRIVAL_ART,cast:COASTAL_ARRIVAL_CAST});
   for(const[id,map]of Object.entries(OPENING_PLACEMENTS.maps)){
    if(id!==MOUNTAIN_SCHOLAR_MAP)expect(built.maps[id]).toEqual(map);
-   else {expect(built.maps[id].sprites.filter(o=>o.objectId!==COASTAL_ARRIVAL_MOUNTAIN_PASSAGE)).toEqual(map.sprites);expect(built.maps[id].interactions.filter(o=>o.id!==COASTAL_ARRIVAL_MOUNTAIN_PASSAGE)).toEqual(map.interactions);expect(built.maps[id].people).toEqual(map.people);expect(built.maps[id].ground).toEqual(map.ground);}
+   else {expect(built.maps[id].sprites).toEqual(map.sprites);expect(built.maps[id].interactions).toEqual(map.interactions);expect(built.maps[id].people).toEqual(map.people);expect(built.maps[id].ground).toEqual(map.ground);}
   }
   for(const[id,objectId]of [[MOUNTAIN_SCHOLAR_MAP,COASTAL_ARRIVAL_MOUNTAIN_PASSAGE],['harbourarrival','quay-entrance-mountain-return']]){
    const target=built.maps[id].interactions.find(o=>o.id===objectId),to=built.maps[target.warp.to];

@@ -1,0 +1,121 @@
+{
+  "unapplied": true,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "actualNormalArrivalJourneys": 0,
+  "sourceHashes": {
+    "scripts/coastalArrival-player-proposals.mjs": "717d2b18b1460f9b3feea081430f9936597499485810aadc19ca2d49bd69abbc",
+    "src/components/Opening/CoastalArrivalConnectedMoment.jsx": "669aea6a0298ee9b9dfdd8f2afe247f0055f6f66dadcb15b9129d6e71f42eb4a",
+    "src/components/Opening/CoastalArrivalMoment.jsx": "30ef7e975c1ddd94ab94e04dcd84cf1c34f312b1e47dd6c9a97e33804a74fa63",
+    "src/data/oasis/coastalArrivalCommands.js": "dc657f3d881ddf4eeb9a55b96fd53a2b8a641b3cb277c713464bcc3650350f9d",
+    "src/data/oasis/coastalArrivalConnection.js": "8ba29fc2bf2ca51a10d00ae3e7d5a30fb0319209aec357c01990d4a777ee8503",
+    "scripts/coastalArrival-runtime-art.py": "4601e7e0bbfbf5ec74ff9be9389efe74f7cd12acba4009af5e14659611ee6311",
+    "scripts/coastalArrivalWordArt.py": "b40e99587b043b596c57dd0e528ae9f588bfa153003fd9f08a014d0cbd1ad19d"
+  },
+  "files": [
+    {
+      "file": "src/data/oasis/journey.js",
+      "beforeSHA256": "314962a6865fb28ef7b4335366be45c7e07fec15d237cadbe9d0f5f677eb3df6",
+      "afterSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/data/oasis/journey.js",
+      "edits": 3
+    },
+    {
+      "file": "src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b",
+      "afterSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/store/slices/oasisJourneySlice.js",
+      "edits": 3
+    },
+    {
+      "file": "src/store/slices/openingSlice.js",
+      "beforeSHA256": "740ed85456c572a30886f080bce9cbaf8f9c955c422ba02785f4ad8fa341b77e",
+      "afterSHA256": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/store/slices/openingSlice.js",
+      "edits": 2
+    },
+    {
+      "file": "src/data/oasis/districtTrials.js",
+      "beforeSHA256": "e3fb050350f52f095b8b64348af3a075b1969d3048073f81580e46af395f353c",
+      "afterSHA256": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/data/oasis/districtTrials.js",
+      "edits": 2
+    },
+    {
+      "file": "src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "5d611bc85b08a5053e19fb5a39f8637c8daf357f58316545aef8cb821f24aecf",
+      "afterSHA256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/data/oasis/roadCurriculum.js",
+      "edits": 2
+    },
+    {
+      "file": "src/services/openingAudio.js",
+      "beforeSHA256": "1cd832a37f60e8cb2b643cc65c3d52cbdb38a1d36f3f2f5cf424002f851371f4",
+      "afterSHA256": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/services/openingAudio.js",
+      "edits": 3
+    },
+    {
+      "file": "src/components/Opening/NativeWord.jsx",
+      "beforeSHA256": "2e82b233d03b5835c358edea1858eeb0eb06b7deec8ffe4f48fd473ab47e1186",
+      "afterSHA256": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/components/Opening/NativeWord.jsx",
+      "edits": 1
+    },
+    {
+      "file": "src/data/opening/placements.js",
+      "beforeSHA256": "eed90f77614c1221e4b16a01afa6c1ea077876c2565d7705f874978da3089b67",
+      "afterSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/data/opening/placements.js",
+      "edits": 8
+    },
+    {
+      "file": "src/store/slices/demoSlice.js",
+      "beforeSHA256": "67cd81a254bd9a0ee12f9b8908fea0f567fcd8b6f2ac1d5ccc2ee44d8cdce0b3",
+      "afterSHA256": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/store/slices/demoSlice.js",
+      "edits": 4
+    },
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "deb2c14262cd063317a0e5088bf484b06a3be364a8d32ebe0950e197e781de2b",
+      "afterSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/components/Opening/OpeningWorld.jsx",
+      "edits": 6
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "9ec2f7bf2b7efab6c06da0879d38861950725283303bd883d00cf6766cccd5f7",
+      "afterSHA256": "f71d2a3a2abab734faa4fc16e370e20685df8f05b0c27e29c6926980e2849731",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/src/game/scenes/OpeningScene.js",
+      "edits": 4
+    },
+    {
+      "file": "docs/stills/sprites.py",
+      "beforeSHA256": "08b4ca5e2388f9f29c4c7230acc8dbe94fb29b697c474a6c6b57e6bdd0f0e564",
+      "afterSHA256": "ee3b1a780efdb25f1b8a5b21590725d3a50645d37faaba2d426218641c7ac063",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/docs/stills/sprites.py",
+      "edits": 1
+    },
+    {
+      "file": "scripts/build-opening-assets.py",
+      "beforeSHA256": "a6d20265fc7b17747eb17924601c359707b423018f99ad3750b113fd89502699",
+      "afterSHA256": "aaea3e73dcdacd2e32ba76d62f4fa88f3115a6074922c1f1937e96a028153a4d",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/scripts/build-opening-assets.py",
+      "edits": 2
+    },
+    {
+      "file": "scripts/build-opening.mjs",
+      "beforeSHA256": "3b67dd413b47476ac5d79639503843e491ce74964599173444dd5b10472f8c29",
+      "afterSHA256": "02a78c31e9f86f64f0ae827b3eb41b26529fca55a3068d331d02115398145069",
+      "candidate": ".local/complete-game-evidence/coastalArrival-player-registration/scripts/build-opening.mjs",
+      "edits": 4
+    }
+  ],
+  "mediaProposalSHA256": "796b33f5da2de4c5254533dd89a22376eed1454d3fea78c6b5b34dd7d5d53ebc",
+  "runtimeArtReceiptSHA256": "10b122ac809f29f8b0d0915b0607a663a339a3d2c66278471e8691f23375723a",
+  "guard": "Apply only at an idle browser checkpoint. Verify every original whole-file hash and unique anchor, reconcile competing candidates, write each file once, then execute the actual root/save/world and player journeys. Never manufacture earned parents.",
+  "limits": "Complete candidate registration, including separate demo reveal/skip/reset, native carry rendering, six-page physical road, exact teaching/audio and existing trial. Scholar phone camera inclusion repairs the actually observed hidden-Adila failure. Candidate syntax is checked; no whole build or player acceptance follows from preparation.",
+  "releaseReady": false,
+  "proposalSHA256": "bacec32f9ee5c1b5d1337f0589cc794cac1c55e897d1491233719f79b168b289"
+}

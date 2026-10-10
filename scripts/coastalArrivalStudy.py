@@ -121,6 +121,9 @@ def cast(data):
     pose=drawn.copy()
     if frame in (1,3):
      pose=Image.new('RGBA',(16,24));pose.alpha_composite(drawn.crop((0,0,16,17)));pose.alpha_composite(drawn.crop((0,17,16,24)),((1 if frame==1 else -1) if direction in ('left','right') else 0,17))
+     pixels=pose.load()
+     for x in (range(3,8) if frame==1 else range(8,13)):
+      if pixels[x,22][3] and pixels[x,22]!=sprites.INK:pixels[x,22]=sprites.INK
     people.alpha_composite(pose,((di*4+frame)*16,index*24))
  people.save(ART/'people.png');assert people.crop((0,0,256,old.height)).tobytes()==old.tobytes()
  return base

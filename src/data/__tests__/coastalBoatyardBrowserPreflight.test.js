@@ -1,0 +1,7 @@
+import {describe,it,expect} from 'vitest';import fs from 'node:fs';import path from 'node:path';import {execFileSync} from 'node:child_process';
+import {validateCoastalBoatyardPredecessor,coastalBoatyardRuntimePreflight} from '../../../scripts/coastalBoatyardBrowserEvidence.mjs';
+describe('future Boatyard browser preflight, no accepted Arrival fabricated',()=>{
+ it('rejects source fixture receipts and mismatched learner profiles',()=>{expect(()=>validateCoastalBoatyardPredecessor({}, {browser:'source fixture'},'reader',Buffer.from('{}'),Buffer.from('{}'))).toThrow();expect(()=>validateCoastalBoatyardPredecessor({}, {browser:'Firefox',mode:'normal',profile:'reader'},'beginner',Buffer.from('{}'),Buffer.from('{}'))).toThrow();});
+ it('rejects current unregistered runtime without opening a browser',async()=>{await expect(coastalBoatyardRuntimePreflight()).rejects.toThrow(/unregistered/);});
+ it.each(['Normal','Public'])('stops the %s entry before browser or player evidence output when the checkpoint is missing',name=>{const dir=path.resolve('.local/coastalBoatyard/player'),before=fs.existsSync(dir)?fs.readdirSync(dir):[];const env={...process.env};delete env.GOGO_BOATYARD_PREDECESSOR;let error;try{execFileSync(process.execPath,['scripts/coastalBoatyard'+name+'Firefox.mjs'],{env,encoding:'utf8',stdio:'pipe'});}catch(e){error=e;}expect(error?.status).toBe(1);expect(error.stderr).toContain('real completed same-profile Arrival');expect(fs.existsSync(dir)?fs.readdirSync(dir):[]).toEqual(before);});
+});
