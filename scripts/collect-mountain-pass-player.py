@@ -30,6 +30,11 @@ def main():
  p=read(public/'result.json');assert (public/'exit-code.txt').read_text().strip()=='0'
  for path,h in p['sourceHashes'].items():assert sha(ROOT/path)==h,path
  n=p['contextLimit'];assert p['build']==build['version'] and len(p['chapters'])==27*n and len(p['turns'])==47*n
+ phone=read(RAW/'mountain-pass-current-phone-inspection.json')
+ assert phone['actualVisualInspection'] and phone['build']==p['build']
+ assert phone['inspectedViews']==['welcome','meeting','check-shelter','check-station','check-pass','correction','remembered']
+ for path,h in phone['imageHashes'].items():assert sha(ROOT/path)==h,path
+ for path,h in phone['sourceHashes'].items():assert sha(ROOT/path)==h and p['sourceHashes'].get(path)==h,path
  assert len(p['checks'])==3*n and len(p['readings'])==4*n and len(p['clipEnds'])==145
  assert p['normalLocalStorageAndIndexedDbExact'] and p['actualPublicDemoBackupExportAndRestore'] and p['scopedResetExact']
  assert not p['errors'] and not p['failed'] and not p['textures']
@@ -47,13 +52,14 @@ def main():
   'currentIntegratedCampaignTestScope':'473 files; excludes only the unregistered Baghdad and Coastal worker namespaces. Includes the repaired Pass study labels and registered Mountain scholar.',
   'previouslyInspectedPhoneViews':['welcome','meeting','check-shelter','check-station','check-pass','correction','remembered'],
   'previouslyInspectedPhoneEvidence':'.local/complete-game-evidence/gogo-mountain-pass-public-travel-connected',
-  'currentPhoneViewInspection':'Pending inspection of this exact current compiled output; old inspected frames do not confer acceptance.',
+  'inspectedCurrentPhoneViews':phone['inspectedViews'],'inspectedCurrentPhoneEvidence':str(public.relative_to(ROOT)),
+  'currentPhoneViewInspection':phone['observations'],'ownerSceneApproval':False,
   'publicContextsProbed':n,'allPublicContextsProbed':n==16,'compiledChapterProbes':len(p['chapters']),'compiledCorrectReplies':len(p['turns']),
   'compiledRepetitions':sum(t['repeat'] for t in p['turns']),'separateSupportedCardBranches':len(p['checks']),'retainedReadingBranches':len(p['readings']),
   'arbitraryEarlierTravelReloadExact':True,'publicDemoBackupExportRestoreExact':True,'scopedResetExact':True,'normalWebStorageAndIndexedDbExact':True,
   'normalBrowserJourneys':0,'continuousPublicSkipJourneys':0,'normalDriverAssessment':'Actual completed normal journeys are collected separately; no completion is inferred here.',
   'sourceHashes':{**r['sourceHashes'],**p['sourceHashes'],'scripts/collect-mountain-pass-player.py':sha(Path(__file__))},
-  'proofHashes':{str(path.relative_to(ROOT)):sha(path) for path in [RAW/'mountain-pass-registration-result.json',RAW/'mountain-pass-registered-word-pixels.json',RAW/'mountain-pass-player-full-suite-fixed.log',RAW/'mountain-scholar-campaign-regression-fixed.log',RAW/'mountain-scholar-and-pass-label-build-fixed.log',RAW/'mountain-pass-study-and-scholar-integration-tests.log',public/'result.json']},
+  'proofHashes':{str(path.relative_to(ROOT)):sha(path) for path in [RAW/'mountain-pass-registration-result.json',RAW/'mountain-pass-registered-word-pixels.json',RAW/'mountain-pass-player-full-suite-fixed.log',RAW/'mountain-scholar-campaign-regression-fixed.log',RAW/'mountain-scholar-and-pass-label-build-fixed.log',RAW/'mountain-pass-study-and-scholar-integration-tests.log',RAW/'mountain-pass-current-phone-inspection.json',public/'result.json']},
   'fixtures':p['limits'],'qualifiedNativeVoiceOwnerLearnerReview':'pending','releaseReady':False}
  skip=ROOT/os.environ.get('GOGO_PASS_SKIP_EVIDENCE','.local/complete-game-evidence/gogo-mountain-pass-public-skips-current-all-contexts')
  if (skip/'result.json').exists():

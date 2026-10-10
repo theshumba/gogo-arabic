@@ -1,0 +1,61 @@
+{
+  "status": "Private Arrival contextual diagrams and development voice preparation. No player or production registration.",
+  "words": 24,
+  "distinctContextualDiagrams": 24,
+  "size": [
+    32,
+    24
+  ],
+  "validatedDefinitionBindings": 24,
+  "sourceFormsGlossesProvenanceAndReviewUnchanged": true,
+  "contextSupportOnly": true,
+  "inspectedTeachingSheetSha256": "6ba5c0d8aaba628880ab9edcdb577934b45ea3d4b3dff259428cc7bd17e9c081",
+  "authoredModelBindings": 53,
+  "newWordClips": 24,
+  "newModelClips": 52,
+  "canonicalExactEarlierReuses": {
+    "caUnderstood": "mhUnderstood"
+  },
+  "independentlyDecodedNonemptyPCM": 77,
+  "firefoxDecodedAndEnded": 77,
+  "earlierAudioRowsPreserved": 1740,
+  "voice": "installed macOS Majed, generated development placeholder",
+  "nativeHumanRecording": false,
+  "paidVoiceCalls": 0,
+  "networkVoiceCalls": 0,
+  "productionAssetWrites": 0,
+  "productionImports": 0,
+  "normalGameJourneys": 0,
+  "guardedArtOwnerReferenceFiles": 2043,
+  "guardedAudioSourceFiles": 9,
+  "protectedChanged": [],
+  "sourceHashes": {
+    "src/data/oasis/coastalArrivalWords.js": "e892b01b33207868465d9725309077fb29c0c7bbd94a910119073b198fc5568b",
+    "src/data/oasis/coastalArrivalTeaching.js": "b05363df859bb24f05d9f3ddb165716428750da68eb75296c1c6db4f6adaa0a8",
+    "src/data/oasis/coastalArrivalArt.js": "e7e73dc585d9f77e32e84f9be2cb17360460b3a5ec21595fd4ae5025a5264528",
+    "src/data/oasis/coastalArrivalCurriculum.js": "2b98521ac0c04ef226b844e937bab9b6bdfe3c5960429316453ef556414f5115",
+    "scripts/coastalArrivalWordArt.py": "d570d36f5370361b06cfedbe727bea8a8d21c190259a52bd70896e5178fdbef4",
+    "src/data/oasis/coastalArrivalAudio.js": "9ae4c62f735173b9618424715e1a75b1146a82aa9608a712d29c77f0b621b190",
+    "src/data/oasis/coastalArrivalLines.js": "fdf2083982410784480225d5e5ce89d40cd3c59532a3157344c184c6da758b5c",
+    "scripts/coastalArrivalAudio.mjs": "03cb8cea112ad9f8aa8b3a75331a60da179fb852125fb7e2cfc712e3290ac725",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724",
+    "src/data/opening/mountainHealerAudioModels.json": "f1330383748b1b9238719d611f4af69399a2c333c394c1e5d8019a7f7d40a62b",
+    "src/data/opening/mountainHearthAudioModels.json": "29743294260c7a44d6d20b8ef1c4658c879d890c385cced9eeb521b03a888d57",
+    "src/data/opening/mountainPassAudioModels.json": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963",
+    "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db",
+    "src/data/opening/mountainWeatherAudioModels.json": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a",
+    "scripts/coastalArrivalAudioFirefox.mjs": "1155ae08966589769e3e3dd73e08f774e936ebb7a2bc9e884e13bfdfa6a23782",
+    "scripts/coastalArrivalMediaEvidence.py": "cc36a03eaf5e0a8b3ef9498571ba80406f8b1420af0adbb848ccb9afbe4b2a7f",
+    "src/data/__tests__/coastalArrivalMedia.test.js": "6be49b7cae7ada36cfe9fc85b5fba7afc3821191460a8be246efb9c794edfb88"
+  },
+  "retainedProofHashes": {
+    ".local/coastalArrival/word-art/result.json": "17b71c5c2520e8c4ebc2ed437858c62f694ce5831331049d6c79879d6c550d82",
+    ".local/coastalArrival/audio/manifest.json": "bb20f8276b4f987be2804855fcb86987dc42cea8e5754d52b5c467105f496106",
+    ".local/coastalArrival/audio/firefox.json": "9c0f8cc843625dc9e0ecd65fc1abb47c39fdad891da19a0371b6b5565e66c065",
+    ".local/coastalArrival/audio/overlay.json": "3bcaec44e218a7aca14b13bda79006916157d85450956bddc428fb10f2fb1362"
+  },
+  "developmentChecks": 51,
+  "limits": "The authored source has 53 model IDs, including one exact earlier model reused under its existing audio ID. Diagrams support context, not meaning recognition. Muted accelerated Firefox proves decoding and ending only. Sandboxed speech returned empty PCM and sandboxed Firefox aborted; permitted local service execution produced the checked private files. Native language, voice, owner and learner judgement remain pending.",
+  "qualifiedNativeOwnerReview": "pending",
+  "releaseReady": false
+}

@@ -1,0 +1,133 @@
+{
+  "status": "UNAPPLIED guarded source proposal. This script writes only this owned proposal JSON.",
+  "generatedAt": "2026-10-10T19:49:18.409Z",
+  "expectedBaseHead": "ce29d7f8db11fd93d3be4a36016d5c253ccb9ac7",
+  "expectedFiles": {
+    "src/data/oasis/journey.js": "314962a6865fb28ef7b4335366be45c7e07fec15d237cadbe9d0f5f677eb3df6",
+    "src/store/slices/oasisJourneySlice.js": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b",
+    "src/store/slices/openingSlice.js": "740ed85456c572a30886f080bce9cbaf8f9c955c422ba02785f4ad8fa341b77e",
+    "src/data/oasis/districtTrials.js": "e3fb050350f52f095b8b64348af3a075b1969d3048073f81580e46af395f353c",
+    "src/data/oasis/roadCurriculum.js": "5d611bc85b08a5053e19fb5a39f8637c8daf357f58316545aef8cb821f24aecf",
+    "src/data/opening/placements.js": "eed90f77614c1221e4b16a01afa6c1ea077876c2565d7705f874978da3089b67",
+    "src/components/Opening/OpeningWorld.jsx": "deb2c14262cd063317a0e5088bf484b06a3be364a8d32ebe0950e197e781de2b",
+    "src/game/scenes/OpeningScene.js": "9ec2f7bf2b7efab6c06da0879d38861950725283303bd883d00cf6766cccd5f7",
+    "src/services/openingAudio.js": "1cd832a37f60e8cb2b643cc65c3d52cbdb38a1d36f3f2f5cf424002f851371f4",
+    "src/store/slices/demoSlice.js": "67cd81a254bd9a0ee12f9b8908fea0f567fcd8b6f2ac1d5ccc2ee44d8cdce0b3",
+    "scripts/build-opening-assets.py": "a6d20265fc7b17747eb17924601c359707b423018f99ad3750b113fd89502699"
+  },
+  "edits": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "expectedFileSha256": "314962a6865fb28ef7b4335366be45c7e07fec15d237cadbe9d0f5f677eb3df6",
+      "before": "import {freshMountainScholar,validateMountainScholar} from './mountainScholar.js';\n",
+      "after": "import {freshCoastalArrival,validateCoastalArrival} from './coastalArrival.js';\nimport {freshMountainScholar,validateMountainScholar} from './mountainScholar.js';\n"
+    },
+    {
+      "path": "src/data/oasis/journey.js",
+      "expectedFileSha256": "314962a6865fb28ef7b4335366be45c7e07fec15d237cadbe9d0f5f677eb3df6",
+      "before": "mountainPass:freshMountainPass()",
+      "after": "coastalArrival:freshCoastalArrival(), mountainPass:freshMountainPass()"
+    },
+    {
+      "path": "src/data/oasis/journey.js",
+      "expectedFileSha256": "314962a6865fb28ef7b4335366be45c7e07fec15d237cadbe9d0f5f677eb3df6",
+      "before": "mountainPass:validateMountainPass(value.mountainPass,{demo})",
+      "after": "coastalArrival:validateCoastalArrival(value.coastalArrival,{demo}), mountainPass:validateMountainPass(value.mountainPass,{demo})"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "expectedFileSha256": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b",
+      "before": "import {freshMountainScholar,applyMountainScholarEvent} from '../../data/oasis/mountainScholar.js';\n",
+      "after": "import {validateCoastalArrival,freshCoastalArrival} from '../../data/oasis/coastalArrival.js';\nimport {coastalArrivalCommandResult} from '../../data/oasis/coastalArrivalSave.js';\nimport {coastalArrivalDemoMoment} from '../../data/oasis/coastalArrivalDemo.js';\nimport {coastalArrivalReadiness,coastalArrivalStoryReady} from '../../data/oasis/coastalArrivalReadiness.js';\nimport {coastalArrivalAvailable} from '../../data/oasis/coastalArrivalCommands.js';\nimport {rememberCoastalArrival} from './openingSlice.js';\nimport {freshMountainScholar,applyMountainScholarEvent} from '../../data/oasis/mountainScholar.js';\n"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "expectedFileSha256": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b",
+      "before": "const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {",
+      "after": "const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {\n  setCoastalArrivalState(state,{payload}) {state.coastalArrival=validateCoastalArrival(payload,{demo:IS_DEMO});},\n  resetDemoCoastalArrival(state) {if(IS_DEMO)state.coastalArrival=freshCoastalArrival();},\n  setDemoCoastalArrivalMoment(state,{payload}) {if(IS_DEMO){const s=coastalArrivalDemoMoment(payload?.id,payload?.variant);if(s)state.coastalArrival=s;}},"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "expectedFileSha256": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b",
+      "before": "export const {resetDemoMountainPass,setDemoMountainPassMoment}=slice.actions;",
+      "after": "export const {resetDemoCoastalArrival,setDemoCoastalArrivalMoment}=slice.actions;\nexport const coastalArrivalCommand=(event,physical)=>(dispatch,getState)=>{\n const next=coastalArrivalCommandResult(getState(),event,{demo:IS_DEMO,physical});if(!next)return;\n dispatch(slice.actions.setCoastalArrivalState(next));\n const state=getState();if(!IS_DEMO&&coastalArrivalAvailable(state)&&coastalArrivalStoryReady(state.oasisJourney.coastalArrival))dispatch(rememberCoastalArrival());\n};\nexport const startCoastalArrivalTrial=payload=>(dispatch,getState)=>{\n const state=getState(),o=state.opening,p=o?.position;\n if(IS_DEMO||payload?.district!=='coastalArrival'||!Number.isFinite(payload.at)||!coastalArrivalReadiness(state,payload.at).ready||o.map!=='harbourlookout'||!p||Math.abs(p.x-30)+Math.abs(p.y-29)>1)return;\n dispatch(startOpeningTrial(payload));\n};\nexport const {resetDemoMountainPass,setDemoMountainPassMoment}=slice.actions;"
+    },
+    {
+      "path": "src/store/slices/openingSlice.js",
+      "expectedFileSha256": "740ed85456c572a30886f080bce9cbaf8f9c955c422ba02785f4ad8fa341b77e",
+      "before": "  rememberMountainPass(state) {if(state.facts.mountainShelterPassed)state.facts.mountainPassReady=true;},",
+      "after": "  rememberCoastalArrival(state) {if(state.facts.mountainMasterPassed)state.facts.coastalArrivalReady=true;},\n  rememberMountainPass(state) {if(state.facts.mountainShelterPassed)state.facts.mountainPassReady=true;},"
+    },
+    {
+      "path": "src/store/slices/openingSlice.js",
+      "expectedFileSha256": "740ed85456c572a30886f080bce9cbaf8f9c955c422ba02785f4ad8fa341b77e",
+      "before": "export const {rememberMountainPass,rememberMountainShelter,rememberMountainWeather,rememberMountainHearth,rememberMountainHealer,rememberMountainArrival}=slice.actions;",
+      "after": "export const {rememberCoastalArrival,rememberMountainPass,rememberMountainShelter,rememberMountainWeather,rememberMountainHearth,rememberMountainHealer,rememberMountainArrival}=slice.actions;"
+    },
+    {
+      "path": "src/data/oasis/districtTrials.js",
+      "expectedFileSha256": "e3fb050350f52f095b8b64348af3a075b1969d3048073f81580e46af395f353c",
+      "before": "import {MOUNTAIN_SCHOLAR_TRIAL} from './mountainScholarCurriculum.js';\n",
+      "after": "import {COASTAL_ARRIVAL_TRIAL} from './coastalArrivalReadiness.js';\nimport {MOUNTAIN_SCHOLAR_TRIAL} from './mountainScholarCurriculum.js';\n"
+    },
+    {
+      "path": "src/data/oasis/districtTrials.js",
+      "expectedFileSha256": "e3fb050350f52f095b8b64348af3a075b1969d3048073f81580e46af395f353c",
+      "before": "export const NATIVE_TRIALS = {",
+      "after": "export const NATIVE_TRIALS = {\n  coastalArrival:COASTAL_ARRIVAL_TRIAL,"
+    }
+  ],
+  "applicationRule": "Check every whole-file SHA before editing; if any differs, regenerate/reconcile with the new master/other agent work. Each before anchor must occur exactly once. Apply all edits per file against its original snapshot, then write once. Do not run this proposal as code. Root owns all shared edits.",
+  "exactFollowups": [
+    {
+      "path": "src/store/slices/openingSlice.js",
+      "instruction": "Add rememberCoastalArrival to the existing slice.actions export destructuring. No event, page or district pass is awarded by this action."
+    },
+    {
+      "path": "src/data/oasis/districtTrials.js",
+      "instruction": "Import COASTAL_ARRIVAL_TRIAL from './coastalArrivalReadiness.js'; add coastalArrival:COASTAL_ARRIVAL_TRIAL to NATIVE_TRIALS. Preserve all prior trial objects. The source trial has 20 words, taught in the actual learned modality with the existing 97%/all-correct rules."
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "instruction": "After complete word-specific original diagrams and actual voices exist, import COASTAL_ARRIVAL_WORDS from './coastalArrivalCurriculum.js' and add their definitions through teaching mapping; retain every prior definition exactly. Source words have no icon/audio and must not enter NativeWord yet. Existing canonical reuses remain exact; no Baghdad form overlap."
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "instruction": "Import COASTAL_ARRIVAL_IDS, COASTAL_ARRIVAL_SPACES, COASTAL_ARRIVAL_CAST from '../oasis/coastalArrivalPlaces.js' and COASTAL_ARRIVAL_ART from '../oasis/coastalArrivalArt.js'. Add IDs, source spaces and art to the existing build dictionaries; append six cast rows without altering prior rows. Add projectCoastalArrivalMap(map,journey.coastalArrival) to getOpeningMap’s existing projection chain, with initial source maps built via projectCoastalArrivalSpace(id,freshCoastalArrivalWork()). Static fallback must show both initial rack crates, and each delivery must remove its actual rack copy. Use the source supports/offsets, never an inventory icon. All earlier compiled places must remain deep-equal."
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "instruction": "Use coastalArrivalPlayerCarry(journey.coastalArrival.work,player.dir) in the existing native player carry rendering. Its offsets are relative to player xPx/yPx, not centred world positions. Respect existing player move, pause, reserves and panel rules. No automated helper or synthetic teleport completes crate work."
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "instruction": "Route moment.activity.startsWith('coastal-arrival-') to CoastalArrivalMoment with state={journey.coastalArrival}, opening={IS_DEMO?demoOpening:opening}, demo={IS_DEMO}, audio={audio.current}, command={e=>dispatch(coastalArrivalCommand(e))}, onStudyWord bound to registered NativeWord scope coastalArrival, onTrial bound to existing DistrictTrial and startCoastalArrivalTrial, and onClose={close}. The source component does not self-teach or self-assess speaking. Add coastalArrivalObjective to native next action and inherit the existing guidance camera inset. Public owner demo lists COASTAL_ARRIVAL_DEMO_MOMENTS/coastalArrivalDemoPose, uses only IS_DEMO-gated authored moment/reset actions, and preserves normal opening records."
+    },
+    {
+      "path": "src/store/slices/demoSlice.js",
+      "instruction": "Add only coastalArrivalReady/coastalArrivalPassed to explicit IS_DEMO-owned fact controls. resetDemoCoastalArrivalChecks must remove only keys beginning coastalArrival: and those two demo facts. Never touch earlier worlds/normal opening facts or the Mountain manuscript page."
+    },
+    {
+      "path": "src/services/openingAudio.js",
+      "instruction": "No source voice manifest exists yet. Author and verify every actual new model/word voice before merging an owned manifest; retain all familiar existing clip bytes. A completed source playback callback is a fixture, not playback evidence."
+    },
+    {
+      "path": "scripts/build-opening-assets.py",
+      "instruction": "Integrate owned drawing functions only after current root browser jobs finish. All study art is under .local/coastalArrival/study and candidate owner/native review is pending. Preserve all earlier original pieces, cast rows, asset bytes, owner media and review records."
+    }
+  ],
+  "earnedConnection": {
+    "normalAvailability": "coastalArrivalAvailable(state) requires mountainMasterPassed and all six distinct prior page IDs. Never replace with a page count or grant facts/pages in a source fixture.",
+    "incoming": "Only connect from the root-authorised actual Mountain scholar exit after its sixth page acceptance. Do not take over an existing Pass/Shelter/quiet-lane portal.",
+    "outgoing": "quay-entrance-mountain-return is explicitly requiresIntegration:true with unresolved mountain-scholar-return-pending. Root must supply and test the actual scholar return space/clear square, then remove requiresIntegration. No invented traveller departure."
+  },
+  "prerequisites": [
+    "Actual sixth scholar/page and normal access contract; absent today’s accepted-count baseline of five pages.",
+    "Root/public save and actual earlier-world return exercises.",
+    "Word-specific contextual teaching diagrams, actual development voices and player registration.",
+    "Qualified/native sentence, verb and case-form review.",
+    "Actual Firefox normal beginner/reader/letters continuations, public chapter/skips and physical crate walks.",
+    "Owner scene and learner judgement."
+  ],
+  "acceptance": "The six-place source and candidate art do not change the 35 accepted districts/five pages baseline or establish the approved conversational/hours/release outcome."
+}

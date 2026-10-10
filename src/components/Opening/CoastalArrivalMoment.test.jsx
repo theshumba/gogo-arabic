@@ -1,0 +1,18 @@
+import {render,screen,fireEvent,act,cleanup} from '@testing-library/react';
+import {beforeEach,afterEach,describe,it,expect,vi} from 'vitest';
+import CoastalArrivalMoment from './CoastalArrivalMoment.jsx';
+import {coastalArrivalSourceFixture} from '../../../scripts/coastalArrivalSourceExercise.mjs';
+import {coastalArrivalCommandResult} from '../../data/oasis/coastalArrivalSave.js';
+import {coastalArrivalDemoMoment} from '../../data/oasis/coastalArrivalDemo.js';
+beforeEach(()=>vi.useRealTimers());
+afterEach(cleanup);
+const props=()=>{const f=coastalArrivalSourceFixture();return {moment:{id:'quayhudacoordinator',map:'harbourarrival'},state:coastalArrivalCommandResult(f,{type:'start',variant:'warehouse-first'}),opening:f.opening,audio:{play:vi.fn().mockResolvedValue(undefined),stop:vi.fn()},command:vi.fn(),onStudyWord:vi.fn(),onClose:vi.fn()};};
+describe('unregistered Coastal source screen',()=>{
+ it('records hearing only when actual supplied playback completes',async()=>{const p=props();let end;p.audio.play.mockImplementation(()=>new Promise(r=>{end=r;}));render(<CoastalArrivalMoment {...p}/>);fireEvent.click(screen.getByRole('button',{name:'Hear Huda'}));expect(p.command).not.toHaveBeenCalled();await act(async()=>{end();await Promise.resolve();});expect(p.command).toHaveBeenCalledWith({type:'hear',id:'welcome',turn:0,revision:1});});
+ it('keeps a failed voice unavailable without granting heard state',async()=>{const p=props();p.audio.play.mockRejectedValue(new Error('Voice missing'));render(<CoastalArrivalMoment {...p}/>);await act(async()=>{fireEvent.click(screen.getByRole('button',{name:'Hear Huda'}));await Promise.resolve();});expect(screen.getByText('Voice missing')).toBeTruthy();expect(p.command).not.toHaveBeenCalled();});
+ it('does not record late playback after the screen closes',async()=>{const p=props();let end;p.audio.play.mockImplementation(()=>new Promise(r=>{end=r;}));const v=render(<CoastalArrivalMoment {...p}/>);fireEvent.click(screen.getByRole('button',{name:'Hear Huda'}));v.unmount();end();await Promise.resolve();expect(p.command).not.toHaveBeenCalled();expect(p.audio.stop).toHaveBeenCalledOnce();});
+ it('guides the learner to the first actually untaught word before the conversation',()=>{const p=props();delete p.opening.words.mina;render(<CoastalArrivalMoment {...p}/>);expect(screen.queryByRole('button',{name:'Hear Huda'})).toBeNull();fireEvent.click(screen.getByRole('button',{name:'Learn port'}));expect(p.onStudyWord).toHaveBeenCalledWith('mina');expect(p.command).not.toHaveBeenCalled();});
+ it('never offers normal public demo controls',()=>{const p=props();render(<CoastalArrivalMoment {...p}/>);expect(document.querySelector('[data-coastal-skip]')).toBeNull();});
+ it('offers an explicit owned demo skip and leaves normal records to the parent',()=>{const p=props();render(<CoastalArrivalMoment {...p} demo/>);fireEvent.click(screen.getByRole('button',{name:'Continue the welcome story in demo'}));expect(p.command).toHaveBeenCalledWith({type:'skip',id:'welcome',variant:'warehouse-first'});});
+ it('shows beginner selection without a writing input even on a familiar past reply',()=>{const p=props();p.state=coastalArrivalDemoMoment('account','warehouse-first');p.state.demoSkips=[];p.state.turn=1;p.state.heard=true;p.state.supported=true;p.state.models=['caDeliveredFirstWarehouse','caDeliveredFirstCourt'];p.state.practised=[...p.state.models];p.moment={id:'quayaminmentor',map:'harbourlookout'};render(<CoastalArrivalMoment {...p}/>);expect(screen.queryByRole('textbox')).toBeNull();expect(document.querySelectorAll('[data-coastal-reply]')).toHaveLength(2);});
+});

@@ -1,0 +1,3722 @@
+{
+  "status": "Unregistered source selections; qualified/native review pending. No audio, trial, page or district acceptance.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "Wiktionary contributors via Kaikki; CC BY-SA 4.0/GFDL, retained local SOURCE.txt.",
+  "words": {
+    "mina": {
+      "word": "ميناء",
+      "canonicalForm": "مِينَاء",
+      "selectedGloss": "port, harbor",
+      "sourceLine": 16379,
+      "sourceLineSha256": "cc1927be8f8fbb4378bcaf786c10b9eb6eedd5390a541d82858b324dfefb537c",
+      "sourceForms": [
+        {
+          "form": "مِينَاء",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "مِينَاء",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mīnāʔ",
+          "links": [
+            [
+              "مِينَاء",
+              "ميناء#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مِينَاء",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mīnāʔ",
+          "links": [
+            [
+              "مِينَاء",
+              "ميناء#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مِينَاءٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mīnāʔun",
+          "links": [
+            [
+              "مِينَاءٌ",
+              "ميناء#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "port",
+            "port"
+          ],
+          [
+            "harbor",
+            "harbor"
+          ]
+        ],
+        "glosses": [
+          "port, harbor"
+        ],
+        "id": "en-ميناء-ar-noun-rG1rUPOg",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "78 22"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "62 38"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "62 38"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "62 38"
+          },
+          {
+            "name": "Arabic nouns with diptote broken plural in -in",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Pages with 2 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "75 25"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "74 26"
+          },
+          {
+            "name": "Bodies of water",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "orig": "ar:Bodies of water",
+            "langcode": "ar",
+            "_dis": "90 10"
+          }
+        ]
+      },
+      "ar": "مِينَاءٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "rasif": {
+      "word": "رصيف",
+      "canonicalForm": "رَصِيف",
+      "selectedGloss": "pier, wharf, quay",
+      "sourceLine": 58188,
+      "sourceLineSha256": "b63392e03ec975808414cb0a70cf56619aecdf549ef70462ea93bdea123191b5",
+      "sourceForms": [
+        {
+          "form": "رَصِيف",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "رَصِيف",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "raṣīf",
+          "links": [
+            [
+              "رَصِيف",
+              "رصيف#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "رَصِيف",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "raṣīf",
+          "links": [
+            [
+              "رَصِيف",
+              "رصيف#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "رَصِيفٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "raṣīfun",
+          "links": [
+            [
+              "رَصِيفٌ",
+              "رصيف#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "pier",
+            "pier"
+          ],
+          [
+            "wharf",
+            "wharf"
+          ],
+          [
+            "quay",
+            "quay"
+          ]
+        ],
+        "glosses": [
+          "pier, wharf, quay"
+        ],
+        "id": "en-رصيف-ar-noun-CCy-nJAV",
+        "categories": [
+          {
+            "name": "Arabic adjectives with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "19 9 5 23 17 27"
+          },
+          {
+            "name": "Arabic adjectives with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "19 9 5 23 17 27"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "25 21 3 19 23 9"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "27 9 7 11 34 12"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "28 9 7 11 33 12"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "20 14 12 18 18 18"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "28 9 7 10 34 11"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "15 17 13 21 11 24"
+          },
+          {
+            "name": "Arabic nouns with triptote broken plural in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "26 10 8 12 30 13"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "20 14 12 18 19 18"
+          }
+        ]
+      },
+      "ar": "رَصِيفٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "safina": {
+      "word": "سفينة",
+      "canonicalForm": "سَفِينَة",
+      "selectedGloss": "ship, vessel",
+      "sourceLine": 12976,
+      "sourceLineSha256": "271c4712e18c19013c839413e5bded55074f108315d6960eef247a399d4f5223",
+      "sourceForms": [
+        {
+          "form": "سَفِينَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "سَفِينَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "safīna",
+          "links": [
+            [
+              "سَفِينَة",
+              "سفينة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "سَفِينَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "safīnat",
+          "links": [
+            [
+              "سَفِينَة",
+              "سفينة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "سَفِينَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "safīnatun",
+          "links": [
+            [
+              "سَفِينَةٌ",
+              "سفينة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَى قَوْمِهِ فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا فَأَخَذَهُمُ ٱلطُّوفَانُ وَهُمْ ظَالِمُونَ فَأَنْجَيْنَاهُ وَأَصْحَابَ ٱلسَّفِينَةِ وَجَعَلْنَاهَا آيَةً لِلْعَالَمِينَ",
+            "ref": "609–632 CE, Qur'an, 29:14-15:",
+            "english": "And We certainly sent Noah to his people, and he remained among them nine hundred and fifty years, and the flood seized them while they were wrongdoers. But We saved him and the companions of the ship, and We made it a sign for the worlds.",
+            "roman": "wa-laqad ʔarsalnā nūḥan ʔilā qawmihi fa-labiṯa fīhim ʔalfa sanatin ʔillā ḵamsīna ʕāman fa-ʔaḵaḏahumu ṭ-ṭūfānu wahum ẓālimūna fa-ʔanjaynāhu wa-ʔaṣḥāba s-safīnati wa-jaʕalnāhā ʔāyatan li-l-ʕālamīna",
+            "type": "quotation",
+            "bold_text_offsets": [
+              [
+                169,
+                181
+              ]
+            ],
+            "translation": "And We certainly sent Noah to his people, and he remained among them nine hundred and fifty years, and the flood seized them while they were wrongdoers. But We saved him and the companions of the ship, and We made it a sign for the worlds.",
+            "bold_translation_offsets": [
+              [
+                196,
+                200
+              ]
+            ]
+          },
+          {
+            "text": "10th century, Al-Mutanabbi\nمَا كُلُّ مَا يَتَمَنَّى ٱلْمَرْءُ يُدْرِكُهُ\nتَجْرِي ٱلرِّيَاحُ بِمَا لَا تَشْتَهِي ٱلسُّفُنُ\nmā kullu mā yatamannā l-marʔu yudrikuhu\ntajrī r-riyāḥu bimā lā taštahī s-sufunu",
+            "english": "(please add an English translation of this quotation)",
+            "translation": "(please add an English translation of this quotation)",
+            "type": "quotation"
+          }
+        ],
+        "links": [
+          [
+            "ship",
+            "ship"
+          ],
+          [
+            "vessel",
+            "vessel"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "فُلْك"
+          }
+        ],
+        "glosses": [
+          "ship, vessel"
+        ],
+        "id": "en-سفينة-ar-noun-InNk5C6F",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root س ف ن",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 3 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Watercraft",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Watercraft",
+            "langcode": "ar"
+          }
+        ],
+        "derived": [
+          {
+            "roman": "safīna faḍāʔiyya",
+            "english": "spaceship",
+            "translation": "spaceship",
+            "word": "سَفِينَة فَضَائِيَّة"
+          },
+          {
+            "roman": "safīnatu ṣ-ṣaḥrāʔi",
+            "english": "ship of the desert",
+            "translation": "ship of the desert",
+            "word": "سَفِينَةُ الصَّحْرَاءِ"
+          }
+        ]
+      },
+      "ar": "سَفِينَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "qarib": {
+      "word": "قارب",
+      "canonicalForm": "قَارِب",
+      "selectedGloss": "small boat, skiff, dinghy",
+      "sourceLine": 59827,
+      "sourceLineSha256": "c63c81963b8306c14489a0926887118dd69688e7e244cecfc8d4e15a2eb8831e",
+      "sourceForms": [
+        {
+          "form": "قَارِب",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "قَارِب",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "qārib",
+          "links": [
+            [
+              "قَارِب",
+              "قارب#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "قَارِب",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "qārib",
+          "links": [
+            [
+              "قَارِب",
+              "قارب#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "قَارِبٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "qāribun",
+          "links": [
+            [
+              "قَارِبٌ",
+              "قارب#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "small",
+            "small"
+          ],
+          [
+            "boat",
+            "boat"
+          ],
+          [
+            "skiff",
+            "skiff"
+          ],
+          [
+            "dinghy",
+            "dinghy"
+          ]
+        ],
+        "glosses": [
+          "small boat, skiff, dinghy"
+        ],
+        "id": "en-قارب-ar-noun-OpoCVj9L",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic terms belonging to the root ق ر ب",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic verbs with full passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "19 28 30 23"
+          },
+          {
+            "name": "Watercraft",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "orig": "ar:Watercraft",
+            "langcode": "ar",
+            "_dis": "100 0 0 0"
+          }
+        ]
+      },
+      "ar": "قَارِبٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "mirsat": {
+      "word": "مرساة",
+      "canonicalForm": "مِرْسَاة",
+      "selectedGloss": "anchor",
+      "sourceLine": 62792,
+      "sourceLineSha256": "8232cd29809da4c951482f25022473e8783065f4dfd16ce1be717f7fa0436a2e",
+      "sourceForms": [
+        {
+          "form": "مِرْسَاة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "مِرْسَاة",
+          "tags": [
+            "ar-infl-ah",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mirsāt",
+          "links": [
+            [
+              "مِرْسَاة",
+              "مرساة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مِرْسَاة",
+          "tags": [
+            "ar-infl-ah",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mirsāt",
+          "links": [
+            [
+              "مِرْسَاة",
+              "مرساة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مِرْسَاةٌ",
+          "tags": [
+            "ar-infl-ah",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mirsātun",
+          "links": [
+            [
+              "مِرْسَاةٌ",
+              "مرساة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "anchor",
+            "anchor"
+          ]
+        ],
+        "glosses": [
+          "anchor"
+        ],
+        "id": "en-مرساة-ar-noun-eb-w4rp2",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with diptote broken plural in -in",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -āh",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root ر س و",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Ship parts",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Ship parts",
+            "langcode": "ar"
+          }
+        ]
+      },
+      "ar": "مِرْسَاةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "bahhar": {
+      "word": "بحار",
+      "canonicalForm": "بَحَّار",
+      "selectedGloss": "seaman, seafarer, sailor",
+      "sourceLine": 8924,
+      "sourceLineSha256": "5b63efe2a81542617ca8dc4cd31242b0340c96f5581de51c3df68e6cbabe69a4",
+      "sourceForms": [
+        {
+          "form": "بَحَّار",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "بَحَّار",
+          "tags": [
+            "indefinite",
+            "informal",
+            "masculine",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "baḥḥār",
+          "links": [
+            [
+              "بَحَّار",
+              "بحار#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "بَحَّار",
+          "tags": [
+            "construct",
+            "informal",
+            "masculine",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "baḥḥār",
+          "links": [
+            [
+              "بَحَّار",
+              "بحار#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "بَحَّارٌ",
+          "tags": [
+            "indefinite",
+            "masculine",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "baḥḥārun",
+          "links": [
+            [
+              "بَحَّارٌ",
+              "بحار#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "seaman",
+            "seaman"
+          ],
+          [
+            "seafarer",
+            "seafarer"
+          ],
+          [
+            "sailor",
+            "sailor"
+          ]
+        ],
+        "glosses": [
+          "seaman, seafarer, sailor"
+        ],
+        "id": "en-بحار-ar-noun-cgJ3hkyA",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with sound masculine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with triptote broken plural in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic terms belonging to the root ب ح ر",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          }
+        ]
+      },
+      "ar": "بَحَّارٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "tadhkira": {
+      "word": "تذكرة",
+      "canonicalForm": "تَذْكِرَة",
+      "selectedGloss": "ticket",
+      "sourceLine": 13901,
+      "sourceLineSha256": "550ec8bdc53e3cec9ac79135a7ae91e8dad0e2b6c95bef3b3cfc806b53ecc9e2",
+      "sourceForms": [
+        {
+          "form": "تَذْكِرَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "تَذْكِرَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "taḏkira",
+          "links": [
+            [
+              "تَذْكِرَة",
+              "تذكرة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَذْكِرَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "taḏkirat",
+          "links": [
+            [
+              "تَذْكِرَة",
+              "تذكرة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَذْكِرَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "taḏkiratun",
+          "links": [
+            [
+              "تَذْكِرَةٌ",
+              "تذكرة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "ticket",
+            "ticket"
+          ]
+        ],
+        "glosses": [
+          "ticket"
+        ],
+        "id": "en-تذكرة-ar-noun-FAaUKRUK",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 21 32 16"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 22 33 16"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 22 31 17"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "33 18 32 18"
+          }
+        ]
+      },
+      "ar": "تَذْكِرَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "haqiba": {
+      "word": "حقيبة",
+      "canonicalForm": "حَقِيبَة",
+      "selectedGloss": "bag",
+      "sourceLine": 8432,
+      "sourceLineSha256": "df4dec3894d4fa285617b0ae0abba6eef800d86065c058fea5b97cbca45a3dc4",
+      "sourceForms": [
+        {
+          "form": "حَقِيبَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "حَقِيبَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥaqība",
+          "links": [
+            [
+              "حَقِيبَة",
+              "حقيبة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "حَقِيبَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥaqībat",
+          "links": [
+            [
+              "حَقِيبَة",
+              "حقيبة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "حَقِيبَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥaqībatun",
+          "links": [
+            [
+              "حَقِيبَةٌ",
+              "حقيبة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "bag",
+            "bag"
+          ]
+        ],
+        "glosses": [
+          "bag"
+        ],
+        "id": "en-حقيبة-ar-noun-wBgBm2qL",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root ح ق ب",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Bags",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Bags",
+            "langcode": "ar"
+          }
+        ]
+      },
+      "ar": "حَقِيبَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "bawwaba": {
+      "word": "بوابة",
+      "canonicalForm": "بَوَّابَة",
+      "selectedGloss": "gate",
+      "sourceLine": 3601,
+      "sourceLineSha256": "471ec43caaf87f4273713037ba538563872d70d672eff7df298482eb08080ff6",
+      "sourceForms": [
+        {
+          "form": "بَوَّابَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "بَوَّابَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "bawwāba",
+          "links": [
+            [
+              "بَوَّابَة",
+              "بوابة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "بَوَّابَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "bawwābat",
+          "links": [
+            [
+              "بَوَّابَة",
+              "بوابة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "بَوَّابَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "bawwābatun",
+          "links": [
+            [
+              "بَوَّابَةٌ",
+              "بوابة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "gate",
+            "gate"
+          ]
+        ],
+        "glosses": [
+          "gate"
+        ],
+        "id": "en-بوابة-ar-noun-yXThe45z",
+        "categories": [
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Arabic terms belonging to the root ب و ب",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Pages with 3 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "19 19 24 19 19"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "19 19 24 19 19"
+          }
+        ]
+      },
+      "ar": "بَوَّابَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "abbara": {
+      "word": "عبارة",
+      "canonicalForm": "عَبَّارَة",
+      "selectedGloss": "ferry",
+      "sourceLine": 4616,
+      "sourceLineSha256": "058ef3c43590ca2f8a51c6e7ab1f7995f8bbe7f22b3e2d29d104304c7b16346e",
+      "sourceForms": [
+        {
+          "form": "عَبَّارَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "عَبَّارَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʕabbāra",
+          "links": [
+            [
+              "عَبَّارَة",
+              "عبارة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "عَبَّارَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʕabbārat",
+          "links": [
+            [
+              "عَبَّارَة",
+              "عبارة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "عَبَّارَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʕabbāratun",
+          "links": [
+            [
+              "عَبَّارَةٌ",
+              "عبارة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "ferry",
+            "ferry"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "مُعَدِّيَة"
+          }
+        ],
+        "glosses": [
+          "ferry"
+        ],
+        "id": "en-عبارة-ar-noun-6Qh9CyDY",
+        "categories": [
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "23 15 27 35"
+          }
+        ]
+      },
+      "ar": "عَبَّارَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "shiraa": {
+      "word": "شراع",
+      "canonicalForm": "شِرَاع",
+      "selectedGloss": "sail",
+      "sourceLine": 13927,
+      "sourceLineSha256": "31928b608362e5ada60b28973dbcc83d622a245a9176857f45582856d7e283de",
+      "sourceForms": [
+        {
+          "form": "شِرَاع",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "شِرَاع",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "širāʕ",
+          "links": [
+            [
+              "شِرَاع",
+              "شراع#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "شِرَاع",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "širāʕ",
+          "links": [
+            [
+              "شِرَاع",
+              "شراع#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "شِرَاعٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "širāʕun",
+          "links": [
+            [
+              "شِرَاعٌ",
+              "شراع#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "examples": [
+          {
+            "tags": [
+              "collocation"
+            ],
+            "text": "مَرْكَبٌ مَعَ صَارٍ وَشُرُعٍ وَدَفَّةٍ",
+            "bold_text_offsets": [
+              [
+                22,
+                28
+              ]
+            ],
+            "roman": "markabun maʕa ṣārin wašuruʕin wadaffatin",
+            "bold_roman_offsets": [
+              [
+                22,
+                29
+              ]
+            ],
+            "translation": "a boat with a mast, sails and a rudder",
+            "english": "a boat with a mast, sails and a rudder",
+            "bold_translation_offsets": [
+              [
+                20,
+                25
+              ]
+            ],
+            "type": "example"
+          }
+        ],
+        "links": [
+          [
+            "sail",
+            "sail"
+          ]
+        ],
+        "glosses": [
+          "sail"
+        ],
+        "id": "en-شراع-ar-noun-0DUKYGTe",
+        "categories": [
+          {
+            "name": "Arabic terms with collocations",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "11 11 17 23 11 25"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "11 11 17 23 11 27"
+          },
+          {
+            "name": "Arabic nouns with triptote broken plural in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "12 12 18 24 12 23"
+          }
+        ]
+      },
+      "ar": "شِرَاعٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "jawaz": {
+      "word": "جواز",
+      "canonicalForm": "جَوَاز",
+      "selectedGloss": "passport",
+      "sourceLine": 14685,
+      "sourceLineSha256": "daeccba91b7cfa6a581801c65554ce1e18945fc3b8b2d968b677ce18b53f4a5b",
+      "sourceForms": [
+        {
+          "form": "جَوَاز",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "جَوَاز",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "jawāz",
+          "links": [
+            [
+              "جَوَاز",
+              "جواز#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "جَوَاز",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "jawāz",
+          "links": [
+            [
+              "جَوَاز",
+              "جواز#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "جَوَازٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "jawāzun",
+          "links": [
+            [
+              "جَوَازٌ",
+              "جواز#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "passport",
+            "passport"
+          ]
+        ],
+        "glosses": [
+          "passport"
+        ],
+        "id": "en-جواز-ar-noun-y8RxymAJ",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "14 8 20 7 21 15 15"
+          }
+        ]
+      },
+      "ar": "جَوَازٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "tashira": {
+      "word": "تأشيرة",
+      "canonicalForm": "تَأْشِيرَة",
+      "selectedGloss": "visa",
+      "sourceLine": 14918,
+      "sourceLineSha256": "225eb32e2c60ea838a49ad3da9d976ef11e1c1fa74fc3ecd5b736b9653adc1a4",
+      "sourceForms": [
+        {
+          "form": "تَأْشِيرَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "تَأْشِيرَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "taʔšīra",
+          "links": [
+            [
+              "تَأْشِيرَة",
+              "تأشيرة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَأْشِيرَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "taʔšīrat",
+          "links": [
+            [
+              "تَأْشِيرَة",
+              "تأشيرة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَأْشِيرَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "taʔšīratun",
+          "links": [
+            [
+              "تَأْشِيرَةٌ",
+              "تأشيرة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "visa",
+            "visa"
+          ]
+        ],
+        "glosses": [
+          "visa"
+        ],
+        "id": "en-تأشيرة-ar-noun-51mWjKkn",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          }
+        ]
+      },
+      "ar": "تَأْشِيرَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "shihna": {
+      "word": "شحنة",
+      "canonicalForm": "شِحْنَة",
+      "selectedGloss": "cargo, freight, load, shipment",
+      "sourceLine": 73749,
+      "sourceLineSha256": "af596cedea9d5a1c0d67d2160000d001cbcfa2c7fb9bb6585fac74937746252f",
+      "sourceForms": [
+        {
+          "form": "شِحْنَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "شِحْنَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "šiḥna",
+          "links": [
+            [
+              "شِحْنَة",
+              "شحنة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "شِحْنَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "šiḥnat",
+          "links": [
+            [
+              "شِحْنَة",
+              "شحنة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "شِحْنَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "šiḥnatun",
+          "links": [
+            [
+              "شِحْنَةٌ",
+              "شحنة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "cargo",
+            "cargo"
+          ],
+          [
+            "freight",
+            "freight"
+          ],
+          [
+            "load",
+            "load"
+          ],
+          [
+            "shipment",
+            "shipment"
+          ]
+        ],
+        "raw_glosses": [
+          "(countable) cargo, freight, load, shipment"
+        ],
+        "glosses": [
+          "cargo, freight, load, shipment"
+        ],
+        "tags": [
+          "countable"
+        ],
+        "id": "en-شحنة-ar-noun-~8-uAtzI",
+        "categories": []
+      },
+      "ar": "شِحْنَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "makhzan": {
+      "word": "مخزن",
+      "canonicalForm": "مَخْزَن",
+      "selectedGloss": "storeroom, storehouse",
+      "sourceLine": 290,
+      "sourceLineSha256": "8d7c55df0a29874f67fc2228628dbf0ef69383ef4646a9e78739dff4859a3642",
+      "sourceForms": [
+        {
+          "form": "مَخْزَن",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "مَخْزَن",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "maḵzan",
+          "links": [
+            [
+              "مَخْزَن",
+              "مخزن#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مَخْزَن",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "maḵzan",
+          "links": [
+            [
+              "مَخْزَن",
+              "مخزن#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مَخْزَنٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "maḵzanun",
+          "links": [
+            [
+              "مَخْزَنٌ",
+              "مخزن#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "storeroom",
+            "storeroom"
+          ],
+          [
+            "storehouse",
+            "storehouse"
+          ]
+        ],
+        "glosses": [
+          "storeroom, storehouse"
+        ],
+        "id": "en-مخزن-ar-noun-h8lb4gmq"
+      },
+      "ar": "مَخْزَنٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "sahil": {
+      "word": "ساحل",
+      "canonicalForm": "سَاحِل",
+      "selectedGloss": "coast",
+      "sourceLine": 1575,
+      "sourceLineSha256": "91ffe5751d6b3deec87f2a7074a60009837dbf50c522bd1e6fe986a45252c7c6",
+      "sourceForms": [
+        {
+          "form": "سَاحِل",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "سَاحِل",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "sāḥil",
+          "links": [
+            [
+              "سَاحِل",
+              "ساحل#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "سَاحِل",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "sāḥil",
+          "links": [
+            [
+              "سَاحِل",
+              "ساحل#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "سَاحِلٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "sāḥilun",
+          "links": [
+            [
+              "سَاحِلٌ",
+              "ساحل#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "coast",
+            "coast"
+          ]
+        ],
+        "glosses": [
+          "coast"
+        ],
+        "id": "en-ساحل-ar-noun-I8B1oDXz",
+        "categories": [
+          {
+            "name": "Landforms",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Landforms",
+            "langcode": "ar"
+          },
+          {
+            "name": "Arabic verbs with full passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "26 6 28 26 14"
+          }
+        ]
+      },
+      "ar": "سَاحِلٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "jazira": {
+      "word": "جزيرة",
+      "canonicalForm": "جَزِيرَة",
+      "selectedGloss": "island",
+      "sourceLine": 2702,
+      "sourceLineSha256": "73843992381d8943644d05687a499ffc5f432709e45e8e070ba692f99de8bfcd",
+      "sourceForms": [
+        {
+          "form": "جَزِيرَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "جَزِيرَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "jazīra",
+          "links": [
+            [
+              "جَزِيرَة",
+              "جزيرة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "جَزِيرَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "jazīrat",
+          "links": [
+            [
+              "جَزِيرَة",
+              "جزيرة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "جَزِيرَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "jazīratun",
+          "links": [
+            [
+              "جَزِيرَةٌ",
+              "جزيرة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "island",
+            "island"
+          ]
+        ],
+        "glosses": [
+          "island"
+        ],
+        "id": "en-جزيرة-ar-noun-KM0sXBXR"
+      },
+      "ar": "جَزِيرَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "mawj": {
+      "word": "موج",
+      "canonicalForm": "مَوْج",
+      "selectedGloss": "torrent, surge, waves",
+      "sourceLine": 549,
+      "sourceLineSha256": "dbe680fb371b35376e578ebe25c6866434126682b774b50a7af014e118e88bcf",
+      "sourceForms": [
+        {
+          "form": "مَوْج",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "مَوْج",
+          "tags": [
+            "collective",
+            "indefinite",
+            "informal",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mawj",
+          "links": [
+            [
+              "مَوْج",
+              "موج#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مَوْج",
+          "tags": [
+            "collective",
+            "construct",
+            "informal",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mawj",
+          "links": [
+            [
+              "مَوْج",
+              "موج#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مَوْجٌ",
+          "tags": [
+            "collective",
+            "indefinite",
+            "nominative",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mawjun",
+          "links": [
+            [
+              "مَوْجٌ",
+              "موج#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "torrent",
+            "torrent"
+          ],
+          [
+            "surge",
+            "surge"
+          ],
+          [
+            "wave",
+            "wave"
+          ]
+        ],
+        "glosses": [
+          "torrent, surge, waves"
+        ],
+        "tags": [
+          "collective"
+        ],
+        "id": "en-موج-ar-noun-e~iklL0K",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "40 12 48"
+          },
+          {
+            "name": "Arabic form-II verbs with و as second radical",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "36 29 35"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with basic triptote collective",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with sound feminine paucal",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with triptote singulative in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic verbs with defaulted passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "36 30 35"
+          },
+          {
+            "name": "Arabic verbs with full passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "36 30 35"
+          }
+        ]
+      },
+      "ar": "مَوْجٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "madd": {
+      "word": "مد",
+      "canonicalForm": "مَدّ",
+      "selectedGloss": "flow of the sea, rising tide (when the ebb has ceased)",
+      "sourceLine": 13078,
+      "sourceLineSha256": "d37a3f3acc817496c67deb1777c939886bb719e66c30116d108e3e38e1d23bdf",
+      "sourceForms": [
+        {
+          "form": "مَدّ",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "مَدّ",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "madd",
+          "links": [
+            [
+              "مَدّ",
+              "مد#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مَدّ",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "madd",
+          "links": [
+            [
+              "مَدّ",
+              "مد#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "flow",
+            "flow"
+          ],
+          [
+            "tide",
+            "tide"
+          ],
+          [
+            "ebb",
+            "ebb#English"
+          ]
+        ],
+        "antonyms": [
+          {
+            "word": "جَزْر"
+          }
+        ],
+        "glosses": [
+          "flow of the sea, rising tide (when the ebb has ceased)"
+        ],
+        "tags": [
+          "transitive"
+        ],
+        "id": "en-مد-ar-noun-PgsrsT7K"
+      },
+      "ar": "مَدٌّ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "shati": {
+      "word": "شاطئ",
+      "canonicalForm": "شَاطِئ",
+      "selectedGloss": "shore, coast, seacoast, beach, strand",
+      "sourceLine": 2162,
+      "sourceLineSha256": "44f28f4189a8e9755cdf0d4f9990611795f0e1091280c2dcb80e55712fb070e1",
+      "sourceForms": [
+        {
+          "form": "شَاطِئ",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "شَاطِئ",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "šāṭiʔ",
+          "links": [
+            [
+              "شَاطِئ",
+              "شاطئ#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "شَاطِئ",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "šāṭiʔ",
+          "links": [
+            [
+              "شَاطِئ",
+              "شاطئ#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "شَاطِئٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "šāṭiʔun",
+          "links": [
+            [
+              "شَاطِئٌ",
+              "شاطئ#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "shore",
+            "shore"
+          ],
+          [
+            "coast",
+            "coast"
+          ],
+          [
+            "seacoast",
+            "seacoast"
+          ],
+          [
+            "beach",
+            "beach"
+          ],
+          [
+            "strand",
+            "strand"
+          ]
+        ],
+        "glosses": [
+          "shore, coast, seacoast, beach, strand"
+        ],
+        "id": "en-شاطئ-ar-noun-JDooZubB",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root ش ط ء",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Landforms",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Landforms",
+            "langcode": "ar"
+          }
+        ]
+      },
+      "ar": "شَاطِئٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "manara": {
+      "word": "منارة",
+      "canonicalForm": "مَنَارَة",
+      "selectedGloss": "lighthouse",
+      "sourceLine": 4685,
+      "sourceLineSha256": "50f0435225b448c4e4e1209cf9d7d036228ceb560a031b1897cd67256a6fb4f1",
+      "sourceForms": [
+        {
+          "form": "مَنَارَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "مَنَارَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "manāra",
+          "links": [
+            [
+              "مَنَارَة",
+              "منارة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مَنَارَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "manārat",
+          "links": [
+            [
+              "مَنَارَة",
+              "منارة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مَنَارَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "manāratun",
+          "links": [
+            [
+              "مَنَارَةٌ",
+              "منارة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "lighthouse",
+            "lighthouse"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "فَنَار"
+          }
+        ],
+        "glosses": [
+          "lighthouse"
+        ],
+        "id": "en-منارة-ar-noun-s3DeFOlB"
+      },
+      "ar": "مَنَارَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "busula": {
+      "word": "بوصلة",
+      "canonicalForm": "بُوصُلَة",
+      "selectedGloss": "compass",
+      "sourceLine": 64079,
+      "sourceLineSha256": "63837c455a05b611b847786b6aaa5e2e33455e569d3d87c4d007f6a65bd43e6d",
+      "sourceForms": [
+        {
+          "form": "بُوصُلَة",
+          "tags": [
+            "canonical"
+          ]
+        },
+        {
+          "form": "بُوصُلَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "būṣula",
+          "links": [
+            [
+              "بُوصُلَة",
+              "بوصلة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "بُوصُلَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "būṣulat",
+          "links": [
+            [
+              "بُوصُلَة",
+              "بوصلة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "بُوصُلَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "būṣulatun",
+          "links": [
+            [
+              "بُوصُلَةٌ",
+              "بوصلة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "compass",
+            "compass"
+          ]
+        ],
+        "glosses": [
+          "compass"
+        ],
+        "id": "en-بوصلة-ar-noun-0QaL7rlq",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Measuring instruments",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Measuring instruments",
+            "langcode": "ar"
+          }
+        ]
+      },
+      "ar": "بُوصُلَةٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "taqim": {
+      "word": "طاقم",
+      "canonicalForm": "طَاقِم",
+      "selectedGloss": "staff, crew, team, personnel (human resources working together occupying a facility)",
+      "sourceLine": 60967,
+      "sourceLineSha256": "fa749df9cbdbd1e1774db0b078ece8f8586ce0c8691aef056e3392ad68514fbd",
+      "sourceForms": [
+        {
+          "form": "طَاقِم",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "طَاقِم",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ṭāqim",
+          "links": [
+            [
+              "طَاقِم",
+              "طاقم#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "طَاقِم",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ṭāqim",
+          "links": [
+            [
+              "طَاقِم",
+              "طاقم#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "طَاقِمٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ṭāqimun",
+          "links": [
+            [
+              "طَاقِمٌ",
+              "طاقم#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "staff",
+            "staff"
+          ],
+          [
+            "crew",
+            "crew"
+          ],
+          [
+            "team",
+            "team"
+          ],
+          [
+            "personnel",
+            "personnel"
+          ]
+        ],
+        "glosses": [
+          "staff, crew, team, personnel (human resources working together occupying a facility)"
+        ],
+        "id": "en-طاقم-ar-noun-JNL07dln",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 2 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          }
+        ]
+      },
+      "ar": "طَاقِمٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    },
+    "hammal": {
+      "word": "حمال",
+      "canonicalForm": "حَمَّال",
+      "selectedGloss": "porter, carrier",
+      "sourceLine": 13048,
+      "sourceLineSha256": "53f4f71417b14e79094ea8c83b80b076cf5624c26297d8ffb588c9e2dbebf190",
+      "sourceForms": [
+        {
+          "form": "حَمَّال",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "حَمَّال",
+          "tags": [
+            "indefinite",
+            "informal",
+            "masculine",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥammāl",
+          "links": [
+            [
+              "حَمَّال",
+              "حمال#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "حَمَّال",
+          "tags": [
+            "construct",
+            "informal",
+            "masculine",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥammāl",
+          "links": [
+            [
+              "حَمَّال",
+              "حمال#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "حَمَّالٌ",
+          "tags": [
+            "indefinite",
+            "masculine",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥammālun",
+          "links": [
+            [
+              "حَمَّالٌ",
+              "حمال#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "porter",
+            "porter"
+          ],
+          [
+            "carrier",
+            "carrier"
+          ]
+        ],
+        "glosses": [
+          "porter, carrier"
+        ],
+        "id": "en-حمال-ar-noun-DGSMtXj0",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "74 26"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with sound masculine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with triptote broken plural in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic terms belonging to the root ح م ل",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          }
+        ]
+      },
+      "ar": "حَمَّالٌ",
+      "teachingFormAdaptation": "Added indefinite nominative tanwin to the exact canonical form; qualified/native review pending."
+    }
+  },
+  "verbFormEvidence": {
+    "سَلَّمْتُ": {
+      "lemma": "سلم",
+      "exactSelectedForm": "سَلَّمْتُ",
+      "sourceLine": 44,
+      "sourceLineSha256": "f824f4d1256e77998444acc7c55beb8fda87f598e84a4be4dbea8c932ce1e2f1",
+      "selectedGloss": "to hand over, to deliver",
+      "sourceForms": [
+        {
+          "form": "سَلَّمْتُ",
+          "tags": [
+            "active",
+            "first-person",
+            "indicative",
+            "masculine",
+            "past",
+            "perfective",
+            "singular"
+          ],
+          "source": "conjugation",
+          "roman": "sallamtu",
+          "links": [
+            [
+              "سَلَّمْتُ",
+              "سلمت#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "سَلَّمْتُ",
+          "tags": [
+            "active",
+            "feminine",
+            "first-person",
+            "indicative",
+            "past",
+            "perfective",
+            "singular"
+          ],
+          "source": "conjugation",
+          "roman": "sallamtu",
+          "links": [
+            [
+              "سَلَّمْتُ",
+              "سلمت#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "فقالَ لِأتباعِهِ أكثَرَ مِن مَرَّةٍ إنَّهُ سيُسَلَّمُ.",
+            "translation": "He told his followers more than once that he would be handed over.",
+            "english": "He told his followers more than once that he would be handed over.",
+            "type": "example"
+          }
+        ],
+        "links": [
+          [
+            "hand over",
+            "hand over"
+          ],
+          [
+            "deliver",
+            "deliver"
+          ]
+        ],
+        "glosses": [
+          "to hand over, to deliver"
+        ],
+        "id": "en-سلم-ar-verb-TYXIwh5C",
+        "categories": [
+          {
+            "name": "Arabic entries referencing missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "2 1 1 2 1 4 11 12 24 2 3 2 3 3 2 23 4"
+          },
+          {
+            "name": "Arabic entries with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "3 1 1 3 1 2 11 13 30 0 0 0 1 2 1 25 4"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "3 0 1 1 1 3 12 13 26 2 2 2 3 2 3 22 5"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "4 1 3 3 3 6 9 10 19 2 3 2 4 5 4 16 6"
+          },
+          {
+            "name": "Arabic terms belonging to the root س ل م",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "4 1 1 3 1 6 10 6 11 4 4 4 5 11 3 15 9"
+          },
+          {
+            "name": "Pages using etymon with no ID",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "1 0 0 0 0 2 5 7 12 1 2 1 2 2 1 12 2 1 1 14 5 6 2 4 2 14"
+          },
+          {
+            "name": "Pages with 5 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "1 0 0 0 0 2 5 6 12 1 1 1 1 1 1 11 1 0 1 14 15 4 2 4 2 14"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "0 0 0 0 0 1 5 8 14 1 1 1 1 1 1 12 1 0 1 16 11 2 1 5 1 16"
+          },
+          {
+            "name": "Pages with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "1 0 0 0 0 2 5 6 13 1 1 1 2 2 1 12 2 1 1 14 5 5 2 4 2 14"
+          },
+          {
+            "name": "Arabic verbs with defaulted passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "9 15 11 9 42 13"
+          },
+          {
+            "name": "Arabic verbs with full passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "11 19 14 11 29 16"
+          }
+        ]
+      },
+      "modelAdaptation": "Authored contexts are not source quotations. وصلَتْ becomes وصلَتِ before the definite article in connected speech; suffix pronouns and sentence case endings still require qualified/native review. The passive descent form is used in an authored unloading context, not asserted as an exact dictionary unloading gloss."
+    },
+    "حَمَلْتُ": {
+      "lemma": "حمل",
+      "exactSelectedForm": "حَمَلْتُ",
+      "sourceLine": 4016,
+      "sourceLineSha256": "6819e341a1d06015ae5e55692f79355d9c6e1275e76cb76f3363521c26695bc9",
+      "selectedGloss": "to carry (to transport by lifting), to transport, to convey",
+      "sourceForms": [
+        {
+          "form": "حَمَلْتُ",
+          "tags": [
+            "active",
+            "first-person",
+            "indicative",
+            "masculine",
+            "past",
+            "perfective",
+            "singular"
+          ],
+          "source": "conjugation",
+          "roman": "ḥamaltu",
+          "links": [
+            [
+              "حَمَلْتُ",
+              "حملت#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "حَمَلْتُ",
+          "tags": [
+            "active",
+            "feminine",
+            "first-person",
+            "indicative",
+            "past",
+            "perfective",
+            "singular"
+          ],
+          "source": "conjugation",
+          "roman": "ḥamaltu",
+          "links": [
+            [
+              "حَمَلْتُ",
+              "حملت#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "info_templates": [
+          {
+            "args": {
+              "1": "ar",
+              "2": "acc<someone/something> + :عَلَى<on one's back or shoulders, on an animal, etc.>"
+            },
+            "name": "+obj",
+            "extra_data": {
+              "words": [
+                "accusative",
+                "‘someone/something’",
+                "and",
+                "عَلَى",
+                "(ʕalā)",
+                "‘on",
+                "one's",
+                "back",
+                "shoulders",
+                "on",
+                "an",
+                "animal",
+                "etc.’"
+              ]
+            },
+            "expansion": "[with accusative ‘someone/something’ and عَلَى (ʕalā) ‘on one's back or shoulders, on an animal, etc.’]"
+          }
+        ],
+        "links": [
+          [
+            "carry",
+            "carry"
+          ],
+          [
+            "transport",
+            "transport"
+          ],
+          [
+            "convey",
+            "convey"
+          ]
+        ],
+        "raw_glosses": [
+          "to carry (to transport by lifting), to transport, to convey [with accusative ‘someone/something’ and عَلَى (ʕalā) ‘on one's back or shoulders, on an animal, etc.’]"
+        ],
+        "glosses": [
+          "to carry (to transport by lifting), to transport, to convey"
+        ],
+        "id": "en-حمل-ar-verb-KZAmod9E"
+      },
+      "modelAdaptation": "Authored contexts are not source quotations. وصلَتْ becomes وصلَتِ before the definite article in connected speech; suffix pronouns and sentence case endings still require qualified/native review. The passive descent form is used in an authored unloading context, not asserted as an exact dictionary unloading gloss."
+    },
+    "وَصَلَتْ": {
+      "lemma": "وصل",
+      "exactSelectedForm": "وَصَلَتْ",
+      "sourceLine": 4298,
+      "sourceLineSha256": "2ccfa020035a235783a2315d6d60f7e8f0888d3de71e1b4626ea974a02b3f757",
+      "selectedGloss": "to arrive at; to reach",
+      "sourceForms": [
+        {
+          "form": "وَصَلَتْ",
+          "tags": [
+            "active",
+            "feminine",
+            "indicative",
+            "past",
+            "perfective",
+            "singular",
+            "third-person"
+          ],
+          "source": "conjugation",
+          "roman": "waṣalat",
+          "links": [
+            [
+              "وَصَلَتْ",
+              "وصلت#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "وَصَلَ وَفْدٌ مِصْرِيٌّ إِلَى دِمَشْقَ",
+            "bold_text_offsets": [
+              [
+                0,
+                6
+              ]
+            ],
+            "roman": "waṣala wafdun miṣriyyun ʔilā dimašqa",
+            "bold_roman_offsets": [
+              [
+                0,
+                6
+              ]
+            ],
+            "translation": "An Egyptian delegation arrived in Damascus",
+            "english": "An Egyptian delegation arrived in Damascus",
+            "type": "example"
+          }
+        ],
+        "info_templates": [
+          {
+            "args": {
+              "1": "ar",
+              "2": ":إِلَى/acc<somewhere>"
+            },
+            "name": "+obj",
+            "extra_data": {
+              "words": [
+                "إِلَى",
+                "(ʔilā)",
+                "accusative",
+                "‘somewhere’"
+              ]
+            },
+            "expansion": "[with إِلَى (ʔilā) or accusative ‘somewhere’]"
+          }
+        ],
+        "links": [
+          [
+            "arrive",
+            "arrive"
+          ],
+          [
+            "reach",
+            "reach"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "بَلَغَ"
+          }
+        ],
+        "raw_glosses": [
+          "to arrive at; to reach [with إِلَى (ʔilā) or accusative ‘somewhere’]"
+        ],
+        "glosses": [
+          "to arrive at; to reach"
+        ],
+        "id": "en-وصل-ar-verb-4Cp4R1O4",
+        "categories": [
+          {
+            "name": "Arabic form-I verbs with و as first radical",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "12 10 12 15 16 11 13 10"
+          }
+        ]
+      },
+      "modelAdaptation": "Authored contexts are not source quotations. وصلَتْ becomes وصلَتِ before the definite article in connected speech; suffix pronouns and sentence case endings still require qualified/native review. The passive descent form is used in an authored unloading context, not asserted as an exact dictionary unloading gloss."
+    },
+    "تَغَيَّرَ": {
+      "lemma": "تغير",
+      "exactSelectedForm": "تَغَيَّرَ",
+      "sourceLine": 6713,
+      "sourceLineSha256": "9c2fefd7784f14e227d89af45af545b08bfffc2999f0503bf4152686eecc5e97",
+      "selectedGloss": "to change, to be altered",
+      "sourceForms": [
+        {
+          "form": "تَغَيَّرَ",
+          "tags": [
+            "canonical",
+            "form-v"
+          ]
+        },
+        {
+          "form": "تَغَيَّرَ",
+          "tags": [
+            "active",
+            "indicative",
+            "masculine",
+            "past",
+            "perfective",
+            "singular",
+            "third-person"
+          ],
+          "source": "conjugation",
+          "roman": "taḡayyara",
+          "links": [
+            [
+              "تَغَيَّرَ",
+              "تغير#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "سَيَتَغَيَّرُ عَالَمُنَا لَٰكِنَّهُ لَنْ يَنْتَهِيَ.",
+            "roman": "sayataḡayyaru ʕālamunā lākinnahu lan yantahiya.",
+            "translation": "Our world will change, but it will not end.",
+            "english": "Our world will change, but it will not end.",
+            "type": "example"
+          },
+          {
+            "text": "وَأَنْهَارٌ مِنْ لَبَنٍ لَمْ يَتَغَيَّرْ طَعْمُهُ",
+            "ref": "609–632 CE, Qur'an, 47:15:",
+            "roman": "wa-ʔanhārun min labanin lam yataḡayyar ṭaʕmuhu",
+            "type": "quotation",
+            "bold_text_offsets": [
+              [
+                29,
+                40
+              ]
+            ]
+          }
+        ],
+        "info_templates": [
+          {
+            "args": {
+              "1": "ar",
+              "2": ":عَن<from some condition>"
+            },
+            "name": "+obj",
+            "extra_data": {
+              "words": [
+                "عَن",
+                "(ʕan)",
+                "‘from",
+                "some",
+                "condition’"
+              ]
+            },
+            "expansion": "[with عَن (ʕan) ‘from some condition’]"
+          }
+        ],
+        "links": [
+          [
+            "change",
+            "change"
+          ],
+          [
+            "alter",
+            "alter"
+          ]
+        ],
+        "raw_glosses": [
+          "(intransitive) to change, to be altered [with عَن (ʕan) ‘from some condition’]"
+        ],
+        "glosses": [
+          "to change, to be altered"
+        ],
+        "tags": [
+          "intransitive"
+        ],
+        "id": "en-تغير-ar-verb-dF1hbUt2",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "47 53 0"
+          },
+          {
+            "name": "Arabic form-V verbs with ي as second radical",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic terms belonging to the root غ ي ر",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic verbs needing passive checked",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic verbs with impersonal passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Pages with 2 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "49 51 0"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "49 51 0"
+          }
+        ]
+      },
+      "modelAdaptation": "Authored contexts are not source quotations. وصلَتْ becomes وصلَتِ before the definite article in connected speech; suffix pronouns and sentence case endings still require qualified/native review. The passive descent form is used in an authored unloading context, not asserted as an exact dictionary unloading gloss."
+    },
+    "حَدَثَ": {
+      "lemma": "حدث",
+      "exactSelectedForm": "حَدَثَ",
+      "sourceLine": 13120,
+      "sourceLineSha256": "4ebd9bb9b4901638954ee8f426b8e86dca1b5a4ee6298316e8dad3bf8f88e12c",
+      "selectedGloss": "to happen, to take place",
+      "sourceForms": [
+        {
+          "form": "حَدَثَ",
+          "tags": [
+            "canonical",
+            "form-i"
+          ]
+        },
+        {
+          "form": "حَدَثَ",
+          "tags": [
+            "active",
+            "indicative",
+            "masculine",
+            "past",
+            "perfective",
+            "singular",
+            "third-person"
+          ],
+          "source": "conjugation",
+          "roman": "ḥadaṯa",
+          "links": [
+            [
+              "حَدَثَ",
+              "حدث#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "links": [
+          [
+            "happen",
+            "happen"
+          ],
+          [
+            "take place",
+            "take place"
+          ]
+        ],
+        "glosses": [
+          "to happen, to take place"
+        ],
+        "id": "en-حدث-ar-verb-E47rkroV",
+        "categories": [
+          {
+            "name": "Arabic entries referencing missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic entries with etymology texts",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic entries with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "16 13 9 10 3 7 8 18 3 12"
+          },
+          {
+            "name": "Arabic form-I verbs with past vowel a and non-past vowel u",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "12 11 5 10 6 15 10 14 6 11"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "12 11 5 10 6 15 10 14 6 11"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "12 11 5 10 6 15 9 14 6 11"
+          },
+          {
+            "name": "Arabic verbs needing passive checked",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic verbs with impersonal passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          }
+        ]
+      },
+      "modelAdaptation": "Authored contexts are not source quotations. وصلَتْ becomes وصلَتِ before the definite article in connected speech; suffix pronouns and sentence case endings still require qualified/native review. The passive descent form is used in an authored unloading context, not asserted as an exact dictionary unloading gloss."
+    },
+    "أُنْزِلَ": {
+      "lemma": "أنزل",
+      "exactSelectedForm": "أُنْزِلَ",
+      "sourceLine": 33498,
+      "sourceLineSha256": "718f28ec62bdc163fcbbc57bf683644266f71a9693b0f0729116d90bcc710f02",
+      "selectedGloss": "to make go down, to get down",
+      "sourceForms": [
+        {
+          "form": "أُنْزِلَ",
+          "tags": [
+            "active",
+            "first-person",
+            "masculine",
+            "singular",
+            "subjunctive"
+          ],
+          "source": "conjugation",
+          "roman": "ʔunzila",
+          "links": [
+            [
+              "أُنْزِلَ",
+              "أنزل#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "أُنْزِلَ",
+          "tags": [
+            "active",
+            "feminine",
+            "first-person",
+            "singular",
+            "subjunctive"
+          ],
+          "source": "conjugation",
+          "roman": "ʔunzila",
+          "links": [
+            [
+              "أُنْزِلَ",
+              "أنزل#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "أُنْزِلَ",
+          "tags": [
+            "indicative",
+            "masculine",
+            "passive",
+            "past",
+            "perfective",
+            "singular",
+            "third-person"
+          ],
+          "source": "conjugation",
+          "roman": "ʔunzila",
+          "links": [
+            [
+              "أُنْزِلَ",
+              "أنزل#Arabic"
+            ]
+          ]
+        }
+      ],
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "وَتَرَى ٱلْأَرْضَ هَامِدَةً فَإِذَا أَنْزَلْنَا عَلَيْهَا ٱلْمَاءَ ٱهْتَزَّتْ وَرَبَتْ وَأَنْبَتَتْ مِنْ كُلِّ زَوْجٍ بَهِيجٍ",
+            "ref": "609–632 CE, Qur'an, 22:5:",
+            "english": "And you see the earth barren, but when We send down upon it rain, it quivers and swells and grows [something] of every beautiful kind.",
+            "roman": "wa-tarā l-ʔarḍa hāmidatan fa-ʔiḏā ʔanzalnā ʕalayhā l-māʔa htazzat wa-rabat wa-ʔanbatat min kulli zawjin bahījin",
+            "type": "quotation",
+            "bold_text_offsets": [
+              [
+                36,
+                47
+              ]
+            ],
+            "translation": "And you see the earth barren, but when We send down upon it rain, it quivers and swells and grows [something] of every beautiful kind.",
+            "bold_translation_offsets": [
+              [
+                39,
+                51
+              ]
+            ]
+          }
+        ],
+        "glosses": [
+          "to make go down, to get down"
+        ],
+        "id": "en-أنزل-ar-verb-FYatY664",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "82 18 0 0"
+          },
+          {
+            "name": "Arabic terms belonging to the root ن ز ل",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "61 39"
+          },
+          {
+            "name": "Arabic verbs with defaulted passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "64 36"
+          },
+          {
+            "name": "Arabic verbs with full passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "64 36"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "62 38 0 0"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "75 25 0 0"
+          }
+        ]
+      },
+      "modelAdaptation": "Authored contexts are not source quotations. وصلَتْ becomes وصلَتِ before the definite article in connected speech; suffix pronouns and sentence case endings still require qualified/native review. The passive descent form is used in an authored unloading context, not asserted as an exact dictionary unloading gloss."
+    }
+  },
+  "verbBudgetStatus": "Six evidenced verb forms support authored sentence models. They are not six additional standalone definitions or accepted learning outcomes."
+}
