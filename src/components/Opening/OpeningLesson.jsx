@@ -29,7 +29,7 @@ export function OpeningQuestion({ id, audio, modality, context, forceAssisted = 
   return <div data-opening-question={id} data-modality={modality}>
     <h2>{forceAssisted||limited ? 'Connect the word to its meaning' : 'Do you remember?'}</h2>
     {limited&&!forceAssisted&&<p>Learn another {WORDS[id].quantity?'counting word':'word'} before practising this one from memory.</p>}
-    {modality === 'read' ? <><p>Choose the word for this picture.</p><OpeningWordImage id={id} /></> : <><p>Listen, then choose the meaning.</p><button onClick={() => audio.play(id).then(() => { setPlayed(true); setError(''); }).catch((failure) => setError(failure.message))}>Hear the question</button></>}
+    {modality === 'read' ? <><p>Choose the word for this picture.</p><OpeningWordImage id={id} />{WORDS[id].teachingContext&&<p data-word-context={id}>{WORDS[id].teachingContext}</p>}</> : <><p>Listen, then choose the meaning.</p><button onClick={() => audio.play(id).then(() => { setPlayed(true); setError(''); }).catch((failure) => setError(failure.message))}>Hear the question</button></>}
     {assisted && !forceAssisted && <p className={styles.arabic} lang="ar" dir="rtl">{WORDS[id].ar}</p>}
     {assisted && !forceAssisted && <p>{WORDS[id].en}</p>}
     {!feedback && <div className={styles.choices}>{choices.map((choice) => <button key={choice} data-opening-choice={choice} onClick={() => answer(choice)} disabled={!played}>
@@ -54,7 +54,7 @@ export function OpeningWordLesson({ id, audio, context, onDone }) {
     onDone={({ correct }) => { if (correct) setStage('speak'); else { setStage('teach'); setError('Listen and look once more, then try again.'); } }} />;
   if (stage === 'speak') return <><h2>Say the word, if you like</h2><p className={styles.arabic} lang="ar" dir="rtl">{word.ar}</p>
     <OpeningSpeech audio={audio} id={id} onRecorded={() => dispatch(recordOpeningVoice({ id, at: Date.now() }))} onDone={onDone} /></>;
-  return <><h2>See and hear</h2><OpeningWordImage id={id} /><p className={styles.arabic} lang="ar" dir="rtl">{word.ar}</p>
+  return <><h2>See and hear</h2><OpeningWordImage id={id} />{word.teachingContext&&<p data-word-context={id}>{word.teachingContext}</p>}<p className={styles.arabic} lang="ar" dir="rtl">{word.ar}</p>
     {(opening.showSupport || meaning) ? <><p>{word.en}</p><p>{word.tr}</p></> : <button onClick={() => setMeaning(true)}>Show the meaning</button>}<button onClick={hear}>Hear the word</button>
     <button disabled={!heard} onClick={() => { dispatch(teachOpeningWord({ id, modality, at: Date.now(), context })); setStage('choose'); }}>Choose the word</button>
     {error && <p role="status">{error}</p>}</>;

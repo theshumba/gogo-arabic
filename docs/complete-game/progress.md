@@ -1,5 +1,15 @@
 # Complete game progress
 
+## Pass player is connected, 10 October
+
+Previous goal turn: no progress, a remaining-count answer. The two actual full-suite failures were stale pre-registration fixtures: the first now deliberately lacks Pass teaching, and the definition check expects the registered contextual definitions. The teaching/modality guard stays unchanged. A migrated-source exercise now changes only its own Pass journey and preserves existing teaching records. Sixty-one affected checks and eleven actual component checks pass. The full suite accepts 7,194 checks with zero failures and eleven existing skips, before the later control-name and camera-spacing repairs.
+
+Pass now registers six places, six faceless cast rows, twenty original world pieces, thirty-nine contextual word diagrams, 114 development clips with thirty-one exact familiar reuses, the strict twenty-word trial and twenty-seven chapter/skip controls. Production generation retains 217 earlier places, the earlier Court’s functional objects and quiet-lane exit, 504 prior word definitions, forty prior trial contracts, all 204 prior cast pixel rows and 3,711 captured media/review files. All thirty-nine registered word pixels match preparation; malformed generator paths, dimensions and unknown fields reject.
+
+The first new public run receives fallback HTML because the preview lacks the build’s Pages setting; its rejection remains local. The corrected preview decodes all 145 clips but finds shared Camp/Pass entry/reset names. Distinct Pass labels are applied. The next run reaches the district but its public tap selects a card because Pass lacks the inherited guidance camera inset. That repair builds as 85814cda8135 with 5,711 precache files. Current disposable Firefox run 66221 completes the opening conversation and continues the compiled chapters on preview 76361. No completed public or normal journey is inferred yet. The normal routes and earlier Camp return are prepared and syntax checked only.
+
+Next: finish that owned run, exercise continuous public skips and all three actual same-profile Shelter continuations with earlier-world returns. Continue the sixth scholar/page, all Coastal and Palace districts, sixteen post-story destinations, ending, optional activities, continuing life, system and human requirements. Counts remain 35 accepted districts, five pages and 33 major pieces. Everything stays active, local and unpublished.
+
 ## Pass main saves preserve the earlier campaign, 10 October
 
 Shelter acceptance is committed locally as 8fa399cc2178a105d2db5e7844395b9106b72aa6. The four guarded Pass root/save edits are now applied. Absent old-save leaves migrate additively; existing journeys, words, letters, trials and five pages remain intact. Partial model state and recoverable wrong replies restore without raw typed text. Normal stores block demo jumps, skips, resets and pass facts. Seven new save checks and affected story/work/demo/readiness/Shelter-save checks pass, 64 total. The full suite ends zero on 87206: 7,182 pass, zero fail and eleven existing skips across 470 files.

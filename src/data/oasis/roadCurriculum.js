@@ -1,3 +1,5 @@
+import {MOUNTAIN_PASS_WORDS} from './mountainPassCurriculum.js';
+import {mountainPassTeachingDefinition} from './mountainPassTeaching.js';
 import {MOUNTAIN_SHELTER_WORDS} from './mountainShelterCurriculum.js';
 import {MOUNTAIN_WEATHER_WORDS} from './mountainWeatherCurriculum.js';
 import {MOUNTAIN_HEARTH_WORDS} from './mountainHearthCurriculum.js';
@@ -39,7 +41,7 @@ import { unknownIn } from '../../../experiments/five/shared/learning.js';
 export const ROAD_WORDS = { tibn: { ar: 'تِبْنٌ', tr: 'tibn', en: 'straw', icon: 'straw', source: 'docs/learning-journey/letter-path.json:steps[6]', review: 'pending-native-review' } };
 export const ROAD_LETTERS = [{ letter: 'ن', name: 'nūn', sound: 'l_nun', word: 'tibn', twin: 'ب', tip: 'One dot above. ب has its dot below.', source: 'docs/learning-journey/letter-path.json:steps[6]', review: 'pending-native-review' }];
 export const OASIS_WORDS = { ...OPENING_WORDS, ...ROAD_WORDS, ...GROVE_WORDS, ...SPRING_WORDS, ...SOUK_WORDS, ...SCHOLARS_WORDS, ...CARAVAN_WORDS };
-export const NATIVE_WORDS = { ...BEDOUIN_HERDS_WORDS, ...BEDOUIN_WELCOME_WORDS, ...OASIS_WORDS, ...LIBRARY_WORDS, ...BINDERS_WORDS, ...CATALOGUE_WORDS, ...SCRIPT_WORDS, ...OBSERVATORY_WORDS, ...ARCHIVES_WORDS, ...MARKET_ARRIVAL_WORDS, ...PROVISIONS_WORDS, ...MAKERS_WORDS, ...EXCHANGE_WORDS, ...EVENING_WORDS, ...COUNCIL_WORDS, ...FARM_VILLAGE_WORDS, ...CANAL_WORDS, ...ORCHARD_WORDS, ...ANIMAL_CARE_WORDS, ...FARM_WORKSHOPS_WORDS, ...FARM_HARVEST_WORDS, ...BEDOUIN_WEAVERS_WORDS, ...BEDOUIN_STORIES_WORDS, ...BEDOUIN_STARS_WORDS, ...BEDOUIN_DEPARTURE_WORDS, ...MOUNTAIN_ARRIVAL_WORDS, ...MOUNTAIN_HEALER_WORDS, ...MOUNTAIN_HEARTH_WORDS, ...MOUNTAIN_WEATHER_WORDS, ...MOUNTAIN_SHELTER_WORDS };
+export const NATIVE_WORDS = { ...BEDOUIN_HERDS_WORDS, ...BEDOUIN_WELCOME_WORDS, ...OASIS_WORDS, ...LIBRARY_WORDS, ...BINDERS_WORDS, ...CATALOGUE_WORDS, ...SCRIPT_WORDS, ...OBSERVATORY_WORDS, ...ARCHIVES_WORDS, ...MARKET_ARRIVAL_WORDS, ...PROVISIONS_WORDS, ...MAKERS_WORDS, ...EXCHANGE_WORDS, ...EVENING_WORDS, ...COUNCIL_WORDS, ...FARM_VILLAGE_WORDS, ...CANAL_WORDS, ...ORCHARD_WORDS, ...ANIMAL_CARE_WORDS, ...FARM_WORKSHOPS_WORDS, ...FARM_HARVEST_WORDS, ...BEDOUIN_WEAVERS_WORDS, ...BEDOUIN_STORIES_WORDS, ...BEDOUIN_STARS_WORDS, ...BEDOUIN_DEPARTURE_WORDS, ...MOUNTAIN_ARRIVAL_WORDS, ...MOUNTAIN_HEALER_WORDS, ...MOUNTAIN_HEARTH_WORDS, ...MOUNTAIN_WEATHER_WORDS, ...MOUNTAIN_SHELTER_WORDS, ...Object.fromEntries(Object.entries(MOUNTAIN_PASS_WORDS).map(([id,word])=>[id,mountainPassTeachingDefinition(id,word)])) };
 export const NATIVE_LETTERS = [...OPENING_LETTERS, ...ROAD_LETTERS, ...GROVE_LETTERS, ...SPRING_LETTERS, ...SOUK_LETTERS, ...SCHOLARS_LETTERS];
 export function nativeLetterFor(id, known) {
   const step = NATIVE_LETTERS.find((item) => item.word === id && !known[item.letter]);

@@ -12,7 +12,8 @@ def generate(data,art_root,verify_existing=False):
  p={**data['palette'],**maker.mountain_module().mountain_module().mountain_module().mountain_module().ridge_module().RIDGE_PALETTE}
  for key,meta in data['assets'].items():
   if not key.startswith('pass-word-'):continue
-  assert meta=={'w':32,'h':24,'original':'scripts/build-mountain-pass-word-art.py'},key
+  assert {k:v for k,v in meta.items() if k!='path'}=={'w':32,'h':24,'original':'scripts/build-mountain-pass-word-art.py'},key
+  if 'path' in meta:assert meta['path']==f'assets/opening/{key}.png',key
   id=key.removeprefix('pass-word-')
   im=Image.new('RGBA',(32,24));d=ImageDraw.Draw(im)
   def box(b,t='clothWhite',edge='woodInk'):d.rectangle(b,fill=p[t],outline=p[edge] if edge else None)

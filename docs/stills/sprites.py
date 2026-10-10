@@ -1142,3 +1142,7 @@ _weather_module.register_cast(_WeatherNamespace(G_CAST=G_CAST))
 _shelter_spec=_weather_import.spec_from_file_location('shelter_cast_builder',_WeatherPath(__file__).resolve().parents[2]/'scripts/build-mountain-shelter-assets.py')
 _shelter_module=_weather_import.module_from_spec(_shelter_spec);_shelter_spec.loader.exec_module(_shelter_module)
 _shelter_module.register_cast(_WeatherNamespace(G_CAST=G_CAST))
+
+_pass_spec=_weather_import.spec_from_file_location('pass_cast_builder',_WeatherPath(__file__).resolve().parents[2]/'scripts/build-mountain-pass-assets.py')
+_pass_module=_weather_import.module_from_spec(_pass_spec);_pass_spec.loader.exec_module(_pass_module)
+_pass_module.register_cast(_WeatherNamespace(G_CAST=G_CAST))

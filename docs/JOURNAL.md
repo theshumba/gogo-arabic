@@ -2293,3 +2293,12 @@ The three actual Shelter profiles support twelve normal and twelve separate demo
 The lower-eastern connection avoids taking over Shelter’s quiet-lane exit. Its source return now points to the new branch. World and teaching generators can share one asset definition while preserving the prepared diagrams. Places, cast, contextual teaching, voices, trials and public demo controls remain the next player integration, before actual learner and demo journeys.
 
 Where the story stands: Shelter is accepted, Pass main saves are connected, and its playable journey is the next work. Counts remain 35 districts, five pages and 33 major pieces plus the whole wider scope. The goal remains active, local and unpublished.
+
+
+## 220. Departure enters the player
+
+Pass connects six places, six cast rows, contextual word teaching, development voices, the measured guide and its one route book, three separate supported-card checks, the strict trial and public chapter controls. The lower-eastern Shelter branch preserves the existing quiet-lane exit. The earlier cast pixels, definitions, trial contracts and captured media remain intact. Thirty-nine registered diagrams keep their prepared pixels. Source/component checks preserve teaching in the practised modality and keep beginner selection separate from writing or speech.
+
+The full test run initially finds two stale pre-registration fixtures. They are repaired, along with a source helper that must preserve existing teaching and change only its owned journey. The following full run passes 7,194 checks with eleven existing skips. Compiled Firefox then finds duplicate Camp/Pass controls and a missing Pass camera inset. Distinct names and the inherited guidance spacing repair those paths. Current Firefox reaches Nabil and answers the opening conversation, with the remaining chapters still running. Prepared normal and earlier-world drivers have not established a completed journey.
+
+Where the story stands: Shelter remains accepted; Pass is connected but still needs complete compiled demo skips and all three actual normal continuations before it can count as the next district. The sixth scholar/page and the whole remaining game follow. Counts remain 35 districts, five pages and 33 major pieces plus the wider scope. Everything remains active, local and unpublished.

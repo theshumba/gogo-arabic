@@ -3,11 +3,12 @@ import {freshMountainPass,validateMountainPass,applyMountainPassEvent,mountainPa
 import {canonicalMountainPassCommand,mountainPassCanWrite} from '../mountainPassCommands.js';
 import {MOUNTAIN_PASS_WORDS,MOUNTAIN_PASS_CORE,MOUNTAIN_PASS_STUDIES} from '../mountainPassCurriculum.js';
 import {NATIVE_WORDS as WORDS} from '../roadCurriculum.js';
+import {mountainPassTeachingDefinition} from '../mountainPassTeaching.js';
 import {MOUNTAIN_PASS_ROUTES as routes} from '../mountainPassPlaces.js';
 import {exercisePassStory} from '../../../../scripts/mountain-pass-story-exercise.mjs';
 const taught={taughtAt:1700000000000,primary:'read',modalities:{read:{taughtAt:1700000000000}}};
 function fixture(weatherVariant='east-wet',shelterVariant='sami-quiet'){
- return {opening:{profile:'reader',map:'passcourt',position:{x:48,y:29,dir:'right'},words:Object.fromEntries(Object.keys(WORDS).map(id=>[id,structuredClone(taught)])),letters:{},facts:Object.fromEntries(['mountainShelterPassed','mountainWeatherPassed','mountainHearthPassed','mountainHealerPassed','mountainArrivalPassed','campMasterPassed'].map(id=>[id,true])),trialHistory:[]},oasisJourney:{campaign:{pages:['oasis','ancient_library','desert_marketplace','farmland','bedouin_camp']},mountainWeather:{variant:weatherVariant,reported:true},mountainShelter:{variant:shelterVariant,reported:true,work:{reported:true}},mountainPass:freshMountainPass()},time:{isPaused:false},settings:{reducedMotion:false}};
+ return {opening:{profile:'reader',map:'passcourt',position:{x:48,y:29,dir:'right'},words:Object.fromEntries(Object.keys(WORDS).filter(id=>!Object.hasOwn(MOUNTAIN_PASS_WORDS,id)).map(id=>[id,structuredClone(taught)])),letters:{},facts:Object.fromEntries(['mountainShelterPassed','mountainWeatherPassed','mountainHearthPassed','mountainHealerPassed','mountainArrivalPassed','campMasterPassed'].map(id=>[id,true])),trialHistory:[]},oasisJourney:{campaign:{pages:['oasis','ancient_library','desert_marketplace','farmland','bedouin_camp']},mountainWeather:{variant:weatherVariant,reported:true},mountainShelter:{variant:shelterVariant,reported:true,work:{reported:true}},mountainPass:freshMountainPass()},time:{isPaused:false},settings:{reducedMotion:false}};
 }
 const start=r=>{const e=canonicalMountainPassCommand(r,{type:'start',route:'shelter-first',variant:'wrong-time',weatherVariant:'forged',shelterVariant:'forged'});expect(e).toBeTruthy();expect(applyMountainPassEvent(r.oasisJourney.mountainPass,e)).toBe(true);return r.oasisJourney.mountainPass;};
 describe('Pass Departure earns its linked account through bounded conversation',()=>{
@@ -23,13 +24,21 @@ describe('Pass Departure earns its linked account through bounded conversation',
   const r=fixture(),s=start(r);
   for(const modify of [s=>s.weatherVariant='forged',s=>s.shelterVariant='forged',s=>s.agreed=true,s=>s.stopReplies=['pass'],s=>s.work.reported=true,s=>s.completedTalks=['weather'],s=>s.extra=true,s=>s.turn=99,s=>s.attempts=[{mode:'spoken'}]]){const bad=structuredClone(s);modify(bad);expect(()=>validateMountainPass(bad)).toThrow();const before=structuredClone(bad);expect(applyMountainPassEvent(bad,{type:'rest'})).toBe(false);expect(bad).toEqual(before);}
  });
- it('tracks every exact-source noun and core reuse without registering them',()=>{
-  expect(Object.keys(MOUNTAIN_PASS_WORDS)).toHaveLength(39);expect(MOUNTAIN_PASS_CORE).toHaveLength(20);expect(Object.keys(WORDS)).toHaveLength(504);
+ it('registers contextual teaching without changing the exact-source nouns or familiar reuses',()=>{
+  expect(Object.keys(MOUNTAIN_PASS_WORDS)).toHaveLength(39);expect(MOUNTAIN_PASS_CORE).toHaveLength(20);expect(Object.keys(WORDS)).toHaveLength(543);
+  for(const [id,word] of Object.entries(MOUNTAIN_PASS_WORDS))expect(WORDS[id]).toEqual(mountainPassTeachingDefinition(id,word));
   const all={...WORDS,...MOUNTAIN_PASS_WORDS},study=new Set(Object.values(MOUNTAIN_PASS_STUDIES).flatMap(s=>s.words));
   expect(study.size).toBe(63);for(const id of Object.keys(MOUNTAIN_PASS_WORDS))expect(study.has(id)).toBe(true);
   for(const s of Object.values(MOUNTAIN_PASS_STUDIES))for(const id of s.words)expect(all[id],id).toBeTruthy();
   for(const ids of Object.values(PASS_TALK_WORDS))for(const id of ids)expect(all[id],id).toBeTruthy();
   expect(MOUNTAIN_PASS_WORDS.muhimma).toMatchObject({ar:'مُهِمَّةٌ',en:'mission'});expect(MOUNTAIN_PASS_WORDS.khulasa.en).toBe('gist');
+ });
+ it('continues a migrated fresh Pass leaf while preserving earlier teaching and journey records',()=>{
+  const parent=fixture();parent.opening.words.tansiq={...structuredClone(taught),taughtAt:1700000000500};
+  const before=structuredClone(parent),result=exercisePassStory(parent);
+  expect(parent).toEqual(before);expect(result.state.opening.words.tansiq).toEqual(before.opening.words.tansiq);
+  for(const [key,value] of Object.entries(before.oasisJourney))if(key!=='mountainPass')expect(result.state.oasisJourney[key]).toEqual(value);
+  expect(result.state.oasisJourney.mountainPass.reported).toBe(true);
  });
  it('all authored choices refer to vowelled models with explicit provenance',()=>{
   for(const weatherVariant of PASS_WEATHER_VARIANTS)for(const shelterVariant of PASS_SHELTER_VARIANTS)for(const variant of PASS_VARIANTS)for(const route of Object.keys(routes)){
