@@ -1714,7 +1714,15 @@
         "mediaEvidence": "docs/complete-game/coastalArrivalMediaEvidence.json",
         "sharedProposal": "docs/complete-game/coastalArrivalIntegrationProposal.json",
         "qualifiedNativeOwnerLearnerReview": "pending",
-        "next": "Complete earned sixth page, reconcile and apply guarded main/player/teaching/audio/art/demo proposals while affected browsers are idle, then actual normal/public journeys and earlier-world returns."
+        "next": "Complete earned sixth page, reconcile and apply guarded main/player/teaching/audio/art/demo proposals while affected browsers are idle, then actual normal/public journeys and earlier-world returns.",
+        "preparedEarnedConnection": true,
+        "preparedConnectionChecksPassed": 4,
+        "preparedMediaRegistrationNewClips": 76,
+        "preparedMediaRegistrationWordImages": 24,
+        "preparedCanonicalAudioReuseWithoutAliasRow": true,
+        "unappliedMediaSharedImportFiles": 3,
+        "unappliedMediaSharedImportEdits": 6,
+        "registrationPreparationEvidence": "docs/complete-game/coastalArrival-registration-preparation.json"
       }
     },
     {
@@ -1745,7 +1753,34 @@
       "expandedMapsComplete": 0,
       "releaseReady": false,
       "humanLanguageReview": "not recorded",
-      "humanSceneReview": "not inferred from source"
+      "humanSceneReview": "not inferred from source",
+      "nativePostStoryPreparation": {
+        "sourcePresent": true,
+        "sharedSourceIntegrated": false,
+        "destinationAccepted": false,
+        "sourceMaps": 5,
+        "fictionalRecurringPeople": 6,
+        "castStatus": "Existing native stand-ins, not six approved original new cast rows",
+        "ownedSourceChecksPassed": 97,
+        "originalPrivateArtPieces": 10,
+        "privateViews": 45,
+        "newOptionalExactSourceNouns": 4,
+        "mainCampaignWordRequirementChanged": false,
+        "privateDevelopmentClipsIndependentlyDecoded": 61,
+        "familiarAudioReuses": 15,
+        "privateFirefoxWholeBankAudioEndProof": false,
+        "unappliedSharedSourceCandidates": 7,
+        "readOnlyInterfaceGuards": 11,
+        "actualPlayerJourneys": 0,
+        "futureDriverPreflightRequiresGenuineEightPageEnding": true,
+        "futureDriverPreflightRejectsBeforeBrowserLaunch": true,
+        "currentCampaignEndingContractRetained": false,
+        "handoff": "docs/complete-game/baghdad-integration-proposal.md",
+        "resources": "docs/complete-game/baghdad-resources.json",
+        "ownedFileAllowlist": "docs/complete-game/baghdad-owned-files.json",
+        "qualifiedNativeOwnerLearnerReview": "pending",
+        "next": "Apply reconciled shared candidates only while affected browsers are idle, complete approved production art/teaching/audio/physical demo routes; normal entry follows actual eight-page ending issuance and retained validation."
+      }
     },
     {
       "id": "cordoba",

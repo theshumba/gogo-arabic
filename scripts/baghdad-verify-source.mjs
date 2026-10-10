@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { BAGHDAD_WORDS } from '../src/data/oasis/baghdadCurriculum.js';
+import { BAGHDAD_ART } from '../src/data/oasis/baghdadPlaces.js';
+const path = 'asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl';
+const bytes = readFileSync(path), sha256 = createHash('sha256').update(bytes).digest('hex');
+assert.equal(sha256, '21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549', 'The local lexical extract changed, inspect its actual forms before updating evidence.');
+const rows = bytes.toString().split('\n');
+const words = Object.entries(BAGHDAD_WORDS).map(([id, word]) => {
+  const line = Number(word.source.split(':').at(-1)), entry = JSON.parse(rows[line - 1]);
+  assert.equal(entry.word, word.lemma);
+  assert.equal(entry.pos, 'noun');
+  const exact = entry.forms.find(f => f.form === word.ar && ['indefinite', 'nominative', 'singular'].every(t => f.tags.includes(t)));
+  assert(exact, `${id}: the teaching form must exist verbatim in the cited local entry.`);
+  return { id, ar: word.ar, source: word.source, lemma: entry.word, lexicalGlosses: entry.senses.flatMap(s => s.glosses || []), exactFormTags: exact.tags, humanReview: 'pending' };
+});
+const out = '.local/complete-game-evidence/baghdad';
+mkdirSync(out, { recursive: true });
+for (const [id, art] of Object.entries(BAGHDAD_ART)) assert(readFileSync(`${out}/art/${id}.png`).length > 0, `${id}: private study art is missing.`);
+const evidence = { sourceOnly: true, releaseReady: false, lexicalSource: { path, sha256, rights: 'Wiktionary via Kaikki, CC BY-SA 4.0 and GFDL; attribution required' }, words, originalArtEntries: Object.keys(BAGHDAD_ART).length, nativeDialogueReview: 'pending', nativeAudio: 'not-recorded', playerBrowserAcceptance: false, humanSceneAcceptance: false };
+writeFileSync(`${out}/lexical-evidence.json`, JSON.stringify(evidence, null, 2));
+process.stdout.write(JSON.stringify({ exactLocalForms: words.length, originalPrivateArt: Object.keys(BAGHDAD_ART).length, sourceOnly: true, releaseReady: false }) + '\n');

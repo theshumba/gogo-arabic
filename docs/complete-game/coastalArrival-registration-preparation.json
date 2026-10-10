@@ -1,0 +1,50 @@
+{
+  "checkpoint": "Prepared earned Coastal connection and exact media/shared-import registration, without application or player acceptance",
+  "unapplied": true,
+  "normalPlayerJourneys": 0,
+  "productionWrites": 0,
+  "acceptedDistricts": 35,
+  "acceptedManuscriptPages": 5,
+  "preparedConnection": "Separate gated eastern passage in Adila’s room; both clear unoccupied arrivals, all existing room objects/people/ground and all other compiled places preserved.",
+  "requiresActualMasterFactAndAllSixDistinctPages": true,
+  "idleFallbackShowsBothSupportedRackCrates": true,
+  "connectionChecksPassed": 4,
+  "newExactWordDefinitions": 24,
+  "newDevelopmentAudioRows": 76,
+  "exactEarlierClipReuse": {
+    "caUnderstood": "mhUnderstood"
+  },
+  "earlierAudioRowsPreserved": 1740,
+  "wordImageCopiesPrepared": 24,
+  "previousActualPrivateFirefoxDecodesAndEnds": 77,
+  "guardedSharedImportFiles": 3,
+  "guardedSharedImportEdits": 6,
+  "sourceHashes": {
+    "scripts/prepare-coastal-arrival-media-registration.mjs": "72ef27380dbb22c7e0838a79ee5f16a1d6a1428620dc68e7f4ca68e2b2798d12",
+    "src/data/oasis/coastalArrivalConnection.js": "8ba29fc2bf2ca51a10d00ae3e7d5a30fb0319209aec357c01990d4a777ee8503",
+    "src/data/oasis/coastalArrivalWords.js": "e892b01b33207868465d9725309077fb29c0c7bbd94a910119073b198fc5568b",
+    "src/data/oasis/coastalArrivalTeaching.js": "b05363df859bb24f05d9f3ddb165716428750da68eb75296c1c6db4f6adaa0a8",
+    "src/data/oasis/coastalArrivalArt.js": "e7e73dc585d9f77e32e84f9be2cb17360460b3a5ec21595fd4ae5025a5264528",
+    "src/data/oasis/coastalArrivalCurriculum.js": "2b98521ac0c04ef226b844e937bab9b6bdfe3c5960429316453ef556414f5115",
+    "scripts/coastalArrivalWordArt.py": "d570d36f5370361b06cfedbe727bea8a8d21c190259a52bd70896e5178fdbef4",
+    "src/data/oasis/coastalArrivalAudio.js": "9ae4c62f735173b9618424715e1a75b1146a82aa9608a712d29c77f0b621b190",
+    "src/data/oasis/coastalArrivalLines.js": "fdf2083982410784480225d5e5ce89d40cd3c59532a3157344c184c6da758b5c",
+    "scripts/coastalArrivalAudio.mjs": "03cb8cea112ad9f8aa8b3a75331a60da179fb852125fb7e2cfc712e3290ac725",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724",
+    "src/data/opening/mountainHealerAudioModels.json": "f1330383748b1b9238719d611f4af69399a2c333c394c1e5d8019a7f7d40a62b",
+    "src/data/opening/mountainHearthAudioModels.json": "29743294260c7a44d6d20b8ef1c4658c879d890c385cced9eeb521b03a888d57",
+    "src/data/opening/mountainPassAudioModels.json": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963",
+    "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db",
+    "src/data/opening/mountainWeatherAudioModels.json": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a",
+    "scripts/coastalArrivalAudioFirefox.mjs": "1155ae08966589769e3e3dd73e08f774e936ebb7a2bc9e884e13bfdfa6a23782",
+    "scripts/coastalArrivalMediaEvidence.py": "cc36a03eaf5e0a8b3ef9498571ba80406f8b1420af0adbb848ccb9afbe4b2a7f",
+    "src/data/__tests__/coastalArrivalMedia.test.js": "6be49b7cae7ada36cfe9fc85b5fba7afc3821191460a8be246efb9c794edfb88"
+  },
+  "proofHashes": {
+    ".local/complete-game-evidence/coastalArrival-media-registration/result.json": "f12f6b758c0fb556cf150b61de78d586b150d9bf007bee83750271eebc963697",
+    ".local/complete-game-evidence/coastalArrival-media-registration/shared-proposals.json": "796b33f5da2de4c5254533dd89a22376eed1454d3fea78c6b5b34dd7d5d53ebc",
+    ".local/complete-game-evidence/baghdad-and-coastal-connection-preparation-current.log": "704229f608766f5d5d6e9385839baa548c6c5121c244f60d26ceea25b677d1a4"
+  },
+  "pending": "Shared root/player/world/cast/teaching/audio/art/demo registration while browsers are idle, actual earned predecessor continuations, generated-voice review and all owner/native/learner judgements.",
+  "releaseReady": false
+}

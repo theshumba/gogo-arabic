@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "status": "proposal-only-not-applied",
+  "files": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "beforeSHA256": "314962a6865fb28ef7b4335366be45c7e07fec15d237cadbe9d0f5f677eb3df6",
+      "afterSHA256": "17cab178416abe3a3d55b9adf042b1d9e7ab02a562f97fd7f9a446e1587f5431",
+      "edits": [
+        {
+          "before": "import {freshMountainScholar",
+          "after": "import {freshBaghdad,validateBaghdad} from './baghdad.js';\nimport {freshMountainScholar"
+        },
+        {
+          "before": "() => ({ version: 1, mountainScholar:",
+          "after": "() => ({ version: 1, baghdad:freshBaghdad(), mountainScholar:"
+        },
+        {
+          "before": "return { version: 1, mountainScholar:",
+          "after": "return { version: 1, baghdad:validateBaghdad(value.baghdad,{demo}), mountainScholar:"
+        }
+      ]
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "e914292e2249f98b8385aad9cdcce69094780f6d0e2e8671423cad817d56af4b",
+      "afterSHA256": "a16972cc95f804c9dd4152607704d8a37d048a2d6791b778a7aa3c2af24ede20",
+      "edits": [
+        {
+          "before": "import {freshMountainScholar",
+          "after": "import {freshBaghdad,validateBaghdad,applyBaghdadEvent} from '../../data/oasis/baghdad.js';\nimport {baghdadDemoMoment,skipBaghdadStep} from '../../data/oasis/baghdadDemo.js';\nimport {freshMountainScholar"
+        },
+        {
+          "before": "reducers: {\n  mountainScholarEvent",
+          "after": "reducers: {\n  baghdadEvent(state,{payload}) {\n    const next=JSON.parse(JSON.stringify(state.baghdad||freshBaghdad()));\n    if(payload?.revision!==next.revision)return;\n    if(payload?.type==='skip'&&(!IS_DEMO||payload.phase!==next.phase))return;\n    const accepted=payload?.type==='skip'?skipBaghdadStep(next):applyBaghdadEvent(next,payload);\n    if(accepted)state.baghdad=validateBaghdad(next,{demo:IS_DEMO});\n  },\n  resetDemoBaghdad(state) {if(IS_DEMO)state.baghdad=freshBaghdad();},\n  setDemoBaghdadMoment(state,{payload}) {if(IS_DEMO){try{state.baghdad=baghdadDemoMoment(payload?.id,payload?.variant);}catch{}}},\n  mountainScholarEvent"
+        }
+      ]
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "eed90f77614c1221e4b16a01afa6c1ea077876c2565d7705f874978da3089b67",
+      "afterSHA256": "876564469d3c760cd89387795d919462d94732011e5d0d504587ac83458963c8",
+      "edits": [
+        {
+          "before": "import {MOUNTAIN_SCHOLAR_IDS",
+          "after": "import {BAGHDAD_IDS,BAGHDAD_SPACES,BAGHDAD_ART,BAGHDAD_CAST} from '../oasis/baghdadPlaces.js';\nimport {projectBaghdadMap} from '../oasis/baghdadProjection.js';\nimport {MOUNTAIN_SCHOLAR_IDS"
+        },
+        {
+          "before": "export const OPENING_PLACEMENTS = buildOpeningPlacements();",
+          "after": "export const OPENING_PLACEMENTS = buildOpeningPlacements({ids:BAGHDAD_IDS,spaces:BAGHDAD_SPACES,assets:BAGHDAD_ART,cast:BAGHDAD_CAST});"
+        },
+        {
+          "before": "  if(MOUNTAIN_SCHOLAR_IDS[id])return",
+          "after": "  if(BAGHDAD_IDS[id])return projectBaghdadMap(source,journey.baghdad);\n  if(MOUNTAIN_SCHOLAR_IDS[id])return"
+        },
+        {
+          "before": "return { version: 1, source: ['src/data/oasis/mountainScholarPlaces.js'",
+          "after": "return { version: 1, source: ['src/data/oasis/baghdadPlaces.js','src/data/oasis/mountainScholarPlaces.js'"
+        },
+        {
+          "before": "composition: MOUNTAIN_SCHOLAR_SPACES[id]",
+          "after": "composition: BAGHDAD_SPACES[id] ? 'original-fictional-native-book-quarter; private-study-only-pending-owner-review' : MOUNTAIN_SCHOLAR_SPACES[id]"
+        },
+        {
+          "before": "audio: BEDOUIN_STARS_SPACES[id]",
+          "after": "audio: BAGHDAD_SPACES[id] ? 'development-placeholder; native-recordings-and-review-pending' : BEDOUIN_STARS_SPACES[id]"
+        }
+      ]
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "5d611bc85b08a5053e19fb5a39f8637c8daf357f58316545aef8cb821f24aecf",
+      "afterSHA256": "5a37762bd0455a20a3ee5573eb8ddd6aa36d22ece945dde710e934ea5956fd9a",
+      "edits": [
+        {
+          "before": "import {MOUNTAIN_PASS_WORDS}",
+          "after": "import {BAGHDAD_WORDS} from './baghdadCurriculum.js';\nimport {MOUNTAIN_PASS_WORDS}"
+        },
+        {
+          "before": "export const NATIVE_WORDS = { ...BEDOUIN_HERDS_WORDS, ...BEDOUIN_WELCOME_WORDS, ...OASIS_WORDS, ...LIBRARY_WORDS, ...BINDERS_WORDS, ...CATALOGUE_WORDS, ...SCRIPT_WORDS, ...OBSERVATORY_WORDS, ...ARCHIVES_WORDS, ...MARKET_ARRIVAL_WORDS, ...PROVISIONS_WORDS, ...MAKERS_WORDS, ...EXCHANGE_WORDS, ...EVENING_WORDS, ...COUNCIL_WORDS, ...FARM_VILLAGE_WORDS, ...CANAL_WORDS, ...ORCHARD_WORDS, ...ANIMAL_CARE_WORDS, ...FARM_WORKSHOPS_WORDS, ...FARM_HARVEST_WORDS, ...BEDOUIN_WEAVERS_WORDS, ...BEDOUIN_STORIES_WORDS, ...BEDOUIN_STARS_WORDS, ...BEDOUIN_DEPARTURE_WORDS, ...MOUNTAIN_ARRIVAL_WORDS, ...MOUNTAIN_HEALER_WORDS, ...MOUNTAIN_HEARTH_WORDS, ...MOUNTAIN_WEATHER_WORDS, ...MOUNTAIN_SHELTER_WORDS, ...Object.fromEntries(Object.entries(MOUNTAIN_PASS_WORDS).map(([id,word])=>[id,mountainPassTeachingDefinition(id,word)])) };",
+          "after": "export const NATIVE_WORDS = { ...BEDOUIN_HERDS_WORDS, ...BEDOUIN_WELCOME_WORDS, ...OASIS_WORDS, ...LIBRARY_WORDS, ...BINDERS_WORDS, ...CATALOGUE_WORDS, ...SCRIPT_WORDS, ...OBSERVATORY_WORDS, ...ARCHIVES_WORDS, ...MARKET_ARRIVAL_WORDS, ...PROVISIONS_WORDS, ...MAKERS_WORDS, ...EXCHANGE_WORDS, ...EVENING_WORDS, ...COUNCIL_WORDS, ...FARM_VILLAGE_WORDS, ...CANAL_WORDS, ...ORCHARD_WORDS, ...ANIMAL_CARE_WORDS, ...FARM_WORKSHOPS_WORDS, ...FARM_HARVEST_WORDS, ...BEDOUIN_WEAVERS_WORDS, ...BEDOUIN_STORIES_WORDS, ...BEDOUIN_STARS_WORDS, ...BEDOUIN_DEPARTURE_WORDS, ...MOUNTAIN_ARRIVAL_WORDS, ...MOUNTAIN_HEALER_WORDS, ...MOUNTAIN_HEARTH_WORDS, ...MOUNTAIN_WEATHER_WORDS, ...MOUNTAIN_SHELTER_WORDS, ...Object.fromEntries(Object.entries(MOUNTAIN_PASS_WORDS).map(([id,word])=>[id,mountainPassTeachingDefinition(id,word)])), ...BAGHDAD_WORDS };"
+        }
+      ]
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "deb2c14262cd063317a0e5088bf484b06a3be364a8d32ebe0950e197e781de2b",
+      "afterSHA256": "71bac8b8a63bd7e075aa7f0c9fa56072b6dcfc7df6d9f4b7f7b84a4814f29d7e",
+      "edits": [
+        {
+          "before": "import MountainScholarMoment",
+          "after": "import BaghdadConnectedMoment from './BaghdadConnectedMoment.jsx';\nimport {BaghdadDemoControls,BaghdadVisitButton} from './BaghdadTravelControls.jsx';\nimport {BAGHDAD_NAMES} from '../../data/oasis/baghdadPlaces.js';\nimport {baghdadObjective} from '../../data/oasis/baghdad.js';\nimport MountainScholarMoment"
+        },
+        {
+          "before": "const names = { ...MOUNTAIN_SCHOLAR_NAMES",
+          "after": "const names = { ...BAGHDAD_NAMES, ...MOUNTAIN_SCHOLAR_NAMES"
+        },
+        {
+          "before": "body = moment.activity.startsWith('mountain-scholar') ?",
+          "after": "body = moment.activity.startsWith('baghdad-') ? <BaghdadConnectedMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('mountain-scholar') ?"
+        },
+        {
+          "before": "const next = mountainScholarObjective(",
+          "after": "const next = (BAGHDAD_NAMES[opening.map]?baghdadObjective(journey.baghdad):null) || mountainScholarObjective("
+        },
+        {
+          "before": "    {tools && IS_DEMO && <section",
+          "after": "    {!IS_DEMO && <BaghdadVisitButton onTravel={()=>{close();setTools(false);}} />}\n    {tools && IS_DEMO && <section"
+        },
+        {
+          "before": "      <h2>Opening demo</h2>",
+          "after": "      <h2>Opening demo</h2><BaghdadDemoControls onTravel={()=>{close();setTools(false);}} />"
+        }
+      ]
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "9ec2f7bf2b7efab6c06da0879d38861950725283303bd883d00cf6766cccd5f7",
+      "afterSHA256": "6e1fc917a1987d74446de295bb0f3348a791e06f34eb9b0ed374ee5ffbd206e8",
+      "edits": [
+        {
+          "before": "import {mountainPassCommand}",
+          "after": "import {BAGHDAD_IDS} from '../../data/oasis/baghdadPlaces.js';\nimport {baghdadAvailable} from '../../data/oasis/baghdad.js';\nimport {mountainPassCommand}"
+        },
+        {
+          "before": "&& !id.startsWith('catalogue-')",
+          "after": "&& !id.startsWith('baghdad-') && !id.startsWith('catalogue-')"
+        },
+        {
+          "before": "  enter(id, position) {",
+          "after": "  enter(id, position) {\n    if(BAGHDAD_IDS[id]&&!baghdadAvailable(store.getState(),IS_DEMO))return this.enter('bedroom');"
+        },
+        {
+          "before": "inset=MOUNTAIN_PASS_IDS[this.map.id]",
+          "after": "inset=BAGHDAD_IDS[this.map.id]||MOUNTAIN_PASS_IDS[this.map.id]"
+        }
+      ]
+    },
+    {
+      "path": "src/services/openingAudio.js",
+      "beforeSHA256": "1cd832a37f60e8cb2b643cc65c3d52cbdb38a1d36f3f2f5cf424002f851371f4",
+      "edits": [
+        {
+          "before": "import passManifest from",
+          "after": "import baghdadManifest from '../data/opening/baghdadAudioModels.json' with { type: 'json' };\nimport passManifest from"
+        },
+        {
+          "before": "...shelterManifest,...passManifest};",
+          "after": "...shelterManifest,...passManifest,...baghdadManifest};"
+        }
+      ],
+      "afterSHA256": "f9f98b750fab80a26b4861672d76a560979759eaba3b9555f02f7c658b3d9a8b"
+    }
+  ],
+  "readOnlyGuards": [
+    {
+      "path": "src/data/oasis/campaignJourney.js",
+      "sha256": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700"
+    },
+    {
+      "path": "src/data/oasis/mountainScholar.js",
+      "sha256": "54f81db4f791744518c069c5167e9a56fd00f1bd9aa8bd7e85ecd9b82158a174"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarActions.js",
+      "sha256": "0f90ba8a41a2b985110de480ef0796ec5dd76d0d1cd91603dd1c0b6feab8a29a"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarCommands.js",
+      "sha256": "afa03c67cf3ee5cdf572336d28e566a7cd90f714722e5d63bc6a5b9551a06800"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarCurriculum.js",
+      "sha256": "8bd4956731ff9e9bd1ef98084ed3d71958d0cfa0c8ea7094b5a927435c122c71"
+    },
+    {
+      "path": "src/services/openingAudio.js",
+      "sha256": "1cd832a37f60e8cb2b643cc65c3d52cbdb38a1d36f3f2f5cf424002f851371f4"
+    },
+    {
+      "path": "src/services/saveManager.js",
+      "sha256": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902"
+    },
+    {
+      "path": "src/store/demoGuard.js",
+      "sha256": "638a2dc9c0968bfb95e3cdb37d9c547139dc7d6c43e33d31f6840b40d82b5448"
+    },
+    {
+      "path": "src/data/opening/camera.js",
+      "sha256": "9e5c217a9708be28b85fa2f004c0944a4735385e6ca69b6c80bdcae8d7c8be8f"
+    },
+    {
+      "path": "src/components/Opening/NativeWord.jsx",
+      "sha256": "2e82b233d03b5835c358edea1858eeb0eb06b7deec8ffe4f48fd473ab47e1186"
+    },
+    {
+      "path": "src/components/Opening/OpeningLesson.jsx",
+      "sha256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c"
+    }
+  ],
+  "blockedUntil": [
+    "Actual production art, ground and faceless cast sheet preparation in root-owned build, preserving earlier bytes",
+    "Add-only production audio registration with earlier model/audio byte guards and explicit review status",
+    "Genuine eight-page scholar/ending issuance and validation, current validator only accepts six pages",
+    "Actual disposable Firefox normal/public journeys and native/human acceptance"
+  ],
+  "limits": [
+    "Candidates are exact current interface proposals, no shared file is written",
+    "Campaign ending schema/issuance and later-world access are deliberately absent",
+    "Four optional words do not extend any campaign scholar word list or trial",
+    "No private audio or original reference media enters production",
+    "Root must review before applying these exact candidate bytes after active Firefox jobs"
+  ]
+}

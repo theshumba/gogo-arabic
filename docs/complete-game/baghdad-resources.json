@@ -1,0 +1,376 @@
+{
+  "destinationId": "baghdad",
+  "status": "isolated-source-only",
+  "registered": false,
+  "releaseReady": false,
+  "acceptedDestination": false,
+  "humanReview": {
+    "language": "pending-qualified-native-review",
+    "voices": "61 generated installed-Majed development clips; native human recording and review pending",
+    "scene": "pending-owner-review",
+    "learnerOutcome": "not-assessed"
+  },
+  "implementation": {
+    "maps": 5,
+    "authoredFictionalPeople": 6,
+    "originalPrivateArtEntries": 10,
+    "newOptionalWords": 4,
+    "supportedReadingTurns": 20,
+    "explicitClarificationMoments": 2,
+    "discrepancyVariants": [
+      "page-number",
+      "reader-name"
+    ],
+    "sourceDemoPresets": 12,
+    "ownedTestsPassed": 97,
+    "privateRenderedViews": 45,
+    "normalPlayerBrowserJourneys": 0,
+    "demoPlayerBrowserJourneys": 0,
+    "campaignPagesAdded": 0,
+    "campaignWordsAdded": 0,
+    "profileAdaptations": [
+      "beginner-listening-led",
+      "letter-aware-supported-reading",
+      "reader-supported-reading-and-familiar-writing"
+    ],
+    "authoredExchangeTurns": 20,
+    "playEndGuards": "Prompt and both choice models must end before any selected/written reply; failure, stale revision, moved-away and unmounted callbacks cannot advance.",
+    "developmentClips": 61,
+    "independentlyDecodedPrivateClips": 61,
+    "ownedTestFiles": 4
+  },
+  "historicalFrame": {
+    "period": "Ninth-century Abbasid Baghdad",
+    "periodSelection": "original-fictional-game-frame within the sourced Abbasid period",
+    "source": "https://www.metmuseum.org/essays/the-art-of-the-abbasid-period-750-1258",
+    "authors": "Suzan Yalman, based on original work by Linda Komaroff",
+    "publication": "October 2001",
+    "inspected": "2026-10-10",
+    "support": "Baghdad was founded as capital in 762 during the Abbasid period, 750 to 1258; few Abbasid Baghdad structures survive.",
+    "limits": "No copied museum media, quotations, exact building reconstruction, period-specific everyday-speech claim or historical text included."
+  },
+  "lexicalEvidence": {
+    "path": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "sha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "rights": "Wiktionary via Kaikki, CC BY-SA 4.0 and GFDL; attribution required"
+  },
+  "words": [
+    {
+      "id": "tarjama",
+      "ar": "تَرْجَمَةٌ",
+      "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:366",
+      "lemma": "ترجمة",
+      "lexicalGlosses": [
+        "verbal noun of تَرْجَمَ (tarjama) (form Iq)",
+        "translation",
+        "interpretation",
+        "biography",
+        "introduction, preface, foreword",
+        "subtitle (“textual versions of the dialog in films”)"
+      ],
+      "exactFormTags": [
+        "ar-infl-a",
+        "indefinite",
+        "nominative",
+        "singular",
+        "triptote"
+      ],
+      "humanReview": "pending"
+    },
+    {
+      "id": "matn",
+      "ar": "مَتْنٌ",
+      "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:2717",
+      "lemma": "متن",
+      "lexicalGlosses": [
+        "back, ridge, or specifically the erector spinae muscles",
+        "the core part of something",
+        "body, text without notes",
+        "the core part of something",
+        "text",
+        "the core part of something",
+        "operative part",
+        "the core part of something",
+        "parenchyma",
+        "surface",
+        "board, deck (such as of a ship)",
+        "verbal noun of مَتَنَ (matana) (form I)"
+      ],
+      "exactFormTags": [
+        "indefinite",
+        "nominative",
+        "singular",
+        "triptote"
+      ],
+      "humanReview": "pending"
+    },
+    {
+      "id": "hashiya",
+      "ar": "حَاشِيَةٌ",
+      "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:13762",
+      "lemma": "حاشية",
+      "lexicalGlosses": [
+        "edge, rim, border",
+        "hem",
+        "marginal note",
+        "appendix",
+        "supplement",
+        "postscript",
+        "digression",
+        "region, tract",
+        "shade, protection",
+        "attendants"
+      ],
+      "exactFormTags": [
+        "ar-infl-a",
+        "indefinite",
+        "nominative",
+        "singular",
+        "triptote"
+      ],
+      "humanReview": "pending"
+    },
+    {
+      "id": "nasikh",
+      "ar": "نَاسِخٌ",
+      "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl:71477",
+      "lemma": "ناسخ",
+      "lexicalGlosses": [
+        "copyist, scribe (person who makes manual copies of works)"
+      ],
+      "exactFormTags": [
+        "indefinite",
+        "nominative",
+        "singular",
+        "triptote"
+      ],
+      "humanReview": "pending"
+    }
+  ],
+  "resourceUse": [
+    {
+      "feature": "Five native connected places and supported work surfaces",
+      "source": "src/data/oasis/nativePlaceTools.js and src/data/opening/placements.js",
+      "use": "Existing collision, surfaces, safe routes and optional unregistered compilation inputs, original layouts."
+    },
+    {
+      "feature": "Paper, working books, two facades and writing tools",
+      "source": "scripts/baghdad-native-study.py",
+      "use": "Ten original native pieces, private only, semantic colour roles from the existing world palette."
+    },
+    {
+      "feature": "Cast study",
+      "source": "public/assets/opening/people.png and existing cast keys",
+      "use": "Six existing original faceless designs as source-study stand-ins, no sheet mutation; not six new approved sprites."
+    },
+    {
+      "feature": "Ground, palms and shelving",
+      "source": "public/assets/opening/sand.png, floor-wood.png, palm.png, bookshelf.png, catalogue-shelf.png, catalogue-cabinet.png",
+      "use": "Local original/native pieces and existing production-scale cuts, private composition only."
+    },
+    {
+      "feature": "Supported copy-work composition",
+      "source": "docs/stills-sonnet-test/out/interior-kuttab.png",
+      "use": "Inspected side work desks and central working aisle, reference image not shipped."
+    },
+    {
+      "feature": "Keep supplies on supports",
+      "source": "docs/review-tool/data/fix-list.md and its stills__03-downstairs-with-mum__cmuqnr2bj__cc245a.png crop",
+      "use": "Inspected rejection of floor jars; paper and tools are placed on named supports."
+    },
+    {
+      "feature": "Bounded source/copy/correction dependencies",
+      "source": "docs/research/deep-expansion-2026-10-02/integration-plan.md and docs/research/deep-expansion-2026-10-02-round-2/integration-plan.md",
+      "use": "Authored dependency convergence, persistent explicit consequences and idempotent completion; no new runtime AI, engine or copied external code."
+    },
+    {
+      "feature": "Profile and playback guards plus familiar writing",
+      "source": "src/components/Opening/ModelledExchange.jsx, src/data/oasis/mountainPassCommands.js, src/data/opening/modelReply.js",
+      "use": "Adapted existing heard-prompt/all-choice-models pattern with own profile/proximity/revision/play-end and normalize-to-familiar-ID guards. Shared code untouched."
+    },
+    {
+      "feature": "Private development voice",
+      "source": "Already installed macOS Majed ar_001 voice, local say and afconvert",
+      "use": "Generated and independently decoded 61 private WAVs only. Not a native recording; no paid or network voice generation."
+    }
+  ],
+  "rights": {
+    "lexical": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; exact extracted forms and citations retain attribution, English glosses are original teaching glosses. Final redistribution must keep required attribution and share-alike data obligations.",
+    "newArt": "Original source-study drawing, no commercial or historical reconstruction approval inferred.",
+    "existingArt": "scripts/asset-library/licences.json remains the project rights authority, no new pack imported or release clearance asserted.",
+    "referenceMedia": "Read-only visual references, not game assets."
+  },
+  "normalGate": {
+    "requiredPages": [
+      "oasis_village",
+      "ancient_library",
+      "desert_marketplace",
+      "farmland",
+      "bedouin_camp",
+      "mountain_village",
+      "coastal_port",
+      "royal_palace"
+    ],
+    "endingContract": "campaign.ending id manuscript-ending, version 1, completed boolean true, pagesObserved all eight distinct canonical IDs",
+    "currentFivePageCeiling": "locked",
+    "endingImplementation": "proposed contract, not awarded by current campaign"
+  },
+  "privateEvidence": ".local/complete-game-evidence/baghdad/",
+  "productionAssetWrites": 0,
+  "productionBuilds": 0,
+  "protectedPeopleSheetUnchanged": true,
+  "inspectedCurrentPhoneViews": [
+    "baghdadarrival-idle-phone.png",
+    "baghdadpaperlane-idle-phone.png",
+    "baghdadcopyroom-compare-phone.png",
+    "baghdadcomparisonroom-remembered-phone.png",
+    "baghdadreadingcourt-remembered-phone.png"
+  ],
+  "sourceHashes": {
+    "scripts/baghdad-audio-overlay.mjs": "381e40033ba93b8b1a0c6cdbf924ea39b08897ee2ae506ef7c2f5d8de89f1789",
+    "scripts/baghdad-browser-evidence.mjs": "cc5d5420db947c10f3a4af6297a2c41690959af5964b8a2363e74e21c7860b00",
+    "scripts/baghdad-browser-helpers.mjs": "bf57a2cdcce5ad3f1ae27b567c2f475732dfd692ab11fe35c9566d715d85c527",
+    "scripts/baghdad-development-audio.mjs": "9daa3b86bcc61b8b27df6af2ee824d3a9de8080fa26ae54011b4076a67b6707f",
+    "scripts/baghdad-firefox-driver.mjs": "dd11f823b3e1a81df52e8696bae1acaacb9eb33101a5df7864cd66ae51e4e294",
+    "scripts/baghdad-native-study.py": "1823067b7a757221097434a46bd69f61859f099c26e42739b589aedfe4601788",
+    "scripts/baghdad-normal-firefox.mjs": "e7014d55f052f089062263938d16887722e84cd2f114627a312a1182f4309fe3",
+    "scripts/baghdad-normal-journey.mjs": "ec5490fd17ee94562a8ec96a6e9f50450d29478dd1258fe9cf7c7a20c92c49c5",
+    "scripts/baghdad-public-firefox.mjs": "8683ed66aab7b29e62e2257b28f7b4a4b50205661ae80c00cc86c755676f11df",
+    "scripts/baghdad-shared-proposal.mjs": "da2899f71815f799c7949e74a667ceaca3ab19e12e024b22fa0126c8f31b35bf",
+    "scripts/baghdad-source-study.mjs": "ba3ac89fe52ff905bfd30e03c7ae50983071e9c245de95c2f8acd785e6bc0e0a",
+    "scripts/baghdad-verify-source.mjs": "00d3507aab690f3850e41c292905c23c2ea9ccfc45a8e20754e48608ff112d14",
+    "src/components/Opening/BaghdadConnectedMoment.jsx": "4877fa1d39e0977d09978f73aeedc9e5cb50ade1e0684e8c2a3caf32bb686c11",
+    "src/components/Opening/BaghdadExchange.jsx": "47dc65a9fffd22f89dc663a5d68ead32f75cc6d4e433e38ba53d5dff53cdc93e",
+    "src/components/Opening/BaghdadMoment.jsx": "e8817dd5ced8e1b9dc645ad833b6c57b467bf3f3ca1c31ca605b9ee9c4cd8411",
+    "src/components/Opening/BaghdadMoment.test.jsx": "ee49b4f2370f159ebba7e1831b1d39f86c1907c34f84ef820e7e26a794a8acc4",
+    "src/components/Opening/BaghdadTravelControls.jsx": "0547bcfe7cf2b17deceae54456f37f35c1284e175e93a95c0071bfce46a730c1",
+    "src/data/oasis/__tests__/baghdad.test.js": "d679230a50699a499f30d547870f966e9acbde0261c23439195705e57c3a34ec",
+    "src/data/oasis/__tests__/baghdadIntegrationPreparation.test.js": "0366e9b08621216dd6049aefe3ab0d9ad4c7721ef7d81b376aa308b6f1ddbf2d",
+    "src/data/oasis/__tests__/baghdadLearning.test.js": "0e52f8cdbccc25973c4cf63f2966c2776fa925053b720f75a17e6e9f6f78c8bf",
+    "src/data/oasis/baghdad.js": "1398ee3a04527baf05f21de54ce095369361c7db4c681f4808b46de36dee3ac3",
+    "src/data/oasis/baghdadActions.js": "669da8c79566d3b7d985e7876facfb5d94638ba41e8d17d347a90b00132c24b0",
+    "src/data/oasis/baghdadAudio.js": "c5f1b19beb1f5679a62dbf315bcefc669464214d9f4574a3956bc1a14866fcd3",
+    "src/data/oasis/baghdadCommands.js": "d3df86520cb09f51b230f0bc62c92b419f47846d3eecc587cbccbf86439431e6",
+    "src/data/oasis/baghdadCurriculum.js": "39e2807cb8abeff5211e42808d4ee0ace478b49961d3ccbd1dbfe8dd03d8f6df",
+    "src/data/oasis/baghdadDemo.js": "8ce945c7fd6ed958b883f44a0a2de74132e3d734c0b94e5e971d3cf509da3c24",
+    "src/data/oasis/baghdadIntegration.js": "92194b120da08967551466402560c858f854c0797655025e372de45ad5031413",
+    "src/data/oasis/baghdadLearning.js": "7f644e2006baad3235c6d52b07b2835f3c90fd22ec8ee7d7592e85ec361e835e",
+    "src/data/oasis/baghdadLines.js": "ea4acc87dcfd7ef1ff726042fa76977bdb1919e537104b929408017256b08238",
+    "src/data/oasis/baghdadPlaces.js": "9f7d8ef9ecd4113b0faae7a26e11613918aa0fc10cc656ae6c6bd589f1f4d4cd",
+    "src/data/oasis/baghdadProjection.js": "1379347dfe002043eea37e9cccee1d222aa2d2dee96c1f81f9447e28bb3b2c1f"
+  },
+  "pending": [
+    "Guarded shared save/scene/profile/lesson/demo/travel integration after active browser work",
+    "Production ground/art/cast/audio compilation and real Firefox playback/player journeys",
+    "Four optional word registration and contextual lesson callback using existing modality/letter teaching without modifying earlier records",
+    "Qualified/native language, voice and acceptable-reply review",
+    "Owner scene judgement and learner/device/offline/outcome evidence",
+    "Actual eighth-page ending before normal destination access",
+    "Deliberate root review/application of seven exact candidates after frozen browser source is released; reject any hash/interface drift",
+    "Genuine eighth-page ending issuance and validation; current six-page validator cannot retain the proposed ending",
+    "Actual future normal/public Firefox drivers, genuine predecessor and production runtime/art/audio required"
+  ],
+  "profileEvidence": {
+    "testsOnly": true,
+    "teachingAndPlayEnds": "Explicit scoped fixtures, not learner or browser acceptance",
+    "olderTeachingRecords": "Exact throughout profile source/component commands",
+    "writing": "Only an already practised familiar model with taught current reading vocabulary; normalized model ID only, no raw text or speaking evidence",
+    "saveLeafVersion": 2,
+    "olderOwnedLeafUpgrade": "Version-1 supported reading/clarification never becomes heard/practised audio evidence"
+  },
+  "privateAudioEvidence": {
+    "manifest": ".local/complete-game-evidence/baghdad/audio/manifest.json",
+    "overlay": ".local/complete-game-evidence/baghdad/audio/overlay.json",
+    "voice": "installed macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "nativeReview": "pending",
+    "words": 4,
+    "models": 57,
+    "clips": 61,
+    "independentDecode": 61,
+    "decodeMethod": "Actual WAV decoded with local afconvert; nonzero 16-bit PCM samples inspected. This is not browser playback or human voice quality evidence.",
+    "earlierModelRowsPreserved": 1740,
+    "contextualReusedWordClips": 15,
+    "byteGuards": {
+      "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724",
+      "src/data/opening/mountainHealerAudioModels.json": "f1330383748b1b9238719d611f4af69399a2c333c394c1e5d8019a7f7d40a62b",
+      "src/data/opening/mountainHearthAudioModels.json": "29743294260c7a44d6d20b8ef1c4658c879d890c385cced9eeb521b03a888d57",
+      "src/data/opening/mountainWeatherAudioModels.json": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a",
+      "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db",
+      "src/data/opening/mountainPassAudioModels.json": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963",
+      "src/data/oasis/roadCurriculum.js": "5d611bc85b08a5053e19fb5a39f8637c8daf357f58316545aef8cb821f24aecf",
+      "public/assets/opening/audio/nuskha.wav": "c6bed44c5b90fa24e5342b41434e883e32177064009d254633099cafd0437eb7",
+      "public/assets/opening/audio/qari.wav": "3f075b7866bccf3bac0f2b6592bf000d24f7aa686696245e1e1db267d2be05f0",
+      "public/assets/opening/audio/mawid.wav": "8040cb675d8f42e8c1b996dbc4ab64f18c45a2f68cbba7360a34ec445ffc5495",
+      "public/assets/opening/audio/safha.wav": "6f154502f9bb050769bab7b07dc587d0f40bb62b4e9587825de471bd855d9427",
+      "public/assets/opening/audio/jaaf.wav": "953c74930855af4275f212944a1fb6608011f0eafb40b8eb208f71fc9eb13f9f",
+      "public/assets/opening/audio/mumazzaq.wav": "d8bf362cba12b0459b512e6a1770fa9d5a2f33561fc039ecb51412623edfd116",
+      "public/assets/opening/audio/tartib.wav": "69e58c838d1c30e226c73f4d750b6a1ff93fe699c78980dee4274770186c8ab1",
+      "public/assets/opening/audio/hibr.wav": "d47ffb1a19309fac0878eb39efd0156287aceabac0fbaabc8d97023d0633d0ce",
+      "public/assets/opening/audio/tasheeh.wav": "91157121499e30d3f9d6cb3eb3aa762e28a4f692110f6e0bcafd9593096a12e6",
+      "public/assets/opening/audio/sijill.wav": "9ce429056cafd9ad71e130f36df2abdd59ca74cf743b6622bf8515cbcfbb8cec",
+      "public/assets/opening/audio/mountain-pass-tawdih.wav": "d7a6574f76e5a6f5e7eaa630a1f7cf16bb40296c698e8cfe1a5918ce424f55b4",
+      "public/assets/opening/audio/qiraa.wav": "080820d0180cb63f8d8da09aeb3181587a159f38a5bcd613ade97a8520187789",
+      "public/assets/opening/audio/mountain-pass-miad.wav": "d2fa9f39331e8446d9b4138a5ceeaf244fadbe93561d6a48418c2705a92581df",
+      "public/assets/opening/audio/qarar.wav": "3a965d4e38e9048cbe52551f81bdb1d7c60b29a62f754f883522c081714eb4d6",
+      "public/assets/opening/audio/mountain-pass-ruju.wav": "4602cb22cb178ff827e359a8e36d7c9ca78ba99f34847bb150bd83a4608ba06e"
+    },
+    "protectedChanged": [],
+    "productionAudioImports": 0,
+    "browserClipsPlayed": 0,
+    "spending": 0,
+    "networkVoiceDependency": false,
+    "firstSandboxAttempt": "Installed voice listed, but speech service returned zero samples; authorized local generation outside that restriction produced the complete bank."
+  },
+  "privateEvidenceHashes": {
+    ".local/complete-game-evidence/baghdad/audio/manifest.json": "ca618165bfbd85c6c88089691af76dedce8c137770b171fbceac296c41b3eed6",
+    ".local/complete-game-evidence/baghdad/audio/overlay.json": "e8064d31c69548b783b960d0d40cf4f25d335cb062e432d69f5888d63b49931b",
+    ".local/complete-game-evidence/baghdad/tests.txt": "33d961345ff2296c11460684f2d3fac9e4f002d42aaed38cffae7b7e224415f1",
+    ".local/complete-game-evidence/baghdad/lexical-evidence.json": "39f51996a1d37116812b9c650d0e9d7fc384ea4dcb3b2401c6d75e73a476eb66",
+    ".local/complete-game-evidence/baghdad/construction.json": "257fd9136f120ee503ff0e4ae2e30f20979e37aec505a87daf1d3e8cd274fae1",
+    ".local/complete-game-evidence/baghdad/integration/receipt.json": "faffd069c4be50106484f2eafbdac3607605c3bcac9fa178205c88a33c193bda",
+    ".local/complete-game-evidence/baghdad/integration/preflight-rejections.json": "4d1fad1d18b1d81304d8242a51890224721baa7520acb22f8349d03d4fc3c9fc"
+  },
+  "sharedIntegrationPreparation": {
+    "status": "exact-unapplied-candidates",
+    "proposal": "docs/complete-game/baghdad-shared-proposal.json",
+    "proposalSHA256": "b223ed2e5ad8c20aa619c3c3affc51831602aa7ac2b82f1a4d1dbb3bf56834c6",
+    "ownedFileList": "docs/complete-game/baghdad-owned-files.json",
+    "ownedFiles": 35,
+    "candidateFiles": 7,
+    "readOnlyInterfaceGuards": 11,
+    "sharedFilesWritten": 0,
+    "sharedBeforeAfterEqual": true,
+    "rejectsDrift": true,
+    "applyMode": false,
+    "automaticRefreshMode": false,
+    "currentScholarPagesSupported": 6,
+    "endingSchemaAndIssuance": "absent; deliberately outside candidates",
+    "productionAudioManifest": "future separate baghdadAudioModels.json absent; service change is a candidate only",
+    "productionMediaImports": 0,
+    "productionAssetWrites": 0
+  },
+  "futureFirefoxDrivers": {
+    "normal": "scripts/baghdad-normal-firefox.mjs",
+    "public": "scripts/baghdad-public-firefox.mjs",
+    "normalJourneyHelper": "scripts/baghdad-normal-journey.mjs",
+    "persistedPublicControls": "scripts/baghdad-browser-helpers.mjs",
+    "predecessorEnvironmentVariable": "GOGO_BAGHDAD_PREDECESSOR",
+    "realPredecessorRequired": true,
+    "predecessorCreated": false,
+    "sameProfileRequired": true,
+    "predecessorPageReceipts": 8,
+    "endingAndBackupHashGuards": true,
+    "productionRuntimeAndMediaPreflight": true,
+    "actualMediaEndsOnly": true,
+    "clockOverride": false,
+    "endedEventFixture": false,
+    "normalPlayerJourneys": 0,
+    "publicPlayerJourneys": 0,
+    "expectedPreflightRejections": 2,
+    "firefoxLaunched": false,
+    "networkRequested": false,
+    "humanAcceptance": "pending",
+    "limits": "Driver syntax and fail-closed preflight are checked. Later materialisation, current ending schema/issuance, actual player runs and human review remain unperformed."
+  }
+}
