@@ -1,0 +1,59 @@
+{
+  "namespace": "falconryJourney",
+  "sharedWrites": 0,
+  "applied": false,
+  "sourceOnly": true,
+  "normalPredecessorSatisfied": false,
+  "candidates": [
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "afterSHA256": "0b2c5826bc0c160d27c2d21e9b529f6d431074749491ddc92a33ab5f83b8e426",
+      "privateCandidate": ".local/falconryJourney/integration/src/data/opening/placements.js"
+    },
+    {
+      "path": "src/store/store.js",
+      "beforeSHA256": "218cb4042953e4f9420d2bb4ab9729644af3bfb2484505f6913e9df31a7f594a",
+      "afterSHA256": "8a8dbc2b385e91e1cdeab79d45567f72eb41c9dea031cba865c41be48c15d537",
+      "privateCandidate": ".local/falconryJourney/integration/src/store/store.js"
+    },
+    {
+      "path": "src/store/loadSave.js",
+      "beforeSHA256": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc",
+      "afterSHA256": "40a04a8d9e3cc5682340f168a53899ed5668c9270809f7de21e7accb82d73068",
+      "privateCandidate": ".local/falconryJourney/integration/src/store/loadSave.js"
+    },
+    {
+      "path": "src/services/saveManager.js",
+      "beforeSHA256": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+      "afterSHA256": "8fdd448cc3f1e5c5e4eb7681cbbb285108ac39ddf5e8f6fa795675261fd9e6bb",
+      "privateCandidate": ".local/falconryJourney/integration/src/services/saveManager.js"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "ca76f0db7a3b341be272101205c451789be5a8573893a987107b9e187c34b63a",
+      "privateCandidate": ".local/falconryJourney/integration/src/components/Opening/OpeningWorld.jsx"
+    },
+    {
+      "path": "src/components/Opening/NativeWord.jsx",
+      "beforeSHA256": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+      "afterSHA256": "f53fcb3fba7d2998c35f92dd0ba0f4ac29b500257e8fc017fb3eaedda583cc46",
+      "privateCandidate": ".local/falconryJourney/integration/src/components/Opening/NativeWord.jsx"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "3b26b419f906271418d0e7f77cd291d3fb57525e1bf8eac5c3de3f6807beb93b",
+      "privateCandidate": ".local/falconryJourney/integration/src/game/scenes/OpeningScene.js"
+    }
+  ],
+  "rejection": "Reject any guarded shared byte drift; root must compose with frozen ending/Focus/profession/native-atlas candidates at its idle checkpoint. Never overwrite competing proposals.",
+  "remaining": [
+    "Actual eight-page played-ending runtime integration before normal access",
+    "Reviewed suitable falcon art and real held/perch/work context before any delivery claim",
+    "Private generated Majed development media remains native-review-pending; no production imports",
+    "Actual all-three normal/public backup/recovery/demo/player journeys",
+    "Native/qualified/human/owner acceptance"
+  ]
+}

@@ -13,10 +13,12 @@ const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const read=file=>fs.readFile(path.resolve(ROOT,file));
 const json=async file=>JSON.parse((await read(file)).toString());
 
-export async function prepareCoastalBoatyardApplication(output=BASE+'/coastalBoatyard-native-application-ready') {
+export async function prepareCoastalBoatyardApplication(output=BASE+'/coastalBoatyard-native-application-ready',browserProposal=BASE+'/coastalBoatyard-stable-handoff-registration/browser-proposals.json') {
   const basePath=BASE+'/coastalBoatyard-player-registration/shared-proposals.json';
   const bridgePath=BASE+'/native-people-atlas-registration/Boatyard/bridge-proposals.json';
-  const browserPath=BASE+'/coastalBoatyard-stable-handoff-registration/browser-proposals.json';
+  const browserAbsolute=await fs.realpath(path.resolve(ROOT,browserProposal));
+  assert(browserAbsolute.startsWith(await fs.realpath(path.join(ROOT,BASE))+path.sep),'Use retained private browser candidates');
+  const browserPath=path.relative(ROOT,browserAbsolute).split(path.sep).join('/');
   const mediaPath=BASE+'/coastalBoatyard-additive-media/media-candidates.json';
   const base=await json(basePath),bridge=await json(bridgePath),browser=await json(browserPath),media=await json(mediaPath);
   assert.equal(bridge.baseProposalSHA256,sha(await read(basePath)));
@@ -73,6 +75,6 @@ export async function prepareCoastalBoatyardApplication(output=BASE+'/coastalBoa
 }
 
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
-  const result=await prepareCoastalBoatyardApplication(process.argv[2]);
+  const result=await prepareCoastalBoatyardApplication(process.argv[2],process.argv[3]);
   console.log(JSON.stringify({sourceOnly:true,sourceAndJSONFiles:result.sourceAndJSONFiles,additiveMediaFiles:result.additiveMediaFiles,counts:result.counts,castFilename:result.atlas.filename,productionWrites:0,browserLaunches:0,playback:0,published:false}));
 }

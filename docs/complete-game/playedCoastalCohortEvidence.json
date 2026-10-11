@@ -1,7 +1,7 @@
 {
   "sourceOnly": true,
   "script": "scripts/playedCoastalCohort.mjs",
-  "scriptSHA256": "91d0d95de084897a6697bc56a577dfb7edbb6e1ed364c99e51d6036ce0869781",
+  "scriptSHA256": "621eab003d43f5fa8dd9cf00cbc2f57ca6b791a708f45745b9030669d6271f61",
   "actualSourceGateExitCode": 0,
   "sourceGateReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/played-cohort-source-gate-final.json",
   "sourceGateReceiptSHA256": "c968ba7c263c251d5d8922c2a0c0cb4e281e3fe06bbf8ddf9e92947da6925214",
@@ -42,5 +42,17 @@
     "path": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/actual-four-whole-terminals.json",
     "sha256": "44983815f09fe8607016377c5578815b838338a57e0198205573a70b7c284a78"
   },
-  "twoFailedProfilesRemainRequired": true
+  "twoFailedProfilesRemainRequired": true,
+  "previousSourceKeeperSHA256": "91d0d95de084897a6697bc56a577dfb7edbb6e1ed364c99e51d6036ce0869781",
+  "separateActualHelperSourcesPerProfile": true,
+  "gameRuntimeAndMediaMustMatchAcrossProfiles": true,
+  "latestFailedWholeGate": {
+    "path": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/canvas-ready-reruns/actual-cohort-failed-terminal-gate.json",
+    "sha256": "7870fb892bde7e69bc174ce13ef9a15d9189a029ba91720e71850fd2b6241b33",
+    "actualGateCommandExitCode": 0,
+    "failedWholeReaderRejected": true,
+    "noSnapshotCreated": true
+  },
+  "freshReaderSession": 52592,
+  "freshLettersNotStarted": true
 }

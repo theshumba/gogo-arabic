@@ -1,0 +1,33 @@
+{
+  "files": {
+    "docs/complete-game/worldSoundscapesHandoff.md": "f6647f08417e584707ad5445bedfae158cc2618d97fef063355dcb08c288936a",
+    "docs/complete-game/worldSoundscapesResources.md": "b75b4212c9b79db20c63ae55784ce1f5abb1a5b4ef6b721ee01a481293777e6c",
+    "scripts/worldSoundscapesCandidates.mjs": "232d18ed004467d61d048b080d23e32a62baf7818c6f95d6441f9e26849b667e",
+    "scripts/worldSoundscapesCodec.mjs": "23d629357fc4eb914d3e7a0d3c79bb82af3cc00c21e4e6277c271827c589eff4",
+    "scripts/worldSoundscapesFixtures.mjs": "487532753351769ef028cabf715d2bc15cc1125b5b75529b6345ded6ebb7fcb5",
+    "scripts/worldSoundscapesFreeze.mjs": "afd284275f31483ce2e866ceb571d6b5311dc13a69021183078b96dd5d490db0",
+    "scripts/worldSoundscapesIntegration.mjs": "998664b9c81958a244be811f8eee505c3f240fed78913ce57a2145368adf2cb0",
+    "scripts/worldSoundscapesPCM.py": "b05f6344b2bfa7fe09d217a8f14dc6eb06911093ea8da2901d1552f3c41f5582",
+    "scripts/worldSoundscapesSourceExercise.mjs": "6915d512f363c73e7a312b96d57faf9360dfaf8326ad658110138193e75e5ed1",
+    "src/components/Opening/WorldSoundscapes.module.css": "3b50857a1f93743faf8815e9329357c457fe8abf3a27a548ded08ee446171af5",
+    "src/components/Opening/WorldSoundscapesControls.jsx": "b8dfe4133bbb1f1eba99adb7957a3407f1121697c96e312887116f625d78bfa9",
+    "src/components/Opening/WorldSoundscapesHost.jsx": "912505dcf63bafcfc4ec6a9f8c4baf88b0f76c343af14ed06cd10ff7c2127449",
+    "src/components/Opening/WorldSoundscapesPlayer.jsx": "235352d8dbbc6b0dd351ab3f39021a42ec917e99406dba1a02e993aa303da3be",
+    "src/data/opening/worldSoundscapesCatalog.js": "ec9b00d181f816e55f6ab060b7bb1ed0c1652ee9dde805a6100f6bbdf5e15f24",
+    "src/data/opening/worldSoundscapesPolicy.js": "ee51702be1b7537b760719bffe9b648ba67a651338cadde8c51158af14b9372f",
+    "src/data/opening/worldSoundscapesPreferences.js": "a3fcbd59714d574b52e23b3dc7e853a3f0a144fd3e19ba1b761de3a291904049",
+    "src/data/opening/worldSoundscapesStore.js": "acb32eb3b5716236263308730d9d14ed91518d89994b78c5c165978a6f94fd9e",
+    "src/services/worldSoundscapesAssets.js": "58d1f193731b4879b48b576f960e246ba7d670d171e2cc2f13a20e5bf68dc0c5",
+    "src/services/worldSoundscapesHowler.js": "8319e5d0bd02a31c49d062970f55e088f72ecc0187eaaaa5cc551c7de570eedc",
+    "src/services/worldSoundscapesMixer.js": "0d72afb2a3c737fae160b25668b5fa1dc257c2211f0db55f56b1544aa9a3c9a6",
+    "src/services/worldSoundscapesScene.js": "01d0627bd0bb0626052b64e17420e2dec5ed5f1e3555070872f4d6d4cb6d0b52",
+    "src/services/worldSoundscapesTeaching.js": "78630d16513962e5834f411804237b847c872af59b79137c1ddd95a2bb0ab210",
+    "src/services/worldSoundscapesWork.js": "1782b17a45c9ed1d8d9cc991b9eae052296d905aaabac98a92cbe24d256b60ee",
+    "tests/WorldSoundscapes.test.jsx": "dd5d17b07643457bc60ab0bc2157ec1d9ca25797c273f3d484b6d2747bb3a3a3",
+    "tests/worldSoundscapes.test.js": "82a4691ac8fc631072762793268fdae0b8d7670254382e587d177ef91cdf4165",
+    "tests/worldSoundscapesHowler.test.js": "f89d5ec7ad7d78b5140db3cad1aac64b92ba29b1d7217702a0780a380a7968bf",
+    "tests/worldSoundscapesTeaching.test.js": "0e644d207d12a84a7fee7561995e50e7b3945d5ba26f31cc1e2ce9debf9d8cba"
+  },
+  "sourceOnly": true,
+  "applicationUnapplied": true
+}

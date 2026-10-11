@@ -1,0 +1,220 @@
+{
+  "namespace": "falconryJourney",
+  "sourceOnly": true,
+  "delivered": false,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "historicalBiologicalEducationalClaims": [],
+  "fiction": "Original fictional fusha care/training scene. Neither biological or historical reconstruction nor real handling instruction. Qualified/native wording and animal-care review pending.",
+  "optionalNewDefinitions": 0,
+  "campaignRequirementIncrease": 0,
+  "canonicalReuses": [
+    "ulahiz",
+    "tartib",
+    "maa",
+    "tawdih",
+    "sual",
+    "kitab",
+    "sijill",
+    "bab"
+  ],
+  "artLedger": {
+    "suitableReviewedFalconEstablished": false,
+    "standard": "Existing native Kenmi animals are the owner standard. Catalogue/path searches did not establish a cleared reviewed suitable falcon. No substitution with a chicken/eagle or enemy sprite.",
+    "excluded": "All52 rejected originals and every Mana Seed/Seliel asset; no imports from those sources.",
+    "nonCommercialExcluded": "Yahallogames free fluffy birds is locally recorded non-commercial and not a reviewed falcon. No import.",
+    "privateOriginalStudy": "17 private hand-authored assets, including one16x16 bird study, four held orientations, two supported training-station poses and cloth. Not owner/native-art approved.48 private phone compositions derive from real compiled source fixture placements.",
+    "ownerReview": "pending",
+    "nativeArtistReview": "pending",
+    "animalCareExpertReview": "pending",
+    "humanPlayerAcceptance": "pending"
+  },
+  "audio": {
+    "status": "installed Majed development-placeholder/native-review-pending",
+    "fileOnly": true,
+    "newClips": 22,
+    "nonemptyIndependentlyDecoded": 22,
+    "existingCanonicalWordReuses": 8,
+    "existingCompleteModelReuses": 4,
+    "existingClipsIndependentlyDecoded": 12,
+    "newAliasRows": 0,
+    "productionImports": 0,
+    "audiblePlayback": false,
+    "actualFirefoxEnded": 0,
+    "manifest": ".local/falconryJourney/audio/manifest.json",
+    "reuseDecodes": ".local/falconryJourney/audio/reuse-decodes.json",
+    "rawInitialFailure": ".local/falconryJourney/audio-initial.txt"
+  },
+  "actualEvidence": {
+    "playerJourneys": 0,
+    "sourceFixturesOnly": true,
+    "normalEndingParents": false,
+    "threeAbsentProfiles": "Rejected exit1 before browser/network/driver output."
+  },
+  "resourceUse": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "fd95fba3a7c2e3bc442663e3ffb860bbdb8a24fae2f0af6bb531a95cbfc67409",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/COMPLETE-GAME-EXECUTION-PROMPT.md",
+      "sha256": "61c19b4249844f95f14b74ed5bb8fb5d1914ae56015c9ce6f92c3d8ae7db26fb",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/GAME-VISION.md",
+      "sha256": "7b25dcb79451c97fd2ea60d3fe889be714c0cb5bd82c02578853f2a45f09e055",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/PERFECT-GAME-PLAN.md",
+      "sha256": "47d4f4ec8b087d758fc88d7bea5e506c4b4dda75ffcfcb5dc59ac33767009d27",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/LEARNING-JOURNEY.md",
+      "sha256": "e1347e7c91de77f6f5b822a4c930ca073ed6d486c6edf200ee3a2a3874a68807",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/COMPLETE-GAME-BRIEF.md",
+      "sha256": "2ba996f3c6907466baf5f27055022931d1a55c6f65a069feef5c7664c3e5c0b8",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/GAME-QUALITY-AND-HIRING.md",
+      "sha256": "18b3f983f293b6dce64dbe271855b1cd07fecce4ae3ab72530ddc0c5a1e9dc38",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/LIVING-WORLD-BUILD.md",
+      "sha256": "5c4b0624fa123d9b92a364030e50e57828efef447c470d60817e074fa124eb4c",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/review-tool/data/taste.md",
+      "sha256": "2c4dee454fa8419f235d09eca1f3bc25b94e4c83d00a5e0630a08e385c8acdf6",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/review-tool/data/fix-list.md",
+      "sha256": "081cdc98da256caaf022bac98f238c33ee60bb6e2818f61e50ac7e5944690a74",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "scripts/asset-library/licences.json",
+      "sha256": "6febbc7fd94569929238c384fde4098ecae80baadd6f527dd58df1e32eff187c",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/scope/packs.json",
+      "sha256": "28967df9fa8384103611a0bc59da2e262f5b61bce7f4afe108cd5b0b4998b3cf",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/asset-catalogue/README.md",
+      "sha256": "3ab20c8385bfd3d5418d70ebb98bc162ea5a919195719b0e51134fbe54d1eb5a",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/asset-catalogue/layouts.md",
+      "sha256": "f29df3cdbafd4513ba53518ca043916d14a90075719718b0ab10c56d15f21cb7",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/asset-catalogue/out/catalogue.json",
+      "sha256": "361053650a49f9e435c04a4f9abbbfcb9c7b467ec0e2a0964c224d50aeede133",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "docs/asset-catalogue/out/inventory-report.json",
+      "sha256": "e58b43af60fd232e01986058a2e645ef3661c6e475e059b252cd3982371118ef",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "src/data/kenmiCatalog.js",
+      "sha256": "ef421cc021358e761927af3afe4cc61ff3cc3bb3baa6e32045a92810685c268b",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "src/data/resources.js",
+      "sha256": "dc2ba311bdebe4b529b1582817739bad34dc7e0e4a9ede0a25f82c852074f320",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "src/data/professions.js",
+      "sha256": "e937366f853393c96dad093b7682809d903eae0bb744982a07f052576022cd59",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "src/data/oasis/animalCarePlaces.js",
+      "sha256": "e68263be06d93c9f65b794bd1c9db47fa1ff5d50501bd01e9bbf18ec9073ae6f",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "src/data/oasis/animalCare.js",
+      "sha256": "f3e7f465129508113c2f118242d5531a86c4f8efb452a2d04158ce450f256a0a",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "src/data/oasis/animalCareWork.js",
+      "sha256": "96961c3afea93a909e28cabc41b133dde579f5b935be4d5b02986e45c17a9f28",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "src/data/oasis/nativePlaceTools.js",
+      "sha256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "src/game/systems/NativeGridWalker.js",
+      "sha256": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "node_modules/react/package.json",
+      "sha256": "e60b92f6031f023907bbfab8f96e63e44307776ec1488f310ba61d41b8cda8cc",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "node_modules/react/README.md",
+      "sha256": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "node_modules/react-redux/package.json",
+      "sha256": "564f6b5dcd228c192ea78745c87898c3fa7393768341d20714b7862b55860782",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "node_modules/react-redux/README.md",
+      "sha256": "9a15c3633c1854733689e8858ea49625607151d3fa178d31d44261e36a1f1611",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    },
+    {
+      "path": "node_modules/phaser/src/gameobjects/components/Transform.js",
+      "sha256": "f94472329c0d4716bbd7ad06dc3b0ac3dfcb49ceec2ac4028fe988c23c5a28ee",
+      "use": "Read-only source/interface/taste/licence evidence; never inferred owner approval."
+    }
+  ],
+  "limits": [
+    "Unregistered source; no shared candidates applied",
+    "No reviewed suitable falcon yet, so falconry is not delivered",
+    "No browser/playback/recording/player journey",
+    "Native artist, qualified language, animal-care expert, human and owner acceptance pending",
+    "No duration or learning outcome established"
+  ],
+  "retainedFailures": [
+    "Sandbox first generated file decoded to empty PCM; approved file-only rerun independently nonempty",
+    "First canonical reuse decoder used obsolete overlay.rows shape; actual overlay.bindings plus canonical bank corrected, failure retained in reuse-decode.txt"
+  ],
+  "minimalApplicationOrder": [
+    "Preserve all byte guards and compose with ending/native-atlas/shared proposals at an idle root checkpoint",
+    "Obtain suitable reviewed falcon plus gloved/care/perch/marker composition before calling this delivered",
+    "Register canonical models and approved private-art materialisation through root-owned new outputs, protecting owner atlas",
+    "Apply seven guarded candidates as one coherent source change, preserving earlier animal-care maps",
+    "Obtain genuine same-profile8-page played-ending parents; then run root-owned silent normal/public demo, backup/reload/lifecycle/recovery journeys",
+    "Retain actual results and pending qualified/native/human/owner review"
+  ]
+}

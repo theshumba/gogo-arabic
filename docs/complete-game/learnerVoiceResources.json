@@ -1,0 +1,240 @@
+{
+  "namespace": "learnerVoice",
+  "sourceOnly": true,
+  "resourceSHA256": {
+    "docs/COMPLETE-GAME-EXECUTION-PROMPT.md": "61c19b4249844f95f14b74ed5bb8fb5d1914ae56015c9ce6f92c3d8ae7db26fb",
+    "docs/complete-game/progress.md": "3eda707903710f21a352d3fccbe3d793cc682163f85a6d16f5824bad2882190c",
+    "docs/complete-game/coverage.json": "3d47a2184229e021904043ff93c6e5ba8e598069aee1434bab925dbf5309639a",
+    "src/components/Opening/OpeningSpeech.jsx": "aca961248adfba55eaccf80959aa4ce38e794431b3295902184496b4c9efa85d",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "src/services/playMode.js": "a785d7468ca26903708d7ead7ba0b9e006b68d20dc22ad3099e5012e22cfce85",
+    "src/services/applySave.js": "99f482da7c0672b4739745d7343d1c17bd469a3a420a81d6f63db8eaa8fe79fe",
+    "src/store/loadSave.js": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/services/audio.js": "32cdeffc238c4fa283e44ec55cb76b9ae40c7e9a5be7f6d6f4324d7c42db6b3e",
+    "src/hooks/useAudio.js": "977d743afe31a595d7b52e8e73460271b28650038b6cb4d15cd34d6f1b1d69b9",
+    "node_modules/react/README.md": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+    "node_modules/react/cjs/react.development.js": "aea3404ac4d87323ff72f8ee176454d94bcd13a4a4947c5288dca174dbbd17db",
+    "node_modules/react-redux/src/hooks/useStore.ts": "5feb89e2bdea2421904146007d268c78e134aa1c724be90449537a5651b81a7b",
+    "node_modules/fake-indexeddb/README.md": "4be8f55e75a999776b27e570affa8f2f970fe9689145de6258d6079d08b7c871",
+    "node_modules/fake-indexeddb/package.json": "399966a1e2ed0a9ea31436530f51f5d9c5bea0834e7e502352b9a2ec096e747c",
+    "node_modules/fake-indexeddb/build/esm/FDBFactory.js": "0b931d22ca105d25270bb99e8198900de4b67f48f8bdc2dbb20baffcb777b8c7",
+    "node_modules/jsdom/lib/jsdom/living/generated/Blob.js": "d086a0782c57b196cd2759aec9358578bbe07137abdc72e2da44391536b0b648",
+    "node_modules/jsdom/lib/jsdom/living/file-api/Blob-impl.js": "53371fe3cc36cdf6b23437e08d3aafeed65cce5ab08648914dcefa58f8a9871e",
+    "node_modules/jsdom/lib/jsdom/living/nodes/HTMLMediaElement-impl.js": "8c62c696e0ec5c65485b623fc28cc31d8f1e0f523928f2de000e413eba078867",
+    "node_modules/@testing-library/react/README.md": "296fee4c7ce44391339c6c40e4710194bc2c7f26ab9ac0f7d46caed7f80d0df5",
+    "node_modules/esbuild/lib/main.d.ts": "161c8e0690c46021506e32fda85956d785b70f309ae97011fd27374c065cac9b"
+  },
+  "featureResources": {
+    "canonicalModelAndFamiliarReuse": "actual openingAudio plus unchanged seven manifests and 1816 exact local file bytes",
+    "recordStopReplay": "existing OpeningSpeech behavior retained, bounded lifecycle/race handling added",
+    "normalDemoIsolation": "actual fixed playMode, new database per mode; no shared persistence change",
+    "unassessedEvidence": "actual Opening/Grove/Spring recording callbacks remain separate from strength and independent spoken assessment",
+    "transactionalBounds": "installed fake-indexeddb primary README and FDBFactory, real API source fixtures",
+    "components": "installed React and Testing Library docs; existing OpeningWorld semantic CSS reused unchanged",
+    "mediaAPILimits": "installed jsdom media implementation explicitly lacks real playback; recorder/playback tests use silent named fixtures, no actual device proof"
+  },
+  "actualToolReceipts": [
+    {
+      "command": "node",
+      "args": [
+        "scripts/learnerVoiceCandidates.mjs"
+      ],
+      "started": "2026-10-10T23:55:18.920Z",
+      "finished": "2026-10-10T23:55:18.956Z",
+      "actualExit": 0,
+      "output": ".local/learnerVoice/final-candidate-final.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "./node_modules/.bin/vitest",
+      "args": [
+        "run",
+        "src/services/learnerVoice.test.js",
+        "src/components/Opening/LearnerVoicePractice.test.jsx",
+        "--maxWorkers=1"
+      ],
+      "started": "2026-10-10T23:55:18.958Z",
+      "finished": "2026-10-10T23:55:20.461Z",
+      "actualExit": 0,
+      "output": ".local/learnerVoice/final-tests-final.log",
+      "sha256": "7533c6272e1abdcdf74dd0a4a8ebc0a3893fb22df41c37238ab49324820880a8"
+    },
+    {
+      "command": "node",
+      "args": [
+        "scripts/learnerVoiceSourceProof.mjs"
+      ],
+      "started": "2026-10-10T23:55:20.462Z",
+      "finished": "2026-10-10T23:55:22.299Z",
+      "actualExit": 0,
+      "output": ".local/learnerVoice/final-source-final.log",
+      "sha256": "ba3a33dacaf201fc05d2c6e58e516f4023375bd01de265754a98e776e2fb5405"
+    }
+  ],
+  "ownedTestsPassed": 34,
+  "sourceGraphs": [
+    {
+      "entry": "src/components/Opening/LearnerVoiceConnected.jsx",
+      "inputs": 19,
+      "outputBytes": 984896,
+      "sha256": [
+        "b5ba6f83a36389ed8ac49f2b7e736b0a3f55ec182c5e69b1baa3175c9d29f9a7",
+        "3a9f5882f7a819ca088f1909d9eed9ba46bda66cb1aba1539fcc9a4bbd2f5306"
+      ],
+      "executed": false,
+      "actualGameBuild": false
+    },
+    {
+      "entry": ".local/learnerVoice/candidates/OpeningSpeech.jsx",
+      "inputs": 20,
+      "outputBytes": 984896,
+      "sha256": [
+        "b5ba6f83a36389ed8ac49f2b7e736b0a3f55ec182c5e69b1baa3175c9d29f9a7",
+        "3a9f5882f7a819ca088f1909d9eed9ba46bda66cb1aba1539fcc9a4bbd2f5306"
+      ],
+      "executed": false,
+      "actualGameBuild": false
+    },
+    {
+      "entry": ".local/learnerVoice/candidates/applySave.js",
+      "inputs": 464,
+      "outputBytes": 14804776,
+      "sha256": [
+        "9fa7d55e0d645fae9134fb43d5bd853e68b308e377198d5d0091380a888c0e59"
+      ],
+      "executed": false,
+      "actualGameBuild": false
+    }
+  ],
+  "sourceProofSHA256": "df7ce2f1ebc94d0c0e861446f1c15c56f836d002f39f0e3b0c704e9accf2ec59",
+  "protectedOpeningMediaOwnerFiles": 3967,
+  "protectedPriorOwnedFiles": 351,
+  "concurrentSourceDeltas": [
+    {
+      "category": "pins",
+      "path": "src/data/oasis/falconryJourneyCurriculum.js",
+      "beforeSHA256": "9da6ed825f24fbbc2e220c50bf9d948319240bb904800c4a14308cf580cede79",
+      "currentSHA256": "6189d8914c295816fd610d445390d820cf2faaf2f4a8f0c3f272719d5d9d160a"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/falconryJourneyCommands.js",
+      "beforeSHA256": "3bcccafeb0199adee9f129b5544b7797b9120559b1f93b27276ad331ee35b7e1",
+      "currentSHA256": "9b7becd74e05a61d1b94b92c72a6e103cbd3340114a7b19eac0843406232dc50"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/falconryJourneyRender.js",
+      "beforeSHA256": "f6c7ba39c6a9d684551d28acd5f0cb1deca6a01d12ff11047c6fd116a438dae8",
+      "currentSHA256": "6676b166662dcf993306f06597651e80a5b17f8fdeae148c14dfe5fbe5988a0a"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/falconryJourneyDevelopmentAudio.js",
+      "beforeSHA256": "5871a5cffd8da847004f734e1474bec8b49a96d1b4cf7f3a61a86091dd9c996e",
+      "currentSHA256": "707a2c3d6fd2b8902c784f1def377dd235c9fdafb9236b978c89c2c3158c7a5e"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/falconryJourneySave.js",
+      "beforeSHA256": "b81ce77d89e4510c3aaac2dbbc830b0ae189a0367d060a0b4f80ea40b8e2b3ee",
+      "currentSHA256": "6516583df847757eac096154137e3de2a697425fa31e6d1fc4566b3feeba50f1"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/falconryJourneyModel.js",
+      "beforeSHA256": "6941c92b5c3a19fb728fb3acf8fca2e26428ec84929f4c7b03dc077e02f7d550",
+      "currentSHA256": "5d4664aa21a0423439c54a61144543998f20a5fdf30a76a250cdfe6f03af70a9"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/__tests__/falconryJourney.test.js",
+      "beforeSHA256": "4cb4e44e7c0581c943eab0ff0973af999041d78681094063c196e771629ff6b3",
+      "currentSHA256": "05957b0fef01e1188eaf368f5c0099a8cbbb378bc3124bf39440885132f2485d"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/__tests__/falconryJourneyIntegration.test.js",
+      "beforeSHA256": "d0e14c16fa47b8b2424ae0f9d497ed1ad96d6f77a1659b510bb28da08e359231",
+      "currentSHA256": "fe88ed97ed1967358ad2ef56020391fd792fa017ce862561750447fbca8c04b8"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/__tests__/falconryJourneyTargets.test.js",
+      "beforeSHA256": "0128094aecb558d691cf1793286fb64e4674160a706a95aabfeeb44fdc3b40fd",
+      "currentSHA256": "fee086cf0bf853c8932225075cb56d344f255e9a43012b60ab15b370dde29c7b"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/__tests__/falconryJourneyFixtures.js",
+      "beforeSHA256": "0a28abee9d6d5a00069e0b647c48867ff3562da9ac7b37afa01d212163fb35b2",
+      "currentSHA256": "012d68027da5d6d2edb7a88e8e5950591a607fe1fdaa5067c36c5100864def5b"
+    },
+    {
+      "category": "pins",
+      "path": "src/data/oasis/__tests__/falconryJourneyModel.test.js",
+      "beforeSHA256": "71de72f429bc0c8a53f240066fea46217e7dbaaa69cc05933936af2ea22d2d4f",
+      "currentSHA256": "826d906e617cf32d1207dad52abbbbbd60041f59d85aee7e26cfef2d04becbb1"
+    },
+    {
+      "category": "pins",
+      "path": "src/services/worldSoundscapesMixer.js",
+      "beforeSHA256": "66710de385a4c82fc3da4d95be0af76ee4c56971612d0f0a1a08136d5f0eea6c",
+      "currentSHA256": "665c76a310a955cf3c90bf256532fefaa8ef26191e07c7ed71ce9b9ea639c9f9"
+    },
+    {
+      "category": "pins",
+      "path": "src/services/worldSoundscapesTeaching.js",
+      "beforeSHA256": "f7e0944ffe1fa945325a7e1ccb953a8a97870f0ce040e0a3b3b895a80eb84ed8",
+      "currentSHA256": "f68ae1bbb9ae0b18508283491499b7a6b873edd380de12ec464b07d58716aeda"
+    },
+    {
+      "category": "pins",
+      "path": "src/services/worldSoundscapesScene.js",
+      "beforeSHA256": "917c7a1ea26fd47b2e1124485b179d2d7c54e6d242feb1e49883084b792f56c2",
+      "currentSHA256": "18e0a9501a5abbae2ae868e01c12e168b113ad71cd48b4e4260875c4545eadae"
+    }
+  ],
+  "bounds": {
+    "captureMs": 15000,
+    "captureBytes": 2097152,
+    "stopWatchdogMs": 2000,
+    "savedBytesPerMode": 8388608,
+    "savedClipsPerMode": 24,
+    "automaticEvictions": 0
+  },
+  "retainedFailures": [
+    {
+      "log": ".local/learnerVoice/tests-first.log",
+      "sha256": "ba7c5117659144d1661b0fe2edeb25ce953aa654fbf92129cfac05348e047667",
+      "actualExit": 1,
+      "output": "14 failed | 18 passed (32)",
+      "cause": "Cross-realm ArrayBuffer instanceof rejected valid Node Blob/fake-indexeddb bytes. Corrected with the native ArrayBuffer byteLength getter and spoof/cross-realm regression."
+    },
+    {
+      "log": ".local/learnerVoice/source-final.log",
+      "sha256": "3d4369b52a8376a53e7a3bae7bca45a5e265fad0009bb1caf0b1b93313be41f6",
+      "actualExit": 1,
+      "cause": "Strict binder initially excluded 42 existing M4A rows without source fields. Corrected by retaining exact existing filenames/Arabic and citing their real current registry path. No invented source or replacement audio."
+    },
+    {
+      "log": ".local/learnerVoice/corrected-source-final.log",
+      "sha256": "91bba9bc87f3c9293a3a1259ff53166e26336c8f4eaa40067eb790180760940b",
+      "actualExit": 1,
+      "cause": "Source compiler needed an output directory for CSS. Corrected with an in-memory virtual outdir and write:false. No game or production build."
+    }
+  ],
+  "browserLaunches": 0,
+  "microphoneRequests": 0,
+  "actualRecordings": 0,
+  "actualPlayback": 0,
+  "generatedVoice": 0,
+  "networkCalls": 0,
+  "paidCalls": 0,
+  "gameBuilds": 0,
+  "sharedApplication": false,
+  "cloudChanges": false,
+  "actualFirefoxDeviceOfflineQuotaNativeQualifiedHumanOwnerAcceptance": false
+}

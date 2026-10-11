@@ -1,8 +1,8 @@
 // Owner requested silent background development. This affects disposable runs,
 // leaving the game's controls and the owner's browser/audio settings unchanged.
-// Installed Firefox greprefs.js declares media.volume_scale as a string pref.
+// Installed Firefox greprefs.js declares the volume string and history number.
 export function silentFirefoxPrefs(extra={}) {
-  return {...extra,'media.volume_scale':'0.0'};
+  return {...extra,'media.volume_scale':'0.0','browser.sessionhistory.max_total_viewers':0};
 }
 
 export async function silenceFirefoxPage(page) {
@@ -12,6 +12,12 @@ export async function silenceFirefoxPage(page) {
       this.muted=true;
       this.volume=0;
       return play.apply(this,args);
+    };
+    const synthesis=globalThis.speechSynthesis;
+    const speak=synthesis?.speak;
+    if(speak)synthesis.speak=function(utterance){
+      utterance.volume=0;
+      return speak.call(this,utterance);
     };
     // Keep actual media decoding and ended events, with zero WebAudio output.
     const connect=globalThis.AudioNode?.prototype.connect;

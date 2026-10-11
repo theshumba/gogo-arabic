@@ -1,0 +1,194 @@
+{
+  "namespace": "falconryJourney",
+  "sharedWrites": 0,
+  "guards": [
+    {
+      "path": "docs/review-tool/data/fix-list.md",
+      "observedSHA256": "081cdc98da256caaf022bac98f238c33ee60bb6e2818f61e50ac7e5944690a74"
+    },
+    {
+      "path": "docs/review-tool/data/review.json",
+      "observedSHA256": "f6ed4ce8e83dec5beea5111e7dabb94b244d80577b8d51526d87f28691efe968"
+    },
+    {
+      "path": "docs/review-tool/data/taste.md",
+      "observedSHA256": "2c4dee454fa8419f235d09eca1f3bc25b94e4c83d00a5e0630a08e385c8acdf6"
+    },
+    {
+      "path": "docs/scope/packs.json",
+      "observedSHA256": "28967df9fa8384103611a0bc59da2e262f5b61bce7f4afe108cd5b0b4998b3cf"
+    },
+    {
+      "path": "public/assets/opening/people.png",
+      "observedSHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9"
+    },
+    {
+      "path": "scripts/asset-library/licences.json",
+      "observedSHA256": "6febbc7fd94569929238c384fde4098ecae80baadd6f527dd58df1e32eff187c"
+    },
+    {
+      "path": "src/components/Opening/AnimalCareMoment.jsx",
+      "observedSHA256": "6161547b952087dd7f3f098555dec333376572b7c5618661eadf012a5a2e130c"
+    },
+    {
+      "path": "src/components/Opening/NativeWord.jsx",
+      "observedSHA256": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058"
+    },
+    {
+      "path": "src/components/Opening/OpeningLesson.jsx",
+      "observedSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "observedSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e"
+    },
+    {
+      "path": "src/data/companions.js",
+      "observedSHA256": "993c87590a51ed802782e92e0bbbefdff2b84c4f8904ea8970a2822e5fb55cec"
+    },
+    {
+      "path": "src/data/factions.js",
+      "observedSHA256": "c9dc5e42f0ce5ada429092142b46d6d6ac752811fb4d7f46016fd658658adaba"
+    },
+    {
+      "path": "src/data/furniture.js",
+      "observedSHA256": "c1493025a1a9e20404ff97a6db4d080673decb0e576985afacc0d5edb5c4b00e"
+    },
+    {
+      "path": "src/data/kenmiCatalog.js",
+      "observedSHA256": "ef421cc021358e761927af3afe4cc61ff3cc3bb3baa6e32045a92810685c268b"
+    },
+    {
+      "path": "src/data/oasis/animalCare.js",
+      "observedSHA256": "f3e7f465129508113c2f118242d5531a86c4f8efb452a2d04158ce450f256a0a"
+    },
+    {
+      "path": "src/data/oasis/animalCarePlaces.js",
+      "observedSHA256": "e68263be06d93c9f65b794bd1c9db47fa1ff5d50501bd01e9bbf18ec9073ae6f"
+    },
+    {
+      "path": "src/data/oasis/animalCareWork.js",
+      "observedSHA256": "96961c3afea93a909e28cabc41b133dde579f5b935be4d5b02986e45c17a9f28"
+    },
+    {
+      "path": "src/data/oasis/campaignJourney.js",
+      "observedSHA256": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700"
+    },
+    {
+      "path": "src/data/oasis/continuingHome.js",
+      "observedSHA256": "a09290ff1640fd0e45efd46784ee1ab1b619edf0c7187f530d78265d1f153bb0"
+    },
+    {
+      "path": "src/data/oasis/focusJourneysPreflight.js",
+      "observedSHA256": "ccadff51ed31d4b65ee0dac80b533df8b58f4622b38e98ae3356b5eae6390fb9"
+    },
+    {
+      "path": "src/data/oasis/focusJourneysState.js",
+      "observedSHA256": "bc8384c72677f04b3586ae2a28513f9a0996d7c47a0e27a7dc5d879d43855a8a"
+    },
+    {
+      "path": "src/data/oasis/journey.js",
+      "observedSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008"
+    },
+    {
+      "path": "src/data/oasis/mountainScholar.js",
+      "observedSHA256": "54f81db4f791744518c069c5167e9a56fd00f1bd9aa8bd7e85ecd9b82158a174"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarActions.js",
+      "observedSHA256": "0f90ba8a41a2b985110de480ef0796ec5dd76d0d1cd91603dd1c0b6feab8a29a"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarCommands.js",
+      "observedSHA256": "afa03c67cf3ee5cdf572336d28e566a7cd90f714722e5d63bc6a5b9551a06800"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarCurriculum.js",
+      "observedSHA256": "8bd4956731ff9e9bd1ef98084ed3d71958d0cfa0c8ea7094b5a927435c122c71"
+    },
+    {
+      "path": "src/data/oasis/nativePeopleAtlas.js",
+      "observedSHA256": "623cf6dbf265b3c499d7177f83b0f58b275d418529001ff1404c351e57e7e8c0"
+    },
+    {
+      "path": "src/data/oasis/nativePlaceTools.js",
+      "observedSHA256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e"
+    },
+    {
+      "path": "src/data/oasis/professionDepthArt.js",
+      "observedSHA256": "8ebc54b14560785f7a182d4df581d03034d60a33795e08bb196fd71d452946d2"
+    },
+    {
+      "path": "src/data/oasis/professionDepthIntegration.js",
+      "observedSHA256": "3831d86deae8eb8728decac81f1da4ef75e85c1fc186c7d66462ba8ca2df9436"
+    },
+    {
+      "path": "src/data/oasis/professionDepthState.js",
+      "observedSHA256": "d3307e137d0319759aa9bfad917be00ed1f5d9b03b760bd82892ddfa61e200db"
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "observedSHA256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3"
+    },
+    {
+      "path": "src/data/opening/camera.js",
+      "observedSHA256": "9e5c217a9708be28b85fa2f004c0944a4735385e6ca69b6c80bdcae8d7c8be8f"
+    },
+    {
+      "path": "src/data/opening/modelReply.js",
+      "observedSHA256": "dcf0accf07481346c5a3ad7e8630c21d700e034c043cd2a9a7fb998465b1f839"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "observedSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f"
+    },
+    {
+      "path": "src/data/professions.js",
+      "observedSHA256": "e937366f853393c96dad093b7682809d903eae0bb744982a07f052576022cd59"
+    },
+    {
+      "path": "src/data/resources.js",
+      "observedSHA256": "dc2ba311bdebe4b529b1582817739bad34dc7e0e4a9ede0a25f82c852074f320"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "observedSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015"
+    },
+    {
+      "path": "src/services/openingAudio.js",
+      "observedSHA256": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346"
+    },
+    {
+      "path": "src/services/saveManager.js",
+      "observedSHA256": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902"
+    },
+    {
+      "path": "src/store/demoGuard.js",
+      "observedSHA256": "638a2dc9c0968bfb95e3cdb37d9c547139dc7d6c43e33d31f6840b40d82b5448"
+    },
+    {
+      "path": "src/store/loadSave.js",
+      "observedSHA256": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc"
+    },
+    {
+      "path": "src/store/slices/companionSlice.js",
+      "observedSHA256": "05162a09174f4692a3cbee92f2f63f5790f5d3be4dcb093f3f5606553b74e028"
+    },
+    {
+      "path": "src/store/slices/factionSlice.js",
+      "observedSHA256": "b214339aa160b4cda0a2f00d06399e2b54760567f3dd087460ddc2a79915b604"
+    },
+    {
+      "path": "src/store/slices/homeSlice.js",
+      "observedSHA256": "6211374263e8b8d450f2dabc49633c5341dbcbfc0e69b20cc48e0d07a4983c4d"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "observedSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468"
+    },
+    {
+      "path": "src/store/store.js",
+      "observedSHA256": "218cb4042953e4f9420d2bb4ab9729644af3bfb2484505f6913e9df31a7f594a"
+    }
+  ]
+}

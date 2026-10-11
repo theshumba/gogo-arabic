@@ -2441,3 +2441,14 @@ The beginner finishes the whole harbour journey with the sound off, retaining th
 Continuing life, phone and controller access, and the deliberate courtyard connection now have frozen source handoffs. A home conserves what belongs there, controls keep their learning records separate, and the courtyard preserves its original save and owner verdict. Their source exercises are useful preparation, while their actual player routes remain to be connected. Melusi wants the background work silent, so the temporary game browsers remain muted. Nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. The beginner and compiled public harbour journeys succeed, while the reader and letter-aware whole journeys remain failed and unaccepted. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The full goal stays active.
+
+
+## 235. The pictures finish before the save door closes
+
+The campaign menu can open while its pictures are loading. The save door then closes that world too early. Native observations retain the timing. A canvas wait leaves the restored document's modules behind; a document wait keeps their requests intact, while a longer repeated route exposes actual memory failure. Each outcome stays on record. A bounded return restores two genuine six-page saves and two exported accounts without errors, using a disposable history fixture. The next whole reader journey continues, while letters still needs a fresh whole route.
+
+Background speech joins media and environmental output at zero volume. The future Boatyard carries the readiness wait while preserving its earlier proposal and original cast pixels. A cohort can retain each traveller's actual helper bytes without changing their common running world. Failed terminals never create acceptance.
+
+Learner recording and environmental sound have frozen source handoffs. Finite local clips, exact models, authored quiet textures and guarded player connections remain preparation. Falconry retains finite work and native scale, but suitable approved falcon art remains missing. Streaming, honest elapsed playtime and less-supported replies continue independently. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. The beginner and compiled public harbour journeys succeed; the two earlier failed whole journeys remain unaccepted, and the fresh reader runs silently. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The full goal stays active.

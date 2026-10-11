@@ -763,3 +763,14 @@ Arrival reuses its original source placements, supported surfaces, shared native
 `worldAccessHandoff.md` and `worldAccessResources.md` record the installed Phaser/native event contracts, real normal/demo backup codec, public host controls and original licensed Arabic font bytes. Forty-nine scoped checks and three silent CoreText compositions cover native source graphs and joined glyphs; actual Firefox, hardware and human reading remain pending.
 
 `courtyardCampaignHandoff.md` and `courtyardCampaignResources.json` retain the original45 courtyard assets, geometry, storage keys and owner visual rejection. Its34 scoped checks use actual opening/oasisLife/demo reducers and the real backup/applySave contracts. Four guarded shared candidates remain private and unapplied. Legacy noAudio flags retain label exposure only. No original save, owner judgement or spoken evidence is manufactured.
+
+
+## Silent readiness, recording, environmental sound and falconry, 11 October
+
+Installed Firefox1522 `greprefs.js` declares the volume string and retained-history number used by disposable automation. Zero output preserves genuine model decoding and ends, with no owner-browser/system setting change. The failed memory stress route and successful bounded restores keep their actual outcomes; production performance remains pending.
+
+`learnerVoiceHandoff.md` and `learnerVoiceResources.json` retain1816 canonical model/file bindings, the existing explicit recorder, bounded local storage and34 scoped source checks. Two guarded shared candidates remain unapplied. No actual microphone, replay, accent judgement or player outcome is claimed.
+
+`worldSoundscapesHandoff.md` and `worldSoundscapesResources.md` retain eight local CC0 candidates and four original non-tonal textures as12 privately decoded files without playback. Thirty-four scoped source checks use native events, both save modes and selected content-pack contracts. Final asset, auditory and device clearance remain pending.
+
+`falconryJourney-handoff.md` and `falconryJourney-resources.json` retain exact local nouns,22 file-only development clips,12 canonical reuses, conserved work and35 scoped source checks. Native studies are private references. No suitable approved falcon asset was found, so falconry remains undelivered. No paid generation, rights judgement, browser or owner acceptance follows.

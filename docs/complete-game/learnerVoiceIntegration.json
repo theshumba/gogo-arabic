@@ -1,0 +1,65 @@
+{
+  "namespace": "learnerVoice",
+  "frozen": true,
+  "applied": false,
+  "sourceOnly": true,
+  "replacements": [
+    {
+      "original": "src/components/Opening/OpeningSpeech.jsx",
+      "originalSHA256": "aca961248adfba55eaccf80959aa4ce38e794431b3295902184496b4c9efa85d",
+      "candidate": ".local/learnerVoice/candidates/OpeningSpeech.jsx",
+      "candidateSHA256": "a5d93413917fe622417902461fdfe7a110442d7a2cbb871bb90f61a6bf7008d7",
+      "semanticDelta": "Replace only OpeningSpeech implementation; keep every existing caller, exact canonical openingAudio service and unassessed normal callback.",
+      "applied": false
+    },
+    {
+      "original": "src/services/applySave.js",
+      "originalSHA256": "99f482da7c0672b4739745d7343d1c17bd469a3a420a81d6f63db8eaa8fe79fe",
+      "candidate": ".local/learnerVoice/candidates/applySave.js",
+      "candidateSHA256": "622b2e524c63af61bfa9ddb3c6516e592ffddd07d9d54d69cd8e733226f210dd",
+      "semanticDelta": "Stop every active practice before the existing save replacement/flush/navigation, with no clip migration or new learning grant.",
+      "applied": false
+    }
+  ],
+  "canonicalSourceGuards": {
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "src/services/playMode.js": "a785d7468ca26903708d7ead7ba0b9e006b68d20dc22ad3099e5012e22cfce85",
+    "src/components/Opening/OpeningSpeech.jsx": "aca961248adfba55eaccf80959aa4ce38e794431b3295902184496b4c9efa85d",
+    "src/services/applySave.js": "99f482da7c0672b4739745d7343d1c17bd469a3a420a81d6f63db8eaa8fe79fe",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/loadSave.js": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc",
+    "src/data/opening/coastalArrivalAudioModels.json": "9bc3310c2229441412397cddd3cc908422598e9ed69b7d57949d620390d17aa4",
+    "src/data/opening/mountainPassAudioModels.json": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724",
+    "src/data/opening/mountainHealerAudioModels.json": "f1330383748b1b9238719d611f4af69399a2c333c394c1e5d8019a7f7d40a62b",
+    "src/data/opening/mountainHearthAudioModels.json": "29743294260c7a44d6d20b8ef1c4658c879d890c385cced9eeb521b03a888d57",
+    "src/data/opening/mountainWeatherAudioModels.json": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a",
+    "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db"
+  },
+  "canonicalFileGuardsReceipt": ".local/learnerVoice/source-proof.json",
+  "canonicalFileGuardsReceiptSHA256": "df7ce2f1ebc94d0c0e861446f1c15c56f836d002f39f0e3b0c704e9accf2ec59",
+  "normalDatabase": "learnerVoice-v1-normal",
+  "demoDatabase": "learnerVoice-v1-demo",
+  "gameSaveMigration": "none; clips never enter campaign/courtyard/FSRS/localStorage/save slots/public game backups",
+  "applicationOrder": [
+    "Retain this exact unapplied source/media/owner cohort and all failed logs. Register no model or media rows.",
+    "Add only the frozen new LearnerVoice/learnerVoice source. Verify installed library versions, all seven actual model manifests and all 1816 file guards.",
+    "Apply only the relative-import semantic OpeningSpeech replacement after its exact original hash matches. Keep every actual caller, canonical openingAudio and existing unassessed callbacks.",
+    "Compose the guarded applySave import and learnerVoiceSuspendAll call before the existing store replacement. Preserve any other explicitly announced source delta; re-prove a composed candidate rather than copying private absolute imports.",
+    "Run affected source checks. Retain pending actual Firefox permission denial, hidden/pause/recovery, recording, replay, offline persistence and device storage quota journeys until separately authorized."
+  ],
+  "pauseInterfaces": [
+    "explicit Cancel/Continue",
+    "paused prop",
+    "visibilitychange hidden",
+    "window blur",
+    "pagehide",
+    "learnerVoice:suspend event",
+    "learnerVoiceSuspendAll registry",
+    "component unmount/model-mode change"
+  ],
+  "runtimeFixturesAreNotAcceptance": true,
+  "actualDeviceEvidence": false,
+  "actualNativeQualifiedHumanOwnerAcceptance": false
+}

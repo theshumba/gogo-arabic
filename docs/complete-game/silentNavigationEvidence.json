@@ -1,0 +1,206 @@
+{
+  "recordedAtUTC": "2026-10-11T00:11:29.442721+00:00",
+  "localAndUnpublished": true,
+  "silent": true,
+  "gameRuntimePublicAndCompiledChanges": 0,
+  "acceptedDistricts": 36,
+  "acceptedPages": 6,
+  "mainPiecesRemaining": 31,
+  "olderWholeFailures": {
+    "reader": {
+      "session": 32891,
+      "actualExitCode": 1,
+      "ordinaryCampaignImageCancellations": 2
+    },
+    "letters": {
+      "session": 42515,
+      "actualExitCode": 1,
+      "ordinaryCampaignImageCancellations": 30
+    },
+    "causalPhaseNotProvenByThoseWholeReceipts": true
+  },
+  "actualReadOnlyPreSaveObservation": {
+    "actualSession": 53602,
+    "actualExitCode": 0,
+    "campaignLoaderStillBusyAtSaveMenu": true,
+    "progress": 0.649059982094897,
+    "queued": 391,
+    "processing": 41,
+    "worldActive": false,
+    "acceptedDistrict": false
+  },
+  "retainedCanvasOnlyFailure": {
+    "actualSession": 67345,
+    "actualExitCode": 1,
+    "cancelledModuleRequests": 201,
+    "js": 195,
+    "jsx": 2,
+    "css": 3,
+    "json": 1,
+    "pageErrors": 0
+  },
+  "retainedDocumentAndCanvasFailure": {
+    "actualSession": 87183,
+    "actualExitCode": 1,
+    "unexpectedRequests": 0,
+    "pageError": "out of memory",
+    "threeRestoreAndExportCycles": true,
+    "actualTerminal": {
+      "path": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/request-timeline/actual-document-and-canvas-ready-reader-localhost/actual-tool-terminal.json",
+      "sha256": "d721e8d41b5403db6994a68b6621e34ef2ead83ee829a9de122e4e763223b6df"
+    }
+  },
+  "actualBoundedSilentRestore": {
+    "actualSession": 88119,
+    "actualExitCode": 0,
+    "sameGenuineSixPageParentSHA256": "0b240bc49dd0b556d539f8d5c15b20fdce7db265cbf137fd6aa7362b74d5c054",
+    "actualParentRestores": 2,
+    "actualExportAndRestores": 2,
+    "unexpectedRequests": 0,
+    "pageErrors": 0,
+    "timeline": {
+      "path": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/request-timeline/actual-disposed-history-ready-reader-localhost/timeline.json",
+      "sha256": "c0ac12350de4e74bc7895cccd7389604d542c68dcff315aa0df7719f44136e66"
+    },
+    "actualTerminal": {
+      "path": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/request-timeline/actual-disposed-history-ready-reader-localhost/actual-tool-terminal.json",
+      "sha256": "f2ac440ce09a9c15ce133d485b45721a03cd21498cbd663e93f4fc3b82cb22ee"
+    },
+    "wholeJourneyAcceptance": false
+  },
+  "automationHelpers": {
+    "scripts/coastalArrival-browser-navigation.mjs": "9b71218c3ccae8c11138fbcec8005b889073fa298592e8d0d7cdf30819f7be98",
+    "scripts/coastalArrival-browser-controls.mjs": "7b288b62339eb67aad1dbe71fd503ae53155c70974f64a229ed43f072b8e5599",
+    "scripts/silent-firefox.mjs": "c6878a4d5c7ad84411ee19e0c92e9e5e2454fd79966c70c2968f403e194df5cb"
+  },
+  "silence": {
+    "firefoxMediaVolumeString": "0.0",
+    "mediaElementsMuted": true,
+    "mediaElementVolume": 0,
+    "webAudioZeroGain": true,
+    "speechSynthesisUtteranceVolume": 0,
+    "actualMediaDecodeAndEndKept": true,
+    "ownerBrowserOrSystemAudioChanged": false
+  },
+  "disposableHistoryFixture": {
+    "browser.sessionhistory.max_total_viewers": 0,
+    "installedFirefox": "firefox-1522",
+    "typeVerifiedFrom": "Contents/Resources/omni.ja greprefs.js",
+    "productionPerformanceAccepted": false
+  },
+  "actualFreshSourcePreflight": {
+    "actualExitCode": 0,
+    "receipt": {
+      "path": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/canvas-ready-reruns/actual-silent-document-ready-preflight.json",
+      "sha256": "cf83f2fdc8e70a7bd24355ac1dc3b51cd6fb147093d7bbc26069a7c0578be290"
+    },
+    "changedHelpers": 3,
+    "runtimeAndEntryBytesUnchanged": true,
+    "allThreeGenuineSixPageParents": true,
+    "retainedFirstOptionalEntryFailure": {
+      "path": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/canvas-ready-reruns/actual-required-optional-entry-failure.json",
+      "sha256": "018600b01dc8e21b74667c411f78d1dadf1c33e2903c1c306a19275a6fbba7c2"
+    }
+  },
+  "freshWholeJourneys": {
+    "reader": {
+      "session": 52592,
+      "status": "running",
+      "variant": "warehouse-first",
+      "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/canvas-ready-reruns/evidence/gogo-coastal-arrival-reader-warehouse-first"
+    },
+    "letters": {
+      "status": "not started",
+      "variant": "court-first"
+    }
+  },
+  "successfulWholeJourneysKept": {
+    "beginner": {
+      "session": 21468,
+      "actualExitCode": 0
+    },
+    "compiledPublic": {
+      "session": 57056,
+      "actualExitCode": 0,
+      "build": "2c5fb41a08aa"
+    }
+  },
+  "futureBoatyard": {
+    "privateApplication": {
+      "path": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/application-candidates.json",
+      "sha256": "b12e557c81ed44ce504a58ec9b69309401cf8dc1f08c8b2d6d742ed806ade10b"
+    },
+    "sourceAndJSONFiles": 22,
+    "additiveMediaFiles": 160,
+    "counts": {
+      "maps": 237,
+      "cast": 223,
+      "words": 591,
+      "trials": 44
+    },
+    "actualPreparationExitCode": 0,
+    "oldHelperGuard": {
+      "path": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/canvas-ready-reruns/actual-old-boatyard-helper-guard.json",
+      "sha256": "6e95f9bd106916861a351dd6643183fac306eaaaa83f76febf84484ca4eec8ac"
+    },
+    "applied": false,
+    "actualArrivalParents": 0,
+    "actualBoatyardJourneys": 0,
+    "wholeSuccessfulArrivalCohortRequired": true
+  },
+  "newFrozenSourceHandoffs": {
+    "falconryJourney": {
+      "files": 45,
+      "allowlist": "docs/complete-game/falconryJourney-owned-files.json",
+      "allowlistSHA256": "a0aee833fbc4c418b8a5e78d33e9feaf600919e817f27464432a240268901a04",
+      "privateInventory": ".local/falconryJourney/ready-source-hashes.json",
+      "privateInventorySHA256": "4435690cdf0ac943868eb960c3aa81f7367d7e2fce447f78a5509a212c431f42",
+      "sourceHashesExact": true,
+      "scopedSourceChecks": 35,
+      "registered": false,
+      "actualPlayerAcceptance": false,
+      "qualifiedNativeHumanOwnerAcceptance": "pending",
+      "delivered": false,
+      "suitableFalconArt": "pending, no approved falcon asset found"
+    },
+    "learnerVoice": {
+      "files": 18,
+      "allowlist": "docs/complete-game/learnerVoiceOwnedFiles.json",
+      "allowlistSHA256": "b7f4b1e8dddfff22925e840e154b02242d100d069940d9a280fe8696a2559270",
+      "privateInventory": ".local/learnerVoice/frozen-private-artifacts.json",
+      "privateInventorySHA256": "420562bb6d824f494dd223f8b0a488c30581576acdce36cfd6d22074a977a1d5",
+      "sourceHashesExact": true,
+      "scopedSourceChecks": 34,
+      "registered": false,
+      "actualPlayerAcceptance": false,
+      "qualifiedNativeHumanOwnerAcceptance": "pending",
+      "actualMicrophoneOrPlayback": false
+    },
+    "worldSoundscapes": {
+      "files": 28,
+      "allowlist": "docs/complete-game/worldSoundscapesAllowlist.json",
+      "allowlistSHA256": "25d4ec9e2510a24b149443473557012a4bd46495e0309146264307239a2994de",
+      "privateInventory": ".local/worldSoundscapes/source-evidence.json",
+      "privateInventorySHA256": "b5e2c9cf03aa76432bf59939e6633a7c0a9817d8066717c73e811c821cbaeeda",
+      "sourceHashesExact": true,
+      "scopedSourceChecks": 34,
+      "registered": false,
+      "actualPlayerAcceptance": false,
+      "qualifiedNativeHumanOwnerAcceptance": "pending",
+      "actualAuditoryOrDeviceAcceptance": false
+    }
+  },
+  "sourceOnlyPreparedFiles": 91,
+  "ownerMixedFilePins": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "actualPlayedSnapshotCreated": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

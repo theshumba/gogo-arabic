@@ -111,21 +111,47 @@ export async function planPlayedCoastalCohort(config) {
   const publicRoot=await fs.realpath(path.join(sourceRoot,'public'));
   assert.equal(publicRoot,await fs.realpath(path.join(ROOT,'public')),'Resolve the known frozen cohort public link explicitly');
   const sourceInputs=new Map();
-  for(const [folder,origin]of [['src',path.join(sourceRoot,'src')],['scripts',path.join(sourceRoot,'scripts')],['public',publicRoot],['dist',path.join(compiledRoot,'dist')]])
+  for(const [folder,origin]of [['src',path.join(sourceRoot,'src')],['scripts',path.join(sourceRoot,'scripts')],['experiments',path.join(sourceRoot,'experiments')],['public',publicRoot],['dist',path.join(compiledRoot,'dist')]])
     for(const file of await treeFiles(origin))sourceInputs.set(folder+'/'+path.relative(origin,file).split(path.sep).join('/'),file);
-  for(const name of ['package.json','package-lock.json','index.html','vite.config.js','vite.bootstrap.cjs']) {
+  for(const name of ['package.json','package-lock.json','index.html','courtyard.html','vite.config.js','vite.bootstrap.cjs','vite.private-delivery.config.mjs']) {
     const file=path.join(sourceRoot,name);
     if(await fs.stat(file).catch(()=>null))sourceInputs.set(name,file);
   }
   const hashes={};
   for(const [name,file]of sourceInputs)hashes[name]=sha(await fs.readFile(file));
-  for(const row of [...Object.values(normal),publicRow])
+  // A helper repair can require fresh failed profiles without changing the game
+  // or repeating already successful profiles. Preserve each run's real helper
+  // bytes separately, requiring all runtime and media inputs to remain exact.
+  const runs=new Map([...profiles.map(profile=>[profile,normal[profile]]),['public',publicRow]]);
+  const runSources=new Map();
+  for(const [id,row]of runs) {
+    const actualSourceRoot=await privateExisting(id==='public'?(config.publicSourceRoot||config.sourceRoot):(config.normalSourceRoots?.[id]||config.sourceRoot));
+    const actualPublicRoot=await fs.realpath(path.join(actualSourceRoot,'public'));
+    assert.equal(actualPublicRoot,publicRoot,'All completed runs must retain the same exact public media');
+    const overrides=new Map(),runHashes={...hashes};
+    for(const folder of ['src','scripts','experiments']) {
+      const origin=path.join(actualSourceRoot,folder);
+      const files=await treeFiles(origin),names=files.map(file=>folder+'/'+path.relative(origin,file).split(path.sep).join('/'));
+      assert.deepEqual(names,[...sourceInputs.keys()].filter(name=>name.startsWith(folder+'/')).sort(),'Retain every actual run source path: '+id+'/'+folder);
+      for(let n=0;n<files.length;n++) {
+        const name=names[n],hash=sha(await fs.readFile(files[n]));
+        if(folder!=='scripts')assert.equal(hash,hashes[name],'Actual game runtime must remain identical across helper repairs: '+id+'/'+name);
+        if(hash!==hashes[name])overrides.set(name,{file:files[n],sha256:hash});
+        runHashes[name]=hash;
+      }
+    }
+    for(const name of ['package.json','package-lock.json','index.html','courtyard.html','vite.config.js','vite.bootstrap.cjs','vite.private-delivery.config.mjs']) {
+      if(!sourceInputs.has(name))continue;
+      assert.equal(sha(await fs.readFile(path.join(actualSourceRoot,name))),hashes[name],'Keep the actual entry and configuration bytes: '+id+'/'+name);
+    }
     for(const [name,expected]of Object.entries(row.result.sourceAndMediaHashes))
-      assert.equal(hashes[name],expected,'Preserve the actual played source/media byte: '+name);
+      assert.equal(runHashes[name],expected,'Preserve the actual played source/media byte: '+id+'/'+name);
+    runSources.set(id,{sourceRoot:actualSourceRoot,overrides,actualSourceAndMediaHashes:row.result.sourceAndMediaHashes});
+  }
   const output=path.resolve(ROOT,config.output);
   const parent=await fs.realpath(path.dirname(output));assert(inside(parent,await fs.realpath(PRIVATE)));
   assert.equal(await fs.stat(output).catch(()=>null),null,'Use a new retained cohort directory');
-  return {sourceRoot,compiledRoot,publicRoot,normal,publicRow,inherited,sourceInputs,hashes,output,terminalFile,terminalSHA256:sha(terminalBytes)};
+  return {sourceRoot,compiledRoot,publicRoot,normal,publicRow,inherited,sourceInputs,hashes,runSources,output,terminalFile,terminalSHA256:sha(terminalBytes)};
 }
 
 export async function snapshotPlayedCoastalCohort(config) {
@@ -138,6 +164,17 @@ export async function snapshotPlayedCoastalCohort(config) {
     assert.equal(sha(await fs.readFile(target)),plan.hashes[name],name);
     await fs.chmod(target,0o444);
   }
+  const runSourceSnapshots={};let overrideFiles=0;
+  for(const [id,run]of plan.runSources) {
+    const overrides={};
+    for(const [name,row]of run.overrides) {
+      const target=path.join(plan.output,'run-sources',id,name);await fs.mkdir(path.dirname(target),{recursive:true});
+      await fs.copyFile(row.file,target,fs.constants.COPYFILE_EXCL);
+      assert.equal(sha(await fs.readFile(target)),row.sha256,name);await fs.chmod(target,0o444);
+      overrides[name]=row.sha256;overrideFiles++;
+    }
+    runSourceSnapshots[id]={originalSourceRoot:run.sourceRoot,sharedSnapshot:'game',helperOverrideSnapshot:run.overrides.size?'run-sources/'+id:null,helperOverrides:overrides,gameRuntimeAndMediaExactAcrossRuns:true,actualSourceAndMediaHashes:run.actualSourceAndMediaHashes};
+  }
   const allEvidence=[...Object.values(plan.normal).map(row=>row.dir),plan.publicRow.dir,...plan.inherited.values()];
   for(const dir of allEvidence) {
     const files=await treeFiles(dir),base=path.join(plan.output,'evidence',path.basename(dir));
@@ -148,7 +185,7 @@ export async function snapshotPlayedCoastalCohort(config) {
       await fs.chmod(target,0o444);
     }
   }
-  const receipt={actualCompletedNormalProfiles:profiles,actualCompletedPublic:true,actualToolTerminals:plan.terminalFile,actualToolTerminalsSHA256:plan.terminalSHA256,sourceFiles:plan.sourceInputs.size,sourceAndMediaHashes:plan.hashes,originalSourceRoot:plan.sourceRoot,originalCompiledRoot:plan.compiledRoot,sourceSnapshot:'game',evidenceSnapshots:allEvidence.map(dir=>'evidence/'+path.basename(dir)),allSnapshotFilesIndependent:true,publicSnapshotIsDirectory:true,fixtureDeclarationsPreserved:true,humanAcceptance:'pending',releaseReady:false,published:false};
+  const receipt={schemaVersion:2,actualCompletedNormalProfiles:profiles,actualCompletedPublic:true,actualToolTerminals:plan.terminalFile,actualToolTerminalsSHA256:plan.terminalSHA256,sourceFiles:plan.sourceInputs.size+overrideFiles,sharedSourceFiles:plan.sourceInputs.size,runHelperOverrideFiles:overrideFiles,sourceAndMediaHashes:plan.hashes,runSourceSnapshots,originalSourceRoot:plan.sourceRoot,originalCompiledRoot:plan.compiledRoot,sourceSnapshot:'game',evidenceSnapshots:allEvidence.map(dir=>'evidence/'+path.basename(dir)),allSnapshotFilesIndependent:true,publicSnapshotIsDirectory:true,fixtureDeclarationsPreserved:true,humanAcceptance:'pending',releaseReady:false,published:false};
   await fs.writeFile(path.join(plan.output,'cohort.json'),JSON.stringify(receipt,null,2)+'\n',{flag:'wx'});
   assert((await fs.stat(path.join(game,'public'))).isDirectory());
   assert.equal((await fs.lstat(path.join(game,'public'))).isSymbolicLink(),false);
