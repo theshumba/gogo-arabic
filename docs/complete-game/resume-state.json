@@ -1,0 +1,55 @@
+{
+  "pausedAtUTC": "2026-10-11T00:16:19.377289+00:00",
+  "ownerRequestedSaveAndStop": true,
+  "reason": "One percent of weekly usage left",
+  "branch": "feat/oasis-visual-direction",
+  "previousLocalCheckpoint": "0f89759b74acb0410ffba9b6faa0711eed288d7d",
+  "sourceCheckpointCounts": {
+    "learnerstudy": 21,
+    "worldstreaming": 24,
+    "producedreply": 17,
+    "cloudcontinuity": 0
+  },
+  "protectedOwnerFilesCopiedPrivately": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "privateCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T001619Z",
+  "agents": "interrupted, no new work",
+  "actualReader": {
+    "actualSession": 52592,
+    "actualToolResult": {
+      "chunk_id": "c619d8",
+      "wall_time_seconds": 0.074946,
+      "exit_code": 1,
+      "output": ""
+    },
+    "status": "owner-requested interruption",
+    "reason": "Save and stop to preserve the remaining weekly limit",
+    "ownedFirefoxPID": 80083,
+    "acceptedDistrict": false,
+    "partialSaveMustNotBecomeEarnedPredecessor": true
+  },
+  "lettersFreshWhole": "not started",
+  "beginnerWhole": {
+    "session": 21468,
+    "actualExitCode": 0
+  },
+  "compiledPublicWhole": {
+    "session": 57056,
+    "actualExitCode": 0
+  },
+  "acceptedDistricts": 36,
+  "acceptedPages": 6,
+  "mainPiecesRemaining": 31,
+  "gameBuild": "2c5fb41a08aa",
+  "gameRuntimePublicAndCompiledChanges": 0,
+  "sourceOnlySystemsUnapplied": true,
+  "resumeRequiresFreshReaderAndLettersFromGenuineSixPageParents": true,
+  "published": false,
+  "releaseReady": false
+}

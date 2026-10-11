@@ -1,0 +1,17 @@
+// Installed Redux Persist API, actual root whitelist and scopedStorage with in-memory storage doubles only.
+import fs from'node:fs/promises';import assert from'node:assert/strict';import{createHash}from'node:crypto';import{createStore,combineReducers}from'redux';import persistReducer from'redux-persist/lib/persistReducer.js';import persistStore from'redux-persist/lib/persistStore.js';import opening from'../src/store/slices/openingSlice.js';import demoReducer from'../src/store/slices/demoSlice.js';import{scopedStorage}from'../src/services/playMode.js';import{producedReplyWithLoadSave}from'../src/data/opening/producedReplyStore.js';import{producedReplyDefinition}from'../src/data/opening/producedReplyBindings.js';
+const sha=b=>createHash('sha256').update(b).digest('hex');
+export async function producedReplyPersist(){
+ const source=await fs.readFile('src/store/store.js','utf8'),root=source.slice(source.indexOf('const persistConfig = {')),whitelist=root.match(/whitelist:\s*\[([\s\S]*?)\n\s*\],/);assert(whitelist);const rows=[],values=new Map(),writes=[];
+ const storage={getItem:async key=>values.get(key)||null,setItem:async(key,value)=>{values.set(key,value);writes.push(key);},removeItem:async()=>{throw Error('No private fixture deletion');}};let normalBytes;
+ for(const mode of['normal','demo']){
+  const native=combineReducers({opening,demo:demoReducer}),keys=Function('IS_DEMO','return ['+whitelist[1]+'\n];')(mode==='demo');assert(!keys.includes('producedReply'));keys.push('producedReply');
+  const reducer=persistReducer.default({key:'gogo-arabic',storage:scopedStorage(storage,mode),whitelist:keys,timeout:100},producedReplyWithLoadSave(native,{mode})),store=createStore(reducer),persistor=persistStore.default(store);
+  await new Promise(resolve=>{if(persistor.getState().bootstrapped)return resolve();const unsubscribe=persistor.subscribe(()=>{if(persistor.getState().bootstrapped){unsubscribe();resolve();}});});
+  const d=producedReplyDefinition('coastalArrival:warehouse-first:arrival-talk:0');store.dispatch({type:'producedReply/apply',payload:{type:'open',key:d.key,binding:d.binding,mode}});store.dispatch({type:'producedReply/apply',payload:{type:'draft',key:d.key,binding:d.binding,mode,text:'مَاءٌ'}});await persistor.flush();persistor.pause();
+  const actualKey=(mode==='demo'?'gogo-demo:':'')+'persist:gogo-arabic',raw=values.get(actualKey),saved=JSON.parse(raw),leaf=JSON.parse(saved.producedReply);assert.equal(leaf.mode,mode);assert.equal(leaf.rows[0].drafts.original,'مَاءٌ');assert.equal('opening'in saved,mode==='normal');assert.equal('demo'in saved,mode==='demo');if(mode==='normal')normalBytes=raw;else assert.equal(values.get('persist:gogo-arabic'),normalBytes);
+  rows.push({mode,installedPersistReducer:true,installedPersistStore:true,actualRootWhitelistExpression:true,actualScopedStorage:true,addedOwnLeafOnly:true,priorOpeningDemoSelectionExact:true,normalBytesUnchangedByDemo:mode==='demo',savedLeafExact:true,storageFixtureOnly:true,actualStorage:false,actualKey,payloadSHA256:sha(raw)});
+ }
+ assert.equal(values.size,2);const receipt={sourceOnly:true,sourceSHA256:sha(source),rows,writes:writes.length,browserRuns:0,playback:0};await fs.writeFile('.local/producedReply/persist-proof.json',JSON.stringify(receipt,null,2));console.log(receipt);return receipt;
+}
+if(process.argv[1]?.endsWith('/producedReplyPersist.mjs'))await producedReplyPersist();

@@ -1,0 +1,3 @@
+import{producedReplySuspendAll}from'./producedReplyController.js';
+export function bindProducedReplyLifecycle(controller,{doc=globalThis.document,win=globalThis.window}={}){const hidden=()=>{if(doc.hidden)controller.interrupt();},suspend=()=>controller.interrupt();doc.addEventListener('visibilitychange',hidden);for(const event of['blur','pagehide','producedReply:suspend','learnerVoice:suspend'])win.addEventListener(event,suspend);return()=>{doc.removeEventListener('visibilitychange',hidden);for(const event of['blur','pagehide','producedReply:suspend','learnerVoice:suspend'])win.removeEventListener(event,suspend);controller.destroy();};}
+export{producedReplySuspendAll};

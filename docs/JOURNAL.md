@@ -2452,3 +2452,12 @@ Background speech joins media and environmental output at zero volume. The futur
 Learner recording and environmental sound have frozen source handoffs. Finite local clips, exact models, authored quiet textures and guarded player connections remain preparation. Falconry retains finite work and native scale, but suitable approved falcon art remains missing. Streaming, honest elapsed playtime and less-supported replies continue independently. Nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. The beginner and compiled public harbour journeys succeed; the two earlier failed whole journeys remain unaccepted, and the fresh reader runs silently. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The full goal stays active.
+
+
+## 236. The traveller waits for more time
+
+Melusi asks to save the work before the weekly allowance runs out. The agents stop and the silent temporary traveller closes. The unfinished reader journey keeps its raw files and receives no acceptance. The beginner and public accounts remain complete, while letters waits for a fresh whole route.
+
+The local checkpoint keeps completed handoffs and unfinished streaming and reply work, with an exact place to resume. LearnerStudy retains its opt-in elapsed ledger and empty human assessment fields. The original owner working files have separate private copies. No picture, source, save, failure or earlier judgement is discarded, and nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. Work is paused at the owner's request.

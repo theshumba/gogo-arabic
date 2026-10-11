@@ -1,0 +1,7 @@
+.practice { color:var(--ink-primary); background:var(--surface-parchment); padding:12px; }
+.practice button { min-height:48px; margin:4px; }
+.practice label { display:block; margin-block:8px; }
+.arabic { font-family:var(--font-arabic-body); font-size:1.5rem; line-height:2.2; direction:rtl; text-align:right; overflow-wrap:anywhere; padding-block:.35em; }
+textarea.arabic { display:block; width:100%; min-height:7em; resize:vertical; box-sizing:border-box; color:var(--ink-primary); background:var(--surface-parchment-light); border:1px solid var(--border-gold-dark); padding-inline:8px; }
+@media (prefers-reduced-motion:reduce) { .practice * { transition:none; scroll-behavior:auto; } }
+.practice :focus-visible { outline:3px solid var(--ink-primary); outline-offset:3px; }

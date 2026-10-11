@@ -10779,5 +10779,12 @@
     "acceptedPages": 6,
     "mainPiecesRemaining": 31,
     "published": false
+  },
+  "latestOwnerRequestedPause": {
+    "state": "docs/complete-game/resume-state.json",
+    "handoff": "docs/complete-game/PAUSED-2026-10-11.md",
+    "sourceFilesPreserved": 62,
+    "mainPiecesRemaining": 31,
+    "published": false
   }
 }

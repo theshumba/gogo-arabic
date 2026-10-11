@@ -105,9 +105,11 @@
   "freshWholeJourneys": {
     "reader": {
       "session": 52592,
-      "status": "running",
+      "status": "owner-requested interruption",
       "variant": "warehouse-first",
-      "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/canvas-ready-reruns/evidence/gogo-coastal-arrival-reader-warehouse-first"
+      "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/canvas-ready-reruns/evidence/gogo-coastal-arrival-reader-warehouse-first",
+      "actualExitCode": 1,
+      "actualTerminal": ".local/complete-game-evidence/owner-pause-20261011T001619Z/actual-owner-interrupted-reader-terminal.json"
     },
     "letters": {
       "status": "not started",
@@ -202,5 +204,6 @@
   "actualPlayedSnapshotCreated": false,
   "qualifiedNativeHumanOwnerAcceptance": "pending",
   "releaseReady": false,
-  "published": false
+  "published": false,
+  "ownerRequestedPause": true
 }

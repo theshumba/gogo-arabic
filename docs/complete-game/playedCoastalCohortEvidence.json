@@ -54,5 +54,7 @@
     "noSnapshotCreated": true
   },
   "freshReaderSession": 52592,
-  "freshLettersNotStarted": true
+  "freshLettersNotStarted": true,
+  "freshReaderStatus": "owner-requested interruption, actual exit1, no accepted whole journey",
+  "ownerRequestedPause": true
 }

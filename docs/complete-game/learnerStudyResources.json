@@ -1,0 +1,197 @@
+{
+  "namespace": "learnerStudy",
+  "sourceOnly": true,
+  "resourceSHA256": {
+    "docs/COMPLETE-GAME-EXECUTION-PROMPT.md": "61c19b4249844f95f14b74ed5bb8fb5d1914ae56015c9ce6f92c3d8ae7db26fb",
+    "docs/complete-game/progress.md": "3eda707903710f21a352d3fccbe3d793cc682163f85a6d16f5824bad2882190c",
+    "docs/complete-game/coverage.json": "3d47a2184229e021904043ff93c6e5ba8e598069aee1434bab925dbf5309639a",
+    "src/services/devicePerformance.js": "a1ad1770abbb3cc53a11212a6c6b2af97dadbef82fb3d161ab82f0bdb308ef38",
+    "src/game/systems/GameplayStats.js": "63e4536a15a4e69ea9ebea8718db245345f25a73f9af3b0cf6e156dee02cb82c",
+    "src/game/systems/TimeSystem.js": "07cfbb01024a3d2fe08069ddeee8a5ad414ceea4c8067b332b0f89526acdaeb6",
+    "src/store/slices/statsSlice.js": "9bdfe00faf67033611cf014900170996d51f3a5ed34cce50833a67d145dc60d2",
+    "src/store/slices/timeSlice.js": "11aab294a72bde52af1cb3482d2b5a6921027ca8348cea18f54c1636e7338394",
+    "src/data/oasis/life.js": "d72ed6a649060fb5e732f57551f1c727c3a27524207095656807c0c512c411b6",
+    "src/services/playMode.js": "a785d7468ca26903708d7ead7ba0b9e006b68d20dc22ad3099e5012e22cfce85",
+    "src/services/applySave.js": "99f482da7c0672b4739745d7343d1c17bd469a3a420a81d6f63db8eaa8fe79fe",
+    "src/store/loadSave.js": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc",
+    "src/data/opening/learning.js": "50dd9df0884c42de610a88c29ef3e5eccec13f26efb6904ab6c930d43ac97eb3",
+    "src/data/opening/trialHistory.js": "8c0d9e9458192a1d3b339b53a11b5acd2418472a818c3de978dad9bfff0e20e0",
+    "src/data/oasis/districtTrials.js": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/data/oasis/coastalArrivalPlaces.js": "cf43d6162b8608cae52340687469c4eedb236f07a31e0b370ebc002208b09509",
+    "src/components/Opening/CoastalArrivalConnectedMoment.jsx": "669aea6a0298ee9b9dfdd8f2afe247f0055f6f66dadcb15b9129d6e71f42eb4a",
+    "src/components/Opening/LearnerVoiceConnected.jsx": "f9cbf48480619252b3422cb566558d400113b72e72241d15890d07c35cb0a722",
+    "src/services/learnerVoiceBoundary.js": "03de6771c42a95e08c598e7e02b224d94577fd9d214fbf32ae494d36205fc8d4",
+    "node_modules/react/README.md": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+    "node_modules/react/cjs/react.development.js": "aea3404ac4d87323ff72f8ee176454d94bcd13a4a4947c5288dca174dbbd17db",
+    "node_modules/react-redux/src/hooks/useStore.ts": "5feb89e2bdea2421904146007d268c78e134aa1c724be90449537a5651b81a7b",
+    "node_modules/redux/src/applyMiddleware.ts": "48352edd2e45e01c2c06bc7b1c9ebcf380bd4f4cb56315a30351e77eb400c647",
+    "node_modules/fake-indexeddb/README.md": "4be8f55e75a999776b27e570affa8f2f970fe9689145de6258d6079d08b7c871",
+    "node_modules/fake-indexeddb/build/esm/FDBFactory.js": "0b931d22ca105d25270bb99e8198900de4b67f48f8bdc2dbb20baffcb777b8c7",
+    "node_modules/phaser/src/scene/Systems.js": "990cc04022ce08ad930fe97b7a569027a7915fe48a6336914b0f3a998adf2d22",
+    "node_modules/esbuild/lib/main.d.ts": "161c8e0690c46021506e32fda85956d785b70f309ae97011fd27374c065cac9b"
+  },
+  "featureResources": {
+    "elapsedClock": "actual GameplayStats Date.now/minute counters remain untouched; separate performance.now document clock excludes uncertain gaps",
+    "simulationIsolation": "actual TimeSystem/timeSlice/life world-clock interfaces, never converted into study elapsed time",
+    "canonicalEvidence": "actual opening learning and trial history, exact NATIVE_TRIALS and registered placements, unchanged heard/taught/assisted/independent/delayed/recorded distinctions",
+    "learnerVoice": "frozen LearnerVoice18 interfaces retained, no duplicate microphone, recording, replay or media storage",
+    "modeAndSave": "actual playMode and applySave/loadSave routes, separate per-mode study stores and old-save completion baselines",
+    "storageAndFramework": "installed React/React Redux/Redux/fake-indexeddb/Phaser source docs; real source APIs exercised with explicitly silent fixtures"
+  },
+  "actualToolReceipts": [
+    {
+      "command": "node",
+      "args": [
+        "scripts/learnerStudyCandidates.mjs"
+      ],
+      "actualExit": 0,
+      "started": "2026-10-11T00:09:54.943Z",
+      "finished": "2026-10-11T00:09:55.241Z",
+      "output": ".local/learnerStudy/sealed-candidates.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "./node_modules/.bin/vitest",
+      "args": [
+        "run",
+        "src/services/learnerStudy.test.js",
+        "src/components/Opening/LearnerStudyPanel.test.jsx",
+        "--maxWorkers=1"
+      ],
+      "actualExit": 0,
+      "started": "2026-10-11T00:09:55.243Z",
+      "finished": "2026-10-11T00:09:57.187Z",
+      "output": ".local/learnerStudy/sealed-tests.log",
+      "sha256": "eb1eb9d31b09ed54802a5faf51a3aac3907ad814c71d420f561bc9247dbc5312"
+    },
+    {
+      "command": "node",
+      "args": [
+        "scripts/learnerStudySourceProof.mjs"
+      ],
+      "actualExit": 0,
+      "started": "2026-10-11T00:09:57.188Z",
+      "finished": "2026-10-11T00:09:58.946Z",
+      "output": ".local/learnerStudy/sealed-source.log",
+      "sha256": "fba5c21e05a65b72318edf7fc8f9c4225db597687169d45930de7cbca0901a66"
+    }
+  ],
+  "ownedTestsPassed": 39,
+  "sourceGraphs": [
+    {
+      "entry": "src/components/Opening/LearnerStudyConnected.jsx",
+      "inputs": 214,
+      "sha256": [
+        "ae3cdb1247c6bc78cc0c6b2ec66155880e4f4f2d42c6d352b6ac8f6348fffabd"
+      ],
+      "executed": false,
+      "gameBuild": false
+    },
+    {
+      "entry": ".local/learnerStudy/candidates/main.jsx",
+      "inputs": 2036,
+      "sha256": [
+        "be633afed7fb5f52d7c7540b761ed99e9b139743cb24fa10902c1167ecb93197",
+        "ee16cc9346527ef1311c88cbdb01b21f62ea174bc3d75aa6afda6640a2914d35"
+      ],
+      "executed": false,
+      "gameBuild": false
+    },
+    {
+      "entry": ".local/learnerStudy/candidates/store.js",
+      "inputs": 463,
+      "sha256": [
+        "ee6baf0fc85dc274bceab670ae7bef2e58bf4481035e765ec22e48d5261e01bc"
+      ],
+      "executed": false,
+      "gameBuild": false
+    },
+    {
+      "entry": ".local/learnerStudy/candidates/OpeningWorld.jsx",
+      "inputs": 565,
+      "sha256": [
+        "d9d1df7b02665d3147fc5a1467fc1e51596594f55c89894768813f90b1026894",
+        "a853871bc3deea0e5717a26adefddc5316b00245320ae5172523c96b8f1ebfa2"
+      ],
+      "executed": false,
+      "gameBuild": false
+    },
+    {
+      "entry": ".local/learnerStudy/candidates/applySave.js",
+      "inputs": 464,
+      "sha256": [
+        "ad298e461fd17c2ebd0668543fb57680c35a5c25130afbcd5542caf0436c5348"
+      ],
+      "executed": false,
+      "gameBuild": false
+    },
+    {
+      "entry": ".local/learnerStudy/candidates/WorldScene.js",
+      "inputs": 539,
+      "sha256": [
+        "7cc8646d8c42142df008ebb1484b9d7c00b0c84f5cf2105b6d098b19e4f55fe6"
+      ],
+      "executed": false,
+      "gameBuild": false
+    }
+  ],
+  "sourceProofSHA256": "80330ab57d4592c28d81a21a2835306bd087358c2260eb996d10b1bceb3e634b",
+  "sourceCohortSHA256": "f8e36671769243ca1a7386866d22b0732c82588b12f89b6bd84926f367d8a1f7",
+  "registeredSource": {
+    "trials": 43,
+    "maps": 231
+  },
+  "protectedEarlierOwnedFiles": 368,
+  "protectedOpeningMediaOwnerFiles": 3967,
+  "concurrentSourceDeltas": [],
+  "bounds": {
+    "savedSessionsPerMode": 64,
+    "savedBytesPerMode": 2097152,
+    "sessionBytes": 65536,
+    "eventsPerSession": 256,
+    "outcomesPerSession": 128,
+    "teacherClaimsPerSession": 12,
+    "maxSessionMs": 43200000,
+    "heartbeatMs": 5000,
+    "uncertainVisibleGapMs": 30000,
+    "awayIdleMs": 300000,
+    "readingAcknowledgementMs": 900000,
+    "automaticStoredSessionEvictions": 0
+  },
+  "retainedFailures": [
+    {
+      "path": ".local/learnerStudy/final-source.log",
+      "sha256": "57f562cceeecffade35fdd464d751418594b8eefd602d65b3c8b9c24cc0351f3",
+      "actualExit": 1,
+      "output": "AssertionError [ERR_ASSERTION]: coastalArrival",
+      "cause": "Generic current NATIVE_TRIAL_MOMENTS omits Arrival. Corrected with the actual registered Arrival cast/placement teacher map, without modifying that registry."
+    },
+    {
+      "path": ".local/learnerStudy/corrected-source.log",
+      "sha256": "b2716c89162f6367646f4c0b8fe567b70ec3e636219b7add4dd5cd694035343f",
+      "actualExit": 1,
+      "output": "Could not resolve /assets/backgrounds/pixel-fishes.gif",
+      "cause": "Source compiler needed the real Vite-style public path resolver. Corrected by verifying existing bytes and retaining its unchanged absolute URL. No asset or game build changed."
+    }
+  ],
+  "publicSourceReferences": {
+    "public/assets/backgrounds/pixel-fishes.gif": {
+      "sha256": "06cf46e5d1994a074f630304be846563e18d0abc3044bd413204089462d8b1fc",
+      "bytes": 236436
+    }
+  },
+  "actualBrowser": false,
+  "actualMicrophone": false,
+  "actualPlayback": false,
+  "actualDevicePerformance": false,
+  "actualLearnerStudy": false,
+  "actualHumanAssessment": false,
+  "actualNativeQualifiedOwnerAcceptance": false,
+  "networkCalls": 0,
+  "paidCalls": 0,
+  "sharedWrites": 0,
+  "gameBuilds": 0,
+  "cloudConfigurationChanges": 0,
+  "retainedSourceFixturesAreNotLearners": true
+}
