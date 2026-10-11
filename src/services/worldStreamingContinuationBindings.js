@@ -1,4 +1,5 @@
 import {ZONES} from '../data/zones.js';
+import {worldContentPacksSHA,worldContentPacksStableJSON} from './worldContentPacksManifest.js';
 import {worldStreamingContinuationLetter} from './worldStreamingContinuationContracts.js';
 // Authority is the existing actual normal/demo profile gate. This module cannot create pages, endings or mastery.
 export function createWorldStreamingContinuationBindings({graph,world,host,authoriseActivity,letterFamiliar,profile,mode,readPaths}){
@@ -12,7 +13,7 @@ export function createWorldStreamingContinuationBindings({graph,world,host,autho
   const entry=graph.interiors[data.interiorId],player=world.playerController?.getPlayer(),door=ZONES[world.currentZone]?.interactables?.find(d=>d.id===data.id&&d.interiorId===data.interiorId);
   if(!entry?.supported||!entry.doors.some(d=>d.zone===world.currentZone&&d.id===data.id)||!door||!player||data.entryPosition?.x!==player.x||data.entryPosition?.y!==player.y)return false;
   // Mirror the real existing interactable range. Actual lock/unlock authority remains authoriseActivity, not this manifest.
-  return Math.hypot(player.x-door.x*64,player.y-door.y*64)<=128;
+  return Math.hypot(player.x-(door.x*64+32),player.y-(door.y*64+32))<128;
  };
- return {context:host.context,canUse,async selectActivity(key,data){if(!canUse(key,data,host.context()))throw Error('Actual activity access is absent');if(key==='CalligraphyScene'){const paths=await readPaths();worldStreamingContinuationLetter(paths,data.letterId);data.worldStreamingContinuationPaths=paths;}return graph.manifests[id(key,data)];}};
+ return {context:host.context,canUse,async selectActivity(key,data){if(!canUse(key,data,host.context()))throw Error('Actual activity access is absent');if(key==='CalligraphyScene'){const paths=await readPaths();if(await worldContentPacksSHA(new TextEncoder().encode(worldContentPacksStableJSON(paths)))!==graph.manifests[id(key,data)].activity.pathsContentSHA256)throw Error('Actual tracing source changed');worldStreamingContinuationLetter(paths,data.letterId);data.worldStreamingContinuationPaths=paths;}return graph.manifests[id(key,data)];}};
 }

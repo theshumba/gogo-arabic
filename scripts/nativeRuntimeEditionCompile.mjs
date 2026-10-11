@@ -1,0 +1,139 @@
+// Exact source/media metadata compilation only. No build, application, browser or media playback.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import assert from 'node:assert/strict';
+import { pathToFileURL } from 'node:url';
+import { worldContentPacksStableJSON as stable, worldContentPacksValidate } from '../src/services/worldContentPacksManifest.js';
+import { nativePeopleAtlasInfo } from '../src/data/oasis/nativePeopleAtlas.js';
+export const nativeRuntimeEditionSHA = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
+const root=process.cwd(), out='.local/nativeRuntimeEdition';
+export async function nativeRuntimeEditionCompile(id) {
+  assert(['current231','futureBoatyard237'].includes(id));
+  const future=id==='futureBoatyard237', sources=new Map(), sourceHashes={}, graphFiles=new Map();
+  const applicationFile='.local/complete-game-evidence/coastalBoatyard-document-ready-native-application/application-candidates.json';
+  const application=JSON.parse(await fs.readFile(applicationFile));
+  const media=JSON.parse(await fs.readFile(application.mediaReceipt));
+  assert.equal(nativeRuntimeEditionSHA(await fs.readFile(application.mediaReceipt)),application.mediaReceiptSHA256);
+  const sourceRows=application.rows, mediaRows=media.rows;
+  assert.equal(sourceRows.length,22);assert.equal(mediaRows.length,160);
+  for(const row of sourceRows) {
+    const b=await fs.readFile(row.file).catch(error=>{if(error.code==='ENOENT'&&row.beforeSHA256===null)return null;throw error;});assert.equal(b?nativeRuntimeEditionSHA(b):null,row.beforeSHA256,'Boatyard source guard: '+row.file);
+    assert.equal(nativeRuntimeEditionSHA(await fs.readFile(row.candidate)),row.afterSHA256);
+    if(future)sources.set(row.file,row.candidate);
+  }
+  const mediaSources=new Map();for(const r of mediaRows){assert.equal(nativeRuntimeEditionSHA(await fs.readFile(r.candidate)),r.sha256);if(future)mediaSources.set(r.destination,r.candidate);}
+  const read=async f=>{const b=await fs.readFile(sources.get(f)||f);sourceHashes[f]=nativeRuntimeEditionSHA(b);return b;};
+  // Executable private data graph: preserve logical relative resolution for every overlaid dependency.
+  async function graph(file) {
+    if(graphFiles.has(file))return graphFiles.get(file);
+    const destination=path.resolve(out,'graphs',id,file.endsWith('.json')?file:file+'.mjs');graphFiles.set(file,destination);
+    const bytes=await read(file);await fs.mkdir(path.dirname(destination),{recursive:true});
+    if(file.endsWith('.json')){await fs.writeFile(destination,bytes);return destination;}
+    let text=bytes.toString();const matches=[...text.matchAll(/\b(?:from\s*|import\s*)['"](\.[^'"]+)['"]/g)];
+    for(const match of matches){const spec=match[1];let dep=path.posix.normalize(path.posix.join(path.posix.dirname(file),spec));
+      if(!path.extname(dep)){for(const ext of ['.js','.json'])if(await fs.stat(sources.get(dep+ext)||dep+ext).catch(()=>null)){dep+=ext;break;}}
+      const target=await graph(dep);text=text.replace(match[0],match[0].replace(spec,pathToFileURL(target).href));}
+    await fs.writeFile(destination,text);return destination;
+  }
+  const load=async f=>import(pathToFileURL(await graph(f)).href);
+  const placements=await load('src/data/opening/placements.js'), learning=await load('src/data/opening/learning.js');
+  const p=placements.OPENING_PLACEMENTS, words=learning.WORDS;
+  assert.equal(Object.keys(p.maps).length,future?237:231);assert.equal(p.peopleRows.length,future?223:217);
+  const atlas={...nativePeopleAtlasInfo(p.peopleRows),rows:[...p.peopleRows]};assert(atlas.filename);
+  const audioSource=(await read('src/services/openingAudio.js')).toString(), rows={}, bankIDs={};
+  for(const match of audioSource.matchAll(/from\s*['"]([^'"]+\.json)['"]/g)){
+    const file=path.posix.normalize(path.posix.join('src/services',match[1]));const bank=JSON.parse(await read(file));bankIDs[path.basename(file)]=Object.keys(bank);
+    for(const [key,row] of Object.entries(bank)){if(rows[key])assert.equal(stable(rows[key]),stable(row),'Model ID collision: '+key);rows[key]=row;}
+  }
+  assert(!rows.caUnderstood,'Alias row must not be materialized');
+  const meanings=new Map(), meaningSources=new Map();
+  function visit(value,logical,key){if(!value||typeof value!=='object')return;
+    const ar=value.ar||value.arabic,en=value.en||value.english;
+    if(typeof ar==='string'&&typeof en==='string'){const entry={ar,en,logical,key};if(!meanings.has(ar)){meanings.set(ar,entry);meaningSources.set(ar,logical);}}
+    for(const [k,v]of Object.entries(value))visit(v,logical,k);}
+  visit(words,'src/data/opening/learning.js');
+  const authors=[];
+  for(const name of (await fs.readdir('src/data/oasis')).sort()) {
+    if(!/(Places|Art|Lines|Readings)\.js$/.test(name))continue;
+    const file='src/data/oasis/'+name, mod=await load(file);visit(mod,file);
+    if(name.endsWith('Places.js')){
+      const ids=Object.entries(mod).filter(([k,v])=>k.endsWith('_IDS')&&v&&typeof v==='object').flatMap(([,v])=>Object.keys(v));
+      const registered=ids.filter(key=>p.maps[key]);if(registered.length)authors.push({stem:name.slice(0,-9),maps:registered,module:mod});
+    }
+  }
+  for(const [logical,privateFile] of [...graphFiles])if(logical.endsWith('.js')&&(logical.startsWith('src/data/')||logical.startsWith('experiments/five/shared/')))visit(await import(pathToFileURL(privateFile).href),logical);
+  // Read the actual scene/host/reducer and frozen API sources into this new independent cohort.
+  for(const file of ['src/game/scenes/OpeningScene.js','src/components/Opening/OpeningWorld.jsx','src/store/store.js',
+    'src/store/slices/openingSlice.js','src/store/slices/demoSlice.js','src/store/slices/oasisLifeSlice.js',
+    'src/data/oasis/nativePeopleAtlas.js','src/data/oasis/nativePeopleAtlasBaseline.json',
+    ...(await fs.readdir('src/services')).filter(n=>/^world(Streaming|ContentPacks).*\.js$/.test(n)&&!n.endsWith('.test.js')).map(n=>'src/services/'+n)])await read(file);
+  for(const name of await fs.readdir('src/store/middleware'))if(name.endsWith('.js'))await read('src/store/middleware/'+name);
+  let sourceCohort=nativeRuntimeEditionSHA(stable(sourceHashes));
+  const publicBytes=async file=>{
+    const logical='public/'+file,actual=mediaSources.get(logical)||logical;
+    const real=await fs.realpath(actual);assert(real.startsWith(path.resolve(future&&mediaSources.has(logical)?'.local':'public')+path.sep),'Escaped media root');
+    return {logical,actual,b:await fs.readFile(real)};
+  };
+  const images={}, mediaPins={}, missingUnselectedPictures=[];
+  const frameMetadata={...Object.fromEntries(Object.entries(p.assets).filter(([,a])=>a.frames>1).map(([key,a])=>[key,{frameWidth:a.w/a.frames,frameHeight:a.h}])),
+    ...Object.fromEntries(Object.values(p.maps).flatMap(m=>m.sprites.filter(s=>s.frames>1).map(s=>[s.asset,{frameWidth:s.width,frameHeight:s.height}])))};
+  for(const [asset,a]of Object.entries(p.assets)){
+    const file='assets/opening/'+(asset==='people'?atlas.filename:asset+'.png');let data;try{data=await publicBytes(file);}catch(error){if(error.code==='ENOENT'){missingUnselectedPictures.push(asset);continue;}throw error;}const {b,logical,actual}=data;
+    assert.equal(b.readUInt32BE(0),0x89504e47);assert.equal(b.readUInt32BE(16),a.w,asset);assert.equal(b.readUInt32BE(20),a.h,asset);
+    const entry={path:file,sha256:nativeRuntimeEditionSHA(b),bytes:b.length,kind:'image',key:'opening:'+asset,width:a.w,height:a.h,
+      ...(asset==='people'?{frameWidth:16,frameHeight:24}:frameMetadata[asset]||{})};images[entry.key]=entry;mediaPins[logical]={actual,sha256:entry.sha256,bytes:b.length};
+  }
+  for(const m of Object.values(p.maps))for(const wet of ['',...(['backlanes','grovechannel','datefarm','reedbanks'].includes(m.id)?['-wet']:[])]){
+    const file='assets/opening/ground-'+m.id+wet+'.png',{b,logical,actual}=await publicBytes(file);
+    const entry={path:file,sha256:nativeRuntimeEditionSHA(b),bytes:b.length,kind:'image',key:'opening:ground:'+m.id+(wet?':wet':''),width:b.readUInt32BE(16),height:b.readUInt32BE(20)};
+    images[entry.key]=entry;mediaPins[logical]={actual,sha256:entry.sha256,bytes:b.length};
+  }
+  const models={}, unresolvedMeanings=[];
+  for(const [key,row]of Object.entries(rows)){
+    const file='assets/opening/audio/'+row.file,{b,logical,actual}=await publicBytes(file),sha256=nativeRuntimeEditionSHA(b);
+    if(row.sha256)assert.equal(sha256,row.sha256,'Audio byte guard: '+key);
+    const meaning=words[key]?.en?{ar:words[key].ar,en:words[key].en,logical:'src/data/opening/learning.js',key}:meanings.get(row.ar);
+    const en=row.en||meaning?.en;if(!en)unresolvedMeanings.push(key);
+    models[key]={id:key,ar:row.ar,en:en||null,source:row.source,registeredRow:row,path:file,sha256,bytes:b.length,
+      meaningSource:row.en?'registeredRow.en':meaning?.logical||null,retainedMeaningArabic:meaning?.ar||row.ar,modelArabicPreserved:true};mediaPins[logical]={actual,sha256,bytes:b.length};
+  }
+  const maps={},packs={};
+  const globals=['people','bread','date-basket','souk-honey-order','carried-water','farm-village-carried-produce','orchard-carried-apples','farm-workshops-held-wheat'].map(k=>'opening:'+k);
+  for(const district of [...new Set(Object.values(p.maps).map(m=>m.districtId))]){
+    const districtMaps=Object.values(p.maps).filter(m=>m.districtId===district),pictureKeys=new Set(globals),modelIds=new Set(),districtAuthors=authors.filter(a=>a.maps.some(id=>districtMaps.some(m=>m.id===id)));
+    for(const m of districtMaps){for(const s of m.sprites)pictureKeys.add('opening:'+s.asset);for(const person of m.people)if(person.poseAsset)pictureKeys.add('opening:'+person.poseAsset);
+      pictureKeys.add('opening:ground:'+m.id);if(images['opening:ground:'+m.id+':wet'])pictureKeys.add('opening:ground:'+m.id+':wet');
+      const data=stable(m);for(const key of Object.keys(models))if(data.includes(JSON.stringify(key)))modelIds.add(key);}
+    for(const a of districtAuthors){
+      for(const file of [a.stem+'Places.js',a.stem+'Art.js',a.stem+'Lines.js',a.stem+'.js',a.stem+'Curriculum.js']){
+        if(!await fs.stat('src/data/oasis/'+file).catch(()=>null))continue;
+        const module=await load('src/data/oasis/'+file),data=stable(JSON.parse(JSON.stringify(module)));
+        for(const asset of Object.keys(p.assets))if(data.includes(JSON.stringify(asset)))pictureKeys.add('opening:'+asset);
+        for(const key of Object.keys(models))if(data.includes(JSON.stringify(key)))modelIds.add(key);
+      }
+      for(const key of bankIDs[a.stem+'AudioModels.json']||[])modelIds.add(key);
+    }
+    // Cover explicit dynamic/held keys from the actual projection source closure, not a second renderer.
+    const initialAssets=districtMaps.flatMap(m=>m.sprites.map(s=>s.asset));
+    const prefixes=new Set(initialAssets.filter(k=>k.includes('-')).map(k=>k.split('-').slice(0,k.startsWith('farm-')||k.startsWith('camp-')||k.startsWith('ridge-')||k.startsWith('coastal-')?2:1).join('-')+'-'));
+    for(const asset of Object.keys(p.assets))if([...prefixes].some(prefix=>asset.startsWith(prefix)))pictureKeys.add('opening:'+asset);
+    for(const key of modelIds){const icon=words[key]?.icon;if(icon&&images['opening:'+icon])pictureKeys.add('opening:'+icon);}
+    const selectedModels=[...modelIds].filter(key=>models[key]?.en).sort();
+    const assets=[...pictureKeys].sort().map(key=>{assert(images[key],'Missing picture '+key);return {...images[key],maps:['*']};});
+    const body={schema:1,id:district+':native',world:district.split(':')[0],district,maps:districtMaps.map(m=>m.id).sort(),sourceCohort,assets,models:[],bytes:assets.reduce((n,a)=>n+a.bytes,0),nativePeopleAtlas:atlas};
+    const manifest={...body,version:nativeRuntimeEditionSHA(stable(body))};try{worldContentPacksValidate(manifest);}catch(error){throw Error(district+' images='+assets.length+': '+error.message);};packs[district]=manifest;
+    for(const m of districtMaps)maps[m.id]={id:m.id,district,portals:m.interactions.filter(t=>t.warp),models:selectedModels};
+  }
+  sourceCohort=nativeRuntimeEditionSHA(stable(sourceHashes));for(const m of Object.values(packs)){m.sourceCohort=sourceCohort;const{version,...body}=m;m.version=nativeRuntimeEditionSHA(stable(body));}
+  const edition={schema:1,id,sourceCohort,sourceHashes,maps,packs,models,atlas,
+    selectionPolicy:'Picture-only district metadata. One canonical requested model is added to its own finite selection; no eager library media.',
+    unresolvedMeanings,missingUnselectedPictures,sourceOnly:true,actualInstalledPacks:false};
+  const dir=out+'/editions/'+id;await fs.mkdir(dir,{recursive:true});await fs.writeFile(dir+'/nativeRuntimeEdition.json',JSON.stringify(edition,null,2)+'\n');
+  await fs.writeFile(dir+'/nativeRuntimeEdition-media-pins.json',JSON.stringify(mediaPins,null,2)+'\n');
+  await fs.writeFile(dir+'/nativeRuntimeEdition-resolver.json',JSON.stringify(models,null,2)+'\n');
+  // The logical project import is suitable only when this exact source edition is independently applied.
+  await fs.writeFile(dir+'/NativeRuntimeEditionManifest.js',`import edition from './nativeRuntimeEdition.json' with {type:'json'};\nexport default edition;\n`);
+  return {edition,mediaPins,graph:placements,graphFiles,applicationSHA256:nativeRuntimeEditionSHA(await fs.readFile(applicationFile)),unresolvedMeanings};
+}
+if(process.argv[1]===new URL(import.meta.url).pathname){for(const id of ['current231','futureBoatyard237']){const r=await nativeRuntimeEditionCompile(id);console.log(JSON.stringify({edition:id,sourceCohort:r.edition.sourceCohort,maps:Object.keys(r.edition.maps).length,rows:r.edition.atlas.rows.length,models:Object.keys(r.edition.models).length,unresolvedMeanings:r.unresolvedMeanings.length,actualBrowser:false}));}}

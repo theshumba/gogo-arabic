@@ -2506,3 +2506,10 @@ Melusi reactivates the complete local goal. The saved files and private accounts
 The same three agents continue independent owned work on compatible scene lifecycles, native story returns and finite native loading. The runtime-observation preparation freezes its source and private artifacts without pretending to be a performance run. Nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal is active again.
+
+
+## 242. Everything rests on disk
+
+Melusi asks for an immediate local save with one percent of weekly usage remaining. The quiet harbour journey stops with its carrying pictures and public backups intact. Its interrupted ending cannot become an earned account. All three agents freeze their work: the compatible streaming and story handoffs are saved alongside the unfinished native loading and Travel preparations. The private evidence and original owner files receive exact local copies. Nothing is published and no background work remains.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. All progress is saved locally and work is paused at the owner's request.

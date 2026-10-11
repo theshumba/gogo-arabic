@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "status": "paused-incomplete",
+  "files": [
+    {
+      "file": "scripts/nativeRuntimeEditionCompile.mjs",
+      "sha256": "e29f1d80bebd9cacd44779d90343b438b24f8185c65df8a79443d8cd18083876",
+      "bytes": 13800
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionAccess.js",
+      "sha256": "f6fc2deaea590fc3c1d6228395560da5020070944286a56469003b508611e28d",
+      "bytes": 2276
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionAudio.js",
+      "sha256": "b8d4bda7bc19a624f1199affed3ace6da1791eed20afc38ab218d01f99d7591e",
+      "bytes": 2096
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionCommit.js",
+      "sha256": "addc910edb619e2a92982e6bff5e6685bab5cb36b2dc6bb2f061f9bdc15be00c",
+      "bytes": 3234
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionHost.js",
+      "sha256": "00054c1ed49daec07646c409769497a4a15447a1e8c14fbdb8a46fad28c9a40e",
+      "bytes": 8144
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionIndex.js",
+      "sha256": "893883e7e03391ef541087610a3544a25fd6b4fe79f474e67f522328bbdf0725",
+      "bytes": 2142
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionManifest.js",
+      "sha256": "99a6fc885399c4320f4e18b9e2db63b797338fa8df6c971cd3217e2dff06ba6f",
+      "bytes": 459
+    },
+    {
+      "file": "docs/complete-game/nativeRuntimeEditionCheckpoint.json",
+      "sha256": "c5f5eeca6f47026d80c1bb016b413b9d901775e0fe6c0bba981912afd0bf64fd",
+      "bytes": 156685
+    }
+  ],
+  "selfHash": "External only; this document cannot hash itself.",
+  "privateInventory": "docs/complete-game/nativeRuntimeEditionCheckpoint.json"
+}

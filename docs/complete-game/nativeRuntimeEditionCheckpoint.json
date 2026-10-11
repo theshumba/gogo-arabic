@@ -1,0 +1,3520 @@
+{
+  "schema": 1,
+  "status": "paused-incomplete-unapplied",
+  "createdUTC": "2026-10-11T19:12:02.125046+00:00",
+  "ownedSources": [
+    {
+      "file": "scripts/nativeRuntimeEditionCompile.mjs",
+      "sha256": "e29f1d80bebd9cacd44779d90343b438b24f8185c65df8a79443d8cd18083876",
+      "bytes": 13800
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionAccess.js",
+      "sha256": "f6fc2deaea590fc3c1d6228395560da5020070944286a56469003b508611e28d",
+      "bytes": 2276
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionAudio.js",
+      "sha256": "b8d4bda7bc19a624f1199affed3ace6da1791eed20afc38ab218d01f99d7591e",
+      "bytes": 2096
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionCommit.js",
+      "sha256": "addc910edb619e2a92982e6bff5e6685bab5cb36b2dc6bb2f061f9bdc15be00c",
+      "bytes": 3234
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionHost.js",
+      "sha256": "00054c1ed49daec07646c409769497a4a15447a1e8c14fbdb8a46fad28c9a40e",
+      "bytes": 8144
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionIndex.js",
+      "sha256": "893883e7e03391ef541087610a3544a25fd6b4fe79f474e67f522328bbdf0725",
+      "bytes": 2142
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionManifest.js",
+      "sha256": "99a6fc885399c4320f4e18b9e2db63b797338fa8df6c971cd3217e2dff06ba6f",
+      "bytes": 459
+    }
+  ],
+  "privateArtifacts": [
+    {
+      "file": ".local/nativeRuntimeEdition/editions/current231/NativeRuntimeEditionManifest.js",
+      "sha256": "60ae9b42e94628545301fb64f22543063ca0192861b63c094626f8a05be3b602",
+      "bytes": 94
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/editions/current231/nativeRuntimeEdition-media-pins.json",
+      "sha256": "04a7cf50dba74a8e40512b48a7ec1d643b4578409c0d91bd87b876a75464265f",
+      "bytes": 747602
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/editions/current231/nativeRuntimeEdition-resolver.json",
+      "sha256": "73486109564c9e7b5c12ae801c15cdf3beb92e1e9fbcad2e6a68bafffa57fe99",
+      "bytes": 1603116
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/editions/current231/nativeRuntimeEdition.json",
+      "sha256": "f8324603dadf38c766c674fd215b5ec2960a191f589d30e721a1bac1eacc6e7e",
+      "bytes": 3994390
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/editions/futureBoatyard237/NativeRuntimeEditionManifest.js",
+      "sha256": "60ae9b42e94628545301fb64f22543063ca0192861b63c094626f8a05be3b602",
+      "bytes": 94
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/editions/futureBoatyard237/nativeRuntimeEdition-media-pins.json",
+      "sha256": "3f09fa7eb21172ea1db17ca6251dbf7dc53a9f5dad1dbed78837858e0090fcb1",
+      "bytes": 790259
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/editions/futureBoatyard237/nativeRuntimeEdition-resolver.json",
+      "sha256": "a0a8c4055ce7772553ede145c7978015ceb33e7cfd397edd6b3e3c96743ac367",
+      "bytes": 1691771
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/editions/futureBoatyard237/nativeRuntimeEdition.json",
+      "sha256": "145e35d4b3b9354ce31832c9c1713d1ce56e105ade462d25718473f921c0f111",
+      "bytes": 4159463
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/experiments/five/shared/data.js.mjs",
+      "sha256": "36f89abcff26b87c6aff9d1c9a5eb073878d72d6e7619d77ae4dc9e47f13380a",
+      "bytes": 14164
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/experiments/five/shared/learning.js.mjs",
+      "sha256": "4ea9b74818ac3ade2427422fec864840f8d8241a78277f9a4fdddec1e6182b22",
+      "bytes": 2519
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/experiments/five/v1-pixel/assets/atlas.json",
+      "sha256": "6e26fa3ba14ffc9a023d3ff9b68e4580016b83f49c6cc3cf5990b37f6aba8f1a",
+      "bytes": 2152
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/companionBackstories.js.mjs",
+      "sha256": "fd27c2537fe9020cd8605dab1bd4804c75014b5a4aa700e81cebc97e48a65421",
+      "bytes": 25608
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/companions.js.mjs",
+      "sha256": "993c87590a51ed802782e92e0bbbefdff2b84c4f8904ea8970a2822e5fb55cec",
+      "bytes": 13848
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/factionGatedContent.js.mjs",
+      "sha256": "5baaadd14eb90b4d75ee45e878d6f95090685350e2f3c7ac5704a2c6c6fcd1bb",
+      "bytes": 7228
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/factions.js.mjs",
+      "sha256": "c9dc5e42f0ce5ada429092142b46d6d6ac752811fb4d7f46016fd658658adaba",
+      "bytes": 6778
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/furniture.js.mjs",
+      "sha256": "c1493025a1a9e20404ff97a6db4d080673decb0e576985afacc0d5edb5c4b00e",
+      "bytes": 4170
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/mainQuestline.js.mjs",
+      "sha256": "c46e0a9b2bc40adcfbcd55fd33b5f7c16403b1c80a764d9d9d9b6cdc6eb26b08",
+      "bytes": 42041
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/npcStoryArcs.js.mjs",
+      "sha256": "dfdb4614c3453ab72f0d73e56057c90965cadca500ee96f48ce65879a762744b",
+      "bytes": 79815
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/animalCare.js.mjs",
+      "sha256": "adbe0efc32b702c2f6e531c4aeed738c148712ba1ef4349d2c01688ae460c07e",
+      "bytes": 16497
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/animalCareCurriculum.js.mjs",
+      "sha256": "8e67bb406b8ab5e7782b16342b64c2096d63c607f4f422c4b53b9c7398e82887",
+      "bytes": 4377
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/animalCarePlaces.js.mjs",
+      "sha256": "5261827ac0976e5250af203016649e4e6e32860e087afd4a374bbb9923d146df",
+      "bytes": 10595
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/animalCareWork.js.mjs",
+      "sha256": "0be665749e18bd7b40e072df88fa5fdfc07b0877db75f53234c0551582e2a8ac",
+      "bytes": 3092
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/archives.js.mjs",
+      "sha256": "c34905f8d9b85dc5eeb67b0d7975baae751f60b7d97dce2a83ae7e274a489823",
+      "bytes": 14035
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/archivesCurriculum.js.mjs",
+      "sha256": "d92402f8dcaa8cf518c49f83d42be1a2bf91391569f1311f3509dff828a5e218",
+      "bytes": 2543
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/archivesPlaces.js.mjs",
+      "sha256": "67e5338f81a35ea0e31d9d382d1256d206913f482364ef4ee5697708600fadfb",
+      "bytes": 7298
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/baghdadLines.js.mjs",
+      "sha256": "ea4acc87dcfd7ef1ff726042fa76977bdb1919e537104b929408017256b08238",
+      "bytes": 9140
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/baghdadPlaces.js.mjs",
+      "sha256": "d293c738e40f27dde985cf91a31112bd153f384f860bd793432b8f45ee6ca1f2",
+      "bytes": 7082
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinDeparture.js.mjs",
+      "sha256": "350bc994684442839e7fbb078df512a2598827cf582c95c923f99e5bf2c423cd",
+      "bytes": 18057
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinDepartureCurriculum.js.mjs",
+      "sha256": "b05930934d680b77f2ee5fded9fef2b45c30686b41ae158ca217a0a15bee1920",
+      "bytes": 5522
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinDepartureLines.js.mjs",
+      "sha256": "916f52c8816f22e1ba7291e94d36954f691debd7462a92329c2aed3284d1de0f",
+      "bytes": 8580
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinDeparturePlaces.js.mjs",
+      "sha256": "05db645b9a5e656fdb5c99468ae98282ef3ed2fa4a04ef1c1c4fdf844219320b",
+      "bytes": 9216
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinDepartureProjection.js.mjs",
+      "sha256": "d95f6cd36fa245e38decc549f65a42a36ef4760e6f39055f32766e2799735173",
+      "bytes": 3963
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinDepartureWork.js.mjs",
+      "sha256": "6f72753cdc811b079bf23be90bea1b51a71aa9a1d4868626f33df1a122fa2a4a",
+      "bytes": 5399
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinHerds.js.mjs",
+      "sha256": "c87f220f7ae4526ee92623275b39c5e414715823f30075a1f2427f0faea31360",
+      "bytes": 21865
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinHerdsCurriculum.js.mjs",
+      "sha256": "5042da2347bd63feb715555cd223a0a0f26ce748798205f4ed4dda325885bda9",
+      "bytes": 4869
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinHerdsPlaces.js.mjs",
+      "sha256": "a2c7f1a82bd2fa2eda02685ea302df1509b5b3a40e19376164bb54982f38df28",
+      "bytes": 12649
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinHerdsProjection.js.mjs",
+      "sha256": "1b4709d89c7ecc03090b2ed5467a49be0187f56cb9e92f8f4dd4b5571e079c0f",
+      "bytes": 3380
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinHerdsWork.js.mjs",
+      "sha256": "3a25b773c9e522c045d4c667e684dfdaf69f0eb6e4153647c7725139a98262ec",
+      "bytes": 4867
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStars.js.mjs",
+      "sha256": "bbed60cc61a9814559f56d2073892935b65a645a553985b6f889814cebee4055",
+      "bytes": 18749
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStarsCurriculum.js.mjs",
+      "sha256": "99730949b2480311da234ee8bfa5343dacff8b1de60cf27a52f8504e5c07365c",
+      "bytes": 5219
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStarsLines.js.mjs",
+      "sha256": "37d1b8fd4b5a0d684e9027c66e0d07c94bb9bf0a2f899aba03643b2b2aaf3c32",
+      "bytes": 7460
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStarsPlaces.js.mjs",
+      "sha256": "09f5931dd2d78a2b7ae638bb632808dfc8307f9cc13c605d24fdc13fb6248336",
+      "bytes": 8145
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStarsProjection.js.mjs",
+      "sha256": "2eb2d6fe2bd15610ffc62ce6007940f5e227e4429b7bb9a8b61aeeebddd01c71",
+      "bytes": 1964
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStarsWork.js.mjs",
+      "sha256": "e20cbb4aa0646c00f38712c5eeba3766b1aba59f13e93b5dac217c93fe69c687",
+      "bytes": 6487
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStories.js.mjs",
+      "sha256": "2b8ec1207a4fe469f212cf56b144b152d23378bbf30a728c76250472856c1d6d",
+      "bytes": 19545
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStoriesCurriculum.js.mjs",
+      "sha256": "38777d3de1ee6fce540988405dfa3abea155b77be2ee85f65245e6a6ab72c2bc",
+      "bytes": 4572
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStoriesPlaces.js.mjs",
+      "sha256": "fd3ddc1741503982469ebcc6428d215a7e56858febaa0f0152a43dd092b4d912",
+      "bytes": 7133
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStoriesProjection.js.mjs",
+      "sha256": "819f5aa0b741d43ba61250af5473aff28517a1142224972f0992075a34076752",
+      "bytes": 2445
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinStoriesWork.js.mjs",
+      "sha256": "5ccb3d1dbf993b3f072eb7812cf1cde88ff690164547646715b83d4cd0751db3",
+      "bytes": 7264
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWeavers.js.mjs",
+      "sha256": "d7d80b6456543a38f70ee93dc61362cc70e8d7a99e7d6010fad2e11108d49249",
+      "bytes": 20081
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWeaversCurriculum.js.mjs",
+      "sha256": "3b1df3fde2d6dc7c1893e499fb99c293a6b158f22a297940b16cd0bd3dc4f042",
+      "bytes": 4875
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWeaversPlaces.js.mjs",
+      "sha256": "928ec3a27394c0c17144e619671a8b86ce3768730a98e2ee6adab3c35768b1df",
+      "bytes": 10575
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWeaversProjection.js.mjs",
+      "sha256": "ae1a1c882bc1c4818d5c6679690695d3e6d999bda2c252bf655b4f5119b88ad0",
+      "bytes": 3690
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWeaversWork.js.mjs",
+      "sha256": "02b6c4bb766922dcbbfc4f38a531c7825cd99a9d3852476ea5e2d3fe2193d1c2",
+      "bytes": 10812
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWelcome.js.mjs",
+      "sha256": "10cb44bb94fdac58e31644b10506ff42296419fb0e72e6f196b9eb3326c57765",
+      "bytes": 19936
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWelcomeCurriculum.js.mjs",
+      "sha256": "8e54786c28bacdc635f14937d4dff1a39fbb794b1c40d7c621d2a99fb731a30d",
+      "bytes": 2831
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWelcomePlaces.js.mjs",
+      "sha256": "3107e1983a2adb079c1559d73014314edbc492993fa2eb256008f6e453f7088c",
+      "bytes": 13992
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWelcomeProjection.js.mjs",
+      "sha256": "afff12aae878fb2f41297feddd28da9f0e5675c68a659e39d461c86cd5bd89d0",
+      "bytes": 2803
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bedouinWelcomeWork.js.mjs",
+      "sha256": "9d3605a44a7c2aa7a613a9079eeaea09f056b3d502bc83671bc15defcda9d077",
+      "bytes": 3545
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/binders.js.mjs",
+      "sha256": "28515e17302fdc52ee0e6157c0c363c86a1b1ba97d15f3ed954cb446dfd6fd8b",
+      "bytes": 10203
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bindersCurriculum.js.mjs",
+      "sha256": "4b7ae89c26cf1e4da69b198a7c90118151a3222cb1427ba6a8e1747518bd60fd",
+      "bytes": 2469
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/bindersPlaces.js.mjs",
+      "sha256": "91cbeb9098aa9a7e694a2a4ed5580921fe7eb636037e455e39bcb6942c84c8f5",
+      "bytes": 6860
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/boundedNativeDialogue.js.mjs",
+      "sha256": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee",
+      "bytes": 3711
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/cairoLines.js.mjs",
+      "sha256": "39f70b68d54470cbe8c9a2064921aecacb2ad8c594693274e5f5d30ce9446848",
+      "bytes": 11250
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/cairoPlaces.js.mjs",
+      "sha256": "2045d74c8ab5674f69e9a7c40f625c944d129eb6cea529224d2b860fccf7ca7e",
+      "bytes": 5401
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/campaignJourney.js.mjs",
+      "sha256": "756939f14aa2613f0142866040b4f55285def44f262f37f053e793df32202d46",
+      "bytes": 2949
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/canalJunction.js.mjs",
+      "sha256": "00baee0cfbadefb9bdd15a791904e3e91de799f7672eb8b450defa90b6335646",
+      "bytes": 21998
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/canalJunctionCurriculum.js.mjs",
+      "sha256": "a5852846112249113a4778847d3d64d1b59ddd20cba1a0019152658de750803c",
+      "bytes": 5030
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/canalJunctionPlaces.js.mjs",
+      "sha256": "54a6106e66001a2e40c45043ce00b4b2d78720b9a1bf06be42776991221cb46d",
+      "bytes": 9623
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/caravan.js.mjs",
+      "sha256": "927d5ee6a9f91012304061aec6c25882910a460e23d9da70ef42753321d220d4",
+      "bytes": 6878
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/caravanCurriculum.js.mjs",
+      "sha256": "ccaf7731c43015ce8c10b4bedf158c1189b9fe91c45de0a0d100863e032b361d",
+      "bytes": 3557
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/caravanDeparture.js.mjs",
+      "sha256": "3bf5abcda6f93da17b99e06c3e0985b3029126243ca3e0d6d24aeecfc69cbf28",
+      "bytes": 10600
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/caravanPlaces.js.mjs",
+      "sha256": "3c408e24e75fd3002ecee3ffdc62b714efcd7541ba3bf192be6ee4369b09b5ee",
+      "bytes": 10158
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/catalogue.js.mjs",
+      "sha256": "d540aa5750b3068f1859337b98f91120e98ebd4059e9873057277271f43b266d",
+      "bytes": 11763
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/catalogueCurriculum.js.mjs",
+      "sha256": "124aea1e4f1bae65d65f83fbafe1b88ece901bf23e60f3b2b6c7d037566c3fa4",
+      "bytes": 2269
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/cataloguePlaces.js.mjs",
+      "sha256": "c1274d81d716c67c0b524ec308cee74bc33bad179ab6a6929d88dcc079029a4a",
+      "bytes": 5714
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrival.js.mjs",
+      "sha256": "6424e28df639c4d29a79e255a0bee4708151520456c7c265622b9b72334fc302",
+      "bytes": 17978
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrivalArt.js.mjs",
+      "sha256": "2411ace10c060fcbb0cfb21ae72aa8ebb7753ea3bae1a11b5ac6f8ceb94da45a",
+      "bytes": 1956
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrivalConnection.js.mjs",
+      "sha256": "a28efd2607c7b4ed7e236f3fa1465f9938108e461e003a4724667ce5539bbbc8",
+      "bytes": 3533
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrivalCurriculum.js.mjs",
+      "sha256": "8827b5659d8827a748773b88cc08b4e58184b4439a0da73c2d87a3f2d2ae9aa5",
+      "bytes": 2351
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrivalLines.js.mjs",
+      "sha256": "fdf2083982410784480225d5e5ce89d40cd3c59532a3157344c184c6da758b5c",
+      "bytes": 7070
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrivalPlaces.js.mjs",
+      "sha256": "e5f02f20c200d8f193c10a225f88d8da562c78b21807192e28e407746425f476",
+      "bytes": 8620
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrivalProjection.js.mjs",
+      "sha256": "240609718920a1afb0faffe5bafd4af0a3ebc3f6da86c86f94683bd26d865362",
+      "bytes": 3024
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrivalTeaching.js.mjs",
+      "sha256": "1a8cfbac2694f5a710289787361a510b730f68210e2de6a52ab1b5f6f5bf6004",
+      "bytes": 4185
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrivalWords.js.mjs",
+      "sha256": "e892b01b33207868465d9725309077fb29c0c7bbd94a910119073b198fc5568b",
+      "bytes": 8198
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalArrivalWork.js.mjs",
+      "sha256": "52e7baae6215e1cf92695fb997aaefe34bba706fb20bac5c9e8b89915c646587",
+      "bytes": 2905
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalBoatyardArt.js.mjs",
+      "sha256": "688bbea796a613e34f81e6879660a223cd9cbc58d2ab24186a0e280e4849dbdd",
+      "bytes": 2388
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalBoatyardLines.js.mjs",
+      "sha256": "e96f4be00bc7e7f601e6e392bc9cc97e85e5466c44d428644b862916f8f45725",
+      "bytes": 6850
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalBoatyardPlaces.js.mjs",
+      "sha256": "120b87b325f0e1b7d816adbefdbc4fb9f9e9a3fdcd2b022edb74fa679abcc6ed",
+      "bytes": 7153
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalDeliveriesArt.js.mjs",
+      "sha256": "62372ecf008bef2e7b62ad972d0e07e200c7b282f407682ad0f000567b318372",
+      "bytes": 2733
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalDeliveriesLines.js.mjs",
+      "sha256": "21ea8cf8375b0f2ccb94fa72539b63cfb17b75f693b67f4929ef466736a10b54",
+      "bytes": 17868
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalDeliveriesPlaces.js.mjs",
+      "sha256": "32ae1ecb81c94acd16cfc60c0d548dac34d50d1d581345f306eec8d173e1ba40",
+      "bytes": 7681
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalIsletsArt.js.mjs",
+      "sha256": "fcf3376cd45eedfab02b4cce015a3cbb2fbefd2421c321e33a46f1025b6e01bc",
+      "bytes": 2475
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalIsletsLines.js.mjs",
+      "sha256": "be9f0032b92dad5eb23cf54d2a93ed32e0b41cb41aea38f00939730a0e9fa154",
+      "bytes": 15767
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalIsletsPlaces.js.mjs",
+      "sha256": "6fa3e8a6dde7bbf4c90ef411323d5a00e6cd284635798007970f440e7d377ac8",
+      "bytes": 7969
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalScholarArt.js.mjs",
+      "sha256": "5b06994798ccdf636ee0fce5bb6096266f06a1212b48ac1977ad778e73f33ed8",
+      "bytes": 610
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalScholarPlaces.js.mjs",
+      "sha256": "04e014f834b0ca1621924f75a4683a8ca833601a1cf355cbd1bf2f9cec180a59",
+      "bytes": 2910
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalTravelArt.js.mjs",
+      "sha256": "088104de4af9dd125f3265b29ebd4e22bc6963acd20e835328ee00ff4d4f9b04",
+      "bytes": 2496
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalTravelLines.js.mjs",
+      "sha256": "e9775803dd8fc424ffd622fd2ac79daa6bcfa39e1abf0cd2b62cf7a8958540c9",
+      "bytes": 13031
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalTravelPlaces.js.mjs",
+      "sha256": "f2018bb1d84ce9bbba8eaebd575be1cb90456acb8928f75ba8850e18b687b16d",
+      "bytes": 7633
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalVoyageArt.js.mjs",
+      "sha256": "91477fefaf99d914d6d4333977344cb98b2b875cba61d8de4a165589e067f273",
+      "bytes": 2675
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalVoyageLines.js.mjs",
+      "sha256": "10f534f3b620e734e79870c4515e304e6603ee9bb329c917f8e94d38447025b1",
+      "bytes": 14772
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/coastalVoyagePlaces.js.mjs",
+      "sha256": "4843eda3adb6f8756ac28869280c29fd82b63eb13a1d90ade414f9eaea1a3370",
+      "bytes": 7839
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/continuingLifeLines.js.mjs",
+      "sha256": "9a8bd3463e99302e114e06516b0646d833f31337d0f46f2f718f50b921c42615",
+      "bytes": 11783
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/continuingLifePlaces.js.mjs",
+      "sha256": "70d7c5fc0fb34cf91307aa1407dcc13f96397850949d2b9f71951e1811ddec1f",
+      "bytes": 5710
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/cordobaLines.js.mjs",
+      "sha256": "b2a70b39289540606d2f775d39928ea5c35237f2a52b3de3a07e833d791d3a4f",
+      "bytes": 10725
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/cordobaPlaces.js.mjs",
+      "sha256": "d786db58dc3cc97bd747df756400f709ba2e912076ad8788998102b2b9e1a8a2",
+      "bytes": 5860
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/council.js.mjs",
+      "sha256": "1e24136445964767c8f63860bba69ccd544c8d3f482fd96311fcd71c18ff4510",
+      "bytes": 19607
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/councilCurriculum.js.mjs",
+      "sha256": "8d94ca63641c22c2b55883ee748feb7e8fcc24c7118aef8ddf33fb3120af7123",
+      "bytes": 2331
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/councilPlaces.js.mjs",
+      "sha256": "38de63e1f7b597d89c0dba6f730c0e94c8cefa4cb03dacb13baf9bf6d9c5acd0",
+      "bytes": 6581
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/damascusLines.js.mjs",
+      "sha256": "871e6bc2aafa8189744031b1612499bc590e33f4c521a6eb5e928785ab18fa7e",
+      "bytes": 12015
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/damascusPlaces.js.mjs",
+      "sha256": "9b3d452a2020bbc92fe8bd13738d70105895e265b6367a10f9b9db3200d36f8a",
+      "bytes": 6196
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/desertOfSilenceLines.js.mjs",
+      "sha256": "f7892b57b59ed96bf718b816542bc386bc6e22cac826dc7e1b9b0c51bf8cb48d",
+      "bytes": 18293
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/desertOfSilencePlaces.js.mjs",
+      "sha256": "1fcfee834d8e5f79ea8bbb6990c4af8d310d9a6c4ac19b4513ecd0f256d75879",
+      "bytes": 8198
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/evening.js.mjs",
+      "sha256": "abf5d64c3d16e328d3eef2013d21127e8ed468b885c642bd9f0476a385534032",
+      "bytes": 13738
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/eveningCurriculum.js.mjs",
+      "sha256": "8d093bea1cb3753f031681723330af60f051946bb0d60d50861c4d5a7ad28377",
+      "bytes": 1800
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/eveningPlaces.js.mjs",
+      "sha256": "1dd38e81e5ff693de25429e9eee5e1bfef8da070027d3349d60f4120a831263f",
+      "bytes": 7254
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/exchange.js.mjs",
+      "sha256": "1fc9f67cb8006dcfca3a40b6a93141458bffefb69e96677f460897b0715bbe48",
+      "bytes": 13833
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/exchangeCurriculum.js.mjs",
+      "sha256": "c7a5715c9e4b6275143bd2b8bd77025dc86957f2b4148280a8b3cbfe76bfe57d",
+      "bytes": 1897
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/exchangePlaces.js.mjs",
+      "sha256": "17bdca0d2a06e96999ecd90cabdfadc926379cb659b003d1896700f93e77d67f",
+      "bytes": 6803
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/falconryJourney.js.mjs",
+      "sha256": "9646d2577f30e35f8db617acb08f143e61f49ece81f46f5c8b96e1db242af6fb",
+      "bytes": 8444
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/falconryJourneyArt.js.mjs",
+      "sha256": "02647915ca9e4654380def4b95c3b4d0d777563f5b26139183f9c96f33fd5ee6",
+      "bytes": 1543
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/falconryJourneyCurriculum.js.mjs",
+      "sha256": "3da796c732072acad957259de300daa201c101362711ddd7d0459cfed6e446c5",
+      "bytes": 1231
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/falconryJourneyLines.js.mjs",
+      "sha256": "cecf9c7f5078fad7e79c5b7ef5208c682c476619cbdd2f66ac926ac11c69fa36",
+      "bytes": 4175
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/falconryJourneyPlaces.js.mjs",
+      "sha256": "daad96149819c4a610313e29dd333b685f55da76b573bff9412c0b3c76b89206",
+      "bytes": 2962
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/farmVillage.js.mjs",
+      "sha256": "fa23a2a06831550f5015884e6423890f321b42023101d7572503880d1d4b6afb",
+      "bytes": 15703
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/farmVillageCurriculum.js.mjs",
+      "sha256": "f1583adf0d73849410c4dabd7d9ffef0e3bd61aff4f549f042d2233084634058",
+      "bytes": 1872
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/farmVillagePlaces.js.mjs",
+      "sha256": "b47f27a13762b3e0f983253262ce531a04d5971f0a9674a1d7722b033e5cd3bb",
+      "bytes": 7249
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/farmWorkshops.js.mjs",
+      "sha256": "835e9314078883a5becd70a2b2b2db7c4803f2c4daf77244756870b550241c15",
+      "bytes": 24680
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/farmWorkshopsCurriculum.js.mjs",
+      "sha256": "65c9c548f629c11143e83331b7bb41191387f4c4b679cb6450e64d3b9ebdf2d4",
+      "bytes": 4409
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/farmWorkshopsPlaces.js.mjs",
+      "sha256": "edc073f6693cfb0c141e4b4ab54be54ff0dace62ee3e24c445719188f67e34de",
+      "bytes": 8901
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/farmWorkshopsWork.js.mjs",
+      "sha256": "20074ba5822302f1de09310117964e85095b3fd867bba4aefa25c6653e6e9c25",
+      "bytes": 1789
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/fezLines.js.mjs",
+      "sha256": "880f8489329f7434343d89ddf09e935c5dbefcd6203112ebabac043e1a219c59",
+      "bytes": 12163
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/fezPlaces.js.mjs",
+      "sha256": "ca1eca628d7163bcd7e992353aa2609ba5c02502ad1db74d1b2ac0520ee8d2f3",
+      "bytes": 5325
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/focusJourneysArt.js.mjs",
+      "sha256": "1c5ae086f15d9f49d8e90bdc06d02a42a7fb56c7be3c8f1aed2e427c9e82930d",
+      "bytes": 202
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/focusJourneysPreflight.js.mjs",
+      "sha256": "c5bb3db34c732c135e2190f89920ed5292ed58333614b582f87d50bc838d60a3",
+      "bytes": 969
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/forestOfTalesLines.js.mjs",
+      "sha256": "f4bfb00d1a10d0351298ccaf26ee496603d36a7887584b8aabe01a69644b705a",
+      "bytes": 17648
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/forestOfTalesPlaces.js.mjs",
+      "sha256": "a94b02245e4abc99918767ef1d20228ec984169ef44d9d759f77d4d48d374fae",
+      "bytes": 7996
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/fortressOfMemoryLines.js.mjs",
+      "sha256": "35ce01f2baa07fa80ca381ce3ee88414534eca244e12a07bad0ea9c27b54a8d3",
+      "bytes": 19603
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/fortressOfMemoryPlaces.js.mjs",
+      "sha256": "6e3a724460697b6494c2bf7024d55e1d170a4d190bd9b93943775a75eecf1faf",
+      "bytes": 8604
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/gardenOfHarmonyArt.js.mjs",
+      "sha256": "37573000c9567fd33f0ce5c2b56370cb0a9634a5a22fa6311e117ea4e49ebbb0",
+      "bytes": 1642
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/gardenOfHarmonyManifest.js.mjs",
+      "sha256": "902aad7613c288de83c291ed7d11f28a52165d7287109799f7f21dd546223fd3",
+      "bytes": 840
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/gardenOfHarmonyPlaces.js.mjs",
+      "sha256": "e765a0187369fb6bb17fc9e57ee4981417e017f97cb33b3accdcca65225ac485",
+      "bytes": 5551
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/granadaLines.js.mjs",
+      "sha256": "732b74245374153cac449433ca7233b3678bcfb8d9da57c84175dc5f8afdc731",
+      "bytes": 13336
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/granadaPlaces.js.mjs",
+      "sha256": "6ad54e552a85cff91ac3ef668e29f600742a54c72b3840cb374d1f92e2f1e051",
+      "bytes": 6693
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/groveCurriculum.js.mjs",
+      "sha256": "8a01fe6d3d6d39511b2ecfaf8d703829ddfb89ca7d2e34e0ee80649473f0f098",
+      "bytes": 2184
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/grovePlaces.js.mjs",
+      "sha256": "b3fb83944758bb6366815d890758ffd08b979b8565c210b7b2a50f337b6f1d8d",
+      "bytes": 7875
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/groveReading.js.mjs",
+      "sha256": "09e52a878317a0121526cbb22bff71351da3da75078cb638abaf379acac76bc6",
+      "bytes": 6357
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/harvest.js.mjs",
+      "sha256": "cd4f266c1719ca4176428dfc000b99545c5d98bde97cc72f892f6db099ddb443",
+      "bytes": 22027
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/harvestCurriculum.js.mjs",
+      "sha256": "f3cb628db75e52cceabc37571bf9db7d73eb15c1b5c10d8e59aaa6709734fa80",
+      "bytes": 7077
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/harvestPlaces.js.mjs",
+      "sha256": "e03e2cf35756fbb32e6010be3fdd49688d0edb62fe76017451316987e3574703",
+      "bytes": 9724
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/harvestWork.js.mjs",
+      "sha256": "adc4f59b48708892332d2baa766762b5e47a7a1b0f1b88c804cddb1e877fcfe2",
+      "bytes": 3071
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/journey.js.mjs",
+      "sha256": "2afd8cc458a0416ae0df792129402dd58cc4a63a4357bf3b924d021a3e95d4ae",
+      "bytes": 15719
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/libraryArrivalPlaces.js.mjs",
+      "sha256": "946b9ae68e3e929e0336923290d1580a5c6329de8728e4b0e184281007a782ac",
+      "bytes": 8014
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/libraryEntrance.js.mjs",
+      "sha256": "21d5b75d6dfeaba290ceef31c8923ca7eb3ebe6cab16833c92a58bbaa0be9afe",
+      "bytes": 7615
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/libraryEntranceCurriculum.js.mjs",
+      "sha256": "d28599474ad1c408b6bdbd1f5e94c8de4d6eb37c78071118b600293d97b26ac5",
+      "bytes": 2245
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/life.js.mjs",
+      "sha256": "8113beb8254f80552a37402114aa13efb4f6b9f12124a1ea79635b4d7614b9c9",
+      "bytes": 5239
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/makers.js.mjs",
+      "sha256": "877e40ab9dff4751fd298023950310c1196323efddc0839d8a047ec2211837e8",
+      "bytes": 13941
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/makersCurriculum.js.mjs",
+      "sha256": "d3128276780d7975055121d987919daa4c72a659d2a09d18fbdb5ef9caac4647",
+      "bytes": 1815
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/makersPlaces.js.mjs",
+      "sha256": "e7ba6cc68bf944ace17c27b60227eb1b0e49186aa83e3a1267c486651ee299bd",
+      "bytes": 7544
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/marketArrival.js.mjs",
+      "sha256": "155d818c8b69b35e62fe57cd16da6e80abfb0d6debbcc6ea0042888bbb4c203c",
+      "bytes": 13333
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/marketArrivalCurriculum.js.mjs",
+      "sha256": "3571a64dbe78404f209cf39bfd3bf28a87ffdb22051211395473c908d4f92ba0",
+      "bytes": 1707
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/marketArrivalPlaces.js.mjs",
+      "sha256": "1d9693ab3be806f455a0891efd3bc843f1fc6836505aadbe4838ef25c4fa4637",
+      "bytes": 7702
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/marketScholarPlaces.js.mjs",
+      "sha256": "806f66ef4167dd8e97f6909f2cad15b157871bc0a0d1ea5b3c607eab6f4bd842",
+      "bytes": 963
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/merchantsIslandCarry.js.mjs",
+      "sha256": "1125d378c3c421934e9277ffc13999dda8b6e25a06efc88c3a337abff9f43942",
+      "bytes": 2357
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/merchantsIslandLines.js.mjs",
+      "sha256": "9be0704b6b3ddd241cf45e4b70837c47c62bb88cb2a4addb5be8925e41f782c9",
+      "bytes": 20764
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/merchantsIslandPlaces.js.mjs",
+      "sha256": "b092f90598387a0914122a109f008bdfc6c5ff9f4fc23d54fb7f4e7558a7f3a8",
+      "bytes": 8958
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainArrival.js.mjs",
+      "sha256": "bf810ac2b1c7a850b8ef00691bced45ef77741c9090dec8e4427a96ffef7510e",
+      "bytes": 17563
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainArrivalCurriculum.js.mjs",
+      "sha256": "188bdfbded07a2c6b244d5dd657da205daad035ce928fd8b218425407d54a201",
+      "bytes": 6536
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainArrivalLines.js.mjs",
+      "sha256": "01b5988c88a02d971c3931cebea67c9e940e81d2979f94fd910fd69c10227934",
+      "bytes": 6547
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainArrivalPlaces.js.mjs",
+      "sha256": "1ead7e999027356d3050394a46dfb13e4e16b937709d13bf3e87bb02480d4588",
+      "bytes": 10048
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainArrivalProjection.js.mjs",
+      "sha256": "13047dc4233a9b1f698334f4ac5f810b5d3c34f0376d7d52a9cae368b1f2d720",
+      "bytes": 2474
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainArrivalWork.js.mjs",
+      "sha256": "7a23fc0a57a0e9f7548453373c40cd002a401ec935c9d9ae80a639a7c28154dc",
+      "bytes": 5870
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHealer.js.mjs",
+      "sha256": "69751f6ca43588fdad95895d8eb3374a90728c481696a5aad0ca8ccda1296989",
+      "bytes": 19990
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHealerCurriculum.js.mjs",
+      "sha256": "4b5ac0453ca1fa6c55b01f70691613addf5a923ddc72e4d1c8c23a053cc5da85",
+      "bytes": 7812
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHealerLines.js.mjs",
+      "sha256": "2ee63522c1b0e9a9de6bffdd1b33bc49271b3bfd233a43edf497d60cdb70f6f0",
+      "bytes": 8165
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHealerPlaces.js.mjs",
+      "sha256": "cd0629e0b6cf0d0c811cc7a35098cf4e1ede4fb825327d9986a4f201872a7839",
+      "bytes": 9511
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHealerProjection.js.mjs",
+      "sha256": "5f453019011eb9190f3ea066773a4fa886f5d058bfe67f6e07f701775f27f7f0",
+      "bytes": 2061
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHealerWork.js.mjs",
+      "sha256": "b56daa06f0179bfe9f164eb2a5acbbc2d4997d0dc88ddd29dc724cd8149c8a5a",
+      "bytes": 9196
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHearth.js.mjs",
+      "sha256": "6905fd7879fa394f2398c9ed6652d0c24c175333d2129fe049a816659f0c3ce4",
+      "bytes": 17930
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHearthCurriculum.js.mjs",
+      "sha256": "b430367d39f9b2e44527210582fd63233c97dcca8f8e2d754d0220169fa5fdbd",
+      "bytes": 8948
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHearthLines.js.mjs",
+      "sha256": "240da8f55e32cce27a92bf1a7269093ee45ab88b3afe7180e3aca54b864ceddb",
+      "bytes": 8959
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHearthPlaces.js.mjs",
+      "sha256": "fc1f2d976e527f5209322ecd2398ae3c5c770c5d586a36b31230caa042d8ec6b",
+      "bytes": 10073
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHearthProjection.js.mjs",
+      "sha256": "04c6cca1519779d32612d5067dbe139080c068151f3df708d437b639787bfbeb",
+      "bytes": 3594
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainHearthWork.js.mjs",
+      "sha256": "1b7235efe26537d67c60de0e6255b30d7b9b33badb06509921cb3c4626ceb39a",
+      "bytes": 10084
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainOfWordsLines.js.mjs",
+      "sha256": "8ec49bee2ddd6325f448839a9d3ebb32e0b6d1e98db91f347e9802a8c8af6de4",
+      "bytes": 14691
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainOfWordsPlaces.js.mjs",
+      "sha256": "ea9891511072a59c51cffa02872f3e28ff0748da43634b43926c58173b89e596",
+      "bytes": 8400
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainPass.js.mjs",
+      "sha256": "4127ac05ab12c3097c695220c28d20918f02ade9887af061d121ab6b42a8165d",
+      "bytes": 22812
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainPassCurriculum.js.mjs",
+      "sha256": "0d5c1c40ce1c8b5d5f9c732c3be6734a56791965f652d78a756018a12ec454e9",
+      "bytes": 15979
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainPassLines.js.mjs",
+      "sha256": "177bfc0cbc886147311d31091596f23582bc9997d758aefa96004d45d76240c3",
+      "bytes": 11373
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainPassPlaces.js.mjs",
+      "sha256": "883eb877bf21b23f4c739fe26bbcb321d8f259d1cd01b2c601e866b5def836d9",
+      "bytes": 8961
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainPassProjection.js.mjs",
+      "sha256": "79248d051df813f62653359feb582fa2ec2ba940c35643f715c500c49fe55d33",
+      "bytes": 1406
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainPassTeaching.js.mjs",
+      "sha256": "580abe5a78fb1a20dabb660cd99e5592044a60685a52a0e81c8ef09897ada430",
+      "bytes": 4449
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainPassWork.js.mjs",
+      "sha256": "68ef93c82ff2d086ace7fc54aa834c3107a5482fac1f078c764665af04fda3c4",
+      "bytes": 7437
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainScholar.js.mjs",
+      "sha256": "94220d98132bc09985b089139f7bf6b932f6e1d0f2cf1a81d0c08ebb9eef6fbb",
+      "bytes": 6255
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainScholarCurriculum.js.mjs",
+      "sha256": "1595c541444431c55663d2fddc72c12db327741be2a97c27a17c1f2a94951fe6",
+      "bytes": 3881
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainScholarPlaces.js.mjs",
+      "sha256": "de94b9bc04a4d7a99defae0c2a3a3cf171592ac24b9abeeac11309e12963a7af",
+      "bytes": 3412
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainScholarProjection.js.mjs",
+      "sha256": "17e28bf95af462582f905ebc4587e371fe55e6f1b8a813e2045cdca28254c394",
+      "bytes": 575
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainShelter.js.mjs",
+      "sha256": "a43b173446badf952a1737225a5c1bafec910af3808333cc6eee3c9684e70405",
+      "bytes": 23692
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainShelterCurriculum.js.mjs",
+      "sha256": "aa20ea2bb72e0ebcd44e111d912ae8b6346613065eacf7f66d48c25306a94d8d",
+      "bytes": 11320
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainShelterLines.js.mjs",
+      "sha256": "6ddf55aeade54d321b630078059bed9340ac632172dc3a750a686de9373d7dd4",
+      "bytes": 11500
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainShelterPlaces.js.mjs",
+      "sha256": "00acfbc253c67151e138124230558244f37190fe2590d3eb117f3ebb87a4dd9f",
+      "bytes": 9295
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainShelterProjection.js.mjs",
+      "sha256": "780687e362004aa5fcc23d94615c50135c830a38cb650f2be342d18bdf598772",
+      "bytes": 2606
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainShelterWork.js.mjs",
+      "sha256": "40e8aa80e25c98419a513f00ad0a7654c1a3eb24283f0168f89bc1b1e8a49d1d",
+      "bytes": 10955
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainWeather.js.mjs",
+      "sha256": "8353cb82a64bb9d6ad87ef1e2895aa99296e1b55ef1cf89f8735847d319283b9",
+      "bytes": 19608
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainWeatherCurriculum.js.mjs",
+      "sha256": "ed248cdaf0bb9716e0842d0a2c66d8b25f33385d94a5763de2ef0410ebd266af",
+      "bytes": 6480
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainWeatherLines.js.mjs",
+      "sha256": "3791ce23a83a8088e02fc9eafc6cb51e4d1c6a8cf3145929063cb0f5fcc45752",
+      "bytes": 9024
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainWeatherPlaces.js.mjs",
+      "sha256": "f3974087cce7ea365206f6d1b150b4582a843e34ef799a0698fb7b32252e4806",
+      "bytes": 8858
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainWeatherProjection.js.mjs",
+      "sha256": "c0e8bf2a7a268902d2babdc45f5678552da4390eb58978d370befddf6ed7f74f",
+      "bytes": 2750
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/mountainWeatherWork.js.mjs",
+      "sha256": "fa6fd85a026629702abc33e494cba1ae818e023250d453ffe3003b1c817ec399",
+      "bytes": 10342
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/nativePeopleAtlas.js.mjs",
+      "sha256": "174eaeb4369f68c17177baa9738aa26c3fabd92e8135ba072751a017e36fc3f4",
+      "bytes": 1378
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/nativePeopleAtlasBaseline.json",
+      "sha256": "5630b70c560619d86ab4dfc90ef8f32b105d30c9b535519591464801f2571b5a",
+      "bytes": 4824
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/nativePlaceTools.js.mjs",
+      "sha256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e",
+      "bytes": 1611
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/observatory.js.mjs",
+      "sha256": "497e6adf6b5f46cbc97328d8c261b059dc0cb2ea9b711cc7529aa14277be0a0d",
+      "bytes": 13136
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/observatoryCurriculum.js.mjs",
+      "sha256": "43f7ab313a7fac8ebb75f01c027599750d7a288776b707b0d307d79a10581bcd",
+      "bytes": 1938
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/observatoryPlaces.js.mjs",
+      "sha256": "e948403632ad3e97f0d2c8d4a480bef2521d3999e3456fc4ddae4549e8edad4a",
+      "bytes": 7211
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/orchard.js.mjs",
+      "sha256": "da80c6d643a622a9a009ca7b14b2e23f879737dcccd82933724030f9cdcb30d4",
+      "bytes": 16526
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/orchardCurriculum.js.mjs",
+      "sha256": "59f8142876e8d6e5a94c067c84e98293ea6d1965296ea8aea3b43f579d62a08a",
+      "bytes": 4254
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/orchardPlaces.js.mjs",
+      "sha256": "83af0e13106a3b5f8add8db2fd13f2ecaaff1fb63478d4cc17e9b7dc98ec86e0",
+      "bytes": 8225
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrival.js.mjs",
+      "sha256": "765d14466c8e56ce9ee1b1683ce40d31f38f303e13df51e91b939ff8fc827aab",
+      "bytes": 17266
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalArt.js.mjs",
+      "sha256": "7feafa3e270e9cc63cdc8e06df26a334db11da092db43d4a0d8a9e98f3e85a9c",
+      "bytes": 2359
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalCommands.js.mjs",
+      "sha256": "ebfcfbe977af6bf5faea2dce2fe83837a46599c07aed0ad303013253f60b3a99",
+      "bytes": 6491
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalCurriculum.js.mjs",
+      "sha256": "39255e91a861dd6ebdbd0faf25d9e9a87aecb397890c682cbf3844fb6a12dc9d",
+      "bytes": 3801
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalLines.js.mjs",
+      "sha256": "19cfda74c1de0443edb99c010074b893f380049560938fa7dd6f90e5a9831932",
+      "bytes": 6175
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalPlaces.js.mjs",
+      "sha256": "c411961988b5f704c7baf81f87c46bafe097593b5e51158a9ae09c921d7cc68e",
+      "bytes": 6814
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalProjection.js.mjs",
+      "sha256": "d1f3b361d01133a82f25351e3f90b917b316f611e9e02a734a35bac9c71e0e10",
+      "bytes": 1541
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalReadiness.js.mjs",
+      "sha256": "86e536a37dcbbafa91d31909f1a015d2c9fedb567f6e5234f542f09485a8c75f",
+      "bytes": 2096
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalTeaching.js.mjs",
+      "sha256": "de843db66411b661c62c25d4fad320397ebdf9c1ba6d20cd4aafd4c984be8e75",
+      "bytes": 4559
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalWords.js.mjs",
+      "sha256": "b94684a2f5afda463b79f184f5ffb512ee04e0477dfecfc194273285e74442ab",
+      "bytes": 10056
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceArrivalWork.js.mjs",
+      "sha256": "015e1322454ccb8248049afb66e901ee09b103a5660a46e8b2fce9bfa3c73d17",
+      "bytes": 2758
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudience.js.mjs",
+      "sha256": "5979283da4fc63f8ad40e9f13664d4f47dbe3abe0ca1e859dd36b613ef1e9423",
+      "bytes": 20050
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudienceArt.js.mjs",
+      "sha256": "d1a2d4cf8ed3edc1257caf931128c01a7ebc0183bbf3bc7844c2dede7cb83801",
+      "bytes": 2223
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudienceCommands.js.mjs",
+      "sha256": "16fc3723e978248cdad1cde84463289904637da47b9bd6652fd9219f8faaa959",
+      "bytes": 9711
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudienceCurriculum.js.mjs",
+      "sha256": "9ba13e1446d7481080a58fcad358ce4ba58d2289eaf43b23526115382d90fce2",
+      "bytes": 3278
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudienceLines.js.mjs",
+      "sha256": "5703602931c5a78a9fe5afa1f9ecda2aef2c5b722bfe264ab234878b37f59724",
+      "bytes": 15724
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudiencePlaces.js.mjs",
+      "sha256": "2aedd1a8a964eda15f72ef145ee31ce199911556c27a57a83260d14174b0f96d",
+      "bytes": 5501
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudienceProjection.js.mjs",
+      "sha256": "077bc5cb641920c0d94143856028b857a9e2ae2910c4da566656b9e53b6df893",
+      "bytes": 3519
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudienceReadiness.js.mjs",
+      "sha256": "455e774d42c149fe78cdf00b9e7a3d2312faa7f69b627eb6c76e955ffcd23b61",
+      "bytes": 2271
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudienceTeaching.js.mjs",
+      "sha256": "258eba8b64392b0bd433122805b10e70e7ebfefbfbad1e3f57ee2127aea0004a",
+      "bytes": 4522
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudienceWords.js.mjs",
+      "sha256": "85c3f0ea65af21c874f792daf27478a2ff33f014a15b924528e299b455ea54e6",
+      "bytes": 9693
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceAudienceWork.js.mjs",
+      "sha256": "1b603cfb9b32024fc50009372471ea16106b89e328b9345ed873356c823d55ab",
+      "bytes": 4960
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChancery.js.mjs",
+      "sha256": "785209476b4d4254887c6c4d0dc3746737a3f4f8b893301228f5c41d76c64005",
+      "bytes": 18334
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryArt.js.mjs",
+      "sha256": "5fdfd0a8df7a7ae8cb536ac21c48d9e4b024bf8825df7485bf4cf11e4db22695",
+      "bytes": 2382
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryCommands.js.mjs",
+      "sha256": "769ccae6d2ef92129c6a3fd0323a25f1de37e7804725468384283bb381df73ab",
+      "bytes": 8315
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryCurriculum.js.mjs",
+      "sha256": "858c9d920e05bdf8feb7886270c658ec4123b15c2d538b8fe80db478b6de763a",
+      "bytes": 3472
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryLines.js.mjs",
+      "sha256": "dc425c49293afddcf03cf5798c18b075047303910ea6f2a7567df9c04882ab16",
+      "bytes": 6442
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryPlaces.js.mjs",
+      "sha256": "dc7ea5396bf7ddd17f921c8117b1d684ab03bf7121c83a69140830e9affbcd8d",
+      "bytes": 5991
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryProjection.js.mjs",
+      "sha256": "8af7746accc626edc0298e87f8f35614c193e8de6dc101e893d7d3e4b2baeaee",
+      "bytes": 1367
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryReadiness.js.mjs",
+      "sha256": "818094e87ae18f64cf5dc655be9ed1bbbf0d584ad063393a8d429ed5bed9a978",
+      "bytes": 2175
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryTeaching.js.mjs",
+      "sha256": "cd683b3eb69464b63fa0f74f081f2aa84056bc90f9c64f005381edab412d45e2",
+      "bytes": 4836
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryWords.js.mjs",
+      "sha256": "1109a16a37a4f89613e59967eddd1392c2db4b06e98ded60a3c0771b2659b8a6",
+      "bytes": 9929
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceChanceryWork.js.mjs",
+      "sha256": "21b9b4893cc11427abaa77c197ed11222a76898c552c810e2d5879b734291809",
+      "bytes": 4395
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncil.js.mjs",
+      "sha256": "89daf08a1704b5041718f89b973953096c965d74123f17ece1f7b435d5370f86",
+      "bytes": 17780
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilArt.js.mjs",
+      "sha256": "64c04a1aa472bc362d533717b8a760b08d9d70bcee2b741c87c630cb1aababa0",
+      "bytes": 2201
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilCommands.js.mjs",
+      "sha256": "8137b84bd83911990a16e4d85a48bc204ad940dbf73218345d554938eff96205",
+      "bytes": 8312
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilCurriculum.js.mjs",
+      "sha256": "5740078fb090afa06bf2f84453562b1632e9a1d1153787787f9e23d8eac56eb6",
+      "bytes": 3081
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilLines.js.mjs",
+      "sha256": "ac6636744eee387a9bcb7f372e342a7289534c547383cbaec3d39328f81b7f48",
+      "bytes": 15195
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilPlaces.js.mjs",
+      "sha256": "96b56887c62e921006b936015bb0b5454243a0a595a1309fb92cc9cac6170e26",
+      "bytes": 5141
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilProjection.js.mjs",
+      "sha256": "78f286a67ecba606b05a105923346fa767932c27afed3615906ff87bf90e6e06",
+      "bytes": 1291
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilReadiness.js.mjs",
+      "sha256": "769eff8a87828e77a318a3c7c92f5993efb7f1d525d9ff9365e3022dd3cebfe1",
+      "bytes": 2240
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilTeaching.js.mjs",
+      "sha256": "2db58938dc31225b895250bbc67858d70c5d956c6bc40869e2021f21b9508ebe",
+      "bytes": 4218
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilWords.js.mjs",
+      "sha256": "e52aed95d13b1541b346730bfe53f4143b3712070c07d378c11d5587d837a110",
+      "bytes": 9620
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceCouncilWork.js.mjs",
+      "sha256": "99df96f07896e4f46b1e5a2b48dcafd2c5a1fef9b736389067af8ba255615f9a",
+      "bytes": 3574
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceEnding.js.mjs",
+      "sha256": "e6902364d0a0ee24c4ef70182f1214382eae35b09b74a25af871b9c54a971347",
+      "bytes": 8559
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceEndingArt.js.mjs",
+      "sha256": "cd186b8dc9903a21026a4975306ee3feff8af8d0197ae0b563d9c94f96aee887",
+      "bytes": 680
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceEndingCommands.js.mjs",
+      "sha256": "a1bf1b86df0895bbf53a9ef0c09a312a82e2e213f068fd38302e5cf5eab5eb4c",
+      "bytes": 4126
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceEndingLines.js.mjs",
+      "sha256": "2bb5ce68ed564d3d29acc328cfaac82d9386b0166528ab85a48390871f37891a",
+      "bytes": 4980
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceEndingPlaces.js.mjs",
+      "sha256": "6afe0af2177fc7b981bd6636ba1e302723787811c9fcaa0e3deecbaabf458513",
+      "bytes": 1734
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceEndingProjection.js.mjs",
+      "sha256": "b2a5c0888d29b05715ea402eaa00b5ff3aff243241d6b30bb79716e7203c89e9",
+      "bytes": 2190
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGallery.js.mjs",
+      "sha256": "60d2c8e74fe2448bccb418063b27c029791ecf9065effbfa6871e2fd0038e6a2",
+      "bytes": 18580
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryArt.js.mjs",
+      "sha256": "5d1d2050dc1728d733f707889adfa371a28a1f81940f58e41b389004dc71f7fc",
+      "bytes": 2396
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryCommands.js.mjs",
+      "sha256": "459e2d7ceb3e14ce0c72891d8e3243e6c8d5da4df8b15bcc5f681be9d2dcd9ae",
+      "bytes": 7770
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryCurriculum.js.mjs",
+      "sha256": "59a906401af6e4a4a2dc2ff853235af6a45f9e004831bd6cd9e89cb3e4b840cd",
+      "bytes": 3435
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryLines.js.mjs",
+      "sha256": "f68713c6a4d9f2cefd49515e362d28f065b861e6c08e2d54396d1648e96c9f01",
+      "bytes": 4945
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryPlaces.js.mjs",
+      "sha256": "fc6af376d2b420b23db85cca8ad277b4e1751b82950fba3e4de6db7b4be2f326",
+      "bytes": 5883
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryProjection.js.mjs",
+      "sha256": "de31339c02e9ba32433c80087484a68b179de5a5ecda3527dec8b4df2b641d1a",
+      "bytes": 1060
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryReadiness.js.mjs",
+      "sha256": "72a6537128cc53b964cc73fff956f5aeb68645fe5bc94feb1277ff2ce4ce53c1",
+      "bytes": 2172
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryTeaching.js.mjs",
+      "sha256": "1133d02c647a0c1223a1354717bdec497053275e11d51c959c506f2f4f1ccf92",
+      "bytes": 5397
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryWords.js.mjs",
+      "sha256": "a8d361dd53afeaec4db75d32c33f8d666617d5198391cf51b37aa460e991c54c",
+      "bytes": 9437
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGalleryWork.js.mjs",
+      "sha256": "339622b89490772d199174aa561016c575de4b2a9e3433c3770afb890c473ef1",
+      "bytes": 4200
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardens.js.mjs",
+      "sha256": "e27b893d3dcc23248d04b46184eee941e65ef530f9218d6fd2c10bc5902e2ee4",
+      "bytes": 20607
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensArt.js.mjs",
+      "sha256": "a2faba12e3031f3e06433403147681d4d3a47d34cabe992fce83789ddc5961aa",
+      "bytes": 2235
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensCommands.js.mjs",
+      "sha256": "2884b3d9cd14d6761c26319d45803ab7fd35fb31559544724a93838c0dffde9e",
+      "bytes": 8851
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensCurriculum.js.mjs",
+      "sha256": "aaa153c4c6ba3e531d2ac1713c3126bdf4b18afa6656f6153bb6500cd23c1483",
+      "bytes": 3241
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensLines.js.mjs",
+      "sha256": "a3e9dc721be63b58edb2ba8757aa110c3b366045adea467531fa603e8604acfc",
+      "bytes": 7200
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensPlaces.js.mjs",
+      "sha256": "6c57cb8b403e77d96b5a9fa33d2ac092bea050b13f912aa3d3443941a44b5341",
+      "bytes": 6452
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensProjection.js.mjs",
+      "sha256": "f95dc33bb975897821049061f8968cd83bef8dc72531d125e1b6c3c5d203fd4d",
+      "bytes": 1816
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensReadiness.js.mjs",
+      "sha256": "3b1d6379dfa181dcc775a34846bd2d1a8a0100b8e7c22adcf1032ce06e60afe9",
+      "bytes": 2161
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensTeaching.js.mjs",
+      "sha256": "c01d55fff4fa94cab747a1be8ebdd3ccfd580a37c9e22a3bea984cc835efeb8f",
+      "bytes": 4155
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensWords.js.mjs",
+      "sha256": "9782bbbebda23dcad309967aa6966dcb361c488185b92924094036ae8429409c",
+      "bytes": 9559
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceGardensWork.js.mjs",
+      "sha256": "e3aa4ba0d3d4cfba0a28a339ef2bebfee01241ff8235d7e9c63a24321c44ce07",
+      "bytes": 3704
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceScholar.js.mjs",
+      "sha256": "748f47ea1466e8069cf9d6171250e93b96da66fec8ad525df641ae4131009871",
+      "bytes": 2402
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceScholarArt.js.mjs",
+      "sha256": "7f2dac13ae3bd6a05a94baeb66a6394ead41e5e2d67834aed7e00a4b2203d046",
+      "bytes": 683
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceScholarCurriculum.js.mjs",
+      "sha256": "815cbfc7382199e6f9118dd75e9ef1329d847cebf0751dc10021e94b69a532c2",
+      "bytes": 5025
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceScholarLines.js.mjs",
+      "sha256": "a4b3fed0193a3172f40097e49a67b06233582b3214786c0ce588cc0301218273",
+      "bytes": 5430
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceScholarPhysical.js.mjs",
+      "sha256": "e5ef234e1baa6c3ed42bb803efbaaeae474fb15e6d824dc4bd04153aa805fbc3",
+      "bytes": 1741
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceScholarPlaces.js.mjs",
+      "sha256": "e110ea38da2bc24b4dcdabe52c406aa528ef879855dc0a3b5e91637eedf332f1",
+      "bytes": 2378
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/palaceScholarReadiness.js.mjs",
+      "sha256": "13cda79bbfad4183c332e57b9be2bf05e5d27ba94099fef21c1209880a87b821",
+      "bytes": 2217
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/places.js.mjs",
+      "sha256": "534a6b027da8e9ab5306f76611e5fbe0a9cc6b1cef5404e0898e6c481f12f6c4",
+      "bytes": 8258
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/professionDepthArt.js.mjs",
+      "sha256": "8ebc54b14560785f7a182d4df581d03034d60a33795e08bb196fd71d452946d2",
+      "bytes": 1605
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/provisions.js.mjs",
+      "sha256": "cdc736aae2ae78f95ea0349a9804ed461ef518d3e131373924f3133e7f7e88dc",
+      "bytes": 13523
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/provisionsCurriculum.js.mjs",
+      "sha256": "8d29b1fc9f9dedc7e42162d93824bd72b9623d1bfa673b55ce0af001e0267233",
+      "bytes": 1816
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/provisionsPlaces.js.mjs",
+      "sha256": "9009df3b98100ce97a6c156429fdb9a3ed8a2f49f19b79278aff3f8afc6bd31f",
+      "bytes": 7814
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/roadCurriculum.js.mjs",
+      "sha256": "b76681c81db9eac58c1d8506e97233b401bad8aa07ef38c1e9f6e476f8174199",
+      "bytes": 9302
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/roadPlaces.js.mjs",
+      "sha256": "3be6a750f9589b36e59443963350eff252f6a21f190ec8c6d97e17bb061553d6",
+      "bytes": 3404
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/samarkandLines.js.mjs",
+      "sha256": "ad938392bbdd8b8a1ad8ecf4012c650af3b0aa1e4b0fd1ba35a3756e41f3a947",
+      "bytes": 13419
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/samarkandPlaces.js.mjs",
+      "sha256": "f30a09addf53e0860a518ec91c901686ee8219454838f1f911ff70ebc2889948",
+      "bytes": 6689
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/scholars.js.mjs",
+      "sha256": "5f6fb0c312dfdcb83e76f3718cf2605abb687df5b9410c6b1bad10622b866718",
+      "bytes": 5913
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/scholarsCurriculum.js.mjs",
+      "sha256": "7cbf6e85d4cb40f6ff6c9c16e624cfacf37cf047e4f54d13f47e8c4a4cdf4389",
+      "bytes": 3260
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/scholarsPlaces.js.mjs",
+      "sha256": "af8217f87435838f2b216a559e45ff6f46ceb4ebb5b197ca45450302f0c3cfcf",
+      "bytes": 9043
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/scriptSchool.js.mjs",
+      "sha256": "aa8b20f72b4e22f5f8fd84972c9b0843c57b631e0a84b4b14f866f174dbacb4f",
+      "bytes": 12667
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/scriptSchoolCurriculum.js.mjs",
+      "sha256": "f406f54bb990c1db5ebd5cea47de58833a837fea1be504091e35f990304e3b4a",
+      "bytes": 2034
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/scriptSchoolPlaces.js.mjs",
+      "sha256": "82e3281743b2260959e698df211b50231ae8409cfb32937aac3cdf26ab8dfed3",
+      "bytes": 7004
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/seaOfInkArt.js.mjs",
+      "sha256": "37c783a8bc45a7ffbfdacaeb81901fc2b9723fecba75525c02c9f4add880ecbe",
+      "bytes": 1755
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/seaOfInkLines.js.mjs",
+      "sha256": "1b1242fbc7f4aae85014816b38e8efe53556ef7d873462cdebba42f45cc76d3b",
+      "bytes": 10098
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/seaOfInkPlaces.js.mjs",
+      "sha256": "3433ec18b1af7cc5400b4d8296a31c69391613c3279e8280881f1300eb4f9a7a",
+      "bytes": 8874
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/souk.js.mjs",
+      "sha256": "3095a5c393b115c493c815bc0fe8440f015644044abfec410f33fa41a1a0949a",
+      "bytes": 8458
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/soukCurriculum.js.mjs",
+      "sha256": "656e3e2a05b0f26f55b033380d882d311668e662ea71a4edaceb9f6f186081a4",
+      "bytes": 3121
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/soukMarket.js.mjs",
+      "sha256": "fcfcbb86e0b2b686993340151262bf3957187a1798e06c3a0eaeaf84104445aa",
+      "bytes": 4566
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/soukPlaces.js.mjs",
+      "sha256": "a436466c04cdaa987f683250e9a452a5623f25187545cf912dcfc22f08bf550c",
+      "bytes": 10427
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/spring.js.mjs",
+      "sha256": "fdc29549953ec3e8814d183ee589d7660d3b7282d7de44879388fad31dd089ff",
+      "bytes": 4207
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/springCurriculum.js.mjs",
+      "sha256": "4531cd2f2f9d89afb7cb3dd7b9b7d03d6b2b978b1d71381271bce41ee0a6d6b4",
+      "bytes": 3485
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/springPlaces.js.mjs",
+      "sha256": "3415088c9ec1e2fe8a9f8f55ec8ab0f3f89ba7ddfd46b3c6ec986e6538c90c7a",
+      "bytes": 13237
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/springRoute.js.mjs",
+      "sha256": "43c2b698b9775bced16f66ea0874f8b7463a9c15491dc22b7c857433fd9782c4",
+      "bytes": 5851
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/starOasisLines.js.mjs",
+      "sha256": "9da0324aba0205d588f90d3015219aefe8e966620bcf6ff7195420c97222fa34",
+      "bytes": 14748
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/starOasisPlaces.js.mjs",
+      "sha256": "475c54d5b40415bd2c90c7cc90ffbdb743ded196bd963230128076d8c095a48a",
+      "bytes": 7568
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/storyContinuityDefinitions.js.mjs",
+      "sha256": "ae6293c2ba8b3da8e8af2071805ff4cab337998e888f40968bc7347ef8b63b3e",
+      "bytes": 12640
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/storyContinuityPlaces.js.mjs",
+      "sha256": "8cd7563d66c6a3c7829a7d6ed3466ca89e2f8f72fb74cf876ad7625047a60588",
+      "bytes": 6495
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/storyContinuityWork.js.mjs",
+      "sha256": "207b77432f4cf72b188d456f6a485fbb515aeadbb49799ad4ffe717d9c978760",
+      "bytes": 9164
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/timbuktuLines.js.mjs",
+      "sha256": "3d3795caa058209dde9e652dbb40f8af625497adf4893a9e883836119c0750d1",
+      "bytes": 11230
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/timbuktuPlaces.js.mjs",
+      "sha256": "cadc11c8c723783a1ed9f5d6494fbd1eb590c70cbd86564d90633cd49355b1fc",
+      "bytes": 5444
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/townRecords.js.mjs",
+      "sha256": "447c3191fca0a914a533877b2101cb393806f0b2c12e958cef78c4989a36d296",
+      "bytes": 8575
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/villageLife.js.mjs",
+      "sha256": "86775630397888de299a5a2efe6d08ef015947452d597aa40a78e684c2bc8d6a",
+      "bytes": 6089
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/oasis/villagePlaces.js.mjs",
+      "sha256": "9fd06cf22cc255e25ec65bbc8e363105e003330664c2aeec32de004da6566b32",
+      "bytes": 7095
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/opening/learning.js.mjs",
+      "sha256": "b4626017bb80a2ab4527752589e6f592689c1cf5adcd382129725bdb30f453cb",
+      "bytes": 6310
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/opening/modelReply.js.mjs",
+      "sha256": "dcf0accf07481346c5a3ad7e8630c21d700e034c043cd2a9a7fb998465b1f839",
+      "bytes": 292
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/opening/placements.js.mjs",
+      "sha256": "38ba65d00badbe435c4d1b61218779351f8a9018ff143992e529ce7b8d6476da",
+      "bytes": 100094
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/data/quests.json",
+      "sha256": "157cc5bd0ea2382666aff586f48362c377fae022238a0be78c48a226dd635699",
+      "bytes": 166783
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/game/living/simulation.js.mjs",
+      "sha256": "9cdcece87ed8bf5fc21cbfe1ad961505bf1ef5830eddc461702a9f01c8ac3a52",
+      "bytes": 9539
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/current231/src/services/playMode.js.mjs",
+      "sha256": "a785d7468ca26903708d7ead7ba0b9e006b68d20dc22ad3099e5012e22cfce85",
+      "bytes": 1740
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/experiments/five/shared/data.js.mjs",
+      "sha256": "36f89abcff26b87c6aff9d1c9a5eb073878d72d6e7619d77ae4dc9e47f13380a",
+      "bytes": 14164
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/experiments/five/shared/learning.js.mjs",
+      "sha256": "673b3c01feb93c22920466f10bd58ce1fcc17711ac255f1b5e25cc93a4cd01ff",
+      "bytes": 2526
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/experiments/five/v1-pixel/assets/atlas.json",
+      "sha256": "6e26fa3ba14ffc9a023d3ff9b68e4580016b83f49c6cc3cf5990b37f6aba8f1a",
+      "bytes": 2152
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/companionBackstories.js.mjs",
+      "sha256": "fd27c2537fe9020cd8605dab1bd4804c75014b5a4aa700e81cebc97e48a65421",
+      "bytes": 25608
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/companions.js.mjs",
+      "sha256": "993c87590a51ed802782e92e0bbbefdff2b84c4f8904ea8970a2822e5fb55cec",
+      "bytes": 13848
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/factionGatedContent.js.mjs",
+      "sha256": "c6238e6c69f32b99e3b4a69d0095b2bcd2b4ad6be9305e2fa3e26e830ce26bb2",
+      "bytes": 7235
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/factions.js.mjs",
+      "sha256": "c9dc5e42f0ce5ada429092142b46d6d6ac752811fb4d7f46016fd658658adaba",
+      "bytes": 6778
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/furniture.js.mjs",
+      "sha256": "c1493025a1a9e20404ff97a6db4d080673decb0e576985afacc0d5edb5c4b00e",
+      "bytes": 4170
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/mainQuestline.js.mjs",
+      "sha256": "c46e0a9b2bc40adcfbcd55fd33b5f7c16403b1c80a764d9d9d9b6cdc6eb26b08",
+      "bytes": 42041
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/npcStoryArcs.js.mjs",
+      "sha256": "dfdb4614c3453ab72f0d73e56057c90965cadca500ee96f48ce65879a762744b",
+      "bytes": 79815
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/animalCare.js.mjs",
+      "sha256": "e3a4a1dc3f3e8ef3b506a232ffc2c3199e47b43e5d6d418954a43243f9391f8a",
+      "bytes": 16518
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/animalCareCurriculum.js.mjs",
+      "sha256": "8e67bb406b8ab5e7782b16342b64c2096d63c607f4f422c4b53b9c7398e82887",
+      "bytes": 4377
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/animalCarePlaces.js.mjs",
+      "sha256": "d2fbb581587b921652f64f2e88d68fe6fda214cb142ed9881d0c9261aec77ded",
+      "bytes": 10602
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/animalCareWork.js.mjs",
+      "sha256": "3a6ef06242f24221200de7e0926a541e017b212db574f89149d2a4b6166711db",
+      "bytes": 3106
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/archives.js.mjs",
+      "sha256": "8460af4f52ffd09dbcb40a3ee96d789273762b22e04719298ff7d243f0da284e",
+      "bytes": 14049
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/archivesCurriculum.js.mjs",
+      "sha256": "d92402f8dcaa8cf518c49f83d42be1a2bf91391569f1311f3509dff828a5e218",
+      "bytes": 2543
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/archivesPlaces.js.mjs",
+      "sha256": "67e5338f81a35ea0e31d9d382d1256d206913f482364ef4ee5697708600fadfb",
+      "bytes": 7298
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/baghdadLines.js.mjs",
+      "sha256": "ea4acc87dcfd7ef1ff726042fa76977bdb1919e537104b929408017256b08238",
+      "bytes": 9140
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/baghdadPlaces.js.mjs",
+      "sha256": "e4bc275d6a1596807ee04a3a7ff7a4a5e2570aa6e60a9ba29296a8146c8b95f3",
+      "bytes": 7089
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinDeparture.js.mjs",
+      "sha256": "762faed77f358531b78cea7f2c47db03ad1059b7344519285d7685a533bddcc9",
+      "bytes": 18085
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinDepartureCurriculum.js.mjs",
+      "sha256": "b05930934d680b77f2ee5fded9fef2b45c30686b41ae158ca217a0a15bee1920",
+      "bytes": 5522
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinDepartureLines.js.mjs",
+      "sha256": "916f52c8816f22e1ba7291e94d36954f691debd7462a92329c2aed3284d1de0f",
+      "bytes": 8580
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinDeparturePlaces.js.mjs",
+      "sha256": "1f6c4471fc79d4129aa716512b29a0f6dc967c916b73cd030e092c6b062f7d84",
+      "bytes": 9223
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinDepartureProjection.js.mjs",
+      "sha256": "937fd5f7b8e43d0828132862ca71e907bce4ee86848a9bb2512d312aa0f9bfba",
+      "bytes": 3977
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinDepartureWork.js.mjs",
+      "sha256": "328f65025beee64e07ad7f29fc615fd7656716581432b159ec56528ba6912842",
+      "bytes": 5413
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinHerds.js.mjs",
+      "sha256": "418d46383f727f6b1803e66f48f1860e14b12be5b955c202773c06a26a2ffffe",
+      "bytes": 21893
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinHerdsCurriculum.js.mjs",
+      "sha256": "5042da2347bd63feb715555cd223a0a0f26ce748798205f4ed4dda325885bda9",
+      "bytes": 4869
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinHerdsPlaces.js.mjs",
+      "sha256": "082fb27b69cfcda1c5b3b25ad54c3a63e2d3a434c6792c740ecfe870e0f6257a",
+      "bytes": 12656
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinHerdsProjection.js.mjs",
+      "sha256": "9f02723adf28402651eb1b5a24db2d58e1bc01713389470df9a9a76c09478be2",
+      "bytes": 3394
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinHerdsWork.js.mjs",
+      "sha256": "8c91bc3f04daab5c34a13e7249d16290ee53e96a7f210e7448eeb83ecd8c5c4f",
+      "bytes": 4881
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStars.js.mjs",
+      "sha256": "3a08656b1aca79ec798b533cb444f8d2ff66a3f284564b8750dd4ccd61d0722f",
+      "bytes": 18777
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStarsCurriculum.js.mjs",
+      "sha256": "99730949b2480311da234ee8bfa5343dacff8b1de60cf27a52f8504e5c07365c",
+      "bytes": 5219
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStarsLines.js.mjs",
+      "sha256": "37d1b8fd4b5a0d684e9027c66e0d07c94bb9bf0a2f899aba03643b2b2aaf3c32",
+      "bytes": 7460
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStarsPlaces.js.mjs",
+      "sha256": "494c2a65857324ae144e8a90b583a16ea00ed2ed210ecfb35d6873bb713949d7",
+      "bytes": 8152
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStarsProjection.js.mjs",
+      "sha256": "dcd744d614e180440ad711cc5ea88396cc37caee4f0504c14badaf914d2cca58",
+      "bytes": 1978
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStarsWork.js.mjs",
+      "sha256": "6554afd6d387b63cc2ebc5bf03168ffadca2d0f471dcb736c52a11502e879fde",
+      "bytes": 6501
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStories.js.mjs",
+      "sha256": "309dbbb94164826b2453eb47d05d0e15653a7146b61a9d982b5890ba7dd77fc8",
+      "bytes": 19573
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStoriesCurriculum.js.mjs",
+      "sha256": "38777d3de1ee6fce540988405dfa3abea155b77be2ee85f65245e6a6ab72c2bc",
+      "bytes": 4572
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStoriesPlaces.js.mjs",
+      "sha256": "7843ed2ee3732f2491c3d1b7cedfe2ebf0ba06af013412c7bbfce28e465be99a",
+      "bytes": 7140
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStoriesProjection.js.mjs",
+      "sha256": "03e1919efe9014a680c1173c3331bbd2dc03419e3ea4780f3e41eab40e45bfdf",
+      "bytes": 2459
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinStoriesWork.js.mjs",
+      "sha256": "496866aaf09190948d987e9af878fc717b9dc5abae630753f51f547e84f2735a",
+      "bytes": 7278
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWeavers.js.mjs",
+      "sha256": "b4d54c62ea0ed3df6709a5f6c150332c4a1bb32b4f68dbb3779c8ef88bdfbee6",
+      "bytes": 20116
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWeaversCurriculum.js.mjs",
+      "sha256": "3b1df3fde2d6dc7c1893e499fb99c293a6b158f22a297940b16cd0bd3dc4f042",
+      "bytes": 4875
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWeaversPlaces.js.mjs",
+      "sha256": "01595b2fda246067730553b5b6ea0bc49fbe4603c1507bdc70e87847baf13122",
+      "bytes": 10582
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWeaversProjection.js.mjs",
+      "sha256": "4c64c45214515c2b9dc76906e585ddfaa3e02154cc4ea1c21022abf93b164b13",
+      "bytes": 3704
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWeaversWork.js.mjs",
+      "sha256": "75040ec3786e67f356404a32ea8d9c9a7b322366d2d95334106bfea3122cc8c8",
+      "bytes": 10826
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWelcome.js.mjs",
+      "sha256": "7d0b7e208c6af744b844ad607edfede38de8c26356f734a34c92af9b9ba23eb7",
+      "bytes": 19964
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWelcomeCurriculum.js.mjs",
+      "sha256": "8e54786c28bacdc635f14937d4dff1a39fbb794b1c40d7c621d2a99fb731a30d",
+      "bytes": 2831
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWelcomePlaces.js.mjs",
+      "sha256": "804f19c0c5ba2c4ac823c08e9a3cc1a620741b0baeab4d29b32c441e3949d853",
+      "bytes": 13999
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWelcomeProjection.js.mjs",
+      "sha256": "7b707c4c6a9794a1b6433b21d538626edb0fef4d956edf13be40e58dd48cc135",
+      "bytes": 2817
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bedouinWelcomeWork.js.mjs",
+      "sha256": "fa71f8fd75c6e888ab7efb988d89263cfcb97111941dfbab60572ed2ea0c10ba",
+      "bytes": 3559
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/binders.js.mjs",
+      "sha256": "36eecaa5036a320cd9d11b6457381c3f5410d60eaf4f7a1f9ce8075f3f516d15",
+      "bytes": 10217
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bindersCurriculum.js.mjs",
+      "sha256": "4b7ae89c26cf1e4da69b198a7c90118151a3222cb1427ba6a8e1747518bd60fd",
+      "bytes": 2469
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/bindersPlaces.js.mjs",
+      "sha256": "91cbeb9098aa9a7e694a2a4ed5580921fe7eb636037e455e39bcb6942c84c8f5",
+      "bytes": 6860
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/boundedNativeDialogue.js.mjs",
+      "sha256": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee",
+      "bytes": 3711
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/cairoLines.js.mjs",
+      "sha256": "39f70b68d54470cbe8c9a2064921aecacb2ad8c594693274e5f5d30ce9446848",
+      "bytes": 11250
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/cairoPlaces.js.mjs",
+      "sha256": "017e272dca1c9db87c507c66bcd8ea667dec8a53fd257ba73a90f065aeee0236",
+      "bytes": 5408
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/campaignJourney.js.mjs",
+      "sha256": "0ba6291850018bc65370aaf4615bfe1fce6bfe4b0477e72ff7bbde7a18a77540",
+      "bytes": 2956
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/canalJunction.js.mjs",
+      "sha256": "10217dbea19bd1d768e034dc9bc4890b4d9df2acd708fecd17d3e37b7b3881fb",
+      "bytes": 22019
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/canalJunctionCurriculum.js.mjs",
+      "sha256": "a5852846112249113a4778847d3d64d1b59ddd20cba1a0019152658de750803c",
+      "bytes": 5030
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/canalJunctionPlaces.js.mjs",
+      "sha256": "a991505721407e5ace477315d6e723ffa4e8da635b9db12a5d1178dc9bfee8c1",
+      "bytes": 9630
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/caravan.js.mjs",
+      "sha256": "60a79e4a77b49523cd73c2299419cc8ad2dfa5e427af6a584b12466483f355d3",
+      "bytes": 6885
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/caravanCurriculum.js.mjs",
+      "sha256": "513e183d239afb5a4c11bc50773a4794adfaf4eff1e4ecb295a9f882fce3ba3f",
+      "bytes": 3564
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/caravanDeparture.js.mjs",
+      "sha256": "bdb8e78e0a5edb2e54e840dd1a688772d325cc4cff3d955fc2e279ffba09fb52",
+      "bytes": 10607
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/caravanPlaces.js.mjs",
+      "sha256": "3c408e24e75fd3002ecee3ffdc62b714efcd7541ba3bf192be6ee4369b09b5ee",
+      "bytes": 10158
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/catalogue.js.mjs",
+      "sha256": "7b8c137278312e199c0ef6506a74cdf787acd2f64919186133da484b1e5129a7",
+      "bytes": 11777
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/catalogueCurriculum.js.mjs",
+      "sha256": "124aea1e4f1bae65d65f83fbafe1b88ece901bf23e60f3b2b6c7d037566c3fa4",
+      "bytes": 2269
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/cataloguePlaces.js.mjs",
+      "sha256": "c1274d81d716c67c0b524ec308cee74bc33bad179ab6a6929d88dcc079029a4a",
+      "bytes": 5714
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrival.js.mjs",
+      "sha256": "ab4aa7ba04c80e7f9edbc0936dd500306e29ed6354739bc7702865ccc0ff7bc7",
+      "bytes": 18020
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrivalArt.js.mjs",
+      "sha256": "e3dd7814cc9d5f7944e0ad1beb477d28b5189d7f2f88b6e9c3146b74fc2c81c3",
+      "bytes": 1963
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrivalConnection.js.mjs",
+      "sha256": "c13000822b1450c3d92679da65afdd817f0a1a7384c57692197f771ccb423ab7",
+      "bytes": 3568
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrivalCurriculum.js.mjs",
+      "sha256": "93d292f63727da399ffc53c69089aa9e834bab925192a0e701a84fc5825888ae",
+      "bytes": 2358
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrivalLines.js.mjs",
+      "sha256": "fdf2083982410784480225d5e5ce89d40cd3c59532a3157344c184c6da758b5c",
+      "bytes": 7070
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrivalPlaces.js.mjs",
+      "sha256": "4e0db2c83a715c177ce61c4801c0f1425ea5caa860e2028d6c0030f4e68029af",
+      "bytes": 8627
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrivalProjection.js.mjs",
+      "sha256": "2c1babdee8440411e15989c68559f9bd5ff06986ede79b4b0a1013d9a293886d",
+      "bytes": 3045
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrivalTeaching.js.mjs",
+      "sha256": "8a43f7f6fef98ca064af0cfe74414c39d8ef0a8732afcf351b92646142970362",
+      "bytes": 4199
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrivalWords.js.mjs",
+      "sha256": "e892b01b33207868465d9725309077fb29c0c7bbd94a910119073b198fc5568b",
+      "bytes": 8198
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalArrivalWork.js.mjs",
+      "sha256": "52e7baae6215e1cf92695fb997aaefe34bba706fb20bac5c9e8b89915c646587",
+      "bytes": 2905
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyard.js.mjs",
+      "sha256": "9387bd4539f8b20a0b38d7c1b13cb463308920b2158a74c52620b465772b40e6",
+      "bytes": 17967
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardArt.js.mjs",
+      "sha256": "47f6352d27baa3214c76199f99a6f2f44fd87f5f9185682cb800d192bca9c5e9",
+      "bytes": 2395
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardConnection.js.mjs",
+      "sha256": "00f42fa993908ceda9598cef748af11abf51113aa5d655bdc37337438c4922e9",
+      "bytes": 4548
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardCurriculum.js.mjs",
+      "sha256": "ece973b8191db7e642463e096ff5c11222ea27bfbe9d4a936640943ac8a3abb2",
+      "bytes": 2007
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardLines.js.mjs",
+      "sha256": "e96f4be00bc7e7f601e6e392bc9cc97e85e5466c44d428644b862916f8f45725",
+      "bytes": 6850
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardPlaces.js.mjs",
+      "sha256": "013af814f2332e0e0e553f2bfa4a5928eacc7cac7ac9cec3520b1aa8db7f4213",
+      "bytes": 7160
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardPlayerActivities.js.mjs",
+      "sha256": "ad5e936140dcb9259d6e00f13d1a8ef57331ad9ea4c417cad77eaaba82f7ecf8",
+      "bytes": 1433
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardProjection.js.mjs",
+      "sha256": "4a4723bb4bea5b92f4cbb30d1c27d0ff7d944c03b9bc14618a97a328f1b05e92",
+      "bytes": 4219
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardRegisteredProjection.js.mjs",
+      "sha256": "67e1576047b59e023ccce74b2e7e9eaa659d8478a963019f177598d9156653ff",
+      "bytes": 2855
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardTeaching.js.mjs",
+      "sha256": "00e93a0295c9a2cb4897235e8cc986415f731aee0e7c7ef6e0e6292195dad227",
+      "bytes": 3936
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardWords.js.mjs",
+      "sha256": "95bcc8f434a491e78d115baa31e83251b364b66a75a6591513b109641a3665ad",
+      "bytes": 9427
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalBoatyardWork.js.mjs",
+      "sha256": "aaddd9e81bc427d0ddd40bd99f2fb258165e67fa3343d9f98a6ffa2e67762d3c",
+      "bytes": 3404
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalDeliveriesArt.js.mjs",
+      "sha256": "e4c8878cf906202a2b2b7b8e1784384bfea7f527041dcb127348772e8726eea2",
+      "bytes": 2740
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalDeliveriesLines.js.mjs",
+      "sha256": "233b66aa5d326be6a4448dd5013dbb2d3560a232f4891b029899505184833db2",
+      "bytes": 17875
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalDeliveriesPlaces.js.mjs",
+      "sha256": "191c4bba5e0183f6ee0699e589582e270b2b2cd023fa556a07395c7fddb62af1",
+      "bytes": 7688
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalIsletsArt.js.mjs",
+      "sha256": "4206c0824a2c7b70b2157d5ff047aebc6cfaf19c5f6fad5176071a1766e33c31",
+      "bytes": 2482
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalIsletsLines.js.mjs",
+      "sha256": "c1972f585b93b99846a93293286e7c4db59b814209ba15cc5c157bc4386cb732",
+      "bytes": 15781
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalIsletsPlaces.js.mjs",
+      "sha256": "7314acf077cefd7e16f8b76b568f04adad1d2e588c65f21c9e6cd0eea6026b9e",
+      "bytes": 7976
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalScholarArt.js.mjs",
+      "sha256": "79b73b583066432b8c554433ef2b88ce6e28418057bca35d655940a22b83edab",
+      "bytes": 624
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalScholarPlaces.js.mjs",
+      "sha256": "e6e42d905157decb20f27a4d2c79c2f7e3ef3bf1bcf605bf49b984eafc173987",
+      "bytes": 2917
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalTravelArt.js.mjs",
+      "sha256": "535b448a44a5f709284464fba71d60bb8ad4ddfd1f0762c5b2d89de3e0bd5464",
+      "bytes": 2503
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalTravelLines.js.mjs",
+      "sha256": "86c6552aa75cb2f0b7e68c2bc3151236e76516186136bb9217882bddf372cef0",
+      "bytes": 13045
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalTravelPlaces.js.mjs",
+      "sha256": "d2eafb11fb90a87dc86eb2c17634243c3565d9ce18410b3dbd12ccc293598e20",
+      "bytes": 7640
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalVoyageArt.js.mjs",
+      "sha256": "a87fe5bd804ec7dbf62235f5b20fe23482a9a3a28e3e531cebeb789ff1fc2452",
+      "bytes": 2682
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalVoyageLines.js.mjs",
+      "sha256": "5c9dcf7b397797ade1b1fd1058d5302ad9d5e3c68749fa130e463d3595d09b9c",
+      "bytes": 14779
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/coastalVoyagePlaces.js.mjs",
+      "sha256": "88d9678ec25f81cca42dfcc7acbcde15091304b9c5a828bfbc813686af305fb7",
+      "bytes": 7846
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/continuingLifeLines.js.mjs",
+      "sha256": "9a8bd3463e99302e114e06516b0646d833f31337d0f46f2f718f50b921c42615",
+      "bytes": 11783
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/continuingLifePlaces.js.mjs",
+      "sha256": "92ea90659abd06d22f3845a643accd22eb1402046d6225089b18b44f503023f2",
+      "bytes": 5724
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/cordobaLines.js.mjs",
+      "sha256": "b2a70b39289540606d2f775d39928ea5c35237f2a52b3de3a07e833d791d3a4f",
+      "bytes": 10725
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/cordobaPlaces.js.mjs",
+      "sha256": "05abd71b6c2cc124763e2551e37a1ace90a4c372ed6a8cbc71713e1dcc1a6fe7",
+      "bytes": 5867
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/council.js.mjs",
+      "sha256": "6e2c29928a66aa707b994ae027dd75e2125c3144512dab3fea205308fb93d32f",
+      "bytes": 19621
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/councilCurriculum.js.mjs",
+      "sha256": "8d94ca63641c22c2b55883ee748feb7e8fcc24c7118aef8ddf33fb3120af7123",
+      "bytes": 2331
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/councilPlaces.js.mjs",
+      "sha256": "474e6eb9f9047ff975a8b275ff1ee0de1e02d07372e32443dfb719e93649d62f",
+      "bytes": 6588
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/damascusLines.js.mjs",
+      "sha256": "871e6bc2aafa8189744031b1612499bc590e33f4c521a6eb5e928785ab18fa7e",
+      "bytes": 12015
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/damascusPlaces.js.mjs",
+      "sha256": "bd4504f892cfa5cda71f855ea2c8c025e64be89c0016535ecaea833686379bfc",
+      "bytes": 6203
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/desertOfSilenceLines.js.mjs",
+      "sha256": "f7892b57b59ed96bf718b816542bc386bc6e22cac826dc7e1b9b0c51bf8cb48d",
+      "bytes": 18293
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/desertOfSilencePlaces.js.mjs",
+      "sha256": "b7bdf2ec55bf5a169b48c87ae2992bddd67c7d0401c057eb5f68be5b672a55e0",
+      "bytes": 8205
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/evening.js.mjs",
+      "sha256": "1e48780198fcff915d551eb89f7e13451b714e8c1f3d21d6862966b3415c9d42",
+      "bytes": 13752
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/eveningCurriculum.js.mjs",
+      "sha256": "8d093bea1cb3753f031681723330af60f051946bb0d60d50861c4d5a7ad28377",
+      "bytes": 1800
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/eveningPlaces.js.mjs",
+      "sha256": "fd7992ae7aab30663edb82194ca3a21b50dd626f43e91c98abe5d4c7dd92cc72",
+      "bytes": 7261
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/exchange.js.mjs",
+      "sha256": "9c5ddeb6a430e0da374de8e51cb6729e04cb546a00fffbe574dae961cef35c19",
+      "bytes": 13854
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/exchangeCurriculum.js.mjs",
+      "sha256": "c7a5715c9e4b6275143bd2b8bd77025dc86957f2b4148280a8b3cbfe76bfe57d",
+      "bytes": 1897
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/exchangePlaces.js.mjs",
+      "sha256": "f16acf27774bb0a6bb643a6a55c674bcd523438d7a7b779d7e977d16d8eb4449",
+      "bytes": 6810
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/falconryJourneyArt.js.mjs",
+      "sha256": "02647915ca9e4654380def4b95c3b4d0d777563f5b26139183f9c96f33fd5ee6",
+      "bytes": 1543
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/falconryJourneyLines.js.mjs",
+      "sha256": "cecf9c7f5078fad7e79c5b7ef5208c682c476619cbdd2f66ac926ac11c69fa36",
+      "bytes": 4175
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/falconryJourneyPlaces.js.mjs",
+      "sha256": "67b6346ea8d19fbe3a1bf10d167a51273bd646389fc91bac21e44db0a7b27cc0",
+      "bytes": 2976
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/farmVillage.js.mjs",
+      "sha256": "c622118ca19bda9ec8e249473f3d400d40e54b1edd863143ae952bf69e75eb69",
+      "bytes": 15717
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/farmVillageCurriculum.js.mjs",
+      "sha256": "f1583adf0d73849410c4dabd7d9ffef0e3bd61aff4f549f042d2233084634058",
+      "bytes": 1872
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/farmVillagePlaces.js.mjs",
+      "sha256": "93dcd306474c8fb28a86ee00adea7dc3e093c26da3b35aa5ec570b8da972d316",
+      "bytes": 7256
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/farmWorkshops.js.mjs",
+      "sha256": "73c7f64f1912e8b4010dbb33feb437dcbe3935f310f793bdaa5e32cef43ab3f3",
+      "bytes": 24701
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/farmWorkshopsCurriculum.js.mjs",
+      "sha256": "65c9c548f629c11143e83331b7bb41191387f4c4b679cb6450e64d3b9ebdf2d4",
+      "bytes": 4409
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/farmWorkshopsPlaces.js.mjs",
+      "sha256": "3b70ed1db328b3c9b2b54c47c26af63374d40ae22427ea91e37d4a8d447b9e98",
+      "bytes": 8908
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/farmWorkshopsWork.js.mjs",
+      "sha256": "a544a33e6fbfd1d8fa5f2941d20789f900fcafae6a85054b87c56044f76bd747",
+      "bytes": 1803
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/fezLines.js.mjs",
+      "sha256": "880f8489329f7434343d89ddf09e935c5dbefcd6203112ebabac043e1a219c59",
+      "bytes": 12163
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/fezPlaces.js.mjs",
+      "sha256": "3203a3ad54db2c83d892da0080682489124d4063e9c71ab25e3ab729db0e4aad",
+      "bytes": 5332
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/focusJourneysArt.js.mjs",
+      "sha256": "1c5ae086f15d9f49d8e90bdc06d02a42a7fb56c7be3c8f1aed2e427c9e82930d",
+      "bytes": 202
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/forestOfTalesLines.js.mjs",
+      "sha256": "f4bfb00d1a10d0351298ccaf26ee496603d36a7887584b8aabe01a69644b705a",
+      "bytes": 17648
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/forestOfTalesPlaces.js.mjs",
+      "sha256": "f39d7fa80e1312b2996bc3b5a35d32ca775001b059a3c47fb0bae26a6beb0470",
+      "bytes": 8003
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/fortressOfMemoryLines.js.mjs",
+      "sha256": "35ce01f2baa07fa80ca381ce3ee88414534eca244e12a07bad0ea9c27b54a8d3",
+      "bytes": 19603
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/fortressOfMemoryPlaces.js.mjs",
+      "sha256": "866ee635401c8d659684e9f5963bceae45636cefe58220c1e9bfac7fe4d72c30",
+      "bytes": 8611
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/gardenOfHarmonyArt.js.mjs",
+      "sha256": "37573000c9567fd33f0ce5c2b56370cb0a9634a5a22fa6311e117ea4e49ebbb0",
+      "bytes": 1642
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/gardenOfHarmonyManifest.js.mjs",
+      "sha256": "902aad7613c288de83c291ed7d11f28a52165d7287109799f7f21dd546223fd3",
+      "bytes": 840
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/gardenOfHarmonyPlaces.js.mjs",
+      "sha256": "a403a70645a342c45d80eef34d5de1f015309162628b9c0ed6f45297eec28226",
+      "bytes": 5565
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/granadaLines.js.mjs",
+      "sha256": "732b74245374153cac449433ca7233b3678bcfb8d9da57c84175dc5f8afdc731",
+      "bytes": 13336
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/granadaPlaces.js.mjs",
+      "sha256": "ce95538a8334b5e8634f9713dd7eccc631e0b77863e95d1628c8281c222040ee",
+      "bytes": 6700
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/groveCurriculum.js.mjs",
+      "sha256": "8a01fe6d3d6d39511b2ecfaf8d703829ddfb89ca7d2e34e0ee80649473f0f098",
+      "bytes": 2184
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/grovePlaces.js.mjs",
+      "sha256": "b3fb83944758bb6366815d890758ffd08b979b8565c210b7b2a50f337b6f1d8d",
+      "bytes": 7875
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/groveReading.js.mjs",
+      "sha256": "42ca16f609bf714482814626701706402425cfc1521cfd714b618b10b6b23241",
+      "bytes": 6371
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/harvest.js.mjs",
+      "sha256": "437ee4f45e41fd1ea7b3f5e2d636366a3094fc43bfd69aa89c33da3145f09ea7",
+      "bytes": 22048
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/harvestCurriculum.js.mjs",
+      "sha256": "f3cb628db75e52cceabc37571bf9db7d73eb15c1b5c10d8e59aaa6709734fa80",
+      "bytes": 7077
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/harvestPlaces.js.mjs",
+      "sha256": "ede2dd8361644d9a8338d0ebc04e5a6c9c6db64a8309007129a31e343fc893fd",
+      "bytes": 9731
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/harvestWork.js.mjs",
+      "sha256": "b34b150d8dafb60b616fbd2ff5909a9d20fe3299311977d69c9c6190b2fcca63",
+      "bytes": 3085
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/journey.js.mjs",
+      "sha256": "bbe1ad5ff391ebf48fe5c40663920d8d62e1bb6f3a1e0d5970195a7fe3437446",
+      "bytes": 16302
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/libraryArrivalPlaces.js.mjs",
+      "sha256": "946b9ae68e3e929e0336923290d1580a5c6329de8728e4b0e184281007a782ac",
+      "bytes": 8014
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/libraryEntrance.js.mjs",
+      "sha256": "11527ec8c94a2306b12b3058ebb48dba4090d4d4394ab4d26fe450c19b41b66b",
+      "bytes": 7622
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/libraryEntranceCurriculum.js.mjs",
+      "sha256": "d28599474ad1c408b6bdbd1f5e94c8de4d6eb37c78071118b600293d97b26ac5",
+      "bytes": 2245
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/life.js.mjs",
+      "sha256": "600ca34976baae98fad42e761441afecc6ad92110d556713d2460d2d00715720",
+      "bytes": 5246
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/makers.js.mjs",
+      "sha256": "8509cfeecc651c5e77789cedf48ca1f9029951c6e9b37383f4163a622c6aa3e8",
+      "bytes": 13962
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/makersCurriculum.js.mjs",
+      "sha256": "d3128276780d7975055121d987919daa4c72a659d2a09d18fbdb5ef9caac4647",
+      "bytes": 1815
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/makersPlaces.js.mjs",
+      "sha256": "e7ba6cc68bf944ace17c27b60227eb1b0e49186aa83e3a1267c486651ee299bd",
+      "bytes": 7544
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/marketArrival.js.mjs",
+      "sha256": "33c7e2fc2a59f15d86074ac9039285e388f1298d860ebb9a749d5ca54b4dc3e0",
+      "bytes": 13347
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/marketArrivalCurriculum.js.mjs",
+      "sha256": "3571a64dbe78404f209cf39bfd3bf28a87ffdb22051211395473c908d4f92ba0",
+      "bytes": 1707
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/marketArrivalPlaces.js.mjs",
+      "sha256": "1d9693ab3be806f455a0891efd3bc843f1fc6836505aadbe4838ef25c4fa4637",
+      "bytes": 7702
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/marketScholarPlaces.js.mjs",
+      "sha256": "309e795abde20fcfcc33af21e2f3fed3c7acbd0824f783f1578ad6d658376baa",
+      "bytes": 970
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/merchantsIslandCarry.js.mjs",
+      "sha256": "1125d378c3c421934e9277ffc13999dda8b6e25a06efc88c3a337abff9f43942",
+      "bytes": 2357
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/merchantsIslandLines.js.mjs",
+      "sha256": "9be0704b6b3ddd241cf45e4b70837c47c62bb88cb2a4addb5be8925e41f782c9",
+      "bytes": 20764
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/merchantsIslandPlaces.js.mjs",
+      "sha256": "d9a5227b1403606dcdfac564d0cb3a4a3604aa21d00c729c0b67f97b8a91ea8f",
+      "bytes": 8972
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainArrival.js.mjs",
+      "sha256": "11c98c72a4ed3747d63a438f9664d343e5d3705304fa1c2407483bd30a708cae",
+      "bytes": 17591
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainArrivalCurriculum.js.mjs",
+      "sha256": "188bdfbded07a2c6b244d5dd657da205daad035ce928fd8b218425407d54a201",
+      "bytes": 6536
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainArrivalLines.js.mjs",
+      "sha256": "01b5988c88a02d971c3931cebea67c9e940e81d2979f94fd910fd69c10227934",
+      "bytes": 6547
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainArrivalPlaces.js.mjs",
+      "sha256": "2c7b996aaa1479ed47b2a98a8360eb22fda88d250995491d73191742c5322632",
+      "bytes": 10055
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainArrivalProjection.js.mjs",
+      "sha256": "4a7281e6a6e0217965082034c2deb113f3ac27252be1171aa2949daff7823aa0",
+      "bytes": 2488
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainArrivalWork.js.mjs",
+      "sha256": "4c875ca0c5b38c6ff62d906c7b9d1ee5544603fc0c9c3eeae4bec3c8e2bb0ae6",
+      "bytes": 5884
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHealer.js.mjs",
+      "sha256": "0604935aa63983ad4f5820c090793eda66ef6bf974f2ce5147139f6d31b7e699",
+      "bytes": 20018
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHealerCurriculum.js.mjs",
+      "sha256": "4b5ac0453ca1fa6c55b01f70691613addf5a923ddc72e4d1c8c23a053cc5da85",
+      "bytes": 7812
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHealerLines.js.mjs",
+      "sha256": "2ee63522c1b0e9a9de6bffdd1b33bc49271b3bfd233a43edf497d60cdb70f6f0",
+      "bytes": 8165
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHealerPlaces.js.mjs",
+      "sha256": "9626ec89b9d80418c6fd4c513d56ae2aeb6737d09120e523a77c833f0e875660",
+      "bytes": 9518
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHealerProjection.js.mjs",
+      "sha256": "92ef93a2419efb4ad72992f15dd93412bfa512cc625d9ecdc3ba25c96089211a",
+      "bytes": 2075
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHealerWork.js.mjs",
+      "sha256": "c97079bd3103d9980cdfe347495a6a9dec1d2fab08b56bd53485800b1040ee6a",
+      "bytes": 9210
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHearth.js.mjs",
+      "sha256": "2b55f7761ba131f3a2aaac311647663486d1a21dc88f5bf4ffa07fbe81f04fd9",
+      "bytes": 17951
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHearthCurriculum.js.mjs",
+      "sha256": "b430367d39f9b2e44527210582fd63233c97dcca8f8e2d754d0220169fa5fdbd",
+      "bytes": 8948
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHearthLines.js.mjs",
+      "sha256": "240da8f55e32cce27a92bf1a7269093ee45ab88b3afe7180e3aca54b864ceddb",
+      "bytes": 8959
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHearthPlaces.js.mjs",
+      "sha256": "c9c4e984c44d147d58d1edf7a9bd47fe626e87aa09aa1ccf7c73088029d8615d",
+      "bytes": 10080
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHearthProjection.js.mjs",
+      "sha256": "237afd40e5e57c624bb771abc113f1eb82a0921d9c773c1f5e4c6ae5b98bd621",
+      "bytes": 3608
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainHearthWork.js.mjs",
+      "sha256": "87f6f40562e6b3e2bfa593c279004d34a3855962543aaa161710c2d841f10579",
+      "bytes": 10098
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainOfWordsLines.js.mjs",
+      "sha256": "8ec49bee2ddd6325f448839a9d3ebb32e0b6d1e98db91f347e9802a8c8af6de4",
+      "bytes": 14691
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainOfWordsPlaces.js.mjs",
+      "sha256": "b9e708a46dd0d368977028a741548e29b25d65447b94d706701536d7b2e75d8c",
+      "bytes": 8407
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainPass.js.mjs",
+      "sha256": "3fd126de0f0877efaca13ef43a825127f1c42c4210d22a7d9f7775169f58c0da",
+      "bytes": 22840
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainPassCurriculum.js.mjs",
+      "sha256": "0d5c1c40ce1c8b5d5f9c732c3be6734a56791965f652d78a756018a12ec454e9",
+      "bytes": 15979
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainPassLines.js.mjs",
+      "sha256": "0417318110bc6c8ad4dae58cc996e18885b368a1f62d89c4761889d7eb74bf14",
+      "bytes": 11387
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainPassPlaces.js.mjs",
+      "sha256": "195e683555cb8739aa7a29410eacb0c43b827c322a58b51e7344e276fe6d8a75",
+      "bytes": 8968
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainPassProjection.js.mjs",
+      "sha256": "97ed3be5a9025cee9735e6bd100a6fe88edbad6cc4aa5e28a5162b73cd919ea4",
+      "bytes": 1420
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainPassTeaching.js.mjs",
+      "sha256": "580abe5a78fb1a20dabb660cd99e5592044a60685a52a0e81c8ef09897ada430",
+      "bytes": 4449
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainPassWork.js.mjs",
+      "sha256": "3ea325cceca1b639a13a9b80be7bf87e5bb05ec66283af10932107328fb6b6cc",
+      "bytes": 7451
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainScholar.js.mjs",
+      "sha256": "23e61fca8835bccabc6ae71dedcc76a2a1a9578d7bd9588abbdadbbd81e36284",
+      "bytes": 6311
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainScholarCurriculum.js.mjs",
+      "sha256": "d3dce3b9ce8f92dd0f6e042fe7536b79c7a43e7128b6e77f56672413df72bd2a",
+      "bytes": 3923
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainScholarPlaces.js.mjs",
+      "sha256": "9cdf85f1599d38e1b9be8a6f7f14476840c5c9962e4b136d39886912a3060926",
+      "bytes": 3426
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainScholarProjection.js.mjs",
+      "sha256": "caad819c49196e82726a8cd3b2b54c6f2851be4062b70340e6233a2799fbde5f",
+      "bytes": 582
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainShelter.js.mjs",
+      "sha256": "397351ebdffa6745e6a11c14912c72b66325ede7be9b49d27740ad1ac1734d96",
+      "bytes": 23713
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainShelterCurriculum.js.mjs",
+      "sha256": "aa20ea2bb72e0ebcd44e111d912ae8b6346613065eacf7f66d48c25306a94d8d",
+      "bytes": 11320
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainShelterLines.js.mjs",
+      "sha256": "6ddf55aeade54d321b630078059bed9340ac632172dc3a750a686de9373d7dd4",
+      "bytes": 11500
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainShelterPlaces.js.mjs",
+      "sha256": "9fbe79bbae3ef9b3f0b5d17db9a0a736a0dd4f201fbe3d695e8cb32eb47d13a0",
+      "bytes": 9302
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainShelterProjection.js.mjs",
+      "sha256": "4da2b2f0d79609dc0c2925680f1cda4fe80e13d1ab9cb62b29348fcdc79d1c6b",
+      "bytes": 2620
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainShelterWork.js.mjs",
+      "sha256": "b1a315deefaacf957cd9519c4d406d5bcb171817677ca98511ac2d189592afcf",
+      "bytes": 10969
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainWeather.js.mjs",
+      "sha256": "574f7ac65efa83d165b96a9584bf238697ee2ec358a1c1197da9ea9a24f471fe",
+      "bytes": 19629
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainWeatherCurriculum.js.mjs",
+      "sha256": "ed248cdaf0bb9716e0842d0a2c66d8b25f33385d94a5763de2ef0410ebd266af",
+      "bytes": 6480
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainWeatherLines.js.mjs",
+      "sha256": "3791ce23a83a8088e02fc9eafc6cb51e4d1c6a8cf3145929063cb0f5fcc45752",
+      "bytes": 9024
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainWeatherPlaces.js.mjs",
+      "sha256": "648c3000e079857aecc1c37c6df5202d7c5b423d657efd8ffe71cb3030c5062c",
+      "bytes": 8865
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainWeatherProjection.js.mjs",
+      "sha256": "da404185de2ef6ef29b15441e3dab2709301e90ef722610166436f55924cd92c",
+      "bytes": 2764
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/mountainWeatherWork.js.mjs",
+      "sha256": "c51610d3a527db78387b09b909bddd266dc95f23950dca3a198b3bc9651dbe7c",
+      "bytes": 10356
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/nativePeopleAtlas.js.mjs",
+      "sha256": "716e2f8a701dc904e1a44a2a6599ce1afe077017ca111bba2b0defce7e9ce151",
+      "bytes": 1385
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/nativePeopleAtlasBaseline.json",
+      "sha256": "5630b70c560619d86ab4dfc90ef8f32b105d30c9b535519591464801f2571b5a",
+      "bytes": 4824
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/nativePlaceTools.js.mjs",
+      "sha256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e",
+      "bytes": 1611
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/observatory.js.mjs",
+      "sha256": "960df5d7a45ffe63c1f1c9bc6939dbe0a409a88864261e6bb9b81484b4dca9f7",
+      "bytes": 13157
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/observatoryCurriculum.js.mjs",
+      "sha256": "43f7ab313a7fac8ebb75f01c027599750d7a288776b707b0d307d79a10581bcd",
+      "bytes": 1938
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/observatoryPlaces.js.mjs",
+      "sha256": "e948403632ad3e97f0d2c8d4a480bef2521d3999e3456fc4ddae4549e8edad4a",
+      "bytes": 7211
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/orchard.js.mjs",
+      "sha256": "4669a9814282eef7399f294a96b3b6e8789ac293e36446a33f4bba1ba0455cbe",
+      "bytes": 16540
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/orchardCurriculum.js.mjs",
+      "sha256": "59f8142876e8d6e5a94c067c84e98293ea6d1965296ea8aea3b43f579d62a08a",
+      "bytes": 4254
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/orchardPlaces.js.mjs",
+      "sha256": "20f0ed04e61c513c7ffffc7ca5055ceb827a11e5b862db2e8f2e042cfb028e25",
+      "bytes": 8239
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrival.js.mjs",
+      "sha256": "16a8709b689394ae2ee090ce2cde47e9e0735f366aea32c982235ec177678f02",
+      "bytes": 17294
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalArt.js.mjs",
+      "sha256": "8f25e6ace3bca7842419d0bc25b0ec711257c9125832a90953b73f50b3d83685",
+      "bytes": 2366
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalCommands.js.mjs",
+      "sha256": "72dde527493cb7234deea982dffed89d8cca31c0ebc931a187535047ad3b6dc5",
+      "bytes": 6540
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalCurriculum.js.mjs",
+      "sha256": "c6c1b4e04127817ab699e18a13840c7fd4de273a6faa2764b10b79aaa25092da",
+      "bytes": 3808
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalLines.js.mjs",
+      "sha256": "19cfda74c1de0443edb99c010074b893f380049560938fa7dd6f90e5a9831932",
+      "bytes": 6175
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalPlaces.js.mjs",
+      "sha256": "3b84005cf352111653a9c68979bd69e454b7cfd50842312568d90382e9de2b35",
+      "bytes": 6821
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalProjection.js.mjs",
+      "sha256": "b1598858acb3123194eb9c00904644966fa07956f2f9e733715bf40e3ee638e9",
+      "bytes": 1555
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalReadiness.js.mjs",
+      "sha256": "e400bdca23cec42c0699ceec8bd7262e9984c681b0cd8adc52cc6c0af4e7c8d2",
+      "bytes": 2124
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalTeaching.js.mjs",
+      "sha256": "8fb6dcaebf0a2da112de6ab8f7111897157af1ca451f43d9f0b4be59c0eda9f7",
+      "bytes": 4573
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalWords.js.mjs",
+      "sha256": "b94684a2f5afda463b79f184f5ffb512ee04e0477dfecfc194273285e74442ab",
+      "bytes": 10056
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceArrivalWork.js.mjs",
+      "sha256": "015e1322454ccb8248049afb66e901ee09b103a5660a46e8b2fce9bfa3c73d17",
+      "bytes": 2758
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudience.js.mjs",
+      "sha256": "f298f2bb7a61cd1b6466f93aee4d251484093f4d4585e3f59c363587bdc41d70",
+      "bytes": 20071
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudienceArt.js.mjs",
+      "sha256": "083583cb4a5e268db8994b09868a6f457f10162ff379e0c07202ff8cef257c67",
+      "bytes": 2237
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudienceCommands.js.mjs",
+      "sha256": "6c0bd07c65cd511c4d83e46a8a3a3341200d0ffc457a263c5215a6d34055879b",
+      "bytes": 9760
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudienceCurriculum.js.mjs",
+      "sha256": "d6a2df4b91adbb98d1c9d11da1a7a7b3cf73e2e78c98933558768e3dae74d4dd",
+      "bytes": 3285
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudienceLines.js.mjs",
+      "sha256": "5703602931c5a78a9fe5afa1f9ecda2aef2c5b722bfe264ab234878b37f59724",
+      "bytes": 15724
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudiencePlaces.js.mjs",
+      "sha256": "c8f212e87b7c2ccaab6928836b909a28162adbc81c39cde961f5c89eb2b16e91",
+      "bytes": 5508
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudienceProjection.js.mjs",
+      "sha256": "4fcda6cde60660672dcf2a817a3b69eb6fe701147a4a94f542e4ed7726b958eb",
+      "bytes": 3540
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudienceReadiness.js.mjs",
+      "sha256": "a0efb84b6be427d6f32adbd1e82ef85d20bd57e280c2475707b7caecad04ff17",
+      "bytes": 2299
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudienceTeaching.js.mjs",
+      "sha256": "41e8a8dd4cef8d10fdc6d0adf99ce9973a3bebdad6cfda9b76a8d0ac308b1489",
+      "bytes": 4536
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudienceWords.js.mjs",
+      "sha256": "85c3f0ea65af21c874f792daf27478a2ff33f014a15b924528e299b455ea54e6",
+      "bytes": 9693
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceAudienceWork.js.mjs",
+      "sha256": "1b603cfb9b32024fc50009372471ea16106b89e328b9345ed873356c823d55ab",
+      "bytes": 4960
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChancery.js.mjs",
+      "sha256": "3204fe42143978cecb763f637f2ad8f628ea4981abecae26a85abe844b19d1d4",
+      "bytes": 18362
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryArt.js.mjs",
+      "sha256": "ee1c23edf544028a1a63e12e0d2edb9946ac15556e9cd0d17731c7ce874e91e6",
+      "bytes": 2389
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryCommands.js.mjs",
+      "sha256": "4986d4a48d731e1e725969fe2e92489f3c2b16be71b52c9394ee4fbb75f05c9a",
+      "bytes": 8364
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryCurriculum.js.mjs",
+      "sha256": "6e11e391c19efeb20001fd739302c4c6b4e62ccad3b6119d29e3917d455a0d97",
+      "bytes": 3486
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryLines.js.mjs",
+      "sha256": "dc425c49293afddcf03cf5798c18b075047303910ea6f2a7567df9c04882ab16",
+      "bytes": 6442
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryPlaces.js.mjs",
+      "sha256": "87b0ddbf75d4d8cdc775527ec20be9a001d82908dcb153a891bc202940ba4e2a",
+      "bytes": 5998
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryProjection.js.mjs",
+      "sha256": "f906fc2025cf7dc77f0ca3a6571ee842ad38a9c08aaaa1d83f001d1d1d6de483",
+      "bytes": 1374
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryReadiness.js.mjs",
+      "sha256": "6c996bde749a00b41caab0e377b4a48f9423d394bed3e413d47cb964fdba634a",
+      "bytes": 2203
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryTeaching.js.mjs",
+      "sha256": "ca23e5326aa7e79a9fe69629db3ed60b8b6146d3d9f3846d2bfb18b4b44f9781",
+      "bytes": 4850
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryWords.js.mjs",
+      "sha256": "1109a16a37a4f89613e59967eddd1392c2db4b06e98ded60a3c0771b2659b8a6",
+      "bytes": 9929
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceChanceryWork.js.mjs",
+      "sha256": "21b9b4893cc11427abaa77c197ed11222a76898c552c810e2d5879b734291809",
+      "bytes": 4395
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncil.js.mjs",
+      "sha256": "c487aa0cdd5f2c5beddf45dcdf32b7e5a3e1a6b386c7ae70e3e721861a59b1c4",
+      "bytes": 17801
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilArt.js.mjs",
+      "sha256": "1c450450bd1b87421667ac23042f48f5fa834729c586038861d35e0be585f8cf",
+      "bytes": 2215
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilCommands.js.mjs",
+      "sha256": "67a9266f91bc7161e5ee52c704f0444c3165b49902a255f0a1ea0b90fb200a90",
+      "bytes": 8361
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilCurriculum.js.mjs",
+      "sha256": "47c24988e15c139293d00efc218517887a3f71ae7d2414e485d3631b9e5a7180",
+      "bytes": 3088
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilLines.js.mjs",
+      "sha256": "ac6636744eee387a9bcb7f372e342a7289534c547383cbaec3d39328f81b7f48",
+      "bytes": 15195
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilPlaces.js.mjs",
+      "sha256": "29254561e74ed313e6a1f2cd5ce002224890d8c34548cc4a03e6846d91c70038",
+      "bytes": 5148
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilProjection.js.mjs",
+      "sha256": "fb0f3e5025a7fa4fd22f4c84890e4b4ced01cd546542528f1f95a6c6e0a4d728",
+      "bytes": 1298
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilReadiness.js.mjs",
+      "sha256": "12e6d3e3412ff8dbf1678eba829383775ecaa3c93b68ca85e095f5ee7abdde9c",
+      "bytes": 2268
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilTeaching.js.mjs",
+      "sha256": "eba656929a1314ab40d6e5a158c764ef70fc8efb4941ad9ff2af23703d27d9c2",
+      "bytes": 4232
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilWords.js.mjs",
+      "sha256": "e52aed95d13b1541b346730bfe53f4143b3712070c07d378c11d5587d837a110",
+      "bytes": 9620
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceCouncilWork.js.mjs",
+      "sha256": "99df96f07896e4f46b1e5a2b48dcafd2c5a1fef9b736389067af8ba255615f9a",
+      "bytes": 3574
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceEndingArt.js.mjs",
+      "sha256": "b1f5b2dde18e682315ae8ce281e4944d7b78a546d2df6eb7354caa36f0e84ca4",
+      "bytes": 694
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceEndingLines.js.mjs",
+      "sha256": "989494432cdc5f6a636935353dc630e3c9531fe7bae3e5e77e4da3601ae995b8",
+      "bytes": 4987
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceEndingPlaces.js.mjs",
+      "sha256": "69f6868633b067c8a2506606507f62a6438d6321e022200c9284c177701e6b64",
+      "bytes": 1741
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGallery.js.mjs",
+      "sha256": "dcf18d2a72ee4baf7dc81d294371945a9eb8c655555773c256ba1f1e554dd69f",
+      "bytes": 18608
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryArt.js.mjs",
+      "sha256": "68686172e0f958fcb94f56c01f6840dc0195f24dffe047012e6acb1e24fc25aa",
+      "bytes": 2403
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryCommands.js.mjs",
+      "sha256": "cacf845602923859f585386fa82251b3602acaf3794469268cd13aac10459e7b",
+      "bytes": 7819
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryCurriculum.js.mjs",
+      "sha256": "99f7539e9e1627f8ebdb3a8823f4452162986a354974e314619bab20794c8ec6",
+      "bytes": 3442
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryLines.js.mjs",
+      "sha256": "f68713c6a4d9f2cefd49515e362d28f065b861e6c08e2d54396d1648e96c9f01",
+      "bytes": 4945
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryPlaces.js.mjs",
+      "sha256": "21fef4a3492c3311780bfe75692a27e29ca2cfdb9737f036fd44606871b3443a",
+      "bytes": 5890
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryProjection.js.mjs",
+      "sha256": "c76fcc91d7b8f9c0fab54ec04231c254c56c4dc974e1382f0fa435359fde3de5",
+      "bytes": 1067
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryReadiness.js.mjs",
+      "sha256": "7e13f8e12ea1a72d9ea992b2cfc1cc45992309f6d5f696fad3400044f129c03a",
+      "bytes": 2200
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryTeaching.js.mjs",
+      "sha256": "a6683b744d433bfc52d2848c7a96f0a27e0a23c677b75191921c07de521c6fb1",
+      "bytes": 5411
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryWords.js.mjs",
+      "sha256": "a8d361dd53afeaec4db75d32c33f8d666617d5198391cf51b37aa460e991c54c",
+      "bytes": 9437
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGalleryWork.js.mjs",
+      "sha256": "339622b89490772d199174aa561016c575de4b2a9e3433c3770afb890c473ef1",
+      "bytes": 4200
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardens.js.mjs",
+      "sha256": "e9ab1d57c089151d576abde31a323138b658872efc0819957606218e2bb1e840",
+      "bytes": 20628
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensArt.js.mjs",
+      "sha256": "dff82724483c7aa605ada0ccbeb0c895c4f56bc76faab0c40028de0122a1e8c0",
+      "bytes": 2249
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensCommands.js.mjs",
+      "sha256": "5dae9d3e68ce54b45ad92e9216648763aade24032bd0af4c0320b9f4c285890e",
+      "bytes": 8900
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensCurriculum.js.mjs",
+      "sha256": "0131f9283c6c79e8ccb13b40549a405b62b5bdf97c6ae93af84eb26f095a2c1c",
+      "bytes": 3248
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensLines.js.mjs",
+      "sha256": "a3e9dc721be63b58edb2ba8757aa110c3b366045adea467531fa603e8604acfc",
+      "bytes": 7200
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensPlaces.js.mjs",
+      "sha256": "e39a302264051a2cb0b7bebced13be67a3daee9c0acce523ef0b219a6734063f",
+      "bytes": 6459
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensProjection.js.mjs",
+      "sha256": "2e0e157eebbc91395ee8c508f789b0414fdccf3cd28d7b00ccd9418f5f2225aa",
+      "bytes": 1830
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensReadiness.js.mjs",
+      "sha256": "774b83a1bdff8f3e5e340a7525d36a5a5d7ee30129a2062ca54022024679ce00",
+      "bytes": 2189
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensTeaching.js.mjs",
+      "sha256": "9219b810a1b90b82f9bad9a3f6836f63495128e11792ed7d5ce53c561ec5c4d0",
+      "bytes": 4169
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensWords.js.mjs",
+      "sha256": "9782bbbebda23dcad309967aa6966dcb361c488185b92924094036ae8429409c",
+      "bytes": 9559
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceGardensWork.js.mjs",
+      "sha256": "e3aa4ba0d3d4cfba0a28a339ef2bebfee01241ff8235d7e9c63a24321c44ce07",
+      "bytes": 3704
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceScholarArt.js.mjs",
+      "sha256": "7b4855a150c84a2ff5f9e07865431d46e74b49ee3020cfa3a1e3bc58e4cf3a3c",
+      "bytes": 697
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceScholarCurriculum.js.mjs",
+      "sha256": "f95d1b6a903bd40056e9c1891a162f6c8b0fa89a42f42317022e717dc4290c88",
+      "bytes": 5109
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceScholarLines.js.mjs",
+      "sha256": "e6ba5cb256c415f3600cc0a6c120ba656873e632d1a1f5ca649248fe3d44298f",
+      "bytes": 5472
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/palaceScholarPlaces.js.mjs",
+      "sha256": "707617628713e041b9fc9e385145b183cc25c1916f008823ba35abf8e6acb989",
+      "bytes": 2392
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/places.js.mjs",
+      "sha256": "534a6b027da8e9ab5306f76611e5fbe0a9cc6b1cef5404e0898e6c481f12f6c4",
+      "bytes": 8258
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/professionDepthArt.js.mjs",
+      "sha256": "8ebc54b14560785f7a182d4df581d03034d60a33795e08bb196fd71d452946d2",
+      "bytes": 1605
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/provisions.js.mjs",
+      "sha256": "9f8229319cb4cc30f013df1660a52095cab7a07afbf9135f352bb4844cd6f072",
+      "bytes": 13537
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/provisionsCurriculum.js.mjs",
+      "sha256": "8d29b1fc9f9dedc7e42162d93824bd72b9623d1bfa673b55ce0af001e0267233",
+      "bytes": 1816
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/provisionsPlaces.js.mjs",
+      "sha256": "9009df3b98100ce97a6c156429fdb9a3ed8a2f49f19b79278aff3f8afc6bd31f",
+      "bytes": 7814
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/roadCurriculum.js.mjs",
+      "sha256": "20b7ad8edd3ca81242fb8eace810973aa406bf00c62e631770d476e696d8f630",
+      "bytes": 10103
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/roadPlaces.js.mjs",
+      "sha256": "3be6a750f9589b36e59443963350eff252f6a21f190ec8c6d97e17bb061553d6",
+      "bytes": 3404
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/samarkandLines.js.mjs",
+      "sha256": "ad938392bbdd8b8a1ad8ecf4012c650af3b0aa1e4b0fd1ba35a3756e41f3a947",
+      "bytes": 13419
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/samarkandPlaces.js.mjs",
+      "sha256": "9f374c9a006c32df17bcfcfee1b51c924d7fa8af96f298728a1f7e528f0322fa",
+      "bytes": 6696
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/scholars.js.mjs",
+      "sha256": "81e92994b858362a426806fa9d492316b4664160f17162c4659ee7d4d4a803ab",
+      "bytes": 5948
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/scholarsCurriculum.js.mjs",
+      "sha256": "6142641ba3a984a8101bf810e7e3540cf96421c66b03616f66cb6b5ed6d0d13e",
+      "bytes": 3267
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/scholarsPlaces.js.mjs",
+      "sha256": "af8217f87435838f2b216a559e45ff6f46ceb4ebb5b197ca45450302f0c3cfcf",
+      "bytes": 9043
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/scriptSchool.js.mjs",
+      "sha256": "3b5ed3d17ef3fe13120b2c8034f268b41614c6f2e472a0d0db90e0ef72ebb197",
+      "bytes": 12681
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/scriptSchoolCurriculum.js.mjs",
+      "sha256": "f406f54bb990c1db5ebd5cea47de58833a837fea1be504091e35f990304e3b4a",
+      "bytes": 2034
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/scriptSchoolPlaces.js.mjs",
+      "sha256": "82e3281743b2260959e698df211b50231ae8409cfb32937aac3cdf26ab8dfed3",
+      "bytes": 7004
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/seaOfInkArt.js.mjs",
+      "sha256": "1d630d408da119cec547017f39d96fdac31f92e3f276fc390e3caa9707eb78f1",
+      "bytes": 1762
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/seaOfInkLines.js.mjs",
+      "sha256": "1b1242fbc7f4aae85014816b38e8efe53556ef7d873462cdebba42f45cc76d3b",
+      "bytes": 10098
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/seaOfInkPlaces.js.mjs",
+      "sha256": "5cb63d7783fe93881ddadeaab104b3929f05d2b48e016dd1a6ce2b4c475a368c",
+      "bytes": 8881
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/souk.js.mjs",
+      "sha256": "66127f45a85eea19e4986e476320b7f431ce21aa359b387ab05dadd39124f3d1",
+      "bytes": 8472
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/soukCurriculum.js.mjs",
+      "sha256": "656e3e2a05b0f26f55b033380d882d311668e662ea71a4edaceb9f6f186081a4",
+      "bytes": 3121
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/soukMarket.js.mjs",
+      "sha256": "79c466343a6f459ca7ce7f31be488b1449d19e5f2c1350e39f1f5bc8efa367e4",
+      "bytes": 4573
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/soukPlaces.js.mjs",
+      "sha256": "a436466c04cdaa987f683250e9a452a5623f25187545cf912dcfc22f08bf550c",
+      "bytes": 10427
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/spring.js.mjs",
+      "sha256": "4fe240572f4a5c79ce38c71ed59904629774a44e5fc0e2c35c2e3f1d0f7419c8",
+      "bytes": 4214
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/springCurriculum.js.mjs",
+      "sha256": "4531cd2f2f9d89afb7cb3dd7b9b7d03d6b2b978b1d71381271bce41ee0a6d6b4",
+      "bytes": 3485
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/springPlaces.js.mjs",
+      "sha256": "d65afcc36472b40f10f7975855192948ffa1ca9c4cadab6aa902cef3e0ac028d",
+      "bytes": 13244
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/springRoute.js.mjs",
+      "sha256": "43c2b698b9775bced16f66ea0874f8b7463a9c15491dc22b7c857433fd9782c4",
+      "bytes": 5851
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/starOasisLines.js.mjs",
+      "sha256": "9da0324aba0205d588f90d3015219aefe8e966620bcf6ff7195420c97222fa34",
+      "bytes": 14748
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/starOasisPlaces.js.mjs",
+      "sha256": "93c4cb17ebc83a6824fc0ba3068261c8a2b6abc7fe4ca2471bae9c3c4c0765c8",
+      "bytes": 7575
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/storyContinuityDefinitions.js.mjs",
+      "sha256": "563771c94dfa9e37c970c3cb0db02324ddcdd0f8ec71aa2d8c26997c1130a029",
+      "bytes": 12696
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/storyContinuityPlaces.js.mjs",
+      "sha256": "2c6951bdedd82a737a275ad77f89924dfc6d5db272432471dc853161c36e53bb",
+      "bytes": 6523
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/storyContinuityWork.js.mjs",
+      "sha256": "207b77432f4cf72b188d456f6a485fbb515aeadbb49799ad4ffe717d9c978760",
+      "bytes": 9164
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/timbuktuLines.js.mjs",
+      "sha256": "3d3795caa058209dde9e652dbb40f8af625497adf4893a9e883836119c0750d1",
+      "bytes": 11230
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/timbuktuPlaces.js.mjs",
+      "sha256": "26f8bbde901ab1e20bb0cc883b322378a606a0ed45c6aeb8e076d2923c6e45a1",
+      "bytes": 5451
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/townRecords.js.mjs",
+      "sha256": "ff3ccc01aafddf45b889fe72efcec34f54aedd302a8c1fa88eb8e6e14dab2c58",
+      "bytes": 8582
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/villageLife.js.mjs",
+      "sha256": "22ce6cf65cf6824aa4f49aba7737eb1ad1d992125b565a825b71899a265a231e",
+      "bytes": 6096
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/oasis/villagePlaces.js.mjs",
+      "sha256": "9fd06cf22cc255e25ec65bbc8e363105e003330664c2aeec32de004da6566b32",
+      "bytes": 7095
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/opening/learning.js.mjs",
+      "sha256": "b829282ded3560002ad8e5496a5d701aa719ae064348610592bd0f099662236f",
+      "bytes": 6338
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/opening/modelReply.js.mjs",
+      "sha256": "dcf0accf07481346c5a3ad7e8630c21d700e034c043cd2a9a7fb998465b1f839",
+      "bytes": 292
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/opening/placements.js.mjs",
+      "sha256": "fd6115338e4b69dac460c7e647442fdb7b2b2ebfd6321ed9c1261e3a8f36811e",
+      "bytes": 102603
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/data/quests.json",
+      "sha256": "157cc5bd0ea2382666aff586f48362c377fae022238a0be78c48a226dd635699",
+      "bytes": 166783
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/game/living/simulation.js.mjs",
+      "sha256": "9cdcece87ed8bf5fc21cbfe1ad961505bf1ef5830eddc461702a9f01c8ac3a52",
+      "bytes": 9539
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/graphs/futureBoatyard237/src/services/playMode.js.mjs",
+      "sha256": "a785d7468ca26903708d7ead7ba0b9e006b68d20dc22ad3099e5012e22cfce85",
+      "bytes": 1740
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-baseline.json",
+      "sha256": "7d5fbcaf664d35a49f4727ecb1d160672ff8df531e96fa3ccd0f30e2f5c80121",
+      "bytes": 906572
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-compile-terminal-02.log",
+      "sha256": "cee9fb140032fcf24429db7fe43c8de3b23a1b1c0ad50a89f35d9c7202f0e5b7",
+      "bytes": 741
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-compile-terminal-03.log",
+      "sha256": "786666d9eeee6812616cdf6dc60f88751302f597478a481bc4b07588c9f69294",
+      "bytes": 655
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-compile-terminal-04.log",
+      "sha256": "8e7b2a95da1d10ddaa304594b6a2197f69e83d88a793ec43e091ca628c0eaed3",
+      "bytes": 387
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-compile-terminal-05.log",
+      "sha256": "ad0b8cebcb94a00937edb6dc1db8c0edf7ae7264a5a67f2dac26e38ff9de0dff",
+      "bytes": 585
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-compile-terminal-06.log",
+      "sha256": "3068ea21b4b6c89650370a4d253afdf57b0573c54286734e984d8118fd96d3f6",
+      "bytes": 794
+    },
+    {
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-compile-terminal.log",
+      "sha256": "b195fe06469b8cb15f9951a122e43dd3656122edb9e372a3420cebc1a05a622f",
+      "bytes": 724
+    }
+  ],
+  "existingPins": 7578,
+  "existingChangedObservations": [
+    {
+      "file": "docs/complete-game/storyContinuityResources.json",
+      "beforeSHA256": "34eebf94b5dacc11e7bbcd8cc8fa2c7d956d159c81e6ea2baf1b50e35c15ecaa",
+      "afterSHA256": "56639da683731b7674225874c86209bc138a6009f18b6810741467d39b88501d"
+    },
+    {
+      "file": "src/components/Opening/StoryContinuityMoment.jsx",
+      "beforeSHA256": "a46f6274f5c872a7e00e0f4062c95709c43b2cb1318b428e9778d4173ea966da",
+      "afterSHA256": "3751c8f8e789c0fdcb04ce406566753b4f95b44dfb4502460d3a18f806edb752"
+    },
+    {
+      "file": "src/data/oasis/storyContinuityCommands.js",
+      "beforeSHA256": "67aa165567efc9c23b8af449c3ae9571534a1f3bb2d228fa2ecb4f7756093581",
+      "afterSHA256": "9b630eaf5d12bfa6b2d08f8e01137ab2c1a23d2bcc135f6f787caeccebc3a92b"
+    },
+    {
+      "file": "src/data/oasis/storyContinuityHost.js",
+      "beforeSHA256": "bf58e68265877d47ff6c4c10b518ae48a9297bd3e442a283099622c28d200590",
+      "afterSHA256": "3741f72aa6b5f03aa98c8f413afdedc2de71b5dbb4e953059dcba57d48bb1d1f"
+    },
+    {
+      "file": "src/data/oasis/storyContinuityPlaces.js",
+      "beforeSHA256": "a5cf4d1185235d52a150e5e8d2926a56997515010c839317e84cbc69b29753ec",
+      "afterSHA256": "97b819cd1feabaaf8ca3a26a597126047f80522f52d217f849ccff094f88d577"
+    },
+    {
+      "file": "src/data/oasis/storyContinuitySceneBridge.js",
+      "beforeSHA256": "4506de132314f41cb2468865d7fdf67cc0c99ac4396714efc863d1a44b51aaec",
+      "afterSHA256": "ba31c5d534004d848ccf25277fb41d0c2f8728e3770ce8f49619455bba020067"
+    }
+  ],
+  "existingMissingObservations": [],
+  "sourceOnly": true,
+  "actualBrowser": false,
+  "actualNetwork": false,
+  "actualPlayback": false,
+  "actualBuild": false,
+  "sharedWrites": 0,
+  "liveOwnedProcesses": [],
+  "commands": [
+    {
+      "name": "compile-01",
+      "shellTerminal": 0,
+      "note": "Node ENOENT failure inside shell wrapper, no success claim."
+    },
+    {
+      "name": "compile-02",
+      "actualTerminal": 1
+    },
+    {
+      "name": "compile-03",
+      "session": 65237,
+      "actualTerminal": 1
+    },
+    {
+      "name": "compile-04",
+      "session": 85020,
+      "actualTerminal": 0,
+      "note": "Earlier compiler metadata output only, not final validated host."
+    },
+    {
+      "name": "compile-05",
+      "session": 37030,
+      "actualTerminal": 1
+    },
+    {
+      "name": "compile-06",
+      "session": 6150,
+      "actualTerminal": 1
+    }
+  ],
+  "remaining": [
+    "Final compiler fails closed: oasis_village:palm_groves selects 582 images, exceeding the frozen pack bound. Narrow actual dynamic picture closure.",
+    "Retained old catalogue output has 616 unresolved retained meaning bindings. The attempted broadened authored meaning scan is not a completed catalogue.",
+    "nativeRuntimeEditionManifest.js references not-yet-created nativeRuntimeEditionCurrent.json and nativeRuntimeEditionFutureBoatyard.json.",
+    "OpeningWorld/OpeningScene/root-reducer semantic candidates, before-byte archives, scoped tests and final hash-pinned host integration remain unfinished.",
+    "Current/future application cohorts still need new binding/candidate pins and actual registered-host guards.",
+    "No installed packs, player journeys, offline/performance/hardware or owner acceptance. Frozen old loader/cache/gate guards remain unchanged."
+  ]
+}

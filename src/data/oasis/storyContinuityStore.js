@@ -2,7 +2,7 @@ import {withLoadSave,LOAD_SAVE} from '../../store/loadSave.js';
 import {freshStoryContinuity,validateStoryContinuityForRoot,applyStoryContinuity} from './storyContinuityState.js';
 import {STORY_CONTINUITY_EPISODES,STORY_CONTINUITY_CHARACTERS} from './storyContinuityDefinitions.js';
 import {canonicalStoryContinuityCommand} from './storyContinuityCommands.js';
-import {initializeQuests,checkPrerequisites,completeQuest,claimReward} from '../../store/slices/questSlice.js';
+import {initializeQuests,checkPrerequisites,updateQuestProgress,completeQuest,claimReward} from '../../store/slices/questSlice.js';
 import {adjustAlignment} from '../../store/slices/factionSlice.js';
 import {updateRelationship} from '../../store/slices/companionSlice.js';
 import {addXP,addDirhams} from '../../store/slices/playerSlice.js';
@@ -12,7 +12,7 @@ export const storyContinuityCommand=(e,options)=>(dispatch,getState)=>{const roo
  if(!options.demo&&next.episodes[e.episode]?.phase==='complete'&&old.episodes[e.episode]?.phase!=='complete'){
   const d=STORY_CONTINUITY_EPISODES[e.episode],nativeQuest=getState().quests?.quests?.[d.id];
   // Only this once-completed native event is projected; existing completed/claimed legacy rows are untouched.
-  if(!nativeQuest||nativeQuest.status!=='completed'){dispatch(initializeQuests(STORY_CONTINUITY_QUEST_REGISTRY));dispatch(checkPrerequisites(STORY_CONTINUITY_QUEST_REGISTRY));if(getState().quests?.quests?.[d.id]?.status==='active')dispatch(completeQuest(d.id));}
+  if(!nativeQuest||nativeQuest.status!=='completed'){dispatch(initializeQuests(STORY_CONTINUITY_QUEST_REGISTRY));dispatch(checkPrerequisites(STORY_CONTINUITY_QUEST_REGISTRY));if(getState().quests?.quests?.[d.id]?.status==='active'){dispatch(updateQuestProgress({questId:d.id,amount:1}));dispatch(completeQuest(d.id));}}
   if(!nativeQuest||nativeQuest.status!=='completed'){const style=next.choices.find(c=>c.episode===d.id)?.style;if(style)dispatch(adjustAlignment({factionId:style,amount:3}));if(d.companion)dispatch(updateRelationship({companionId:d.companion,amount:2}));}
  }return true;};
 // Native cash rewards use an immediate claim-first transaction. Source item proposals remain ungranted.

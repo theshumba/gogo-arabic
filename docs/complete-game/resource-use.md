@@ -798,3 +798,7 @@ The specific falcon gap uses the primary FalconPack listing at https://seethings
 ## Resumed process records, 11 October 2026
 
 The retained real six-page Scholar/Pass parents and frozen silent Arrival driver support the current letter-aware journey. Node child_process close events retain actual terminal codes, signals and unchanged entry bytes in separate private files; the game driver is untouched. A real missing-parent process records its rejection before browser/output creation, and independent lifecycle fixtures establish real0/7 and fresh-output preservation. No fixture establishes game, hardware, human duration or learning acceptance. The prior reader result and its unreported tool exit remain preserved.
+
+## Immediate local checkpoint, 11 October at 19:12 UTC
+
+The completed corrected streaming and story source handoffs and unfinished native runtime and Travel files are frozen and saved. All inventoried private artifacts, fresh owner-file copies and partial letter-aware route evidence are copied exactly into the private checkpoint. Source fixtures grant no runtime, language, player or owner acceptance. Actual stop receipts retain letters exit1 and server exit143; no owned background work remains. No publication, spending or new browser journey occurs.

@@ -19,9 +19,20 @@ export function worldStreamingContinuationLaunch(world,key,data,ticket){
  const stack=world.sceneStackManager;
  if(!stack||stack.depth||!world.sys.isActive())throw Error('Existing world stack cannot admit this activity');
  const priorFrozen=world.frozen;let returned=false;
- const stop=()=>{if(returned)return;returned=true;const scene=world.scene.get(key);scene?.shutdown?.();world.scene.stop(key);world.scene.resume();world.frozen=priorFrozen;stack._stack.pop();};
+ const stop=()=>{
+  if(returned)return;const scene=world.scene.get(key),manager=world.scene.manager;
+  if(!scene?.sys?.events||typeof manager?.stop!=='function'||typeof manager.resume!=='function')throw Error('Actual scene shutdown binding is missing');
+  let ended=false;const acknowledge=()=>{ended=true;};scene.sys.events.once('shutdown',acknowledge);
+  try{
+   scene.shutdown?.();manager.stop(key); // Installed public synchronous stop emits actual SHUTDOWN and destroys scene displays.
+   if(!ended)throw Error('Actual activity shutdown was not acknowledged');
+   manager.resume(world.scene.key);world.frozen=priorFrozen;stack._stack.pop();returned=true;
+  }catch(error){world.worldStreamingRecoveryFailed=true;throw error;}
+  finally{scene.sys.events.off('shutdown',acknowledge);}
+ };
+
  stack._stack.push(world.scene.key);world.frozen=true;world.scene.pause();
- try{world.scene.launch(key,{...data,returnSceneKey:world.scene.key,worldStreamingContinuationTicket:ticket});}
+ try{world.scene.launch(key,{...ticket.data,returnSceneKey:world.scene.key,worldStreamingContinuationTicket:ticket});}
  catch(error){stop();throw error;}
  return stop;
 }

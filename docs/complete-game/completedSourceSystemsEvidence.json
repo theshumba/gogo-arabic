@@ -85,5 +85,47 @@
     "integrationSHA256": "4ddbdda490523e072d7bda13608aa45dd238c1040bff3c4e0d99fe3ac01ba899",
     "handoff": "docs/complete-game/worldRuntimeEvidenceHandoff.md",
     "pending": "Root serial actual baseline and streamed journeys, real installed content-pack worker, hardware, native, qualified and owner evidence"
+  },
+  "worldStreamingContinuation": {
+    "files": 22,
+    "status": "frozen-source-only",
+    "receipt": ".local/worldStreamingContinuation/worldStreamingContinuation-ready-source-hashes-v2.json",
+    "receiptSHA256": "3d80b69df472d06e0817a7241b36a5f4d7c6334b0f48f7d32cc9a968d275ae9d",
+    "sharedApplied": false
+  },
+  "storyContinuity": {
+    "files": 28,
+    "status": "frozen-source-only",
+    "receipt": ".local/storyContinuity/freeze-evidence.json",
+    "receiptSHA256": "1d39dd40c14c683bbeb53590aeb200bf52a9ea6befb783c2181aa659dc64dda5",
+    "sharedApplied": false
+  },
+  "nativeRuntimeEdition": {
+    "files": 9,
+    "status": "saved-incomplete",
+    "receipt": "docs/complete-game/nativeRuntimeEditionCheckpoint.json",
+    "receiptSHA256": "c5f5eeca6f47026d80c1bb016b413b9d901775e0fe6c0bba981912afd0bf64fd",
+    "remaining": [
+      "Final compiler fails closed: oasis_village:palm_groves selects 582 images, exceeding the frozen pack bound. Narrow actual dynamic picture closure.",
+      "Retained old catalogue output has 616 unresolved retained meaning bindings. The attempted broadened authored meaning scan is not a completed catalogue.",
+      "nativeRuntimeEditionManifest.js references not-yet-created nativeRuntimeEditionCurrent.json and nativeRuntimeEditionFutureBoatyard.json.",
+      "OpeningWorld/OpeningScene/root-reducer semantic candidates, before-byte archives, scoped tests and final hash-pinned host integration remain unfinished.",
+      "Current/future application cohorts still need new binding/candidate pins and actual registered-host guards.",
+      "No installed packs, player journeys, offline/performance/hardware or owner acceptance. Frozen old loader/cache/gate guards remain unchanged."
+    ],
+    "sharedApplied": false
+  },
+  "coastalTravelRegistration": {
+    "files": 9,
+    "status": "saved-incomplete",
+    "receipt": ".local/coastalTravelRegistration/coastalTravelRegistration-paused-checkpoint.json",
+    "receiptSHA256": "cb41e9e251b6d9438eb8c468a259b32b03c4e861b10a81bec36989f47129ff67",
+    "remaining": [
+      "New preflight and normal/public driver source are untested and unfinished; no positive parent cohort exists",
+      "Canonical source/reducer/codec and preservation checks need completion",
+      "No actual normal/public player, offline, memory, native, qualified, human or owner acceptance",
+      "Exact application/media/driver documentation, resource ledger and final handoff not yet prepared"
+    ],
+    "sharedApplied": false
   }
 }

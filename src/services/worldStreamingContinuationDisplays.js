@@ -9,7 +9,8 @@ export function worldStreamingContinuationDisplays(scene,receipt,{generatedBytes
    if(!object.frame||!texture.frames[object.frame.name])throw Error('Actual activity frame is absent');continue;
   }
   const text=object.type==='Text'&&object.canvas&&source?.image===object.canvas&&object.scene===scene;
-  const panel=/^panel-(dark|parchment|red|tooltip)$/.test(key)&&source?.width===48&&source?.height===48;
+  const panelSize=key==='panel-tooltip'?32:48;
+  const panel=/^panel-(dark|parchment|red|tooltip)$/.test(key)&&source?.width===panelSize&&source?.height===panelSize;
   const dust=key==='particle-dust'&&source?.width===8&&source?.height===8;
   if(!text&&!panel&&!dust)throw Error('Actual activity display escaped its finite closure: '+key);
   if(!Number.isSafeInteger(source?.width)||!Number.isSafeInteger(source?.height)||source.width<1||source.height<1)throw Error('Generated activity canvas dimensions are invalid');

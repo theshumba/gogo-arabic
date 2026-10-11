@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "files": [
+    "docs/complete-game/worldStreamingContinuationHandoff.md",
+    "docs/complete-game/worldStreamingContinuationIntegration.json",
+    "docs/complete-game/worldStreamingContinuationOwnedFiles.json",
+    "docs/complete-game/worldStreamingContinuationResources.json",
+    "scripts/worldStreamingContinuationCandidates.mjs",
+    "scripts/worldStreamingContinuationFreeze.mjs",
+    "scripts/worldStreamingContinuationGraph.mjs",
+    "scripts/worldStreamingContinuationSourceProof.mjs",
+    "src/services/worldStreamingContinuationAdapters.test.js",
+    "src/services/worldStreamingContinuationAppearance.js",
+    "src/services/worldStreamingContinuationBattle.js",
+    "src/services/worldStreamingContinuationBindings.js",
+    "src/services/worldStreamingContinuationBindings.test.js",
+    "src/services/worldStreamingContinuationCalligraphy.js",
+    "src/services/worldStreamingContinuationContracts.js",
+    "src/services/worldStreamingContinuationContracts.test.js",
+    "src/services/worldStreamingContinuationDisplays.js",
+    "src/services/worldStreamingContinuationEquipment.js",
+    "src/services/worldStreamingContinuationHost.js",
+    "src/services/worldStreamingContinuationHost.test.js",
+    "src/services/worldStreamingContinuationLauncher.js",
+    "src/services/worldStreamingContinuationScene.js"
+  ],
+  "count": 22,
+  "privateEvidenceExcluded": true,
+  "sharedApplication": false
+}

@@ -1,0 +1,21 @@
+import {describe,it,expect,vi} from 'vitest';
+import fs from 'node:fs';
+import {webcrypto} from 'node:crypto';
+import {createWorldStreamingContinuationBindings} from './worldStreamingContinuationBindings.js';
+import {worldStreamingContinuationSelection} from './worldStreamingContinuationContracts.js';
+import {ZONES} from '../data/zones.js';
+import paths from '../data/calligraphyPaths.json';
+const graph=JSON.parse(fs.readFileSync('.local/worldStreamingContinuation/worldStreamingContinuation-graph-v2.json'));
+Object.defineProperty(globalThis,'crypto',{value:webcrypto,configurable:true});
+function fixture(profile='reader',mode='normal',authorise=()=>true,familiar=true){
+ const player={x:0,y:0},world={currentZone:'oasis_village',playerController:{getPlayer:()=>player}},host={sourceCohort:graph.sourceCohort,current:{receipt:{map:'oasis_village'}},context:()=>profile+':'+mode,canEnter:()=>true},readPaths=vi.fn(async()=>paths);
+ const bindings=createWorldStreamingContinuationBindings({graph,world,host,authoriseActivity:authorise,letterFamiliar:()=>familiar,profile:()=>profile,mode:()=>mode,readPaths});return {player,world,host,readPaths,bindings};
+}
+describe('Continuation actual finite graph/profile/door source fixtures',()=>{
+ it('verifies every142 signed finite closure against the preserved cohort and budget',async()=>{expect(Object.keys(graph.manifests)).toHaveLength(142);for(const manifest of Object.values(graph.manifests)){const chosen=await worldStreamingContinuationSelection(manifest,{mapId:manifest.id.slice(13)},graph.sourceCohort);expect(chosen.decodedBytes).toBeLessThan(64*1024*1024);expect(chosen.keys.length).toBeLessThanOrEqual(256);}});
+ it('requires missing actual normal authority for all three profiles before local path reads or output',async()=>{for(const profile of ['beginner','letters','reader']){const e=fixture(profile,'normal',()=>false);expect(e.bindings.canUse('CalligraphyScene',{letterId:'alif'},e.host.context())).toBe(false);await expect(e.bindings.selectActivity('CalligraphyScene',{letterId:'alif'})).rejects.toThrow('access');expect(e.readPaths).not.toHaveBeenCalled();}});
+ it('uses the actual four registered doors and exact centre/range/pose rather than110 unconnected rooms',()=>{const connected=Object.values(graph.interiors).filter(i=>i.supported&&i.doors.length);expect(connected).toHaveLength(4);for(const row of connected){const e=fixture(),link=row.doors[0],door=ZONES[link.zone].interactables.find(d=>d.id===link.id);e.world.currentZone=link.zone;e.player.x=door.x*64+32;e.player.y=door.y*64+32;const data={id:door.id,interiorId:row.id,entryPosition:{...e.player}};expect(e.bindings.canUse('InteriorScene',data,e.host.context())).toBe(true);e.player.x+=128;data.entryPosition={...e.player};expect(e.bindings.canUse('InteriorScene',data,e.host.context())).toBe(false);}});
+ it('does not admit an old enemy alias or unknown room through the default supported selector',()=>{const e=fixture();expect(e.bindings.canUse('BattleScene',{enemyParty:['sand-djinn']},e.host.context())).toBe(false);expect(e.bindings.canUse('InteriorScene',{interiorId:'unknown'},e.host.context())).toBe(false);});
+ it('requires an already familiar model for optional normal tracing in every profile, without making writing mandatory',async()=>{for(const profile of ['beginner','letters','reader']){const e=fixture(profile,'normal',()=>true,false);await expect(e.bindings.selectActivity('CalligraphyScene',{letterId:'alif'})).rejects.toThrow('access');expect(e.readPaths).not.toHaveBeenCalled();}const demo=fixture('beginner','demo',()=>true,false);expect(demo.bindings.canUse('CalligraphyScene',{letterId:'alif'},demo.host.context())).toBe(true);});
+ it('preserves normal familiar-letter gates and explicit demo bypass, with no save or evidence writes',async()=>{const e=fixture('beginner','demo'),data={letterId:'alif'};const manifest=await e.bindings.selectActivity('CalligraphyScene',data);expect(manifest.assets).toEqual([]);expect(data.worldStreamingContinuationPaths).toBe(paths);expect(e.readPaths).toHaveBeenCalledTimes(1);const broken=fixture();broken.readPaths.mockResolvedValue({...paths,alif:{...paths.alif,unicode:'?'}});await expect(broken.bindings.selectActivity('CalligraphyScene',{letterId:'alif'})).rejects.toThrow('source changed');});
+});

@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "sharedWrites": 0,
+  "actualBrowser": false,
+  "guards": [
+    {
+      "sharedSource": "src/game/systems/SceneStackManager.js",
+      "beforeSHA256": "abcd70eaf6b68c67a6777267faba7d4569f68cebcaf9bf7726cb7c88ddeff076",
+      "privateCandidate": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationSceneStackManager.unapplied.js",
+      "afterSHA256": "5ecc307959a7764c90e24e363f43735be39887b0af5423519f0586f3c0a4af8a",
+      "composedFrom": {
+        "path": ".local/worldStreaming/candidate/worldStreaming-boundaries/WorldStreamingSceneStackManager.unapplied.js",
+        "sha256": "459f606ee2d432172ca87452117e4a082300f6461204165bc22d766b24048ce9"
+      },
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/scenes/WorldScene.js",
+      "beforeSHA256": "0392503766a2de1b799f30a189110de45d406e383ac6617a528b1b29fa554a6c",
+      "privateCandidate": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationWorldScene.unapplied.js",
+      "afterSHA256": "b86a6d6cb91ff75cb264ac08f8fd6782055092746b7b5884750090d2391463bf",
+      "composedFrom": {
+        "path": ".local/worldStreaming/candidate/worldStreaming-boundaries/WorldStreamingWorldScene.boundary.unapplied.js",
+        "sha256": "bd0e481995b28faca04b94db85085b826e6535503e7d38c0740f1e3babd7f2e3"
+      },
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/scenes/InteriorScene.js",
+      "beforeSHA256": "97725579fa1692ab68387c80cdde1314325e1c8b00f6915af217c91fdc17cace",
+      "privateCandidate": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationInteriorScene.unapplied.js",
+      "afterSHA256": "a7d8e8f1dd5c81fe0476c77e5dec4cd6cd7dac301be7ba0cf3b3d2bb4db2b3aa",
+      "composedFrom": null,
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/sprites/Player.js",
+      "beforeSHA256": "486873a95b4bf2cbc310480518e6d14da092587f488d8111cea1ccdfe7e5e461",
+      "privateCandidate": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationPlayer.unapplied.js",
+      "afterSHA256": "3a7aa53229ed358fce32098cf9a5f29ef84bf36c8a7263d7976991620ae91a69",
+      "composedFrom": {
+        "path": ".local/worldStreaming/candidate/worldStreaming-boundaries/WorldStreamingPlayer.unapplied.js",
+        "sha256": "080e20f919c9f51d85b2b8d523f9f657596b954e85a7d4a9ab7706de32245c24"
+      },
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/scenes/CalligraphyScene.js",
+      "beforeSHA256": "8edffcdc427ff316172c00e7e9209f5cd5c91814f83c26e99e26ff91110447d3",
+      "privateCandidate": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationCalligraphyScene.unapplied.js",
+      "afterSHA256": "b02365823ead9f8914ec59feba25882e48d8296922189dbe4fe5780c645ee02f",
+      "composedFrom": null,
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/systems/equipment/EquipmentManager.js",
+      "beforeSHA256": "dc9ffd291c25f3cc58e4e0cdd9c9bd03e6ee516e94a8c0da74fa6c4ead530eeb",
+      "privateCandidate": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationEquipmentManager.unapplied.js",
+      "afterSHA256": "97b9874e9c05efc73de594e320e74ab302414941568e159e18e80d1e5f4a06d8",
+      "composedFrom": {
+        "path": ".local/worldStreaming/candidate/worldStreaming-boundaries/WorldStreamingEquipmentManager.unapplied.js",
+        "sha256": "9b9a0744f6b6f4e4b90ad51938ea4f918bfab56cfd1787f29ea7422317fda9ee"
+      },
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/scenes/BattleScene.js",
+      "beforeSHA256": "36c489c0d100bb7f131cf94b2f90bfa1532cb28f1cfa68a2603a0858c5727ee1",
+      "privateCandidate": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationBattleScene.unapplied.js",
+      "afterSHA256": "d546c1c17f91bab1686f8c2b040ffc00e160b4a6baac1813d7ed708a06e4cea0",
+      "composedFrom": null,
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/components/Router/GameLayout.jsx",
+      "beforeSHA256": "a3abd8fa62a90e9e698db7bbd1951713cbc390cf074280dc9c3f60815628fef9",
+      "privateCandidate": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationGameLayout.unapplied.jsx",
+      "afterSHA256": "5083311f561b98c8ad3939860b039d17dce7e78c68a2992ecf80675b43539e05",
+      "composedFrom": null,
+      "syntaxTransform": true,
+      "applied": false
+    }
+  ],
+  "remaining": [
+    "Root must bind the current actual profile/access authority and finite graph to worldStreamingOptions.continuationBindings.",
+    "Battle native source adapter has no verified real encounter identity receipt, so battle is not admitted by the default finite binding.",
+    "Legacy world cast/costume approval gaps stay explicit; these candidates do not approve old128px character art.",
+    "Appearance native reprepare is source-ready; old12 costume visuals and equipment overlays stay absent/unreviewed."
+  ],
+  "baseline": {
+    "file": ".local/worldStreamingContinuation/worldStreamingContinuation-baseline.json",
+    "sha256": "33fe4f6b90bcaca4d8e3580325d49bd4c1c528475b9a6caceb51a46d2cfa7bc0",
+    "pins": 12621,
+    "concurrentDrifts": []
+  },
+  "graph": {
+    "file": ".local/worldStreamingContinuation/worldStreamingContinuation-graph-v2.json",
+    "sha256": "83c12e91b00fdd9f9ee5a16ee6848934a1f275adb4c987adf9497d60851d73e4"
+  },
+  "oldWorldStreamingReceiptSHA256": "1d65a6268e3c97b2bff67490ccde5f276293c1919a675179630c7e9b3a35f0fd",
+  "applicationOrder": [
+    "Keep frozen WorldStreaming36, WorldContentPacks and every original candidate exact. Verify each before hash and original composedFrom hash before deriving or applying anything.",
+    "Provide root-authoritative profile/mode, actual normal/demo travel gates, familiar-letter evidence and compatible native-world/cast authority through worldStreamingOptions.continuationBindings(world). The source factory is createWorldStreamingContinuationBindings. No fixtures or source manifests award parents or learning.",
+    "Compose these eight guarded candidates additively with the frozen nine-host streaming/lifecycle package. For four overlapping hosts, use this exact semantic composition instead of copying the older full candidate over it. Keep BattleScene disabled until exact encounter identity/content evidence exists.",
+    "Retain existing public save/export/backup codecs, quest/scoring reducers and owner assets. Bound one activity beside one usable world, release only after actual SHUTDOWN, await pending cancellation before the existing Game destroy barrier.",
+    "After separately authorised application, root performs its build and actual silent native/interior/calligraphy/reload/restore/error/offline/memory journeys. No source result substitutes for those journeys."
+  ],
+  "futureBoatyard": {
+    "automaticallyComposable": false,
+    "originalRows": 217,
+    "originalPeopleSHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "futureRows": 223,
+    "futureAtlas": "assets/opening/people-cohort-223.png",
+    "rule": "Derive a separate dated graph/cohort/host composition after actual registration. Preserve every stale217-row before guard, original native sheet and prior candidate. Do not refresh this freeze silently."
+  },
+  "actualAcceptance": {
+    "player": false,
+    "native": false,
+    "browser": false,
+    "offline": false,
+    "memory": false,
+    "qualified": false,
+    "human": false,
+    "owner": false
+  },
+  "revision": {
+    "parentAuthorised": true,
+    "beforeReceipt": ".local/worldStreamingContinuation/worldStreamingContinuation-ready-source-hashes.json",
+    "beforeReceiptSHA256": "9a713fa68876c495da2b591bd11db7f9b7cd6fe0405c0f24f443abaeec74f0d9",
+    "preservedSourceRoot": ".local/worldStreamingContinuation/signed-v1",
+    "previousOwnedSourceFiles": 22,
+    "previousPrivatePins": 39,
+    "reason": "Admit the original32px tooltip while retaining48px dark/parchment/red panels and existing declared canvas budgets. Preserve the previous signed bytes and candidate guards.",
+    "ownedSourceDelta": [
+      {
+        "file": "scripts/worldStreamingContinuationFreeze.mjs",
+        "beforeSHA256": "fa7a8648e355308f09efa5816df1b3c19d887d06b3f88c0710f144bbb646de6e",
+        "afterSHA256": "959cfc69b2027ee4f02c72258f4e86fd6c4e7fc9ed137e42dfb6639cfa4a1033"
+      },
+      {
+        "file": "scripts/worldStreamingContinuationSourceProof.mjs",
+        "beforeSHA256": "f044d35b6e2bfe0f40e75f93816e549a3ec99f6d394235fbf7258cc1805e027b",
+        "afterSHA256": "2297e4faead1ccae72972aac4d5e37f23ffe01da93f241dea4d46c766c06075a"
+      },
+      {
+        "file": "src/services/worldStreamingContinuationAdapters.test.js",
+        "beforeSHA256": "e8f50095f1d09c3a983f05e9e74fb903262788a3f294fbf2f3cb658a0182ed26",
+        "afterSHA256": "e1e0b7cc08c9b9e0f919aa4ef498c874f9ebdfd16075118b1eb1ed5f4ec508c8"
+      },
+      {
+        "file": "src/services/worldStreamingContinuationDisplays.js",
+        "beforeSHA256": "20af37839947c22c931efd893661b9e94ef437aa1b4b95eb51e1c51662928c9e",
+        "afterSHA256": "1bb7b4f5a2678958ef6191737b680d04a8c330baa79fb78d20b164afc3a364a9"
+      }
+    ],
+    "currentReceipt": ".local/worldStreamingContinuation/worldStreamingContinuation-ready-source-hashes-v2.json"
+  }
+}

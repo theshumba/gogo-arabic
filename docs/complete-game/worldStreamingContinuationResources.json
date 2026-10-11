@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "installedFramework": {
+    "package": "phaser",
+    "version": "3.90.0",
+    "localContracts": [
+      "node_modules/phaser/src/loader/LoaderPlugin.js",
+      "node_modules/phaser/src/loader/File.js",
+      "node_modules/phaser/src/textures/Texture.js",
+      "node_modules/phaser/src/animations/AnimationManager.js",
+      "node_modules/phaser/src/animations/Animation.js",
+      "node_modules/phaser/src/scene/SceneManager.js",
+      "node_modules/phaser/src/scene/Systems.js",
+      "node_modules/phaser/src/gameobjects/text/Text.js"
+    ]
+  },
+  "sourceEvidence": {
+    "manifests": 142,
+    "actualImages": 81,
+    "actualPNGIDATInflatedBytes": 17195528,
+    "maxDecodedBytes": 17178624,
+    "maxEncodedBytes": 480230,
+    "compatibleInteriorRecords": 114,
+    "actuallyRegisteredDoorRecords": 4,
+    "unconnectedCompatibleRecords": 110,
+    "exactTracingPaths": 28,
+    "unresolvedStaffedInteriors": 11,
+    "privateHostCandidates": 8
+  },
+  "rightsAndArt": [
+    {
+      "source": "scripts/asset-library/licences.json",
+      "binding": "Actual bought Kenmi catalogue rows only, commercial category record; web-game receipt confirmation and individual/native acceptance remain pending."
+    },
+    {
+      "source": "src/data/oasis/nativePeopleAtlasBaseline.json",
+      "binding": "Exact original217-row people.png, actual native playerAmal row0; no new costumes or person aliases."
+    },
+    {
+      "source": "scripts/sprite-gen/create-bodies.py and create-heads.py",
+      "binding": "Old128px body/head source evidence does not approve its look or identity. Excluded from supported native activity bindings."
+    },
+    {
+      "source": "src/data/enemies.js and spriteKeyMap.js",
+      "binding": "No exact compatible native encounter identity receipt. Existing256px battle files absent. No generic warrior/mummy substitution admitted."
+    },
+    {
+      "source": "src/data/equipment.js",
+      "binding": "Actual equipment stats/ownership unchanged; equipment_* overlay pictures absent. No icon aliases."
+    },
+    {
+      "source": "src/data/calligraphyPaths.json",
+      "binding": "Actual28 local tracing references; no invented historical, biological or scripture claim. Qualified path/Arabic review remains pending."
+    }
+  ],
+  "executions": [
+    {
+      "name": "scoped-source-checks",
+      "log": ".local/worldStreamingContinuation/worldStreamingContinuation-tests-corrected.log",
+      "logSHA256": "f99a7448df6d1474025fc20531013f2a2f76cd91e1c25ef98d6948b45218d69b",
+      "actualToolExitCode": 0,
+      "passedChecks": 26,
+      "testFiles": 4,
+      "skips": 0
+    },
+    {
+      "name": "finite-graph",
+      "log": ".local/worldStreamingContinuation/worldStreamingContinuation-graph-v2-ready.log",
+      "logSHA256": "6992c7f335f026077949135d3c0107f81b66c1a733db593487947c6f022f3d13",
+      "actualToolExitCode": 0
+    },
+    {
+      "name": "guarded-candidates",
+      "log": ".local/worldStreamingContinuation/worldStreamingContinuation-candidates-v2-ready.log",
+      "logSHA256": "395483a1fd7601930a77b143ef6d32085761bf0ec83d776c674821b39c1ab3f9",
+      "actualToolExitCode": 0
+    },
+    {
+      "name": "actual-source-png-proof",
+      "log": ".local/worldStreamingContinuation/worldStreamingContinuation-source-proof-corrected.log",
+      "logSHA256": "45cbd550342f3fa15567fc98f02a3c367b44634796bf62e61cd4cd78523ccaf8",
+      "actualToolExitCode": 0
+    }
+  ],
+  "retainedFailures": [
+    {
+      "log": ".local/worldStreamingContinuation/worldStreamingContinuation-graph-first-failure.log",
+      "actualToolExitCode": 1,
+      "reason": "Initial assumption wrongly limited authored Kenmi frames to16px; corrected to actual native multi-square metadata."
+    },
+    {
+      "log": ".local/worldStreamingContinuation/worldStreamingContinuation-candidates-first.log",
+      "actualToolExitCode": 1,
+      "reason": "Initial tracing candidate wrapped the wrong method boundary; corrected in separately retainedv2."
+    }
+  ],
+  "privateArtifacts": [
+    {
+      "file": ".local/worldStreamingContinuation/candidate/WorldStreamingContinuationBattleScene.unapplied.js",
+      "sha256": "d546c1c17f91bab1686f8c2b040ffc00e160b4a6baac1813d7ed708a06e4cea0"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate/WorldStreamingContinuationCalligraphyScene.unapplied.js",
+      "sha256": "390162d99c6a89e52ab958150d2e4a671b43726765afc587c15ee045b5128f6f"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate/WorldStreamingContinuationEquipmentManager.unapplied.js",
+      "sha256": "97b9874e9c05efc73de594e320e74ab302414941568e159e18e80d1e5f4a06d8"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate/WorldStreamingContinuationGameLayout.unapplied.jsx",
+      "sha256": "5083311f561b98c8ad3939860b039d17dce7e78c68a2992ecf80675b43539e05"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate/WorldStreamingContinuationInteriorScene.unapplied.js",
+      "sha256": "a7d8e8f1dd5c81fe0476c77e5dec4cd6cd7dac301be7ba0cf3b3d2bb4db2b3aa"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate/WorldStreamingContinuationPlayer.unapplied.js",
+      "sha256": "8a7d85c06f623f9bfedc5aa41955e5ff973a7bb5087c634b71df0b6acb2ce410"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate/WorldStreamingContinuationSceneStackManager.unapplied.js",
+      "sha256": "39ac04e05002ca49a1be1e6636f4307b6e4df9e5489a661becfe280f56d8ef78"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate/WorldStreamingContinuationWorldScene.unapplied.js",
+      "sha256": "b86a6d6cb91ff75cb264ac08f8fd6782055092746b7b5884750090d2391463bf"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationBattleScene.unapplied.js",
+      "sha256": "d546c1c17f91bab1686f8c2b040ffc00e160b4a6baac1813d7ed708a06e4cea0"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationCalligraphyScene.unapplied.js",
+      "sha256": "b02365823ead9f8914ec59feba25882e48d8296922189dbe4fe5780c645ee02f"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationEquipmentManager.unapplied.js",
+      "sha256": "97b9874e9c05efc73de594e320e74ab302414941568e159e18e80d1e5f4a06d8"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationGameLayout.unapplied.jsx",
+      "sha256": "5083311f561b98c8ad3939860b039d17dce7e78c68a2992ecf80675b43539e05"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationInteriorScene.unapplied.js",
+      "sha256": "a7d8e8f1dd5c81fe0476c77e5dec4cd6cd7dac301be7ba0cf3b3d2bb4db2b3aa"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationPlayer.unapplied.js",
+      "sha256": "3a7aa53229ed358fce32098cf9a5f29ef84bf36c8a7263d7976991620ae91a69"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationSceneStackManager.unapplied.js",
+      "sha256": "5ecc307959a7764c90e24e363f43735be39887b0af5423519f0586f3c0a4af8a"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/candidate-v2/WorldStreamingContinuationWorldScene.unapplied.js",
+      "sha256": "b86a6d6cb91ff75cb264ac08f8fd6782055092746b7b5884750090d2391463bf"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/docs/complete-game/worldStreamingContinuationHandoff.md",
+      "sha256": "92a4bd6631ef6114907c4dd70a3f9cd774b1ef96e6f71760c84a0412124021de"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/docs/complete-game/worldStreamingContinuationIntegration.json",
+      "sha256": "015df62279724f5923eab40c99abfcdb0d7191ce0eaf597f814534e68c53dde0"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/docs/complete-game/worldStreamingContinuationOwnedFiles.json",
+      "sha256": "c4ffbd9b38e53c2abeb4e3b4541677932f00133b7c685d2adb848847b636f07c"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/docs/complete-game/worldStreamingContinuationResources.json",
+      "sha256": "493a7f864669f8d3c153ea89afbd32317d9d3947a163533077001cfe282cd491"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/receipt.json",
+      "sha256": "9a713fa68876c495da2b591bd11db7f9b7cd6fe0405c0f24f443abaeec74f0d9"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/scripts/worldStreamingContinuationCandidates.mjs",
+      "sha256": "41d9eec43339e030006a8ef0ab63d32a1b0084e476b504d8bf869efd48cf771b"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/scripts/worldStreamingContinuationFreeze.mjs",
+      "sha256": "fa7a8648e355308f09efa5816df1b3c19d887d06b3f88c0710f144bbb646de6e"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/scripts/worldStreamingContinuationGraph.mjs",
+      "sha256": "1f85574bce85046a004618c7ce70d725fcdacb86c06a7fc6d72060896b932c21"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/scripts/worldStreamingContinuationSourceProof.mjs",
+      "sha256": "f044d35b6e2bfe0f40e75f93816e549a3ec99f6d394235fbf7258cc1805e027b"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationAdapters.test.js",
+      "sha256": "e8f50095f1d09c3a983f05e9e74fb903262788a3f294fbf2f3cb658a0182ed26"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationAppearance.js",
+      "sha256": "37041523ac8405ce3e6969bf8d7eddab88e4ab19e8a2a5717adbac05decf5f33"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationBattle.js",
+      "sha256": "bbc186741810626e8e942fcfdea0a825b534d15f93eaac6e2fdaeda6ceaa87ac"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationBindings.js",
+      "sha256": "d9e249170f97f58b35a8224ffc3a03c4c30cd99556803fec0dfb75e180c329d6"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationBindings.test.js",
+      "sha256": "7175788b432c9712bf006f5df773860b1fdc91e820b923ba0361e96d5b422494"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationCalligraphy.js",
+      "sha256": "5314f6801372155bd9f5aef4f13a3a1741e2a8a58a189f93ce2a526f259f2644"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationContracts.js",
+      "sha256": "490e6ffe028ef3a91b23a350d2d6dbfcdbabedf7d448975ab83c555e9df8e82d"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationContracts.test.js",
+      "sha256": "6460eb05667c77d1b504213dd34e8630276e0948e139cf6cf07946f787144cea"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationDisplays.js",
+      "sha256": "20af37839947c22c931efd893661b9e94ef437aa1b4b95eb51e1c51662928c9e"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationEquipment.js",
+      "sha256": "6235c2ddbb0d869fe2bcd141eb1a7369a32d7440c25d7330a645362f0ea56347"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationHost.js",
+      "sha256": "3fcf23caa6de0dc01f17655997247e749d595f575074153e372088ab637daf7d"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationHost.test.js",
+      "sha256": "05e3a9fc610324292cbc2801caae18f8a0cf15e16b5b06bf143ff012c72794ed"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationLauncher.js",
+      "sha256": "0cbcddd6a5f6da1bab8b028e19ac33b8894dc723908f1bd868b786e1fc7b2b20"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/signed-v1/src/services/worldStreamingContinuationScene.js",
+      "sha256": "bede41f52718949a43537d80d59d047e207542145d0e709fcaded339ac31c682"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-adapters-first.log",
+      "sha256": "cb5ca9c43b2a0fdcb665e35d4da69a7f36cd080cd7b83114eb8eb5a648bbfa26"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-baseline.json",
+      "sha256": "33fe4f6b90bcaca4d8e3580325d49bd4c1c528475b9a6caceb51a46d2cfa7bc0"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-bindings-first.log",
+      "sha256": "b5d1c9bd4b3c9e1dff1c241a9d2984f06747359390857847de3eb760b5402c9e"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-candidates-first.log",
+      "sha256": "c6e40b253da104a26f873d0319540fdff8cb9eee3b328e2b7528838936ecb45b"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-candidates-result.log",
+      "sha256": "395483a1fd7601930a77b143ef6d32085761bf0ec83d776c674821b39c1ab3f9"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-candidates-v2-final.log",
+      "sha256": "395483a1fd7601930a77b143ef6d32085761bf0ec83d776c674821b39c1ab3f9"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-candidates-v2-first.log",
+      "sha256": "395483a1fd7601930a77b143ef6d32085761bf0ec83d776c674821b39c1ab3f9"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-candidates-v2-ready.log",
+      "sha256": "395483a1fd7601930a77b143ef6d32085761bf0ec83d776c674821b39c1ab3f9"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-candidates-v2.json",
+      "sha256": "7d594909f9abe54e401ca73ca3ead8ca0996f9237fc9ed7d8f78e9b03e8f1a7a"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-candidates.json",
+      "sha256": "b93073e6c3d8236cc3b4a94795659a05abecb7a4efc0456f869e3d3ed2455196"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-contracts-first.log",
+      "sha256": "3ced306be1e18b4fbd1fdf643153f30a77d0536bf94a3dfb9a23c86526a82a21"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-graph-first-failure.log",
+      "sha256": "cbc343f3e8bc84febab0c121d134f6b7d27a67c603a7f3c074a14fba52db42f0"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-graph-result.log",
+      "sha256": "6992c7f335f026077949135d3c0107f81b66c1a733db593487947c6f022f3d13"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-graph-v2-final.log",
+      "sha256": "6992c7f335f026077949135d3c0107f81b66c1a733db593487947c6f022f3d13"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-graph-v2-ready.log",
+      "sha256": "6992c7f335f026077949135d3c0107f81b66c1a733db593487947c6f022f3d13"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-graph-v2-result.log",
+      "sha256": "6992c7f335f026077949135d3c0107f81b66c1a733db593487947c6f022f3d13"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-graph-v2.json",
+      "sha256": "83c12e91b00fdd9f9ee5a16ee6848934a1f275adb4c987adf9497d60851d73e4"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-graph.json",
+      "sha256": "57294be9824283db9c8539b47c5e9809db84b77ffa2886f050820421fa94dc1f"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-host-first.log",
+      "sha256": "fefb8da4e5273435b8ff010b091a9bd489b710cb4ff22fbd78ea3c4bf0d3c1c5"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-prior-freeze.json",
+      "sha256": "54ef1e0f9bf1b972f4f5856acb76789028bc5a9d6c1b129585c70fc70a1163af"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-ready-source-hashes.json",
+      "sha256": "9a713fa68876c495da2b591bd11db7f9b7cd6fe0405c0f24f443abaeec74f0d9"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-source-proof-corrected.log",
+      "sha256": "45cbd550342f3fa15567fc98f02a3c367b44634796bf62e61cd4cd78523ccaf8"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-source-proof-first.log",
+      "sha256": "45cbd550342f3fa15567fc98f02a3c367b44634796bf62e61cd4cd78523ccaf8"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-source-proof-ready.log",
+      "sha256": "45cbd550342f3fa15567fc98f02a3c367b44634796bf62e61cd4cd78523ccaf8"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-source-proof-v2.json",
+      "sha256": "abed901f0a8bd49d04c473e67206d9b7952e4800f145715ed5481ae2b1eb31ae"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-source-proof.json",
+      "sha256": "abed901f0a8bd49d04c473e67206d9b7952e4800f145715ed5481ae2b1eb31ae"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-tests-corrected.log",
+      "sha256": "f99a7448df6d1474025fc20531013f2a2f76cd91e1c25ef98d6948b45218d69b"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-tests-final.log",
+      "sha256": "a90fe666912e04fc3bd0e89665242f69dba514ffe41d20a3d544370f0a739eee"
+    }
+  ],
+  "sourceOnlyFixtureEvidence": true,
+  "actualPNGIDATInflationIsBrowserDecode": false,
+  "actualGPU": false,
+  "actualBrowser": false,
+  "actualAudio": false,
+  "newAssets": 0,
+  "sharedWrites": 0,
+  "productionAcceptance": false,
+  "remaining": [
+    "Four registered-door journeys, actual scene/renderer readiness and return/reentry failures require real player checks.",
+    "All11 staffed interiors need exact native identity bindings;110 other source rooms have no registered doorway.",
+    "Actual battle identities, twelve costume visuals and all equipment overlays remain explicit art/content gaps.",
+    "No genuine eight-page ending profile is fabricated; authoritative same-profile gates remain required.",
+    "Actual offline, memory, GPU, qualified/native/human and owner acceptance remain pending."
+  ],
+  "revised": true,
+  "beforeReceiptSHA256": "9a713fa68876c495da2b591bd11db7f9b7cd6fe0405c0f24f443abaeec74f0d9"
+}

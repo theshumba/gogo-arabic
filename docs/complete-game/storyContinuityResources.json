@@ -1,0 +1,871 @@
+{
+  "sourceOnly": true,
+  "models": [
+    {
+      "id": "maFirstHelp",
+      "file": "public/assets/opening/audio/maFirstHelp.wav",
+      "ar": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+      "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+      "binding": "[\"maFirstHelp\",\"maFirstHelp.wav\",\"مَاذَا نَفْعَلُ أَوَّلًا؟\",\"Original fictional Mountain Arrival exchange; qualified review pending.\",null]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review",
+      "pcm": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 91408,
+        "frames": 45704,
+        "seconds": 2.0727437641723356,
+        "nonzeroBytes": 88543
+      },
+      "fileSHA256": "93d35684f033de920ef65a3526eb02c6ff1df3a945c0841549530b027aa36b54",
+      "bytes": 95504,
+      "header": "524946460875010057415645",
+      "generatedHere": false,
+      "decodedHere": false,
+      "playedHere": false,
+      "nativeRecording": false
+    },
+    {
+      "id": "caWhatKeep",
+      "file": "public/assets/opening/audio/coastalArrival-caWhatKeep.wav",
+      "ar": "مَاذَا سَتَحْفَظُ؟",
+      "source": "Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.",
+      "binding": "[\"caWhatKeep\",\"coastalArrival-caWhatKeep.wav\",\"مَاذَا سَتَحْفَظُ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"974679c740b4553b902681955099467d7e767fab84e71a901a382943d9bbc402\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review",
+      "pcm": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 67376,
+        "frames": 33688,
+        "seconds": 1.5278004535147391,
+        "nonzeroBytes": 63521
+      },
+      "fileSHA256": "974679c740b4553b902681955099467d7e767fab84e71a901a382943d9bbc402",
+      "bytes": 71472,
+      "header": "524946462817010057415645",
+      "generatedHere": false,
+      "decodedHere": false,
+      "playedHere": false,
+      "nativeRecording": false
+    },
+    {
+      "id": "caKeepBoth",
+      "file": "public/assets/opening/audio/coastalArrival-caKeepBoth.wav",
+      "ar": "سَأَحْفَظُ السِّجِلَّ الْقَدِيمَ وَالتَّصْحِيحَ.",
+      "source": "Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.",
+      "binding": "[\"caKeepBoth\",\"coastalArrival-caKeepBoth.wav\",\"سَأَحْفَظُ السِّجِلَّ الْقَدِيمَ وَالتَّصْحِيحَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"6ab09a5c79d1e17530db06b7ed3d48730368251134e376de21d3a854ab4bf867\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review",
+      "pcm": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 178380,
+        "frames": 89190,
+        "seconds": 4.044897959183674,
+        "nonzeroBytes": 168475
+      },
+      "fileSHA256": "6ab09a5c79d1e17530db06b7ed3d48730368251134e376de21d3a854ab4bf867",
+      "bytes": 182476,
+      "header": "52494646c4c8020057415645",
+      "generatedHere": false,
+      "decodedHere": false,
+      "playedHere": false,
+      "nativeRecording": false
+    },
+    {
+      "id": "stContinueRoute",
+      "file": "public/assets/opening/audio/stContinueRoute.wav",
+      "ar": "نُوَاصِلُ الْمَسَارَ.",
+      "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+      "binding": "[\"stContinueRoute\",\"stContinueRoute.wav\",\"نُوَاصِلُ الْمَسَارَ.\",\"Original fictional Stars ridge-route models; qualified/native review pending.\",null]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review",
+      "pcm": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 71194,
+        "frames": 35597,
+        "seconds": 1.6143764172335602,
+        "nonzeroBytes": 68920
+      },
+      "fileSHA256": "149a755f3aa73a82717055ea57c4e2f4c506823ec440912aa797d8b1bceac5db",
+      "bytes": 75290,
+      "header": "524946461226010057415645",
+      "generatedHere": false,
+      "decodedHere": false,
+      "playedHere": false,
+      "nativeRecording": false
+    },
+    {
+      "id": "caRepeatMale",
+      "file": "public/assets/opening/audio/coastalArrival-caRepeatMale.wav",
+      "ar": "هَلْ تُعِيدُ ذٰلِكَ مِنْ فَضْلِكَ؟",
+      "source": "Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.",
+      "binding": "[\"caRepeatMale\",\"coastalArrival-caRepeatMale.wav\",\"هَلْ تُعِيدُ ذٰلِكَ مِنْ فَضْلِكَ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"ecfbda4c0a8aa0b7e39d92195c603f0cc7fc2232b5cb61ca76acae6be50f3fc8\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review",
+      "pcm": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 114152,
+        "frames": 57076,
+        "seconds": 2.5884807256235827,
+        "nonzeroBytes": 108592
+      },
+      "fileSHA256": "ecfbda4c0a8aa0b7e39d92195c603f0cc7fc2232b5cb61ca76acae6be50f3fc8",
+      "bytes": 118248,
+      "header": "52494646e0cd010057415645",
+      "generatedHere": false,
+      "decodedHere": false,
+      "playedHere": false,
+      "nativeRecording": false
+    },
+    {
+      "id": "caRepeatFemale",
+      "file": "public/assets/opening/audio/coastalArrival-caRepeatFemale.wav",
+      "ar": "هَلْ تُعِيدِينَ ذٰلِكَ مِنْ فَضْلِكِ؟",
+      "source": "Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.",
+      "binding": "[\"caRepeatFemale\",\"coastalArrival-caRepeatFemale.wav\",\"هَلْ تُعِيدِينَ ذٰلِكَ مِنْ فَضْلِكِ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"24e3f46c2209c5e67ab59a3b7f61fac2e9a693c0a6c86da27e1136ce5d72b777\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review",
+      "pcm": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 129512,
+        "frames": 64756,
+        "seconds": 2.936780045351474,
+        "nonzeroBytes": 123375
+      },
+      "fileSHA256": "24e3f46c2209c5e67ab59a3b7f61fac2e9a693c0a6c86da27e1136ce5d72b777",
+      "bytes": 133608,
+      "header": "52494646e009020057415645",
+      "generatedHere": false,
+      "decodedHere": false,
+      "playedHere": false,
+      "nativeRecording": false
+    },
+    {
+      "id": "soukWelcome",
+      "file": "public/assets/opening/audio/soukWelcome.wav",
+      "ar": "أَهْلًا وَسَهْلًا.",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "binding": "[\"soukWelcome\",\"soukWelcome.wav\",\"أَهْلًا وَسَهْلًا.\",\"authored original Souk models; docs/complete-game/souk-addition.md\",null]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review",
+      "pcm": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 65092,
+        "frames": 32546,
+        "seconds": 1.4760090702947846,
+        "nonzeroBytes": 63069
+      },
+      "fileSHA256": "b6add93c685ecdf47811280420b7f3b71f7a113f257dba38d9204c6670487bbe",
+      "bytes": 69188,
+      "header": "524946463c0e010057415645",
+      "generatedHere": false,
+      "decodedHere": false,
+      "playedHere": false,
+      "nativeRecording": false
+    }
+  ],
+  "sources": [
+    {
+      "file": "public/assets/opening/CREDITS.txt",
+      "sha256": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f"
+    },
+    {
+      "file": "public/assets/opening/table.png",
+      "sha256": "97a0b64003e48a663e3aaefa94f91cd347e1753cfd48d3709bf054b1a47711fe"
+    },
+    {
+      "file": "public/assets/opening/doormat.png",
+      "sha256": "321f8163f5bd6357e9b871bc61cbca8a5f9e3739a2c60e1b747c5c04247574fe"
+    },
+    {
+      "file": "src/data/mainQuestline.js",
+      "sha256": "c46e0a9b2bc40adcfbcd55fd33b5f7c16403b1c80a764d9d9d9b6cdc6eb26b08"
+    },
+    {
+      "file": "src/data/quests.json",
+      "sha256": "157cc5bd0ea2382666aff586f48362c377fae022238a0be78c48a226dd635699"
+    },
+    {
+      "file": "src/data/factions.js",
+      "sha256": "c9dc5e42f0ce5ada429092142b46d6d6ac752811fb4d7f46016fd658658adaba"
+    },
+    {
+      "file": "src/data/companions.js",
+      "sha256": "993c87590a51ed802782e92e0bbbefdff2b84c4f8904ea8970a2822e5fb55cec"
+    },
+    {
+      "file": "src/data/companionBackstories.js",
+      "sha256": "fd27c2537fe9020cd8605dab1bd4804c75014b5a4aa700e81cebc97e48a65421"
+    },
+    {
+      "file": "src/data/npcStoryArcs.js",
+      "sha256": "dfdb4614c3453ab72f0d73e56057c90965cadca500ee96f48ce65879a762744b"
+    },
+    {
+      "file": "src/data/factionGatedContent.js",
+      "sha256": "ccac7fcb69f9864ed1528d81dce8686bd1555870586bee1a1c0e2076d3f02bc0"
+    },
+    {
+      "file": "src/data/opening/placements.js",
+      "sha256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f"
+    },
+    {
+      "file": "src/data/oasis/nativePlaceTools.js",
+      "sha256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e"
+    },
+    {
+      "file": "src/data/oasis/nativePeopleAtlas.js",
+      "sha256": "623cf6dbf265b3c499d7177f83b0f58b275d418529001ff1404c351e57e7e8c0"
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "sha256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015"
+    },
+    {
+      "file": "src/store/demoGuard.js",
+      "sha256": "638a2dc9c0968bfb95e3cdb37d9c547139dc7d6c43e33d31f6840b40d82b5448"
+    },
+    {
+      "file": "src/store/loadSave.js",
+      "sha256": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc"
+    },
+    {
+      "file": "src/store/slices/questSlice.js",
+      "sha256": "99ea06602860d1d8e450c703af9f7ec41d89cdf8925d7c1962b3a57977aa316e"
+    },
+    {
+      "file": "src/store/middleware/factionMiddleware.js",
+      "sha256": "6583987cd35b8b143b661ca7344cd42f6c5d3ac98a6fefc266028c0e7e018d10"
+    },
+    {
+      "file": "src/services/saveManager.js",
+      "sha256": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902"
+    },
+    {
+      "file": "src/services/learnerVoiceModels.js",
+      "sha256": "28ba0cc24e69286255dfdffa236c1e0958d7d2f7f32a0e70b9bc9d2466f29310"
+    },
+    {
+      "file": "node_modules/react/package.json",
+      "sha256": "e60b92f6031f023907bbfab8f96e63e44307776ec1488f310ba61d41b8cda8cc"
+    },
+    {
+      "file": "node_modules/react-redux/dist/react-redux.d.ts",
+      "sha256": "9b643d11b5bca11af760795e56096beae0ed29e9027fec409481f2ee1cb54bbc"
+    },
+    {
+      "file": "node_modules/redux-persist/README.md",
+      "sha256": "0f33597d5723e0a1003cad5257b23b9b3e0cc833a801fa29c68eb328c4bb3a92"
+    },
+    {
+      "file": "node_modules/phaser/src/gameobjects/image/Image.js",
+      "sha256": "734b9024a5de0401000c403c2011e02de9c0707dc9a1a50eb1351177763c98f9"
+    },
+    {
+      "file": "node_modules/phaser/src/gameobjects/components/Origin.js",
+      "sha256": "c9c1966f72f16215e105d5594298be6dadc46d4a609facb01d2a865bda3cd3f9"
+    },
+    {
+      "file": "node_modules/phaser/src/gameobjects/components/Visible.js",
+      "sha256": "960c3e015d0d3d62a31de7e60dbddb4043f744e94ddcc88dcb9845dccb87c708"
+    },
+    {
+      "file": "node_modules/phaser/src/gameobjects/components/Transform.js",
+      "sha256": "f94472329c0d4716bbd7ad06dc3b0ac3dfcb49ceec2ac4028fe988c23c5a28ee"
+    },
+    {
+      "file": "node_modules/phaser/src/gameobjects/components/Depth.js",
+      "sha256": "51c6fb7e4968a9328e91dafcaae569250adc6aa71583669e48305bbde8f86d58"
+    },
+    {
+      "file": "node_modules/phaser/src/loader/filetypes/ImageFile.js",
+      "sha256": "a6952870918635c8cb3d7405d68418f88e2aeb9914c046fc9e26617bf0d5508e"
+    }
+  ],
+  "art": {
+    "sourceOnly": true,
+    "provenance": "Original deterministic geometric pixel candidates authored in storyContinuityArt.py. Existing table/door pieces reuse project-owned Kenmi/VectoRaith-derived local assets under public/assets/opening/CREDITS.txt, restricted to this project; no licence expansion, redistribution or newly cleared-media claim.",
+    "receipts": [
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-original.png",
+        "sha256": "e6d515abe4074c3c67994b12cc6924bd8e0a938eb10354f11f20aa7cf3fb2ce3",
+        "size": [
+          24,
+          20
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-correction.png",
+        "sha256": "c5ca9216bc388e1821cfdc2018e3ae2baa2b064690fc81d6e373ca6c80aa6cb9",
+        "size": [
+          24,
+          20
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-file.png",
+        "sha256": "3609e69163fd7b83bb1ed394d61c25c0f6eb7b39e4f00bc772341c5a5c1c1407",
+        "size": [
+          24,
+          20
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-entry.png",
+        "sha256": "24e73df3c8e415fff54246e53c96614257fb8970631c5ab83690d0f41a18f84a",
+        "size": [
+          32,
+          32
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-carry.png",
+        "sha256": "6461939aff993cb1bac56d2f474cb5ce0c172d9661f42a4d64c126b47cc7a33e",
+        "size": [
+          10,
+          12
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-scholar-yusuf.png",
+        "sha256": "de429099985bcc0053c7d73f96baad4041405a5ba062966d468d12c64910fd6c",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-merchant-fatima.png",
+        "sha256": "4401005d6df16906b45cacd4cab96a1f49ec1c987faf3faa7db70cfd3db30b1e",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-student-khalid.png",
+        "sha256": "626dc0902a42c9f48944690af582ca8bcee033429cf26c0b32b57e0b8a17201a",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-librarian-ibrahim.png",
+        "sha256": "4a247dfdb0c808b7918ff52aca68a3cac913a663e7d410617b4a3eaca50f463e",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-scribe-amina.png",
+        "sha256": "e723533456d26c2f66722a07e3b110185696a8831259a760064cdf1506458cb9",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-spice-seller-layla.png",
+        "sha256": "0a2a5b6cfa8bf1ba06d2e881b136f75c0192a56430a8e367791357f4350a9cdc",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-trader-hassan.png",
+        "sha256": "068e21ae325d30a7eb6b156e1044167d14b635911586b1c5c02d3332cd99f9b2",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-elder-tariq.png",
+        "sha256": "6e0a2576d7fad5b90241544b0fa9333c5ea711e893f33463aaf627edc7c98854",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-storyteller-noor.png",
+        "sha256": "1e118c139bbd1d23ac0dbfd1ac58abaf1c06b8849cd5fa909d75ff46d8f04759",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-wanderer-ali.png",
+        "sha256": "0c263a18bde22b6b9c5fdf540fe881abed02d82651b9cf3af63c8b7fddb78db8",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-healer-khadija.png",
+        "sha256": "c32318cb6ae778632037af492396ab81e38e0c17428b913150fb6f1500e9d936",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-vizier-abbas.png",
+        "sha256": "44959a4a7c2be784c2539f443b61090a159874a0a3bad951947c55ab98aaff29",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-princess-aisha.png",
+        "sha256": "86034edfc9e27961e7b6ac14c9adf136f8cd3834e8c3223d3f5a7fe989383b1b",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-poet-rumi.png",
+        "sha256": "74666228c621f9cda3ba84e77802c1e89ed19b5c0860a0fa440df2e26b860941",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-guide-amira.png",
+        "sha256": "953a7df38f7b90a07b47ec3b5740583a8719cf5054c7933ab504f495c90bf9a1",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-mountain-hermit-idris.png",
+        "sha256": "6aab54945dd0d522dc1646e7512701f4e1db70a7d636a7080de85f18d23491a1",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-captain-rashid.png",
+        "sha256": "f22f2e94d450128da2573f6d2891e47983c15c647e6bfd23168d73443864cfab",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-herbalist-maryam.png",
+        "sha256": "983ad700b65a49aebeaaa2772e6a5f7c2b832d93780b784b01ca75db7999855f",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-farmer-omar.png",
+        "sha256": "3ac410bf581c0f54246d68a10f127d66577ce6bf4ef4d9129a1aaf59f7078702",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-blacksmith-daud.png",
+        "sha256": "aecb86123550139c623aef6bab7c837fcc7ba80b3286242212166846dc330cd7",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-weaver-zahra.png",
+        "sha256": "24801c1cb2b552e4c6f2a3a4ee4ced81b12821479ff00dfb38195e2f107be7c7",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-guard-hamza.png",
+        "sha256": "9fab24bf431f9edf60c8f6d7e5b3e21303ef9aefd2b2ab09b6c1740d338f8b75",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_amira.png",
+        "sha256": "9d28a4d00579ce1b24d8e6e52cc62f8dafe953faa4eb4d9fbd8b1571f9a412a8",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_khalid.png",
+        "sha256": "a9b2daf759d90edad09d6e7d54e8f2f386b36ba6e054d57721a0653d5a79e2b8",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_zahra.png",
+        "sha256": "f6a5e4a52f1aafe44a278b749d455bf98d1cb5d2a7d176f4cebbaa3ec2f0739e",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_omar.png",
+        "sha256": "e3255c0d45f45c587fb6faf4fbb7899b2805f95d08fcbfe5e5b8ce3802ba63b5",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_layla.png",
+        "sha256": "a326e8877d515d57b949dce478961c64ef26cd419501019b630a077b18ed3218",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_hassan.png",
+        "sha256": "0300063f922442d3d54dae6a4f30c813ef57dab050290031704d3de1074ffdbb",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_fatima.png",
+        "sha256": "69d9df3da11863c26e11aa6cbcdd5de7ceb444f623260f2c5f4b1055c657fe26",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_ali.png",
+        "sha256": "6cc4210b0d16fe12c305ab54d33cbd1f72b46d402a3afa862bb7d65c1b21e04a",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_maryam.png",
+        "sha256": "f18a6a9c1325b15ea34608bba6364cc79c7b477f44b47f1453b5782cf9ab042b",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_samir.png",
+        "sha256": "bc98426d80ee1d257130370f4a6da10d48684cf85fd3385190ee0041223b8042",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_nadia.png",
+        "sha256": "4459dff759154e92b72fd0c41e90ca6601dcffd8af512d8888bc867016c3c985",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/storyContinuity-person-companion_tariq.png",
+        "sha256": "4a9a0921072585f28e05ccaecfc771aaef3a61a3d7769f7ea9c86082a6032f4e",
+        "size": [
+          16,
+          24
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/ground-storyContinuityRoom-oasis_village.png",
+        "sha256": "a0757a30b1393b234c7211cb217cfe8262424e3eafa489f91d061314dbe41fcc",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/composition-storyContinuityRoom-oasis_village.png",
+        "sha256": "1518a5f617cafd921d94af992f0626514372e0cf23029c4e2fda72c803337477",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/ground-storyContinuityRoom-ancient_library.png",
+        "sha256": "a0757a30b1393b234c7211cb217cfe8262424e3eafa489f91d061314dbe41fcc",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/composition-storyContinuityRoom-ancient_library.png",
+        "sha256": "48c6c69fef2cc3a0c5c1110638f21a82527c109837cfa67aafa2536bc87a8572",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/ground-storyContinuityRoom-desert_marketplace.png",
+        "sha256": "a0757a30b1393b234c7211cb217cfe8262424e3eafa489f91d061314dbe41fcc",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/composition-storyContinuityRoom-desert_marketplace.png",
+        "sha256": "7d8fba31415da83b9062bb1f0a65a8b64fb6337b6d0fe7caa07d0bc6539b0afe",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/ground-storyContinuityRoom-farmland.png",
+        "sha256": "a0757a30b1393b234c7211cb217cfe8262424e3eafa489f91d061314dbe41fcc",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/composition-storyContinuityRoom-farmland.png",
+        "sha256": "f0d183688c847f400cbd46696cb39e3aa996e32aff3abbc861d9f75e5319e4bb",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/ground-storyContinuityRoom-bedouin_camp.png",
+        "sha256": "a0757a30b1393b234c7211cb217cfe8262424e3eafa489f91d061314dbe41fcc",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/composition-storyContinuityRoom-bedouin_camp.png",
+        "sha256": "165c6dc9e23fc60d6c4de7d8113a248b15c6c6eb29d4010cad80c045f585626a",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/ground-storyContinuityRoom-mountain_village.png",
+        "sha256": "a0757a30b1393b234c7211cb217cfe8262424e3eafa489f91d061314dbe41fcc",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/composition-storyContinuityRoom-mountain_village.png",
+        "sha256": "485768fcd25bb7987dee8f5ae42c2ef67f0a8d1673484ce1ef0871a4d10e9d90",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/ground-storyContinuityRoom-coastal_port.png",
+        "sha256": "a0757a30b1393b234c7211cb217cfe8262424e3eafa489f91d061314dbe41fcc",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/composition-storyContinuityRoom-coastal_port.png",
+        "sha256": "4ebc097656ece4e7469f393f5e29e120d3df2dbde703e5a4a45f475d0b9c0770",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/ground-storyContinuityRoom-royal_palace.png",
+        "sha256": "a0757a30b1393b234c7211cb217cfe8262424e3eafa489f91d061314dbe41fcc",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      },
+      {
+        "file": ".local/storyContinuity/art/composition-storyContinuityRoom-royal_palace.png",
+        "sha256": "f21c6c2eb0b616de995ed8b73f0d842fd8642a9c43d3070fd3ba8ab8ea1714cf",
+        "size": [
+          640,
+          512
+        ],
+        "original": true,
+        "review": "pending-native-owner"
+      }
+    ],
+    "noBrowser": true,
+    "nativeOwnerApproval": false
+  },
+  "quotationsAdded": 0,
+  "scriptureAdded": 0,
+  "newVocabulary": 0,
+  "campaignRequirementChanged": false,
+  "recordingOrPlayback": false,
+  "language": "Only exact existing fully vowelled canonical authored models. Source translations/legacy objective text remain source, never verified teaching or historical evidence.",
+  "artLimits": "Private native-size original props, faceless stationary cast and eight room ground/composition files. Native/qualified/owner approval and actual registered rendering remain pending.",
+  "nativeAPI": "Installed Phaser 3.90 image, loader and component source documentation; React 19.2.4 and React Redux installed declarations; actual Redux reducers, faction middleware and fixed-mode native save codec candidates."
+}

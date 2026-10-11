@@ -21,4 +21,26 @@ const main={
  main_19:[['route','Idris compares the old direction with the revised return.',['old and revised route','erase the old route'],0,'mountain-hermit-idris'],['next','Keep a named continuing action in the account.',['return to the people and work','claim the world has ended'],0]],
  main_20:[['acknowledge','Thank the guide without receiving a speaking certificate.',['continuing practice and gratitude','speaking certificate'],0,'guide-amira'],['plan','Choose an ordinary continuing-world activity.',['visit people, studies and work','another manuscript page'],0]],
 };
-export function storyContinuityWorkFor({id,kind,actor,title}){const rows=main[id]||[[kind==='companion'?'attribution':'proposal',`Retain the original attribution for ${title}.`,['attributed original','unattributed replacement'],0,actor],['revision',`Keep ${title}'s witnessed change separately from its original.`,['original and correction','erase original'],0]];return rows.map(([type,prompt,options,answer,person,model],index)=>({id:id+':work:'+index,type,prompt,options,answer:options[answer],actor:person||null,role:person?'actor':index%2?'file':'original',model:model||'caWhatKeep'}));}
+const companions={
+ companion_quest_amira:['chronicle sequence','introduction, witnessed sentence, retained correction','correction without original'],
+ companion_quest_khalid:['route atlas labels','route, source label, destination','unlabelled route'],
+ companion_quest_zahra:['original verse comparison','earlier original verse and revised version','claim perfect pronunciation'],
+ companion_quest_omar:['ledger restoration','earlier quantity and witnessed correction','silently change quantity'],
+ companion_quest_layla:['copy collation','opening, body and closing retained','remove the earlier copy'],
+ companion_quest_hassan:['fictional visitor code','visitor access and safe return','claim a historical oath'],
+ companion_quest_fatima:['archive attribution','fictional inscription, source and copy','verified historical claim'],
+ companion_quest_ali:['visitor needs','rest request and named next helper','medical treatment or required prayer'],
+ companion_quest_maryam:['visitor directions','recipient, route and safe stop','claim spoken command competence'],
+ companion_quest_samir:['clarification account','earlier greeting and requested repetition','claim perfect accent'],
+ companion_quest_nadia:['plant observation labels','observed plant, observer and date','unverified remedy'],
+ companion_quest_tariq:['site access plan','retained copy and bounded visitor route','remove the original inscription'],
+};
+const factionWork={
+ scholars:['collation','Keep the catalogue, its copy and its attributed source together.',['catalogue, copy, source','copy without source']],
+ merchants:['agreement','Retain the agreed quantity and price before accepting the correction.',['agreed quantity plus price','price with changed quantity']],
+ artisans:['inspection','Compare the maker’s stated material and the retained inspection.',['maker, material, inspection','unattributed repair claim']],
+ travelers:['route','Keep the departure, named rest stop and return together.',['departure, safe stop, return','claim an unplayed voyage']],
+ guardians:['access','Preserve the visitor, permitted route and named safe return.',['visitor, bounded route, return','unbounded access']],
+ artists:['credit','Retain the original fictional writing and its author’s revised version.',['original, author, revision','copied historical verse']],
+};
+export function storyContinuityWorkFor({id,kind,actor,title,faction}){const c=companions[id],f=factionWork[faction];const rows=main[id]||(c?[[c[0],`Compare ${title}'s ${c[0]} with its actual request.`,[c[1],c[2]],0,actor],['return',`Retain ${title}'s corrected account for its separate individual return.`,['original beside correction','erase original'],0]]:f?[[f[0],f[1],f[2],0,actor],['decision',`Keep the witnessed ${title} decision distinct from the earlier proposal.`,['proposal and witnessed decision','decision without proposal'],0]]:[[kind==='companion'?'attribution':'proposal',`Retain the original attribution for ${title}.`,['attributed original','unattributed replacement'],0,actor],['revision',`Keep ${title}'s witnessed change separately from its original.`,['original and correction','erase original'],0]]);return rows.map(([type,prompt,options,answer,person,model],index)=>({id:id+':work:'+index,type,prompt,options,answer:options[answer],actor:person||null,role:person?'actor':index%2?'file':'original',model:model||'caWhatKeep'}));}

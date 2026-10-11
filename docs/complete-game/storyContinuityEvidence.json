@@ -1,0 +1,314 @@
+{
+  "namespace": "storyContinuity",
+  "sourceOnly": true,
+  "sharedApplication": false,
+  "published": false,
+  "browser": false,
+  "playback": false,
+  "actualPlayerAcceptance": false,
+  "nativeQualifiedOwnerApproval": false,
+  "sourceScopes": {
+    "main": 20,
+    "factionPaths": 6,
+    "factionEpisodes": 30,
+    "registeredFactionRows": 10,
+    "trustedProposals": 6,
+    "originalFactionAdditions": 14,
+    "companions": 12,
+    "episodes": 62,
+    "finiteWorkSteps": 124,
+    "candidateRooms": 8,
+    "currentlyRegisteredParents": 7,
+    "newPrivateStationaryCast": 34,
+    "newCurriculumWords": 0
+  },
+  "checks": {
+    "command": "npx vitest run tests/storyContinuity.test.js tests/storyContinuityHost.test.jsx",
+    "exitCode": 0,
+    "passed": 28,
+    "log": ".local/storyContinuity/tests-routing-final.log",
+    "normal": "main_1 and native middleware source fixtures in three profiles; no played campaign parents",
+    "demo": "all 62 finite source arcs in each of three profiles; normal stores preserved",
+    "component": "three mounted actual connected screens with exact hidden/restored canonical support",
+    "renderer": "actual candidate createPeople/drawMapObjects method bodies with explicit image doubles",
+    "backup": "actual native fixed-mode normal/demo backup codec source copies; no actual slots written",
+    "targets": "exact compiled native activities including bare supports, second teacher and adjacent departure marker"
+  },
+  "retainedFailures": [
+    {
+      "file": ".local/storyContinuity/resources-pinned-final.log",
+      "exitCode": 1,
+      "reason": "Resource collector requested nonexistent door.png; actual compiled return is doormat.png, which is now pinned"
+    },
+    {
+      "file": ".local/storyContinuity/discovery-first.log",
+      "exitCode": 1,
+      "reason": "Native village overlay lost a required existing neighbour door; repaired only owned overlay alias"
+    },
+    {
+      "file": ".local/storyContinuity/fixture-first.log",
+      "exitCode": 1,
+      "reason": "Raw Node import rejected original legacy JSON lacking import attributes; actual installed Vite transform retained original source"
+    },
+    {
+      "file": ".local/storyContinuity/tests-first.log",
+      "exitCode": 1,
+      "reason": "Eight failed tests: owned route receipt entries destructured in wrong order; owned repair"
+    },
+    {
+      "file": ".local/storyContinuity/candidates-second.log",
+      "exitCode": 1,
+      "reason": "Exact candidate pose-asset anchor count was one, not two; corrected guarded owned generator"
+    },
+    {
+      "file": ".local/storyContinuity/tests-third.log",
+      "exitCode": 1,
+      "reason": "esbuild cross-realm TextEncoder invariant in jsdom; guarded transformation moved to an isolated Node command"
+    },
+    {
+      "file": ".local/storyContinuity/tests-fourth.log",
+      "exitCode": 1,
+      "reason": "Renderer double lacked actual setTexture API; scoped double completed, actual native method unchanged"
+    }
+  ],
+  "baseline": {
+    "file": ".local/storyContinuity/protected-before.json",
+    "sha256": "dde49020a81231a86c0f9199bb48b8b666b43e6aa822592052cbf209db9a8e62",
+    "files": 14306,
+    "refreshed": false
+  },
+  "concurrentDeltas": [
+    {
+      "file": "src/services/cloudContinuityPolicy.js",
+      "beforeSHA256": "3ea35b78007b008902ba30441e2662fd5fdda5c218ad1117e003d4a1b14bed27",
+      "currentSHA256": "56088cadf9e985333c47142ad81b1aebb199e04491adb7188817c8d4eb273157",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreaming.test.js",
+      "beforeSHA256": "417cd5a07717d1f27fbddaf7ca9de558c0578513c8b11070b156b75e73f070aa",
+      "currentSHA256": "35f9cc14fbab8cf4506b15364889e550ff7d6165b68d45e870ccd415887d33b1",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingAbort.js",
+      "beforeSHA256": "3a8802dae55abc7399eb98fc75034c07977ed5be9f1477e3fe46c5c85068bb74",
+      "currentSHA256": "9fb94efe39064efb6e7f3ed7d4692abfc5ed066b426b1ee1b9d76bf18b084a4e",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingBytes.js",
+      "beforeSHA256": "e8f010f59714a5116eab2086f3d3178442da1e32b43b7dbf926d9bb389659c02",
+      "currentSHA256": "5aea4d169681dd94996043b30ac6c178e99e3407282894e786cf5855b425e46c",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingCache.js",
+      "beforeSHA256": "18bbc542947ff749af7b4665216ba9cf2d60e81b793c3eceea3b1d34d5e268a5",
+      "currentSHA256": "4009c925cf45b1151c32d3f2128df8529092558bd9939811a66b6ceb599252fc",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingGate.js",
+      "beforeSHA256": "695abac0caec4740c37e0978e127ca8297ae9461ba4ed5da55e71a4b92ece3bb",
+      "currentSHA256": "dab8b8b2358a3139265863f50b6ddb71ba8a04f7cee979637bf6f168ffb28c1c",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingGate.test.js",
+      "beforeSHA256": "c54edab7caccf175f819a820395ee5ed8f8dde704a4a5ad8394e28f38a1d4c43",
+      "currentSHA256": "0fcdf78ccfc53b30d1750f7058b175da0f3f071b14151ec2d55ebfe40e96ea5a",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingHost.js",
+      "beforeSHA256": "f1443379fbbd1874735251a73b571696e1a46d3cf230d24946b0d39efeebf408",
+      "currentSHA256": "293f7f6a68013409a0a13b31176561d31bc6ef94796f39a961eeff46fa15f439",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingLegacy.js",
+      "beforeSHA256": "17deee34666e68050dbb0db9f5c6c46572f90d6dc35e2c46be87a4fa88f78393",
+      "currentSHA256": "a2ff9f55ba709dee59b0a2a73be162e58f28a2a87dc2b31d18a0d506d0b6f8ea",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingLegacy.test.js",
+      "beforeSHA256": "890b7af272615e4a7d57833fb245d0d729d679ec5d06f4b705b3a1337ed48ea4",
+      "currentSHA256": "5a453db50b93053ddb87eab7645078418a22e56208a5a54f5417589a7e097458",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingLegacyHost.js",
+      "beforeSHA256": "24090c599db1d80977bbc4dd61c542544c30955535786ac79e9bfd4c56446d9c",
+      "currentSHA256": "cf4c5b8d0c78880713d0cdbce5e562b34113f78c0e490d8dcbec30a92dc7f9c5",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingLegacyScene.js",
+      "beforeSHA256": "6bc29fd5141d6fc37009899ea37d17d4d100b1e728d9f7d16232fd30a1d167a1",
+      "currentSHA256": "391efeb4214546a383c2ac7f20030aae906999983b27ba630c4a3ef79db36cca",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingLegacyScene.test.js",
+      "beforeSHA256": "153f464db07a6922f38d6942b420d4d87ca2ce5f5008e4a51bbd5581c137bf5a",
+      "currentSHA256": "7495538fab154ce5794278d43deb20148915a8afeff73bd771adebbaf6b1cdd0",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingLifecycle.js",
+      "beforeSHA256": "a511d1cf5c88e21e40ca105e244d9eaae68060592b785d3c5046243d9a89d422",
+      "currentSHA256": "8ccdbf35560c58fedbdc18188ffc2edcc921c103ddf528f1cbb3240978bc1359",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingManifest.js",
+      "beforeSHA256": "bf0c976bc443af00c51ad3396cbe546c6bcae1b2717e322d5b5fd75bc6a1e9fc",
+      "currentSHA256": "4f15e78b1a77473def34a1cbcacc14473655e15f3e9d583dd4de7789f5cc6fa8",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingModels.js",
+      "beforeSHA256": "1bf5a6ed7f270eb7124380eb4fc9eec998f0ee990fbf9606b8d0cf6602cba929",
+      "currentSHA256": "1ac4f667edda3050e3142ca9f6223f8ad56ec5da9e45ce63ce9c81c06a1fc808",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingNative.js",
+      "beforeSHA256": "5174fd82ae44744ca17d3d0c5c0ddfe95a532f903f9aa6ca4428db8e4633afb8",
+      "currentSHA256": "f941430e20043f02562ac732a18e6fef261910cdb4690e977fbe9c67c44dbf56",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingOpening.js",
+      "beforeSHA256": "3e85caa34897f427cd3cd960aaa99d053e14af150984ca34b10b8113f3fd3e48",
+      "currentSHA256": "e62c55205be2927e1412657994fbffe2e3e3a923c3e1b1f9a3575e39c54cce7c",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingPhaserLoader.js",
+      "beforeSHA256": "6b86971f69d7ae9dc5274382771a7f89e9b82f410422d0ac40e8733310cae612",
+      "currentSHA256": "053365018849a19798201bd61228ba056e7668e7bf37dd5dd0786bf842cb4355",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingTiled.js",
+      "beforeSHA256": "eba75fb3d13ae9b394ca17f62fc87899b72065e314a2449d31cfbe7e726e4df5",
+      "currentSHA256": "c46d83e6b12c5e853460ffb5ef3af65157528327e804b230c7b985858a6b207e",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "src/services/worldStreamingTiled.test.js",
+      "beforeSHA256": "a1a17eeda282648580416cbf834c2b50dce59a4d0bf007f2255757edf9ec9688",
+      "currentSHA256": "073ba375e69693c12f3c04b54836be21b6d89ab88f28a539a33dd66378a0f670",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "scripts/coastalBoatyard-apply.mjs",
+      "beforeSHA256": "79cc0ef75c7a376fa526840ae691d85fb446fff3a23e03019436e825292a1bcb",
+      "currentSHA256": "83a1a7d878e21f2ef3d0439ac6e5ec49be3d3963885239e54e2ba20048c519f9",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "scripts/worldStreamingCandidates.mjs",
+      "beforeSHA256": "8ed49acb7c49348d3abf2082fb89e31529c18a9939c6f9ba1bec60a2c872d9d6",
+      "currentSHA256": "d826d68995625a4f11612054b531d76023c10059cdce537f322e1cb6dd3651ea",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "scripts/worldStreamingGraph.mjs",
+      "beforeSHA256": "e29433b9829fb12f6248eccd47591d32131833960aeb56dd78b67aa9bb46b119",
+      "currentSHA256": "6be0d27c548f4f2adcdee53d3f5adec5435fdc37d0aece8425e304dbe58e1cb8",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "scripts/worldStreamingLegacyCandidates.mjs",
+      "beforeSHA256": "5d3befa562c480f7952752006737dfdacf3c5a8ce7ad47cea15b150b9a489dc3",
+      "currentSHA256": "a9a1945ffc25d9ca0122493d6fc65bfb408f594a410738151a6847cc02f5ae24",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "scripts/worldStreamingLegacyGraph.mjs",
+      "beforeSHA256": "e2357fb0cbe298846450d9be704ba2c68112748bef8077057478e64ef5c7768d",
+      "currentSHA256": "777782bbb72fc31b463ebcd2fdbe5e545b6cd5f3c0e0e0faff79f806abd50dc6",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "scripts/worldStreamingLifecycleCandidates.mjs",
+      "beforeSHA256": "8f48a40543e57c9c14b76f60b45b9237637b4041bbe8dc21124ec08725dcb50c",
+      "currentSHA256": "5a7e3946bbb9cf9b924995ea5bad83ee85774384371875d23a17afc3f9c4eee6",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "scripts/worldStreamingSourceProof.mjs",
+      "beforeSHA256": "6fbe05520d3427e9675df3e6b5d7bcfde57249d3c4b4a32df75e2b3dc263837a",
+      "currentSHA256": "f220f74b96fd8ae61ffcc83bc3c2defdeece4467f372b4e0cada5b2a4a8428dc",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "docs/complete-game/PAUSED-2026-10-11.md",
+      "beforeSHA256": "733ddc98e59e7fba57fc29cd44255cdc616a763aad0abd8af83cfcfab6b81e1f",
+      "currentSHA256": "3b2b240802034a9a6d5109d257640f1a0cd61482d9478266d3bbee61b180b3bc",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "docs/complete-game/progress.md",
+      "beforeSHA256": "76c44ea6bd5ccd017f1ada92c0940a1d012d2ab4f71585e036929934fcdabe23",
+      "currentSHA256": "f78bd76dff64e5dedd3761c5cb41a96f4cb96fa5c62ef9f09491d33e767c71ac",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "docs/complete-game/resource-use.md",
+      "beforeSHA256": "d4baae92aa8f9f0368e02bfac86a52177ffb06395538174db3b4ee56d37def4a",
+      "currentSHA256": "40bebe83472bf8e89ed967e3480b77ac3aa38f01a0ca4a45777b8b554507adeb",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    },
+    {
+      "file": "docs/complete-game/resume-state.json",
+      "beforeSHA256": "33477979316968aa28635584851f689af317fcf137dfb6ef88cd11f5d2eaf185",
+      "currentSHA256": "4c3e3b058fea1fa616fdb91893580d729895965c32332caa6a82734a598c6f8e",
+      "ownership": "concurrent root or other agent; retained without reverting",
+      "deleted": false
+    }
+  ],
+  "producedReplyFiles": 22,
+  "producedReplyExact": true,
+  "ownerPinsExact": 6,
+  "mediaResourcesSHA256": "56639da683731b7674225874c86209bc138a6009f18b6810741467d39b88501d",
+  "guardedCandidatesSHA256": "e8d5ea8736fb71fda58dcc024b5cec152a6626c1c5f5ed8e33bf59cfd8c55d52",
+  "targetBindingsSHA256": "beef860cbc22649a25f29e04d068e3d104cf5d672420818c8fcff1d2e16d963e",
+  "nativeRendererSHA256": "411f9e629349ef60b99f62efebf5fb372a8fed77e8c681225cf9f9f50ee5eef7",
+  "artEvidenceSHA256": "5e41b56ff4bee46c0639922280f90638218da9ac5303bf07d5d6929e7afee48a"
+}

@@ -23,5 +23,13 @@
   "actualGameBuild": "2c5fb41a08aa",
   "sharedRuntimeChanges": 0,
   "published": false,
-  "releaseReady": false
+  "releaseReady": false,
+  "status": "owner-paused",
+  "currentLettersActualToolExitCode": 1,
+  "currentLettersActualChildExitCode": 1,
+  "currentLettersActualSignal": null,
+  "currentLettersOwnerInterrupted": true,
+  "currentPrivateServerActualExitCode": 143,
+  "actualOwnedBackgroundJobsRunning": false,
+  "ownerSaveCheckpoint": ".local/complete-game-evidence/owner-save-20261011T191215Z"
 }
