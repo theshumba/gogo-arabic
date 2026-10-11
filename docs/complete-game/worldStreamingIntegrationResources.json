@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "ownership": "NEW worldStreamingIntegration/WorldStreamingIntegration files and .local/worldStreamingIntegration only; old docs/complete-game/worldStreamingIntegration.json is NOT owned",
+  "inputs": [
+    "Frozen WorldStreaming36 cache/gate/Phaser/bytes/models/access/lifecycle modules",
+    "Frozen WorldStreamingContinuation22 bounded native display validator, legacy admissions kept separate",
+    "Exact NativeOfflineIntegration preparation12 current231/217 and futureBoatyard237/223 sparse hosts and immutable native indices; five frozen private m4a/font successors reused in scoped test config",
+    "Frozen actual public restore/navigation, pointer, storage, silence and PID-bound RSS helper contracts"
+  ],
+  "installedDocsRead": [
+    "node_modules/phaser/src/loader/LoaderPlugin.js reset/start/shutdown JSDoc",
+    "node_modules/phaser/src/loader/File.js processing contract",
+    "node_modules/phaser/src/textures/Texture.js and parsers/Image.js/SpriteSheet.js",
+    "node_modules/phaser/src/core/events/POST_RENDER_EVENT.js and DESTROY_EVENT.js",
+    "Installed @babel/parser7.29.0 and esbuild transform API through actual scoped source commands"
+  ],
+  "actualCommands": [
+    {
+      "command": "node node_modules/vitest/vitest.mjs run --config scripts/worldStreamingIntegrationTestConfig.mjs",
+      "actualExitCode": 0,
+      "checks": 7,
+      "skips": 0,
+      "toolChunkID": "855d1b",
+      "log": {
+        "path": ".local/worldStreamingIntegration/worldStreamingIntegration-tests-freeze.log",
+        "sha256": "f83a967caf571dae13461ec087c9a2f6eacf79d16ffd7aa1481de76919120c38",
+        "bytes": 310
+      }
+    },
+    {
+      "command": "node --test scripts/worldStreamingIntegration.test.mjs",
+      "actualExitCode": 0,
+      "checks": 7,
+      "skips": 0,
+      "toolChunkID": "c6a25f",
+      "log": {
+        "path": ".local/worldStreamingIntegration/worldStreamingIntegration-parent-source-tests-freeze.log",
+        "sha256": "22f28d20ea453dcfa773522c1077bf90688e66da5da5cb67b918d2136c572236",
+        "bytes": 846
+      }
+    },
+    {
+      "command": "node scripts/worldStreamingIntegrationSourceProof.mjs",
+      "actualExitCode": 0,
+      "toolChunkID": "3615c0",
+      "receipt": {
+        "path": ".local/worldStreamingIntegration/worldStreamingIntegration-source-proof-complete.json",
+        "sha256": "e8d51a065f576d3687962e9f23ebacb25bcf8444d33ef99e3b197e8b418ef5bd",
+        "bytes": 1498
+      }
+    },
+    {
+      "command": "node scripts/worldStreamingIntegrationFirefox.mjs preflight .local/worldStreamingIntegration/current231-reader-freeze-plan.json",
+      "actualExitCode": 1,
+      "expectedRejection": true,
+      "toolChunkID": "56d417",
+      "message": "Private finite renderer application is required. Unapplied source candidates cannot launch performance journeys",
+      "log": {
+        "path": ".local/worldStreamingIntegration/worldStreamingIntegration-unapplied-preflight-freeze.log",
+        "sha256": "5935b5eb4361270418803aa64bbd7b3be8385236ef89432a454462749d73b748",
+        "bytes": 629
+      }
+    },
+    {
+      "command": "node scripts/worldStreamingIntegrationApplication.mjs current231",
+      "actualExitCode": 0,
+      "toolChunkID": "481944",
+      "receipt": {
+        "path": ".local/worldStreamingIntegration/worldStreamingIntegration-current231-application.json",
+        "sha256": "12e7bee0a578bf481cf436b2131a884a572d1d890117a7a4d7acb5edd0638952",
+        "bytes": 7526
+      }
+    },
+    {
+      "command": "node scripts/worldStreamingIntegrationApplication.mjs futureBoatyard237",
+      "actualExitCode": 0,
+      "toolChunkID": "69a433",
+      "receipt": {
+        "path": ".local/worldStreamingIntegration/worldStreamingIntegration-futureBoatyard237-application.json",
+        "sha256": "fa4fb2e5ecf1981d9597dc98117beaeb8722169893281c861b5f4a04740f07d6",
+        "bytes": 7624
+      }
+    }
+  ],
+  "retainedFailures": [
+    {
+      "phase": "Initial preflight after concurrent root Boatyard registration",
+      "actualExitCode": 1,
+      "retainedLog": {
+        "path": ".local/worldStreamingIntegration/worldStreamingIntegration-unapplied-preflight.log",
+        "sha256": "6f355e98d54917cf53d6171551d77a2ccf8a86257b32fa2ebeaed4e50c90fb3c",
+        "bytes": 474457
+      },
+      "finding": "Shared newer save decoder added an unearned Boatyard leaf to the genuine old six-page export. This did not make the actual parent false. Raw parent bytes stayed exact; new namespace now uses pinned preparation12 edition decoder."
+    },
+    {
+      "phase": "Corrected historical decoder, unapplied finite host",
+      "actualExitCode": 1,
+      "retainedLog": {
+        "path": ".local/worldStreamingIntegration/worldStreamingIntegration-unapplied-preflight-corrected.log",
+        "sha256": "5935b5eb4361270418803aa64bbd7b3be8385236ef89432a454462749d73b748",
+        "bytes": 629
+      },
+      "finding": "Reached explicit missing actual compiled private application gate before browser."
+    },
+    {
+      "phase": "Optional installed API filename lookup",
+      "actualExitCode": 1,
+      "toolChunkID": "317709",
+      "output": "cat: scripts/worldRuntimeEvidenceRSS.py: No such file or directory",
+      "finding": "Frozen RSS validator/importer are .mjs files, now reused by exact path. No journey restart or sampler observation was attempted."
+    }
+  ],
+  "historicalBaseline": {
+    "path": ".local/worldStreamingIntegration/worldStreamingIntegration-baseline.json",
+    "sha256": "0b9bc6f851d3e81aab452f9113a9cdd0e2d6a7481e5d44d83a2480c078ace270",
+    "bytes": 22358
+  },
+  "observedFrozenPinsExact": 134,
+  "concurrentExternalChanges": [
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "f60265532f0dcba0013a148916a31bd60274038bb84d95a0e7be2a103c5d70cb",
+      "scope": "Concurrent root original Boatyard transaction; historical baseline preserved"
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+      "scope": "Concurrent root original Boatyard transaction; historical baseline preserved"
+    }
+  ],
+  "oldGuardsRefreshed": false,
+  "originalOwnerSix": "Six selected protected owner/media pins exact in baseline; original217-row people.png SHA cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9. Future private223-row atlas and original3472-frame prefix derive from retained earlier evidence, not a new render claim.",
+  "allocations": "Sparse four Scene/World candidate files, exact before archives, source receipts/plans/logs only. No copied media or node_modules tree and no new compiled Vite build in this task.",
+  "lastObservedFreeKiB": 8009716,
+  "reserveGiB": 1.5,
+  "actualProcesses": "No owned live browser/server/job handles",
+  "networkRequests": 0,
+  "browserLaunches": 0,
+  "audioPlayback": 0,
+  "microphoneUse": 0,
+  "spending": 0,
+  "commits": 0,
+  "publication": false,
+  "sharedWrites": false,
+  "acceptance": "Actual installed/browser/offline/player/native/qualified/human/owner/performance/hardware remain pending."
+}

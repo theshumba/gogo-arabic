@@ -1,0 +1,16 @@
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {worldRuntimeEvidencePinned} from './worldRuntimeEvidencePreflight.mjs';
+async function completed(input){
+ const result=JSON.parse(await worldRuntimeEvidencePinned(input.result)),cohort=JSON.parse(await worldRuntimeEvidencePinned(input.cohort)),config=JSON.parse(await worldRuntimeEvidencePinned(input.config)),terminal=JSON.parse(await worldRuntimeEvidencePinned(input.actualTerminal));
+ assert.equal(terminal.actualObservedToolExitCode,0);assert.equal(terminal.resultSHA256,input.result.sha256);assert(terminal.observedToolSessionId);assert.equal(result.browser,'Firefox');assert.equal(result.actualRuntime,true);assert.equal(result.actualOffline,true);assert.equal(result.disposableBrowserClosed,true);assert.equal(result.closeFailure,undefined);assert.deepEqual(result.failures,[]);assert.equal(result.nativeSourceCohort,cohort.sourceCohort);assert.equal(result.compiledCohort?.sha256,input.cohort.sha256);return {result,cohort,config,terminal};
+}
+export async function worldStreamingIntegrationCompare(input){
+ const baseline=await completed(input.baseline),streamed=await completed(input.streamed);
+ assert.equal(streamed.result.variant,'streamed');assert.equal(streamed.cohort.privateAppliedSource,true);assert.equal(streamed.cohort.mediaBaseReceiptSHA256,input.baseline.cohort.sha256);assert.notEqual(input.baseline.cohort.sha256,input.streamed.cohort.sha256);assert.equal(baseline.cohort.nativeIndexSHA256,streamed.cohort.nativeIndexSHA256);assert.equal(baseline.cohort.sourceCohort,streamed.cohort.sourceCohort);
+ for(const key of ['profile','parent','actualParentLocations','inheritedFixtures'])assert.deepEqual(streamed.result[key],baseline.result[key],'Same genuine inherited evidence: '+key);
+ assert.deepEqual(streamed.config.route,baseline.config.route,'Two actual matching pointer routes required');assert.equal(streamed.result.finiteShutdownObserved,true);assert.equal(baseline.result.finiteShutdownObserved,true);
+ const observe=run=>({actualRequestEvents:run.result.requests.filter(row=>row.type==='request').length,actualResponseEvents:run.result.requests.filter(row=>row.type==='response').length,actualDecodedPinnedResponseBytes:run.result.requests.reduce((n,row)=>n+(row.actualDecodedResponseBytes||0),0),actualNativeDraws:run.result.events.filter(row=>row.type==='drawn-ready'&&row.kind==='native'),phases:run.result.phases,toolSessionId:run.terminal.observedToolSessionId});
+ return {schema:1,exactPins:input,baseline:observe(baseline),streamed:observe(streamed),actualSeparateRuns:true,actualPerformanceAcceptance:false,actualPlayerAcceptance:false,limits:'Raw observations from two completed exact source/media runs. Older baseline drivers may not capture request-event or response-byte fields, so zero is missing instrumentation rather than no network traffic. Hashing, observers and screenshots add cost. No speedup, JS heap, GPU, peak, human duration or hardware acceptance claim. Optional RSS is a separately PID-bound kernel observation.'};
+}
+if(process.argv[1]===new URL(import.meta.url).pathname)console.log(JSON.stringify(await worldStreamingIntegrationCompare(JSON.parse(await fs.readFile(process.argv[2]))),null,2));

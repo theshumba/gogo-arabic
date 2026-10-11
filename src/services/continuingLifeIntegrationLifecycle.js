@@ -1,0 +1,2 @@
+// No playback or inference at construction. Complete original model promises remain authoritative.
+export function continuingLifeIntegrationAudio(audio,blocked){let alive=true,epoch=0,busy=false;return{async play(id){if(!alive||busy||blocked())throw Error('Continuing-life model is paused or unavailable.');const token=epoch;busy=true;try{await audio.play(id);if(!alive||token!==epoch||blocked())throw Error('Late continuing-life model ignored.');}finally{busy=false;}},stop(){epoch++;audio?.stop?.();},dispose(){if(!alive)return;alive=false;epoch++;audio?.stop?.();}};}

@@ -45,9 +45,51 @@
     "currentReaderActualChildExitCode": 1,
     "currentReaderActualSignal": null
   },
-  "currentPrivateServerSession": 23863,
+  "currentPrivateServerSession": 68318,
   "previousPrivateServerActualExitCode": 143,
   "capacityRecoveryLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json",
   "actualDistrictAcceptance": true,
-  "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json"
+  "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
+  "latestBoatyardAppliedHost": {
+    "transaction": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/transaction.json",
+    "transactionSHA256": "edd5282c3e7ca22d36018f4f30d3601c12fdbc7bbf7239c1837d5f5cf5bf1518",
+    "actualAppliedRows": 182,
+    "sourceRows": 22,
+    "additiveMediaRows": 160,
+    "ordinaryAssetBuildersInvoked": false,
+    "actualDirectBuildExitCode": 0,
+    "actualPrecacheExitCode": 0,
+    "actualPreparedBuild": "54bd1f937caf",
+    "compiledServiceWorkerSHA256": "99ea35010b46c28e34cb9347581c034ef42cb1ed9837f4ac6f0329008ab5a04b",
+    "owner6Exact": true,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "latestGuidedBoatyardReader": {
+    "session": 82556,
+    "status": "running, actual terminal pending",
+    "district": "coastalBoatyard",
+    "profile": "reader",
+    "variant": "two-piece",
+    "evidence": ".local/guidedBoatyard/runs/reader-two-piece-20261011T235027Z",
+    "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-whole-process.json",
+    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-launch2.json",
+    "acceptedDistrict": false,
+    "actualTerminalExitCode": null
+  },
+  "retainedBoatyardFailure": {
+    "session": 74064,
+    "actualToolExitCode": 1,
+    "actualChildExitCode": 1,
+    "actualSignal": null,
+    "sourceAltered": false,
+    "elapsedWallMilliseconds": 137159,
+    "receipt": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/actual-reader-whole-process.json",
+    "reason": "A due-word public review hid movement guidance; exact failure screenshot/log retained",
+    "acceptedDistrict": false
+  },
+  "lastSourceCheckpointBeforeThisBatch": "16a7fceca890e9c85a49522bab1719090a27c6ad",
+  "currentBoatyardReaderSession": 82556,
+  "currentBoatyardReaderActualToolExitCode": null,
+  "wholeCurrentBoatyardReaderAcceptance": false
 }

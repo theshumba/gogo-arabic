@@ -1,0 +1,30 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/coastalScholarRegistration-adapter-proof.mjs",
+    "scripts/coastalScholarRegistration-apply.mjs",
+    "scripts/coastalScholarRegistration-audio-proof.mjs",
+    "scripts/coastalScholarRegistration-browser-helpers.mjs",
+    "scripts/coastalScholarRegistration-compose.py",
+    "scripts/coastalScholarRegistration-finalize.mjs",
+    "scripts/coastalScholarRegistration-firefox.mjs",
+    "scripts/coastalScholarRegistration-freeze.mjs",
+    "scripts/coastalScholarRegistration-graph.mjs",
+    "scripts/coastalScholarRegistration-journey.mjs",
+    "scripts/coastalScholarRegistration-media.py",
+    "scripts/coastalScholarRegistration-parent.mjs",
+    "scripts/coastalScholarRegistration-plan.mjs",
+    "scripts/coastalScholarRegistration-preflight.mjs",
+    "scripts/coastalScholarRegistration-public-journey.mjs",
+    "scripts/coastalScholarRegistration-runtime.mjs",
+    "scripts/coastalScholarRegistration-source-proof.mjs",
+    "scripts/coastalScholarRegistration-space.mjs",
+    "scripts/coastalScholarRegistration.test.mjs",
+    "docs/complete-game/coastalScholarRegistrationHandoff.md",
+    "docs/complete-game/coastalScholarRegistrationIntegration.json",
+    "docs/complete-game/coastalScholarRegistrationResources.json",
+    "docs/complete-game/coastalScholarRegistrationOwnedFiles.json"
+  ],
+  "privateEvidenceExcluded": true,
+  "actualPlayerAcceptance": false
+}

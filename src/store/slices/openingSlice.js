@@ -22,6 +22,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   setOpeningSupport(state, { payload }) { state.showSupport = Boolean(payload); },
   rememberBedouinDeparture(state) {if(state.facts.campStarsPassed)state.facts.campDepartureReady=true;},
   rememberMountainArrival(state) {if(state.facts.campMasterPassed)state.facts.mountainArrivalReady=true;},
+  rememberCoastalBoatyard(state) {if(state.facts.coastalArrivalPassed)state.facts.coastalBoatyardReady=true;},
   rememberCoastalArrival(state) {if(state.facts.mountainMasterPassed)state.facts.coastalArrivalReady=true;},
   rememberMountainPass(state) {if(state.facts.mountainShelterPassed)state.facts.mountainPassReady=true;},
   rememberMountainShelter(state) {if(state.facts.mountainWeatherPassed)state.facts.mountainShelterReady=true;},
@@ -128,6 +129,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
 } });
 export const { startOpening, setOpeningPosition, setOpeningProfile, setOpeningSupport, setOpeningFact, hearOpeningWord, teachOpeningWord, answerOpeningWord,
   recognizeOpeningLetter, recordOpeningExchange, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } = slice.actions;
+export const {rememberCoastalBoatyard}=slice.actions;
 export const { recordOpeningVoice } = slice.actions;
 export const { recordOpeningRequest } = slice.actions;
 export const { importOriginalOpening, restoreBeforeOpeningImport } = slice.actions;

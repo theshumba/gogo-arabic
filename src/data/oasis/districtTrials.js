@@ -1,3 +1,4 @@
+import {COASTAL_BOATYARD_TRIAL} from './coastalBoatyardReadiness.js';
 import {COASTAL_ARRIVAL_TRIAL} from './coastalArrivalReadiness.js';
 import {MOUNTAIN_SCHOLAR_TRIAL} from './mountainScholarCurriculum.js';
 import {MOUNTAIN_SCHOLAR_TRIAL_MOMENT} from './mountainScholarPlaces.js';
@@ -43,6 +44,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  coastalBoatyard:COASTAL_BOATYARD_TRIAL,
   coastalArrival:COASTAL_ARRIVAL_TRIAL,
   mountainShelter:MOUNTAIN_SHELTER_TRIAL,
   mountainPass:MOUNTAIN_PASS_TRIAL,
@@ -90,6 +92,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  coastalBoatyard:{id:'coastalBoatyardMarwan',activity:'coastal-boatyard-trial',map:'coastalBoatyardLaunch',trial:true},
   mountainShelter:{id:'shelterbasimcoordinator',activity:'shelter-trial',map:'sheltercourt',trial:true},
   mountainPass:{id:'passnabilcoordinator',activity:'pass-trial',map:'passcourt',trial:true},
   mountainMaster:MOUNTAIN_SCHOLAR_TRIAL_MOMENT,

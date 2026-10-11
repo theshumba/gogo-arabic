@@ -11,42 +11,79 @@
   "jobs": [
     {
       "owner": "/root",
-      "work": "Accepted Arrival source/evidence snapshot and original guarded Boatyard application",
-      "session": 98286,
-      "source": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
-      "status": "Arrival four real whole successes and independent snapshot accepted",
-      "nextGate": "Original atomic182-row application, exact compiled build and genuine Boatyard player journeys",
-      "privateViteSession": 23863
+      "work": "Original applied Boatyard whole normal/demo journeys with public review guidance",
+      "namespace": "guidedBoatyard",
+      "session": 82556,
+      "privateViteSession": 68318,
+      "status": "active; source and compiled host pinned",
+      "nextGate": "Four genuine same-profile normal/public whole successes before district38 acceptance"
     },
     {
       "owner": "/root/baghdad_content",
-      "work": "Existing coastal Scholar registration and seventh-page source gates",
-      "namespace": "coastalScholarRegistration",
-      "status": "active, separate owned source namespace",
-      "preserve": "Frozen Voyage22, Deliveries22, earlier gates/casts/geometry/earned pages",
-      "nextGate": "Genuine whole same-profile Voyage before actual scholar/page journey"
+      "work": "Existing Palace Arrival registration after seventh scholar",
+      "namespace": "palaceArrivalRegistration",
+      "status": "active, separately owned namespace",
+      "nextGate": "Genuine whole Coastal Scholar/page7 before shared player application"
     },
     {
       "owner": "/root/coastal_arrival",
-      "work": "Sparse finite streaming lifecycle and observable renderer host",
-      "namespace": "worldStreamingIntegration",
-      "status": "active, separate owned source namespace",
-      "preserve": "Frozen NativeOffline22 preparation12, Native19, Worker7, Streaming36/Continuation22 and owner6",
-      "nextGate": "Exact applied private host and genuine same-profile predecessor before root runtime journey"
+      "work": "One actual sparse native streaming private compilation",
+      "namespace": "nativeStreamingApplication",
+      "status": "active, separately owned namespace",
+      "nextGate": "Exact private compilation/shell/selective worker and genuine Arrival before root muted runtime"
     },
     {
       "owner": "/root/mountain_scholar",
-      "work": "Existing continuing-life controls and mode-isolated save host",
-      "namespace": "continuingLifeIntegration",
-      "status": "active, separate owned source namespace",
-      "preserve": "Frozen Life51, cloud packages, Story28, owner6 and all canonical saves",
-      "nextGate": "Exact minimal host/codec/schema prerequisites before actual private player journey"
+      "work": "Existing accessibility and input host connection",
+      "namespace": "worldAccessIntegration",
+      "status": "active, separately owned namespace",
+      "nextGate": "Genuine parent/application and input/device journeys"
     }
   ],
   "fullScopeRemaining": "All unfinished campaign,16 post-story destinations, optional activities, continuing life and promised systems/native/qualified/human/owner requirements from the full objective; source checks never substitute for playable completion",
   "waitingFor": null,
-  "actualCapacityRecoveredBytes": 5247713280,
+  "actualCapacityRecoveredBytes": 8200974336,
   "resumedAtUTC": "2026-10-11T22:59:33.488758+00:00",
   "allocationReserveBytes": 1610612736,
-  "lastSourceCheckpoint": "18c5c15f5ac74aeecb9508ee6718010f865825fb"
+  "lastSourceCheckpoint": "18c5c15f5ac74aeecb9508ee6718010f865825fb",
+  "latestBoatyardAppliedHost": {
+    "transaction": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/transaction.json",
+    "transactionSHA256": "edd5282c3e7ca22d36018f4f30d3601c12fdbc7bbf7239c1837d5f5cf5bf1518",
+    "actualAppliedRows": 182,
+    "sourceRows": 22,
+    "additiveMediaRows": 160,
+    "ordinaryAssetBuildersInvoked": false,
+    "actualDirectBuildExitCode": 0,
+    "actualPrecacheExitCode": 0,
+    "actualPreparedBuild": "54bd1f937caf",
+    "compiledServiceWorkerSHA256": "99ea35010b46c28e34cb9347581c034ef42cb1ed9837f4ac6f0329008ab5a04b",
+    "owner6Exact": true,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "latestGuidedBoatyardReader": {
+    "session": 82556,
+    "status": "running, actual terminal pending",
+    "district": "coastalBoatyard",
+    "profile": "reader",
+    "variant": "two-piece",
+    "evidence": ".local/guidedBoatyard/runs/reader-two-piece-20261011T235027Z",
+    "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-whole-process.json",
+    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-launch2.json",
+    "acceptedDistrict": false,
+    "actualTerminalExitCode": null
+  },
+  "retainedBoatyardFailure": {
+    "session": 74064,
+    "actualToolExitCode": 1,
+    "actualChildExitCode": 1,
+    "actualSignal": null,
+    "sourceAltered": false,
+    "elapsedWallMilliseconds": 137159,
+    "receipt": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/actual-reader-whole-process.json",
+    "reason": "A due-word public review hid movement guidance; exact failure screenshot/log retained",
+    "acceptedDistrict": false
+  },
+  "releaseReady": false,
+  "lastSourceCheckpointBeforeThisBatch": "16a7fceca890e9c85a49522bab1719090a27c6ad"
 }

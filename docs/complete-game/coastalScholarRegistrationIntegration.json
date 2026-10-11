@@ -1,0 +1,195 @@
+{
+  "sourceOnly": true,
+  "applied": false,
+  "through": "Scholar",
+  "previousStage": "Voyage",
+  "sourceProposal": {
+    "file": ".local/coastalScholarRegistration/source-v3/proposal.json",
+    "sha256": "8b1182b6ca6204a865e1d15c49453b2f2d16e7045dec77542345052fcae9b612"
+  },
+  "retainedInitialMetadata": {
+    "file": ".local/coastalScholarRegistration/source-v2/proposal.json",
+    "sha256": "0d6117968244b49ee01022fe0a24bfbfe674a9cc1957c32e59fc4155611c21a0"
+  },
+  "graphRows": 27,
+  "liveRows": 25,
+  "evidenceOnlyRows": 2,
+  "applicationRows": [
+    {
+      "file": "src/data/oasis/journey.js",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/data/oasis/journey.js",
+      "beforeSHA256": "9e6c2821028562dd6f9a358345514eecc277cc31f5570d7b8996338739cecec4",
+      "afterSHA256": "78b404e449ebfad66e0044fe55b81bde5cccc0c5ca126264c31646283d9f354d",
+      "retainedOldPredecessorSHA256": "9e6c2821028562dd6f9a358345514eecc277cc31f5570d7b8996338739cecec4",
+      "retainedOldScholarSHA256": "78b404e449ebfad66e0044fe55b81bde5cccc0c5ca126264c31646283d9f354d"
+    },
+    {
+      "file": "src/data/oasis/roadCurriculum.js",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "70d5e1ef23584bdf2f206b45e2e0961564dff4af231a0cafa3ec9c90decba600",
+      "afterSHA256": "944a64f29c276335f7c7d06f9b2d7418dc79e16277889023c3774a5ea729f04b",
+      "retainedOldPredecessorSHA256": "70d5e1ef23584bdf2f206b45e2e0961564dff4af231a0cafa3ec9c90decba600",
+      "retainedOldScholarSHA256": "944a64f29c276335f7c7d06f9b2d7418dc79e16277889023c3774a5ea729f04b"
+    },
+    {
+      "file": "src/data/oasis/districtTrials.js",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/data/oasis/districtTrials.js",
+      "beforeSHA256": "b0fb1ea7e5bce4b37d6a3a0640729ecc5f0340ebca0c71574359b08b3ed67194",
+      "afterSHA256": "d7b97b6cec61a4bedff22a652f646b4deafd44197ac0446c2672340511cde0d3",
+      "retainedOldPredecessorSHA256": "b0fb1ea7e5bce4b37d6a3a0640729ecc5f0340ebca0c71574359b08b3ed67194",
+      "retainedOldScholarSHA256": "d7b97b6cec61a4bedff22a652f646b4deafd44197ac0446c2672340511cde0d3"
+    },
+    {
+      "file": "src/data/opening/placements.js",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/data/opening/placements.js",
+      "beforeSHA256": "d0d62fd76fea6ea5572252b55b0febc69193c853299af115c03c6be1d5612975",
+      "afterSHA256": "2ba5b8ef35732763b0115f184e00411bbc92af2d7b33a20c0a512ceb0f3ae034",
+      "retainedOldPredecessorSHA256": "3dc79c1acf6db78c9a7a76297b4b6bb00af1c4bc5e21dc1a59e5a810ac64c27c",
+      "retainedOldScholarSHA256": "641f7dfd7be91ae8505f14b1b7c62488da71020c51aa8c9152f2bda37c29d5cf"
+    },
+    {
+      "file": "src/store/slices/oasisJourneySlice.js",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "e817c98d6f864693bf909c70d14cbb1d814f0d6e6287491a720879dc518dfe01",
+      "afterSHA256": "353ed753a985790323262279904ced022698bc26e2c8962340453977f5e66442",
+      "retainedOldPredecessorSHA256": "e817c98d6f864693bf909c70d14cbb1d814f0d6e6287491a720879dc518dfe01",
+      "retainedOldScholarSHA256": "353ed753a985790323262279904ced022698bc26e2c8962340453977f5e66442"
+    },
+    {
+      "file": "src/store/slices/demoSlice.js",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/store/slices/demoSlice.js",
+      "beforeSHA256": "5582f7c51be34bd63afd72f10cea6743b7d15de7227af82679ff619da3387833",
+      "afterSHA256": "44eea105c0e7f6b7ec11451f074c4af628221b518b221c1f6fe77a752a32c5cf",
+      "retainedOldPredecessorSHA256": "5582f7c51be34bd63afd72f10cea6743b7d15de7227af82679ff619da3387833",
+      "retainedOldScholarSHA256": "44eea105c0e7f6b7ec11451f074c4af628221b518b221c1f6fe77a752a32c5cf"
+    },
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "c99f50bc4e7d035a58246f90ef2dce83d6acb2eebf21cdd64915a82b623bfe49",
+      "afterSHA256": "5eacc07618a38e3b9be26c3876703da904a8dde86cd15d52c08cc0c48a23c84a",
+      "retainedOldPredecessorSHA256": "c99f50bc4e7d035a58246f90ef2dce83d6acb2eebf21cdd64915a82b623bfe49",
+      "retainedOldScholarSHA256": "5eacc07618a38e3b9be26c3876703da904a8dde86cd15d52c08cc0c48a23c84a"
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "c851246180b4da40aa3c98bd3eeac3c640c71347a2846368e521e4335d444997",
+      "afterSHA256": "00b05a84835dd6720a96417126c9f687d8e38f691c629821989ca8d11dd56225",
+      "retainedOldPredecessorSHA256": "136c96ec2b5014d3409806d51b616ee80032685a1cbbc7e638c09fbdf814930a",
+      "retainedOldScholarSHA256": "7fac89b59634ae82f1e57324c542d677ce6b114cd9e9ff56e033ff7ef7aaebfe"
+    },
+    {
+      "file": "src/data/oasis/campaignJourney.js",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/data/oasis/campaignJourney.js",
+      "beforeSHA256": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700",
+      "afterSHA256": "44924e02e84e6b75fb8b0cd2478dc399ce72027ec87a005957d0dbcca4b851ae",
+      "retainedOldPredecessorSHA256": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700",
+      "retainedOldScholarSHA256": "44924e02e84e6b75fb8b0cd2478dc399ce72027ec87a005957d0dbcca4b851ae"
+    },
+    {
+      "file": "src/data/opening/coastalPlayerIntegrationAudioBindings.json",
+      "candidate": ".local/coastalScholarRegistration/source-v2/candidates/src/data/opening/coastalPlayerIntegrationAudioBindings.json",
+      "beforeSHA256": "ec3b55cba4dc91364dd10894d56ef3df46fe488e0917b53d825c4149e6cde84b",
+      "afterSHA256": "73e6533048b5e0ddbb13a3e572d27413da66f6f6c3810702657c4d217283540a",
+      "retainedOldPredecessorSHA256": "ec3b55cba4dc91364dd10894d56ef3df46fe488e0917b53d825c4149e6cde84b",
+      "retainedOldScholarSHA256": "73e6533048b5e0ddbb13a3e572d27413da66f6f6c3810702657c4d217283540a"
+    }
+  ],
+  "newlyDeclaredLiveHostGuards": [
+    {
+      "file": "src/data/oasis/campaignJourney.js",
+      "beforeSHA256": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700",
+      "afterSHA256": "44924e02e84e6b75fb8b0cd2478dc399ce72027ec87a005957d0dbcca4b851ae",
+      "reason": "Actual host equals the retained old Voyage after hash. Guard before/after by application phase, never as an immutable input."
+    }
+  ],
+  "unchangedRowsReferenceSignedVoyage": true,
+  "mediaReceipt": {
+    "file": ".local/coastalScholarRegistration/media-v1/media-candidates.json",
+    "sha256": "5f10fb43cee1feac91483dedafeab979ec672123e19f3551dd7e58d09b3e267a"
+  },
+  "predecessorMediaReceipts": [
+    {
+      "file": ".local/complete-game-evidence/coastalBoatyard-additive-media/media-candidates.json",
+      "sha256": "ab7de85dc62f9886e9f28cb3dd764a6cef5d3c9529fe47eb38a3a20e3f150d3b"
+    },
+    {
+      "file": ".local/coastalTravelRegistration/media-v3/media-candidates.json",
+      "sha256": "3020dfa8106fbfcc78fdb288111cc7c75336994322b21409e29305b9cd0cd541"
+    },
+    {
+      "file": ".local/coastalIsletsRegistration/media-v1/media-candidates.json",
+      "sha256": "f9086ffac60a589192349c75b5283792bdbb9fa2bcd5039bff8fde6d926119fb"
+    },
+    {
+      "file": ".local/coastalDeliveriesRegistration/media-v1/media-candidates.json",
+      "sha256": "71814510634fe91a93eb64ea0e69be8f54223ecfad1d1de26fabcc1309b96147"
+    },
+    {
+      "file": ".local/coastalVoyageRegistration/media-v1/media-candidates.json",
+      "sha256": "afe114b232123b22e691f4e7f4983b55be539d7236df4d65820cd9bea69fa2dd"
+    }
+  ],
+  "predecessorMediaFiles": 804,
+  "newMediaFiles": 11,
+  "newDefinitions": 0,
+  "newAudio": 0,
+  "livePythonHostPreservation": {
+    "file": ".local/coastalScholarRegistration/host-preservation.json",
+    "sha256": "088a5379e36ef114ccc2bfcdd565ecf1b13d53ceaa1fbc74d61ecb6f9d14e202"
+  },
+  "ownerMixedFilePins": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "liveGatesSuccessor": "docs/complete-game/coastalRegistrationLiveGatesIntegration.json",
+  "currentCounts": {
+    "maps": 262,
+    "cast": 248,
+    "words": 683,
+    "trials": 49
+  },
+  "canonicalBindings": [
+    "caKeepBoth",
+    "cbChangeMeasurement",
+    "ctRecordedEvening",
+    "ciWatchDirections",
+    "cdContentsOne",
+    "cvPastNotPlan"
+  ],
+  "futureEntry": {
+    "preflight": "scripts/coastalScholarRegistration-preflight.mjs",
+    "plan": "coastalScholarRegistrationApplicationPlan(cohortFile)",
+    "applicator": "applyCoastalScholarRegistration({cohortFile,output,apply:true})",
+    "cohortEnvironment": "GOGO_SCHOLAR_VOYAGE_COHORT",
+    "applicationOutputEnvironment": "GOGO_SCHOLAR_APPLICATION_OUTPUT",
+    "applicationSwitch": "GOGO_SCHOLAR_APPLY=1",
+    "firefoxDriver": "scripts/coastalScholarRegistration-firefox.mjs",
+    "liveGatesHostMode": "GOGO_COASTAL_LIVE_GATES_HOST_MODE=original or successor, exact derivatives only"
+  },
+  "voyagePrerequisite": {
+    "frozenCLIObsoleteEnvironment": "GOGO_VOYAGE_ISLETS_COHORT",
+    "documentedCLIEnvironment": "GOGO_VOYAGE_DELIVERIES_COHORT",
+    "requiredParent": "genuine whole Deliveries",
+    "rootMustUseExistingExport": "applyCoastalVoyageRegistration({cohortFile,output,apply:true})",
+    "frozenVoyageFilesChanged": false
+  },
+  "minimalOrder": [
+    "Root retains genuine whole Voyage reader/letters/beginner and public evidence: independent source/media snapshot, state/result/backup hashes and four actual exit0 tool sessions.",
+    "Read-only preflight and plan validate the explicit LiveGates original/successor identity,25 live source rows,2 retained evidence-only Python rows,804 predecessor media and11 absent new paths. Reject source or parent drift.",
+    "Root explicitly calls applyCoastalScholarRegistration with the validated cohortFile, fresh owned application output and apply:true. Preserve originals/journal/errors; no automatic retry or bulk builder.",
+    "Root builds separately after the exact10 source and11 media writes, then checks the after-phase source/media closure.",
+    "Fresh normal/public drivers require the same genuine whole Voyage cohort before any output or browser import. Each of3 profiles must play the183-word challenge and separate folio, with and without optional recaps; retain actual seventh-page,return,export/restore and isolation evidence.",
+    "Qualified language/native, human and owner acceptance remain separate and pending. A source fixture or compiled graph never earns a played parent/page."
+  ],
+  "positiveApplicationExecuted": false,
+  "actualGenuineParents": 0,
+  "actualPlayerAcceptance": false,
+  "oldGuardRefreshes": 0,
+  "published": false
+}

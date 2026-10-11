@@ -1,0 +1,15 @@
+{
+  "transaction": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/transaction.json",
+  "transactionSHA256": "edd5282c3e7ca22d36018f4f30d3601c12fdbc7bbf7239c1837d5f5cf5bf1518",
+  "actualAppliedRows": 182,
+  "sourceRows": 22,
+  "additiveMediaRows": 160,
+  "ordinaryAssetBuildersInvoked": false,
+  "actualDirectBuildExitCode": 0,
+  "actualPrecacheExitCode": 0,
+  "actualPreparedBuild": "54bd1f937caf",
+  "compiledServiceWorkerSHA256": "99ea35010b46c28e34cb9347581c034ef42cb1ed9837f4ac6f0329008ab5a04b",
+  "owner6Exact": true,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

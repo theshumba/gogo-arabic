@@ -1,0 +1,3 @@
+import fs from 'node:fs/promises';import {worldStreamingIntegrationPreflight} from './worldStreamingIntegrationPreflight.mjs';import {runWorldStreamingIntegration} from './worldStreamingIntegrationJourney.mjs';
+const [action,file]=process.argv.slice(2);if(!['preflight','run'].includes(action)||!file)throw Error('Use preflight|run config.json. Root launches actual Firefox serially.');const config=JSON.parse(await fs.readFile(file,'utf8'));
+if(action==='preflight'){const value=await worldStreamingIntegrationPreflight(config);console.log(JSON.stringify({parent:value.parent.pins,sourceCohort:value.cohort.sourceCohort,actualPrivateCompiled:true,browserOpened:false}));}else await runWorldStreamingIntegration(config);

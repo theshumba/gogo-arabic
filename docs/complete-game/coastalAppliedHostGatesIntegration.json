@@ -1,0 +1,127 @@
+{
+  "sourceOnly": true,
+  "sharedApplied": false,
+  "policy": {
+    "file": ".local/coastalAppliedHostGates/coastalAppliedHostGates-policy.json",
+    "sha256": "c7fefe811145365817c4132779912d2f876c5a666d2e24d8de0297994379ea06"
+  },
+  "currentDerivatives": {
+    "file": ".local/coastalAppliedHostGates/candidates-v2/derivatives.json",
+    "sha256": "e465dcc4f486c70c5652a174a2a5689380959a14c06684116d2fb67dc01b37f6"
+  },
+  "retainedEarlierDerivatives": {
+    "file": ".local/coastalAppliedHostGates/candidates-v1/derivatives.json",
+    "sha256": "5801d9c0d11b64fd004d5f3f8e7bec0ceb226ee7aa362f7467a8832901db1b7a"
+  },
+  "moduleRows": [
+    {
+      "file": "scripts/coastalRegistrationLiveGates-core.mjs",
+      "beforeCandidate": "scripts/coastalRegistrationLiveGates-core.mjs",
+      "beforeSHA256": "a7ebd1d8e67926147d173ac6de23505042c1dc8caea18eb070aa37d2b1ae392b",
+      "candidate": ".local/coastalAppliedHostGates/candidates-v2/scripts/coastalRegistrationLiveGates-core.mjs",
+      "afterSHA256": "5c29813dbc91e1e09d590f5f084d4b332b580abf70c1568ba5410cdabbbbf5b9",
+      "sharedApplied": false
+    },
+    {
+      "file": "scripts/coastalScholarRegistration-freeze.mjs",
+      "beforeCandidate": "scripts/coastalScholarRegistration-freeze.mjs",
+      "beforeSHA256": "be1652802ff074f0bd7dd479a8aadd3dd3c1cd60380143bf6c28d2e047a38442",
+      "candidate": ".local/coastalAppliedHostGates/candidates-v2/scripts/coastalScholarRegistration-freeze.mjs",
+      "afterSHA256": "32d7a4c724d83f6d8b3eaae4f416103b9d39a6cdcf6f4fee2100fc013b68812f",
+      "sharedApplied": false
+    },
+    {
+      "file": "scripts/coastalScholarRegistration-preflight.mjs",
+      "beforeCandidate": "scripts/coastalScholarRegistration-preflight.mjs",
+      "beforeSHA256": "22e0c1646b483d845a42467172c8c243d16e95a61dc53e6469e94293ad58f4d9",
+      "candidate": ".local/coastalAppliedHostGates/candidates-v2/scripts/coastalScholarRegistration-preflight.mjs",
+      "afterSHA256": "e771521309c2a2f3e62de7a8a60c93343a0c459c3519d065bc997871bf65b999",
+      "sharedApplied": false
+    },
+    {
+      "file": "scripts/coastalScholarRegistration-runtime.mjs",
+      "beforeCandidate": "scripts/coastalScholarRegistration-runtime.mjs",
+      "beforeSHA256": "7fc2d4866639a0b78748be2a82b201f2bd3d0de6f174837353927c73d2e6ca19",
+      "candidate": ".local/coastalAppliedHostGates/candidates-v2/scripts/coastalScholarRegistration-runtime.mjs",
+      "afterSHA256": "2e261ab1e6a00caf26c4d35c7e6e266ca74f22db461a61ac18761550cef486e6",
+      "sharedApplied": false
+    }
+  ],
+  "actualPythonHostTransitions": [
+    {
+      "file": "docs/stills/sprites.py",
+      "beforeSHA256": "ee3b1a780efdb25f1b8a5b21590725d3a50645d37faaba2d426218641c7ac063",
+      "afterSHA256": "15e783eb57b8a1fecf78208f47a0e7bd81c6832f3c1b86cc1a576df0a07765f7",
+      "beforeCandidate": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/before/docs/stills/sprites.py",
+      "afterCandidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/docs/stills/sprites.py",
+      "actualApplied": true,
+      "builderInvocation": false
+    },
+    {
+      "file": "scripts/build-opening-assets.py",
+      "beforeSHA256": "aaea3e73dcdacd2e32ba76d62f4fa88f3115a6074922c1f1937e96a028153a4d",
+      "afterSHA256": "076b9a75922b85759d153baf4220503472c19c7b7269257459751cb333e898c8",
+      "beforeCandidate": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/before/scripts/build-opening-assets.py",
+      "afterCandidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/scripts/build-opening-assets.py",
+      "actualApplied": true,
+      "builderInvocation": false
+    }
+  ],
+  "actualTransaction": {
+    "file": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/transaction.json",
+    "sha256": "edd5282c3e7ca22d36018f4f30d3601c12fdbc7bbf7239c1837d5f5cf5bf1518"
+  },
+  "actualDirectBuild": {
+    "file": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/actual-direct-vite-build.json",
+    "sha256": "474ba8583a3d6480bd0ed3dcfc95df447effdf828fed913eced8807834a28c9c"
+  },
+  "actualArrivalCohort": {
+    "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
+    "sha256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c"
+  },
+  "originalPolicy": {
+    "file": ".local/coastalRegistrationLiveGates/candidates-v2/policy.json",
+    "sha256": "382b9e90439d759156160bfa0e59784dd99d18b3f98d85f3c6049e1b8cd5c721"
+  },
+  "originalScholarCheckpoint": {
+    "file": ".local/coastalScholarRegistration/coastalScholarRegistration-source-checkpoint-hashes.json",
+    "sha256": "f8fbef5652ac49c62efa875892acaa33e55258f930e38d0b75f37582ce83176e"
+  },
+  "futureScholarProposal": {
+    "file": ".local/coastalScholarRegistration/source-v3/proposal.json",
+    "sha256": "8b1182b6ca6204a865e1d15c49453b2f2d16e7045dec77542345052fcae9b612"
+  },
+  "scholarSourceSuccessorReceipt": {
+    "file": ".local/coastalAppliedHostGates/coastalAppliedHostGates-scholar-ready-source-hashes.json",
+    "sha256": "98b500f7cc82851f863beae1fcc2e68db4cc086ef2e3436dcdea65f6620bdb7d"
+  },
+  "entryAPI": "runCoastalAppliedHostGates({action,phase,profile,cohortFile,hostMode,driverOptions,allowBrowser})",
+  "actions": [
+    "admission",
+    "freeze",
+    "check-freeze",
+    "preflight",
+    "plan",
+    "apply",
+    "runtime",
+    "normal",
+    "public"
+  ],
+  "hostMode": "Exact original or declared LiveGates successor identities, never arbitrary after bytes",
+  "futureApplication": "action:apply, phase:scholar-before-application, driverOptions:{output,apply:true}; genuine whole Voyage required before output",
+  "futureBrowser": "action:normal or public, phase:scholar-before-browser, allowBrowser:true and real whole Voyage cohort; no browser launched by preparation",
+  "futureRuntimeIdentity": "Runtime derivative hashes every coastalAppliedHostGates executable. Policy module pins private policy and exact derivative metadata, preventing unrecorded loaded-source changes.",
+  "minimalOrder": [
+    "Keep the original Scholar23 checkpoint/rejection and all old signed policies exact. Use a fresh Node process.",
+    "Validate the pinned actual182-row Boatyard transaction,19 originals, owner6, independent four-whole Arrival snapshot and direct-build0 receipt; invoke no Python builder.",
+    "Load only the four declared module derivatives through runCoastalAppliedHostGates. The two Python hosts stay at their actual applied hashes; four JavaScript disk hosts stay at their old signed hashes.",
+    "For source freeze/check use phase boatyard-current and the successor receipt under .local/coastalAppliedHostGates. Do not write the old Scholar namespace.",
+    "Future plan/apply/preflight require genuine whole same-profile Voyage evidence and exact scholar-before-application source closure. Application remains an explicitly invoked root action.",
+    "Future runtime/normal/public require scholar-before-browser exact applied source/media, genuine whole Voyage and explicit root browser permission. Preserve quiet Firefox settings and actual trial/page/export receipts. Actual Scholar/native/human/owner acceptance remains pending."
+  ],
+  "oldGuardsRefreshed": false,
+  "originalHostOnlyRejectionRetained": true,
+  "actualScholarPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

@@ -1,0 +1,5 @@
+import path from 'node:path';import {defineConfig} from 'vitest/config';
+const ROOT=path.resolve(new URL('../',import.meta.url).pathname),privateRoot=path.join(ROOT,'.local/nativeOfflineIntegration/preparation12/current231/source');
+// Exact m4a/font successors already frozen in private12, reused rather than changing shared source.
+const files=['worldContentPacksManifest.js','worldContentPacksDownload.js','worldContentPacksLoader.js','worldContentPacksShell.js','nativeRuntimeEditionAudio.js'];
+export default defineConfig({plugins:[{name:'worldStreamingIntegration-exact-private-successors',enforce:'pre',resolveId(source,importer){if(!importer||!source.startsWith('.'))return;const target=path.resolve(path.dirname(importer),source);if(target.startsWith(ROOT+'/src/services/')&&files.includes(path.basename(target)))return path.join(privateRoot,'src/services',path.basename(target));}}],test:{environment:'jsdom',include:['src/services/worldStreamingIntegration*.test.js'],maxWorkers:1,fileParallelism:false,reporters:['default']}});

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "unapplied": true,
+  "current": {
+    "path": ".local/worldStreamingIntegration/worldStreamingIntegration-current231-application.json",
+    "sha256": "12e7bee0a578bf481cf436b2131a884a572d1d890117a7a4d7acb5edd0638952",
+    "bytes": 7526
+  },
+  "future": {
+    "path": ".local/worldStreamingIntegration/worldStreamingIntegration-futureBoatyard237-application.json",
+    "sha256": "fa4fb2e5ecf1981d9597dc98117beaeb8722169893281c861b5f4a04740f07d6",
+    "bytes": 7624
+  },
+  "candidateReceipt": {
+    "path": ".local/worldStreamingIntegration/worldStreamingIntegration-candidates-final.json",
+    "sha256": "96dd77ddef97000ac9727e85b4d4ecce62e1b9b9a6b8c80209d7c8f34f92e083",
+    "bytes": 3463
+  },
+  "currentPlans": [
+    {
+      "path": ".local/worldStreamingIntegration/current231-reader-freeze-plan.json",
+      "sha256": "e11376c61f8cb04f907fc32fa2fd82162d28d0b1b46981d3350d020588f91fda",
+      "bytes": 17896
+    },
+    {
+      "path": ".local/worldStreamingIntegration/current231-letters-freeze-plan.json",
+      "sha256": "59b3a06e32115dc5328349a04cc5968a4aee61d02c81840270d17b4b2113d999",
+      "bytes": 17898
+    },
+    {
+      "path": ".local/worldStreamingIntegration/current231-beginner-freeze-plan.json",
+      "sha256": "61689b9c8217f0b5279327ec409b52fbb912f84928fc1f67c285467514bd0f60",
+      "bytes": 17900
+    }
+  ],
+  "futurePlan": {
+    "path": ".local/worldStreamingIntegration/futureBoatyard237-reader-freeze-plan.json",
+    "sha256": "5b25634c743a7c72505ffd8f1f9982800ec64023bd3d258f803e7a36cb7ef7b6",
+    "bytes": 6223
+  },
+  "order": [
+    "Preserve exact immutable preparation12 current231/217 and future237/223 hosts and original source/media guards. Do not edit frozen36/22/Native19/Worker7/WCP/NativeOffline22.",
+    "Compose a NEW sparse private source from the chosen preparation12 edition with exactly two guarded Scene/World rows plus six new helper modules. Reuse media and installed dependencies. No old host writes or full media/node_modules duplication.",
+    "Root uses direct Vite CLI in a NEW private outDir and bundles the preserved selective worker against the exact index/final shell, retaining both actual terminals and byte rows. This source task has not done that new build.",
+    "Create matching new compiled receipt using the application contract. Current six-page parent has real Pass/Scholar results, public backups and actual exit0. Future first-Boatyard host requires actual completed Arrival and fresh unearned Boatyard, never falsely completed whole-Boatyard.",
+    "Root alone allocates a silent Firefox slot, serves exact new private host and runs the gated journey. Preserve actual failures, installed packs, public save cycles, terminal and optional PID-bound RSS. Keep separate baseline and streamed raw receipts.",
+    "Only after required actual player gates may root independently guard shared application. Root original Boatyard182-row transaction precedes shared future native composition; no implicit rebasing of historical guards."
+  ],
+  "concurrentRootObservations": [
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "f60265532f0dcba0013a148916a31bd60274038bb84d95a0e7be2a103c5d70cb",
+      "scope": "Concurrent root original Boatyard transaction; historical baseline preserved"
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+      "scope": "Concurrent root original Boatyard transaction; historical baseline preserved"
+    }
+  ],
+  "parentReportedActualAcceptance": "Root reported four original Arrival whole journeys locally accepted, 37 districts/six pages/30 main pieces. This is separate from this source-only task.",
+  "remainingDependencies": [
+    "Actual new compiled private finite-renderer source/shell/worker and served media receipt",
+    "Root serial actual installed/controller/offline/renderer/player runs",
+    "An independently played baseline of the exact same native media and actual pointer route before comparisons",
+    "Distinct legacy WorldScene/Interior/Calligraphy/Battle authority and real supported staff art; no fake native WorldScene alias, eight-page/ending parents or enemy identity"
+  ],
+  "actualBrowser": false,
+  "actualInstalled": false,
+  "actualOffline": false,
+  "actualPerformance": false,
+  "actualPlayerAcceptance": false
+}

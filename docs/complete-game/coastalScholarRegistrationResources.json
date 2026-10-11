@@ -1,0 +1,320 @@
+{
+  "sourceOnly": true,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "authoredInputs": [
+    {
+      "file": ".local/coastalVoyageRegistration/coastalVoyageRegistration-ready-source-hashes.json",
+      "sha256": "e5444a0500b8a80afb7ff230781cf0a25c78e1a2599c484e8f60d891fc657952"
+    },
+    {
+      "file": ".local/coastalPlayerIntegration/stages/Voyage/stage.json",
+      "sha256": "3b3ae4315531cd68070ee3f34a9349c3369801df8699e20104705bb0e0f3f5d3"
+    },
+    {
+      "file": ".local/coastalPlayerIntegration/stages/Scholar/stage.json",
+      "sha256": "20753f6fd8eb8d01369e99b86f5219a488a7f5a21005fcd48f367ff9babb7bc5"
+    },
+    {
+      "file": ".local/coastalVoyageRegistration/source-v1/proposal.json",
+      "sha256": "0ee3ff86bcd343e4bbe7bc1aa75d9faf11a9a0562a6bafa049a8cd8d547d0f34"
+    },
+    {
+      "file": ".local/coastalScholarRegistration/source-v2/proposal.json",
+      "sha256": "0d6117968244b49ee01022fe0a24bfbfe674a9cc1957c32e59fc4155611c21a0"
+    }
+  ],
+  "exactOriginalHosts": [
+    {
+      "file": "docs/stills/sprites.py",
+      "actualPreservedHostSHA256": "ee3b1a780efdb25f1b8a5b21590725d3a50645d37faaba2d426218641c7ac063",
+      "retainedUnappliedCandidate": ".local/coastalDeliveriesRegistration/source-v2/candidates/docs/stills/sprites.py",
+      "retainedUnappliedCandidateSHA256": "15e783eb57b8a1fecf78208f47a0e7bd81c6832f3c1b86cc1a576df0a07765f7",
+      "liveApplication": false,
+      "reason": "Old bulk writer remains retained evidence. Never run or require its unapplied after bytes as live source."
+    },
+    {
+      "file": "scripts/build-opening-assets.py",
+      "actualPreservedHostSHA256": "aaea3e73dcdacd2e32ba76d62f4fa88f3115a6074922c1f1937e96a028153a4d",
+      "retainedUnappliedCandidate": ".local/coastalDeliveriesRegistration/source-v2/candidates/scripts/build-opening-assets.py",
+      "retainedUnappliedCandidateSHA256": "076b9a75922b85759d153baf4220503472c19c7b7269257459751cb333e898c8",
+      "liveApplication": false,
+      "reason": "Old bulk writer remains retained evidence. Never run or require its unapplied after bytes as live source."
+    }
+  ],
+  "content": "Existing authored fictional coastal Scholar; teaching register is fusha. No historical reconstruction, dictionary quotation, scripture or invented source claim.",
+  "lexicon": {
+    "registeredDefinitions": 683,
+    "newDefinitions": 0,
+    "scholarChallengeWords": 183,
+    "regionalIntroductions": 140,
+    "campaignTotalsNotInflated": true,
+    "qualifiedReview": "pending"
+  },
+  "nativeArt": {
+    "receipt": {
+      "file": ".local/coastalScholarRegistration/media-v1/media-candidates.json",
+      "sha256": "5f10fb43cee1feac91483dedafeab979ec672123e19f3551dd7e58d09b3e267a"
+    },
+    "originalDrawings": 11,
+    "grounds": 1,
+    "props": 9,
+    "atlases": 1,
+    "atlas": "people-cohort-248.png",
+    "atlasSHA256": "6ef15659b630fc21c83d0176257bf104abb849c211715d024c583d90fc95c0d5",
+    "facelessFrame": [
+      16,
+      24
+    ],
+    "dimensions": [
+      256,
+      5952
+    ],
+    "exactDecodedPrefixRows": [
+      217,
+      223,
+      229,
+      235,
+      241,
+      247
+    ],
+    "preservedFrames": 3952,
+    "newFrames": 16,
+    "existingOwnerPeoplePNGUnchanged": true,
+    "actualRenderedComposition": "pending",
+    "ownerNativeAcceptance": "pending"
+  },
+  "audio": {
+    "proof": {
+      "file": ".local/coastalScholarRegistration/audio-proof.json",
+      "sha256": "95df49928c2ff38673ad45d7f6fa8fe96c0b44f98a51ba4db87c9a754bc87e91"
+    },
+    "canonicalBindings": [
+      {
+        "canonicalID": "caKeepBoth",
+        "sourceCandidate": "public/assets/opening/audio/coastalArrival-caKeepBoth.wav",
+        "sha256": "6ab09a5c79d1e17530db06b7ed3d48730368251134e376de21d3a854ab4bf867",
+        "pcmSHA256": "2f3cbdc2d319dbd27bb530d0d85c1fd741affc179a2a34c37dda55466824f36f",
+        "frames": 89190,
+        "rate": 22050,
+        "channels": 1,
+        "peak": 24867
+      },
+      {
+        "canonicalID": "cbChangeMeasurement",
+        "sourceCandidate": ".local/complete-game-evidence/coastalBoatyard-additive-media/candidates/public/assets/opening/audio/coastal-boatyard-cbChangeMeasurement.wav",
+        "sha256": "0601a55c3010b3362423aef6f4158231c2fe32b2c6b4c04d97d8a752a1e0de26",
+        "pcmSHA256": "a8f739e76ddc8f4bf97168135fe9801fc280ac11a83d1661218aee709da3d3f8",
+        "frames": 107671,
+        "rate": 22050,
+        "channels": 1,
+        "peak": 25398
+      },
+      {
+        "canonicalID": "ctRecordedEvening",
+        "sourceCandidate": ".local/coastalTravelRegistration/media-v3/candidates/public/assets/opening/audio/coastal-travel-ctRecordedEvening.wav",
+        "sha256": "b0ef4dde238626b894e454c31a58a53f0691d238b353fe5aeab5e4c907cd8b7c",
+        "pcmSHA256": "ed9b8ddd547f682c86f916758d76386822832c898e407638e932f61de4642f01",
+        "frames": 91790,
+        "rate": 22050,
+        "channels": 1,
+        "peak": 21950
+      },
+      {
+        "canonicalID": "ciWatchDirections",
+        "sourceCandidate": ".local/coastalIsletsRegistration/media-v1/candidates/public/assets/opening/audio/coastal-islets-ciWatchDirections.wav",
+        "sha256": "b8cc17e506649c3eb809582b746df1b8d3a15d0015d5b3a1053cc3c2c061ce15",
+        "pcmSHA256": "b9ae6f4c13f1a6e508d2a4af0fac7ac0f758215a98fbf5f34e79c8e2fbd4c2fb",
+        "frames": 115668,
+        "rate": 22050,
+        "channels": 1,
+        "peak": 25245
+      },
+      {
+        "canonicalID": "cdContentsOne",
+        "sourceCandidate": ".local/coastalDeliveriesRegistration/media-v1/candidates/public/assets/opening/audio/coastal-deliveries-cdContentsOne.wav",
+        "sha256": "c9552a65f533a92fcab8e331287bd25bfdc9ec1534c53b13955c071753e54627",
+        "pcmSHA256": "92f10127d274185db8b1c8df2599f67452b77a23fc9b47713f9349e4d12b5696",
+        "frames": 100220,
+        "rate": 22050,
+        "channels": 1,
+        "peak": 24215
+      },
+      {
+        "canonicalID": "cvPastNotPlan",
+        "sourceCandidate": ".local/coastalVoyageRegistration/media-v1/candidates/public/assets/opening/audio/coastal-voyage-cvPastNotPlan.wav",
+        "sha256": "10dcf2132439029592bcc87f04ba277713c339f015b2d8d019d9712b50a0c611",
+        "pcmSHA256": "2573f968a8e2e55568dd71a90794c31a4b75f1f9b858a66a5c891f2ca9ca4925",
+        "frames": 93684,
+        "rate": 22050,
+        "channels": 1,
+        "peak": 25847
+      }
+    ],
+    "exactReuses": 6,
+    "newClips": 0,
+    "aliasRows": 0,
+    "voice": "existing installed Majed development placeholders, not human recordings",
+    "independentNonemptyPCMDecoded": true,
+    "playback": 0,
+    "browserEndedBindings": 0,
+    "qualifiedNativeReview": "pending"
+  },
+  "actualScopedTools": [
+    {
+      "command": "node --test scripts/coastalScholarRegistration.test.mjs",
+      "session": 2570,
+      "exitCode": 0,
+      "pass": 10,
+      "fail": 0,
+      "skip": 0,
+      "stdout": {
+        "file": ".local/coastalScholarRegistration/test-first.stdout.txt",
+        "sha256": "72ef9a50e28044d4bd196ef2ff26fcbe7a26e339306f6e06c9af8581a50355da"
+      },
+      "stderr": {
+        "file": ".local/coastalScholarRegistration/test-first.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "command": "node --test scripts/coastalScholarRegistration.test.mjs",
+      "session": 79560,
+      "exitCode": 0,
+      "pass": 11,
+      "fail": 0,
+      "skip": 0,
+      "stdout": {
+        "file": ".local/coastalScholarRegistration/test-final.stdout.txt",
+        "sha256": "56766a14122aaf8c862bd86298d2833a35449ad13000f06a2b1e13dcb4a6907e"
+      },
+      "stderr": {
+        "file": ".local/coastalScholarRegistration/test-final.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "command": "node --test scripts/coastalScholarRegistration.test.mjs",
+      "session": 49141,
+      "exitCode": 0,
+      "pass": 11,
+      "fail": 0,
+      "skip": 0,
+      "stdout": {
+        "file": ".local/coastalScholarRegistration/test-handoff.stdout.txt",
+        "sha256": "de97b773249464ffcd70c591c46978bac3739875fc0068d3ba9b6ca2fb722525"
+      },
+      "stderr": {
+        "file": ".local/coastalScholarRegistration/test-handoff.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "sourceEvidence": {
+    "compiler": {
+      "file": ".local/coastalScholarRegistration/source-proof.json",
+      "sha256": "8a4b810771e8b2c3d98decf2c1ea63957cd6c9cf7a6e805215bfde05889454da"
+    },
+    "reducersAndCodecs": {
+      "file": ".local/coastalScholarRegistration/adapter-proof.json",
+      "sha256": "08458560ab1c4ff8bb6a10e1b4add8bdc5b3d80328dad483425879dc4c9e714e"
+    },
+    "privateBrowserGraphInputs": 660,
+    "browserBuildIsOnlySourceGraph": true,
+    "physicalTargets": 154,
+    "bareTables": 77,
+    "demoChapters": 11,
+    "sourceBranches": 6,
+    "commandsAndCodecRestoresPerBranchWithoutRecaps": 3,
+    "commandsAndCodecRestoresPerBranchWithRecaps": 15,
+    "actualReducerAnswersPerSourceFixture": 183,
+    "sourceRecalls": "explicit unearned fixtures",
+    "meetingAndTrialDoNotAwardPage": true,
+    "separateFolioRequired": true,
+    "oneMissedTrialRejectsPage": true,
+    "optionalRecapsGatePage": false,
+    "normalDemoIsolation": true,
+    "missingWholeVoyageParentsRejectedBeforeOutput": true
+  },
+  "retainedFailures": [
+    {
+      "file": "composition-first-failure.json",
+      "exitCode": 1,
+      "failure": "Missing campaignJourney host in old graph; partial source-v1 retained. New exact unchanged host guard added.",
+      "evidence": {
+        "file": ".local/coastalScholarRegistration/composition-first-failure.json",
+        "sha256": "4eb89833d70d3f84796466a6fb1f1b5a512db0b6db327e3329f2bb436a981cdd"
+      }
+    },
+    {
+      "file": "source-first.stderr.txt",
+      "exitCode": 1,
+      "failure": "Earlier Council comparison included the declared new doorway look/collision. Only that declared delta is now removed for comparison.",
+      "evidence": {
+        "file": ".local/coastalScholarRegistration/source-first.stderr.txt",
+        "sha256": "ec05094218a4536b92525963e8a9c252c821961734dd922b586739a0061a6c88"
+      }
+    },
+    {
+      "file": "source-second-failure.json",
+      "exitCode": 1,
+      "failure": "Compiler has interactions/collision/sprites, not objects; actual interface corrected.",
+      "evidence": {
+        "file": ".local/coastalScholarRegistration/source-second-failure.json",
+        "sha256": "593d430db56b3422a0b1acf0dad2b4e004b2aba4e9848d0385f1dc0c9a842d79"
+      }
+    },
+    {
+      "file": "audio-first-failure.json",
+      "exitCode": 1,
+      "failure": "Resolver omitted separate registered Arrival model bank; exact canonical JSON banks now read, no aliases.",
+      "evidence": {
+        "file": ".local/coastalScholarRegistration/audio-first-failure.json",
+        "sha256": "3fd234ab7416d65365083074be3ad2965352828f6293968bbda99a24d2d78fd0"
+      }
+    },
+    {
+      "file": "adapter-first.stderr.txt",
+      "exitCode": 1,
+      "failure": "Explicit source fixture lacked existing Village delivered fact, so old reducer rejected trial start. Fixture corrected, real trial rule retained.",
+      "evidence": {
+        "file": ".local/coastalScholarRegistration/adapter-first.stderr.txt",
+        "sha256": "befa3fb020c0e5c0e59476d5311e0d780f025e57201dbc661c98b2ed8f94786e"
+      }
+    },
+    {
+      "file": "freeze-host-first-failure.json",
+      "exitCode": 1,
+      "failure": "Final freeze rejected concurrent actual Python-host drift. Original guard remains exact and unsatisfied; no host rollback or guard refresh performed.",
+      "evidence": {
+        "file": ".local/coastalScholarRegistration/freeze-host-first-failure.json",
+        "sha256": "80a490c62f1f0fbba817d5b9d2ec7c31254ae41dcc8d97d52d34a73db2de153c"
+      }
+    }
+  ],
+  "retainedPreliminaryPolicy": {
+    "file": ".local/coastalScholarRegistration/source-v2/proposal.json",
+    "sha256": "0d6117968244b49ee01022fe0a24bfbfe674a9cc1957c32e59fc4155611c21a0"
+  },
+  "policyCorrection": "v3 phases the newly changing campaignJourney host by exact before/after row; v2 metadata retained and pinned, no prior guard refreshed.",
+  "actualGenuineParents": 0,
+  "actualApplication": 0,
+  "actualBrowser": 0,
+  "ordinaryBuild": 0,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "network": 0,
+  "microphone": 0,
+  "audioPlayback": 0,
+  "sourceFixturesUnearned": true,
+  "remaining": [
+    "Root guarded shared application and separate build",
+    "Genuine whole Voyage cohort, all3 profiles plus public",
+    "Actual183-question recall/challenge/separate folio with both recap variants",
+    "Actual native rendering,performance,offline,media-ended and reload/export/restore journeys",
+    "Qualified/native language and human/owner acceptance"
+  ],
+  "releaseReady": false,
+  "published": false,
+  "sourceFreezeHostAdmission": false
+}

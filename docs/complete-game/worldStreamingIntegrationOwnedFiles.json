@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "ownership": "ONLY these NEW worldStreamingIntegration files and private namespace. Old docs/complete-game/worldStreamingIntegration.json is frozen and not owned.",
+  "fileCount": 24,
+  "files": [
+    {
+      "file": "docs/complete-game/worldStreamingIntegrationApplication.json",
+      "sha256": "a7504744e6cecf01cc427bc92e43632969fff32976c43b7c3182635733730cb3",
+      "bytes": 4593
+    },
+    {
+      "file": "docs/complete-game/worldStreamingIntegrationEvidence.json",
+      "sha256": "60234a68187ebd8429aa17f20a1f747090e41a1113394e28d9e812ab8eb7e806",
+      "bytes": 7623
+    },
+    {
+      "file": "docs/complete-game/worldStreamingIntegrationHandoff.md",
+      "sha256": "de9d96d9eaceb29a037c5e7d4235f7f4a5eb1540ee08440bcaea6be58779fe07",
+      "bytes": 3874
+    },
+    {
+      "file": "docs/complete-game/worldStreamingIntegrationResources.json",
+      "sha256": "562a1fed60674dbcb24d591d7cb0ff2b89c3128f271c165c3015e176ef205401",
+      "bytes": 7283
+    },
+    {
+      "file": "scripts/worldStreamingIntegration.test.mjs",
+      "sha256": "7b1048dc5bdf1d03a0246d0114640dd7e07e10afbfaa5b01b8557a43441a93bf",
+      "bytes": 2814
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationApplication.mjs",
+      "sha256": "0adc6f394e96d296143c5dedb635226885b693df82d8facf0bc929254adeaa3c",
+      "bytes": 5445
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationCandidates.mjs",
+      "sha256": "c9661cdf3642664a8ef064581c8e6b49f0e8dd481abcb560eb08fcf568f13806",
+      "bytes": 7205
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationCompare.mjs",
+      "sha256": "f4babe606db9034a822cce6670546bbb7a7575a506056344e97784a7839d9774",
+      "bytes": 3238
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationFirefox.mjs",
+      "sha256": "b86ade3d2cbee340c943218f2fae9512ca722e899714ebfc76d0e4b693b6893a",
+      "bytes": 721
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationFreeze.mjs",
+      "sha256": "82b261598e6e6edf38fdea0eb56ce51718c4103d7b52f056aa8b697366ee70b4",
+      "bytes": 2943
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationJourney.mjs",
+      "sha256": "058c0ca744fa3ab923dcbeda250696f8dd13f58acae917bf4ad81e8f0664ec95",
+      "bytes": 15826
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationParents.mjs",
+      "sha256": "fde7b09dffb08e72e1e888cbc5661eb4111ea27b397162fb0ccf692873018e94",
+      "bytes": 4796
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationPlan.mjs",
+      "sha256": "5851bbafc5feafe08aab4dc88ed0051198ec026b8c7bfae6581014f026c0f20c",
+      "bytes": 4365
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationPreflight.mjs",
+      "sha256": "0c16e1fee8f4aedc2addc78a059470e8fa6463cf2ab2f3cdac4e22ee180960b8",
+      "bytes": 7611
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationSourceProof.mjs",
+      "sha256": "dab21530813694a2cfcadd6152d51db53e63846a84680099c12f450c64fca24c",
+      "bytes": 5390
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationTestConfig.mjs",
+      "sha256": "5649b13e851328dd95ec4019e620ed579fb34e83e3d5323d43eb4bedd781e55b",
+      "bytes": 1040
+    },
+    {
+      "file": "src/services/worldStreamingIntegration.test.js",
+      "sha256": "5de10f6257cd6e92c93043f379ba73f0cc5dd09a1a82d6d2bcbd5a20ddf5519a",
+      "bytes": 11077
+    },
+    {
+      "file": "src/services/worldStreamingIntegrationAudio.js",
+      "sha256": "0c13e71a480edb9ed31cc2862dd59c4038213e1b829b47b2258fddea371b8b04",
+      "bytes": 1620
+    },
+    {
+      "file": "src/services/worldStreamingIntegrationHost.js",
+      "sha256": "a8a5855d077a041f99c084adc107a1ff185c728304be9aadfdf0184d770cfebd",
+      "bytes": 2607
+    },
+    {
+      "file": "src/services/worldStreamingIntegrationOpening.js",
+      "sha256": "7113ffef31e66bc25e2c32c5948fd7e313b89c61cf06cc7c187c750f7011bf63",
+      "bytes": 2650
+    },
+    {
+      "file": "src/services/worldStreamingIntegrationProbe.js",
+      "sha256": "b08c1753de4073db1fb9f17c0ab33097d9030e389785626f5754f219dc546dc4",
+      "bytes": 1732
+    },
+    {
+      "file": "src/services/worldStreamingIntegrationSelection.js",
+      "sha256": "1b58704437435a51068efd74c8cfb1a4fee41fcd61c67645b38af9d32ebe9199",
+      "bytes": 2573
+    },
+    {
+      "file": "src/services/worldStreamingIntegrationURLs.js",
+      "sha256": "a10454f460796e6f6a42a09b37f56495982aecb46c7d44559a6bc48fca2020c4",
+      "bytes": 885
+    }
+  ],
+  "self": "docs/complete-game/worldStreamingIntegrationOwnedFiles.json",
+  "selfExcludedFromHashes": true,
+  "privateInventory": {
+    "path": ".local/worldStreamingIntegration/worldStreamingIntegration-private-inventory.json",
+    "sha256": "8c251bb3cda404f8710958b6ba382d3d6e1b5c114bd01d6589a4fb3222be7d30",
+    "files": 51,
+    "bytes": 1816702
+  },
+  "preservation": {
+    "schema": 1,
+    "sourceOnly": true,
+    "checkedMapFactProjections": 936,
+    "checkedPictureBindings": 21344,
+    "editions": [
+      {
+        "edition": "current231",
+        "nativeSourceCohort": "13507fb0b92c8a2a7869bdaeac0942a91725e2610b7a526be6cd1c50b9e53fd4",
+        "actualMapCount": 231,
+        "actualCastRows": 217,
+        "maxSelectedPictures": 35,
+        "maxDeclaredRGBABytes": 12290664,
+        "unchangedNativeIndexSHA256": "f8b8f97594aca0f320297e6d77737509c6108ad59481025af5c53b50827e7fe4",
+        "actualRuntime": false
+      },
+      {
+        "edition": "futureBoatyard237",
+        "nativeSourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+        "actualMapCount": 237,
+        "actualCastRows": 223,
+        "maxSelectedPictures": 35,
+        "maxDeclaredRGBABytes": 12438120,
+        "unchangedNativeIndexSHA256": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300",
+        "actualRuntime": false
+      }
+    ],
+    "exactBaselineFiles": 134,
+    "externalObservations": [
+      {
+        "file": "src/components/Opening/OpeningWorld.jsx",
+        "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+        "afterSHA256": "f60265532f0dcba0013a148916a31bd60274038bb84d95a0e7be2a103c5d70cb",
+        "scope": "Concurrent root original Boatyard transaction; historical baseline preserved"
+      },
+      {
+        "file": "src/game/scenes/OpeningScene.js",
+        "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+        "afterSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+        "scope": "Concurrent root original Boatyard transaction; historical baseline preserved"
+      }
+    ],
+    "originalGuardsRefreshed": false,
+    "actualBrowser": false,
+    "actualPerformance": false
+  },
+  "actualBrowser": false,
+  "actualServer": false,
+  "actualRuntimeAcceptance": false,
+  "actualPerformanceAcceptance": false,
+  "sharedApplication": false
+}

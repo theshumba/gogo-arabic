@@ -1,3 +1,9 @@
+import {freshCoastalBoatyard,validateCoastalBoatyard} from '../../data/oasis/coastalBoatyard.js';
+import {coastalBoatyardDemoMoment} from '../../data/oasis/coastalBoatyardDemo.js';
+import {coastalBoatyardStoryReady} from '../../data/oasis/coastalBoatyardReadiness.js';
+import {coastalBoatyardAvailable} from '../../data/oasis/coastalBoatyardCommands.js';
+import {coastalBoatyardCommandAction,coastalBoatyardTrialAction} from '../../data/oasis/coastalBoatyardPlayerBridge.js';
+import {rememberCoastalBoatyard} from './openingSlice.js';
 import {validateCoastalArrival,freshCoastalArrival} from '../../data/oasis/coastalArrival.js';
 import {coastalArrivalCommandResult} from '../../data/oasis/coastalArrivalSave.js';
 import {coastalArrivalDemoMoment} from '../../data/oasis/coastalArrivalDemo.js';
@@ -127,6 +133,9 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  setCoastalBoatyardState(state,{payload}) {state.coastalBoatyard=validateCoastalBoatyard(payload,{demo:IS_DEMO});},
+  resetDemoCoastalBoatyard(state) {if(IS_DEMO)state.coastalBoatyard=freshCoastalBoatyard();},
+  setDemoCoastalBoatyardMoment(state,{payload}) {if(IS_DEMO){const next=coastalBoatyardDemoMoment(payload?.id,payload?.variant);if(next)state.coastalBoatyard=next;}},
   setCoastalArrivalState(state,{payload}) {state.coastalArrival=validateCoastalArrival(payload,{demo:IS_DEMO});},
   resetDemoCoastalArrival(state) {if(IS_DEMO)state.coastalArrival=freshCoastalArrival();},
   setDemoCoastalArrivalMoment(state,{payload}) {if(IS_DEMO){const s=coastalArrivalDemoMoment(payload?.id,payload?.variant);if(s)state.coastalArrival=s;}},
@@ -1004,6 +1013,15 @@ export const startMountainShelterTrial=payload=>(dispatch,getState)=>{
  dispatch(startOpeningTrial(payload));
 };
 
+export const {resetDemoCoastalBoatyard,setDemoCoastalBoatyardMoment}=slice.actions;
+export const coastalBoatyardCommand=(event,physical)=>(dispatch,getState)=>{
+ const changed=dispatch(coastalBoatyardCommandAction(event,physical,{demo:IS_DEMO,replaceLeaf:leaf=>slice.actions.setCoastalBoatyardState(leaf)}));
+ if(!changed)return false;
+ const state=getState();
+ if(!IS_DEMO&&coastalBoatyardAvailable(state)&&coastalBoatyardStoryReady(state.oasisJourney.coastalBoatyard))dispatch(rememberCoastalBoatyard());
+ return true;
+};
+export const startCoastalBoatyardTrial=(payload,physical)=>coastalBoatyardTrialAction(payload,{startTrial:startOpeningTrial,demo:IS_DEMO,physical});
 export const {resetDemoCoastalArrival,setDemoCoastalArrivalMoment}=slice.actions;
 export const coastalArrivalCommand=(event,physical)=>(dispatch,getState)=>{
  const next=coastalArrivalCommandResult(getState(),event,{demo:IS_DEMO,physical});if(!next)return;

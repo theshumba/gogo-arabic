@@ -1,0 +1,31 @@
+{
+  "namespace": "continuingLifeIntegration",
+  "sourceOnly": true,
+  "frozenInputs": ["ContinuingLife51", "NativeOfflineIntegration preparation12/current231", "NativeOfflineIntegration preparation12/futureBoatyard237", "Cloud23", "CloudSnapshotContinuation26", "CloudDurableRepository20", "CloudLocalServiceIntegration19", "StoryContinuity28"],
+  "resources": {
+    "originalDialogue": "Read-only exact frozen continuingLifeLines.js, 50 original fictional fully vowelled models, qualified/native review pending",
+    "privateAudio": ".local/continuingLife/audio/manifest.json, 50 existing file-only Majed clips and nine canonical reuses, no generation/copy/playback in this task",
+    "privateArt": "Frozen life resources:29 original native entries and seven profession pixel reuses. Original owner217 rows remain exact",
+    "newMedia": 0,
+    "newCampaignWords": 0,
+    "newAtlasAndGrounds": "Missing materialisation: separate six-row appended atlas and four ground files. Required explicit source/pack/shell cohort before menu activation",
+    "schemaFixtures": "Synthetic structural metadata hashes/bytes only, no actual media readiness or clearance"
+  },
+  "installedAPIs": {"react":"19.2.4, installed README/types and existing hooks usage", "esbuild":"0.27.3, installed README and lib/main.d.ts write:false/metafile APIs", "vitest":"3.2.4, existing installed scoped runner", "redux":"Existing frozen reducers and installed Redux Toolkit configureStore"},
+  "constraints": {"browser":false,"server":false,"network":false,"playback":false,"microphone":false,"ordinaryBuild":false,"mediaCopies":0,"sharedApplied":false,"publication":false,"reserveBytes":1610612736},
+  "retainedFailures": [
+    {"receipt":"Initial baseline attempt, tool output only", "reason":"NativeOffline manifest file rows are objects, initial string-only reader rejected ERR_INVALID_ARG_TYPE. No initial baseline file was created"},
+    {"receipt":"candidates-first.log", "reason":"16 extensionless sparse resolver errors"},
+    {"receipt":"candidates-second.log and candidates-third.log", "reason":"Future World objective anchor differs; failed Python patch also retained in tool output only"},
+    {"receipt":"candidates-fourth.log", "reason":"Authored candidate concatenation syntax"},
+    {"receipt":"candidates-fifth.log", "reason":"Future NativeWord scope contains Boatyard"},
+    {"receipt":"tests-first.log", "reason":"Three demo pose fixtures did not reflect physical pose into demo opening"},
+    {"receipt":"mounted-first.log", "reason":"Explicit jsdom hidden/React flush fixture missing"},
+    {"receipt":"schema-first.log", "reason":"Node24 read-only global crypto accessor"},
+    {"receipt":"schema-second.log", "reason":"Metadata-only atlas fixture omitted16x24 frame descriptors"},
+    {"receipt":"schema-third.log", "reason":"structuredClone retained aliased old-map references; negative fixture changed its own fake base. JSON isolation corrected the negative test"},
+    {"receipt":"owned-final-node.log", "reason":"18/19, concurrent root Boatyard registration shifted inherited compiled cast base. NEW adapter now maps explicit canonical life IDs to declared baseRows"},
+    {"receipt":"source-graph-final.log", "reason":"Memory CSS graph required explicit output path, while write:false remains mandatory"}
+  ],
+  "actualAcceptance": {"browser":false,"player":false,"nativeAssets":false,"qualifiedLanguage":false,"human":false,"owner":false,"cloudDeviceAccount":false}
+}

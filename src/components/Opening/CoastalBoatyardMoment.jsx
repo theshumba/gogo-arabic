@@ -10,7 +10,7 @@ import {NATIVE_WORDS} from '../../data/oasis/roadCurriculum.js';
 import {COASTAL_ARRIVAL_WORDS} from '../../data/oasis/coastalArrivalWords.js';
 import {wordModality} from '../../data/opening/learning.js';
 const names=Object.fromEntries(COASTAL_BOATYARD_CAST.map(([id,name])=>[id,name])),bank={...NATIVE_WORDS,...COASTAL_ARRIVAL_WORDS,...COASTAL_BOATYARD_WORDS};
-export default function CoastalBoatyardMoment({moment,state:s,opening,demo=false,audio,command,onStudyWord,onTrial,onSpeech,onClose}){
+export default function CoastalBoatyardMoment({moment,state:s,opening,demo=false,audio,command,onStudyWord,onTrial,onSpeech,renderDemoCheck,onClose}){
  const[variant,setVariant]=useState('two-piece'),[busy,setBusy]=useState(false),[note,setNote]=useState('');const alive=useRef(false),locked=useRef(false),c=coastalBoatyardConversation(s),t=coastalBoatyardTurn(s);
  useEffect(()=>{alive.current=true;return()=>{alive.current=false;audio?.stop?.();};},[audio]);
  const play=async(id,done)=>{if(locked.current)return;locked.current=true;setBusy(true);setNote('');try{if(!audio?.play)throw Error('This model’s voice is not available.');await audio.play(id);if(alive.current)done?.();}catch(e){if(alive.current)setNote(e.message);}finally{locked.current=false;if(alive.current)setBusy(false);}};
@@ -20,7 +20,7 @@ export default function CoastalBoatyardMoment({moment,state:s,opening,demo=false
  const needed=ids=>{const next=ids.find(id=>!taught([id]));return next&&<><p>Learn the next word, then return to this work.</p><button disabled={busy||!onStudyWord} data-boatyard-next-word={next} onClick={()=>onStudyWord(next)}>Learn {bank[next]?.en||next}</button></>;};
  const study=COASTAL_BOATYARD_STUDIES[moment.study||moment.map],reading=coastalBoatyardReadings(s).find(r=>r.object===moment.id),role=Object.keys(COASTAL_BOATYARD_RETURNS).find(k=>COASTAL_BOATYARD_RETURNS[k]===moment.id),n=s.work.tasks.length,workId=COASTAL_BOATYARD_WORK_STEPS[n],target=COASTAL_BOATYARD_WORK_TARGETS[workId];
  const nextPerson={'find-carpenter':'coastalBoatyardBilal','find-inspector':'coastalBoatyardRuqayya','find-sailmaker':'coastalBoatyardDana','find-clerk':'coastalBoatyardYasir','find-final-inspector':'coastalBoatyardRuqayya','find-mentor':'coastalBoatyardMarwan','find-coordinator':'coastalBoatyardSawsan'}[s.phase];
- const skip=id=>demo&&<button disabled={busy} onClick={()=>call('skip',{id,variant:s.variant||variant})}>Continue the {id} story in demo</button>;
+ const skip=id=>demo&&(renderDemoCheck?renderDemoCheck(id,()=>call('skip',{id,variant:s.variant||variant}),busy):<button disabled={busy} onClick={()=>call('skip',{id,variant:s.variant||variant})}>Continue the {id} story in demo</button>);
  const checks={
  'check-original':{id:'coastalBoatyard-original-card',type:'check-original',words:['sijill','qumash'],data:{amount:1},label:'Check the unchanged one-piece estimate',skip:'original'},
  'inspect-hull':{id:'coastalBoatyard-hull-check-card',type:'hull-check',words:['qarib','lawh','watad','sham'],label:'Check the actual hull repair separately',skip:'hull-check'},

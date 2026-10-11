@@ -4,7 +4,7 @@ import {openingCameraFocus} from '../src/data/opening/camera.js';
 import {OPENING_PLACEMENTS,getOpeningMap,openingBlocked} from '../src/data/opening/placements.js';
 import {COASTAL_BOATYARD_WORDS} from '../src/data/oasis/coastalBoatyardWords.js';
 import {COASTAL_BOATYARD_TEACHING} from '../src/data/oasis/coastalBoatyardTeaching.js';
-import {WORDS} from '../src/data/opening/learning.js';
+import {WORDS,wordModality,nextOpeningLetter} from '../src/data/opening/learning.js';
 export function coastalBoatyardPublicControls(page,{mode='normal'}={}){
  const key=(mode==='demo'?'gogo-demo:':'')+'persist:gogo-arabic';
  const state=()=>page.evaluate(key=>Object.fromEntries(Object.entries(JSON.parse(localStorage.getItem(key)||'{}')).filter(([k])=>k!=='_persist').map(([k,v])=>[k,JSON.parse(v)])),key);
@@ -26,10 +26,35 @@ export function coastalBoatyardPublicControls(page,{mode='normal'}={}){
   }
   throw Error('Public pointer could not reach '+id);
  }
+ async function moveTo(goal){
+  for(let attempt=0;attempt<60;attempt++){
+   await settle();const root=await state(),o=await opening();if(o.position.x===goal.x&&o.position.y===goal.y)return;
+   const map=getOpeningMap(o.map,o.facts||{},root.oasisLife,root.villageLife,root.oasisJourney),encode=p=>p.x+','+p.y;
+   assert(!openingBlocked(map,goal.x,goal.y),'Collision-valid public carry target');
+   const queue=[o.position],previous=new Map([[encode(o.position),null]]),portals=new Set(map.interactions.filter(t=>t.warp).map(encode)),people=new Set(map.people.map(encode));let end;
+   for(let index=0;index<queue.length;index++){
+    const p=queue[index];if(p.x===goal.x&&p.y===goal.y){end=p;break;}
+    for(const[dx,dy]of[[0,1],[-1,0],[1,0],[0,-1]]){const next={x:p.x+dx,y:p.y+dy},key=encode(next);if(previous.has(key)||openingBlocked(map,next.x,next.y)||portals.has(key)||people.has(key))continue;previous.set(key,encode(p));queue.push(next);}
+   }
+   assert(end,'Actual collision-valid public pointer carry route');const route=[];for(let p=encode(end);p&&p!==encode(o.position);p=previous.get(p)){const[x,y]=p.split(',').map(Number);route.unshift({x,y});}
+   const guide=await page.locator('[data-opening-guide]').boundingBox(),inset=guide?Math.ceil(844-guide.y+12):0,focus=openingCameraFocus(map,o.position,390,844,2,inset),project=p=>({x:195+(p.x*16+8-focus.x)*2,y:422+(p.y*16+8-focus.y)*2});
+   const bottom=Math.min(670,await page.getByRole('button',{name:'Look or talk',exact:true}).evaluate(e=>e.parentElement.parentElement.getBoundingClientRect().top)-12),visible=p=>p.x>16&&p.x<374&&p.y>80&&p.y<bottom;let step;
+   for(const p of route){if(!visible(project(p)))break;step=p;}assert(step,'Visible public carry route step');const point=project(step);await page.mouse.click(point.x,point.y);await page.waitForTimeout(300);
+  }
+  throw Error('Actual public carry pointer route did not reach its target');
+ }
  async function walkTo(destination){const start=(await opening()).map;if(start===destination)return;const queue=[{map:start,path:[]}],seen=new Set([start]);for(let i=0;i<queue.length;i++){const current=queue[i];if(current.map===destination){for(const t of current.path)await approach(t.id,false,true);return;}for(const t of OPENING_PLACEMENTS.maps[current.map]?.interactions||[])if(t.warp&&!t.requiresIntegration&&OPENING_PLACEMENTS.maps[t.warp.to]&&!seen.has(t.warp.to)){seen.add(t.warp.to);queue.push({map:t.warp.to,path:[...current.path,{id:t.id}]});}}throw Error('No actual connected native route to '+destination);}
- async function finishWord(id){assert(WORDS[id],'Exact registered canonical word '+id);if(COASTAL_BOATYARD_WORDS[id])assert.equal(await dialog().locator('[data-word-context="'+id+'"]').textContent(),COASTAL_BOATYARD_TEACHING[id].context);await click('Learn this word');await click('Hear the word');await click('Choose the word');const o=await opening();if(o.profile==='beginner')await click('Hear the question');await dialog().locator('[data-opening-choice="'+id+'"]').click();await click('Continue');await click('Continue');if(await dialog().getByRole('heading',{name:/One new letter/}).count())throw Error('Complete the actual established letter lesson before continuing; this driver creates no letter evidence');}
+ async function finishWord(id){
+  assert(WORDS[id],'Exact registered canonical word '+id);const prior=await opening(),letter=nextOpeningLetter(prior,id);
+  if(COASTAL_BOATYARD_WORDS[id])assert.equal(await dialog().locator('[data-word-context="'+id+'"]').textContent(),COASTAL_BOATYARD_TEACHING[id].context);
+  await click('Learn this word');await click('Hear the word');await dialog().getByRole('button',{name:'Choose the word',exact:true}).waitFor();await click('Choose the word');
+  const q=dialog().locator('[data-opening-question="'+id+'"]');await q.waitFor();assert.equal(await q.getAttribute('data-modality'),wordModality(prior,id));if(wordModality(prior,id)==='listen')await click('Hear the question');
+  await q.locator('[data-opening-choice="'+id+'"]').click();await q.getByRole('status').filter({hasText:'Practised with support.'}).waitFor();await click('Continue');await click('Continue');
+  if(letter){await click('Hear this letter');await dialog().getByRole('button',{name:letter.letter,exact:true}).click();await dialog().getByRole('status').filter({hasText:'That is the letter.'}).waitFor();await click('Continue');}
+  const actual=await opening();assert(actual.words[id]?.taughtAt&&actual.words[id].modalities?.[wordModality(actual,id)]?.taughtAt);if(letter)assert(actual.letters[letter.letter]);
+ }
  async function learnNeeded(){for(let n=0;n<20;n++){const b=dialog().locator('[data-boatyard-next-word]');if(!await b.count())return;const id=await b.getAttribute('data-boatyard-next-word');await b.click();await finishWord(id);}throw Error('Word teaching did not return to current exchange');}
- return {state,opening,leaf,dialog,click,ready,changed,settle,approach,walkTo,finishWord,learnNeeded,close:()=>click('Back to the boatyard')};
+ return {state,opening,leaf,dialog,click,ready,changed,settle,approach,moveTo,walkTo,finishWord,learnNeeded,close:()=>click('Back to the boatyard')};
 }
 export async function coastalBoatyardNormalStores(page){
  return page.evaluate(async()=>{

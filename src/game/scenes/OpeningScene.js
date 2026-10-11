@@ -1,3 +1,8 @@
+import {nativePeopleAtlasInfo} from '../../data/oasis/nativePeopleAtlas.js';
+import {COASTAL_BOATYARD_IDS} from '../../data/oasis/coastalBoatyardPlaces.js';
+import {COASTAL_BOATYARD_ART} from '../../data/oasis/coastalBoatyardArt.js';
+import {coastalBoatyardAvailable} from '../../data/oasis/coastalBoatyardCommands.js';
+import {coastalBoatyardDrawCarry} from '../../data/oasis/coastalBoatyardSceneBridge.js';
 import {COASTAL_ARRIVAL_IDS,COASTAL_ARRIVAL_ART_CONTRACT} from '../../data/oasis/coastalArrivalPlaces.js';
 import {coastalArrivalPlayerCarry} from '../../data/oasis/coastalArrivalProjection.js';
 import {MOUNTAIN_SCHOLAR_IDS,MOUNTAIN_SCHOLAR_ART} from '../../data/oasis/mountainScholarPlaces.js';
@@ -81,6 +86,8 @@ import { POND_WORDS } from '../../data/oasis/villageLife.js';
 
 const directionRows = { down: 0, left: 1, right: 2, up: 3 };
 const assetRoot = `${import.meta.env.BASE_URL}assets/opening/`;
+const peopleAtlas=nativePeopleAtlasInfo(OPENING_PLACEMENTS.peopleRows);
+if(!peopleAtlas)throw Error('The registered native cast must preserve every original atlas row.');
 export class OpeningScene extends Phaser.Scene {
   constructor() { super('OpeningScene'); }
   preload() {
@@ -90,9 +97,9 @@ export class OpeningScene extends Phaser.Scene {
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
       // Story projections also use alternate art that is absent from the initial placements.
-      const projected = Boolean(MOUNTAIN_SCHOLAR_ART[id] || COASTAL_ARRIVAL_ART_CONTRACT.pieces[id]);
+      const projected = Boolean(MOUNTAIN_SCHOLAR_ART[id] || COASTAL_ARRIVAL_ART_CONTRACT.pieces[id] || COASTAL_BOATYARD_ART[id]);
       if (!used && !projected && !id.startsWith('catalogue-') && !id.startsWith('script-') && !id.startsWith('observatory-') && !id.startsWith('archives-') && !id.startsWith('market-') && !id.startsWith('provision-') && !id.startsWith('makers-') && !id.startsWith('exchange-') && !id.startsWith('evening-') && !id.startsWith('council-') && !id.startsWith('farm-village-') && !id.startsWith('canal-') && !id.startsWith('orchard-') && !id.startsWith('animal-care-') && !id.startsWith('farm-workshops-') && !id.startsWith('farm-harvest-') && !id.startsWith('camp-welcome-') && !id.startsWith('camp-herds-') && !id.startsWith('camp-weavers-') && !id.startsWith('camp-stories-') && !id.startsWith('camp-stars-') && !id.startsWith('pass-') && !id.startsWith('shelter-') && !id.startsWith('weather-') && !id.startsWith('hearth-') && !id.startsWith('healer-') && !id.startsWith('ridge-arrival-') && !id.startsWith('camp-departure-') && !['binder-dry','binder-page','binder-cover','binder-ink','binder-rack-dry','binder-ordered-book','binder-bound-book','binder-reported-book','library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete'].includes(id)) continue;
-      const path = `${assetRoot}${id}.png`;
+      const path = `${assetRoot}${id==='people'?peopleAtlas.filename:id+'.png'}`;
       if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
     }
@@ -178,6 +185,8 @@ export class OpeningScene extends Phaser.Scene {
     if(MOUNTAIN_HEARTH_IDS[id])for(const role of Object.keys(MOUNTAIN_HEARTH_ACTORS)){const art=this.add.image(0,0,'opening:hearth-held-tray-empty').setOrigin(0).setVisible(false);this.hearthCargoArts.set(role,art);this.displays.push(art);}
     this.healerTowelArt=MOUNTAIN_HEALER_IDS[id]?this.add.image(0,0,'opening:healer-held-towel').setOrigin(0).setVisible(false):null;
     if(this.healerTowelArt)this.displays.push(this.healerTowelArt);
+    this.coastalBoatyardCargoArt=COASTAL_BOATYARD_IDS[id]?this.add.image(0,0,'opening:coastalBoatyard-kit-held').setOrigin(0).setVisible(false):null;
+    if(this.coastalBoatyardCargoArt)this.displays.push(this.coastalBoatyardCargoArt);
     this.coastalArrivalCargoArt=COASTAL_ARRIVAL_IDS[id]?this.add.image(0,0,'opening:coastal-arrival-crate').setOrigin(0).setVisible(false):null;
     if(this.coastalArrivalCargoArt)this.displays.push(this.coastalArrivalCargoArt);
     this.departurePlayerCargoArt=BEDOUIN_DEPARTURE_IDS[id]?this.add.image(0,0,'opening:camp-departure-held-blue').setOrigin(0).setVisible(false):null;
@@ -399,6 +408,7 @@ export class OpeningScene extends Phaser.Scene {
     const display = this.walker.display, direction = this.walker.position.dir;
     const x = Math.round(display.x * 16), groundY = Math.round(display.y * 16) - 8, y = groundY - display.lift;
     this.playerArt.setPosition(x, y).setFrame(directionRows[direction] * 4 + display.frame).setDepth(groundY + 24);
+    if(this.coastalBoatyardCargoArt)coastalBoatyardDrawCarry(this,this.coastalBoatyardCargoArt,store.getState().oasisJourney.coastalBoatyard.work);
     const coastalCarry=COASTAL_ARRIVAL_IDS[this.map.id]?coastalArrivalPlayerCarry(store.getState().oasisJourney.coastalArrival?.work,direction):null;
     this.coastalArrivalCargoArt?.setVisible(Boolean(coastalCarry));
     if(coastalCarry){const g=coastalCarry.carryGrip;this.coastalArrivalCargoArt.setTexture('opening:'+coastalCarry.carryAsset).setPosition(x+g.x,y+g.y).setDepth(this.playerArt.depth+(g.layer==='front'?1:-1));}
@@ -431,7 +441,7 @@ export class OpeningScene extends Phaser.Scene {
     this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasWorkshop && !hasOrchard && !hasFarm && !hasBread && !town?.bag.water && store.getState().oasisJourney.spring?.supply !== 'carrying' && store.getState().oasisJourney.groves?.harvest.carried));
     const honeyGrip=OPENING_PLACEMENTS.honeyGrips[direction][display.frame];
     this.honeyArt.setPosition(x+honeyGrip.x,y+honeyGrip.y).setDepth(this.playerArt.depth+(honeyGrip.layer==='front'?1:-1)).setVisible(Boolean(!hasWorkshop && !hasOrchard&&!hasFarm&&!hasBread&&!this.waterArt.visible&&!this.harvestArt.visible&&store.getState().oasisJourney.souk?.phase==='carrying'));
-    const camera=this.cameras.main,inset=COASTAL_ARRIVAL_IDS[this.map.id]||MOUNTAIN_SCHOLAR_IDS[this.map.id]||MOUNTAIN_PASS_IDS[this.map.id]||BEDOUIN_WELCOME_IDS[this.map.id]||BEDOUIN_HERDS_IDS[this.map.id]||BEDOUIN_WEAVERS_IDS[this.map.id]||BEDOUIN_STORIES_IDS[this.map.id]||BEDOUIN_STARS_IDS[this.map.id]||BEDOUIN_DEPARTURE_IDS[this.map.id]||MOUNTAIN_SHELTER_IDS[this.map.id]||MOUNTAIN_WEATHER_IDS[this.map.id]||MOUNTAIN_HEARTH_IDS[this.map.id]||MOUNTAIN_ARRIVAL_IDS[this.map.id]||MOUNTAIN_HEALER_IDS[this.map.id]?this.guidanceInsetBottom||0:0;
+    const camera=this.cameras.main,inset=COASTAL_BOATYARD_IDS[this.map.id]||COASTAL_ARRIVAL_IDS[this.map.id]||MOUNTAIN_SCHOLAR_IDS[this.map.id]||MOUNTAIN_PASS_IDS[this.map.id]||BEDOUIN_WELCOME_IDS[this.map.id]||BEDOUIN_HERDS_IDS[this.map.id]||BEDOUIN_WEAVERS_IDS[this.map.id]||BEDOUIN_STORIES_IDS[this.map.id]||BEDOUIN_STARS_IDS[this.map.id]||BEDOUIN_DEPARTURE_IDS[this.map.id]||MOUNTAIN_SHELTER_IDS[this.map.id]||MOUNTAIN_WEATHER_IDS[this.map.id]||MOUNTAIN_HEARTH_IDS[this.map.id]||MOUNTAIN_ARRIVAL_IDS[this.map.id]||MOUNTAIN_HEALER_IDS[this.map.id]?this.guidanceInsetBottom||0:0;
     const focus=openingCameraFocus(this.map,display,this.scale.width,this.scale.height,camera.zoom,inset);
     camera.centerOn(focus.x,focus.y);
   }
@@ -475,6 +485,7 @@ export class OpeningScene extends Phaser.Scene {
       const opening = this.openingSave;
       const emit = (extra) => { this.frozen = true; EventBus.emit(EVENTS.OPENING_INTERACT, { ...target, map: this.map.id, ...extra }); };
       if (this.map.id === 'bedroom' && !opening.profile) { emit({ profileQuestion: true, deferredWarp: true }); return; }
+      if(target.requiresCoastalArrivalStory&&!coastalBoatyardAvailable(store.getState())){emit({gateMessage:target.gateMessage});return;}
       if(target.requiresMasterPages?.some(id=>!store.getState().oasisJourney.campaign?.pages.includes(id))){emit({gateMessage:target.pageGateMessage});return;}
       if(target.requiresMasterPage&&!store.getState().oasisJourney.campaign?.pages.includes(target.requiresMasterPage)){emit({gateMessage:target.pageGateMessage||'Collect the Oasis page from Nabil’s folio before taking this Library road.'});return;}
       if (target.requires?.some((fact) => !opening.facts[fact])) { emit({gateMessage:target.gateMessage||'The Souk opens after the Groves and Spring trials. You can finish them in either order. Meet Omar at the date farm and Khadija beside the Spring.'}); return; }

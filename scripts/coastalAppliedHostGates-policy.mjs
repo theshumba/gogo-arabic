@@ -1,0 +1,5 @@
+// Explicit actual-applied successor. No old signed policy is refreshed.
+export const COASTAL_APPLIED_HOST_GATES_POLICY='.local/coastalAppliedHostGates/coastalAppliedHostGates-policy.json';
+export const COASTAL_APPLIED_HOST_GATES_POLICY_SHA256='c7fefe811145365817c4132779912d2f876c5a666d2e24d8de0297994379ea06';
+export const COASTAL_APPLIED_HOST_GATES_DERIVATIVES='.local/coastalAppliedHostGates/candidates-v2/derivatives.json';
+export const COASTAL_APPLIED_HOST_GATES_DERIVATIVES_SHA256='e465dcc4f486c70c5652a174a2a5689380959a14c06684116d2fb67dc01b37f6';

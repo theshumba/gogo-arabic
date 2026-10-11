@@ -49,6 +49,9 @@ def generate():
     spec = importlib.util.spec_from_file_location('coastalArrival_assets', ROOT / 'scripts/coastalArrival-runtime-art.py')
     coastalArrival_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(coastalArrival_assets)
     coastalArrival_assets.generate(DATA, ART)
+    spec = importlib.util.spec_from_file_location('coastalBoatyard_assets', ROOT / 'scripts/coastalBoatyard-runtime-art.py')
+    coastalBoatyard_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(coastalBoatyard_assets)
+    coastalBoatyard_assets.generate(DATA, ART)
     spec = importlib.util.spec_from_file_location('pass_word_assets', ROOT / 'scripts/build-mountain-pass-word-art.py')
     pass_word_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(pass_word_assets)
     pass_word_assets.generate(DATA, ART)
@@ -323,6 +326,7 @@ def generate():
     hearth_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='mountain_village:hearth_lane'}}, ART)
     mountainScholar_assets.build_ground(DATA, ART)
     coastalArrival_assets.build_ground(DATA, ART)
+    coastalBoatyard_assets.build_ground(DATA, ART)
     print(f"Built {len(DATA['maps'])} native ground layers, four water states, held jug and {len(DATA['peopleRows'])} cast rows.")
 
 if __name__ == '__main__': generate()

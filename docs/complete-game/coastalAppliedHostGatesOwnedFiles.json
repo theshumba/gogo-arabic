@@ -1,0 +1,18 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/coastalAppliedHostGates-core.mjs",
+    "scripts/coastalAppliedHostGates-derive.mjs",
+    "scripts/coastalAppliedHostGates-entry.mjs",
+    "scripts/coastalAppliedHostGates-freeze.mjs",
+    "scripts/coastalAppliedHostGates-policy.mjs",
+    "scripts/coastalAppliedHostGates-proof.mjs",
+    "scripts/coastalAppliedHostGates.test.mjs",
+    "docs/complete-game/coastalAppliedHostGatesHandoff.md",
+    "docs/complete-game/coastalAppliedHostGatesIntegration.json",
+    "docs/complete-game/coastalAppliedHostGatesResources.json",
+    "docs/complete-game/coastalAppliedHostGatesOwnedFiles.json"
+  ],
+  "privateEvidenceExcluded": true,
+  "actualScholarPlayerAcceptance": false
+}
