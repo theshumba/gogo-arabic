@@ -2513,3 +2513,17 @@ Where the story stands: thirty-six districts and six manuscript pages have contr
 Melusi asks for an immediate local save with one percent of weekly usage remaining. The quiet harbour journey stops with its carrying pictures and public backups intact. Its interrupted ending cannot become an earned account. All three agents freeze their work: the compatible streaming and story handoffs are saved alongside the unfinished native loading and Travel preparations. The private evidence and original owner files receive exact local copies. Nothing is published and no background work remains.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. All progress is saved locally and work is paused at the owner's request.
+
+
+## 243. The quiet harbour route continues
+
+Melusi reactivates the saved full goal and asks for everything unfinished to continue. The saved files remain intact. A fresh letter-aware traveller returns to the harbour from its earned six-page account with the sound off. Its eventual real process ending will be recorded separately. The interrupted journey and the earlier reader result keep their honest limitations. The existing agents continue finite loading, Travel registration and faithful cloud save work without touching the shared running world. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal is active.
+
+
+## 244. A concrete offline worker and the next route
+
+The quiet harbour traveller completes the authored work and continues towards the district trial. The loading preparation now has a concrete selective worker artifact, using the original review queue and verified file store. Its declared source fixtures keep earlier cached bytes through a refused damaged update and wait for the matching controller before reloading. No browser worker is installed yet. The next Travel preparation freezes with the earlier people and boundaries preserved; the following island route begins separately. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.

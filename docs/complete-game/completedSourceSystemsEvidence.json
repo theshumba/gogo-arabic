@@ -116,16 +116,34 @@
     "sharedApplied": false
   },
   "coastalTravelRegistration": {
-    "files": 9,
-    "status": "saved-incomplete",
-    "receipt": ".local/coastalTravelRegistration/coastalTravelRegistration-paused-checkpoint.json",
-    "receiptSHA256": "cb41e9e251b6d9438eb8c468a259b32b03c4e861b10a81bec36989f47129ff67",
-    "remaining": [
-      "New preflight and normal/public driver source are untested and unfinished; no positive parent cohort exists",
-      "Canonical source/reducer/codec and preservation checks need completion",
-      "No actual normal/public player, offline, memory, native, qualified, human or owner acceptance",
-      "Exact application/media/driver documentation, resource ledger and final handoff not yet prepared"
-    ],
+    "files": 18,
+    "status": "frozen-source-only",
+    "allowlist": "docs/complete-game/coastalTravelRegistrationOwnedFiles.json",
+    "allowlistSHA256": "39cb8c8672f50e4ebea5d454e17b6b90fc8c0224e4c4ca38d2681ca1e25a7edf",
+    "privateReceipt": ".local/coastalTravelRegistration/coastalTravelRegistration-ready-source-hashes.json",
+    "privateReceiptSHA256": "cdae20fc8e0a711842546ee92252c8165d8ecd4225df23626d206897cc23f1c1",
+    "privatePins": 843,
+    "sourceApplicationRows": 15,
+    "additiveMediaRows": 157,
+    "sourceChecks": 10,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false
+  },
+  "nativeWorkerEdition": {
+    "files": 7,
+    "status": "frozen-source-only",
+    "allowlist": "docs/complete-game/nativeWorkerEditionOwnedFiles.json",
+    "allowlistSHA256": "ea96890ab356c4b799c75bea6fbe74b8b9c8f4262bb792365c3e88b598f0c23b",
+    "privateInventory": ".local/nativeWorkerEdition/private-inventory.json",
+    "privateInventorySHA256": "253227056362cf34959e74ed08d900da8e45e4eea07a9d2932eef8d811162478",
+    "privatePins": 35,
+    "actualSourceToolExitCode": 0,
+    "compiledShellFiles": 217,
+    "compiledShellBytes": 13824487,
+    "registeredSamplePackFiles": 40,
+    "installed": false,
+    "actualBrowser": false,
+    "actualOfflineAcceptance": false,
     "sharedApplied": false
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "currentLocalCheckpoint": "336f75a2fa07de82d69dcaf3b39d2ef3a0fe4e18",
-  "status": "paused",
-  "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z",
+  "status": "active",
+  "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z",
   "parentFilesCopiedExact": 106,
   "genuineSixPageParents": {
     "reader": {
@@ -40,7 +40,7 @@
     "actualExitCode": null,
     "rawReceipt": ".local/complete-game-evidence/owner-pause-20261011T113532Z/actual-stop-tool-results.json"
   },
-  "actualPrivateServerSession": 86863,
+  "actualPrivateServerSession": 91780,
   "lettersStarted": true,
   "retainedCompletedWholeJobs": {
     "beginner": {
@@ -80,33 +80,18 @@
     "acceptedDistrict": false,
     "mustNotBecomeEarnedPredecessorBeforeWholeCohortGate": true
   },
-  "actualPrivateServerExitCode": 143,
+  "actualPrivateServerExitCode": null,
   "agentsInterrupted": 0,
-  "newBackgroundJobs": 0,
-  "resumedAtUTC": "2026-10-11T18:56:00.342875+00:00",
+  "newBackgroundJobs": 1,
+  "resumedAtUTC": "2026-10-11T22:11:34.587459+00:00",
   "actualReaderCurrentStatus": "retained result; terminal unknown, not accepted",
-  "actualLettersSession": 26304,
-  "actualLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z/actual-launch-tool-results.json",
-  "actualProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z/actual-letters-whole-process.json",
-  "actualLettersSavedOutcome": {
-    "schemaVersion": 1,
-    "cwd": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/canvas-ready-reruns/game",
-    "script": "scripts/coastalArrival-normal-firefox.mjs",
-    "scriptSHA256": "e1382b5590af4fcea42c758e02b56bb940345e4a5bab79a69f20f8b3d03c2543",
-    "actualChildPID": 5130,
-    "startedAtUTC": "2026-10-11T18:57:17.138Z",
-    "rawLog": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z/actual-letters-whole.log",
-    "sourceAltered": false,
-    "published": false,
-    "finishedAtUTC": "2026-10-11T19:12:15.952Z",
-    "elapsedWallMilliseconds": 898783,
-    "actualExitCode": 1,
-    "actualSignal": null,
-    "launchError": null,
-    "scriptSHA256After": "e1382b5590af4fcea42c758e02b56bb940345e4a5bab79a69f20f8b3d03c2543",
-    "rawLogSHA256": "3b76cfd6c5b9720252501e6de8fddf6482aae1bf70a3e02211305ad32625b9e1"
-  },
-  "actualLettersStatus": "owner-interrupted; unaccepted",
-  "agentsStopped": 3,
-  "actualOwnedBackgroundJobsRunning": false
+  "actualLettersSession": 88188,
+  "actualLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-launch-tool-results.json",
+  "actualProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-letters-whole-process.json",
+  "actualLettersSavedOutcome": null,
+  "actualLettersStatus": "running, no whole acceptance",
+  "agentsStopped": 0,
+  "actualOwnedBackgroundJobsRunning": true,
+  "currentLocalCheckpointBeforeResume": "f5768972867d7d12dfe79097c9ec9efada1d9571",
+  "actualPreflight": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-resumed-preflight-final.json"
 }

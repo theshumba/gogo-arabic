@@ -2,14 +2,15 @@
 from pathlib import Path
 from PIL import Image
 import json,hashlib,importlib.util,sys,shutil,wave,struct
-ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.local/coastalTravelRegistration/media'
+sys.dont_write_bytecode=True
+ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.local/coastalTravelRegistration/media-v3'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def load(name,file):
  spec=importlib.util.spec_from_file_location(name,ROOT/file);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
 
 def main():
  assert not OUT.exists(),'Preserve all earlier media candidates'
- source=json.loads((ROOT/'.local/coastalTravelRegistration/source-v3/proposal.json').read_text());data=json.loads((ROOT/'.local/coastalTravelRegistration/placements.json').read_text());old=json.loads((ROOT/source['newerMediaReceipt']).read_text());assert sha(ROOT/source['newerMediaReceipt'])==source['newerMediaReceiptSHA256']
+ source=json.loads((ROOT/'.local/coastalTravelRegistration/source-v6/proposal.json').read_text());data=json.loads((ROOT/'.local/coastalTravelRegistration/placements.json').read_text());old=json.loads((ROOT/source['newerMediaReceipt']).read_text());assert sha(ROOT/source['newerMediaReceipt'])==source['newerMediaReceiptSHA256']
  for file,h in source['ownerMixedFilePins'].items():assert sha(ROOT/file)==h,file
  priorRow=next(r for r in old['rows'] if r['destination'].endswith('/people-cohort-223.png'));priorFile=ROOT/priorRow['candidate'];assert sha(priorFile)==priorRow['sha256'];prior=Image.open(priorFile).convert('RGBA');original=Image.open(ROOT/'public/assets/opening/people.png').convert('RGBA');assert prior.size==(256,223*24);assert prior.crop((0,0,256,217*24)).tobytes()==original.tobytes()
  contracts=json.loads((ROOT/'docs/complete-game/coastalPlayerIntegrationArtContracts.json').read_text());prefix='coastalTravel';contracts={**contracts,'assets':{k:v for k,v in contracts['assets'].items() if k.startswith(prefix)},'words':{k:v for k,v in contracts['words'].items() if k.startswith(prefix)},'wordPixels':{k:v for k,v in contracts['wordPixels'].items() if k.startswith(prefix)},'ids':{k:v for k,v in contracts['ids'].items() if k.startswith(prefix)},'cast':[r for r in contracts['cast'] if r[0].startswith(prefix)],'registeredNames':['Travel']}

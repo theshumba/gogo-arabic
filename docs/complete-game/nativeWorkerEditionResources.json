@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "uses": [
+    {
+      "path": "src/services/worldContentPacksWorker.js",
+      "sha256": "0cd04571b3d32b3e7627c25c75281e9da89df046106c77130f94adfc8d71f7a2",
+      "purpose": "Existing selective verified pack and shell worker, unchanged"
+    },
+    {
+      "path": "public/sw.js",
+      "sha256": "fc25225eea892e2d281872e73d04929db0690cfca0fea6a1c5e8d99cf1172e60",
+      "purpose": "Exact existing review queue/message input; bulk install excluded"
+    },
+    {
+      "path": "node_modules/esbuild/package.json",
+      "version": "0.27.3",
+      "purpose": "Actual installed CLI help, ESM worker bundling and terminal/metafile records"
+    },
+    {
+      "path": "node_modules/fake-indexeddb/package.json",
+      "version": "6.2.5",
+      "purpose": "Explicit source fixture; no actual browser storage claim"
+    },
+    {
+      "path": ".local/worldContentPacks/manifest.json",
+      "sha256": "b57a8b70e027eee15c207ffc8917d3833acfd3f7b6c5adc98cf066bdcf67d5e2",
+      "purpose": "Frozen actual registered40-file sample, not the later native edition"
+    }
+  ],
+  "actualBrowser": false,
+  "actualOfflineAcceptance": false,
+  "published": false
+}

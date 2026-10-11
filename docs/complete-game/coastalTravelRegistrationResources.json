@@ -1,0 +1,139 @@
+{
+  "scope": "Guarded local Travel registration preparation, not an applied or accepted journey",
+  "sourceInputs": {
+    "docs/complete-game/coastalTravelResources.json": "11a8c6437dd9b5fe1d706258cb4f0ae5ea726b6af07e4f2b4129bd1e1afb46af",
+    "docs/complete-game/coastalTravelLexicon.json": "b54a659b1c8a6cac4a22b802ce028a93375077b59790d47f66853d2c8d79767c",
+    "docs/complete-game/coastalTravelOwnedFiles.json": "6083c929c8c4a7c655dc666eea0a75ae536825e0d6ed44316eeecbef377e7e84",
+    "docs/complete-game/coastalTravelHandoff.md": "c3335b790866a9d8a67c5ce5a5b6f5acb86fdcfd287326383ce868aaf7789298",
+    "docs/complete-game/coastalPlayerIntegrationArtContracts.json": "da4b263be15275a453d6c1d777dba096fd42c09d05946ef5fbfd9f07495b7b23",
+    "src/data/oasis/coastalTravelWords.js": "783fbfa51bb4c0c4d27026625ad312e7234d52ceae48e99b7063268c86a48342",
+    "src/data/oasis/coastalTravelTeaching.js": "f1fec28315ea9323fb47a9f467094b25b9dba0c97fbc817dad6863ecf865d199",
+    "src/data/oasis/coastalTravelAudio.js": "6d44e21c85df6ac124700468ae0836f6a3a6aba8b9f9d288ab8756742669c085",
+    "src/data/oasis/coastalTravelCommands.js": "cc2f5fd9ecf04477c6120689475043e351bae322bb9e30f331e8e70de080c2df",
+    "src/data/oasis/coastalTravelSave.js": "8655b95779b1d042f02de007ddbf524f75b5142e39b84fe48281ac16e354f3bd",
+    "src/data/oasis/coastalTravelPlaces.js": "b3c46b33754d2b217ad159db0da4ceff85e3760ccc5149ecd64320c2fa532939",
+    "src/components/Opening/CoastalTravelMoment.jsx": "6b8eae2a0bd5892755d87b9a7da44cee5a10bee63070fd8de96df575dd386e58",
+    "src/components/Opening/CoastalTravelConnectedMoment.jsx": "6dfdd32fc38fcfe90a87c4c17326eef71391801e8e4a58f6f8128cd620e084a6",
+    "src/components/Opening/CoastalPlayerIntegrationMoment.jsx": "229c59dbbbe22e610452f39bf5a7557b80ebd5e7bf40f6a3230c49e61c226b38",
+    "scripts/coastalPlayerIntegration-runtime-art.py": "a82ab46b3d8a00609c5fa6e01affc09b2cc28be57a84256cd25b3580ec30d39f",
+    "scripts/coastalBoatyard-runtime-art.py": "b8cc4cb2c2467e53d792371d814e8577f5192a9e0a8c7666d607454b207b0d40",
+    "scripts/coastalArrival-browser-navigation.mjs": "9b71218c3ccae8c11138fbcec8005b889073fa298592e8d0d7cdf30819f7be98",
+    "scripts/coastalArrival-browser-media.mjs": "1d1be2d9ed1d240de67478920b7a72de49703b33f66d5705092476b9f7609863",
+    "scripts/silent-firefox.mjs": "c6878a4d5c7ad84411ee19e0c92e9e5e2454fd79966c70c2968f403e194df5cb",
+    "node_modules/playwright/package.json": "8be9edc5642a8c761b677e7af8b9937f36c0443a91e14765877716d70034e5bf",
+    "node_modules/playwright-core/types/types.d.ts": "e5b810845dedef5aa0d682efa61be20dcb2e28c27a64ff5cc4cfc122f3f3980f",
+    "node_modules/esbuild/package.json": "24655ca1d9c91fe7517a99ec27bf1125b46efae71b54a55125d2a930b6ad61f9",
+    "node_modules/esbuild/lib/main.d.ts": "161c8e0690c46021506e32fda85956d785b70f309ae97011fd27374c065cac9b"
+  },
+  "oldTravelStage": {
+    "file": ".local/coastalPlayerIntegration/stages/Travel/stage.json",
+    "sha256": "4ad2ccf1850d76a7825d4ce204652b45707d9304ab4514495c86d9b7d45a99d3",
+    "guardsRefreshed": false
+  },
+  "newerBoatyardBase": {
+    "file": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/application-candidates.json",
+    "sha256": "b12e557c81ed44ce504a58ec9b69309401cf8dc1f08c8b2d6d742ed806ade10b",
+    "counts": {
+      "maps": 237,
+      "cast": 223,
+      "words": 591,
+      "trials": 44
+    }
+  },
+  "pausedCheckpoint": {
+    "file": ".local/coastalTravelRegistration/coastalTravelRegistration-paused-checkpoint.json",
+    "sha256": "cb41e9e251b6d9438eb8c468a259b32b03c4e861b10a81bec36989f47129ff67",
+    "ownedSourceFilesPreserved": 9,
+    "privateFilesPreserved": 209
+  },
+  "definitionAndTeaching": {
+    "newDefinitions": 24,
+    "canonicalReuses": 19,
+    "actualEarlierDefinitionsExact": 591,
+    "newOptionalDefinitionsAuthoredHere": 0,
+    "register": "Original fictional vowelled fusha, not a historical reconstruction or attributed quotation",
+    "sourceDefinitionChanges": 0,
+    "qualifiedNativeReview": "pending"
+  },
+  "nativeMedia": {
+    "file": ".local/coastalTravelRegistration/media-v3/media-candidates.json",
+    "sha256": "3020dfa8106fbfcc78fdb288111cc7c75336994322b21409e29305b9cd0cd541",
+    "pngFiles": 91,
+    "newAudioFiles": 66,
+    "bindings": 69,
+    "canonicalAudioReuses": 3,
+    "newAtlas": {
+      "filename": "people-cohort-229.png",
+      "width": 256,
+      "height": 5496,
+      "rows": 229,
+      "original217FileSHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+      "prior223FileSHA256": "ba19f3146b7a0b3ae6352ce5d7ba6544745fcae653e8afac46d028e284e1a154",
+      "candidateSHA256": "23aee264385f66f3e2d15e93cced63afb98167d46c82a2908be26d45757ddfb7",
+      "original217RGBAExact": true,
+      "prior223RGBAExact": true,
+      "preservedPrefixFrames": 3568,
+      "newFrames": 96
+    },
+    "art": "Existing original Travel drawings and cleared local native ground contracts, direction approved, pieces unaccepted",
+    "originalDrawingsSourceRights": "Inherited exact source/resource ledger, not new approval",
+    "newVoiceCalls": 0,
+    "PCMDecode": "66 independently decoded nonempty nonzero existing development WAV candidates, no playback",
+    "actualRegisteredBindingEnds": "pending future real Firefox driver",
+    "nativeVoice": "Development Majed placeholder, native and qualified review pending"
+  },
+  "actualScopeChecks": {
+    "sourceProof": ".local/coastalTravelRegistration/source-proof-complete.json",
+    "adapterProof": ".local/coastalTravelRegistration/adapter-proof.json",
+    "nodeTests": {
+      "command": "node --test scripts/coastalTravelRegistration.test.mjs",
+      "tests": 10,
+      "pass": 10,
+      "fail": 0,
+      "skipped": 0,
+      "actualExitCode": 0,
+      "stdout": ".local/coastalTravelRegistration/final-node-tests.stdout.txt",
+      "stderr": ".local/coastalTravelRegistration/final-node-tests.stderr.txt",
+      "exitCode": ".local/coastalTravelRegistration/final-node-tests-exit-code.txt"
+    },
+    "nativeGraphCounts": {
+      "maps": 243,
+      "cast": 229,
+      "words": 615,
+      "trials": 45
+    },
+    "nativeDynamicTargets": 2064,
+    "nativeBareTableTargets": 960,
+    "profilesAndVariants": 6,
+    "commandsAndPublicCodecRestoresPerBranch": 129,
+    "fixtureTrialAnswersPerBranch": 20,
+    "sourceDemoPresets": 48
+  },
+  "retainedFailures": [
+    ".local/coastalTravelRegistration/adapter-demo-fixture-failure.json",
+    ".local/coastalTravelRegistration/adapter-fixture-failure.json",
+    ".local/coastalTravelRegistration/adapter-immutable-fixture-failure.json",
+    ".local/coastalTravelRegistration/cast-order-failure.json",
+    ".local/coastalTravelRegistration/first-composition-failure.json",
+    ".local/coastalTravelRegistration/launch-boundary-identity-failure.json",
+    ".local/coastalTravelRegistration/node-component-import-failure.json",
+    ".local/coastalTravelRegistration/second-composition-failure.json",
+    ".local/coastalTravelRegistration/source-proof-failure.json"
+  ],
+  "limits": {
+    "actualParentCohorts": 0,
+    "actualTravelPlayerJourneys": 0,
+    "actualTravelApplication": false,
+    "actualBuild": false,
+    "browserLaunches": 0,
+    "playback": 0,
+    "microphone": 0,
+    "networkCalls": 0,
+    "sharedWrites": 0,
+    "productionWrites": 0,
+    "qualifiedNativeHumanOwnerAcceptance": "pending",
+    "offlineMemoryPerformanceAcceptance": "pending",
+    "published": false,
+    "releaseReady": false
+  }
+}

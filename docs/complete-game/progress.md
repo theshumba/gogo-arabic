@@ -1,5 +1,9 @@
 # Complete game progress
 
+## Complete local goal resumed after checkpoint f5768972
+
+Melusi explicitly reactivates the full goal and asks to continue finishing everything. The retained 68-source checkpoint and private copies remain intact. The letter-aware court-first route88188 runs silently from its genuine six-page parent on private server91780, with fresh output and real external close recording. Reader remains to run serially; prior complete results, successful beginner/public routes and owner-interrupted failures remain retained. Native loading and Travel preparation continue in their owned namespaces, alongside a separate faithful cloud snapshot continuation. Counts remain36 districts, six pages and31 main pieces, plus all wider complete-game requirements. Work is active, local and unpublished.
+
 ## Latest owner save, 11 October at 19:12 UTC
 
 All three agents and the owned silent browser journey and server are stopped at Melusi's request. This save retains 68 owned source files across corrected streaming continuation22, frozen story continuity28, unfinished native runtime9 and unfinished Coastal Travel9. Private evidence, protected owner copies and actual stop receipts are retained in the checkpoint named in resume-state.json. The interrupted letters route ends1; the server ends143. No new played acceptance follows. Counts remain36 districts, six pages and31 main pieces, plus the wider complete-game requirements. Work is paused, local and unpublished. Resume from PAUSED-2026-10-11.md and the latest local HEAD.
@@ -1611,3 +1615,7 @@ Falconry45, learner recording18 and environmental sound28 have frozen source han
 ## Owner-requested pause, 11 October
 
 Melusi asked to save and stop with one percent of his weekly usage remaining. All agents are interrupted and the owned disposable browser/private servers are stopped. Reader52592 ended1 from that requested interruption; its partial files stay preserved and cannot become an earned parent. Letters has not started. The completed beginner and compiled public journeys remain exact. LearnerStudy21 is frozen source; current streaming and produced-reply files are saved as unfinished source. Six owner working files and all private raw evidence remain local. Resume from `PAUSED-2026-10-11.md` and `resume-state.json`. Counts stay36 districts, six pages and31 main pieces. Nothing is published and the full game remains incomplete.
+
+## Concrete selective worker and next Travel graph
+
+The selective offline worker now bundles to a real private ESM artifact and executes with real compiled shell and registered sample file bytes in declared Node/Cache/IndexedDB fixtures. Source checks end0, including a refused damaged update, retained earlier cache, missing pack503, matching controller before reload and closed-document late callback. It is not installed in Firefox; final native index and application binding remain required. CoastalTravelRegistration18 is frozen with15 guarded source rows,157 additive media files and exact earlier cast prefixes. Its10 source checks pass; actual Travel and Boatyard parents remain unplayed. The letter-aware Arrival trial continues; no new district acceptance follows from these source preparations.

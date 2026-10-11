@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "files": {
+    "scripts/nativeWorkerEditionCompile.mjs": "fbbc2c1b415e1bc256267ea573c8f077d126c3ff96b521ea576d4efe1a273dbd",
+    "scripts/nativeWorkerEditionCheck.mjs": "70f74b1699ef320b52db34b60b7ea5fd121edec101ac1219a8609e98c4434ae4",
+    "src/services/nativeWorkerEditionRegistration.js": "ce73c24ac4dd3165766a186feae8b149230fc8631c342c02be7b6c13aca51070",
+    "docs/complete-game/nativeWorkerEditionHandoff.md": "8918e545132fa5d6ccbdd005366f6be273bdc7cf5f7a4fae0b7b6661031c86de",
+    "docs/complete-game/nativeWorkerEditionEvidence.json": "8b04c34ceb0e34c82393d6f093230957659a97c3c1b73ca9a77bd1818d43933c",
+    "docs/complete-game/nativeWorkerEditionResources.json": "e5e5e70d6fd822cf53b5a0cc67370821fd2438986ba395f4dc3379fa796b8c4d"
+  },
+  "allowlistSelfExcluded": true,
+  "sharedApplied": false
+}

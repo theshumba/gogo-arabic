@@ -1,0 +1,25 @@
+{
+  "sourceOnly": true,
+  "privateMediaExcluded": true,
+  "actualPlayerAcceptance": false,
+  "files": [
+    "docs/complete-game/coastalTravelRegistrationHandoff.md",
+    "docs/complete-game/coastalTravelRegistrationIntegration.json",
+    "docs/complete-game/coastalTravelRegistrationOwnedFiles.json",
+    "docs/complete-game/coastalTravelRegistrationResources.json",
+    "scripts/coastalTravelRegistration-adapter-proof.mjs",
+    "scripts/coastalTravelRegistration-browser-helpers.mjs",
+    "scripts/coastalTravelRegistration-compose.py",
+    "scripts/coastalTravelRegistration-firefox.mjs",
+    "scripts/coastalTravelRegistration-freeze.mjs",
+    "scripts/coastalTravelRegistration-graph.mjs",
+    "scripts/coastalTravelRegistration-journey.mjs",
+    "scripts/coastalTravelRegistration-media.py",
+    "scripts/coastalTravelRegistration-plan.mjs",
+    "scripts/coastalTravelRegistration-preflight.mjs",
+    "scripts/coastalTravelRegistration-public-journey.mjs",
+    "scripts/coastalTravelRegistration-runtime.mjs",
+    "scripts/coastalTravelRegistration-source-proof.mjs",
+    "scripts/coastalTravelRegistration.test.mjs"
+  ]
+}

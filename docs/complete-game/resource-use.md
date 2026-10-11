@@ -802,3 +802,11 @@ The retained real six-page Scholar/Pass parents and frozen silent Arrival driver
 ## Immediate local checkpoint, 11 October at 19:12 UTC
 
 The completed corrected streaming and story source handoffs and unfinished native runtime and Travel files are frozen and saved. All inventoried private artifacts, fresh owner-file copies and partial letter-aware route evidence are copied exactly into the private checkpoint. Source fixtures grant no runtime, language, player or owner acceptance. Actual stop receipts retain letters exit1 and server exit143; no owned background work remains. No publication, spending or new browser journey occurs.
+
+## Explicit continuation after local checkpoint f5768972
+
+The retained genuine Scholar and Pass parents are copied byte-exact into a fresh evidence namespace. All54 source and154 media pins are exact. The current silent route retains a real child process terminal receipt. Previous partial and unknown-terminal routes stay unaccepted. Native loading, Travel registration and the genuine backup cloud projection continue independently; no account, publication or spending is introduced.
+
+## Concrete selective worker and Travel continuation
+
+The frozen content-pack worker/store/download/shell modules, installed esbuild0.27.3 CLI, actual read-only217-file compiled shell and40-file Arrival manifest support the new private worker artifact. Node VM, Cache API, fake IndexedDB, locks and navigator are explicit fixtures. The actual initial ArrayBuffer hashing failure is retained; corrected source checks end0. The original review queue is retained as exact input and old bulk worker stays untouched. The Travel continuation composes retained authored content against the exact future223-cast Boatyard graph, corrects prefix identities and omits two retained global art-builder deltas that would rewrite protected files. Neither addition has actual browser or player acceptance.
