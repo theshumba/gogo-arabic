@@ -1,3 +1,4 @@
+import {worldStreamingAbortable} from './worldStreamingAbort.js';
 import { worldContentPacksURL, worldContentPacksSHA } from './worldContentPacksManifest.js';
 // Reuse the existing pack store. Online reads are transient, never a second persistent cache.
 export function createWorldStreamingBytes({ storage, baseURL, network=globalThis.fetch, offline=false, sourceCohort, url=worldContentPacksURL }) {
@@ -18,8 +19,10 @@ export function createWorldStreamingBytes({ storage, baseURL, network=globalThis
       if(declared>asset.bytes)throw Error('Place media exceeds its declared bound');
       if(!response.body?.getReader)throw Error('Bounded response reader is unavailable');
       const reader=response.body.getReader(),parts=[];let size=0;
-      try {for(;;){if(signal?.aborted)throw new DOMException('Media request cancelled','AbortError');const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>asset.bytes)throw Error('Place media exceeds its declared bound');parts.push(value);}}
+      const cancel=()=>{reader.cancel().catch(()=>{});};signal?.addEventListener('abort',cancel,{once:true});
+      try {for(;;){if(signal?.aborted)throw new DOMException('Media request cancelled','AbortError');const {done,value}=await worldStreamingAbortable(reader.read(),signal);if(done)break;size+=value.byteLength;if(size>asset.bytes)throw Error('Place media exceeds its declared bound');parts.push(value);}}
       catch(error){await reader.cancel().catch(()=>{});throw error;}
+      finally{signal?.removeEventListener('abort',cancel);reader.releaseLock?.();}
       const joined=new Uint8Array(size);let offset=0;for(const p of parts){joined.set(p,offset);offset+=p.length;}bytes=joined.buffer;
       if(!await valid(bytes))throw Error('Place media hash or size changed');
     }

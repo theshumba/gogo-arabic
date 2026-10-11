@@ -1,0 +1,28 @@
+{
+  "namespace": "producedReply",
+  "files": {
+    "docs/complete-game/producedReplyHandoff.md": "cfe02c89e6f6230ee9c2bb98eedc65e7c2079968d7d7f11bf7d09397ba656b98",
+    "docs/complete-game/producedReplyResources.json": "cf2e5a8859d43a934c2d487ac3990902ae0334d74ca9039649f56ed790fda62f",
+    "scripts/producedReplyCandidates.mjs": "8e7bebd835ddceb1ab0fd4acf565faddf13823fa4646fe042b150e6182e33bb7",
+    "scripts/producedReplyCodec.mjs": "bbcaee2992f447740c017ea394efe7392ba815af7ebaafb4d6398b10d4908148",
+    "scripts/producedReplyFinalize.mjs": "ab5a9862be14c196a86c04aee362dbc1c4ac6058dc76ec0192e4e4d638bcae02",
+    "scripts/producedReplyFixtures.mjs": "6759b0cc8806cfcbefc835759a6f4e6b131eb0f7bef3604c9cf18ef70818cd0f",
+    "scripts/producedReplyFreeze.mjs": "8ac52b383edbe1b50cb5f81c5b854a36a35b9d1088e7e877b54435a67f3ca901",
+    "scripts/producedReplyIntegration.mjs": "0c90325f624143282ac6928d22fc7d39df13ae3d7d7525870dad655197e617dd",
+    "scripts/producedReplyPersist.mjs": "b4484273b0ceeefd75c85a829a83f06ed1462aace53321078447931f96bbc011",
+    "scripts/producedReplySourceProof.mjs": "4cb0f9005ba95c460598428498d4a946cc8d9aa6cf655f4959c59fea821c8a9f",
+    "src/components/Opening/ProducedReply.module.css": "b7ed95866684f22565a3969e6473745068da5dad74dc96fc20bae7f4ec102a90",
+    "src/components/Opening/ProducedReplyCoastalExchange.jsx": "f0902794221129c0b59ca09b4b7f380ddaa8127b9d4532ac6e7ae2f7b3f5d33b",
+    "src/components/Opening/ProducedReplyPractice.jsx": "9c0b1f208a3d6a9157fcd548e4c01dce12791c65c190dee2359785bb60692a85",
+    "src/data/opening/producedReplyBindings.js": "b91a07b33e77279ab982423dadbda1fd53ebe4b727a22465a8716d6a10b5d9cd",
+    "src/data/opening/producedReplyCommands.js": "29df2d33f6e294c838927b16b7256f0c4aef34c8eaf07f89054474a2e771beea",
+    "src/data/opening/producedReplyState.js": "07056d1e9c5f89188bc2f6718980d4eba01fa87adbc322d1881960928c71a5fc",
+    "src/data/opening/producedReplyStore.js": "8c050804fbb422f086fac32fb841af24cdc76a9bffe569759093600389264efb",
+    "src/services/producedReplyController.js": "cc2fb904a9ef0a8354944c8729861d822e68df973123c93afa1dee1fd5fb1afb",
+    "src/services/producedReplyLifecycle.js": "5554f651848bf3d5a5e21b74a86b44d8fe1e3428605522c4823f6351e0715bd5",
+    "tests/ProducedReply.test.jsx": "9059b0e0cdf0fb8729f438c8e34eac164e5fba8ac5fd1b9f2eec9b80564ba4be",
+    "tests/producedReply.test.js": "335b945001c9ed8c6ce4d51f51b3fd2feb4f15ce4280fb2f550147671b57ea0d"
+  },
+  "sourceOnly": true,
+  "applicationUnapplied": true
+}

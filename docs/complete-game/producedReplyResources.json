@@ -1,0 +1,657 @@
+{
+  "namespace": "producedReply",
+  "sourceOnly": true,
+  "resourceSHA256": {
+    "AGENTS.md": "fd95fba3a7c2e3bc442663e3ffb860bbdb8a24fae2f0af6bb531a95cbfc67409",
+    "docs/COMPLETE-GAME-EXECUTION-PROMPT.md": "61c19b4249844f95f14b74ed5bb8fb5d1914ae56015c9ce6f92c3d8ae7db26fb",
+    "src/components/Opening/ModelledExchange.jsx": "e04df5ce75084ee645ad36109011ea4de7f38951c3acd0fdca0c410ff6963382",
+    "src/data/opening/modelReply.js": "dcf0accf07481346c5a3ad7e8630c21d700e034c043cd2a9a7fb998465b1f839",
+    "src/services/learnerVoiceModels.js": "28ba0cc24e69286255dfdffa236c1e0958d7d2f7f32a0e70b9bc9d2466f29310",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "docs/complete-game/learnerVoiceResources.json": "cac571627ba63eda6bfb5aaca440e5516a1c8bede015e77893ae0e0cd998efd2",
+    "docs/complete-game/learnerVoiceIntegration.json": "567ca45fc5b2e09d1cdcff3c48eec8aa57aa94a189c6a2d0e9577b0cff522dcb",
+    "docs/complete-game/focusJourneysHandoff.md": "2b1b0e875a6c5c6708439989e0349f67d9ecb2d9d94dad26e6eab5414054ab65",
+    "docs/complete-game/palaceEndingHandoff.md": "898b15d28b222ed9fed7b5be353b69ac1bbb73f78cdfdcb2445cb2e72b91c551",
+    "node_modules/react/package.json": "e60b92f6031f023907bbfab8f96e63e44307776ec1488f310ba61d41b8cda8cc",
+    "node_modules/react/cjs/react.development.js": "aea3404ac4d87323ff72f8ee176454d94bcd13a4a4947c5288dca174dbbd17db",
+    "node_modules/react-redux/package.json": "564f6b5dcd228c192ea78745c87898c3fa7393768341d20714b7862b55860782",
+    "node_modules/react-redux/src/hooks/useStore.ts": "5feb89e2bdea2421904146007d268c78e134aa1c724be90449537a5651b81a7b",
+    "node_modules/react-redux/src/hooks/useSelector.ts": "c9746afff003feebd326395259b98d6721a8a73bc499100d1e98b59a8fc94f52",
+    "node_modules/redux-persist/package.json": "fd753c1c7abb4fc338d1e60d50f2fcf898450546e6a22723c101971a3fc5f895",
+    "node_modules/redux-persist/README.md": "0f33597d5723e0a1003cad5257b23b9b3e0cc833a801fa29c68eb328c4bb3a92",
+    "node_modules/redux-persist/lib/persistReducer.js": "ea6910b76c5cedfff9c4edb870c5caaa24f453a9d7f78d80bc2276f99bcd8fb7",
+    "node_modules/redux-persist/lib/persistStore.js": "2f13f8d2b65c6d04570d2129ebb0ef149e802a17377446725930b59e41be0013",
+    "node_modules/jsdom/lib/jsdom/living/nodes/HTMLMediaElement-impl.js": "8c62c696e0ec5c65485b623fc28cc31d8f1e0f523928f2de000e413eba078867",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724",
+    "src/data/opening/mountainHealerAudioModels.json": "f1330383748b1b9238719d611f4af69399a2c333c394c1e5d8019a7f7d40a62b",
+    "src/data/opening/mountainHearthAudioModels.json": "29743294260c7a44d6d20b8ef1c4658c879d890c385cced9eeb521b03a888d57",
+    "src/data/opening/mountainWeatherAudioModels.json": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a",
+    "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db",
+    "src/data/opening/mountainPassAudioModels.json": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963",
+    "src/data/opening/coastalArrivalAudioModels.json": "9bc3310c2229441412397cddd3cc908422598e9ed69b7d57949d620390d17aa4"
+  },
+  "actualToolReceipts": [
+    {
+      "command": "node",
+      "args": [
+        "scripts/producedReplyCandidates.mjs"
+      ],
+      "started": "2026-10-11T07:26:04.064Z",
+      "finished": "2026-10-11T07:26:04.106Z",
+      "actualExit": 0,
+      "output": ".local/producedReply/final-candidates.log",
+      "sha256": "66416aa24d2ab8efad26b66ff01b0c517460a3c98925e954a539afd8af0dd731"
+    },
+    {
+      "command": "./node_modules/.bin/vitest",
+      "args": [
+        "run",
+        "tests/producedReply.test.js",
+        "tests/ProducedReply.test.jsx",
+        "--maxWorkers=1"
+      ],
+      "started": "2026-10-11T07:26:04.106Z",
+      "finished": "2026-10-11T07:26:06.902Z",
+      "actualExit": 0,
+      "output": ".local/producedReply/final-tests.log",
+      "sha256": "5f625735df9863ba85aba01653bfe82be84ddf349e86f035505176e9dbda8aec"
+    },
+    {
+      "command": "node",
+      "args": [
+        "scripts/producedReplySourceProof.mjs"
+      ],
+      "started": "2026-10-11T07:26:06.902Z",
+      "finished": "2026-10-11T07:26:07.125Z",
+      "actualExit": 0,
+      "output": ".local/producedReply/final-source.log",
+      "sha256": "62e05d82f1095fba1ebb015d367e8e65cb29e94075fa193dd9363078385e07fa"
+    },
+    {
+      "command": "node",
+      "args": [
+        "scripts/producedReplyPersist.mjs"
+      ],
+      "started": "2026-10-11T07:26:07.125Z",
+      "finished": "2026-10-11T07:26:07.334Z",
+      "actualExit": 0,
+      "output": ".local/producedReply/final-persist.log",
+      "sha256": "a345b71a63cfdb6dd562535d023a8540ee94a5d496b25443efdf0261868a7f58"
+    },
+    {
+      "command": "node",
+      "args": [
+        "scripts/producedReplyIntegration.mjs"
+      ],
+      "started": "2026-10-11T07:26:07.334Z",
+      "finished": "2026-10-11T07:26:07.383Z",
+      "actualExit": 0,
+      "output": ".local/producedReply/final-integration.log",
+      "sha256": "a467da271d18e4e97664053efb71ec11ba6dd5fd1bcd47134ef8abba6583df63"
+    }
+  ],
+  "authoredContexts": 48,
+  "canonicalMedia": [
+    {
+      "authoredID": "caWhereSailor",
+      "canonicalID": "caWhereSailor",
+      "file": "public/assets/opening/audio/coastalArrival-caWhereSailor.wav",
+      "sha256": "8151c78154a48e3f09d1cddfc5ba82c3c1749239e968e548c5f9c622a2b5bfd8",
+      "bytes": 57398,
+      "ar": "أَيْنَ الْبَحَّارُ؟",
+      "binding": "[\"caWhereSailor\",\"coastalArrival-caWhereSailor.wav\",\"أَيْنَ الْبَحَّارُ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"8151c78154a48e3f09d1cddfc5ba82c3c1749239e968e548c5f9c622a2b5bfd8\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caAtQuay",
+      "canonicalID": "caAtQuay",
+      "file": "public/assets/opening/audio/coastalArrival-caAtQuay.wav",
+      "sha256": "278be03811b7afd84ac49c66855a7695cd44e041f37e033ea236426754e6fd28",
+      "bytes": 96540,
+      "ar": "الْبَحَّارُ عَلَى الرَّصِيفِ.",
+      "binding": "[\"caAtQuay\",\"coastalArrival-caAtQuay.wav\",\"الْبَحَّارُ عَلَى الرَّصِيفِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"278be03811b7afd84ac49c66855a7695cd44e041f37e033ea236426754e6fd28\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caAtLookout",
+      "canonicalID": "caAtLookout",
+      "file": "public/assets/opening/audio/coastalArrival-caAtLookout.wav",
+      "sha256": "2919b1ac576b9e537296b21b2893755f46212e8fd82ebf0bfb257e6ca643a135",
+      "bytes": 99100,
+      "ar": "الْبَحَّارُ عِنْدَ الْمَنَارَةِ.",
+      "binding": "[\"caAtLookout\",\"coastalArrival-caAtLookout.wav\",\"الْبَحَّارُ عِنْدَ الْمَنَارَةِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"2919b1ac576b9e537296b21b2893755f46212e8fd82ebf0bfb257e6ca643a135\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhatFirst",
+      "canonicalID": "caWhatFirst",
+      "file": "public/assets/opening/audio/coastalArrival-caWhatFirst.wav",
+      "sha256": "d61caf8130d7f6c8fe3b5a1b03178a5acceb6a28c01e4d609bce0bdf273c8752",
+      "bytes": 106256,
+      "ar": "مَاذَا سَتَفْعَلُ أَوَّلًا؟",
+      "binding": "[\"caWhatFirst\",\"coastalArrival-caWhatFirst.wav\",\"مَاذَا سَتَفْعَلُ أَوَّلًا؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"d61caf8130d7f6c8fe3b5a1b03178a5acceb6a28c01e4d609bce0bdf273c8752\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caAskArrival",
+      "canonicalID": "caAskArrival",
+      "file": "public/assets/opening/audio/coastalArrival-caAskArrival.wav",
+      "sha256": "275f98413623900212cabebfc765d5af03e524c101c5cb4560b9acf715b01fd1",
+      "bytes": 97484,
+      "ar": "سَأَسْأَلُ عَنِ الْوُصُولِ.",
+      "binding": "[\"caAskArrival\",\"coastalArrival-caAskArrival.wav\",\"سَأَسْأَلُ عَنِ الْوُصُولِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"275f98413623900212cabebfc765d5af03e524c101c5cb4560b9acf715b01fd1\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caChooseBeforeAsk",
+      "canonicalID": "caChooseBeforeAsk",
+      "file": "public/assets/opening/audio/coastalArrival-caChooseBeforeAsk.wav",
+      "sha256": "1cc35360d8a019f2f038b1e2ff8683258e5fab10b82d018c133e66548bda34e2",
+      "bytes": 101068,
+      "ar": "سَأَخْتَارُ قَبْلَ السُّؤَالِ.",
+      "binding": "[\"caChooseBeforeAsk\",\"coastalArrival-caChooseBeforeAsk.wav\",\"سَأَخْتَارُ قَبْلَ السُّؤَالِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"1cc35360d8a019f2f038b1e2ff8683258e5fab10b82d018c133e66548bda34e2\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhenShip",
+      "canonicalID": "caWhenShip",
+      "file": "public/assets/opening/audio/coastalArrival-caWhenShip.wav",
+      "sha256": "c4f4b76fcdfd322b7a40e2c7198480c521295035368c1741ec5c03f4cecf20e0",
+      "bytes": 96540,
+      "ar": "مَتَى وَصَلَتِ السَّفِينَةُ؟",
+      "binding": "[\"caWhenShip\",\"coastalArrival-caWhenShip.wav\",\"مَتَى وَصَلَتِ السَّفِينَةُ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"c4f4b76fcdfd322b7a40e2c7198480c521295035368c1741ec5c03f4cecf20e0\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caShipMorning",
+      "canonicalID": "caShipMorning",
+      "file": "public/assets/opening/audio/coastalArrival-caShipMorning.wav",
+      "sha256": "4f5eee90e31ff7829942dd145e533f63a40a746b11cf477c3bb4330114e03698",
+      "bytes": 144704,
+      "ar": "وَصَلَتِ السَّفِينَةُ أَمْسِ صَبَاحًا.",
+      "binding": "[\"caShipMorning\",\"coastalArrival-caShipMorning.wav\",\"وَصَلَتِ السَّفِينَةُ أَمْسِ صَبَاحًا.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"4f5eee90e31ff7829942dd145e533f63a40a746b11cf477c3bb4330114e03698\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caShipEvening",
+      "canonicalID": "caShipEvening",
+      "file": "public/assets/opening/audio/coastalArrival-caShipEvening.wav",
+      "sha256": "26e79c9fd6d906292fc6daaaae46954529ade93f450326f9091d6e2f7979a2ea",
+      "bytes": 143680,
+      "ar": "وَصَلَتِ السَّفِينَةُ أَمْسِ مَسَاءً.",
+      "binding": "[\"caShipEvening\",\"coastalArrival-caShipEvening.wav\",\"وَصَلَتِ السَّفِينَةُ أَمْسِ مَسَاءً.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"26e79c9fd6d906292fc6daaaae46954529ade93f450326f9091d6e2f7979a2ea\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caHowMany",
+      "canonicalID": "caHowMany",
+      "file": "public/assets/opening/audio/coastalArrival-caHowMany.wav",
+      "sha256": "2194eb32208675949b350c7418461d4aeda484e3314cdd81c62fae3657deb8ce",
+      "bytes": 84270,
+      "ar": "كَمْ صُنْدُوقًا أُنْزِلَ؟",
+      "binding": "[\"caHowMany\",\"coastalArrival-caHowMany.wav\",\"كَمْ صُنْدُوقًا أُنْزِلَ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"2194eb32208675949b350c7418461d4aeda484e3314cdd81c62fae3657deb8ce\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caTwoUnloaded",
+      "canonicalID": "caTwoUnloaded",
+      "file": "public/assets/opening/audio/coastalArrival-caTwoUnloaded.wav",
+      "sha256": "3c18e78edc7b9345435de0e8f87b95b794bf0a38adf77d591d08f07ca713788c",
+      "bytes": 78900,
+      "ar": "أُنْزِلَ صُنْدُوقَانِ.",
+      "binding": "[\"caTwoUnloaded\",\"coastalArrival-caTwoUnloaded.wav\",\"أُنْزِلَ صُنْدُوقَانِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"3c18e78edc7b9345435de0e8f87b95b794bf0a38adf77d591d08f07ca713788c\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caOneUnloaded",
+      "canonicalID": "caOneUnloaded",
+      "file": "public/assets/opening/audio/coastalArrival-caOneUnloaded.wav",
+      "sha256": "84772ea30bad170e48ae39fd43afbd7dca8ee2c103d572cf1a7aff00f06c5912",
+      "bytes": 111906,
+      "ar": "أُنْزِلَ صُنْدُوقٌ وَاحِدٌ.",
+      "binding": "[\"caOneUnloaded\",\"coastalArrival-caOneUnloaded.wav\",\"أُنْزِلَ صُنْدُوقٌ وَاحِدٌ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"84772ea30bad170e48ae39fd43afbd7dca8ee2c103d572cf1a7aff00f06c5912\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhereRecord",
+      "canonicalID": "caWhereRecord",
+      "file": "public/assets/opening/audio/coastalArrival-caWhereRecord.wav",
+      "sha256": "1a02d597d0fc169f479a8f9a0400e9ef0cb0b26886d17917299282263282b629",
+      "bytes": 85558,
+      "ar": "أَيْنَ سِجِلُّ الشِّحْنَةِ؟",
+      "binding": "[\"caWhereRecord\",\"coastalArrival-caWhereRecord.wav\",\"أَيْنَ سِجِلُّ الشِّحْنَةِ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"1a02d597d0fc169f479a8f9a0400e9ef0cb0b26886d17917299282263282b629\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caAskKeeper",
+      "canonicalID": "caAskKeeper",
+      "file": "public/assets/opening/audio/coastalArrival-caAskKeeper.wav",
+      "sha256": "2cd313bd5504d0d22f718d3b641a3a3ce61c5fc57da48e159ef613d5d334c0d6",
+      "bytes": 116940,
+      "ar": "سَأَسْأَلُ أَمِينَةَ الْمَخْزَنِ.",
+      "binding": "[\"caAskKeeper\",\"coastalArrival-caAskKeeper.wav\",\"سَأَسْأَلُ أَمِينَةَ الْمَخْزَنِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"2cd313bd5504d0d22f718d3b641a3a3ce61c5fc57da48e159ef613d5d334c0d6\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caMoveWithoutRecord",
+      "canonicalID": "caMoveWithoutRecord",
+      "file": "public/assets/opening/audio/coastalArrival-caMoveWithoutRecord.wav",
+      "sha256": "c43e3bef25e1dcacef820189026e172a2d88828d5a115ea92035a65b6566135e",
+      "bytes": 148680,
+      "ar": "سَأَحْمِلُ الشِّحْنَةَ بِدُونِ سِجِلٍّ.",
+      "binding": "[\"caMoveWithoutRecord\",\"coastalArrival-caMoveWithoutRecord.wav\",\"سَأَحْمِلُ الشِّحْنَةَ بِدُونِ سِجِلٍّ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"c43e3bef25e1dcacef820189026e172a2d88828d5a115ea92035a65b6566135e\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhereCrates",
+      "canonicalID": "caWhereCrates",
+      "file": "public/assets/opening/audio/coastalArrival-caWhereCrates.wav",
+      "sha256": "09f7f94bf1114e668c14d83ed82c94eaa2f90b88690785db96a65821ce8dac7f",
+      "bytes": 133666,
+      "ar": "إِلَى أَيْنَ سَتَحْمِلُ الصُّنْدُوقَيْنِ؟",
+      "binding": "[\"caWhereCrates\",\"coastalArrival-caWhereCrates.wav\",\"إِلَى أَيْنَ سَتَحْمِلُ الصُّنْدُوقَيْنِ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"09f7f94bf1114e668c14d83ed82c94eaa2f90b88690785db96a65821ce8dac7f\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caBothWarehouse",
+      "canonicalID": "caBothWarehouse",
+      "file": "public/assets/opening/audio/coastalArrival-caBothWarehouse.wav",
+      "sha256": "1647f16a5de7dcddc5e94b28799b164637714c0bccf0d6d67e397a69cee5c677",
+      "bytes": 144072,
+      "ar": "سَأَحْمِلُ الصُّنْدُوقَيْنِ إِلَى الْمَخْزَنِ.",
+      "binding": "[\"caBothWarehouse\",\"coastalArrival-caBothWarehouse.wav\",\"سَأَحْمِلُ الصُّنْدُوقَيْنِ إِلَى الْمَخْزَنِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"1647f16a5de7dcddc5e94b28799b164637714c0bccf0d6d67e397a69cee5c677\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caBothCourt",
+      "canonicalID": "caBothCourt",
+      "file": "public/assets/opening/audio/coastalArrival-caBothCourt.wav",
+      "sha256": "48f38e0fb54f322d1f6d42289e50e71e045013917c994a0c4f1d3bde7ac92d88",
+      "bytes": 200396,
+      "ar": "سَأَحْمِلُ الصُّنْدُوقَيْنِ إِلَى سَاحَةِ الْمُسَافِرِينَ.",
+      "binding": "[\"caBothCourt\",\"coastalArrival-caBothCourt.wav\",\"سَأَحْمِلُ الصُّنْدُوقَيْنِ إِلَى سَاحَةِ الْمُسَافِرِينَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"48f38e0fb54f322d1f6d42289e50e71e045013917c994a0c4f1d3bde7ac92d88\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhichFirst",
+      "canonicalID": "caWhichFirst",
+      "file": "public/assets/opening/audio/coastalArrival-caWhichFirst.wav",
+      "sha256": "d6c9e870b10c9d4d4368a930c5c419a295dd98622a733185678e356096289f40",
+      "bytes": 143176,
+      "ar": "أَيَّ صُنْدُوقٍ سَتَحْمِلُ أَوَّلًا؟",
+      "binding": "[\"caWhichFirst\",\"coastalArrival-caWhichFirst.wav\",\"أَيَّ صُنْدُوقٍ سَتَحْمِلُ أَوَّلًا؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"d6c9e870b10c9d4d4368a930c5c419a295dd98622a733185678e356096289f40\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caFirstCrate",
+      "canonicalID": "caFirstCrate",
+      "file": "public/assets/opening/audio/coastalArrival-caFirstCrate.wav",
+      "sha256": "259950127e330602546ad711f5c7e7d3a3e12a8bb7ab2a22df0370129b30db17",
+      "bytes": 115916,
+      "ar": "سَأَحْمِلُ الصُّنْدُوقَ الْأَوَّلَ.",
+      "binding": "[\"caFirstCrate\",\"coastalArrival-caFirstCrate.wav\",\"سَأَحْمِلُ الصُّنْدُوقَ الْأَوَّلَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"259950127e330602546ad711f5c7e7d3a3e12a8bb7ab2a22df0370129b30db17\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caSecondCrate",
+      "canonicalID": "caSecondCrate",
+      "file": "public/assets/opening/audio/coastalArrival-caSecondCrate.wav",
+      "sha256": "66f7f4faef5f9660ccd50dba8b6f198fe73756d9d955be429a58be89108acbb8",
+      "bytes": 115916,
+      "ar": "سَأَحْمِلُ الصُّنْدُوقَ الثَّانِيَ.",
+      "binding": "[\"caSecondCrate\",\"coastalArrival-caSecondCrate.wav\",\"سَأَحْمِلُ الصُّنْدُوقَ الثَّانِيَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"66f7f4faef5f9660ccd50dba8b6f198fe73756d9d955be429a58be89108acbb8\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caRepeatFemale",
+      "canonicalID": "caRepeatFemale",
+      "file": "public/assets/opening/audio/coastalArrival-caRepeatFemale.wav",
+      "sha256": "24e3f46c2209c5e67ab59a3b7f61fac2e9a693c0a6c86da27e1136ce5d72b777",
+      "bytes": 133608,
+      "ar": "هَلْ تُعِيدِينَ ذٰلِكَ مِنْ فَضْلِكِ؟",
+      "binding": "[\"caRepeatFemale\",\"coastalArrival-caRepeatFemale.wav\",\"هَلْ تُعِيدِينَ ذٰلِكَ مِنْ فَضْلِكِ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"24e3f46c2209c5e67ab59a3b7f61fac2e9a693c0a6c86da27e1136ce5d72b777\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caUnderstood",
+      "canonicalID": "mhUnderstood",
+      "file": "public/assets/opening/audio/mountain-healer-mhUnderstood.wav",
+      "sha256": "d8c8bc32723d845e5db639914188f18387696388a384d68983e0eca3b987ceae",
+      "bytes": 35588,
+      "ar": "فَهِمْتُ.",
+      "binding": "[\"mhUnderstood\",\"mountain-healer-mhUnderstood.wav\",\"فَهِمْتُ.\",\"Original fictional Healer Court exchange; qualified review pending.\",\"d8c8bc32723d845e5db639914188f18387696388a384d68983e0eca3b987ceae\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhatChanged",
+      "canonicalID": "caWhatChanged",
+      "file": "public/assets/opening/audio/coastalArrival-caWhatChanged.wav",
+      "sha256": "40aa62a7d447f5b6c734b30a7d0618bd9274c1c53e3858675e4d2c9aba9357f7",
+      "bytes": 112400,
+      "ar": "مَاذَا تَغَيَّرَ فِي السِّجِلِّ؟",
+      "binding": "[\"caWhatChanged\",\"coastalArrival-caWhatChanged.wav\",\"مَاذَا تَغَيَّرَ فِي السِّجِلِّ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"40aa62a7d447f5b6c734b30a7d0618bd9274c1c53e3858675e4d2c9aba9357f7\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caSecondToCourt",
+      "canonicalID": "caSecondToCourt",
+      "file": "public/assets/opening/audio/coastalArrival-caSecondToCourt.wav",
+      "sha256": "d6a4b6232d722d4043389e316387b1a7f855d6592ee36e79c043580fd7c09256",
+      "bytes": 169756,
+      "ar": "الصُّنْدُوقُ الثَّانِي لِسَاحَةِ الْمُسَافِرِينَ.",
+      "binding": "[\"caSecondToCourt\",\"coastalArrival-caSecondToCourt.wav\",\"الصُّنْدُوقُ الثَّانِي لِسَاحَةِ الْمُسَافِرِينَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"d6a4b6232d722d4043389e316387b1a7f855d6592ee36e79c043580fd7c09256\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caChangeFirst",
+      "canonicalID": "caChangeFirst",
+      "file": "public/assets/opening/audio/coastalArrival-caChangeFirst.wav",
+      "sha256": "fdf55c59f76e7451f5763bf010d6a2c5881f4babc99c4fda85bcd007aed5f304",
+      "bytes": 142118,
+      "ar": "الصُّنْدُوقُ الْأَوَّلُ لِمَكَانٍ آخَرَ.",
+      "binding": "[\"caChangeFirst\",\"coastalArrival-caChangeFirst.wav\",\"الصُّنْدُوقُ الْأَوَّلُ لِمَكَانٍ آخَرَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"fdf55c59f76e7451f5763bf010d6a2c5881f4babc99c4fda85bcd007aed5f304\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhatKeep",
+      "canonicalID": "caWhatKeep",
+      "file": "public/assets/opening/audio/coastalArrival-caWhatKeep.wav",
+      "sha256": "974679c740b4553b902681955099467d7e767fab84e71a901a382943d9bbc402",
+      "bytes": 71472,
+      "ar": "مَاذَا سَتَحْفَظُ؟",
+      "binding": "[\"caWhatKeep\",\"coastalArrival-caWhatKeep.wav\",\"مَاذَا سَتَحْفَظُ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"974679c740b4553b902681955099467d7e767fab84e71a901a382943d9bbc402\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caKeepBoth",
+      "canonicalID": "caKeepBoth",
+      "file": "public/assets/opening/audio/coastalArrival-caKeepBoth.wav",
+      "sha256": "6ab09a5c79d1e17530db06b7ed3d48730368251134e376de21d3a854ab4bf867",
+      "bytes": 182476,
+      "ar": "سَأَحْفَظُ السِّجِلَّ الْقَدِيمَ وَالتَّصْحِيحَ.",
+      "binding": "[\"caKeepBoth\",\"coastalArrival-caKeepBoth.wav\",\"سَأَحْفَظُ السِّجِلَّ الْقَدِيمَ وَالتَّصْحِيحَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"6ab09a5c79d1e17530db06b7ed3d48730368251134e376de21d3a854ab4bf867\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caDiscardOld",
+      "canonicalID": "caDiscardOld",
+      "file": "public/assets/opening/audio/coastalArrival-caDiscardOld.wav",
+      "sha256": "fa59d9da5f2806bb7d8cd64e860872dfadc23e66c006f63297796222f7ed296d",
+      "bytes": 110796,
+      "ar": "سَأَتْرُكُ السِّجِلَّ الْقَدِيمَ.",
+      "binding": "[\"caDiscardOld\",\"coastalArrival-caDiscardOld.wav\",\"سَأَتْرُكُ السِّجِلَّ الْقَدِيمَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"fa59d9da5f2806bb7d8cd64e860872dfadc23e66c006f63297796222f7ed296d\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caRepeatMale",
+      "canonicalID": "caRepeatMale",
+      "file": "public/assets/opening/audio/coastalArrival-caRepeatMale.wav",
+      "sha256": "ecfbda4c0a8aa0b7e39d92195c603f0cc7fc2232b5cb61ca76acae6be50f3fc8",
+      "bytes": 118248,
+      "ar": "هَلْ تُعِيدُ ذٰلِكَ مِنْ فَضْلِكَ؟",
+      "binding": "[\"caRepeatMale\",\"coastalArrival-caRepeatMale.wav\",\"هَلْ تُعِيدُ ذٰلِكَ مِنْ فَضْلِكَ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"ecfbda4c0a8aa0b7e39d92195c603f0cc7fc2232b5cb61ca76acae6be50f3fc8\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhichChanged",
+      "canonicalID": "caWhichChanged",
+      "file": "public/assets/opening/audio/coastalArrival-caWhichChanged.wav",
+      "sha256": "8808fb997f02f8fd404a1dd4f3acd059c910b2c3a41271a2020e43cad829dae1",
+      "bytes": 136008,
+      "ar": "أَيُّ صُنْدُوقٍ تَغَيَّرَ مَكَانُهُ؟",
+      "binding": "[\"caWhichChanged\",\"coastalArrival-caWhichChanged.wav\",\"أَيُّ صُنْدُوقٍ تَغَيَّرَ مَكَانُهُ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"8808fb997f02f8fd404a1dd4f3acd059c910b2c3a41271a2020e43cad829dae1\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caOnlySecond",
+      "canonicalID": "caOnlySecond",
+      "file": "public/assets/opening/audio/coastalArrival-caOnlySecond.wav",
+      "sha256": "d70bcd55f6b23e68059aefee7c81be05099cafe17dbb375d0d2f087400ba0c94",
+      "bytes": 160558,
+      "ar": "تَغَيَّرَ مَكَانُ الصُّنْدُوقِ الثَّانِي فَقَطْ.",
+      "binding": "[\"caOnlySecond\",\"coastalArrival-caOnlySecond.wav\",\"تَغَيَّرَ مَكَانُ الصُّنْدُوقِ الثَّانِي فَقَطْ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"d70bcd55f6b23e68059aefee7c81be05099cafe17dbb375d0d2f087400ba0c94\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caBothChanged",
+      "canonicalID": "caBothChanged",
+      "file": "public/assets/opening/audio/coastalArrival-caBothChanged.wav",
+      "sha256": "99c1c0b8d39b9135c6adf20a42be01964b3f2f7586f6f98899a79d66a75599e2",
+      "bytes": 121134,
+      "ar": "تَغَيَّرَ مَكَانُ الصُّنْدُوقَيْنِ.",
+      "binding": "[\"caBothChanged\",\"coastalArrival-caBothChanged.wav\",\"تَغَيَّرَ مَكَانُ الصُّنْدُوقَيْنِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"99c1c0b8d39b9135c6adf20a42be01964b3f2f7586f6f98899a79d66a75599e2\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caSecondToWarehouse",
+      "canonicalID": "caSecondToWarehouse",
+      "file": "public/assets/opening/audio/coastalArrival-caSecondToWarehouse.wav",
+      "sha256": "4ec48b853448787af39295959430ec13d03d4148daa4d7fa03da351a1f5de698",
+      "bytes": 120882,
+      "ar": "الصُّنْدُوقُ الثَّانِي لِلْمَخْزَنِ.",
+      "binding": "[\"caSecondToWarehouse\",\"coastalArrival-caSecondToWarehouse.wav\",\"الصُّنْدُوقُ الثَّانِي لِلْمَخْزَنِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"4ec48b853448787af39295959430ec13d03d4148daa4d7fa03da351a1f5de698\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhereSecond",
+      "canonicalID": "caWhereSecond",
+      "file": "public/assets/opening/audio/coastalArrival-caWhereSecond.wav",
+      "sha256": "59fd16ca2795d6603aea704338fe4055afe76616a0508bc0a2c08cda71466a48",
+      "bytes": 130876,
+      "ar": "أَيْنَ سَلَّمْتَ الصُّنْدُوقَ الثَّانِيَ؟",
+      "binding": "[\"caWhereSecond\",\"coastalArrival-caWhereSecond.wav\",\"أَيْنَ سَلَّمْتَ الصُّنْدُوقَ الثَّانِيَ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"59fd16ca2795d6603aea704338fe4055afe76616a0508bc0a2c08cda71466a48\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caDeliveredSecondCourt",
+      "canonicalID": "caDeliveredSecondCourt",
+      "file": "public/assets/opening/audio/coastalArrival-caDeliveredSecondCourt.wav",
+      "sha256": "96baec6eb258b14d0465c85225c2123027156165b092d86606b3ff4ff3e88250",
+      "bytes": 217292,
+      "ar": "سَلَّمْتُ الصُّنْدُوقَ الثَّانِيَ فِي سَاحَةِ الْمُسَافِرِينَ.",
+      "binding": "[\"caDeliveredSecondCourt\",\"coastalArrival-caDeliveredSecondCourt.wav\",\"سَلَّمْتُ الصُّنْدُوقَ الثَّانِيَ فِي سَاحَةِ الْمُسَافِرِينَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"96baec6eb258b14d0465c85225c2123027156165b092d86606b3ff4ff3e88250\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caDeliveredSecondWarehouse",
+      "canonicalID": "caDeliveredSecondWarehouse",
+      "file": "public/assets/opening/audio/coastalArrival-caDeliveredSecondWarehouse.wav",
+      "sha256": "4b9c20a45ba8693d4fe3da3679a15dffdf6dd2920a1726bfeb9e3029e03aa2bb",
+      "bytes": 162504,
+      "ar": "سَلَّمْتُ الصُّنْدُوقَ الثَّانِيَ فِي الْمَخْزَنِ.",
+      "binding": "[\"caDeliveredSecondWarehouse\",\"coastalArrival-caDeliveredSecondWarehouse.wav\",\"سَلَّمْتُ الصُّنْدُوقَ الثَّانِيَ فِي الْمَخْزَنِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"4b9c20a45ba8693d4fe3da3679a15dffdf6dd2920a1726bfeb9e3029e03aa2bb\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhatHappened",
+      "canonicalID": "caWhatHappened",
+      "file": "public/assets/opening/audio/coastalArrival-caWhatHappened.wav",
+      "sha256": "583e0240e66da02a2f842c727a3df82164c6756d9f0ed45e266ff54d330e4d31",
+      "bytes": 54032,
+      "ar": "مَاذَا حَدَثَ؟",
+      "binding": "[\"caWhatHappened\",\"coastalArrival-caWhatHappened.wav\",\"مَاذَا حَدَثَ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"583e0240e66da02a2f842c727a3df82164c6756d9f0ed45e266ff54d330e4d31\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caTwoDelivered",
+      "canonicalID": "caTwoDelivered",
+      "file": "public/assets/opening/audio/coastalArrival-caTwoDelivered.wav",
+      "sha256": "cc5f06e8ad3b5f47fefb208cce638f2c17b3b161f6b6e5788d31152c099c7346",
+      "bytes": 154632,
+      "ar": "حَمَلْتُ الصُّنْدُوقَيْنِ وَسَلَّمْتُهُمَا.",
+      "binding": "[\"caTwoDelivered\",\"coastalArrival-caTwoDelivered.wav\",\"حَمَلْتُ الصُّنْدُوقَيْنِ وَسَلَّمْتُهُمَا.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"cc5f06e8ad3b5f47fefb208cce638f2c17b3b161f6b6e5788d31152c099c7346\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caNoneDelivered",
+      "canonicalID": "caNoneDelivered",
+      "file": "public/assets/opening/audio/coastalArrival-caNoneDelivered.wav",
+      "sha256": "09f5bd649c552af33b572b6824455397181be90390c2050ab717c12f585c1de5",
+      "bytes": 117052,
+      "ar": "لَمْ أُسَلِّمْ أَيَّ صُنْدُوقٍ.",
+      "binding": "[\"caNoneDelivered\",\"coastalArrival-caNoneDelivered.wav\",\"لَمْ أُسَلِّمْ أَيَّ صُنْدُوقٍ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"09f5bd649c552af33b572b6824455397181be90390c2050ab717c12f585c1de5\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhereFirst",
+      "canonicalID": "caWhereFirst",
+      "file": "public/assets/opening/audio/coastalArrival-caWhereFirst.wav",
+      "sha256": "65cc93c23aae4aba36ec9f659937d1ac8e287da3b197bbab3b0467fe727179ee",
+      "bytes": 132924,
+      "ar": "أَيْنَ سَلَّمْتَ الصُّنْدُوقَ الْأَوَّلَ؟",
+      "binding": "[\"caWhereFirst\",\"coastalArrival-caWhereFirst.wav\",\"أَيْنَ سَلَّمْتَ الصُّنْدُوقَ الْأَوَّلَ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"65cc93c23aae4aba36ec9f659937d1ac8e287da3b197bbab3b0467fe727179ee\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caDeliveredFirstWarehouse",
+      "canonicalID": "caDeliveredFirstWarehouse",
+      "file": "public/assets/opening/audio/coastalArrival-caDeliveredFirstWarehouse.wav",
+      "sha256": "187fcfb51de61a890105490e59db25bc3e32dc7b993ca4393d34056f1250c6ad",
+      "bytes": 159944,
+      "ar": "سَلَّمْتُ الصُّنْدُوقَ الْأَوَّلَ فِي الْمَخْزَنِ.",
+      "binding": "[\"caDeliveredFirstWarehouse\",\"coastalArrival-caDeliveredFirstWarehouse.wav\",\"سَلَّمْتُ الصُّنْدُوقَ الْأَوَّلَ فِي الْمَخْزَنِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"187fcfb51de61a890105490e59db25bc3e32dc7b993ca4393d34056f1250c6ad\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caDeliveredFirstCourt",
+      "canonicalID": "caDeliveredFirstCourt",
+      "file": "public/assets/opening/audio/coastalArrival-caDeliveredFirstCourt.wav",
+      "sha256": "31ce9467059291a0597bf1e013e8fb04fb9d27b22c84b32cdf6ad2b7693abda2",
+      "bytes": 214220,
+      "ar": "سَلَّمْتُ الصُّنْدُوقَ الْأَوَّلَ فِي سَاحَةِ الْمُسَافِرِينَ.",
+      "binding": "[\"caDeliveredFirstCourt\",\"coastalArrival-caDeliveredFirstCourt.wav\",\"سَلَّمْتُ الصُّنْدُوقَ الْأَوَّلَ فِي سَاحَةِ الْمُسَافِرِينَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"31ce9467059291a0597bf1e013e8fb04fb9d27b22c84b32cdf6ad2b7693abda2\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caNextJourney",
+      "canonicalID": "caNextJourney",
+      "file": "public/assets/opening/audio/coastalArrival-caNextJourney.wav",
+      "sha256": "9a4728b1689af9506439c707ef7b4847648874040d2693863a801e79e2c51ca9",
+      "bytes": 160528,
+      "ar": "مَاذَا سَتَفْعَلُ قَبْلَ الرِّحْلَةِ التَّالِيَةِ؟",
+      "binding": "[\"caNextJourney\",\"coastalArrival-caNextJourney.wav\",\"مَاذَا سَتَفْعَلُ قَبْلَ الرِّحْلَةِ التَّالِيَةِ؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"9a4728b1689af9506439c707ef7b4847648874040d2693863a801e79e2c51ca9\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caCheckBefore",
+      "canonicalID": "caCheckBefore",
+      "file": "public/assets/opening/audio/coastalArrival-caCheckBefore.wav",
+      "sha256": "f9822fe27c3d55b5cdd9fc463042f290587498298f750c45235c7978cb4c43f7",
+      "bytes": 134348,
+      "ar": "سَأَقْرَأُ السِّجِلَّ قَبْلَ الرِّحْلَةِ.",
+      "binding": "[\"caCheckBefore\",\"coastalArrival-caCheckBefore.wav\",\"سَأَقْرَأُ السِّجِلَّ قَبْلَ الرِّحْلَةِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"f9822fe27c3d55b5cdd9fc463042f290587498298f750c45235c7978cb4c43f7\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caCheckAfter",
+      "canonicalID": "caCheckAfter",
+      "file": "public/assets/opening/audio/coastalArrival-caCheckAfter.wav",
+      "sha256": "2e4f2d4a3e2f1c99a40c35b1d0e5c9ef9927ea107e516669b4e7c0baa4f4cde3",
+      "bytes": 132300,
+      "ar": "سَأَقْرَأُ السِّجِلَّ بَعْدَ الرِّحْلَةِ.",
+      "binding": "[\"caCheckAfter\",\"coastalArrival-caCheckAfter.wav\",\"سَأَقْرَأُ السِّجِلَّ بَعْدَ الرِّحْلَةِ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"2e4f2d4a3e2f1c99a40c35b1d0e5c9ef9927ea107e516669b4e7c0baa4f4cde3\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caWhatAccount",
+      "canonicalID": "caWhatAccount",
+      "file": "public/assets/opening/audio/coastalArrival-caWhatAccount.wav",
+      "sha256": "1df00b3fe353dc74620bb5b3f267e7d23ad417b62cc313c962c6d592c33d3fbc",
+      "bytes": 92976,
+      "ar": "مَاذَا سَتَقُولُ لِهُدَى؟",
+      "binding": "[\"caWhatAccount\",\"coastalArrival-caWhatAccount.wav\",\"مَاذَا سَتَقُولُ لِهُدَى؟\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"1df00b3fe353dc74620bb5b3f267e7d23ad417b62cc313c962c6d592c33d3fbc\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caReportActual",
+      "canonicalID": "caReportActual",
+      "file": "public/assets/opening/audio/coastalArrival-caReportActual.wav",
+      "sha256": "1c29462bbaa4893e7d6682a3abf7e7680892cf58ebb57f22604b31bc8c0c46d4",
+      "bytes": 197836,
+      "ar": "سَأَذْكُرُ الْوُصُولَ وَالتَّسْلِيمَ وَالتَّصْحِيحَ.",
+      "binding": "[\"caReportActual\",\"coastalArrival-caReportActual.wav\",\"سَأَذْكُرُ الْوُصُولَ وَالتَّسْلِيمَ وَالتَّصْحِيحَ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"1c29462bbaa4893e7d6682a3abf7e7680892cf58ebb57f22604b31bc8c0c46d4\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    {
+      "authoredID": "caReportOldOnly",
+      "canonicalID": "caReportOldOnly",
+      "file": "public/assets/opening/audio/coastalArrival-caReportOldOnly.wav",
+      "sha256": "82501e55026e6a0bf45265d10027b164cb842e468903ccb2b714aeafef16a28f",
+      "bytes": 138952,
+      "ar": "سَأَذْكُرُ السِّجِلَّ الْقَدِيمَ فَقَطْ.",
+      "binding": "[\"caReportOldOnly\",\"coastalArrival-caReportOldOnly.wav\",\"سَأَذْكُرُ السِّجِلَّ الْقَدِيمَ فَقَطْ.\",\"Authored fusha model, not a dictionary quotation. Selected past verb evidence: docs/complete-game/coastalArrivalLexicon.json:verbFormEvidence.\",\"82501e55026e6a0bf45265d10027b164cb842e468903ccb2b714aeafef16a28f\"]",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    }
+  ],
+  "provenance": {
+    "text": "Exact existing fictional Coastal Arrival authored text only. Verified against unchanged canonical model rows; no new quotation, scripture, historical claim or translation.",
+    "audio": "49 existing local canonical files reused through the frozen LearnerVoice model resolver and current openingAudio registry order. caUnderstood retains its exact mhUnderstood alias. No new synthesis, recording, asset registration, playback or native human recording claim.",
+    "art": "No new sprites, cast, place, route or placement. Six actual compiled person activities reach the current Coastal screen. Semantic native typography tokens are reused; rendered phone/IME/glyph quality remains pending.",
+    "framework": "Installed React/React Redux/Redux Persist API sources and README are pinned. Actual APIs execute under explicit jsdom/in-memory/Audio-event doubles.",
+    "cohort": "Existing Focus, ContinuingLife, PalaceEnding and LearnerVoice remain untouched. New hosts require their genuine predecessor, qualified exact model, physical routing and a new guarded binding."
+  },
+  "acceptance": {
+    "player": false,
+    "native": false,
+    "qualifiedAcceptableVariants": false,
+    "human": false,
+    "owner": false
+  },
+  "newCampaignWords": 0,
+  "newModels": 0,
+  "newMediaFiles": 0,
+  "browserRuns": 0,
+  "microphone": 0,
+  "recording": 0,
+  "playback": 0,
+  "network": 0
+}

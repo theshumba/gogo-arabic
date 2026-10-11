@@ -6,9 +6,10 @@ import { worldStreamingLegacyNative,worldStreamingLegacyTransition } from './wor
 // One finite managed texture cache for this existing legacy Phaser Game, no catalogue preload or save store.
 export function createWorldStreamingLegacyHost(options) {
   for(const key of ['canEnter','context','selectManifest','readBytes','avatar','commit'])if(typeof options?.[key]!=='function')throw Error('Actual legacy streaming binding is missing: '+key);
-  const loaders=new Map(),tilemaps=new Map(),jobs=new Set();let cache=null,prepared=null,disposed=false;
+  const loaders=new Map(),tilemaps=new Map(),jobs=new Set();let cache=null,prepared=null,disposed=false,revision=0;
   const host={...options,current:null,
     get cache(){return cache;},
+    generation:()=>revision,
     async prepare(scene,manifest,selection){
       if(disposed||jobs.size)throw Error('Legacy session is disposed or already loading');
       if(!cache)cache=createWorldStreamingCache({textures:scene.textures,limits:options.limits});
@@ -27,7 +28,7 @@ export function createWorldStreamingLegacyHost(options) {
       return {map:prepared.map,nativeSceneReady:true,loaderComplete:prepared.loaderComplete};
     },
     async transition(scene,id,x,y){const receipt=await worldStreamingLegacyTransition(scene,host,id,x,y);for(const tiled of tilemaps.values())tiled.releaseExcept(receipt.tiled?[receipt.tiled.key]:[]);return receipt;},
-    cancel(){for(const loader of loaders.values())loader.cancel();for(const tiled of tilemaps.values())tiled.cancel();},
+    cancel(){revision++;for(const loader of loaders.values())loader.cancel();for(const tiled of tilemaps.values())tiled.cancel();},
     async destroy(){disposed=true;host.cancel();await Promise.allSettled([...jobs]);if(host.current)cache.unpin(host.current.pin);host.current=null;cache?.clear();for(const tiled of tilemaps.values())tiled.releaseExcept([]);loaders.clear();tilemaps.clear();}
   };return host;
 }

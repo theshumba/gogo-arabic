@@ -18,10 +18,13 @@ export async function worldStreamingLegacySelection(raw,{mapId,bodyKey='body-sim
 // Strict initial BootScene prepare proposal. create() is awaited explicitly; async preload is never used.
 export async function worldStreamingLegacyBoot(scene,host,{fonts}) {
   if(!host || !host.canEnter(host.destination,host.context()))throw Error('Legacy journey is not ready');
-  const stamp=host.context();
+  const stamp=host.context(),generation=host.generation?.();
   await fonts;
-  const manifest=await host.selectManifest(host.destination),receipt=await host.prepare(scene,manifest,{mapId:host.destination,...host.avatar()});
-  if(!host.canEnter(host.destination,host.context())||stamp!==host.context()||!receipt.loaderComplete||!receipt.nativeTexturesReady)throw Error('Legacy world changed before native entry');
+  if(generation!==host.generation?.()||!host.canEnter(host.destination,host.context())||stamp!==host.context())throw Error('Legacy world changed before selection');
+  const manifest=await host.selectManifest(host.destination);
+  if(generation!==host.generation?.()||!host.canEnter(host.destination,host.context())||stamp!==host.context())throw Error('Legacy world changed before preparation');
+  const receipt=await host.prepare(scene,manifest,{mapId:host.destination,...host.avatar()});
+  if(generation!==host.generation?.()||!host.canEnter(host.destination,host.context())||stamp!==host.context()||!receipt.loaderComplete||!receipt.nativeTexturesReady)throw Error('Legacy world changed before native entry');
   if(receipt.tiled)await host.prepareTiled(scene,receipt.tiled,manifest); // Exact installed Tiled loader/cache contract, no absent JSON request.
   scene._generatePanelTextures();
   scene.scene.start('WorldScene');

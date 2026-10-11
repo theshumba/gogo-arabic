@@ -1,0 +1,22 @@
+import { cloudContinuityLimits as L, cloudContinuityAccount, cloudContinuityNormal, cloudContinuitySlot, cloudContinuityBytes, cloudContinuityPush, cloudContinuityBound } from './cloudContinuityPolicy.js';
+// New optional database; never opens campaign, offlineSync, recording or study databases.
+export function cloudContinuityStorage({mode,indexedDB=globalThis.indexedDB}){
+ cloudContinuityNormal(mode);let connection;
+ const open=()=>connection||=(new Promise((resolve,reject)=>{if(!indexedDB)return reject(Error('Device queue storage is unavailable. Local saves remain usable.'));const r=indexedDB.open('cloudContinuity-v1-normal',1);let blocked=false;r.onupgradeneeded=()=>r.result.createObjectStore('accounts',{keyPath:'account'});r.onerror=()=>reject(r.error);r.onblocked=()=>{blocked=true;reject(Error('Close another continuity window and retry.'));};r.onsuccess=()=>{if(blocked){r.result.close();return;}r.result.onversionchange=()=>{r.result.close();connection=null;};resolve(r.result);};}).catch(e=>{connection=null;throw e;}));
+ const fresh=account=>({account,slots:{}});
+ function check(accounts){if(accounts.length>L.accounts||cloudContinuityBytes(JSON.stringify(accounts))>L.dbBytes)throw Error('Continuity storage is full. Export your backups before clearing this optional queue.');for(const a of accounts){cloudContinuityAccount(a.account);if(Object.keys(a.slots).length>3)throw Error('Too many continuity slots.');for(const[k,s]of Object.entries(a.slots)){cloudContinuitySlot(Number(k));if(s.pending){cloudContinuityPush(s.pending.request);if(s.pending.request.account!==a.account||s.pending.request.slot!==Number(k))throw Error('Wrong queue account.');}if(s.backup!==undefined&&s.backup!==null)cloudContinuityBound(s.backup,L.localBytes);}}}
+ async function tx(account,change){cloudContinuityAccount(account);const db=await open();return new Promise((resolve,reject)=>{const t=db.transaction('accounts',change?'readwrite':'readonly'),s=t.objectStore('accounts'),r=s.getAll();let out;r.onsuccess=()=>{try{const all=r.result;check(all);const record=all.find(a=>a.account===account)||fresh(account);out=change?change(record):record;if(change){const next=all.filter(a=>a.account!==account);next.push(record);check(next);s.put(record);}}catch(e){reject(e);t.abort();}};t.oncomplete=()=>resolve(structuredClone(out));t.onerror=t.onabort=()=>reject(t.error||Error('Continuity queue transaction failed.'));});}
+ const slot=(a,n)=>a.slots[n]||=( {revision:0,hash:null,pending:null,backup:null});
+ return {
+  read:account=>tx(account),
+  enqueue(request){cloudContinuityPush(request);return tx(request.account,a=>{const s=slot(a,request.slot);if(s.pending)throw Error('This slot already has a queued upload. Retry it or cancel it first.');s.pending={request,attempts:0,nextAt:0,blocked:false,lease:null};return s;});},
+  claim(account,n,owner,now){return tx(account,a=>{const p=slot(a,n).pending;if(!p||p.blocked||p.attempts>=L.retries||p.nextAt>now||p.lease&&p.lease.until>now)return null;p.lease={owner,until:now+L.leaseMs};return p;});},
+  fail(account,n,id,owner,now,{blocked=false,conflict=null}={}){return tx(account,a=>{const s=slot(a,n),p=s.pending;if(!p||p.request.requestID!==id||p.lease?.owner!==owner)return false;p.attempts=Math.min(L.retries,p.attempts+1);p.nextAt=now+Math.min(3600000,1000*2**p.attempts);p.lease=null;p.blocked=blocked;p.conflict=conflict;return true;});},
+  ack(account,n,id,owner,receipt){return tx(account,a=>{const s=slot(a,n),p=s.pending;if(!p||p.request.requestID!==id||p.lease?.owner!==owner)return false;s.revision=receipt.revision;s.hash=receipt.hash;s.lastSyncedAt=receipt.lastSyncedAt;s.pending=null;return true;});},
+  cancel(account,n,{confirmed=false}={}){if(!confirmed)throw Error('Confirm cancelling this optional upload.');return tx(account,a=>{slot(a,n).pending=null;return true;});},
+  retry(account,n){return tx(account,a=>{const p=slot(a,n).pending;if(!p)return false;if(p.conflict)throw Error('Choose which save to keep first.');p.blocked=false;p.attempts=0;p.nextAt=0;p.lease=null;return true;});},
+  backup(account,n,raw){return tx(account,a=>{slot(a,n).backup=raw;return true;});},
+  remember(account,n,remote){return tx(account,a=>{const s=slot(a,n);if(s.pending)throw Error('Resolve or cancel the queued upload before keeping cloud.');s.revision=remote.revision;s.hash=remote.hash;s.lastSyncedAt=remote.lastSyncedAt;return true;});},
+  async close(){if(connection){const db=await connection;db.close();connection=null;}},
+ };
+}

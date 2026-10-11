@@ -18,7 +18,8 @@ export function worldStreamingOpeningCommit(scene,outcome,emitReady) {
   for(const effect of scene.worldStreamingDeferredEffects||[])effect();
   scene.worldStreamingDeferredEffects=[];
   scene.savePosition(outcome.map,outcome.position);
-  emitReady({map:outcome.map,name:outcome.name,nativeSceneReady:true});
+  try{emitReady({map:outcome.map,name:outcome.name,nativeSceneReady:true});}
+  catch(error){scene.worldStreamingReadyObserverError=error;} // A ready observer cannot undo an acknowledged save.
 }
 export function worldStreamingOpeningRollback(scene,previous,receipt) {
   scene.worldStreamingDeferredEffects=[];

@@ -1,14 +1,14 @@
 {
-  "pausedAtUTC": "2026-10-11T00:16:19.377289+00:00",
+  "pausedAtUTC": "2026-10-11T07:32:14.141719+00:00",
   "ownerRequestedSaveAndStop": true,
   "reason": "One percent of weekly usage left",
   "branch": "feat/oasis-visual-direction",
-  "previousLocalCheckpoint": "0f89759b74acb0410ffba9b6faa0711eed288d7d",
+  "previousLocalCheckpoint": "7c04ce41c09dc1d7eb2dfea72ddc8b92d2a4f5d8",
   "sourceCheckpointCounts": {
-    "learnerstudy": 21,
-    "worldstreaming": 24,
-    "producedreply": 17,
-    "cloudcontinuity": 0
+    "producedReply": 22,
+    "worldStreaming": 26,
+    "cloudContinuity": 14,
+    "root": 4
   },
   "protectedOwnerFilesCopiedPrivately": {
     "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
@@ -18,21 +18,21 @@
     "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
     "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
   },
-  "privateCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T001619Z",
-  "agents": "interrupted, no new work",
+  "privateCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T073043Z",
+  "agents": "Two running agents interrupted; producedReply completed and stopped",
   "actualReader": {
-    "actualSession": 52592,
+    "actualSession": 13363,
     "actualToolResult": {
-      "chunk_id": "c619d8",
-      "wall_time_seconds": 0.074946,
+      "chunk_id": "7cd546",
+      "wall_time_seconds": 4.792e-06,
       "exit_code": 1,
+      "original_token_count": 0,
       "output": ""
     },
     "status": "owner-requested interruption",
-    "reason": "Save and stop to preserve the remaining weekly limit",
-    "ownedFirefoxPID": 80083,
     "acceptedDistrict": false,
-    "partialSaveMustNotBecomeEarnedPredecessor": true
+    "partialSaveMustNotBecomeEarnedPredecessor": true,
+    "evidenceRoot": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-owner-pause/evidence"
   },
   "lettersFreshWhole": "not started",
   "beginnerWhole": {
@@ -50,6 +50,10 @@
   "gameRuntimePublicAndCompiledChanges": 0,
   "sourceOnlySystemsUnapplied": true,
   "resumeRequiresFreshReaderAndLettersFromGenuineSixPageParents": true,
+  "producedReply": "Frozen source, 22 owned files, real player and qualified acceptance pending",
+  "worldStreaming": "Unfinished source and guarded lifecycle candidates preserved",
+  "cloudContinuity": "Unfinished source and local fixture results preserved; real configured backend pending",
+  "coastalBoatyardApplication": "Application gate saved; no cohort accepted and no game application performed",
   "published": false,
   "releaseReady": false
 }

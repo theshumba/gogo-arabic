@@ -2461,3 +2461,12 @@ Melusi asks to save the work before the weekly allowance runs out. The agents st
 The local checkpoint keeps completed handoffs and unfinished streaming and reply work, with an exact place to resume. LearnerStudy retains its opt-in elapsed ledger and empty human assessment fields. The original owner working files have separate private copies. No picture, source, save, failure or earlier judgement is discarded, and nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. Work is paused at the owner's request.
+
+
+## 237. Another local place to stop
+
+The saved journey resumes quietly from genuine earlier accounts. Produced replies reach a frozen source handoff, retaining the original teaching models and separating typed practice from speaking. Streaming develops its finite scene lifecycle, while cloud continuity begins a bounded account and conflict contract. Those two preparations remain unfinished.
+
+Melusi asks to save everything before the remaining weekly allowance runs out. The agents stop, and the silent private reader and server close. The interrupted reader keeps its actual unsuccessful terminal and partial files, receiving no acceptance. All source progress goes into another local checkpoint, with private evidence and exact copies of the owner's working files retained. The future Boatyard application gate is saved but has changed no game files. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. Work is paused at the owner's request.
