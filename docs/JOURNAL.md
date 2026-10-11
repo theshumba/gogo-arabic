@@ -2479,3 +2479,12 @@ The full goal resumes from the local save. A new silent reader begins from the t
 Streaming and cloud continuity resume their unfinished source work. The next independent task connects the older main story, faction choices and companion returns to the approved native world order. Older authored definitions remain preserved where their routes conflict. The future Boatyard gains an atomic application journal, but its incomplete-cohort gate still rejects before any game write. Prepared source remains separate from actual acceptance, and nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. The fresh reader journey runs silently, with letters to follow. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The full local goal is active.
+
+
+## 239. Finite places keep their own pictures
+
+Streaming reaches a frozen source handoff for the current native places and older zones. Each place keeps only its own selected pictures, and a failed handover retains the previous place. The renderer has a finite closing contract. These preparations still need real memory and offline journeys; source dimensions do not establish device performance. Remaining compatible older scenes receive their own continuation work without changing the frozen handoff.
+
+Cloud continuity also freezes its source. It keeps each verified account separate, preserves local backups beside conflicting cloud records and excludes learner recordings and study data. Its real service and account setup remain missing, so no successful local fixture becomes a working cloud claim. A separate silent runtime journey is being prepared, while the actual harbour reader continues alone. Both handoffs are saved locally and nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. The reader journey runs silently and letters waits for its own fresh route. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The full local goal is active.

@@ -781,3 +781,10 @@ Installed Firefox1522 `greprefs.js` declares the volume string and retained-hist
 The existing actual Scholar/Pass parent records and frozen Arrival navigation/media helpers supply the resumed reader journey. All106 copied parent files,54 source pins and154 media pins match their retained bytes. Already successful profiles retain their actual helper versions. No new download, engine, voice, owner record or external service is introduced.
 
 The existing played-cohort keeper and private Boatyard application candidates supply the application gate. File rename preserves an atomic private transaction journal, and resumed rows are checked against the exact current plan. A real incomplete terminal file is rejected before any output or production write. Positive application, genuine Boatyard journeys and all human/native/qualified/owner approval remain pending.
+
+
+## Finite streaming and cloud continuity handoffs, 11 October
+
+WorldStreaming36 reuses the real native placement/compiler picture bindings, finite legacy zone/avatar manifests, installed Phaser3.90 loader/file/texture contracts and frozen WorldContentPacks storage/selection. Its private examples preserve renderer ownership and previous-place recovery. Exact old guards and the additive Boatyard atlas remain separate. Actual memory, offline, renderer, device and player acceptance remain pending.
+
+CloudContinuity23 reuses the existing atomic local save slots, public backup reader, installed Express5.2.1 Router and actual auth/CSRF/rate limiting. Normal-only projection, transactional account outboxes and whole-snapshot conflict choices retain modern story/modalities. The legacy review merge is not used to manufacture combined learning. Missing durable repository, HTTPS service and owner setup stay explicit; no download, account, real service, shared application or publication occurs. Exact receipts are in completedSourceSystemsEvidence.json.

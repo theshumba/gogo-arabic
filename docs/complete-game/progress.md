@@ -1,5 +1,14 @@
 # Complete game progress
 
+## Streaming and cloud source handoffs frozen, 11 October
+
+WorldStreaming36 is frozen with finite metadata activation for231 native places and24 legacy zones,72 scoped checks and exact private candidates. It retains per-place loading, cancellation, previous-place recovery, texture bounds and renderer shutdown. These file-dimension budgets are not measured Firefox memory. Shared native application and actual offline/device/player journeys remain pending. Compatible legacy subscene/appearance/equipment continuation now has independent ownership and keeps the original freeze exact.
+
+CloudContinuity23 is frozen with49 scoped checks, six actual in-memory source graphs and four unapplied host candidates. Normal snapshots retain whole story and modality records, account isolation, explicit conflicts and exact local backups. Missing durable service/account gates remain503 and configured=false; local fixtures establish no working cloud or companion-device acceptance. The independent runtime-evidence harness is being prepared without opening another browser.
+
+The actual silent reader whole journey7538 still runs on the frozen Arrival cohort, with letters to follow. Counts remain36 accepted districts, six pages and31 main pieces remaining, plus the complete optional, continuing-life, systems and qualified/native/human/owner scope. Evidence: completedSourceSystemsEvidence.json. Everything is local and unpublished.
+
+
 ## Local goal resumed from its saved checkpoint, 11 October
 
 Local checkpoint d9a1b0187cf61e0d11edfe947f7580fc77a4f811 preserves the frozen 22-file ProducedReply handoff, unfinished WorldStreaming26 and CloudContinuity14 source, and the guarded future Boatyard application gate. Private assets, backups and six mixed owner files remain exact and local. No running-world or compiled change follows from those source preparations.

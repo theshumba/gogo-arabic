@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "worldStreaming": {
+    "allowlist": "docs/complete-game/worldStreamingOwnedFiles.json",
+    "allowlistSHA256": "c1f1b8f831e5a4b9e90dff2b5e98983cb613535a83d23dc076281d0a91f39f99",
+    "ownedFiles": 36,
+    "privateReceipt": ".local/worldStreaming/worldStreaming-ready-source-hashes.json",
+    "privateReceiptSHA256": "1d65a6268e3c97b2bff67490ccde5f276293c1919a675179630c7e9b3a35f0fd",
+    "privateArtifactPinsVerified": 25,
+    "scopedChecks": 72,
+    "nativePlaces": 231,
+    "legacyZones": 24,
+    "sharedApplied": false,
+    "actualMemoryOfflinePlayerAcceptance": false,
+    "continuation": "Finite compatible legacy subscene/appearance/equipment adapters are independent unfinished source"
+  },
+  "cloudContinuity": {
+    "allowlist": "docs/complete-game/cloudContinuityOwnedFiles.json",
+    "allowlistSHA256": "6776fe812ac61210135c1b63a13d51710b78404d4d895f2a43629eb904c12caa",
+    "ownedFiles": 23,
+    "actualCheckCommands": [
+      {
+        "command": "node",
+        "args": [
+          "scripts/cloudContinuityCandidates.mjs"
+        ],
+        "actualExit": 0,
+        "started": "2026-10-11T11:16:29.549Z",
+        "finished": "2026-10-11T11:16:33.361Z",
+        "output": ".local/cloudContinuity/sealed-candidates.log",
+        "sha256": "a7dd9b5493c2c510a29b4ca1ffbed0cb3712616775460a7242aebec46813b88c"
+      },
+      {
+        "command": "./node_modules/.bin/vitest",
+        "args": [
+          "run",
+          "src/services/cloudContinuity.test.js",
+          "src/components/Opening/CloudContinuityPanel.test.jsx",
+          "--maxWorkers=1"
+        ],
+        "actualExit": 0,
+        "started": "2026-10-11T11:16:33.363Z",
+        "finished": "2026-10-11T11:16:35.147Z",
+        "output": ".local/cloudContinuity/sealed-tests.log",
+        "sha256": "fde6e128fd2ff89b43557a2a2726bffadef8ca57fc42dd95fe5cd0924fcf6657"
+      },
+      {
+        "command": "node",
+        "args": [
+          "scripts/cloudContinuitySourceProof.mjs"
+        ],
+        "actualExit": 0,
+        "started": "2026-10-11T11:16:35.147Z",
+        "finished": "2026-10-11T11:16:39.555Z",
+        "output": ".local/cloudContinuity/sealed-source.log",
+        "sha256": "85b393e6f2f7a785126f844137ec91b216220f91022ffce8ec0e6a48bd624d7c"
+      }
+    ],
+    "scopedChecks": 49,
+    "sharedApplied": false,
+    "configured": false,
+    "actualCloudDeviceCompanionAcceptance": false
+  },
+  "actualDistrictAcceptanceUnchanged": true,
+  "acceptedDistricts": 36,
+  "acceptedPages": 6,
+  "mainPiecesRemaining": 31,
+  "releaseReady": false,
+  "published": false
+}

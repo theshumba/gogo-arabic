@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "automaticallyApplied": false,
+  "actualBuild": false,
+  "actualBrowser": false,
+  "sharedWrites": 0,
+  "guards": [
+    {
+      "sharedSource": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "privateCandidate": ".local/worldStreaming/candidate/worldStreaming-v2/WorldStreamingOpeningScene.unapplied.js",
+      "afterSHA256": "8b3dee4febdecb5bd4980bd15a381a3f097f1b1ea9755faf648150a39d42c4c8",
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/scenes/BootScene.js",
+      "beforeSHA256": "f9aabc3517ec0ac89440ab32bf41220815be6628d9d229245bf84f17e742ef99",
+      "privateCandidate": ".local/worldStreaming/candidate/worldStreaming-v2/WorldStreamingBootScene.unapplied.js",
+      "afterSHA256": "524c17452eb569e758e6372773da754dc4e1b30a2ae0a567e709c3d700a54141",
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "privateCandidate": ".local/worldStreaming/candidate/worldStreaming-v2/WorldStreamingOpeningWorld.unapplied.jsx",
+      "afterSHA256": "cd384bbb4800501025d6304780c4e872652b9fce3e5ce7453619d5ff8a61bd2b",
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/scenes/WorldScene.js",
+      "beforeSHA256": "0392503766a2de1b799f30a189110de45d406e383ac6617a528b1b29fa554a6c",
+      "privateCandidate": ".local/worldStreaming/candidate/worldStreaming-boundaries/WorldStreamingWorldScene.boundary.unapplied.js",
+      "afterSHA256": "bd0e481995b28faca04b94db85085b826e6535503e7d38c0740f1e3babd7f2e3",
+      "syntaxTransform": true,
+      "applied": false,
+      "supersedes": ".local/worldStreaming/candidate/worldStreaming-v2/WorldStreamingWorldScene.unapplied.js"
+    },
+    {
+      "sharedSource": "src/game/systems/ZoneTransition.js",
+      "beforeSHA256": "36ba12b7962fcb1145243a4984c5f59a1014d4f6032d5467e0838741d275b513",
+      "privateCandidate": ".local/worldStreaming/candidate/worldStreaming-v2/WorldStreamingZoneTransition.unapplied.js",
+      "afterSHA256": "f61f27328b350ceb3b188a379349586644cdfd967718a113cc375a30d0f3a28c",
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/PhaserGame.jsx",
+      "beforeSHA256": "e451519892acfaed9d89a017ec3879e1f0bee2a215e7f9ecbe5907d1e57f654d",
+      "privateCandidate": ".local/worldStreaming/candidate/worldStreaming-v2/WorldStreamingPhaserGame.lifecycle.unapplied.jsx",
+      "afterSHA256": "5eb04e1ca7426860f6bf8294ede143e2fc9c0d8f6ce5238ee05a7c09809b52c4",
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/systems/SceneStackManager.js",
+      "beforeSHA256": "abcd70eaf6b68c67a6777267faba7d4569f68cebcaf9bf7726cb7c88ddeff076",
+      "privateCandidate": ".local/worldStreaming/candidate/worldStreaming-boundaries/WorldStreamingSceneStackManager.unapplied.js",
+      "afterSHA256": "459f606ee2d432172ca87452117e4a082300f6461204165bc22d766b24048ce9",
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/sprites/Player.js",
+      "beforeSHA256": "486873a95b4bf2cbc310480518e6d14da092587f488d8111cea1ccdfe7e5e461",
+      "privateCandidate": ".local/worldStreaming/candidate/worldStreaming-boundaries/WorldStreamingPlayer.unapplied.js",
+      "afterSHA256": "080e20f919c9f51d85b2b8d523f9f657596b954e85a7d4a9ab7706de32245c24",
+      "syntaxTransform": true,
+      "applied": false
+    },
+    {
+      "sharedSource": "src/game/systems/equipment/EquipmentManager.js",
+      "beforeSHA256": "dc9ffd291c25f3cc58e4e0cdd9c9bd03e6ee516e94a8c0da74fa6c4ead530eeb",
+      "privateCandidate": ".local/worldStreaming/candidate/worldStreaming-boundaries/WorldStreamingEquipmentManager.unapplied.js",
+      "afterSHA256": "9b9a0744f6b6f4e4b90ad51938ea4f918bfab56cfd1787f29ea7422317fda9ee",
+      "syntaxTransform": true,
+      "applied": false
+    }
+  ],
+  "baseline": {
+    "file": ".local/worldStreaming/worldStreaming-baseline.json",
+    "sha256": "d4d69519e88a8d8061da425aec0036076109aa4c5a56384bcee4bd43e4a5079b",
+    "exactPins": 12409,
+    "policy": "Immutable original before pins. New independent source observations never replace them."
+  },
+  "rootBindings": {
+    "native": [
+      "Actual unchanged normal/demo canEnter, including real same-profile eight distinct earned pages and actually played ending for post-story destinations.",
+      "Exact immutable map/district index and source cohort, verified current-edition manifestFor from frozen WorldContentPacks.",
+      "Existing WorldContentPacks storage/bytes and same-origin baseURL; no parallel store or worker.",
+      "Stable projection/profile/access revision and actual current dynamic projected pictures.",
+      "Synchronous atomic save/effect commit and actual native-ready observer. Existing canonical teaching player or WorldContentPacks audio binding, with actual ended/errors only."
+    ],
+    "legacy": [
+      "Its distinct exact legacy source cohort/index and current selected body/head keys.",
+      "Existing authoritative exit/demo/fast-travel gate and stable profile/source revision.",
+      "Atomic deferred safe-position and one existing ZONE_CHANGE commit after native validation.",
+      "Finite pinned interior/battle/calligraphy scope adapters, appearance reprepare/animation replacement, and available reviewed equipment media before enabling their interactions.",
+      "Owned-media stop and error bindings, common native/legacy renderer lifecycle barrier."
+    ]
+  },
+  "applicationOrder": [
+    "Reject any before-source, private-candidate, baseline or cohort drift. Do not refresh stale guards. Preserve all predecessor and failure artifacts.",
+    "Compose frozen WorldAccess controls and WorldContentPacks selector/storage with the native OpeningScene/OpeningWorld deltas as one root-reviewed semantic operation. These candidates are private, unapplied full examples.",
+    "Keep the seven-file legacy Boot/WorldScene/ZoneTransition/PhaserGame/SceneStackManager/Player/Equipment delta disabled until the named finite subscene/appearance/equipment adapters exist. Use its explicit pre-effect guards, not whole-catalog fallback.",
+    "Separately derive the additive Boatyard native-atlas composition/new cohort while preserving original217 rows, original people.png and both old before hashes.",
+    "Only after authorised shared application, perform a root build and fresh silent actual Firefox native entry, interruption/error rollback, offline, pagehide/re-entry, repeated public restore/export and measured memory journeys. Source fixtures count as no player/native/human acceptance."
+  ],
+  "staleProposalPolicy": "The active 9 unique shared-source candidates have exact before/after hashes. Original16 candidate revisions remain preserved; neither candidate generation nor this document applies any source.",
+  "remainingAcceptance": [
+    "No actual browser/image decode/WebGL/voice playback from this package. Fixture transport exercises installed Phaser LoaderPlugin/File/Texture and TilemapJSONFile processing.",
+    "Declared RGBA/cache limits are not proven production memory bounds. No offline, performance or hardware acceptance.",
+    "No new pages, ending, trials, teaching/mastery/speaking, rewards, owner verdicts or fabricated normal parents.",
+    "Legacy subscene/appearance/equipment continuation is explicitly blocked pending its named adapters; current-zone/native source preparation is coherent, full legacy game streaming is not delivered."
+  ],
+  "futureBoatyardComposition": {
+    "receipt": ".local/complete-game-evidence/native-people-atlas-registration/source-receipt.json",
+    "receiptSHA256": "ff7454944540d898888e35bca5665715bdc92e201ccc3fca7e59f813b4fc66f3",
+    "unchangedOriginalSheetSHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "originalRowCount": 217,
+    "derivedBoatyardSceneSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+    "streamingOpeningSceneBeforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "automaticallyComposable": false,
+    "rule": "Keep both stale before guards. Root must derive and verify a new additive semantic source cohort preserving the original atlas prefix/sheet before combining. Never copy the old full candidate over newer source.",
+    "futureDeclaredTarget": {
+      "status": "Parent-declared future private application, not applied or accepted here",
+      "places": 237,
+      "peopleRows": 223,
+      "atlasPath": "assets/opening/people-cohort-223.png",
+      "width": 256,
+      "height": 5352,
+      "frameWidth": 16,
+      "frameHeight": 24,
+      "oldRowsAndFramesPreserved": 217,
+      "newRows": [217, 218, 219, 220, 221, 222],
+      "newFrameRange": [3472, 3567]
+    },
+    "requiresSeparateDerivation": [
+      "New39-district/237-place index, with exact6 Boatyard ground/prop/held/pose/reading/dynamic/word-art closures once actually registered.",
+      "All affected pack versions/source cohorts and opening:people hash/path/dimensions/223-row metadata, while the old217-row people.png and existing frame prefix remain exact.",
+      "Canonical Boatyard model rows/reuses through the existing audio resolver, without alias rows or duplicate familiar clips.",
+      "OpeningScene/OpeningWorld semantic host candidates, projected source revision, exact before/after guards and current source proof for that separately authorized cohort.",
+      "Fresh budgets and native/static/dynamic source evidence for237 places and223 cast, followed by real memory/offline/native/player journeys."
+    ]
+  }
+}

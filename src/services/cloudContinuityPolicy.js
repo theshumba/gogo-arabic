@@ -1,4 +1,4 @@
-import slices from './cloudContinuitySlices.json';
+import slices from './cloudContinuitySlices.json' with {type:'json'};
 export const cloudContinuityLimits = Object.freeze({payloadBytes:256*1024,localBytes:4*1024*1024,dbBytes:16*1024*1024,accounts:2,slots:3,retries:8,leaseMs:30000,requestMs:15000});
 export const cloudContinuityBytes = text => new TextEncoder().encode(text).length;
 export function cloudContinuityNormal(mode){if(mode!=='normal')throw Error('Cloud continuity is unavailable in the demo. Local demo backups still work.');}

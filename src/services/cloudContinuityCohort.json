@@ -1,0 +1,37 @@
+{
+  "sourceOnly": true,
+  "sourcePins": {
+    "src/components/SaveLoad/SaveLoadMenu.jsx": "07cbd7d182bd7c6e2a4d9197dfa04d5e402f2cee707470c4b728004d56aaeacb",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/store/store.js": "218cb4042953e4f9420d2bb4ab9729644af3bfb2484505f6913e9df31a7f594a",
+    "server/src/app.js": "62430220e144ae65224c6880df9106b3e3c11af8ce532c3f8cc2a0b75932d8c6",
+    "src/services/api.js": "7412f10b316c7315659681b36fcc11bc4626133d84f211880d7225eb0cd4e529",
+    "src/services/offlineSync.js": "26752271e25951275179d52eb0f853e7ffa1f8971dfc46ca1f6813ca4390f4a1",
+    "src/store/slices/syncSlice.js": "e9b2054abb9d81c53fcae479085d02e0599554ec2c362f61da191e36ea357f51",
+    "src/utils/syncMerge.js": "3ce4da386f6efc732b79126ec4b9d12f6323318e4b24fdfa6c1f2335bee6d621",
+    "src/services/playMode.js": "a785d7468ca26903708d7ead7ba0b9e006b68d20dc22ad3099e5012e22cfce85",
+    "src/store/loadSave.js": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc",
+    "server/src/middleware/auth.js": "02476bd9e51f5e4134dcd12918731f6a00ebc89042031bc685144abd36bc31c7",
+    "server/src/middleware/csrf.js": "52f69bb41cdd2dba606a9df9d2be2b211894b78723a399f1128758816b582b1f",
+    "server/src/controllers/authController.js": "868d7fd2af2dec66620f0dd871cbd5f1c81bae721ec95a31e7c11c96ce65c918",
+    "server/src/routes/game.js": "98440931825781d5d1934efe09a788163c9800897cc370de9d2bb0a9fd971839",
+    "server/package-lock.json": "04712e3dfdf8356d6d0b6598cf99c93e9d6d5ab2306d5adbd27d47a1753f0c42",
+    "docs/complete-game/learnerStudyOwnedFiles.json": "76a793addce2915879ed72cea39ca4c567ed3a11277327c30e626aac1a293c7f",
+    "docs/complete-game/learnerVoiceOwnedFiles.json": "b7f4b1e8dddfff22925e840e154b02242d100d069940d9a280fe8696a2559270"
+  },
+  "instrumentationPins": {
+    "server/src/services/cloudContinuityBackend.js": "c802b9342628c1b953c7e87a75176c683763a60de9357b962ab046c043c7089f",
+    "server/src/services/cloudContinuityRoutes.js": "d2b6952118cdfbd63f9eeeeadf0f8415624bd5774fc46bcfe6aa502dec73a180",
+    "src/components/Opening/CloudContinuityConnected.jsx": "84efc54e86e0fc6c3e20bccee90924305cbf5d69617adfbc33f4967857168d0b",
+    "src/components/Opening/CloudContinuityPanel.jsx": "43174136093b673072ca3f64c8bbff851759b3c45654280a6b0c7afc3df98740",
+    "src/services/cloudContinuityBoundary.js": "15400739ec544bdbc047c87a6ef224852ee1d643fb8773cd4f1f109401b96655",
+    "src/services/cloudContinuityCompanion.js": "4708071a18d7b90ee372525aa9c004cfc43cd2c122c93f1eecb323aec16d5420",
+    "src/services/cloudContinuityController.js": "d02a519060acf1551646b74594ff9fe5398c281ec22a31627561e55f77bcdd18",
+    "src/services/cloudContinuityPolicy.js": "56088cadf9e985333c47142ad81b1aebb199e04491adb7188817c8d4eb273157",
+    "src/services/cloudContinuitySave.js": "262a0df4a7f1e8b754757f92ba2df34d136ec6640a4fde5cf2822cfa70eca398",
+    "src/services/cloudContinuitySlices.json": "e41325844b8a6e70ab9adabade548927bd02c414c7edd64909ade8fd3669d2fc",
+    "src/services/cloudContinuityStorage.js": "7b91883e956779be12b292b4dc3eff345a6bc4d377f471634b6486861402db39",
+    "src/services/cloudContinuityTransport.js": "83e3b3a6fc3476c78dec3c2b89a0df579e157416308c420ec823fc64b9b85d96"
+  },
+  "sha256": "cbef92ee71d0163bca8432242aefabe0ee2bde458502118a98f27ca6ac127d95"
+}

@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "applied": false,
+  "actualBrowser": false,
+  "actualPerformanceAccepted": false,
+  "nativeAccepted": false,
+  "playerAccepted": false,
+  "qualifiedAccepted": false,
+  "humanAccepted": false,
+  "ownerAccepted": false,
+  "productionWrites": 0,
+  "sharedWrites": 0,
+  "networkRequests": 0,
+  "playback": 0,
+  "builds": 0,
+  "preservedBaseline": {
+    "file": ".local/worldStreaming/worldStreaming-baseline.json",
+    "sha256": "d4d69519e88a8d8061da425aec0036076109aa4c5a56384bcee4bd43e4a5079b",
+    "exactPins": 12409,
+    "policy": "Immutable original before pins. New independent source observations never replace them."
+  },
+  "executions": [
+    {
+      "command": "./node_modules/.bin/vitest run src/services/worldStreaming*.test.js",
+      "actualToolExitCode": 0,
+      "log": ".local/worldStreaming/worldStreaming-tests-final.log",
+      "logSHA256": "559e6eaae81213b280a77c07d6cca3e18255379da5d63dee1d286cf4d6696aba",
+      "tests": 72,
+      "files": 7,
+      "skips": 0,
+      "fixtureOnly": true
+    },
+    {
+      "command": "node scripts/worldStreamingSourceProof.mjs",
+      "actualToolExitCode": 0,
+      "log": ".local/worldStreaming/worldStreaming-source-proof-freeze.log",
+      "logSHA256": "c4229decca972c026954cb9ed15a44669e83a3e45efb484422b574ed0d1302f3",
+      "proof": ".local/worldStreaming/worldStreaming-source-proof.json",
+      "proofSHA256": "9983743071d87a7029b02ca23eb4ed7505f2d27b7edc4e5981b5c3a05ef91f36",
+      "fixtureOnly": true
+    }
+  ],
+  "installedDocumentation": {
+    "phaser": "3.90.0",
+    "vitest": "3.2.4",
+    "files": [
+      {
+        "file": "node_modules/phaser/src/loader/LoaderPlugin.js",
+        "sha256": "dd0027b014acedc70355064ca2dc26080a43286b21082b3cae51d4e82c13c388"
+      },
+      {
+        "file": "node_modules/phaser/src/loader/File.js",
+        "sha256": "bb6542f5f5a6d893795d1f2e7d7d3dd436d5bd9ea746d84f285c71bf8a828b47"
+      },
+      {
+        "file": "node_modules/phaser/src/loader/filetypes/ImageFile.js",
+        "sha256": "a6952870918635c8cb3d7405d68418f88e2aeb9914c046fc9e26617bf0d5508e"
+      },
+      {
+        "file": "node_modules/phaser/src/loader/filetypes/TilemapJSONFile.js",
+        "sha256": "17a96d9c812eb39e6d353cb3ca8e676ede3a0242733783f69329c1a096f999a5"
+      },
+      {
+        "file": "node_modules/phaser/src/textures/TextureSource.js",
+        "sha256": "71b4dec86699a29f79dcb2f3c59ad61f18298bcfa0ef05dcd3fa43fe2ce24aec"
+      },
+      {
+        "file": "node_modules/phaser/src/core/Game.js",
+        "sha256": "3f04fde6307e194518cc1704cc75ab53873c4012ec8d74f858065deb867d6e11"
+      },
+      {
+        "file": "node_modules/phaser/src/renderer/webgl/WebGLRenderer.js",
+        "sha256": "2be756864b3d9a2e4d5bc047f10346770f86d262f820eb07f341ae6f027ac733"
+      },
+      {
+        "file": "node_modules/phaser/src/renderer/canvas/CanvasRenderer.js",
+        "sha256": "d2c4a9b857f7c5f09722f791fab08d5c44c9b9c22afe6d68836c31406f231f51"
+      }
+    ]
+  },
+  "sourceClosure": {
+    "districts": 38,
+    "places": 231,
+    "worlds": 7,
+    "canonicalModels": 1816,
+    "staticBindings": 13482,
+    "castBindings": 3648,
+    "maxEncoded": 201239,
+    "maxDecoded": 12608968,
+    "maxAssets": 84,
+    "safeTwoPlaceDecodedUpperBound": 25217936,
+    "defaultAndFactVariantProjections": 464,
+    "projectedPictureBindings": 4615,
+    "actualLegacyAvatarSelections": 1728,
+    "finiteNativeMetadataActivations": 231,
+    "finiteLegacyMetadataActivations": 24,
+    "metadataClosureLimit": 2
+  },
+  "legacyClosure": {
+    "wholeCatalogEntries": 969,
+    "finiteUniqueImages": 300,
+    "maxPlaceImages": 184,
+    "maxPlaceDecodedBytes": 55811816,
+    "maxPlaceEncodedBytes": 1850421,
+    "unresolved": []
+  },
+  "limits": {
+    "residentBytes": 67108864,
+    "transactionBytes": 134217728,
+    "residentEntries": 256,
+    "transactionEntries": 512,
+    "encodedBytes": 33554432,
+    "timeoutMs": 15000
+  },
+  "budgetMeaning": "Conservative source width*height*4 RGBA ledger and encoded asset totals. Does not measure total Firefox heap/GPU memory, generated text/panels, transient decode/response/blob copies or other documents.",
+  "retainedFailures": [
+    {
+      "log": ".local/worldStreaming/worldStreaming-graph.log",
+      "reason": "Initial map.review object was treated as iterable; fixed in owned graph."
+    },
+    {
+      "log": ".local/worldStreaming/worldStreaming-tests-first.log",
+      "reason": "Project fake timers stalled fixture promises; owned tests now explicitly use real timers."
+    },
+    {
+      "log": ".local/worldStreaming/worldStreaming-tests-second.log",
+      "reason": "Wrong local learning import; corrected to actual learning.js."
+    },
+    {
+      "log": ".local/worldStreaming/worldStreaming-tests-seventh.log",
+      "reason": "Two new transition fixtures omitted nativePeopleAtlas.rows; fixture corrected, native validation kept strict."
+    }
+  ],
+  "retainedCandidates": [
+    ".local/worldStreaming/worldStreaming-candidates.json",
+    ".local/worldStreaming/worldStreaming-legacy-candidates.json",
+    ".local/worldStreaming/worldStreaming-lifecycle-candidates.json",
+    ".local/worldStreaming/worldStreaming-boundary-candidates.json"
+  ],
+  "privateBoatyardBoundary": {
+    "receipt": ".local/complete-game-evidence/native-people-atlas-registration/source-receipt.json",
+    "receiptSHA256": "ff7454944540d898888e35bca5665715bdc92e201ccc3fca7e59f813b4fc66f3",
+    "unchangedOriginalSheetSHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "originalRowCount": 217,
+    "derivedBoatyardSceneSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+    "streamingOpeningSceneBeforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "automaticallyComposable": false,
+    "rule": "Keep both stale before guards. Root must derive and verify a new additive semantic source cohort preserving the original atlas prefix/sheet before combining. Never copy the old full candidate over newer source.",
+    "futureDeclaredTarget": {
+      "status": "Parent-declared future private application, not applied or accepted here",
+      "places": 237,
+      "peopleRows": 223,
+      "atlasPath": "assets/opening/people-cohort-223.png",
+      "width": 256,
+      "height": 5352,
+      "frameWidth": 16,
+      "frameHeight": 24,
+      "oldRowsAndFramesPreserved": 217,
+      "newRows": [217, 218, 219, 220, 221, 222],
+      "newFrameRange": [3472, 3567]
+    },
+    "requiresSeparateDerivation": [
+      "New39-district/237-place index, with exact6 Boatyard ground/prop/held/pose/reading/dynamic/word-art closures once actually registered.",
+      "All affected pack versions/source cohorts and opening:people hash/path/dimensions/223-row metadata, while the old217-row people.png and existing frame prefix remain exact.",
+      "Canonical Boatyard model rows/reuses through the existing audio resolver, without alias rows or duplicate familiar clips.",
+      "OpeningScene/OpeningWorld semantic host candidates, projected source revision, exact before/after guards and current source proof for that separately authorized cohort.",
+      "Fresh budgets and native/static/dynamic source evidence for237 places and223 cast, followed by real memory/offline/native/player journeys."
+    ]
+  },
+  "actualMemoryFailure": "Parent retained actual Firefox OOM after repeated full preloads and restore/export. Its later disposable browser.sessionhistory.max_total_viewers=0 route ended 0, which is a declared fixture, not production memory acceptance. This agent did not run it.",
+  "assetsAndLicences": "No new art/audio or external assets. All old production/native/legacy media stays byte exact; existing licence restrictions are unchanged."
+}
