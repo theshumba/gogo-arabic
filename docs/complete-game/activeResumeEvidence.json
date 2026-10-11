@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "f521e33871c20748866c5a2df53f3ba0878701c7",
+  "currentLocalCheckpoint": "18c5c15f5ac74aeecb9508ee6718010f865825fb",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -36,9 +36,8 @@
     "output": ""
   },
   "actualReaderLastObservation": {
-    "status": "running silently",
-    "actualExitCode": null,
-    "rawLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json"
+    "actualExitCode": 0,
+    "toolTerminal": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-reader-whole-tool-terminal.json"
   },
   "actualPrivateServerSession": 23863,
   "lettersStarted": true,
@@ -57,9 +56,9 @@
     13363
   ],
   "interruptedOutputNeverEarnedPredecessor": true,
-  "acceptedDistricts": 36,
+  "acceptedDistricts": 37,
   "acceptedPages": 6,
-  "mainPiecesRemaining": 31,
+  "mainPiecesRemaining": 30,
   "published": false,
   "releaseReady": false,
   "pausedAtUTC": "2026-10-11T19:14:16.725559+00:00",
@@ -83,7 +82,7 @@
   "agentsInterrupted": 0,
   "newBackgroundJobs": 2,
   "resumedAtUTC": "2026-10-11T22:11:34.587459+00:00",
-  "actualReaderCurrentStatus": "running silently, fresh reader whole route after disk recovery",
+  "actualReaderCurrentStatus": "passed whole route0",
   "actualLettersSession": 88188,
   "actualLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json",
   "actualProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-letters-whole-process.json",
@@ -112,7 +111,20 @@
   "actualPreflight": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-resumed-preflight-final.json",
   "actualReaderProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-reader-whole-process.json",
   "actualWholeTerminalFile": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-four-whole-terminals.json",
-  "actualReaderTerminal": null,
+  "actualReaderTerminal": {
+    "session": 98286,
+    "actualExitCode": 0,
+    "actualToolTerminal": {
+      "chunk_id": "644974",
+      "wall_time_seconds": 1.2375e-05,
+      "exit_code": 0,
+      "original_token_count": 70,
+      "output": "{\"actualExitCode\":0,\"actualSignal\":null,\"receipt\":\"/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-reader-whole-process.json\",\"sourceAltered\":false,\"published\":false}\n"
+    },
+    "actualExternalProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-reader-whole-process.json",
+    "acceptedDistrict": false,
+    "published": false
+  },
   "agentsStoppedForDiskCapacity": 0,
   "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint",
   "retainedDiskFailedReaderTerminal": {
@@ -132,5 +144,50 @@
   },
   "previousPrivateServerExitCode": 143,
   "actualCapacityRecovery": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-capacity-recovery.json",
-  "actualPreparedParents": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-parent-preparation.json"
+  "actualPreparedParents": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-parent-preparation.json",
+  "latestFrozenSourcePackages": {
+    "nativeOfflineIntegration": {
+      "namespace": "nativeOfflineIntegration",
+      "ownedFilesExact": 22,
+      "allowlist": "docs/complete-game/nativeOfflineIntegrationOwnedFiles.json",
+      "allowlistSHA256": "7b8a754637a20bab08b4cc97abae035044c2b7ce388b6952f17643f1bc4072df",
+      "privateReceipt": ".local/nativeOfflineIntegration/nativeOfflineIntegration-private-inventory.json",
+      "privateReceiptSHA256": "b25febdafbaf6d33d40a0b20f6d584a6f93d069d2c80e17a2f9449e767959f9c",
+      "retainedPrivatePins": 178433,
+      "rootPrivateRowsChecked": 3,
+      "fullPrivateInventoryVerifiedByOwningWorker": true,
+      "sourceOnly": true,
+      "sharedApplied": false
+    },
+    "coastalRegistrationLiveGates": {
+      "namespace": "coastalRegistrationLiveGates",
+      "ownedFilesExact": 12,
+      "allowlist": "docs/complete-game/coastalRegistrationLiveGatesOwnedFiles.json",
+      "allowlistSHA256": "8dfcf55a543e20dd09e6a3e431c00b3b5940aa204ac3437a259dd720ff2fa59b",
+      "privateReceipt": ".local/coastalRegistrationLiveGates/coastalRegistrationLiveGates-ready-source-hashes.json",
+      "privateReceiptSHA256": "2d7b90d472e7583d08faa4bc1b1826d512d7197f831d12975035023be532ce9d",
+      "retainedPrivatePins": 29,
+      "rootPrivateRowsChecked": 29,
+      "fullPrivateInventoryVerifiedByOwningWorker": true,
+      "sourceOnly": true,
+      "sharedApplied": false
+    },
+    "cloudLocalServiceIntegration": {
+      "namespace": "cloudLocalServiceIntegration",
+      "ownedFilesExact": 19,
+      "allowlist": "docs/complete-game/cloudLocalServiceIntegrationOwnedFiles.json",
+      "allowlistSHA256": "076f79bd50e663f2dcf03db4f9748a1c4453efa9c466b677627785208a67fbb3",
+      "privateReceipt": ".local/cloudLocalServiceIntegration/source-evidence.json",
+      "privateReceiptSHA256": "fcfcc3f16876f28caa548c7e485a308aedd0f1c63d97061af254b8feaf2330b2",
+      "retainedPrivatePins": 173,
+      "rootPrivateRowsChecked": 173,
+      "fullPrivateInventoryVerifiedByOwningWorker": true,
+      "sourceOnly": true,
+      "sharedApplied": false
+    }
+  },
+  "activeWorkers": 3,
+  "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
+  "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
+  "independentPlayedArrivalCohortSHA256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c"
 }

@@ -7,7 +7,7 @@ export default function NativeOfflineIntegrationUpdatePrompt({ onDismiss }) {
   useEffect(() => () => { download?.controller.pause(download.manifest.id); }, [download]);
   const act = async action => { try { setError(''); await action(); } catch (failure) { setError(failure.message); } };
   const backup = () => window.location.assign(modeURL(IS_DEMO ? 'demo' : 'normal', 'save-load'));
-  return <section role="dialog" aria-label="Keep the updated place" style={{position:'fixed',inset:'10%',overflow:'auto',zIndex:9999,background:'var(--color-bg)',color:'var(--color-text)',padding:24}}>
+  return <section role="dialog" aria-label="Keep the updated place" style={{position:'fixed',inset:'10%',overflow:'auto',zIndex:9999,background:'var(--color-panel)',color:'var(--color-white)',padding:24}}>
     <h2>An offline update is available</h2><p>Keep the complete updated place before reopening your saved game.</p>
     {!download && <button onClick={() => act(async () => { const next = await nativeOfflineIntegrationWaitingDownload(setSnapshot); setSnapshot(await next.controller.read()); setDownload(next); })}>Prepare the updated place</button>}
     {download && <WorldContentPacksDownload manifest={download.manifest} controller={download.controller} storageState={snapshot} onContinue={() => act(nativeOfflineIntegrationApplyUpdate)} onBackUp={backup} onImport={backup}/>}

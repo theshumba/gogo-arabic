@@ -1723,6 +1723,12 @@
         "unappliedMediaSharedImportFiles": 3,
         "unappliedMediaSharedImportEdits": 6,
         "registrationPreparationEvidence": "docs/complete-game/coastalArrival-registration-preparation.json"
+      },
+      "controlledArrivalAcceptance": {
+        "receipt": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
+        "districtsAccepted": 1,
+        "regionalScholarPage": false,
+        "humanAcceptance": "pending"
       }
     },
     {
@@ -9899,19 +9905,19 @@
     ]
   },
   "localAcceptance": {
-    "campaignDistricts": 36,
+    "campaignDistricts": 37,
     "scholarsAndPages": 6,
     "basis": "Controlled normal fixtures and actual disposable Firefox routes, with inherited earlier campaign/letter fixtures explicit. This is not human review or release completion.",
-    "remainingCampaignDistricts": 12,
+    "remainingCampaignDistricts": 11,
     "remainingScholarsAndPages": 2,
     "postStoryDestinationsRemaining": 16,
     "endingRemaining": true,
     "allHumanAndSystemReleaseRequirements": "pending",
     "releaseReady": false,
     "currentRuntimeBuild": "2c5fb41a08aa",
-    "currentRuntimeBrowserAcceptance": "Preserved Departure/sixth-page acceptance uses 12dff2d0a40c. The exact two-table Arrival repair is applied in 2c5fb41a08aa; whole fresh Arrival runs remain pending.",
-    "mainPiecesRemaining": 31,
-    "latestReceipt": "docs/complete-game/quiet-mountain-acceptance-evidence.json"
+    "currentRuntimeBrowserAcceptance": "Current Arrival has real whole reader/letters/beginner/public successes with independent exact source/media/evidence snapshot; declared controlled fixtures and qualified/human/owner/system limits remain.",
+    "mainPiecesRemaining": 30,
+    "latestReceipt": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json"
   },
   "latestSilentContinuation": {
     "build": "12dff2d0a40c",
@@ -10785,6 +10791,23 @@
     "handoff": "docs/complete-game/PAUSED-2026-10-11.md",
     "sourceFilesPreserved": 62,
     "mainPiecesRemaining": 31,
+    "published": false
+  },
+  "latestSilentArrivalWholeAcceptance": {
+    "receipt": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
+    "sha256": "0549cc5aa4f814cdccb5ba430cc6af4cf08320f82ee7b2fb63769a69d62bb77b",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "independentPlayedCohortSHA256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c",
+    "actualSuccessfulNormalSessions": [
+      98286,
+      88188,
+      21468
+    ],
+    "actualSuccessfulPublicSession": 57056,
+    "silent": true,
+    "humanAcceptance": "pending",
     "published": false
   }
 }

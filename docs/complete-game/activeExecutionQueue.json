@@ -11,41 +11,42 @@
   "jobs": [
     {
       "owner": "/root",
-      "work": "Actual silent Arrival reader whole route",
+      "work": "Accepted Arrival source/evidence snapshot and original guarded Boatyard application",
       "session": 98286,
       "source": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
-      "status": "running silently in private Firefox",
-      "nextGate": "Four genuine actual whole exits0 before independent played cohort and Boatyard application",
+      "status": "Arrival four real whole successes and independent snapshot accepted",
+      "nextGate": "Original atomic182-row application, exact compiled build and genuine Boatyard player journeys",
       "privateViteSession": 23863
     },
     {
       "owner": "/root/baghdad_content",
-      "work": "Explicit guarded Travel/Islets live-gate successors preserving evidence-only bulk builders",
-      "namespace": "coastalRegistrationLiveGates",
+      "work": "Existing coastal Scholar registration and seventh-page source gates",
+      "namespace": "coastalScholarRegistration",
       "status": "active, separate owned source namespace",
-      "preserve": "Frozen Deliveries22, Travel18, Islets19 and exact original global builders",
-      "nextGate": "Exact source successor and genuine-parent admission before future played routes"
+      "preserve": "Frozen Voyage22, Deliveries22, earlier gates/casts/geometry/earned pages",
+      "nextGate": "Genuine whole same-profile Voyage before actual scholar/page journey"
     },
     {
       "owner": "/root/coastal_arrival",
-      "work": "Concrete native offline host, selective verified cold transport and private compiled cohort",
-      "namespace": "nativeOfflineIntegration",
+      "work": "Sparse finite streaming lifecycle and observable renderer host",
+      "namespace": "worldStreamingIntegration",
       "status": "active, separate owned source namespace",
-      "preserve": "Native19, Worker7, WorldContentPacks24 and protected owner6",
-      "nextGate": "Actual frozen host/build/worker receipt before real installed Firefox offline journey"
+      "preserve": "Frozen NativeOffline22 preparation12, Native19, Worker7, Streaming36/Continuation22 and owner6",
+      "nextGate": "Exact applied private host and genuine same-profile predecessor before root runtime journey"
     },
     {
       "owner": "/root/mountain_scholar",
-      "work": "Isolated local complete-snapshot service and guarded client host",
-      "namespace": "cloudLocalServiceIntegration",
+      "work": "Existing continuing-life controls and mode-isolated save host",
+      "namespace": "continuingLifeIntegration",
       "status": "active, separate owned source namespace",
-      "preserve": "Frozen Cloud23, CloudSnapshot26, DurableRepository20, Story28 and all owner/account saves",
-      "nextGate": "Explicit synthetic loopback service proof, then genuine configured account/device acceptance remains unproven"
+      "preserve": "Frozen Life51, cloud packages, Story28, owner6 and all canonical saves",
+      "nextGate": "Exact minimal host/codec/schema prerequisites before actual private player journey"
     }
   ],
   "fullScopeRemaining": "All unfinished campaign,16 post-story destinations, optional activities, continuing life and promised systems/native/qualified/human/owner requirements from the full objective; source checks never substitute for playable completion",
   "waitingFor": null,
   "actualCapacityRecoveredBytes": 5247713280,
   "resumedAtUTC": "2026-10-11T22:59:33.488758+00:00",
-  "allocationReserveBytes": 1610612736
+  "allocationReserveBytes": 1610612736,
+  "lastSourceCheckpoint": "18c5c15f5ac74aeecb9508ee6718010f865825fb"
 }

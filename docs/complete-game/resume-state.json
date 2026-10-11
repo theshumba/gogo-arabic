@@ -3,7 +3,7 @@
   "ownerRequestedSaveAndStop": false,
   "reason": "Owner explicitly reactivated the full local goal and said continue finishing everything",
   "branch": "feat/oasis-visual-direction",
-  "previousLocalCheckpoint": "f521e33871c20748866c5a2df53f3ba0878701c7",
+  "previousLocalCheckpoint": "18c5c15f5ac74aeecb9508ee6718010f865825fb",
   "sourceCheckpointCounts": {
     "nativeRuntimeEdition": 19,
     "nativeWorkerEdition": 7,
@@ -14,7 +14,11 @@
     "coastalDeliveriesRegistrationUnfinished": 15,
     "cloudDurableRepositoryUnfinished": 11,
     "coastalDeliveriesRegistration": 22,
-    "cloudDurableRepository": 20
+    "cloudDurableRepository": 20,
+    "nativeOfflineIntegration": 22,
+    "coastalRegistrationLiveGates": 12,
+    "cloudLocalServiceIntegration": 19,
+    "coastalVoyageRegistration": 22
   },
   "protectedOwnerFilesCopiedPrivately": {
     "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
@@ -25,16 +29,16 @@
     "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
   },
   "privateCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
-  "agents": "Three workers active: guarded coastal live-gate successors, native offline integration, and isolated local cloud service integration",
+  "agents": "Three workers active: coastal Scholar registration, sparse streaming lifecycle integration and continuing-life host integration",
   "actualReader": {
     "session": 98286,
-    "status": "running silently, fresh warehouse-first whole route after actual capacity recovery",
+    "status": "passed actual whole route0, independent cohort accepted",
     "variant": "warehouse-first",
     "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/evidence/gogo-coastal-arrival-reader-warehouse-first",
     "externalProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-reader-whole-process.json",
     "actualLaunchTool": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json",
-    "acceptedDistrict": false,
-    "actualTerminalExitCode": null
+    "acceptedDistrict": true,
+    "actualTerminalExitCode": 0
   },
   "lettersFreshWhole": "Completed actual whole court-first exit0, no full cohort acceptance until reader",
   "beginnerWhole": {
@@ -45,9 +49,9 @@
     "session": 57056,
     "actualExitCode": 0
   },
-  "acceptedDistricts": 36,
+  "acceptedDistricts": 37,
   "acceptedPages": 6,
-  "mainPiecesRemaining": 31,
+  "mainPiecesRemaining": 30,
   "gameBuild": "2c5fb41a08aa",
   "gameRuntimePublicAndCompiledChanges": 0,
   "sourceOnlySystemsUnapplied": true,
@@ -64,7 +68,7 @@
   "actualViteSession": 23863,
   "storyContinuity": "28 frozen source files saved",
   "worldRuntimeEvidence": "21 frozen source files already committed; no actual runtime/performance journey",
-  "resumeNext": "Fresh reader98286 must actually end0 before the four-whole cohort collector. Preserve successful letters88188, beginner21468 and public57056. Then create an independent played Arrival cohort and apply Boatyard only through its guarded atomic applicator. Continue all three workers with at least1.5GiB allocation reserve.",
+  "resumeNext": "Apply the original guarded Boatyard182 rows from the accepted independent Arrival cohort; build source-only preserving owner6; run real same-profile continuations and public demo. Current Native install uses its private preparation12; keep shared source outside native composition until original Boatyard transaction is complete.",
   "actualOwnedBackgroundJobsRunning": true,
   "actualLetters": {
     "session": 88188,
@@ -102,5 +106,11 @@
   "capacityRecoveredAtUTC": "2026-10-11T22:59:33.488758+00:00",
   "actualCapacityRecoveredBytes": 5247713280,
   "coastalDeliveriesRegistration": "22 frozen source files,10 application rows and162 additive media; actual genuine Islets parents and played acceptance pending",
-  "cloudDurableRepository": "20 frozen source files, real local durable/CAS/restart proof; actual cloud account/device/hardware acceptance pending"
+  "cloudDurableRepository": "20 frozen source files, real local durable/CAS/restart proof; actual cloud account/device/hardware acceptance pending",
+  "nativeOfflineIntegration": "22 frozen source/private-build files; current and future selective worker artifacts exist; actual Firefox installation/offline/player acceptance pending",
+  "coastalRegistrationLiveGates": "12 frozen successor files; old117 source files unchanged; explicit four derivative hosts and original-builder preservation, unapplied",
+  "cloudLocalServiceIntegration": "19 frozen source files; nine actual isolated loopback groups using explicitly synthetic JWT/session accounts, real owner cloud/device acceptance pending",
+  "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
+  "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
+  "independentPlayedArrivalCohortSHA256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c"
 }

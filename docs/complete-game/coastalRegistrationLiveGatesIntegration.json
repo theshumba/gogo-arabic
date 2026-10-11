@@ -1,0 +1,161 @@
+{
+  "sourceOnly": true,
+  "applied": false,
+  "policy": ".local/coastalRegistrationLiveGates/candidates-v2/policy.json",
+  "policySHA256": "382b9e90439d759156160bfa0e59784dd99d18b3f98d85f3c6049e1b8cd5c721",
+  "hosts": [
+    {
+      "stage": "Travel",
+      "kind": "preflight",
+      "file": "scripts/coastalTravelRegistration-preflight.mjs",
+      "beforeCandidate": ".local/coastalRegistrationLiveGates/candidates-v2/before/scripts/coastalTravelRegistration-preflight.mjs",
+      "candidate": ".local/coastalRegistrationLiveGates/candidates-v2/after/scripts/coastalTravelRegistration-preflight.mjs",
+      "beforeSHA256": "32a05f8ce45b545d6ced926e93025af9474bd327de1d74a1dbb6b408699742dd",
+      "afterSHA256": "15d51275cb058576850c1af18e46d4cfc78e77f6ffda25a445dc9632d20897b3",
+      "edits": [
+        {
+          "before": " for(const row of proposal.files){assert.equal(sha(await bytes(row.candidate)),row.afterSHA256);const expected=phase==='before-browser'?row.afterSHA256:row.beforeSHA256;const actual=await bytes(row.file).catch(e=>{if(e.code==='ENOENT')return null;throw e;});assert.equal(actual?sha(actual):null,expected,'Exact newer-Boatyard/Travel target guard '+row.file);}\n",
+          "after": " await coastalRegistrationLiveGatesAdmitRows({stage:'Travel',proposal,phase,bytes,sha});\n"
+        },
+        {
+          "reason": "Explicit successor helper import and runtime derivative identity, original source stays in place"
+        }
+      ]
+    },
+    {
+      "stage": "Travel",
+      "kind": "runtime",
+      "file": "scripts/coastalTravelRegistration-runtime.mjs",
+      "beforeCandidate": ".local/coastalRegistrationLiveGates/candidates-v2/before/scripts/coastalTravelRegistration-runtime.mjs",
+      "candidate": ".local/coastalRegistrationLiveGates/candidates-v2/after/scripts/coastalTravelRegistration-runtime.mjs",
+      "beforeSHA256": "32fd227425d9f79706bf53265b5c8d8f727a801281845e10e5db2f023e5a5dcc",
+      "afterSHA256": "e4b9d40720a6f2aaa5f2ab09ddd8cb991b794ba6fbda912f7e68a43062b59fae",
+      "edits": [
+        {
+          "before": "for(const row of proposal.files)assert.equal(sha(await read(row.file)),row.afterSHA256);",
+          "after": "await coastalRegistrationLiveGatesAdmitRows({stage:'Travel',proposal,phase:'before-browser',bytes:async file=>file.startsWith('.local/')?fs.readFile(path.join(ROOT,file)):read(file),sha});"
+        },
+        {
+          "reason": "Explicit successor helper import and runtime derivative identity, original source stays in place"
+        }
+      ]
+    },
+    {
+      "stage": "Islets",
+      "kind": "preflight",
+      "file": "scripts/coastalIsletsRegistration-preflight.mjs",
+      "beforeCandidate": ".local/coastalRegistrationLiveGates/candidates-v2/before/scripts/coastalIsletsRegistration-preflight.mjs",
+      "candidate": ".local/coastalRegistrationLiveGates/candidates-v2/after/scripts/coastalIsletsRegistration-preflight.mjs",
+      "beforeSHA256": "e50fb5383134d79ce6080d66d988796dbb56919d2f0a993c85ead2144591b535",
+      "afterSHA256": "91e69f505c7456ac599bee5ec66f1011390955ee173d9d1fbd686c6c93d1e1aa",
+      "edits": [
+        {
+          "before": " for(const row of proposal.files){assert.equal(sha(await bytes(row.candidate)),row.afterSHA256);const expected=phase==='before-browser'?row.afterSHA256:row.beforeSHA256;const actual=await bytes(row.file).catch(e=>{if(e.code==='ENOENT')return null;throw e;});assert.equal(actual?sha(actual):null,expected,'Exact signed-Travel/Islets target guard '+row.file);}\n",
+          "after": " await coastalRegistrationLiveGatesAdmitRows({stage:'Islets',proposal,phase,bytes,sha});\n"
+        },
+        {
+          "reason": "Explicit successor helper import and runtime derivative identity, original source stays in place"
+        }
+      ]
+    },
+    {
+      "stage": "Islets",
+      "kind": "runtime",
+      "file": "scripts/coastalIsletsRegistration-runtime.mjs",
+      "beforeCandidate": ".local/coastalRegistrationLiveGates/candidates-v2/before/scripts/coastalIsletsRegistration-runtime.mjs",
+      "candidate": ".local/coastalRegistrationLiveGates/candidates-v2/after/scripts/coastalIsletsRegistration-runtime.mjs",
+      "beforeSHA256": "e94b4f2039a63ff1b69f292922f41c5fa649c4418696df2be79c25c2075bf3ce",
+      "afterSHA256": "a3ba4014e61c65600741f2a95bfc8c0dc114f71647855a75fd12fc435b447139",
+      "edits": [
+        {
+          "before": "for(const row of proposal.files)assert.equal(sha(await read(row.file)),row.afterSHA256);",
+          "after": "await coastalRegistrationLiveGatesAdmitRows({stage:'Islets',proposal,phase:'before-browser',bytes:async file=>file.startsWith('.local/')?fs.readFile(path.join(ROOT,file)):read(file),sha});"
+        },
+        {
+          "reason": "Explicit successor helper import and runtime derivative identity, original source stays in place"
+        }
+      ]
+    }
+  ],
+  "retainedEvidenceRows": {
+    "Travel": [
+      {
+        "file": "docs/stills/sprites.py",
+        "candidate": ".local/coastalTravelRegistration/source-v6/candidates/docs/stills/sprites.py",
+        "beforeSHA256": "15e783eb57b8a1fecf78208f47a0e7bd81c6832f3c1b86cc1a576df0a07765f7",
+        "afterSHA256": "15e783eb57b8a1fecf78208f47a0e7bd81c6832f3c1b86cc1a576df0a07765f7"
+      },
+      {
+        "file": "scripts/build-opening-assets.py",
+        "candidate": ".local/coastalTravelRegistration/source-v6/candidates/scripts/build-opening-assets.py",
+        "beforeSHA256": "076b9a75922b85759d153baf4220503472c19c7b7269257459751cb333e898c8",
+        "afterSHA256": "076b9a75922b85759d153baf4220503472c19c7b7269257459751cb333e898c8"
+      }
+    ],
+    "Islets": [
+      {
+        "file": "docs/stills/sprites.py",
+        "candidate": ".local/coastalIsletsRegistration/source-v2/candidates/docs/stills/sprites.py",
+        "beforeSHA256": "15e783eb57b8a1fecf78208f47a0e7bd81c6832f3c1b86cc1a576df0a07765f7",
+        "afterSHA256": "15e783eb57b8a1fecf78208f47a0e7bd81c6832f3c1b86cc1a576df0a07765f7"
+      },
+      {
+        "file": "scripts/build-opening-assets.py",
+        "candidate": ".local/coastalIsletsRegistration/source-v2/candidates/scripts/build-opening-assets.py",
+        "beforeSHA256": "076b9a75922b85759d153baf4220503472c19c7b7269257459751cb333e898c8",
+        "afterSHA256": "076b9a75922b85759d153baf4220503472c19c7b7269257459751cb333e898c8"
+      }
+    ]
+  },
+  "originalPythonHosts": [
+    {
+      "file": "docs/stills/sprites.py",
+      "sha256": "ee3b1a780efdb25f1b8a5b21590725d3a50645d37faaba2d426218641c7ac063",
+      "evidenceOnlyCandidates": true,
+      "liveApplication": false
+    },
+    {
+      "file": "scripts/build-opening-assets.py",
+      "sha256": "aaea3e73dcdacd2e32ba76d62f4fa88f3115a6074922c1f1937e96a028153a4d",
+      "evidenceOnlyCandidates": true,
+      "liveApplication": false
+    }
+  ],
+  "oldFrozenReceipts": [
+    {
+      "file": ".local/worldStreaming/worldStreaming-ready-source-hashes.json",
+      "sha256": "1d65a6268e3c97b2bff67490ccde5f276293c1919a675179630c7e9b3a35f0fd"
+    },
+    {
+      "file": ".local/worldStreamingContinuation/worldStreamingContinuation-ready-source-hashes-v2.json",
+      "sha256": "3d80b69df472d06e0817a7241b36a5f4d7c6334b0f48f7d32cc9a968d275ae9d"
+    },
+    {
+      "file": ".local/coastalTravelRegistration/coastalTravelRegistration-ready-source-hashes.json",
+      "sha256": "cdae20fc8e0a711842546ee92252c8165d8ecd4225df23626d206897cc23f1c1"
+    },
+    {
+      "file": ".local/coastalIsletsRegistration/coastalIsletsRegistration-ready-source-hashes.json",
+      "sha256": "0e7f6b9d32b5e1d7dff3fb80c17724fa56a78091d05480dc684cea5e9c80dbf6"
+    },
+    {
+      "file": ".local/coastalDeliveriesRegistration/coastalDeliveriesRegistration-ready-source-hashes.json",
+      "sha256": "48df174475a096ce2153e930a9924aa05ae341c4f91422126e1865b163357294"
+    }
+  ],
+  "entry": "scripts/coastalRegistrationLiveGates-entry.mjs",
+  "futureApplication": "scripts/coastalRegistrationLiveGates-apply.mjs",
+  "minimalOrder": [
+    "Retain exact old receipts, candidate graphs, Python hosts and owner6",
+    "Use the new original-mode entry to declare four virtual derivative hosts, never silently refresh an old signature",
+    "Require genuine whole same-profile Boatyard for Travel or whole Travel for Islets, including actual public/normal exports and exit0",
+    "Root owns later helper/game/media application and build; explicit physical successor mode permits only the four pinned host derivatives",
+    "Retain actual source hashes, helperOverrides, declared loaded host receipt and genuine driver/tool exits, with every observed failure"
+  ],
+  "originalGuardRefreshes": 0,
+  "positiveApplicationExecuted": false,
+  "actualParents": 0,
+  "actualBrowser": 0,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

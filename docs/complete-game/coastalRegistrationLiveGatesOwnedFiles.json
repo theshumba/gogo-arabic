@@ -1,0 +1,19 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/coastalRegistrationLiveGates-apply.mjs",
+    "scripts/coastalRegistrationLiveGates-core.mjs",
+    "scripts/coastalRegistrationLiveGates-entry.mjs",
+    "scripts/coastalRegistrationLiveGates-freeze.mjs",
+    "scripts/coastalRegistrationLiveGates-policy.mjs",
+    "scripts/coastalRegistrationLiveGates-prepare.mjs",
+    "scripts/coastalRegistrationLiveGates-source-proof.mjs",
+    "scripts/coastalRegistrationLiveGates.test.mjs",
+    "docs/complete-game/coastalRegistrationLiveGatesHandoff.md",
+    "docs/complete-game/coastalRegistrationLiveGatesIntegration.json",
+    "docs/complete-game/coastalRegistrationLiveGatesResources.json",
+    "docs/complete-game/coastalRegistrationLiveGatesOwnedFiles.json"
+  ],
+  "privateEvidenceExcluded": true,
+  "actualPlayerAcceptance": false
+}

@@ -1,10 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import { nativeOfflineIntegrationTransport, nativeOfflineIntegrationAllowlist, nativeOfflineIntegrationNetwork, NATIVE_OFFLINE_SOURCE_HEADER } from '../src/services/nativeOfflineIntegrationTransport.js';
-import { nativeOfflineIntegrationCompletedPlace, nativeOfflineIntegrationUpdateManifest } from '../src/services/nativeOfflineIntegrationActivation.js';
-import { registerNativeOfflineIntegrationWorker } from '../src/services/nativeOfflineIntegrationWorker.js';
-import { worldContentPacksSHA } from '../src/services/worldContentPacksManifest.js';
+const graph=process.env.NATIVE_OFFLINE_TEST_GRAPH;
+assert(graph?.startsWith('.local/nativeOfflineIntegration/')&&!graph.includes('..'), 'Require the concrete guarded private successor graph');
+const load=name=>import(new URL('../'+graph+'/src/services/'+name,import.meta.url));
+const {nativeOfflineIntegrationTransport,nativeOfflineIntegrationAllowlist,nativeOfflineIntegrationNetwork,NATIVE_OFFLINE_SOURCE_HEADER}=await load('nativeOfflineIntegrationTransport.js');
+const {nativeOfflineIntegrationCompletedPlace,nativeOfflineIntegrationUpdateManifest}=await load('nativeOfflineIntegrationActivation.js');
+const {registerNativeOfflineIntegrationWorker}=await load('nativeOfflineIntegrationWorker.js');
+const {worldContentPacksSHA,worldContentPacksPath}=await load('worldContentPacksManifest.js');
+const {worldContentPacksResponse}=await load('worldContentPacksDownload.js');
 const a = 'a'.repeat(64), b = 'b'.repeat(64), body = new Uint8Array([4,5,6]);
 const hash = await worldContentPacksSHA(body), asset = {path:'assets/opening/check.png',sha256:hash,bytes:3,kind:'image'};
 const edition = sourceCohort => ({sourceCohort,packs:{one:{assets:[asset]}},models:{}});
@@ -47,4 +51,36 @@ test('actual native catalogue selection and complete-byte activation fail closed
   store.bytes=async hash=>{const pin=Object.values(pins).find(p=>p.sha256===hash);if(!pin)return null;const bytes=await fs.readFile(new URL('../'+pin.actual,import.meta.url));return bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength);};
   assert.equal(await nativeOfflineIntegrationCompletedPlace({edition:raw,storage:store,state,demo:false,map}),true);
   store.read=async()=>({packs:{[selected.id]:{active:{...selected,sourceCohort:b}}}});assert.equal(await nativeOfflineIntegrationCompletedPlace({edition:raw,storage:store,state,demo:false,map}),false);
+});
+
+test('exact m4a container path remains canonical and packed/online responses use audio/mp4',async()=>{
+  assert.equal(worldContentPacksPath('assets/opening/audio/bab.m4a'),'assets/opening/audio/bab.m4a');
+  assert.throws(()=>worldContentPacksPath('assets/opening/../auth/bab.m4a'));
+  const raw=JSON.parse(await fs.readFile(new URL('../.local/nativeRuntimeEdition/editions/current231/nativeRuntimeEdition.json',import.meta.url)));
+  const manifest=await nativeOfflineIntegrationUpdateManifest(raw,{opening:{map:'backlanes'}},false,'backlanes',['bab']);
+  const row=manifest.models[0],bytes=await fs.readFile(new URL('../public/'+row.path,import.meta.url));assert.equal(row.path,'assets/opening/audio/bab.m4a');
+  const store={read:async()=>({packs:{[manifest.id]:{active:manifest}}}),bytes:async hash=>hash===row.sha256?bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength):null};
+  const packed=await worldContentPacksResponse(store,row.path,{version:manifest.version,sourceCohort:manifest.sourceCohort});assert.equal(packed.headers.get('Content-Type'),'audio/mp4');
+  const transport=nativeOfflineIntegrationTransport({baseURL:'http://localhost:3199/',sourceCohort:raw.sourceCohort,editions:[raw],network:async()=>new Response(bytes)});
+  const online=await transport.resolve(request(row.path),Promise.resolve(cold()));assert.equal(online.headers.get('Content-Type'),'audio/mp4');assert.equal(online.headers.get('X-Gogo-Content-SHA256'),row.sha256);
+});
+
+test('actual frozen download/storage transactions retain completed old source on failed/interrupted new source',async()=>{
+  const {IDBFactory}=await import('fake-indexeddb'),{worldContentPacksStorage}=await load('worldContentPacksStorage.js'),{createWorldContentPacksDownload}=await load('worldContentPacksDownload.js');
+  const current=JSON.parse(await fs.readFile(new URL('../.local/nativeRuntimeEdition/editions/current231/nativeRuntimeEdition.json',import.meta.url))),future=JSON.parse(await fs.readFile(new URL('../.local/nativeRuntimeEdition/editions/futureBoatyard237/nativeRuntimeEdition.json',import.meta.url)));
+  const old=await nativeOfflineIntegrationUpdateManifest(current,{opening:{map:'backlanes'}},false,'backlanes',['bab']),next=await nativeOfflineIntegrationUpdateManifest(future,{opening:{map:'backlanes'}},false,'backlanes',['bab']);
+  const storage=worldContentPacksStorage(new IDBFactory()),locks={request:async(_name,_options,action)=>action()},seen=[];
+  const pins=JSON.parse(await fs.readFile(new URL('../.local/nativeRuntimeEdition/editions/current231/nativeRuntimeEdition-media-pins.json',import.meta.url)));
+  const initial=createWorldContentPacksDownload({storage,baseURL:'http://localhost:3199/',locks,fetch:async url=>{const asset=old.assets.find(a=>url.endsWith(a.path)),pin=Object.values(pins).find(p=>p.sha256===asset.sha256);return new Response(await fs.readFile(new URL('../'+pin.actual,import.meta.url)));},onChange:s=>seen.push(s),isPackInUse:()=>true});
+  await initial.run(old);assert.equal((await storage.read()).packs[old.id].active.version,old.version);
+  const failed=createWorldContentPacksDownload({storage,baseURL:'http://localhost:3199/',locks,fetch:async()=>new Response('interrupted',{status:503}),isPackInUse:()=>true});await assert.rejects(failed.run(next));
+  const snapshot=await storage.read();assert.deepEqual(snapshot.packs[old.id].active,old);assert.equal(snapshot.packs[old.id].pending.manifest.sourceCohort,future.sourceCohort);assert.equal(snapshot.packs[old.id].pending.phase,'failed');
+  await failed.cancel(old.id);assert.deepEqual((await storage.read()).packs[old.id].active,old);assert.equal((await storage.read()).packs[old.id].pending,null);
+  let resolveRead;const paused=createWorldContentPacksDownload({storage,baseURL:'http://localhost:3199/',locks,fetch:(_url,options)=>new Promise((resolve,reject)=>{resolveRead=()=>{paused.pause(old.id);};options.signal.addEventListener('abort',()=>reject(new DOMException('Interrupted','AbortError')),{once:true});}),isPackInUse:()=>true});const running=paused.run(next);while(!resolveRead)await new Promise(resolve=>setTimeout(resolve,1));resolveRead();await assert.rejects(running);assert.deepEqual((await storage.read()).packs[old.id].active,old);assert.equal((await storage.read()).packs[old.id].pending.phase,'paused');
+  assert.equal(seen.at(-1).packs[old.id].active.version,old.version);
+});
+
+test('genuine-parent runner gate rejects missing evidence before output creation or browser import',async()=>{
+  const {nativeOfflineIntegrationPreflight}=await import('./nativeOfflineIntegrationPreflight.mjs');
+  await assert.rejects(nativeOfflineIntegrationPreflight({profile:'reader'}));
 });

@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "status": "frozen-private-source-build-preparation",
+  "sourceOnly": true,
+  "actualPrivateCompiled": true,
+  "build": {
+    "schema": 1,
+    "results": [
+      {
+        "edition": "current231",
+        "cohort": ".local/nativeOfflineIntegration/preparation12/current231/nativeOfflineIntegration-cohort.json",
+        "sha256": "5f9c8323511fa00c79746f178b9ff312fac05c1aebfb911bdcea516c6aab9cd2",
+        "sourceCohort": "13507fb0b92c8a2a7869bdaeac0942a91725e2610b7a526be6cd1c50b9e53fd4"
+      },
+      {
+        "edition": "futureBoatyard237",
+        "cohort": ".local/nativeOfflineIntegration/preparation12/futureBoatyard237/nativeOfflineIntegration-cohort.json",
+        "sha256": "b467cd8f4e68d26261b65d57ff5cc97cd15028d5075b83023d57492df148a9ab",
+        "sourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015"
+      }
+    ],
+    "actualInstalled": false,
+    "sourceOnly": true
+  },
+  "sourceChecks": 8655,
+  "tests": {
+    "actualObservedExitCode": 0,
+    "passed": 11,
+    "failed": 0,
+    "log": {
+      "file": ".local/nativeOfflineIntegration/nativeOfflineIntegration-tests-final.log",
+      "sha256": "59874a903478a5fabe36abe4dfc568b611b4b51cdb7c6787d0765c08a76ad32c",
+      "bytes": 1346
+    }
+  },
+  "workerFixtures": [
+    {
+      "receipt": {
+        "schema": 1,
+        "cohortFile": ".local/nativeOfflineIntegration/preparation12/current231/nativeOfflineIntegration-cohort.json",
+        "cohortSHA256": "5f9c8323511fa00c79746f178b9ff312fac05c1aebfb911bdcea516c6aab9cd2",
+        "sourceCohort": "13507fb0b92c8a2a7869bdaeac0942a91725e2610b7a526be6cd1c50b9e53fd4",
+        "workerSHA256": "2c0cbb2080f57f5c3e71094343531c845fd080b44118b3af251a9c37e805bd21",
+        "actualNodeVMExecuted": true,
+        "fixtures": "In-memory fake-indexeddb6.2.5, CacheStorage and file-only network fixture; no installed service worker/browser",
+        "fetchHandlers": 1,
+        "retainedReviewQueue": true,
+        "coldEmptyStoreExactPicture": true,
+        "coldCanonicalM4AExactBytes": true,
+        "offlineIncompleteRejected": true,
+        "actualShellFilesInstalledIntoFixture": 217,
+        "fixtureRequests": 220,
+        "actualInstalled": false,
+        "actualOfflineAcceptance": false
+      },
+      "pin": {
+        "file": ".local/nativeOfflineIntegration/nativeOfflineIntegration-current-worker-final.json",
+        "sha256": "ccba2440369ab20338bdd7ace4e3580a82acbeb41f38caf0246fcfd0303741b0",
+        "bytes": 787
+      },
+      "actualObservedExitCode": 0
+    },
+    {
+      "receipt": {
+        "schema": 1,
+        "cohortFile": ".local/nativeOfflineIntegration/preparation12/futureBoatyard237/nativeOfflineIntegration-cohort.json",
+        "cohortSHA256": "b467cd8f4e68d26261b65d57ff5cc97cd15028d5075b83023d57492df148a9ab",
+        "sourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+        "workerSHA256": "8d83e59b2fbd37020776f2a891e2d5a7022ee47306804c976c93fba6e3a2ea50",
+        "actualNodeVMExecuted": true,
+        "fixtures": "In-memory fake-indexeddb6.2.5, CacheStorage and file-only network fixture; no installed service worker/browser",
+        "fetchHandlers": 1,
+        "retainedReviewQueue": true,
+        "coldEmptyStoreExactPicture": true,
+        "coldCanonicalM4AExactBytes": true,
+        "offlineIncompleteRejected": true,
+        "actualShellFilesInstalledIntoFixture": 217,
+        "fixtureRequests": 220,
+        "actualInstalled": false,
+        "actualOfflineAcceptance": false
+      },
+      "pin": {
+        "file": ".local/nativeOfflineIntegration/nativeOfflineIntegration-future-worker-final.json",
+        "sha256": "41eda7d3dea7d1ed412ec130f398e0564cce67ec18de1792e79413133be175f7",
+        "bytes": 794
+      },
+      "actualObservedExitCode": 0
+    }
+  ],
+  "genuineCurrentPreflight": {
+    "actualObservedExitCode": 0,
+    "receipt": {
+      "file": ".local/nativeOfflineIntegration/nativeOfflineIntegration-preflight-current.log",
+      "sha256": "180803bc7b495e2c7a6335ca3c7cbdd91161bf5b0f1b56f5c9d935fd086de4e0",
+      "bytes": 722
+    }
+  },
+  "futurePreflight": {
+    "actualObservedExitCode": 1,
+    "expectedRejection": true,
+    "reason": "Genuine completed Boatyard and actual future application receipts are missing",
+    "receipt": {
+      "file": ".local/nativeOfflineIntegration/nativeOfflineIntegration-preflight-future-rejected.log",
+      "sha256": "9049fae9d1053b2a47c37f1b8c4bdcb04ca1d6806cfa532393600bbdb6d6394d",
+      "bytes": 589
+    }
+  },
+  "fontInspection": {
+    "file": ".local/nativeOfflineIntegration/nativeOfflineIntegration-font-source-proof.json",
+    "sha256": "691fba3e7a853b26dbf7db2fdff0b5af1b0a620ed11383d35e402c4e01fcd8d6",
+    "bytes": 1044
+  },
+  "preservation": {
+    "file": ".local/nativeOfflineIntegration/nativeOfflineIntegration-preservation.json",
+    "sha256": "820f360302e1e412151872fa3d37687425404abca378d727eca730b10e361d1b",
+    "bytes": 7068
+  },
+  "retainedFailures": [
+    "preparation01: allowlist-array schema",
+    "preparation02/03: full disk, partial copy and actual mkdir ENOSPC tool receipt",
+    "tests01: actual canonical m4a rejected by frozen extension contract",
+    "preparation04: missing original sprites before-input",
+    "preparation05: Node APFS clone API ENOSYS",
+    "preparation06: missing retained experiment atlas input",
+    "preparation07: native esbuild binary incorrectly invoked by Node",
+    "preparation08: missing future docs before-input",
+    "worker-proof01: request fixture omitted actual navigation mode",
+    "preparation09/10/11: successful private compilations retained, superseded application receipts because repeated archive paths were not independent; final12 retains SHA-named original and candidate stages"
+  ],
+  "actualBrowserLaunches": 0,
+  "actualInstalled": false,
+  "actualOfflineAcceptance": false,
+  "actualPlayerAcceptance": false,
+  "actualDevicePerformance": false,
+  "humanNativeQualifiedOwnerAcceptance": "pending",
+  "published": false
+}

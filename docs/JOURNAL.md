@@ -2555,3 +2555,17 @@ Where the story stands: thirty-six districts and six manuscript pages have contr
 The delivery district finishes its source preparation while keeping the earlier travellers and their pictures intact. Its real player journey still waits for the preceding islands. Complete game accounts now survive bounded local storage, conflicting writers and interrupted writes in the prepared repository. That evidence comes from declared local exercises and does not establish a configured cloud service or another real device. The workers continue separate coastal gate corrections, native offline hosting and isolated local service connections. The harbour reader stays quiet and nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.
+
+
+## 249. Finite editions and a local service
+
+Two native editions now compile privately with their own finite shell and one selective worker. The earlier edition remains available beside the prepared Boatyard edition. Actual installation and offline play still await the root journey. The local complete-save service survives restart and account-switch exercises through real isolated HTTP, with its synthetic identities kept explicit and every service closed afterwards. Coastal source gates gain declared successors while the old signed hosts remain intact. The workers move on to the final coastal route, observable scene loading and continuing life. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.
+
+
+## 250. The harbour gives back a whole account
+
+The fresh reader finishes its quiet harbour journey with the story, perfect trial, public backups and recovered world intact. The earlier letter-aware, beginner and public travellers keep their genuine successful endings. Their original Mountain records omit a later mode field, so the snapshot keeper learns to prove that field through the original normal saves. No earned record changes. The four whole accounts and their pictures receive an independent local snapshot. The final coastal land route also completes its source preparation, while the scholar, finite scene loading and continuing life continue separately. Nothing is published.
+
+Where the story stands: thirty-seven districts and six manuscript pages have controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.

@@ -1,0 +1,99 @@
+{
+  "sourceOnly": true,
+  "status": "Exact derivative and strict source-fixture gate preparation; not genuine played admission or application",
+  "observedAt": "2026-10-11T23:07:24.362775+00:00",
+  "sourceInputs": {
+    "node_modules/@types/node/module.d.ts": "c1fa52b3d014001e8662fa2669d90ea15373958a288e3b83a3b621733d25292a",
+    "scripts/coastalRegistrationLiveGates-core.mjs": "a7ebd1d8e67926147d173ac6de23505042c1dc8caea18eb070aa37d2b1ae392b",
+    "scripts/coastalRegistrationLiveGates-entry.mjs": "e1a91a15cd6f4a8c8abe27291996cd3656984dd0e1bdeddc870b64d6f7548bf5",
+    "scripts/coastalRegistrationLiveGates-policy.mjs": "e08c79fdcfc2e7d2a8cbeb1f8b98a7f150e7fc5b61f4feb6f6d126fe41d666a4"
+  },
+  "installedAPI": {
+    "node": "v24.13.0",
+    "registerHooks": "Actual installed function and all4 synchronous derivative loads exercised",
+    "typeDocumentation": "Installed node_modules/@types/node/module.d.ts: ModuleHooks.deregister, RegisterHooksOptions.load, LoadHookSync, format/module/source/shortCircuit"
+  },
+  "actualChecks": {
+    "testToolSession": 48342,
+    "actualExitCode": 0,
+    "tests": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "loadedHostDerivatives": 4,
+    "fixtureClosures": 4,
+    "liveRowsPerClosure": 24,
+    "evidenceOnlyRowsPerClosure": 2,
+    "retainedRealOldRowRejections": 4,
+    "oldFilesAndPrivateAdmission": {
+      "hostMode": "original",
+      "oldFiles": 117,
+      "oldPrivatePins": 1356,
+      "policySHA256": "382b9e90439d759156160bfa0e59784dd99d18b3f98d85f3c6049e1b8cd5c721",
+      "oldSignedReceiptsUnchanged": true,
+      "actualPlayerAcceptance": false
+    },
+    "missingProfilesRejected": [
+      "reader",
+      "letters",
+      "beginner"
+    ],
+    "actionsRejectedBeforeOutput": [
+      "preflight",
+      "runtime",
+      "normal",
+      "public",
+      "application"
+    ],
+    "originalCandidateLiveHostAndGraphDriftRejected": true,
+    "sourceSnapshotPrivatePathsExcluded": true
+  },
+  "actualFailure": {
+    "sourceProofInitialExitCode": 1,
+    "rawStderr": ".local/coastalRegistrationLiveGates/source-proof.stderr.txt",
+    "failure": "ENOENT for the real absent-before coastalPlayerIntegrationAudioModels.json path, corrected to an explicit absent source fixture",
+    "firstDerivativeSetRetained": ".local/coastalRegistrationLiveGates/candidates-v1",
+    "firstDerivativeExecutedAsBrowserOrLiveAdmission": false
+  },
+  "evidenceSHA256": {
+    ".local/coastalRegistrationLiveGates/source-proof.json": "1d03f97d76a9ce136fc35e8e9620870eeecc007447214e119e5be9e74d501992",
+    ".local/coastalRegistrationLiveGates/source-proof.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    ".local/coastalRegistrationLiveGates/source-proof.stderr.txt": "81d019d59c63054e50639ce2866da8a9d08a497c90f7fe0d319f29e535b69a2a",
+    ".local/coastalRegistrationLiveGates/source-proof-first.exit-code.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    ".local/coastalRegistrationLiveGates/source-proof-final.stdout.txt": "7017980708655f8f38da50d75f0acc220da816a61714f4b00172e765690787b4",
+    ".local/coastalRegistrationLiveGates/source-proof-final.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    ".local/coastalRegistrationLiveGates/source-proof-final.exit-code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    ".local/coastalRegistrationLiveGates/tests-first.stdout.txt": "2e8199736832b125e5a6b46f8574008fc79fdc2723469b85bebd5e25634f1b57",
+    ".local/coastalRegistrationLiveGates/tests-first.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    ".local/coastalRegistrationLiveGates/tests-first.exit-code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "ownerMixedFilePins": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "minimumAllocationHeadroomBytes": 1610612736,
+  "actualBrowser": 0,
+  "actualGenuineParents": 0,
+  "positiveApplication": false,
+  "gameOrMediaWrites": 0,
+  "sharedWrites": 0,
+  "ordinaryBuilds": 0,
+  "networkCalls": 0,
+  "audioPlayback": 0,
+  "microphone": 0,
+  "commits": 0,
+  "deletions": 0,
+  "missingAcceptance": [
+    "actual same-profile whole predecessor cohorts",
+    "positive actual live applied source/media closure",
+    "future helper application",
+    "actual normal/public player and source-export identities",
+    "native/human/owner and memory/offline acceptance"
+  ],
+  "releaseReady": false,
+  "published": false
+}

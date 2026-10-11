@@ -1,0 +1,29 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/coastalVoyageRegistration-adapter-proof.mjs",
+    "scripts/coastalVoyageRegistration-apply.mjs",
+    "scripts/coastalVoyageRegistration-browser-helpers.mjs",
+    "scripts/coastalVoyageRegistration-compose.py",
+    "scripts/coastalVoyageRegistration-firefox.mjs",
+    "scripts/coastalVoyageRegistration-freeze.mjs",
+    "scripts/coastalVoyageRegistration-graph.mjs",
+    "scripts/coastalVoyageRegistration-journey.mjs",
+    "scripts/coastalVoyageRegistration-media.py",
+    "scripts/coastalVoyageRegistration-native-proof.mjs",
+    "scripts/coastalVoyageRegistration-parent.mjs",
+    "scripts/coastalVoyageRegistration-plan.mjs",
+    "scripts/coastalVoyageRegistration-preflight.mjs",
+    "scripts/coastalVoyageRegistration-public-journey.mjs",
+    "scripts/coastalVoyageRegistration-runtime.mjs",
+    "scripts/coastalVoyageRegistration-source-proof.mjs",
+    "scripts/coastalVoyageRegistration-space.mjs",
+    "scripts/coastalVoyageRegistration.test.mjs",
+    "docs/complete-game/coastalVoyageRegistrationHandoff.md",
+    "docs/complete-game/coastalVoyageRegistrationIntegration.json",
+    "docs/complete-game/coastalVoyageRegistrationResources.json",
+    "docs/complete-game/coastalVoyageRegistrationOwnedFiles.json"
+  ],
+  "privateEvidenceExcluded": true,
+  "actualPlayerAcceptance": false
+}

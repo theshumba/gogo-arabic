@@ -33,9 +33,9 @@
   "ownerSaveCheckpoint": ".local/complete-game-evidence/owner-save-20261011T191215Z",
   "currentReaderSession": 98286,
   "currentReaderProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-reader-whole-process.json",
-  "wholeCurrentReaderAcceptance": false,
-  "currentReaderActualToolExitCode": null,
-  "currentReaderActualChildExitCode": null,
+  "wholeCurrentReaderAcceptance": true,
+  "currentReaderActualToolExitCode": 0,
+  "currentReaderActualChildExitCode": 0,
   "currentReaderActualSignal": null,
   "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint",
   "retainedDiskFailedReader": {
@@ -47,5 +47,7 @@
   },
   "currentPrivateServerSession": 23863,
   "previousPrivateServerActualExitCode": 143,
-  "capacityRecoveryLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json"
+  "capacityRecoveryLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json",
+  "actualDistrictAcceptance": true,
+  "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json"
 }

@@ -47,13 +47,13 @@ export function nativeOfflineIntegrationTransport({ baseURL, sourceCohort, editi
       if (response.url && response.url !== url) throw Error('Native transport destination changed');
       const bytes = await worldContentPacksReadResponseBytes(response, selected.asset.bytes, request.signal);
       if (request.signal?.aborted || await worldContentPacksSHA(bytes) !== selected.asset.sha256) throw Error('Native transport edition changed');
-      return new Response(bytes, { headers: { 'Content-Type': selected.asset.kind === 'audio' ? 'audio/' + (url.endsWith('.wav') ? 'wav' : url.endsWith('.ogg') ? 'ogg' : 'mpeg') : 'image/' + (url.endsWith('.png') ? 'png' : url.endsWith('.webp') ? 'webp' : 'jpeg'), 'Cache-Control': 'no-store', 'X-Gogo-Content-SHA256': selected.asset.sha256, 'X-Gogo-Native-Source': selected.requested } });
+      return new Response(bytes, { headers: { 'Content-Type': selected.asset.kind === 'audio' ? 'audio/' + (url.endsWith('.wav') ? 'wav' : url.endsWith('.ogg') ? 'ogg' : url.endsWith('.m4a') ? 'mp4' : 'mpeg') : 'image/' + (url.endsWith('.png') ? 'png' : url.endsWith('.webp') ? 'webp' : 'jpeg'), 'Cache-Control': 'no-store', 'X-Gogo-Content-SHA256': selected.asset.sha256, 'X-Gogo-Native-Source': selected.requested } });
     } catch { return new Response('Verified native download unavailable. Retry when connected; completed packs are retained.', { status: 503 }); }
   }
   return { select, async resolve(request, completed) {
     const selection = select(request);
     // An explicit offered update cannot accidentally receive the old same-path bytes.
-    if (selection && selection.requested !== sourceCohort) return verified(request, selection);
+    if (selection && selection.requested !== sourceCohort) { Promise.resolve(completed).catch(() => {}); return verified(request, selection); }
     const response = await completed;
     return response.status === 503 && selection ? verified(request, selection) : response;
   } };

@@ -1,0 +1,76 @@
+{
+  "sourceOnly": true,
+  "capacity": {
+    "availableBytes": 3482202112,
+    "reserveBytes": 1610612736,
+    "actualFilesystem": true
+  },
+  "apiPins": {
+    "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/package.json": "2980b885bad92f757a2d44674e905cf875867d5685111d8ab8f285635b11367d",
+    "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/Readme.md": "b64824e537697508d0bc7bc65a0897283bb1d8b5f72ede4ff8c1ffb3363aec39",
+    "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/lib/express.js": "4f35e8273a5e78c35e778d14e4a8c80a81ca3e1fc8047dc87d2077b860404572",
+    "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/lib/application.js": "93933d053fb70337594e0826536acfe0e9787007e199878dbd357b99f026e5c7",
+    "/Users/theshumba/node_modules/jsonwebtoken/package.json": "3a49dada910349920f89122254957f18d3b887159b0cb14a672cb5ba85fed17e",
+    "/Users/theshumba/node_modules/jsonwebtoken/README.md": "e57a769be325a07c979fe3126800dc919d13e58b87c5652aacc1d0479c7aaaca",
+    "node_modules/react/package.json": "e60b92f6031f023907bbfab8f96e63e44307776ec1488f310ba61d41b8cda8cc",
+    "node_modules/react/cjs/react.development.js": "aea3404ac4d87323ff72f8ee176454d94bcd13a4a4947c5288dca174dbbd17db",
+    "node_modules/esbuild/package.json": "24655ca1d9c91fe7517a99ec27bf1125b46efae71b54a55125d2a930b6ad61f9",
+    "node_modules/esbuild/lib/main.d.ts": "161c8e0690c46021506e32fda85956d785b70f309ae97011fd27374c065cac9b",
+    "node_modules/fake-indexeddb/package.json": "399966a1e2ed0a9ea31436530f51f5d9c5bea0834e7e502352b9a2ec096e747c",
+    "node_modules/fake-indexeddb/README.md": "4be8f55e75a999776b27e570affa8f2f970fe9689145de6258d6079d08b7c871",
+    "server/src/middleware/auth.js": "02476bd9e51f5e4134dcd12918731f6a00ebc89042031bc685144abd36bc31c7",
+    "server/src/middleware/csrf.js": "52f69bb41cdd2dba606a9df9d2be2b211894b78723a399f1128758816b582b1f",
+    ".local/cloudLocalServiceIntegration/api/node-http.js": "8874f62ccfd536a5e161e639ec1b47a84fc167a11edce160f3c7be3b70f25445",
+    ".local/cloudLocalServiceIntegration/api/node-_http_server.js": "fcfd1cc2d7933120f542c127e09fe73bcaf6c2b9b947fd7d30eb1aa797a4418b",
+    ".local/cloudLocalServiceIntegration/api/node-net.js": "b1e8b36dfa1f6006f37b8521def246a4f1db9c8363cdb3c5323d3e60dc7d7d60",
+    ".local/cloudLocalServiceIntegration/api/node-_http_client.js": "6980c2916e8fa0e09bdb9331405e1d4c0d2abd380a8ed1f3f1ef95ccc0412c1d"
+  },
+  "backups": {
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-coastal-arrival-backup.json": {
+      "bytes": 627064,
+      "sha256": "35265abc57425740a1487cf521efc6d8b7cc2b7aabbb50982c6c4786d6624247",
+      "genuineUnchanged": true
+    },
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-eleven-answer-public-backup.json": {
+      "bytes": 627340,
+      "sha256": "41b3729f94d95294952a2b8529ec8543bdc650a31771208705ad8dfa20b3eac6",
+      "genuineUnchanged": true
+    }
+  },
+  "nodeVersion": "v24.13.0",
+  "expressVersion": "5.2.1",
+  "reactVersion": "19.2.4",
+  "jwtVersion": "9.0.3",
+  "esbuildVersion": "0.27.3",
+  "installedDependenciesOnly": true,
+  "auth": "Actual project authenticate source in a private hash-guarded candidate, with only imports relocated and JWT_SECRET replaced by a lexical random fixture key. Actual installed JWT signs/verifies. No owner environment/account or database read.",
+  "sourceSessions": "Three issued synthetic identities, with third used solely to prove the unchanged two-account vault rejection. No real cloud identity or acceptance.",
+  "transport": "Actual ephemeral HTTP bound exclusively to127.0.0.1, never an external network. Explicit synthetic HTTPS origin used only inside the local fetch adapter to preserve frozen production guard; it provides no TLS evidence. Private Node cookie/abort fixtures are labelled, not browser evidence.",
+  "clientStorage": "Actual frozen queue/controller/save graph with fake-indexeddb named private device fixture and private map manual slots. Real server persistence uses the unchanged disk helper under a guarded private directory relocation. This is not actual browser/device storage acceptance.",
+  "disk": "All immutable successful and failed-run records/receipts remain retained. Original16MiB/two-account/three-slot limits and durable64MiB/512-file vault,128MiB archive limits unchanged. No deletion or quota increase.",
+  "networkEvidence": {
+    "realLoopback": true,
+    "requests": 69,
+    "closedServices": 3,
+    "allServicesClosed": true,
+    "actualExternalNetwork": false,
+    "actualTls": false
+  },
+  "composition": "Two guarded host candidates and two esbuild write:false client graphs. No ordinary npm build, compiled game/assets, shared host application or app import.",
+  "media": {
+    "art": 0,
+    "audio": 0,
+    "microphone": false,
+    "playback": false,
+    "recitation": 0
+  },
+  "licenses": "Installed dependency licences remain upstream. Documentation/source is read and hash-pinned research, with no downloaded/copied asset, new package installation or runtime generated content.",
+  "actualConfiguredService": false,
+  "actualCloudAccount": false,
+  "actualDevice": false,
+  "actualCompanion": false,
+  "actualPlayerAcceptance": false,
+  "humanAcceptance": false,
+  "ownerAcceptance": false,
+  "published": false
+}

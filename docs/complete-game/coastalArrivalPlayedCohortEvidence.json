@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "acceptedAtUTC": "2026-10-11T23:25:26.570029+00:00",
+  "status": "accepted-controlled-local-whole-journeys",
+  "district": "coastalArrival",
+  "actualNormalProfiles": {
+    "reader": {
+      "session": 98286,
+      "actualExitCode": 0,
+      "result": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/evidence/gogo-coastal-arrival-reader-warehouse-first/result.json",
+      "resultSHA256": "7f299641609faac11abc25710266ecc4ad4b41b53ea846bbbeaabd02d5cfb7be",
+      "finalStateSHA256": "9dafe5c7f725263bd01b28781b75841be699051763a2c8dcca5c0f66f3f340ff",
+      "publicBackupSHA256": "f9317404e9d21fe6fa87999ddb792bc13081fd89a3512b074c8a4a1abdd29ec9",
+      "actualModelsEnded": true,
+      "originalFixtureDeclarationsRetained": true
+    },
+    "letters": {
+      "session": 88188,
+      "actualExitCode": 0,
+      "result": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/evidence/gogo-coastal-arrival-letters-court-first/result.json",
+      "resultSHA256": "f3b695ba4fa4c6494a6175471bc2f2adacf7e1b6eca8c608b3a4486990ed2b59",
+      "finalStateSHA256": "0dd815da5b4fab048928f8af543a800143f78cf2c0574e3af0c02b567c1b9e7c",
+      "publicBackupSHA256": "16a2c024e5e3a9f2b88025bef52fcb1a9308fef46feb51db8254282731133dda",
+      "actualModelsEnded": true,
+      "originalFixtureDeclarationsRetained": true
+    },
+    "beginner": {
+      "session": 21468,
+      "actualExitCode": 0,
+      "result": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/evidence/gogo-coastal-arrival-beginner-warehouse-first/result.json",
+      "resultSHA256": "f13227261546b4cb83a8bb550560f672f99fe55c8f943f478ebecbf260b9e5cb",
+      "finalStateSHA256": "3091bdcb5081a4e74b13aa591aaf39b28aa7609f8d491fc7e5bcab3af1c702b2",
+      "publicBackupSHA256": "c48c651c4fdcc395a82ddddc3b7ef4cbc6a99ee183c221060484a1e90cec7036",
+      "actualModelsEnded": true,
+      "originalFixtureDeclarationsRetained": true
+    }
+  },
+  "actualCompiledPublic": {
+    "session": 57056,
+    "actualExitCode": 0,
+    "actualToolTerminal": {
+      "session_id": 57056,
+      "chunk_id": "a289da",
+      "wall_time_seconds": 4.8333e-05,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    "acceptedDistrict": false,
+    "published": false
+  },
+  "actualFourWholeTerminals": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-four-whole-terminals.json",
+  "actualFourWholeTerminalsSHA256": "9cd7d9f034cf34a5138a3cfe612755eb0184f7a04363afbff0ab2351460799de",
+  "independentPlayedCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
+  "independentPlayedCohortSHA256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c",
+  "independentSnapshotFiles": 14877,
+  "actualCollectorToolExitCode": 0,
+  "collector": "scripts/playedCoastalCohortV2.mjs",
+  "collectorSHA256": "e4c1374449c092d206816ecc675a8046828217e6dc3a7f7fa7c1a4c14e6aa900",
+  "originalCollectorUnchangedSHA256": "621eab003d43f5fa8dd9cf00cbc2f57ca6b791a708f45745b9030669d6271f61",
+  "originalModeProofsRetained": {
+    "reader": {
+      "mountain-scholar": {
+        "originalResultModePresent": false,
+        "normalProofFile": "actual-earned-sixth-page-public-backup.json",
+        "normalProofSHA256": "7d3b44deab8d30d894981a3fdb9319f1e25644a9ad2a5ed367f0e68675cda750",
+        "canonicalCheckpointValidated": true,
+        "originalRecordsUnchanged": true
+      },
+      "mountain-pass": {
+        "originalResultModePresent": false,
+        "normalProofFile": "normal-before-demo.json",
+        "normalProofSHA256": "e7c92d89a66028928e21c85230377ef820f8576497928a174accb207dad5049c",
+        "canonicalCheckpointValidated": true,
+        "originalRecordsUnchanged": true
+      }
+    },
+    "letters": {
+      "mountain-scholar": {
+        "originalResultModePresent": false,
+        "normalProofFile": "actual-earned-sixth-page-public-backup.json",
+        "normalProofSHA256": "67e44bbe3e9fbce0a6df0c52a086f2b52475bac1ead1d3cb2479be95896506ac",
+        "canonicalCheckpointValidated": true,
+        "originalRecordsUnchanged": true
+      },
+      "mountain-pass": {
+        "originalResultModePresent": false,
+        "normalProofFile": "normal-before-demo.json",
+        "normalProofSHA256": "8be5efa632dd8e7dec8bc149f8c3783a01989366156a6383e64905e4ed257394",
+        "canonicalCheckpointValidated": true,
+        "originalRecordsUnchanged": true
+      }
+    },
+    "beginner": {
+      "mountain-scholar": {
+        "originalResultModePresent": false,
+        "normalProofFile": "actual-earned-sixth-page-public-backup.json",
+        "normalProofSHA256": "f0bb4b88124a5ca47a9e02193cc9cd9aae04ab2a8961bc774dc46ecf2db8fa45",
+        "canonicalCheckpointValidated": true,
+        "originalRecordsUnchanged": true
+      },
+      "mountain-pass": {
+        "originalResultModePresent": false,
+        "normalProofFile": "normal-before-demo.json",
+        "normalProofSHA256": "b4efa4f684df492883b468c68ca0c32d7760d5f25c02e23e0be917e827ab60fd",
+        "canonicalCheckpointValidated": true,
+        "originalRecordsUnchanged": true
+      }
+    }
+  },
+  "regressionChecks": 5,
+  "regressionActualToolExitCode": 0,
+  "originalCollectorSchemaFailureRetained": true,
+  "gameBuild": "2c5fb41a08aa",
+  "acceptedDistricts": 37,
+  "acceptedPages": 6,
+  "mainPiecesRemaining": 30,
+  "remainingDistricts": 11,
+  "remainingPages": 2,
+  "remainingPostStoryDestinations": 16,
+  "endingRemaining": true,
+  "ownerFilesExact": 6,
+  "sharedRuntimeChangesFromCollector": 0,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "systemsAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

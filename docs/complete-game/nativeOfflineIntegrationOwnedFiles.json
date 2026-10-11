@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "status": "frozen-source-and-private-build-preparation",
+  "files": [
+    {
+      "file": "docs/complete-game/nativeOfflineIntegrationEvidence.json",
+      "sha256": "1e3250d439ca33caca1f9480cc1d9ded6ae2b689a54d1e6a2e8af297a8eab2b8",
+      "bytes": 5993
+    },
+    {
+      "file": "docs/complete-game/nativeOfflineIntegrationHandoff.md",
+      "sha256": "d2e20cf1252a3d9ad7152ec895bfab6fa560f7577cb8d1137ce5aeac73915b8f",
+      "bytes": 3542
+    },
+    {
+      "file": "docs/complete-game/nativeOfflineIntegrationIntegration.json",
+      "sha256": "1b358538f28b74419f5b1a7a387a4bf7c761f5b29cc23a47e6d9625ec9044195",
+      "bytes": 58881
+    },
+    {
+      "file": "docs/complete-game/nativeOfflineIntegrationResources.json",
+      "sha256": "394f342c3705bc32a32e4ebbb33360ab7316db98861de4a547ef3a37d6a20f66",
+      "bytes": 2550
+    },
+    {
+      "file": "scripts/nativeOfflineIntegration.test.mjs",
+      "sha256": "b76272439adcd809f163a9064451e03ff9fdc732b2d29824231a69a561dfe649",
+      "bytes": 12496
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationCompile.mjs",
+      "sha256": "0c53c7013c0a5b59e5c2763365c1ac19daa233fdb51520d8769577bfbf6ad7c7",
+      "bytes": 18460
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationFirefox.mjs",
+      "sha256": "d73edfc40e9e8fbddd9da334fb483ee02bd99517d5d88c7749aa992a2291ada0",
+      "bytes": 752
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationFreeze.mjs",
+      "sha256": "70a962267d78c0561c0b7b8298066953b92fdb8cc858fbd5ac97c47292898a60",
+      "bytes": 11506
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationJourney.mjs",
+      "sha256": "d1a138d87aa4cf83fc5341cb4ea3bb397676547055a992589508414452957134",
+      "bytes": 14918
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationMediaCandidates.mjs",
+      "sha256": "03b974f34ec2e7051fcdd696d9ee44d378460bdf50e1a299b57f65de3cbf0f23",
+      "bytes": 1567
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationPlan.mjs",
+      "sha256": "a39bca60d6a3b78ae28e89dad0bf1e2b7849ffa17782aba981a4534f69bacc64",
+      "bytes": 1880
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationPreflight.mjs",
+      "sha256": "baac7b533e2c4a513eb18d073878b397925dbed538d7d628b187b56f72b34b15",
+      "bytes": 5425
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationSourceProof.mjs",
+      "sha256": "b0d0d965c7d16f20558733a1d93941ca5f170952e1f60bc30a244423153ddd74",
+      "bytes": 4346
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationWorkerProof.mjs",
+      "sha256": "446cce9f90a1b0a42583987650c422e6cf09cd2988df85c2202ef2bc465fba3b",
+      "bytes": 4871
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationActivation.js",
+      "sha256": "a0d7ae58a36429755ec08c06486a2e8fb4e1056f9983beeab59a60be099a21fc",
+      "bytes": 2901
+    },
+    {
+      "file": "src/services/NativeOfflineIntegrationConnectedDownload.jsx",
+      "sha256": "50762342d51d9ddcd2500eef714a779b2fcf5c943abd067d622b952ec2297e3d",
+      "bytes": 1332
+    },
+    {
+      "file": "src/services/NativeOfflineIntegrationDownload.jsx",
+      "sha256": "25b75b826139dca7d6f494ad1c9818499f73c0f2c5f8dc2732bac3fc37203403",
+      "bytes": 2536
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationRegistration.js",
+      "sha256": "668ee4800fc372a65b2625f5e0636bf18d935081e5eee6a45aa3bc87965c4b6e",
+      "bytes": 3535
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationTransport.js",
+      "sha256": "ca7af22c15196581362c2e9c10392a6fc180c0911befbb1622bab5d7614cedd2",
+      "bytes": 4586
+    },
+    {
+      "file": "src/services/NativeOfflineIntegrationUpdatePrompt.jsx",
+      "sha256": "3a61dec1e1d8592525df044ca4d80b2d2db423d5e367dbc8c06ed39032ddd080",
+      "bytes": 1919
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationWorker.js",
+      "sha256": "d9200e4b4ee026fff20dcf319dc42b1301d01106881ed757b81dc195f462a726",
+      "bytes": 1377
+    }
+  ],
+  "selfExcluded": true,
+  "privateInventory": {
+    "file": ".local/nativeOfflineIntegration/nativeOfflineIntegration-private-inventory.json",
+    "sha256": "b25febdafbaf6d33d40a0b20f6d584a6f93d069d2c80e17a2f9449e767959f9c",
+    "bytes": 43225246
+  },
+  "actualInstalled": false,
+  "actualOfflineAcceptance": false
+}
