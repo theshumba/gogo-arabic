@@ -2534,3 +2534,10 @@ Where the story stands: thirty-six districts and six manuscript pages have contr
 The letter-aware harbour journey reaches its genuine successful ending. Its trial, carried-crate backups, demo isolation and art recovery remain recorded with real process and tool exits. The reader begins the remaining route silently. The native loading, faithful complete cloud snapshot and next island preparations freeze their source without claiming playable or human acceptance. Melusi asks for workflows and every available worker slot; all three continue independent loading, durable saving and delivery-route work. The generated native indices remain saved privately. Nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.
+
+
+## 246. The disk reaches its limit
+
+The reader reaches the harbour work, then its process ends with a real disk-write error. Its partial account remains saved without becoming an earned predecessor. The same exhausted disk interrupts the parallel loading, delivery and durable-save work. All three workers stop writes, and the unused private server closes. Thirty-five unfinished owned files are saved locally with their honest source outcomes. No saved file or cache is deleted and nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The full goal remains active and needs external disk capacity before builds and the next whole reader route can continue.

@@ -1,0 +1,3 @@
+// Separate local process. All identities and requests are explicitly source fixtures.
+import fs from 'node:fs/promises';import {cloudDurableRepositoryCodec} from './cloudDurableRepositoryCodec.mjs';import {cloudDurableRepository} from '../src/services/cloudDurableRepository.js';
+const [directory,file]=process.argv.slice(2),input=JSON.parse(await fs.readFile(file,'utf8')),codec=await cloudDurableRepositoryCodec(),vault=cloudDurableRepository({directory,allowedSourceCohorts:[input.next.sourceCohort],validatePublicBackup:codec.native.readBackup});try{const won=await vault.compareAndSwap(input.account,input.slot,input.expected,input.next);console.log(JSON.stringify({sourceOnly:true,fixtureAccount:true,won}));}finally{await vault.close();}

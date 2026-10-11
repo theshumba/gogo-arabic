@@ -29,10 +29,14 @@
   "currentLettersActualChildExitCode": 0,
   "currentLettersActualSignal": null,
   "currentLettersOwnerInterrupted": false,
-  "currentPrivateServerActualExitCode": null,
-  "actualOwnedBackgroundJobsRunning": true,
+  "currentPrivateServerActualExitCode": 143,
+  "actualOwnedBackgroundJobsRunning": false,
   "ownerSaveCheckpoint": ".local/complete-game-evidence/owner-save-20261011T191215Z",
   "currentReaderSession": 92894,
   "currentReaderProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-reader-whole-process.json",
-  "wholeCurrentReaderAcceptance": false
+  "wholeCurrentReaderAcceptance": false,
+  "currentReaderActualToolExitCode": 1,
+  "currentReaderActualChildExitCode": 1,
+  "currentReaderActualSignal": null,
+  "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint"
 }
