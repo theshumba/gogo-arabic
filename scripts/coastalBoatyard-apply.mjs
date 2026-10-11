@@ -107,10 +107,10 @@ export async function applyCoastalBoatyard(cohortFile,output){
  const existing=await fs.stat(output).catch(()=>null),journalFile=path.join(output,'transaction.json');
  const previous=existing?await json(journalFile):null;
  const plan=await planCoastalBoatyardApplication(cohortFile,{transaction:previous});
- if(previous){assert.equal(previous.cohortSHA256,plan.cohort.sha256);assert.equal(previous.applicationSHA256,plan.applicationSHA256);}
+ if(previous){assert.equal(previous.cohortSHA256,plan.cohort.sha256);assert.equal(previous.applicationSHA256,plan.applicationSHA256);assert.deepEqual(previous.rows,plan.rows);assert.equal(new Set(previous.applied).size,previous.applied.length);assert(previous.applied.every(file=>plan.rows.some(row=>row.file===file)));}
  else await fs.mkdir(output);
  const journal=previous||{cohort:plan.cohort.file,cohortSHA256:plan.cohort.sha256,application:APPLICATION,applicationSHA256:plan.applicationSHA256,rows:plan.rows,applied:[],status:'applying',ownerMixedFilePins:plan.application.ownerMixedFilePins,browserLaunches:0,builds:0,actualBoatyardAcceptance:false,published:false};
- const write=()=>fs.writeFile(journalFile,JSON.stringify(journal,null,2)+'\n');await write();
+ const write=async()=>{const pending=path.join(output,'transaction.pending.json');await fs.writeFile(pending,JSON.stringify(journal,null,2)+'\n');await fs.rename(pending,journalFile);};await write();
  for(const row of plan.rows){
   const destination=child(ROOT,row.file),current=await bytes(destination).catch(e=>{if(e.code==='ENOENT')return null;throw e;});
   if(!current||sha(current)!==row.after){

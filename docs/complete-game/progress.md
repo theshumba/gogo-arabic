@@ -1,5 +1,16 @@
 # Complete game progress
 
+## Local goal resumed from its saved checkpoint, 11 October
+
+Local checkpoint d9a1b0187cf61e0d11edfe947f7580fc77a4f811 preserves the frozen 22-file ProducedReply handoff, unfinished WorldStreaming26 and CloudContinuity14 source, and the guarded future Boatyard application gate. Private assets, backups and six mixed owner files remain exact and local. No running-world or compiled change follows from those source preparations.
+
+The full goal is active again. A fresh silent reader whole journey7538 uses the helper-repaired frozen game, an independent output root and genuine six-page Scholar/Pass parents. Actual preflight ends0 with54 source pins,154 media pins and106 copied parent files exact. Letters will follow serially. Completed beginner21468 and compiled public57056 remain0 on their exact original cohorts; interrupted reader52592 and13363 remain historical failures. No partial account earns a predecessor or district.
+
+The future Boatyard application has an atomic private journal and guards for resumed rows. A real incomplete retained cohort is rejected before output or production writes, preserving28 source/owner pins. Positive application remains pending. Streaming, cloud continuity and native main-story/faction/companion continuity continue independently; ProducedReply stays frozen. Evidence: activeResumeEvidence.json and coastalBoatyardApplicationGate.json.
+
+Thirty-six districts and six manuscript pages retain controlled local acceptance. Thirty-one main pieces remain, plus continuing life, systems and qualified/native/human/owner requirements. The compiled game remains2c5fb41a08aa. Everything remains local and unpublished.
+
+
 ## Three real manuscript holders and current Departure story, 10 October
 
 All three Mountain scholar normal profiles now finish with actual exit zero, 189 current-modality delayed recalls and perfect answers, a separately collected sixth folio, partial reload/public backup and an earlier-world return. The beginner's exact registered partial recordings each have a complete HTTP200 file with current local bytes. The older reader/letter harness differs only in evidence capture: its complete actual UI action sequence remains byte-identical. Controlled model ends and clock fixtures remain explicit, and no human listening or retention claim follows.

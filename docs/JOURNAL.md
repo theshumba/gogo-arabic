@@ -2470,3 +2470,12 @@ The saved journey resumes quietly from genuine earlier accounts. Produced replie
 Melusi asks to save everything before the remaining weekly allowance runs out. The agents stop, and the silent private reader and server close. The interrupted reader keeps its actual unsuccessful terminal and partial files, receiving no acceptance. All source progress goes into another local checkpoint, with private evidence and exact copies of the owner's working files retained. The future Boatyard application gate is saved but has changed no game files. Nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. Work is paused at the owner's request.
+
+
+## 238. The saved road opens again
+
+The full goal resumes from the local save. A new silent reader begins from the three retained six-page accounts, in another private output folder. Its source, media and earlier records match the frozen journey. The successful beginner and public traveller stay complete, while the two interrupted reader attempts remain unsuccessful historical evidence.
+
+Streaming and cloud continuity resume their unfinished source work. The next independent task connects the older main story, faction choices and companion returns to the approved native world order. Older authored definitions remain preserved where their routes conflict. The future Boatyard gains an atomic application journal, but its incomplete-cohort gate still rejects before any game write. Prepared source remains separate from actual acceptance, and nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. The fresh reader journey runs silently, with letters to follow. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The full local goal is active.

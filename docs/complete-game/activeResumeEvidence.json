@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "currentLocalCheckpoint": "d9a1b0187cf61e0d11edfe947f7580fc77a4f811",
+  "status": "active",
+  "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z",
+  "parentFilesCopiedExact": 106,
+  "genuineSixPageParents": {
+    "reader": {
+      "stateSHA256": "0b240bc49dd0b556d539f8d5c15b20fdce7db265cbf137fd6aa7362b74d5c054",
+      "resultSHA256": "73c24f5d2db98105812d52a22912ae24749ebbb59b05e392542431b77256b217"
+    },
+    "letters": {
+      "stateSHA256": "91e229295f478f9d87f1ac9b191a823f2fd0a98aceb9a3a1db110fc1e2b5d182",
+      "resultSHA256": "a3fd069a0d6cf67c5e9eaea8c50ce3cba5df0775da4d5cf1dc9bde6534923548"
+    },
+    "beginner": {
+      "stateSHA256": "e0eb0b65d186f86e39b0b5a7058f2033f8f664c8628a86f22e6160e1e944592c",
+      "resultSHA256": "d58bfee7ad0cc32ed6081b1bd4ff8d7ec5e5f9be7c8738c137af02257985eeb6"
+    }
+  },
+  "sourcePins": 54,
+  "mediaPins": 154,
+  "actualPreflightTool": {
+    "chunk_id": "32442c",
+    "wall_time_seconds": 0.02529375,
+    "exit_code": 0,
+    "original_token_count": 36,
+    "output": "{\"sourcePins\":54,\"mediaPins\":154,\"genuineSixPageParents\":[\"reader\",\"letters\",\"beginner\"],\"browserLaunches\":0,\"wholeArrivalAcceptance\":false}\n"
+  },
+  "actualReaderSession": 7538,
+  "actualReaderLaunchTool": {
+    "chunk_id": "12b9ad",
+    "wall_time_seconds": 1.001691083,
+    "session_id": 7538,
+    "original_token_count": 0,
+    "output": ""
+  },
+  "actualReaderLastObservation": {
+    "chunk_id": "7a4aec",
+    "wall_time_seconds": 5.001495834,
+    "session_id": 7538,
+    "original_token_count": 0,
+    "output": ""
+  },
+  "actualPrivateServerSession": 14931,
+  "lettersStarted": false,
+  "retainedCompletedWholeJobs": {
+    "beginner": {
+      "session": 21468,
+      "actualExitCode": 0
+    },
+    "compiledPublic": {
+      "session": 57056,
+      "actualExitCode": 0
+    }
+  },
+  "earlierOwnerInterruptedWholeJobs": [
+    52592,
+    13363
+  ],
+  "interruptedOutputNeverEarnedPredecessor": true,
+  "acceptedDistricts": 36,
+  "acceptedPages": 6,
+  "mainPiecesRemaining": 31,
+  "published": false,
+  "releaseReady": false
+}

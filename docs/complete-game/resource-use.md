@@ -774,3 +774,10 @@ Installed Firefox1522 `greprefs.js` declares the volume string and retained-hist
 `worldSoundscapesHandoff.md` and `worldSoundscapesResources.md` retain eight local CC0 candidates and four original non-tonal textures as12 privately decoded files without playback. Thirty-four scoped source checks use native events, both save modes and selected content-pack contracts. Final asset, auditory and device clearance remain pending.
 
 `falconryJourney-handoff.md` and `falconryJourney-resources.json` retain exact local nouns,22 file-only development clips,12 canonical reuses, conserved work and35 scoped source checks. Native studies are private references. No suitable approved falcon asset was found, so falconry remains undelivered. No paid generation, rights judgement, browser or owner acceptance follows.
+
+
+## Saved cohort resumption and guarded Boatyard application, 11 October
+
+The existing actual Scholar/Pass parent records and frozen Arrival navigation/media helpers supply the resumed reader journey. All106 copied parent files,54 source pins and154 media pins match their retained bytes. Already successful profiles retain their actual helper versions. No new download, engine, voice, owner record or external service is introduced.
+
+The existing played-cohort keeper and private Boatyard application candidates supply the application gate. File rename preserves an atomic private transaction journal, and resumed rows are checked against the exact current plan. A real incomplete terminal file is rejected before any output or production write. Positive application, genuine Boatyard journeys and all human/native/qualified/owner approval remain pending.

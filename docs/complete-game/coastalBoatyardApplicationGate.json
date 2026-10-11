@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "script": "scripts/coastalBoatyard-apply.mjs",
+  "scriptSHA256": "83a1a7d878e21f2ef3d0439ac6e5ec49be3d3963885239e54e2ba20048c519f9",
+  "privateReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/actual-boatyard-incomplete-cohort-rejection.json",
+  "actualTool": {
+    "chunk_id": "b8cc74",
+    "wall_time_seconds": 0.059241083,
+    "exit_code": 0,
+    "original_token_count": 102,
+    "output": "{\"realRetainedIncompleteCohortRejected\":true,\"failure\":\"Require the independently copied played cohort\\n\\nundefined !== 2\\n\",\"outputCreated\":false,\"sourceAndOwnerPinsPreserved\":28,\"productionWrites\":0,\"browserLaunches\":0,\"atomicJournalPreparation\":true,\"resumeRowGuard\":true,\"positiveApplicationRun\":false,\"scriptSHA256\":\"83a1a7d878e21f2ef3d0439ac6e5ec49be3d3963885239e54e2ba20048c519f9\",\"published\":false}\n"
+  },
+  "actualIncompleteCohortRejection": {
+    "realRetainedIncompleteCohortRejected": true,
+    "failure": "Require the independently copied played cohort\n\nundefined !== 2\n",
+    "outputCreated": false,
+    "sourceAndOwnerPinsPreserved": 28,
+    "productionWrites": 0,
+    "browserLaunches": 0,
+    "atomicJournalPreparation": true,
+    "resumeRowGuard": true,
+    "positiveApplicationRun": false,
+    "scriptSHA256": "83a1a7d878e21f2ef3d0439ac6e5ec49be3d3963885239e54e2ba20048c519f9",
+    "published": false
+  },
+  "atomicPrivateJournalPrepared": true,
+  "resumedRowsAndAppliedSetGuarded": true,
+  "positiveApplicationRun": false,
+  "productionWrites": 0,
+  "actualBoatyardAcceptance": false,
+  "published": false,
+  "releaseReady": false
+}

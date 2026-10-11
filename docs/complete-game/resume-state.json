@@ -1,9 +1,9 @@
 {
   "pausedAtUTC": "2026-10-11T07:32:14.141719+00:00",
-  "ownerRequestedSaveAndStop": true,
+  "ownerRequestedSaveAndStop": false,
   "reason": "One percent of weekly usage left",
   "branch": "feat/oasis-visual-direction",
-  "previousLocalCheckpoint": "7c04ce41c09dc1d7eb2dfea72ddc8b92d2a4f5d8",
+  "previousLocalCheckpoint": "d9a1b0187cf61e0d11edfe947f7580fc77a4f811",
   "sourceCheckpointCounts": {
     "producedReply": 22,
     "worldStreaming": 26,
@@ -18,23 +18,23 @@
     "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
     "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
   },
-  "privateCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T073043Z",
-  "agents": "Two running agents interrupted; producedReply completed and stopped",
+  "privateCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z",
+  "agents": "worldStreaming, cloudContinuity and storyContinuity running; ProducedReply frozen",
   "actualReader": {
-    "actualSession": 13363,
+    "actualSession": 7538,
     "actualToolResult": {
-      "chunk_id": "7cd546",
-      "wall_time_seconds": 4.792e-06,
-      "exit_code": 1,
+      "chunk_id": "7a4aec",
+      "wall_time_seconds": 5.001495834,
+      "session_id": 7538,
       "original_token_count": 0,
       "output": ""
     },
-    "status": "owner-requested interruption",
+    "status": "running",
     "acceptedDistrict": false,
-    "partialSaveMustNotBecomeEarnedPredecessor": true,
-    "evidenceRoot": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-owner-pause/evidence"
+    "evidenceRoot": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence",
+    "partialSaveMustNotBecomeEarnedPredecessor": true
   },
-  "lettersFreshWhole": "not started",
+  "lettersFreshWhole": "not started, to follow the reader serially",
   "beginnerWhole": {
     "session": 21468,
     "actualExitCode": 0
@@ -53,7 +53,11 @@
   "producedReply": "Frozen source, 22 owned files, real player and qualified acceptance pending",
   "worldStreaming": "Unfinished source and guarded lifecycle candidates preserved",
   "cloudContinuity": "Unfinished source and local fixture results preserved; real configured backend pending",
-  "coastalBoatyardApplication": "Application gate saved; no cohort accepted and no game application performed",
+  "coastalBoatyardApplication": "Atomic private transaction journal and row guards prepared; incomplete actual cohort rejected before writes; positive application pending",
   "published": false,
-  "releaseReady": false
+  "releaseReady": false,
+  "status": "active",
+  "resumedAtUTC": "2026-10-11T11:17:31.702762+00:00",
+  "previousPauseCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T073043Z",
+  "actualViteSession": 14931
 }
