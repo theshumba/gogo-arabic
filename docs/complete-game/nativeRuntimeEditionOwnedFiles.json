@@ -1,48 +1,105 @@
 {
   "schema": 1,
-  "status": "paused-incomplete",
+  "status": "frozen-source-only-unapplied",
   "files": [
     {
+      "file": "docs/complete-game/nativeRuntimeEditionCheckpoint.json",
+      "sha256": "c5f5eeca6f47026d80c1bb016b413b9d901775e0fe6c0bba981912afd0bf64fd",
+      "bytes": 156685
+    },
+    {
+      "file": "docs/complete-game/nativeRuntimeEditionHandoff.md",
+      "sha256": "c880929cd314082a6b70df35c11215a93b29849c27428d374d576c8e348a4af6",
+      "bytes": 2383
+    },
+    {
+      "file": "docs/complete-game/nativeRuntimeEditionIntegration.json",
+      "sha256": "f901910ba948d3c737f8a9e2629039b184dd71b9f40e547bddda05cc69d970e1",
+      "bytes": 62997
+    },
+    {
+      "file": "docs/complete-game/nativeRuntimeEditionResources.json",
+      "sha256": "4d8495355d79f77dac88ffc2420b46d324ca64283eea985aa8a1da041b31a690",
+      "bytes": 15817
+    },
+    {
+      "file": "scripts/nativeRuntimeEditionCandidates.mjs",
+      "sha256": "51d3aa644918badff0d2a2e8b29cecadf99d0473fa8ca84824ba25f99f37f31b",
+      "bytes": 13653
+    },
+    {
       "file": "scripts/nativeRuntimeEditionCompile.mjs",
-      "sha256": "e29f1d80bebd9cacd44779d90343b438b24f8185c65df8a79443d8cd18083876",
-      "bytes": 13800
+      "sha256": "db258e07df55c0cdb884c2564924ceb2956a5d6ed0380507405830dee2006dfc",
+      "bytes": 15758
+    },
+    {
+      "file": "scripts/nativeRuntimeEditionFreeze.py",
+      "sha256": "59b426ea126d08245d74fcaca7fbfa46f4f6b90eae82e12a764eeab0f7bd4623",
+      "bytes": 12428
+    },
+    {
+      "file": "scripts/nativeRuntimeEditionSourceProof.mjs",
+      "sha256": "5eee34b366702794ff8fd381ab1542d5cd2e6fe429efc2319a863220b4c888b5",
+      "bytes": 8761
+    },
+    {
+      "file": "src/services/NativeRuntimeEditionDownload.jsx",
+      "sha256": "17f2247bc61b012ddab76c5b6519cd71ceda7dc1646d3b7052e537901d742d15",
+      "bytes": 2545
+    },
+    {
+      "file": "src/services/nativeRuntimeEdition.test.js",
+      "sha256": "ff833cce7885a1f49b0213a2660454e9e125650035980145264751148cae02a5",
+      "bytes": 13270
     },
     {
       "file": "src/services/nativeRuntimeEditionAccess.js",
-      "sha256": "f6fc2deaea590fc3c1d6228395560da5020070944286a56469003b508611e28d",
-      "bytes": 2276
+      "sha256": "e75e9836d1882e0e979a5e239158ef94480a4eb4cdbca1e7538e5494b5153c07",
+      "bytes": 2436
     },
     {
       "file": "src/services/nativeRuntimeEditionAudio.js",
-      "sha256": "b8d4bda7bc19a624f1199affed3ace6da1791eed20afc38ab218d01f99d7591e",
-      "bytes": 2096
+      "sha256": "2b5cb0039d8243c8c559e05c4d32869ead58100403bbf3f8a849f1235151ab0a",
+      "bytes": 2392
     },
     {
       "file": "src/services/nativeRuntimeEditionCommit.js",
-      "sha256": "addc910edb619e2a92982e6bff5e6685bab5cb36b2dc6bb2f061f9bdc15be00c",
-      "bytes": 3234
+      "sha256": "c7d57ea5d4b7becacf06fa1647359c34386043bed50a4f32019def937697b4fa",
+      "bytes": 3821
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionCurrent.json",
+      "sha256": "f8b8f97594aca0f320297e6d77737509c6108ad59481025af5c53b50827e7fe4",
+      "bytes": 5279468
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionFutureBoatyard.json",
+      "sha256": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300",
+      "bytes": 5490405
     },
     {
       "file": "src/services/nativeRuntimeEditionHost.js",
-      "sha256": "00054c1ed49daec07646c409769497a4a15447a1e8c14fbdb8a46fad28c9a40e",
-      "bytes": 8144
+      "sha256": "667b6ad5df0c6fa4a8053a8822547536f728aaa681a57756b5da23f16a8e8ef5",
+      "bytes": 9562
     },
     {
       "file": "src/services/nativeRuntimeEditionIndex.js",
-      "sha256": "893883e7e03391ef541087610a3544a25fd6b4fe79f474e67f522328bbdf0725",
-      "bytes": 2142
+      "sha256": "dc67ab7967a2aed0f31bb006442265fe5490524e66b17382342c52d6f915589f",
+      "bytes": 2242
     },
     {
       "file": "src/services/nativeRuntimeEditionManifest.js",
       "sha256": "99a6fc885399c4320f4e18b9e2db63b797338fa8df6c971cd3217e2dff06ba6f",
       "bytes": 459
-    },
-    {
-      "file": "docs/complete-game/nativeRuntimeEditionCheckpoint.json",
-      "sha256": "c5f5eeca6f47026d80c1bb016b413b9d901775e0fe6c0bba981912afd0bf64fd",
-      "bytes": 156685
     }
   ],
-  "selfHash": "External only; this document cannot hash itself.",
-  "privateInventory": "docs/complete-game/nativeRuntimeEditionCheckpoint.json"
+  "totalIncludingSelf": 19,
+  "selfHash": "External only",
+  "privateInventory": {
+    "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-private-inventory.json",
+    "sha256": "0c0ca574e6d11bebc8770e61aec24a3a93bc928bd2e5f4100a88f4eb4f0f8d90",
+    "files": 1416
+  },
+  "actualApplied": false,
+  "published": false
 }

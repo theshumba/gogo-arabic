@@ -34,8 +34,10 @@ export function nativeRuntimeEditionRevision(state, demo) {
   const opening = demo ? state.demo?.opening : state.opening;
   return worldContentPacksStableJSON({
     profile: (demo ? state.demo?.profile : state.opening?.profile) || 'unassigned',
+    map: opening?.map || 'bedroom', position: opening?.position || null,
+    initialLifeMinute: state.oasisLife?.town ? null : state.time?.totalGameMinutes ?? null,
     facts: opening?.facts || {}, oasisLife: state.oasisLife || null,
     villageLife: state.villageLife || null, oasisJourney: state.oasisJourney || null,
-    // Position is guarded separately by the gate; learned words/clock changes are not projection changes.
+    // The gate also guards the actual walker pose. Learned-word counters are not projection changes.
   });
 }

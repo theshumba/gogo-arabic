@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "objective": "docs/COMPLETE-GAME-EXECUTION-PROMPT.md",
+  "status": "active",
+  "maximumConcurrentAgents": 4,
+  "primaryIncluded": true,
+  "activeWorkers": 3,
+  "ownerAuthorizesWorkflowsAndMaximumSubagents": true,
+  "scopeUnchanged": true,
+  "published": false,
+  "jobs": [
+    {
+      "owner": "/root",
+      "work": "Actual silent Arrival reader whole route",
+      "session": 92894,
+      "source": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z",
+      "status": "running",
+      "nextGate": "Four genuine actual whole exits0 before independent played cohort and Boatyard application"
+    },
+    {
+      "owner": "/root/baghdad_content",
+      "work": "Coastal Deliveries registration from exact frozen Islets graph",
+      "namespace": "coastalDeliveriesRegistration",
+      "status": "running",
+      "preserve": "Travel18, Islets19 and all old cast/guards",
+      "nextGate": "Genuine same-profile whole Islets parent before actual browser"
+    },
+    {
+      "owner": "/root/coastal_arrival",
+      "work": "Concrete native offline host, selective verified cold transport and private compiled cohort",
+      "namespace": "nativeOfflineIntegration",
+      "status": "running",
+      "preserve": "Native19, Worker7, WorldContentPacks24 and protected owner6",
+      "nextGate": "Actual frozen host/build/worker receipt before real installed Firefox offline journey"
+    },
+    {
+      "owner": "/root/mountain_scholar",
+      "work": "Durable local repository and whole snapshot CAS/migration adapter",
+      "namespace": "cloudDurableRepository",
+      "status": "running",
+      "preserve": "Cloud23, CloudSnapshotContinuation26, Story28 and original backups",
+      "nextGate": "Real configured service/account/device acceptance remains external and unproven"
+    }
+  ],
+  "fullScopeRemaining": "All unfinished campaign,16 post-story destinations, optional activities, continuing life and promised systems/native/qualified/human/owner requirements from the full objective; source checks never substitute for playable completion"
+}

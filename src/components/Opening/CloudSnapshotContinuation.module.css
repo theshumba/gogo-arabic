@@ -1,0 +1,5 @@
+.panel { color:var(--ink-primary); background:var(--surface-parchment); padding:12px; }
+.panel button { min-height:48px; margin:4px; }
+.panel label { display:block; padding-block:8px; }
+.panel :focus-visible { outline:3px solid var(--ink-primary); outline-offset:3px; }
+@media(prefers-reduced-motion:reduce) { .panel * { transition:none; scroll-behavior:auto; } }

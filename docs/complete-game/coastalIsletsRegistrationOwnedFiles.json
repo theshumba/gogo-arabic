@@ -1,0 +1,26 @@
+{
+  "sourceOnly": true,
+  "privateMediaExcluded": true,
+  "actualPlayerAcceptance": false,
+  "files": [
+    "docs/complete-game/coastalIsletsRegistrationHandoff.md",
+    "docs/complete-game/coastalIsletsRegistrationIntegration.json",
+    "docs/complete-game/coastalIsletsRegistrationOwnedFiles.json",
+    "docs/complete-game/coastalIsletsRegistrationResources.json",
+    "scripts/coastalIsletsRegistration-adapter-proof.mjs",
+    "scripts/coastalIsletsRegistration-browser-helpers.mjs",
+    "scripts/coastalIsletsRegistration-compose.py",
+    "scripts/coastalIsletsRegistration-firefox.mjs",
+    "scripts/coastalIsletsRegistration-freeze.mjs",
+    "scripts/coastalIsletsRegistration-graph.mjs",
+    "scripts/coastalIsletsRegistration-journey.mjs",
+    "scripts/coastalIsletsRegistration-media.py",
+    "scripts/coastalIsletsRegistration-parent.mjs",
+    "scripts/coastalIsletsRegistration-plan.mjs",
+    "scripts/coastalIsletsRegistration-preflight.mjs",
+    "scripts/coastalIsletsRegistration-public-journey.mjs",
+    "scripts/coastalIsletsRegistration-runtime.mjs",
+    "scripts/coastalIsletsRegistration-source-proof.mjs",
+    "scripts/coastalIsletsRegistration.test.mjs"
+  ]
+}

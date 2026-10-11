@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "tools": [
+    {
+      "operation": "compile",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-compile-terminal-07.log",
+      "sha256": "52bb75f0ff4a7e53a15d43cbef4a961700aaae3e438de30a5869449c6c16261c"
+    },
+    {
+      "operation": "compile",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-compile-terminal-08.log",
+      "sha256": "cc1c054dd193a5982910e8c4f9cc4fec0a2e87ac253230e8dfe6fbd2c0b118a9"
+    },
+    {
+      "operation": "candidates",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-candidates-terminal-01.log",
+      "sha256": "d750554c93ea987f24b7f15069d8efd0716f749bb1c7decdd1d25f34cce188ad"
+    },
+    {
+      "operation": "candidates",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-candidates-terminal-02.log",
+      "sha256": "c092ca24460b34e8a05850101d5642a7a4806d36b3a3e6274b148e39de666c39"
+    },
+    {
+      "operation": "candidates",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-candidates-terminal-03.log",
+      "sha256": "acf0778d65d1311630d09a620ecace43661c98440c863c2d478092e1be327410"
+    },
+    {
+      "operation": "candidates",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-candidates-terminal-04.log",
+      "sha256": "14e878a3417ec160115ecafccfd484b894753c6547204d6e6f232ec9e7213d27"
+    },
+    {
+      "operation": "candidates",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-candidates-terminal-05.log",
+      "sha256": "15d4257a2f5d519cb1ef7612200eeba497a624686109765810ba6aaed74be080"
+    },
+    {
+      "operation": "candidates",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-candidates-terminal-06.log",
+      "sha256": "576ed26b1c98abab456b52e5b4a859c5f0020b55ebf71ad6a3ca815f020dafcc"
+    },
+    {
+      "operation": "candidates",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-candidates-terminal-07.log",
+      "sha256": "847dec75e6372001a9d55315515fe5c568d5a265a5d820368b064c0287aa7b3a"
+    },
+    {
+      "operation": "candidates",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-candidates-terminal-08.log",
+      "sha256": "b936deb7acac97e5ee957a35460c5dcec8b9aa162f90908cfa1e259dfb9616ca"
+    },
+    {
+      "operation": "candidates",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-candidates-terminal-09.log",
+      "sha256": "8eebcebe5d5da5ae25b9c0f241f283279586fe8d440ee4fc0504fc84c1809f1e"
+    },
+    {
+      "operation": "tests",
+      "terminal": 1,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-tests-terminal-01.log",
+      "sha256": "c96c11e835da3d6f2c41d2127db0f6a31488164eeead68f8aaee4948d3d121d8"
+    },
+    {
+      "operation": "tests",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-tests-terminal-02.log",
+      "sha256": "92992825cce5b58000cfa9c81546c69638a7a35f15fea85215f9473a72fe33c8"
+    },
+    {
+      "operation": "tests",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-tests-terminal-03.log",
+      "sha256": "841bdebc21d707812085961ed91d8b1f215f3bb41f872f1308f3688b70dfe9e1"
+    },
+    {
+      "operation": "tests",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-tests-terminal-04.log",
+      "sha256": "b060f6480a36dba6d1d14a62ab5fac4145de7c4a13d8ea221c81502b18673774"
+    },
+    {
+      "operation": "tests",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-tests-terminal-05.log",
+      "sha256": "89fa7167983501b98072350258be3dae0f1bf1726f88436b0b73c8ba90ccb738"
+    },
+    {
+      "operation": "source",
+      "terminal": 1,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-source-terminal-01.log",
+      "sha256": "86babdb38ad8252db5ae65700a1c237a8aed31222ef058cae66a90f16ad19c9d"
+    },
+    {
+      "operation": "source",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-source-terminal-02.log",
+      "sha256": "98fb07c140c9315756131c562d0101f91793d1d3c87b60e8c8093d2f4041bcff"
+    },
+    {
+      "operation": "source",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-source-terminal-03.log",
+      "sha256": "3bd03ea0a029449cc9daedd44cc03b3a85ee06a29057baef645955bb8b3f2277"
+    },
+    {
+      "operation": "source",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-source-terminal-04.log",
+      "sha256": "63a5ed025f05c07a840e1a0aa4f5edcb5df0d84387079e0aa195cb1ce4af4770"
+    },
+    {
+      "operation": "source",
+      "terminal": 0,
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-source-terminal-05.log",
+      "sha256": "67eeca679c1592f32803ce7d46445dad0c855f54544fb4a8bc517349e9fb1405"
+    }
+  ],
+  "historicalCheckpoint": "docs/complete-game/nativeRuntimeEditionCheckpoint.json",
+  "historicalExactArchive": ".local/nativeRuntimeEdition/paused-f576897/nativeRuntimeEdition-paused-inventory.json",
+  "retainedAdditionalFailures": [
+    {
+      "operation": "candidate source syntax check",
+      "actualTerminal": 1,
+      "source": ".local/nativeRuntimeEdition/nativeRuntimeEdition-syntax-failure-01.mjs"
+    },
+    {
+      "operation": "disposable online-audio diagnostic with intentionally incomplete fixture manifest",
+      "actualTerminal": 1,
+      "source": ".local/nativeRuntimeEdition/nativeRuntimeEdition-audio-debug.mjs",
+      "toolOutputRetainedInSession": true
+    },
+    {
+      "operation": "inspection-only node -e summary syntax error",
+      "actualTerminal": 1,
+      "toolOutputRetainedInSession": true
+    }
+  ],
+  "frameworkAPIsRead": [
+    "Installed Phaser3.90 Game/Systems/Loader/Texture APIs and frozen loader/gate/lifecycle source",
+    "Installed Redux5.0.1 createStore assignment/subscription ordering and current actual slice/root/middleware/persist code",
+    "Installed React19.2.4 README and hook implementations, existing download component contracts",
+    "Installed Vite7.3.1 and esbuild0.27.3 transform API used only for syntax source checks"
+  ],
+  "actualScopedTests": 14,
+  "actualSourceComparisons": 22186,
+  "sourceProjectionFixtures": [
+    {
+      "edition": "current231",
+      "sourceCohort": "13507fb0b92c8a2a7869bdaeac0942a91725e2610b7a526be6cd1c50b9e53fd4",
+      "inputSourceCohort": "5c92f794dda70cbe7efed95035d51fe33a0a1ff63d4796a6e6bb9a351d957d5e",
+      "maps": 231,
+      "cast": 217,
+      "modelRows": 1816,
+      "fixtures": [
+        "fresh-source-fixture",
+        "watered-and-returned-source-fixture",
+        "arrival-finite-work-warehouse-first-0-source-fixture",
+        "arrival-finite-work-warehouse-first-1-source-fixture",
+        "arrival-finite-work-warehouse-first-2-source-fixture",
+        "arrival-finite-work-warehouse-first-3-source-fixture",
+        "arrival-finite-work-warehouse-first-4-source-fixture",
+        "arrival-finite-work-court-first-0-source-fixture",
+        "arrival-finite-work-court-first-1-source-fixture",
+        "arrival-finite-work-court-first-2-source-fixture",
+        "arrival-finite-work-court-first-3-source-fixture",
+        "arrival-finite-work-court-first-4-source-fixture",
+        "native-town-mixing-source-fixture",
+        "native-town-baking-source-fixture"
+      ],
+      "projectedMapClosures": 3234,
+      "maxDeclaredDecodedRGBABytes": 30137776,
+      "maxImageEntries": 181,
+      "actualInstalledPacks": false
+    },
+    {
+      "edition": "futureBoatyard237",
+      "sourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+      "inputSourceCohort": "6d57d3d7d7516e8896ed8002425ac8104b2794694726ee4ae3b2ef1367a44bce",
+      "maps": 237,
+      "cast": 223,
+      "modelRows": 1889,
+      "fixtures": [
+        "fresh-source-fixture",
+        "watered-and-returned-source-fixture",
+        "arrival-finite-work-warehouse-first-0-source-fixture",
+        "arrival-finite-work-warehouse-first-1-source-fixture",
+        "arrival-finite-work-warehouse-first-2-source-fixture",
+        "arrival-finite-work-warehouse-first-3-source-fixture",
+        "arrival-finite-work-warehouse-first-4-source-fixture",
+        "arrival-finite-work-court-first-0-source-fixture",
+        "arrival-finite-work-court-first-1-source-fixture",
+        "arrival-finite-work-court-first-2-source-fixture",
+        "arrival-finite-work-court-first-3-source-fixture",
+        "arrival-finite-work-court-first-4-source-fixture",
+        "native-town-mixing-source-fixture",
+        "native-town-baking-source-fixture",
+        "boatyard-finite-work-two-piece-0-source-fixture",
+        "boatyard-finite-work-two-piece-1-source-fixture",
+        "boatyard-finite-work-two-piece-2-source-fixture",
+        "boatyard-finite-work-two-piece-3-source-fixture",
+        "boatyard-finite-work-two-piece-4-source-fixture",
+        "boatyard-finite-work-two-piece-5-source-fixture",
+        "boatyard-finite-work-two-piece-6-source-fixture",
+        "boatyard-finite-work-two-piece-7-source-fixture",
+        "boatyard-finite-work-three-piece-0-source-fixture",
+        "boatyard-finite-work-three-piece-1-source-fixture",
+        "boatyard-finite-work-three-piece-2-source-fixture",
+        "boatyard-finite-work-three-piece-3-source-fixture",
+        "boatyard-finite-work-three-piece-4-source-fixture",
+        "boatyard-finite-work-three-piece-5-source-fixture",
+        "boatyard-finite-work-three-piece-6-source-fixture",
+        "boatyard-finite-work-three-piece-7-source-fixture"
+      ],
+      "projectedMapClosures": 7110,
+      "maxDeclaredDecodedRGBABytes": 30285232,
+      "maxImageEntries": 181,
+      "actualInstalledPacks": false
+    }
+  ],
+  "protectedOwner6": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "originalSourcePins": 7578,
+  "externalChanges": [
+    {
+      "file": "docs/complete-game/PAUSED-2026-10-11.md",
+      "beforeSHA256": "3b2b240802034a9a6d5109d257640f1a0cd61482d9478266d3bbee61b180b3bc",
+      "afterSHA256": "f5782873b67a2766e1da8b33ac17a77bc6b3f397d100f890a3671917dfa1d63a",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "docs/complete-game/activeResumeEvidence.json",
+      "beforeSHA256": "54c2290d22c1a020a398dcbba28f2b4c49564645e5f6ee1b6f1c7a0a7e004550",
+      "afterSHA256": "5ae6c91202efb08c32d271ef7d1f26f291fcab943ce4664c6010576c14da0e5d",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "docs/complete-game/completedSourceSystemsEvidence.json",
+      "beforeSHA256": "348cf0f41697b6da27cceeff8f2fbd2cbe72c05494357dcf1b492418ec8ee345",
+      "afterSHA256": "abf7421f3c0eabe20396fb6b24f0993b9c45ba8ea31b3be5b73f3a4b2da0b0ba",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "docs/complete-game/pausedSourceCheckpoint.json",
+      "beforeSHA256": "66873c7e036f4069ce189ecda0a76c69e2bf665432caee9d169b9d2ef39718ae",
+      "afterSHA256": "569214bf66ac850dde8e84c902c4e7207b790a9b0d8bb72ea9aa8549063d860e",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "docs/complete-game/processTerminalEvidence.json",
+      "beforeSHA256": "890b141a735194cdfbf8925c80418aa57fe71e2df2a0181e4a611e94ed3a8066",
+      "afterSHA256": "07151f9cd460049c310042062c978b99a7772b124711847b8bdfe8ce5e4ba211",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "docs/complete-game/progress.md",
+      "beforeSHA256": "f78bd76dff64e5dedd3761c5cb41a96f4cb96fa5c62ef9f09491d33e767c71ac",
+      "afterSHA256": "da1f3c16763145106d08625270d08dbf70c76bbd254d64c8d455c75751b782fd",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "docs/complete-game/resource-use.md",
+      "beforeSHA256": "40bebe83472bf8e89ed967e3480b77ac3aa38f01a0ca4a45777b8b554507adeb",
+      "afterSHA256": "9da4e5e885d4079916e0a7335a2fa3554a1510c7403ce98176a614d7f2773023",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "docs/complete-game/resume-state.json",
+      "beforeSHA256": "4c3e3b058fea1fa616fdb91893580d729895965c32332caa6a82734a598c6f8e",
+      "afterSHA256": "e068e0e3f9d8f0f7f9e72fd3c6f5b0a16093c6cadcb00d984a60271dc650410a",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "docs/complete-game/storyContinuityResources.json",
+      "beforeSHA256": "34eebf94b5dacc11e7bbcd8cc8fa2c7d956d159c81e6ea2baf1b50e35c15ecaa",
+      "afterSHA256": "56639da683731b7674225874c86209bc138a6009f18b6810741467d39b88501d",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "src/components/Opening/StoryContinuityMoment.jsx",
+      "beforeSHA256": "a46f6274f5c872a7e00e0f4062c95709c43b2cb1318b428e9778d4173ea966da",
+      "afterSHA256": "3751c8f8e789c0fdcb04ce406566753b4f95b44dfb4502460d3a18f806edb752",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "src/data/oasis/storyContinuityCommands.js",
+      "beforeSHA256": "67aa165567efc9c23b8af449c3ae9571534a1f3bb2d228fa2ecb4f7756093581",
+      "afterSHA256": "9b630eaf5d12bfa6b2d08f8e01137ab2c1a23d2bcc135f6f787caeccebc3a92b",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "src/data/oasis/storyContinuityHost.js",
+      "beforeSHA256": "bf58e68265877d47ff6c4c10b518ae48a9297bd3e442a283099622c28d200590",
+      "afterSHA256": "3741f72aa6b5f03aa98c8f413afdedc2de71b5dbb4e953059dcba57d48bb1d1f",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "src/data/oasis/storyContinuityPlaces.js",
+      "beforeSHA256": "a5cf4d1185235d52a150e5e8d2926a56997515010c839317e84cbc69b29753ec",
+      "afterSHA256": "97b819cd1feabaaf8ca3a26a597126047f80522f52d217f849ccff094f88d577",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    },
+    {
+      "file": "src/data/oasis/storyContinuitySceneBridge.js",
+      "beforeSHA256": "4506de132314f41cb2468865d7fdf67cc0c99ac4396714efc863d1a44b51aaec",
+      "afterSHA256": "ba31c5d534004d848ccf25277fb41d0c2f8728e3770ce8f49619455bba020067",
+      "classification": "Concurrent external observation, never an unchanged claim"
+    }
+  ],
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "browser": false,
+  "network": false,
+  "playback": false,
+  "microphone": false,
+  "build": false,
+  "commits": false,
+  "published": false,
+  "installedPackClaim": false,
+  "liveOwnedProcesses": [],
+  "limits": "Declared source RGBA/entry bounds are not measured JS heap/GPU/performance or human duration. Injected ended events are fixture controls, not actual model playback."
+}

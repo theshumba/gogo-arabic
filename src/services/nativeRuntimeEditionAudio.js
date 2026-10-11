@@ -1,3 +1,4 @@
+import {worldContentPacksVerifyManifest} from './worldContentPacksManifest.js';
 import { createWorldContentPacksAudio } from './worldContentPacksLoader.js';
 // Missing online bridge only: the frozen byte reader verifies bytes; frozen Models owns scope.
 // No timers produce successful model-end evidence. Offline playback uses actual completed packs.
@@ -8,6 +9,9 @@ export function createNativeRuntimeEditionAudio({ storage, readBytes, sourceCoho
   const stop=()=>{epoch++;controller?.abort();controller=null;cancel?.();cancel=null;packed.stop();};
   return {stop, async play(manifest,id) {
     stop();const own=epoch;
+    manifest=await worldContentPacksVerifyManifest(manifest,manifest.version);
+    if(manifest.sourceCohort!==sourceCohort)throw Error("Teaching edition changed");
+    if(own!==epoch)throw Error("Playback stopped");
     const row=manifest.models.find(r=>r.id===id);if(!row)throw Error('Canonical model is not selected');
     const pack=(await storage.read()).packs[manifest.id];
     if(offline() || [pack?.active,pack?.previous].some(e=>e?.version===manifest.version)) {

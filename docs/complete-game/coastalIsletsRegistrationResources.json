@@ -1,0 +1,141 @@
+{
+  "sourceOnly": true,
+  "scope": "Private next Islets application after genuine whole Travel, actual player acceptance false",
+  "exactInputs": {
+    "docs/complete-game/coastalIsletsResources.json": "5ff7ce07e63c094082091e82f6537906d3734d9168ce011a83edce2ee61d4a05",
+    "docs/complete-game/coastalIsletsLexicon.json": "5c734d60db9c53acf459777171e09bfbbe397b79f04dd48c9e3fbc352c35e0e9",
+    "docs/complete-game/coastalIsletsHandoff.md": "0bf67ac561949c5301b57c57eedce87ba3252d00019a0c787dbe9219b83ab099",
+    "docs/complete-game/coastalPlayerIntegrationArtContracts.json": "da4b263be15275a453d6c1d777dba096fd42c09d05946ef5fbfd9f07495b7b23",
+    "src/data/oasis/coastalIsletsWords.js": "dc594af3f5bea9dc12274bc6ff7ee2587c1a96ab80b5c70666b26cfc780e51dd",
+    "src/data/oasis/coastalIsletsTeaching.js": "6804019647de698a3235560319dd436100b115fd7dbcbb0334dec8bd5c553156",
+    "src/data/oasis/coastalIsletsCommands.js": "cfae320e2af6432847b4c70ad5665cddf2c5d0a7d727974a8e55533091c9100e",
+    "src/data/oasis/coastalIsletsSave.js": "3e0f7bf5738884da4a5a25ee9c94f4d6392e7e8d5b479c4e1bc261cd30828656",
+    "src/data/oasis/coastalIsletsAudio.js": "16b1dc62693b1435770f2fbb8eb128496dac436222ccdda6106429ab768bf285",
+    "src/data/oasis/coastalIsletsPlaces.js": "3d0768041578fed54598979c9b068b7ce0421a647671a07eb029021305652561",
+    "src/components/Opening/CoastalIsletsMoment.jsx": "44e8f1f9c67a9ba058bf59ba84fa444f641409fa363dd7e3c16d53d75107511c",
+    "src/components/Opening/CoastalIsletsConnectedMoment.jsx": "87fe1923b6c151a6f5ab921c7c7594972571cd8b8b4dd0c89d2b5bf7bf5262fb",
+    "src/components/Opening/CoastalPlayerIntegrationMoment.jsx": "229c59dbbbe22e610452f39bf5a7557b80ebd5e7bf40f6a3230c49e61c226b38",
+    "scripts/coastalPlayerIntegration-runtime-art.py": "a82ab46b3d8a00609c5fa6e01affc09b2cc28be57a84256cd25b3580ec30d39f",
+    "scripts/coastalArrival-browser-navigation.mjs": "9b71218c3ccae8c11138fbcec8005b889073fa298592e8d0d7cdf30819f7be98",
+    "scripts/coastalArrival-browser-media.mjs": "1d1be2d9ed1d240de67478920b7a72de49703b33f66d5705092476b9f7609863",
+    "scripts/silent-firefox.mjs": "c6878a4d5c7ad84411ee19e0c92e9e5e2454fd79966c70c2968f403e194df5cb",
+    "node_modules/playwright/package.json": "8be9edc5642a8c761b677e7af8b9937f36c0443a91e14765877716d70034e5bf",
+    "node_modules/playwright-core/types/types.d.ts": "e5b810845dedef5aa0d682efa61be20dcb2e28c27a64ff5cc4cfc122f3f3980f",
+    "node_modules/esbuild/package.json": "24655ca1d9c91fe7517a99ec27bf1125b46efae71b54a55125d2a930b6ad61f9",
+    "node_modules/esbuild/lib/main.d.ts": "161c8e0690c46021506e32fda85956d785b70f309ae97011fd27374c065cac9b"
+  },
+  "signedTravelReceipt": {
+    "file": ".local/coastalTravelRegistration/coastalTravelRegistration-ready-source-hashes.json",
+    "sha256": "cdae20fc8e0a711842546ee92252c8165d8ecd4225df23626d206897cc23f1c1"
+  },
+  "oldStageGuardsRefreshed": false,
+  "sourceProof": {
+    "sourceOnly": true,
+    "counts": {
+      "maps": 249,
+      "cast": 235,
+      "words": 638,
+      "trials": 46
+    },
+    "baseCounts": {
+      "maps": 243,
+      "cast": 229,
+      "words": 615,
+      "trials": 45
+    },
+    "exactEarlierPlaces": 243,
+    "original229CastOrderExact": true,
+    "earlier615DefinitionsExact": true,
+    "atlas": {
+      "filename": "people-cohort-235.png",
+      "rowCount": 235,
+      "width": 256,
+      "height": 5640,
+      "frameWidth": 16,
+      "frameHeight": 24,
+      "columns": 16,
+      "legacyRowCount": 217,
+      "legacyPNG_SHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9"
+    },
+    "canonicalNewDefinitions": 23,
+    "bindings": 73,
+    "newAudio": 70,
+    "cumulativeNewAudio": 136,
+    "demoPresets": 48,
+    "dynamicTargets": 2064,
+    "bareTableTargets": 912,
+    "browserGraphInputs": 660,
+    "graphRows": 26,
+    "applicationRows": 10,
+    "productionWrites": 0,
+    "browserLaunches": 0,
+    "actualJourneys": 0,
+    "qualifiedNativeHumanOwnerAcceptance": "pending"
+  },
+  "adapterProof": ".local/coastalIsletsRegistration/adapter-proof.json",
+  "actualTests": {
+    "command": "node --test scripts/coastalIsletsRegistration.test.mjs",
+    "tests": 10,
+    "pass": 10,
+    "fail": 0,
+    "skipped": 0,
+    "actualExitCode": 0,
+    "stdout": ".local/coastalIsletsRegistration/final-node-tests.stdout.txt",
+    "stderr": ".local/coastalIsletsRegistration/final-node-tests.stderr.txt",
+    "exitCode": ".local/coastalIsletsRegistration/final-node-tests-exit-code.txt"
+  },
+  "teaching": {
+    "existingExactNewIsletsDefinitions": 23,
+    "canonicalEarlierReuses": 19,
+    "newDefinitionsAuthoredHere": 0,
+    "register": "Original fictional vowelled fusha, historical reconstruction and attributed quotation claims absent",
+    "qualifiedNativeReview": "pending",
+    "speakingAssessed": false
+  },
+  "media": {
+    "receipt": ".local/coastalIsletsRegistration/media-v1/media-candidates.json",
+    "receiptSHA256": "f9086ffac60a589192349c75b5283792bdbb9fa2bcd5039bff8fde6d926119fb",
+    "pngs": 86,
+    "newWAVCopies": 70,
+    "completeBindings": 73,
+    "canonicalModelReuses": 3,
+    "atlas": {
+      "filename": "people-cohort-235.png",
+      "width": 256,
+      "height": 5640,
+      "rows": 235,
+      "original217FileSHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+      "prior229FileSHA256": "23aee264385f66f3e2d15e93cced63afb98167d46c82a2908be26d45757ddfb7",
+      "candidateSHA256": "9b7040bf32e252396b5933ec2353860546d592099a43c7319814d98efded9aa1",
+      "original217RGBAExact": true,
+      "prior229RGBAExact": true,
+      "preservedPrefixFrames": 3664,
+      "newFrames": 96
+    },
+    "all217223229PrefixesIndependentlyDecodedExact": true,
+    "rights": "Inherited exact original native drawings and cleared local ground contracts; native and owner visual acceptance pending",
+    "voice": "Existing Majed development placeholders; native/qualified review pending",
+    "PCM": "70 exact copied WAVs independently decoded to nonempty nonzero PCM without playback",
+    "actualRegisteredEnds": "Future actual silent Firefox pending"
+  },
+  "retainedFailures": [
+    ".local/coastalIsletsRegistration/composition-failure.json",
+    ".local/coastalIsletsRegistration/handoff-tool-syntax-failure.json"
+  ],
+  "limits": {
+    "actualParents": 0,
+    "actualApplication": false,
+    "actualBuild": false,
+    "actualPlayerJourneys": 0,
+    "browser": 0,
+    "playback": 0,
+    "microphone": 0,
+    "network": 0,
+    "sharedWrites": 0,
+    "productionWrites": 0,
+    "nativeQualifiedHumanOwnerAcceptance": "pending",
+    "offlineMemoryPerformanceAcceptance": "pending",
+    "published": false,
+    "releaseReady": false
+  }
+}

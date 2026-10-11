@@ -101,19 +101,25 @@
     "sharedApplied": false
   },
   "nativeRuntimeEdition": {
-    "files": 9,
-    "status": "saved-incomplete",
-    "receipt": "docs/complete-game/nativeRuntimeEditionCheckpoint.json",
-    "receiptSHA256": "c5f5eeca6f47026d80c1bb016b413b9d901775e0fe6c0bba981912afd0bf64fd",
-    "remaining": [
-      "Final compiler fails closed: oasis_village:palm_groves selects 582 images, exceeding the frozen pack bound. Narrow actual dynamic picture closure.",
-      "Retained old catalogue output has 616 unresolved retained meaning bindings. The attempted broadened authored meaning scan is not a completed catalogue.",
-      "nativeRuntimeEditionManifest.js references not-yet-created nativeRuntimeEditionCurrent.json and nativeRuntimeEditionFutureBoatyard.json.",
-      "OpeningWorld/OpeningScene/root-reducer semantic candidates, before-byte archives, scoped tests and final hash-pinned host integration remain unfinished.",
-      "Current/future application cohorts still need new binding/candidate pins and actual registered-host guards.",
-      "No installed packs, player journeys, offline/performance/hardware or owner acceptance. Frozen old loader/cache/gate guards remain unchanged."
-    ],
-    "sharedApplied": false
+    "files": 19,
+    "status": "frozen-source-only",
+    "allowlist": "docs/complete-game/nativeRuntimeEditionOwnedFiles.json",
+    "allowlistSHA256": "f56f723900d666f49aac2898637cbadb32d06ee2ea37caca47ccfa597a7e2705",
+    "privateInventory": {
+      "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-private-inventory.json",
+      "sha256": "0c0ca574e6d11bebc8770e61aec24a3a93bc928bd2e5f4100a88f4eb4f0f8d90",
+      "files": 1416
+    },
+    "sourceChecks": 14,
+    "sourceByteComparisons": 22186,
+    "sourceFilesCommitted": 17,
+    "generatedIndicesExcludedFromGit": {
+      "src/services/nativeRuntimeEditionCurrent.json": "f8b8f97594aca0f320297e6d77737509c6108ad59481025af5c53b50827e7fe4",
+      "src/services/nativeRuntimeEditionFutureBoatyard.json": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300"
+    },
+    "generatedIndicesPrivateCopy": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/native-cloud-islets-source-checkpoint/generated-working-copy",
+    "sharedApplied": false,
+    "actualPlayerOfflinePerformanceAcceptance": false
   },
   "coastalTravelRegistration": {
     "files": 18,
@@ -145,5 +151,34 @@
     "actualBrowser": false,
     "actualOfflineAcceptance": false,
     "sharedApplied": false
+  },
+  "cloudSnapshotContinuation": {
+    "files": 26,
+    "status": "frozen-source-only",
+    "allowlist": "docs/complete-game/cloudSnapshotContinuationOwnedFiles.json",
+    "allowlistSHA256": "272ad54270fce7234d72fba03503495780a493b89c481b8807f0f443fbf14457",
+    "privateEvidence": ".local/cloudSnapshotContinuation/source-evidence.json",
+    "privateEvidenceSHA256": "da9b4155ebacefec59a2296f36c3cf839551d534cde2e45295675e03735440e9",
+    "sourceChecks": 24,
+    "realBackupBytes": 627064,
+    "completeProjectedBytes": 625744,
+    "orderedChunks": 10,
+    "largestFullRequestPacketBytes": 87725,
+    "sharedApplied": false,
+    "actualCloudAccountDeviceAcceptance": false
+  },
+  "coastalIsletsRegistration": {
+    "files": 19,
+    "status": "frozen-source-only",
+    "allowlist": "docs/complete-game/coastalIsletsRegistrationOwnedFiles.json",
+    "allowlistSHA256": "5b14799d8e64a450060e97377f2cf59ebfb1746afdd050eb957995277af25899",
+    "privateReceipt": ".local/coastalIsletsRegistration/coastalIsletsRegistration-ready-source-hashes.json",
+    "privateReceiptSHA256": "0e7f6b9d32b5e1d7dff3fb80c17724fa56a78091d05480dc684cea5e9c80dbf6",
+    "privatePins": 202,
+    "sourceApplicationRows": 10,
+    "additiveMediaRows": 156,
+    "sourceChecks": 10,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false
   }
 }

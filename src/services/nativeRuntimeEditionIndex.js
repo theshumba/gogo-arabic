@@ -15,7 +15,7 @@ export async function nativeRuntimeEditionIndex(raw) {
   }
   for (const [id,map] of Object.entries(edition.maps)) {
     const manifest = edition.packs[map.district];
-    if (!manifest?.maps.includes(id) || map.portals.some(t=>!edition.maps[t.warp?.to])) throw Error('Map index changed');
+    if (!Number.isInteger(map.width) || !Number.isInteger(map.height) || map.width < 1 || map.height < 1 || !manifest?.maps.includes(id) || map.portals.some(t=>!edition.maps[t.warp?.to])) throw Error('Map index changed');
     for (const model of map.models) if (!edition.models[model]) throw Error('Canonical model resolver changed');
   }
   for (const [id,row] of Object.entries(edition.models)) {

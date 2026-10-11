@@ -41,16 +41,17 @@ export async function nativeRuntimeEditionCompile(id) {
   const p=placements.OPENING_PLACEMENTS, words=learning.WORDS;
   assert.equal(Object.keys(p.maps).length,future?237:231);assert.equal(p.peopleRows.length,future?223:217);
   const atlas={...nativePeopleAtlasInfo(p.peopleRows),rows:[...p.peopleRows]};assert(atlas.filename);
-  const audioSource=(await read('src/services/openingAudio.js')).toString(), rows={}, bankIDs={};
+  const audioSource=(await read('src/services/openingAudio.js')).toString(), rows={}, bankIDs={}, rowSources={};
   for(const match of audioSource.matchAll(/from\s*['"]([^'"]+\.json)['"]/g)){
     const file=path.posix.normalize(path.posix.join('src/services',match[1]));const bank=JSON.parse(await read(file));bankIDs[path.basename(file)]=Object.keys(bank);
-    for(const [key,row] of Object.entries(bank)){if(rows[key])assert.equal(stable(rows[key]),stable(row),'Model ID collision: '+key);rows[key]=row;}
+    for(const [key,row] of Object.entries(bank)){if(rows[key])assert.equal(stable(rows[key]),stable(row),'Model ID collision: '+key);rows[key]=row;rowSources[key]=file;}
   }
   assert(!rows.caUnderstood,'Alias row must not be materialized');
-  const meanings=new Map(), meaningSources=new Map();
+  const meanings=new Map(), meaningSources=new Map(), letterMeanings=new Map(), meaningsByID=new Map();
   function visit(value,logical,key){if(!value||typeof value!=='object')return;
+    if(typeof value.sound==='string'&&typeof value.name==='string'&&typeof value.letter==='string')letterMeanings.set(value.sound,{en:value.name,letter:value.letter,word:value.word,logical,key});
     const ar=value.ar||value.arabic,en=value.en||value.english;
-    if(typeof ar==='string'&&typeof en==='string'){const entry={ar,en,logical,key};if(!meanings.has(ar)){meanings.set(ar,entry);meaningSources.set(ar,logical);}}
+    if(typeof ar==='string'&&typeof en==='string'){const entry={ar,en,logical,key};if(key&&!meaningsByID.has(key))meaningsByID.set(key,entry);if(!meanings.has(ar)){meanings.set(ar,entry);meaningSources.set(ar,logical);}}
     for(const [k,v]of Object.entries(value))visit(v,logical,k);}
   visit(words,'src/data/opening/learning.js');
   const authors=[];
@@ -89,28 +90,40 @@ export async function nativeRuntimeEditionCompile(id) {
     const entry={path:file,sha256:nativeRuntimeEditionSHA(b),bytes:b.length,kind:'image',key:'opening:ground:'+m.id+(wet?':wet':''),width:b.readUInt32BE(16),height:b.readUInt32BE(20)};
     images[entry.key]=entry;mediaPins[logical]={actual,sha256:entry.sha256,bytes:b.length};
   }
+  const wordPictures={};
+  // OpeningWordImage actually requests word-<id>.png, rather than the dictionary icon.
+  // DOM diagrams are verified download entries with maps:[], never eager Phaser textures.
+  for(const key of Object.keys(words)){
+    const file='assets/opening/word-'+key+'.png',{b,logical,actual}=await publicBytes(file);
+    assert.equal(b.readUInt32BE(0),0x89504e47);
+    wordPictures[key]={path:file,sha256:nativeRuntimeEditionSHA(b),bytes:b.length,kind:'image',key:'nativeRuntimeEdition:word:'+key,width:b.readUInt32BE(16),height:b.readUInt32BE(20),maps:[]};
+    mediaPins[logical]={actual,sha256:wordPictures[key].sha256,bytes:b.length};
+  }
   const models={}, unresolvedMeanings=[];
   for(const [key,row]of Object.entries(rows)){
     const file='assets/opening/audio/'+row.file,{b,logical,actual}=await publicBytes(file),sha256=nativeRuntimeEditionSHA(b);
     if(row.sha256)assert.equal(sha256,row.sha256,'Audio byte guard: '+key);
-    const meaning=words[key]?.en?{ar:words[key].ar,en:words[key].en,logical:'src/data/opening/learning.js',key}:meanings.get(row.ar);
-    const en=row.en||meaning?.en;if(!en)unresolvedMeanings.push(key);
-    models[key]={id:key,ar:row.ar,en:en||null,source:row.source,registeredRow:row,path:file,sha256,bytes:b.length,
-      meaningSource:row.en?'registeredRow.en':meaning?.logical||null,retainedMeaningArabic:meaning?.ar||row.ar,modelArabicPreserved:true};mediaPins[logical]={actual,sha256,bytes:b.length};
+    const meaning=words[key]?.en?{ar:words[key].ar,en:words[key].en,logical:'src/data/opening/learning.js',key}:((meaningsByID.get(key)?.ar===row.ar?meaningsByID.get(key):null)||meanings.get(row.ar));
+    const letter=letterMeanings.get(key);const en=row.en||meaning?.en||letter?.en;if(!en)unresolvedMeanings.push(key);
+    models[key]={id:key,wordPicture:wordPictures[key]||null,ar:row.ar,en:en||null,source:row.source||rowSources[key]+'#'+key,registeredRow:row,path:file,sha256,bytes:b.length,
+      meaningSource:row.en?'registeredRow.en':meaning?.logical||letter?.logical||null,meaningKind:letter?'retained-letter-name':'retained-authored-meaning',letter:letter?.letter||null,supportWord:letter?.word||null,retainedMeaningArabic:meaning?.ar||row.ar,modelArabicPreserved:true};mediaPins[logical]={actual,sha256,bytes:b.length};
   }
   const maps={},packs={};
-  const globals=['people','bread','date-basket','souk-honey-order','carried-water','farm-village-carried-produce','orchard-carried-apples','farm-workshops-held-wheat'].map(k=>'opening:'+k);
+  const globals=['people','bread','bread-order','date-basket','souk-honey-order','carried-water','farm-village-carried-produce',...Object.keys(p.assets).filter(k=>k.startsWith('orchard-carried-')||k.startsWith('farm-workshops-held-'))].map(k=>'opening:'+k);
+  // Exact older native projection effects in the guarded placements body, including cross-district returns.
+  const mapExtras={datefarm:['sluice-open'],grovechannel:['sluice-open'],salmahome:['ring'],backlanes:['dough','oven']};
   for(const district of [...new Set(Object.values(p.maps).map(m=>m.districtId))]){
     const districtMaps=Object.values(p.maps).filter(m=>m.districtId===district),pictureKeys=new Set(globals),modelIds=new Set(),districtAuthors=authors.filter(a=>a.maps.some(id=>districtMaps.some(m=>m.id===id)));
-    for(const m of districtMaps){for(const s of m.sprites)pictureKeys.add('opening:'+s.asset);for(const person of m.people)if(person.poseAsset)pictureKeys.add('opening:'+person.poseAsset);
+    for(const m of districtMaps){for(const key of mapExtras[m.id]||[])pictureKeys.add('opening:'+key);for(const s of m.sprites)pictureKeys.add('opening:'+s.asset);for(const person of m.people)if(person.poseAsset)pictureKeys.add('opening:'+person.poseAsset);
       pictureKeys.add('opening:ground:'+m.id);if(images['opening:ground:'+m.id+':wet'])pictureKeys.add('opening:ground:'+m.id+':wet');
       const data=stable(m);for(const key of Object.keys(models))if(data.includes(JSON.stringify(key)))modelIds.add(key);}
     for(const a of districtAuthors){
       for(const file of [a.stem+'Places.js',a.stem+'Art.js',a.stem+'Lines.js',a.stem+'.js',a.stem+'Curriculum.js']){
         if(!await fs.stat('src/data/oasis/'+file).catch(()=>null))continue;
-        const module=await load('src/data/oasis/'+file),data=stable(JSON.parse(JSON.stringify(module)));
-        for(const asset of Object.keys(p.assets))if(data.includes(JSON.stringify(asset)))pictureKeys.add('opening:'+asset);
+        const module=await load('src/data/oasis/'+file), scoped=Object.fromEntries(Object.entries(module).filter(([key])=>!['NATIVE_WORDS','OASIS_WORDS','NATIVE_LETTERS'].includes(key))),data=stable(JSON.parse(JSON.stringify(scoped)));
+        if(file.endsWith('Places.js')||file.endsWith('Art.js'))for(const asset of Object.keys(p.assets))if(data.includes(JSON.stringify(asset)))pictureKeys.add('opening:'+asset);
         for(const key of Object.keys(models))if(data.includes(JSON.stringify(key)))modelIds.add(key);
+        if(data.includes(JSON.stringify('caUnderstood')))modelIds.add('mhUnderstood');
       }
       for(const key of bankIDs[a.stem+'AudioModels.json']||[])modelIds.add(key);
     }
@@ -118,12 +131,12 @@ export async function nativeRuntimeEditionCompile(id) {
     const initialAssets=districtMaps.flatMap(m=>m.sprites.map(s=>s.asset));
     const prefixes=new Set(initialAssets.filter(k=>k.includes('-')).map(k=>k.split('-').slice(0,k.startsWith('farm-')||k.startsWith('camp-')||k.startsWith('ridge-')||k.startsWith('coastal-')?2:1).join('-')+'-'));
     for(const asset of Object.keys(p.assets))if([...prefixes].some(prefix=>asset.startsWith(prefix)))pictureKeys.add('opening:'+asset);
-    for(const key of modelIds){const icon=words[key]?.icon;if(icon&&images['opening:'+icon])pictureKeys.add('opening:'+icon);}
     const selectedModels=[...modelIds].filter(key=>models[key]?.en).sort();
     const assets=[...pictureKeys].sort().map(key=>{assert(images[key],'Missing picture '+key);return {...images[key],maps:['*']};});
+    for(const key of selectedModels)if(wordPictures[key])assets.push(wordPictures[key]);
     const body={schema:1,id:district+':native',world:district.split(':')[0],district,maps:districtMaps.map(m=>m.id).sort(),sourceCohort,assets,models:[],bytes:assets.reduce((n,a)=>n+a.bytes,0),nativePeopleAtlas:atlas};
     const manifest={...body,version:nativeRuntimeEditionSHA(stable(body))};try{worldContentPacksValidate(manifest);}catch(error){throw Error(district+' images='+assets.length+': '+error.message);};packs[district]=manifest;
-    for(const m of districtMaps)maps[m.id]={id:m.id,district,portals:m.interactions.filter(t=>t.warp),models:selectedModels};
+    for(const m of districtMaps)maps[m.id]={id:m.id,width:m.width,height:m.height,district,portals:m.interactions.filter(t=>t.warp),models:selectedModels};
   }
   sourceCohort=nativeRuntimeEditionSHA(stable(sourceHashes));for(const m of Object.values(packs)){m.sourceCohort=sourceCohort;const{version,...body}=m;m.version=nativeRuntimeEditionSHA(stable(body));}
   const edition={schema:1,id,sourceCohort,sourceHashes,maps,packs,models,atlas,

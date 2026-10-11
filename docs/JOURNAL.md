@@ -2527,3 +2527,10 @@ Where the story stands: thirty-six districts and six manuscript pages have contr
 The quiet harbour traveller completes the authored work and continues towards the district trial. The loading preparation now has a concrete selective worker artifact, using the original review queue and verified file store. Its declared source fixtures keep earlier cached bytes through a refused damaged update and wait for the matching controller before reloading. No browser worker is installed yet. The next Travel preparation freezes with the earlier people and boundaries preserved; the following island route begins separately. Nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.
+
+
+## 245. The traveller returns with a whole account
+
+The letter-aware harbour journey reaches its genuine successful ending. Its trial, carried-crate backups, demo isolation and art recovery remain recorded with real process and tool exits. The reader begins the remaining route silently. The native loading, faithful complete cloud snapshot and next island preparations freeze their source without claiming playable or human acceptance. Melusi asks for workflows and every available worker slot; all three continue independent loading, durable saving and delivery-route work. The generated native indices remain saved privately. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.

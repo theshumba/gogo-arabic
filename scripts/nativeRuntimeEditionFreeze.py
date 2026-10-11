@@ -1,0 +1,62 @@
+# Exact owned/source-private freeze only. No application, build, browser or media operation.
+import pathlib,json,hashlib,datetime
+root=pathlib.Path('.'); private=root/'.local/nativeRuntimeEdition'; docs=root/'docs/complete-game'
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+read=lambda p:json.loads(pathlib.Path(p).read_text())
+proof=read(private/'nativeRuntimeEdition-source-proof.json')
+receipts=[read(private/'candidates'/id/'nativeRuntimeEdition-candidates.json') for id in ['current231','futureBoatyard237']]
+old=read(private/'nativeRuntimeEdition-baseline.json'); changes=[];missing=[]
+for name,before in old['files'].items():
+ p=root/name
+ if not p.exists():missing.append(name)
+ elif sha(p)!=before:changes.append({'file':name,'beforeSHA256':before,'afterSHA256':sha(p),'classification':'Concurrent external observation, never an unchanged claim'})
+assert not missing
+# These independently named actual shared hosts and owner resources must remain exact.
+paused=read(docs/'pausedSourceCheckpoint.json');owner=paused['protectedOwnerFiles']
+for name,expected in owner.items():assert sha(root/name)==expected,name
+for name in ['src/store/store.js','src/game/scenes/OpeningScene.js','src/components/Opening/OpeningWorld.jsx']:
+ assert sha(root/name)==old['files'][name],name
+for change in changes:
+ assert change['file'].startswith(('docs/complete-game/','src/data/oasis/storyContinuity','src/components/Opening/StoryContinuity')),change['file']
+# Frozen earlier guards stay exactly as observed, even though their before-source cohorts are stale.
+for name,h in old['files'].items():
+ if any(s in name for s in ['worldStreaming','worldContentPacks','worldRuntimeEvidence','cloudContinuity','learnerStudy','learnerVoice','seaOfInk','coastalPlayerIntegration']):assert sha(root/name)==h,name
+incremental=[]
+for current,future in zip(receipts[0]['rows'],receipts[1]['rows']):
+ assert current['file']==future['file']
+ incremental.append({'file':current['file'],'beforeSHA256':current['afterSHA256'],'beforeArchive':current['candidate'],'candidate':future['candidate'],'afterSHA256':future['afterSHA256'],'applied':False})
+incremental_file=private/'nativeRuntimeEdition-current-to-future.json'
+incremental_file.write_text(json.dumps({'schema':1,'sourceOnly':True,'applied':False,'rows':incremental,'prerequisite':'Genuine earned Arrival/Boatyard parents plus independently guarded 20 non-host Boatyard source rows and 160 media candidates. Existing Boatyard OpeningWorld/OpeningScene rows are superseded only in this explicitly named route.','doNotRefreshOldGuards':True},indent=2)+'\n')
+application=read('.local/complete-game-evidence/coastalBoatyard-document-ready-native-application/application-candidates.json')
+remaining=[r for r in application['rows'] if r['file'] not in ['src/game/scenes/OpeningScene.js','src/components/Opening/OpeningWorld.jsx']]
+assert len(remaining)==20
+integration={'schema':1,'sourceOnly':True,'sharedApplied':False,'editions':receipts,'currentToFuture':{'file':str(incremental_file),'sha256':sha(incremental_file),'remainingBoatyardSourceRows':remaining,'mediaCandidates':160},'actualSourceProof':{'file':str(private/'nativeRuntimeEdition-source-proof.json'),'sha256':sha(private/'nativeRuntimeEdition-source-proof.json'),'comparisons':proof['comparisons']},'workerContract':{'storage':'Existing worldContentPacks-v1 only','sourceCohorts':{r['edition']:r['composedSourceCohort'] for r in receipts},'packID':'<actual district>:native','activePrevious':'Existing real completed manifests, validated exact current images/canonical model rows','selectedVoicesMaximum':64,'wordDiagrams':'Verified word-<id>.png entries have maps:[], kept out of Phaser loading','coinstallBulkWorker':False,'installedWorkerAcceptance':False,'dependency':'Root nativeWorkerEdition selective worker, shell/source pins and controller/completed-pack handoff. Existing frozen WorldContentPacks/WorldStreaming guards remain stale and unchanged.'},'applicationOrder':['Choose current231 or futureBoatyard237; reject all exact before-source, catalogue, source/cohort and private candidate drift. Preserve archived before bytes and failures.','Current route: after genuine current parents, apply its three independently guarded native host/root candidates as one operation, using current catalogue. No Boatyard or later-world completion is inferred.','Direct future route: after genuine Arrival/Boatyard, apply root guarded22 Boatyard source plus160 media prerequisites, then the three future host/root candidates against their exact prospective before hashes.','Incremental route: if current NativeRuntimeEdition is already applied, retain its cohort and actual receipts; apply the20 non-host Boatyard rows plus160 media, then the separately guarded current-to-future three-row receipt. Never overwrite a newer host with an old full before-source candidate.','Compose root nativeWorkerEdition with this exact selected source cohort and actual existing pack store. Do not coinstall the old bulk install. Verify actual worker status, complete selected pack and controllerchange before offline/fresh-document activation.','Root alone builds and runs serial genuine same-profile public/normal, interruption/hash-error/rollback, pagehide/re-entry/export/import/offline and measured resource journeys. New atlas/source editions require a fresh document.'], 'normalDemo':'Actual persistConfig scopedStorage and demo IndexedDB retained byte-exact. Wrapper mode fixed at IS_DEMO; only that mode pose and original mode-local life startup allowed. No words/pages/rewards/speaking granted.','acceptancePending':['Actual registered host/build/browser/image/model ended/error proof','Actually installed selective worker/shell/downloaded complete pack/offline reopening','Measured performance/RSS/hardware and phone compositions','Qualified/native language/media and owner/human acceptance']}
+(docs/'nativeRuntimeEditionIntegration.json').write_text(json.dumps(integration,ensure_ascii=False,indent=2)+'\n')
+tools=[]
+for stem,terminals in [('compile',{'07':0,'08':0}),('candidates',{str(n).zfill(2):0 for n in range(1,10)}),('tests',{'01':1,'02':0,'03':0,'04':0,'05':0}),('source',{'01':1,'02':0,'03':0,'04':0,'05':0})]:
+ for n,terminal in terminals.items():
+  filename=private/f'nativeRuntimeEdition-{stem}-terminal-{n}.log';assert filename.exists()
+  tools.append({'operation':stem,'terminal':terminal,'file':str(filename),'sha256':sha(filename)})
+resources={'schema':1,'sourceOnly':True,'tools':tools,'historicalCheckpoint':'docs/complete-game/nativeRuntimeEditionCheckpoint.json','historicalExactArchive':'.local/nativeRuntimeEdition/paused-f576897/nativeRuntimeEdition-paused-inventory.json','retainedAdditionalFailures':[{'operation':'candidate source syntax check','actualTerminal':1,'source':'.local/nativeRuntimeEdition/nativeRuntimeEdition-syntax-failure-01.mjs'},{'operation':'disposable online-audio diagnostic with intentionally incomplete fixture manifest','actualTerminal':1,'source':'.local/nativeRuntimeEdition/nativeRuntimeEdition-audio-debug.mjs','toolOutputRetainedInSession':True},{'operation':'inspection-only node -e summary syntax error','actualTerminal':1,'toolOutputRetainedInSession':True}], 'frameworkAPIsRead':['Installed Phaser3.90 Game/Systems/Loader/Texture APIs and frozen loader/gate/lifecycle source','Installed Redux5.0.1 createStore assignment/subscription ordering and current actual slice/root/middleware/persist code','Installed React19.2.4 README and hook implementations, existing download component contracts','Installed Vite7.3.1 and esbuild0.27.3 transform API used only for syntax source checks'],'actualScopedTests':14,'actualSourceComparisons':proof['comparisons'],'sourceProjectionFixtures':proof['editions'],'protectedOwner6':owner,'originalSourcePins':len(old['files']),'externalChanges':changes,'sharedWrites':0,'productionWrites':0,'browser':False,'network':False,'playback':False,'microphone':False,'build':False,'commits':False,'published':False,'installedPackClaim':False,'liveOwnedProcesses':[], 'limits':'Declared source RGBA/entry bounds are not measured JS heap/GPU/performance or human duration. Injected ended events are fixture controls, not actual model playback.'}
+(docs/'nativeRuntimeEditionResources.json').write_text(json.dumps(resources,ensure_ascii=False,indent=2)+'\n')
+(docs/'nativeRuntimeEditionHandoff.md').write_text('''NativeRuntimeEdition is a frozen, unapplied source preparation for the exact current231/217 and guarded future Boatyard237/223 editions. It adds no campaign acceptance.
+
+The native host composes the frozen pack storage, byte verifier, bounded cache, loader, gate, scoped model player and finite renderer lifecycle. Actual portal predicates and the original geometry/collision/held-art bodies are retained. Only life and mode-specific position are deferred into one guarded existing-root transaction. A successful commit survives a throwing post-commit observer. Normal and demo use their existing separate save namespaces; no evidence or persistent store is added.
+
+The compiler preserves exact original audio rows and clip hashes, binds all former616 missing meanings to retained authored text or letter names, and keeps the original3472 cast frames and decoded RGBA prefix exact. District-specific picture closure excludes the whole-game dictionary. Separate word diagrams are verified download entries, excluded from Phaser scene loading. Selected download metadata comes from actual completed active/previous storage; source manifests alone are never installed-pack proof.
+
+Run `node scripts/nativeRuntimeEditionCandidates.mjs`, `node scripts/nativeRuntimeEditionSourceProof.mjs`, and the single owned Vitest file only before freeze. The14 actual scoped tests and independent source/PNG checks pass. Earlier compiler, closure, fixture and diagnostic failures remain retained. Rerunning generators changes owned/private candidates and requires a new explicit freeze.
+
+Application routes and exact before/after hashes are in nativeRuntimeEditionIntegration.json. Choose current, direct future after genuine Boatyard, or its independently guarded current-to-future route. Old WorldStreaming/WorldContentPacks guards are not refreshed. Root must compose the separate selective NativeWorkerEdition, never the bulk install, and must verify actual installed worker/controller and complete current-source packs before offline activation.
+
+No shared source, original artwork, public asset, build, browser, network, microphone, playback, account, commit or publication was changed. Source/cache/event fixtures are not played parents, actual voices ended, offline acceptance, performance measurements, learning/CEFR results or owner/native/human acceptance. Those remain pending with root.
+''')
+# Inventory every private file except the inventory itself. Existing failure archives are retained.
+inventory_file=private/'nativeRuntimeEdition-private-inventory.json'
+artifacts=[{'file':str(p),'sha256':sha(p),'bytes':p.stat().st_size} for p in sorted(private.rglob('*')) if p.is_file() and p!=inventory_file]
+inventory_file.write_text(json.dumps({'schema':1,'sourceOnly':True,'files':artifacts,'selfHash':'External only'},indent=2)+'\n')
+owned=sorted([p for folder in ['src/services','scripts','docs/complete-game'] for p in (root/folder).glob('*') if p.is_file() and p.name.startswith(('nativeRuntimeEdition','NativeRuntimeEdition'))])
+allow=docs/'nativeRuntimeEditionOwnedFiles.json'
+files=[{'file':str(p),'sha256':sha(p),'bytes':p.stat().st_size} for p in owned if p!=allow]
+allow.write_text(json.dumps({'schema':1,'status':'frozen-source-only-unapplied','files':files,'totalIncludingSelf':len(owned),'selfHash':'External only','privateInventory':{'file':str(inventory_file),'sha256':sha(inventory_file),'files':len(artifacts)},'actualApplied':False,'published':False},indent=2)+'\n')
+print(json.dumps({'files':len(owned),'ownedFiles':[str(p) for p in owned],'allowlistSHA256':sha(allow),'integrationSHA256':sha(docs/'nativeRuntimeEditionIntegration.json'),'resourcesSHA256':sha(docs/'nativeRuntimeEditionResources.json'),'privateInventorySHA256':sha(inventory_file),'privateFiles':len(artifacts),'sourceComparisons':proof['comparisons'],'editions':[{k:r[k] for k in ['edition','composedSourceCohort','inputSourceCohort','catalogue']} for r in receipts],'externalObservations':len(changes),'protectedOwner6Exact':True,'liveOwnedProcesses':[]}))

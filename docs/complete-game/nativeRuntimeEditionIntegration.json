@@ -1,0 +1,689 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "sharedApplied": false,
+  "editions": [
+    {
+      "schema": 1,
+      "edition": "current231",
+      "inputSourceCohort": "5c92f794dda70cbe7efed95035d51fe33a0a1ff63d4796a6e6bb9a351d957d5e",
+      "composedSourceCohort": "13507fb0b92c8a2a7869bdaeac0942a91725e2610b7a526be6cd1c50b9e53fd4",
+      "sourceOnly": true,
+      "applied": false,
+      "rows": [
+        {
+          "file": "src/game/scenes/OpeningScene.js",
+          "beforeSource": "src/game/scenes/OpeningScene.js",
+          "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+          "beforeArchive": ".local/nativeRuntimeEdition/candidates/current231/NativeRuntimeEdition-OpeningScene.js.before",
+          "candidate": ".local/nativeRuntimeEdition/candidates/current231/NativeRuntimeEdition-OpeningScene.js",
+          "afterSHA256": "d88dfc8c1ac34bdae9c0548c6483360cbfc43967580444cae4f6a21da942aee7",
+          "edits": {
+            "originalGeometryBodySHA256": "7dac80bf55f2cb2620d0d450b4d5b161ba4dcb7e0ebdefd98c5bdfa9f2de66da",
+            "preparedBodySHA256": "b3d7e246bba89fad3807519efdfa15a83a60fc6105138075873365dd86ff9893",
+            "originalPortalBodySHA256": "30190a75a95104f26ad644360803308c7c899cb5af2c489018fef9dce3d440bd",
+            "eagerPreloadRemoved": true,
+            "existingLifePredicate": "['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore', 'springpool', 'waterfallledge', 'reedbanks', 'caveentry', 'cavepool'].concat(Object.keys(SOUK_MAP_IDS),Object.keys(SCHOLARS_MAP_IDS)).includes(id)",
+            "existingModeScopedDemoLifeRetained": true
+          },
+          "applied": false
+        },
+        {
+          "file": "src/store/store.js",
+          "beforeSource": "src/store/store.js",
+          "beforeSHA256": "218cb4042953e4f9420d2bb4ab9729644af3bfb2484505f6913e9df31a7f594a",
+          "beforeArchive": ".local/nativeRuntimeEdition/candidates/current231/NativeRuntimeEdition-store.js.before",
+          "candidate": ".local/nativeRuntimeEdition/candidates/current231/NativeRuntimeEdition-store.js",
+          "afterSHA256": "962915dc65bc111ee11682bf98d288eee2c201be9945b6862c81db37a554b7be",
+          "edits": {
+            "onlyPersistedRootWrapped": true,
+            "createFreshGameStateUnchanged": true,
+            "middlewareTextUnchanged": true,
+            "onlyExistingLifeAndModePositionEffects": true
+          },
+          "applied": false
+        },
+        {
+          "file": "src/components/Opening/OpeningWorld.jsx",
+          "beforeSource": "src/components/Opening/OpeningWorld.jsx",
+          "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+          "beforeArchive": ".local/nativeRuntimeEdition/candidates/current231/NativeRuntimeEdition-OpeningWorld.jsx.before",
+          "candidate": ".local/nativeRuntimeEdition/candidates/current231/NativeRuntimeEdition-OpeningWorld.jsx",
+          "afterSHA256": "e1cc8d4bd170b57c47890b3b41d7ea840d7340fa09fdb596e94db6579c39d9c4",
+          "edits": {
+            "originalPhaserConfigSHA256": "a2464a9ea6393c2c9551a6a43c4cc1247f2f2c05379a492e71010f5841adb5a1",
+            "sceneMeaningAndModelCallbacksUnchanged": true,
+            "actualPackStoreOnly": true,
+            "finiteLifecycleReused": true,
+            "publicBackupRouteReused": true
+          },
+          "applied": false
+        }
+      ],
+      "catalogue": {
+        "file": "src/services/nativeRuntimeEditionCurrent.json",
+        "sha256": "f8b8f97594aca0f320297e6d77737509c6108ad59481025af5c53b50827e7fe4"
+      },
+      "models": 1816,
+      "unresolvedMeanings": [],
+      "applicationPrerequisite": null
+    },
+    {
+      "schema": 1,
+      "edition": "futureBoatyard237",
+      "inputSourceCohort": "6d57d3d7d7516e8896ed8002425ac8104b2794694726ee4ae3b2ef1367a44bce",
+      "composedSourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+      "sourceOnly": true,
+      "applied": false,
+      "rows": [
+        {
+          "file": "src/game/scenes/OpeningScene.js",
+          "beforeSource": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/game/scenes/OpeningScene.js",
+          "beforeSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+          "beforeArchive": ".local/nativeRuntimeEdition/candidates/futureBoatyard237/NativeRuntimeEdition-OpeningScene.js.before",
+          "candidate": ".local/nativeRuntimeEdition/candidates/futureBoatyard237/NativeRuntimeEdition-OpeningScene.js",
+          "afterSHA256": "8680c85bcfd7e135d2604a9ff049d9e20b37ba7fb7f72f42774e9f86cebfed55",
+          "edits": {
+            "originalGeometryBodySHA256": "692bcb0bff164ce7866a657082f921122ca44ab3f84206ed774da34e01c7456e",
+            "preparedBodySHA256": "083419dbb035648b9596bd9e06ee6b0d72714eafd59ab558943a3dcfd12a34f3",
+            "originalPortalBodySHA256": "a19aa8edb17ee6d5696e55d2884bf5cd7621d4f10a51275e87b94e25e6800085",
+            "eagerPreloadRemoved": true,
+            "existingLifePredicate": "['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore', 'springpool', 'waterfallledge', 'reedbanks', 'caveentry', 'cavepool'].concat(Object.keys(SOUK_MAP_IDS),Object.keys(SCHOLARS_MAP_IDS)).includes(id)",
+            "existingModeScopedDemoLifeRetained": true
+          },
+          "applied": false
+        },
+        {
+          "file": "src/store/store.js",
+          "beforeSource": "src/store/store.js",
+          "beforeSHA256": "218cb4042953e4f9420d2bb4ab9729644af3bfb2484505f6913e9df31a7f594a",
+          "beforeArchive": ".local/nativeRuntimeEdition/candidates/futureBoatyard237/NativeRuntimeEdition-store.js.before",
+          "candidate": ".local/nativeRuntimeEdition/candidates/futureBoatyard237/NativeRuntimeEdition-store.js",
+          "afterSHA256": "f41cbf18dca29e65d2840a7ca4e7ae7feb2b03e737927ebef25390aa819a48eb",
+          "edits": {
+            "onlyPersistedRootWrapped": true,
+            "createFreshGameStateUnchanged": true,
+            "middlewareTextUnchanged": true,
+            "onlyExistingLifeAndModePositionEffects": true
+          },
+          "applied": false
+        },
+        {
+          "file": "src/components/Opening/OpeningWorld.jsx",
+          "beforeSource": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/components/Opening/OpeningWorld.jsx",
+          "beforeSHA256": "f60265532f0dcba0013a148916a31bd60274038bb84d95a0e7be2a103c5d70cb",
+          "beforeArchive": ".local/nativeRuntimeEdition/candidates/futureBoatyard237/NativeRuntimeEdition-OpeningWorld.jsx.before",
+          "candidate": ".local/nativeRuntimeEdition/candidates/futureBoatyard237/NativeRuntimeEdition-OpeningWorld.jsx",
+          "afterSHA256": "bbc463948bd7b4c6d01acc04160c413aee628ca019cb419d36385fca02e08179",
+          "edits": {
+            "originalPhaserConfigSHA256": "a2464a9ea6393c2c9551a6a43c4cc1247f2f2c05379a492e71010f5841adb5a1",
+            "sceneMeaningAndModelCallbacksUnchanged": true,
+            "actualPackStoreOnly": true,
+            "finiteLifecycleReused": true,
+            "publicBackupRouteReused": true
+          },
+          "applied": false
+        }
+      ],
+      "catalogue": {
+        "file": "src/services/nativeRuntimeEditionFutureBoatyard.json",
+        "sha256": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300"
+      },
+      "models": 1889,
+      "unresolvedMeanings": [],
+      "applicationPrerequisite": {
+        "file": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/application-candidates.json",
+        "sha256": "b12e557c81ed44ce504a58ec9b69309401cf8dc1f08c8b2d6d742ed806ade10b"
+      }
+    }
+  ],
+  "currentToFuture": {
+    "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-current-to-future.json",
+    "sha256": "82ed5d854e740b01601982685a632a6f6e29c70a4e6cb9096e8caac7138583ac",
+    "remainingBoatyardSourceRows": [
+      {
+        "file": "src/data/oasis/journey.js",
+        "beforeSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+        "afterSHA256": "49037ccda99e90afb1bd0dd74970a632dea4c7c7aa4b6f222bc8406fb091c150",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/data/oasis/journey.js",
+        "edits": [
+          {
+            "before": "import {freshCoastalArrival,validateCoastalArrival} from './coastalArrival.js';\n",
+            "after": "import {freshCoastalBoatyard,validateCoastalBoatyard} from './coastalBoatyard.js';\nimport {freshCoastalArrival,validateCoastalArrival} from './coastalArrival.js';\n"
+          },
+          {
+            "before": "mountainScholar:freshMountainScholar(), coastalArrival:",
+            "after": "coastalBoatyard:freshCoastalBoatyard(), mountainScholar:freshMountainScholar(), coastalArrival:"
+          },
+          {
+            "before": "mountainScholar:validateMountainScholar(value.mountainScholar), coastalArrival:",
+            "after": "coastalBoatyard:validateCoastalBoatyard(value.coastalBoatyard,{demo}), mountainScholar:validateMountainScholar(value.mountainScholar), coastalArrival:"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-registration/candidates/src/data/oasis/journey.js"
+      },
+      {
+        "file": "src/data/oasis/roadCurriculum.js",
+        "beforeSHA256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+        "afterSHA256": "54e1fa72f90d442f9e649f20e13eac6c854548ed64d6811680fa081b59533fe7",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/data/oasis/roadCurriculum.js",
+        "edits": [
+          {
+            "before": "import {COASTAL_ARRIVAL_WORDS} from './coastalArrivalWords.js';\n",
+            "after": "import {COASTAL_BOATYARD_WORDS} from './coastalBoatyardWords.js';\nimport {coastalBoatyardTeachingDefinition} from './coastalBoatyardTeaching.js';\nimport {COASTAL_ARRIVAL_WORDS} from './coastalArrivalWords.js';\n"
+          },
+          {
+            "before": "export const NATIVE_WORDS = {",
+            "after": "export const NATIVE_WORDS = { ...Object.fromEntries(Object.entries(COASTAL_BOATYARD_WORDS).map(([id,word])=>[id,coastalBoatyardTeachingDefinition(id,word)])),"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-registration/candidates/src/data/oasis/roadCurriculum.js"
+      },
+      {
+        "file": "src/data/oasis/districtTrials.js",
+        "beforeSHA256": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+        "afterSHA256": "61a9e25c746f8006a0bd52b1b0ee61f9d67991007730f288a0d3fdcac9e411b2",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/data/oasis/districtTrials.js",
+        "edits": [
+          {
+            "before": "import {COASTAL_ARRIVAL_TRIAL} from './coastalArrivalReadiness.js';\n",
+            "after": "import {COASTAL_BOATYARD_TRIAL} from './coastalBoatyardReadiness.js';\nimport {COASTAL_ARRIVAL_TRIAL} from './coastalArrivalReadiness.js';\n"
+          },
+          {
+            "before": "export const NATIVE_TRIALS = {",
+            "after": "export const NATIVE_TRIALS = {\n  coastalBoatyard:COASTAL_BOATYARD_TRIAL,"
+          },
+          {
+            "before": "export const NATIVE_TRIAL_MOMENTS = {",
+            "after": "export const NATIVE_TRIAL_MOMENTS = {\n  coastalBoatyard:{id:'coastalBoatyardMarwan',activity:'coastal-boatyard-trial',map:'coastalBoatyardLaunch',trial:true},"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-registration/candidates/src/data/oasis/districtTrials.js"
+      },
+      {
+        "file": "src/services/openingAudio.js",
+        "beforeSHA256": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+        "afterSHA256": "aacb898ff26f1916c4e07cbef22a2e3698523ed5a4012664ee632a126a776725",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/services/openingAudio.js",
+        "edits": [
+          {
+            "before": "import coastalArrivalManifest from '../data/opening/coastalArrivalAudioModels.json' with { type: 'json' };\n",
+            "after": "import coastalBoatyardManifest from '../data/opening/coastalBoatyardAudioModels.json' with { type: 'json' };\nimport {COASTAL_BOATYARD_AUDIO_REUSES} from '../data/oasis/coastalBoatyardAudio.js';\nimport coastalArrivalManifest from '../data/opening/coastalArrivalAudioModels.json' with { type: 'json' };\n"
+          },
+          {
+            "before": "...passManifest,...coastalArrivalManifest};",
+            "after": "...passManifest,...coastalArrivalManifest,...coastalBoatyardManifest};"
+          },
+          {
+            "before": "if(id==='caUnderstood')id='mhUnderstood';",
+            "after": "if(id==='caUnderstood')id='mhUnderstood';\n      if(COASTAL_BOATYARD_AUDIO_REUSES[id])id=COASTAL_BOATYARD_AUDIO_REUSES[id];"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-registration/candidates/src/services/openingAudio.js"
+      },
+      {
+        "file": "src/data/opening/placements.js",
+        "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+        "afterSHA256": "95d689192888ec0f3f6e045eb60c1ccfb645b7aa45cddc24e553b07e2a440bd5",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/data/opening/placements.js",
+        "edits": [
+          {
+            "before": "import {COASTAL_ARRIVAL_IDS,COASTAL_ARRIVAL_CAST,COASTAL_ARRIVAL_NAMES} from '../oasis/coastalArrivalPlaces.js';\n",
+            "after": "import {COASTAL_BOATYARD_IDS,COASTAL_BOATYARD_CAST} from '../oasis/coastalBoatyardPlaces.js';\nimport {COASTAL_BOATYARD_ART} from '../oasis/coastalBoatyardArt.js';\nimport {COASTAL_BOATYARD_WORD_ART} from '../oasis/coastalBoatyardTeaching.js';\nimport {coastalBoatyardConnectedPlayerSpaces} from '../oasis/coastalBoatyardPlayerActivities.js';\nimport {coastalBoatyardCradleSupport} from '../oasis/coastalBoatyardProjection.js';\nimport {projectCoastalBoatyardMap} from '../oasis/coastalBoatyardRegisteredProjection.js';\nimport {COASTAL_ARRIVAL_IDS,COASTAL_ARRIVAL_CAST,COASTAL_ARRIVAL_NAMES} from '../oasis/coastalArrivalPlaces.js';\n"
+          },
+          {
+            "before": "const mapIds = {",
+            "after": "const mapIds = {\n  ...COASTAL_BOATYARD_IDS,"
+          },
+          {
+            "before": "const peopleRows = [...atlas.people.rows, ...Object.keys(castKeys)];",
+            "after": "Object.assign(castKeys,Object.fromEntries(COASTAL_BOATYARD_CAST.map(([id,,key])=>[id,key])));\nconst peopleRows = [...atlas.people.rows, ...Object.keys(castKeys)];"
+          },
+          {
+            "before": "const people = {",
+            "after": "const people = { ...Object.fromEntries(COASTAL_BOATYARD_CAST.map(([id,name])=>[id,{name,look:id}])),"
+          },
+          {
+            "before": "  const assets = {",
+            "after": "  const assets = { ...COASTAL_BOATYARD_ART, ...COASTAL_BOATYARD_WORD_ART,"
+          },
+          {
+            "before": "coastalArrivalConnectedInitialSpaces(), extra.spaces || {});",
+            "after": "coastalArrivalConnectedInitialSpaces(), coastalBoatyardConnectedPlayerSpaces(), extra.spaces || {});"
+          },
+          {
+            "before": "composition: COASTAL_ARRIVAL_IDS[id] ?",
+            "after": "composition: COASTAL_BOATYARD_IDS[id] ? 'original-native-supported-dry-hull-finite-repairs-and-retained-cloth-correction; pending-owner-review' : COASTAL_ARRIVAL_IDS[id] ?"
+          },
+          {
+            "before": "  return { version: 1, source:",
+            "after": "  for(const [id,map]of Object.entries(maps))if(COASTAL_BOATYARD_IDS[id])maps[id]=coastalBoatyardCradleSupport(map);\n  return { version: 1, source:"
+          },
+          {
+            "before": "  if(COASTAL_ARRIVAL_IDS[id])return projectCoastalArrivalMap(",
+            "after": "  if(COASTAL_BOATYARD_IDS[id])return projectCoastalBoatyardMap(source,journey.coastalBoatyard||freshOasisJourney().coastalBoatyard);\n  if(COASTAL_ARRIVAL_IDS[id])return projectCoastalArrivalMap("
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-registration/candidates/src/data/opening/placements.js"
+      },
+      {
+        "file": "src/store/slices/oasisJourneySlice.js",
+        "beforeSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+        "afterSHA256": "598a8a79f78bce4a7c9f7f543dbc9abcf6fc8d2949bda1b03c2fc11115d87c68",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/store/slices/oasisJourneySlice.js",
+        "edits": [
+          {
+            "before": "import {validateCoastalArrival,freshCoastalArrival} from '../../data/oasis/coastalArrival.js';\n",
+            "after": "import {freshCoastalBoatyard,validateCoastalBoatyard} from '../../data/oasis/coastalBoatyard.js';\nimport {coastalBoatyardDemoMoment} from '../../data/oasis/coastalBoatyardDemo.js';\nimport {coastalBoatyardStoryReady} from '../../data/oasis/coastalBoatyardReadiness.js';\nimport {coastalBoatyardAvailable} from '../../data/oasis/coastalBoatyardCommands.js';\nimport {coastalBoatyardCommandAction,coastalBoatyardTrialAction} from '../../data/oasis/coastalBoatyardPlayerBridge.js';\nimport {rememberCoastalBoatyard} from './openingSlice.js';\nimport {validateCoastalArrival,freshCoastalArrival} from '../../data/oasis/coastalArrival.js';\n"
+          },
+          {
+            "before": "  setCoastalArrivalState(state,{payload})",
+            "after": "  setCoastalBoatyardState(state,{payload}) {state.coastalBoatyard=validateCoastalBoatyard(payload,{demo:IS_DEMO});},\n  resetDemoCoastalBoatyard(state) {if(IS_DEMO)state.coastalBoatyard=freshCoastalBoatyard();},\n  setDemoCoastalBoatyardMoment(state,{payload}) {if(IS_DEMO){const next=coastalBoatyardDemoMoment(payload?.id,payload?.variant);if(next)state.coastalBoatyard=next;}},\n  setCoastalArrivalState(state,{payload})"
+          },
+          {
+            "before": "export const {resetDemoCoastalArrival,setDemoCoastalArrivalMoment}=slice.actions;",
+            "after": "export const {resetDemoCoastalBoatyard,setDemoCoastalBoatyardMoment}=slice.actions;\nexport const coastalBoatyardCommand=(event,physical)=>(dispatch,getState)=>{\n const changed=dispatch(coastalBoatyardCommandAction(event,physical,{demo:IS_DEMO,replaceLeaf:leaf=>slice.actions.setCoastalBoatyardState(leaf)}));\n if(!changed)return false;\n const state=getState();\n if(!IS_DEMO&&coastalBoatyardAvailable(state)&&coastalBoatyardStoryReady(state.oasisJourney.coastalBoatyard))dispatch(rememberCoastalBoatyard());\n return true;\n};\nexport const startCoastalBoatyardTrial=(payload,physical)=>coastalBoatyardTrialAction(payload,{startTrial:startOpeningTrial,demo:IS_DEMO,physical});\nexport const {resetDemoCoastalArrival,setDemoCoastalArrivalMoment}=slice.actions;"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/candidates/src/store/slices/oasisJourneySlice.js"
+      },
+      {
+        "file": "src/store/slices/openingSlice.js",
+        "beforeSHA256": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+        "afterSHA256": "da28ff42def0ad9569e9c61c19b952f9df6203d58e9564668e19fc09f9e35143",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/store/slices/openingSlice.js",
+        "edits": [
+          {
+            "before": "  rememberCoastalArrival(state)",
+            "after": "  rememberCoastalBoatyard(state) {if(state.facts.coastalArrivalPassed)state.facts.coastalBoatyardReady=true;},\n  rememberCoastalArrival(state)"
+          },
+          {
+            "before": "export const { recordOpeningVoice } = slice.actions;",
+            "after": "export const {rememberCoastalBoatyard}=slice.actions;\nexport const { recordOpeningVoice } = slice.actions;"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/candidates/src/store/slices/openingSlice.js"
+      },
+      {
+        "file": "src/store/slices/demoSlice.js",
+        "beforeSHA256": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+        "afterSHA256": "675b7ad8649c43589dfb34112824a9aad92e2565e4a5de17c5b0eb3801da42ef",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/store/slices/demoSlice.js",
+        "edits": [
+          {
+            "before": "'coastalArrivalReady','coastalArrivalPassed'].includes(action.payload)&&!IS_DEMO",
+            "after": "'coastalArrivalReady','coastalArrivalPassed','coastalBoatyardReady','coastalBoatyardPassed'].includes(action.payload)&&!IS_DEMO"
+          },
+          {
+            "before": "'coastalArrivalReady','coastalArrivalPassed'].includes(action.payload))",
+            "after": "'coastalArrivalReady','coastalArrivalPassed','coastalBoatyardReady','coastalBoatyardPassed'].includes(action.payload))"
+          },
+          {
+            "before": "    resetDemoCoastalArrivalChecks(state)",
+            "after": "    resetDemoCoastalBoatyardChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('coastalBoatyard:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['coastalBoatyardReady','coastalBoatyardPassed'])delete state.opening.facts[key];},\n    resetDemoCoastalArrivalChecks(state)"
+          },
+          {
+            "before": "export const {resetDemoCoastalArrivalChecks,",
+            "after": "export const {resetDemoCoastalBoatyardChecks,resetDemoCoastalArrivalChecks,"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/candidates/src/store/slices/demoSlice.js"
+      },
+      {
+        "file": "src/components/Opening/NativeWord.jsx",
+        "beforeSHA256": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+        "afterSHA256": "a52d1697e4151c2446edcc368914f4bf9637828e821eaea7a2778e3735e1cb47",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/components/Opening/NativeWord.jsx",
+        "edits": [
+          {
+            "before": "'coastalArrival', 'campaign'",
+            "after": "'coastalArrival', 'coastalBoatyard', 'campaign'"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/candidates/src/components/Opening/NativeWord.jsx"
+      },
+      {
+        "file": "src/components/Opening/CoastalBoatyardConnectedMoment.jsx",
+        "beforeSHA256": "27910a0a9f8d2495f074f31a61e7a2bb68690ff43d08d0b797296fc7974a8f8f",
+        "afterSHA256": "9ada2d12999dd7a9247afdb075e905dc8e593ed5975d1900e23ff44eb35fc09f",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/components/Opening/CoastalBoatyardConnectedMoment.jsx",
+        "edits": [
+          {
+            "before": "SpeechComponent,onClose})",
+            "after": "SpeechComponent,renderDemoCheck,onClose})"
+          },
+          {
+            "before": "onSpeech={setSpeech} onClose={onClose}",
+            "after": "onSpeech={setSpeech} renderDemoCheck={renderDemoCheck} onClose={onClose}"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/candidates/src/components/Opening/CoastalBoatyardConnectedMoment.jsx"
+      },
+      {
+        "file": "src/components/Opening/CoastalBoatyardMoment.jsx",
+        "beforeSHA256": "902c341f2aa3a3d07b7135e387e2cd7074a437460181eaa94d2b4dcc90da7f81",
+        "afterSHA256": "5a3a77f8fac02ab9985d637017250d6d9e154f97a97cde3f0677cfcd4143d923",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/components/Opening/CoastalBoatyardMoment.jsx",
+        "edits": [
+          {
+            "before": "onTrial,onSpeech,onClose})",
+            "after": "onTrial,onSpeech,renderDemoCheck,onClose})"
+          },
+          {
+            "before": " const skip=id=>demo&&<button disabled={busy} onClick={()=>call('skip',{id,variant:s.variant||variant})}>Continue the {id} story in demo</button>;",
+            "after": " const skip=id=>demo&&(renderDemoCheck?renderDemoCheck(id,()=>call('skip',{id,variant:s.variant||variant}),busy):<button disabled={busy} onClick={()=>call('skip',{id,variant:s.variant||variant})}>Continue the {id} story in demo</button>);"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/candidates/src/components/Opening/CoastalBoatyardMoment.jsx"
+      },
+      {
+        "file": "src/components/Opening/CoastalBoatyardPlayerMoment.jsx",
+        "beforeSHA256": null,
+        "afterSHA256": "2d01b174456af7b1f77caaa47d0e3ba547e04fb850b7c6c148eb7b952c59c829",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/components/Opening/CoastalBoatyardPlayerMoment.jsx",
+        "edits": [
+          {
+            "newFile": true
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/candidates/src/components/Opening/CoastalBoatyardPlayerMoment.jsx"
+      },
+      {
+        "file": "docs/stills/sprites.py",
+        "beforeSHA256": "ee3b1a780efdb25f1b8a5b21590725d3a50645d37faaba2d426218641c7ac063",
+        "afterSHA256": "15e783eb57b8a1fecf78208f47a0e7bd81c6832f3c1b86cc1a576df0a07765f7",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/docs/stills/sprites.py",
+        "edits": [
+          {
+            "before": "_coastalArrival_module.register_cast(_WeatherNamespace(G_CAST=G_CAST))",
+            "after": "_coastalArrival_module.register_cast(_WeatherNamespace(G_CAST=G_CAST))\n_coastalBoatyard_spec=_weather_import.spec_from_file_location('coastalBoatyard_cast_builder',_WeatherPath(__file__).resolve().parents[2]/'scripts/coastalBoatyard-runtime-art.py')\n_coastalBoatyard_module=_weather_import.module_from_spec(_coastalBoatyard_spec);_coastalBoatyard_spec.loader.exec_module(_coastalBoatyard_module)\n_coastalBoatyard_module.register_cast(_WeatherNamespace(G_CAST=G_CAST))"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/candidates/docs/stills/sprites.py"
+      },
+      {
+        "file": "scripts/build-opening-assets.py",
+        "beforeSHA256": "aaea3e73dcdacd2e32ba76d62f4fa88f3115a6074922c1f1937e96a028153a4d",
+        "afterSHA256": "076b9a75922b85759d153baf4220503472c19c7b7269257459751cb333e898c8",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/scripts/build-opening-assets.py",
+        "edits": [
+          {
+            "before": "    coastalArrival_assets.generate(DATA, ART)",
+            "after": "    coastalArrival_assets.generate(DATA, ART)\n    spec = importlib.util.spec_from_file_location('coastalBoatyard_assets', ROOT / 'scripts/coastalBoatyard-runtime-art.py')\n    coastalBoatyard_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(coastalBoatyard_assets)\n    coastalBoatyard_assets.generate(DATA, ART)"
+          },
+          {
+            "before": "    coastalArrival_assets.build_ground(DATA, ART)",
+            "after": "    coastalArrival_assets.build_ground(DATA, ART)\n    coastalBoatyard_assets.build_ground(DATA, ART)"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/candidates/scripts/build-opening-assets.py"
+      },
+      {
+        "file": "scripts/coastalBoatyardBrowserEvidence.mjs",
+        "beforeSHA256": "9fc49f018b795c9b996627901e309178d83a16808bb99e0949264aad1d0d4889",
+        "afterSHA256": "25db5a14bda1f6a5f68164a2b0bc099045b216ac8c1c27d358eeb5a79e88d05e",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/scripts/coastalBoatyardBrowserEvidence.mjs",
+        "edits": [
+          {
+            "before": "'src/components/Opening/OpeningWorld.jsx':'CoastalBoatyardConnectedMoment'",
+            "after": "'src/components/Opening/OpeningWorld.jsx':'CoastalBoatyardPlayerMoment'"
+          },
+          {
+            "before": "'src/data/opening/placements.js':'COASTAL_BOATYARD_SPACES'",
+            "after": "'src/data/opening/placements.js':'coastalBoatyardConnectedPlayerSpaces'"
+          },
+          {
+            "before": "'src/store/slices/demoSlice.js':'coastalBoatyardDemoMoment'",
+            "after": "'src/store/slices/demoSlice.js':'resetDemoCoastalBoatyardChecks','src/components/Opening/CoastalBoatyardPlayerMoment.jsx':'coastalBoatyardCommand'"
+          },
+          {
+            "before": "coastalBoatyardAudioSources,COASTAL_BOATYARD_AUDIO_REUSES",
+            "after": "coastalBoatyardAudioSources,coastalBoatyardAudioBinding,COASTAL_BOATYARD_AUDIO_REUSES"
+          },
+          {
+            "before": " hashes['dist/sw.js']=",
+            "after": " const boundPath='src/data/opening/coastalBoatyardAudioBindings.json',boundBytes=await fs.readFile(path.join(ROOT,boundPath)),bound=JSON.parse(boundBytes);hashes[boundPath]=coastalBoatyardSHA(boundBytes);for(const id of Object.keys(sources))assert(coastalBoatyardAudioBinding(id,bound),'Exact real player model binding '+id);\n const ownScripts=(await fs.readdir(path.join(ROOT,'scripts'))).filter(file=>/^coastalBoatyard.*\\.mjs$/.test(file)).map(file=>'scripts/'+file);\n const ownData=(await fs.readdir(path.join(ROOT,'src/data/oasis'))).filter(file=>/^coastalBoatyard.*\\.js$/.test(file)).map(file=>'src/data/oasis/'+file);\n const dependent=['scripts/silent-firefox.mjs','scripts/firefox-art-recovery-requests.mjs','scripts/mountainScholar-browser-helpers.mjs','scripts/bedouin-stories-public-helpers.mjs','scripts/coastalArrival-browser-media.mjs','src/components/Opening/CoastalBoatyardMoment.jsx','src/components/Opening/CoastalBoatyardConnectedMoment.jsx','src/components/Opening/NativeWord.jsx','src/components/Opening/OpeningLesson.jsx','src/components/Opening/DistrictTrial.jsx','src/components/Opening/ModelledExchange.jsx','src/components/Demo/DemoCheckActions.jsx','src/store/slices/openingSlice.js','src/services/saveManager.js','src/data/opening/learning.js','src/data/opening/camera.js','src/data/oasis/roadCurriculum.js','src/data/oasis/districtTrials.js','src/data/oasis/campaignJourney.js'];\n for(const file of [...ownScripts,...ownData,...dependent])hashes[file]=coastalBoatyardSHA(await fs.readFile(path.join(ROOT,file)));\n hashes['dist/sw.js']="
+          }
+        ],
+        "frozenCandidate": ".local/complete-game-evidence/coastalBoatyard-player-browser-registration/candidates/scripts/coastalBoatyardBrowserEvidence.mjs",
+        "frozenCandidateSHA256": "f2e1418732464a0ebde02ac572f5837eaba6866abd2af7f057ac00979be17205",
+        "derivedContinuation": true,
+        "previousFrozenCandidate": ".local/complete-game-evidence/coastalBoatyard-stable-handoff-registration/candidates/scripts/coastalBoatyardBrowserEvidence.mjs",
+        "previousFrozenCandidateSHA256": "25db5a14bda1f6a5f68164a2b0bc099045b216ac8c1c27d358eeb5a79e88d05e",
+        "readinessEdits": [],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-browser-candidates/candidates/scripts/coastalBoatyardBrowserEvidence.mjs"
+      },
+      {
+        "file": "scripts/coastalBoatyardFirefoxDriver.mjs",
+        "beforeSHA256": "f2a4fac597d8fa4eea03a77665a126e48c2aaf63c944145f837351e5e2945bef",
+        "afterSHA256": "4ea23b41bc1fc833c07c1780e4155367b48b375264fc89cf985ba139b575e6f7",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/scripts/coastalBoatyardFirefoxDriver.mjs",
+        "edits": [
+          {
+            "before": "import fs from 'node:fs/promises';",
+            "after": "import {silentFirefoxPrefs,silenceFirefoxPage} from './silent-firefox.mjs';\nimport {trackFirefoxOpeningRequests,assertFirefoxOpeningRequestsRecovered} from './firefox-art-recovery-requests.mjs';\nimport {mountainScholarPublicCanvas} from './mountainScholar-browser-helpers.mjs';\nimport {bedouinStoriesProduction} from './bedouin-stories-public-helpers.mjs';\nimport {withCoastalBoatyardArtFault} from './coastalBoatyard-browser-fault.mjs';\nimport {decodeCoastalArrivalRegisteredMedia as decodeRegisteredOpeningAudio} from './coastalArrival-browser-media.mjs';\nimport {runCoastalBoatyardPublicJourney} from './coastalBoatyard-player-public-journey.mjs';\nimport fs from 'node:fs/promises';"
+          },
+          {
+            "before": "await fs.mkdir(out,{recursive:true});\n const browser=",
+            "after": "await fs.mkdir(out,{recursive:true});\n return withCoastalBoatyardArtFault(async({base,control,hits,faultSuffix})=>{\n const browser="
+          },
+          {
+            "before": "firefoxUserPrefs:{'webgl.disabled':true,'dom.serviceWorkers.enabled':false,'media.volume_scale':'0.0'}",
+            "after": "firefoxUserPrefs:silentFirefoxPrefs({'webgl.disabled':true,'dom.serviceWorkers.enabled':false})"
+          },
+          {
+            "before": "errors=[],failed=[];page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));page.on('requestfailed',r=>failed.push({url:r.url(),error:r.failure()?.errorText}));await page.addInitScript(installCoastalBoatyardSilentMediaObservers);",
+            "after": "errors=[],otherFailed=[];page.setDefaultTimeout(60000);await silenceFirefoxPage(page);const requests=trackFirefoxOpeningRequests(page);page.on('pageerror',e=>errors.push(e.message));page.on('requestfailed',r=>{if(!r.url().includes('/assets/opening/'))otherFailed.push({url:r.url(),error:r.failure()?.errorText});});await page.addInitScript(installCoastalBoatyardSilentMediaObservers);"
+          },
+          {
+            "before": "this.muted=true;this.volume=0;this.addEventListener",
+            "after": "this.muted=true;this.volume=0;this.playbackRate=4;this.addEventListener"
+          },
+          {
+            "before": "volume:this.volume,at:Date.now()",
+            "after": "volume:this.volume,playbackRate:this.playbackRate,at:Date.now()"
+          },
+          {
+            "before": "assert.deepEqual(initial.oasisJourney,predecessor.prior.oasisJourney);",
+            "after": "for(const[key,value]of Object.entries(predecessor.prior.oasisJourney))assert.deepEqual(initial.oasisJourney[key],value,'Existing actual Arrival save leaf '+key);assert.deepEqual(initial.oasisJourney.coastalBoatyard,freshCoastalBoatyard(),'Only the new registered leaf is hydrated fresh');"
+          },
+          {
+            "before": "  let journey,trial,backup,presets;",
+            "after": "  let journey,trial,backup,presets,finalStateSHA256,normalSentinel;"
+          },
+          {
+            "before": "name:'Download backup file'",
+            "after": "name:'Back up to a file'"
+          },
+          {
+            "before": "trial=await runCoastalBoatyardActualTrial(page,normal);",
+            "after": "trial=await runCoastalBoatyardActualTrial(page,normal,{out,exportRestore});"
+          },
+          {
+            "before": " const normal=coastalBoatyardPublicControls(page)",
+            "after": " const publicWorld=bedouinStoriesProduction(page,{interactionRetryMs:3000});\n const closeDemoIfOpen=async()=>{const dialog=page.getByRole('dialog',{name:'Opening moment'});if(await dialog.count())await dialog.getByRole('button',{name:'Close',exact:true}).first().click();};\n const normal=coastalBoatyardPublicControls(page)"
+          },
+          {
+            "before": "await fs.writeFile(out+'/final-state.json',JSON.stringify(final,null,2)+'\\n');",
+            "after": "const finalBytes=Buffer.from(JSON.stringify(final,null,2)+'\\n');await fs.writeFile(out+'/final-state.json',finalBytes);finalStateSHA256=coastalBoatyardSHA(finalBytes);"
+          },
+          {
+            "before": "await demo.click('Continue the '+c.id+' story in demo');",
+            "after": "await demo.click('Reveal answer');await demo.dialog().getByRole('button',{name:'Continue after reveal',exact:true}).waitFor();await demo.click('Continue after reveal');"
+          },
+          {
+            "before": "const sentinel=await coastalBoatyardNormalStores(page);assert(sentinel.idb.length>0);",
+            "after": "const sentinel=await coastalBoatyardNormalStores(page);normalSentinel=sentinel;assert(sentinel.idb.length>0);"
+          },
+          {
+            "before": "  const mediaEnds=await page.evaluate",
+            "after": "  if(mode==='normal'){\n   await page.goto(base+'/game?mode=normal');await page.getByRole('button',{name:'Open menu',exact:true}).click();await page.getByText('Paused',{exact:true}).waitFor();await page.waitForTimeout(800);normalSentinel=await coastalBoatyardNormalStores(page);assert(normalSentinel.idb.length>0);\n   await page.goto(base+'/opening?mode=demo');await demo.ready('bedroom');await publicWorld.travel('coastalBoatyardGate');await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset boatyard',exact:true}).click();await demo.ready('coastalBoatyardGate');assert.deepEqual(await coastalBoatyardNormalStores(page),normalSentinel);\n  }\n  await closeDemoIfOpen();await publicWorld.travel('coastalBoatyardGate');await demo.ready('coastalBoatyardGate');const demoBeforeFault=structuredClone(await demo.state());\n  requests.beginArtFault();await page.request.post(control);await page.reload();await page.getByText(/Opening art could not load/).waitFor();assert(hits.length>0);await page.getByRole('button',{name:'Return to the campaign',exact:true}).click();const recoveredCanvas=await mountainScholarPublicCanvas(page);assert.deepEqual(await coastalBoatyardNormalStores(page),normalSentinel);\n  await page.request.delete(control);requests.beginRecoveredOpening();await page.goto(base+'/opening?mode=demo');await demo.ready('coastalBoatyardGate');assert.deepEqual((await demo.state()).oasisJourney,demoBeforeFault.oasisJourney);assert.deepEqual(await coastalBoatyardNormalStores(page),normalSentinel);\n  const requestRecovery=await assertFirefoxOpeningRequestsRecovered(page,requests,faultSuffix),failed=[...requestRecovery.unexpectedFailures,...otherFailed];assert(requests.responses.every(row=>[200,206,304].includes(row.status)||row.status===404&&row.url.endsWith(faultSuffix)));\n  const bindingManifest=JSON.parse(await fs.readFile('src/data/opening/coastalBoatyardAudioBindings.json','utf8')),actualBindingDecodes=await decodeRegisteredOpeningAudio(page,base,bindingManifest.clips);assert.equal(actualBindingDecodes.length,76);\n  const mediaEnds=await page.evaluate"
+          },
+          {
+            "before": "actualPublicBackup:backup,actualGeneratedAudioEnds:mediaEnds",
+            "after": "actualPlayedStory:mode==='normal',actualBoatyardTrialPassed:mode==='normal',actualModelsEnded:true,actualPublicBackup:true,actualPublicBackupReceipt:backup,finalStateSHA256,publicBackupSHA256:backup.sha256,actualGeneratedAudioEnds:mediaEnds,actualBindingDecodes,normalLocalAndIndexedDbExactAcrossDemoAndRecovery:true,actualHTTPArtFailures:hits,recoveredCanvas,requestRecovery,responses:requests.responses"
+          },
+          {
+            "before": "processVolumeScale:0,elementsMuted:true,elementVolume:0,webAudioGain:0",
+            "after": "processVolumeScale:'0.0',elementsMuted:true,elementVolume:0,webAudioGain:0,playbackRate:4"
+          },
+          {
+            "before": "}catch(e){await fs.writeFile(out+'/failure.txt',e.stack+'\\n');",
+            "after": "}catch(e){await fs.writeFile(out+'/network-at-failure.json',JSON.stringify({responses:requests.responses,failed:requests.failed,otherFailed},null,2)+'\\n');await fs.writeFile(out+'/failure.txt',e.stack+'\\n');"
+          },
+          {
+            "before": "}finally{await browser.close();}\n}",
+            "after": "}finally{await browser.close();}\n },{upstream:base});\n}"
+          },
+          {
+            "before": "  }else{\n   await page.goto(base+'/game?mode=normal');await page.getByRole('button',{name:'Open menu',exact:true}).click();await page.getByText('Paused',{exact:true}).waitFor();await page.waitForTimeout(800);const sentinel=await coastalBoatyardNormalStores(page);normalSentinel=sentinel;assert(sentinel.idb.length>0);await page.goto(base+'/opening?mode=demo');await page.locator('canvas').waitFor();const original=await demo.state();presets=[];\n   for(const v of ['two-piece','three-piece'])for(const[id,moment]of Object.entries(COASTAL_BOATYARD_DEMO_MOMENTS)){\n    await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByLabel('Boatyard moment',{exact:true}).selectOption(id);await page.getByLabel('Boatyard measured patch',{exact:true}).selectOption(v);await page.getByRole('button',{name:'Enter boatyard moment',exact:true}).click();await demo.ready(coastalBoatyardDemoPose(id,v).map);const before=await demo.leaf();assert(before.demoSkips.length);assert.equal(before.attempts.length,0);assert.equal(before.practised.length,0);\n    const c=coastalBoatyardConversation(before);if(c){await demo.approach(c.person,true);if(id==='welcome-talk'){const names=Object.fromEntries(COASTAL_BOATYARD_CAST.map(([id,n])=>[id,n]));await demo.click('Hear '+names[c.person]);await demo.dialog().getByRole('button',{name:'Hear reply model 1',exact:true}).waitFor();const t=coastalBoatyardTurn(before);for(const n of [1,2])await demo.click('Hear reply model '+n);await demo.dialog().locator('[data-boatyard-reply=\"'+t.answer+'\"]').waitFor();assert((await demo.leaf()).heard);}await demo.click('Reveal answer');await demo.dialog().getByRole('button',{name:'Continue after reveal',exact:true}).waitFor();await demo.click('Continue after reveal');await demo.changed(before);await demo.close();}\n    let finiteWork=null;if(['hull-work','sail-work','attach-sail'].includes(before.phase)){const workId=COASTAL_BOATYARD_WORK_STEPS[before.work.tasks.length],target=COASTAL_BOATYARD_WORK_TARGETS[workId];await demo.approach(target.object);await demo.dialog().locator('[data-boatyard-work=\"'+workId+'\"]').click();await demo.changed(before);const actual=await demo.leaf(),stock=coastalBoatyardStock(actual.work);assert.equal(actual.work.tasks.length,before.work.tasks.length+1);assert.equal(actual.original,before.original);assert.equal(actual.current,before.current);for(const[key,total]of Object.entries({plank:1,pegs:2,wax:1,cloth:3,thread:1}))assert.equal(Object.values(stock[key]).reduce((a,b)=>a+b),total);finiteWork={id:workId,stock,actualPublicWork:true};await demo.close();}\n    const held=await demo.leaf();assert.equal(held.attempts.length,0);assert.equal(held.practised.length,0);for(const[key,value]of Object.entries(original.oasisJourney))if(key!=='coastalBoatyard')assert.deepEqual((await demo.state()).oasisJourney[key],value,'Unrelated demo leaf '+key);assert.deepEqual(await coastalBoatyardNormalStores(page),sentinel,'Exact normal stores after demo preset');presets.push({id,variant:v,actualPublicPreset:true,phase:held.phase,finiteWork});\n   }\n   const held=await demo.leaf();await page.reload();await demo.ready((await demo.opening()).map);assert.deepEqual(await demo.leaf(),held);backup=await exportRestore('actual-coastal-boatyard-public-demo-backup.json');assert.deepEqual(await coastalBoatyardNormalStores(page),sentinel);\n   await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset boatyard',exact:true}).click();await demo.ready('coastalBoatyardGate');assert.deepEqual(await demo.leaf(),freshCoastalBoatyard());assert.deepEqual(await coastalBoatyardNormalStores(page),sentinel);for(const[id,value]of Object.entries(original.oasisJourney))if(id!=='coastalBoatyard')assert.deepEqual((await demo.state()).oasisJourney[id],value);for(const[id,value]of Object.entries(original.demo.completedChecks||{}))if(!id.startsWith('coastalBoatyard:'))assert.deepEqual((await demo.state()).demo.completedChecks[id],value);\n  }",
+            "after": "  }else{\n   await page.goto(base+'/game?mode=normal');await page.getByRole('button',{name:'Open menu',exact:true}).click();await page.getByText('Paused',{exact:true}).waitFor();await page.waitForTimeout(800);normalSentinel=await coastalBoatyardNormalStores(page);assert(normalSentinel.idb.length>0);\n   await page.goto(base+'/opening?mode=demo');await demo.ready('bedroom');\n   presets=await runCoastalBoatyardPublicJourney(page,demo,{world:publicWorld,out,profile,exportRestore,normalStores:()=>coastalBoatyardNormalStores(page),normalSentinel});backup=presets.actualPublicBackupReceipt;\n  }"
+          },
+          {
+            "before": "journey,trial,presets,actualPlayedStory:",
+            "after": "journey,trial,publicJourney:presets,actualPlayedStory:"
+          }
+        ],
+        "frozenCandidate": ".local/complete-game-evidence/coastalBoatyard-player-browser-registration/candidates/scripts/coastalBoatyardFirefoxDriver.mjs",
+        "frozenCandidateSHA256": "d44e0d70edbf406f800b2f5de83ee2eb5e31cf5ad92c8dd402d5dcee5417457d",
+        "derivedContinuation": true,
+        "previousFrozenCandidate": ".local/complete-game-evidence/coastalBoatyard-stable-handoff-registration/candidates/scripts/coastalBoatyardFirefoxDriver.mjs",
+        "previousFrozenCandidateSHA256": "125af58fbc56afb08cb53b6c996ff0601e0a3b61c7bda46fa90e0185379ea756",
+        "readinessEdits": [
+          {
+            "before": "await page.getByRole('button',{name:'Open menu',exact:true}).click();await page.getByRole('button',{name:'Save / Load',exact:true}).click();",
+            "after": "await page.getByRole('button',{name:'Open menu',exact:true}).click();await coastalArrivalDrainNavigation(page);await page.getByRole('button',{name:'Save / Load',exact:true}).click();"
+          }
+        ],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-browser-candidates/candidates/scripts/coastalBoatyardFirefoxDriver.mjs"
+      },
+      {
+        "file": "scripts/coastalBoatyardBrowserHelpers.mjs",
+        "beforeSHA256": "d23e5de503997b62827082b54c3274dbbd5330bbbfdfce68b1eb5bcc99358fab",
+        "afterSHA256": "72f8a8078c64e30afb2c97d59079893598a54f281922906d3e265bddde4c7af5",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+        "edits": [
+          {
+            "before": "import {WORDS} from '../src/data/opening/learning.js';",
+            "after": "import {WORDS,wordModality,nextOpeningLetter} from '../src/data/opening/learning.js';"
+          },
+          {
+            "before": " async function finishWord(id){assert(WORDS[id],'Exact registered canonical word '+id);if(COASTAL_BOATYARD_WORDS[id])assert.equal(await dialog().locator('[data-word-context=\"'+id+'\"]').textContent(),COASTAL_BOATYARD_TEACHING[id].context);await click('Learn this word');await click('Hear the word');await click('Choose the word');const o=await opening();if(o.profile==='beginner')await click('Hear the question');await dialog().locator('[data-opening-choice=\"'+id+'\"]').click();await click('Continue');await click('Continue');if(await dialog().getByRole('heading',{name:/One new letter/}).count())throw Error('Complete the actual established letter lesson before continuing; this driver creates no letter evidence');}\n",
+            "after": " async function finishWord(id){\n  assert(WORDS[id],'Exact registered canonical word '+id);const prior=await opening(),letter=nextOpeningLetter(prior,id);\n  if(COASTAL_BOATYARD_WORDS[id])assert.equal(await dialog().locator('[data-word-context=\"'+id+'\"]').textContent(),COASTAL_BOATYARD_TEACHING[id].context);\n  await click('Learn this word');await click('Hear the word');await dialog().getByRole('button',{name:'Choose the word',exact:true}).waitFor();await click('Choose the word');\n  const q=dialog().locator('[data-opening-question=\"'+id+'\"]');await q.waitFor();assert.equal(await q.getAttribute('data-modality'),wordModality(prior,id));if(wordModality(prior,id)==='listen')await click('Hear the question');\n  await q.locator('[data-opening-choice=\"'+id+'\"]').click();await q.getByRole('status').filter({hasText:'Practised with support.'}).waitFor();await click('Continue');await click('Continue');\n  if(letter){await click('Hear this letter');await dialog().getByRole('button',{name:letter.letter,exact:true}).click();await dialog().getByRole('status').filter({hasText:'That is the letter.'}).waitFor();await click('Continue');}\n  const actual=await opening();assert(actual.words[id]?.taughtAt&&actual.words[id].modalities?.[wordModality(actual,id)]?.taughtAt);if(letter)assert(actual.letters[letter.letter]);\n }\n"
+          },
+          {
+            "before": " async function walkTo(destination){",
+            "after": " async function moveTo(goal){\n  for(let attempt=0;attempt<60;attempt++){\n   await settle();const root=await state(),o=await opening();if(o.position.x===goal.x&&o.position.y===goal.y)return;\n   const map=getOpeningMap(o.map,o.facts||{},root.oasisLife,root.villageLife,root.oasisJourney),encode=p=>p.x+','+p.y;\n   assert(!openingBlocked(map,goal.x,goal.y),'Collision-valid public carry target');\n   const queue=[o.position],previous=new Map([[encode(o.position),null]]),portals=new Set(map.interactions.filter(t=>t.warp).map(encode)),people=new Set(map.people.map(encode));let end;\n   for(let index=0;index<queue.length;index++){\n    const p=queue[index];if(p.x===goal.x&&p.y===goal.y){end=p;break;}\n    for(const[dx,dy]of[[0,1],[-1,0],[1,0],[0,-1]]){const next={x:p.x+dx,y:p.y+dy},key=encode(next);if(previous.has(key)||openingBlocked(map,next.x,next.y)||portals.has(key)||people.has(key))continue;previous.set(key,encode(p));queue.push(next);}\n   }\n   assert(end,'Actual collision-valid public pointer carry route');const route=[];for(let p=encode(end);p&&p!==encode(o.position);p=previous.get(p)){const[x,y]=p.split(',').map(Number);route.unshift({x,y});}\n   const guide=await page.locator('[data-opening-guide]').boundingBox(),inset=guide?Math.ceil(844-guide.y+12):0,focus=openingCameraFocus(map,o.position,390,844,2,inset),project=p=>({x:195+(p.x*16+8-focus.x)*2,y:422+(p.y*16+8-focus.y)*2});\n   const bottom=Math.min(670,await page.getByRole('button',{name:'Look or talk',exact:true}).evaluate(e=>e.parentElement.parentElement.getBoundingClientRect().top)-12),visible=p=>p.x>16&&p.x<374&&p.y>80&&p.y<bottom;let step;\n   for(const p of route){if(!visible(project(p)))break;step=p;}assert(step,'Visible public carry route step');const point=project(step);await page.mouse.click(point.x,point.y);await page.waitForTimeout(300);\n  }\n  throw Error('Actual public carry pointer route did not reach its target');\n }\n async function walkTo(destination){"
+          },
+          {
+            "before": "return {state,opening,leaf,dialog,click,ready,changed,settle,approach,walkTo,finishWord",
+            "after": "return {state,opening,leaf,dialog,click,ready,changed,settle,approach,moveTo,walkTo,finishWord"
+          }
+        ],
+        "frozenCandidate": ".local/complete-game-evidence/coastalBoatyard-player-browser-registration/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+        "frozenCandidateSHA256": "72f8a8078c64e30afb2c97d59079893598a54f281922906d3e265bddde4c7af5",
+        "derivedContinuation": true,
+        "previousFrozenCandidate": ".local/complete-game-evidence/coastalBoatyard-stable-handoff-registration/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+        "previousFrozenCandidateSHA256": "72f8a8078c64e30afb2c97d59079893598a54f281922906d3e265bddde4c7af5",
+        "readinessEdits": [],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-browser-candidates/candidates/scripts/coastalBoatyardBrowserHelpers.mjs"
+      },
+      {
+        "file": "scripts/coastalBoatyardNormalJourney.mjs",
+        "beforeSHA256": "3cecde481e487f699594a6472d8c4cc1c9fc4d94064d5cab91456c8c3b30bf96",
+        "afterSHA256": "83b6f0e0812dde1029926f46c373bd91a0118bca0248aa3e302050e524e5a25d",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/scripts/coastalBoatyardNormalJourney.mjs",
+        "edits": [
+          {
+            "before": "import assert from 'node:assert/strict';",
+            "after": "import {getOpeningMap,openingBlocked} from '../src/data/opening/placements.js';\nimport {coastalBoatyardPlayerCarry} from '../src/data/oasis/coastalBoatyardProjection.js';\nimport assert from 'node:assert/strict';\nasync function actualBoatyardCarryDirections(page,h,out,task){\n const work=structuredClone((await h.leaf()).work);assert(work.held,'A real finite item must already be carried');const rows=[];\n for(const[direction,dx,dy]of[['up',0,-1],['left',-1,0],['right',1,0],['down',0,1]]){\n  const root=await h.state(),o=await h.opening(),map=getOpeningMap(o.map,o.facts||{},root.oasisLife,root.villageLife,root.oasisJourney),people=new Set(map.people.map(p=>p.x+','+p.y));let pair;\n  for(let radius=0;radius<=4&&!pair;radius++)for(let y=o.position.y-radius;y<=o.position.y+radius&&!pair;y++)for(let x=o.position.x-radius;x<=o.position.x+radius;x++){\n   const end={x:x+dx,y:y+dy};if(openingBlocked(map,x,y)||openingBlocked(map,end.x,end.y)||people.has(x+','+y)||people.has(end.x+','+end.y)||map.interactions.some(t=>t.warp&&(Math.abs(t.x-x)+Math.abs(t.y-y)<=1||Math.abs(t.x-end.x)+Math.abs(t.y-end.y)<=1)))continue;pair={base:{x,y},end};break;\n  }\n  assert(pair,'A local clear pair for each actual carry direction');await h.moveTo(pair.base);await h.moveTo(pair.end);const actual=await h.opening();assert.equal(actual.position.dir,direction);assert.deepEqual((await h.leaf()).work,work);\n  const expectedNativeCarry=coastalBoatyardPlayerCarry(work,direction);assert(expectedNativeCarry);const screenshot=out+'/actual-'+task+'-carry-'+direction+'.png';await page.screenshot({path:screenshot});\n  rows.push({direction,map:actual.map,actualPosition:actual.position,actualPublicPointerSteps:true,actualHeldItem:work.held,finiteStockUnchanged:true,expectedNativeCarry,screenshot,ownerNativeVisualAcceptance:'pending'});\n }\n return rows;\n}"
+          },
+          {
+            "before": "lessons=[],turns=[],work=[],restores=[];",
+            "after": "lessons=[],turns=[],work=[],restores=[],carry=[];"
+          },
+          {
+            "before": "await page.screenshot({path:out+'/actual-'+id+'.png'});",
+            "after": "await page.screenshot({path:out+'/actual-'+id+'.png'});if(current.work.held)carry.push({task:id,item:current.work.held,directions:await actualBoatyardCarryDirections(page,h,out,id)});"
+          },
+          {
+            "before": "return {variant,lessons,turns,work,restores,actualPublicStory:true",
+            "after": "return {variant,lessons,turns,work,restores,carry,actualPublicStory:true"
+          },
+          {
+            "before": "export async function runCoastalBoatyardActualTrial(page,h){",
+            "after": "export async function runCoastalBoatyardActualTrial(page,h,{out,exportRestore}){"
+          },
+          {
+            "before": "const tools=page.getByRole('dialog').filter({has:page.getByRole('heading',{name:'Your words',exact:true})}),row=tools.locator('div').filter({has:page.locator('span').filter({hasText:WORDS[id].ar})}).filter({has:page.getByRole('button',{name:'Practise from memory',exact:true})}).last();",
+            "after": "const tools=page.getByRole('dialog',{name:'Opening word book'}),row=tools.locator('div > div').filter({has:page.getByText(WORDS[id].ar,{exact:true})}).last();"
+          },
+          {
+            "before": "const answers=[];for(let n=0;n<COASTAL_BOATYARD_DISTRICT.words.length;n++){",
+            "after": "const answers=[],restores=[];for(let n=0;n<COASTAL_BOATYARD_DISTRICT.words.length;n++){\n  if(n===7){await h.settle();const before=structuredClone(await h.state());await page.reload();await h.ready('coastalBoatyardLaunch');await h.dialog().locator('[data-opening-question]').waitFor();assert.deepEqual((await h.state()).opening.trial,before.opening.trial);restores.push({index:n,actualPartialTrialReload:true,activeTrialPreserved:true});}\n  if(n===11){const before=structuredClone(await h.state()),receipt=await exportRestore('actual-eleven-answer-trial-backup.json');await h.dialog().locator('[data-opening-question]').waitFor();assert.deepEqual((await h.state()).opening.trial,before.opening.trial);restores.push({index:n,actualPublicBackupRestored:true,activeTrialPreserved:true,...receipt});}\n "
+          },
+          {
+            "before": "await h.click('Continue');return {recalls,answers,actualTrialPassed:true,noClockOverride:true,humanAcceptance:'pending'};",
+            "after": "await h.click('Continue');if(await h.dialog().isVisible())await h.dialog().getByRole('button',{name:'Close',exact:true}).click();return {recalls,answers,restores,actualTrialPassed:true,noClockOverride:true,humanAcceptance:'pending'};"
+          }
+        ],
+        "frozenCandidate": ".local/complete-game-evidence/coastalBoatyard-player-browser-registration/candidates/scripts/coastalBoatyardNormalJourney.mjs",
+        "frozenCandidateSHA256": "065b63e112611ac7f1cda62d5384b057387eff5461e200d575eaf5c3ab706b2b",
+        "derivedContinuation": true,
+        "previousFrozenCandidate": ".local/complete-game-evidence/coastalBoatyard-stable-handoff-registration/candidates/scripts/coastalBoatyardNormalJourney.mjs",
+        "previousFrozenCandidateSHA256": "83b6f0e0812dde1029926f46c373bd91a0118bca0248aa3e302050e524e5a25d",
+        "readinessEdits": [],
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-browser-candidates/candidates/scripts/coastalBoatyardNormalJourney.mjs"
+      },
+      {
+        "file": "src/data/opening/coastalBoatyardAudioModels.json",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/data/opening/coastalBoatyardAudioModels.json",
+        "beforeSHA256": null,
+        "afterSHA256": "00887be86ba4c5ee98a6cd36721f9e29098dbb94ef0b37b4f44de9f0d7fb1170",
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-registration/coastalBoatyardAudioModels.json"
+      },
+      {
+        "file": "src/data/opening/coastalBoatyardAudioBindings.json",
+        "candidate": ".local/complete-game-evidence/coastalBoatyard-document-ready-native-application/candidates/src/data/opening/coastalBoatyardAudioBindings.json",
+        "beforeSHA256": null,
+        "afterSHA256": "d693d8145193548f7faeed78f77ac834f715aac8626ea9359ba900928cb9afdb",
+        "originalCandidate": ".local/complete-game-evidence/coastalBoatyard-player-registration/coastalBoatyardAudioBindings.json"
+      }
+    ],
+    "mediaCandidates": 160
+  },
+  "actualSourceProof": {
+    "file": ".local/nativeRuntimeEdition/nativeRuntimeEdition-source-proof.json",
+    "sha256": "9cec3f9bac7a8e6a47d5b1db852c003918d8dc4d766dcb419aab52fcf12abc8a",
+    "comparisons": 22186
+  },
+  "workerContract": {
+    "storage": "Existing worldContentPacks-v1 only",
+    "sourceCohorts": {
+      "current231": "13507fb0b92c8a2a7869bdaeac0942a91725e2610b7a526be6cd1c50b9e53fd4",
+      "futureBoatyard237": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015"
+    },
+    "packID": "<actual district>:native",
+    "activePrevious": "Existing real completed manifests, validated exact current images/canonical model rows",
+    "selectedVoicesMaximum": 64,
+    "wordDiagrams": "Verified word-<id>.png entries have maps:[], kept out of Phaser loading",
+    "coinstallBulkWorker": false,
+    "installedWorkerAcceptance": false,
+    "dependency": "Root nativeWorkerEdition selective worker, shell/source pins and controller/completed-pack handoff. Existing frozen WorldContentPacks/WorldStreaming guards remain stale and unchanged."
+  },
+  "applicationOrder": [
+    "Choose current231 or futureBoatyard237; reject all exact before-source, catalogue, source/cohort and private candidate drift. Preserve archived before bytes and failures.",
+    "Current route: after genuine current parents, apply its three independently guarded native host/root candidates as one operation, using current catalogue. No Boatyard or later-world completion is inferred.",
+    "Direct future route: after genuine Arrival/Boatyard, apply root guarded22 Boatyard source plus160 media prerequisites, then the three future host/root candidates against their exact prospective before hashes.",
+    "Incremental route: if current NativeRuntimeEdition is already applied, retain its cohort and actual receipts; apply the20 non-host Boatyard rows plus160 media, then the separately guarded current-to-future three-row receipt. Never overwrite a newer host with an old full before-source candidate.",
+    "Compose root nativeWorkerEdition with this exact selected source cohort and actual existing pack store. Do not coinstall the old bulk install. Verify actual worker status, complete selected pack and controllerchange before offline/fresh-document activation.",
+    "Root alone builds and runs serial genuine same-profile public/normal, interruption/hash-error/rollback, pagehide/re-entry/export/import/offline and measured resource journeys. New atlas/source editions require a fresh document."
+  ],
+  "normalDemo": "Actual persistConfig scopedStorage and demo IndexedDB retained byte-exact. Wrapper mode fixed at IS_DEMO; only that mode pose and original mode-local life startup allowed. No words/pages/rewards/speaking granted.",
+  "acceptancePending": [
+    "Actual registered host/build/browser/image/model ended/error proof",
+    "Actually installed selective worker/shell/downloaded complete pack/offline reopening",
+    "Measured performance/RSS/hardware and phone compositions",
+    "Qualified/native language/media and owner/human acceptance"
+  ]
+}
