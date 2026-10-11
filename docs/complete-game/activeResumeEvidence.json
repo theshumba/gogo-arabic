@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "currentLocalCheckpoint": "d9a1b0187cf61e0d11edfe947f7580fc77a4f811",
-  "status": "active",
+  "status": "paused",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z",
   "parentFilesCopiedExact": 106,
   "genuineSixPageParents": {
@@ -36,11 +36,14 @@
     "output": ""
   },
   "actualReaderLastObservation": {
-    "chunk_id": "7a4aec",
-    "wall_time_seconds": 5.001495834,
-    "session_id": 7538,
-    "original_token_count": 0,
-    "output": ""
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "25dfa8",
+      "wall_time_seconds": 1.8625e-05,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    }
   },
   "actualPrivateServerSession": 14931,
   "lettersStarted": false,
@@ -63,5 +66,26 @@
   "acceptedPages": 6,
   "mainPiecesRemaining": 31,
   "published": false,
-  "releaseReady": false
+  "releaseReady": false,
+  "pausedAtUTC": "2026-10-11T11:35:32.594946+00:00",
+  "ownerSaveCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T113532Z",
+  "currentLocalCheckpointBeforeSave": "6a1fad2f70ecbf9c40009f9d2438df99f267aa22",
+  "actualReaderSavedOutcome": {
+    "session": 7538,
+    "status": "closed before owner save stop; full result retained; tool exit code not reported",
+    "result": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/result.json",
+    "resultSHA256": "225e2d83742a159a9ccadf5fbdfc67b7d625db6bb4d7326340369da2ea9cb8cc",
+    "resultReportsPlayedStory": true,
+    "resultReportsTrialPassed": true,
+    "resultReportsBackupAndRecovery": true,
+    "resultErrors": [],
+    "resultFailed": [],
+    "actualTerminalExitCode": null,
+    "toolReceipt": ".local/complete-game-evidence/owner-pause-20261011T113532Z/actual-stop-tool-results.json",
+    "acceptedDistrict": false,
+    "mustNotBecomeEarnedPredecessorBeforeWholeCohortGate": true
+  },
+  "actualPrivateServerExitCode": 143,
+  "agentsInterrupted": 3,
+  "newBackgroundJobs": 0
 }

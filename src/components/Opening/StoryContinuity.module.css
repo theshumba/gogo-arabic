@@ -1,0 +1,6 @@
+.moment { color:var(--ink-primary); background:var(--surface-parchment); padding:12px; }
+.moment button,.moment select { min-height:48px; margin:4px; }
+.moment label { display:block; margin-block:8px; }
+.arabic { font-family:var(--font-arabic-body); font-size:1.5rem; line-height:2.2; direction:rtl; text-align:right; overflow-wrap:anywhere; padding-block:.35em; }
+.moment :focus-visible { outline:3px solid var(--ink-primary); outline-offset:3px; }
+@media(prefers-reduced-motion:reduce) { .moment * { transition:none; scroll-behavior:auto; } }

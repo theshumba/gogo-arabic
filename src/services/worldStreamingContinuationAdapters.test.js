@@ -1,0 +1,25 @@
+import {describe,it,expect,vi,afterEach} from 'vitest';
+import {createRequire} from 'node:module';
+import {worldStreamingContinuationPose,worldStreamingContinuationReplaceAnimations} from './worldStreamingContinuationAppearance.js';
+import {worldStreamingContinuationDisplays} from './worldStreamingContinuationDisplays.js';
+import {worldStreamingContinuationEncounter,WorldStreamingContinuationBattleSprites,worldStreamingContinuationBattleAction} from './worldStreamingContinuationBattle.js';
+import {createWorldStreamingContinuationLauncher} from './worldStreamingContinuationLauncher.js';
+import paths from '../data/calligraphyPaths.json';
+import {worldStreamingContinuationLetter} from './worldStreamingContinuationContracts.js';
+const require=createRequire(import.meta.url),AnimationManager=require('phaser/src/animations/AnimationManager.js'),EventEmitter=require('eventemitter3');
+const binding={key:'opening:people',look:'amal',kind:'native-cast',frameWidth:16,frameHeight:24};
+afterEach(()=>vi.useRealTimers());
+function engine(){
+ const frames={};for(let i=0;i<217*16;i++)frames[i]={cutWidth:16,cutHeight:24,name:String(i)};
+ const texture={key:'opening:people',frames};const textures={get:()=>texture,getFrame:(_,n)=>frames[n]};
+ const game={events:new EventEmitter(),textures},anims=new AnimationManager(game);anims.textureManager=textures;
+ const scene={textures,anims},actor={bodyKey:'opening:people',lastDir:'left',scene,anims:{stop:vi.fn(),play:vi.fn()},setTexture:vi.fn(),setScale:vi.fn(),setSize:vi.fn(),setOffset:vi.fn()};return {scene,actor};
+}
+describe('Continuation actual source and installed animation contracts, no player acceptance',()=>{
+ it('bounds every actual local tracing path without earning practice',()=>{expect(Object.keys(paths)).toHaveLength(28);for(const id of Object.keys(paths))expect(worldStreamingContinuationLetter(paths,id)).toBe(paths[id]);});
+ it('replaces all eight exact installed cardinal animation bindings, rejects legacy crop aliases',()=>{const {scene,actor}=engine();worldStreamingContinuationReplaceAnimations(scene,actor,binding);expect(scene.anims.get('body-walk-up').frames.map(f=>f.textureFrame)).toEqual([12,13,14,15]);worldStreamingContinuationReplaceAnimations(scene,actor,{...binding,look:'umm'});expect(scene.anims.get('body-walk-up').frames.map(f=>f.textureFrame)).toEqual([28,29,30,31]);expect(actor.setScale).toHaveBeenCalledWith(4);expect(()=>worldStreamingContinuationPose({...binding,key:'battle-player-simple-thobe'})).toThrow('compatible');});
+ it('counts actual scene-owned Text canvases and rejects a large or foreign generated texture',()=>{const canvas={},scene={children:{list:[]}},object={type:'Text',scene,canvas,texture:{key:'text-fixture',source:[{image:canvas,width:100,height:50}]}};scene.children.list=[object];expect(worldStreamingContinuationDisplays(scene,{keys:[]})).toEqual({generatedEntries:1,generatedBytes:20000});expect(()=>worldStreamingContinuationDisplays(scene,{keys:[]},{generatedBytes:1})).toThrow('budget');object.canvas={};expect(()=>worldStreamingContinuationDisplays(scene,{keys:[]})).toThrow('closure');});
+ it('refuses missing native encounter identity evidence and unsafe magic before action handling',()=>{expect(()=>worldStreamingContinuationEncounter({enemyParty:['sand-djinn']},null,()=>false)).toThrow('evidence');expect(()=>worldStreamingContinuationBattleAction('magic')).toThrow('Unsupported');expect(worldStreamingContinuationBattleAction('attack')).toBe('attack');});
+ it('advances only on the exact actual action-ended callback and invalidates it on destruction',()=>{const sprite=new EventEmitter();sprite.play=vi.fn();sprite.destroy=vi.fn();sprite.scene={};let valid=true;const manager=new WorldStreamingContinuationBattleSprites({anims:{exists:()=>true,remove:vi.fn()}},{},()=>{if(!valid)throw Error('stale');},vi.fn()),cb=vi.fn();manager.playerSprite=sprite;manager.playPlayerAttack(cb);sprite.emit('animationcomplete',{key:'another'});expect(cb).not.toHaveBeenCalled();sprite.emit('animationcomplete',{key:'player-attack'});expect(cb).toHaveBeenCalledTimes(1);manager.playPlayerAttack(cb);valid=false;manager.destroy();sprite.emit('animationcomplete',{key:'player-attack'});expect(cb).toHaveBeenCalledTimes(1);});
+ it('checks a real connected ref before import and rejects unmounted late registrations',async()=>{const load=vi.fn();const absent=createWorldStreamingContinuationLauncher({getGame:()=>null,loadScene:load,canUse:()=>true,context:()=>''});await expect(absent.launch({letterId:'alif'})).rejects.toThrow('unavailable');expect(load).not.toHaveBeenCalled();let resolve;const add=vi.fn(),world={worldStreamingContinuation:{},sceneStackManager:{isInBuilding:false,pushScene:vi.fn()}},game={scene:{getScene:()=>world,add}};const launcher=createWorldStreamingContinuationLauncher({getGame:()=>game,loadScene:()=>new Promise(r=>resolve=r),canUse:()=>true,context:()=>''}),job=launcher.launch({letterId:'alif'}),reject=expect(job).rejects.toThrow('changed');launcher.dispose();resolve(class{});await reject;expect(add).not.toHaveBeenCalled();});
+});

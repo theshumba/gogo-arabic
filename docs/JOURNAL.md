@@ -2488,3 +2488,12 @@ Streaming reaches a frozen source handoff for the current native places and olde
 Cloud continuity also freezes its source. It keeps each verified account separate, preserves local backups beside conflicting cloud records and excludes learner recordings and study data. Its real service and account setup remain missing, so no successful local fixture becomes a working cloud claim. A separate silent runtime journey is being prepared, while the actual harbour reader continues alone. Both handoffs are saved locally and nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. The reader journey runs silently and letters waits for its own fresh route. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The full local goal is active.
+
+
+## 240. Everything waits in another local save
+
+Melusi has only one percent of the weekly allowance left and asks to save everything immediately. The three agents stop where they are. Their unfinished work on compatible places, runtime observations and native story returns goes into a local checkpoint with exact private copies. Earlier frozen handoffs remain intact, and the original owner working files keep separate copies.
+
+The quiet harbour traveller has a full saved account of the story, trial, backup and recovered world. The closed-session tool response carries no final exit code, so that missing evidence stays explicit and earns no new acceptance. Letters has not begun. The private server closes, no further game journey starts, and nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. All progress is saved locally and work is paused at the owner's request.

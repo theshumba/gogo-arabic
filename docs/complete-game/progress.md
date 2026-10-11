@@ -1,5 +1,14 @@
 # Complete game progress
 
+## Owner save and pause, 11 October at 11:35 UTC
+
+All three agents are interrupted and the exact private game tasks are closed. The latest local checkpoint preserves 44 unfinished continuation, runtime-harness and native-story files, the specific falcon-art gap, private source artifacts and game evidence. Six mixed owner files have exact private copies and remain outside the commit. Earlier streaming, cloud and reply source handoffs remain frozen.
+
+The reader has a retained full result reporting the story, trial, public backup and recovery with no recorded errors. Its closed-session tool response omits the exit code, so the actual terminal remains unknown and the whole cohort gate is not passed. Letters has not started. The already successful beginner and compiled-public cohorts remain preserved. No new acceptance is inferred.
+
+Counts remain 36 accepted districts, six pages and 31 main pieces remaining, plus the full optional, continuing-life, systems and qualified/native/human/owner scope. Build 2c5fb41a08aa is unchanged. Read PAUSED-2026-10-11.md, resume-state.json and pausedSourceCheckpoint.json before resuming. Everything is local and unpublished; work is paused at Melusi's request.
+
+
 ## Streaming and cloud source handoffs frozen, 11 October
 
 WorldStreaming36 is frozen with finite metadata activation for231 native places and24 legacy zones,72 scoped checks and exact private candidates. It retains per-place loading, cancellation, previous-place recovery, texture bounds and renderer shutdown. These file-dimension budgets are not measured Firefox memory. Shared native application and actual offline/device/player journeys remain pending. Compatible legacy subscene/appearance/equipment continuation now has independent ownership and keeps the original freeze exact.

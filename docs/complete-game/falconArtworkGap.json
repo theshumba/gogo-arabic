@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "checkedAtUTC": "2026-10-11T11:28:43.477341+00:00",
+  "scope": "Suitable falcon art for the existing frozen fictional care activity",
+  "existingHandoff": "docs/complete-game/falconryJourney-handoff.md",
+  "existingAllowlistSHA256": "a0aee833fbc4c418b8a5e78d33e9feaf600919e817f27464432a240268901a04",
+  "existingResourcesSHA256": "c07106c288fbb6c52cba6af48db41f9926d9495d17befb4813fc529e31fe0ef1",
+  "localObservation": {
+    "falconHawkEagleNamedFilesUnderAssetLibraryArt": 0,
+    "birdPacksMarkedNonCommercial": [
+      "art/animals/yahallogames--pixel-fluffy-birds",
+      "art/animals/pixel-wanderer--free-pixel-animal-pack-16x16-weekly-updates"
+    ],
+    "existingPrivateStudiesAreApproval": false
+  },
+  "primarySourceCandidate": {
+    "name": "Falconpack",
+    "creator": "seethingswarm",
+    "source": "https://seethingswarm.itch.io/falconpack",
+    "observedUSDMinimum": 11.99,
+    "publishedPurpose": "Side-scrolling and platform games",
+    "listedAnimations": 16,
+    "commercialUseAndModificationStated": true,
+    "standaloneOpenDistributionForbidden": true,
+    "nativeFrameDimensionsVerified": false,
+    "fourDirectionTopDownPoseVerified": false,
+    "ownerAnimalStyleApproved": false,
+    "purchased": false,
+    "downloaded": false,
+    "applied": false,
+    "suitableFalconEstablished": false,
+    "decision": "Do not buy or integrate from this evidence. Source permission and side-on animation do not establish compatible native top-down art."
+  },
+  "rules": [
+    "Keep the approved native pixel size and Kenmi animal quality.",
+    "Keep the 52 rejected original animals excluded.",
+    "No Seliel/Mana Seed or non-commercial bird substitution.",
+    "No individually approved falcon art or handling-care review is inferred."
+  ],
+  "actualFalconryDelivered": false,
+  "actualPlayerAccepted": false,
+  "actualNativeOrOwnerAccepted": false,
+  "productionWrites": 0,
+  "sharedApplication": false,
+  "spent": 0,
+  "published": false,
+  "releaseReady": false
+}
