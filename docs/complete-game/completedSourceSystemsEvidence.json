@@ -180,5 +180,42 @@
     "sourceChecks": 10,
     "sharedApplied": false,
     "actualPlayerAcceptance": false
+  },
+  "coastalDeliveriesRegistration": {
+    "namespace": "coastalDeliveriesRegistration",
+    "ownedFilesExact": 22,
+    "privatePinsExact": 219,
+    "allowlist": "docs/complete-game/coastalDeliveriesRegistrationOwnedFiles.json",
+    "allowlistSHA256": "523e41348e9229c7143f3dcc453ff92424b50b7eaec394a3f70be793623821fd",
+    "privateReceipt": ".local/coastalDeliveriesRegistration/coastalDeliveriesRegistration-ready-source-hashes.json",
+    "privateReceiptSHA256": "48df174475a096ce2153e930a9924aa05ae341c4f91422126e1865b163357294",
+    "files": 22,
+    "status": "frozen-source-only",
+    "sourceApplicationRows": 10,
+    "additiveMediaRows": 162,
+    "sourceChecks": 15,
+    "registeredCandidatePlaces": 255,
+    "registeredCandidateCast": 241,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false
+  },
+  "cloudDurableRepository": {
+    "namespace": "cloudDurableRepository",
+    "ownedFilesExact": 20,
+    "privatePinsExact": 238,
+    "allowlist": "docs/complete-game/cloudDurableRepositoryOwnedFiles.json",
+    "allowlistSHA256": "944e6fd6fda51f6a7e5f0c7a956445774079d8f23a8fee83079a484d70b08041",
+    "privateReceipt": ".local/cloudDurableRepository/source-evidence.json",
+    "privateReceiptSHA256": "ed6a44d532130d94e4e3d83e8ab838543d1d45a7a0773dec9c35da2cb705efdd",
+    "files": 20,
+    "status": "frozen-source-only",
+    "retainedSourceChecks": 21,
+    "currentRouteGroups": 6,
+    "durablePrivateBytes": 19035852,
+    "realProjectedSnapshotBytes": 625744,
+    "orderedChunks": 10,
+    "sharedApplied": false,
+    "actualCloudAccountDeviceAcceptance": false,
+    "actualHardwarePowerLossAcceptance": false
   }
 }

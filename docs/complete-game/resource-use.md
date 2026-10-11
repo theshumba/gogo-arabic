@@ -818,3 +818,11 @@ Native preparation uses the original3472 decoded cast frames, actual616 meaning 
 ## Disk capacity and unfinished work
 
 Actual filesystem writes return ENOSPC across all three independent jobs and the reader route. Read-only capacity reports roughly120MB free on the Data volume. Root identifies six GoGo/Vite cache directories totaling about140MB, without deletion; this is insufficient build/snapshot headroom. New DurableRepository21-check source evidence uses real local disk, separate CAS processes, restart and genuine snapshot bytes. NativeOfflineIntegration retains its actual m4a contract failure and partial build errors. Deliveries retains its original failures and successful source/media proof. No actual configured cloud or installed offline claim follows.
+
+## Capacity recovery and retained source guards
+
+Actual filesystem headroom recovers above5GiB, with a1.5GiB reserve required before larger allocations. The fresh reader uses the same54 signed source and154 media pins,36 exact genuine reader-parent files and unchanged silent Firefox helpers. Existing source workers continue in their own namespaces. Deliveries identifies two retained evidence-only global art-builder rows incorrectly required by the frozen Travel/Islets live gates; the old signed packages remain unchanged while explicit successors are prepared. Source preparation still grants no player, device, cloud or language acceptance.
+
+## Deliveries and durable-save frozen intake
+
+Root retains exact byte inventories for Deliveries22 and DurableRepository20, together457 private pins. Deliveries composes signed Islets source/media and preserves four real decoded cast prefixes. Durable local proof uses actual disks, subprocess locks, interrupted writes, installed Express5.2.1, genuine large snapshots and bounded lifecycle shutdown. Synthetic source/route fixtures remain explicit. New local service integration uses an isolated repository and synthetic loopback accounts, never existing accounts or provider connections. Old signed source and original owner files remain exact.

@@ -1,5 +1,6 @@
 """Apply retained authored Deliveries semantic edits to the exact signed Islets graph, privately."""
 from pathlib import Path
+import os
 import json,hashlib,importlib.util,sys
 sys.dont_write_bytecode=True
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.local/coastalDeliveriesRegistration/source-v2'
@@ -10,6 +11,7 @@ def checked(file,h):
  b=(ROOT/file).read_bytes();assert sha(b)==h,file;return b
 
 def main():
+ v=os.statvfs(ROOT);assert v.f_bavail*v.f_frsize>=1610612736,'Stop allocation below the1.5GiB root evidence reserve'
  assert not OUT.exists(),'Keep every earlier proposal and failure'
  signedBytes=checked(SIGNED,'0e7f6b9d32b5e1d7dff3fb80c17724fa56a78091d05480dc684cea5e9c80dbf6');signed=json.loads(signedBytes)
  for f,h in {**signed['files'],**signed['privateArtifactPins']}.items():checked(f,h)

@@ -1,0 +1,34 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/coastalDeliveriesRegistration-adapter-proof.mjs",
+    "scripts/coastalDeliveriesRegistration-apply.mjs",
+    "scripts/coastalDeliveriesRegistration-browser-helpers.mjs",
+    "scripts/coastalDeliveriesRegistration-compose.py",
+    "scripts/coastalDeliveriesRegistration-firefox.mjs",
+    "scripts/coastalDeliveriesRegistration-freeze.mjs",
+    "scripts/coastalDeliveriesRegistration-graph.mjs",
+    "scripts/coastalDeliveriesRegistration-journey.mjs",
+    "scripts/coastalDeliveriesRegistration-media.py",
+    "scripts/coastalDeliveriesRegistration-native-proof.mjs",
+    "scripts/coastalDeliveriesRegistration-parent.mjs",
+    "scripts/coastalDeliveriesRegistration-plan.mjs",
+    "scripts/coastalDeliveriesRegistration-preflight.mjs",
+    "scripts/coastalDeliveriesRegistration-public-journey.mjs",
+    "scripts/coastalDeliveriesRegistration-runtime.mjs",
+    "scripts/coastalDeliveriesRegistration-source-proof.mjs",
+    "scripts/coastalDeliveriesRegistration-space.mjs",
+    "scripts/coastalDeliveriesRegistration.test.mjs",
+    "docs/complete-game/coastalDeliveriesRegistrationHandoff.md",
+    "docs/complete-game/coastalDeliveriesRegistrationIntegration.json",
+    "docs/complete-game/coastalDeliveriesRegistrationResources.json",
+    "docs/complete-game/coastalDeliveriesRegistrationOwnedFiles.json"
+  ],
+  "actualPlayerAcceptance": false,
+  "excluded": [
+    "all .local evidence/media/candidates",
+    "existing authored Deliveries source",
+    "shared runtime/public/dist/owner files",
+    "frozen Islets19 Travel18 WorldStreaming36 WorldStreamingContinuation22"
+  ]
+}

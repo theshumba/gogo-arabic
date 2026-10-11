@@ -4,6 +4,9 @@ No listener, credentials, external service, file deletion or replacement of earl
 import sys,os,json,time,hashlib,uuid,fcntl,select,re
 from pathlib import Path
 DIRECTORY=Path(sys.argv[1]);BINDING=json.loads(sys.argv[2]);MODE=sys.argv[3]
+ARCHIVE_ROOT=DIRECTORY
+while ARCHIVE_ROOT.name!='cloudDurableRepository' and ARCHIVE_ROOT.parent!=ARCHIVE_ROOT:ARCHIVE_ROOT=ARCHIVE_ROOT.parent
+if ARCHIVE_ROOT.name!='cloudDurableRepository':raise ValueError('Owned private archive root is required')
 LOGICAL=16*1024*1024;PHYSICAL=BINDING['archiveBytes'];ROOT_PHYSICAL=128*1024*1024;FILES=BINDING['files'];DEADLINE=15
 os.umask(0o077)
 if not 1024<=PHYSICAL<=64*1024*1024 or not 4<=FILES<=512:raise ValueError('Invalid explicit retained archive limits')
@@ -23,9 +26,7 @@ def total_bytes(root):
 def bounds(add_bytes=0,add_files=0):
  size,count=total_bytes(DIRECTORY)
  if size+add_bytes>PHYSICAL or count+add_files>FILES:raise ValueError('Immutable local repository is full; previous rows are retained')
- base=DIRECTORY
- while base.name!='cloudDurableRepository' and base.parent!=base:base=base.parent
- if base.name!='cloudDurableRepository' or total_bytes(base)[0]+add_bytes>ROOT_PHYSICAL:raise ValueError('Private source evidence exceeds its finite disk budget')
+ if total_bytes(ARCHIVE_ROOT)[0]+add_bytes>ROOT_PHYSICAL:raise ValueError('Private source evidence exceeds its finite disk budget')
 def immutable(prefix,data,sequence):
  name=f'{prefix}-{sequence:08d}-{uuid.uuid4().hex}-{sha(data)}.json';pending=DIRECTORY/(name+'.pending');final=DIRECTORY/name
  bounds(len(data),1)
@@ -71,13 +72,15 @@ try:
  if DIRECTORY.is_symlink():raise ValueError('Private repository directory cannot be a symbolic link')
  lock_path=DIRECTORY/'repository.lock'
  fd=os.open(lock_path,os.O_RDWR|os.O_CREAT|getattr(os,'O_NOFOLLOW',0),0o600)
- with os.fdopen(fd,'a+b') as lock:
+ budget_fd=os.open(ARCHIVE_ROOT/'archive-budget.lock',os.O_RDWR|os.O_CREAT|getattr(os,'O_NOFOLLOW',0),0o600)
+ with os.fdopen(budget_fd,'a+b') as budget,os.fdopen(fd,'a+b') as lock:
   end=time.monotonic()+DEADLINE
-  while True:
-   try:fcntl.flock(lock.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB);break
-   except BlockingIOError:
-    if time.monotonic()>=end:raise TimeoutError('Durable local CAS lock deadline exceeded')
-    time.sleep(.01)
+  for held in [budget,lock]:
+   while True:
+    try:fcntl.flock(held.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB);break
+    except BlockingIOError:
+     if time.monotonic()>=end:raise TimeoutError('Durable local CAS lock deadline exceeded')
+     time.sleep(.01)
   binding_file=DIRECTORY/'binding.json'
   if binding_file.exists():
    if json.loads(binding_file.read_bytes())!=BINDING:raise ValueError('The repository source/account binding differs; explicit migration required')

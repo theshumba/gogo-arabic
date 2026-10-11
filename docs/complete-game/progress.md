@@ -1627,3 +1627,11 @@ The actual letter-aware court-first whole route88188 completes with real tool/ch
 ## Actual disk capacity failure
 
 The reader92894 ends1 with an actual ENOSPC disk-write failure; partial story and crate backups are preserved, not accepted. All three workers stop writes and the owned private server exits143. The35 unfinished source files and private hashes receive a local checkpoint. Durable local checks21 pass; offline checks7 pass/1 fail on existing m4a path policy; Deliveries proofs pass with finishing work pending. The full goal remains active, waiting for external disk capacity. The passed letters/beginner/public routes stay retained. Nothing is deleted or published.
+
+## Actual capacity recovery and silent continuation
+
+The disk now has more than5GiB free. All three worker slots resume the existing Deliveries, native offline and durable-save namespaces. Fresh reader98286 starts silently in its own evidence folder from the exact genuine six-page parent; successful letters88188, beginner21468 and public57056 remain retained. No previous disk failure is erased and no district is accepted before four successful whole processes. Counts remain36 districts, six pages and31 main pieces plus the full wider objective. Everything remains local and unpublished.
+
+## Frozen Deliveries and durable local repository
+
+Deliveries22 freezes10 application rows and162 additive media against the exact future Islets graph, preserving all217/223/229/235 cast prefixes. Its15 source checks pass, with no played application or genuine Islets parent yet. DurableRepository20 preserves complete625,744-byte snapshots, old receipts and separate-process CAS/restart through21 retained checks and six installed Express route groups. Their exact42 owned files and457 private pins receive a local checkpoint. The two freed worker slots continue explicit coastal live-gate successors and isolated local cloud-service integration. Current reader98286 stays silent. Aggregate acceptance remains36 districts and six pages, with31 main pieces plus the wider objective outstanding.

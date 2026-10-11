@@ -1,6 +1,7 @@
 """Generate only private Deliveries media. Copy the exact 235-row prefix, never redraw it."""
 from pathlib import Path
 from PIL import Image
+import os
 import json,hashlib,importlib.util,sys,shutil,wave,struct
 sys.dont_write_bytecode=True
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.local/coastalDeliveriesRegistration/media-v1'
@@ -9,6 +10,7 @@ def load(name,file):
  spec=importlib.util.spec_from_file_location(name,ROOT/file);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
 
 def main():
+ v=os.statvfs(ROOT);assert v.f_bavail*v.f_frsize>=1610612736,'Stop allocation below the1.5GiB root evidence reserve'
  assert not OUT.exists(),'Preserve all earlier media candidates'
  source=json.loads((ROOT/'.local/coastalDeliveriesRegistration/source-v2/proposal.json').read_text());data=json.loads((ROOT/'.local/coastalDeliveriesRegistration/placements.json').read_text());priorReceipt=source['predecessorMediaReceipts'][-1];old=json.loads((ROOT/priorReceipt['file']).read_text());assert sha(ROOT/priorReceipt['file'])==priorReceipt['sha256']
  for file,h in source['ownerMixedFilePins'].items():assert sha(ROOT/file)==h,file

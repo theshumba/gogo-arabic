@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "336f75a2fa07de82d69dcaf3b39d2ef3a0fe4e18",
-  "status": "active, waiting for disk capacity",
-  "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z",
-  "parentFilesCopiedExact": 106,
+  "currentLocalCheckpoint": "f521e33871c20748866c5a2df53f3ba0878701c7",
+  "status": "active",
+  "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
+  "parentFilesCopiedExact": 36,
   "genuineSixPageParents": {
     "reader": {
       "stateSHA256": "0b240bc49dd0b556d539f8d5c15b20fdce7db265cbf137fd6aa7362b74d5c054",
@@ -27,20 +27,20 @@
     "original_token_count": 36,
     "output": "{\"sourcePins\":54,\"mediaPins\":154,\"genuineSixPageParents\":[\"reader\",\"letters\",\"beginner\"],\"browserLaunches\":0,\"wholeArrivalAcceptance\":false}\n"
   },
-  "actualReaderSession": 92894,
+  "actualReaderSession": 98286,
   "actualReaderLaunchTool": {
-    "chunk_id": "12b9ad",
-    "wall_time_seconds": 1.001691083,
-    "session_id": 7538,
+    "chunk_id": "1b3965",
+    "wall_time_seconds": 1.00192175,
+    "session_id": 98286,
     "original_token_count": 0,
     "output": ""
   },
   "actualReaderLastObservation": {
-    "status": "closed; actual tool exit code was not reported",
+    "status": "running silently",
     "actualExitCode": null,
-    "rawReceipt": ".local/complete-game-evidence/owner-pause-20261011T113532Z/actual-stop-tool-results.json"
+    "rawLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json"
   },
-  "actualPrivateServerSession": 91780,
+  "actualPrivateServerSession": 23863,
   "lettersStarted": true,
   "retainedCompletedWholeJobs": {
     "beginner": {
@@ -80,13 +80,12 @@
     "acceptedDistrict": false,
     "mustNotBecomeEarnedPredecessorBeforeWholeCohortGate": true
   },
-  "actualPrivateServerExitCode": 143,
   "agentsInterrupted": 0,
-  "newBackgroundJobs": 0,
+  "newBackgroundJobs": 2,
   "resumedAtUTC": "2026-10-11T22:11:34.587459+00:00",
-  "actualReaderCurrentStatus": "ended1; actual ENOSPC disk write, incomplete/unaccepted",
+  "actualReaderCurrentStatus": "running silently, fresh reader whole route after disk recovery",
   "actualLettersSession": 88188,
-  "actualLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-launch-tool-results.json",
+  "actualLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json",
   "actualProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-letters-whole-process.json",
   "actualLettersSavedOutcome": {
     "schemaVersion": 1,
@@ -108,12 +107,15 @@
   },
   "actualLettersStatus": "passed actual whole route0; independent cohort still pending",
   "agentsStopped": 0,
-  "actualOwnedBackgroundJobsRunning": false,
+  "actualOwnedBackgroundJobsRunning": true,
   "currentLocalCheckpointBeforeResume": "f5768972867d7d12dfe79097c9ec9efada1d9571",
   "actualPreflight": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-resumed-preflight-final.json",
-  "actualReaderProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-reader-whole-process.json",
-  "actualWholeTerminalFile": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-four-whole-terminals.json",
-  "actualReaderTerminal": {
+  "actualReaderProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-reader-whole-process.json",
+  "actualWholeTerminalFile": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-four-whole-terminals.json",
+  "actualReaderTerminal": null,
+  "agentsStoppedForDiskCapacity": 0,
+  "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint",
+  "retainedDiskFailedReaderTerminal": {
     "session": 92894,
     "actualExitCode": 1,
     "actualToolTerminal": {
@@ -128,6 +130,7 @@
     "diskWriteFailure": "ENOSPC opening network-at-failure.json",
     "published": false
   },
-  "agentsStoppedForDiskCapacity": 3,
-  "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint"
+  "previousPrivateServerExitCode": 143,
+  "actualCapacityRecovery": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-capacity-recovery.json",
+  "actualPreparedParents": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-parent-preparation.json"
 }

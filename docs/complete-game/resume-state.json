@@ -3,11 +3,18 @@
   "ownerRequestedSaveAndStop": false,
   "reason": "Owner explicitly reactivated the full local goal and said continue finishing everything",
   "branch": "feat/oasis-visual-direction",
-  "previousLocalCheckpoint": "f5768972867d7d12dfe79097c9ec9efada1d9571",
+  "previousLocalCheckpoint": "f521e33871c20748866c5a2df53f3ba0878701c7",
   "sourceCheckpointCounts": {
-    "nativeOfflineIntegration": 9,
-    "coastalDeliveriesRegistration": 15,
-    "cloudDurableRepository": 11
+    "nativeRuntimeEdition": 19,
+    "nativeWorkerEdition": 7,
+    "cloudSnapshotContinuation": 26,
+    "coastalTravelRegistration": 18,
+    "coastalIsletsRegistration": 19,
+    "nativeOfflineIntegrationUnfinished": 9,
+    "coastalDeliveriesRegistrationUnfinished": 15,
+    "cloudDurableRepositoryUnfinished": 11,
+    "coastalDeliveriesRegistration": 22,
+    "cloudDurableRepository": 20
   },
   "protectedOwnerFilesCopiedPrivately": {
     "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
@@ -17,16 +24,17 @@
     "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
     "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
   },
-  "privateCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z",
-  "agents": "All three stopped disk writes;35 unfinished owned files saved",
+  "privateCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
+  "agents": "Three workers active: guarded coastal live-gate successors, native offline integration, and isolated local cloud service integration",
   "actualReader": {
-    "session": 92894,
-    "status": "ended1, actual ENOSPC disk-write failure",
+    "session": 98286,
+    "status": "running silently, fresh warehouse-first whole route after actual capacity recovery",
     "variant": "warehouse-first",
-    "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/evidence/gogo-coastal-arrival-reader-warehouse-first",
-    "externalProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-reader-whole-process.json",
+    "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/evidence/gogo-coastal-arrival-reader-warehouse-first",
+    "externalProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-reader-whole-process.json",
+    "actualLaunchTool": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json",
     "acceptedDistrict": false,
-    "actualTerminalExitCode": 1
+    "actualTerminalExitCode": null
   },
   "lettersFreshWhole": "Completed actual whole court-first exit0, no full cohort acceptance until reader",
   "beginnerWhole": {
@@ -53,12 +61,11 @@
   "status": "active",
   "resumedAtUTC": "2026-10-11T22:11:34.587459+00:00",
   "previousPauseCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T113532Z",
-  "actualViteSession": 91780,
-  "actualViteTerminalExitCode": 143,
+  "actualViteSession": 23863,
   "storyContinuity": "28 frozen source files saved",
   "worldRuntimeEvidence": "21 frozen source files already committed; no actual runtime/performance journey",
-  "resumeNext": "After disk space is freed, resume three stopped workers from exact35-file checkpoint and run a fresh reader warehouse-first whole route from genuine six-page parent in a fresh output folder. Preserve successful letters88188, beginner21468 and public57056; never reuse partial reader as earned parent. Four successful wholes still gate independent cohort and Boatyard application",
-  "actualOwnedBackgroundJobsRunning": false,
+  "resumeNext": "Fresh reader98286 must actually end0 before the four-whole cohort collector. Preserve successful letters88188, beginner21468 and public57056. Then create an independent played Arrival cohort and apply Boatyard only through its guarded atomic applicator. Continue all three workers with at least1.5GiB allocation reserve.",
+  "actualOwnedBackgroundJobsRunning": true,
   "actualLetters": {
     "session": 88188,
     "status": "passed-whole-route",
@@ -71,8 +78,8 @@
     "actualResultSHA256": "f3b695ba4fa4c6494a6175471bc2f2adacf7e1b6eca8c608b3a4486990ed2b59",
     "actualProcessReceiptSHA256": "fca5ac888d95ebf788ea8da0d145dba79bb90d778b900cd0698da4138130ba7c"
   },
-  "nativeRuntimeEdition": "9 unfinished source files and 679 private artifact pins saved; compiler and hosts unfinished",
-  "coastalTravelRegistration": "9 unfinished source files and 209 private artifact pins saved; drivers untested",
+  "nativeRuntimeEdition": "19-file frozen source package, 17 code/metadata files committed and two exact generated indices retained locally/private",
+  "coastalTravelRegistration": "18-file frozen source package; actual genuine Boatyard parents and played registration pending",
   "retainedPreviousReader": {
     "session": 7538,
     "status": "Retained complete result; actual prior tool exit unreported",
@@ -80,6 +87,20 @@
     "acceptedDistrict": false,
     "mustNotBecomeEarnedPredecessorBeforeWholeCohortGate": true
   },
-  "waitingFor": "External disk capacity, at least5GB requested",
-  "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint"
+  "waitingFor": null,
+  "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint",
+  "retainedDiskFailedReader": {
+    "session": 92894,
+    "status": "ended1, actual ENOSPC disk-write failure",
+    "variant": "warehouse-first",
+    "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/evidence/gogo-coastal-arrival-reader-warehouse-first",
+    "externalProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-reader-whole-process.json",
+    "acceptedDistrict": false,
+    "actualTerminalExitCode": 1
+  },
+  "previousPrivateViteTerminalExitCode": 143,
+  "capacityRecoveredAtUTC": "2026-10-11T22:59:33.488758+00:00",
+  "actualCapacityRecoveredBytes": 5247713280,
+  "coastalDeliveriesRegistration": "22 frozen source files,10 application rows and162 additive media; actual genuine Islets parents and played acceptance pending",
+  "cloudDurableRepository": "20 frozen source files, real local durable/CAS/restart proof; actual cloud account/device/hardware acceptance pending"
 }

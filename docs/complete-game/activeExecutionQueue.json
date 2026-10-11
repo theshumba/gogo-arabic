@@ -4,7 +4,7 @@
   "status": "active",
   "maximumConcurrentAgents": 4,
   "primaryIncluded": true,
-  "activeWorkers": 0,
+  "activeWorkers": 3,
   "ownerAuthorizesWorkflowsAndMaximumSubagents": true,
   "scopeUnchanged": true,
   "published": false,
@@ -12,36 +12,40 @@
     {
       "owner": "/root",
       "work": "Actual silent Arrival reader whole route",
-      "session": 92894,
-      "source": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z",
-      "status": "stopped writes; waiting for disk capacity",
-      "nextGate": "Four genuine actual whole exits0 before independent played cohort and Boatyard application"
+      "session": 98286,
+      "source": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
+      "status": "running silently in private Firefox",
+      "nextGate": "Four genuine actual whole exits0 before independent played cohort and Boatyard application",
+      "privateViteSession": 23863
     },
     {
       "owner": "/root/baghdad_content",
-      "work": "Coastal Deliveries registration from exact frozen Islets graph",
-      "namespace": "coastalDeliveriesRegistration",
-      "status": "stopped writes; waiting for disk capacity",
-      "preserve": "Travel18, Islets19 and all old cast/guards",
-      "nextGate": "Genuine same-profile whole Islets parent before actual browser"
+      "work": "Explicit guarded Travel/Islets live-gate successors preserving evidence-only bulk builders",
+      "namespace": "coastalRegistrationLiveGates",
+      "status": "active, separate owned source namespace",
+      "preserve": "Frozen Deliveries22, Travel18, Islets19 and exact original global builders",
+      "nextGate": "Exact source successor and genuine-parent admission before future played routes"
     },
     {
       "owner": "/root/coastal_arrival",
       "work": "Concrete native offline host, selective verified cold transport and private compiled cohort",
       "namespace": "nativeOfflineIntegration",
-      "status": "stopped writes; waiting for disk capacity",
+      "status": "active, separate owned source namespace",
       "preserve": "Native19, Worker7, WorldContentPacks24 and protected owner6",
       "nextGate": "Actual frozen host/build/worker receipt before real installed Firefox offline journey"
     },
     {
       "owner": "/root/mountain_scholar",
-      "work": "Durable local repository and whole snapshot CAS/migration adapter",
-      "namespace": "cloudDurableRepository",
-      "status": "stopped writes; waiting for disk capacity",
-      "preserve": "Cloud23, CloudSnapshotContinuation26, Story28 and original backups",
-      "nextGate": "Real configured service/account/device acceptance remains external and unproven"
+      "work": "Isolated local complete-snapshot service and guarded client host",
+      "namespace": "cloudLocalServiceIntegration",
+      "status": "active, separate owned source namespace",
+      "preserve": "Frozen Cloud23, CloudSnapshot26, DurableRepository20, Story28 and all owner/account saves",
+      "nextGate": "Explicit synthetic loopback service proof, then genuine configured account/device acceptance remains unproven"
     }
   ],
   "fullScopeRemaining": "All unfinished campaign,16 post-story destinations, optional activities, continuing life and promised systems/native/qualified/human/owner requirements from the full objective; source checks never substitute for playable completion",
-  "waitingFor": "External disk capacity"
+  "waitingFor": null,
+  "actualCapacityRecoveredBytes": 5247713280,
+  "resumedAtUTC": "2026-10-11T22:59:33.488758+00:00",
+  "allocationReserveBytes": 1610612736
 }

@@ -2541,3 +2541,17 @@ Where the story stands: thirty-six districts and six manuscript pages have contr
 The reader reaches the harbour work, then its process ends with a real disk-write error. Its partial account remains saved without becoming an earned predecessor. The same exhausted disk interrupts the parallel loading, delivery and durable-save work. All three workers stop writes, and the unused private server closes. Thirty-five unfinished owned files are saved locally with their honest source outcomes. No saved file or cache is deleted and nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The full goal remains active and needs external disk capacity before builds and the next whole reader route can continue.
+
+
+## 247. Space opens for the saved work
+
+A real later disk reading gives the saved work room to continue. The same three workers return to the delivery route, finite native loading and durable complete saves. A fresh quiet reader begins from its earned six-page account in another private folder. The disk-failed account stays preserved, while the successful letter-aware, beginner and public travellers keep their whole records. Earlier signed source packages remain intact and nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.
+
+
+## 248. The next delivery and a durable account
+
+The delivery district finishes its source preparation while keeping the earlier travellers and their pictures intact. Its real player journey still waits for the preceding islands. Complete game accounts now survive bounded local storage, conflicting writers and interrupted writes in the prepared repository. That evidence comes from declared local exercises and does not establish a configured cloud service or another real device. The workers continue separate coastal gate corrections, native offline hosting and isolated local service connections. The harbour reader stays quiet and nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.

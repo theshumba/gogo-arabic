@@ -1,0 +1,71 @@
+{
+  "sourceOnly": true,
+  "capacity": {
+    "availableBytes": 5452132352,
+    "reserveBytes": 1610612736,
+    "actualFilesystem": true
+  },
+  "pythonVersion": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "darwin",
+  "installedExpressVersion": "5.2.1",
+  "nodeVersion": "v24.13.0",
+  "apiPins": {
+    "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/package.json": "2980b885bad92f757a2d44674e905cf875867d5685111d8ab8f285635b11367d",
+    "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/Readme.md": "b64824e537697508d0bc7bc65a0897283bb1d8b5f72ede4ff8c1ffb3363aec39",
+    "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/lib/express.js": "4f35e8273a5e78c35e778d14e4a8c80a81ca3e1fc8047dc87d2077b860404572",
+    "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/lib/application.js": "93933d053fb70337594e0826536acfe0e9787007e199878dbd357b99f026e5c7",
+    "/Users/theshumba/Documents/GitHub/velorah/node_modules/router/index.js": "fcc39d49329e5701e3fbd195060834398434b8e136a59949a654f6f402f6e31b",
+    ".local/cloudDurableRepository/api/python-fcntl.txt": "e1b6df7a31306012d30ad36318fbc0c35c9e02fb26641883319506d4cb59c081",
+    ".local/cloudDurableRepository/api/python-fsync.txt": "158d7ac5fb00ab598cbc2ccc70c75770b87d28f56e1718a98f9533657db98a87",
+    ".local/cloudDurableRepository/api/python-rename.txt": "113e6667f09d0b81fa4483e0db00e897d207c686fba88ef0942fff6da1561e3b",
+    ".local/cloudDurableRepository/api/node-child-process.js": "48d5a30575e1561fd270fe4802bb7255b5f4a33a65d3fc96382814fb3a4269e9"
+  },
+  "originalBackups": {
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-carried-crate-one-public-backup.json": {
+      "bytes": 613148,
+      "sha256": "adecfa5edc5459f67a4d64b822853a3fb8f9ec3f6e14d5f3f52f6787427fceb3",
+      "genuineUnmodified": true
+    },
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-carried-crate-two-public-backup.json": {
+      "bytes": 616000,
+      "sha256": "33b44bef98b1704a3d96be5b745e669b8f54fcd8b229919bd30f0ccd574d5573",
+      "genuineUnmodified": true
+    },
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-first-delivery-public-backup.json": {
+      "bytes": 613164,
+      "sha256": "3f248a7bbce70fc85e6399e079417a0dd1583cc113f4faa3b38812120ffb0bcc",
+      "genuineUnmodified": true
+    },
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-eleven-answer-public-backup.json": {
+      "bytes": 627340,
+      "sha256": "41b3729f94d95294952a2b8529ec8543bdc650a31771208705ad8dfa20b3eac6",
+      "genuineUnmodified": true
+    },
+    ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-coastal-arrival-backup.json": {
+      "bytes": 627064,
+      "sha256": "35265abc57425740a1487cf521efc6d8b7cc2b7aabbb50982c6c4786d6624247",
+      "genuineUnmodified": true
+    }
+  },
+  "originalCode": "Owned JavaScript and Python stdlib disk adapter, written locally. No new dependency, framework, infrastructure, downloaded asset or third-party runtime installation.",
+  "diskProvenance": "Actual local POSIX flock, fsync and atomic same-directory rename calls. Hash-chained immutable files and preserved pending interruptions. Process crashes are tested; hardware power-cut and cross-device durability are not.",
+  "normalFixtureIdentity": "Opaque local source account/cohort fixtures only. No real owner account, credentials, authentication setup, remote service or listening socket.",
+  "media": {
+    "art": 0,
+    "audio": 0,
+    "recitation": 0,
+    "playback": false,
+    "recording": false,
+    "microphone": false
+  },
+  "retention": "Original logical vault16MiB, two accounts and three slots remain fixed. New archive64MiB/512files per vault and root128MiB are explicit finite retention budgets; smaller fixture caps are deliberate and immutable. Nothing is evicted or deleted.",
+  "productionApplied": false,
+  "network": false,
+  "actualServiceConfigured": false,
+  "actualCloudAccount": false,
+  "actualDevice": false,
+  "actualCompanion": false,
+  "actualPlayerAcceptance": false,
+  "humanAcceptance": false,
+  "published": false
+}

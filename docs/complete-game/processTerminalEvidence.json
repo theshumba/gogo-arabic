@@ -29,14 +29,23 @@
   "currentLettersActualChildExitCode": 0,
   "currentLettersActualSignal": null,
   "currentLettersOwnerInterrupted": false,
-  "currentPrivateServerActualExitCode": 143,
-  "actualOwnedBackgroundJobsRunning": false,
+  "actualOwnedBackgroundJobsRunning": true,
   "ownerSaveCheckpoint": ".local/complete-game-evidence/owner-save-20261011T191215Z",
-  "currentReaderSession": 92894,
-  "currentReaderProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-reader-whole-process.json",
+  "currentReaderSession": 98286,
+  "currentReaderProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-reader-whole-process.json",
   "wholeCurrentReaderAcceptance": false,
-  "currentReaderActualToolExitCode": 1,
-  "currentReaderActualChildExitCode": 1,
+  "currentReaderActualToolExitCode": null,
+  "currentReaderActualChildExitCode": null,
   "currentReaderActualSignal": null,
-  "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint"
+  "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint",
+  "retainedDiskFailedReader": {
+    "currentReaderSession": 92894,
+    "currentReaderProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/actual-reader-whole-process.json",
+    "currentReaderActualToolExitCode": 1,
+    "currentReaderActualChildExitCode": 1,
+    "currentReaderActualSignal": null
+  },
+  "currentPrivateServerSession": 23863,
+  "previousPrivateServerActualExitCode": 143,
+  "capacityRecoveryLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-launch-tools.json"
 }

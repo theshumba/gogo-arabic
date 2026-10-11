@@ -11,3 +11,7 @@ The previous source commits preserve Native17 code plus two exact generated indi
 Free at least5GB on the Mac, then release the three existing workers and resume from their current bytes. Use the existing full objective and current execution queue. Capacity must support the independent played snapshot, private builds and retained evidence. The identified GoGo build caches total only about140MB, with some belonging to the live/current or shared development environment; removing those alone cannot provide the required headroom.
 
 Counts remain36 accepted districts, six pages and31 main pieces, plus the full optional, continuing-life, systems and native/qualified/human/owner requirements. Nothing is published and the full game is incomplete.
+
+## Capacity recovered
+
+A later real filesystem reading shows more than5GiB free, allowing the full active goal to continue. All three existing workers resume from their saved source bytes. Fresh reader98286 runs silently with a new private evidence folder and server23863. The failed reader92894 and stopped server remain historical, unaccepted evidence. Each larger allocation keeps at least1.5GiB in reserve. No deletion or publication occurs.
