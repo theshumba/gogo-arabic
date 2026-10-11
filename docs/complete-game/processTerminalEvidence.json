@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "source": "scripts/recordWholeGoalProcess.mjs",
+  "sourceSHA256": "00b9fac2ed023c0ec63d17aa4d483c170abf72f16d4d6ac17a4635c76a523f18",
+  "intent": "Retain an actual external child close code and signal beside each whole local game route without altering the game driver",
+  "negativeParentGateActualToolExit": 1,
+  "negativeParentActualChildExit": 1,
+  "sourceSelftestActualToolExit": 0,
+  "selftestChildExitCodes": [
+    0,
+    7
+  ],
+  "freshOutputRejectionPreservesOriginalReceipt": true,
+  "sourceReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z/actual-recorder-source-tools.json",
+  "priorReaderSession7538": {
+    "fullResultRetained": true,
+    "actualToolExitCode": null,
+    "accepted": false
+  },
+  "currentLettersSession": 26304,
+  "currentLettersProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z/actual-letters-whole-process.json",
+  "wholeCurrentLettersAcceptance": false,
+  "actualGameBuild": "2c5fb41a08aa",
+  "sharedRuntimeChanges": 0,
+  "published": false,
+  "releaseReady": false
+}

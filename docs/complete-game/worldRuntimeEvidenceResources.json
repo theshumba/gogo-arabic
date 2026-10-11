@@ -1,0 +1,376 @@
+{
+  "namespace": "worldRuntimeEvidence",
+  "sourceOnly": true,
+  "sources": [
+    "Installed Phaser 3.90 Game.js and POST_RENDER/DESTROY event documentation",
+    "Installed Playwright types for launchServer/process, Firefox string preferences, exposeBinding, new-frame restore, setOffline and route",
+    "Installed Vite transformWithEsbuild declaration",
+    "Actual frozen silence/restore/request helpers",
+    "Actual accepted Mountain Scholar/Pass collector, terminals and public backups",
+    "Frozen WorldStreaming/WorldContentPacks source contracts"
+  ],
+  "tools": [
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--test",
+        "scripts/worldRuntimeEvidence.test.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-resumed-tests.txt",
+      "terminalSHA256": "9956967439caa6f67f1b7d87e64fac3d98daf81f52330f523a363be61a40c0fa"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidence.test.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidence.test.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceCandidates.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceCandidates.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceCheck.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceCheck.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceCohort.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceCohort.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceCompare.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceCompare.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceFirefox.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceFirefox.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceFreeze.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceFreeze.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceJourney.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceJourney.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceOffline.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceOffline.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidencePlan.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidencePlan.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidencePointer.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidencePointer.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidencePreflight.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidencePreflight.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceRSS.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceRSS.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceRSSImport.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceRSSImport.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceRequests.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceRequests.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "scripts/worldRuntimeEvidenceStorage.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-worldRuntimeEvidenceStorage.mjs.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "--check",
+        "src/services/worldRuntimeEvidenceProbe.js"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-syntax-probe.txt",
+      "terminalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "scripts/worldRuntimeEvidencePlan.mjs"
+      ],
+      "actualExitCode": 0,
+      "expectedExitCode": 0,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-plans-terminal.txt",
+      "terminalSHA256": "ebb0c7a53a052fa3164b26de89ad6cc3162c5c76167c439f50c8ac18073fff80"
+    },
+    {
+      "executable": "/usr/local/bin/node",
+      "args": [
+        "scripts/worldRuntimeEvidenceFirefox.mjs",
+        "preflight",
+        ".local/worldRuntimeEvidence/plans/worldRuntimeEvidence-baseline-reader.json"
+      ],
+      "actualExitCode": 1,
+      "expectedExitCode": 1,
+      "terminal": ".local/worldRuntimeEvidence/worldRuntimeEvidence-unsupported-cohort-terminal.txt",
+      "terminalSHA256": "1b05b02f4354bfa306f5d6ada3f278364424f3decd9d3d9873886bfc1735fcf1"
+    }
+  ],
+  "scopedCheckCount": 38,
+  "candidateSyntaxTransforms": 4,
+  "actualReadOnlyParents": [
+    {
+      "profile": "reader",
+      "pins": {
+        "state": "0b240bc49dd0b556d539f8d5c15b20fdce7db265cbf137fd6aa7362b74d5c054",
+        "result": "73c24f5d2db98105812d52a22912ae24749ebbb59b05e392542431b77256b217",
+        "pass": "891b04e7fbee323e864baa970e7e96a2ac68708ff6efca78cff896b69ac010ab",
+        "passResult": "d602ff96f3bcf744410d1745977d0ed1c1a6c689eec50388146e1db9ba2db8af",
+        "backup": "7d3b44deab8d30d894981a3fdb9319f1e25644a9ad2a5ed367f0e68675cda750",
+        "collector": "dfd38de4157382e1c233b92045465240512a45a189a8f383d9e877d2b73ebaa2",
+        "terminals": "0db364bdf5bf394b217b42c53c43296ced8c3465fe93ad331f695a11280af59d"
+      },
+      "actualLocations": {
+        "completedPageState": {
+          "map": "counciltent",
+          "position": {
+            "x": 13,
+            "y": 18,
+            "dir": "up"
+          }
+        },
+        "exportedBackup": {
+          "map": "mountainscholarroom",
+          "position": {
+            "x": 14,
+            "y": 20,
+            "dir": "up"
+          }
+        },
+        "declaration": "Genuine folio backup precedes the completed earlier-world return. Only observed physical location differs; neither record is rewritten."
+      },
+      "inheritedFixtures": {
+        "modelEndedCallbacks": true,
+        "recallClock": {
+          "clockStart": 1700003720000,
+          "recallAt": 1700003840000
+        },
+        "humanLearning": "pending"
+      },
+      "sourceOnlyRead": true
+    },
+    {
+      "profile": "letters",
+      "pins": {
+        "state": "91e229295f478f9d87f1ac9b191a823f2fd0a98aceb9a3a1db110fc1e2b5d182",
+        "result": "a3fd069a0d6cf67c5e9eaea8c50ce3cba5df0775da4d5cf1dc9bde6534923548",
+        "pass": "cb5fb857e00178fa77944271fdb585c29d9a2322a467d276ecd423362edc8260",
+        "passResult": "b9a35755b01759589b179188e40dd6857a38b315560d0f6af4432c742c4d345c",
+        "backup": "67e44bbe3e9fbce0a6df0c52a086f2b52475bac1ead1d3cb2479be95896506ac",
+        "collector": "dfd38de4157382e1c233b92045465240512a45a189a8f383d9e877d2b73ebaa2",
+        "terminals": "0db364bdf5bf394b217b42c53c43296ced8c3465fe93ad331f695a11280af59d"
+      },
+      "actualLocations": {
+        "completedPageState": {
+          "map": "counciltent",
+          "position": {
+            "x": 13,
+            "y": 18,
+            "dir": "up"
+          }
+        },
+        "exportedBackup": {
+          "map": "mountainscholarroom",
+          "position": {
+            "x": 14,
+            "y": 20,
+            "dir": "up"
+          }
+        },
+        "declaration": "Genuine folio backup precedes the completed earlier-world return. Only observed physical location differs; neither record is rewritten."
+      },
+      "inheritedFixtures": {
+        "modelEndedCallbacks": true,
+        "recallClock": {
+          "clockStart": 1700003720000,
+          "recallAt": 1700003840000
+        },
+        "humanLearning": "pending"
+      },
+      "sourceOnlyRead": true
+    },
+    {
+      "profile": "beginner",
+      "pins": {
+        "state": "e0eb0b65d186f86e39b0b5a7058f2033f8f664c8628a86f22e6160e1e944592c",
+        "result": "d58bfee7ad0cc32ed6081b1bd4ff8d7ec5e5f9be7c8738c137af02257985eeb6",
+        "pass": "40981c68dd52654094e23d307daaf82d75daff51d6e6a2deed04d4f6d16a9baa",
+        "passResult": "44b26c73d933844caeb1d48c9ebd8955e3c407639429b0c0a6ff634c0b9c44d7",
+        "backup": "f0bb4b88124a5ca47a9e02193cc9cd9aae04ab2a8961bc774dc46ecf2db8fa45",
+        "collector": "dfd38de4157382e1c233b92045465240512a45a189a8f383d9e877d2b73ebaa2",
+        "terminals": "0db364bdf5bf394b217b42c53c43296ced8c3465fe93ad331f695a11280af59d"
+      },
+      "actualLocations": {
+        "completedPageState": {
+          "map": "counciltent",
+          "position": {
+            "x": 13,
+            "y": 18,
+            "dir": "up"
+          }
+        },
+        "exportedBackup": {
+          "map": "mountainscholarroom",
+          "position": {
+            "x": 14,
+            "y": 20,
+            "dir": "up"
+          }
+        },
+        "declaration": "Genuine folio backup precedes the completed earlier-world return. Only observed physical location differs; neither record is rewritten."
+      },
+      "inheritedFixtures": {
+        "modelEndedCallbacks": true,
+        "recallClock": {
+          "clockStart": 1700003720000,
+          "recallAt": 1700003840000
+        },
+        "humanLearning": "pending"
+      },
+      "sourceOnlyRead": true
+    }
+  ],
+  "protectedPins": 66,
+  "preservedCloudContinuityFiles": 23,
+  "sourcePauseReceiptSHA256": "66873c7e036f4069ce189ecda0a76c69e2bf665432caee9d169b9d2ef39718ae",
+  "actualBrowser": false,
+  "actualNetwork": false,
+  "actualAudio": false,
+  "actualMicrophone": false,
+  "actualBuild": false,
+  "productionWrites": 0,
+  "publication": false,
+  "spending": 0,
+  "rootLaunchesSerially": true,
+  "retainedFailures": [
+    "worldRuntimeEvidence-tests-first.txt: genuine backup versus later checkpoint location, learning and journey otherwise exact",
+    "worldRuntimeEvidence-tests-third.txt: absolute Firefox executable pin path joined as a relative path, corrected to path.resolve",
+    "worldRuntimeEvidence-unsupported-cohort-terminal.txt: intentional strict rejection of missing actual copied/applied cohort"
+  ],
+  "limits": "Only source/API contracts and read-only actual parent hashes. No actual runtime, offline, performance, cloud, player or learning acceptance. RSS is optional externally observed kernel data, never heap/GPU/human duration."
+}

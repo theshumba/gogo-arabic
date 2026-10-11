@@ -67,5 +67,23 @@
   "acceptedPages": 6,
   "mainPiecesRemaining": 31,
   "releaseReady": false,
-  "published": false
+  "published": false,
+  "worldRuntimeEvidence": {
+    "fileCount": 21,
+    "frozenOwnedFiles": "docs/complete-game/worldRuntimeEvidenceOwnedFiles.json",
+    "frozenOwnedFilesSHA256": "c578068ea0259afe8797cc88fb27fb364e29206d111e538f0f29e1313650bc93",
+    "privateInventory": ".local/worldRuntimeEvidence/worldRuntimeEvidence-private-inventory.json",
+    "privateInventorySHA256": "6a0c44b6f9bed6c753e789e8ca9342f866cf19394271b82ecb6faabaa51c61ef",
+    "privateArtifacts": 40,
+    "sourceChecks": 38,
+    "sourceOnly": true,
+    "actualBrowser": false,
+    "actualPerformanceAcceptance": false,
+    "actualOfflineAcceptance": false,
+    "actualPlayerAcceptance": false,
+    "integration": "docs/complete-game/worldRuntimeEvidenceIntegration.json",
+    "integrationSHA256": "4ddbdda490523e072d7bda13608aa45dd238c1040bff3c4e0d99fe3ac01ba899",
+    "handoff": "docs/complete-game/worldRuntimeEvidenceHandoff.md",
+    "pending": "Root serial actual baseline and streamed journeys, real installed content-pack worker, hardware, native, qualified and owner evidence"
+  }
 }

@@ -6,7 +6,7 @@ export async function worldRuntimeEvidenceRSSImport(input) {
   const launch = JSON.parse(await worldRuntimeEvidencePinned(input.launch));
   const sample = JSON.parse(await worldRuntimeEvidencePinned(input.sample));
   const binding = JSON.parse(await worldRuntimeEvidencePinned(input.externalProcessBinding));
-  await worldRuntimeEvidencePinned(input.actualKernelToolReceipt);
+  const terminal = JSON.parse(await worldRuntimeEvidencePinned(input.actualKernelToolReceipt)); assert.equal(terminal.actualObservedToolExitCode, 0); assert.equal(terminal.sampleSHA256, input.sample.sha256); assert(terminal.observedCommand && terminal.observedToolSessionId, 'Retain actual external kernel tool command and terminal');
   assert.equal(launch.publicAPI, 'BrowserServer.process()'); assert.equal(launch.pid, binding.pid); assert.equal(launch.runId, binding.runId); assert.equal(launch.sourceCohortSHA256, binding.cohortSHA256);
   assert.equal(binding.actualObservedProcessBinding, true, 'Root must observe PID/start/executable and process ancestry, not infer them from launch options');
   assert(Date.parse(sample.observedAt) >= Date.parse(launch.launchObservedUTC));

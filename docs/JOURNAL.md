@@ -2497,3 +2497,12 @@ Melusi has only one percent of the weekly allowance left and asks to save everyt
 The quiet harbour traveller has a full saved account of the story, trial, backup and recovered world. The closed-session tool response carries no final exit code, so that missing evidence stays explicit and earns no new acceptance. Letters has not begun. The private server closes, no further game journey starts, and nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. All progress is saved locally and work is paused at the owner's request.
+
+
+## 241. The saved journey opens quietly
+
+Melusi reactivates the complete local goal. The saved files and private accounts remain intact. The letter-aware traveller begins the harbour journey from its earned six-page account, alone and with the sound off. A separate process recorder keeps the traveller's actual final status beside its raw log, leaving the journey's interactions unchanged. The previous reader account is complete on disk, while its missing tool exit remains an honest gap.
+
+The same three agents continue independent owned work on compatible scene lifecycles, native story returns and finite native loading. The runtime-observation preparation freezes its source and private artifacts without pretending to be a performance run. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal is active again.

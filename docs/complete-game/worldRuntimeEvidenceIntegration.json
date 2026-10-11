@@ -1,0 +1,85 @@
+{
+  "namespace": "worldRuntimeEvidence",
+  "sourceOnly": true,
+  "applied": false,
+  "actualBrowser": false,
+  "actualOffline": false,
+  "actualPerformanceAcceptance": false,
+  "sharedWrites": 0,
+  "guards": [
+    {
+      "variant": "baseline",
+      "kind": "native",
+      "sharedSource": "src/components/Opening/OpeningWorld.jsx",
+      "beforePath": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "candidate": ".local/worldRuntimeEvidence/candidates/WorldRuntimeEvidence-baseline-native.unapplied.jsx",
+      "afterSHA256": "c17b1c7d24ed1ec0c8e8a112a332034d0ccb3c270300c187f9898e2ae31fe8a4",
+      "originalSharedSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "applied": false,
+      "syntaxTransform": true
+    },
+    {
+      "variant": "baseline",
+      "kind": "campaign",
+      "sharedSource": "src/game/PhaserGame.jsx",
+      "beforePath": "src/game/PhaserGame.jsx",
+      "beforeSHA256": "e451519892acfaed9d89a017ec3879e1f0bee2a215e7f9ecbe5907d1e57f654d",
+      "candidate": ".local/worldRuntimeEvidence/candidates/WorldRuntimeEvidence-baseline-campaign.unapplied.jsx",
+      "afterSHA256": "6b5392db2a401a09362b3c82641edc6386f38ce3a80949e9592e44caecb07d58",
+      "originalSharedSHA256": "e451519892acfaed9d89a017ec3879e1f0bee2a215e7f9ecbe5907d1e57f654d",
+      "applied": false,
+      "syntaxTransform": true
+    },
+    {
+      "variant": "streamed",
+      "kind": "native",
+      "sharedSource": "src/components/Opening/OpeningWorld.jsx",
+      "beforePath": ".local/worldStreaming/candidate/worldStreaming-v2/WorldStreamingOpeningWorld.unapplied.jsx",
+      "beforeSHA256": "cd384bbb4800501025d6304780c4e872652b9fce3e5ce7453619d5ff8a61bd2b",
+      "candidate": ".local/worldRuntimeEvidence/candidates/WorldRuntimeEvidence-streamed-native.unapplied.jsx",
+      "afterSHA256": "b0dc8801e320c04cff290727349b03a7b5d6bd67392a81993a81eef71bcd58e2",
+      "originalSharedSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "applied": false,
+      "syntaxTransform": true
+    },
+    {
+      "variant": "streamed",
+      "kind": "campaign",
+      "sharedSource": "src/game/PhaserGame.jsx",
+      "beforePath": ".local/worldStreaming/candidate/worldStreaming-v2/WorldStreamingPhaserGame.lifecycle.unapplied.jsx",
+      "beforeSHA256": "5eb04e1ca7426860f6bf8294ede143e2fc9c0d8f6ce5238ee05a7c09809b52c4",
+      "candidate": ".local/worldRuntimeEvidence/candidates/WorldRuntimeEvidence-streamed-campaign.unapplied.jsx",
+      "afterSHA256": "a1ac846acce192c1b7fc933e982b757b4c4214a5f34ae0817992ea3d1f9c83a6",
+      "originalSharedSHA256": "e451519892acfaed9d89a017ec3879e1f0bee2a215e7f9ecbe5907d1e57f654d",
+      "applied": false,
+      "syntaxTransform": true
+    }
+  ],
+  "exactFrozenStreamingReceipt": {
+    "path": "docs/complete-game/worldStreamingIntegration.json",
+    "sha256": "6fedfc9788690a62031cd6e723b476906974799fa77220eb4900277090aee022"
+  },
+  "sourceProof": {
+    "path": ".local/worldRuntimeEvidence/worldRuntimeEvidence-source-proof.json",
+    "sha256": "ea3ee0ef3af1c0810e9db0364e3a56f62cd45f157095eb12520b2fa9b9ad879d"
+  },
+  "currentCounts": {
+    "acceptedDistricts": 36,
+    "acceptedPages": 6,
+    "note": "Historical actual accepted parent cohort only; this package earns nothing."
+  },
+  "requiredRootActions": [
+    "Preserve separate original/baseline/streamed source and media cohorts",
+    "Retain guarded copied observer application and any actual streaming binding deltas",
+    "Index actual served files and canonical assets",
+    "Pass genuine same-profile parent, executable, cohort, helper and optional installed-offline gates",
+    "Root serial actual Firefox launches and actual terminal receipts",
+    "Actual controller/pack/version-control availability before offline cases"
+  ],
+  "pending": [
+    "Actual Firefox/performance/offline/player/hardware acceptance",
+    "Native/qualified/human/owner acceptance"
+  ],
+  "originalBulkSWIsContentPackHost": false
+}

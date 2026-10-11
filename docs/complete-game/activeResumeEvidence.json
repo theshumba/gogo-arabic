@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "d9a1b0187cf61e0d11edfe947f7580fc77a4f811",
-  "status": "paused",
-  "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z",
+  "currentLocalCheckpoint": "336f75a2fa07de82d69dcaf3b39d2ef3a0fe4e18",
+  "status": "active",
+  "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z",
   "parentFilesCopiedExact": 106,
   "genuineSixPageParents": {
     "reader": {
@@ -45,8 +45,8 @@
       "output": ""
     }
   },
-  "actualPrivateServerSession": 14931,
-  "lettersStarted": false,
+  "actualPrivateServerSession": 86863,
+  "lettersStarted": true,
   "retainedCompletedWholeJobs": {
     "beginner": {
       "session": 21468,
@@ -85,7 +85,12 @@
     "acceptedDistrict": false,
     "mustNotBecomeEarnedPredecessorBeforeWholeCohortGate": true
   },
-  "actualPrivateServerExitCode": 143,
-  "agentsInterrupted": 3,
-  "newBackgroundJobs": 0
+  "actualPrivateServerExitCode": null,
+  "agentsInterrupted": 0,
+  "newBackgroundJobs": 1,
+  "resumedAtUTC": "2026-10-11T18:56:00.342875+00:00",
+  "actualReaderCurrentStatus": "retained result; terminal unknown, not accepted",
+  "actualLettersSession": 26304,
+  "actualLaunchReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z/actual-launch-tool-results.json",
+  "actualProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z/actual-letters-whole-process.json"
 }

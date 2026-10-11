@@ -1,9 +1,9 @@
 {
   "pausedAtUTC": "2026-10-11T11:35:32.594946+00:00",
-  "ownerRequestedSaveAndStop": true,
-  "reason": "One percent of weekly usage left; owner requested an immediate local save",
+  "ownerRequestedSaveAndStop": false,
+  "reason": "Owner explicitly reactivated the complete local goal",
   "branch": "feat/oasis-visual-direction",
-  "previousLocalCheckpoint": "6a1fad2f70ecbf9c40009f9d2438df99f267aa22",
+  "previousLocalCheckpoint": "336f75a2fa07de82d69dcaf3b39d2ef3a0fe4e18",
   "sourceCheckpointCounts": {
     "storyContinuity": 16,
     "worldRuntimeEvidence": 14,
@@ -17,24 +17,16 @@
     "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
     "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
   },
-  "privateCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T113532Z",
-  "agents": "All three existing agents interrupted; no new work started",
+  "privateCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z",
+  "agents": "WorldStreamingContinuation, StoryContinuity and NativeRuntimeEdition running; WorldRuntimeEvidence frozen",
   "actualReader": {
     "session": 7538,
-    "status": "closed before owner save stop; full result retained; tool exit code not reported",
-    "result": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/result.json",
-    "resultSHA256": "225e2d83742a159a9ccadf5fbdfc67b7d625db6bb4d7326340369da2ea9cb8cc",
-    "resultReportsPlayedStory": true,
-    "resultReportsTrialPassed": true,
-    "resultReportsBackupAndRecovery": true,
-    "resultErrors": [],
-    "resultFailed": [],
-    "actualTerminalExitCode": null,
-    "toolReceipt": ".local/complete-game-evidence/owner-pause-20261011T113532Z/actual-stop-tool-results.json",
+    "status": "Retained complete result; actual prior tool exit unreported",
+    "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first",
     "acceptedDistrict": false,
     "mustNotBecomeEarnedPredecessorBeforeWholeCohortGate": true
   },
-  "lettersFreshWhole": "not started",
+  "lettersFreshWhole": "Running silent court-first from genuine six-page parent",
   "beginnerWhole": {
     "session": 21468,
     "actualExitCode": 0
@@ -56,13 +48,22 @@
   "coastalBoatyardApplication": "Atomic private transaction journal and row guards prepared; incomplete actual cohort rejected before writes; positive application pending",
   "published": false,
   "releaseReady": false,
-  "status": "paused",
-  "resumedAtUTC": "2026-10-11T11:17:31.702762+00:00",
-  "previousPauseCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T073043Z",
-  "actualViteSession": 14931,
-  "actualViteTerminalExitCode": 143,
+  "status": "active",
+  "resumedAtUTC": "2026-10-11T18:56:00.342875+00:00",
+  "previousPauseCheckpoint": ".local/complete-game-evidence/owner-pause-20261011T113532Z",
+  "actualViteSession": 86863,
+  "actualViteTerminalExitCode": null,
   "storyContinuity": "unfinished native main-story/faction/companion source saved",
   "worldRuntimeEvidence": "unfinished runtime harness saved; no runtime evidence journey started",
-  "resumeNext": "Inspect the retained reader whole result and missing actual tool terminal before cohort acceptance; run letters from its genuine six-page parent only after explicit resume",
-  "actualOwnedBackgroundJobsRunning": false
+  "resumeNext": "Finish actual letters route, retain actual process close receipt, then complete the remaining missing reader terminal route; preserve passed beginner/public cohorts",
+  "actualOwnedBackgroundJobsRunning": true,
+  "actualLetters": {
+    "session": 26304,
+    "status": "running",
+    "variant": "court-first",
+    "source": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/canvas-ready-reruns/game",
+    "evidence": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z/evidence/gogo-coastal-arrival-letters-court-first",
+    "externalProcessReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-336f75a2-20261011T185600Z/actual-letters-whole-process.json",
+    "acceptedDistrict": false
+  }
 }
