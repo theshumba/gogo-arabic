@@ -1542,7 +1542,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "bb1709ccc58290e84747e5e67160e2f2351cd7ba",
+  "currentLocalCheckpoint": "c921de29f278e50c54f620fc367e96cdcf917bd0",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -1877,6 +1877,204 @@
     "published": false,
     "releaseReady": false,
     "diskFreeBytes": 5866745856,
+    "diskReserveBytes": 1610612736
+  },
+  "latestNativeControlsBuildAndLettersNetworkFailure": {
+    "nativeControlsSource4": {
+      "ready": {
+        "path": ".local/nativeDownloadControls/ready-source-hashes.json",
+        "sha256": "38c53e0591a98946af409a646b2167a2c0e7604a1303b1588791e372268682cf",
+        "sourceFiles": 19,
+        "sourceOnly": true,
+        "readyFields": {
+          "actualAppBuild": 0,
+          "actualWholeJourney": false,
+          "published": false
+        }
+      },
+      "actualPreparation": {
+        "path": ".local/complete-game-evidence/native-download-controls-source4-20261012T062621Z/actual-source-preparation-tool-terminal.json",
+        "sha256": "3eff12c3a46f1f8bdf7bf94e7b2de77abaeea162d4ae6e50ee4fa61352e13aa3"
+      },
+      "actualPreparationTool": "56490f",
+      "actualPreparationExitCode": 0,
+      "preparedSource": {
+        "path": ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/nativeStreamingApplication-prepared.json",
+        "sha256": "209640ad0c6fd7653348325c9cbbd0b8d41163b337a8eee53673a9bb8a064253"
+      },
+      "actualCompile": {
+        "path": ".local/complete-game-evidence/native-download-controls-source4-20261012T062621Z/actual-compile-tool-terminal.json",
+        "sha256": "c8831b29681a0ba78bc5420afcd3a323ee9588312fd129257e0396198149a872"
+      },
+      "actualCompileTool": "47d174",
+      "actualCompileExitCode": 0,
+      "actualCompiledCohort": {
+        "path": ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/nativeStreamingApplication-cohort.json",
+        "sha256": "dd7c2703a73650308f4c13febe3d14f39e693172fcac975bff01dcfc412e69f0"
+      },
+      "rendererInputDigest": "9bc7413cd91e00cafd9ca2dbdb824de9f464528eab75570fe5968e5f7e1e7572",
+      "sourceFilesCopied": 6923,
+      "declaredProductRows": 2,
+      "retainedNativeRestoreRows": 3,
+      "retainedSavedRouteAccessRows": 1,
+      "adapterInputs": 12,
+      "finiteMediaFiles": 4035,
+      "actualCompiledFiles": 4262,
+      "shellFiles": 217,
+      "shellBytes": 22093524,
+      "previewOrigin": "http://127.0.0.1:3202/",
+      "actualPreviewSession": 51448,
+      "actualPlan": {
+        "path": ".local/nativeDownloadControls/root-plans/reader-download-controls-20261012T063010Z/reader-download-controls-authorized-plan.json",
+        "sha256": "2fa5093f42edb8491e6ac41a350fed1bad79aca68e7997bb286e3dd6064f3b9c"
+      },
+      "actualPlanTool": "5913d0",
+      "actualPlanExitCode": 0,
+      "retainedRejectedAddressAllocation": {
+        "path": ".local/complete-game-evidence/native-download-controls-reader-20261012T062928Z/actual-plan-tool-terminal-failed-address.json",
+        "sha256": "ea9c08415ea4a736bc47b8d2fb00942227e49806b84ecb9f8554fc9198549830"
+      },
+      "retainedAddressFailureTool": "bdb343",
+      "retainedAddressFailureWasGame": false,
+      "actualPreflight": {
+        "path": ".local/complete-game-evidence/native-download-controls-reader-20261012T063010Z/actual-preflight-tool-terminal.json",
+        "sha256": "af781b07012e77094a37aa0e502e077e2464547d93f5aea676f5818f3de8149b"
+      },
+      "actualPreflightTool": "fe5a44",
+      "actualPreflightExitCode": 0,
+      "actualWholeProcess": {
+        "path": ".local/complete-game-evidence/native-download-controls-reader-20261012T063010Z/actual-native-download-controls-whole-process.json",
+        "sha256": "0a4dad0dedb0358faf1c4f7c82dd29bb726d07b989e60489d5b3377e669b6ed4"
+      },
+      "actualWholeTool": {
+        "path": ".local/complete-game-evidence/native-download-controls-reader-20261012T063010Z/actual-whole-tool-terminal.json",
+        "sha256": "147b369f1376a4895a3010846a5f6873a17fcccbf2574d78651e22c4bad3084d"
+      },
+      "actualWholeToolChunk": "7b1260",
+      "actualWholeSession": 50438,
+      "actualChildPID": 33860,
+      "actualWholeExitCode": 1,
+      "startedAtUTC": "2026-10-12T06:36:37.849Z",
+      "finishedAtUTC": "2026-10-12T06:38:31.607Z",
+      "actualWholeRawLog": {
+        "path": ".local/complete-game-evidence/native-download-controls-reader-20261012T063010Z/actual-native-download-controls-whole.log",
+        "sha256": "cbcaa3d02bf98c41b812341f7aa76e70151cc052fdefa5ab151cd03564c115bf"
+      },
+      "actualResult": {
+        "path": ".local/nativeStreamingApplication/runs/native-settlement-lifecycle-saved-route-download-controls-reader-download-controls-20261012T063010Z/result.json",
+        "sha256": "d9ae9599d07fbd4e31d8304ab010ba5989834840dbe045072a6fedbfc4d5e4f8"
+      },
+      "actualInstalled": true,
+      "actualOffline": false,
+      "actualRuntime": false,
+      "actualFullyVerifiedPacks": 0,
+      "actualBackups": 0,
+      "downloadControlsObserved": "The visible opener, download-ready prompt and Continue were reached; the old canvas interception is absent in this run.",
+      "terminalFailure": "Original packReadiness reads stored?.bytes although the exact storage adapter persists and returns the raw byte buffer.",
+      "actualRawPackRecordCaptured": false,
+      "nextOwnedPreparation": "Root owns separate nativePackStorageContinuation; no retry or whole acceptance yet.",
+      "wholeAcceptance": false
+    },
+    "retainedActualLettersV9Failure": {
+      "actualWholeProcess": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v9-letters-20261012T054627Z/actual-letters-whole-process.json",
+        "sha256": "65c864e2001aaf08865d2bdd13eb012473cb8c1499b377c11242219c7f53b01f"
+      },
+      "actualWholeTool": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v9-letters-20261012T054627Z/actual-letters-whole-tool-terminal.json",
+        "sha256": "0ed019c69aa7c6310be1720aeb56cca5570a4b55675e499c5ddb254f36595fdb"
+      },
+      "actualWholeToolChunk": "ae4941",
+      "actualWholeSession": 37589,
+      "actualChildPID": 30506,
+      "actualWholeExitCode": 1,
+      "startedAtUTC": "2026-10-12T05:47:23.657Z",
+      "finishedAtUTC": "2026-10-12T06:30:57.141Z",
+      "actualWholeRawLog": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v9-letters-20261012T054627Z/actual-letters-whole.log",
+        "sha256": "4225d400da4ada8ea6680e8ab98422db348b75f93a1ef988012487ddbb76c024"
+      },
+      "failureEvidence": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v9-letters-20261012T054627Z/actual-letters-failure-evidence.json",
+        "sha256": "3e49f9745ff80d847d5b0ac41715453109d6376cd00e99011d508e44f57793f3"
+      },
+      "actualPerfectTwentyWordTrial": true,
+      "actualCoherentTrialFrames": 41,
+      "actualFailedRequests": 40,
+      "terminalFailure": "Strict original unexpected-request guard rejected eighteen Kenmi house NS_BINDING_ABORTED records.",
+      "exactInterruptionCauseEstablished": false,
+      "failedWholeEligibleAsParent": false,
+      "wholeAcceptance": false,
+      "nextOwnedPreparation": "letters_and_gates owns separate resource-drain investigation and exact successor; V10 remains frozen."
+    },
+    "currentActualBeginnerV10": {
+      "actualSession": 48155,
+      "actualChildPID": 31978,
+      "startedReceipt": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v10-beginner-20261012T060505Z/actual-beginner-whole-process.json.started.json",
+        "sha256": "7dcae57a2c0393e739b82044a53a0adc3c37370218822602d63256f618b53462"
+      },
+      "outcome": "Actual started and still active at this checkpoint; no closed whole observed.",
+      "original1500msRetained": true,
+      "diagnosticsOnly": true,
+      "oldBeginner8CauseEstablished": false,
+      "wholeAcceptance": false
+    },
+    "readerV8AndPublicV6": "Original independent genuine closed0 wholes retained unchanged; no rerun or relabel.",
+    "demoMenu11": "Frozen standalone ordinary237/nativeSource3 source packet; actual menu journey and separately declared native-controls/future243 compositions pending.",
+    "v10Admission24": "Frozen explicit8/9/10 and actual public6 binding; no whole cohort because Letters9 failed and Beginner10 remains active.",
+    "reviewInputHostIntegration": "Active separately owned production integration after frozen ReviewInput11; no shared application or new whole.",
+    "checkpointReceipt": ".local/complete-game-evidence/control-integration-checkpoint-20261012T061847Z/actual-local-commit.json",
+    "ownerApprovedCacheCleanup": {
+      "path": ".local/complete-game-evidence/guided-boatyard-v7-reader-20261012T040535Z/approved-cache-cleanup/actual-cleanup.json",
+      "sha256": "161c3bc3f35f7360123c28adc571c4998d77a12791499fbf4a29734c29d0824d"
+    },
+    "extraRootSourceSaved": "Prior Root-only nativeSavedRouteContinuationRootPrepare is saved separately; it was not part of the frozen SavedRoute15 allowlist.",
+    "recordedAtUTC": "2026-10-12T06:48:18.471834+00:00",
+    "sourceCheckpointBeforeBatch": "c921de29f278e50c54f620fc367e96cdcf917bd0",
+    "frozenSourcePackages": [
+      {
+        "path": ".local/nativeDownloadControls/ready-source-hashes.json",
+        "sha256": "38c53e0591a98946af409a646b2167a2c0e7604a1303b1588791e372268682cf",
+        "sourceFiles": 19,
+        "sourceOnly": true,
+        "readyFields": {
+          "actualAppBuild": 0,
+          "actualWholeJourney": false,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/boatyardDemoMenuIntegration/ready-source-hashes.json",
+        "sha256": "ce6ca4d4e919a093d09f94006fc24095d34f78c24640e814bdb5d98e9fa505a8",
+        "sourceFiles": 11,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourcePreparationReady": true,
+          "actualMenuJourney": false,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/coastalPlayedV10Admission/coastalPlayedV10Admission-ready-source-hashes.json",
+        "sha256": "efd73ddcfddc87baee6acc7198119b58067729d671517fb1b9d8b4ccf5dd9aea",
+        "sourceFiles": 24,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourcePreparationReady": true,
+          "published": false
+        }
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "fullGoalStatus": "active",
+    "fullScopeUnchanged": true,
+    "qualifiedNativeHumanOwnerAcceptance": "pending",
+    "published": false,
+    "releaseReady": false,
+    "diskFreeBytes": 4384423936,
     "diskReserveBytes": 1610612736
   }
 }

@@ -1,0 +1,29 @@
+{
+  "sourceOnly": true,
+  "ownedFiles": [
+    "scripts/nativeDownloadControlsAdmission.mjs",
+    "scripts/nativeDownloadControlsCore.mjs",
+    "scripts/nativeDownloadControlsDOMFixture.mjs",
+    "scripts/nativeDownloadControlsFirefox.mjs",
+    "scripts/nativeDownloadControlsFreeze.mjs",
+    "scripts/nativeDownloadControlsGate.test.mjs",
+    "scripts/nativeDownloadControlsPlan.mjs",
+    "scripts/nativeDownloadControlsPrepare.mjs",
+    "scripts/nativeDownloadControlsProduct.test.mjs",
+    "scripts/nativeDownloadControlsProductPrepare.mjs",
+    "scripts/nativeDownloadControlsPublic.mjs",
+    "scripts/nativeDownloadControlsPublicFixture.mjs",
+    "scripts/nativeDownloadControlsRecipe.mjs",
+    "scripts/nativeDownloadControlsRootPrepare.mjs",
+    "scripts/nativeDownloadControlsSourceTests.mjs",
+    "docs/complete-game/nativeDownloadControlsHandoff.md",
+    "docs/complete-game/nativeDownloadControlsIntegration.json",
+    "docs/complete-game/nativeDownloadControlsResources.json",
+    "docs/complete-game/nativeDownloadControlsOwnedFiles.json"
+  ],
+  "privateNamespace": ".local/nativeDownloadControls",
+  "excludedRootPlans": ".local/nativeDownloadControls/root-plans",
+  "excludedActualRootPreparations": ".local/nativeRestoreIntegration/root-preparations",
+  "sharedWrites": false,
+  "published": false
+}

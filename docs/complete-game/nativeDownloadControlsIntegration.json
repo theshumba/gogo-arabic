@@ -1,0 +1,21 @@
+{
+  "sourceOnly": true,
+  "basePreparedSource": {"path": ".local/nativeRestoreIntegration/root-preparations/root-native-saved-route-v1-20261012T051157Z/nativeStreamingApplication-prepared.json", "sha256": "8d431d822687350158eba9c9925a58af99bba67eaf3bbdd895b3cf3ff1cfb51d"},
+  "baseCompiledCohort": {"path": ".local/nativeRestoreIntegration/root-preparations/root-native-saved-route-v1-20261012T051157Z/nativeStreamingApplication-cohort.json", "sha256": "4a4b0fb60f99471d617611df261011e13a96ddcfc85fbe9df6a811ebf57ea932"},
+  "productProposal": {"path": ".local/nativeDownloadControls/source-proposal.json", "sha256": "9d5aee594d2e3d36539906c6d7823f90bb1238bb4fcecf36a55a4be7ce658c8d"},
+  "retainedNativeRestoreSourceRows": 3,
+  "retainedSavedRouteAccessRows": 1,
+  "newProductRows": 2,
+  "retainedEffectiveObserveSHA256": "b1c86ef239e16f0bea5c2798feed4eb5dba13eb126d9e9ada5ec8fb015120b16",
+  "retainedInnerPreflightLoads": 1,
+  "retainedInnerWholeLoads": 3,
+  "oldGuardsRefreshed": 0,
+  "resultKeysUnchanged": true,
+  "actualRootPrivateCompilation": "pending",
+  "actualNewInstalled": false,
+  "actualNewOffline": false,
+  "actualNewWholeJourney": false,
+  "nativeHumanOwnerAcceptance": "pending",
+  "demoMenuCombinedWorldComposition": "pending separate exact declaration",
+  "published": false
+}

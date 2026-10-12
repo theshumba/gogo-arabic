@@ -1,5 +1,9 @@
 # Complete game progress
 
+## Latest local controls build and retained whole failures, 12 October
+
+Native controls19, DemoMenu11 and strict V10Admission24 are frozen source preparations. Root Source4 independently copied6923 files, applied only two declared controls rows and privately compiled4262 files with217 shell files and the same4035 media. The actual native journey installed its controller and used the visible download panel, then failed1 in the original checker because it expects a wrapped byte record. Its original result, source, tool and child receipts remain retained. Letters9 completed its perfect twenty-word trial and41 coherent question frames, then failed1 at the strict unexpected-picture-request gate. Neither failed whole becomes a parent. Beginner10 remains active with unchanged1500ms timing. Reader8 and public6 retain their genuine closed0 wholes. Thirty main pieces remain, plus the full promised systems and qualified/native/human/owner scope. Work stays active, local and unpublished.
+
 ## Complete local goal resumed after checkpoint f5768972
 
 Melusi explicitly reactivates the full goal and asks to continue finishing everything. The retained 68-source checkpoint and private copies remain intact. The letter-aware court-first route88188 runs silently from its genuine six-page parent on private server91780, with fresh output and real external close recording. Reader remains to run serially; prior complete results, successful beginner/public routes and owner-interrupted failures remain retained. Native loading and Travel preparation continue in their owned namespaces, alongside a separate faithful cloud snapshot continuation. Counts remain36 districts, six pages and31 main pieces, plus all wider complete-game requirements. Work is active, local and unpublished.

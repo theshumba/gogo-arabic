@@ -1,0 +1,23 @@
+{
+  "sourceOnly": true,
+  "ownedHeavyCopies": 0,
+  "rootFutureCopiedSourceFiles": 6923,
+  "rootFutureExactCopyExceptions": ["src/components/Opening/OpeningWorld.jsx", "src/components/Opening/OpeningWorld.module.css", "nativeStreamingApplication-vite.config.mjs"],
+  "rootFutureAdapterInputs": 12,
+  "unchangedFiniteMediaFiles": 4035,
+  "minimumFreeBytes": 1610612736,
+  "maximumOwnedPrivateBytes": 8388608,
+  "maximumPublicStoragePointerAttempts": 3,
+  "maximumReviewClosuresPerAttempt": 4,
+  "trustedPointerTimeoutMilliseconds": 1500,
+  "forcedInput": false,
+  "sourceFixturesUseDisposableMutedFirefox": true,
+  "sourceFixtureExternalNetwork": false,
+  "actualGameBrowser": 0,
+  "actualAppBuild": 0,
+  "actualRootPreparation": 0,
+  "actualRootPlan": 0,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "rootPreparationsPlansAndPlayerRunsExcludedFromSourceInventory": true,
+  "published": false
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "ownership": "Only scripts/boatyardDemoMenuIntegration*, docs/complete-game/boatyardDemoMenuIntegration*, .local/boatyardDemoMenuIntegration. Existing product candidates referenced, never owned or recopied.",
+  "fileCount": 11,
+  "files": [
+    "scripts/boatyardDemoMenuIntegration.test.mjs",
+    "scripts/boatyardDemoMenuIntegrationCore.mjs",
+    "scripts/boatyardDemoMenuIntegrationFreeze.mjs",
+    "scripts/boatyardDemoMenuIntegrationPreflight.mjs",
+    "scripts/boatyardDemoMenuIntegrationPrepare.mjs",
+    "scripts/boatyardDemoMenuIntegrationRecipe.mjs",
+    "scripts/boatyardDemoMenuIntegrationSourceTests.mjs",
+    "docs/complete-game/boatyardDemoMenuIntegrationHandoff.md",
+    "docs/complete-game/boatyardDemoMenuIntegrationIntegration.json",
+    "docs/complete-game/boatyardDemoMenuIntegrationResources.json",
+    "docs/complete-game/boatyardDemoMenuIntegrationOwnedFiles.json"
+  ],
+  "hashesExceptSelf": {
+    "scripts/boatyardDemoMenuIntegration.test.mjs": "80f25822450526138e37afe14c4dba9450ae1b4da0f2e190e802a9a8eb0d2f7a",
+    "scripts/boatyardDemoMenuIntegrationCore.mjs": "d9cc240f95eae414791921de7aca8cd6090454b3d7785006cbe33e323776db52",
+    "scripts/boatyardDemoMenuIntegrationFreeze.mjs": "fb07a59c16094e460c05fe7f09b151047dd6c8a83d7e7cb054f71711a90b5980",
+    "scripts/boatyardDemoMenuIntegrationPreflight.mjs": "ed03933001c2a61daa57007e6f1971afd0834d2e51e4059e5f91d39580043280",
+    "scripts/boatyardDemoMenuIntegrationPrepare.mjs": "541eba6f520bede75ac1a4d3115e1b3b4e892dd512e76d71a19faf030cef6d89",
+    "scripts/boatyardDemoMenuIntegrationRecipe.mjs": "0be7ad96941c78e41df164f7497c7372d2779c9dd41a8012f6c28ed594fe61a5",
+    "scripts/boatyardDemoMenuIntegrationSourceTests.mjs": "490aeb59299322626c060456dc40d90e9dc36873f1e4c10791cc9b44313c2de4",
+    "docs/complete-game/boatyardDemoMenuIntegrationHandoff.md": "79c5af6993d0554f8e990fb23584c0ce53a53c982e00f2c05f2701fa4c545a79",
+    "docs/complete-game/boatyardDemoMenuIntegrationIntegration.json": "d0081df44d3949834de18712d2d6d65af478aa3adb467d6d040e16b8c23d24b6",
+    "docs/complete-game/boatyardDemoMenuIntegrationResources.json": "920ced873d489361d6280eedbfb4e5b20543cded7baae016030af591c77214d0"
+  },
+  "manifest": {
+    "path": ".local/boatyardDemoMenuIntegration/manifest.json",
+    "sha256": "3efe64f9b0cb10bc9c6703e4f4ecc485841ca3e7265f9a58490b1e5144db282b"
+  },
+  "reusedProductCandidates": [
+    {
+      "path": ".local/boatyardPublicTravel/product-candidates/original/src/components/Opening/OpeningWorld.jsx",
+      "sha256": "8d17ac222e7b1af902eb9a5671df524a0a985c70db1acc4c6f14fbdd01b86a45"
+    },
+    {
+      "path": ".local/boatyardPublicTravel/product-candidates/actual-finite-native/src/components/Opening/OpeningWorld.jsx",
+      "sha256": "21af03ba7d9f17fb65429b8c87670a15d863b29d1143a1ccceb051ebe4ecf6aa"
+    }
+  ],
+  "actualApplication": false,
+  "actualBuild": 0,
+  "actualBrowser": 0,
+  "published": false
+}

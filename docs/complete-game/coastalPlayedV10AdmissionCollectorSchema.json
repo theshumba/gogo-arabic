@@ -1,0 +1,70 @@
+{
+  "sourceOnly": true,
+  "schemaOnly": true,
+  "notCollectorInput": true,
+  "actualConfigurationCreated": false,
+  "requiredTopLevelFields": [
+    "normal",
+    "public",
+    "output"
+  ],
+  "requiredNormalRoles": [
+    "reader",
+    "letters",
+    "beginner"
+  ],
+  "requiredRoleFields": {
+    "directory": "actual completed run directory",
+    "childReceipt": "actual externally recorded whole child receipt",
+    "toolReceipt": "raw genuine closed-0 whole tool terminal",
+    "launchReceipt": "raw actual launch tool record",
+    "session": "actual independent positive integer tool session",
+    "declaredVersion": "explicit integer actual version"
+  },
+  "normalVersionEnum": [
+    8,
+    9,
+    10
+  ],
+  "publicVersionEnum": [
+    6
+  ],
+  "actualReader8Reference": {
+    "declaredVersion": 8,
+    "directory": ".local/guidedBoatyard/runs/reader-two-piece-v8-20261012T044618Z",
+    "childReceipt": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-whole-process.json",
+    "toolReceipt": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-whole-tool-terminal.json",
+    "launchReceipt": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-launch-tool.json",
+    "session": 2095
+  },
+  "actualPublic6Reference": {
+    "declaredVersion": 6,
+    "directory": ".local/guidedBoatyard/runs/public-reader-two-piece-v6-20261012T040114Z",
+    "childReceipt": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole-process.json",
+    "toolReceipt": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole-tool-terminal.json",
+    "launchReceipt": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-launch-tool.json",
+    "session": 48699
+  },
+  "remainingActualNormalRoles": [
+    "letters",
+    "beginner"
+  ],
+  "failedLetters9Ineligible": true,
+  "independenceRequirements": [
+    "four different actual run directories",
+    "four different actual child processes",
+    "four different actual tool sessions",
+    "four independent raw closed terminal records",
+    "both genuinely played authored material variants"
+  ],
+  "outputRequirement": "A fresh Root-owned private cohort directory, allocated only after all four genuine closed-0 wholes are available.",
+  "sourceOnlyFixturesAlwaysRejected": true,
+  "partialBackupsAlwaysRejected": true,
+  "collectorCommand": "GOGO_V10_ACTION=collect node scripts/coastalPlayedV10Admission-entry.mjs ACTUAL_CONFIG_FILE",
+  "verifyCommand": "GOGO_V10_ACTION=verify GOGO_V10_COHORT=ACTUAL_COHORT_FILE node scripts/coastalPlayedV10Admission-entry.mjs",
+  "readOnlyFrozenSourceCheck": "node scripts/coastalPlayedV10Admission-freeze.mjs --check",
+  "automaticRetry": false,
+  "actualCohort": false,
+  "actualPlan": false,
+  "published": false
+}
