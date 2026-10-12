@@ -1,0 +1,17 @@
+{
+  "files": [
+    "docs/complete-game/guidedBoatyardV4Handoff.md",
+    "docs/complete-game/guidedBoatyardV4OwnedFiles.json",
+    "docs/complete-game/guidedBoatyardV4Resources.json",
+    "scripts/guidedBoatyardControlsV4.mjs",
+    "scripts/guidedBoatyardControlsV4.test.mjs",
+    "scripts/guidedBoatyardFirefoxV4.mjs",
+    "scripts/guidedBoatyardPrepareV4.mjs",
+    "scripts/guidedBoatyardV4Freeze.mjs",
+    "scripts/guidedBoatyardV4ProductCandidate.mjs",
+    "scripts/guidedBoatyardV4Timer.test.mjs"
+  ],
+  "sourceOnly": true,
+  "actualV4Journey": false,
+  "gameCandidateApplied": false
+}

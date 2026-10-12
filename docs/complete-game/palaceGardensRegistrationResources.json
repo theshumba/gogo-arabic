@@ -1,0 +1,145 @@
+{
+  "sourceOnly": true,
+  "authoredSourcesUnchanged": true,
+  "acceptedCountsUnchanged": {
+    "districts": 37,
+    "pages": 6,
+    "mainPieces": 30
+  },
+  "predecessor": {
+    "file": ".local/palaceGalleryRegistration/source-v3/proposal.json",
+    "sha256": "68f582ef84235e51189903444eacb15e7e0729a6c99e03b56e7e82a5b71c1043",
+    "places": 280,
+    "cast": 266,
+    "definitions": 754
+  },
+  "cumulativeSource": {
+    "places": 286,
+    "cast": 272,
+    "definitions": 776,
+    "trials": 53,
+    "applicationRows": 27,
+    "oldGuardRefreshes": 0
+  },
+  "canonicalWordReuse": {
+    "palaceGardensMaintenance": "siyana"
+  },
+  "historicalSelectedDefinitions": 23,
+  "distinctNewDefinitions": 22,
+  "canonicalReuses": 24,
+  "coreWords": 20,
+  "studyUnion": 46,
+  "lexicon": {
+    "file": "docs/complete-game/palaceGardensLexicon.json",
+    "sha256": "58fe2f66c3ef7410c3682108151dace683fe91a6586c077b24128924929423c1",
+    "qualifiedNativeReview": "pending",
+    "fictionalStoryNotScriptureOrHistoricalClaims": true
+  },
+  "mediaReceipt": ".local/palaceGardensRegistration/media-v1/media-candidates.json",
+  "mediaReceiptSHA256": "e61abd9155d2f6378868bec8bf91c2ff9e133f99276441a0d9067da625b16fd4",
+  "mediaRows": 116,
+  "pngRows": 49,
+  "audioRows": 67,
+  "newPhysicalFiles": 1,
+  "sparseExistingOriginalReferences": 115,
+  "sourceCastPriorRows": 217,
+  "sourceCastOwnRows": 6,
+  "cumulativePriorRows": 266,
+  "cumulativeRows": 272,
+  "allEarlier266RGBAExact": true,
+  "originalPeoplePNGUnchanged": true,
+  "canonicalModelReuses": {
+    "siyana": "siyana",
+    "pgaRepeat": "pcRepeat",
+    "pgaUnderstood": "mhUnderstood"
+  },
+  "independentlyDecodedPCM": 70,
+  "newGeneratedAudio": 0,
+  "actualSourceFixtures": {
+    "profiles": [
+      "reader",
+      "letters",
+      "beginner"
+    ],
+    "workVariants": [
+      "east-work",
+      "west-work"
+    ],
+    "careOrders": [
+      "west-first",
+      "east-first"
+    ],
+    "branches": 12,
+    "commandsPerBranch": 141,
+    "publicBackupRestoresPerBranch": 141,
+    "wrongRepliesPerBranch": 8,
+    "familiarWritesReaderAndLetters": 5,
+    "familiarWritesBeginner": 0,
+    "readingsPerBranch": 4,
+    "individualReturnsPerBranch": 6,
+    "trialWords": 20,
+    "failedAndPerfectTrialsChecked": true,
+    "chapters": 64,
+    "dynamicTargets": 2240,
+    "qualifiedTables": 896,
+    "genuinePlayedParents": 0,
+    "sourceLearningTimesAndPoseUnearned": true
+  },
+  "sourceContextProof": {
+    "file": ".local/palaceGardensRegistration/context/proof.json",
+    "sha256": "3107c43942ffe4e7ccd15082f73900bd42550d61bee1bc1c13066e1434f559e2",
+    "installedReactSSR": true,
+    "installedReduxReducer": true,
+    "existingDefaultCallsByteExact": 9,
+    "scopedViews": 9,
+    "rejectedMismatches": 18,
+    "canonicalPriorLearningExact": true,
+    "aliasLearningRecords": 0,
+    "unexercisedMicrophoneAndGlobalPersistentHostExcluded": true,
+    "actualMicrophone": false
+  },
+  "actualFinalTest": {
+    "toolSession": 12329,
+    "terminalTool": "c5d4e5",
+    "actualExitCode": 0,
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 34034,
+    "receipt": ".local/palaceGardensRegistration/tests-resume1.terminal.json",
+    "receiptSHA256": "323df49f574178e493ccabff134112a0dc7edae1d5dfaf2773a1a471a83c6b46",
+    "entrySHA256": "005c728965bb4e3bf9d5eb36c71ca0de829e0829514dbd44f8b10cafcbf5a445",
+    "sourceAltered": false
+  },
+  "retainedPriorEvidence": {
+    "firstSuiteFailure": "tests-first.stdout.txt",
+    "firstSuiteFailureSHA256": "d6c2bab98c7d903ee0718df32b2ab9832b0c2dcc850d7e2da952cde6c89b6f33",
+    "oldFinalSuitePartial": "tests-final.stdout.txt",
+    "oldFinalSuitePartialSHA256": "6c96c183c1c724d4619c6e70e8e6ea191f49e2bf98a3d39aae9cd26145bfd482",
+    "oldSession18536TerminalAvailable": false,
+    "oldPartialLogNeverTreatedAsPass": true,
+    "duplicateMaintenanceFailure": "source-first.stderr.txt",
+    "duplicateMaintenanceFailureSHA256": "fd6316dad0793f2dd306a389ff5fae36dd2c82ed0fbe3d4f75f3c7cef20005f7",
+    "persistentHostImportFailures": [
+      "context-first.stderr.txt",
+      "context-second.stderr.txt"
+    ],
+    "earlierInputsAndFailuresUnchanged": true
+  },
+  "actualPlayback": 0,
+  "actualBrowser": 0,
+  "ordinaryAssetBuilderInvocations": 0,
+  "gameCompilation": 0,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "network": 0,
+  "spend": 0,
+  "gitOperations": 0,
+  "liveOwnedProcesses": [],
+  "minimumFreeBytes": 1610612736,
+  "freeBytesBeforeFreeze": 12351766528,
+  "sourceFixtureAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

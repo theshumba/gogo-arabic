@@ -1,0 +1,128 @@
+{
+  "sourceOnly": true,
+  "authoredOrder": [
+    "palaceArrival",
+    "palaceChancery",
+    "palaceGallery",
+    "palaceGardens"
+  ],
+  "fourthPalaceDistrict": true,
+  "currentAcceptedCounts": {
+    "districts": 37,
+    "pages": 6,
+    "mainPieces": 30
+  },
+  "predecessor": {
+    "district": "palaceGallery",
+    "proposal": ".local/palaceGalleryRegistration/source-v3/proposal.json",
+    "proposalSHA256": "68f582ef84235e51189903444eacb15e7e0729a6c99e03b56e7e82a5b71c1043",
+    "requiresGenuineWholeSameProfileNormal": [
+      "reader",
+      "letters",
+      "beginner"
+    ],
+    "separatePublicWholeRequired": true,
+    "seventhPageRetained": true,
+    "sourceFixturesIneligible": true,
+    "actualGenuineParents": 0
+  },
+  "sourceProposal": ".local/palaceGardensRegistration/source-v3/proposal.json",
+  "sourceProposalSHA256": "1edc735e7822edba30cdae96d82c16fa38450c74863c81c018361bb9f75efb50",
+  "cumulativeSourceRows": 49,
+  "applicationSourceRows": 27,
+  "mediaProposal": ".local/palaceGardensRegistration/media-v1/media-candidates.json",
+  "mediaProposalSHA256": "e61abd9155d2f6378868bec8bf91c2ff9e133f99276441a0d9067da625b16fd4",
+  "applicationMediaRows": 116,
+  "sourceCounts": {
+    "places": 286,
+    "cast": 272,
+    "definitions": 776,
+    "trials": 53
+  },
+  "distinctNewDefinitions": 22,
+  "canonicalReusedWords": 24,
+  "coreWords": 20,
+  "studyUnion": 46,
+  "canonicalWordReuse": {
+    "historicalSourceID": "palaceGardensMaintenance",
+    "runtimeLearningAndSaveID": "siyana",
+    "earlierCanonicalDefinitionAndLearningUnchanged": true,
+    "separateOptionalScopedContextAndIcon": true,
+    "defaultCallsUnchanged": true
+  },
+  "rootOrder": [
+    "Retain genuine whole Gallery reader, letters, beginner and separate public results, public backups, independent source/media snapshots and four distinct actual exit-0 tool terminals.",
+    "Build one private Root compiler cohort from the exact cumulative signed source-v3 and media candidates, using a direct source compile without retained bulk asset builders. This worker has not run that compile.",
+    "Write the actual schema1 palaceGardens compiler receipt: independent private compiledRoot, exact compiledFiles under dist/, exact sourceAndMediaHashes for cumulative non-Python sources and new media, proposalSHA256, actualCompilerExitCode0, sourceOnlytrue, actualPlayerAcceptancefalse, and actualToolTerminal with its hash.",
+    "Call palaceGardensRegistrationApplicationPlan(cohortFile) with GOGO_GARDENS_PLAYER_COHORT set. It requires both genuine whole Gallery parents and the compiler receipt before returning rows.",
+    "Apply only27 exact before/after source rows and116 absent additive media destinations. Preserve every earlier media row, original owner six and the two already applied Python host transitions.",
+    "Serve the matching compiled host locally. before-browser requires its actual dist/source/media bytes to match the independent compiler cohort.",
+    "Run reader, letters, beginner and separate public Firefox journeys serially, with fresh private outputs and actual external child/tool terminals. No source fixture substitutes for a whole journey.",
+    "Collect independent exact earned results, public backups and source/media snapshots. Accepted counts remain unchanged until actual journey acceptance; qualified, human and owner gates remain pending."
+  ],
+  "driver": "scripts/palaceGardensRegistration-firefox.mjs",
+  "environment": {
+    "GOGO_GARDENS_GALLERY_COHORT": "Private genuine whole Gallery schema2 cohort.json",
+    "GOGO_GARDENS_PLAYER_COHORT": "Private matching Root compiler schema1 cohort.json",
+    "GOGO_GARDENS_BASE_URL": "http://127.0.0.1:3133 or another exact authorized local port",
+    "GOGO_GARDENS_OUTPUT": ".local/palaceGardensRegistration/player/<fresh-name>",
+    "GOGO_GARDENS_MODE": "normal or public",
+    "GOGO_PROFILE": "reader, letters or beginner",
+    "GOGO_GARDENS_VARIANT": "east-work or west-work",
+    "GOGO_GARDENS_CARE_ORDER": "west-first or east-first"
+  },
+  "coverageSuggested": [
+    {
+      "mode": "normal",
+      "profile": "reader",
+      "variant": "east-work",
+      "careOrder": "west-first"
+    },
+    {
+      "mode": "normal",
+      "profile": "letters",
+      "variant": "west-work",
+      "careOrder": "east-first"
+    },
+    {
+      "mode": "normal",
+      "profile": "beginner",
+      "variant": "east-work",
+      "careOrder": "east-first"
+    },
+    {
+      "mode": "public",
+      "profile": "reader",
+      "publicBothVariantsAndAll64Chapters": true
+    }
+  ],
+  "publicReviewBridge": "scripts/guidedBoatyardControlsV2.mjs",
+  "executablePins": ".local/palaceGardensRegistration/executable-inputs.json",
+  "sourceControlReadsOnlyPublicPersistence": true,
+  "silence": {
+    "browser": "Firefox",
+    "disposableHeadless": true,
+    "processVolumeScale": "0.0",
+    "elementsMuted": true,
+    "elementVolume": 0,
+    "webAudioGain": 0,
+    "speechSynthesisVolume": 0,
+    "playbackRate": 4,
+    "actualEndedCallbacksRequired": true,
+    "ownerBrowserAndSystemVolumeUntouched": true
+  },
+  "sourceCompatibility": {
+    "inheritedChanceryTrialIDCorrectionExact": true,
+    "earlierGalleryBridgeAndDriverUnchanged": true,
+    "canonicalSiyanaLearningRecordUnchanged": true,
+    "optionalScopedDefinitionsRequireExactCanonicalFields": true
+  },
+  "actualApplication": false,
+  "actualCompiler": false,
+  "actualBrowser": false,
+  "actualPlayerAcceptance": false,
+  "installedOfflinePerformanceAcceptance": "pending",
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

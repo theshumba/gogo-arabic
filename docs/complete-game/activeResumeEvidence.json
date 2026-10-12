@@ -354,6 +354,46 @@
       "sharedApplied": false,
       "actualPlayerAcceptance": false,
       "published": false
+    },
+    "guidedBoatyardV4": {
+      "receipt": ".local/guidedBoatyard/preparation4-source-handoff.json",
+      "receiptSHA256": "8d6500e26d2ac371012a1150a40439ac31c69d7beea1bfd4d80bd46872ed5acd",
+      "ownedFilesExact": 10,
+      "rootPrivateRowsChecked": 14,
+      "sourceOnly": true,
+      "sharedApplied": false,
+      "actualPlayerAcceptance": false,
+      "published": false
+    },
+    "durableMigrationIntegration": {
+      "receipt": ".local/durableMigrationIntegration/ready-source-hashes.json",
+      "receiptSHA256": "f31acc6ed7d7194cfa6ec04039ce9a64ca5fc2f5dafb92c10d89d1e2bc4a9809",
+      "ownedFilesExact": 26,
+      "rootPrivateRowsChecked": 343,
+      "sourceOnly": true,
+      "sharedApplied": false,
+      "actualPlayerAcceptance": false,
+      "published": false
+    },
+    "palaceGardensRegistration": {
+      "receipt": ".local/palaceGardensRegistration/palaceGardensRegistration-ready-source-hashes.json",
+      "receiptSHA256": "23bb3d40c36ee105928b7f1c8952be55141f2a57415f721954f8c6a3651206e7",
+      "ownedFilesExact": 23,
+      "rootPrivateRowsChecked": 126,
+      "sourceOnly": true,
+      "sharedApplied": false,
+      "actualPlayerAcceptance": false,
+      "published": false
+    },
+    "coastalPlayedV4Admission": {
+      "receipt": ".local/coastalPlayedV4Admission/coastalPlayedV4Admission-ready-source-hashes.json",
+      "receiptSHA256": "973ed2b17c9dabd5cde91dabeec4c37ccd6e147b56035e08dfede387150d2844",
+      "ownedFilesExact": 11,
+      "rootPrivateRowsChecked": 15,
+      "sourceOnly": true,
+      "sharedApplied": false,
+      "actualPlayerAcceptance": false,
+      "published": false
     }
   },
   "activeWorkers": 3,
@@ -376,14 +416,14 @@
     "published": false
   },
   "latestGuidedBoatyardReader": {
-    "session": 6169,
-    "status": "running, actual terminal pending",
+    "session": 4590,
+    "status": "running, actual final outcome pending",
     "district": "coastalBoatyard",
     "profile": "reader",
     "variant": "two-piece",
-    "evidence": ".local/guidedBoatyard/runs/reader-two-piece-v3-20261012003535Z",
-    "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-v3-20261012003535Z/actual-reader-whole-process.json",
-    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v3-20261012003535Z/actual-reader-launch.json",
+    "evidence": ".local/guidedBoatyard/runs/reader-two-piece-v4-resume-20261012T024245Z",
+    "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-v4-reader-resume-20261012T024245Z/actual-reader-whole-process.json",
+    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v4-reader-resume-20261012T024245Z/actual-reader-launch-tool.json",
     "acceptedDistrict": false,
     "actualTerminalExitCode": null
   },
@@ -398,7 +438,7 @@
     "reason": "A due-word public review hid movement guidance; exact failure screenshot/log retained",
     "acceptedDistrict": false
   },
-  "lastSourceCheckpointBeforeThisBatch": "2492fa4f7496c4ae0369ffcbe25ec67744e9f0fe",
+  "lastSourceCheckpointBeforeThisBatch": "5d2b3cb7a2880012f8f785bbf05fd57ff96de28b",
   "currentPrivateServer": {
     "session": 68318,
     "port": 3197,
@@ -599,5 +639,103 @@
     "sourceOnly": true,
     "sharedApplied": false,
     "published": false
+  },
+  "retainedGuidedV3LettersFailure": {
+    "session": 46626,
+    "actualChildPID": 32670,
+    "actualChildExitCode": 1,
+    "receipt": ".local/complete-game-evidence/guided-boatyard-v3-letters-20261012T004200Z/actual-letters-whole-process.json",
+    "receiptSHA256": "5da62ec045547b3c71e59eb284fcd8c130275e458b4f528485cfb711c982a36d",
+    "actualToolExitCode": "worker final tool receipt pending Root intake",
+    "failure": "Recognized due-word review reopens after public Close because existing15-second timer starts at review opening",
+    "sourceAltered": false,
+    "actualWholeAcceptance": false,
+    "published": false
+  },
+  "guidedBoatyardV4": {
+    "receipt": ".local/guidedBoatyard/preparation4-source-handoff.json",
+    "receiptSHA256": "8d6500e26d2ac371012a1150a40439ac31c69d7beea1bfd4d80bd46872ed5acd",
+    "ownedFilesExact": 10,
+    "rootPrivateRowsChecked": 14,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "durableMigrationIntegration": {
+    "receipt": ".local/durableMigrationIntegration/ready-source-hashes.json",
+    "receiptSHA256": "f31acc6ed7d7194cfa6ec04039ce9a64ca5fc2f5dafb92c10d89d1e2bc4a9809",
+    "ownedFilesExact": 26,
+    "rootPrivateRowsChecked": 343,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "palaceGardensRegistration": {
+    "receipt": ".local/palaceGardensRegistration/palaceGardensRegistration-ready-source-hashes.json",
+    "receiptSHA256": "23bb3d40c36ee105928b7f1c8952be55141f2a57415f721954f8c6a3651206e7",
+    "ownedFilesExact": 23,
+    "rootPrivateRowsChecked": 126,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "coastalPlayedV4Admission": {
+    "receipt": ".local/coastalPlayedV4Admission/coastalPlayedV4Admission-ready-source-hashes.json",
+    "receiptSHA256": "973ed2b17c9dabd5cde91dabeec4c37ccd6e147b56035e08dfede387150d2844",
+    "ownedFilesExact": 11,
+    "rootPrivateRowsChecked": 15,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "nativeStreamingRootV4": {
+    "plan": ".local/nativeStreamingApplication/root-plans/v4-20261012T023312Z/reader-root-v4-authorized-plan.json",
+    "planSHA256": "c6e4bfc5cb2ca903f0dc3dd2f0b0edd6713430096ffb035c7f78eaa3d989d245",
+    "actualEntrySourceSHA256": "33f098bfcdf01ca56176882dec3be394b8f51fbb74c23c1037a04e58c11df71c",
+    "actualPreflightExitCode": 0,
+    "actualWholeSession": 91237,
+    "actualWholeChildExitCode": 1,
+    "actualWholeToolExitCode": 1,
+    "actualWholeChildReceipt": ".local/complete-game-evidence/native-streaming-root-v4-20261012T023759Z/actual-native-whole-process.json",
+    "actualWholeChildReceiptSHA256": "a31d080492421c493c6675db8ed391ae639938330b180df7e712216e0f887128",
+    "actualWholeToolReceipt": ".local/complete-game-evidence/native-streaming-root-v4-20261012T023759Z/actual-native-whole-tool-terminal.json",
+    "actualWholeToolReceiptSHA256": "f5c481e396e7cfd814b039bca4426c398a3ae4b4e3c93cff3e0ec508591438bf",
+    "output": ".local/nativeStreamingApplication/runs/reader-root-v4-20261012T023312Z",
+    "actualInstalled": false,
+    "actualOffline": false,
+    "actualRuntime": false,
+    "actualPlayerAcceptance": false,
+    "disposableBrowserClosed": true,
+    "failure": "Historical restore returned legacy /game outside the finite native closure; ready dereferenced missing nativeView",
+    "knownMissingLegacyJSONFiles": 9,
+    "workerCorrectionNamespace": "nativeRestoreIntegration",
+    "originalSerialPlanRetained": true,
+    "privateCompiledSiteUnchanged": true,
+    "originalCanonicalSourcesUnchanged": true,
+    "performanceComparisonAccepted": false,
+    "published": false
+  },
+  "interruptedEarlierOwnedProcesses": {
+    "observedMissingExecHandle": 6169,
+    "actualProcessLookupTool": "ff628c",
+    "actualProcessLookupExitCode": 1,
+    "queriedOldPIDs": [
+      32249,
+      32251,
+      32252,
+      34286
+    ],
+    "actualProcessesAbsent": true,
+    "priorReaderReceipt": ".local/complete-game-evidence/guided-boatyard-v3-20261012003535Z/actual-reader-whole-process.json.started.json",
+    "priorLettersReceipt": ".local/complete-game-evidence/guided-boatyard-v4-letters-20261012T005246Z/actual-letters-whole-process.json.started.json",
+    "knownFinalChildExitCode": null,
+    "knownFinalToolExitCode": null,
+    "oldTerminalReceiptsAbsent": true,
+    "oldPartialEvidenceRetained": true,
+    "actualWholeAcceptance": false
   }
 }

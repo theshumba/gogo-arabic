@@ -1,0 +1,16 @@
+{
+  "files": [
+    "scripts/nativeStreamingRootV4Firefox.mjs",
+    "docs/complete-game/nativeStreamingRootV4Evidence.json",
+    "docs/complete-game/nativeStreamingRootV4Handoff.md",
+    "docs/complete-game/nativeStreamingRootV4OwnedFiles.json"
+  ],
+  "hashes": {
+    "scripts/nativeStreamingRootV4Firefox.mjs": "33f098bfcdf01ca56176882dec3be394b8f51fbb74c23c1037a04e58c11df71c",
+    "docs/complete-game/nativeStreamingRootV4Evidence.json": "a901d5d9300da8bd7dc37edbed879916b265c42c212d1196d3ecac87f4f42b91",
+    "docs/complete-game/nativeStreamingRootV4Handoff.md": "a38584e2ff901b6ff2dccc11b15ddf92b32646af42a3470ec679722b28ae1387"
+  },
+  "selfHashOmitted": true,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

@@ -1,0 +1,3 @@
+import fs from 'node:fs/promises';import path from 'node:path';
+// Before any writable provider/helper, reject aliases to every protected original archive input.
+export async function durableMigrationIntegrationIndependent(directory,protectedInputs){for(const input of Object.keys(protectedInputs)){const file=path.join(directory,path.basename(input)),original=await fs.lstat(input);let current;try{current=await fs.lstat(file);}catch(e){if(e.code==='ENOENT'&&input.endsWith('.lock'))continue;throw e;}if(!current.isFile()||current.isSymbolicLink()||original.dev===current.dev&&original.ino===current.ino)throw Error('Independent regular files required; protected input inode alias rejected');}return true;}

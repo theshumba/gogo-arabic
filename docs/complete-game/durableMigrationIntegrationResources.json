@@ -1,0 +1,232 @@
+{
+  "sourceOnly": true,
+  "resources": "Existing authored Cloud/Snapshot/Migration source and genuine retained private synthetic-account archives only. No new dependency/art/voice/media, runtime generation, network/listener, browser or external service.",
+  "installedPrimarySourcePins": {
+    "scripts/cloudDurableRepositoryDisk.py": "1c4915b09ac5cf54cba3915f3093218ebcff4d9062d34f2ee8de54c0a3f837e1",
+    "src/services/cloudDurableRepository.js": "389370a467bf896e3af9eefd450c8b5102c31f97956c27f8ff828e042b4f1c9b",
+    "src/services/worldProgressMigrationProtocolValidate.js": "cce37d54fa3c6e11859fe8853c348a18e94d38c648e24b4057f736a3d4882321",
+    "src/services/worldProgressMigrationHost.js": "6474e24e70f4ea2c65e9689c26d78778fe0201ef4f8d1268aaddb6926858283c",
+    "server/src/middleware/csrf.js": "52f69bb41cdd2dba606a9df9d2be2b211894b78723a399f1128758816b582b1f",
+    "node_modules/esbuild/package.json": "24655ca1d9c91fe7517a99ec27bf1125b46efae71b54a55125d2a930b6ad61f9",
+    "node_modules/esbuild/README.md": "6d481cd60ec3c679e5e395f547ab4221147f35642894f6b95a8df38fd25c87bd"
+  },
+  "installedExpress": {
+    "version": "5.2.1",
+    "docs": {
+      "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/Readme.md": "b64824e537697508d0bc7bc65a0897283bb1d8b5f72ede4ff8c1ffb3363aec39",
+      "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/package.json": "2980b885bad92f757a2d44674e905cf875867d5685111d8ab8f285635b11367d",
+      "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/lib/express.js": "4f35e8273a5e78c35e778d14e4a8c80a81ca3e1fc8047dc87d2077b860404572",
+      "/Users/theshumba/Documents/GitHub/velorah/node_modules/router/index.js": "fcc39d49329e5701e3fbd195060834398434b8e136a59949a654f6f402f6e31b"
+    }
+  },
+  "localPythonAPIs": "Read os.link/os.replace builtin documentation; existing fcntl/fsync/rename/lease algorithms preserved in the guarded owned helper.",
+  "helper": {
+    "source": "scripts/cloudDurableRepositoryDisk.py",
+    "sourceSHA256": "1c4915b09ac5cf54cba3915f3093218ebcff4d9062d34f2ee8de54c0a3f837e1",
+    "addition": "scripts/durableMigrationIntegrationBinding.py",
+    "additionSHA256": "ddb86963f8b862d7241a93f989e783b3054cb1493f8f5ca56d71e388a2345a1b",
+    "candidate": "scripts/durableMigrationIntegrationDisk.py",
+    "candidateSHA256": "912102ebd89d16d2e7063d7497e9786b71cffd30059e3a3c303b1216ab4e854a",
+    "syntaxExit": 0,
+    "oldAlgorithmsPreserved": [
+      "POSIX locks and original15s lease",
+      "immutable account records/hash-chain manifests and fsync",
+      "16MiB/2accounts/3slots shared bound",
+      "64MiB/512file vault plus128MiB root archive bound",
+      "old transaction fault phases and no record deletion"
+    ],
+    "changes": [
+      "exact separately versioned immutable binding descriptor",
+      "same-lock explicit migration CAS and retained old/new binding publication",
+      "old provider fixed binding mismatch fence",
+      "unknown/bounds/schema/anchor rejection"
+    ]
+  },
+  "genuineRawInputPins": [
+    {
+      "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-coastal-arrival-backup.json",
+      "sha256": "f9317404e9d21fe6fa87999ddb792bc13081fd89a3512b074c8a4a1abdd29ec9"
+    },
+    {
+      "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/evidence/gogo-coastal-arrival-letters-court-first/actual-coastal-arrival-backup.json",
+      "sha256": "16a2c024e5e3a9f2b88025bef52fcb1a9308fef46feb51db8254282731133dda"
+    },
+    {
+      "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/evidence/gogo-coastal-arrival-beginner-warehouse-first/actual-coastal-arrival-backup.json",
+      "sha256": "c48c651c4fdcc395a82ddddc3b7ef4cbc6a99ee183c221060484a1e90cec7036"
+    }
+  ],
+  "originalDiskPins": {
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/binding.json": "122ad38fc93786790d5a5164d568ba895c10b5c1caaa68160dd36d93d67f2177",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000001-1679dc1073594999bfbd419587e16224-0332b11dff7b945157cf33c79b77f37a2e4183c2fecf90b8f0e49f357f646d3b.json": "0332b11dff7b945157cf33c79b77f37a2e4183c2fecf90b8f0e49f357f646d3b",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000002-75a22ca58bf34cbf83588e7e4301c16b-a1f2923a0fa2149ceb896f647f160449ff913199fc796b93a14008711481d21d.json": "a1f2923a0fa2149ceb896f647f160449ff913199fc796b93a14008711481d21d",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000003-e6304c95deff414e98f8274ccf908985-8c7d84c57cb797e122801eb79c7a7f1efa82ba3ba3305db725ff961fd289d044.json": "8c7d84c57cb797e122801eb79c7a7f1efa82ba3ba3305db725ff961fd289d044",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000004-cfa062c365524ffb867220605c31ec8c-1c9aae8a802fc1672dabbf4200686ae67c8d9385fe5656c86389d4e4b68b7851.json": "1c9aae8a802fc1672dabbf4200686ae67c8d9385fe5656c86389d4e4b68b7851",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000005-315b60b4d85b475db8c30c83b9e338ce-4f4aea8298850f19b1d6c1e861688721667b5ca38cbecc9cc71443de2b4ef031.json": "4f4aea8298850f19b1d6c1e861688721667b5ca38cbecc9cc71443de2b4ef031",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000006-e06b0173caea42bda6d29c343e9e8f73-a9846391cc100b1c0aa575321a0ffee96a80614c3112c6386d1619c12aa66f5e.json": "a9846391cc100b1c0aa575321a0ffee96a80614c3112c6386d1619c12aa66f5e",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000007-4a4d99e7bb5f443c8fe47b8cda6d95a4-292f22bff9a2ba0c388330ceb130b393fe783d1075c0de2e71cd7cf5cc90a937.json": "292f22bff9a2ba0c388330ceb130b393fe783d1075c0de2e71cd7cf5cc90a937",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000008-a8693c05d70c4930a20a9af54887318b-9156f59f2bb9f802c9f1bd760fc6eb6eb5527aacaf294117fa3836282a4c4ae7.json": "9156f59f2bb9f802c9f1bd760fc6eb6eb5527aacaf294117fa3836282a4c4ae7",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000009-31941e8ed4944b1898e8c2c7e4fc6923-b70eba799cc879d6aed05bd50d5aea4462953d607cb8a87772568d7e8b6d88de.json": "b70eba799cc879d6aed05bd50d5aea4462953d607cb8a87772568d7e8b6d88de",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000010-e949a6a956f84ae7b719c8f31b9103ba-991619ae46873591606246b8b8e8f05ee7f862c11a02396138fd44813220a4b5.json": "991619ae46873591606246b8b8e8f05ee7f862c11a02396138fd44813220a4b5",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000011-7d715a1721e9432fb201c8bd56a2f2b7-63b161443dec33574ee972226514dd3db4561fd9d7629e188323046ce72033b6.json": "63b161443dec33574ee972226514dd3db4561fd9d7629e188323046ce72033b6",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000012-353cbc59772a464b97a15a7bb6128f06-418674a1073995a7864681501c96b87a451ba21720ba87afaed396aac63539cd.json": "418674a1073995a7864681501c96b87a451ba21720ba87afaed396aac63539cd",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000013-a2ed76094bb8460cbf9192c1d0cd755c-dd1beeba9eb0169f91c9d6de2c6ad2bb47ebf42840daed5d3d28c6f333a1aa41.json": "dd1beeba9eb0169f91c9d6de2c6ad2bb47ebf42840daed5d3d28c6f333a1aa41",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000014-697947d18ad94e80883891187dd6ea0a-aca3869ed010b01b75c6c40fd1fcc07de64aa40902555cfc57f93bc4cb3a8d5b.json": "aca3869ed010b01b75c6c40fd1fcc07de64aa40902555cfc57f93bc4cb3a8d5b",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000015-42d83994fe9d444e829430e1f9670108-dbb36ddd541571a0f2d235bb14abb24ed5fe7865630b151f302584e2b8477eef.json": "dbb36ddd541571a0f2d235bb14abb24ed5fe7865630b151f302584e2b8477eef",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000016-328e306d13f24128a54aedf84c7df075-73ad1f4dad7890d17b41a13429f79ed20bb51ebc9db799c9c5251efd3cf83c05.json": "73ad1f4dad7890d17b41a13429f79ed20bb51ebc9db799c9c5251efd3cf83c05",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000017-6194a996bc7e4af08b807fea5a3d211d-222b203ba5c41d7586a7a87a3e82cb12bf842f451a733b8ae829804f8b364ae3.json": "222b203ba5c41d7586a7a87a3e82cb12bf842f451a733b8ae829804f8b364ae3",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000018-d73f3dc0622e4d8d99f170c185c0acd0-1dfbe353c8c52a6e4e53ccfa90e0fd6f18c682a60a4d13dc57ab68292b0c62ed.json": "1dfbe353c8c52a6e4e53ccfa90e0fd6f18c682a60a4d13dc57ab68292b0c62ed",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000019-c72964fa639a40cca847e9f5924776af-8fe2399b8cca66a2f08581e1fce26539c749b6746778b18170a505c12ecf1a28.json": "8fe2399b8cca66a2f08581e1fce26539c749b6746778b18170a505c12ecf1a28",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000020-7f416c96b0414739a5d44ff189e104ab-2cda1fbb7ea68a44744f5448a668bbb9291b09efd0822d7fd73fb58f787407f5.json": "2cda1fbb7ea68a44744f5448a668bbb9291b09efd0822d7fd73fb58f787407f5",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000021-02bea57c7c8a496591a4061648863661-de3a1a32e622949542438bc4e7a34e4c199202fbc48c46f514e7259ef8528efa.json": "de3a1a32e622949542438bc4e7a34e4c199202fbc48c46f514e7259ef8528efa",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000022-57d0ece08f1645708cd0aa56473e322e-8afe024ec2b675db52abad9d7153d781a40ded8c4dfda541b51f0c569fa8b072.json": "8afe024ec2b675db52abad9d7153d781a40ded8c4dfda541b51f0c569fa8b072",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000023-0e5220701ca1434caadb5de6eedf0607-65e68d38bb8448a6afdd2219127db08d535a9b2cb3015c598eb429a50e531820.json": "65e68d38bb8448a6afdd2219127db08d535a9b2cb3015c598eb429a50e531820",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000024-94816ac665544d2d959d1e3e9def31fd-33087b016bfdd5301e11bc2745d15e0c1a209f2a83af31e8281e409343d84216.json": "33087b016bfdd5301e11bc2745d15e0c1a209f2a83af31e8281e409343d84216",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000025-1e3e22d0a9624dc4902657d6c2aad6fd-af7d24f408b0b2590fe39e4d50d2d923f994b768572c2af09dac58a6c17e6143.json": "af7d24f408b0b2590fe39e4d50d2d923f994b768572c2af09dac58a6c17e6143",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000026-7490947a39a8462dbed6e904d46701c0-a20e5655946893e8ec91a2306848b381aacd9cb36256b4cf0e9ed48b57ea6b47.json": "a20e5655946893e8ec91a2306848b381aacd9cb36256b4cf0e9ed48b57ea6b47",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000027-038f8cfc11634d809e57341ba79516a2-d358d718c3fdbfbc7b6be10c9669595df51b692ee43afbeaf6a9aee743cf8ddd.json": "d358d718c3fdbfbc7b6be10c9669595df51b692ee43afbeaf6a9aee743cf8ddd",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000028-aee20177d0d0441494030db597201a06-b3e3700e583dd553eff470033970936221df6040429d52ddc400166a7bcb5495.json": "b3e3700e583dd553eff470033970936221df6040429d52ddc400166a7bcb5495",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/manifest-00000029-83660c3dbe434849b533b57d5c1d19cf-86c50f1e3530d8daf51c56780b6e2ec5e59f6d7d720b7992ff4720cc154fe53a.json": "86c50f1e3530d8daf51c56780b6e2ec5e59f6d7d720b7992ff4720cc154fe53a",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000001-7940e8c01e594a958fc8f5788ee1d42d-5fb5450b8c9d69eb4a72abfeb85d86207c4a285160be90df298d7b97863ad33c.json": "5fb5450b8c9d69eb4a72abfeb85d86207c4a285160be90df298d7b97863ad33c",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000002-f7b5a96687bd4818bcf5e528830d5686-4c62ff37d1ace1f3baf0608f502818da46403b45fc81c4984d9532bc5e680a1c.json": "4c62ff37d1ace1f3baf0608f502818da46403b45fc81c4984d9532bc5e680a1c",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000003-e2183a45d81546f684e369fd66fdd46c-6552a6e284445a3a00ee7155b72b8deb29f916669288644559d17e2c591f9798.json": "6552a6e284445a3a00ee7155b72b8deb29f916669288644559d17e2c591f9798",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000004-402d2a6144654d729cde168d503dd012-70c90ea61ac5be7406e29c7d5c6e49fbf1ed035f810388f636f276b6d751d4b5.json": "70c90ea61ac5be7406e29c7d5c6e49fbf1ed035f810388f636f276b6d751d4b5",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000005-926098739a3a4d1fb9dc82694cd8314b-5a1f80fa1a77f7dbea0eb62fc32ba06474eb84e01f69334f7df165686299d30e.json": "5a1f80fa1a77f7dbea0eb62fc32ba06474eb84e01f69334f7df165686299d30e",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000006-f8565f5ea19242c48e0a09b957380f1b-a8c6b5751ff25f1d49d75211cb9f5c8effbd51f5cca0321d2abeddbb4e04c119.json": "a8c6b5751ff25f1d49d75211cb9f5c8effbd51f5cca0321d2abeddbb4e04c119",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000007-16e824c45de240d8b404443eb96c12ab-33bb8b4ff1551dee19e08faf08334798c413e8cf0ccc741bffc9df874af4cf80.json": "33bb8b4ff1551dee19e08faf08334798c413e8cf0ccc741bffc9df874af4cf80",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000008-b8743381bcb645848ed394f5311819de-49508c41616dc62b115ea923fb7c8e56c17bb3605b0d919d7955e279b264bb7d.json": "49508c41616dc62b115ea923fb7c8e56c17bb3605b0d919d7955e279b264bb7d",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000009-0deeac44be49442aa040817a48637221-6f46af172ff53a46e9c5a8c4b523fa321746e3903db9fb565803bf8814c305a2.json": "6f46af172ff53a46e9c5a8c4b523fa321746e3903db9fb565803bf8814c305a2",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000010-20ed91112bdd49f29cf54b9fa21ee4a6-88281104a4c5d7d6c87ab005ad8b72cf72024118618256f67e922ef9e37495ce.json": "88281104a4c5d7d6c87ab005ad8b72cf72024118618256f67e922ef9e37495ce",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000011-d433a92f6c434db383c1762c5f7c413e-38c1d4ec8f6d6b9eecf07ceb7bf02b11a712938bb358b70e481f967748276ddf.json": "38c1d4ec8f6d6b9eecf07ceb7bf02b11a712938bb358b70e481f967748276ddf",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000012-950174b6b2bb4b06a112b3522d6eed3e-a920481a83e7daa45f280d8bcc82d85aa0381f5db42693a5fc6189f9c423c5b4.json": "a920481a83e7daa45f280d8bcc82d85aa0381f5db42693a5fc6189f9c423c5b4",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000013-881363d1574844849483e252ee63e106-e0f711f94f9ccdbb4bf91eb2a3818f745f4a2ed7048677162a068e55facacadb.json": "e0f711f94f9ccdbb4bf91eb2a3818f745f4a2ed7048677162a068e55facacadb",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000014-7c4637cde4cc449db08b44c87f30b885-04e6172adb9e352c722516eb0e8b9a0b5b5663c3bcf27733627dc0d2d7dba9de.json": "04e6172adb9e352c722516eb0e8b9a0b5b5663c3bcf27733627dc0d2d7dba9de",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000015-62e4e624538040808eca73e4556e5272-56318a2431e9629fa4309a57e6dc4e9f56ee9364d20e7397415c73884addd565.json": "56318a2431e9629fa4309a57e6dc4e9f56ee9364d20e7397415c73884addd565",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000016-4a6a4bb5be1e4588b0fee21042759bde-7cdeb76b4dc3c358980e4918a0d68e7eb5bcf4f2b91ac6367958383ef2bf2e43.json": "7cdeb76b4dc3c358980e4918a0d68e7eb5bcf4f2b91ac6367958383ef2bf2e43",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000017-c04b3aa97cf3453f86cfbad29215a9e1-cd4fa44f8535134829c2aaca13a7e04a6d5a4c9789816d949275ce1c7a5df407.json": "cd4fa44f8535134829c2aaca13a7e04a6d5a4c9789816d949275ce1c7a5df407",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000018-f52542b0123c4926b41c42750b66a3c4-03e24d9554156feaed2d5547c0101b3a10751a58311f5106f11e768adc521dcd.json": "03e24d9554156feaed2d5547c0101b3a10751a58311f5106f11e768adc521dcd",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000019-e3430ed25ff741f4aab572e8c1352310-af7c5389087ebf40c3ac229ed9b29e210f47c37c924bc6f04ef121de38eb2635.json": "af7c5389087ebf40c3ac229ed9b29e210f47c37c924bc6f04ef121de38eb2635",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000020-0c9a3d3333424d4d924c60b1aa97daf2-55120a054bb7cc34dfcce4ffd550d310c481593039714b55adf7b5c22ab563f1.json": "55120a054bb7cc34dfcce4ffd550d310c481593039714b55adf7b5c22ab563f1",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000021-a5d37d5917cc4b2a915a070e6f02e5d0-23f50d6d01e877bba98fac92dff64816f7f0cb502f88ed4a9e5ea3c3c07d254f.json": "23f50d6d01e877bba98fac92dff64816f7f0cb502f88ed4a9e5ea3c3c07d254f",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000022-d6db969667af401f97e64b9d375531f7-1ed53cf4ada6f14474a133686fbbe5d75ecb4d5d2265e0eca33a18a44459385e.json": "1ed53cf4ada6f14474a133686fbbe5d75ecb4d5d2265e0eca33a18a44459385e",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000023-128eaa45cbb1442d9c0c2ac3bf31836a-85c3cad5042f3bb53096fa4d506909f402d75098b90e7b22ad51b5e9667b6e09.json": "85c3cad5042f3bb53096fa4d506909f402d75098b90e7b22ad51b5e9667b6e09",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000024-7b11bc0f7ec945daab4fb09f59fe9503-15180f6f21feafea49b39a080bec57d029bee47c7bb160d7ac009958e442d19e.json": "15180f6f21feafea49b39a080bec57d029bee47c7bb160d7ac009958e442d19e",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000025-67ffd07db5d04c1380f527d439c09194-5d9f7e209e8fe2c79ac6327dde96cf3ef81a4237c533e36e5259d936cb004cad.json": "5d9f7e209e8fe2c79ac6327dde96cf3ef81a4237c533e36e5259d936cb004cad",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000026-0441f3e583cd467eaf6e5a2877daa630-c68671694e9b2d82ddb399a0b8e7da054e13c68697c0930e3c626f68440595e8.json": "c68671694e9b2d82ddb399a0b8e7da054e13c68697c0930e3c626f68440595e8",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000027-a61d68db5625443cb9e7cb8a4fe2d917-a335d6f69d40a996ee5247e8f517b82224116fab5963979ec5f9f8f5bf63b26f.json": "a335d6f69d40a996ee5247e8f517b82224116fab5963979ec5f9f8f5bf63b26f",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000028-053c84ba40b6490bb285e6c566032807-0331f6e29524b7c925f1fed69b407aa6648d64715b5e3a8690ba223fb52e1988.json": "0331f6e29524b7c925f1fed69b407aa6648d64715b5e3a8690ba223fb52e1988",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000029-d4809b817c1d4ebd82da1728fcf44d97-4c0589266e26417b55f28fdf278c38115bb0dcc07265876cb9c2d0f4becf7969.json": "4c0589266e26417b55f28fdf278c38115bb0dcc07265876cb9c2d0f4becf7969",
+    "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/repository.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "cohorts": [
+    {
+      "type": "historical protected-input hardlink fixture, now rejected by final writable provider",
+      "directory": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/durableMigrationIntegration/cloudDurableRepository/main-mv4j28pp",
+      "recovery": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/durableMigrationIntegration/cloudDurableRepository/recovery-mv4j28pp",
+      "receipt": ".local/durableMigrationIntegration/disk-proof.json",
+      "sourceReceipt": ".local/durableMigrationIntegration/source-proof.json",
+      "retainedUnchanged": true
+    },
+    {
+      "type": "final independent ordinary regular copies with distinct protected-input inodes",
+      "directory": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/durableMigrationIntegration/independent-cohort/cloudDurableRepository/main-mv4j9kzr",
+      "recovery": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/durableMigrationIntegration/independent-cohort/cloudDurableRepository/recovery-mv4j9kzr",
+      "receipt": ".local/durableMigrationIntegration/independent-disk-proof.json",
+      "sourceReceipt": ".local/durableMigrationIntegration/independent-source-proof.json",
+      "independentInputIdentities": 120
+    }
+  ],
+  "successfulCommands": [
+    {
+      "command": "node scripts/durableMigrationIntegrationDiskProof.mjs",
+      "log": ".local/durableMigrationIntegration/disk-second.log",
+      "groups": 7,
+      "exit": 0,
+      "historical": true
+    },
+    {
+      "command": "node scripts/durableMigrationIntegrationSourceProof.mjs",
+      "log": ".local/durableMigrationIntegration/source-first.log",
+      "groups": 3,
+      "exit": 0,
+      "historical": true
+    },
+    {
+      "command": "node scripts/durableMigrationIntegrationBindingGuards.mjs",
+      "log": ".local/durableMigrationIntegration/binding-guards-first.log",
+      "checks": 2,
+      "exit": 0,
+      "historical": true
+    },
+    {
+      "command": "node scripts/durableMigrationIntegrationIndependentProof.mjs",
+      "log": ".local/durableMigrationIntegration/independent-disk-first.log",
+      "groups": 7,
+      "exit": 0
+    },
+    {
+      "command": "node scripts/durableMigrationIntegrationIndependentSource.mjs",
+      "log": ".local/durableMigrationIntegration/independent-source-first.log",
+      "groups": 3,
+      "exit": 0
+    },
+    {
+      "command": "node scripts/durableMigrationIntegrationIsolationProof.mjs",
+      "log": ".local/durableMigrationIntegration/isolation-first.log",
+      "checks": 4,
+      "exit": 0
+    },
+    {
+      "command": "node scripts/durableMigrationIntegrationHostCandidates.mjs",
+      "log": ".local/durableMigrationIntegration/candidates-independent.log",
+      "graphs": 4,
+      "serverSyntax": 0,
+      "exit": 0
+    }
+  ],
+  "retainedFailures": [
+    ".local/durableMigrationIntegration/initial-tool-failure.json",
+    ".local/durableMigrationIntegration/helper-first.log",
+    ".local/durableMigrationIntegration/disk-first.log"
+  ],
+  "interruptionReceipts": "Actual separate helper exits93/94/95 retained in both successful disk-proof command paths and immutable descriptors. Hardware power-loss testing was not performed.",
+  "candidates": [
+    {
+      "base": ".local/worldProgressMigration/candidates/SaveLoadMenu.jsx",
+      "baseSHA256": "77dc8d8558447facffae659e7fb6b2cfba2102e1603b19085c17e44437f607ba",
+      "target": "src/components/SaveLoad/SaveLoadMenu.jsx",
+      "candidate": ".local/durableMigrationIntegration/candidates/SaveLoadMenu.jsx",
+      "candidateSHA256": "a5b8fc53762ac51f9c3bfb6474f282185ea3e159ba663a0d653b2e546b253f18",
+      "syntaxExit": null,
+      "sharedApplied": false,
+      "defaultProvider": null,
+      "productionConfigured": false
+    },
+    {
+      "base": ".local/worldProgressMigration/candidates/app.js",
+      "baseSHA256": "2f1db29edeb9ce05bf1b5c94c3bbee406e58dd8da7587183b0c3929e440cc24b",
+      "target": "server/src/app.js",
+      "candidate": ".local/durableMigrationIntegration/candidates/app.js",
+      "candidateSHA256": "e24e813da595b25d79838a802d1e155483267be11d862693f12248fb968c9300",
+      "syntaxExit": 0,
+      "sharedApplied": false,
+      "defaultProvider": null,
+      "productionConfigured": false
+    }
+  ],
+  "wholeSnapshotBytesNotCopiedToChat": true,
+  "accountFixture": "Existing explicitly synthetic a/d local identities; no owner account/service secrets/configuration.",
+  "ownedHandlesClosed": {
+    "ownedHandles": 9,
+    "closed": true,
+    "listener": false,
+    "network": false
+  },
+  "configuredCloudAcceptance": false,
+  "actualDeviceAcceptance": false,
+  "actualPlayerAcceptance": false,
+  "nativeAcceptance": false,
+  "humanAcceptance": false,
+  "ownerAcceptance": false,
+  "published": false
+}

@@ -1,0 +1,17 @@
+{
+  "files": [
+    "docs/complete-game/coastalPlayedV4AdmissionHandoff.md",
+    "docs/complete-game/coastalPlayedV4AdmissionInventory.json",
+    "docs/complete-game/coastalPlayedV4AdmissionOwnedFiles.json",
+    "docs/complete-game/coastalPlayedV4AdmissionResources.json",
+    "scripts/coastalPlayedV4Admission-core.mjs",
+    "scripts/coastalPlayedV4Admission-derive.mjs",
+    "scripts/coastalPlayedV4Admission-entry.mjs",
+    "scripts/coastalPlayedV4Admission-freeze.mjs",
+    "scripts/coastalPlayedV4Admission-policy.mjs",
+    "scripts/coastalPlayedV4Admission-prepare.mjs",
+    "scripts/coastalPlayedV4Admission-tests.mjs"
+  ],
+  "actualWholeBoatyardAcceptance": false,
+  "sharedApplied": false
+}
