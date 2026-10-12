@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "privateInventory": [
+    {
+      "file": ".local/coastalPlayedV14Admission/Travel/source-connection.json",
+      "sha256": "0225abcf4a7fede9bad295c09a2b7afc0305ac8427d4b58bfc180cf80e0cbebc",
+      "bytes": 1207
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/actual-source01/child.json",
+      "sha256": "4a63e9e58e5dffa1b0795c1f37f431498c3c29d2b4f61f1141062d2b37f67ebf",
+      "bytes": 797
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/actual-source01/child.json.started.json",
+      "sha256": "ee3356d17898706e44124865f0973ac0f23ec72e5c445ae7c4c861fc4fde3863",
+      "bytes": 467
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/actual-source01/launch-tool.json",
+      "sha256": "0437fe5b1ce254f6e4485d754efe36b89e8505bf672cd457a63f7e48e58fe617",
+      "bytes": 211
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/actual-source01/raw.log",
+      "sha256": "7c679d071023c1e0ba2cd8e16ef8397bd6b5f6b1ba323a0af704ba968387e13c",
+      "bytes": 133
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/actual-source01/terminal-tool.json",
+      "sha256": "c818222d0635b35d43c669af96f4d89a97993db8dc35bd964ba1118c4d4978e4",
+      "bytes": 484
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/inspect-terminal-tool.json",
+      "sha256": "0025df9b1b5a48c2d4e8879d55d0c2155e94cfaa79b4224b42d654c459bb11af",
+      "bytes": 970
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/preparation14/candidates/scripts/coastalPlayedHostGates-cohort.mjs",
+      "sha256": "eb3c6f243cc3b095449b32be943bb306931b88e7a13ab00114823d93c165dfa3",
+      "bytes": 10013
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/preparation14/candidates/scripts/coastalPlayedHostGates-collector.mjs",
+      "sha256": "b0c471a6d11cf4b3ded7b6c27443d30e1577e2063caea93be6c967842d9df60c",
+      "bytes": 10406
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/preparation14/candidates/scripts/coastalPlayedHostGates-copy.mjs",
+      "sha256": "aade07ca763717cebbbdba7d6d69099177e2fc5d03a9a1b2bd2482ded57051b9",
+      "bytes": 2137
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/preparation14/candidates/scripts/coastalPlayedHostGates-core.mjs",
+      "sha256": "46f1316e0ab8e3ed52b8ce4b24ffb2ad78551e5dffa65413caceaa76ba05c5be",
+      "bytes": 12089
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/preparation14/candidates/scripts/coastalPlayedHostGates-evidence.mjs",
+      "sha256": "732b679f344b392b0a142039728641b5497671d6d1616b2cf27e9eb0e0b06897",
+      "bytes": 10532
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/preparation14/derivatives.json",
+      "sha256": "85d5590db7b2aaacfcc8cf72685720162da4c761bc34bf1f9e9fc13c30d89372",
+      "bytes": 3857
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/preparation14/policy.json",
+      "sha256": "fe7683bb1ce342ffab69d2c8df26d25d3ceea28de9f417c837e0cfc01275ed6e",
+      "bytes": 65782
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/preparation14/travel-derivatives.json",
+      "sha256": "175f0d08542b9acafcc4447a68f0fec2c8b2df400774fed443ed0629ac74752e",
+      "bytes": 1016
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/prepare-terminal-tool.json",
+      "sha256": "39fe3b58096e1373782f1e90897fbac91bf03939097dd8ceedff193657e8636c",
+      "bytes": 642
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/protected-before.json",
+      "sha256": "ed9f111e5e0772f630cb68834fa193ff2b084fad14a90c875eb788e6a1cb3f1c",
+      "bytes": 540652
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/source-contracts01/proof.json",
+      "sha256": "ba48b2c5c2a303675a4c3c3c1c80d53ffc47c9ad80c64eda7760d67c1d7e41fc",
+      "bytes": 8057
+    }
+  ],
+  "resources": {
+    "schemaVersion": 1,
+    "sourceOnly": true,
+    "privateFiles": 18,
+    "privateBytes": 669452,
+    "protectedPins": 3524,
+    "collectorRows": 5,
+    "sourceContracts": 29,
+    "parserChecks": 15,
+    "newContentMediaCopies": 0,
+    "newFirefox": 0,
+    "newWholeJourneys": 0,
+    "newBuilds": 0,
+    "minimumFreeBytes": 1610612736,
+    "freeBytesAtFreeze": 4984606720,
+    "inventoryScope": "Preparation files before ready, excluding later freeze/handoff receipts and future Root runtime/cohort files",
+    "published": false
+  }
+}

@@ -1542,7 +1542,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "5ce908957d5ab03634b11f797c1c1222674f9781",
+  "currentLocalCheckpoint": "4b8b0f7d22331a5aa99016f904f043f5d62dc59a",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -2741,7 +2741,7 @@
       "sha256": "dd7427b09ff7e1f79fca663e041f46171c249aa758ae41c20d70608145fd51bd"
     }
   },
-  "updatedAtUTC": "2026-10-12T16:59:44.970377+00:00",
+  "updatedAtUTC": "2026-10-12T17:20:25.661527+00:00",
   "continuingLifeFiniteMediaReady20261012": {
     "observedAtUTC": "2026-10-12T15:16:22.070483+00:00",
     "packets": [
@@ -3954,6 +3954,212 @@
     "event": {
       "path": ".local/complete-game-evidence/life-compiler-and-travel-checkpoint-20261012T1702/event.json",
       "sha256": "4a295b92862d53591d0122e8aa0d1c5dc4aaad242ceb52a128d3df4c2af3322d"
+    }
+  },
+  "measuredDataAndExplicit14Admission20261012": {
+    "observedAtUTC": "2026-10-12T17:20:25.661527+00:00",
+    "expectedParentHEAD": "4b8b0f7d22331a5aa99016f904f043f5d62dc59a",
+    "packets": [
+      {
+        "key": "continuingLifeNativeCompileData",
+        "ready": {
+          "path": ".local/continuingLifeNativeCompileData/ready-source-hashes.json",
+          "sha256": "d3a0ce9fae027fe2485bd4d89946630261c215b192e9fa41e278085806120cdc"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/continuingLifeNativeCompileDataOwnedFiles.json",
+          "sha256": "7127e70b2699c3f298f84ef30f04e20ac3e5048ec2d683d0fb2adfe467c19e2c"
+        },
+        "ownedFiles": 16,
+        "privateFiles": 15,
+        "sourceContracts": 24,
+        "parserChecks": 15
+      },
+      {
+        "key": "coastalPlayedV14Admission",
+        "ready": {
+          "path": ".local/coastalPlayedV14Admission/ready-source-hashes.json",
+          "sha256": "19266982965719669cabf02a17b10a7e3b233d5269ec7144ce41ef6ce50d5b2c"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/coastalPlayedV14AdmissionOwnedFiles.json",
+          "sha256": "a7fd2eb4473ff78dc42e5f27c8ed753e7b1abe826bd6dfd16b3816dfcced947c"
+        },
+        "ownedFiles": 15,
+        "privateFiles": 18,
+        "sourceContracts": 29,
+        "parserChecks": 15
+      }
+    ],
+    "actualFourthLifeSource": {
+      "runtime": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/runtime-source.json",
+        "sha256": "bee9979f31a076b9941a7d4a0ada3801a53c898dd9fdf61e3acc5f29265e08f9"
+      },
+      "applied": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/applied-source.json",
+        "sha256": "afee15c7d5b84f5299426b5f7dd62961e4a698ce1ca618b561db74e783e2030a"
+      },
+      "proof": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/actual-source-proof.json",
+        "sha256": "a2a1f38014a94be428fc0d017ba4d18191842a5ba4759d26b47b2046cf06a62e"
+      },
+      "child": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/actual-source-run.child.json",
+        "sha256": "d1a204ce4beebda591a91bd9c33cdcf38baee635301541749878a25c8a09a579"
+      },
+      "tool": {
+        "path": ".local/complete-game-evidence/root-life-native-source-20261012170158Z/actual-source-proof-final-tool.json",
+        "sha256": "e7217cb1f4c06a9a3ba1ea3beccd660c6f8178524a11fa8e6232d67cffa51621"
+      },
+      "connected": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/actual-connected-source-stage.json",
+        "sha256": "0e27201fe624285c8d8038e2d7b6944da0b7f0d84fa402015526e7934702fce0"
+      },
+      "saveSchema": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/actual-save-schema-stage.json",
+        "sha256": "cf944676cba21c7aaa28d11efdb89cf06b57ae23870e8f8850bb05d8a3b7c499"
+      },
+      "index": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/runtime/continuingLife-native-index.json",
+        "sha256": "26224d676f83df0f2a13dc730db5de7d8c561b74a9b0b23b471b92f1d836b506"
+      },
+      "actualProductionBinding": true,
+      "defaultNullUnchanged": true,
+      "bulkCopies": 0,
+      "rendererInputs": 33,
+      "maps": 241,
+      "atlasRows": 229
+    },
+    "actualDataCompileFailure": {
+      "process": {
+        "path": ".local/complete-game-evidence/root-life-native-source-20261012170158Z/actual-data-compile-process.json",
+        "sha256": "0a132aa1d3a587b72c9066dcde5e4f980160fcee2a513f0717161fa9650a66f1"
+      },
+      "terminal": {
+        "schemaVersion": 1,
+        "cwd": "/Users/theshumba/Documents/GitHub/gogo-arabic",
+        "script": "scripts/continuingLifeNativeCompileDataRootCompile.mjs",
+        "scriptSHA256": "bc54c1c8f591bb89adcdf0c5cdeb29c97d610eec02ededf0a6683d88df6934ac",
+        "actualChildPID": 34920,
+        "startedAtUTC": "2026-10-12T17:16:30.981Z",
+        "rawLog": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/root-life-native-source-20261012170158Z/actual-data-compile.log",
+        "sourceAltered": false,
+        "published": false,
+        "finishedAtUTC": "2026-10-12T17:16:41.785Z",
+        "elapsedWallMilliseconds": 10803,
+        "actualExitCode": 1,
+        "actualSignal": null,
+        "launchError": null,
+        "scriptSHA256After": "bc54c1c8f591bb89adcdf0c5cdeb29c97d610eec02ededf0a6683d88df6934ac",
+        "rawLogSHA256": "0b9d91e04c701acab9b4d8ba47f3ff089bc4aae8ea8ee42c9106a50eb4a01390"
+      },
+      "tool": {
+        "path": ".local/complete-game-evidence/root-life-native-source-20261012170158Z/actual-data-compile-final-tool-failed.json",
+        "sha256": "ab4150518b3fe5a53ace4f936c3c56996d02d4221c2b8b27951eaf7e6faafd38"
+      },
+      "actualTool": "6eb1a4",
+      "rawLog": {
+        "path": ".local/complete-game-evidence/root-life-native-source-20261012170158Z/actual-data-compile.log",
+        "sha256": "0b9d91e04c701acab9b4d8ba47f3ff089bc4aae8ea8ee42c9106a50eb4a01390"
+      },
+      "innerVite": {
+        "command": [
+          "/usr/local/bin/node",
+          "--max-old-space-size=1024",
+          "/Users/theshumba/Documents/GitHub/gogo-arabic/scripts/continuingLifeNativeCompileDataRootCompile.mjs",
+          "--vite",
+          ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/runtime-source.json",
+          "bee9979f31a076b9941a7d4a0ada3801a53c898dd9fdf61e3acc5f29265e08f9"
+        ],
+        "cwd": "",
+        "startedAtUTC": "2026-10-12T17:16:34.553Z",
+        "finishedAtUTC": "2026-10-12T17:16:41.769Z",
+        "actualExitCode": null,
+        "actualSignal": "SIGABRT"
+      },
+      "innerTerminal": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/actual-life-vite.log.terminal.json",
+        "sha256": "e55b0e97e683f05e07001657b3958fcb531200a8894126f9b428ac4bd692c849"
+      },
+      "innerLog": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012170158Z/actual-life-vite.log",
+        "sha256": "f5df47dfe25c7405363c1b2a98b57b12084d5f0958fd37f1bc5ea91404cdc817"
+      },
+      "heapMiB": 1024,
+      "actualPrivateCompiled": false,
+      "actualInstalled": false,
+      "actualWhole": false,
+      "preciseFailingModuleEstablished": false,
+      "originalSourceUnchanged": true,
+      "failedEvidenceRetained": true
+    },
+    "measuredDataPolicy": {
+      "sourceOnly": true,
+      "singleOriginalVocabularyModule": "src/data/vocabularyExpanded.js",
+      "originalEntries": 5000,
+      "originalSyntaxNodes": 140264,
+      "transformedSyntaxNodes": 43,
+      "originalRetainedHeapBytes": 73738400,
+      "transformedRetainedHeapBytes": 17352424,
+      "sourceSizedGraphHeapMiB": 256,
+      "bothActualGraphChildrenClosed0": true,
+      "sourceContracts": 24,
+      "parserChecks": 15,
+      "actualFull1024FitProven": false,
+      "installedFullPhaserRetained": true,
+      "ViteJSONAndAllOutsideSpansUnchanged": true,
+      "exactValueOrderPrototypeMutationAndDefaultAliasesPreserved": true,
+      "originalLife33GuardsRetained": true,
+      "separateLife15PreflightOuterAndCollectorDeclared": true
+    },
+    "strict14Admission": {
+      "sourceContracts": 29,
+      "parserChecks": 15,
+      "actualFiveHooksLoaded": true,
+      "requiredRoleVersions": {
+        "reader": 8,
+        "letters": 13,
+        "beginner": 14,
+        "public": 6
+      },
+      "genuineReader8AndPublic6Retained": true,
+      "failed13AndUnknown15Rejected": true,
+      "original13AndTravel12Unchanged": true,
+      "actualCohort": false,
+      "actualApplication": false,
+      "actualCompiler": false,
+      "actualAfterSourcePositive": false
+    },
+    "automatedPlaythroughClarification": {
+      "record": {
+        "path": ".local/complete-game-evidence/continued-source-and-play-pause-20261012T1714/actual-continued-state.json",
+        "sha256": "9ccf644a9b40e0c33429a8d6894c08e37b365f1fd1fef93af70d24b936843244"
+      },
+      "pending": true,
+      "actualNewBrowserWhilePending": false,
+      "elapsedTimeNeverAuthorization": true,
+      "ownerPreviousPlaythroughPausePreservedUntilClearAnswer": true,
+      "sourceAndPrivateCompilerContinue": true
+    },
+    "nextWork": [
+      "Record the last genuine Vite load/transform phase in a bounded Root-only write:false diagnostic before another product correction.",
+      "Finish the supported physical keyboard and visible Look15 source route, then its explicit Reader8/Letters15/Beginner15/Public6 admission.",
+      "Keep automated play-throughs deferred while owner pause clarification is pending; do not borrow partial or source-only parents.",
+      "Continue the full promised scope locally, leaving normal eight pages/played ending, cloud migration and qualified/native/human/rights/owner gates pending."
+    ],
+    "status": "active",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "fullGoalUnchanged": true,
+    "ownerGamePort": 3001,
+    "ownerBrowserAndSavesChanged": false,
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/data-and-v14-admission-checkpoint-20261012T1720/event.json",
+      "sha256": "ed9ae89eabe4b40d2ebaa5418da9e0c9b2e5bae8fa566fd116977d8d43b78d7a"
     }
   }
 }

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "requiredRoleVersions": {
+    "reader": 8,
+    "letters": 13,
+    "beginner": 14,
+    "public": 6
+  },
+  "parents": [
+    {
+      "file": ".local/coastalPlayedV13Admission/ready-source-hashes.json",
+      "sha256": "ab12150d285cbc89e949dfefbeb1ca94d58d758e49230dd4e25bd574c8bd6d0b"
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/ready-source-hashes.json",
+      "sha256": "ebcaff60afb52702479069f22f45a78317d80de91ff2f1ebdb91ea4b8002ced4"
+    },
+    {
+      "file": ".local/coastalTravelV13Connection/ready-source-hashes.json",
+      "sha256": "4a33e3a3795a62e8a7b349a8fc5bb6d64853ab99ecce85db0a8ad2480b6ddc2c"
+    }
+  ],
+  "inspectorDeclaration": ".local/boatyardInspectorDiagnosticJourney/preparation14/manifest.json",
+  "inspectorDeclarationSHA256": "0e8fbab4342de795324b20125501a08255ca68a0499a0c19c157e0269c48956e",
+  "inspectorEntry": {
+    "file": "scripts/boatyardInspectorDiagnosticJourneyFirefox.mjs",
+    "hash": "2a1d807cffce0a276c0b7abf3edaf5cc184c8063404c2ef07cc392120fb1272b"
+  },
+  "normalPredicate": {
+    "file": "scripts/boatyardInspectorDiagnosticJourney-result.mjs",
+    "export": "validateBoatyardInspectorDiagnosticRuntime",
+    "sha256": "02b6eeae1f0e4b6ee63e372b020aaa2cbd5890b0426b949233cc49657eb2e35f",
+    "synchronous": true
+  },
+  "strictWholeReader": {
+    "file": "scripts/boatyardInspectorDiagnosticJourneyWhole.mjs",
+    "export": "readBoatyardInspectorDiagnosticWhole",
+    "sha256": "6cceb2af7e96ad2febc901615309314b8f1c4774677103d4882a57d9bc41e6c3"
+  },
+  "normalPredicateSynchronous": true,
+  "wholeByteReaderAsync": true,
+  "independent14Artifacts": [
+    "actual trace zip",
+    "actual recorded Root scope"
+  ],
+  "canonicalRuntimePins": 240,
+  "collectorRows": 5,
+  "sourceLearningAndWholeGuardsRefreshed": 0,
+  "oldV13CollectorAndTravel12Unchanged": true,
+  "no15Admission": true,
+  "travelConnection": {
+    "file": ".local/coastalPlayedV14Admission/Travel/source-connection.json",
+    "sha256": "0225abcf4a7fede9bad295c09a2b7afc0305ac8427d4b58bfc180cf80e0cbebc"
+  },
+  "travel": {
+    "sourceRows": 15,
+    "unchangedApplicationRows": 14,
+    "mediaRows": 157,
+    "proposalRows": 26,
+    "worldSHA256": "cc2520ac6e67fb00f94b55332d3f9f30fd71b13dd2f0291c096a7481c5fc1941",
+    "physicalRendererInputs": 659,
+    "rendererReferenceInputs": 660,
+    "rendererDigest": "909e872c4520a7e5fc47ea7744b2fca7e9ae0557d4220ea38bca724dd1261afe",
+    "virtualReferenceNeverPhysicalOrProductionCompilerProof": true,
+    "originalCurrentSourceGuardBeforeApplication": true,
+    "actualOrderedThreeProcessRootAfterDeclarationRequired": true,
+    "historical3cbcAfterGuardUnchanged": true,
+    "native3beeWorldRejected": true
+  },
+  "wholeRequirements": [
+    "four distinct genuine closed0 external child/tool/session/raw outcomes",
+    "same-profile genuine independent Arrival",
+    "24 authored turns",
+    "7 worksteps",
+    "4 readings",
+    "6 returns",
+    "20 ordered answers",
+    "41 coherent frames",
+    "one epoch",
+    "97% current words",
+    "reload7",
+    "public backup11",
+    "all work backups",
+    "original audio/art/recovery/isolation/source rules",
+    "strict13 passive markers and timing",
+    "one real14 zip/scope/target proof"
+  ],
+  "actualParents": 0,
+  "actualCohort": false,
+  "actualConfig": false,
+  "actualPlan": false,
+  "actualApplication": false,
+  "actualCompile": false,
+  "actualAfterSourcePositive": false,
+  "actualWholeTravel": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

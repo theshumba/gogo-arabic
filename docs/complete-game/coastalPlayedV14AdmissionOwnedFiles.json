@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "files": [
+    "docs/complete-game/coastalPlayedV14AdmissionContract.json",
+    "docs/complete-game/coastalPlayedV14AdmissionHandoff.md",
+    "docs/complete-game/coastalPlayedV14AdmissionInventory.json",
+    "docs/complete-game/coastalPlayedV14AdmissionOwnedFiles.json",
+    "docs/complete-game/coastalPlayedV14AdmissionResources.json",
+    "scripts/coastalPlayedV14Admission-Travel.mjs",
+    "scripts/coastalPlayedV14Admission-TravelParent.mjs",
+    "scripts/coastalPlayedV14Admission-baseline.mjs",
+    "scripts/coastalPlayedV14Admission-core.mjs",
+    "scripts/coastalPlayedV14Admission-entry.mjs",
+    "scripts/coastalPlayedV14Admission-freeze.mjs",
+    "scripts/coastalPlayedV14Admission-policy.mjs",
+    "scripts/coastalPlayedV14Admission-prepare.mjs",
+    "scripts/coastalPlayedV14Admission-recipes.mjs",
+    "scripts/coastalPlayedV14Admission-tests.mjs"
+  ],
+  "hashes": {
+    "docs/complete-game/coastalPlayedV14AdmissionContract.json": "38b9c20be7b809f10aa23e71715aa2cb5297e02a54474e55c95f20855424c1f4",
+    "docs/complete-game/coastalPlayedV14AdmissionHandoff.md": "83a557551b2612c9a478f22b5a29a3611b08302f492b49fc278898e5698c4837",
+    "docs/complete-game/coastalPlayedV14AdmissionInventory.json": "6e4e64122da52af6e024a04ba51478a00bc0a612b766b6e25471f51b2ff011f4",
+    "docs/complete-game/coastalPlayedV14AdmissionResources.json": "7cc5c3a5256112a5d515e305c960a87d08ae4f69d313bc16edf5b6bf77f1ea22",
+    "scripts/coastalPlayedV14Admission-Travel.mjs": "c1e0d89c91e886321b117dfe7dde9c48fba375f2b778b69107aec84e8e21db47",
+    "scripts/coastalPlayedV14Admission-TravelParent.mjs": "cb0c662bb3fcfde45edd59d57edee8ade07bdf00d426d63fcbd7600fe2441233",
+    "scripts/coastalPlayedV14Admission-baseline.mjs": "8a14e5bdfa384be4592ae741726d37646b343cd935176fa15bae0d1b5ddcc53b",
+    "scripts/coastalPlayedV14Admission-core.mjs": "b78c9160fb11339f90895db68b6532836806c7999c9c0ea07501933c42c53444",
+    "scripts/coastalPlayedV14Admission-entry.mjs": "b0638061ed7dd5fe55d257d10d3c4c88741b4108d20f0b85298b4c5cd8ef8713",
+    "scripts/coastalPlayedV14Admission-freeze.mjs": "2364185d8f266909b4ea0f5bd233840b6a057d36d8fd436382a249b50f9da1ed",
+    "scripts/coastalPlayedV14Admission-policy.mjs": "495b998043f6dc72c25d74e889f1cda75fb0f0ca0d233926c14e544fd5cc6248",
+    "scripts/coastalPlayedV14Admission-prepare.mjs": "3207f72720b55743d56b26373d8ba183bc1fc43e87319e9e7db758563c75e27f",
+    "scripts/coastalPlayedV14Admission-recipes.mjs": "eeaa20d5cefecd9267c354b4e484336e422f7961af452fec79ac21b3ccfa2ec6",
+    "scripts/coastalPlayedV14Admission-tests.mjs": "83daf4bda32973853e1b34747ce4992ab97e1332ed4640c2a1be4bd0126e7866"
+  },
+  "privateNamespace": ".local/coastalPlayedV14Admission",
+  "sharedWrites": 0,
+  "published": false
+}

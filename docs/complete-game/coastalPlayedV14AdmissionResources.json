@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "privateFiles": 18,
+  "privateBytes": 669452,
+  "protectedPins": 3524,
+  "collectorRows": 5,
+  "sourceContracts": 29,
+  "parserChecks": 15,
+  "newContentMediaCopies": 0,
+  "newFirefox": 0,
+  "newWholeJourneys": 0,
+  "newBuilds": 0,
+  "minimumFreeBytes": 1610612736,
+  "freeBytesAtFreeze": 4984606720,
+  "inventoryScope": "Preparation files before ready, excluding later freeze/handoff receipts and future Root runtime/cohort files",
+  "published": false
+}

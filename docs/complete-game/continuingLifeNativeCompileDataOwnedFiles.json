@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "exclusivePrefix": "continuingLifeNativeCompileData",
+  "files": [
+    "docs/complete-game/continuingLifeNativeCompileDataHandoff.md",
+    "docs/complete-game/continuingLifeNativeCompileDataOwnedFiles.json",
+    "docs/complete-game/continuingLifeNativeCompileDataRootRecipe.md",
+    "scripts/continuingLifeNativeCompileDataCore.mjs",
+    "scripts/continuingLifeNativeCompileDataDiagnostic.mjs",
+    "scripts/continuingLifeNativeCompileDataFreeze.mjs",
+    "scripts/continuingLifeNativeCompileDataGate.mjs",
+    "scripts/continuingLifeNativeCompileDataLife15.mjs",
+    "scripts/continuingLifeNativeCompileDataMeasure.mjs",
+    "scripts/continuingLifeNativeCompileDataPlugin.mjs",
+    "scripts/continuingLifeNativeCompileDataPreflight.mjs",
+    "scripts/continuingLifeNativeCompileDataPrepare.mjs",
+    "scripts/continuingLifeNativeCompileDataRootCompile.mjs",
+    "scripts/continuingLifeNativeCompileDataRun.mjs",
+    "scripts/continuingLifeNativeCompileDataSource.mjs",
+    "scripts/continuingLifeNativeCompileDataTransform.mjs"
+  ],
+  "hashes": {
+    "scripts/continuingLifeNativeCompileDataCore.mjs": "e3b9139378f88bf7517a852f05aef88280d892f0d2ca97b26419937d5db9ea32",
+    "scripts/continuingLifeNativeCompileDataDiagnostic.mjs": "985e6a693195c938f8bccb71dca819803936b2e5fb0f7386e87becde6709d2e3",
+    "scripts/continuingLifeNativeCompileDataFreeze.mjs": "907ceca10069b31372eb64ce53ee0050d1c559baa8a2b4c30c016172ba9c9017",
+    "scripts/continuingLifeNativeCompileDataGate.mjs": "81a5d160834ce25b43afd1d83d7186494ff80986fd484bd28fec53406dad1a1a",
+    "scripts/continuingLifeNativeCompileDataLife15.mjs": "9c334c0fbf29bcc2f6a1ecaaf9bc051a0821c786b250ea356ff9c1e9d3e3df68",
+    "scripts/continuingLifeNativeCompileDataMeasure.mjs": "1e0bf5017ab4f24e2f25cf119d092689855c8fd331963db2ce10f5e46faae577",
+    "scripts/continuingLifeNativeCompileDataPlugin.mjs": "41f88c4d487f33a850c50332d88503a9ded0d694b786e631c32af9c25ef251dd",
+    "scripts/continuingLifeNativeCompileDataPreflight.mjs": "6f2dac6812c1e065397d2b1813fd43fc5ef824951abb2bc40667082516817078",
+    "scripts/continuingLifeNativeCompileDataPrepare.mjs": "3dc487e10be8c7b4aac652bfbf190b7221e72521c1b775dd778496234c75c8b6",
+    "scripts/continuingLifeNativeCompileDataRootCompile.mjs": "bc54c1c8f591bb89adcdf0c5cdeb29c97d610eec02ededf0a6683d88df6934ac",
+    "scripts/continuingLifeNativeCompileDataRun.mjs": "fe810180ae0fc3062a6b634a3c9dee33ef3999a997c7889e09e781fea20199fc",
+    "scripts/continuingLifeNativeCompileDataSource.mjs": "0a7f40f18ddc33269931c7cff037a941a257f1a9c8c36df23ef7c030d86f06a8",
+    "scripts/continuingLifeNativeCompileDataTransform.mjs": "ba29a4b3274ba6eebbd89a83e182214049e574075f002a45d20e3f1b3212b4b0",
+    "docs/complete-game/continuingLifeNativeCompileDataHandoff.md": "82507b741c00699a2b6800eae8eb7f197c3bb6a698d4985b27d83bbc77745e30",
+    "docs/complete-game/continuingLifeNativeCompileDataRootRecipe.md": "03ae1ddb9a17ba6e1c4ec773336451caab49feecef950e64a3d93b71d0cb8b0f"
+  },
+  "published": false
+}
