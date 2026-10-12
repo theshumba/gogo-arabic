@@ -1,5 +1,7 @@
 # Manual play, 12 October 2026
 
+At14:34UTC, Melusi explicitly resumed the full goal and requested parallel helpers. The prior manual-play pause below is historical. Its original preview server had stopped during the idle period; the same compiled game was restored on3001, actual tool0d1e9b/session52658, and returned200 through920539. Both owner Firefox tabs and saves were left untouched. Development continues in separate silent disposable saves, with heavy journeys and builds scheduled one at a time.
+
 The full goal and all automated play-throughs are paused until Melusi's feedback. All workers stopped. No normal12 browser or whole launched.
 
 Current source work was saved first in local commit ba179048ea83f31901e10d8424c5a017183a2e2d:97 exact source/progress files. Owner six remain unchanged and separately preserved; private media and raw evidence stay local. Nothing was pushed or published.

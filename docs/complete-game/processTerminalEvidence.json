@@ -24,7 +24,7 @@
   "sharedRuntimeChanges": 0,
   "published": false,
   "releaseReady": false,
-  "status": "paused",
+  "status": "active",
   "currentLettersActualToolExitCode": 0,
   "currentLettersActualChildExitCode": 0,
   "currentLettersActualSignal": null,
@@ -2344,5 +2344,119 @@
     "releaseReady": false,
     "diskFreeBytes": 6111678464,
     "diskReserveBytes": 1610612736
-  }
+  },
+  "parallelLocalResume20261012": {
+    "userExplicitlyResumed": true,
+    "status": "active",
+    "localOnly": true,
+    "published": false,
+    "releaseReady": false,
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "manualPreview": {
+      "origin": "http://localhost:3001/?mode=normal",
+      "freshOrigin": "http://localhost:3001",
+      "savedOrigin": "http://127.0.0.1:3001/opening?mode=normal",
+      "actualStartTool": "0d1e9b",
+      "actualSession": 52658,
+      "actualHTTPStatus": 200,
+      "actualHTTPTool": "920539",
+      "ownerBrowserUntouched": true,
+      "ownerSavesUntouched": true
+    },
+    "silentJourneyPreview": {
+      "origin": "http://127.0.0.1:3197",
+      "actualStartTool": "6f3793",
+      "actualSession": 17030
+    },
+    "letters12": {
+      "actualWholeExitCode": 1,
+      "actualToolChunk": "cdd393",
+      "actualRootSession": 93424,
+      "actualChildPID": 19354,
+      "process": ".local/complete-game-evidence/guided-boatyard-v12-letters-20261012T080318Z/actual-letters-whole-process.json",
+      "wholeLog": ".local/complete-game-evidence/guided-boatyard-v12-letters-20261012T080318Z/actual-letters-whole.log",
+      "preflightTool": "f97c55",
+      "preflightExitCode": 0,
+      "preflight": ".local/complete-game-evidence/guided-boatyard-v12-letters-20261012T080318Z/resumed-20261012T144154Z/actual-preflight-final-tool.json",
+      "finalTool": ".local/complete-game-evidence/guided-boatyard-v12-letters-20261012T080318Z/resumed-20261012T144154Z/actual-whole-final-tool.json",
+      "wholeAcceptance": false,
+      "failedSaveEligibleAsParent": false,
+      "lastDeliveredClickMilliseconds": 730,
+      "observationsCaptured": true,
+      "stopReason": "The final passive observer removal exceeded its separate1000ms read budget, after actual delivered input and actual final frame/pose/learning captures.",
+      "actualHistoricalPerformanceCauseEstablished": false
+    },
+    "beginner12": {
+      "outcome": "Last actual Root observation active; terminal not yet observed",
+      "actualRootSession": 17868,
+      "actualInitialTool": "ed094a",
+      "actualChildPID": 19384,
+      "process": ".local/complete-game-evidence/guided-boatyard-v12-beginner-20261012T080318Z/actual-beginner-whole-process.json",
+      "started": ".local/complete-game-evidence/guided-boatyard-v12-beginner-20261012T080318Z/actual-beginner-whole-process.json.started.json",
+      "wholeLog": ".local/complete-game-evidence/guided-boatyard-v12-beginner-20261012T080318Z/actual-beginner-whole.log",
+      "preflightTool": "bba9bc",
+      "preflightExitCode": 0,
+      "preflight": ".local/complete-game-evidence/guided-boatyard-v12-beginner-20261012T080318Z/resumed-20261012T144154Z/actual-preflight-final-tool.json",
+      "wholeAcceptance": false
+    },
+    "nativePlayableOverlayV2": {
+      "actualRootPrepareExitCode": 0,
+      "actualRootPrepareTool": "e9e5b9",
+      "prepared": {
+        "prepared": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/nativeStreamingApplication-prepared.json",
+        "sha256": "954596738c432a155f12a4d3b091a07d03d54478fa724f9a41f5c1a33b9d0b1d",
+        "sourceRoot": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source",
+        "copyRoot": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/site",
+        "sourceFilesCopied": 6923,
+        "sourceFilesAfterApplication": 6924,
+        "productRows": 6,
+        "adapterInputs": 16,
+        "actualPrivateCompiled": false,
+        "sharedWrites": false,
+        "browserLaunches": 0,
+        "published": false
+      },
+      "actualCompileExitCode": 1,
+      "actualCompileTool": "41988c",
+      "compileFailure": "The unchanged1.5GiB free-space reserve stopped compilation before any Vite or worker output.",
+      "actualBuild": false,
+      "actualWhole": false,
+      "actualPlayerAcceptance": false
+    },
+    "disk": {
+      "actualFreeAtInitialFailure": 1318608896,
+      "exactPreviouslyApprovedCacheCleanupTool": "7b4447",
+      "cleanupNamespace": ".local/complete-game-evidence/cache-maintenance-resume-20261012T1450",
+      "actualFreeAfterCleanup": 2867912704,
+      "removedOnlyExactPreviouslyApprovedIdleCaches": true,
+      "activeBrowser1538Retained": true,
+      "requiredFirefox1522Retained": true
+    },
+    "workers": {
+      "beginner_journey": "continuing-life finite materialized media proof and freeze",
+      "palace_gardens": "continuing-life finite media binding",
+      "letters_and_gates": "explicit after-ending continuing-life variant and then passive pointer observer completion"
+    },
+    "executionChoice": "Keep independent source workers parallel; serialize heavy game journeys/builds to reduce memory contention.",
+    "next": "Close the genuine beginner12, complete source proofs/binding, complete a narrow observer successor, then compile the private native edition and continue genuine guarded Boatyard campaign integration.",
+    "observedAtUTC": "2026-10-12T14:53:56.430620+00:00",
+    "immutableEvidencePins": {
+      ".local/complete-game-evidence/guided-boatyard-v12-letters-20261012T080318Z/resumed-20261012T144154Z/actual-preflight-final-tool.json": "1977b80eeec7314cc71ac490f89625d5b6ee396c033305fd14c4e2bd4a395860",
+      ".local/complete-game-evidence/guided-boatyard-v12-letters-20261012T080318Z/resumed-20261012T144154Z/actual-whole-final-tool.json": "5361e1837f3521ad096fed6b42bf7cd29c9b38df082783acb4fcf3b5cbacf092",
+      ".local/complete-game-evidence/guided-boatyard-v12-letters-20261012T080318Z/actual-letters-whole-process.json": "a4ab536948a8a8b9e581c15a599dd4a5d010166cfa336c5af5685470cfd326c4",
+      ".local/complete-game-evidence/guided-boatyard-v12-letters-20261012T080318Z/actual-letters-whole.log": "21679625bda191acef67ff14bf79d1fa103333274ebe5161eedfa855595db151",
+      ".local/complete-game-evidence/guided-boatyard-v12-beginner-20261012T080318Z/resumed-20261012T144154Z/actual-preflight-final-tool.json": "a0952e0091eff84ed556e8deebc1a03d0c7f838eb61126ff8ba884fe05817c26",
+      ".local/complete-game-evidence/guided-boatyard-v12-beginner-20261012T080318Z/actual-beginner-whole-process.json.started.json": "dd83fd7ce6972d6045f1a0542edd2b93ba7af70384d79d2f00ae0dc583c09cab",
+      ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/nativeStreamingApplication-prepared.json": "954596738c432a155f12a4d3b091a07d03d54478fa724f9a41f5c1a33b9d0b1d",
+      ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/actual-root-compile-final-tool-failed-capacity.json": "2616d7632cd32c93e68749eece93e089b69f4fc643fa0ce3e777a1354fbf2b2a",
+      ".local/complete-game-evidence/cache-maintenance-resume-20261012T1450/actual-cleanup-receipt.json": "ca6620566c637c3b580b03a84bd4177f970941c6f7a9cd00eaeb26cb61fc179f"
+    },
+    "event": {
+      "path": ".local/complete-game-evidence/parallel-resume-20261012T144154Z/event.json",
+      "sha256": "dd7427b09ff7e1f79fca663e041f46171c249aa758ae41c20d70608145fd51bd"
+    }
+  },
+  "updatedAtUTC": "2026-10-12T14:53:56.430620+00:00"
 }
