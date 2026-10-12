@@ -14,8 +14,10 @@ The actual private 241/229 continuing-life product compiled successfully with th
 
 Keyboard15 letters/beginner and private Life15 plans passed their read-only preflights. They have never launched. A clear answer allowing silent play-throughs is required before executing one real whole route at a time. Earlier failures stay closed and retained.
 
-The latest saved source connections are Islets18, AfterEnding RootExecution13 and Deliveries18. The remaining worker finishes NativePublic ending, then stops for owner feedback. Their source exercises never grant actual parent, application, compilation or player acceptance.
+The latest saved source connections are Islets18, AfterEnding RootExecution13, Deliveries18 and NativePublic18. All three workers have finished their current assignments and source production now waits for owner feedback. Their source exercises never grant actual parent, application, compilation or player acceptance.
 
 Owner six files stay exact and unstaged. Local servers 3001, 3197 and 3203 returned 200 at 19:06 UTC. No push, deployment, paid service, new download or owner browser operation occurred.
 
 The exact two historical delivery source files were recovered from local Git revision 57448845eeb0f88cfec729bd7b8acd0ba9914170 into .local/complete-game-evidence/deliveries-historical-source-retrieval-20261012T1914/source. The retrieval receipt is 85218f92710464546d259fcb0fdf66c8f4d8096000882ef55b9686606ad30851; actual tool 3ad837 closed 0. Current signed source files stay unchanged. This resolves missing historical bytes only; real Islets parent, application and compilation requirements remain.
+
+NativePublic18 prepares the normal/public ending story routes with explicit native helper and observer overrides. It preserves original product compilation references and labels compatibility fields as metadata only. Its 45 source contracts and 22 parser checks pass. No native300 parent, product build, browser or story whole has run; new300 update activation and cold/offline/interrupted/unknown-request lifecycle acceptance remain false.

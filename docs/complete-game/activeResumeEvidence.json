@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "321e12762bc2a3c3f4ff28686eacab4c4a4628b9",
+  "currentLocalCheckpoint": "10ad0019bfe379c75a207406209cd51945ee5705",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -396,9 +396,7 @@
       "published": false
     }
   },
-  "activeWorkers": [
-    "/root/palace_gardens"
-  ],
+  "activeWorkers": [],
   "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
   "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
   "independentPlayedArrivalCohortSHA256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c",
@@ -5112,6 +5110,102 @@
     "event": {
       "path": ".local/complete-game-evidence/deliveries-historical-source-checkpoint-20261012T1922/event.json",
       "sha256": "9cef015c67c63aecafee562c3d0e6df46b0180ec5ea132546880aca7e40b0f95"
+    }
+  },
+  "nativePublicEndingAndOwnerFeedbackCheckpoint20261012": {
+    "nativeEndingPublicSource": {
+      "actualSourceChildPID": 43892,
+      "actualSourceToolID": "df82b2",
+      "actualSourceExitCode": 0,
+      "sourceContracts": 45,
+      "parsers": 22,
+      "privateDriverAndHelperOverrides": 2,
+      "originalAwaitedObserverOverride": 1,
+      "canonicalEntries": {
+        "normal": {
+          "path": "scripts/palaceEndingRegistration-normal.mjs",
+          "sha256": "8ec68160ed8cc161092adf5a6823f6ae9901e1c079ca829d2ccc431726c8471c"
+        },
+        "public": {
+          "path": "scripts/palaceEndingRegistration-public.mjs",
+          "sha256": "e5ece142dda3f24bcdd593cb014dbdfad02a7d9837ca15dc4f37c80d0fe02c59"
+        }
+      },
+      "compatibilityQualificationMetadataOnly": true,
+      "originalProductCompilationMandatory": true,
+      "sourceCounts": {
+        "places": 300,
+        "cast": 286,
+        "definitions": 818,
+        "trials": 56
+      },
+      "actualPlayedParents": 0,
+      "actualProductCompile": false,
+      "actualPlan": false,
+      "actualBrowser": false,
+      "actualEndingStoryWhole": false,
+      "actualFullNativeLifecycleAcceptance": false,
+      "new300UpdateActivationAndColdOfflineInterruptionUnknownRequestAcceptance": false,
+      "sourceProcess": {
+        "path": ".local/palaceEndingNativePublicContinuation/actual-tools/source2/process.json",
+        "sha256": "465e306cce92de3bfe629cd2e56bae974d501fa985962896f82eceec0c810c8d"
+      },
+      "sourceTool": {
+        "path": ".local/palaceEndingNativePublicContinuation/actual-tools/source2/actual-closed-tool.json",
+        "sha256": "a2c05c5246a2b841a22c7e45e0a517cdfbfdb1d6a5ae5bdb6622d0d680e776ca"
+      },
+      "sourceProof": {
+        "path": ".local/palaceEndingNativePublicContinuation/source-proofs/2026-10-12T19-26-21-069Z/source-proof.json",
+        "sha256": "3d687316f2b0ddd1b520399e1d9d9a7c26d67dbcd0395b57484dc2e773b0340b"
+      }
+    },
+    "automaticPlayThroughState": "paused, awaiting owner feedback",
+    "currentSourceAssignmentsComplete": true,
+    "currentSourceWorkers": [],
+    "nextAction": "Wait for owner feedback before any automated play-through. Preserve existing owner Firefox tabs, saves and port 3001.",
+    "genuineUnlaunchedPlans": [
+      "Keyboard15 letters",
+      "Keyboard15 beginner",
+      "NativeLife15 public"
+    ],
+    "wholeUnitFailuresUnresolved": 48,
+    "entireGoalActuallyComplete": false,
+    "observedAtUTC": "2026-10-12T19:29:01.901275+00:00",
+    "expectedParentHEAD": "10ad0019bfe379c75a207406209cd51945ee5705",
+    "packets": [
+      {
+        "key": "palaceEndingNativePublicContinuation",
+        "ready": {
+          "path": ".local/palaceEndingNativePublicContinuation/ready-source-hashes.json",
+          "sha256": "ac178a9a360babae07365a94196704eeb7e3c5cb4a2386aa3dca29a88685fed6"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/palaceEndingNativePublicContinuationOwnedFiles.json",
+          "sha256": "4d5647706e5356e06b1562fddfd0c16e0b30b52aef50db84c11a0d841240242d"
+        },
+        "ownedFiles": 18,
+        "privateFiles": null,
+        "sourceContracts": 45,
+        "parsers": 22,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/native-public-ending-final-source-checkpoint-20261012T1929/event.json",
+      "sha256": "9bae3647e138392bd4d6ae8de9749db2f4c6a709f6dffece39451a7baa17078c"
     }
   }
 }

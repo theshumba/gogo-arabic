@@ -1,5 +1,11 @@
 # Complete game progress
 
+## Native ending public source saved; manual play remains open, 12 October
+
+The palace ending now has separately declared normal and free-exploration source routes. It keeps the real completed manuscript and original build records required, with exact public buttons and helpers recorded. Its source exercises pass and do not count as an actual ending play-through. Offline updates and several failure/recovery paths remain unfinished. All three workers finish their current assignments and stop production for owner feedback. The game remains on port 3001, with the fresh and repaired-Boatyard entries available; automated play-throughs remain paused. All current source work is saved locally and nothing is published. The wider 48 failures remain recorded and unresolved.
+
+Thirty-seven districts and six manuscript pages retain controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus systems, continuing life and qualified/native/human/rights/owner requirements. The full local goal is active and unpublished.
+
 ## Deliveries uses the exact new island and retained historical source, 12 October
 
 Deliveries now has a concrete source connection to the new island version. An older source requirement is resolved using the exact two files recovered from local Git history, while the earlier mismatch stays recorded. Its checks also reject an old island copy that was previously allowed through. These source exercises pass; completed island accounts and an actual island build remain required before any application or play. The palace worker finishes its current normal/public ending packet, then source production waits for owner feedback. Automatic play-throughs remain paused and the game stays on port 3001. The wider 48 failures remain unresolved.
