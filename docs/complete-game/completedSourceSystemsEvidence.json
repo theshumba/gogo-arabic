@@ -347,7 +347,7 @@
     "reason": "A due-word public review hid movement guidance; exact failure screenshot/log retained",
     "acceptedDistrict": false
   },
-  "status": "active",
+  "status": "blocked",
   "lastSourceCheckpointBeforeThisBatch": "78e4c35b84956543eb2d1b4dd29395591af1e0fe",
   "continuingLifeIntegration": {
     "namespace": "continuingLifeIntegration",
@@ -1542,7 +1542,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "ceee356c41759ea56f32fae076c691769329dfae",
+  "currentLocalCheckpoint": "dfbc9e96850e085166e217ff29da1187912959d4",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -6253,5 +6253,37 @@
       "path": ".local/complete-game-evidence/profession-streaming-final-source-checkpoint-20261012T2210Z/event.json",
       "sha256": "879f735dd65330536898e7cd21a2782fe0a71fd3feaa4948a0ac32eee16b5fe4"
     }
-  }
+  },
+  "fullGoalCapacityBlockedAudit20261012T2218Z": {
+    "observedAtUTC": "2026-10-12T22:19:07.068710+00:00",
+    "previousGoalTurnClassification": "progress",
+    "thisGoalTurnClassification": "no progress",
+    "capacityBlockerRepeatedConsecutiveGoalTurns": 3,
+    "blockedAuditPassed": true,
+    "reason": "The full product needs2,170,904,834 free bytes; all eight approved caches are gone and every independent current source assignment is terminal. More capacity is needed before the actual build and its dependent work.",
+    "availableBytes": 1045700608,
+    "requiredProductAdmissionBytes": 2170904834,
+    "allCurrentSourceWorkersTerminal": true,
+    "allApprovedCachesAbsent": true,
+    "sourceReadyCommit": "dfbc9e96850e085166e217ff29da1187912959d4",
+    "buildRequest": {
+      "path": ".local/campaignCompletePreview/preparations/20261012220721331-64434/build-request.json",
+      "sha256": "134b927b173cd3ef23bfe6e48a19c72b3558602728de73ae6f2b784e323fc97d"
+    },
+    "actualFullProductBuildAttempted": false,
+    "fullScopeUnchanged": true,
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "automatedPlaythroughsRemainOwnerPaused": true,
+    "fullGoalComplete": false,
+    "goalStatusUpdatePending": "blocked",
+    "published": false,
+    "releaseReady": false,
+    "audit": {
+      "path": ".local/complete-game-evidence/full-goal-capacity-block-20261012T2218Z/blocked-audit.json",
+      "sha256": "7a722a0bce90e0a9db4727014cbec582a63cbadbbb5cea21eb9956339234c470"
+    }
+  },
+  "fullGoalComplete": false
 }

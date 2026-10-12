@@ -2826,3 +2826,11 @@ The six profession paths, five Focus paths, later home and city introductions no
 The larger build still needs more room than the computer currently has. It was not attempted, and the new Firefox shortcut waits for the actual product. A read-only request confirms that the existing game on3001 and the furthest genuinely played save are unchanged. Melusi can keep playing that version while the capacity reply is pending. Everything remains local and unpublished.
 
 Where the story stands: all selected source packets are saved; the whole game remains unfinished, with30 main acceptance pieces and the existing language, human, rights, systems and owner requirements still open.
+
+### 293. Saving the stopping point
+
+Two unused tool caches returned after the earlier cleanup. They were on the exact list Melusi had already approved, so they were removed again, recovering about300 megabytes. The full build still needs more than twice the available room. All current helpers have stopped with their source and failures preserved.
+
+The same capacity limit has now held through three goal turns. The full goal waits for more space, with its scope unchanged and no claim that the game is finished. Automatic play-throughs remain paused for feedback, the existing game stays on3001, and everything remains local.
+
+Where the story stands: the source assembly is saved; the full product and its remaining player, system, language, human, rights and owner acceptance still need completing.

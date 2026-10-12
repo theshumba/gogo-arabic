@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+| Capacity recovery and genuine stopping point | Removed the two recreated caches from the exact approved list, recovering about312MB; all eight are now absent | Full product still needs more space; no build, browser or player progress claimed |
 | Final profession, streaming and combined source | Existing22 work stations/44 activities, original profession assets and388 exact cast rows across three bounded pages;27 profession/13 streaming/18 Root source cases | Full product capacity unavailable; browser, normal full-parent backups, installed/offline/human and owner acceptance pending |
 | Five Focus source paths and narrow sound recovery | Reuses all198 existing development models/four props; preserved original18 cases plus five corrected callback cases | Native/human and completed normal full-parent recovery pending; full build capacity unavailable |
 |2026-10-12 sourced city context and local server preparation|Eight real React source panels,three candidate parsers,one server parser; generator60932/tool eba2d0 exit0|Primary UNESCO/Met period evidence; zero new map/word/media; no server, browser, play, full build or normal-parent acceptance.|
