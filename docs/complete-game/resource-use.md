@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+| Ending and later-home exact save schemas | Existing world progress V2 protocol, source NativeHost16 and RootExecution13/Normal11 admissions. | 20 owned files; 28 bounded source checks; no actual application, browser or configured service. |
 | Recovery save correction | The one-byte whitespace correction preserves the failed save and original evidence. | 30 bounded passes; no browser or full-suite repeat. |
 | Native offline recovery and waiting edition channel | Exact existing WCP state/storage/reader, finite c860 m4a source graph and real retained PNG/WAV; three new recovery/channel/worker modules; actual closed tool source30 | Preserves complete active/previous packs, blocks unknown sources, bounds abort/late/stalled streams and supports pinned waiting-worker transfer. No installed/browser/offline/player acceptance is inferred. |
 | Exact deadline clock repair and current palace word evidence | Installed Vitest ordered setup, original unchanged streaming test, 89 actual local assets and existing IndexedDB/media events; direct imports of current palace/coastal terms | Scoped original7 and successor5 pass while the original default1 failure remains. Current exact forms explain two repeated terms and one mark-stripping collision without changing vocabulary or evidence. |

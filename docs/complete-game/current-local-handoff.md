@@ -27,3 +27,5 @@ A later automatic goal continuation resumes independent local work on native edi
 NativeOfflineIntegrationRecovery now has three concrete product modules and 30 passing bounded tests for stored cold reads, unknown requests, interrupted/late streams, active/previous preservation and a pinned waiting-worker byte channel. It is saved source-only, with no browser installation/offline/game outcome. Native edition updates and ending/home snapshot schema work remain active locally.
 
 The first local save was stopped by one trailing space in a test. That single byte is now corrected; all 30 bounded checks pass again, the original source and failed save remain preserved, and no runtime behavior or player progress changed.
+
+The exact ending/later-home save source is frozen with 28 bounded passes, twenty owned files and a null applied binding. No actual300/304 host, parent or configured service is admitted. Earlier original palace word failures remain recorded, but the separately prepared registered versions already declare canonical reuse and preserve distinguishing marks. Only native edition updates remain active locally.

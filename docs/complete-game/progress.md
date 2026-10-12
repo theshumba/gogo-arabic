@@ -1,5 +1,11 @@
 # Complete game progress
 
+## Exact ending and later-home saves, 12 October
+
+The ending and later-home save support now preserves complete normal progress through separate exact schemas. Twenty-eight bounded source checks pass, including forged-progress refusal and storage conflicts. Actual ending/home applications, genuine played parents and configured online saving remain absent. The download-update worker finishes its current assignment; automatic play-throughs stay paused for owner feedback. Existing prepared palace source already corrects the diagnosed word reuse and comparison issues, while the original 48 whole-suite failures remain recorded.
+
+Thirty-seven districts and six manuscript pages retain controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus systems, continuing life and qualified/native/human/rights/owner requirements. The full local goal is active and unpublished.
+
 The first local save was stopped by one trailing space in a test. That single byte is now corrected; all 30 bounded checks pass again, the original source and failed save remain preserved, and no runtime behavior or player progress changed.
 
 ## Stored recovery and waiting-edition byte transfer are concrete, 12 October

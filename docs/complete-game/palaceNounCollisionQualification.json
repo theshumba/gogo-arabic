@@ -1,0 +1,61 @@
+{
+  "sourceOnly": true,
+  "observedSourceToolIDs": [
+    "fa5cab",
+    "0c5b09"
+  ],
+  "priorDiagnosisPreserved": true,
+  "canonicalReuseAlreadyPrepared": {
+    "palaceGardensMaintenance": "siyana",
+    "palaceAudienceFrame": "itar"
+  },
+  "registrationComparisonAlreadyPreservesDistinguishingMarks": true,
+  "retainedForms": [
+    "عِبَارَةٌ",
+    "عَبَّارَةٌ"
+  ],
+  "qualification": "The archived authored inputs still fail the old whole-suite checks. Their existing registered successors already declare canonical reuse and preserve distinguishing marks. Actual successor application and player acceptance remain pending.",
+  "sourceRefs": [
+    {
+      "file": "docs/complete-game/palaceNounCollisionCurrent.json",
+      "sha256": "c247567a4e57c6be81d4e3ed7841a2bda46c90564f69938181409d48bc8d04f3"
+    },
+    {
+      "file": ".local/palaceGardensRegistration/source-proof.json",
+      "sha256": "8d506e0cabe955226a4a260ebc52d50a94ad2a20fae59af55714fbba7c18804b"
+    },
+    {
+      "file": ".local/palaceGardensRegistration/context/proof.json",
+      "sha256": "3107c43942ffe4e7ccd15082f73900bd42550d61bee1bc1c13066e1434f559e2"
+    },
+    {
+      "file": ".local/palaceAudienceRegistration/source-proof.json",
+      "sha256": "dcf5de70f20d7fef86b5511d49c0baa8688552649921b97f631f9c4869056feb"
+    },
+    {
+      "file": ".local/palaceAudienceRegistration/context/proof.json",
+      "sha256": "ce31eb847ddf16c2e5c0b99246c4eda88ac29c031cb743e938100f435e168c77"
+    },
+    {
+      "file": ".local/palaceChanceryRegistration/source-proof.json",
+      "sha256": "c674df8fe5804ce751009a0c52756700b9f42304e1a0a1d89e690aa5bbf9a18e"
+    },
+    {
+      "file": "scripts/palaceGardensRegistration-compose.mjs",
+      "sha256": "1a1ce8da6bd1213c1648e92b700bc1df9f79f61402e1602b295ab9682a87d0ee"
+    },
+    {
+      "file": "scripts/palaceAudienceRegistration-compose.mjs",
+      "sha256": "ebfdbe6e9febc9fde59cc1cfc00c4ec4f246ccd45537d19c81df86eed491c2d4"
+    },
+    {
+      "file": "scripts/palaceChanceryRegistration-source-proof.mjs",
+      "sha256": "27d1fc633d1694854643378896cbd1d066c18662a5889c7358d68082e5364a60"
+    }
+  ],
+  "qualifiedNativeReview": false,
+  "actualApplied": false,
+  "actualBrowser": false,
+  "wholeHistoricalFailuresResolved": false,
+  "published": false
+}

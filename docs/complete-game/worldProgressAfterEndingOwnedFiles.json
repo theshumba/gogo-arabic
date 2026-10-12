@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "ownedFiles": [
+    "docs/complete-game/worldProgressAfterEndingHandoff.md",
+    "docs/complete-game/worldProgressAfterEndingOwnedFiles.json",
+    "docs/complete-game/worldProgressAfterEndingResources.json",
+    "scripts/worldProgressAfterEndingAdmission.test.mjs",
+    "scripts/worldProgressAfterEndingCore.test.mjs",
+    "scripts/worldProgressAfterEndingFinalize.mjs",
+    "scripts/worldProgressAfterEndingFixtures.mjs",
+    "scripts/worldProgressAfterEndingProtocol.test.mjs",
+    "scripts/worldProgressAfterEndingRefusal.test.mjs",
+    "scripts/worldProgressAfterEndingRootBind.mjs",
+    "scripts/worldProgressAfterEndingRun.mjs",
+    "scripts/worldProgressAfterEndingSnapshot.test.mjs",
+    "scripts/worldProgressAfterEndingSources.mjs",
+    "src/services/worldProgressAfterEndingBackend.js",
+    "src/services/worldProgressAfterEndingBinding.js",
+    "src/services/worldProgressAfterEndingClient.js",
+    "src/services/worldProgressAfterEndingCodec.js",
+    "src/services/worldProgressAfterEndingPolicy.js",
+    "src/services/worldProgressAfterEndingSave.js",
+    "src/services/worldProgressAfterEndingSchemas.js"
+  ],
+  "privateNamespace": ".local/worldProgressAfterEnding",
+  "sharedOrFrozenEdits": 0
+}

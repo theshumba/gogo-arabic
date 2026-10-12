@@ -1313,7 +1313,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "13b1aad3512253174788edcf047bc694ded114c4",
+  "currentLocalCheckpoint": "af75fcd43b74480d6d72cecf2d06a501376beaac",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -5161,6 +5161,162 @@
     "event": {
       "path": ".local/complete-game-evidence/native-recovery-corrected-checkpoint-20261012T200430/event.json",
       "sha256": "bd62e75bf6657be7f365ac4930c25869377a04f086465d833d03a3e06739e0d2"
+    }
+  },
+  "afterEndingExactSaveSource20261012": {
+    "afterEndingSaveSource": {
+      "ready": {
+        "path": ".local/worldProgressAfterEnding/ready-source-hashes.json",
+        "sha256": "19e3cf302bc14d56d8965037d9412bb25c8f29bb92781fd3dca7f76305b4ccc3"
+      },
+      "inventory": {
+        "path": ".local/worldProgressAfterEnding/inventory.json",
+        "sha256": "53af40fd5fa4603b2eb410f2afe37e45058fe933849cca7ebeb27b878682269a"
+      },
+      "ownedFiles": 20,
+      "sourceChecks": 28,
+      "actualSourceProcesses": [
+        {
+          "path": ".local/worldProgressAfterEnding/runs/final-core-v1.child.json",
+          "sha256": "3bfa05c78c468ecf17d4fabcb31ac39c9c2571b2bde21a57b1d38ff3c5b20fca",
+          "actualChildPID": 47371,
+          "checks": 2
+        },
+        {
+          "path": ".local/worldProgressAfterEnding/runs/final-refusal-v1.child.json",
+          "sha256": "885fa2f143342268cfa9764a31e6099f4a1d234576a49d1090eac331d38c9872",
+          "actualChildPID": 47398,
+          "checks": 11
+        },
+        {
+          "path": ".local/worldProgressAfterEnding/runs/final-protocol-v1.child.json",
+          "sha256": "29852495f5980e7f8d7035f487d331d04ad8229a5fecfbdb6a5371571b4031b0",
+          "actualChildPID": 47407,
+          "checks": 6
+        },
+        {
+          "path": ".local/worldProgressAfterEnding/runs/final-admission-v1.child.json",
+          "sha256": "8c9af634eca486823f3f11830ef53cde135bb5f0be6e8fb2eeaec0c49eb977ff",
+          "actualChildPID": 47422,
+          "checks": 5
+        },
+        {
+          "path": ".local/worldProgressAfterEnding/runs/final-snapshot-v1.child.json",
+          "sha256": "fb4fdcf3f8aecdc8689225c853446c9727c13942fe4cfcaa264a226e8c7a2c95",
+          "actualChildPID": 47431,
+          "checks": 4
+        }
+      ],
+      "actualClosedSourceTools": [
+        {
+          "path": ".local/worldProgressAfterEnding/runs/afterEndingFinalCoreTool.tool.json",
+          "sha256": "830a9985ea908c651c2d1fd225b740cb35cb86679a3996c68b75734620365385",
+          "chunk_id": "888564"
+        },
+        {
+          "path": ".local/worldProgressAfterEnding/runs/afterEndingFinalRefusalTool.tool.json",
+          "sha256": "afc9fb8d7e1ed74dad8e0c304e41445bd39008cc86b688a1fb33e956daae53f1",
+          "chunk_id": "2ab5c3"
+        },
+        {
+          "path": ".local/worldProgressAfterEnding/runs/afterEndingFinalProtocolTool.tool.json",
+          "sha256": "83adb8fd6e2afd0d0d41d7b843914dcf55fbe6f3aefedc9a83131fd028d6f0c6",
+          "chunk_id": "70ad36"
+        },
+        {
+          "path": ".local/worldProgressAfterEnding/runs/afterEndingFinalAdmissionTool.tool.json",
+          "sha256": "2702e7539ab0e92cb6ac732ac9867cfe3dbf2c055b3efb93e412322a51610e22",
+          "chunk_id": "694328"
+        },
+        {
+          "path": ".local/worldProgressAfterEnding/runs/afterEndingFinalSnapshotTool.tool.json",
+          "sha256": "8009fd982fddb77a9a6902d9e11f186cf0747069387fe9b5432eacf8c917f4e6",
+          "chunk_id": "a38ab7"
+        }
+      ],
+      "sourceSchemas": {
+        "nativeEnding300": {
+          "id": "nativeEnding300-v1",
+          "registrySHA256": "f8f532c1962e7fb9b76e3df8537e1cb59d59f6b77fe1db34303cc1381496ffe2",
+          "maps": 300,
+          "atlasRows": 286,
+          "source": {
+            "path": ".local/worldProgressAfterEnding/frozen-nativeEnding300-source.json",
+            "sha256": "c627ef7acde75810fe8e3a134c9aeb50f0daceaa870f7a41936f53399824b2e1"
+          }
+        },
+        "afterEndingLife304": {
+          "id": "afterEndingLife304-v1",
+          "registrySHA256": "bc66fbe3b3774ce03b05f50f9541414f0cb276df63489efa4b20c1635bc105cc",
+          "maps": 304,
+          "atlasRows": 292,
+          "source": {
+            "path": ".local/worldProgressAfterEnding/frozen-afterEndingLife304-source.json",
+            "sha256": "1c28092ae9c28e69ff3224bfec7591e7a7c94610c41df88a3345fe47da0ff9e7"
+          }
+        }
+      },
+      "actualApplied": false,
+      "actualClientAcceptance": false,
+      "actualConfiguredServiceAcceptance": false,
+      "actualGenuineParent": false,
+      "boundedOriginalRedLogOmission": [
+        {
+          "receipt": ".local/worldProgressAfterEnding/runs/red-snapshot-v1.child.json",
+          "actualOutputBytes": 8519909,
+          "retainedBytes": 8323301,
+          "reason": "Bounded raw log omitted excess generated-module stack text; original observed failure and exit remain recorded"
+        }
+      ]
+    },
+    "existingPalaceSourceCorrectionQualification": {
+      "path": "docs/complete-game/palaceNounCollisionQualification.json",
+      "sha256": "6f53259f96878d21e44c2bd44ddf7570033bdb6f3dbb25ee8b23a45f113960f5"
+    },
+    "currentSourceWorkers": [
+      "native_edition_updates"
+    ],
+    "automaticPlayThroughState": "paused, awaiting owner feedback",
+    "wholeHistoricalUnitFailures": 48,
+    "actualNewGame": false,
+    "previousTurnClassification": "progress",
+    "currentTurnClassification": "progress",
+    "observedAtUTC": "2026-10-12T20:09:38.649682+00:00",
+    "expectedParentHEAD": "af75fcd43b74480d6d72cecf2d06a501376beaac",
+    "packets": [
+      {
+        "key": "worldProgressAfterEnding",
+        "ready": {
+          "path": ".local/complete-game-evidence/after-ending-save-source-checkpoint-20261012T200938/verified-source-ready-reference.json",
+          "sha256": "edd623b69eb32e6abaed256b3844d78ddafb1c380f77fb61fbc5fc8b7929dd64"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/worldProgressAfterEndingOwnedFiles.json",
+          "sha256": "e570279bc73d436330cb9deb3533f8cddc70ffa1034080d4629f1f4d7aa097c6"
+        },
+        "ownedFiles": 20,
+        "privateFiles": 81,
+        "sourceContracts": 28,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/after-ending-save-source-checkpoint-20261012T200938/event.json",
+      "sha256": "340b84463cab382aaf6c43a22cdf6f17e94fd8561cae9aafd658dc8eae56f7cf"
     }
   }
 }

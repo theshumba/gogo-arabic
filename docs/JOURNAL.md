@@ -2768,3 +2768,9 @@ The new recovery code handles cold offline reads from genuinely stored complete 
 Where the story stands: Thirty-seven districts and six manuscript pages retain controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus systems, continuing life and qualified/native/human/rights/owner requirements. The full local goal is active and unpublished.
 
 The first local save was stopped by one trailing space in a test. That single byte is now corrected; all 30 bounded checks pass again, the original source and failed save remain preserved, and no runtime behavior or player progress changed.
+
+## 284. Complete ending saves stay separate from played progress
+
+The new ending and later-home saves preserve all normal progress under separate exact versions. They reject invented manuscript history, mismatched versions and incomplete records, and retain conflict handling. Their source exercises pass. Real applications, earned story parents and configured online saving are still required. The existing prepared palace sources already reuse the earlier maintenance and frame records and preserve the marks that distinguish expression from ferry; their actual application and play remain pending. The download-update worker finishes its current assignment. The owner game remains on port 3001 and automatic play-throughs stay paused for feedback.
+
+Where the story stands: Thirty-seven districts and six manuscript pages retain controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus systems, continuing life and qualified/native/human/rights/owner requirements. The full local goal is active and unpublished.
