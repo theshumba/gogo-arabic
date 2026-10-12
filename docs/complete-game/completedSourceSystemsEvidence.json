@@ -1542,7 +1542,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "f3d8a8e9d76eafc817a98d918815d7332b235ea3",
+  "currentLocalCheckpoint": "e201a85d9f63e32e02338402b9580211623d8211",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -6028,6 +6028,71 @@
     "event": {
       "path": ".local/complete-game-evidence/poststory-home384-source-checkpoint-20261012T2125Z/event.json",
       "sha256": "d766c6c0e501a626f689fff0e1007799eb228342692b283c3115255faf0ab725"
+    }
+  },
+  "historicalContextLocalServeSource20261012T2145Z": {
+    "kind": "primary-sourced-city-context-and-private-local-serve-preparation",
+    "actualSourceGeneratorPID": 60932,
+    "actualSourceToolID": "eba2d0",
+    "actualSourceExitCode": 0,
+    "actualCityContextsRendered": 8,
+    "parserChecks": 4,
+    "qualifiedHistoricalReview": false,
+    "historicalReconstructionClaim": false,
+    "newMaps": 0,
+    "newWords": 0,
+    "newMedia": 0,
+    "actualNewServer": false,
+    "serverOnlyParsed": true,
+    "actualCombinedGameCompiled": false,
+    "actualWholeJourney": false,
+    "retainedFocusSourceFailure": {
+      "toolID": "1b8d3b",
+      "actualExitCode": 1,
+      "passed": 16,
+      "failed": 2,
+      "normalFullParentCodecRoundTripPending": true,
+      "nativeDecoderUnchanged": true
+    },
+    "actualNewInstalled": false,
+    "actualOfflineAcceptance": false,
+    "observedAtUTC": "2026-10-12T21:46:47.965804+00:00",
+    "expectedParentHEAD": "e201a85d9f63e32e02338402b9580211623d8211",
+    "packets": [
+      {
+        "key": "historicalCityContextAndLocalServe3",
+        "ready": {
+          "path": ".local/complete-game-evidence/historical-context-local-serve-source-checkpoint-20261012T2145Z/ready.json",
+          "sha256": "81e5d63e81ccf9372c21075ee6d65239f2ae2021503029f75b25ca9da3b501e8"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/historical-context-local-serve-source-checkpoint-20261012T2145Z/owned.json",
+          "sha256": "0b91391927593fe88618ca879f91099cb9cf485b95b8203e2edc41eff021e0be"
+        },
+        "ownedFiles": 3,
+        "privateFiles": null,
+        "sourceContracts": 8,
+        "parsers": 4,
+        "actualSourceChildPID": 60932,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/historical-context-local-serve-source-checkpoint-20261012T2145Z/event.json",
+      "sha256": "5ed9f6c89704b321d6c0b64263602909552c49fc1f8a2636c8528dd97ad97f3f"
     }
   }
 }

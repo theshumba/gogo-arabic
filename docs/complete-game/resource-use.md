@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+|2026-10-12 sourced city context and local server preparation|Eight real React source panels,three candidate parsers,one server parser; generator60932/tool eba2d0 exit0|Primary UNESCO/Met period evidence; zero new map/word/media; no server, browser, play, full build or normal-parent acceptance.|
 |2026-10-12 home384 source and exact two-layer intake|14 worker cases,5 parsers;18 Root cases;1,158 parsed modules; Root preparation f2742c/source tool20afc1 exit0|Four existing home grounds and59 recordings reused; only six authored atlas rows appended; no full game/media build, browser or play-through.|
 |2026-10-12 later-world work and original cast|16 source work destinations;129 Sea and102 garden commands;19 refusal cases;32 carry-frame callbacks;84 original geometries; actual materializer b1235e exit0|80 grounds reused, no full media copy or game build; current owner game and review circle preserved.|
 |2026-10-12 private native finalization and campaign/later-world source|7 finalizer cases,3 parsers;18 campaign cases;19 reported original post-story cases; actual finalizer tool b82d26 exit0|No repeated build, browser or play-through; outer failure and prior count assertion retained; owner files preserved.|
