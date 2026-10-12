@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {validateCompiledShape,validateDeclaration,expectedFailure,outputPath,ROOT} from './continuingLifeNativePublicJourneyCore.mjs';
+export function contracts(d){let cases=0;const test=(name,fn)=>{fn();cases++;};
+ test('exact source declaration',()=>assert.equal(validateDeclaration(d).length,127));
+ for(const [name,edit]of [['sixteen renderer',c=>c.rendererInputCount=16],['old closure',c=>c.physicalMediaFiles=4035],['old world',c=>c.expandedMapCount=237],['after-ending atlas',c=>c.expandedAtlasRows=292],['installed laundering',c=>c.actualInstalled=true],['whole laundering',c=>c.actualWholeJourney=true],['missing real runtime',c=>delete c.runtime]])test(name,()=>{const c={schemaVersion:1,actualPrivateCompiled:true,rendererInputCount:33,originalRendererInputCount:16,expandedMapCount:241,expandedAtlasRows:229,physicalMediaFiles:4126,originalFiniteMediaFiles:4035,newMaterializedFiles:91,canonicalReferences:9,assetClosure:100,packModels:59,actualInstalled:false,actualWholeJourney:false,actualPlayerAcceptance:false,runtime:{path:'synthetic'},nativeIndex:{path:'synthetic'},compileTerminals:[{},{}],actualRendererInputPins:{},actualWorkerInputPins:{}};edit(c);assert.throws(()=>validateCompiledShape(c));});
+ for(const [name,edit]of [['missing target',x=>x.maps[0].targets.pop()],['duplicated target',x=>x.maps[0].targets[0]=x.maps[0].targets[1]],['normal fixture parent',x=>x.normalLifeParent={sourceOnly:true}],['normal action grant',x=>x.normalLifeActionsAuthorized=true],['missing voice',x=>x.models.pop()],['missing dynamic preload',x=>x.maps[1].dynamicPictureKeys.pop()]])test(name,()=>{const x=structuredClone(d);edit(x);assert.throws(()=>validateDeclaration(x));});
+ const config={baseURL:'http://127.0.0.1:3299/',lifeAssetPaths:d.assets.map(a=>a.path)},row={type:'response',phase:'life-download-interruption',url:config.baseURL+d.assets[0].path,status:503};
+ test('explicit life interruption',()=>assert(expectedFailure(row,config)));
+ test('ordinary failure rejected',()=>assert(!expectedFailure({...row,phase:'online-physical'},config)));
+ test('known missing404 is never an offline failure',()=>assert(!expectedFailure({...row,status:404},config)));
+ test('unknown asset interruption rejected',()=>assert(!expectedFailure({...row,url:config.baseURL+'assets/opening/unrelated.png'},config)));
+ test('different origin rejected',()=>assert(!expectedFailure({...row,url:'http://127.0.0.1:3300/'+d.assets[0].path},config)));
+ test('query rejected',()=>assert(!expectedFailure({...row,url:row.url+'?changed'},config)));
+ test('exact unknown503',()=>assert(expectedFailure({...row,phase:'life-unknown-request',url:config.baseURL+'assets/opening/continuingLife-unregistered-probe.png'},config)));
+ test('unknown fallback200 rejected',()=>assert(!expectedFailure({...row,phase:'life-unknown-request',status:200,url:config.baseURL+'assets/opening/continuingLife-unregistered-probe.png'},config)));
+ test('sibling output rejected',()=>assert.throws(()=>outputPath('.local/continuingLifeNativePublicJourney/runs-other/child')));
+ test('outside output rejected',()=>assert.throws(()=>outputPath('/private/tmp/child')));
+ test('bounded owned child',()=>assert(outputPath('.local/continuingLifeNativePublicJourney/runs/synthetic-child').startsWith(ROOT)));
+ return {caseCount:cases,syntheticOnly:true,actualGame:false,actualCompiled:false,actualNormalLifeParent:false};
+}

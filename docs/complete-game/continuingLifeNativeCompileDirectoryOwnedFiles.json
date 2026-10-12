@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "exclusivePrefix": "continuingLifeNativeCompileDirectory",
+  "files": [
+    "docs/complete-game/continuingLifeNativeCompileDirectoryHandoff.md",
+    "docs/complete-game/continuingLifeNativeCompileDirectoryOwnedFiles.json",
+    "docs/complete-game/continuingLifeNativeCompileDirectoryRootRecipe.md",
+    "scripts/continuingLifeNativeCompileDirectoryCore.mjs",
+    "scripts/continuingLifeNativeCompileDirectoryFreeze.mjs",
+    "scripts/continuingLifeNativeCompileDirectoryPreflight.mjs",
+    "scripts/continuingLifeNativeCompileDirectoryPrepare.mjs",
+    "scripts/continuingLifeNativeCompileDirectoryRootCompile.mjs",
+    "scripts/continuingLifeNativeCompileDirectoryRun.mjs",
+    "scripts/continuingLifeNativeCompileDirectorySource.mjs"
+  ],
+  "hashes": {
+    "scripts/continuingLifeNativeCompileDirectoryCore.mjs": "25aa6a4d8724d8d33ea6f59dd1c20eafd650f7cd94699bc6f8bad89432ed4370",
+    "scripts/continuingLifeNativeCompileDirectoryFreeze.mjs": "9bfa3408cf30dacf5b5ac32fc80a384a29ac6b99fa115abfeabdc8a05901cd70",
+    "scripts/continuingLifeNativeCompileDirectoryPreflight.mjs": "4d0e52e0be662578cb703e894d7702c370fe5282ae1f264be5f091b19ae8043b",
+    "scripts/continuingLifeNativeCompileDirectoryPrepare.mjs": "5ecb4933e18deaebeb9da3f41f81f670271419f2b91e553fb5a1e58e9e591363",
+    "scripts/continuingLifeNativeCompileDirectoryRootCompile.mjs": "11c404a4409930aa858ea727d6d27fa3b9030d4c18091bc23107954e8d19153c",
+    "scripts/continuingLifeNativeCompileDirectoryRun.mjs": "de0d0ea74e8a5e0128b9008e4590cc1c9944e3d355f8f6bfaae8d4ad06d839fa",
+    "scripts/continuingLifeNativeCompileDirectorySource.mjs": "29d627e75685747c82eda521e9509477cc8351065b5c595396735b880607db8d",
+    "docs/complete-game/continuingLifeNativeCompileDirectoryHandoff.md": "2954ebfec5631d0d47a70acd7a118752f4cdafc64266f0dc6161f463065fe352",
+    "docs/complete-game/continuingLifeNativeCompileDirectoryRootRecipe.md": "9b537f9ee729af1bfb93b8d8dc8244ddec2c3cbdbe94b0e37aa2bacfd0a5eee6"
+  },
+  "published": false
+}

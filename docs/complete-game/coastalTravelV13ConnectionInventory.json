@@ -1,0 +1,249 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/coastalTravelV13Connection/compatibility-inspection.json": {
+      "sha256": "918a3619c7f24e0afa2ce923e4bafcd9d91de8c2d6d031f9dda787ff835b5411",
+      "bytes": 43493
+    },
+    ".local/coastalTravelV13Connection/freeze-source-proof.json": {
+      "sha256": "1a4bace911accd94bbd14c78926ea158b35e6867f9d62cf96a0dd56c444a66cd",
+      "bytes": 3275
+    },
+    ".local/coastalTravelV13Connection/inspection-process.json": {
+      "sha256": "ce284f70b2d40b5c42c5768da0c496ade4ebb58e7f86264cfa51d714217d41e1",
+      "bytes": 790
+    },
+    ".local/coastalTravelV13Connection/inspection-process.json.started.json": {
+      "sha256": "ce7533e5a95e0d9b61859d91b23b875b8535b441f0a635464715d8fffea27d66",
+      "bytes": 462
+    },
+    ".local/coastalTravelV13Connection/inspection-tool-initial.json": {
+      "sha256": "909ed67e4973f2e5513840ab9a1df157b3925312283d2bb48f26d3471de016be",
+      "bytes": 337
+    },
+    ".local/coastalTravelV13Connection/inspection.log": {
+      "sha256": "78f7400ad849ad00f7c4c50e115330808aa229b80553d0638ff3f40cb309ea45",
+      "bytes": 517
+    },
+    ".local/coastalTravelV13Connection/inspection02-process.json": {
+      "sha256": "22b57a7d0ce693252973ee761c023910750f0ae184c46e837b5668d72368b44a",
+      "bytes": 793
+    },
+    ".local/coastalTravelV13Connection/inspection02-process.json.started.json": {
+      "sha256": "3dd1068f7db48df288e0ce69ebcb1ec68daf07b4198a0db8503c9bbd4b8dfaaa",
+      "bytes": 464
+    },
+    ".local/coastalTravelV13Connection/inspection02-tool-initial.json": {
+      "sha256": "465ff53880259ccec3f4edc35f3a2ba0df676c806722f13ad523fd080a487f01",
+      "bytes": 130
+    },
+    ".local/coastalTravelV13Connection/inspection02-tool-terminal.json": {
+      "sha256": "e11aac3f9259ae8fb452a37eb1de1ed5e036d5e447f3d160f6a098448871229b",
+      "bytes": 339
+    },
+    ".local/coastalTravelV13Connection/inspection02.log": {
+      "sha256": "5b569588864ca90baa067ff695c2279b423052f94f513e4900d9d9df0f99aa0a",
+      "bytes": 359
+    },
+    ".local/coastalTravelV13Connection/pending-core-input.mjs": {
+      "sha256": "f1717abf139698061334b376adc0bb17f05e9a5283ca07fd199cfb751405a535",
+      "bytes": 11205
+    },
+    ".local/coastalTravelV13Connection/prepare-process.json": {
+      "sha256": "8a105f4abc42aeeb8ba91100e87b1632cb3fd62e837aa635aa69e7750b4e5192",
+      "bytes": 788
+    },
+    ".local/coastalTravelV13Connection/prepare-process.json.started.json": {
+      "sha256": "bff79bd5b3862388afa4261bbb166b25ca87db7787bc428e07533c5fc4135ab5",
+      "bytes": 459
+    },
+    ".local/coastalTravelV13Connection/prepare-tool-initial.json": {
+      "sha256": "0f70894eb504925af2c393243f8d153f714bf824369be195c703cbd9f62dfaa1",
+      "bytes": 131
+    },
+    ".local/coastalTravelV13Connection/prepare-tool-terminal.json": {
+      "sha256": "3c5f733485cfc4febacb54ea657583ddf95c4387f7ea811c3a4996d06062796a",
+      "bytes": 334
+    },
+    ".local/coastalTravelV13Connection/prepare.log": {
+      "sha256": "4cdca70af056077b370cbeab240017fc38e8b735904ac393d0d5b26c48740dd6",
+      "bytes": 458
+    },
+    ".local/coastalTravelV13Connection/prepare02-process.json": {
+      "sha256": "2acdb3a6a8a1fe7cf311553fb36681d3f4667ed37dc3fc58394fe33e990a4284",
+      "bytes": 790
+    },
+    ".local/coastalTravelV13Connection/prepare02-process.json.started.json": {
+      "sha256": "02bc77ec3fcc53c60022fbc0e5a05e3853d5bd956528f091d145e99d3234e956",
+      "bytes": 461
+    },
+    ".local/coastalTravelV13Connection/prepare02-tool-initial.json": {
+      "sha256": "de464839c7700e22f486871edbc9af7bcb7a666cfdafbabb4ac42f8aec132569",
+      "bytes": 131
+    },
+    ".local/coastalTravelV13Connection/prepare02-tool-terminal.json": {
+      "sha256": "170f2fc29feb86ce40ccaa9a4394002b3da44469814196f50c888e3a9a727559",
+      "bytes": 336
+    },
+    ".local/coastalTravelV13Connection/prepare02.log": {
+      "sha256": "e7728f2e0f4d91ff3bcdfadfbc98546eaa72433d9c5bfd6e9d778d7d3f1570f2",
+      "bytes": 382
+    },
+    ".local/coastalTravelV13Connection/protected-before.json": {
+      "sha256": "82f736333a7fd42704d943654253433c4953c7decc031b7ddffe0aa6d1df9372",
+      "bytes": 263552
+    },
+    ".local/coastalTravelV13Connection/retained-core-source02.mjs": {
+      "sha256": "30178b45a20bad48eedd83ef2508bee10a2bd5ad886a5f3c93d4260307bf4440",
+      "bytes": 13710
+    },
+    ".local/coastalTravelV13Connection/retained-prepare-v1.mjs": {
+      "sha256": "4d9c1d7a61e2647403b7f0706e1bf84975443a9b15891d9af72f0cc69c14cd19",
+      "bytes": 5330
+    },
+    ".local/coastalTravelV13Connection/retained-tests-source02.mjs": {
+      "sha256": "669d5cbc7e25a51d1a3ecb78d215c5ab8798b30f1d8fc5e9cef4bc9fceb78c4b",
+      "bytes": 10159
+    },
+    ".local/coastalTravelV13Connection/retained-tests-v1.mjs": {
+      "sha256": "8449e23a6e5389324249f8558a0b5b99c93b4c0fec00d95366031bf819138f54",
+      "bytes": 9267
+    },
+    ".local/coastalTravelV13Connection/source-connection.json": {
+      "sha256": "ebf4c40f516208eff55f6c83a356bf0d58295c1d5ee62383e783dfd5238e5893",
+      "bytes": 423521
+    },
+    ".local/coastalTravelV13Connection/source-contracts01/actual-before-source.json": {
+      "sha256": "372fcd871a4e5b493c1aa53cf854b5535da378865b4bb1b717ad7e3ccd14acb2",
+      "bytes": 571
+    },
+    ".local/coastalTravelV13Connection/source-contracts01/proof.json": {
+      "sha256": "72c81c6eee1e69e53a3a8eabcbe2fecb1cffb3d516e0c8d39c12b0ba3678cd73",
+      "bytes": 2898
+    },
+    ".local/coastalTravelV13Connection/source-contracts01/unearned-execution.json": {
+      "sha256": "cf6d884a15bf69c086419739be886691b9394de5b1973a6390f90a92cde8ec09",
+      "bytes": 321
+    },
+    ".local/coastalTravelV13Connection/source-contracts01/unearned-parent.json": {
+      "sha256": "00914d0c209ef26f45416e37fbec1f1fc3a88ab08bfaafb4381f35165506683f",
+      "bytes": 188
+    },
+    ".local/coastalTravelV13Connection/source-contracts02/actual-before-source.json": {
+      "sha256": "372fcd871a4e5b493c1aa53cf854b5535da378865b4bb1b717ad7e3ccd14acb2",
+      "bytes": 571
+    },
+    ".local/coastalTravelV13Connection/source-contracts02/proof.json": {
+      "sha256": "c94d599b1ea0bb9aa52e71f6bc251d5170a0574b2cb3ef4d3fa4414540cd649b",
+      "bytes": 3147
+    },
+    ".local/coastalTravelV13Connection/source-contracts02/unearned-execution.json": {
+      "sha256": "cf6d884a15bf69c086419739be886691b9394de5b1973a6390f90a92cde8ec09",
+      "bytes": 321
+    },
+    ".local/coastalTravelV13Connection/source-contracts02/unearned-parent.json": {
+      "sha256": "00914d0c209ef26f45416e37fbec1f1fc3a88ab08bfaafb4381f35165506683f",
+      "bytes": 188
+    },
+    ".local/coastalTravelV13Connection/source-contracts04/actual-before-source.json": {
+      "sha256": "372fcd871a4e5b493c1aa53cf854b5535da378865b4bb1b717ad7e3ccd14acb2",
+      "bytes": 571
+    },
+    ".local/coastalTravelV13Connection/source-contracts04/proof.json": {
+      "sha256": "458944ab12e68d8c8345d0ea7efa2b8822a4ab81f26340a8309f05800ef65ff9",
+      "bytes": 3644
+    },
+    ".local/coastalTravelV13Connection/source-contracts04/unearned-execution.json": {
+      "sha256": "cf6d884a15bf69c086419739be886691b9394de5b1973a6390f90a92cde8ec09",
+      "bytes": 321
+    },
+    ".local/coastalTravelV13Connection/source-contracts04/unearned-parent.json": {
+      "sha256": "00914d0c209ef26f45416e37fbec1f1fc3a88ab08bfaafb4381f35165506683f",
+      "bytes": 188
+    },
+    ".local/coastalTravelV13Connection/source-process.json": {
+      "sha256": "7bac760f60be85ceacd5f9d764141c714ff9194a6e5cbb8118e475ae6032ccf1",
+      "bytes": 785
+    },
+    ".local/coastalTravelV13Connection/source-process.json.started.json": {
+      "sha256": "a00836aa1ef0361258dbfb9cf11dbeccf0b6e9279fc3f50a65cd66e8cd2aa7ce",
+      "bytes": 456
+    },
+    ".local/coastalTravelV13Connection/source-tool-initial.json": {
+      "sha256": "40f2ba66eab07a963ebdee7dd2ef000c8ed6a534b3a4363ee7a093311069ba22",
+      "bytes": 131
+    },
+    ".local/coastalTravelV13Connection/source-tool-terminal.json": {
+      "sha256": "696ff9b4c9bf4fd4e0c3e7466b02b63cba9888365983584787b4b4d50286856b",
+      "bytes": 333
+    },
+    ".local/coastalTravelV13Connection/source.log": {
+      "sha256": "79f2a284dc752a4816fd1a1b5ed533383ea83779c803a1bc7e68e28abf7ce480",
+      "bytes": 142
+    },
+    ".local/coastalTravelV13Connection/source02-process.json": {
+      "sha256": "ff53c877620e9c84a368ed6b30500f91ae1aafb06a36e654df809a5a543a16da",
+      "bytes": 787
+    },
+    ".local/coastalTravelV13Connection/source02-process.json.started.json": {
+      "sha256": "967fbc95d69463d596b94bf63666857af7a359e85401189ea3f013c59f0b0d0b",
+      "bytes": 458
+    },
+    ".local/coastalTravelV13Connection/source02-tool-initial.json": {
+      "sha256": "0ffd6e17b243458b60b7b54279b9c754229bbf4e8cc8fe85c26ad4883908f3b3",
+      "bytes": 130
+    },
+    ".local/coastalTravelV13Connection/source02-tool-terminal.json": {
+      "sha256": "a927a87ebace1d6b5d6a3be101bcefae9f265de155205c791f37e1610d4ebbb6",
+      "bytes": 335
+    },
+    ".local/coastalTravelV13Connection/source02.log": {
+      "sha256": "a7d881d0847365c24a4a1dc9ab3f69f7a26f5a2139dd9f9d1d5a1e8adbc159c8",
+      "bytes": 142
+    },
+    ".local/coastalTravelV13Connection/source03-process.json": {
+      "sha256": "bae25b553f7c24c3a1179964cc618f947d766b148dfec2c21ff9ac3372dc1fc1",
+      "bytes": 786
+    },
+    ".local/coastalTravelV13Connection/source03-process.json.started.json": {
+      "sha256": "23e563069a0ddd13ea0789e8105a2c6757c1228c9eea651b6267782af7869ee7",
+      "bytes": 458
+    },
+    ".local/coastalTravelV13Connection/source03-tool-terminal.json": {
+      "sha256": "ec190c48c407eda67105a2e1ec8118266ca5e34c92e4a77d25018ef0b2c36a2e",
+      "bytes": 335
+    },
+    ".local/coastalTravelV13Connection/source03.log": {
+      "sha256": "110f9f4f427c4c95901e751c1b75e358fef866269faf3a8acc66c3c4dc94b00a",
+      "bytes": 407
+    },
+    ".local/coastalTravelV13Connection/source04-process.json": {
+      "sha256": "c9dd9127925002d57a1af71dfbbf4a90a528dedd0e6c5f5eb6d37ee8061e18fd",
+      "bytes": 787
+    },
+    ".local/coastalTravelV13Connection/source04-process.json.started.json": {
+      "sha256": "776e725d7bd2ab7a7e93f0ddecfc12b87a52de8cc55a3e3a734966746b1d0528",
+      "bytes": 458
+    },
+    ".local/coastalTravelV13Connection/source04-tool-initial.json": {
+      "sha256": "33f77cafc2611c51d9828a20a1e6217bc14f9a7d860f6363d1184f41a5b5f4c5",
+      "bytes": 130
+    },
+    ".local/coastalTravelV13Connection/source04-tool-terminal.json": {
+      "sha256": "b91cb015083c057546147eddcc750a4003c26cba028385c1230af9719a19b4d9",
+      "bytes": 333
+    },
+    ".local/coastalTravelV13Connection/source04.log": {
+      "sha256": "cfe8bba6eaa8c8f4928df3f2a51f6d6cfd1807dfbb037c5611800153981d690f",
+      "bytes": 142
+    }
+  },
+  "privateCount": 59,
+  "logicalBytes": 812437,
+  "sourceAndMediaCopies": 0,
+  "existingCandidateAssetsReferencedOnly": true,
+  "activeRootGameOrBuildEvidencePinned": false,
+  "root9Included": false,
+  "postFreezeToolsAreAppendOnlyUnpinnedActualReceipts": true,
+  "published": false
+}

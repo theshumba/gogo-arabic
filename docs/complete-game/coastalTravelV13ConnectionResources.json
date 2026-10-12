@@ -1,0 +1,120 @@
+{
+  "sourceOnly": true,
+  "scope": "Sparse exact Travel World/source/parent connection over existing immutable packages",
+  "source": {
+    "script": "scripts/coastalTravelV13Connection-tests.mjs",
+    "scriptSHA256": "24a65022c319ee48a5346acaaf8af970a55209f0440ac9218ef728ccf8739585",
+    "actualChildPID": 32082,
+    "actualTool": "7beca0",
+    "launchTool": "53d7b3",
+    "session": 54637,
+    "childReceipt": ".local/coastalTravelV13Connection/source04-process.json",
+    "launchReceipt": ".local/coastalTravelV13Connection/source04-tool-initial.json",
+    "toolReceipt": ".local/coastalTravelV13Connection/source04-tool-terminal.json",
+    "observations": ".local/coastalTravelV13Connection/source-contracts04/proof.json",
+    "driver": {
+      "file": "scripts/coastalTravelV13Connection-tests.mjs",
+      "sha256": "24a65022c319ee48a5346acaaf8af970a55209f0440ac9218ef728ccf8739585"
+    },
+    "child": {
+      "file": ".local/coastalTravelV13Connection/source04-process.json",
+      "sha256": "c9dd9127925002d57a1af71dfbbf4a90a528dedd0e6c5f5eb6d37ee8061e18fd"
+    },
+    "launch": {
+      "file": ".local/coastalTravelV13Connection/source04-tool-initial.json",
+      "sha256": "33f77cafc2611c51d9828a20a1e6217bc14f9a7d860f6363d1184f41a5b5f4c5"
+    },
+    "tool": {
+      "file": ".local/coastalTravelV13Connection/source04-tool-terminal.json",
+      "sha256": "b91cb015083c057546147eddcc750a4003c26cba028385c1230af9719a19b4d9"
+    }
+  },
+  "retainedFailures": [
+    {
+      "name": "capacity-before-inspection",
+      "actualTool": "1270e4",
+      "childReceipt": ".local/coastalTravelV13Connection/inspection-process.json",
+      "toolReceipt": ".local/coastalTravelV13Connection/inspection-tool-initial.json",
+      "actualExitCode": 1
+    },
+    {
+      "name": "original-renderer-prefix-assertion",
+      "actualTool": "548ccd",
+      "childReceipt": ".local/coastalTravelV13Connection/prepare-process.json",
+      "toolReceipt": ".local/coastalTravelV13Connection/prepare-tool-terminal.json",
+      "retainedActualSource": ".local/coastalTravelV13Connection/retained-prepare-v1.mjs",
+      "actualExitCode": 1
+    },
+    {
+      "name": "reused-source-output-name-refused",
+      "actualTool": "781c51",
+      "childReceipt": ".local/coastalTravelV13Connection/source03-process.json",
+      "toolReceipt": ".local/coastalTravelV13Connection/source03-tool-terminal.json",
+      "actualExitCode": 1
+    }
+  ],
+  "priorClosedSourceChecks": [
+    {
+      "childReceipt": ".local/coastalTravelV13Connection/source-process.json",
+      "toolReceipt": ".local/coastalTravelV13Connection/source-tool-terminal.json",
+      "actualTool": "dc5bf7",
+      "actualExitCode": 0,
+      "passed": 12,
+      "observations": ".local/coastalTravelV13Connection/source-contracts01/proof.json",
+      "retainedActualSource": ".local/coastalTravelV13Connection/retained-tests-v1.mjs"
+    },
+    {
+      "childReceipt": ".local/coastalTravelV13Connection/source02-process.json",
+      "toolReceipt": ".local/coastalTravelV13Connection/source02-tool-terminal.json",
+      "actualTool": "0e08ed",
+      "actualExitCode": 0,
+      "passed": 13,
+      "observations": ".local/coastalTravelV13Connection/source-contracts02/proof.json",
+      "retainedActualSource": ".local/coastalTravelV13Connection/retained-tests-source02.mjs"
+    }
+  ],
+  "limits": {
+    "minimumFreeBytes": 1610612736,
+    "maximumOwnedFiles": 16,
+    "maximumPrivateFiles": 96,
+    "maximumPrivateFileBytes": 2097152,
+    "maximumPrivateLogicalBytes": 4194304,
+    "maximumParserOutputBytes": 262144,
+    "actualNewParents": 0,
+    "actualApplication": false,
+    "actualCompiler": false,
+    "browserLaunches": 0,
+    "mediaOrSourceCopies": 0,
+    "networkCalls": 0,
+    "sharedWrites": 0
+  },
+  "sourceConnection": {
+    "file": ".local/coastalTravelV13Connection/source-connection.json",
+    "sha256": "ebf4c40f516208eff55f6c83a356bf0d58295c1d5ee62383e783dfd5238e5893"
+  },
+  "inputReadiness": [
+    {
+      "file": ".local/coastalPlayedV13Admission/ready-source-hashes.json",
+      "sha256": "ab12150d285cbc89e949dfefbeb1ca94d58d758e49230dd4e25bd574c8bd6d0b"
+    },
+    {
+      "file": ".local/coastalTravelRegistration/coastalTravelRegistration-ready-source-hashes.json",
+      "sha256": "cdae20fc8e0a711842546ee92252c8165d8ecd4225df23626d206897cc23f1c1"
+    },
+    {
+      "file": ".local/boatyardDemoMenuIntegration/composition1/ready-source-hashes.json",
+      "sha256": "8e1258124c8c91af1094fd5fb3f2751b69d808ddfa74fcef6e55a03e4330ecbc"
+    }
+  ],
+  "rendererPhysicalInputCount": 659,
+  "rendererReferenceInputCount": 660,
+  "sourceRows": 15,
+  "mediaRows": 157,
+  "unknownPrivateCompilerKeysImplicitlyAccepted": false,
+  "activeRootGameOrBuildEvidencePinned": false,
+  "root9Included": false,
+  "sourceFixturesNeverPlayedParents": true,
+  "actualAfterSourcePositive": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

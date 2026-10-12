@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "privateInventory": [
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source01/child.json",
+      "sha256": "815c736ee1f927c658d130dce9cce47a6357286e195625b4c028cb903d34968d",
+      "bytes": 814
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source01/child.json.started.json",
+      "sha256": "474668af5130a5c804747d038af7633e994729f084f95d233c131ed5ceceffb4",
+      "bytes": 485
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source01/launch-tool.json",
+      "sha256": "1d471eaee0e5ffceb262132a3f004f553b553b98c4d447c6d1546509abd48e25",
+      "bytes": 209
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source01/raw.log",
+      "sha256": "ff271433545001986560fd514384c721c0e96ec79d18f8464be3261c25302cf9",
+      "bytes": 129
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source01/terminal-tool.json",
+      "sha256": "0758777566d8c072fb74890b79547e20063cf077346417559170a10bc4127b63",
+      "bytes": 491
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source02/child.json",
+      "sha256": "fc173353513882771f9c870cea69413da66e23c6dde320528181fa6fc68460e0",
+      "bytes": 814
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source02/child.json.started.json",
+      "sha256": "af0ea9e0dbf911ab8c101e0b20a58d3959e12538115019d8f849acd211991741",
+      "bytes": 485
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source02/launch-tool.json",
+      "sha256": "b13b11ecce37349856edea189480d4a282397fc192420fc3eede7b7fc73678f1",
+      "bytes": 209
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source02/raw.log",
+      "sha256": "3b3914860c2f4ac421437f3657f86a0dcce4224510500975c9dc592ae9f8259e",
+      "bytes": 129
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/actual-source02/terminal-tool.json",
+      "sha256": "9a8b44d6b9bc77976c051d3e3853089c022418d00f704467dd92a10c71041512",
+      "bytes": 491
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/initial-read-only-tool-terminal.json",
+      "sha256": "29c4ffdb894b210dc0aa4ec0956174e74313e3c0eafa0cabb179599da14715e0",
+      "bytes": 325
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/preparation-tool-terminal.json",
+      "sha256": "08bd3c95c65c1778f736a524cdb4385364e74f493e2e85f067f696f9a3dede3b",
+      "bytes": 553
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/preparation14/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+      "sha256": "7888e8465a288895d49e5877347710bce9dea57c3741c4f13bb61f3b79f09828",
+      "bytes": 9842
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/preparation14/manifest.json",
+      "sha256": "0e8fbab4342de795324b20125501a08255ca68a0499a0c19c157e0269c48956e",
+      "bytes": 30548
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/protected-before.json",
+      "sha256": "82bea925be1e65fd4ae94b1d730241ad87ebf3309817e0ff82266e21ab07a533",
+      "bytes": 289058
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/retained-pre-freeze-v1/boatyardInspectorDiagnosticJourney.mjs",
+      "sha256": "370c97b425fc543c6b4045b01b7db2ee7f2edf75a294d7678c5e11e0abe8aa05",
+      "bytes": 2840
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/retained-pre-freeze-v1/boatyardInspectorDiagnosticJourneySource.mjs",
+      "sha256": "e26866a1bfb01d740cadf7a1878ba055ee8cec0d4927a30a726cde2af9179f02",
+      "bytes": 11003
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/retained-pre-freeze-v1/manifest.json",
+      "sha256": "ad00f016ecd2a9107c091910c59fe78f0143dc69b79d511abee2c92e1ce4a73f",
+      "bytes": 29426
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/source-contracts01/proof.json",
+      "sha256": "2eace386c5f139fffd386081750a0a84dfb97663977c47a6bd60d865a205094f",
+      "bytes": 7632
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/source-contracts02/proof.json",
+      "sha256": "14bd413bc9b7a20d8c2c682732291a5e76d3d1712f52074900bbb33c7271870f",
+      "bytes": 7823
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney-failed-preparation-01/actual-tool-6ec194.json",
+      "sha256": "88d74fdda252a961c9a7ae7451a034558b2f14bc48762b273738a6224283b106",
+      "bytes": 714
+    }
+  ],
+  "resources": {
+    "schemaVersion": 1,
+    "sourceOnly": true,
+    "ownedRuntimeRows": 4,
+    "changedRuntimeRows": 1,
+    "sourceContracts": 30,
+    "parserChecks": 14,
+    "privateFiles": 21,
+    "privateBytes": 394020,
+    "inventoryScope": "Source preparation bytes before ready, excluding later freeze/handoff tool receipts and any future Root runtime output",
+    "protectedPins": 1920,
+    "inheritedSyntheticDOMByReference": {
+      "proof": {
+        "path": ".local/boatyardTargetPointerContinuation/muted-dom-fixture2/proof.json",
+        "sha256": "8cd42e6296b9c825c8badc787458f8dd3ae18bd252ea0e46afd085e21d31ccac"
+      },
+      "trace": {
+        "path": ".local/boatyardTargetPointerContinuation/muted-dom-fixture2/one-trusted-canvas-action.zip",
+        "sha256": "aee18b155b0246ba6535e052cbc8c15fe850fb591cb76e3fc8ff8314eed1083d"
+      }
+    },
+    "newFirefoxContexts": 0,
+    "newGameBuilds": 0,
+    "newWholeJourneys": 0,
+    "largeSourceCopies": 0,
+    "minimumFreeBytes": 1610612736,
+    "freeBytesAtFreeze": 5247877120,
+    "actualHistoricalCauseEstablished": false,
+    "published": false
+  }
+}

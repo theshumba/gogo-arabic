@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "ownedRuntimeRows": 4,
+  "changedRuntimeRows": 1,
+  "sourceContracts": 30,
+  "parserChecks": 14,
+  "privateFiles": 21,
+  "privateBytes": 394020,
+  "inventoryScope": "Source preparation bytes before ready, excluding later freeze/handoff tool receipts and any future Root runtime output",
+  "protectedPins": 1920,
+  "inheritedSyntheticDOMByReference": {
+    "proof": {
+      "path": ".local/boatyardTargetPointerContinuation/muted-dom-fixture2/proof.json",
+      "sha256": "8cd42e6296b9c825c8badc787458f8dd3ae18bd252ea0e46afd085e21d31ccac"
+    },
+    "trace": {
+      "path": ".local/boatyardTargetPointerContinuation/muted-dom-fixture2/one-trusted-canvas-action.zip",
+      "sha256": "aee18b155b0246ba6535e052cbc8c15fe850fb591cb76e3fc8ff8314eed1083d"
+    }
+  },
+  "newFirefoxContexts": 0,
+  "newGameBuilds": 0,
+  "newWholeJourneys": 0,
+  "largeSourceCopies": 0,
+  "minimumFreeBytes": 1610612736,
+  "freeBytesAtFreeze": 5247877120,
+  "actualHistoricalCauseEstablished": false,
+  "published": false
+}

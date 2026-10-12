@@ -1,0 +1,37 @@
+{
+  "sourceOnly": true,
+  "scope": "Sparse futureTravel243 connection over unchanged Travel18, V13 admission19 and Composition8",
+  "files": [
+    "docs/complete-game/coastalTravelV13ConnectionContract.json",
+    "docs/complete-game/coastalTravelV13ConnectionHandoff.md",
+    "docs/complete-game/coastalTravelV13ConnectionInventory.json",
+    "docs/complete-game/coastalTravelV13ConnectionOwnedFiles.json",
+    "docs/complete-game/coastalTravelV13ConnectionResources.json",
+    "docs/complete-game/coastalTravelV13ConnectionRootRecipe.md",
+    "scripts/coastalTravelV13Connection-core.mjs",
+    "scripts/coastalTravelV13Connection-freeze.mjs",
+    "scripts/coastalTravelV13Connection-inspect.mjs",
+    "scripts/coastalTravelV13Connection-parent.mjs",
+    "scripts/coastalTravelV13Connection-prepare.mjs",
+    "scripts/coastalTravelV13Connection-tests.mjs"
+  ],
+  "hashes": {
+    "docs/complete-game/coastalTravelV13ConnectionContract.json": "76bb7c46efd748efe49a4e501d242a972b296b84736c5b6aa5fec70f00848811",
+    "docs/complete-game/coastalTravelV13ConnectionHandoff.md": "610d93d1a4f492e963d7d938c4ea0d19353fb0e6204414dc0eba954bf6d3f0a3",
+    "docs/complete-game/coastalTravelV13ConnectionInventory.json": "b8e104d46849a381d71896fadc56216c6c290c060b5aa53246a57ef813056d68",
+    "docs/complete-game/coastalTravelV13ConnectionResources.json": "3b85d30b84e25577ba8c6809ec71889c59cf351f63dadb7d444d8e297a129ded",
+    "docs/complete-game/coastalTravelV13ConnectionRootRecipe.md": "2057b2d21f7a78b933f52f300c72e172b79336f8abd0ce05812f69e7064cd950",
+    "scripts/coastalTravelV13Connection-core.mjs": "dbecb0718bef758520888e58dddb7563b24fdca59fa7787c37146e06849a8a26",
+    "scripts/coastalTravelV13Connection-freeze.mjs": "0864eb725cff30feb8d5cef240f2165840b823fb239d92291532e38f53e6ea30",
+    "scripts/coastalTravelV13Connection-inspect.mjs": "0bfe176918089e59428d46954d3c24b03c19b65757ee805ffa698afd55d2a602",
+    "scripts/coastalTravelV13Connection-parent.mjs": "7405efa059352b3d76819f87dccc085f044aa8d46c6f43d096de18a950f45593",
+    "scripts/coastalTravelV13Connection-prepare.mjs": "4128f250c46403a0280af0609cc6ce3d871b88c0cabbfac8927741d740a1ff90",
+    "scripts/coastalTravelV13Connection-tests.mjs": "24a65022c319ee48a5346acaaf8af970a55209f0440ac9218ef728ccf8739585"
+  },
+  "exclusivePrivateNamespace": ".local/coastalTravelV13Connection",
+  "allExistingPackagesImmutable": true,
+  "sharedSourceWrites": false,
+  "actualApplication": false,
+  "actualCompile": false,
+  "published": false
+}

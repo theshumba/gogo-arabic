@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "exclusivePrefix": "continuingLifeNativePublicJourney",
+  "sourceOnly": true,
+  "files": [
+    "docs/complete-game/continuingLifeNativePublicJourneyHandoff.md",
+    "docs/complete-game/continuingLifeNativePublicJourneyOwnedFiles.json",
+    "docs/complete-game/continuingLifeNativePublicJourneyRootRecipe.md",
+    "scripts/continuingLifeNativePublicJourneyCollect.mjs",
+    "scripts/continuingLifeNativePublicJourneyContracts.mjs",
+    "scripts/continuingLifeNativePublicJourneyCore.mjs",
+    "scripts/continuingLifeNativePublicJourneyFirefox.mjs",
+    "scripts/continuingLifeNativePublicJourneyFreeze.mjs",
+    "scripts/continuingLifeNativePublicJourneyPlan.mjs",
+    "scripts/continuingLifeNativePublicJourneyPreflight.mjs",
+    "scripts/continuingLifeNativePublicJourneyPrepare.mjs",
+    "scripts/continuingLifeNativePublicJourneyPublic.mjs",
+    "scripts/continuingLifeNativePublicJourneyRun.mjs",
+    "scripts/continuingLifeNativePublicJourneyRuntime.mjs",
+    "scripts/continuingLifeNativePublicJourneySource.mjs"
+  ],
+  "hashes": {
+    "scripts/continuingLifeNativePublicJourneyCollect.mjs": "a1583ae3c46711572d993aabddc3f5a1d097d844db449dc9558d09dfa7801d3c",
+    "scripts/continuingLifeNativePublicJourneyContracts.mjs": "98ec30aa14a527b5cb06662e8e4f5bc13b0d9d6fc93ae67d735e26cddd34dc91",
+    "scripts/continuingLifeNativePublicJourneyCore.mjs": "ff8da4e1bc58b88d4c373cfe444ef872f9b9e80d7abdf95680a38f8dd5263755",
+    "scripts/continuingLifeNativePublicJourneyFirefox.mjs": "b803ee48ebab687f0f1be76a6afb3f16643b1bb4fe8382fb7868400913258f25",
+    "scripts/continuingLifeNativePublicJourneyFreeze.mjs": "4ad12c2a0a43a7f6003ca4b0728e8c46a0c9cde7f10e663faac47c5b64bd4492",
+    "scripts/continuingLifeNativePublicJourneyPlan.mjs": "d19deb948b10ef618b2e611f5d8f93af791413186adc5214e7b81c86fa3f0372",
+    "scripts/continuingLifeNativePublicJourneyPreflight.mjs": "c769abd92e220d35e91704fb46dda58c7de9b5d18613852804a5e4ff6b8ed94f",
+    "scripts/continuingLifeNativePublicJourneyPrepare.mjs": "8a2e8e6347e9b554694f8b3524a8c44ee8c6ea615d64ea5588778cbd8edab01a",
+    "scripts/continuingLifeNativePublicJourneyPublic.mjs": "21cfc5c383e80a383ed1e045d0c6487c825a5a2080d45b4e51866cb2bdc8fad0",
+    "scripts/continuingLifeNativePublicJourneyRun.mjs": "6518240f97d5e83cf648caa90551fdc324051e826361ef7a66edbc71e1adcb99",
+    "scripts/continuingLifeNativePublicJourneyRuntime.mjs": "ef5bc7aa830035c1d3f9f15d8eec30c08d652005e101b9e84cc548ebb489a0d7",
+    "scripts/continuingLifeNativePublicJourneySource.mjs": "1d20a00590ead5287224b29cdc9b45882457d25fcab7b4be8cac39032c46d121",
+    "docs/complete-game/continuingLifeNativePublicJourneyHandoff.md": "360b3d47ec0ecbfd9de2dee1b248a707f7e9af00af2001dde2b612b4539c3952",
+    "docs/complete-game/continuingLifeNativePublicJourneyRootRecipe.md": "6655cbfbc948f1b989d999227b30bed89f6d0dbe987b434f3ddc6d60091ddf3a"
+  },
+  "published": false
+}

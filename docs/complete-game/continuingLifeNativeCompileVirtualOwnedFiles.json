@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "exclusivePrefix": "continuingLifeNativeCompileVirtual",
+  "files": [
+    "docs/complete-game/continuingLifeNativeCompileVirtualHandoff.md",
+    "docs/complete-game/continuingLifeNativeCompileVirtualOwnedFiles.json",
+    "docs/complete-game/continuingLifeNativeCompileVirtualRootRecipe.md",
+    "scripts/continuingLifeNativeCompileVirtualCore.mjs",
+    "scripts/continuingLifeNativeCompileVirtualFreeze.mjs",
+    "scripts/continuingLifeNativeCompileVirtualOverlay.mjs",
+    "scripts/continuingLifeNativeCompileVirtualPreflight.mjs",
+    "scripts/continuingLifeNativeCompileVirtualPrepare.mjs",
+    "scripts/continuingLifeNativeCompileVirtualRootCompile.mjs",
+    "scripts/continuingLifeNativeCompileVirtualRun.mjs",
+    "scripts/continuingLifeNativeCompileVirtualSource.mjs"
+  ],
+  "hashes": {
+    "scripts/continuingLifeNativeCompileVirtualCore.mjs": "1ca96a3359e2cd0532295cae8e6e9edec4a64e1430ffb6eb48737018e6276f36",
+    "scripts/continuingLifeNativeCompileVirtualFreeze.mjs": "0636273b0c51f18f594221c2616093c7b3a505bf9e7ba6c04b0280e2e908723e",
+    "scripts/continuingLifeNativeCompileVirtualOverlay.mjs": "4fe6954a79102c2e3a400feaed2bcd9fa6d04de7afa35c78c9cb9665b6ee0388",
+    "scripts/continuingLifeNativeCompileVirtualPreflight.mjs": "d4d595083485339cd75532379d391813817a76864307242caed4044f60b82151",
+    "scripts/continuingLifeNativeCompileVirtualPrepare.mjs": "5bd9ba67b5452718c513b22d3422851d3b2e0567278dee1b255f6dba284ed31e",
+    "scripts/continuingLifeNativeCompileVirtualRootCompile.mjs": "381829fa5ee1b60d0f285ecc0dfc30ac44422a27f4e7321915744dd9efb87ffe",
+    "scripts/continuingLifeNativeCompileVirtualRun.mjs": "78f8258d1d90b0f26320fa5d24b5b504c33913ea657f835e67757d2695cb074e",
+    "scripts/continuingLifeNativeCompileVirtualSource.mjs": "67f1c516d3849021588fd25a5a1c0441a74613534ea7b67b0de185cd706301f0",
+    "docs/complete-game/continuingLifeNativeCompileVirtualHandoff.md": "4912cb499736669a6a561689fccf55ba0c9dfbd4ee25805bad19cb48b7abb4e5",
+    "docs/complete-game/continuingLifeNativeCompileVirtualRootRecipe.md": "0b17d37cea0386d63f084572a3f6e990840dd97932792eb90a4ad0dff936b58a"
+  },
+  "published": false
+}

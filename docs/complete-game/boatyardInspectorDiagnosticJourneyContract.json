@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "normalWholeVersion": 14,
+  "normalRuntimeVersion": 13,
+  "manifest": ".local/boatyardInspectorDiagnosticJourney/preparation14/manifest.json",
+  "manifestSHA256": "0e8fbab4342de795324b20125501a08255ca68a0499a0c19c157e0269c48956e",
+  "entry": "scripts/boatyardInspectorDiagnosticJourneyFirefox.mjs",
+  "entrySHA256": "2a1d807cffce0a276c0b7abf3edaf5cc184c8063404c2ef07cc392120fb1272b",
+  "normalPredicate": {
+    "file": "scripts/boatyardInspectorDiagnosticJourney-result.mjs",
+    "export": "validateBoatyardInspectorDiagnosticRuntime",
+    "synchronous": true,
+    "sourceFixturesNeverWhole": true
+  },
+  "originalPointerPredicate": {
+    "file": "scripts/boatyardPointerObserverCompletion-result.mjs",
+    "export": "validateBoatyardPointerObserverCompletionRuntime",
+    "sha256": "182729c49f0483fe246c4c7d7b618c66b909c4ef759c521c29d3f568f070f9e0"
+  },
+  "traceSelector": {
+    "profile": "beginner",
+    "variant": "two-piece",
+    "intent": "target",
+    "map": "coastalBoatyardSlip",
+    "target": "coastalBoatyardRuqayya",
+    "person": true,
+    "warp": false,
+    "phase": "reported",
+    "workTasks": 7,
+    "readings": 4,
+    "requiredReturn": "coordinator",
+    "absentReturn": "inspector"
+  },
+  "originalBudgets": {
+    "click": 1500,
+    "operation": 6000,
+    "read": 1000,
+    "maximumAttempts": 2,
+    "movementOnlyRetry": true,
+    "targetRetry": false
+  },
+  "separateTraceBudgets": {
+    "start": 1000,
+    "stop": 1000,
+    "envelope": 8000,
+    "maxBytes": 8388608,
+    "supportedOptions": {
+      "screenshots": false,
+      "snapshots": false,
+      "sources": false
+    }
+  },
+  "resultFields": {
+    "guidedVersion": 14,
+    "normalPointerRuntimeVersion": 13,
+    "inspectorDiagnosticJourneyVersion": 14,
+    "actualInspectorTargetTraces": "exactly one genuine target row",
+    "originalPointerMarker": "unchanged identical observerCompletion/finalFrame.observerCompletion",
+    "originalWholeGates": [
+      "24 authored turns",
+      "7 work steps",
+      "4 readings",
+      "6 returns",
+      "20 ordered real answers",
+      "41 coherent frames",
+      "one epoch",
+      "7-answer reload",
+      "11-answer public backup",
+      "3 work backups",
+      "final perfect history",
+      "97% actual current-modality words",
+      "all audio/recovery/isolation/source/earlier-learning guards"
+    ]
+  },
+  "collectorAdapter": {
+    "file": "scripts/boatyardInspectorDiagnosticJourneyWhole.mjs",
+    "export": "readBoatyardInspectorDiagnosticWhole",
+    "requiredInput": [
+      "declaredVersion=14",
+      "profile=beginner",
+      "directory",
+      "childReceipt",
+      "toolReceipt",
+      "launchReceipt",
+      "session",
+      "packetReady exact path+sha256"
+    ],
+    "createsCohort": false,
+    "projects14Into13": false,
+    "originalReaderVersion": 8,
+    "originalPublicVersion": 6,
+    "futureLettersRoleRequiresGenuineClosed0": true
+  },
+  "actualHistoricalFailureCauseEstablished": false,
+  "actualRuntimeTimingFix": false,
+  "actualRootInspectorPreflight": false,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

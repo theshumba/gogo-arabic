@@ -1,0 +1,22 @@
+// Small source-only contracts, no actual compile, DOM, game or player outcomes.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+import {ROOT,OUT,read,sha,pin,manifest,writeNew,capacity,ancestors} from './continuingLifeNativePublicJourneyCore.mjs';
+import {contracts} from './continuingLifeNativePublicJourneyContracts.mjs';
+import {publicPayload,verifyLifeBackup,verifyEarlierParent,assertNormalLifeBlocked} from './continuingLifeNativePublicJourneyPublic.mjs';
+import {validateLifeNativePublicResult} from './continuingLifeNativePublicJourneyRuntime.mjs';
+await capacity();const {m,d}=await manifest();await ancestors();for(const [f,h]of Object.entries(m.protectedPins))await pin({path:f,sha256:h});const report=contracts(d),cases=[];
+const test=async(name,fn)=>{await fn();cases.push(name);};
+await test('sparse journey reconstructs exact old bytes',async()=>{let text=(await pin(m.overrides[0].loaded)).toString();for(const e of m.overrides[0].edits.slice().reverse()){assert.equal(text.split(e.after).length,2);text=text.replace(e.after,e.before);}assert.equal(sha(Buffer.from(text)),m.overrides[0].before.sha256);});
+await test('effective lifecycle poll unchanged',()=>assert.deepEqual(m.overrides[1].loaded,m.overrides[1].before));
+await test('original exact V4 public review controls retained',()=>assert.equal(m.overrides[2].loaded.sha256,'c1a738b3e404ec31245d623402a66251e367ee911c8c841416e269847a65579e'));
+await test('fixture runtime flags cannot qualify as played output',()=>assert.throws(()=>validateLifeNativePublicResult({sourceOnly:true},{},m,{})));
+await test('future model text and path closure retained',()=>{for(const model of d.models)assert(model.ar&&model.en&&model.bytes>0);assert.equal(d.models.filter(r=>r.path.endsWith('.m4a')).length,4);assert.equal(d.assets.filter(r=>r.kind==='image').length,41);assert.equal(d.assets.filter(r=>r.kind==='audio').length,59);});
+await test('demo raw backup preserves unknown earlier fields',()=>{const root={continuingLife:{revision:0},demo:{continuingLife:{revision:3}},unknownEarlier:{retain:['exact',7]}};const bytes=Buffer.from(JSON.stringify({format:'gogo-arabic-save',mode:'demo',data:Buffer.from(JSON.stringify(root)).toString('base64')}));assert.deepEqual(publicPayload(bytes).data,root);const result={};verifyLifeBackup(root,bytes,'demo',result);assert.equal(result.additiveLifeBackupChecks[0].actualLifeLeafExact,true);assert.throws(()=>verifyLifeBackup({...root,continuingLife:{}},bytes,'demo',{}));});
+await test('all supplied unknown earlier fields are guarded',()=>{const parent={backupState:{opening:{words:{}},unknownEarlier:{retained:[1,2]},time:{minute:1}}},root={...parent.backupState,time:{minute:2}};verifyEarlierParent(root,parent,{});assert.throws(()=>verifyEarlierParent({...root,unknownEarlier:null},parent,{}));});
+await test('active trial is never left through normal public menu',async()=>{let clicked=0;const page={getByRole(){return {click(){clicked++;}}}};await assert.rejects(assertNormalLifeBlocked({page,state:async()=>({opening:{trial:{status:'active'}}}),result:{},settleUpdate:async()=>{}}));assert.equal(clicked,0);});
+await test('unknown dialog has no generic dismiss helper',async()=>{const text=(await read('scripts/continuingLifeNativePublicJourneyPublic.mjs')).toString();assert(!/dispatch\(|store\.getState|setSystemTime|force:\s*true|page\.route\(|addInitScript/.test(text));assert(text.includes("name:'Close',exact:true"));});
+const scripts=(await fs.readdir(path.join(ROOT,'scripts'))).filter(f=>f.startsWith('continuingLifeNativePublicJourney')&&f.endsWith('.mjs'));let parsers=0;for(const f of scripts){const p=spawnSync(process.execPath,['--check',path.join(ROOT,'scripts',f)],{encoding:'utf8',timeout:15000});assert.equal(p.status,0,p.stderr);parsers++;}const candidate=spawnSync(process.execPath,['--check',path.resolve(ROOT,m.overrides[0].loaded.path)],{encoding:'utf8',timeout:15000});assert.equal(candidate.status,0,candidate.stderr);parsers++;
+const proof={schemaVersion:1,passed:true,sourceOnly:true,actualChildPID:process.pid,contractCases:report.caseCount+cases.length,syntheticCases:report.caseCount,additionalCases:cases,parserChecks:parsers,placementGraphPreviouslyPrepared:true,actualBrowser:false,actualCompiled:false,actualWhole:false,actualNormalLifeParent:false,actualPlayerAcceptance:false,published:false};console.log(JSON.stringify({proof:await writeNew(OUT+'/source-proof.json',proof),...proof}));
