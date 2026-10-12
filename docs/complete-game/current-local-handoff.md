@@ -1,6 +1,6 @@
-# Current local handoff, 12 October 2026
+# Current local handoff, 13 October 2026
 
-The full local goal remains active and unfinished. Nothing is pushed or published.
+The owner resumed local construction with helpers and asked to skip Playwright and automated play-throughs. The disk block is resolved. The full384-map/388-role preview and fresh normal/exploration core actually compile with save recovery and the expanded download catalog. Native worker binding and the final local entrance remain next. Earlier failures and every original index field remain saved. The full local goal is active and unfinished. Nothing is pushed or published.
 
 Automatic play-throughs remain paused for owner feedback. The later request authorizes independent workers, source construction and private builds. Preserve Firefox tabs and normal saves.
 

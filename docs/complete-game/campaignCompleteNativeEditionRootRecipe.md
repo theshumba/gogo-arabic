@@ -1,0 +1,21 @@
+# Full384 native intake and worker binding
+
+Root appends the immutable native sparse layer `.local/campaignCompleteNativeEdition/preparations/full384-native-03/layer-overlay.json`, SHA256 `c9b592ad0d558cbedf6c392c98ea7d77f4c9ef4734d297b573fa130764f8e3f1`, to its existing full384 source plus Entry and Save source rows before the one real normal/demo JavaScript compilation. It has 28 declared source rows and no copied game media.
+
+The source descriptor is `.local/campaignCompleteNativeEdition/preparations/full384-native-03/native-preparation.json`, SHA256 `0b078fe751b7c197ee1eef857c5057cd80275c5c5c5fe4c669edd5f143401812`. Native content source is `ad0f07ea3f2c5cb2fb24dcdd82b87bb508c1585db238e055958bfa14e808d6e7`, derived from all exact full384 selected sources and 7,582 actual compiled media identities. Actual final Entry compilation and worker identity belong to separate new receipts.
+
+Entry's compiled dispatcher calls `campaignCompleteNativeEditionBootstrapGate` from `/src/services/campaignCompleteNativeEditionBootstrap.js` after choosing normal or demo and before evaluating the store/game. The gate has no store, game, React or index imports. It accepts an uncontrolled fresh3248 origin or its exact `/sw.js` controller answering the pinned source and a valid shell SHA. It never unregisters a worker.
+
+Entry lazily imports the default `/src/services/CampaignCompleteNativeEditionControls.jsx`. Props are `{store,mode,onClose,onBackup,onImport,onContinue}` with the actual Redux store and explicit mode. Save callbacks remain the independently sealed strict normal/demo save interface. The native layer writes no learning evidence or player saves.
+
+Root's real final artifact descriptor supplies `{actualArtifactConstruction:true,published:false,files:[{file,path,sha256,bytes}]}`. Paths are actual repository-relative backing files; `file` is their public relative URL path. Include the actual final index.html, bootstrap.js, every emitted JS/CSS chunk and required original fonts. The native worker binder will use these exact files without rebuilding the game or copying the 493,183,234 bytes of media.
+
+The native binder produces a separate supplemental artifact descriptor with the same shape for `/sw.js`, `/manifest.webmanifest` and the exact retained `/assets/icons/icon-192.svg`. Root's3248 server mounts the union of declared final artifacts and these supplements, with immutable media aliases to the actual384 product. No symlink, media duplication, owner origin or current3001 change is required.
+
+Worker type is module, URL `/sw.js`, scope `/` at `http://127.0.0.1:3248`. Its native catalog includes the three exact predecessor indexes and full384. It preserves the original queue/review/sync tail, one synchronous fetch registration and explicit waiting activation after a complete verified current-place update. New and previous metadata pointers and bytes commit through the existing one IndexedDB transaction. Interrupted or failed replacement leaves the last complete pack available.
+
+The 384 map and 388 role index lists 69 actual districts. Original storage limits remain 64 simultaneous district copies, 192 MiB total, 512 files per selection and 64 MiB per pack. The index listing does not claim all 69 districts downloaded together. Static district pictures are supplemented by the actual live Scene hint body and current Root projection, with exact typed image membership in the actual source catalog. The original full388 bitmap is retained as atlas identity; the renderer still uses the three real pages and global frames.
+
+All 2,904 registered audio rows and physical references stay in the index. The 439 rows without a retained verified meaning are tracked and excluded from selectable teaching models. All original media remain available online through their exact transport identities. No new voice, quotation or recitation was generated. Human language/recording/rights and device acceptance remain pending.
+
+No Playwright, browser, play-through or test suite is part of this resumed construction. Source preparation and actual compiler receipts do not establish installation, offline lifecycle or player acceptance. Original failed collectors, guards and all older source packets remain unchanged.

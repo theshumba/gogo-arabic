@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+| Resumed full game compilation and bounded index sharing | Actual preview and normal/exploration core builds; 384 maps, 388 roles, 1,256 compiled source modules, exact original index digests | Native worker binding pending; no tests or automated play-throughs, no publication or new acceptance |
 | Capacity recovery and genuine stopping point | Removed the two recreated caches from the exact approved list, recovering about312MB; all eight are now absent | Full product still needs more space; no build, browser or player progress claimed |
 | Final profession, streaming and combined source | Existing22 work stations/44 activities, original profession assets and388 exact cast rows across three bounded pages;27 profession/13 streaming/18 Root source cases | Full product capacity unavailable; browser, normal full-parent backups, installed/offline/human and owner acceptance pending |
 | Five Focus source paths and narrow sound recovery | Reuses all198 existing development models/four props; preserved original18 cases plus five corrected callback cases | Native/human and completed normal full-parent recovery pending; full build capacity unavailable |

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "dfbc9e96850e085166e217ff29da1187912959d4",
-  "status": "blocked",
+  "currentLocalCheckpoint": "70f44a563d3813514bce93fd1e933f6acff367d1",
+  "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
   "genuineSixPageParents": {
@@ -396,7 +396,9 @@
       "published": false
     }
   },
-  "activeWorkers": [],
+  "activeWorkers": [
+    "native_catalog_product_compile"
+  ],
   "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
   "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
   "independentPlayedArrivalCohortSHA256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c",
@@ -4703,7 +4705,7 @@
     }
   },
   "effectivePlaythroughPolicy": "paused for owner play, source and private compilation continue",
-  "automatedPlaythroughClarificationPending": true,
+  "automatedPlaythroughClarificationPending": false,
   "normalLifeAndWholeUnitResult20261012": {
     "observedAtUTC": "2026-10-12T18:32:41.764539+00:00",
     "expectedParentHEAD": "3430410f0e0a32a4a336cd8dcf501227e3bef228",
@@ -6335,5 +6337,55 @@
     }
   },
   "fullGoalComplete": false,
-  "waitingFor": "More than2.17GB free disk for the full build; owner feedback before automated play-throughs"
+  "waitingFor": "More than2.17GB free disk for the full build; owner feedback before automated play-throughs",
+  "resumedActualLocalBuild20261013": {
+    "ownerResumed": true,
+    "previousDiskBlockResolved": true,
+    "actual384PreviewCompiled": true,
+    "actual384NormalDemoCoreCompiled": true,
+    "nativeWorkerBindingPending": true,
+    "actualPlayerAcceptance": false,
+    "testsSkippedByUser": true,
+    "automatedPlaythroughsPaused": true,
+    "observedAtUTC": "2026-10-12T23:53:33.063910+00:00",
+    "expectedParentHEAD": "70f44a563d3813514bce93fd1e933f6acff367d1",
+    "packets": [
+      {
+        "key": "resumed-built-source",
+        "ready": {
+          "path": ".local/complete-game-evidence/resumed-build-checkpoint-20261013/ready.json",
+          "sha256": "1b5273729b1d307fcd13755efb1dcf3c347d3bb761daa8038da05527dca7a5fa"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/resumed-build-checkpoint-20261013/allowlist.json",
+          "sha256": "1666426a2c76eab80b56e4082b188c9f0b9e29c6be5828260f8b8949bbd8dc44"
+        },
+        "ownedFiles": 24,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": null,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": false,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/resumed-build-checkpoint-20261013/saved/event.json",
+      "sha256": "9cd1bb0df8a1014626be0023f773c86b477326a991dd4cc3fe3c528d4aa313aa"
+    }
+  },
+  "automatedPlaythroughsPaused": true,
+  "testsSkippedByUser": true
 }

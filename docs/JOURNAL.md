@@ -2834,3 +2834,11 @@ Two unused tool caches returned after the earlier cleanup. They were on the exac
 The same capacity limit has now held through three goal turns. The full goal waits for more space, with its scope unchanged and no claim that the game is finished. Automatic play-throughs remain paused for feedback, the existing game stays on3001, and everything remains local.
 
 Where the story stands: the source assembly is saved; the full product and its remaining player, system, language, human, rights and owner acceptance still need completing.
+
+### 294. The full game compiles after work resumes
+
+The owner restored enough disk space and resumed local construction with helpers, asking to skip Playwright and automated play-throughs. The full384-map,388-role preview actually compiles. An explicit compiler successor preserves the original metadata failure and measures synthetic input separately. The fresh normal/exploration core also compiles with save recovery and the expanded download catalog.
+
+A real native shell size refusal led to a separate index producer that shares identical values across bounded files, preserving every original field and digest. The final worker and local entrance are being built next. Nothing is published; game3001, owner files and genuine saves remain unchanged.
+
+Where the story stands: construction is active again.37 districts and6 pages retain their earlier controlled acceptance, with30 main acceptance pieces and the existing player, systems, qualified language, human, rights and owner requirements still open.

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "kind": "explicit-entry-source-ownership",
+  "files": [
+    {
+      "path": "scripts/campaignCompletePlayableEntryTemplates.mjs",
+      "sha256": "7092bee9678cebb37377ec26f90dce9b5af0bdefd2687ca3485f01afe965e97d",
+      "bytes": 13515
+    },
+    {
+      "path": "scripts/campaignCompletePlayableEntryCompose.mjs",
+      "sha256": "6223a3b44eac48e83dd8135aaccf08d6261ab29401af61612d0f596e5f4bc496",
+      "bytes": 9744
+    },
+    {
+      "path": "scripts/campaignCompletePlayableEntrySeal.mjs",
+      "sha256": "c80db32d94b640f9e217bf7eda187347ea3a09627d3881c6289d132a2c0ee554",
+      "bytes": 8845
+    },
+    {
+      "path": "docs/complete-game/campaignCompletePlayableEntry.md",
+      "sha256": "08c1b8fad4429dfa813e5d774af2fd068080b7682b9fc54bc8f39387352dbbd9",
+      "bytes": 4508
+    }
+  ],
+  "self": "docs/complete-game/campaignCompletePlayableEntryOwnedFiles.json",
+  "privatePrefix": ".local/campaignCompletePlayableEntry",
+  "originalParent": {
+    "path": ".local/campaignCompletePreview/preparations/20261012220721331-64434/source-manifest.json",
+    "sha256": "a004e0fd5b96b7b7b6f3c4e6e4c0f067100fedab15a7101141348bf0400f3467"
+  },
+  "sourceOnly": true,
+  "testsRun": false,
+  "browserLaunches": 0,
+  "fullBuilds": 0,
+  "published": false
+}

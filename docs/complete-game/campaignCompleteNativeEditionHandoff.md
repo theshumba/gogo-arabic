@@ -1,0 +1,11 @@
+# Native full384 construction
+
+The source intake comes from Root's actual384 product `.local/campaignCompletePreview/builds/20261012T2330Z-compiler-successor-v1/private-product.json`, SHA256 `80bffb18b3f6363a3f155908ce9b7adba61e261a60df8c8154db4bbe26ad095b`. It preserves the complete selected engine, source vocabulary, 1,217 modules, 388 roles and all 7,582 finite media files. The old Life241 edition remains a separate immutable predecessor.
+
+Actual source constructor 74194 closed 0, terminal tool `8002ac`. It compiled the real pure source data graph in memory, derived all384 maps and69 districts, pinned every actual model/media row, and wrote the reachable gate, download controls, catalog and projection bindings. Earlier constructors genuinely refused an overbroad picture family before producing an index; their tools and exact source versions stay under `.local/campaignCompleteNativeEdition/failures/`. No test suite was run.
+
+The fresh source index is 11,621,251 bytes, SHA256 `e272a4fa6c2c46eb871dfca3bebee3175498cc958a870b468db246fc878e7930`. It retains the exact full388 atlas identity and actual paged rendering inputs. Its current-place selection uses the existing live map producer and the exact final Scene hint body, instead of guessed global picture families. Typed extra pictures must equal actual indexed source rows; unindexed images and changed bytes remain refused.
+
+The connected UI uses the actual selected-mode store and current saved place, real existing transactional pack storage, original pause/resume/retry/cancel controls, strict backup/import callbacks and explicit waiting update. It does not advance travel, complete the ending, grant pages, overwrite saves or treat downloads as learner evidence. All existing store budgets remain intact.
+
+Source readiness precedes Root's actual final normal/demo JavaScript build. A separate worker binder will use the final immutable served-file inventory and emit a supplemental `/sw.js` artifact. Installation, offline/interrupted/cold lifecycle, full normal progress-parent backup, device, human language/rights/player and owner acceptance remain pending. The new origin is3248; preview3247 and owner3001 are preserved. No push, deployment, spending, deletion or browser operation occurred.

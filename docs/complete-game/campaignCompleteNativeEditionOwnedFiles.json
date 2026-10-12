@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "files": [
+    "scripts/campaignCompleteNativeEditionCore.mjs",
+    "scripts/campaignCompleteNativeEditionPrepare.mjs",
+    "scripts/campaignCompleteNativeEditionSourceSeal.mjs",
+    "docs/complete-game/campaignCompleteNativeEditionOwnedFiles.json",
+    "docs/complete-game/campaignCompleteNativeEditionRootRecipe.md",
+    "docs/complete-game/campaignCompleteNativeEditionHandoff.md"
+  ],
+  "namespace": ".local/campaignCompleteNativeEdition/",
+  "sourceOnlyIntake": true,
+  "workerBindingIsSeparate": true,
+  "testSuitesRun": 0,
+  "published": false
+}
