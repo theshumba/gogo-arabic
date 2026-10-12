@@ -1,0 +1,45 @@
+{
+  "sourceOnly": true,
+  "manifest": ".local/guidedBoatyard/preparation5/manifest.json",
+  "manifestSHA256": "c3e428f7aa0fa582f1c7bff1a09701b4e2c92d6ba01c6c264b39166741c29c45",
+  "proofs": [
+    {
+      "role": "v4-frame-and-post-pointer-red",
+      "toolReceipt": ".local/guidedBoatyard/diagnosis5/actual-red-terminal-tool.json",
+      "actualToolChunk": "53bb4a",
+      "actualExitCode": 1,
+      "expectedFailures": 3
+    },
+    {
+      "role": "wide-boat-red",
+      "toolReceipt": ".local/guidedBoatyard/diagnosis5/actual-wide-boat-red-terminal-tool.json",
+      "actualToolChunk": "d4cd68",
+      "actualExitCode": 1,
+      "expectedFailures": 1
+    },
+    {
+      "role": "completed-portal-red",
+      "toolReceipt": ".local/guidedBoatyard/diagnosis5/actual-post-warp-red-terminal-tool.json",
+      "actualToolChunk": "2ced79",
+      "actualExitCode": 1,
+      "expectedFailures": 1
+    },
+    {
+      "role": "final-green",
+      "toolReceipt": ".local/guidedBoatyard/diagnosis5/actual-green-terminal-03-tool.json",
+      "actualToolChunk": "2472b2",
+      "actualExitCode": 0,
+      "passed": 13,
+      "skipped": 0
+    }
+  ],
+  "syntaxProof": ".local/guidedBoatyard/diagnosis5/actual-prepared-source-and-syntax-tools.json",
+  "preflightProof": ".local/guidedBoatyard/diagnosis5/actual-four-profile-preflight-tools.json",
+  "actualPlayedParentsCreated": 0,
+  "actualWholeBoatyardAcceptance": false,
+  "broadRepositorySuiteRun": false,
+  "privateProductCloseDeferralApplied": false,
+  "originalV1V2V3V4Unchanged": true,
+  "protectedSourceFiles": 95,
+  "published": false
+}

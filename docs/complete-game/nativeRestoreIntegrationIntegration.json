@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "proposal": {
+    "path": ".local/nativeRestoreIntegration/proposal.json",
+    "sha256": "0a3705fb15a77510a620ad35aede7ecd37ce311c45ccc4b3e8c6f3b2c945e7b3"
+  },
+  "runtimeRows": [
+    {
+      "file": "src/services/applySave.js",
+      "beforePath": ".local/nativeStreamingApplication/preparation01/source/src/services/applySave.js",
+      "beforeSHA256": "99f482da7c0672b4739745d7343d1c17bd469a3a420a81d6f63db8eaa8fe79fe",
+      "candidate": ".local/nativeRestoreIntegration/candidates/src/services/applySave.js",
+      "afterSHA256": "c9ac0079cd356d4bbd5391c1283ed1259ce105254ec039a5dfaaabb754a88620",
+      "label": "Native edition public restore route only; payload/defaults/flush/mode unchanged",
+      "applied": false
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "beforePath": ".local/nativeStreamingApplication/preparation01/source/src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "ca35e3c64a42fae89fef5b0b4dc56c303ae89b8c3d728ae6a348c0bfaea78e60",
+      "candidate": ".local/nativeRestoreIntegration/candidates/src/game/scenes/OpeningScene.js",
+      "afterSHA256": "3c8bde39b389717e1bfa1ba2810e98184f87816ef2654d10c45c379e3beeebfb",
+      "label": "V4 one-assignment public Close deferral composed on actual finite native Scene",
+      "applied": false
+    },
+    {
+      "file": "src/components/Opening/CoastalBoatyardMoment.jsx",
+      "beforePath": ".local/nativeStreamingApplication/preparation01/source/src/components/Opening/CoastalBoatyardMoment.jsx",
+      "beforeSHA256": "5a3a77f8fac02ab9985d637017250d6d9e154f97a97cde3f0677cfcd4143d923",
+      "candidate": ".local/nativeRestoreIntegration/candidates/src/components/Opening/CoastalBoatyardMoment.jsx",
+      "afterSHA256": "60399f154f6202b399be0fb1c07f906362f46a23611b9d0e13d73909903ef3ae",
+      "label": "Exact existing WorkSurface13 supported-item visibility candidate",
+      "applied": false
+    }
+  ],
+  "driverRows": [
+    {
+      "file": "scripts/nativeStreamingApplicationJourney.mjs",
+      "beforePath": "scripts/nativeStreamingApplicationJourney.mjs",
+      "beforeSHA256": "36b537cad6096169b393c4e6e528195d90d73d8f3b3d64f36d2a9dc01c4caafc",
+      "candidate": ".local/nativeRestoreIntegration/candidates/scripts/nativeStreamingApplicationJourney.mjs",
+      "afterSHA256": "5e8ada9a95640e655d9506c87dec0edea9d0a247cbc3cf3d6c8b669ef5b9e4c7",
+      "label": "Safe real native view wait and recorded pinned public offline update choice",
+      "applied": false
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationPreflight.mjs",
+      "beforePath": "scripts/nativeStreamingApplicationPreflight.mjs",
+      "beforeSHA256": "d31903efca0ca4a936bb667af5031abe42829ac73a912d4e763305dd40c0606b",
+      "candidate": ".local/nativeRestoreIntegration/candidates/scripts/nativeStreamingApplicationPreflight.mjs",
+      "afterSHA256": "af7bf391860732913fb27088a52671260be08453a596bbeb49d94d35780c6406",
+      "label": "New exact preflight successor admits only declared native Scene transition; original source guards retained",
+      "applied": false
+    }
+  ],
+  "compilerRows": [
+    {
+      "file": "scripts/nativeStreamingApplicationCompile.mjs",
+      "beforePath": "scripts/nativeStreamingApplicationCompile.mjs",
+      "beforeSHA256": "38c094c9d6ace2f2a87cfff32833a98583fae5ee2ab1d1a9d03fa825ad994a89",
+      "candidate": ".local/nativeRestoreIntegration/candidates/scripts/nativeStreamingApplicationCompile.mjs",
+      "afterSHA256": "e5a763fb9462172c998e939374cf31cfdfc7c2cf238aecdf544c4773a7f2756b",
+      "label": "Root compiler namespace-only successor; original direct Vite/worker/file/input-digest logic exact",
+      "applied": false
+    }
+  ],
+  "retainedBase": {
+    "path": ".local/nativeStreamingApplication/preparation01/nativeStreamingApplication-cohort.json",
+    "sha256": "0c48792ada0f564a180dd7b806a525a55a9c1ec21a363c7b3ab1e4e6456b7ed5"
+  },
+  "nativeIndex": {
+    "path": ".local/nativeOfflineIntegration/preparation12/reproduction/.local/nativeRuntimeEdition/editions/futureBoatyard237/nativeRuntimeEdition.json",
+    "sha256": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300"
+  },
+  "finiteMediaFiles": 4035,
+  "sparseChangesOnly": true,
+  "sourceStartDeclaration": {
+    "proof": ".local/nativeRestoreIntegration/source-start-proof.json",
+    "sha256": "1d9fef5a5a89270159e7032344100913a04abf08c7e51946799a841f0a5b39e3",
+    "scope": "Exact current shared-source interval; retained private native WorldAccess host is not updated",
+    "manifest": {
+      "path": "docs/complete-game/worldAccessIntegrationOwnedFiles.json",
+      "sha256": "60c5a6adbeb28b5ea133f73cea5c379e5af280b84f31dd1ab83466557a3ed48c"
+    },
+    "nativeInventory": {
+      "path": ".local/nativeStreamingApplication/nativeStreamingApplication-private-inventory.json",
+      "sha256": "b7c7024092e90d95979a7349d2d2264bb11002f69c02faa5a63b903966ff1961"
+    },
+    "commitProvenance": {
+      "commit": "b5b05af4ede39c3bfdeefa5b3fe4362699f26bf2",
+      "actualCommitReceipt": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/source-checkpoint/actual-local-commit.json",
+        "sha256": "af9e7591fd79f4a9c2f70b44af96a7433d9769516f3b3ca10fde3f3a7e8fa1b8"
+      },
+      "exactCommittedSnapshot": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/source-checkpoint/source-working-copy/src/components/Opening/WorldAccessIntegrationHost.jsx",
+        "sha256": "5fa7bfb9d3d74b3c3b42ec2d8cc9a7f4608cf66b11a9b8db81c8c45563b6691b"
+      }
+    },
+    "transitions": [
+      {
+        "file": "src/components/Opening/WorldAccessIntegrationHost.jsx",
+        "originalSourceIntervalSHA256": "0ba38d9ea47d1de6684159ccd9ce19d587dd93f084a71e8160ac45a9bf4f2457",
+        "currentStartSHA256": "5fa7bfb9d3d74b3c3b42ec2d8cc9a7f4608cf66b11a9b8db81c8c45563b6691b",
+        "retainedPrivateSource": {
+          "path": ".local/nativeStreamingApplication/preparation01/source/src/components/Opening/WorldAccessIntegrationHost.jsx",
+          "sha256": "0ba38d9ea47d1de6684159ccd9ce19d587dd93f084a71e8160ac45a9bf4f2457"
+        },
+        "privateNativeCopyModified": false,
+        "worldAccess22AppliedToNative": false
+      }
+    ],
+    "blanketExemptions": 0
+  },
+  "rootCommands": {
+    "prepare": "NATIVE_RESTORE_ROOT_APPLY=1 node scripts/nativeRestoreIntegrationRecipe.mjs NAME",
+    "compile": "NATIVE_RESTORE_ROOT_COMPILE=1 node scripts/nativeRestoreIntegrationRootCompile.mjs NAME",
+    "plan": "NATIVE_RESTORE_ROOT_PLAN=1 node scripts/nativeRestoreIntegrationPlan.mjs NAME .local/nativeRestoreIntegration/root-preparations/NAME/nativeStreamingApplication-cohort.json http://127.0.0.1:3200/",
+    "launch": "GOGO_NATIVE_RESTORE_PLAN=<returned-plan> GOGO_NATIVE_RESTORE_PLAN_SHA256=<returned-sha> node scripts/nativeRestoreIntegrationFirefox.mjs",
+    "actualChildRecorder": "scripts/recordWholeGoalProcess.mjs, fresh precreated receipt directory",
+    "preflight": "GOGO_NATIVE_RESTORE_PLAN=<returned-plan> GOGO_NATIVE_RESTORE_PLAN_SHA256=<returned-sha> node scripts/nativeRestoreIntegrationFirefox.mjs --preflight"
+  },
+  "latestRootPreparation": {
+    "name": "root-native-restore-v2-20261012T031932Z",
+    "actualSourceApplicationTool": "be8da4",
+    "actualSourceApplicationExitCode": 0,
+    "preparedSHA256": "6a2f61948e3712a9cb1c981fed7b23ec132eca3d52641f122341c3e2e9bc513b",
+    "compilerSessionAtHandoff": 55236,
+    "compilerActualFinalTool": "d2da8c",
+    "compilerActualExitCode": 0,
+    "cohortSHA256": "f8b4ef585ae6c167b87190b24eeb2528b621ffd3fd91d1e8c23478cebb480369",
+    "compiledFiles": 4262,
+    "shellFiles": 217,
+    "shellBytes": 22092689,
+    "compilerResultNotClaimedByWorker": true
+  },
+  "rootCompileMustProvide": [
+    "Actual direct Vite and worker exit0 terminals",
+    "New renderer adapter/input digest calculated from actual corrected inputs",
+    "New independent file/shell/worker hashes and unchanged native index/media source cohort",
+    "Explicit separate currentStart5fa7 and privateNative0ba38d declaration",
+    "Three actual corrected runtime source inputs with exact before/candidate/after bytes"
+  ],
+  "rootMutableDirectoriesExcludedFromWorkerInventory": [
+    "root-preparations",
+    "root-plans",
+    "root-actual-tool-receipts"
+  ],
+  "actualWorkerProductionCompilation": 0,
+  "actualWorkerBrowser": 0,
+  "actualInstalled": false,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false,
+  "readOnlyPreflightBranch": {
+    "sameReplacementHooks": true,
+    "loadedOverride": "scripts/nativeStreamingApplicationPreflight.mjs",
+    "expectedLoadedOverrides": 1,
+    "actualBrowser": 0,
+    "outputCreated": false,
+    "normalBranchExpectedLoadedOverrides": 3
+  }
+}

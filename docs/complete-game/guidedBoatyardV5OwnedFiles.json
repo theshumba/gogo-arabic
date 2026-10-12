@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "files": [
+    "scripts/guidedBoatyardControlsV5.mjs",
+    "scripts/guidedBoatyardMotionV5.mjs",
+    "scripts/guidedBoatyardPrepareV5.mjs",
+    "scripts/guidedBoatyardFirefoxV5.mjs",
+    "scripts/guidedBoatyardControlsV5.test.mjs",
+    "scripts/guidedBoatyardV5Freeze.mjs",
+    "docs/complete-game/guidedBoatyardV5OwnedFiles.json",
+    "docs/complete-game/guidedBoatyardV5Handoff.md",
+    "docs/complete-game/guidedBoatyardV5Resources.json",
+    "docs/complete-game/guidedBoatyardV5Evidence.json"
+  ],
+  "sharedGameOrPublicOrDistWrites": 0,
+  "actualWholeBoatyardAcceptance": false,
+  "published": false
+}

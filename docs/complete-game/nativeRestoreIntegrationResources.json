@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "acceptedCountsUnchanged": {
+    "districts": 37,
+    "pages": 6,
+    "mainPieces": 30
+  },
+  "sourceTests": {
+    "actualTool": "03d06c",
+    "session": 30500,
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "terminal": ".local/nativeRestoreIntegration/green-first.terminal.json",
+    "sha256": "89a1cc654ad9596d9e10b44f2ec6e8f6ba4c584a350bbc3dbef56fc38128baba",
+    "genuineBackups": [
+      "reader",
+      "letters",
+      "beginner",
+      "public-demo"
+    ],
+    "actualMountedPublicSaveControl": true,
+    "actualBrowser": 0
+  },
+  "sourceProof": {
+    "actualTool": "4d5d1b",
+    "session": 87500,
+    "terminal": ".local/nativeRestoreIntegration/source-start-v2.terminal.json",
+    "sha256": "cdc4b90a73bee3400d2edc4e676a385ef27b8189b51d9e94b9f729ced00484a5",
+    "retainedSourceFiles": 6923,
+    "originalCompiledFiles": 4262,
+    "baselinePins": 130,
+    "parseChecks": 17,
+    "sourceOnlyCurrentStartChanges": 1,
+    "actualExitCode": 0
+  },
+  "nativeFailurePreserved": {
+    "session": 91237,
+    "tool": "e6007f",
+    "actualExitCode": 1,
+    "receipt": ".local/complete-game-evidence/native-streaming-root-v4-20261012T023759Z/actual-native-whole-process.json"
+  },
+  "rootFailedRecipePreserved": {
+    "session": 31395,
+    "tool": "220467",
+    "actualExitCode": 1,
+    "toolReceipt": ".local/nativeRestoreIntegration/root-actual-tool-receipts/root-native-restore-20261012T031247Z/source-preparation-terminal.json",
+    "toolReceiptSHA256": "99b662987f6c9647c6e262245d4784e3ede89a69434030d5827eed19f639601d"
+  },
+  "retainedFailures": [
+    "red-first",
+    "red-corrected",
+    "red-second",
+    "red-third",
+    "source-proof-first-actual-tools.json",
+    "source-proof-first-owned-stop.json"
+  ],
+  "firstStandaloneSourceProofActualStopExitCode": 143,
+  "firstRecipeReconstructionLabelled": true,
+  "fullProjectSuite": "Not run against unapplied private candidates; appropriate source/mounted/codec/guard contracts run",
+  "workerActions": {
+    "productionBuild": 0,
+    "sharedSourceApplication": 0,
+    "browser": 0,
+    "server": 0,
+    "network": 0,
+    "playback": 0,
+    "microphone": 0,
+    "fileDelete": 0,
+    "git": 0,
+    "spend": 0
+  },
+  "liveWorkerOwnedProcesses": [],
+  "rootCompilerSeparateAndNotClaimed": true,
+  "sourceProposalImmutableSHA256": "0a3705fb15a77510a620ad35aede7ecd37ce311c45ccc4b3e8c6f3b2c945e7b3",
+  "rootMutableDirectoriesExcluded": [
+    "root-preparations",
+    "root-plans",
+    "root-actual-tool-receipts"
+  ],
+  "reserveBytes": 1610612736,
+  "freeBytesBeforeFreeze": 6500954112,
+  "releaseReady": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

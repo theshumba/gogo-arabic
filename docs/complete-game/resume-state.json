@@ -144,7 +144,7 @@
   },
   "latestGuidedBoatyardReader": {
     "session": 4590,
-    "status": "running, actual final outcome pending",
+    "status": "closed with actual tool and child exit1, failure retained",
     "district": "coastalBoatyard",
     "profile": "reader",
     "variant": "two-piece",
@@ -152,7 +152,13 @@
     "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-v4-reader-resume-20261012T024245Z/actual-reader-whole-process.json",
     "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v4-reader-resume-20261012T024245Z/actual-reader-launch-tool.json",
     "acceptedDistrict": false,
-    "actualTerminalExitCode": null
+    "actualTerminalExitCode": 1,
+    "actualWholeAcceptance": false,
+    "actualToolTerminal": {
+      "path": ".local/complete-game-evidence/guided-boatyard-v4-reader-resume-20261012T024245Z/actual-reader-whole-tool-terminal.json",
+      "sha256": "0876a13823b90734ab629ee9fbd5cb4a927991f88c7314262acca9e0decb20a6"
+    },
+    "failure": "AssertionError [ERR_ASSERTION]: Visible pointer route step coastalBoatyard-boat"
   },
   "retainedBoatyardFailure": {
     "session": 74064,
@@ -165,7 +171,7 @@
     "reason": "A due-word public review hid movement guidance; exact failure screenshot/log retained",
     "acceptedDistrict": false
   },
-  "lastSourceCheckpointBeforeThisBatch": "5d2b3cb7a2880012f8f785bbf05fd57ff96de28b",
+  "lastSourceCheckpointBeforeThisBatch": "b30a629e0efe1fd698fc4388a16080b59abfca21",
   "retainedBoatyardFailures": [
     {
       "session": 74064,
@@ -458,5 +464,336 @@
     "oldTerminalReceiptsAbsent": true,
     "oldPartialEvidenceRetained": true,
     "actualWholeAcceptance": false
+  },
+  "latestActualBoatyardV4Outcomes": {
+    "schemaVersion": 1,
+    "observedAtUTC": "2026-10-12T03:09:43.717657+00:00",
+    "original182AndCompiled54bdUnchanged": true,
+    "actualFailedWholeRuns": [
+      {
+        "profile": "reader",
+        "session": 4590,
+        "variant": "two-piece",
+        "actualTool": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v4-reader-resume-20261012T024245Z/actual-reader-whole-tool-terminal.json",
+          "sha256": "0876a13823b90734ab629ee9fbd5cb4a927991f88c7314262acca9e0decb20a6"
+        },
+        "actualToolChunkID": "8be078",
+        "actualToolExitCode": 1,
+        "actualChild": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v4-reader-resume-20261012T024245Z/actual-reader-whole-process.json",
+          "sha256": "9fee354ec95b818c0174448a9fdcfbf1004ef509ca72e1d1aa5a7b384dd3537c"
+        },
+        "actualChildExitCode": 1,
+        "actualChildPID": 12225,
+        "startedAtUTC": "2026-10-12T02:42:50.806Z",
+        "finishedAtUTC": "2026-10-12T03:07:09.747Z",
+        "elapsedWallMilliseconds": 1458893,
+        "rawLog": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v4-reader-resume-20261012T024245Z/actual-reader-whole.log",
+          "sha256": "5348a859083074ced3e419ce52bd074d6dfc42ab04483390cf51e1f120dbec18"
+        },
+        "failure": "AssertionError [ERR_ASSERTION]: Visible pointer route step coastalBoatyard-boat",
+        "failureFile": {
+          "path": ".local/guidedBoatyard/runs/reader-two-piece-v4-resume-20261012T024245Z/failure.txt",
+          "sha256": "214908d635592b04c91c99168420494b980c1103c5727e85f5eda2511d8f366e"
+        },
+        "failureScreenshot": {
+          "path": ".local/guidedBoatyard/runs/reader-two-piece-v4-resume-20261012T024245Z/failure.png",
+          "sha256": "f3e1d3998e2e01251ecfe85eb58fcff159ca7a48817fd4efb205f789e44b8f18"
+        },
+        "output": ".local/guidedBoatyard/runs/reader-two-piece-v4-resume-20261012T024245Z",
+        "sourceAltered": false,
+        "actualWholeAcceptance": false,
+        "published": false,
+        "genuinePartialPublicTakeKitBackup": {
+          "path": ".local/guidedBoatyard/runs/reader-two-piece-v4-resume-20261012T024245Z/actual-take-kit-backup.json",
+          "sha256": "47512bb63806b788110779ff68e73adf40df4e81e8779a0a059166eb1cdf7a6f"
+        },
+        "partialBackupEarnsWholeParent": false
+      },
+      {
+        "profile": "letters",
+        "session": 85558,
+        "variant": "three-piece",
+        "actualTool": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v4-letters-resume-20261012T023640Z/actual-final-tool.json",
+          "sha256": "75da4673796d4ee6095f714a4c9669c49bcb4254a5cb8855865a22c4ec6b7189"
+        },
+        "actualToolChunkID": "2f95b2",
+        "actualToolExitCode": 1,
+        "actualChild": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v4-letters-resume-20261012T023640Z/actual-letters-whole-process.json",
+          "sha256": "673a555782889b103a0280a8979dc0c0d577bbd1bbe2dc640d2ad88bfdc5220d"
+        },
+        "actualChildExitCode": 1,
+        "actualChildPID": 11709,
+        "startedAtUTC": "2026-10-12T02:36:49.120Z",
+        "finishedAtUTC": "2026-10-12T03:01:21.122Z",
+        "elapsedWallMilliseconds": 1471958,
+        "rawLog": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v4-letters-resume-20261012T023640Z/actual-letters-whole.log",
+          "sha256": "5348a859083074ced3e419ce52bd074d6dfc42ab04483390cf51e1f120dbec18"
+        },
+        "failure": "AssertionError [ERR_ASSERTION]: Visible pointer route step coastalBoatyard-boat",
+        "failureFile": {
+          "path": ".local/guidedBoatyard/runs/letters-three-piece-v4-resume-20261012T023640Z/failure.txt",
+          "sha256": "214908d635592b04c91c99168420494b980c1103c5727e85f5eda2511d8f366e"
+        },
+        "failureScreenshot": {
+          "path": ".local/guidedBoatyard/runs/letters-three-piece-v4-resume-20261012T023640Z/failure.png",
+          "sha256": "f3e1d3998e2e01251ecfe85eb58fcff159ca7a48817fd4efb205f789e44b8f18"
+        },
+        "output": ".local/guidedBoatyard/runs/letters-three-piece-v4-resume-20261012T023640Z",
+        "sourceAltered": false,
+        "actualWholeAcceptance": false,
+        "published": false,
+        "genuinePartialPublicTakeKitBackup": {
+          "path": ".local/guidedBoatyard/runs/letters-three-piece-v4-resume-20261012T023640Z/actual-take-kit-backup.json",
+          "sha256": "5e1abeb0a31f980f542e1a4910a3feec666cd0d4cf9d16763c7eacbc9d6d0914"
+        },
+        "partialBackupEarnsWholeParent": false
+      },
+      {
+        "profile": "beginner",
+        "session": 65155,
+        "variant": "two-piece",
+        "actualTool": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v4-beginner-resume-20261012T023629Z/actual-terminal-and-postflight-tools.json",
+          "sha256": "2b190d2ba9090ef28ae58c626e2795e93691a89f399a6931ffe9bef213df393e"
+        },
+        "actualToolChunkID": "e039ab",
+        "actualToolExitCode": 1,
+        "actualChild": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v4-beginner-resume-20261012T023629Z/actual-beginner-whole-process.json",
+          "sha256": "d564a4fc9276d146c257d77f791bf3b850dff93eda7b5243293e4e81dd424f54"
+        },
+        "actualChildExitCode": 1,
+        "actualChildPID": 11672,
+        "startedAtUTC": "2026-10-12T02:36:43.139Z",
+        "finishedAtUTC": "2026-10-12T02:47:03.847Z",
+        "elapsedWallMilliseconds": 620709,
+        "rawLog": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v4-beginner-resume-20261012T023629Z/actual-beginner-whole.log",
+          "sha256": "2154e27aac1d1ee214bea5cccb4e1272b8a010689130df38d55b4c7f0a4e3c70"
+        },
+        "failure": "AssertionError [ERR_ASSERTION]: Visible pointer route step quay-lookout-path",
+        "failureFile": {
+          "path": ".local/guidedBoatyard/runs/beginner-two-piece-v4-resume-20261012T023629Z/failure.txt",
+          "sha256": "7273b474aff097681a89e12c0c96414cec452b9ce09486dec337553643f323bf"
+        },
+        "failureScreenshot": {
+          "path": ".local/guidedBoatyard/runs/beginner-two-piece-v4-resume-20261012T023629Z/failure.png",
+          "sha256": "439736d4c2620c8de00af3c524153c5336358ea66de179eec305bd6ff0f578af"
+        },
+        "output": ".local/guidedBoatyard/runs/beginner-two-piece-v4-resume-20261012T023629Z",
+        "sourceAltered": false,
+        "actualWholeAcceptance": false,
+        "published": false
+      }
+    ],
+    "successorNamespace": "guidedBoatyardV5",
+    "successorPurpose": "Atomic visible movement frame, bounded recognized public review closure, and currently visible genuine multi-tile hit selection",
+    "noCompletedBoatyardParent": true,
+    "actualPlayerAcceptance": false,
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "published": false,
+    "privateEvidence": {
+      "path": ".local/complete-game-evidence/guided-boatyard-v4-reader-resume-20261012T024245Z/root-three-failed-v4-outcomes.json",
+      "sha256": "1813a70de9263f3f4bdcd5f8a9383d10c4226c8ed20c49cbbb0a5eca84b4117c"
+    }
+  },
+  "guidedBoatyardV5": {
+    "receipt": {
+      "path": ".local/guidedBoatyard/diagnosis5/ready-source-hashes.json",
+      "sha256": "9e038d889e02288df24cc13e3fa417cc430d5287ca88d090c27c8540320a3dae"
+    },
+    "allowlist": {
+      "path": "docs/complete-game/guidedBoatyardV5OwnedFiles.json",
+      "sha256": "b5d9f78ab7e793c2d5bdf9eb75642f1b8cb83463e930c8218aac31077ac5e936"
+    },
+    "ownedSourceFiles": 10,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "coastalPlayedV5Admission": {
+    "receipt": {
+      "path": ".local/coastalPlayedV5Admission/coastalPlayedV5Admission-ready-source-hashes.json",
+      "sha256": "99b2d865c1a9a93075dc76890d6816ed7d453d295a9e90df2be944172681f6d0"
+    },
+    "allowlist": {
+      "path": "docs/complete-game/coastalPlayedV5AdmissionOwnedFiles.json",
+      "sha256": "a4a1fc9754460d0edace83ad4e7dc87ec0d15d4fe25979f15a1e80801dd8ed13"
+    },
+    "ownedSourceFiles": 11,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "nativeRestoreIntegration": {
+    "receipt": {
+      "path": ".local/nativeRestoreIntegration/nativeRestoreIntegration-ready-source-hashes.json",
+      "sha256": "f573ae76a05caa80d7aeb19365a26136badfb046e9bacdf40827488117bacb12"
+    },
+    "allowlist": {
+      "path": "docs/complete-game/nativeRestoreIntegrationOwnedFiles.json",
+      "sha256": "1644bf05425e6590eddefe477dddaf87fec003edeeb1cd439f834fd63308189e"
+    },
+    "ownedSourceFiles": 16,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "nativeRestoreBoundary": {
+    "receipt": {
+      "path": ".local/nativeRestoreBoundary/nativeRestoreBoundary-ready-source-hashes.json",
+      "sha256": "e3df69a8f470dbee79b34a3b4c395a3dec237db3734b7969361598d4eb4cbf2f"
+    },
+    "allowlist": {
+      "path": "docs/complete-game/nativeRestoreBoundaryOwnedFiles.json",
+      "sha256": "fc4a470c9bd36500b173c153767a90be3b7d01b7695a2747ee9ecf483f84c7e8"
+    },
+    "ownedSourceFiles": 9,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "nativeRestoreActualRoot": {
+    "actualRootPrivateCompiled": true,
+    "compiledCohort": {
+      "path": ".local/nativeRestoreIntegration/root-preparations/root-native-restore-v2-20261012T031932Z/nativeStreamingApplication-cohort.json",
+      "sha256": "f8b4ef585ae6c167b87190b24eeb2528b621ffd3fd91d1e8c23478cebb480369"
+    },
+    "actualPrivateRuntimeRows": 3,
+    "actualPrivateCompiledFiles": 4262,
+    "nativeIndexSHA256": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300",
+    "rendererSourceCohortSHA256": "37daae9b184477da39eda6005bb2c6a7d3ba189d495e00449959584d8435af8b",
+    "shellFiles": 217,
+    "shellBytes": 22092689,
+    "actualRootCompileTool": {
+      "path": ".local/nativeRestoreIntegration/root-actual-tool-receipts/root-native-restore-v2-20261012T031932Z/compile-terminal.json",
+      "sha256": "629a75feb076cbd4612bbfe3193047f958c1019c2c86c83255d6bb14e0df44a7"
+    },
+    "sourceStartDeclaration": {
+      "path": ".local/nativeRestoreIntegration/root-preparations/root-native-restore-v2-20261012T031932Z/nativeRestoreIntegration-source-start.json",
+      "sha256": "11a3cced799ad9e1f5c60ddc09d4e8b9038d25711126770e2d2874b6741caea3"
+    },
+    "actualRootPreflightTool": {
+      "path": ".local/complete-game-evidence/native-restore-boundary-20261012T033731Z/actual-preflight-terminal-tool.json",
+      "sha256": "edfcf3e0ed9fe87db66e3ce2d15a573a4cbfb4e017ff6ce02e7341404b0c7ea5"
+    },
+    "actualRootPreflightExitCode": 0,
+    "plan": {
+      "path": ".local/nativeRestoreIntegration/root-plans/reader-boundary-20261012T033704Z/reader-boundary-authorized-plan.json",
+      "sha256": "625870a18c6e108ab642b687d13b452ea9ef01b2937105b8d06d2247080a21be"
+    },
+    "actualNativeSession": 7661,
+    "actualLaunchTool": {
+      "path": ".local/complete-game-evidence/native-restore-boundary-20261012T033731Z/actual-native-launch-tool.json",
+      "sha256": "875fcff44a42264657e903daea19d58a8c620aaf612cf73dc305c0db25fd1ac4"
+    },
+    "actualProcessReceipt": ".local/complete-game-evidence/native-restore-boundary-20261012T033731Z/actual-native-whole-process.json",
+    "output": ".local/nativeStreamingApplication/runs/native-restore-reader-boundary-20261012T033704Z",
+    "actualFinalTerminalPending": false,
+    "actualInstalledAcceptance": false,
+    "actualOfflineAcceptance": false,
+    "performanceComparisonAccepted": false,
+    "sharedApplied": false,
+    "published": false,
+    "actualWholeToolExitCode": 1,
+    "actualWholeChildExitCode": 1,
+    "actualWholeChildReceipt": {
+      "path": ".local/complete-game-evidence/native-restore-boundary-20261012T033731Z/actual-native-whole-process.json",
+      "sha256": "6b5a6c4583ab392e82e201bcab166021ca547f9c4825526c542240d2dcb21a9b"
+    },
+    "actualWholeToolReceipt": {
+      "path": ".local/complete-game-evidence/native-restore-boundary-20261012T033731Z/actual-native-whole-tool-terminal.json",
+      "sha256": "df20f7a775aed9120597199362a1ad44478d747982c172c66ba68732f2254f97"
+    },
+    "actualResult": {
+      "path": ".local/nativeStreamingApplication/runs/native-restore-reader-boundary-20261012T033704Z/result.json",
+      "sha256": "1fb2f5dd64211cd846835873fd88da69adfda7937875685ea3dafd7a1233d3c0"
+    },
+    "actualTerminalScreenshot": {
+      "path": ".local/nativeStreamingApplication/runs/native-restore-reader-boundary-20261012T033704Z/terminal.png",
+      "sha256": "b7c84248c92ca67a45db886c09d73078830a11fffce5f699fa24b77712b3be6b"
+    },
+    "actualControllerInstallationObserved": true,
+    "actualRuntimeAcceptance": false,
+    "disposableBrowserClosed": true,
+    "failure": "Pinned offline update offer appeared after initial readiness/controller installation and covered the attempted cold destination pointer; actual Retry wait timed out",
+    "actualOfflineUpdateChoices": [],
+    "sourceAltered": false
+  },
+  "latestActualBoatyardV5NormalRuns": [
+    {
+      "owner": "/root",
+      "profile": "reader",
+      "variant": "two-piece",
+      "session": 19052,
+      "receipt": ".local/complete-game-evidence/guided-boatyard-v5-reader-20261012T031553Z/actual-reader-whole-process.json",
+      "actualChildPID": 14534,
+      "startedAtUTC": "2026-10-12T03:16:06.168Z",
+      "childExitCode": null,
+      "status": "actual started; final tool and child outcome pending",
+      "wholeAcceptance": false,
+      "sourceAltered": false,
+      "published": false
+    },
+    {
+      "owner": "/root/letters_and_gates",
+      "profile": "letters",
+      "variant": "three-piece",
+      "session": 62272,
+      "receipt": ".local/complete-game-evidence/guided-boatyard-v5-letters-20261012T032427Z/actual-letters-whole-process.json",
+      "actualChildPID": 15309,
+      "startedAtUTC": "2026-10-12T03:24:43.152Z",
+      "childExitCode": null,
+      "status": "actual started; final tool and child outcome pending",
+      "wholeAcceptance": false,
+      "sourceAltered": false,
+      "published": false
+    },
+    {
+      "owner": "/root/beginner_journey",
+      "profile": "beginner",
+      "variant": "two-piece",
+      "session": 93944,
+      "receipt": ".local/complete-game-evidence/guided-boatyard-v5-beginner-20261012T032115Z/actual-beginner-whole-process.json",
+      "actualChildPID": 15098,
+      "startedAtUTC": "2026-10-12T03:21:32.231Z",
+      "childExitCode": null,
+      "status": "actual started; final tool and child outcome pending",
+      "wholeAcceptance": false,
+      "sourceAltered": false,
+      "published": false
+    }
+  ],
+  "retainedActualBoatyardV5PublicFailure": {
+    "profile": "reader",
+    "mode": "public",
+    "session": 77277,
+    "actualToolExitCode": 1,
+    "actualChildExitCode": 1,
+    "actualChildReceipt": {
+      "path": ".local/complete-game-evidence/guided-boatyard-v5-public-20261012T031640Z/actual-public-whole-process.json",
+      "sha256": "72d4cd1497ddcbdacca10e2694aeabf099a18bfd764b0748e0fdac8f272c4e46"
+    },
+    "actualToolReceipt": {
+      "path": ".local/complete-game-evidence/guided-boatyard-v5-public-20261012T031640Z/actual-public-whole-tool-terminal.json",
+      "sha256": "c11559896c135254b470353f2c29c495d2bf8e61f071d4ce95fb3deb2e71cd73"
+    },
+    "output": ".local/guidedBoatyard/runs/public-reader-two-piece-v5-20261012T031640Z",
+    "failure": "Opening place dropdown lacks all6 already registered Boatyard maps; actual public report reading cannot select coastalBoatyardTimber",
+    "productCandidateAndPhysicalPublicContinuationNamespace": "boatyardPublicTravel",
+    "actualWholeAcceptance": false,
+    "published": false
   }
 }

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "sourceTests": {
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "actualTool": "3c497f",
+    "terminal": ".local/nativeRestoreBoundary/green-first.terminal.json",
+    "sha256": "f9626f1a18c25895d7d39adc05e5f28b8bb442040bb203a50c62498c0deaf685"
+  },
+  "retainedSourceRed": {
+    "passed": 2,
+    "failed": 3,
+    "skipped": 0,
+    "actualTool": "84f43c",
+    "terminal": ".local/nativeRestoreBoundary/red-first.terminal.json",
+    "sha256": "f5e86f153c8e06fc7f30f48ec3d917ee586b847f69d4993523be57d5092bbe6a"
+  },
+  "retainedRootFailure": {
+    "tool": "9efc8d",
+    "actualExitCode": 1,
+    "file": ".local/nativeRestoreIntegration/root-actual-tool-receipts/root-native-restore-v2-20261012T031932Z/actual-preflight-before-boundary-fix.json",
+    "sha256": "7ff66c51a5e3cbcc4fef711ef2e3d81e87ab9002966e6d150e132f3cb2c78483",
+    "actualBrowser": 0,
+    "actualOutputCreated": false
+  },
+  "reserveBytes": 1610612736,
+  "noLargeRecopy": true,
+  "workerActions": {
+    "browser": 0,
+    "server": 0,
+    "network": 0,
+    "playback": 0,
+    "microphone": 0,
+    "gameSourceApplication": 0,
+    "build": 0,
+    "delete": 0,
+    "git": 0
+  },
+  "liveWorkerOwnedProcesses": [],
+  "fullProjectSuite": "Not run against this uninstalled private entry; actual source boundary/freshness and exact declaration contracts exercised",
+  "actualPreflightSuccess": false,
+  "releaseReady": false,
+  "published": false
+}

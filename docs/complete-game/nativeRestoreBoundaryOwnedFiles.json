@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "fileCount": 9,
+  "files": [
+    "scripts/nativeRestoreBoundary.test.mjs",
+    "scripts/nativeRestoreBoundaryFirefox.mjs",
+    "scripts/nativeRestoreBoundaryFreeze.mjs",
+    "scripts/nativeRestoreBoundaryPlan.mjs",
+    "scripts/nativeRestoreBoundaryPrepare.mjs",
+    "docs/complete-game/nativeRestoreBoundaryHandoff.md",
+    "docs/complete-game/nativeRestoreBoundaryIntegration.json",
+    "docs/complete-game/nativeRestoreBoundaryResources.json",
+    "docs/complete-game/nativeRestoreBoundaryOwnedFiles.json"
+  ],
+  "hashesExceptSelf": {
+    "scripts/nativeRestoreBoundary.test.mjs": "43be72588c3a39026ffdd25b76fe7aef272c0cc39f2f206b31cd869009eb9f68",
+    "scripts/nativeRestoreBoundaryFirefox.mjs": "7d74d513177e5007446f4412a5a6a31e1898c8f23785615a9c0fbd74ab52c3e4",
+    "scripts/nativeRestoreBoundaryFreeze.mjs": "e796216d245d470f10612e80a69f30e75a889d5579174d0505990e58db9105e8",
+    "scripts/nativeRestoreBoundaryPlan.mjs": "0ac8adb0911c9e0e08ab25b03c823d88cbbc9629c30d7469357b4c570b542ef1",
+    "scripts/nativeRestoreBoundaryPrepare.mjs": "a137c9588e15047983ed773f35dcf2b4721ae5d2c462fbf67636959ff6c6ef2e",
+    "docs/complete-game/nativeRestoreBoundaryHandoff.md": "fa549df7424f72a711e961773775584d5bfb5e3e6add4ba927be2576853c4bba",
+    "docs/complete-game/nativeRestoreBoundaryIntegration.json": "40392b74ee9a953dcf9ca6d35b4726a37c56742b3a3376b3db4b06e324c2e460",
+    "docs/complete-game/nativeRestoreBoundaryResources.json": "3a3144f18ff86d3000ea3acc3e985b94f46df6a748a55c49fd6a6b8d7e33e4c2"
+  },
+  "ownership": "Only NativeRestoreBoundary source/docs/private namespace; Root owns later actual plans, runs and tools",
+  "proposal": {
+    "path": ".local/nativeRestoreBoundary/proposal.json",
+    "sha256": "330054a6bf8a9a702d726234be5bc1dc450649c8e231119214dd2a5f7d765850"
+  },
+  "preservedPins": {
+    "docs/complete-game/nativeRestoreIntegrationOwnedFiles.json": "1644bf05425e6590eddefe477dddaf87fec003edeeb1cd439f834fd63308189e",
+    ".local/nativeRestoreIntegration/nativeRestoreIntegration-ready-source-hashes.json": "f573ae76a05caa80d7aeb19365a26136badfb046e9bacdf40827488117bacb12",
+    ".local/nativeRestoreIntegration/nativeRestoreIntegration-private-inventory.json": "67bed0aafb9a3c7756ff87528ab6c2a674741c117ae71958fdfffa5db660691e",
+    "scripts/nativeRestoreIntegrationFirefox.mjs": "42b11926ae55d83deb28b859373b4097ac5534e7a81d3b17c2c40dce2c2327b0",
+    ".local/nativeRestoreIntegration/root-plans/root-native-restore-v2-20261012T031932Z-entry-final/reader-authorized-plan.json": "6c723e5c35420ff1963022869a110d79812a9b30ea589120e8af3eb47e327780",
+    ".local/nativeRestoreIntegration/root-preparations/root-native-restore-v2-20261012T031932Z/nativeStreamingApplication-cohort.json": "f8b4ef585ae6c167b87190b24eeb2528b621ffd3fd91d1e8c23478cebb480369",
+    ".local/nativeRestoreIntegration/root-actual-tool-receipts/root-native-restore-v2-20261012T031932Z/actual-preflight-before-boundary-fix.json": "7ff66c51a5e3cbcc4fef711ef2e3d81e87ab9002966e6d150e132f3cb2c78483"
+  },
+  "onePrivateEntryRow": {
+    "file": "scripts/nativeRestoreIntegrationFirefox.mjs",
+    "originalSHA256": "42b11926ae55d83deb28b859373b4097ac5534e7a81d3b17c2c40dce2c2327b0",
+    "candidate": ".local/nativeRestoreBoundary/candidates/scripts/nativeRestoreIntegrationFirefox.mjs",
+    "loadedSHA256": "f28acc9cd49553532aa02450b35a0975bec6c65e9d8d24a3474ebc595a062d98",
+    "label": "Only remove the trailing slash before the guarded boundary separator"
+  },
+  "actualWorkerBrowser": 0,
+  "actualWorkerBuild": 0,
+  "actualInstalled": false,
+  "actualPlayerAcceptance": false,
+  "releaseReady": false,
+  "published": false
+}

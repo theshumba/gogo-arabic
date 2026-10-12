@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "fileCount": 16,
+  "files": [
+    "scripts/nativeRestoreIntegration.test.mjs",
+    "scripts/nativeRestoreIntegrationFirefox.mjs",
+    "scripts/nativeRestoreIntegrationFreeze.mjs",
+    "scripts/nativeRestoreIntegrationHarness.mjs",
+    "scripts/nativeRestoreIntegrationPlan.mjs",
+    "scripts/nativeRestoreIntegrationPreflight.mjs",
+    "scripts/nativeRestoreIntegrationPrepare.mjs",
+    "scripts/nativeRestoreIntegrationRecipe.mjs",
+    "scripts/nativeRestoreIntegrationRootCompile.mjs",
+    "scripts/nativeRestoreIntegrationSourceProof.mjs",
+    "scripts/nativeRestoreIntegrationSourceStart.mjs",
+    "scripts/nativeRestoreIntegrationUpdateFlow.mjs",
+    "docs/complete-game/nativeRestoreIntegrationHandoff.md",
+    "docs/complete-game/nativeRestoreIntegrationIntegration.json",
+    "docs/complete-game/nativeRestoreIntegrationResources.json",
+    "docs/complete-game/nativeRestoreIntegrationOwnedFiles.json"
+  ],
+  "hashesExceptSelf": {
+    "scripts/nativeRestoreIntegration.test.mjs": "39209bdcf7ecae19943e2527b69504ef6a08e962f361ad832544f301d148d30a",
+    "scripts/nativeRestoreIntegrationFirefox.mjs": "42b11926ae55d83deb28b859373b4097ac5534e7a81d3b17c2c40dce2c2327b0",
+    "scripts/nativeRestoreIntegrationFreeze.mjs": "263af95b2e6c9da861be2847acfd4360d7219d4e5e3563bd8291eb2386e196fe",
+    "scripts/nativeRestoreIntegrationHarness.mjs": "1093382cc3eeb9a090fa5f01e3178e319376f68404925535b2faa87064cf81ff",
+    "scripts/nativeRestoreIntegrationPlan.mjs": "a3e6279490d95ceebb29464e00879534df6edf3476c9faba4a64c4f61a338486",
+    "scripts/nativeRestoreIntegrationPreflight.mjs": "7d50db19e0ef64590506823101fb0f8ca7ae6e23d36a932639cc46e8c603fd50",
+    "scripts/nativeRestoreIntegrationPrepare.mjs": "dbf61761d91ad33e679c53a3a38e1003b6d3db0758d7c149562c46113ab5d041",
+    "scripts/nativeRestoreIntegrationRecipe.mjs": "39232d2c25e1507f96f3b8386b9a68cd5bd03ea226c882ffee652d616e249bf4",
+    "scripts/nativeRestoreIntegrationRootCompile.mjs": "74d7f38e9e54802bf36070b2e76850570056829c413752d3e106bf0d4fd64625",
+    "scripts/nativeRestoreIntegrationSourceProof.mjs": "d5b697fd305d0b0d0f37f93dc96db3f445c3c025e7e4a2bea1836fc8cbd15a6e",
+    "scripts/nativeRestoreIntegrationSourceStart.mjs": "ea7b91682f7d241d09d919c7a1a78ae0d1e6495dbd3026be507148cb26eb0090",
+    "scripts/nativeRestoreIntegrationUpdateFlow.mjs": "431925a99d2bdbe7e8d04680f3a8950d6955d8d8b7b6bad72aedaf17222f862a",
+    "docs/complete-game/nativeRestoreIntegrationHandoff.md": "b58b9ba507715234757a87905f74ab17b141a44f1b3c6dbf9f025f4d8d766df1",
+    "docs/complete-game/nativeRestoreIntegrationIntegration.json": "5cbc40106719f35e474eb1e4f782f005d9b19b3e75fd47c8b9aa75b8ad288ea4",
+    "docs/complete-game/nativeRestoreIntegrationResources.json": "6e8ed135040b7e24b6f2c7461dda4da06d3a8157fa3fae04745bcd06418bd010"
+  },
+  "ownership": "NativeRestoreIntegration source/docs and explicitly scoped private fixtures/candidates only",
+  "immutableProposal": {
+    "path": ".local/nativeRestoreIntegration/proposal.json",
+    "sha256": "0a3705fb15a77510a620ad35aede7ecd37ce311c45ccc4b3e8c6f3b2c945e7b3"
+  },
+  "runtimeRows": 3,
+  "driverRows": 2,
+  "namespaceOnlyCompilerRows": 1,
+  "sourceStartTransitions": 1,
+  "rootMutableDirectoriesExcluded": [
+    {
+      "path": ".local/nativeRestoreIntegration/root-preparations",
+      "reason": "Root-owned mutable actual application, compilation, plan and tool evidence; outside this worker freeze"
+    },
+    {
+      "path": ".local/nativeRestoreIntegration/root-plans",
+      "reason": "Root-owned mutable actual application, compilation, plan and tool evidence; outside this worker freeze"
+    },
+    {
+      "path": ".local/nativeRestoreIntegration/root-actual-tool-receipts",
+      "reason": "Root-owned mutable actual application, compilation, plan and tool evidence; outside this worker freeze"
+    }
+  ],
+  "workerActions": {
+    "sharedSourceApplication": 0,
+    "productionBuild": 0,
+    "browser": 0,
+    "server": 0,
+    "network": 0,
+    "playback": 0,
+    "microphone": 0,
+    "fileDelete": 0,
+    "git": 0
+  },
+  "actualInstalled": false,
+  "actualPlayerAcceptance": false,
+  "releaseReady": false,
+  "published": false
+}
