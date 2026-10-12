@@ -1,0 +1,276 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/boatyardPointerObserverCompletion/actual-green/child.json": {
+      "sha256": "d9a1e92cb8f43fec83d1f3303474d9c70a05017531a5e4907930ce8d189353cb",
+      "bytes": 811
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green/child.json.started.json": {
+      "sha256": "30dca1f80d3d190e859da8f5f372227e9c8d185e04879273079ce15b0a36ea2c",
+      "bytes": 482
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green/launch-tool.json": {
+      "sha256": "24efd280db1451b1ea29e7148bc4bf32bba1d29903311116b5d29e6a572f8372",
+      "bytes": 131
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green/raw.log": {
+      "sha256": "4df85844ae10a2a9d7d91999ac3985af6faf867bd6084dfe91b67e19338da8f0",
+      "bytes": 616
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green/terminal-tool.json": {
+      "sha256": "546c6b5810b663d9753f0525bfa362dfc613c3cf34ef0c7ef4a807f1c604747d",
+      "bytes": 344
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green02/child.json": {
+      "sha256": "751f258a8715d5ad7a83eddabbc5ad109926a867817769b198a681fbe467f28d",
+      "bytes": 813
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green02/child.json.started.json": {
+      "sha256": "18e8cd6bff751ce28b69f169cde44c923b151afbf28a88b713cbd1205bcea9e1",
+      "bytes": 484
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green02/launch-tool.json": {
+      "sha256": "dac27c67cf5683ca6c591df8cece17d6e3befbc29d8cdb79b2fd9fb951ec5aea",
+      "bytes": 131
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green02/raw.log": {
+      "sha256": "001fde2c66f49dc44a014ed0921786cde101f7b96a02e092610122d6dfc5d58d",
+      "bytes": 1050
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green02/terminal-tool.json": {
+      "sha256": "682d5bf0d9615d3012beee8659d5024c4b92313d7c271d30a19dca7fe69863de",
+      "bytes": 346
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green03/child.json": {
+      "sha256": "6c1b244a9bc2b1cad42353fed2b337b5e907bb9f7a334bf831be5d262e72b842",
+      "bytes": 813
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green03/child.json.started.json": {
+      "sha256": "22e9e2467a9bb80033268404d0328159a43434b42fee48d77a6ddde0d980accc",
+      "bytes": 484
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green03/launch-tool.json": {
+      "sha256": "6bab7ee79814d5ff612569621e65d40032cc751f8c8b5ebff23010e204d513cb",
+      "bytes": 131
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green03/raw.log": {
+      "sha256": "dc21a119f4781eb71d6a384b76de1f2a9d676bf557b38501034065e15ae5b60f",
+      "bytes": 235
+    },
+    ".local/boatyardPointerObserverCompletion/actual-green03/terminal-tool.json": {
+      "sha256": "9beeab0757d02312c6cfbaf30882b416c300c68dfe5783e86cbcd43d203ce48e",
+      "bytes": 343
+    },
+    ".local/boatyardPointerObserverCompletion/actual-red/child.json": {
+      "sha256": "d62a403b6fd70c048d10484da916fc8465f942327c03a67ee5388dd285be8c71",
+      "bytes": 809
+    },
+    ".local/boatyardPointerObserverCompletion/actual-red/child.json.started.json": {
+      "sha256": "2f728f00fab3a6704ab77ff32ffd0e71184a87049fa9c507a4d13e36777ae008",
+      "bytes": 480
+    },
+    ".local/boatyardPointerObserverCompletion/actual-red/launch-tool.json": {
+      "sha256": "3f06a4fbeb53892b59b676dcd3aac214aa503c3d78dfdea2c6c8558748a1fe2b",
+      "bytes": 131
+    },
+    ".local/boatyardPointerObserverCompletion/actual-red/raw.log": {
+      "sha256": "e647d71db36614020784c088f0bcdab7168186e1c90e063bfaddaa15790f35c4",
+      "bytes": 1928
+    },
+    ".local/boatyardPointerObserverCompletion/actual-red/terminal-tool.json": {
+      "sha256": "90dca0281939da8c1e55ac2c9b0665697ccaf86d0883eb59a664254fd3ece940",
+      "bytes": 342
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source/child.json": {
+      "sha256": "b3dd88d5b665328b55e2e946c0810a9a7e9eb1f5680748fcb92dfcf1083118b6",
+      "bytes": 810
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source/child.json.started.json": {
+      "sha256": "72f0de1c099e8b975eae6fb9391a0da012714cb5ada444a9a03d9df0ad437d9f",
+      "bytes": 482
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source/launch-tool.json": {
+      "sha256": "30b6eaa8d28421a60d4ae660281343b42eee7c3e64234556944975fd819688f4",
+      "bytes": 345
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source/raw.log": {
+      "sha256": "330ed79a4afec19b40e86b2b3ff6ee91653f37bebe73c9f602d987c9e17493ab",
+      "bytes": 250
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source/terminal-tool.json": {
+      "sha256": "30b6eaa8d28421a60d4ae660281343b42eee7c3e64234556944975fd819688f4",
+      "bytes": 345
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source02/child.json": {
+      "sha256": "5af40c4909b99b22275754f1587211dbd906ef80e42436be974efa0e0157619c",
+      "bytes": 813
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source02/child.json.started.json": {
+      "sha256": "7331a17a655f82b1eab2d055d4f6a7b561b8124855fb7f93f6266385485eb2e8",
+      "bytes": 484
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source02/launch-tool.json": {
+      "sha256": "015783515c3a4517c400ea0fafa6e3a53ff10453af39a2e891e23746bc706b6f",
+      "bytes": 131
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source02/raw.log": {
+      "sha256": "b095c25d80b235fe517f83b157613626e26cb49f5dc6083bf85324824ce0ed36",
+      "bytes": 252
+    },
+    ".local/boatyardPointerObserverCompletion/actual-source02/terminal-tool.json": {
+      "sha256": "ab684fab46ae669fb11006c7ff2ea244a00b37c2bb84f227752a7f64c53bedfc",
+      "bytes": 345
+    },
+    ".local/boatyardPointerObserverCompletion/completed-source-inputs.json": {
+      "sha256": "3677a25b55413ae3f59841bb65317121520ef43c43c284597147908f59e973bf",
+      "bytes": 2091
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green01/changed-final-learning-rejected.json": {
+      "sha256": "40928c57b9ad40b35e3e07d0f7bb1202b607ab77ce381b205a5af1536f5289ed",
+      "bytes": 10350
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green01/coalesced-final-frame-with-delayed-separate-transport.json": {
+      "sha256": "3ae7428151ea8d4bccd3ba958d31075bf849334d127b81c7d740ef6196958632",
+      "bytes": 10373
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green01/coalesced-read-timeout-with-fallback.json": {
+      "sha256": "e4a23cd53eff4b5a25853cb353a5eaa32b9cc155aa9498f5700f2432dfafeebe",
+      "bytes": 9444
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green01/failure.json": {
+      "sha256": "845d0a6a4e5fbcd9d932f8e0d2d6797b3d9640c24ab9757d7fd3988d75eee8ac",
+      "bytes": 564
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green01/normal-coalesced-pass.json": {
+      "sha256": "11f5c5812f927b99f432d56aabb36e04464635ec10cceac14b8ec7319a7a4425",
+      "bytes": 10340
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green01/recognized-review-no-input.json": {
+      "sha256": "b37bfecc1a35e870f9a370d928a94a29503a8ccef7fb9fc25fdc3ea4ec5af747",
+      "bytes": 10379
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green01/unknown-dialog-retained.json": {
+      "sha256": "4a3bbbde83696298a30ec87960b7439a779fe02a924004b91442f7915443a032",
+      "bytes": 15144
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green02/coalesced-final-frame-with-delayed-separate-transport.json": {
+      "sha256": "4de0d3ef796d62ff91c8fd21a7a5708c1afaadcfccffdfdb378ea7abc8c3ce50",
+      "bytes": 10373
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green02/coalesced-read-timeout-with-fallback.json": {
+      "sha256": "5d7d3aad338d8abdbac636b0810fb80d2897fe62b05b2719341cb6a13ea679c8",
+      "bytes": 9444
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green02/failure.json": {
+      "sha256": "b67925a9c1e78ce65f743ac04744e0223eac9a4c2ea0bb0c2dd0366d04bc0326",
+      "bytes": 1200
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green02/normal-coalesced-pass.json": {
+      "sha256": "acaf03038f57afb579d76c9de6ea8c8459dc466003cebc741e1a350e1fa70951",
+      "bytes": 10340
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green02/recognized-review-no-input.json": {
+      "sha256": "04d8cf601c81ba2a93786e0cd64631bbec6922049add571fdd27d2ecba7eca09",
+      "bytes": 10379
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green02/unknown-dialog-retained.json": {
+      "sha256": "dc8ededc7a5d57a7ef7834e6b1e0049f892b0e20eb0c9a6b6f126dbb277da32d",
+      "bytes": 15145
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green03/changed-final-learning-rejected.json": {
+      "sha256": "09b2ed4b795b5018ad5cbd9dd6ee5720086cd8a1abcc322d492c611a75020fc2",
+      "bytes": 10407
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green03/coalesced-final-frame-with-delayed-separate-transport.json": {
+      "sha256": "5456a339520b072530eb1b47f6588da1abbf8a1ba0f462cccf5ba8b9a8a0e83f",
+      "bytes": 10430
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green03/coalesced-read-timeout-with-fallback.json": {
+      "sha256": "ff43754c6a6c22d6e95293061607b6a12c9ccfdc0b6701dfda02ac7f685f5609",
+      "bytes": 9501
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green03/final-opening-read-timeout.json": {
+      "sha256": "10a712300a1e08fb3a79e0aaacb8046787c070b4e37a5bab066ce758002af1e0",
+      "bytes": 11638
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green03/normal-coalesced-pass.json": {
+      "sha256": "2556f87c4f17ac41996aa75671b308374b2570a7ed6f23cf968e5fe8b1a2be22",
+      "bytes": 10397
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green03/proof.json": {
+      "sha256": "55f0e9347a8aef9541c7bbf349019f8ee654309160dc159beb70ee1f7cb6efad",
+      "bytes": 691
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green03/recognized-review-no-input.json": {
+      "sha256": "66647d0d5f2ea3bc1513072cab581163b7e02a4e8a6cc97e3184faf96e018fb6",
+      "bytes": 10439
+    },
+    ".local/boatyardPointerObserverCompletion/dom-green03/unknown-dialog-retained.json": {
+      "sha256": "3e1482caf60bbbc785ebe4481be766a495cb4fbf637b24258665d2e33a9ac3df",
+      "bytes": 15202
+    },
+    ".local/boatyardPointerObserverCompletion/dom-red01/failure.json": {
+      "sha256": "e943e8f7c1d4cff1c4903df28eee73b447418b26cfb509aa42bf50f3777adf15",
+      "bytes": 2032
+    },
+    ".local/boatyardPointerObserverCompletion/dom-red01/legacy-separate-cleanup-timeout.json": {
+      "sha256": "3a2d5c5f962cbbf908b5e293bb541377249895386930b0f66f7271c8366af7e1",
+      "bytes": 11318
+    },
+    ".local/boatyardPointerObserverCompletion/freeze-source-proof.json": {
+      "sha256": "b69f3ccf2b1842c61369fa5b24857ee0caf55833838b0811318ed45124bff99f",
+      "bytes": 6553
+    },
+    ".local/boatyardPointerObserverCompletion/preparation13/candidates/scripts/coastalBoatyardBrowserHelpers.mjs": {
+      "sha256": "dd91e2865dc10a2fff4dffabbb6b489ec002333c1478e62fa8e5f0b4ba9515d7",
+      "bytes": 9697
+    },
+    ".local/boatyardPointerObserverCompletion/preparation13/manifest.json": {
+      "sha256": "ff4e21e9c3e224410331ff8f04d32225a93b7ecf21baae6f0bad7ccbb464e5cc",
+      "bytes": 25920
+    },
+    ".local/boatyardPointerObserverCompletion/protected-before.json": {
+      "sha256": "915b4e94c09704b1b97c25fc8f1791293a5a7c3229e908e316c020e534c9612f",
+      "bytes": 27800
+    },
+    ".local/boatyardPointerObserverCompletion/retained-fixture-v1.mjs": {
+      "sha256": "86d4ae0f6bb0776b8db1101873ce4b13b1a89455cf3493061df7522e0f95e430",
+      "bytes": 9967
+    },
+    ".local/boatyardPointerObserverCompletion/retained-fixture-v2.mjs": {
+      "sha256": "ed3933f0769898e1d32124d689944ecfc6e7030b18799b535718cc6c5b556028",
+      "bytes": 9947
+    },
+    ".local/boatyardPointerObserverCompletion/retained-freeze-v1.mjs": {
+      "sha256": "5a6ed9c69df755100890c92050af368f9585fdc672dbe5e42a4b8b35ffdf7075",
+      "bytes": 11594
+    },
+    ".local/boatyardPointerObserverCompletion/retained-source-v1.mjs": {
+      "sha256": "f5a13ebf08501f03b6425c947d2e6e9dfe907709a76956155064d01d7cf44b66",
+      "bytes": 8032
+    },
+    ".local/boatyardPointerObserverCompletion/source-proof.json": {
+      "sha256": "8278e06cc4abcb48f1551ed7f7c46016c355717ab844f3b3ad27c5f5d42e9103",
+      "bytes": 2775
+    },
+    ".local/boatyardPointerObserverCompletion/source02/inputs.json": {
+      "sha256": "1248970cb2a1a9b7c30d38296791b9509d95bd97e477949016cd5f3ad5c8178d",
+      "bytes": 2091
+    },
+    ".local/boatyardPointerObserverCompletion/source02/proof.json": {
+      "sha256": "792c22dda261605174a45c53a27fac7e80f9e81be632257eb2596e22ddc2e2a7",
+      "bytes": 2767
+    }
+  },
+  "privateCount": 65,
+  "logicalBytes": 349925,
+  "heavyCopies": 0,
+  "retainedNegativeSourceFixtures": 3,
+  "failedWholeRemainsIneligible": true,
+  "onlyOneNewHelperCandidate": true,
+  "otherThreeCandidatesByReference": true,
+  "finalActualReceiptSupplement": "final-actual-receipts is excluded from this immutable inventory",
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

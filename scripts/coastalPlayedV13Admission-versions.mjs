@@ -1,0 +1,10 @@
+// Explicit version13 adds no assumed identity while the source dependency is pending.
+import assert from 'node:assert/strict';
+import {v12ResolveVersion} from './coastalPlayedV12Admission-versions.mjs';
+export const v13PendingDependency=Object.freeze({status:'pending',versionEligible:false});
+export function v13ResolveVersion({profile='reader',publicRun=false,declaredVersion}={},dependencies={13:v13PendingDependency}){
+ if(declaredVersion!==13||publicRun)return v12ResolveVersion({profile,publicRun,declaredVersion},dependencies);
+ assert(['reader','letters','beginner'].includes(profile));assert.equal(publicRun,false);v12ResolveVersion({profile,declaredVersion:12},dependencies);const d=dependencies[13];assert.equal(d?.status,'frozen','Version13 remains pending until its source dependency genuinely freezes');assert.equal(d.versionEligible,true);assert.equal(d.version,13);for(const pin of[d.ready,d.manifest,d.resultValidator,d.runtime])assert(pin?.file&&/^[a-f0-9]{64}$/.test(pin.sha256));assert(d.entry?.file&&/^[a-f0-9]{64}$/.test(d.entry.hash));assert.equal(d.resultValidator.export,'validateBoatyardPointerObserverCompletionRuntime');assert.notEqual(d.actualWholeAcceptance,true);return 13;
+}
+export function v13ValidateRecordedVersions(versions,dependencies){assert.deepEqual(Object.keys(versions).sort(),['beginner','letters','public','reader']);for(const profile of ['reader','letters','beginner'])v13ResolveVersion({profile,declaredVersion:versions[profile]},dependencies);assert.equal(versions.public,6);return versions;}
+export function v13CollectorVersions(config,dependencies){return {reader:v13ResolveVersion({profile:'reader',declaredVersion:config.normal.reader.declaredVersion},dependencies),letters:v13ResolveVersion({profile:'letters',declaredVersion:config.normal.letters.declaredVersion},dependencies),beginner:v13ResolveVersion({profile:'beginner',declaredVersion:config.normal.beginner.declaredVersion},dependencies),public:v13ResolveVersion({profile:'reader',publicRun:true,declaredVersion:config.public.declaredVersion},dependencies)};}

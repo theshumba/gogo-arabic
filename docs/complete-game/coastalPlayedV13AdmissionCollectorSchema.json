@@ -1,0 +1,59 @@
+{
+  "sourceOnly": true,
+  "schemaOnly": true,
+  "notCollectorInput": true,
+  "actualConfigurationCreated": false,
+  "requiredTopLevelFields": ["normal", "public", "output"],
+  "requiredNormalRoles": ["reader", "letters", "beginner"],
+  "requiredRoleFields": {
+    "directory": "actual complete run directory",
+    "childReceipt": "actual externally recorded whole child",
+    "toolReceipt": "genuine closed0 terminal tool",
+    "launchReceipt": "genuine launch tool",
+    "session": "actual independent positive integer session",
+    "declaredVersion": "explicit integer matching the real source and entry"
+  },
+  "normalVersionEnum": [8, 9, 10, 11, 12, 13],
+  "publicVersionEnum": [6],
+  "futureRequiredRoleVersions": {"reader": 8, "letters": 13, "beginner": 13, "public": 6},
+  "readerAndPublicReferences": "Exact genuine references in coastalPlayedV12AdmissionCollectorSchema.json, validated read-only by the new loader",
+  "pendingDependenciesNeverEligible": true,
+  "normal13SourceReady": {
+    "file": ".local/boatyardPointerObserverCompletion/ready-source-hashes.json",
+    "sha256": "998e178bc892264452a8c796cd5b771ae72f26505928f2647cf22f47604895f1"
+  },
+  "normal13Manifest": {
+    "file": ".local/boatyardPointerObserverCompletion/preparation13/manifest.json",
+    "sha256": "ff4e21e9c3e224410331ff8f04d32225a93b7ecf21baae6f0bad7ccbb464e5cc"
+  },
+  "normal13ResultContract": {
+    "file": "docs/complete-game/boatyardPointerObserverCompletionContract.json",
+    "sha256": "900e18887e44c98783095e29308b44befb2e7349ab25fc990c78c0ac7c25809c"
+  },
+  "normal13Predicate": "validateBoatyardPointerObserverCompletionRuntime",
+  "sourceFixturePredicateNeverUsedByCollector": "validateBoatyardPointerObserverCompletionSourceFixture",
+  "normal13RequiresRealFourOverridesAndExactSourceReady": true,
+  "normal13CompletionLocationsMustMatch": ["operation.observerCompletion", "operation.finalFrame.observerCompletion"],
+  "normal13FallbackCleanupNeverPositive": true,
+  "normal13ActualFinalPoseLearningFrameAndChildTimesRequired": true,
+  "normal13UnchangedTotalTimingClaimAllowed": false,
+  "budgets": {"trustedClickMilliseconds": 1500, "operationMilliseconds": 6000, "readMilliseconds": 1000, "maximumAttempts": 2},
+  "targetRetryAdded": false,
+  "failedWholeToolsStillIneligible": ["ae4941", "2d70be", "63f9fd", "cdd393", "c70cb5"],
+  "failed12PartialBackupsNeverWholeParents": true,
+  "normal24FullAuthoredRepliesSevenWorkFourReadingsRequired": true,
+  "all9Plus20OrderedAnswers41CoherentSameEpochFramesRequired": true,
+  "matchingActive11BackupAndFinalPerfectHistoryRequired": true,
+  "genuineFinishedBodiesFreshQuietAndNoUnexpectedFailuresRequired": true,
+  "currentModalityIndependentRecallsReloadIsolationModelsRoutesRecoveryRequired": true,
+  "fourIndependentRunsChildrenSessionsAndRawTerminalsRequired": true,
+  "bothActuallyPlayedMaterialVariantsRequired": true,
+  "outputRequirement": "Fresh Root-owned .local/coastalPlayedV13Admission/cohorts directory only after all four genuine wholes qualify",
+  "collectorCommand": "GOGO_V13_ACTION=collect node scripts/coastalPlayedV13Admission-entry.mjs ACTUAL_CONFIG_FILE",
+  "verifyCommand": "GOGO_V13_ACTION=verify GOGO_V13_COHORT=ACTUAL_COHORT_FILE node scripts/coastalPlayedV13Admission-entry.mjs",
+  "actualCohort": false,
+  "actualPlan": false,
+  "actualWholeAcceptance": false,
+  "automaticWholeRetry": false,
+  "published": false
+}

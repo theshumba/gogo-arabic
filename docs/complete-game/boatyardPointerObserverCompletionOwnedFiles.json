@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "files": [
+    "scripts/boatyardPointerObserverCompletion-bootstrap.mjs",
+    "scripts/boatyardPointerObserverCompletion-fixture.mjs",
+    "scripts/boatyardPointerObserverCompletion-result.mjs",
+    "scripts/boatyardPointerObserverCompletion-source.mjs",
+    "scripts/boatyardPointerObserverCompletion.mjs",
+    "scripts/boatyardPointerObserverCompletionFirefox.mjs",
+    "scripts/boatyardPointerObserverCompletionFreeze.mjs",
+    "scripts/boatyardPointerObserverCompletionPlan.mjs",
+    "scripts/boatyardPointerObserverCompletionPrepare.mjs",
+    "scripts/boatyardPointerObserverCompletionRecipes.mjs",
+    "docs/complete-game/boatyardPointerObserverCompletionHandoff.md",
+    "docs/complete-game/boatyardPointerObserverCompletionContract.json",
+    "docs/complete-game/boatyardPointerObserverCompletionResources.json",
+    "docs/complete-game/boatyardPointerObserverCompletionInventory.json",
+    "docs/complete-game/boatyardPointerObserverCompletionOwnedFiles.json"
+  ],
+  "protectedOwnerFiles": 6,
+  "sharedWrites": 0,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "published": false,
+  "hashes": {
+    "scripts/boatyardPointerObserverCompletion-bootstrap.mjs": "1e3ba2b9760d43353e58cd9cffc2eda002080a304054cf35d08f5d991f8e4063",
+    "scripts/boatyardPointerObserverCompletion-fixture.mjs": "ff07c72111706a050542f695cfcaf3094bd18e1b5b55c75babc4c105869591b8",
+    "scripts/boatyardPointerObserverCompletion-result.mjs": "182729c49f0483fe246c4c7d7b618c66b909c4ef759c521c29d3f568f070f9e0",
+    "scripts/boatyardPointerObserverCompletion-source.mjs": "6e1f2a1a2a5b3b9a18fad1817533032d4a34108879c2b6a764a6bdcaa734bec8",
+    "scripts/boatyardPointerObserverCompletion.mjs": "bda12a9901a7f0e325221cfd1c2bc9f16994e3089cbecda8d9608ebf9bea4d32",
+    "scripts/boatyardPointerObserverCompletionFirefox.mjs": "68c2c61f2f51da136b34a6fa06f2e3478d3cef52251c49fea44552a90a1dd03d",
+    "scripts/boatyardPointerObserverCompletionFreeze.mjs": "38dbbf7adf904920bf4763196d9bcbbd96e96c6e8cd5669fc4430be4a2d3a091",
+    "scripts/boatyardPointerObserverCompletionPlan.mjs": "c846403e80cd66f5ebb5dfd803624e4de32a24f02905705a2abbe0d1547e535a",
+    "scripts/boatyardPointerObserverCompletionPrepare.mjs": "cf2d5cf97d7c5510d3dced928abc7ce85e3c1276a56fe1a2a297260826be6c92",
+    "scripts/boatyardPointerObserverCompletionRecipes.mjs": "fed7df5ae768b78e212992d586c8af2d21fffd8036e56d881d7a51f5e454dc01",
+    "docs/complete-game/boatyardPointerObserverCompletionHandoff.md": "e01aa7a4d550bff9cc62e3cada5eeb34057b1618807a9b301572ebff5da96c80",
+    "docs/complete-game/boatyardPointerObserverCompletionContract.json": "900e18887e44c98783095e29308b44befb2e7349ab25fc990c78c0ac7c25809c",
+    "docs/complete-game/boatyardPointerObserverCompletionResources.json": "88289acc886378ab8cc9317910973cbfd4900b1f5d611fe0d6f013a48c4ec392",
+    "docs/complete-game/boatyardPointerObserverCompletionInventory.json": "28f71cf463f39446fc679de98376d07de8d137290734348a44fac0564f889186"
+  }
+}

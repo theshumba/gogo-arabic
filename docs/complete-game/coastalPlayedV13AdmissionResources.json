@@ -1,0 +1,53 @@
+{
+  "sourceOnly": true,
+  "source": {
+    "script": "scripts/coastalPlayedV13Admission-tests.mjs",
+    "scriptSHA256": "1027545554c2e4832e9c6054e4a29652d70b0aca980d5264e6153ee6259bc1f8",
+    "actualChildPID": 27905,
+    "actualTool": "22fedf",
+    "launchTool": "cd23b9",
+    "session": 29057,
+    "childReceipt": ".local/coastalPlayedV13Admission/source-final02-process.json",
+    "launchReceipt": ".local/coastalPlayedV13Admission/source-final02-tool-initial.json",
+    "toolReceipt": ".local/coastalPlayedV13Admission/source-final02-tool-terminal.json",
+    "observations": ".local/coastalPlayedV13Admission/source-checks/final02/observations.json"
+  },
+  "priorPending": {
+    "actualTool": "2a56aa",
+    "childReceipt": ".local/coastalPlayedV13Admission/pending-process.json",
+    "toolReceipt": ".local/coastalPlayedV13Admission/pending-tool-initial.json",
+    "observations": ".local/coastalPlayedV13Admission/pending-source-observations.json",
+    "passed": 5
+  },
+  "retainedSourceFailure": {
+    "actualTool": "525331",
+    "childReceipt": ".local/coastalPlayedV13Admission/source-final01-process.json",
+    "toolReceipt": ".local/coastalPlayedV13Admission/source-final01-tool-terminal.json",
+    "retainedActualSource": ".local/coastalPlayedV13Admission/retained-tests-final01.mjs",
+    "reason": "Test caller supplied an extended policy; the unchanged inherited originalPolicy guard rejected it"
+  },
+  "limits": {
+    "minimumFreeBytes": 1610612736,
+    "maximumOwnedFiles": 24,
+    "maximumPrivateFiles": 128,
+    "maximumPrivateFileBytes": 4194304,
+    "maximumPrivateLogicalBytes": 8388608,
+    "heavyCopies": 0,
+    "newSourceOrMediaCopies": 0,
+    "actualBrowser": 0,
+    "actualBuild": false
+  },
+  "actualSourceContractCases": 16,
+  "priorPendingCases": 5,
+  "privateCollectorRows": 5,
+  "canonicalRuntimePins": 240,
+  "actualAppliedRows": 182,
+  "ownerFilesExact": 6,
+  "actualNewPlayedParents": 0,
+  "activeRoot13GameEvidencePinned": false,
+  "actualCohort": false,
+  "actualConfig": false,
+  "actualPlan": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}
