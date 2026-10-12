@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "dd1b40903c818eafb98e0a6ab5c9e5be747a744f",
+  "currentLocalCheckpoint": "fac0278830875911819d31905e46e3b72b346412",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -398,16 +398,16 @@
   },
   "activeWorkers": [
     {
-      "agent": "poststory_preview_composition",
-      "scope": "explicit functional later-world successor"
+      "agent": "native_catalog_product_compile",
+      "scope": "home384 seal, then existing five focus stories"
     },
     {
       "agent": "poststory_distinct_cast",
-      "scope": "84 original local cast roles"
+      "scope": "existing six profession paths connection"
     },
     {
-      "agent": "native_catalog_product_compile",
-      "scope": "four authored continuing-life rooms and six roles"
+      "agent": "poststory_preview_composition",
+      "scope": "campaign streaming and bounded people atlas pages"
     }
   ],
   "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
@@ -5885,6 +5885,138 @@
     "event": {
       "path": ".local/complete-game-evidence/campaign-poststory-native-finalization-checkpoint-20261012T2110Z/event.json",
       "sha256": "5fd7f17bec924e017f0de8338a70d4dfb590efec94acf5099c582812e5d62e72"
+    }
+  },
+  "postStoryFunctionalDistinctCast20261012T2120Z": {
+    "kind": "later-world-functional-source-and-original-native-cast-materialization",
+    "actualDistinctMaterialization": true,
+    "actualDistinctMaterializationToolID": "b1235e",
+    "actualDistinctMaterializationExitCode": 0,
+    "distinctOverlay": {
+      "path": ".local/postStoryCompletePreview/distinct/overlay.json",
+      "sha256": "a0b893704af9a4730992e943315593baed2e8ccaaf01113be448c083a164c2ed"
+    },
+    "nativeCastBitmap": {
+      "path": ".local/postStoryCompletePreview/distinct/people-cohort-382-distinct.png",
+      "sha256": "9df870c7723d223ed5a6fcb9bf6ce251fd57cb55e77f52ffac3560c1990d7a98"
+    },
+    "normalWorkDestinations": 16,
+    "sourceSeaCommands": 129,
+    "sourceGardenCommands": 102,
+    "typedSourceRefusals": 19,
+    "sourceCargoFrameContacts": 32,
+    "nativeCastGeometries": 84,
+    "castPlaceholderRoles": 0,
+    "original286AndSeaGarden12RGBAExact": true,
+    "all80GroundsReused": true,
+    "earlierSourceFixturesRemainExplicit": true,
+    "historicalJarCircle": {
+      "runtimeRepairRequired": false,
+      "privateStillCandidate": true,
+      "ownerCircleStillOpen": true
+    },
+    "actualCombinedGameCompiled": false,
+    "actualNewInstalled": false,
+    "actualWholeJourney": false,
+    "actualOfflineAcceptance": false,
+    "actualSourceProcessIDsUncaptured": null,
+    "observedAtUTC": "2026-10-12T21:20:34.657485+00:00",
+    "expectedParentHEAD": "fac0278830875911819d31905e46e3b72b346412",
+    "packets": [
+      {
+        "key": "postStoryFunctional3",
+        "ready": {
+          "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/postStoryFunctional3-ready.json",
+          "sha256": "b39ebbb81515cbd88e41c046a99eaa10afe2ea2d643beb5f682d5d04ecc3ae34"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/postStoryFunctional3-owned.json",
+          "sha256": "22d47a9b1f7e7c5a060da831ad9c8003508a6e5907fa21eeaf50dcd4f81c8f3d"
+        },
+        "ownedFiles": 3,
+        "privateFiles": null,
+        "sourceContracts": 16,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "postStoryDistinctSource3",
+        "ready": {
+          "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/postStoryDistinctSource3-ready.json",
+          "sha256": "73a6ce5ad8358b4494a06da3e6b4589cd7cc1608796dc5a1ba6ce86cfe0e75ff"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/postStoryDistinctSource3-owned.json",
+          "sha256": "2542477bdb7f52c28edccf9ec706b0ff2c7d8ae9cd7e259bcf38722aa7f0d55c"
+        },
+        "ownedFiles": 3,
+        "privateFiles": null,
+        "sourceContracts": 19,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "originalDistinctCast3",
+        "ready": {
+          "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/originalDistinctCast3-ready.json",
+          "sha256": "09136dd8281c2cd22bc567127bcf51f25699472a4d290e3871817a9fee369ab4"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/originalDistinctCast3-owned.json",
+          "sha256": "2693bc6d0a5bf9e66bbf072350a6b020eb0c3596f5854eaf267ab37bbe66343f"
+        },
+        "ownedFiles": 3,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "historicalJarCandidate2",
+        "ready": {
+          "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/historicalJarCandidate2-ready.json",
+          "sha256": "969cf052e5c802d9b9c51a23ec618b9dd08f7b4847ee653c83964d9ccd0132d4"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/historicalJarCandidate2-owned.json",
+          "sha256": "c279b8379c2e80089e3d1583e06e1bce7a14d22ebce2dce636b68b4163230021"
+        },
+        "ownedFiles": 2,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/event.json",
+      "sha256": "239eb6b6f670b7f1d747b5d59f6e743fd51d8362107e1b00aefcf0f5a970e3e9"
     }
   }
 }

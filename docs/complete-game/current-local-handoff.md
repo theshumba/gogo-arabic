@@ -15,3 +15,7 @@ The original-engine Life241 catalog product now compiled and finalized successfu
 Three workers own the functional later-world successor, distinct 84 cast and separate four-room/six-role continuing-life addition. Their source exercises do not create earned manuscript or learner evidence. Keep predecessors exact and use separate successor paths.
 
 The wider unit result remains 11,255 passed, 48 failed and 11 skipped. See unit-result-2026-10-12.md. All six owner files remain exact and unstaged. Servers 3001, 3197 and 3203 are preserved. No browser, play-through, push, deployment or paid service was used for this checkpoint.
+
+The next saved checkpoint fixes all16 later-world work adapters and materializes84 original cast rows. Actual tool b1235e closed0; .local/postStoryCompletePreview/distinct/overlay.json SHA256 a0b893704af9a4730992e943315593baed2e8ccaaf01113be448c083a164c2ed has935 source rows and zero cast placeholders. Original286 and Sea/Garden12 RGBA stay exact, with80 ground files reused. No complete new game build or played acceptance has run.
+
+The old circled floor-container screenshot is reproduced exactly, and a separate private historical-still candidate removes only its three unsupported props. The current game already has supported containers and needs no runtime repair for that old circle. The owner circle remains open. Workers now finish the home384 parent, existing profession and focus story connections, and full-campaign streaming with bounded paged character pictures.
