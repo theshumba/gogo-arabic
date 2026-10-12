@@ -1,0 +1,8 @@
+{
+  "files": [
+    "scripts/recordFinalLifeRootStage.mjs",
+    "scripts/recordFinalLifeRootStageTests.mjs",
+    "docs/complete-game/recordFinalLifeRootStageOwnedFiles.json",
+    "docs/complete-game/recordFinalLifeRootStageRecipe.md"
+  ]
+}

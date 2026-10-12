@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "3430410f0e0a32a4a336cd8dcf501227e3bef228",
+  "currentLocalCheckpoint": "0d19e6026600ff0198147872059c5479e5741f09",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -2794,7 +2794,7 @@
       "sha256": "dd7427b09ff7e1f79fca663e041f46171c249aa758ae41c20d70608145fd51bd"
     }
   },
-  "updatedAtUTC": "2026-10-12T18:32:41.764539+00:00",
+  "updatedAtUTC": "2026-10-12T18:56:47.103301+00:00",
   "continuingLifeFiniteMediaReady20261012": {
     "observedAtUTC": "2026-10-12T15:16:22.070483+00:00",
     "packets": [
@@ -4791,6 +4791,160 @@
     "event": {
       "path": ".local/complete-game-evidence/normal-life-and-unit-result-checkpoint-20261012T1833/event.json",
       "sha256": "ccdb6786e4ea9db8a87d2918d7832d40b4bf3b1f841f353f2508b7e83c687559"
+    }
+  },
+  "nativeEndingRecorderAndPrivatePreparation20261012": {
+    "observedAtUTC": "2026-10-12T18:56:47.103301+00:00",
+    "expectedParentHEAD": "0d19e6026600ff0198147872059c5479e5741f09",
+    "packets": [
+      {
+        "key": "palaceEndingNativeHostComposition",
+        "ready": {
+          "path": ".local/palaceEndingNativeHostComposition/ready-source-hashes.json",
+          "sha256": "10edcd801cec517ca520e11c4a233738450494199aedca117c3737f3568c9023"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/palaceEndingNativeHostCompositionOwnedFiles.json",
+          "sha256": "f676c73801c2cfaaa7e1b4c50e540ffb33071e0f32d4e457c46cec9b98148cce"
+        },
+        "ownedFiles": 16,
+        "privateFiles": 82,
+        "sourceContracts": 44,
+        "parsers": 28,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "recordFinalLifeRootStage",
+        "ready": {
+          "path": ".local/recordFinalLifeRootStage/ready-source-hashes.json",
+          "sha256": "0e61e00c79065d1ca73d3b9c1e7e2b921c0977ffb72618f064dd2ec25b5157d5"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/recordFinalLifeRootStageOwnedFiles.json",
+          "sha256": "737e0f0a2f7a8e339682ba0cabfe6b8cf30723a9fd85af0a4573131ada7dbc95"
+        },
+        "ownedFiles": 4,
+        "privateFiles": 12,
+        "sourceContracts": 10,
+        "parsers": 2,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "nativeEndingHostSource": {
+      "actualSourceChildPID": 42064,
+      "actualSourceToolID": "4d1abc",
+      "sourceContracts": 44,
+      "parsers": 28,
+      "canonicalSourceRows": 82,
+      "nativeSourceRows": 69,
+      "futureEffectiveSourceRows": 147,
+      "futureDeclaredRendererInputs": 140,
+      "maps": 300,
+      "atlasRows": 286,
+      "definitions": 818,
+      "trials": 56,
+      "exactAfterEndingSixSurfaceRecipesPassed": true,
+      "actualStreamingFactoryDelegationPassed": true,
+      "legacySurfaceArrayPreserved": true,
+      "typedNativeRolesSeparate": true,
+      "actualParent": null,
+      "actualApplied": false,
+      "actualCompiled": false,
+      "actualNativeWhole": false
+    },
+    "rootPositionalRecorder": {
+      "actualSourceChildPID": 42329,
+      "actualToolID": "6d43ee",
+      "sourceContracts": 10,
+      "parsers": 2,
+      "oldWholeRecorderUnchanged": true,
+      "allowedEntries": [
+        "NativeAtlas9Root",
+        "FinalBinding8Root"
+      ],
+      "actualRejectedRootChildren": [
+        42333,
+        42335
+      ],
+      "actualPositiveRootStage": false,
+      "actualImageOrBinding": false,
+      "actualBrowser": false
+    },
+    "actualIndependentTravelBeforeSource": {
+      "receipt": {
+        "path": ".local/complete-game-evidence/coastal-travel-independent-preparation-20261012T1836/actual-independent-prepared-source.json",
+        "sha256": "748b4f701a126a10b8b774b0c291c1c9a7d732e87a94370243ca11b7a4f99d12"
+      },
+      "initialTool": {
+        "path": ".local/complete-game-evidence/coastal-travel-independent-preparation-20261012T1836/actual-initial-tool.json",
+        "sha256": "04163d4ca6b0096ae17dba7182425000115321091eb99fa23db02345a9d8a2f6"
+      },
+      "closedTool": {
+        "path": ".local/complete-game-evidence/coastal-travel-independent-preparation-20261012T1836/actual-final-tool.json",
+        "sha256": "55c556f67bfc76541faaf7c8cf81bafe55d836a8f33710d47f62e1abdaf4cb31"
+      },
+      "actualCopyToolID": "c7059a",
+      "actualCopyExitCode": 0,
+      "beforeIntervalTool": {
+        "path": ".local/complete-game-evidence/coastal-travel-independent-preparation-20261012T1836/actual-private-before-interval-tool.json",
+        "sha256": "6d4c797812e936257d59b96a22bd16850ef0793630a49cf4d3684e7fa90b391d"
+      },
+      "beforeIntervalToolID": "c07136",
+      "beforeIntervalExitCode": 0,
+      "sourceRoot": ".local/complete-game-evidence/coastal-travel-independent-preparation-20261012T1836/source",
+      "files": 8724,
+      "copiedBytes": 272351604,
+      "sourcePins": 26,
+      "mediaPins": 317,
+      "ownerPins": 6,
+      "installedNodeModulesReused": true,
+      "actualFourWholeBoatyardParent": null,
+      "actualTravelApplication": false,
+      "actualTravelCompiled": false,
+      "freeBytesAfter": 4307021824
+    },
+    "actualLocalPreviews": {
+      "path": ".local/complete-game-evidence/coastal-travel-independent-preparation-20261012T1836/actual-local-preview-read.json",
+      "sha256": "9e2583a6ada1c5a90b38664bdcdcc5bf638c95f7ec1f9230913af22cf950dbac"
+    },
+    "actualOwnerGamePort": 3001,
+    "actualOwnerIndexUnchanged": true,
+    "ownerBrowserAndSavesChanged": false,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "currentSourceWorkers": [
+      "palaceEndingNativePublicContinuation",
+      "continuingLifeAfterEndingRootExecution",
+      "coastalIsletsRootExecution"
+    ],
+    "retainedAfterEndingSource01": {
+      "actualChildPID": 41867,
+      "actualToolID": "bc6f5e",
+      "actualExitCode": 1,
+      "observedFailure": "Frozen World recipe rejected the prior qualified host ABI",
+      "notRerunUnchanged": true,
+      "exactBeforeInputsPreserved": true
+    },
+    "wholeUnitResultUnresolved": {
+      "passed": 11255,
+      "failed": 48,
+      "skipped": 11,
+      "actualExitCode": 1
+    },
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/native-ending-recorder-and-private-preparation-checkpoint-20261012T1857/event.json",
+      "sha256": "710d61f510f37075a28866d22fa47001fe671122ec512b050635280f1b604f53"
     }
   }
 }

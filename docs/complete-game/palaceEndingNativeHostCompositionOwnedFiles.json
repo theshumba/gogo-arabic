@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "ownership": "palaceEndingNativeHostComposition only",
+  "files": [
+    "scripts/palaceEndingNativeHostCompositionABI.mjs",
+    "scripts/palaceEndingNativeHostCompositionAtlas.py",
+    "scripts/palaceEndingNativeHostCompositionCompile.mjs",
+    "scripts/palaceEndingNativeHostCompositionCompose.py",
+    "scripts/palaceEndingNativeHostCompositionCore.mjs",
+    "scripts/palaceEndingNativeHostCompositionDeclare.mjs",
+    "scripts/palaceEndingNativeHostCompositionFreeze.mjs",
+    "scripts/palaceEndingNativeHostCompositionIndex.mjs",
+    "scripts/palaceEndingNativeHostCompositionParent.mjs",
+    "scripts/palaceEndingNativeHostCompositionPreflight.mjs",
+    "scripts/palaceEndingNativeHostCompositionPrepare.py",
+    "scripts/palaceEndingNativeHostCompositionRoot.mjs",
+    "scripts/palaceEndingNativeHostCompositionRun.mjs",
+    "scripts/palaceEndingNativeHostCompositionSource.mjs",
+    "docs/complete-game/palaceEndingNativeHostCompositionRootRecipe.md",
+    "docs/complete-game/palaceEndingNativeHostCompositionOwnedFiles.json"
+  ],
+  "hashes": {
+    "scripts/palaceEndingNativeHostCompositionABI.mjs": "3bcbde61c22f05d46b2ef8c0788cd36be33992910b1849db781dc7cc7e7de3e5",
+    "scripts/palaceEndingNativeHostCompositionAtlas.py": "4f457660f8f9d8c956ee8b1c678da6ad2833ca78a65d1f3fa3d529ce707b2aa6",
+    "scripts/palaceEndingNativeHostCompositionCompile.mjs": "e8859ec38271208dc79713cdc7b0e4448e32a38fb573f367e0fc72f9429bc7b9",
+    "scripts/palaceEndingNativeHostCompositionCompose.py": "51d29c8cd495644a192e0d4c6765481ccb5da1bd973d3b3bcf0a871f49a95cf6",
+    "scripts/palaceEndingNativeHostCompositionCore.mjs": "6136bb7bd3c575ac262ffbed08a9cf606e48901bf706fc134b00cb61b25f5a41",
+    "scripts/palaceEndingNativeHostCompositionDeclare.mjs": "7e74ff19aba3dd61fe9d15d8124e4ac68e355c728514ea3395e2925d43fdf255",
+    "scripts/palaceEndingNativeHostCompositionFreeze.mjs": "9dec70b6e30b29a788558e9a2d4498d3c1bbc0ab15373e8dffd5b64e7c50503b",
+    "scripts/palaceEndingNativeHostCompositionIndex.mjs": "07780e5babe15e49be9e58e8124b7fb8f2a1dbbbc4291c057addbd585d39fd36",
+    "scripts/palaceEndingNativeHostCompositionParent.mjs": "34fbe4f4b99dc94ca296605a6917048285c1924d4e349f2b9a83a4fa90d3a6a6",
+    "scripts/palaceEndingNativeHostCompositionPreflight.mjs": "63907b3ff38a856db89a99f1a3121d4ef69077ef363764869e1548c1479f37a1",
+    "scripts/palaceEndingNativeHostCompositionPrepare.py": "84d4f8d659df37e6ec221015840247b1735dea79daa2a3f4681307a510368b5b",
+    "scripts/palaceEndingNativeHostCompositionRoot.mjs": "d10c25f25e010247942a517323da3ed30d794e46861427e556fac14ea2d12c1b",
+    "scripts/palaceEndingNativeHostCompositionRun.mjs": "4d3ae13dc009c39c8e33aa08b2833d4c4b06916adcdf91a86e2404ce93eebaf3",
+    "scripts/palaceEndingNativeHostCompositionSource.mjs": "fa2c1ebf54f937b38e0bf33f6430409949f4f87a9dddbd1b12f92dee7c8140cb",
+    "docs/complete-game/palaceEndingNativeHostCompositionRootRecipe.md": "2bd5015bfc81b3e0777bf9706d5ad66411726637f97f02823a71d3d401ff3bfd"
+  },
+  "privateRoot": ".local/palaceEndingNativeHostComposition",
+  "immutableAncestors": [
+    {
+      "path": ".local/palaceEndingRegistration/palaceEndingRegistration-ready-source-hashes-v2.json",
+      "sha256": "bf9de8f3038a1fac03bdf236a9288996ce91382112f0a88cf290eb163e344e72"
+    },
+    {
+      "path": ".local/palaceEndingRegistration/source-v4/proposal.json",
+      "sha256": "429f6549e17dca808184100c7faaa38089b0dc09f69e46549bb13aa8cd3c58c0"
+    },
+    {
+      "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/nativeStreamingApplication-prepared.json",
+      "sha256": "954596738c432a155f12a4d3b091a07d03d54478fa724f9a41f5c1a33b9d0b1d"
+    }
+  ],
+  "sourceOnly": true,
+  "sourceApplicationByRootOnly": true,
+  "actualPlayedParents": 0,
+  "actualCompiled": false,
+  "published": false
+}
