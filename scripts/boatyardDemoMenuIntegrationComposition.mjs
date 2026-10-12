@@ -1,0 +1,50 @@
+// Two separately declared future World compositions, never an application or guard refresh.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+import {ROOT,NS,WORLD,CSS,read,sha,pin,capacity,rendererDigest,NATIVE_COHORT} from './boatyardDemoMenuIntegrationCore.mjs';
+export const COMPOSITION=NS+'/composition1',PROPOSAL=COMPOSITION+'/proposal.json',PROPOSAL_SHA256='5c2181052abf80de3821c96c8b6271053c281036e269b21c2296fe6736f3059d';
+export const INPUT_READY=[
+ {path:NS+'/ready-source-hashes.json',sha256:'ce6ca4d4e919a093d09f94006fc24095d34f78c24640e814bdb5d98e9fa505a8'},
+ {path:'.local/coastalTravelRegistration/coastalTravelRegistration-ready-source-hashes.json',sha256:'cdae20fc8e0a711842546ee92252c8165d8ecd4225df23626d206897cc23f1c1'},
+ {path:'.local/nativeDownloadControls/ready-source-hashes.json',sha256:'38c53e0591a98946af409a646b2167a2c0e7604a1303b1588791e372268682cf'}
+];
+export const TRAVEL={path:'.local/coastalTravelRegistration/source-v6/proposal.json',sha256:'7dd8844aac34f8b4bc334a355cad8489128ab5e02168c20c47ff0853d8a3917f'},CONTROLS={path:'.local/nativeDownloadControls/source-proposal.json',sha256:'9d5aee594d2e3d36539906c6d7823f90bb1238bb4fcecf36a55a4be7ce658c8d'};
+const before='const names = { ...COASTAL_ARRIVAL_NAMES,',after='const names = { ...COASTAL_BOATYARD_NAMES, ...COASTAL_ARRIVAL_NAMES,';
+export function composeBoatyardMenu(source,expectedSHA256){
+ assert.equal(sha(source),expectedSHA256);assert(source.includes("import {COASTAL_BOATYARD_NAMES}"));assert.equal(source.split(before).length,2);assert.equal(source.split(after).length,1);
+ const candidate=source.replace(before,after);assert.equal(candidate.replace(after,before),source);return candidate;
+}
+export function applyFrozenEdits(source,edits){for(const edit of edits){assert.equal(source.split(edit.before).length,2);source=source.replace(edit.before,edit.after);}return source;}
+export async function compositionInputs(){
+ await capacity();const pins={};for(const row of INPUT_READY){const ready=JSON.parse(await pin(row));pins[row.path]=row.sha256;for(const [file,hash]of Object.entries(ready.files)){await pin({path:file,sha256:hash});pins[file]=hash;}}
+ const travel=JSON.parse(await pin(TRAVEL)),controls=JSON.parse(await pin(CONTROLS)),standalone=JSON.parse(await read(NS+'/manifest.json')),base=JSON.parse(await pin(NATIVE_COHORT));for(const row of [TRAVEL,CONTROLS,NATIVE_COHORT])pins[row.path]=row.sha256;
+ assert.equal(travel.applied,false);assert.equal(travel.applicationRows.length,15);assert.equal(travel.files.length,26);assert.equal(controls.sourceOnly,true);assert.equal(controls.actualPrivateCompiled,false);assert.equal(controls.sourceRows.length,2);assert.deepEqual(controls.baseCompiledCohort,NATIVE_COHORT);
+ for(const row of [...travel.files,...controls.sourceRows]){await pin({path:row.candidate,sha256:row.afterSHA256});pins[row.candidate]=row.afterSHA256;}
+ const travelWorld=travel.applicationRows.find(row=>row.file===WORLD),controlWorld=controls.sourceRows.find(row=>row.file===WORLD),controlCSS=controls.sourceRows.find(row=>row.file===CSS);
+ assert.equal(travelWorld.afterSHA256,'3cbc27fb1e6ebaf87a4ccb4c627faee54f0c70ac54ba49f1c7019f18335ece82');assert.equal(controlWorld.afterSHA256,'a94e88e2b735b0a7dbb50b20e9eae61ddb33e13ddd281b91b4ffabc5937799e8');assert.equal(controlCSS.afterSHA256,'96ec80de1927f316cf35e28fcb2f64ecb9197e15843ddaacd085a0759c09bc76');
+ for(const row of [standalone.ordinary.applicationRow,standalone.native.applicationRow]){await pin({path:row.candidate,sha256:row.afterSHA256});pins[row.candidate]=row.afterSHA256;}
+ for(const input of base.adapterInputs){await pin(input);pins[input.path]=input.sha256;}await pin({path:controlCSS.beforePath,sha256:controlCSS.beforeSHA256});pins[controlCSS.beforePath]=controlCSS.beforeSHA256;
+ return{pins,travel,controls,standalone,base,travelWorld,controlWorld,controlCSS};
+}
+export async function prepareComposition(){
+ await capacity(524288);await assert.rejects(fs.access(path.resolve(ROOT,PROPOSAL)));const input=await compositionInputs();await fs.mkdir(path.resolve(ROOT,COMPOSITION),{recursive:true});const variants={};
+ for(const [edition,row]of [['futureTravel243',input.travelWorld],['nativeControlsSource3',input.controlWorld]]){
+  const source=(await pin({path:row.candidate,sha256:row.afterSHA256})).toString(),candidate=composeBoatyardMenu(source,row.afterSHA256),file=COMPOSITION+'/candidates/'+edition+'/OpeningWorld.jsx';await fs.mkdir(path.dirname(path.resolve(ROOT,file)),{recursive:true});await fs.writeFile(path.resolve(ROOT,file),candidate,{flag:'wx'});
+  const sparse={file:WORLD,beforePath:row.candidate,beforeSHA256:row.afterSHA256,candidate:file,afterSHA256:sha(candidate),onlyInheritedMenuDelta:true,allOtherFutureVariantBytesExact:true,applied:false};
+  const menuRow=edition==='futureTravel243'?input.standalone.ordinary.applicationRow:input.standalone.native.applicationRow,menuSource=(await pin({path:menuRow.candidate,sha256:menuRow.afterSHA256})).toString(),baseSource=menuSource.replace(after,before);assert.equal(sha(baseSource),menuRow.beforeSHA256);assert.equal(sha(applyFrozenEdits(baseSource,row.edits)),row.afterSHA256);assert.equal(applyFrozenEdits(menuSource,row.edits),candidate);
+  variants[edition]={edition,sparseMenuRow:sparse,compositionCommutesWithExactFrozenEdits:true,combinedApplicationRows:edition==='futureTravel243'?input.travel.applicationRows.map(r=>r.file===WORLD?{...r,candidate:file,afterSHA256:sparse.afterSHA256,originalTravelRowSHA256:sha(JSON.stringify(r))}:r):input.controls.sourceRows.map(r=>r.file===WORLD?{...r,candidate:file,afterSHA256:sparse.afterSHA256,originalControlsRowSHA256:sha(JSON.stringify(r))}:r),actualApplication:false,actualNewCompile:false,actualNewRuntimeOrBrowserAdmission:false};
+ }
+ const native=variants.nativeControlsSource3;native.retainedNativeRestoreIntegration=input.base.nativeRestoreIntegration;native.retainedNativeSavedRouteDeclaration=input.base.nativeSavedRouteContinuation;native.originalRendererInputDigest=input.base.rendererSourceCohortSHA256;native.expectedAdapterInputs=input.base.adapterInputs.map(({file,sha256})=>({file,sha256:file===WORLD?native.sparseMenuRow.afterSHA256:sha256}));native.expectedAdapterInputs.push({file:CSS,sha256:input.controlCSS.afterSHA256});native.expectedRendererInputDigest=rendererDigest(native.expectedAdapterInputs);native.separateCSSDigestRequired=true;native.CSSCandidateRemainsExact=input.controlCSS;
+ const proposal={schemaVersion:1,sourceOnly:true,inputReadiness:INPUT_READY,originalTravelProposal:TRAVEL,originalControlsProposal:CONTROLS,baseNativeCohort:NATIVE_COHORT,protectedPins:input.pins,variants,travelMediaAndFourteenOtherSourceRowsExact:true,travelPlacesReference:243,travelPeopleReference:229,controlsTwoRowsExactExceptDeclaredMenuDelta:true,originalStandaloneCombinedFlagStillPending:true,nativeFuture243VariantDeclared:false,actualPlayedParentsAdmitted:0,genuineParentsAndSeparateNewRuntimePreflightRequired:true,originalRuntimeAndHostGuardsChanged:false,actualApplication:false,actualBuild:0,actualBrowser:0,actualInstalled:false,actualPlayerAcceptance:false,qualifiedHumanOwnerAcceptance:'pending',published:false};
+ await fs.writeFile(path.resolve(ROOT,PROPOSAL),JSON.stringify(proposal,null,2)+'\n',{flag:'wx'});return{proposal:PROPOSAL,sha256:sha(await read(PROPOSAL)),variants:Object.fromEntries(Object.entries(variants).map(([id,v])=>[id,{before:v.sparseMenuRow.beforeSHA256,after:v.sparseMenuRow.afterSHA256,expectedRendererInputDigest:v.expectedRendererInputDigest}])),actualApplication:false,actualBuild:0,actualBrowser:0,published:false};
+}
+export async function compositionRecipe(edition){
+ assert(['futureTravel243','nativeControlsSource3'].includes(edition));const p=JSON.parse(await pin({path:PROPOSAL,sha256:PROPOSAL_SHA256}));for(const [file,hash]of Object.entries(p.protectedPins))await pin({path:file,sha256:hash});const v=p.variants[edition],row=v.sparseMenuRow;const original=(await pin({path:row.beforePath,sha256:row.beforeSHA256})).toString();assert.equal((await pin({path:row.candidate,sha256:row.afterSHA256})).toString(),composeBoatyardMenu(original,row.beforeSHA256));assert.equal(v.actualApplication,false);assert.equal(p.originalRuntimeAndHostGuardsChanged,false);
+ const combinedApplicationRows=v.combinedApplicationRows.map(r=>r.file===WORLD?{...r,edits:[...r.edits,{before,after}],exactAdditionalMenuEditDeclared:true}:r);
+ const originalMenuRow=edition==='futureTravel243'?(await compositionInputs()).standalone.ordinary.applicationRow:(await compositionInputs()).standalone.native.applicationRow,originalBeforeMenu=(await pin({path:originalMenuRow.candidate,sha256:originalMenuRow.afterSHA256})).toString().replace(after,before);
+ assert.equal(sha(originalBeforeMenu),originalMenuRow.beforeSHA256);assert.equal(applyFrozenEdits(originalBeforeMenu,combinedApplicationRows.find(r=>r.file===WORLD).edits),(await pin({path:row.candidate,sha256:row.afterSHA256})).toString());
+ return{sourceOnly:true,edition,sparseMenuRows:[row],combinedApplicationRows,effectiveWorldRowIncludesOriginalFrozenEditsPlusOneDeclaredMenuEdit:true,proposalCombinedRowsRetainOriginalEditsForProvenance:true,sourceCompositionReady:true,actualApplication:false,compileExecutionAllowed:false,actualNewRuntimeOrBrowserAdmission:false,oldGuardsRemainHistorical:true,genuineFourRoleParentAdmissionRequired:edition==='futureTravel243',nativeRetainedSaveAndSource3InputAdmissionRequired:edition==='nativeControlsSource3',separateExactCombinedApplicationCompileAndRuntimePreflightDeclarationRequired:true,variant:v,originalDeclarations:[TRAVEL,CONTROLS],published:false};
+}
+if(process.argv[1]===fileURLToPath(import.meta.url)){if(process.argv[2]==='--prepare'){assert.equal(process.argv.length,3);console.log(JSON.stringify(await prepareComposition()));}else{assert.equal(process.argv.length,3);console.log(JSON.stringify(await compositionRecipe(process.argv[2]),null,2));}}

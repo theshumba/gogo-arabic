@@ -1,0 +1,5 @@
+Use only .local/nativePackStorageContinuation/ready-source-hashes-v3.json. The first ready347457d1 is inadmissible: its source-freeze2.log was accidentally inventoried while active, then changed when the freezer printed its result. Actual read-only audit a7022f closed1 and preserved that mismatch. The first ready, logs, source, inventory and failed inputs remain unchanged.
+
+The separate v3 freezer excludes every file beginning source-freeze3, including its dot-suffixed log. It inventories only completed files, retains the invalid earlier ready as historical evidence, and pins the same unchanged final runtime and manifest a887e90f. This is a packaging successor, with no changed checker, renderer, learning or actual game.
+
+The original eleven source contracts and five storage cases remain genuine0. The exact Source4, current loopback origin and all original whole gates remain required. Follow nativePackStorageContinuationHandoff.md for the guarded fresh Root-plan/preflight/external-child recipe, after a successful exact v3 pin audit. New whole offline/player/native/human/owner acceptance remains pending.

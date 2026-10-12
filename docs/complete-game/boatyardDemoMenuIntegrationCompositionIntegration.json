@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "proposal": {"path": ".local/boatyardDemoMenuIntegration/composition1/proposal.json", "sha256": "5c2181052abf80de3821c96c8b6271053c281036e269b21c2296fe6736f3059d"},
+  "futureTravel243": {"beforeWorld": "3cbc27fb1e6ebaf87a4ccb4c627faee54f0c70ac54ba49f1c7019f18335ece82", "afterWorld": "cc2520ac6e67fb00f94b55332d3f9f30fd71b13dd2f0291c096a7481c5fc1941", "originalOtherSourceRowsExact": 14, "originalMediaDeclarationsExact": 157, "genuineFourRoleParentPolicyRequired": true, "native243RendererDeclared": false},
+  "nativeControlsSource3": {"beforeControlsWorld": "a94e88e2b735b0a7dbb50b20e9eae61ddb33e13ddd281b91b4ffabc5937799e8", "afterWorld": "3bee4b3b7bbe411b4d0a2f3d8ea4c0550eefef69033db2cf42f6e3c35d0432cf", "controlsCSSExact": "96ec80de1927f316cf35e28fcb2f64ecb9197e15843ddaacd085a0759c09bc76", "combinedFreshSource3Rows": 2, "adapterInputsIncludingSeparateCSS": 12, "otherPreviousInputsExact": 10, "prospectiveRendererInputDigest": "cb6967f8fb6e0b09a901c7cecc8cf692e7cea69fc05439ec94e33f7aaf86765c", "genuineRetainedSaveAndSource3AdmissionRequired": true, "newFourRoleDistrictPrerequisite": false},
+  "combinedWorldEffectiveEdits": "Original frozen edits plus exactly one inherited Boatyard menu spread",
+  "proposalWorldEdits": "Original edits retained for provenance; use the effective recipe",
+  "oldStandalonePendingFlagUnchanged": true,
+  "originalPackagesAndGuardsChanged": false,
+  "actualApplication": false,
+  "actualCompile": false,
+  "actualNewRuntimeOrBrowserAdmission": false,
+  "actualInstalled": false,
+  "actualWhole": false,
+  "actualPlayerAcceptance": false,
+  "rootNewExactApplicationCompilePreflightRequired": true,
+  "acceptedCountsUnchanged": {"districts": 37, "pages": 6, "mainPieces": 30},
+  "qualifiedHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

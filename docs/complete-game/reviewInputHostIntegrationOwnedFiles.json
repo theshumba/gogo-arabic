@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    "scripts/reviewInputHostIntegrationCore.mjs",
+    "scripts/reviewInputHostIntegrationPrepare.mjs",
+    "scripts/reviewInputHostIntegrationRecipe.mjs",
+    "scripts/reviewInputHostIntegrationRuntime.mjs",
+    "scripts/reviewInputHostIntegrationRootPrepare.mjs",
+    "scripts/reviewInputHostIntegrationRootCompile.mjs",
+    "scripts/reviewInputHostIntegrationPreflight.mjs",
+    "scripts/reviewInputHostIntegrationModule.mjs",
+    "scripts/reviewInputHostIntegrationImportFixture.mjs",
+    "scripts/reviewInputHostIntegration-tests.mjs",
+    "scripts/reviewInputHostIntegrationFreeze.mjs",
+    "docs/complete-game/reviewInputHostIntegrationOwnedFiles.json",
+    "docs/complete-game/reviewInputHostIntegration.md",
+    "docs/complete-game/reviewInputHostIntegrationRootRecipe.md"
+  ],
+  "privateNamespace": ".local/reviewInputHostIntegration",
+  "sharedSourceWrites": 0,
+  "ordinaryBuilds": 0,
+  "actualGameBrowsers": 0,
+  "actualWholeJourneys": 0,
+  "published": false
+}

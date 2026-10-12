@@ -1,0 +1,40 @@
+{
+  "sourceOnly": true,
+  "scope": "Explicit normal11 current resource-body lifecycle continuation on exact V10 with every original guard unchanged",
+  "files": [
+    "scripts/boatyardResourceDrainContinuation-bootstrap.mjs",
+    "scripts/boatyardResourceDrainContinuation-contracts.mjs",
+    "scripts/boatyardResourceDrainContinuation-fixture.mjs",
+    "scripts/boatyardResourceDrainContinuation-result.mjs",
+    "scripts/boatyardResourceDrainContinuation-source.mjs",
+    "scripts/boatyardResourceDrainContinuation.mjs",
+    "scripts/boatyardResourceDrainContinuationFirefox.mjs",
+    "scripts/boatyardResourceDrainContinuationFreeze.mjs",
+    "scripts/boatyardResourceDrainContinuationPrepare.mjs",
+    "docs/complete-game/boatyardResourceDrainContinuationHandoff.md",
+    "docs/complete-game/boatyardResourceDrainContinuationResources.json",
+    "docs/complete-game/boatyardResourceDrainContinuationContract.json",
+    "docs/complete-game/boatyardResourceDrainContinuationInventory.json",
+    "docs/complete-game/boatyardResourceDrainContinuationOwnedFiles.json"
+  ],
+  "exclusivePrivateNamespace": ".local/boatyardResourceDrainContinuation",
+  "allPreviousFilesImmutable": true,
+  "sharedGameSourceWrites": false,
+  "actualWholeJourney": false,
+  "published": false,
+  "hashes": {
+    "scripts/boatyardResourceDrainContinuation-bootstrap.mjs": "2a222d467096b149e0eaf38d78052bafeaeb1e442430614548cd2fef24b634d8",
+    "scripts/boatyardResourceDrainContinuation-contracts.mjs": "daa91f5a415bac28cff8a4f05ed28e17026935921123f9f1b9b1ce901a51e74a",
+    "scripts/boatyardResourceDrainContinuation-fixture.mjs": "63453818459882c7dfbe9c4fd3dece77785aefa1cbdd2974a0a47040200ff713",
+    "scripts/boatyardResourceDrainContinuation-result.mjs": "55d51c12485dcf234744946db9475198fcd55e425fdd3c7ae52dd2fb8e733e2b",
+    "scripts/boatyardResourceDrainContinuation-source.mjs": "9533588fd6350a203bac504aabf821a306dd55242d0fdef0b54d72d2ea88c848",
+    "scripts/boatyardResourceDrainContinuation.mjs": "54243ade6bd1af68831339b883034ba0a00b39f1f63a4f68b4d1dcdd435d8d1a",
+    "scripts/boatyardResourceDrainContinuationFirefox.mjs": "cd0edbca8219026c5bd79ca0f2deb0b16ccc8fb72f012320e68dbcbf4c991143",
+    "scripts/boatyardResourceDrainContinuationFreeze.mjs": "180ae9cb2b1b6abcec085bbbf5c520f4e99b6b7e5f8559ea8f98864cfa9990f1",
+    "scripts/boatyardResourceDrainContinuationPrepare.mjs": "d399b2e22aca67174cbfcbdf3864e424b3deebda17a3215fec8ce6a396ce8b67",
+    "docs/complete-game/boatyardResourceDrainContinuationHandoff.md": "e796833862dc50e3d2dd4bb66c1f9c19b9a9ad450595be3487c1cbccc25a912a",
+    "docs/complete-game/boatyardResourceDrainContinuationResources.json": "bcf9b92aed3098a620d36937b4addf311e11266be6cb634539f6b19ede783fc3",
+    "docs/complete-game/boatyardResourceDrainContinuationContract.json": "b06f5a4ca0435ca398532348231d7f0e8cd4cbd1ad3a88d943c947b696a05e24",
+    "docs/complete-game/boatyardResourceDrainContinuationInventory.json": "77f115d2350bb437cb4144208ef5f0ffd2fa28be6d9815a3a4a7322637dbbc28"
+  }
+}

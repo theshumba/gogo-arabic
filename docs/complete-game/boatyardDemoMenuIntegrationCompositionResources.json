@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "scope": "Independent composition1 source packet, original standalone19-private-file inventory remains unchanged",
+  "protectedPins": 96,
+  "existingReadyDocumentsPinned": 3,
+  "newWorldCandidates": 2,
+  "sourcePrepare": {"tool": "3615d3", "exitCode": 0, "rawTool": ".local/boatyardDemoMenuIntegration/composition1/prepare.actual-tool.json"},
+  "finalSourceTests": {"tool": "d6a0df", "childPID": 35150, "exitCode": 0, "passed": 6, "failed": 0, "skipped": 0, "terminal": ".local/boatyardDemoMenuIntegration/composition1/green-fourth.terminal.json", "rawTool": ".local/boatyardDemoMenuIntegration/composition1/green-fourth.actual-tool.json"},
+  "retainedIntermediateFailure": {"tool": "e32c4f", "exitCode": 1, "testsStarted": false, "reason": "Duplicate local original declaration, corrected before final source run", "rawTool": ".local/boatyardDemoMenuIntegration/composition1/green-second.syntax-failure.actual-tool.json", "bothInputsPreserved": true},
+  "earlierSourceOutcomes": [{"tool": "205161", "childPID": 34525, "exitCode": 0, "terminal": ".local/boatyardDemoMenuIntegration/composition1/green-first.terminal.json"}, {"tool": "7baa63", "childPID": 35006, "exitCode": 0, "terminal": ".local/boatyardDemoMenuIntegration/composition1/green-third.terminal.json"}],
+  "actualFutureMapDataReferenceCount": 243,
+  "sixActualBoatyardStartsSafeInSourceFixture": true,
+  "fixtures": "Synthetic control bindings and Node source overlays, no account, game, parent, compiler host or speaking evidence",
+  "workerActions": {"sharedOrOldPackageWrites": 0, "rootAllocation": 0, "build": 0, "browser": 0, "server": 0, "network": 0, "playback": 0, "microphone": 0, "delete": 0, "git": 0},
+  "fullGameSuite": "Not run against unapplied future compositions; six bounded source contracts and current parsers only",
+  "rootMutableActualPackagesPlansAndRuns": "Must use separately declared namespaces; excluded from this source freeze",
+  "liveWorkerOwnedProcesses": [],
+  "reserveBytes": 1610612736,
+  "published": false
+}

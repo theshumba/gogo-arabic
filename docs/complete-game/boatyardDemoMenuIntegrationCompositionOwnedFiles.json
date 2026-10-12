@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "fileCount": 8,
+  "files": [
+    "scripts/boatyardDemoMenuIntegrationComposition.mjs",
+    "scripts/boatyardDemoMenuIntegrationComposition.test.mjs",
+    "scripts/boatyardDemoMenuIntegrationCompositionFreeze.mjs",
+    "scripts/boatyardDemoMenuIntegrationCompositionSourceTests.mjs",
+    "docs/complete-game/boatyardDemoMenuIntegrationCompositionHandoff.md",
+    "docs/complete-game/boatyardDemoMenuIntegrationCompositionIntegration.json",
+    "docs/complete-game/boatyardDemoMenuIntegrationCompositionResources.json",
+    "docs/complete-game/boatyardDemoMenuIntegrationCompositionOwnedFiles.json"
+  ],
+  "hashesExceptSelf": {
+    "scripts/boatyardDemoMenuIntegrationComposition.mjs": "0dedddb4142415913693ddf68b59ad94f8ea01a977e61a213a3b68ea56eb7543",
+    "scripts/boatyardDemoMenuIntegrationComposition.test.mjs": "877b272fca02559e98e6307eb5bc2e60b692f02470389bcbb23744e34c639647",
+    "scripts/boatyardDemoMenuIntegrationCompositionFreeze.mjs": "43b6720a5280944ff6c69ee6dc363d28cc031cb949cbe73552fcf2f320bfd113",
+    "scripts/boatyardDemoMenuIntegrationCompositionSourceTests.mjs": "46449064bdd866708ca7a3697a7e3df386c85e886654f8e9efa597f77bddc758",
+    "docs/complete-game/boatyardDemoMenuIntegrationCompositionHandoff.md": "fd1f5ea7c7021718d47518b76eb9323d27aaf783ab0bf19712ae4e717b915f9e",
+    "docs/complete-game/boatyardDemoMenuIntegrationCompositionIntegration.json": "becd6f15718153f004ebc427a7f4cd48bfd36b2754a67c0df812edc544613bf0",
+    "docs/complete-game/boatyardDemoMenuIntegrationCompositionResources.json": "c3100c80106b0343a666f3a2e3d6277bffbfd8800434ab195ad5503cb7a853f5"
+  },
+  "ownership": "Only separately named Composition scripts/docs and .local/boatyardDemoMenuIntegration/composition1; original standalone11 and all older packages untouched",
+  "proposal": {
+    "path": ".local/boatyardDemoMenuIntegration/composition1/proposal.json",
+    "sha256": "5c2181052abf80de3821c96c8b6271053c281036e269b21c2296fe6736f3059d"
+  },
+  "actualApplication": false,
+  "actualBuild": 0,
+  "actualBrowser": 0,
+  "published": false
+}

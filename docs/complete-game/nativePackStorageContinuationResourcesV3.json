@@ -1,0 +1,79 @@
+{
+  "sourceOnly": true,
+  "manifest": {
+    "path": ".local/nativePackStorageContinuation/manifest-v3.json",
+    "sha256": "a887e90fd10aa893e532a44596296f5e75dfaddef750db8e7b1f37a8872a18c6"
+  },
+  "sourceTests": 11,
+  "skipped": 0,
+  "actualSourceProcess": {
+    "path": ".local/nativePackStorageContinuation/source-final-process.json",
+    "sha256": "8f4cac3a2309933f51544e3f1b379620fa88d65ab0aa53828db21c26d68cbdf1"
+  },
+  "actualSourceLog": {
+    "path": ".local/nativePackStorageContinuation/source-final.log",
+    "sha256": "be9218624d304ac4fb005bfe00a80074e16dc45d95b40f335a89679cec90a9a3"
+  },
+  "actualSourceTool": {
+    "path": ".local/nativePackStorageContinuation/source-final-tool-terminal.json",
+    "sha256": "a1f47639e7e0195510ca2260e2b340686cd0dbe94eef969e9decc251f8dff305"
+  },
+  "actualToolChunk": "322a38",
+  "actualSourceExitCode": 0,
+  "parserChecks": [
+    {
+      "file": "scripts/nativePackStorageContinuationPrepare.mjs",
+      "exitCode": 0
+    },
+    {
+      "file": "scripts/nativePackStorageContinuationFirefox.mjs",
+      "exitCode": 0
+    },
+    {
+      "file": "scripts/nativePackStorageContinuationPlan.mjs",
+      "exitCode": 0
+    },
+    {
+      "file": "scripts/nativePackStorageContinuationStorageTests.mjs",
+      "exitCode": 0
+    },
+    {
+      "file": "scripts/nativePackStorageContinuationSourceTests.mjs",
+      "exitCode": 0
+    },
+    {
+      "file": "scripts/nativePackStorageContinuationFreeze.mjs",
+      "exitCode": 0
+    },
+    {
+      "file": "scripts/nativePackStorageContinuationFreezeV3.mjs",
+      "exitCode": 0
+    },
+    {
+      "file": ".local/nativePackStorageContinuation/preparation3/driver-candidates/scripts/nativeRestoreIntegrationFirefox.mjs",
+      "exitCode": 0
+    },
+    {
+      "file": ".local/nativePackStorageContinuation/preparation3/driver-candidates/scripts/nativeStreamingApplicationJourney.mjs",
+      "exitCode": 0
+    },
+    {
+      "file": ".local/nativePackStorageContinuation/preparation3/driver-candidates/scripts/nativeStreamingApplicationPreflight.mjs",
+      "exitCode": 0
+    }
+  ],
+  "storageFixture": "Installed exact adapter and fake-indexeddb; no actual offline/player record",
+  "retainedRealFailure": {
+    ".local/complete-game-evidence/native-download-controls-reader-20261012T063010Z/actual-native-download-controls-whole-process.json": "0a4dad0dedb0358faf1c4f7c82dd29bb726d07b989e60489d5b3377e669b6ed4",
+    ".local/complete-game-evidence/native-download-controls-reader-20261012T063010Z/actual-native-download-controls-whole.log": "cbcaa3d02bf98c41b812341f7aa76e70151cc052fdefa5ab151cd03564c115bf",
+    ".local/nativeStreamingApplication/runs/native-settlement-lifecycle-saved-route-download-controls-reader-download-controls-20261012T063010Z/result.json": "d9ae9599d07fbd4e31d8304ab010ba5989834840dbe045072a6fedbfc4d5e4f8"
+  },
+  "actualRawRecordCaptured": false,
+  "sparseJourneyReadEdits": 1,
+  "productOrLearningChanges": 0,
+  "actualBuild": 0,
+  "actualWhole": 0,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

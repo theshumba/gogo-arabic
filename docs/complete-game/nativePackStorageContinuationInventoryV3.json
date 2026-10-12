@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "files": [
+    {
+      "path": ".local/nativePackStorageContinuation/driver-candidates/scripts/nativeRestoreIntegrationFirefox.mjs",
+      "sha256": "0c5f67b2aa8ff8bb3331f9f5ed6aa97155bbd3606f247f329e0a34974655f6ff",
+      "bytes": 5557
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/driver-candidates/scripts/nativeStreamingApplicationJourney.mjs",
+      "sha256": "72de6ad72301b7a4a469dd25aca648418da180460a71cac5dbd2eab2adf6dacd",
+      "bytes": 17113
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/driver-candidates/scripts/nativeStreamingApplicationPreflight.mjs",
+      "sha256": "9de5ec9c5d27a2d2f397721f30765f7dbb11cd97e9caf49fe77c4eb6a2638d19",
+      "bytes": 9119
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/failed-freeze1/scripts/nativePackStorageContinuationFreeze.mjs",
+      "sha256": "d39edb2f42a7b6f9b023da7cd7bc06182bb88d7ee3d185e3b99b7ccb6ffa6cc7",
+      "bytes": 4882
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/failed-prepare1/exact-failed-inputs.json",
+      "sha256": "f1fa682a508614914ac713b37e26bfd657601f1c3831e31a016cbd4349e34b38",
+      "bytes": 561
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/failed-prepare1/scripts/nativePackStorageContinuationFirefox.mjs",
+      "sha256": "510d93527c48afeac70e30bf7b67eddeb21916730c1f73674a9329f6182bcb61",
+      "bytes": 3549
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/failed-prepare1/scripts/nativePackStorageContinuationPrepare.mjs",
+      "sha256": "7f47679642f81692ea3d2ff4c3cbeea31d7953098b89a9ee74c303c966a17f1a",
+      "bytes": 11542
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/failed-prepare1/scripts/nativePackStorageContinuationStorageTests.mjs",
+      "sha256": "bbacef6b224038605cb76282c4acd6a7f9836be85cacf548f2175135dc9a974a",
+      "bytes": 4872
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/failed-prepare1/tool-terminal.json",
+      "sha256": "372db6bfeaaf4923a6dd3406cec47582f8a8ec74364ecfd7fd2f4f084a89275e",
+      "bytes": 6690
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/manifest-v3.json",
+      "sha256": "a887e90fd10aa893e532a44596296f5e75dfaddef750db8e7b1f37a8872a18c6",
+      "bytes": 11329
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/manifest.json",
+      "sha256": "4b32bc86be234df76c7a7d80fdc35001393acccd5d3fda7a4bc250fd75a11377",
+      "bytes": 11329
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/preparation2/driver-candidates/scripts/nativeRestoreIntegrationFirefox.mjs",
+      "sha256": "0c5f67b2aa8ff8bb3331f9f5ed6aa97155bbd3606f247f329e0a34974655f6ff",
+      "bytes": 5557
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/preparation2/driver-candidates/scripts/nativeStreamingApplicationJourney.mjs",
+      "sha256": "72de6ad72301b7a4a469dd25aca648418da180460a71cac5dbd2eab2adf6dacd",
+      "bytes": 17113
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/preparation2/driver-candidates/scripts/nativeStreamingApplicationPreflight.mjs",
+      "sha256": "9de5ec9c5d27a2d2f397721f30765f7dbb11cd97e9caf49fe77c4eb6a2638d19",
+      "bytes": 9119
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/preparation3/driver-candidates/scripts/nativeRestoreIntegrationFirefox.mjs",
+      "sha256": "0c5f67b2aa8ff8bb3331f9f5ed6aa97155bbd3606f247f329e0a34974655f6ff",
+      "bytes": 5557
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/preparation3/driver-candidates/scripts/nativeStreamingApplicationJourney.mjs",
+      "sha256": "72de6ad72301b7a4a469dd25aca648418da180460a71cac5dbd2eab2adf6dacd",
+      "bytes": 17113
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/preparation3/driver-candidates/scripts/nativeStreamingApplicationPreflight.mjs",
+      "sha256": "9de5ec9c5d27a2d2f397721f30765f7dbb11cd97e9caf49fe77c4eb6a2638d19",
+      "bytes": 9119
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/ready-source-hashes.json",
+      "sha256": "347457d17cbc4f52bf67931c8203081474e1e3ad7e0b747c17f2792fc5e3a47b",
+      "bytes": 8849
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-final-process.json",
+      "sha256": "8f4cac3a2309933f51544e3f1b379620fa88d65ab0aa53828db21c26d68cbdf1",
+      "bytes": 801
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-final-process.json.started.json",
+      "sha256": "4c601a76624daf679d56a1530c4bb097897e5bac5bd9a44583a4068b7fc55be5",
+      "bytes": 473
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-final-tool-terminal.json",
+      "sha256": "a1f47639e7e0195510ca2260e2b340686cd0dbe94eef969e9decc251f8dff305",
+      "bytes": 342
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-final.log",
+      "sha256": "be9218624d304ac4fb005bfe00a80074e16dc45d95b40f335a89679cec90a9a3",
+      "bytes": 960
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-freeze-failed-tool-terminal.json",
+      "sha256": "09d48945a1d6499db88b3a60aeab27f2ec9a8deae4bc7740ed8285c888873734",
+      "bytes": 343
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-freeze-process.json",
+      "sha256": "bbf3b5d9150305159d64b1e2bacf7c1b6f09848d78b8ae3cdffae0a7c30f54da",
+      "bytes": 797
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-freeze-process.json.started.json",
+      "sha256": "eb0b7301b7a907a8971c48e1bb8f4608a311aee8e9c969c43e856ea863f8866f",
+      "bytes": 469
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-freeze.log",
+      "sha256": "30e6392164fba3c8ab7819b3f3674148c21075f48fc6ed723079badfcd55dc62",
+      "bytes": 426
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-freeze2-process.json",
+      "sha256": "a0ec6360b7713a7619076f8814a8abcb78552db518dc7c053ace308ec1ce0a5c",
+      "bytes": 798
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-freeze2-process.json.started.json",
+      "sha256": "375c40a0a71b9104e978bb68b94c7e7f0fa747168a78cbc41ebe7de04f52e1d8",
+      "bytes": 470
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-freeze2.log",
+      "sha256": "9d09ccd87e2d4f13bc236b63742d9b8685e99866dc0004b9d1a350d27a30f451",
+      "bytes": 286
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-green-process.json",
+      "sha256": "a692ea43f9839ae940946bd617d3e7b202d3dd5d0526218a676dfff27c0a601f",
+      "bytes": 801
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-green-process.json.started.json",
+      "sha256": "80a1973681b847568c72b0396b5e723bfb48de2be091cc03197a8dc29440d7da",
+      "bytes": 474
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-green-tool-terminal.json",
+      "sha256": "b4be497257ef4c75b2737a5e6614c22e8aee35a11d6d6dffca21e178fc1b3d18",
+      "bytes": 342
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-green.log",
+      "sha256": "4beae26615e17dc66487c8962323406b6ffed0f1d7fef1023b0409e516860b8a",
+      "bytes": 425
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-inputs.json",
+      "sha256": "7c7f829d80d3c2e10026d46ad2f5f9621ed8b0726ca3e19ce899ae9532b9e98b",
+      "bytes": 985
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-prepare2-process.json",
+      "sha256": "cd64e73f8e4ebc255825b117cb06b2a39167db6eeda32917ed5bea32c746c18e",
+      "bytes": 799
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-prepare2-process.json.started.json",
+      "sha256": "3f587564592414708ec2127b50804204f9aab5ce63c1e351a651443fb435d6be",
+      "bytes": 472
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-prepare2-tool-terminal.json",
+      "sha256": "9456844643f6392fb4d746cde700ae2776bdeca09af2da4f2d6d38a0b5212165",
+      "bytes": 345
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-prepare2.log",
+      "sha256": "9cc60c85a4f71746c67bbda040f15822bf26edcfb5757934689ad78481da19ca",
+      "bytes": 238
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-prepare3-process.json",
+      "sha256": "f17658e4a7fc2df9c0e0a6e173c0d74452c590c98fcd3c28405160099b275313",
+      "bytes": 800
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-prepare3-process.json.started.json",
+      "sha256": "a853b71b6c360f075cd9cd9d66db0e89710ebe29b21562612c7713531109c93b",
+      "bytes": 472
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-prepare3-tool-terminal.json",
+      "sha256": "7aee1c53d87a4a8a8596d5b30f23901ba3990ac79d0327f94245e5214ebb395a",
+      "bytes": 344
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-prepare3.log",
+      "sha256": "7d13b3b39828cc38f9b4c3e05074f9841d3cbbea1f0ba61e6ab8415cf0eb5615",
+      "bytes": 241
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-red-process.json",
+      "sha256": "fc6360f8144b926225bf0b98601cddc38df34d1740b55e682a3633e802440077",
+      "bytes": 799
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-red-process.json.started.json",
+      "sha256": "ef675ede42e12bb3189a78303ea86f1f63c111fd8d5b0335db1035099d6a6722",
+      "bytes": 472
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-red-tool-terminal.json",
+      "sha256": "c8ae9e5d41c4b6fdb6eb40b6ca91a0cfc2f636cfe6aacd081fcf50b7aef89ed1",
+      "bytes": 340
+    },
+    {
+      "path": ".local/nativePackStorageContinuation/source-red.log",
+      "sha256": "d87607760a00a83fbe0ff65f98a26a348626729dfd3d66690df9883b48652f1e",
+      "bytes": 3579
+    }
+  ],
+  "fileCount": 46,
+  "totalBytes": 177063,
+  "rootMutablePlansAndActiveFreezeExcluded": true,
+  "actualWholeAcceptance": false,
+  "published": false
+}

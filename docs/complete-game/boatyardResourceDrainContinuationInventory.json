@@ -1,0 +1,174 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/boatyardResourceDrainContinuation/actual-after-final-tool.json": {
+      "sha256": "c30de21502416ee4920d8f2202a3b2d4f8473fc455bcfa2ecdf3830f0efd1560",
+      "bytes": 345
+    },
+    ".local/boatyardResourceDrainContinuation/actual-after-process.json": {
+      "sha256": "458e21186cec4a6c9ecc3776ac0e8698944ac0d7d97b54cb94383596823f336e",
+      "bytes": 807
+    },
+    ".local/boatyardResourceDrainContinuation/actual-after-process.json.started.json": {
+      "sha256": "716059c4fabf6c986aaf1a94def48953630ee45ec1401102edfbcd8b51285f90",
+      "bytes": 478
+    },
+    ".local/boatyardResourceDrainContinuation/actual-after.log": {
+      "sha256": "d27a365b91edaf1cfc3c6a1032ea9f373d20bd320a964e8f80da4a3ff6cb24b2",
+      "bytes": 1429
+    },
+    ".local/boatyardResourceDrainContinuation/actual-afterFinal-tool.json": {
+      "sha256": "c30de21502416ee4920d8f2202a3b2d4f8473fc455bcfa2ecdf3830f0efd1560",
+      "bytes": 345
+    },
+    ".local/boatyardResourceDrainContinuation/actual-afterLaunch-tool.json": {
+      "sha256": "7bd473a1691baf610b54e6db1d736b1fbf82724b8f04d09affaec219e436fcbf",
+      "bytes": 131
+    },
+    ".local/boatyardResourceDrainContinuation/actual-baseline-tool.json": {
+      "sha256": "7f25131b1bc1ce58d62f0dc7ae1296fbf2f4157026f413314fc3e97a33ecef97",
+      "bytes": 390
+    },
+    ".local/boatyardResourceDrainContinuation/actual-before-final-tool.json": {
+      "sha256": "2adb33885661f7a72b3bb5910698d4a09155f61928ff53b71ca50fa250fe618d",
+      "bytes": 346
+    },
+    ".local/boatyardResourceDrainContinuation/actual-before-process.json": {
+      "sha256": "ff00e7e8e4ef80e28002ec5380b959cab83effe4e0aa01a94eb8430b637b0f75",
+      "bytes": 808
+    },
+    ".local/boatyardResourceDrainContinuation/actual-before-process.json.started.json": {
+      "sha256": "a07ca17039bb3531ac92dc8d381966f5aa1f0f2f612838698e63ec615a382236",
+      "bytes": 479
+    },
+    ".local/boatyardResourceDrainContinuation/actual-before.log": {
+      "sha256": "d7737a79d17180656e4c2b80adf7ff1dd726b04800c1360312eeb2766f32b1e1",
+      "bytes": 2112
+    },
+    ".local/boatyardResourceDrainContinuation/actual-beforeFinal-tool.json": {
+      "sha256": "2adb33885661f7a72b3bb5910698d4a09155f61928ff53b71ca50fa250fe618d",
+      "bytes": 346
+    },
+    ".local/boatyardResourceDrainContinuation/actual-beforeLaunch-tool.json": {
+      "sha256": "f7bc103cdfa1a842b156876d2d79185f8a541db9d1767b5465d9b767c54dfd0c",
+      "bytes": 131
+    },
+    ".local/boatyardResourceDrainContinuation/actual-contract-final-tool.json": {
+      "sha256": "48059daa8460126e1cb3512b7ecf636abd3bbffb8f0f11aa406f507a86e7f23a",
+      "bytes": 347
+    },
+    ".local/boatyardResourceDrainContinuation/actual-contract-process.json": {
+      "sha256": "93918882c7959a31539455ba10bae402d1802594c3f76f2801bc4764cba2148c",
+      "bytes": 813
+    },
+    ".local/boatyardResourceDrainContinuation/actual-contract-process.json.started.json": {
+      "sha256": "8ff1e33cf5942dc86342a17bf4e20054151d766c2896c8b4026ec8c6c36a8cd2",
+      "bytes": 483
+    },
+    ".local/boatyardResourceDrainContinuation/actual-contract.log": {
+      "sha256": "b179572573296f7925ed40eac171242eb8d5312964c56ad34b17dc4f4481dedf",
+      "bytes": 225
+    },
+    ".local/boatyardResourceDrainContinuation/actual-contractFinal-tool.json": {
+      "sha256": "48059daa8460126e1cb3512b7ecf636abd3bbffb8f0f11aa406f507a86e7f23a",
+      "bytes": 347
+    },
+    ".local/boatyardResourceDrainContinuation/actual-contractLaunch-tool.json": {
+      "sha256": "c111676c30e93d7a420c14e4809e3770030a245ebcb277909694fa6edbe2303e",
+      "bytes": 131
+    },
+    ".local/boatyardResourceDrainContinuation/actual-prepare-tool.json": {
+      "sha256": "b56435d6effe01b6453423307cbe171c7f029e37e4b62d65b65d60432d05540b",
+      "bytes": 520
+    },
+    ".local/boatyardResourceDrainContinuation/actual-source-final-tool.json": {
+      "sha256": "41abcf3945b21d9106ec1a7d070e39ed4102d0b4158a09154ad319f732e546f1",
+      "bytes": 346
+    },
+    ".local/boatyardResourceDrainContinuation/actual-source-process.json": {
+      "sha256": "6682b6976ae70fdaa3947d1ce5ee15dcfce873f15247a5cfe405f2284ed6be48",
+      "bytes": 807
+    },
+    ".local/boatyardResourceDrainContinuation/actual-source-process.json.started.json": {
+      "sha256": "2ee0e13e7b5333fc5edd595f8660ba6b7683b1fe3106f89c5347f4b8e77c9f05",
+      "bytes": 478
+    },
+    ".local/boatyardResourceDrainContinuation/actual-source.log": {
+      "sha256": "22be4b8564d741497d93c3d9457020a43c09d455c66b2f2120b231d8ae2e0d3e",
+      "bytes": 212
+    },
+    ".local/boatyardResourceDrainContinuation/actual-sourceFinal-tool.json": {
+      "sha256": "41abcf3945b21d9106ec1a7d070e39ed4102d0b4158a09154ad319f732e546f1",
+      "bytes": 346
+    },
+    ".local/boatyardResourceDrainContinuation/actual-sourceLaunch-tool.json": {
+      "sha256": "ad62dee4a88bf414014cc9449e3bc4328bd47515dc5328707c6f0f605fb62eed",
+      "bytes": 130
+    },
+    ".local/boatyardResourceDrainContinuation/completed-source-inputs.json": {
+      "sha256": "5fee587afd2ed72f3b4f8bf52a57eda0810e3fb4a82936f6c45ebf1dee6d25eb",
+      "bytes": 1118
+    },
+    ".local/boatyardResourceDrainContinuation/contracts/first-20261012T065739Z/observations.json": {
+      "sha256": "e8682b1eab63ccb747c5ab8956839cf961159f6e663ad9d01654c3feb86c7be5",
+      "bytes": 9856
+    },
+    ".local/boatyardResourceDrainContinuation/fixtures/after-20261012T065343Z/observations.json": {
+      "sha256": "414737fbad99bfefa6c70255fce969d09eaac60b6d1920cca585024e5fc481b6",
+      "bytes": 1917
+    },
+    ".local/boatyardResourceDrainContinuation/fixtures/before-20261012T065129Z/failure.png": {
+      "sha256": "1050fc59860c9c72a2537a5b7ae5ea95242941e228c73112920bca8fd7b069d2",
+      "bytes": 13363
+    },
+    ".local/boatyardResourceDrainContinuation/fixtures/before-20261012T065129Z/failure.txt": {
+      "sha256": "9946f7abada6b6df5e3fa4768dbfb36f3e0240403965db10cd5644937b212a50",
+      "bytes": 255
+    },
+    ".local/boatyardResourceDrainContinuation/fixtures/before-20261012T065129Z/observations.json": {
+      "sha256": "25d29daead35ebb6900958c122916e0494bab9265fa61c565e14ef7f16cc0d26",
+      "bytes": 1849
+    },
+    ".local/boatyardResourceDrainContinuation/freeze-source-proof.json": {
+      "sha256": "55144dae75c4220947910c839662d7d14d2af861b3dedba65ba2b05c60ff3767",
+      "bytes": 3544
+    },
+    ".local/boatyardResourceDrainContinuation/preparation11/before/scripts/coastalBoatyardFirefoxDriver.mjs": {
+      "sha256": "d62f35a7747bdf059a937e73ba4789bb9d1cf4cb682adaad8229362d70556ffd",
+      "bytes": 12838
+    },
+    ".local/boatyardResourceDrainContinuation/preparation11/candidates/scripts/coastalBoatyardFirefoxDriver.mjs": {
+      "sha256": "501ab614c4f961336e5b46ec90ecc0c89161a3f6a483986e691c0831f8464723",
+      "bytes": 13080
+    },
+    ".local/boatyardResourceDrainContinuation/preparation11/manifest.json": {
+      "sha256": "4a2205501de56833c2879269081f31e7451b8f3d3d3419e91602d42fe4ce5225",
+      "bytes": 19316
+    },
+    ".local/boatyardResourceDrainContinuation/protected-before.json": {
+      "sha256": "a7784bd75078a32defe9a5c0c3af37d94ace9406923d8158da370dbb9d5c938c",
+      "bytes": 174577
+    },
+    ".local/boatyardResourceDrainContinuation/source-checks/first-20261012T070454Z/actual-read-only-preflights.json": {
+      "sha256": "27d42a6f303852e574a61b61e96234e1322682da419224629c22643220deb1c8",
+      "bytes": 1941
+    },
+    ".local/boatyardResourceDrainContinuation/source-checks/first-20261012T070454Z/observations.json": {
+      "sha256": "5a99fd7c736b8c03a31302c51d617259dbbd73b79daf40fb85656669095d3c7b",
+      "bytes": 3497
+    },
+    ".local/boatyardResourceDrainContinuation/source-checks/first-20261012T070454Z/source-hooks.json": {
+      "sha256": "ea8cffc32f15f5227fbd9f93663af3fa78666710687c65c8bdc2857c2751716d",
+      "bytes": 1300
+    }
+  },
+  "privateCount": 40,
+  "logicalBytes": 271783,
+  "heavyCopies": 0,
+  "sourceFixturesUnearned": true,
+  "failedWholeRemainsIneligible": true,
+  "actualWholeJourney": false,
+  "actualCohort": false,
+  "actualPlan": false,
+  "published": false
+}

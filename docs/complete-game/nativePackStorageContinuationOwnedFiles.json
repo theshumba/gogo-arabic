@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "allowlist": [
+    "scripts/nativePackStorageContinuationPrepare.mjs",
+    "scripts/nativePackStorageContinuationFirefox.mjs",
+    "scripts/nativePackStorageContinuationPlan.mjs",
+    "scripts/nativePackStorageContinuationStorageTests.mjs",
+    "scripts/nativePackStorageContinuationSourceTests.mjs",
+    "scripts/nativePackStorageContinuationFreeze.mjs",
+    "docs/complete-game/nativePackStorageContinuationHandoff.md",
+    "docs/complete-game/nativePackStorageContinuationResources.json",
+    "docs/complete-game/nativePackStorageContinuationInventory.json",
+    "docs/complete-game/nativePackStorageContinuationOwnedFiles.json"
+  ],
+  "sha256": {
+    "scripts/nativePackStorageContinuationPrepare.mjs": "10da1b4de970be21a1a59ef34045ff3ae649104b009023a380880dc577f217ca",
+    "scripts/nativePackStorageContinuationFirefox.mjs": "510d93527c48afeac70e30bf7b67eddeb21916730c1f73674a9329f6182bcb61",
+    "scripts/nativePackStorageContinuationPlan.mjs": "fe08ed24a92ab3f1767a2dbc7619e6a6c71a3b9963db47779d0139f7dbb0d2fc",
+    "scripts/nativePackStorageContinuationStorageTests.mjs": "206836c18de3643c19738047e68e58931ad6994116aedd19042fa9f8cdf25092",
+    "scripts/nativePackStorageContinuationSourceTests.mjs": "f14298366feaa19d86e4f3a8394a82717101cbe7d58760915e01919199d4304c",
+    "scripts/nativePackStorageContinuationFreeze.mjs": "7f285cb931f8782178f1e92974297f5a97271ecdeb7c1af81ce0c09e05d7af26",
+    "docs/complete-game/nativePackStorageContinuationHandoff.md": "eb65fdecc398185cd60ab19cdd615461202e319ca730fd5e36607f6baab0ec9f",
+    "docs/complete-game/nativePackStorageContinuationResources.json": "93edc287361ab1ed623b287a09f68d45024145cc16ff8da65b26e5dfcf3bcc00",
+    "docs/complete-game/nativePackStorageContinuationInventory.json": "7bf6fd0b8b84395bd7cc5ea78b835a79f35ea10e5fe6a7c38b1b38aa4462375d"
+  },
+  "selfHashOmitted": true,
+  "privateAndRootRecordsExcluded": true,
+  "actualWholeAcceptance": false,
+  "published": false
+}
