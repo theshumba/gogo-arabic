@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "1d208c56ed288360418e4958356c010215d1b2a4",
+  "currentLocalCheckpoint": "dd1b40903c818eafb98e0a6ab5c9e5be747a744f",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -397,8 +397,18 @@
     }
   },
   "activeWorkers": [
-    "/root/campaign_preview_product",
-    "/root/poststory_preview_composition"
+    {
+      "agent": "poststory_preview_composition",
+      "scope": "explicit functional later-world successor"
+    },
+    {
+      "agent": "poststory_distinct_cast",
+      "scope": "84 original local cast roles"
+    },
+    {
+      "agent": "native_catalog_product_compile",
+      "scope": "four authored continuing-life rooms and six roles"
+    }
   ],
   "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
   "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
@@ -5763,6 +5773,118 @@
     "event": {
       "path": ".local/complete-game-evidence/native-product-source-and-capacity-checkpoint-20261012T204124/event.json",
       "sha256": "abd9bfc11fe3211e30fdd1d25ea321f77c38591353b31aa8c7289af08e6d928b"
+    }
+  },
+  "campaignPostStoryNativeFinalization20261012T2110Z": {
+    "kind": "actual-private-native-finalization-and-independent-campaign-source-checkpoint",
+    "actualPrivateNativeProductCompiled": true,
+    "actualFinalizeToolID": "b82d26",
+    "actualFinalizeProcessPID": 56777,
+    "actualFinalizeExitCode": 0,
+    "actualNativeProduct": {
+      "path": ".local/nativeEditionCatalogLifecycleProduct/finalize/root-finalizations/root-life241-catalog-finalize-01/native-edition-catalog-product.json",
+      "sha256": "d3e5788c72cb2a9c74d45a851a847dfe8a8b0062722d8b8a15969daff270b83b"
+    },
+    "actualNativeSiteFiles": 4352,
+    "retainedFailedOuterExitCode": 1,
+    "retainedCheckpointCountAssertionFailure": {
+      "path": ".local/complete-game-evidence/campaign-poststory-native-finalization-checkpoint-20261012T2110Z/failed-initial-specification-assertion.json",
+      "sha256": "ef87c2835a981451e57b8e530d3afa85c9acede18a36f86d5213ad4bb7790d44"
+    },
+    "actualNativeInstalled": false,
+    "actualNativeOfflineAcceptance": false,
+    "actualWholeJourney": false,
+    "sourceCounts": {
+      "campaignCases": 18,
+      "postStoryReportedCases": 19,
+      "finalizationCases": 7
+    },
+    "postStoryOriginalToolID": null,
+    "postStoryOriginalSourcePID": null,
+    "postStoryOriginalReportedExitCode": 0,
+    "postStoryOriginalToolResultCaptured": false,
+    "postStoryNormalWorkGapRetained": true,
+    "distinctCastAndFunctionalSuccessorsPending": true,
+    "combinedOriginalPreparationClosed": true,
+    "actualCombinedGameCompiled": false,
+    "checkpointToolFormatFailureRetained": ".local/complete-game-evidence/campaign-poststory-native-finalization-checkpoint-20261012T2110Z/failed-tool-format-prepare.json",
+    "observedAtUTC": "2026-10-12T21:04:06.264349+00:00",
+    "expectedParentHEAD": "dd1b40903c818eafb98e0a6ab5c9e5be747a744f",
+    "packets": [
+      {
+        "key": "campaignCompletePreview6",
+        "ready": {
+          "path": ".local/complete-game-evidence/campaign-poststory-native-finalization-checkpoint-20261012T2110Z/campaign-ready.json",
+          "sha256": "a2109ce06e9dcef7b37e01e535a38012b32b16e98a377cf39f1b34c48c487957"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/campaign-poststory-native-finalization-checkpoint-20261012T2110Z/campaign-owned.json",
+          "sha256": "3c438f3e6c43956b74baff47ae4e13d6c8383c28651138a5933c4a7ee3da6f04"
+        },
+        "ownedFiles": 6,
+        "privateFiles": null,
+        "sourceContracts": 18,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "postStoryOriginal4",
+        "ready": {
+          "path": ".local/complete-game-evidence/campaign-poststory-native-finalization-checkpoint-20261012T2110Z/poststory-ready.json",
+          "sha256": "abce46112dcac14eabdd7b26debe6de1714e663e7c0284847b90d0d57024a9d8"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/campaign-poststory-native-finalization-checkpoint-20261012T2110Z/poststory-owned.json",
+          "sha256": "355eae4d04cb0a3eda1f3280479fd0b99cd0cda9c2ee0e3216c08e57318168fd"
+        },
+        "ownedFiles": 4,
+        "privateFiles": null,
+        "sourceContracts": 19,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "nativeProductFinalize6",
+        "ready": {
+          "path": ".local/nativeEditionCatalogLifecycleProduct/finalize/ready-source-hashes.json",
+          "sha256": "32209af89a3308f1641a0f4733bd206121cb5b5f09e87bdd751f074af653f43a"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/nativeEditionCatalogLifecycleProductFinalizeOwnedFiles.json",
+          "sha256": "5d8bd1d6de1b33e56c347188d8e7e768d4d13e0499b6e22b503ccd87974ab651"
+        },
+        "ownedFiles": 6,
+        "privateFiles": null,
+        "sourceContracts": 7,
+        "parsers": 3,
+        "actualSourceChildPID": 55228,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/campaign-poststory-native-finalization-checkpoint-20261012T2110Z/event.json",
+      "sha256": "5fd7f17bec924e017f0de8338a70d4dfb590efec94acf5099c582812e5d62e72"
     }
   }
 }

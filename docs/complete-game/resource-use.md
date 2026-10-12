@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+|2026-10-12 private native finalization and campaign/later-world source|7 finalizer cases,3 parsers;18 campaign cases;19 reported original post-story cases; actual finalizer tool b82d26 exit0|No repeated build, browser or play-through; outer failure and prior count assertion retained; owner files preserved.|
 | Fresh native product compiler and separate full-preview construction | Original Life241 measured1227 inputs, full Phaser/full Rex/vocabulary,31 measured of33 old renderer declarations, exact20 new catalog rows; source-only ordinary300 and16-destination paths. | Native13 cases/5 parsers pass; actual large builds unrun for disk capacity; current42 versus waiting100 callback assets. |
 | Newer native-edition catalog and registration | Actual Life241 source/index; exact existing worker channel and c860 finite media; declared candidate300/304 rules. | 10 owned files; 20 bounded cases and 6 parsers. Root concrete241 source composition succeeded; no new build, browser or installed update. |
 | Ending and later-home exact save schemas | Existing world progress V2 protocol, source NativeHost16 and RootExecution13/Normal11 admissions. | 20 owned files; 28 bounded source checks; no actual application, browser or configured service. |
