@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "fileCount": 10,
+  "files": [
+    "scripts/boatyardPublicTravel.test.mjs",
+    "scripts/boatyardPublicTravelControls.mjs",
+    "scripts/boatyardPublicTravelFirefox.mjs",
+    "scripts/boatyardPublicTravelFreeze.mjs",
+    "scripts/boatyardPublicTravelHarness.mjs",
+    "scripts/boatyardPublicTravelPrepare.mjs",
+    "docs/complete-game/boatyardPublicTravelHandoff.md",
+    "docs/complete-game/boatyardPublicTravelIntegration.json",
+    "docs/complete-game/boatyardPublicTravelResources.json",
+    "docs/complete-game/boatyardPublicTravelOwnedFiles.json"
+  ],
+  "hashesExceptSelf": {
+    "scripts/boatyardPublicTravel.test.mjs": "283e917381104a2661f32b2e2cb5caf7e8211778603e21003f35269d57ae076a",
+    "scripts/boatyardPublicTravelControls.mjs": "ae7471b634c2816746361a868450886c7648d499d82467f21df73be3d6b963f5",
+    "scripts/boatyardPublicTravelFirefox.mjs": "c277fef52cebbadf1dea3f2779b25a707fdbfb02281d0c2fdc4e5d06dd9dc375",
+    "scripts/boatyardPublicTravelFreeze.mjs": "67458ff505f1dc8eb322e88de2600e3cb9f586c41c3421a698bb8e00b7b07d3e",
+    "scripts/boatyardPublicTravelHarness.mjs": "90499eef25f10b7ab06bc6414bebf3798c1a6359ffc2d8b899c965e60fbcad47",
+    "scripts/boatyardPublicTravelPrepare.mjs": "a01820b56861d6d0f7391f7703ee6a88f820f2b61e30375839f7f01c6cfffc4a",
+    "docs/complete-game/boatyardPublicTravelHandoff.md": "7348a8f9c970ac18e814425c6ae62dcbfa19c7add7f8981eca4f5f8b1b7599ad",
+    "docs/complete-game/boatyardPublicTravelIntegration.json": "6d9a71a34a82f4334953cc88e0d72bf0d60d009476ffd1c856019e259ea9e481",
+    "docs/complete-game/boatyardPublicTravelResources.json": "c22210e2e25fd06c2fe77664e3172592747605546e5ca1d5447ade3c2739c360"
+  },
+  "ownership": "BoatyardPublicTravel source/docs/private namespace plus only preparation6-public-travel",
+  "manifest": {
+    "path": ".local/guidedBoatyard/preparation6-public-travel/manifest.json",
+    "sha256": "24cd45eed7ba1b8612bd8639c9162e4530b9f57927216585a0656a717e6b083d"
+  },
+  "productCandidatesApplied": false,
+  "sharedGameOrBuildWrites": 0,
+  "actualBrowser": 0,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

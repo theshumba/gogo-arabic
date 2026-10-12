@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "manifest": {
+    "path": ".local/guidedBoatyard/preparation6-public-travel/manifest.json",
+    "sha256": "24cd45eed7ba1b8612bd8639c9162e4530b9f57927216585a0656a717e6b083d"
+  },
+  "productProposal": {
+    "path": ".local/boatyardPublicTravel/product-proposal.json",
+    "sha256": "019d83a08eda262296bd00599c2fd051336bde5bc3fd5b8f9b64d9c85199a35d"
+  },
+  "productRows": [
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "edition": "original",
+      "beforePath": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "f60265532f0dcba0013a148916a31bd60274038bb84d95a0e7be2a103c5d70cb",
+      "candidate": ".local/boatyardPublicTravel/product-candidates/original/src/components/Opening/OpeningWorld.jsx",
+      "afterSHA256": "8d17ac222e7b1af902eb9a5671df524a0a985c70db1acc4c6f14fbdd01b86a45",
+      "onlyOneNamesSpread": true,
+      "allOtherOriginalOrFiniteNativeBytesExact": true,
+      "applied": false
+    },
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "edition": "actual-finite-native",
+      "beforePath": ".local/nativeRestoreIntegration/root-preparations/root-native-restore-v2-20261012T031932Z/source/src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "da9ee424489023b2219f7eb7807a64e8ad2fe0a19a909681813fd49604f59e61",
+      "candidate": ".local/boatyardPublicTravel/product-candidates/actual-finite-native/src/components/Opening/OpeningWorld.jsx",
+      "afterSHA256": "21af03ba7d9f17fb65429b8c87670a15d863b29d1143a1ccceb051ebe4ecf6aa",
+      "onlyOneNamesSpread": true,
+      "allOtherOriginalOrFiniteNativeBytesExact": true,
+      "applied": false
+    }
+  ],
+  "runtimeRows": [
+    {
+      "file": "scripts/coastalBoatyardBrowserHelpers.mjs",
+      "originalSHA256": "72f8a8078c64e30afb2c97d59079893598a54f281922906d3e265bddde4c7af5",
+      "retained": ".local/guidedBoatyard/preparation5/before/scripts/coastalBoatyardBrowserHelpers.mjs",
+      "candidate": ".local/guidedBoatyard/preparation5/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+      "loadedSHA256": "5b4e69ff76b902aefcd8012b3cbc5600ad63fbd3cb02277aa5c76e4b564f3384",
+      "originalDiskSourceUnchanged": true,
+      "derivation": {
+        "originalMovementSpanSHA256": "788e751c0944830b4ad2f17ddd8d6e474240e523d07bcd74a2cb409bf4308857",
+        "newMovementSpanSHA256": "f6a1975399f2e42d7f4aecf194925b725cf849018255fb4313ad244f5a98ac78",
+        "unchangedOriginalPrefixSHA256": "29448fb53300edbbf8439180c0a1eda7fca99e042aca774336bfe3f1352e2759",
+        "unchangedOriginalSuffixSHA256": "64246a872293da961a17c980f73e35242437458c35b6bb8258136fb9d08e6eff",
+        "actualPublicPointerEvents": true,
+        "maximumPointerAttempts": 60
+      }
+    },
+    {
+      "file": "scripts/coastalBoatyardFirefoxDriver.mjs",
+      "originalSHA256": "4ea23b41bc1fc833c07c1780e4155367b48b375264fc89cf985ba139b575e6f7",
+      "retained": ".local/guidedBoatyard/preparation6-public-travel/before/scripts/coastalBoatyardFirefoxDriver.mjs",
+      "candidate": ".local/guidedBoatyard/preparation6-public-travel/candidates/scripts/coastalBoatyardFirefoxDriver.mjs",
+      "loadedSHA256": "d62f35a7747bdf059a937e73ba4789bb9d1cf4cb682adaad8229362d70556ffd",
+      "inheritedCandidate": {
+        "path": ".local/guidedBoatyard/preparation5/candidates/scripts/coastalBoatyardFirefoxDriver.mjs",
+        "sha256": "cfa305719fe8c0ba5d99580450d32fb99205ea59c2778b5e89a4b5736ad453ed"
+      },
+      "onlyTwoPublicTravelExpressionsAndImportChanged": true,
+      "allOriginalAssertionsExact": true,
+      "originalDiskSourceUnchanged": true
+    },
+    {
+      "file": "scripts/coastalBoatyard-player-public-journey.mjs",
+      "originalSHA256": "8b7d82906a199f761e6bcac6868b03570755faecc6c592cf966a6aaac4fa8fb1",
+      "retained": ".local/guidedBoatyard/preparation6-public-travel/before/scripts/coastalBoatyard-player-public-journey.mjs",
+      "candidate": ".local/guidedBoatyard/preparation6-public-travel/candidates/scripts/coastalBoatyard-player-public-journey.mjs",
+      "loadedSHA256": "b312663b5f96fda6d21b3375cee09b647dbb62ad6597698cd7167808dd72ba08",
+      "inheritedCandidate": {
+        "path": "scripts/coastalBoatyard-player-public-journey.mjs",
+        "sha256": "8b7d82906a199f761e6bcac6868b03570755faecc6c592cf966a6aaac4fa8fb1"
+      },
+      "onlyTwoPublicTravelExpressionsAndImportChanged": true,
+      "allOriginalAssertionsExact": true,
+      "originalDiskSourceUnchanged": true
+    }
+  ],
+  "inheritedV5": {
+    "path": ".local/guidedBoatyard/preparation5/manifest.json",
+    "sha256": "c3e428f7aa0fa582f1c7bff1a09701b4e2c92d6ba01c6c264b39166741c29c45",
+    "provenancePins": 18,
+    "movementCandidate": ".local/guidedBoatyard/preparation5/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+    "movementCandidateSHA256": "5b4e69ff76b902aefcd8012b3cbc5600ad63fbd3cb02277aa5c76e4b564f3384"
+  },
+  "original18ProvenancePins": {
+    ".local/guidedBoatyard/preparation5/manifest.json": "c3e428f7aa0fa582f1c7bff1a09701b4e2c92d6ba01c6c264b39166741c29c45",
+    ".local/guidedBoatyard/preparation4/manifest.json": "a93fb5d09754fca93ca604cd05c30ab8be9454d946f323ededa556747293feba",
+    "scripts/guidedBoatyardTargetsV3.mjs": "8d840af4a76ee5cbc2098e82b4da6712d4e24cedb5127a36bc532dc651932eec",
+    "scripts/guidedBoatyardControlsV4.mjs": "c1a738b3e404ec31245d623402a66251e367ee911c8c841416e269847a65579e",
+    "scripts/guidedBoatyardPrepareV4.mjs": "c7ad6ad7e4e16187f71417aec17fb2d4e2e0ebf8381e69db8415f439cf779b34",
+    "scripts/guidedBoatyardFirefoxV4.mjs": "3f0c5c1112244f71c0ada6c2d0defe51c0745a548d63f4dc7bf4f72086eb4535",
+    "scripts/silent-firefox.mjs": "c6878a4d5c7ad84411ee19e0c92e9e5e2454fd79966c70c2968f403e194df5cb",
+    "scripts/recordWholeGoalProcess.mjs": "00b9fac2ed023c0ec63d17aa4d483c170abf72f16d4d6ac17a4635c76a523f18",
+    ".local/guidedBoatyard/preparation4/before/scripts/coastalBoatyardBrowserHelpers.mjs": "72f8a8078c64e30afb2c97d59079893598a54f281922906d3e265bddde4c7af5",
+    ".local/guidedBoatyard/preparation4/candidates/scripts/coastalBoatyardBrowserHelpers.mjs": "3b457b968e75cc7a7fb7c7a23baa65387ce2cd1759de45b8ce87ff6d2037d037",
+    ".local/guidedBoatyard/preparation4/before/scripts/coastalBoatyardFirefoxDriver.mjs": "4ea23b41bc1fc833c07c1780e4155367b48b375264fc89cf985ba139b575e6f7",
+    ".local/guidedBoatyard/preparation4/candidates/scripts/coastalBoatyardFirefoxDriver.mjs": "cfa305719fe8c0ba5d99580450d32fb99205ea59c2778b5e89a4b5736ad453ed",
+    "scripts/guidedBoatyardControlsV5.mjs": "6b9249348f56e5b68a0384ce2ef29dd8d20d54d668fef17baa885ca18320a61d",
+    "scripts/guidedBoatyardMotionV5.mjs": "43b29e61b0679d1b6d97c0ad775ba2dc95d0da12d77352be93ddd8b085fb084b",
+    "scripts/guidedBoatyardPrepareV5.mjs": "15a180c1beaf74573fa62a52e8f8f561ffe2d0a3406dbe5a741a59167439384c",
+    "scripts/guidedBoatyardFirefoxV5.mjs": "84c1f67285cc19cc8248d9edaaf6fa1bf72fa5957ff523a16c9511f9a9564f15",
+    ".local/guidedBoatyard/preparation5/candidates/scripts/coastalBoatyardBrowserHelpers.mjs": "5b4e69ff76b902aefcd8012b3cbc5600ad63fbd3cb02277aa5c76e4b564f3384",
+    ".local/guidedBoatyard/preparation5/candidates/scripts/coastalBoatyardFirefoxDriver.mjs": "cfa305719fe8c0ba5d99580450d32fb99205ea59c2778b5e89a4b5736ad453ed"
+  },
+  "supportedModes": [
+    "normal",
+    "public"
+  ],
+  "defaultMode": "public",
+  "freshWholeRequiredForEveryMode": true,
+  "originalNormalStoryTrialAndAllAssertionsExact": true,
+  "originalFailureFilesPinned": 36,
+  "currentManifestExplicitRootModeContinuationTool": "d3aeb5",
+  "supersededUnfrozenModeInputsRetained": [
+    ".local/boatyardPublicTravel/pre-normal-mode-entry.mjs",
+    ".local/boatyardPublicTravel/pre-normal-mode-prepare.mjs",
+    ".local/boatyardPublicTravel/pre-normal-mode-manifest.json"
+  ],
+  "sharedProductApplication": false,
+  "actualV6Preflight": false,
+  "actualV6Whole": false,
+  "actualInstalled": false,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

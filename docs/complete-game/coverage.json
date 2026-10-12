@@ -612,7 +612,7 @@
         },
         "qualifiedLanguageVoiceOwnerReview": "pending",
         "evidence": "docs/complete-game/mountain-arrival-story-save-evidence.json",
-        "next": "Build Healer’s Court: six purposeful places, finite requested help, conversations/studies, strict saves, normal/demo integration and actual profile/public journeys. Continue all later scope.",
+        "next": "Build Healer\u2019s Court: six purposeful places, finite requested help, conversations/studies, strict saves, normal/demo integration and actual profile/public journeys. Continue all later scope.",
         "unregisteredDefinitions": 0,
         "unregisteredCoreWords": 0,
         "unregisteredRegionalWords": 0,
@@ -2020,7 +2020,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_oasis",
             "label": "Ancient Library",
-            "labelArabic": "المَكتَبَة القَديمَة"
+            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
           }
         ]
       },
@@ -2040,7 +2040,7 @@
             "targetZone": "oasis_village",
             "targetEntry": "from_library",
             "label": "Oasis Village",
-            "labelArabic": "واحَة الحُروف"
+            "labelArabic": "\u0648\u0627\u062d\u064e\u0629 \u0627\u0644\u062d\u064f\u0631\u0648\u0641"
           },
           {
             "id": "library-to-marketplace",
@@ -2052,7 +2052,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_library",
             "label": "Desert Marketplace",
-            "labelArabic": "سوق الصَّحراء"
+            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
           }
         ]
       },
@@ -2073,7 +2073,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_marketplace",
             "label": "Ancient Library",
-            "labelArabic": "المَكتَبَة القَديمَة"
+            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
           },
           {
             "id": "market-to-farmland",
@@ -2085,7 +2085,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_marketplace",
             "label": "Farmland",
-            "labelArabic": "الأَرض الزِّراعِيَّة"
+            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
           }
         ]
       },
@@ -2107,7 +2107,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_farmland",
             "label": "Desert Marketplace",
-            "labelArabic": "سوق الصَّحراء"
+            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
           },
           {
             "id": "farm-to-bedouin",
@@ -2119,7 +2119,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_farmland",
             "label": "Bedouin Camp",
-            "labelArabic": "مُخَيَّم البَدو"
+            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
           }
         ]
       },
@@ -2141,7 +2141,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_bedouin",
             "label": "Farmland",
-            "labelArabic": "الأَرض الزِّراعِيَّة"
+            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
           },
           {
             "id": "bedouin-to-mountain",
@@ -2153,7 +2153,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_bedouin",
             "label": "Mountain Village",
-            "labelArabic": "قَرية الجَبَل"
+            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
           }
         ]
       },
@@ -2175,7 +2175,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_mountain",
             "label": "Bedouin Camp",
-            "labelArabic": "مُخَيَّم البَدو"
+            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
           },
           {
             "id": "mountain-to-port",
@@ -2187,7 +2187,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_mountain",
             "label": "Coastal Port",
-            "labelArabic": "المِيناء"
+            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
           }
         ]
       },
@@ -2209,7 +2209,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_port",
             "label": "Mountain Village",
-            "labelArabic": "قَرية الجَبَل"
+            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
           },
           {
             "id": "port-to-palace",
@@ -2221,7 +2221,7 @@
             "targetZone": "royal_palace",
             "targetEntry": "from_port",
             "label": "Royal Palace",
-            "labelArabic": "القَصر المَلَكي"
+            "labelArabic": "\u0627\u0644\u0642\u064e\u0635\u0631 \u0627\u0644\u0645\u064e\u0644\u064e\u0643\u064a"
           }
         ]
       },
@@ -2243,7 +2243,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_palace",
             "label": "Coastal Port",
-            "labelArabic": "المِيناء"
+            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
           }
         ]
       }
@@ -8350,7 +8350,7 @@
     },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars\u2019 Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders\u2019 Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
     "modelVoice": "1816 registered development rows, including 76 new Arrival clips and one exact canonical reuse. Human native recordings and qualified review remain pending.",
@@ -10857,7 +10857,7 @@
   "status": "active",
   "published": false,
   "releaseReady": false,
-  "lastSourceCheckpointBeforeThisBatch": "b30a629e0efe1fd698fc4388a16080b59abfca21",
+  "lastSourceCheckpointBeforeThisBatch": "78e4c35b84956543eb2d1b4dd29395591af1e0fe",
   "retainedBoatyardFailures": [
     {
       "session": 74064,
@@ -11427,11 +11427,19 @@
       "receipt": ".local/complete-game-evidence/guided-boatyard-v5-reader-20261012T031553Z/actual-reader-whole-process.json",
       "actualChildPID": 14534,
       "startedAtUTC": "2026-10-12T03:16:06.168Z",
-      "childExitCode": null,
-      "status": "actual started; final tool and child outcome pending",
+      "childExitCode": 1,
+      "status": "closed1 after all seven work steps; false 26-turn assertion",
       "wholeAcceptance": false,
       "sourceAltered": false,
-      "published": false
+      "published": false,
+      "actualToolExitCode": 1,
+      "finishedAtUTC": "2026-10-12T03:52:05.362Z",
+      "receiptSHA256": "8a32a5a438b84c2e7ccdb966f919de3dce4770180dc88b0919b8e5a02140a21c",
+      "actualToolTerminal": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v5-reader-20261012T031553Z/actual-reader-whole-tool-terminal.json",
+        "sha256": "55e7da7bd30187d144b842deaee523fa769eaa06fae6aaf6e2f796fad492a02e"
+      },
+      "readingsAndTrialFinished": false
     },
     {
       "owner": "/root/letters_and_gates",
@@ -11441,11 +11449,19 @@
       "receipt": ".local/complete-game-evidence/guided-boatyard-v5-letters-20261012T032427Z/actual-letters-whole-process.json",
       "actualChildPID": 15309,
       "startedAtUTC": "2026-10-12T03:24:43.152Z",
-      "childExitCode": null,
-      "status": "actual started; final tool and child outcome pending",
+      "childExitCode": 1,
+      "status": "closed1 after all seven work steps; false 26-turn assertion",
       "wholeAcceptance": false,
       "sourceAltered": false,
-      "published": false
+      "published": false,
+      "actualToolExitCode": 1,
+      "finishedAtUTC": "2026-10-12T04:00:48.657Z",
+      "receiptSHA256": "e355ac1e63555102463a5ba32fb6b6767cff5edbd5dc8a1e003468d94b53516b",
+      "actualToolTerminal": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v5-letters-20261012T032427Z/actual-final-tool.json",
+        "sha256": "caf050c8e8807ab5c7ef025e2bdb719dd8884af19343c99044547ed3381c0e01"
+      },
+      "readingsAndTrialFinished": false
     },
     {
       "owner": "/root/beginner_journey",
@@ -11455,11 +11471,19 @@
       "receipt": ".local/complete-game-evidence/guided-boatyard-v5-beginner-20261012T032115Z/actual-beginner-whole-process.json",
       "actualChildPID": 15098,
       "startedAtUTC": "2026-10-12T03:21:32.231Z",
-      "childExitCode": null,
-      "status": "actual started; final tool and child outcome pending",
+      "childExitCode": 1,
+      "status": "closed1 after all seven work steps; false 26-turn assertion",
       "wholeAcceptance": false,
       "sourceAltered": false,
-      "published": false
+      "published": false,
+      "actualToolExitCode": 1,
+      "finishedAtUTC": "2026-10-12T03:57:51.588Z",
+      "receiptSHA256": "5385d8369ec3491226aa537ae3d668cb1807c0c0f1244d2616c4249f4301ce9e",
+      "actualToolTerminal": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v5-beginner-20261012T032115Z/actual-beginner-whole-tool-terminal.json",
+        "sha256": "babff6167e496fc0d678f9dae34fcfafac6af806ebbb21bb91396201da99e927"
+      },
+      "readingsAndTrialFinished": false
     }
   ],
   "retainedActualBoatyardV5PublicFailure": {
@@ -11481,5 +11505,198 @@
     "productCandidateAndPhysicalPublicContinuationNamespace": "boatyardPublicTravel",
     "actualWholeAcceptance": false,
     "published": false
+  },
+  "latestAuthoredTurnContinuation": {
+    "recordedAtUTC": "2026-10-12T04:09:19.876900+00:00",
+    "sourceCheckpointBeforeBatch": "78e4c35b84956543eb2d1b4dd29395591af1e0fe",
+    "retainedV5FailedNormalWholes": [
+      {
+        "owner": "/root",
+        "profile": "reader",
+        "variant": "two-piece",
+        "session": 19052,
+        "receipt": ".local/complete-game-evidence/guided-boatyard-v5-reader-20261012T031553Z/actual-reader-whole-process.json",
+        "actualChildPID": 14534,
+        "startedAtUTC": "2026-10-12T03:16:06.168Z",
+        "childExitCode": 1,
+        "status": "closed1 after all seven work steps; false 26-turn assertion",
+        "wholeAcceptance": false,
+        "sourceAltered": false,
+        "published": false,
+        "actualToolExitCode": 1,
+        "finishedAtUTC": "2026-10-12T03:52:05.362Z",
+        "receiptSHA256": "8a32a5a438b84c2e7ccdb966f919de3dce4770180dc88b0919b8e5a02140a21c",
+        "actualToolTerminal": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v5-reader-20261012T031553Z/actual-reader-whole-tool-terminal.json",
+          "sha256": "55e7da7bd30187d144b842deaee523fa769eaa06fae6aaf6e2f796fad492a02e"
+        },
+        "readingsAndTrialFinished": false
+      },
+      {
+        "owner": "/root/letters_and_gates",
+        "profile": "letters",
+        "variant": "three-piece",
+        "session": 62272,
+        "receipt": ".local/complete-game-evidence/guided-boatyard-v5-letters-20261012T032427Z/actual-letters-whole-process.json",
+        "actualChildPID": 15309,
+        "startedAtUTC": "2026-10-12T03:24:43.152Z",
+        "childExitCode": 1,
+        "status": "closed1 after all seven work steps; false 26-turn assertion",
+        "wholeAcceptance": false,
+        "sourceAltered": false,
+        "published": false,
+        "actualToolExitCode": 1,
+        "finishedAtUTC": "2026-10-12T04:00:48.657Z",
+        "receiptSHA256": "e355ac1e63555102463a5ba32fb6b6767cff5edbd5dc8a1e003468d94b53516b",
+        "actualToolTerminal": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v5-letters-20261012T032427Z/actual-final-tool.json",
+          "sha256": "caf050c8e8807ab5c7ef025e2bdb719dd8884af19343c99044547ed3381c0e01"
+        },
+        "readingsAndTrialFinished": false
+      },
+      {
+        "owner": "/root/beginner_journey",
+        "profile": "beginner",
+        "variant": "two-piece",
+        "session": 93944,
+        "receipt": ".local/complete-game-evidence/guided-boatyard-v5-beginner-20261012T032115Z/actual-beginner-whole-process.json",
+        "actualChildPID": 15098,
+        "startedAtUTC": "2026-10-12T03:21:32.231Z",
+        "childExitCode": 1,
+        "status": "closed1 after all seven work steps; false 26-turn assertion",
+        "wholeAcceptance": false,
+        "sourceAltered": false,
+        "published": false,
+        "actualToolExitCode": 1,
+        "finishedAtUTC": "2026-10-12T03:57:51.588Z",
+        "receiptSHA256": "5385d8369ec3491226aa537ae3d668cb1807c0c0f1244d2616c4249f4301ce9e",
+        "actualToolTerminal": {
+          "path": ".local/complete-game-evidence/guided-boatyard-v5-beginner-20261012T032115Z/actual-beginner-whole-tool-terminal.json",
+          "sha256": "babff6167e496fc0d678f9dae34fcfafac6af806ebbb21bb91396201da99e927"
+        },
+        "readingsAndTrialFinished": false
+      }
+    ],
+    "authoredTurnsPerVariant": 24,
+    "authoredConversations": 8,
+    "guardRequiresEveryOrderedCorrectReply": true,
+    "frozenSourcePackages": [
+      {
+        "ready": {
+          "path": ".local/coastalScholarLeafContinuation/ready-source-hashes.json",
+          "sha256": "f0423a6feadf617e5a088cb4d0f6915cea770f18fdca954039f21c145121b800"
+        },
+        "sourceFiles": 8,
+        "sourceOnly": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "ready": {
+          "path": ".local/boatyardPublicTravel/boatyardPublicTravel-ready-source-hashes.json",
+          "sha256": "76b937286acde0ffeb4106b7c9f726609e7bc21348684d69e859f478ec9067cb"
+        },
+        "sourceFiles": 10,
+        "sourceOnly": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "ready": {
+          "path": ".local/boatyardAuthoredTurns/ready-source-hashes.json",
+          "sha256": "7813d03bd839849f548ffe67bcb1e04a48859a3c3a8a161bf394ff8595fde120"
+        },
+        "sourceFiles": 8,
+        "sourceOnly": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "ready": {
+          "path": ".local/palaceCouncilRegistration/palaceCouncilRegistration-ready-source-hashes.json",
+          "sha256": "7237a198085112d0e8d0cc285187e8c2bfdb8be11280d88698c1747b304d63df"
+        },
+        "sourceFiles": 25,
+        "sourceOnly": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "ready": {
+          "path": ".local/nativeUpdateSettlement/ready-source-hashes.json",
+          "sha256": "92425238dc074a2fa4aa01f93594e84ba70ae1638ab9f46b14609371b52c5347"
+        },
+        "sourceFiles": 13,
+        "sourceOnly": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "ready": {
+          "path": ".local/palaceAudienceRegistration/palaceAudienceRegistration-ready-source-hashes.json",
+          "sha256": "e97e33be9e74861da27c7bb7a178b5a72eab511a234d5843d9fc4592f5ea8615"
+        },
+        "sourceFiles": 25,
+        "sourceOnly": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "actualWholeRuns": [
+      {
+        "mode": "normal",
+        "profile": "reader",
+        "version": 7,
+        "session": 35071,
+        "processReceipt": ".local/complete-game-evidence/guided-boatyard-v7-reader-20261012T040535Z/actual-reader-whole-process.json",
+        "actualChildPID": 22851,
+        "startedAtUTC": "2026-10-12T04:05:47.858Z",
+        "preflightTool": ".local/complete-game-evidence/guided-boatyard-v7-reader-20261012T040535Z/actual-preflight-tool-terminal.json",
+        "preflightToolSHA256": "117b5f1199cb4bdf854f87e9d94b15d1c8e716ad61afca0f9eaa8cff613f6e9a",
+        "originalSourcePins": 240,
+        "extraExecutablePins": 29,
+        "status": "actual running; final whole outcome not yet observed",
+        "wholeAcceptance": false
+      },
+      {
+        "mode": "public",
+        "profile": "reader",
+        "version": 6,
+        "session": 48699,
+        "processReceipt": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole-process.json",
+        "actualChildPID": 22435,
+        "startedAtUTC": "2026-10-12T04:01:31.591Z",
+        "preflightTool": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-preflight-tool-terminal.json",
+        "preflightToolSHA256": "24562240cad988aef802815f8a8a5704b7b01dfdee513aa2462f7b807881fee7",
+        "originalSourcePins": 240,
+        "extraExecutablePins": 24,
+        "status": "actual running; final whole outcome not yet observed",
+        "wholeAcceptance": false
+      }
+    ],
+    "nativeSettlementStatus": "13 source files frozen; actual unchanged-cohort preflight closes0, fresh browser allocation pending",
+    "actualBoatyardAcceptance": false,
+    "qualifiedNativeHumanOwnerAcceptance": "pending",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "gameAudioSilent": true,
+    "published": false,
+    "nativeSettlementRoot": {
+      "plan": {
+        "path": ".local/nativeUpdateSettlement/root-plans/reader-settlement-20261012T042305Z/reader-settlement-authorized-plan.json",
+        "sha256": "54f62edd65fe662d00846027d565a4f0c0b57602614d59f2ef9d76b02e2b8b86"
+      },
+      "cohortSHA256": "f8b4ef585ae6c167b87190b24eeb2528b621ffd3fd91d1e8c23478cebb480369",
+      "actualPreflight": {
+        "path": ".local/complete-game-evidence/native-update-settlement-reader-20261012T041408Z/actual-preflight-terminal-tool.json",
+        "sha256": "a0ab6ff42cc993aca1e30f07e2385e8aa5de183215855d31632a6c58df7da6cd",
+        "exitCode": 0
+      },
+      "actualBrowser": false,
+      "actualWholeAcceptance": false,
+      "allocationPending": true,
+      "gameAudioSilent": true
+    }
   }
 }

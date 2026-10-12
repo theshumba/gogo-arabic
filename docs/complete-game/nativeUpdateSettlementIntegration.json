@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "manifest": {"path": ".local/nativeUpdateSettlement/manifest.json", "sha256": "1a9a528814f63d3e5d6b8188fb45c824eb441d523c0a7fdc16d301a1afec8ec0"},
+  "driver": {"canonical": "scripts/nativeStreamingApplicationJourney.mjs", "canonicalSHA256": "36b537cad6096169b393c4e6e528195d90d73d8f3b3d64f36d2a9dc01c4caafc", "priorPrivateSHA256": "5e8ada9a95640e655d9506c87dec0edea9d0a247cbc3cf3d6c8b669ef5b9e4c7", "loadedSHA256": "b8c2bdab05e3ff3fd3ef663a492fd770051091e1c8bffb537e34b0a1e43bd601", "exactEdits": 9},
+  "entry": {"canonical": "scripts/nativeRestoreIntegrationFirefox.mjs", "canonicalSHA256": "42b11926ae55d83deb28b859373b4097ac5534e7a81d3b17c2c40dce2c2327b0", "priorBoundarySHA256": "f28acc9cd49553532aa02450b35a0975bec6c65e9d8d24a3474ebc595a062d98", "loadedSHA256": "ef674b1af86c3f435865491b579d4b7be214fcd539c3326d87453961e56dce6e", "exactEdits": 5},
+  "publicChoiceOriginalSHA256": "431925a99d2bdbe7e8d04680f3a8950d6955d8d8b7b6bad72aedaf17222f862a",
+  "compiledCohortUnchanged": "f8b4ef585ae6c167b87190b24eeb2528b621ffd3fd91d1e8c23478cebb480369",
+  "native16AndBoundary9Unchanged": true,
+  "retainedAndEffectiveInnerOverridesSeparate": true,
+  "resultFileKeysUnchanged": true,
+  "rootOwnsActualPreflightAndBrowser": true,
+  "actualPreflightSuccess": false,
+  "actualInstalled": false,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

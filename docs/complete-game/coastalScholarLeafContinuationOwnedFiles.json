@@ -1,0 +1,16 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/coastalScholarLeafContinuationPrepare.mjs",
+    "scripts/coastalScholarLeafContinuationLoader.mjs",
+    "scripts/coastalScholarLeafContinuation.test.mjs",
+    "scripts/coastalScholarLeafContinuationGate.test.mjs",
+    "scripts/coastalScholarLeafContinuationFreeze.mjs",
+    "docs/complete-game/coastalScholarLeafContinuationOwnedFiles.json",
+    "docs/complete-game/coastalScholarLeafContinuationHandoff.md",
+    "docs/complete-game/coastalScholarLeafContinuationResources.json"
+  ],
+  "sharedSourceOrDataOrRealSaveChanges": 0,
+  "actualScholarAcceptance": false,
+  "published": false
+}

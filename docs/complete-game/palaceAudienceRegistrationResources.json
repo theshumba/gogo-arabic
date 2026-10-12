@@ -1,0 +1,84 @@
+{
+  "sourceOnly": true,
+  "previousStage": "PalaceCouncil",
+  "district": "royal_palace:audience",
+  "sourceProposal": ".local/palaceAudienceRegistration/source-v1/proposal.json",
+  "sourceProposalSHA256": "89c8541cd3af9403743c1d283d8e0866a58a615dce5908149f17d749526b6872",
+  "spaces": 6,
+  "cast": 6,
+  "futureCounts": {
+    "places": 298,
+    "cast": 284,
+    "definitions": 818,
+    "trials": 55
+  },
+  "priorPreservedCounts": {
+    "places": 292,
+    "cast": 278,
+    "definitions": 798,
+    "trials": 54
+  },
+  "authoredNewCandidates": 23,
+  "distinctNewDefinitions": 20,
+  "canonicalReuses": 26,
+  "canonicalWordReuse": {
+    "palaceAudienceSequence": "tasalsul",
+    "palaceAudienceFrame": "itar",
+    "palaceAudiencePurpose": "maqsid"
+  },
+  "coreWords": 20,
+  "studyUnion": 46,
+  "castNames": [
+    "Amira",
+    "Hilal",
+    "Zakiyya",
+    "Ghassan",
+    "Afnan",
+    "Rafid"
+  ],
+  "retainedCanonicalFields": {
+    "tasalsul": {
+      "ar": "\u062a\u064e\u0633\u064e\u0644\u0652\u0633\u064f\u0644\u064c",
+      "tr": "tasalsulun",
+      "en": "sequence"
+    },
+    "itar": {
+      "ar": "\u0625\u0650\u0637\u064e\u0627\u0631\u064c",
+      "tr": "\u0294i\u1e6d\u0101run",
+      "en": "frame"
+    },
+    "maqsid": {
+      "ar": "\u0645\u064e\u0642\u0652\u0635\u0650\u062f\u064c",
+      "tr": "maq\u1e63idun",
+      "en": "goal"
+    }
+  },
+  "exactSharedDictionaryEntries": {
+    "tasalsul": "c86301969c12db868b3c42512f0adb42fcda12a2a187a7dc5e9a77a7d9d3e3e8",
+    "itar": "c9a0d7b66f3e0c2183d9394017b5f9e1cb6bef73efe22f5a18e603a31d8f90af",
+    "maqsid": "64cb24b6314552bb5eb1dcc5b78005f6f950b91caeb6811e69929a6086bec08e"
+  },
+  "originalAudienceLexiconReferencesRetained": true,
+  "previousCouncilProposalReuse": "iqtirah",
+  "newLearningAliasRecords": 0,
+  "resetPriorLearning": false,
+  "modelAliases": {
+    "paKeep": "pauKeep",
+    "paErase": "pauErase"
+  },
+  "previousAudioRowsExact": true,
+  "contextualArtPNGReferences": 40,
+  "authoredGroundPNGReferences": 6,
+  "newCastSheetFiles": 1,
+  "mediaRows": 114,
+  "newCanonicalWAVReferences": 67,
+  "directCanonicalVoiceReuses": 3,
+  "independentlyDecodedBindings": 70,
+  "generatedAudio": 0,
+  "actualPlayback": 0,
+  "developmentPlaceholderAudio": true,
+  "nativeHumanRecording": false,
+  "qualifiedNativeReview": "pending",
+  "ownerAcceptance": "pending",
+  "published": false
+}

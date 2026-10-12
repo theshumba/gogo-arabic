@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "sourceFixtureChecks": 7,
+  "sourceFixtureSkips": 0,
+  "parserChecks": 5,
+  "actualBrowser": false,
+  "sourceBytesSmall": true,
+  "minimumFreeGiB": 1.5,
+  "reusesPlayedBuild": "54bd1f937caf",
+  "newBuild": false,
+  "gameAudioSilent": true,
+  "paidServices": false,
+  "published": false
+}

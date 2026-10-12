@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "manifest": {
+    "path": ".local/guidedBoatyard/preparation7-authored-turns/manifest.json",
+    "sha256": "e91e7fce13901308827716ba39a34c95e5a43af487e7884f521a43acd2555968"
+  },
+  "originalNormal": {
+    "file": "scripts/coastalBoatyardNormalJourney.mjs",
+    "originalSHA256": "83b6f0e0812dde1029926f46c373bd91a0118bca0248aa3e302050e524e5a25d",
+    "retained": ".local/guidedBoatyard/preparation7-authored-turns/before/scripts/coastalBoatyardNormalJourney.mjs",
+    "candidate": ".local/guidedBoatyard/preparation7-authored-turns/candidates/scripts/coastalBoatyardNormalJourney.mjs",
+    "loadedSHA256": "d2613cbea31eabf0fcfa359c755f052d36251239d30f8f8a7ab21d6af9c12838",
+    "onlyFalseCountAssertionAndGuardImportChanged": true,
+    "originalDiskSourceUnchanged": true
+  },
+  "authoredTurns": 24,
+  "authoredConversations": 8,
+  "exactOrderedRepliesRequired": true,
+  "freshWholeRequired": true,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

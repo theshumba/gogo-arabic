@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "files": [
+    "scripts/boatyardAuthoredTurns.mjs",
+    "scripts/boatyardAuthoredTurns.test.mjs",
+    "scripts/boatyardAuthoredTurnsPrepare.mjs",
+    "scripts/boatyardAuthoredTurnsFirefox.mjs",
+    "docs/complete-game/boatyardAuthoredTurnsHandoff.md",
+    "docs/complete-game/boatyardAuthoredTurnsIntegration.json",
+    "docs/complete-game/boatyardAuthoredTurnsResources.json",
+    "docs/complete-game/boatyardAuthoredTurnsOwnedFiles.json"
+  ],
+  "fileCount": 8,
+  "hashesExceptSelf": {
+    "scripts/boatyardAuthoredTurns.mjs": "a34f04db09e7cd87c62ed8dec42b2bd98a0ace65072abd4b251eb5db1fe5f330",
+    "scripts/boatyardAuthoredTurns.test.mjs": "484277516bbc16c507219dc3439fccecd8950ab5a9c36159addee099a801321a",
+    "scripts/boatyardAuthoredTurnsPrepare.mjs": "133de49db0f65fd3a7a76d8c421fbf3ea8f8426b7c155d2f70553810df473492",
+    "scripts/boatyardAuthoredTurnsFirefox.mjs": "c29b1d5735714215d55cf65a764a8ac99cf3e57286aae9f7473614522d7f4883",
+    "docs/complete-game/boatyardAuthoredTurnsHandoff.md": "8c6226e92c528507a703b0edf1fbe5f840c992460416c6534d5060de09ac3475",
+    "docs/complete-game/boatyardAuthoredTurnsIntegration.json": "af3ad159381865a80806977b44fa15880b596308085c215de5b1d59ef16841eb",
+    "docs/complete-game/boatyardAuthoredTurnsResources.json": "faf13c18b431c501ce84063658aa5ae17ea491081c2faa9a5769441eb3da5ece"
+  },
+  "manifest": {
+    "path": ".local/guidedBoatyard/preparation7-authored-turns/manifest.json",
+    "sha256": "e91e7fce13901308827716ba39a34c95e5a43af487e7884f521a43acd2555968"
+  },
+  "actualPlayerAcceptance": false,
+  "published": false
+}

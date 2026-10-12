@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "fileCount": 13,
+  "files": [
+    "scripts/nativeUpdateSettlementObserve.mjs",
+    "scripts/nativeUpdateSettlementFlow.mjs",
+    "scripts/nativeUpdateSettlementRecipe.mjs",
+    "scripts/nativeUpdateSettlementPrepare.mjs",
+    "scripts/nativeUpdateSettlementFirefox.mjs",
+    "scripts/nativeUpdateSettlementPlan.mjs",
+    "scripts/nativeUpdateSettlement.test.mjs",
+    "scripts/nativeUpdateSettlementGate.test.mjs",
+    "scripts/nativeUpdateSettlementFreeze.mjs",
+    "docs/complete-game/nativeUpdateSettlementHandoff.md",
+    "docs/complete-game/nativeUpdateSettlementResources.json",
+    "docs/complete-game/nativeUpdateSettlementIntegration.json",
+    "docs/complete-game/nativeUpdateSettlementOwnedFiles.json"
+  ],
+  "ownership": "Only NativeUpdateSettlement source/docs and its sparse private source/fixture namespace",
+  "privateNamespace": ".local/nativeUpdateSettlement",
+  "excludedRootMutableDirectories": [".local/nativeUpdateSettlement/root-plans"],
+  "actualBrowser": 0,
+  "actualBuild": 0,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

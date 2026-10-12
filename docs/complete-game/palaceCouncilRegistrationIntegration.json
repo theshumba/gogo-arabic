@@ -1,0 +1,67 @@
+{
+  "sourceOnly": true,
+  "readyForRootReview": true,
+  "sourceProposal": ".local/palaceCouncilRegistration/source-v3/proposal.json",
+  "sourceProposalSHA256": "3deb4778c9f25eabcbfb5ed9b8a6ec77b6ab1aaba74db170d6684fdbc31f4710",
+  "cumulativeSourceFiles": 60,
+  "applicationSourceFiles": 29,
+  "applicationMediaFiles": 112,
+  "genuineBeforeApplicationParent": "Exact whole Gardens cohort, three normal profiles and a separate public result with actual exits, original seventh page and perfect 20-word trial",
+  "compiledPlayerGate": "Independent actual Council player compilation and terminal before shared application or browser",
+  "entry": {
+    "map": "palaceGardensCourt",
+    "id": "palaceCouncil-entry-front",
+    "x": 25,
+    "y": 37,
+    "w": 6,
+    "h": 3,
+    "door": {
+      "x": 28,
+      "y": 39,
+      "to": "palaceCouncilCourt",
+      "ax": 36,
+      "ay": 30
+    },
+    "requires": "Actual Gardens reported story, passed native trial and seven distinct earlier pages"
+  },
+  "return": {
+    "from": "palaceCouncilCourt",
+    "to": "palaceGardensCourt",
+    "x": 28,
+    "y": 40
+  },
+  "variants": [
+    "one-window",
+    "two-windows"
+  ],
+  "retainedContent": {
+    "conversations": 8,
+    "turns": 21,
+    "claimComparisons": 3,
+    "clarificationTurns": 3,
+    "decision": "Bounded decision, original claims retained, Ghada separately acknowledges a named next action that remains pending",
+    "requiredReadings": 4,
+    "optionalReturns": 6,
+    "demoChapters": 62,
+    "newPages": 0,
+    "endingAwarded": false
+  },
+  "nativeTrial": {
+    "id": "palace_council",
+    "words": 20,
+    "strong": 0.97,
+    "perfectRequired": true,
+    "assessor": "palaceCouncilAbeer",
+    "map": "palaceCouncilWaiting"
+  },
+  "controls": "Public pointer, collision-valid motion, atomic V5 modal/geometry frame and genuine muted audio ends",
+  "currentSharedSourceChanged": false,
+  "currentCompiledGameChanged": false,
+  "oldGuardRefreshes": 0,
+  "actualGenuineParents": 0,
+  "actualCouncilBrowserJourneys": 0,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

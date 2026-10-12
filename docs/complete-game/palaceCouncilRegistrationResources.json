@@ -1,0 +1,62 @@
+{
+  "sourceOnly": true,
+  "previousStage": "PalaceGardens",
+  "district": "royal_palace:council",
+  "sourceProposal": ".local/palaceCouncilRegistration/source-v3/proposal.json",
+  "sourceProposalSHA256": "3deb4778c9f25eabcbfb5ed9b8a6ec77b6ab1aaba74db170d6684fdbc31f4710",
+  "spaces": 6,
+  "cast": 6,
+  "futureCounts": {
+    "places": 292,
+    "cast": 278,
+    "definitions": 798,
+    "trials": 54
+  },
+  "priorPreservedCounts": {
+    "places": 286,
+    "cast": 272,
+    "definitions": 776,
+    "trials": 53
+  },
+  "authoredNewCandidates": 23,
+  "distinctNewDefinitions": 22,
+  "canonicalReuses": 24,
+  "canonicalWordReuse": {
+    "palaceCouncilProposal": "iqtirah"
+  },
+  "coreWords": 20,
+  "studyUnion": 46,
+  "castNames": [
+    "Nizar",
+    "Lama",
+    "Safiyya",
+    "Afaf",
+    "Ghada",
+    "Abeer"
+  ],
+  "lexiconReferencePreserved": "docs/complete-game/palaceCouncilLexicon.json:words.palaceCouncilProposal",
+  "dictionaryEntrySHA256": "a7b613be9f264133a73ce9075c9696055520a5a3f4e9b85ed12b0debbbcc1ab0",
+  "retainedCanonicalEnglish": "suggestion",
+  "councilContextEnglish": "proposal",
+  "newLearningAliasRecords": 0,
+  "resetPriorLearning": false,
+  "modelAliases": {
+    "pcKeepQuestion": "pcoKeepQuestion",
+    "pcRepeat": "pcoRepeat"
+  },
+  "previousAudioRowsExact": true,
+  "contextualArtPNGReferences": 38,
+  "authoredGroundPNGReferences": 6,
+  "newCastSheetFiles": 1,
+  "mediaRows": 112,
+  "newCanonicalWAVReferences": 67,
+  "directCanonicalVoiceReuses": 1,
+  "independentlyDecodedBindings": 68,
+  "generatedAudio": 0,
+  "actualPlayback": 0,
+  "developmentPlaceholderAudio": true,
+  "nativeHumanRecording": false,
+  "qualifiedNativeReview": "pending",
+  "ownerAcceptance": "pending",
+  "published": false
+}
