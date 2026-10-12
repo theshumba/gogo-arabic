@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "file": "docs/complete-game/nativeOfflineIntegrationRecoveryHandoff.md",
+      "sha256": "343a1298540d6bcf9bd10a0f5f7f9cee715049afd0b2d298ec507e9b6d59b8e1",
+      "bytes": 3103
+    },
+    {
+      "file": "docs/complete-game/nativeOfflineIntegrationRecoveryResources.json",
+      "sha256": "3c893b1b83912d60826a3385e81049e5ce9e6b666074c7fb97492e2920fb0918",
+      "bytes": 1134
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationRecovery.test.mjs",
+      "sha256": "dcd94ae21dc68a04b718e2e117eb8c5365ee53711f44cc905f17c573812fbc2a",
+      "bytes": 30311
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationRecoveryFinite.test.mjs",
+      "sha256": "14f29456d35933907c15d8edb63937a067eba30764d41c5e67547a6b24b49205",
+      "bytes": 7685
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationRecoveryFreeze.mjs",
+      "sha256": "d35dcd66f58ab025fd8b30deb12e4c00d7014fe6bef0d601af52c8e0c38ea3f3",
+      "bytes": 6287
+    },
+    {
+      "file": "scripts/nativeOfflineIntegrationRecoveryRecipe.mjs",
+      "sha256": "992b5bf42e35e03b3bde76841a4beb3808d56de14f7dce59666aa89151bba1ea",
+      "bytes": 4039
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationRecovery.js",
+      "sha256": "b47022b10d02cd4ce29cc00be1b94daa1218c29a4b465848083145acb28a6985",
+      "bytes": 9011
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationRecoveryChannel.js",
+      "sha256": "dab12e8fd8b918ea6f4d8f4cefa3b93053b974cca14c12696cc3381e808eb368",
+      "bytes": 7944
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationRecoveryWorker.js",
+      "sha256": "4adde7a43e244ffbedb6b585abe038b75423ba527187bfb4d257fa282bd23adf",
+      "bytes": 2096
+    }
+  ],
+  "selfExcluded": true,
+  "privateInventory": {
+    "file": ".local/nativeOfflineIntegrationRecovery/correction01/private-inventory.json",
+    "sha256": "82ed77cbbae55fe78c22f0c91925b400aa4129b2f84083aabe3d425bc1ba8d2b",
+    "bytes": 26069
+  },
+  "sourceOnly": true,
+  "actualInstalled": false,
+  "actualOfflineAcceptance": false,
+  "previousPrivateInventory": {
+    "file": ".local/nativeOfflineIntegrationRecovery/private-inventory.json",
+    "sha256": "8b3bcb30717b65d5695c95376bffd793f0faef7388b4f140b62998585fe64d00",
+    "bytes": 17513
+  },
+  "correctedSourceFreeze": {
+    "file": ".local/nativeOfflineIntegrationRecovery/correction01/source-proof.json",
+    "sha256": "5a2112829e4ff90745f1e84a9566d875090b9223c34b8dc730af47fb02fd3b47",
+    "bytes": 4437
+  },
+  "originalOwnedInventory": {
+    "file": ".local/nativeOfflineIntegrationRecovery/correction01/original/docs/complete-game/nativeOfflineIntegrationRecoveryOwnedFiles.json",
+    "sha256": "3a76302f41d4de8bc5fad52429207a1d17ff5b2b04a119d98bd0dbbf2f219a52",
+    "bytes": 2056
+  },
+  "runtimeBehaviorChanged": false
+}

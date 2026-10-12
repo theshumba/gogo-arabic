@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "boundedTests": {
+    "scoped": 28,
+    "exactFiniteM4AAndWaiting": 2,
+    "failures": 0
+  },
+  "protectedFilesPreserved": 6843,
+  "ownerPinsPreserved": 6,
+  "rawEvidence": ".local/nativeOfflineIntegrationRecovery",
+  "sourceProof": {
+    "file": ".local/nativeOfflineIntegrationRecovery/source-proof.json",
+    "sha256": "13797b18239627cbf4bb7149cbf4fb2091c9390d372671db5cd8795781986077",
+    "bytes": 1756
+  },
+  "finitePrimitiveComposition": {
+    "file": ".local/nativeOfflineIntegrationRecovery/graphs/final03/composition.json",
+    "sha256": "b61bad5e497811520ca0b8f4cf3b4a1c0bf853185bfb9f4fc461008ba0a337a1",
+    "bytes": 5663
+  },
+  "supportedExpandedContractDeclarations": [
+    {
+      "maps": 241,
+      "cast": 229
+    },
+    {
+      "maps": 300,
+      "cast": 286
+    },
+    {
+      "maps": 304,
+      "cast": 292
+    }
+  ],
+  "actualExpandedIndexRequired": true,
+  "actualNetworkCalls": 0,
+  "browserLaunches": 0,
+  "builds": 0,
+  "audioPlayback": 0,
+  "microphone": 0,
+  "gitOperations": 0,
+  "published": false,
+  "actualInstalled": false,
+  "actualOfflineAcceptance": false
+}

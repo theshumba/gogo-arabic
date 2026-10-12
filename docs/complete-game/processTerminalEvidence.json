@@ -1259,7 +1259,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "bdd2df07f6250c5770d78a0108c598bd0f35b86b",
+  "currentLocalCheckpoint": "13b1aad3512253174788edcf047bc694ded114c4",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -5005,6 +5005,108 @@
     "event": {
       "path": ".local/complete-game-evidence/deadline-and-palace-word-corrected-checkpoint-20261012T1953/event-v2.json",
       "sha256": "a9bdcd7a298e472d208a646482245933c3315de2596e6b308a8b2f06b53f5552"
+    }
+  },
+  "nativeRecoveryConcreteSource20261012": {
+    "nativeRecoverySource": {
+      "sourceProof": {
+        "path": ".local/nativeOfflineIntegrationRecovery/correction01/source-proof.json",
+        "sha256": "5a2112829e4ff90745f1e84a9566d875090b9223c34b8dc730af47fb02fd3b47"
+      },
+      "actualClosedToolResults": {
+        "path": ".local/nativeOfflineIntegrationRecovery/correction01/tools.json",
+        "sha256": "a0b7955c5b7b8bea84b979daf4228d4ae5a184d4fddbfad0bfc58dd3aaf316d5"
+      },
+      "actualToolIDs": [
+        "716534",
+        "cf7bfd",
+        "5b9df9"
+      ],
+      "scopedTests": 28,
+      "finiteM4AAndWaitingChannelTests": 2,
+      "declaredNewRuntimeRows": [
+        "src/services/nativeOfflineIntegrationRecovery.js",
+        "src/services/nativeOfflineIntegrationRecoveryChannel.js",
+        "src/services/nativeOfflineIntegrationRecoveryWorker.js"
+      ],
+      "finalSourceComposition": {
+        "file": ".local/nativeOfflineIntegrationRecovery/graphs/final03/composition.json",
+        "sha256": "b61bad5e497811520ca0b8f4cf3b4a1c0bf853185bfb9f4fc461008ba0a337a1",
+        "bytes": 5663
+      },
+      "protectedOriginalFiles": 6843,
+      "retainedRedFailures": true,
+      "actualProductCompile": false,
+      "actualBrowser": false,
+      "actualInstalled": false,
+      "actualOfflineAppAccepted": false,
+      "actualEnding300Journey": false,
+      "actualAfterEnding304Journey": false,
+      "previousSourceProof": {
+        "path": ".local/nativeOfflineIntegrationRecovery/source-proof.json",
+        "sha256": "13797b18239627cbf4bb7149cbf4fb2091c9390d372671db5cd8795781986077"
+      },
+      "previousActualClosedToolResults": {
+        "file": ".local/nativeOfflineIntegrationRecovery/final-tools.json",
+        "sha256": "7d310df06a9290ed2f7acfb18fc83cfe8cb3953f1ec1abab21f6a84ae64b992d",
+        "bytes": 1066
+      },
+      "previousActualToolIDs": [
+        "35b872",
+        "e7b10c",
+        "390568"
+      ],
+      "oneByteWhitespaceCorrection": true,
+      "runtimeBehaviorChanged": false,
+      "failedInitialCommit": {
+        "path": ".local/complete-game-evidence/native-recovery-source-checkpoint-20261012T1958/actual-local-commit-failed-tool.json",
+        "sha256": "2cdbabe558f032d6387c07483e786e3c76eb0773e95fd9c11dcd46d77d425057"
+      },
+      "originalFailurePreserved": true
+    },
+    "currentSourceWorkers": [
+      "native_edition_updates",
+      "ending_save_schema"
+    ],
+    "automaticPlayThroughState": "paused, awaiting owner feedback",
+    "wholeHistoricalUnitFailures": 48,
+    "actualNewGame": false,
+    "observedAtUTC": "2026-10-12T20:04:30.170902+00:00",
+    "expectedParentHEAD": "13b1aad3512253174788edcf047bc694ded114c4",
+    "packets": [
+      {
+        "key": "nativeOfflineIntegrationRecovery",
+        "ready": {
+          "path": ".local/complete-game-evidence/native-recovery-corrected-checkpoint-20261012T200430/verified-source-ready-reference.json",
+          "sha256": "b6a1b006387e19ac694c4d816788e45996680d6bd0932b76d55b80bb818036a9"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/nativeOfflineIntegrationRecoveryOwnedFiles.json",
+          "sha256": "df12b2cbe2f1363f252c23bc5411d1b25c3207d3d254bdac1fe9bd6d64e6237b"
+        },
+        "ownedFiles": 10,
+        "privateFiles": 180,
+        "sourceContracts": 30,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/native-recovery-corrected-checkpoint-20261012T200430/event.json",
+      "sha256": "bd62e75bf6657be7f365ac4930c25869377a04f086465d833d03a3e06739e0d2"
     }
   }
 }

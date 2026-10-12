@@ -1,0 +1,15 @@
+The signed native recovery composition is source only. It has not been applied to the running game, installed in a browser, or accepted offline by a player.
+
+`nativeOfflineIntegrationRecovery.js` reads active and previous packs through the existing transactional store. A response requires the admitted source, exact canonical manifest meanings and every signed stored file. Pending, damaged and unknown content cannot become an offline success. Online retries use only the finite transport table and bounded size/hash rules. Pause, retry and resume retain usable packs and read the actual normal or demo save without writing journey state.
+
+`nativeOfflineIntegrationRecoveryWorker.js` composes the original worker with one fetch listener. Native requests stop before its generic path. Its original shell, installation, activation and ordinary API behavior stay intact. Retain the existing review and exact status message handlers in the final worker entry.
+
+An old worker cannot fetch a newly offered source absent from its immutable table. `nativeOfflineIntegrationRecoveryChannel.js` requests exact source/path/size/hash bytes from the actual pinned waiting worker through MessageChannel. Both ends validate the finite entry; replies have their bytes hashed again. Abort and deadlines cancel readers and close channels. The catalog registration successor checks the same waiting worker, source and shell before and after each request.
+
+For a future source application, create the catalog with the explicit validated rows supplied by `nativeRuntimeEditionCatalogLifecycle.js`, then call `registerNativeOfflineIntegrationRecoveryWorker(self, configuration, catalog)`. Use `createNativeOfflineIntegrationRecoveryWaitingNetwork` with the actual waiting worker and its admitted source for offered downloads. No status response creates an edition or grants access.
+
+Run `node scripts/nativeOfflineIntegrationRecoveryRecipe.mjs FRESH-ID` for the sparse source graph. It copies exact frozen c860 m4a-capable manifest and ed756 download primitives into a new private directory, with the declared new recovery modules. It never changes the canonical APIs, invents a new index, creates an atlas, builds, launches or deploys. Then run `NATIVE_OFFLINE_RECOVERY_TEST_GRAPH=.local/nativeOfflineIntegrationRecovery/graphs/FRESH-ID node --test scripts/nativeOfflineIntegrationRecoveryFinite.test.mjs`.
+
+Declared expanded runtime contracts are 241/229, 300/286 and 304/292, admitted by their explicit catalog validators. Current231/future237 real media tests establish retained primitive and channel behavior; the smaller recovery fixtures do not substitute for expanded editions. Actual Ending300 and AfterEnding304 installed/offline journeys remain pending.
+
+Raw RED/GREEN output, independent source pins, owner-six authority and private inventories are retained under `.local/nativeOfflineIntegrationRecovery/`. Root9 records, main preview3001, controlled3197, privateLife3203 and owner profiles were untouched. Full builds, browser journeys and broad suite runs were not performed during the owner's play-through.

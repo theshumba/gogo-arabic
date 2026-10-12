@@ -1,5 +1,13 @@
 # Complete game progress
 
+The first local save was stopped by one trailing space in a test. That single byte is now corrected; all 30 bounded checks pass again, the original source and failed save remain preserved, and no runtime behavior or player progress changed.
+
+## Stored recovery and waiting-edition byte transfer are concrete, 12 October
+
+The new recovery code handles cold offline reads from genuinely stored complete bytes, blocked unknown requests, interrupted streams and retained previous content. A separate bounded waiting-worker channel supplies verified offered content even when the current worker cannot recognise its source. Thirty local checks pass through actual retained media and storage primitives. Their source fixtures do not prove a real browser installation, offline app or played ending. The newer-edition catalogue and ending/home snapshot workers continue independently; the owner game and saved-world entries stay untouched and automatic play-throughs remain paused. The whole historical suite still has 48 recorded failures.
+
+Thirty-seven districts and six manuscript pages retain controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus systems, continuing life and qualified/native/human/rights/owner requirements. The full local goal is active and unpublished.
+
 ## Exact clock repair and current palace word evidence, 12 October
 
 The streaming check now has a concrete clock correction that runs all seven original checks unchanged, plus five additional checks. The separate original default still reproduces its timeout, and that failure remains saved. Root also records the exact cause of three palace word checks: two forms repeat earlier terms, while another comparison removes the marks that distinguish the written forms. No vocabulary or learning evidence changed. Three workers continue the actual newer-edition updater, interrupted/offline recovery and ending/home save schema. The owner game stays open on port 3001 and automated play-throughs remain paused. The full historical suite remains 48 failures until its wider work is actually exercised.
