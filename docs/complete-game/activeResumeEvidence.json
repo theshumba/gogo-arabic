@@ -252,6 +252,78 @@
       "actualMountedChecks": 9,
       "actualBrowser": false,
       "actualPlayerAcceptance": false
+    },
+    "nativeStreamingApplication": {
+      "namespace": "nativeStreamingApplication",
+      "ownedFilesExact": 16,
+      "allowlist": "docs/complete-game/nativeStreamingApplicationOwnedFiles.json",
+      "allowlistSHA256": "2048daaf5a2ce807ef4ece784f50fb60a38d2a57d337be33a8968129f3bfc4ff",
+      "privateReceipt": ".local/nativeStreamingApplication/nativeStreamingApplication-private-inventory.json",
+      "privateReceiptSHA256": "b7c7024092e90d95979a7349d2d2264bb11002f69c02faa5a63b903966ff1961",
+      "retainedPrivatePins": 11263,
+      "logicalPrivateBytes": 387970668,
+      "rootPrivateRowsChecked": 4,
+      "fullPrivateInventoryVerifiedByOwningWorker": true,
+      "compiledCohort": ".local/nativeStreamingApplication/preparation01/nativeStreamingApplication-cohort.json",
+      "compiledCohortSHA256": "0c48792ada0f564a180dd7b806a525a55a9c1ec21a363c7b3ab1e4e6456b7ed5",
+      "oneActualPrivateViteBuild": true,
+      "selectiveShellFiles": 217,
+      "selectiveShellBytes": 22092586,
+      "sourceOnly": true,
+      "privateAppliedSource": true,
+      "sharedApplied": false,
+      "actualInstalled": false,
+      "actualPlayerAcceptance": false
+    },
+    "palaceArrivalRegistration": {
+      "namespace": "palaceArrivalRegistration",
+      "ownedFilesExact": 22,
+      "allowlist": "docs/complete-game/palaceArrivalRegistrationOwnedFiles.json",
+      "allowlistSHA256": "b7d490e9d0c1af31a09ca5614e603b036c9974e6f01f6c74d50f813ad11e0036",
+      "privateReceipt": ".local/palaceArrivalRegistration/palaceArrivalRegistration-ready-source-hashes.json",
+      "privateReceiptSHA256": "aafd688bb6abf22ad27eaa1be2064b0ee21dc5f482f07e905edb4a3a204a7d9d",
+      "retainedPrivatePins": 169,
+      "rootPrivateRowsChecked": 169,
+      "sourceOnly": true,
+      "sharedApplied": false,
+      "actualPlayerAcceptance": false,
+      "applicationSourceRows": 19,
+      "additiveMediaRows": 109,
+      "futurePlaces": 268,
+      "futureCast": 254,
+      "futureDefinitions": 707,
+      "futureTrials": 50,
+      "genuineScholarParents": 0
+    },
+    "coastalPlayedHostGates": {
+      "receipt": ".local/coastalPlayedHostGates/coastalPlayedHostGates-ready-source-hashes.json",
+      "receiptSHA256": "791e1c9b88d1a932f80a412e20f34432c3856fa1d0bf1d45bc21986e45dde10f",
+      "ownedFilesExact": 15,
+      "rootPrivatePinsChecked": 26,
+      "sourceOnly": true,
+      "sharedApplied": false,
+      "actualPlayerAcceptance": false,
+      "published": false
+    },
+    "palaceChanceryRegistration": {
+      "receipt": ".local/palaceChanceryRegistration/palaceChanceryRegistration-ready-source-hashes.json",
+      "receiptSHA256": "63f99efedd925f9005d7c1890fd10067606f486be23c579809db0b293cb23e81",
+      "ownedFilesExact": 22,
+      "rootPrivatePinsChecked": 81,
+      "sourceOnly": true,
+      "sharedApplied": false,
+      "actualPlayerAcceptance": false,
+      "published": false
+    },
+    "worldProgressMigration": {
+      "receipt": ".local/worldProgressMigration/ready-source-hashes.json",
+      "receiptSHA256": "dd7c9993fa52f01beecbb222b69d421997578e7b073bbb86509bf80a2c3e61d7",
+      "ownedFilesExact": 30,
+      "rootPrivatePinsChecked": 35,
+      "sourceOnly": true,
+      "sharedApplied": false,
+      "actualPlayerAcceptance": false,
+      "published": false
     }
   },
   "activeWorkers": 3,
@@ -275,7 +347,7 @@
   },
   "latestGuidedBoatyardReader": {
     "session": 74201,
-    "status": "running, actual terminal pending",
+    "status": "closed1, retained actual failure; next private pointer continuation in preparation",
     "district": "coastalBoatyard",
     "profile": "reader",
     "variant": "two-piece",
@@ -283,7 +355,8 @@
     "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-process.json",
     "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-launch.json",
     "acceptedDistrict": false,
-    "actualTerminalExitCode": null
+    "actualTerminalExitCode": 1,
+    "actualToolTerminal": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-tool-terminal.json"
   },
   "retainedBoatyardFailure": {
     "session": 74064,
@@ -296,7 +369,7 @@
     "reason": "A due-word public review hid movement guidance; exact failure screenshot/log retained",
     "acceptedDistrict": false
   },
-  "lastSourceCheckpointBeforeThisBatch": "e7aecf80e509a2109e7ac2996ec8cd3aa296822e",
+  "lastSourceCheckpointBeforeThisBatch": "b5b05af4ede39c3bfdeefa5b3fe4362699f26bf2",
   "currentPrivateServer": {
     "session": 68318,
     "port": 3197,
@@ -317,6 +390,20 @@
       "sourceAltered": false,
       "actualPublicReviewClosures": 1,
       "creditedLearning": false
+    },
+    {
+      "session": 74201,
+      "actualToolExitCode": 1,
+      "actualChildExitCode": 1,
+      "receipt": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-process.json",
+      "receiptSHA256": "dac34fcaf6d8a1a92a362ca9988cd1dae6652a9835e27819e702e7ea023a196a",
+      "actualToolTerminal": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-tool-terminal.json",
+      "actualToolTerminalSHA256": "b50a869a675ca29b7aa4e3de09b3126382ce3cf98c35934fcfb2b3ccde32c3bb",
+      "sourceAltered": false,
+      "actualPublicReviewClosures": 81,
+      "creditedLearning": false,
+      "failure": "take-kit unavailable: requested supporting bench first tile selects its on-surface kit",
+      "actualWholeAcceptance": false
     }
   ],
   "worldAccessIntegration": {
@@ -334,5 +421,77 @@
     "actualMountedChecks": 9,
     "actualBrowser": false,
     "actualPlayerAcceptance": false
+  },
+  "nativeStreamingApplication": {
+    "namespace": "nativeStreamingApplication",
+    "ownedFilesExact": 16,
+    "allowlist": "docs/complete-game/nativeStreamingApplicationOwnedFiles.json",
+    "allowlistSHA256": "2048daaf5a2ce807ef4ece784f50fb60a38d2a57d337be33a8968129f3bfc4ff",
+    "privateReceipt": ".local/nativeStreamingApplication/nativeStreamingApplication-private-inventory.json",
+    "privateReceiptSHA256": "b7c7024092e90d95979a7349d2d2264bb11002f69c02faa5a63b903966ff1961",
+    "retainedPrivatePins": 11263,
+    "logicalPrivateBytes": 387970668,
+    "rootPrivateRowsChecked": 4,
+    "fullPrivateInventoryVerifiedByOwningWorker": true,
+    "compiledCohort": ".local/nativeStreamingApplication/preparation01/nativeStreamingApplication-cohort.json",
+    "compiledCohortSHA256": "0c48792ada0f564a180dd7b806a525a55a9c1ec21a363c7b3ab1e4e6456b7ed5",
+    "oneActualPrivateViteBuild": true,
+    "selectiveShellFiles": 217,
+    "selectiveShellBytes": 22092586,
+    "sourceOnly": true,
+    "privateAppliedSource": true,
+    "sharedApplied": false,
+    "actualInstalled": false,
+    "actualPlayerAcceptance": false
+  },
+  "palaceArrivalRegistration": {
+    "namespace": "palaceArrivalRegistration",
+    "ownedFilesExact": 22,
+    "allowlist": "docs/complete-game/palaceArrivalRegistrationOwnedFiles.json",
+    "allowlistSHA256": "b7d490e9d0c1af31a09ca5614e603b036c9974e6f01f6c74d50f813ad11e0036",
+    "privateReceipt": ".local/palaceArrivalRegistration/palaceArrivalRegistration-ready-source-hashes.json",
+    "privateReceiptSHA256": "aafd688bb6abf22ad27eaa1be2064b0ee21dc5f482f07e905edb4a3a204a7d9d",
+    "retainedPrivatePins": 169,
+    "rootPrivateRowsChecked": 169,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "applicationSourceRows": 19,
+    "additiveMediaRows": 109,
+    "futurePlaces": 268,
+    "futureCast": 254,
+    "futureDefinitions": 707,
+    "futureTrials": 50,
+    "genuineScholarParents": 0
+  },
+  "coastalPlayedHostGates": {
+    "receipt": ".local/coastalPlayedHostGates/coastalPlayedHostGates-ready-source-hashes.json",
+    "receiptSHA256": "791e1c9b88d1a932f80a412e20f34432c3856fa1d0bf1d45bc21986e45dde10f",
+    "ownedFilesExact": 15,
+    "rootPrivatePinsChecked": 26,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "palaceChanceryRegistration": {
+    "receipt": ".local/palaceChanceryRegistration/palaceChanceryRegistration-ready-source-hashes.json",
+    "receiptSHA256": "63f99efedd925f9005d7c1890fd10067606f486be23c579809db0b293cb23e81",
+    "ownedFilesExact": 22,
+    "rootPrivatePinsChecked": 81,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "worldProgressMigration": {
+    "receipt": ".local/worldProgressMigration/ready-source-hashes.json",
+    "receiptSHA256": "dd7c9993fa52f01beecbb222b69d421997578e7b073bbb86509bf80a2c3e61d7",
+    "ownedFilesExact": 30,
+    "rootPrivatePinsChecked": 35,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
   }
 }

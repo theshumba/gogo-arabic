@@ -1,0 +1,29 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/palaceArrivalRegistration-adapter-proof.mjs",
+    "scripts/palaceArrivalRegistration-apply.mjs",
+    "scripts/palaceArrivalRegistration-audio-proof.mjs",
+    "scripts/palaceArrivalRegistration-browser-helpers.mjs",
+    "scripts/palaceArrivalRegistration-compose.mjs",
+    "scripts/palaceArrivalRegistration-firefox.mjs",
+    "scripts/palaceArrivalRegistration-freeze.mjs",
+    "scripts/palaceArrivalRegistration-graph.mjs",
+    "scripts/palaceArrivalRegistration-journey.mjs",
+    "scripts/palaceArrivalRegistration-media.py",
+    "scripts/palaceArrivalRegistration-parent.mjs",
+    "scripts/palaceArrivalRegistration-plan.mjs",
+    "scripts/palaceArrivalRegistration-preflight.mjs",
+    "scripts/palaceArrivalRegistration-public-journey.mjs",
+    "scripts/palaceArrivalRegistration-runtime.mjs",
+    "scripts/palaceArrivalRegistration-source-proof.mjs",
+    "scripts/palaceArrivalRegistration-space.mjs",
+    "scripts/palaceArrivalRegistration.test.mjs",
+    "docs/complete-game/palaceArrivalRegistrationHandoff.md",
+    "docs/complete-game/palaceArrivalRegistrationIntegration.json",
+    "docs/complete-game/palaceArrivalRegistrationResources.json",
+    "docs/complete-game/palaceArrivalRegistrationOwnedFiles.json"
+  ],
+  "privateEvidenceExcluded": true,
+  "actualPlayerAcceptance": false
+}

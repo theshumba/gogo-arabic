@@ -1,0 +1,222 @@
+{
+  "sourceOnly": true,
+  "applied": false,
+  "previousStage": "Scholar",
+  "sourceProposal": {
+    "file": ".local/palaceArrivalRegistration/source-v6/proposal.json",
+    "sha256": "1896fc42760ada682947eec8af67f429b4b24b2215faddf152fad40d810bb584"
+  },
+  "graphRows": 34,
+  "liveRows": 32,
+  "retainedEvidenceOnlyPythonRows": 2,
+  "applicationRows": [
+    {
+      "file": "src/data/oasis/journey.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/oasis/journey.js",
+      "beforeSHA256": "78b404e449ebfad66e0044fe55b81bde5cccc0c5ca126264c31646283d9f354d",
+      "afterSHA256": "242b9b5ce9b1980c31983eec61c34071972d7e374d5681f645786aeb0247b6b7"
+    },
+    {
+      "file": "src/data/oasis/districtTrials.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/oasis/districtTrials.js",
+      "beforeSHA256": "d7b97b6cec61a4bedff22a652f646b4deafd44197ac0446c2672340511cde0d3",
+      "afterSHA256": "9f9be9f9fc9ff12d21c6eb4f4f3376e96f0cee19c09fed92c8cb956575a487e5"
+    },
+    {
+      "file": "src/data/oasis/roadCurriculum.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "944a64f29c276335f7c7d06f9b2d7418dc79e16277889023c3774a5ea729f04b",
+      "afterSHA256": "48e0e0eb586bb680b0d067e73e1e304e113496888f782169f7caa3591d7d1123"
+    },
+    {
+      "file": "src/data/opening/placements.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/opening/placements.js",
+      "beforeSHA256": "2ba5b8ef35732763b0115f184e00411bbc92af2d7b33a20c0a512ceb0f3ae034",
+      "afterSHA256": "373bb1f58de87c138a9fa38d0fed82e6c647c41cc75bf8677ef26a2d23cba982"
+    },
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "5eacc07618a38e3b9be26c3876703da904a8dde86cd15d52c08cc0c48a23c84a",
+      "afterSHA256": "524ef7ee87d27804e3618cf3b7653ee321fc5d8028ab882c2aaef4e82b43b300"
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "00b05a84835dd6720a96417126c9f687d8e38f691c629821989ca8d11dd56225",
+      "afterSHA256": "5568ad084ee15c31f00e4c6a2d368bee8f32fd75a06735be4ea3544e809c6f88"
+    },
+    {
+      "file": "src/store/slices/oasisJourneySlice.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "353ed753a985790323262279904ced022698bc26e2c8962340453977f5e66442",
+      "afterSHA256": "a0aad5d139fbed49236e384340c4663f3b1eeb9d87156a52f1bd802dc903314d"
+    },
+    {
+      "file": "src/store/slices/demoSlice.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/store/slices/demoSlice.js",
+      "beforeSHA256": "44eea105c0e7f6b7ec11451f074c4af628221b518b221c1f6fe77a752a32c5cf",
+      "afterSHA256": "7e55fe2d10601c20c977932e86e891a839017663e20b142390dc2259fdc2ab02"
+    },
+    {
+      "file": "src/components/Opening/NativeWord.jsx",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/components/Opening/NativeWord.jsx",
+      "beforeSHA256": "92aaf106bb94ff05c9dfc44b5e344df8b061cf633172bb785a6842521d72a4e6",
+      "afterSHA256": "c03a5fa8820eb8544699a6094248cf5d657341e553fd14e69d01ebb04892aaa6"
+    },
+    {
+      "file": "src/store/slices/openingSlice.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/store/slices/openingSlice.js",
+      "beforeSHA256": "05d9d19602d7b826568c4c3740fca64479364e65ee129e69b24ffedecf5d76eb",
+      "afterSHA256": "034988febfff7cc51d89a92f2698867f6290f83bc15bb3116294c3bac935d02d"
+    },
+    {
+      "file": "src/data/oasis/coastalPlayerIntegrationRegistry.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/oasis/coastalPlayerIntegrationRegistry.js",
+      "beforeSHA256": "167097cefb2aa4d3493a57d9d91386a2dde36a6867a3cff7bb3537fc3d7f114e",
+      "afterSHA256": "4394885c94bdb75e0537908aa032cdfdd2d99af3af01ac0b2835e73de1bc721f"
+    },
+    {
+      "file": "src/data/oasis/coastalPlayerIntegrationSpaces.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/oasis/coastalPlayerIntegrationSpaces.js",
+      "beforeSHA256": "8fa04a073027ab60833ddf7ab95d47e68b46e88a9e25e3b2d9df892296b5cf18",
+      "afterSHA256": "4657b2705d4cc66bd7009eab5b41af99f1541fcec225e7f3aeb772d259033ebf"
+    },
+    {
+      "file": "src/data/oasis/coastalPlayerIntegrationScene.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/oasis/coastalPlayerIntegrationScene.js",
+      "beforeSHA256": "ae0a48977ec33ddc95bd5c271dabc7a5d674f8d6f8772350e611381eee5a2481",
+      "afterSHA256": "7f819733a8320d2833190d24226567ee19055461de7f4798b76e510b9aa05e8a"
+    },
+    {
+      "file": "src/data/oasis/coastalPlayerIntegrationWords.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/oasis/coastalPlayerIntegrationWords.js",
+      "beforeSHA256": "c5b89be8b203ee3ab999058eba1253c0abf9ed9a39e056b255e7d9f15a4ea396",
+      "afterSHA256": "d17edcf736d9969718720b581ffb72b1cf80e3dcc56898b9b1a24f017ad57b62"
+    },
+    {
+      "file": "src/components/Opening/CoastalPlayerIntegrationMoment.jsx",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/components/Opening/CoastalPlayerIntegrationMoment.jsx",
+      "beforeSHA256": "229c59dbbbe22e610452f39bf5a7557b80ebd5e7bf40f6a3230c49e61c226b38",
+      "afterSHA256": "2bb42c2bcf25dc014834b6f769872c148e188bbcad84ff7f2e17fa7dc2d06582"
+    },
+    {
+      "file": "src/data/oasis/PalaceArrivalRegistrationBridge.js",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/oasis/PalaceArrivalRegistrationBridge.js",
+      "beforeSHA256": null,
+      "afterSHA256": "501bd01e52066b2a93590f13864f6db13c4d2bbc79794114d6f79f96bb8b2093"
+    },
+    {
+      "file": "src/components/Opening/PalaceArrivalRegistrationConnectedMoment.jsx",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/components/Opening/PalaceArrivalRegistrationConnectedMoment.jsx",
+      "beforeSHA256": null,
+      "afterSHA256": "da393e03fad36d5471a79b120530412a9c7284ec813bf7b15627e8ca4acc5d67"
+    },
+    {
+      "file": "src/data/opening/coastalPlayerIntegrationAudioModels.json",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/opening/coastalPlayerIntegrationAudioModels.json",
+      "beforeSHA256": "cf5b8e586ba30108900197804a2db77d8b969555cee40aac60666a954c46e831",
+      "afterSHA256": "847a426e7717a061e309905930587da731538288dbaf09d19edd1f2300db9d87"
+    },
+    {
+      "file": "src/data/opening/coastalPlayerIntegrationAudioBindings.json",
+      "candidate": ".local/palaceArrivalRegistration/source-v6/candidates/src/data/opening/coastalPlayerIntegrationAudioBindings.json",
+      "beforeSHA256": "73e6533048b5e0ddbb13a3e572d27413da66f6f6c3810702657c4d217283540a",
+      "afterSHA256": "4ed3c517a8ed46ce1849109fca136b2009fb72be2a340173c249378bca8d68bb"
+    }
+  ],
+  "mediaReceipt": {
+    "file": ".local/palaceArrivalRegistration/media-v2/media-candidates.json",
+    "sha256": "884416ec04149cfd61045928b06aae4647ab07d548f53bbdf1210780f72aded1"
+  },
+  "predecessorMediaReceipts": [
+    {
+      "file": ".local/complete-game-evidence/coastalBoatyard-additive-media/media-candidates.json",
+      "sha256": "ab7de85dc62f9886e9f28cb3dd764a6cef5d3c9529fe47eb38a3a20e3f150d3b"
+    },
+    {
+      "file": ".local/coastalTravelRegistration/media-v3/media-candidates.json",
+      "sha256": "3020dfa8106fbfcc78fdb288111cc7c75336994322b21409e29305b9cd0cd541"
+    },
+    {
+      "file": ".local/coastalIsletsRegistration/media-v1/media-candidates.json",
+      "sha256": "f9086ffac60a589192349c75b5283792bdbb9fa2bcd5039bff8fde6d926119fb"
+    },
+    {
+      "file": ".local/coastalDeliveriesRegistration/media-v1/media-candidates.json",
+      "sha256": "71814510634fe91a93eb64ea0e69be8f54223ecfad1d1de26fabcc1309b96147"
+    },
+    {
+      "file": ".local/coastalVoyageRegistration/media-v1/media-candidates.json",
+      "sha256": "afe114b232123b22e691f4e7f4983b55be539d7236df4d65820cd9bea69fa2dd"
+    },
+    {
+      "file": ".local/coastalScholarRegistration/media-v1/media-candidates.json",
+      "sha256": "5f10fb43cee1feac91483dedafeab979ec672123e19f3551dd7e58d09b3e267a"
+    }
+  ],
+  "predecessorMediaRows": 815,
+  "newMediaRows": 109,
+  "newSourceFiles": 2,
+  "changedExistingSourceFiles": 17,
+  "currentSourceCounts": {
+    "places": 268,
+    "cast": 254,
+    "definitions": 707,
+    "trials": 50
+  },
+  "modelBindings": 69,
+  "newAudioFiles": 64,
+  "directCanonicalReuses": {
+    "paFirst": "caWhatFirst",
+    "paRepeat": "caRepeatFemale",
+    "paUnderstood": "mhUnderstood",
+    "paKeepQuestion": "caWhatKeep",
+    "paRetell": "caWhatHappened"
+  },
+  "aliasAudioRows": 0,
+  "ownerMixedFilePins": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "appliedPythonHostSuccessor": {
+    "file": ".local/coastalAppliedHostGates/coastalAppliedHostGates-ready-source-hashes.json",
+    "sha256": "8a1fe3a79bd9275ece2f057ee7a833584cb1d6971fd7c861f54e66d1ef003188"
+  },
+  "futureEntry": {
+    "cohortEnvironment": "GOGO_PALACE_SCHOLAR_COHORT",
+    "applicator": "applyPalaceArrivalRegistration({cohortFile,output,apply:true})",
+    "applicationSwitch": "GOGO_PALACE_APPLY=1",
+    "applicationOutput": "GOGO_PALACE_APPLICATION_OUTPUT",
+    "player": "runPalaceArrivalRegistrationFirefox({mode,profile,variant,cohortFile,base,output})",
+    "variants": [
+      "library-first",
+      "garden-first"
+    ],
+    "allMissingParentsRejectBeforeOutput": true
+  },
+  "originalScholarProducerPrerequisite": {
+    "file": "scripts/coastalScholarRegistration-browser-helpers.mjs",
+    "sha256": "dafdb2fb937ccbc3ba2f5dfd22cfb424280ad4cda2e2f3ec5c992d2bbe8089fc",
+    "problem": "changed() compares coastalVoyage while leaf() reads coastalScholar",
+    "rootOwnedSeparateSuccessorRequired": true,
+    "originalChanged": false
+  },
+  "minimalOrder": [
+    "Root first supplies genuinely completed whole Scholar/page7 reader,letters,beginner and public evidence in an independent schema2 cohort with actual four exit0 tool terminals.",
+    "Validate exact Scholar before source,815 earlier media, actual applied Python successor, owner6 and109 absent additive media paths. Source fixtures never admit a parent.",
+    "Root explicitly invokes applyPalaceArrivalRegistration with GOGO_PALACE_SCHOLAR_COHORT and a fresh application output. Apply only19 source rows and109 media references, no global builders.",
+    "Root builds separately. Run fresh normal/public drivers for all3 profiles and both petition variants from genuine same-profile Scholar backups; preserve raw failures and declared silent fixtures.",
+    "Collect actual20-answer perfect trials,25 supported dialogue turns,four readings,six individual returns,earlier-world return,partial backup/reload and public demo/reset/isolation plus69 actual muted binding ends. Qualified/native/human/owner acceptance stays separate."
+  ],
+  "failedNewSourceWritesRetainedWithoutDeletion": true,
+  "automaticRetry": false,
+  "oldGuardRefreshes": 0,
+  "actualGenuineParents": 0,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

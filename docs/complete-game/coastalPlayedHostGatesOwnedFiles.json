@@ -1,0 +1,21 @@
+{
+  "files": [
+    "docs/complete-game/coastalPlayedHostGatesHandoff.md",
+    "docs/complete-game/coastalPlayedHostGatesInventory.json",
+    "docs/complete-game/coastalPlayedHostGatesOwnedFiles.json",
+    "docs/complete-game/coastalPlayedHostGatesResources.json",
+    "scripts/coastalPlayedHostGates-apply.mjs",
+    "scripts/coastalPlayedHostGates-cohort.mjs",
+    "scripts/coastalPlayedHostGates-collector.mjs",
+    "scripts/coastalPlayedHostGates-copy.mjs",
+    "scripts/coastalPlayedHostGates-core.mjs",
+    "scripts/coastalPlayedHostGates-derive.mjs",
+    "scripts/coastalPlayedHostGates-entry.mjs",
+    "scripts/coastalPlayedHostGates-evidence.mjs",
+    "scripts/coastalPlayedHostGates-freeze.mjs",
+    "scripts/coastalPlayedHostGates-policy.mjs",
+    "scripts/coastalPlayedHostGates-tests.mjs"
+  ],
+  "sharedApplication": false,
+  "actualPlayerAcceptance": false
+}

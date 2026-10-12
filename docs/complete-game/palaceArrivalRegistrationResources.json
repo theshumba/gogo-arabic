@@ -1,0 +1,373 @@
+{
+  "sourceOnly": true,
+  "actualPlayerAcceptance": false,
+  "sourcePurpose": "Original authored fictional two-petition routing, acknowledgements and retained correction. Receipt is not approval; teaching register fusha, qualified/native review pending.",
+  "authoritativeAuthoredInputs": [
+    {
+      "file": ".local/coastalScholarRegistration/source-v3/proposal.json",
+      "sha256": "8b1182b6ca6204a865e1d15c49453b2f2d16e7045dec77542345052fcae9b612"
+    },
+    {
+      "file": ".local/coastalScholarRegistration/coastalScholarRegistration-source-checkpoint-hashes.json",
+      "sha256": "f8fbef5652ac49c62efa875892acaa33e55258f930e38d0b75f37582ce83176e"
+    },
+    {
+      "file": ".local/coastalAppliedHostGates/coastalAppliedHostGates-ready-source-hashes.json",
+      "sha256": "8a1fe3a79bd9275ece2f057ee7a833584cb1d6971fd7c861f54e66d1ef003188"
+    },
+    {
+      "file": ".local/palaceArrival/audio/manifest.json",
+      "sha256": "6d3b878e06899a01d83f0991a261feb12a796ac12904485be8f22d71ad766fd0"
+    },
+    {
+      "file": "src/data/opening/audioModels.json",
+      "sha256": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+    },
+    {
+      "file": "src/data/opening/coastalArrivalAudioModels.json",
+      "sha256": "9bc3310c2229441412397cddd3cc908422598e9ed69b7d57949d620390d17aa4"
+    },
+    {
+      "file": "src/data/opening/coastalBoatyardAudioModels.json",
+      "sha256": "00887be86ba4c5ee98a6cd36721f9e29098dbb94ef0b37b4f44de9f0d7fb1170"
+    },
+    {
+      "file": "src/data/opening/mountainHealerAudioModels.json",
+      "sha256": "f1330383748b1b9238719d611f4af69399a2c333c394c1e5d8019a7f7d40a62b"
+    },
+    {
+      "file": "src/data/opening/mountainHearthAudioModels.json",
+      "sha256": "29743294260c7a44d6d20b8ef1c4658c879d890c385cced9eeb521b03a888d57"
+    },
+    {
+      "file": "src/data/opening/mountainPassAudioModels.json",
+      "sha256": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963"
+    },
+    {
+      "file": "src/data/opening/mountainShelterAudioModels.json",
+      "sha256": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db"
+    },
+    {
+      "file": "src/data/opening/mountainWeatherAudioModels.json",
+      "sha256": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a"
+    },
+    {
+      "file": "src/data/oasis/palaceArrival.js",
+      "sha256": "bd8144bcad94c90bb1bf08fc85b4f6449dcfdc6d84076f648eeaee84dbe7b227"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalArt.js",
+      "sha256": "22829a244116d22160279b1ca747e8c1553bd8041217c9d27f362468a785b4ee"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalAudio.js",
+      "sha256": "79558feb16ab93e1707ca52cd8c6256baec8f7729f2106a78c1b09ac3ddced9a"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalCommands.js",
+      "sha256": "b18311ecccb77e7892328383efb64789067c29c48e76c5fa5e336b2c428f0bcc"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalCurriculum.js",
+      "sha256": "56ad5e1da536b79d595a938bd02310aeb59ca38e8a359918402dc0067ed81ae8"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalDemo.js",
+      "sha256": "1e1c4a1080ef1062821c7e5b78a94b763e32e471108f7b38f386b0da708d8508"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalLines.js",
+      "sha256": "19cfda74c1de0443edb99c010074b893f380049560938fa7dd6f90e5a9831932"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalPlaces.js",
+      "sha256": "fb6ba2900704044d82668a69b7582c2adf1f2d0e668faa1f0933a59a9ee855ce"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalProjection.js",
+      "sha256": "ac04b2cef5906d62188e713c628fb058cd34576e1a207e5c48cb60e7bb5a78b1"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalReadiness.js",
+      "sha256": "0311d4d5bc52209dd6493cd8ac9bedc8d60a902044e5e26e32f300867ab73325"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalSave.js",
+      "sha256": "23fcae2db8bd32d39397d6e1494fe555709210c72f34b4b5ebb2e6454e606320"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalTeaching.js",
+      "sha256": "fcfd37bd64b6b700353ec1c462ef3e21632328773fc92d4ccd4b52ffc051d8a0"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalWords.js",
+      "sha256": "b94684a2f5afda463b79f184f5ffb512ee04e0477dfecfc194273285e74442ab"
+    },
+    {
+      "file": "src/data/oasis/palaceArrivalWork.js",
+      "sha256": "015e1322454ccb8248049afb66e901ee09b103a5660a46e8b2fce9bfa3c73d17"
+    },
+    {
+      "file": "src/components/Opening/PalaceArrivalMoment.jsx",
+      "sha256": "d281c110107dded41a316016f710c5e35d96668c9ce0a393c9cb5e01861d78d8"
+    },
+    {
+      "file": "docs/complete-game/palaceArrivalHandoff.md",
+      "sha256": "d912f7e6aa88c6143c563df146a9783aa0e0a6f93d8f7da2b6cd889331b90433"
+    },
+    {
+      "file": "docs/complete-game/palaceArrivalResourceUse.md",
+      "sha256": "920a83c2dbe6e25eb404e47d9ba90a6db05c6e0b7aba7101b3ad65d3bd7b2662"
+    },
+    {
+      "file": "docs/complete-game/palaceArrivalLexicon.json",
+      "sha256": "212cca943be51578ddf0f698bc169b78ec4a451e4dfa58fdfe6dedaf3d0f6f4e"
+    },
+    {
+      "file": "scripts/palaceArrivalSourceExercise.mjs",
+      "sha256": "2851afa91fc7cd74b8710a20a97c47e43338940c6c51df355d149e12ee89d5a3"
+    }
+  ],
+  "sourceConstruction": {
+    "file": "docs/complete-game/palaceArrivalHandoff.md",
+    "sha256": "d912f7e6aa88c6143c563df146a9783aa0e0a6f93d8f7da2b6cd889331b90433"
+  },
+  "resourceRights": {
+    "file": "docs/complete-game/palaceArrivalResourceUse.md",
+    "sha256": "920a83c2dbe6e25eb404e47d9ba90a6db05c6e0b7aba7101b3ad65d3bd7b2662"
+  },
+  "lexicon": {
+    "file": "docs/complete-game/palaceArrivalLexicon.json",
+    "sha256": "212cca943be51578ddf0f698bc169b78ec4a451e4dfa58fdfe6dedaf3d0f6f4e"
+  },
+  "lexiconBudget": {
+    "existingExactDefinitions": 683,
+    "newReviewedSourceCandidates": 24,
+    "coreTrialWords": 20,
+    "studyUnion": 41,
+    "normalNewDefinitionsAccepted": 0,
+    "qualifiedNativeApproval": "pending"
+  },
+  "sourceProof": {
+    "file": ".local/palaceArrivalRegistration/source-proof.json",
+    "sha256": "60e40c3b05932dcac3c3a381d628a660c863f04f3ffcf12b151f2240fd709664"
+  },
+  "adapterProof": {
+    "file": ".local/palaceArrivalRegistration/adapter-proof.json",
+    "sha256": "9cba69f1bf226623d52682c25b0067089393e1e7595e1a29b68bbffdeac75a13"
+  },
+  "audioProof": {
+    "file": ".local/palaceArrivalRegistration/audio-proof.json",
+    "sha256": "1892a4ed4f49f8c63aefc7bedd206683e06ffdb16c275c49240ad2af6fdc620c"
+  },
+  "mediaReceipt": {
+    "file": ".local/palaceArrivalRegistration/media-v2/media-candidates.json",
+    "sha256": "884416ec04149cfd61045928b06aae4647ab07d548f53bbdf1210780f72aded1"
+  },
+  "actualScopedTools": [
+    {
+      "session": 92208,
+      "sourceCompilerExitCode": 0,
+      "scope": "source-v2 compiler before final source additions"
+    },
+    {
+      "session": 78378,
+      "adapterExitCode": 0,
+      "scope": "six source-v3 reducer/codec branches"
+    },
+    {
+      "session": 76330,
+      "exitCode": 0,
+      "scope": "source-v5 composition/compiler and media preparation"
+    },
+    {
+      "command": "node scripts/palaceArrivalRegistration-audio-proof.mjs",
+      "exitCode": 0,
+      "scope": "69 independent file PCM decodes, no playback"
+    },
+    {
+      "session": 85436,
+      "command": "node --test scripts/palaceArrivalRegistration.test.mjs",
+      "exitCode": 0,
+      "pass": 9,
+      "fail": 0,
+      "skip": 0,
+      "stdout": {
+        "file": ".local/palaceArrivalRegistration/tests-first.stdout.txt",
+        "sha256": "706983261a4752d714f50a138452b97ec2d833426afd9c53edabf525370e45fd"
+      },
+      "stderr": {
+        "file": ".local/palaceArrivalRegistration/tests-first.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "session": 19400,
+      "command": "node --test scripts/palaceArrivalRegistration.test.mjs",
+      "exitCode": 0,
+      "pass": 10,
+      "fail": 0,
+      "skip": 0,
+      "stdout": {
+        "file": ".local/palaceArrivalRegistration/tests-current.stdout.txt",
+        "sha256": "cf8fcb3c07a8a409ef9bee1c532cbeb431ae98a5746655b4e7d3e1107139cf0d"
+      },
+      "stderr": {
+        "file": ".local/palaceArrivalRegistration/tests-current.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "sourceExercise": {
+    "branches": 6,
+    "commandsPerBranch": 141,
+    "actualCodecRestoresPerBranch": 141,
+    "wrongRepliesRecoveredPerBranch": 10,
+    "readingsPerBranch": 4,
+    "returnsPerBranch": 6,
+    "familiarWritesReaderLetters": 3,
+    "mandatoryBeginnerWriting": 0,
+    "actualReducerTrialAnswersPerBranch": 20,
+    "oneWrongRejectsTrial": true,
+    "sourcePrerequisitesModelsRecallPose": "explicit unearned source fixtures",
+    "page7PreservedNotEarned": true,
+    "demoChapters": 54,
+    "dynamicPhysicalTargets": 1782,
+    "bareSupportTableTargets": 810,
+    "browserGraphInputs": 677,
+    "componentRoutingEvidence": "Exact actual source selector and compiled connected screen; rendered/browser acceptance pending"
+  },
+  "nativeArt": {
+    "reusedOriginalPiecesAndDiagrams": 38,
+    "reusedOriginalGrounds": 6,
+    "newAtlas": {
+      "filename": "people-cohort-254.png",
+      "rowCount": 254,
+      "priorRowCount": 248,
+      "original217PNG_SHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+      "prior248PNG_SHA256": "6ef15659b630fc21c83d0176257bf104abb849c211715d024c583d90fc95c0d5",
+      "sha256": "527bcb4bd812374d1384c830b368819ddb93f2f17b561bb610cc2da1a37e7c5f",
+      "preservedFrames": 3968,
+      "newFrames": 96,
+      "allEarlierRGBAExact": true,
+      "authoredSixRowsCopiedExactly": true,
+      "frameWidth": 16,
+      "frameHeight": 24
+    },
+    "earlierPrefixRows": [
+      217,
+      223,
+      229,
+      235,
+      241,
+      247,
+      248
+    ],
+    "earlierFacesAndFrameCropsAdded": false,
+    "sixAuthoredFacelessRowsCopiedExactly": true,
+    "newPhysicalFiles": 1,
+    "sourceReferencesAvoidDuplicatedTrees": true,
+    "actualRenderedNativeAcceptance": "pending"
+  },
+  "audio": {
+    "sceneBindings": 69,
+    "existingPrivateFilesAdmitted": 64,
+    "directCanonicalReuses": 5,
+    "aliasRows": 0,
+    "newSynthesis": 0,
+    "playback": 0,
+    "actualBrowserEnds": 0,
+    "voice": "existing installed Majed development placeholders, not human voices",
+    "nativeQualifiedReview": "pending"
+  },
+  "retainedActualFailures": [
+    {
+      "exitCode": 1,
+      "evidence": {
+        "file": ".local/palaceArrivalRegistration/source-first.stderr.txt",
+        "sha256": "a8fd999c6039b49d837fdb0fb70defab5e83e5557147d1cd50716b291cf8b10f"
+      },
+      "correction": "Node ESM import of the complete connected React screen pulled redux-persist directory import. Proof now executes the actual source screen selector with the real registry and independently compiles the full browser graph."
+    },
+    {
+      "exitCode": 1,
+      "evidence": {
+        "file": ".local/palaceArrivalRegistration/source-second.stderr.txt",
+        "sha256": "5e1128d24fb6d67f8d4c006410bf05c938d442f5300839eee8adecccbe5a92a6"
+      },
+      "correction": "Prepending the Palace registry shifted earlier cast frames. Source-v2 and later append only, preserving all248 existing rows."
+    },
+    {
+      "exitCode": 1,
+      "evidence": {
+        "file": ".local/palaceArrivalRegistration/media-first.stderr.txt",
+        "sha256": "9f2381405461a86b9d84f8c1c907ae4827ed25721e6bb4435442c60c6b14b1be"
+      },
+      "correction": "Compiler peopleRows are actor IDs, not costume keys. Exact six actor IDs are checked."
+    },
+    {
+      "exitCode": 1,
+      "evidence": {
+        "file": ".local/palaceArrivalRegistration/adapter-first.stderr.txt",
+        "sha256": "804e91d77b57ff545f868f58e246578b41e0d1ffedde3bac0c927b347faebe5b"
+      },
+      "correction": "Original Scholar source exercise returns root, not state."
+    },
+    {
+      "exitCode": 1,
+      "evidence": {
+        "file": ".local/palaceArrivalRegistration/adapter-second.stderr.txt",
+        "sha256": "2c27c2ff12f07ce6d17e7311ac7481f41d2789bf04d05c9178ef0d8837273cd2"
+      },
+      "correction": "Inherited local store selectors still excluded Palace. Explicit additive selectors and readiness mapping were added."
+    },
+    {
+      "exitCode": 1,
+      "evidence": {
+        "file": ".local/palaceArrivalRegistration/adapter-third.stderr.txt",
+        "sha256": "6256546929567d35ad8c0f38f385154ec8ff4f02f57c8511672d81b2f5d55a80"
+      },
+      "correction": "Original source-only priorJourney sentinel is not a registered public-save leaf. Fixtures now keep only existing registered leaves before their declared baseline."
+    },
+    {
+      "exitCode": 1,
+      "evidence": {
+        "file": ".local/palaceArrivalRegistration/adapter-fourth.stderr.txt",
+        "sha256": "2c0a44b44d5ad6973bc099f1184c526b66d1b9b038582438b27a9ae22ef4f562"
+      },
+      "correction": "Redux state is frozen. Source pose fixtures clone before movement."
+    },
+    {
+      "exitCode": 1,
+      "evidence": {
+        "file": ".local/palaceArrivalRegistration/adapter-fifth.stderr.txt",
+        "sha256": "60bb2bcca6d6d42804993dd47d424df85240e699e5a38666aef9215634566116"
+      },
+      "correction": "Trial guard correctly rejected a fixture recall timestamp near1970 when evaluated at current Date.now. Source trial fixture now uses actual Date.now and remains unearned."
+    }
+  ],
+  "retainedCandidates": [
+    "source-v1",
+    "source-v2",
+    "source-v3",
+    "source-v4",
+    "source-v5",
+    "media-v1"
+  ],
+  "currentCandidates": [
+    "source-v6",
+    "media-v2"
+  ],
+  "actualGenuineParents": 0,
+  "actualBrowser": 0,
+  "network": 0,
+  "server": 0,
+  "microphone": 0,
+  "ordinaryAssetBuilders": 0,
+  "ordinaryBuild": 0,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

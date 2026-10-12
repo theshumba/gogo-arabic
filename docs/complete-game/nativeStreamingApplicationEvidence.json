@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "actualScopedCommands": [
+    {
+      "command": "node scripts/nativeStreamingApplicationPrepare.mjs preparation01",
+      "actualExitCode": 0,
+      "observedToolTerminalChunk": "b8f860",
+      "log": {
+        "path": ".local/nativeStreamingApplication/nativeStreamingApplication-prepare.log",
+        "sha256": "85768c287df1b71e0a870eea05db8f8a287fefe875aebf387d67dabfc114e783",
+        "bytes": 577388
+      },
+      "meaning": "Actual independent APFS CoW sparse source and exact finite media, not installed or played."
+    },
+    {
+      "command": "node scripts/nativeStreamingApplicationCompile.mjs preparation01",
+      "actualExitCode": 0,
+      "observedToolTerminalChunk": "77f133",
+      "log": {
+        "path": ".local/nativeStreamingApplication/nativeStreamingApplication-compile.log",
+        "sha256": "580309a77c67586f6127603376e824bc8048a9a94bdbb53dd156d7d87cdfdc54",
+        "bytes": 281
+      },
+      "childTerminals": [
+        {
+          "path": ".local/nativeStreamingApplication/preparation01/actual-vite-build.log.terminal.json",
+          "sha256": "f5d6c8b5a0e0f3723db9942b371382b7f96ca10741935dae09507c580df91121"
+        },
+        {
+          "path": ".local/nativeStreamingApplication/preparation01/actual-composed-worker.log.terminal.json",
+          "sha256": "b1e5f5b61fc771bc664aead114dd5571db9a3ac6846292e751387b7d7bbac34e"
+        }
+      ],
+      "meaning": "One direct Vite7.3.1 build with native config loader, frozen selective shell compiler and composed esbuild worker. No ordinary asset generators."
+    },
+    {
+      "command": "node scripts/nativeOfflineIntegrationWorkerProof.mjs .local/nativeStreamingApplication/preparation01/nativeStreamingApplication-cohort.json",
+      "actualExitCode": 0,
+      "observedToolTerminalChunk": "cfe044",
+      "receipt": {
+        "path": ".local/nativeStreamingApplication/nativeStreamingApplication-worker-proof.json",
+        "sha256": "fa637c6867fda665d9f4bcb84a8d0f5909ff5e9643c3f8ee2ce99cb729329914",
+        "bytes": 780
+      },
+      "meaning": "Actual bundled worker executes in explicit Node VM/Cache/fake-IDB/file-only transport fixtures; no browser worker installation."
+    },
+    {
+      "command": "node --test scripts/nativeStreamingApplication.test.mjs",
+      "actualExitCode": 0,
+      "observedToolTerminalChunk": "eb6720",
+      "checks": 6,
+      "skips": 0,
+      "log": {
+        "path": ".local/nativeStreamingApplication/nativeStreamingApplication-tests-complete.log",
+        "sha256": "0b9f9fac56fc5f734911530d6603d1249eb0700018157fc3d266fb0d009acd34",
+        "bytes": 858
+      }
+    },
+    {
+      "command": "node scripts/nativeStreamingApplicationFirefox.mjs preflight .local/nativeStreamingApplication/reader-final-launch-plan.json",
+      "actualExitCode": 0,
+      "observedToolTerminalChunk": "785b85",
+      "log": {
+        "path": ".local/nativeStreamingApplication/nativeStreamingApplication-preflight-complete.log",
+        "sha256": "765abb4640b7d736a23e6d64b2928f0df5150f590e47fe5cbe9f9ce114585fa6",
+        "bytes": 540
+      },
+      "browserOpened": false
+    },
+    {
+      "command": "node scripts/nativeStreamingApplicationSourceProof.mjs",
+      "actualExitCode": 0,
+      "observedToolTerminalChunk": "2a86bf",
+      "receipt": {
+        "path": ".local/nativeStreamingApplication/nativeStreamingApplication-source-proof.json",
+        "sha256": "b1061c4d71c46d80bcfdde16264d7a79c728e8e9798ba16002558cfe82779c78",
+        "bytes": 1113
+      }
+    }
+  ],
+  "retainedFailures": [
+    {
+      "kind": "Node-only driver generation quoting",
+      "actualExitCode": 1,
+      "observedToolTerminalChunk": "7c38bc",
+      "log": {
+        "path": ".local/nativeStreamingApplication/nativeStreamingApplication-driver-quoting-failure.log",
+        "sha256": "fc02947d2677fa8f6a95f6a08de1f489cec5a6ff37536e4eefbef7f9bd47bfe8",
+        "bytes": 2719
+      },
+      "beforeSource": {
+        "path": ".local/nativeStreamingApplication/driver-before/nativeStreamingApplicationDrivers-quoting-failure.mjs",
+        "sha256": "8176648f124824a6b12d1d2b374a08aed79805539187edd4acbd3d4acbe56a51",
+        "bytes": 4189
+      },
+      "finding": "A quoted generated string failed node --check. The corrected generator and actual drivers parse and source tests pass; no game build was repeated."
+    },
+    {
+      "kind": "Concurrent source preservation boundary",
+      "actualExitCode": 1,
+      "observedToolTerminalChunk": "c7de18",
+      "log": {
+        "path": ".local/nativeStreamingApplication/nativeStreamingApplication-tests.log",
+        "sha256": "dc8168236f38d7599d53069710f3891081c103eb191c946459fb0dcfaa6aa740",
+        "bytes": 1859
+      },
+      "beforeSource": {
+        "path": ".local/nativeStreamingApplication/driver-before/nativeStreamingApplication-test-broad-source-failure.mjs",
+        "sha256": "448a696ad0d04a22a504adff5422652964c9cb995b1e0401645f4cae52308e8c",
+        "bytes": 3561
+      },
+      "finding": "The broad copied-source comparison caught WorldAccessIntegrationHost changing after compile. Old before/compiled bytes remain unchanged. The exact before/after and copied SHA are recorded; this module is outside the actual main entry import graph. No baseline was refreshed."
+    },
+    {
+      "kind": "Initial read-only stage lookup",
+      "toolChunk": "4537d2",
+      "actualExitCode": 1,
+      "output": "SyntaxError: Unexpected token )",
+      "effect": "No source or host change. The corrected scoped read succeeded."
+    },
+    {
+      "kind": "Initial read-only filename lookup",
+      "toolChunk": "0ccba9",
+      "output": "cat: docs/complete-game/coastalArrival-normal-evidence.json: No such file or directory",
+      "effect": "Authoritative existing accepted evidence is coastalArrivalPlayedCohortEvidence.json, retained by exact source pins."
+    }
+  ],
+  "sourceProof": {
+    "schema": 1,
+    "sourceOnly": true,
+    "unchangedCopiedSourceFiles": 2865,
+    "externalObservations": [
+      {
+        "file": "src/components/Opening/WorldAccessIntegrationHost.jsx",
+        "beforeSHA256": "0ba38d9ea47d1de6684159ccd9ce19d587dd93f084a71e8160ac45a9bf4f2457",
+        "afterSHA256": "5fa7bfb9d3d74b3c3b42ec2d8cc9a7f4608cf66b11a9b8db81c8c45563b6691b",
+        "copiedSourceSHA256": "0ba38d9ea47d1de6684159ccd9ce19d587dd93f084a71e8160ac45a9bf4f2457",
+        "reachableFromActualMain": false
+      }
+    ],
+    "actualEntryGraphFiles": 1104,
+    "unknownComputedImports": [],
+    "globScope": "The two installed source import.meta.glob patterns admit only ink/NPC JSON, never component JSX. Their data remain separate from this source component reachability check.",
+    "compiledFilesExact": 4262,
+    "appliedTransactionRowsExact": 182,
+    "ownerSixExact": 6,
+    "sourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+    "nativeIndexSHA256": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300",
+    "actualBrowser": false,
+    "actualInstalled": false,
+    "actualPerformance": false
+  },
+  "cohort": {
+    "path": ".local/nativeStreamingApplication/preparation01/nativeStreamingApplication-cohort.json",
+    "sha256": "0c48792ada0f564a180dd7b806a525a55a9c1ec21a363c7b3ab1e4e6456b7ed5",
+    "bytes": 1455167
+  },
+  "workerProof": {
+    "path": ".local/nativeStreamingApplication/nativeStreamingApplication-worker-proof.json",
+    "sha256": "fa637c6867fda665d9f4bcb84a8d0f5909ff5e9643c3f8ee2ce99cb729329914",
+    "bytes": 780
+  },
+  "oneViteBuild": true,
+  "alreadyAppliedBoatyardSourceRows": 22,
+  "privateNativeOfflineStages": 11,
+  "privateFiniteStreamingRows": 2,
+  "finiteMediaFiles": 4035,
+  "finiteMediaLogicalBytes": 154939141,
+  "compiledFiles": 4262,
+  "shellFiles": 217,
+  "shellBytes": 22092586,
+  "workerSHA256": "a001d67126b0373bbdefa6fd4d207d2c022b1f672a42d9a13deea73823ded2a4",
+  "retainedReviewQueueSHA256": "b4ec916d9f5c042a94ad31dc627bc7b59ddb03522ed0940ec183bf61bd716a98",
+  "fixtureBoundaries": [
+    "Node VM installed fixture217 shell files and checked cold SHA-exact picture/.m4a, one fetch listener and incomplete offline503. These are explicit memory/file-only fixtures, never installed Firefox/offline acceptance.",
+    "All three genuine accepted Arrival parents are validated against actual completed tool terminals, exact result/state/public-backup bytes and the independent14,877-file collector. Earlier recall clocks and Scholar ended-callback fixtures remain declared. No played Boatyard parent is invented.",
+    "The test runner proves rootSerialLaunchAuthorized:false rejects before mkdir or launch even after full compiled preflight. No browser, microphone or audio playback occurs.",
+    "Source costs, free space and exact byte counts are not JS/GPU/process RSS, speedup, human duration or device/hardware acceptance."
+  ],
+  "actualBrowser": false,
+  "actualServer": false,
+  "actualNetwork": false,
+  "actualAudio": false,
+  "actualInstalled": false,
+  "actualOffline": false,
+  "actualPerformance": false,
+  "actualPlayerAcceptance": false,
+  "nativeQualifiedHumanOwnerAcceptance": "pending"
+}

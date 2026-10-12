@@ -1,0 +1,108 @@
+{
+  "sourceOnly": true,
+  "authoredSourcesUnchanged": true,
+  "predecessor": {
+    "file": ".local/palaceArrivalRegistration/source-v6/proposal.json",
+    "sha256": "1896fc42760ada682947eec8af67f429b4b24b2215faddf152fad40d810bb584",
+    "maps": 268,
+    "cast": 254,
+    "definitions": 707
+  },
+  "newDefinitions": 24,
+  "newDefinitionContextSource": "src/data/oasis/palaceChanceryTeaching.js",
+  "lexicon": {
+    "file": "docs/complete-game/palaceChanceryLexicon.json",
+    "sha256": "2022e28f7e8041c4f86f87fe1b1bd9512a7a911c1f6a0071f53d0ebd5d411cca",
+    "originalDictionarySHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "qualifiedNativeReview": "pending"
+  },
+  "vocalisedDistinctForms": {
+    "palaceChanceryExpression": "عِبَارَةٌ",
+    "abbara": "عَبَّارَةٌ",
+    "diacriticErasingComparisonFailureRetained": true
+  },
+  "mediaReceipt": ".local/palaceChanceryRegistration/media-v1/media-candidates.json",
+  "mediaSHA256": "e0243970b6b84c65beedd0abc3b35e90011b88b2a10fa1b91a64b50414ea2666",
+  "rows": 117,
+  "newGeneratedPhysicalFiles": 1,
+  "allEarlier254RowsRGBAExact": true,
+  "originalPeoplePNGUnchanged": true,
+  "canonicalReuse": {
+    "pcUnderstood": "mhUnderstood"
+  },
+  "sourcePCMDecodedBindings": 72,
+  "actualPlayback": 0,
+  "actualBrowser": 0,
+  "actualSharedWrites": 0,
+  "ordinaryAssetBuilders": 0,
+  "gameCompilation": 0,
+  "spend": 0,
+  "actualNormalParents": 0,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "toolReceipts": [
+    {
+      "tool": "314e53",
+      "command": "compose first sparse proposal",
+      "actualExitCode": 0
+    },
+    {
+      "tool": "6bc614",
+      "command": "first source node assertion followed by cat",
+      "actualShellExitCode": 0,
+      "nodeAssertionRetained": true,
+      "nodeSuccessful": false
+    },
+    {
+      "tool": "4b847f",
+      "command": "second source proof",
+      "actualExitCode": 1
+    },
+    {
+      "tool": "09ee9b",
+      "command": "third source proof",
+      "actualExitCode": 0
+    },
+    {
+      "tool": "748656",
+      "command": "first reducer/save adapter proof",
+      "actualExitCode": 1
+    },
+    {
+      "session": 32304,
+      "command": "second reducer/save adapter proof",
+      "actualExitCode": 0
+    },
+    {
+      "tool": "51931b",
+      "command": "Pillow reused media proof",
+      "actualExitCode": 0
+    },
+    {
+      "tool": "9bc421",
+      "command": "file-only independent PCM proof",
+      "actualExitCode": 0
+    },
+    {
+      "session": 36171,
+      "command": "first Node tests",
+      "actualExitCode": 0,
+      "pass": 10,
+      "skip": 0
+    },
+    {
+      "session": 37001,
+      "command": "final Node tests",
+      "actualExitCode": 0,
+      "pass": 10,
+      "skip": 0
+    }
+  ],
+  "retainedFailedArtifacts": [
+    "source-first.stderr.txt",
+    "source-second.stderr.txt",
+    "adapter-first.stderr.txt"
+  ],
+  "sourceFixtureAcceptance": false,
+  "releaseReady": false,
+  "published": false
+}

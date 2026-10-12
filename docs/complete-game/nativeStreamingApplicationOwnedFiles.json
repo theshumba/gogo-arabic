@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "fileCount": 16,
+  "files": [
+    {
+      "file": "docs/complete-game/nativeStreamingApplicationApplication.json",
+      "sha256": "718e1ed16739f1348825ac2b711ec0dbac7e67455add2597681c210c36ec0134",
+      "bytes": 4403
+    },
+    {
+      "file": "docs/complete-game/nativeStreamingApplicationEvidence.json",
+      "sha256": "06d60e2ec444f6712ef824008a35f8344563b380b285ce60048070a909f24374",
+      "bytes": 9078
+    },
+    {
+      "file": "docs/complete-game/nativeStreamingApplicationHandoff.md",
+      "sha256": "e6a69b0538b44964405a6ddde4bbe5362d033fccba0dc3ab97e134584db35a32",
+      "bytes": 4250
+    },
+    {
+      "file": "docs/complete-game/nativeStreamingApplicationResources.json",
+      "sha256": "bca0839d20555e870b0c29f3b87ad589dd8c62780c2857ee72bcb89b3cbb65ea",
+      "bytes": 8811
+    },
+    {
+      "file": "scripts/nativeStreamingApplication.test.mjs",
+      "sha256": "d52f0613e30b73aa7ee0b021c4f9fd25d13ede4dddabe25b90c62eb27dfc504d",
+      "bytes": 3867
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationCompile.mjs",
+      "sha256": "38c094c9d6ace2f2a87cfff32833a98583fae5ee2ab1d1a9d03fa825ad994a89",
+      "bytes": 6282
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationDrivers.mjs",
+      "sha256": "ac4bf7e86a9b4cf1ca0891fca0fd39cebb916af17badb24e30cc0879ffed71c4",
+      "bytes": 4824
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationFirefox.mjs",
+      "sha256": "fcd4363ec5bad137e1e809bbe821eac697f10a3100a4d87581adc4e2b7d74ae0",
+      "bytes": 864
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationFreeze.mjs",
+      "sha256": "97b27e8a743db56787e8a7b457e6b0c44653e6935b40206eeea185473f1e74c1",
+      "bytes": 3472
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationJourney.mjs",
+      "sha256": "36b537cad6096169b393c4e6e528195d90d73d8f3b3d64f36d2a9dc01c4caafc",
+      "bytes": 16219
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationParents.mjs",
+      "sha256": "08d857cc44a5da280e0d40067a37de4b9a89fd7eae424c43acd8494f4d5b1fa8",
+      "bytes": 2905
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationPlan.mjs",
+      "sha256": "63940e4c9b6e98957d30780dc901f69a9107892b16ade0c443444c6ae18d19bc",
+      "bytes": 3881
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationPreflight.mjs",
+      "sha256": "d31903efca0ca4a936bb667af5031abe42829ac73a912d4e763305dd40c0606b",
+      "bytes": 8674
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationPrepare.mjs",
+      "sha256": "b1e77c8cfbeafdb0e1dceecef20686a459fc82b7ac510a393bba1fa07067133e",
+      "bytes": 10741
+    },
+    {
+      "file": "scripts/nativeStreamingApplicationSourceProof.mjs",
+      "sha256": "9f4be0b025470e740f6bf7421b51ff6c998760c9354c01c184314d71eecc7d6b",
+      "bytes": 4211
+    }
+  ],
+  "self": "docs/complete-game/nativeStreamingApplicationOwnedFiles.json",
+  "selfExcludedFromHashes": true,
+  "ownership": "ONLY new scripts/nativeStreamingApplication*, docs/complete-game/nativeStreamingApplication* and .local/nativeStreamingApplication",
+  "privateInventory": {
+    "path": ".local/nativeStreamingApplication/nativeStreamingApplication-private-inventory.json",
+    "sha256": "b7c7024092e90d95979a7349d2d2264bb11002f69c02faa5a63b903966ff1961",
+    "files": 11263,
+    "logicalBytes": 387970668
+  },
+  "frozenInputsExact": [
+    {
+      "file": "docs/complete-game/worldStreamingIntegrationOwnedFiles.json",
+      "sha256": "dca96e38526948aebbf5f51ca1fb2ab02dc3e708d925b51e249d54d093e4a03b",
+      "verifiedRows": 23
+    },
+    {
+      "file": "docs/complete-game/nativeOfflineIntegrationOwnedFiles.json",
+      "sha256": "7b8a754637a20bab08b4cc97abae035044c2b7ce388b6952f17643f1bc4072df",
+      "verifiedRows": 21
+    }
+  ],
+  "preservation": {
+    "schema": 1,
+    "sourceOnly": true,
+    "unchangedCopiedSourceFiles": 2865,
+    "externalObservations": [
+      {
+        "file": "src/components/Opening/WorldAccessIntegrationHost.jsx",
+        "beforeSHA256": "0ba38d9ea47d1de6684159ccd9ce19d587dd93f084a71e8160ac45a9bf4f2457",
+        "afterSHA256": "5fa7bfb9d3d74b3c3b42ec2d8cc9a7f4608cf66b11a9b8db81c8c45563b6691b",
+        "copiedSourceSHA256": "0ba38d9ea47d1de6684159ccd9ce19d587dd93f084a71e8160ac45a9bf4f2457",
+        "reachableFromActualMain": false
+      }
+    ],
+    "actualEntryGraphFiles": 1104,
+    "unknownComputedImports": [],
+    "globScope": "The two installed source import.meta.glob patterns admit only ink/NPC JSON, never component JSX. Their data remain separate from this source component reachability check.",
+    "compiledFilesExact": 4262,
+    "appliedTransactionRowsExact": 182,
+    "ownerSixExact": 6,
+    "sourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+    "nativeIndexSHA256": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300",
+    "actualBrowser": false,
+    "actualInstalled": false,
+    "actualPerformance": false
+  },
+  "actualViteBuilds": 1,
+  "actualBrowser": false,
+  "actualServer": false,
+  "actualInstalled": false,
+  "actualOfflineAcceptance": false,
+  "actualPerformanceAcceptance": false,
+  "actualPlayerAcceptance": false,
+  "sharedWrites": false,
+  "published": false
+}

@@ -1,0 +1,139 @@
+{
+  "format": "gogo-world-progress-registry",
+  "version": 1,
+  "transaction": {
+    "file": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/transaction.json",
+    "sha256": "edd5282c3e7ca22d36018f4f30d3601c12fdbc7bbf7239c1837d5f5cf5bf1518",
+    "appliedRows": 182,
+    "journeyBefore": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "journeyAfter": "49037ccda99e90afb1bd0dd74970a632dea4c7c7aa4b6f222bc8406fb091c150",
+    "actualBoatyardAcceptance": false
+  },
+  "cohort": {
+    "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
+    "sha256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c",
+    "terminals": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-four-whole-terminals.json",
+    "terminalsSHA256": "9cd7d9f034cf34a5138a3cfe612755eb0184f7a04363afbff0ab2351460799de"
+  },
+  "sourcePins": {
+    "src/data/oasis/journey.js": "49037ccda99e90afb1bd0dd74970a632dea4c7c7aa4b6f222bc8406fb091c150",
+    "src/data/oasis/coastalBoatyard.js": "cc0e9c1c7279cdbcfd06e4e6e52ba2058dc80fef44e249151a1034b2b8d2d697",
+    "src/data/oasis/coastalBoatyardWork.js": "aaddd9e81bc427d0ddd40bd99f2fb258165e67fa3343d9f98a6ffa2e67762d3c",
+    "src/data/oasis/continuingLife.js": "dfcd22fffe7cb9f5621028317a9b3e13d68d97fe9573a39afdb5d8e40bfb6ea4",
+    "src/data/oasis/continuingLifeCommands.js": "24800fdbf9521d4746a341c0ea5bc4a618ce5cf99e96dad652f7202fa6cbe897",
+    "src/data/opening/worldAccessPreferences.js": "94a01e607af1cdf516ce7c258d3665a325242e4bdccd68384ee25cf5fb930358",
+    "src/data/opening/worldAccessIntegrationState.js": "58f349a3e0dc4a030b74f3bc2bfb57a7c183290e6b8a8d447ea8aeca007d88d1",
+    "src/services/cloudContinuitySlices.json": "e41325844b8a6e70ab9adabade548927bd02c414c7edd64909ade8fd3669d2fc",
+    "docs/complete-game/continuingLifeIntegrationOwnedFiles.json": "083362b74a51ad34b29aad0c37520d6183c0c24e910ed049b1446a18e231df07",
+    "docs/complete-game/worldAccessIntegrationOwnedFiles.json": "60c5a6adbeb28b5ea133f73cea5c379e5af280b84f31dd1ab83466557a3ed48c"
+  },
+  "journeyKeys": [
+    "version",
+    "coastalBoatyard",
+    "mountainScholar",
+    "coastalArrival",
+    "mountainPass",
+    "mountainShelter",
+    "mountainWeather",
+    "mountainHearth",
+    "mountainHealer",
+    "mountainArrival",
+    "campDeparture",
+    "campStars",
+    "campStories",
+    "campWeavers",
+    "campHerds",
+    "campWelcome",
+    "harvest",
+    "farmWorkshops",
+    "animalCare",
+    "orchard",
+    "water",
+    "farmVillage",
+    "council",
+    "evening",
+    "exchange",
+    "makers",
+    "provisions",
+    "marketArrival",
+    "archives",
+    "observatory",
+    "scriptSchool",
+    "catalogue",
+    "binders",
+    "libraryEntrance",
+    "campaign",
+    "caravan",
+    "scholars",
+    "souk",
+    "spring",
+    "groves",
+    "road"
+  ],
+  "freshBoatyard": {
+    "version": 1,
+    "phase": "idle",
+    "variant": null,
+    "revision": 0,
+    "turn": 0,
+    "heard": false,
+    "models": [],
+    "supported": false,
+    "replayed": false,
+    "repetitions": 0,
+    "practised": [],
+    "attempts": [],
+    "original": null,
+    "current": null,
+    "retainedOld": false,
+    "readingModels": {},
+    "readings": [],
+    "returns": [],
+    "rested": false,
+    "discovery": false,
+    "personal": null,
+    "demoSkips": [],
+    "work": {
+      "version": 1,
+      "variant": null,
+      "originalChecked": false,
+      "hullChecked": false,
+      "measured": false,
+      "revised": false,
+      "sailChecked": false,
+      "reported": false,
+      "tasks": [],
+      "held": null
+    }
+  },
+  "freshBoatyardSHA256": "2f0ac38236db97b38a1a43dc6cc76feaa745c684425e20606b911964ab9827be",
+  "scopes": {
+    "boatyard": {
+      "id": "registered-boatyard-182-v1",
+      "addedSlices": [],
+      "privateHostPrerequisites": []
+    },
+    "access": {
+      "id": "registered-boatyard-access22-v1",
+      "addedSlices": [
+        "worldAccess"
+      ],
+      "privateHostPrerequisites": [
+        "exact Access22 seven-boundary host application and matching native index/pack/shell, mode-isolated persistence"
+      ]
+    },
+    "lifeAccess": {
+      "id": "registered-boatyard-life28-access22-v1",
+      "addedSlices": [
+        "continuingLife",
+        "worldAccess"
+      ],
+      "privateHostPrerequisites": [
+        "exact Life28/Access22 shared host candidates applied together",
+        "six-row atlas/four grounds and full exact model/art/source/pack/shell bindings",
+        "genuine eight-page played-ending normal prerequisite for meaningful life progress"
+      ]
+    }
+  },
+  "fingerprint": "9e483f52d5e4713d4370ea9b7c705adab85f9407ec0a2ac798f5377c2685ce87"
+}

@@ -1,0 +1,233 @@
+{
+  "sourceOnly": true,
+  "resourcePolicy": "No network, external resource, new dependency, media generation, audio, browser, server listener or publication. All original game sources and genuine raw backups retained.",
+  "newCode": "Original codec/client/host/panel and explicit adapted copies of frozen Cloud/Snapshot/Durable algorithms with exact upstream hashes in successors.json.",
+  "installedPrimarySources": {
+    "node_modules/react/package.json": {
+      "sha256": "e60b92f6031f023907bbfab8f96e63e44307776ec1488f310ba61d41b8cda8cc",
+      "purpose": "Installed package primary source/documentation before API use"
+    },
+    "node_modules/react/README.md": {
+      "sha256": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+      "purpose": "Installed package primary source/documentation before API use"
+    },
+    "node_modules/@testing-library/react/package.json": {
+      "sha256": "67974b165512b3f03785a70ce8228c1df0ab84408f02d2185aafac171621ed6e",
+      "purpose": "Installed package primary source/documentation before API use"
+    },
+    "node_modules/@testing-library/react/README.md": {
+      "sha256": "296fee4c7ce44391339c6c40e4710194bc2c7f26ab9ac0f7d46caed7f80d0df5",
+      "purpose": "Installed package primary source/documentation before API use"
+    },
+    "node_modules/fake-indexeddb/package.json": {
+      "sha256": "399966a1e2ed0a9ea31436530f51f5d9c5bea0834e7e502352b9a2ec096e747c",
+      "purpose": "Installed package primary source/documentation before API use"
+    },
+    "node_modules/fake-indexeddb/README.md": {
+      "sha256": "4be8f55e75a999776b27e570affa8f2f970fe9689145de6258d6079d08b7c871",
+      "purpose": "Installed package primary source/documentation before API use"
+    },
+    "node_modules/esbuild/package.json": {
+      "sha256": "24655ca1d9c91fe7517a99ec27bf1125b46efae71b54a55125d2a930b6ad61f9",
+      "purpose": "Installed package primary source/documentation before API use"
+    },
+    "node_modules/esbuild/README.md": {
+      "sha256": "6d481cd60ec3c679e5e395f547ab4221147f35642894f6b95a8df38fd25c87bd",
+      "purpose": "Installed package primary source/documentation before API use"
+    },
+    "server/src/middleware/csrf.js": {
+      "sha256": "52f69bb41cdd2dba606a9df9d2be2b211894b78723a399f1128758816b582b1f",
+      "purpose": "Actual existing CSRF contract used by synthetic installed Router requests"
+    },
+    "scripts/cloudDurableRepositoryDisk.py": {
+      "sha256": "1c4915b09ac5cf54cba3915f3093218ebcff4d9062d34f2ee8de54c0a3f837e1",
+      "purpose": "Frozen immutable disk/lease helper preserved and not executed"
+    }
+  },
+  "installedExpress": {
+    "version": "5.2.1",
+    "docs": {
+      "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/Readme.md": "b64824e537697508d0bc7bc65a0897283bb1d8b5f72ede4ff8c1ffb3363aec39",
+      "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/package.json": "2980b885bad92f757a2d44674e905cf875867d5685111d8ab8f285635b11367d",
+      "/Users/theshumba/Documents/GitHub/velorah/node_modules/express/lib/express.js": "4f35e8273a5e78c35e778d14e4a8c80a81ca3e1fc8047dc87d2077b860404572",
+      "/Users/theshumba/Documents/GitHub/velorah/node_modules/router/index.js": "fcc39d49329e5701e3fbd195060834398434b8e136a59949a654f6f402f6e31b"
+    }
+  },
+  "actualFourArrivalEvidence": {
+    "transaction": {
+      "file": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/transaction.json",
+      "sha256": "edd5282c3e7ca22d36018f4f30d3601c12fdbc7bbf7239c1837d5f5cf5bf1518",
+      "appliedRows": 182,
+      "journeyBefore": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+      "journeyAfter": "49037ccda99e90afb1bd0dd74970a632dea4c7c7aa4b6f222bc8406fb091c150",
+      "actualBoatyardAcceptance": false
+    },
+    "cohort": {
+      "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
+      "sha256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c",
+      "terminals": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/actual-four-whole-terminals.json",
+      "terminalsSHA256": "9cd7d9f034cf34a5138a3cfe612755eb0184f7a04363afbff0ab2351460799de"
+    },
+    "rows": [
+      {
+        "profile": "reader",
+        "mode": "normal",
+        "dir": "evidence/gogo-coastal-arrival-reader-warehouse-first",
+        "exit": 0,
+        "resultSHA256": "7f299641609faac11abc25710266ecc4ad4b41b53ea846bbbeaabd02d5cfb7be",
+        "actualFourArrivalEvidence": true,
+        "nativeHumanAcceptance": false,
+        "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-coastal-arrival-backup.json",
+        "sha256": "f9317404e9d21fe6fa87999ddb792bc13081fd89a3512b074c8a4a1abdd29ec9",
+        "bytes": 627064,
+        "originalGuardRejection": "The normal journey needs an explicit reviewed migration, not dropped fields.",
+        "exactHydrationAddedOnly": "oasisJourney.coastalBoatyard",
+        "freshDefaultSHA256": "2f0ac38236db97b38a1a43dc6cc76feaa745c684425e20606b911964ab9827be",
+        "inheritedClockFixture": true,
+        "humanLearning": "pending"
+      },
+      {
+        "profile": "letters",
+        "mode": "normal",
+        "dir": "evidence/gogo-coastal-arrival-letters-court-first",
+        "exit": 0,
+        "resultSHA256": "f3b695ba4fa4c6494a6175471bc2f2adacf7e1b6eca8c608b3a4486990ed2b59",
+        "actualFourArrivalEvidence": true,
+        "nativeHumanAcceptance": false,
+        "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/evidence/gogo-coastal-arrival-letters-court-first/actual-coastal-arrival-backup.json",
+        "sha256": "16a2c024e5e3a9f2b88025bef52fcb1a9308fef46feb51db8254282731133dda",
+        "bytes": 630044,
+        "originalGuardRejection": "The normal journey needs an explicit reviewed migration, not dropped fields.",
+        "exactHydrationAddedOnly": "oasisJourney.coastalBoatyard",
+        "freshDefaultSHA256": "2f0ac38236db97b38a1a43dc6cc76feaa745c684425e20606b911964ab9827be",
+        "inheritedClockFixture": true,
+        "humanLearning": "pending"
+      },
+      {
+        "profile": "beginner",
+        "mode": "normal",
+        "dir": "evidence/gogo-coastal-arrival-beginner-warehouse-first",
+        "exit": 0,
+        "resultSHA256": "f13227261546b4cb83a8bb550560f672f99fe55c8f943f478ebecbf260b9e5cb",
+        "actualFourArrivalEvidence": true,
+        "nativeHumanAcceptance": false,
+        "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/evidence/gogo-coastal-arrival-beginner-warehouse-first/actual-coastal-arrival-backup.json",
+        "sha256": "c48c651c4fdcc395a82ddddc3b7ef4cbc6a99ee183c221060484a1e90cec7036",
+        "bytes": 632984,
+        "originalGuardRejection": "The normal journey needs an explicit reviewed migration, not dropped fields.",
+        "exactHydrationAddedOnly": "oasisJourney.coastalBoatyard",
+        "freshDefaultSHA256": "2f0ac38236db97b38a1a43dc6cc76feaa745c684425e20606b911964ab9827be",
+        "inheritedClockFixture": true,
+        "humanLearning": "pending"
+      },
+      {
+        "profile": "reader",
+        "mode": "demo",
+        "dir": "evidence/gogo-coastal-arrival-public-reader-warehouse-first",
+        "exit": 0,
+        "resultSHA256": "d8eba87ccb1a4fa4f2cffd10a5a111927a8103d308660d544f84cd58127519a2",
+        "actualFourArrivalEvidence": true,
+        "nativeHumanAcceptance": false,
+        "publicNormalIsolationObserved": true,
+        "normalMigrationEligible": false
+      }
+    ]
+  },
+  "retainedDiskRowsReadOnly": [
+    {
+      "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000028-053c84ba40b6490bb285e6c566032807-0331f6e29524b7c925f1fed69b407aa6648d64715b5e3a8690ba223fb52e1988.json",
+      "sha256": "0331f6e29524b7c925f1fed69b407aa6648d64715b5e3a8690ba223fb52e1988"
+    },
+    {
+      "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/cloudLocalServiceIntegration/repository/cloudDurableRepository/data/loopback-mv4foue5-22a761bc/record-00000029-d4809b817c1d4ebd82da1728fcf44d97-4c0589266e26417b55f28fdf278c38115bb0dcc07265876cb9c2d0f4becf7969.json",
+      "sha256": "4c0589266e26417b55f28fdf278c38115bb0dcc07265876cb9c2d0f4becf7969"
+    }
+  ],
+  "exactOriginalHistoricalBackup": {
+    "file": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-d9a1b01-20261011T111358Z/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-coastal-arrival-backup.json",
+    "sha256": "35265abc57425740a1487cf521efc6d8b7cc2b7aabbb50982c6c4786d6624247",
+    "bytes": 627064
+  },
+  "finalCommands": [
+    {
+      "command": "node --test scripts/worldProgressMigrationCore.test.mjs",
+      "log": ".local/worldProgressMigration/core-final.log",
+      "exit": 0,
+      "checks": 10
+    },
+    {
+      "command": "node scripts/worldProgressMigrationMemoryProof.mjs",
+      "log": ".local/worldProgressMigration/memory-final.log",
+      "exit": 0,
+      "groups": 6
+    },
+    {
+      "command": "node scripts/worldProgressMigrationRoutesProof.mjs",
+      "log": ".local/worldProgressMigration/routes-confirmed.log",
+      "exit": 0,
+      "groups": 5
+    },
+    {
+      "command": "./node_modules/.bin/vitest run --config scripts/worldProgressMigrationVitest.config.mjs",
+      "log": ".local/worldProgressMigration/mounted-second.log",
+      "exit": 0,
+      "checks": 3
+    },
+    {
+      "command": "node scripts/worldProgressMigrationCandidates.mjs",
+      "log": ".local/worldProgressMigration/candidates-frozen.log",
+      "exit": 0,
+      "graphs": 4,
+      "serverSyntax": 0
+    }
+  ],
+  "retainedFailureLogs": [
+    ".local/worldProgressMigration/successors-first.log",
+    ".local/worldProgressMigration/candidates-first.log",
+    ".local/worldProgressMigration/memory-first.log",
+    ".local/worldProgressMigration/routes-first.log",
+    ".local/worldProgressMigration/mounted-first.log",
+    ".local/worldProgressMigration/routes-ready.log"
+  ],
+  "applicationCandidates": [
+    {
+      "base": ".local/cloudLocalServiceIntegration/candidates/SaveLoadMenu.jsx",
+      "baseSHA256": "7a525bc5e677193c0566f211c29872fd3febe55239d115bc979b52028d890a30",
+      "target": "src/components/SaveLoad/SaveLoadMenu.jsx",
+      "candidate": ".local/worldProgressMigration/candidates/SaveLoadMenu.jsx",
+      "sha256": "77dc8d8558447facffae659e7fb6b2cfba2102e1603b19085c17e44437f607ba",
+      "sharedApplied": false,
+      "client": null,
+      "configured": false
+    },
+    {
+      "base": ".local/cloudLocalServiceIntegration/candidates/app.js",
+      "baseSHA256": "2cce2dcb6bf47b0a962a23f0355ab5e22c9f7a2346f273f322962fd68bdb229b",
+      "target": "server/src/app.js",
+      "candidate": ".local/worldProgressMigration/candidates/app.js",
+      "sha256": "2f1db29edeb9ce05bf1b5c94c3bbee406e58dd8da7587183b0c3929e440cc24b",
+      "syntaxExit": 0,
+      "imported": false,
+      "sharedApplied": false,
+      "configured": false
+    },
+    {
+      "base": "src/services/cloudDurableRepository.js",
+      "baseSHA256": "389370a467bf896e3af9eefd450c8b5102c31f97956c27f8ff828e042b4f1c9b",
+      "target": "separate reviewed successor provider, never replace frozen Durable20",
+      "candidate": ".local/worldProgressMigration/candidates/cloudDurableRepository.js",
+      "sha256": "28f891edd77f8cdf9a22b4b6439fc0bd697148726cfcd403a3a60816a2f0ff16",
+      "diskExecuted": false,
+      "immutableHelperPreserved": true,
+      "boundsUnchanged": true,
+      "oldBindingTransitionRequired": true
+    }
+  ],
+  "physicalDiskBindingMigration": false,
+  "actualListener": false,
+  "network": false,
+  "configuredCloudAcceptance": false,
+  "actualPlayerAcceptance": false,
+  "ownerAcceptance": false,
+  "published": false
+}

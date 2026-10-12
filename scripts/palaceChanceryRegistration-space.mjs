@@ -1,0 +1,1 @@
+import fs from'node:fs/promises';export async function palaceChanceryRegistrationSpace(root=process.cwd()){const s=await fs.statfs(root,{bigint:true});if(s.bavail*s.bsize<1610612736n)throw Error('Stop below the1.5GiB evidence reserve');}

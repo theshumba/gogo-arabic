@@ -1,0 +1,138 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/coastalPlayedHostGates/candidates-v1/derivatives.json": {
+      "sha256": "c6ec3e59673ea69986b2c25c267b3b488797f169f557954d6018a0a6adedcc7f",
+      "bytes": 4816
+    },
+    ".local/coastalPlayedHostGates/candidates-v1/scripts/coastalIsletsRegistration-preflight.mjs": {
+      "sha256": "2f77794679bc4d9d8b7e97f872ae12d61731fb898bfd32825f3365230b1529aa",
+      "bytes": 7869
+    },
+    ".local/coastalPlayedHostGates/candidates-v1/scripts/coastalIsletsRegistration-runtime.mjs": {
+      "sha256": "c36bd270821e02b44694feac0b7496307373ddaea10017080696c55267b2ccc5",
+      "bytes": 2251
+    },
+    ".local/coastalPlayedHostGates/candidates-v1/scripts/coastalTravelRegistration-preflight.mjs": {
+      "sha256": "34e38fbced0f9555af45b12a6844436df1322109e9c2ca0bd9a2bb5b93f6ada3",
+      "bytes": 8074
+    },
+    ".local/coastalPlayedHostGates/candidates-v1/scripts/coastalTravelRegistration-runtime.mjs": {
+      "sha256": "e37d604eece087786818a1fd9ce85a1d53df785109e32d5ca296db454af726be",
+      "bytes": 2182
+    },
+    ".local/coastalPlayedHostGates/candidates-v2/derivatives.json": {
+      "sha256": "0b0c03e9f2c46d074a1dcaee2bdedb67a564462915d7e1918caf6de94f53cbb6",
+      "bytes": 4816
+    },
+    ".local/coastalPlayedHostGates/candidates-v2/scripts/coastalIsletsRegistration-preflight.mjs": {
+      "sha256": "81ce7de5ea96fb651318338181309efa239bf9beefa0b588fed928d3f9a0ae32",
+      "bytes": 8020
+    },
+    ".local/coastalPlayedHostGates/candidates-v2/scripts/coastalIsletsRegistration-runtime.mjs": {
+      "sha256": "c36bd270821e02b44694feac0b7496307373ddaea10017080696c55267b2ccc5",
+      "bytes": 2251
+    },
+    ".local/coastalPlayedHostGates/candidates-v2/scripts/coastalTravelRegistration-preflight.mjs": {
+      "sha256": "34e38fbced0f9555af45b12a6844436df1322109e9c2ca0bd9a2bb5b93f6ada3",
+      "bytes": 8074
+    },
+    ".local/coastalPlayedHostGates/candidates-v2/scripts/coastalTravelRegistration-runtime.mjs": {
+      "sha256": "e37d604eece087786818a1fd9ce85a1d53df785109e32d5ca296db454af726be",
+      "bytes": 2182
+    },
+    ".local/coastalPlayedHostGates/coastalPlayedHostGates-policy.json": {
+      "sha256": "81fe728c1dfc45b5f4fb5d0e46c7dd4f5e45f4b75811866503a959848d3306be",
+      "bytes": 16360
+    },
+    ".local/coastalPlayedHostGates/source-check-a-tool.log": {
+      "sha256": "2abc40913d9a38be2588596c5683fdb1c01f07b32ab7c98bd8a0343be1174879",
+      "bytes": 838
+    },
+    ".local/coastalPlayedHostGates/source-check-b-tool.log": {
+      "sha256": "4e2a1ce98e6c088b0c1ce6ebd27a2dd7ca6ca9c6480fbe381927cc3f8d8dba0b",
+      "bytes": 834
+    },
+    ".local/coastalPlayedHostGates/source-check-c-tool.log": {
+      "sha256": "c41582e4540f0ef3755fedda5161a9100902a27c9065ceff79ff4347eb90804f",
+      "bytes": 836
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-a/actual-independent-copy.json": {
+      "sha256": "9cd6445fba03646c3941ff02d4c3ba116c01bd9c4d10819f2326eb9427784fb4",
+      "bytes": 398
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-a/independent-fixture.bin": {
+      "sha256": "d63f595f538985f1653144ebd8c395b86ac415446ac4cf9ca4b37f3dc3fd5d03",
+      "bytes": 33
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-a/source-fixture.bin": {
+      "sha256": "1764e5ebdfcf33a2777c9e7824695253ab953ee2a0d1374da2dd8f975ef134a1",
+      "bytes": 44
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-a/source-observations.json": {
+      "sha256": "3d8d39c86d77bbd83169d72d17a096472987cac49c72c5ccc2e5f50958cc65f3",
+      "bytes": 3396
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-b/actual-independent-copy.json": {
+      "sha256": "9a12b5f4e6dc013aec95671f911d90d87a1208649b1b4ec89b5180ecf611225c",
+      "bytes": 432
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-b/independent-fixture.bin": {
+      "sha256": "d63f595f538985f1653144ebd8c395b86ac415446ac4cf9ca4b37f3dc3fd5d03",
+      "bytes": 33
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-b/source-fixture.bin": {
+      "sha256": "1764e5ebdfcf33a2777c9e7824695253ab953ee2a0d1374da2dd8f975ef134a1",
+      "bytes": 44
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-b/source-observations.json": {
+      "sha256": "3d8d39c86d77bbd83169d72d17a096472987cac49c72c5ccc2e5f50958cc65f3",
+      "bytes": 3396
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-c/actual-independent-copy.json": {
+      "sha256": "74b2cd7db6cd5f1f4e8bb947cd00f8f1ad97aa99b9514a93aeee672a7a7a740f",
+      "bytes": 432
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-c/independent-fixture.bin": {
+      "sha256": "d63f595f538985f1653144ebd8c395b86ac415446ac4cf9ca4b37f3dc3fd5d03",
+      "bytes": 33
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-c/source-fixture.bin": {
+      "sha256": "1764e5ebdfcf33a2777c9e7824695253ab953ee2a0d1374da2dd8f975ef134a1",
+      "bytes": 44
+    },
+    ".local/coastalPlayedHostGates/source-checks/check-20261012-c/source-observations.json": {
+      "sha256": "40137efa217b2fda80e35bea7d7eddfb248384ca9868e279fd23a2f10e50f608",
+      "bytes": 4718
+    }
+  },
+  "unchangedExternalEvidence": [
+    {
+      "receipt": ".local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-whole-process.json",
+      "sha256": "d4fd5b552eade0c1f05ceeda4b8f34b2d55ff6a0e8e5c2734a5609c505be1873",
+      "actualExitCode": 1,
+      "rawLog": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-whole.log",
+      "rawLogSHA256": "ee41642590d780a54c56d6473fd7822a80a1498de6284907f5d93b2479034714",
+      "retainedOriginalBytes": true
+    },
+    {
+      "receipt": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-process.json",
+      "sha256": "dac34fcaf6d8a1a92a362ca9988cd1dae6652a9835e27819e702e7ea023a196a",
+      "actualExitCode": 1,
+      "rawLog": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole.log",
+      "rawLogSHA256": "52a816d41b3650d1aae5541fd4b51e2e063473832b44438bd0deb39d7d3644ba",
+      "retainedOriginalBytes": true
+    }
+  ],
+  "futureOutputsAbsent": [
+    ".local/coastalPlayedHostGates/cohorts/",
+    ".local/coastalPlayedHostGates/application/"
+  ],
+  "snapshotMaximumFiles": 30000,
+  "snapshotMaximumBytes": 2147483648,
+  "reserveBytes": 1610612736,
+  "copyOnWriteActualFailure": "ENOSYS",
+  "privateBytes": 82406,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "privateCompiledCohort": {
+    "path": ".local/nativeStreamingApplication/preparation01/nativeStreamingApplication-cohort.json",
+    "sha256": "0c48792ada0f564a180dd7b806a525a55a9c1ec21a363c7b3ab1e4e6456b7ed5",
+    "bytes": 1455167
+  },
+  "privateSite": ".local/nativeStreamingApplication/preparation01/site",
+  "unchangedNativeIndex": {
+    "path": ".local/nativeOfflineIntegration/preparation12/reproduction/.local/nativeRuntimeEdition/editions/futureBoatyard237/nativeRuntimeEdition.json",
+    "sha256": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300"
+  },
+  "nativeSourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+  "rendererSourceCohortSHA256": "5822362be5c9629e808816f92212b8f8ec42727f1b8fa6d3079613311d3e0d37",
+  "launchPlan": {
+    "path": ".local/nativeStreamingApplication/reader-final-launch-plan.json",
+    "sha256": "bf662875e4f748531343bdd63722de73fba5629c9c102c6c28b1a59c1c900c0e",
+    "bytes": 22041
+  },
+  "launchCommands": [
+    "node scripts/nativeStreamingApplicationFirefox.mjs preflight .local/nativeStreamingApplication/reader-final-launch-plan.json",
+    "Root serves the exact preparation01/site through its owned local service and allocates one silent Firefox slot after other player cohorts close. Make a NEW plan with a fresh output and rootSerialLaunchAuthorized:true; retain every old plan.",
+    "node scripts/nativeStreamingApplicationFirefox.mjs run NEW-ROOT-AUTHORIZED-PLAN.json"
+  ],
+  "realParentBinding": {
+    "path": ".local/nativeStreamingApplication/nativeStreamingApplication-reader-parent-binding.json",
+    "sha256": "4a9906e59abef7868fb164c59f81a5c9a029c4f0246812dc07d18594984395d3",
+    "bytes": 2363
+  },
+  "actualArrivalRequired": true,
+  "priorWholeBoatyardRequired": false,
+  "route": "123 exact public pointer portals: genuine parent counciltent to first Boatyard gate, earlier backlanes and return to counciltent. No direct scene/store/pose/learning mutation.",
+  "nodeReviewBridge": {
+    "manifest": {
+      "path": ".local/guidedBoatyard/preparation2/manifest.json",
+      "sha256": "7295921af11b573b5a32498795ab847ce3435feefe1b7903e3c8e685878d87c7"
+    },
+    "helper": "scripts/guidedBoatyardControlsV2.mjs",
+    "sha256": "8cb53e7f69bde4596a7a4f3063cfd3eb6220818cab68e7c423b9d20e5b126f67",
+    "scope": "Only recognized taught-modality scheduled public review Close; words/letters/trial/history exact and no credited answer."
+  },
+  "installedFirefox": {
+    "source": "Installed BrowserType.executablePath(), pinned bundle bytes and actual local Info.plist",
+    "revision": 1522,
+    "version": "150.0.2",
+    "browserAcceptance": false
+  },
+  "browserExecutablePin": {
+    "path": "/Users/theshumba/Library/Caches/ms-playwright/firefox-1522/firefox/Nightly.app/Contents/MacOS/firefox",
+    "sha256": "19736cd7cfdfd810f87f0e6fdaa5e87d0ce7696f64f656a8fb7f2dc140540029"
+  },
+  "order": [
+    "Keep original applied Boatyard182, shared compiled54bd, WSI24 and preparation12 byte guards distinct and exact.",
+    "The private current-applied source plus13 native/offline/streaming stages is already compiled once; do not overlay an old current231 host or reapply the22 original Boatyard source stages.",
+    "Root can play this first future237/223 host from real same-profile completed Arrival before earning Boatyard. Actual installed controller, selected packs, public cycles, cold failure/retry, offline round-trip and finite renderer proof remain required.",
+    "Root separately completes the original whole-Boatyard player gate before any later shared native composition. No shared application is performed here."
+  ],
+  "limitations": [
+    "Actual browser/controller/offline/player/performance/hardware/native/qualified/human/owner acceptance pending",
+    "Baseline comparison requires two actual separately closed terminal0 runs with exact matching canonical native/media and actions, never source cost or Node cache fixtures",
+    "Legacy WorldScene staffed activities, Battle/Calligraphy and MainMenu GIF/non-native shell assets are outside this immutable native-only offline edition",
+    "Private typography follows frozen local-font successors and retains pending owner/device review"
+  ],
+  "actualBrowser": false,
+  "actualInstalled": false,
+  "actualOfflineAcceptance": false,
+  "actualPlayerAcceptance": false,
+  "published": false
+}
