@@ -1,5 +1,11 @@
 # Manual play, 12 October 2026
 
+Current instruction at2026-10-12T18:22:11.898085+00:00: automatic play-throughs remain paused while Melusi plays. His latest request authorizes three production workers and local source/build work. The pending clarification asks whether silent play-throughs may resume; elapsed time is never an answer. No new browser was launched while it was pending.
+
+The same owner preview remains on3001. Its actual17:59 read returned200 with the original compiled index unchanged. Fresh start: http://localhost:3001/?mode=normal. Furthest saved world: http://127.0.0.1:3001/opening?mode=normal. The original Desktop backup and separate Firefox saves remain untouched.
+
+Earlier setup and historical observations follow; the current instruction above governs automation.
+
 At14:34UTC, Melusi explicitly resumed the full goal and requested parallel helpers. The prior manual-play pause below is historical. Its original preview server had stopped during the idle period; the same compiled game was restored on3001, actual tool0d1e9b/session52658, and returned200 through920539. Both owner Firefox tabs and saves were left untouched. Development continues in separate silent disposable saves, with heavy journeys and builds scheduled one at a time.
 
 The full goal and all automated play-throughs are paused until Melusi's feedback. All workers stopped. No normal12 browser or whole launched.

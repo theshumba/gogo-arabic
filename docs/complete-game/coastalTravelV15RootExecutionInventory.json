@@ -1,0 +1,70 @@
+{
+  "sourceOnly": true,
+  "resources": {
+    "sourceOnly": true,
+    "privateFiles": 10,
+    "privateBytes": 17240,
+    "sourceContracts": 22,
+    "parserChecks": 9,
+    "newSourceOrMediaCopies": 0,
+    "newBuilds": 0,
+    "newFirefox": 0,
+    "newGame": 0,
+    "minimumFreeBytes": 1610612736,
+    "freeBytesAtFreeze": 4650975232,
+    "scope": "Source files and proof before ready; later final receipts and future Root executions excluded",
+    "published": false
+  },
+  "inventory": [
+    {
+      "file": ".local/coastalTravelV15RootExecution/actual-preparation-tool.json",
+      "sha256": "d07e0a9dea7ccc7b53597707656be51935377bb6d4377bfeac529a6f87aff064",
+      "bytes": 256
+    },
+    {
+      "file": ".local/coastalTravelV15RootExecution/actual-source01/child.json",
+      "sha256": "2a23a1676e298894ba38e229a3d345917948221647952a8130a508378005036e",
+      "bytes": 805
+    },
+    {
+      "file": ".local/coastalTravelV15RootExecution/actual-source01/child.json.started.json",
+      "sha256": "4c1d362e59f65b96aa25b119d5ca8320c450d41fc3cc8a337a25bf5c047efd59",
+      "bytes": 477
+    },
+    {
+      "file": ".local/coastalTravelV15RootExecution/actual-source01/launch-tool.json",
+      "sha256": "b3d1e09e645ec008d231d6f312fc7ffd3eca5fe4393a5aa4549dff25ef5b897a",
+      "bytes": 153
+    },
+    {
+      "file": ".local/coastalTravelV15RootExecution/actual-source01/source.log",
+      "sha256": "d3bdbbd207465aafd51ea9eeb324452a621fddc22c3cc3e462170e5040544985",
+      "bytes": 152
+    },
+    {
+      "file": ".local/coastalTravelV15RootExecution/actual-source01/terminal-tool.json",
+      "sha256": "966ecef3d3e5168a507668036eb42851dc7374b5059cd0413fe7ae9ea1ac7119",
+      "bytes": 396
+    },
+    {
+      "file": ".local/coastalTravelV15RootExecution/compiler-policy.json",
+      "sha256": "bcd4e54493d836baea2f10f0d1a4f144cea5337919dbf3baae54dc95e77643e4",
+      "bytes": 1339
+    },
+    {
+      "file": ".local/coastalTravelV15RootExecution/protected-before.json",
+      "sha256": "c6867dfe7a2be48f4cf17e71a6d2b616fb646d5f2c2204e29386acd4707fb174",
+      "bytes": 7457
+    },
+    {
+      "file": ".local/coastalTravelV15RootExecution/source-contracts01/observer-source-fixture.mjs",
+      "sha256": "c94e4b7c9d40fb19ac6d0cf2d19e277f2a9a2de3b4977f25e56f7b42bdeb489d",
+      "bytes": 1933
+    },
+    {
+      "file": ".local/coastalTravelV15RootExecution/source-contracts01/proof.json",
+      "sha256": "779e96c3baca67e8ad9996702e12c5085d832df859ef1b0710f8ae1cb4887351",
+      "bytes": 4272
+    }
+  ]
+}

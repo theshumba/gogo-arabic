@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "exclusivePrefix": "continuingLifeAfterEndingNativeAtlas",
+  "files": [
+    "docs/complete-game/continuingLifeAfterEndingNativeAtlasOwnedFiles.json",
+    "docs/complete-game/continuingLifeAfterEndingNativeAtlasRootRecipe.md",
+    "scripts/continuingLifeAfterEndingNativeAtlasBridge.py",
+    "scripts/continuingLifeAfterEndingNativeAtlasCore.mjs",
+    "scripts/continuingLifeAfterEndingNativeAtlasFixtures.py",
+    "scripts/continuingLifeAfterEndingNativeAtlasFreeze.mjs",
+    "scripts/continuingLifeAfterEndingNativeAtlasRoot.mjs",
+    "scripts/continuingLifeAfterEndingNativeAtlasRun.mjs",
+    "scripts/continuingLifeAfterEndingNativeAtlasSource.mjs"
+  ],
+  "hashes": {
+    "scripts/continuingLifeAfterEndingNativeAtlasBridge.py": "336e5bb09da9177092c7bb2c895808a15a32cbbe1c718dd2f11033125c427ef2",
+    "scripts/continuingLifeAfterEndingNativeAtlasCore.mjs": "a2a16dfdd5e6491445b660cdaa985682f43f158322ddf0b7dc482b3b02e16114",
+    "scripts/continuingLifeAfterEndingNativeAtlasFixtures.py": "7ca97fde248396f6a25233b491c097dc5d505a31deb7ece18baf58090931e550",
+    "scripts/continuingLifeAfterEndingNativeAtlasFreeze.mjs": "25d390d68fa96a68046a4955f162189da35fd64109bff531b4cb9f9633b0b706",
+    "scripts/continuingLifeAfterEndingNativeAtlasRoot.mjs": "e815f1bd78bb6a03f67d5b7c4acc4957cc75e0cdc9768c232293b8f8a0c0c421",
+    "scripts/continuingLifeAfterEndingNativeAtlasRun.mjs": "0900b61cdc48a66f9c125ac237f4de8e51d8b3a17080abcb1872876a38b1437a",
+    "scripts/continuingLifeAfterEndingNativeAtlasSource.mjs": "8be58154f38a77aebd0cd19aefe6246057378f595251f6780ab70334c9efc67c",
+    "docs/complete-game/continuingLifeAfterEndingNativeAtlasRootRecipe.md": "df036471990b2a7750669d7207777b0868ea7d2a8b337c87245e7c412f5d63c0"
+  },
+  "published": false
+}

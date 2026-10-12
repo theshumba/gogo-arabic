@@ -1,0 +1,15 @@
+{
+  "sourceOnly": true,
+  "privateFiles": 10,
+  "privateBytes": 17240,
+  "sourceContracts": 22,
+  "parserChecks": 9,
+  "newSourceOrMediaCopies": 0,
+  "newBuilds": 0,
+  "newFirefox": 0,
+  "newGame": 0,
+  "minimumFreeBytes": 1610612736,
+  "freeBytesAtFreeze": 4650975232,
+  "scope": "Source files and proof before ready; later final receipts and future Root executions excluded",
+  "published": false
+}

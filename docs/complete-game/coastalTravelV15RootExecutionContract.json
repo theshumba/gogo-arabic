@@ -1,0 +1,54 @@
+{
+  "sourceOnly": true,
+  "sourcePreparationReady": true,
+  "admission": {
+    "file": ".local/coastalPlayedV15Admission/ready-source-hashes.json",
+    "sha256": "c3ed4ad8b23c825201cec45a18805b2c6ebf1a8d318b0486ff5689b10999ea0c"
+  },
+  "sourceConnection": {
+    "file": ".local/coastalPlayedV15Admission/Travel/source-connection.json",
+    "sha256": "a5542386b62af85d87a018e9b569b4f2f0bea888bcfe998b01b59fd50d87b9ad"
+  },
+  "requiredRoles": {
+    "reader": 8,
+    "letters": 15,
+    "beginner": 15,
+    "public": 6
+  },
+  "entries": {
+    "parent": "scripts/coastalPlayedV15Admission-TravelParent.mjs",
+    "application": "scripts/coastalTravelV15RootExecutionApply.mjs",
+    "compiler": "scripts/coastalTravelV15RootExecutionCompile.mjs",
+    "finalize": "scripts/coastalTravelV15RootExecutionFinalize.mjs"
+  },
+  "rootExecuteEnvironment": "GOGO_TRAVEL_V15_ROOT_EXECUTE=1",
+  "requestPinEnvironment": "GOGO_TRAVEL_V15_ROOT_REQUEST_PIN",
+  "genuineFourWholeAndClosedBeforeParentRequiredBeforeOutput": true,
+  "writableSourceRequiresSuppliedIndependentPrivatePreparation": true,
+  "sourceRows": 15,
+  "mediaRows": 157,
+  "proposalRows": 26,
+  "physicalRendererInputs": 659,
+  "virtualSourceReferenceNeverProductionDefineProof": true,
+  "compiler": "Direct installed Vite7.3.1, original exact config, read-only observer and explicit fresh private outDir",
+  "heapMiB": 2048,
+  "actualTravelCompilerSuccess": false,
+  "heapChoiceAuthority": "Explicit Root instruction, no success inferred from Life",
+  "worker": "Original exact generate-precache with only private dist path changed",
+  "ordinaryAssetBuilders": false,
+  "minimumFreeBytes": 1610612736,
+  "outputAllowanceRequired": true,
+  "originalWriteJournalAndBoundedRollbackRetained": true,
+  "noDeleteOrAutomaticRetry": true,
+  "orderedDistinctRealParentApplicationCompilerProcessesBeforeAfterPositive": true,
+  "unknownCompilerKeysRequireValidatedExactActualDeclaration": true,
+  "originalCurrentSourceAndHistoricalAfterGuardsRefreshed": 0,
+  "sourceFixtureParentsAllowed": false,
+  "actualRootExecution": false,
+  "actualApplication": false,
+  "actualCompile": false,
+  "actualPlan": false,
+  "actualGame": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

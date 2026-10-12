@@ -1,0 +1,12 @@
+{
+  "files": [
+    "scripts/continuingLifeAfterEndingFiniteBindingCore.mjs",
+    "scripts/continuingLifeAfterEndingFiniteBindingRoot.mjs",
+    "scripts/continuingLifeAfterEndingFiniteBindingTests.mjs",
+    "scripts/continuingLifeAfterEndingFiniteBindingSource.mjs",
+    "scripts/continuingLifeAfterEndingFiniteBindingRun.mjs",
+    "scripts/continuingLifeAfterEndingFiniteBindingFreeze.mjs",
+    "docs/complete-game/continuingLifeAfterEndingFiniteBindingOwnedFiles.json",
+    "docs/complete-game/continuingLifeAfterEndingFiniteBindingRootRecipe.md"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "docs/complete-game/coastalTravelV15RootExecutionContract.json",
+    "docs/complete-game/coastalTravelV15RootExecutionHandoff.md",
+    "docs/complete-game/coastalTravelV15RootExecutionInventory.json",
+    "docs/complete-game/coastalTravelV15RootExecutionOwnedFiles.json",
+    "docs/complete-game/coastalTravelV15RootExecutionResources.json",
+    "docs/complete-game/coastalTravelV15RootExecutionRootRecipe.md",
+    "scripts/coastalTravelV15RootExecutionApply.mjs",
+    "scripts/coastalTravelV15RootExecutionCompile.mjs",
+    "scripts/coastalTravelV15RootExecutionCore.mjs",
+    "scripts/coastalTravelV15RootExecutionFinalize.mjs",
+    "scripts/coastalTravelV15RootExecutionFreeze.mjs",
+    "scripts/coastalTravelV15RootExecutionPrepare.mjs",
+    "scripts/coastalTravelV15RootExecutionRecipes.mjs",
+    "scripts/coastalTravelV15RootExecutionTests.mjs"
+  ],
+  "hashes": {
+    "docs/complete-game/coastalTravelV15RootExecutionContract.json": "810b2cf3f7aa07b88456588497fcbe68da00e2c4d69c472e186a784fc40c338e",
+    "docs/complete-game/coastalTravelV15RootExecutionHandoff.md": "927126a05762d70c167dfb572e33736f31f82463b07687c6e82513bd3c9ac21d",
+    "docs/complete-game/coastalTravelV15RootExecutionInventory.json": "da1b8cec2d51657d447067f9ec2fc4d13067bd6d8ea8b3917bc55277eaebabd4",
+    "docs/complete-game/coastalTravelV15RootExecutionResources.json": "a3580354061de916257d2eb9298e540790dee6e8b27b7f05c7b20a39ae6c335c",
+    "docs/complete-game/coastalTravelV15RootExecutionRootRecipe.md": "6a506b97f26ec241cdefe19c9ed541ed8610a00ae1f084d9de2245d627a8c4e4",
+    "scripts/coastalTravelV15RootExecutionApply.mjs": "c5a0b51101ad9e9ee76b47f153eab2cc9d8c3a42b144522eb74c6fd027244539",
+    "scripts/coastalTravelV15RootExecutionCompile.mjs": "11e7c6991b0a168eb2dc4112654b690d3862ab5dbf2835f92fe9498cab415c40",
+    "scripts/coastalTravelV15RootExecutionCore.mjs": "8c1b75e75c23dba09bfea55c6734a25c04223905e0a93e78c4ae3deb959d5a27",
+    "scripts/coastalTravelV15RootExecutionFinalize.mjs": "31b21b1d5b647ec694bbada34ffb42ed205c2928cfa5c8f07b27e431c4f8ed36",
+    "scripts/coastalTravelV15RootExecutionFreeze.mjs": "874e572717985000ed5e0f4e52d1aefc11a985e1203853e8c7d6946764b64b3e",
+    "scripts/coastalTravelV15RootExecutionPrepare.mjs": "e5304eeec3bbd2c30ac95675cff61d3b7e17f819fbe65592dcb69c099ec02ba9",
+    "scripts/coastalTravelV15RootExecutionRecipes.mjs": "2616f242f3c62baae42d0d51ad14b698e65270ab679d19cedf3bfc8b3b10eb08",
+    "scripts/coastalTravelV15RootExecutionTests.mjs": "b66edfe1e04b5c9d81581242abc3a085b79c5006846e986a639995eec715d2e1"
+  },
+  "namespace": ".local/coastalTravelV15RootExecution",
+  "sharedWrites": 0,
+  "published": false
+}
