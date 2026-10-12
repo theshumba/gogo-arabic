@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "5775b6444af8b224c1db50e242d9676524206d95",
+  "currentLocalCheckpoint": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -1593,6 +1593,263 @@
     "actualFourRoleBoatyardCohortAcceptance": false,
     "qualifiedNativeHumanOwnerAcceptance": "pending",
     "goalStatus": "active",
+    "releaseReady": false,
+    "published": false
+  },
+  "latestScholarInputAndSavedRouteContinuation": {
+    "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
+    "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
+    "frozenSourcePackages": [
+      {
+        "path": ".local/palaceScholarRegistration/palaceScholarRegistration-ready-source-hashes.json",
+        "sha256": "7af38d7c892e7606213d01883c69fb01cb86750a73af26fa507a37785ecffe70",
+        "sourceFiles": 28,
+        "privateArtifacts": 183,
+        "sourceOnly": true,
+        "actualPlayedAcceptance": false
+      },
+      {
+        "path": ".local/reviewInputProtection/ready-source-hashes.json",
+        "sha256": "ddfe0f7fdc8ecaa303a70d48725e32e6caf18d169e63afbb587acf291b3fb434",
+        "sourceFiles": 11,
+        "privateArtifacts": 38,
+        "sourceOnly": true,
+        "actualPlayedAcceptance": false
+      }
+    ],
+    "scholarGraph": {
+      "places": 299,
+      "cast": 285,
+      "definitions": 818,
+      "trials": 56,
+      "canonicalMasterWords": 178,
+      "newDefinitions": 0,
+      "earnedPagesGrantedBySourcePreparation": 0,
+      "actualJourneyPending": true
+    },
+    "automaticReviewInputProduct": "seven sparse source variants prepared and frozen; no shared application or trusted real game input acceptance",
+    "retainedLettersV7Failure": {
+      "process": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v7-letters-20261012T042218Z/actual-letters-whole-process.json",
+        "sha256": "8f3cd51aae6c8d1d3d1c7b59ec293c0d93944be6734f23b4b3f933d78d6440ed"
+      },
+      "toolTerminal": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v7-letters-20261012T042218Z/actual-final-tool.json",
+        "sha256": "1dab430142cf4cdd03d07b65beeff7499107318cd75e3aebfe5affc7f6d516a4",
+        "chunk": "728db0",
+        "exitCode": 1
+      },
+      "failureEvidence": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v7-letters-20261012T042218Z/actual-letters-failure-evidence.json",
+        "sha256": "6f26adbe0035a19ed95047cacbae997a5eb11c4394a772910bd663f860048338"
+      },
+      "actualChildPID": 24974,
+      "finishedAtUTC": "2026-10-12T05:08:46.459Z",
+      "sourceAltered": false,
+      "wholeAcceptance": false,
+      "cause": "visible watad word18 versus awaited persisted mafsil index16; persistence/render lag is an inference, source successor being prepared"
+    },
+    "nativeSavedRoutePrivateCompile": {
+      "path": ".local/nativeRestoreIntegration/root-preparations/root-native-saved-route-v1-20261012T051157Z/nativeStreamingApplication-cohort.json",
+      "sha256": "4a4b0fb60f99471d617611df261011e13a96ddcfc85fbe9df6a811ebf57ea932",
+      "sourceOnly": true,
+      "sparseAccessCorrectionOnly": true,
+      "copiedSourceFiles": 6923,
+      "adapterInputs": 11,
+      "siteFiles": 4262,
+      "shellFiles": 217,
+      "shellBytes": 22092767,
+      "sourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+      "rendererSourceDigest": "714758949ddfb2479c284e8b5d65e8c0efd97be1b338dea559d0c2e1db0c4a3a",
+      "actualInstalled": false,
+      "actualWholeAcceptance": false,
+      "loopbackPreview": "http://127.0.0.1:3201/",
+      "actualServerSession": 9215,
+      "sourceAdmissionAndPlanPending": true
+    },
+    "currentReader8Session": 2095,
+    "currentBeginner8Session": 74022,
+    "normal8Outcomes": "final outcomes were not yet observed then; subsequent actual reader0/beginner1 receipts are in latestFinalCampaignPreparationAndPlayedReader",
+    "palaceEnding": "active exact Scholar28 composition and public-only journey preparation",
+    "boatyardTrialFrameContinuation": "active normal-only source coherence correction; no failed-save parent or shared reducer edit",
+    "nativeSavedRouteContinuation": "active separate source/cohort/plan admission; no browser allocation yet",
+    "goalStatus": "active",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "actualFourRoleBoatyardCohortAcceptance": false,
+    "qualifiedNativeHumanOwnerAcceptance": "pending",
+    "diskFreeBytes": 4812849152,
+    "diskReserveBytes": 1610612736,
+    "releaseReady": false,
+    "published": false
+  },
+  "latestFinalCampaignPreparationAndPlayedReader": {
+    "recordedAtUTC": "2026-10-12T05:50:27.628538+00:00",
+    "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
+    "frozenSourcePackages": [
+      {
+        "path": ".local/palaceScholarRegistration/palaceScholarRegistration-ready-source-hashes.json",
+        "sha256": "7af38d7c892e7606213d01883c69fb01cb86750a73af26fa507a37785ecffe70",
+        "sourceFiles": 28,
+        "privateArtifacts": 183,
+        "sourceOnly": true,
+        "actualPlayedAcceptance": false
+      },
+      {
+        "path": ".local/reviewInputProtection/ready-source-hashes.json",
+        "sha256": "ddfe0f7fdc8ecaa303a70d48725e32e6caf18d169e63afbb587acf291b3fb434",
+        "sourceFiles": 11,
+        "privateArtifacts": 38,
+        "sourceOnly": true,
+        "actualPlayedAcceptance": false
+      },
+      {
+        "path": ".local/nativeSavedRouteContinuation/ready-source-hashes.json",
+        "sha256": "aeef537ecb567ee8247e2ce028cd91ea8aec7e0b87d647f267d9e94ce3c97a4a",
+        "sourceFiles": 15,
+        "privateArtifacts": 22,
+        "sourceOnly": true,
+        "actualPlayedAcceptance": false
+      },
+      {
+        "path": ".local/boatyardTrialFrameContinuation/ready-source-hashes.json",
+        "sha256": "164e728254673f0dc38222585ad32277ad364e74ca60a004c0e2ece70c399272",
+        "sourceFiles": 11,
+        "privateArtifacts": 36,
+        "sourceOnly": true,
+        "actualPlayedAcceptance": false
+      },
+      {
+        "path": ".local/palaceEndingRegistration/palaceEndingRegistration-ready-source-hashes-v2.json",
+        "sha256": "bf9de8f3038a1fac03bdf236a9288996ce91382112f0a88cf290eb163e344e72",
+        "sourceFiles": 35,
+        "privateArtifacts": 152,
+        "sourceOnly": true,
+        "actualPlayedAcceptance": false
+      }
+    ],
+    "endingGraph": {
+      "places": 300,
+      "cast": 286,
+      "definitions": 818,
+      "trials": 56,
+      "newDefinitions": 0,
+      "newTrials": 0,
+      "newPages": 0,
+      "newLearningStrength": 0,
+      "actualEndingPlayed": false
+    },
+    "endingFirstFreeze": "retained inadmissible first receipt; only exact v2 bf9de8f3 ready is current",
+    "actualReaderV8Whole": {
+      "profile": "reader",
+      "mode": "normal",
+      "version": 8,
+      "session": 2095,
+      "actualChildPID": 26696,
+      "finishedAtUTC": "2026-10-12T05:33:31.175Z",
+      "elapsedWallMilliseconds": 2720567,
+      "process": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-whole-process.json",
+        "sha256": "d3ec5c801c1e65bd88e1653df7fc4a493b451bd0328d42971c09a78054786ad1"
+      },
+      "toolTerminal": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-whole-tool-terminal.json",
+        "sha256": "6585e3b584b7ed3cf0a0b5cdebdee8ad47eea0169766bd949726eb700948b78e"
+      },
+      "toolChunk": "50eb72",
+      "actualExitCode": 0,
+      "actualSignal": null,
+      "rawLogSHA256": "31e7d956d6f3a95b9c76f70da795019e0a289a8dcfd9837e6e2fd9505de93f85",
+      "result": {
+        "path": ".local/guidedBoatyard/runs/reader-two-piece-v8-20261012T044618Z/result.json",
+        "sha256": "9f5016da830294d2d06f18b43747f01ede92424b3112569ec9ff6aebb827a08d"
+      },
+      "actualStoryTurns": 24,
+      "actualWorkSteps": 7,
+      "actualTrialAnswers": 20,
+      "actualDelayedRecalls": 20,
+      "actualTrialPassed": true,
+      "backupAndIsolationAndRecoveryPassed": true,
+      "sourceAltered": false,
+      "controlledProfileWholeAcceptance": true,
+      "humanLearning": "pending",
+      "speakingAssessed": false
+    },
+    "retainedBeginnerV8Failure": {
+      "profile": "beginner",
+      "version": 8,
+      "session": 74022,
+      "actualChildPID": 27291,
+      "finishedAtUTC": "2026-10-12T05:04:11.637Z",
+      "process": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v8-beginner-20261012T045608Z/actual-beginner-whole-process.json",
+        "sha256": "36370efd756862cbd1fbf9145572315eb13e231990a95ccc7ae25587a05b840d"
+      },
+      "toolTerminal": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v8-beginner-20261012T045608Z/actual-beginner-whole-tool-terminal.json",
+        "sha256": "b675ea4870e71b6a55e286f98f356fdcc55c70f35aa8c789d9c2c9614eebbb3f"
+      },
+      "actualExitCode": 1,
+      "rawLogSHA256": "b5ea8c9acae74ce2ed8cc73da38093dbadcd92f3eb2c5fd53b1d2f57f0efbf25",
+      "failure": {
+        "path": ".local/guidedBoatyard/runs/beginner-two-piece-v8-20261012T045608Z/failure.txt",
+        "sha256": "568aacb8d252ce70929216fa4f0df56a05260878751a6e4bf5f5de7cca397f61"
+      },
+      "screenshot": {
+        "path": ".local/guidedBoatyard/runs/beginner-two-piece-v8-20261012T045608Z/failure.png",
+        "sha256": "2b388e24ced2db5a48306c06151f47ab66ea64c1f9d0cafe6557e0d7f9bd7b15"
+      },
+      "cause": "early nonforced canvas1500ms timeout; pointer/actionability detail not retained, cause unproven",
+      "wholeAcceptance": false,
+      "freshRetryNotAllocated": true
+    },
+    "currentActualNativeSavedRoute": {
+      "session": 37480,
+      "actualChildPID": 30571,
+      "startedAtUTC": "2026-10-12T05:48:02.607Z",
+      "entry": "scripts/nativeSavedRouteContinuationFirefox.mjs",
+      "entrySHA256": "fca3dd663a65f1efb8fd54eae0c8e664db1b535d24c1fe5f9a33d4d3e8955160",
+      "startedReceipt": {
+        "path": ".local/complete-game-evidence/native-saved-route-reader-20261012T054800Z/actual-native-saved-route-whole-process.json.started.json",
+        "sha256": "fe7b3a0b01a8cd47f81d19c2cf4a557f5956d4dec8f03c05f877921d86f45c1f"
+      },
+      "wholeOutcome": "actual started; final terminal not yet observed",
+      "wholeAcceptance": false
+    },
+    "currentActualLettersV9": {
+      "session": 37589,
+      "actualChildPID": 30506,
+      "startedAtUTC": "2026-10-12T05:47:23.657Z",
+      "entry": "scripts/boatyardTrialFrameContinuationFirefox.mjs",
+      "entrySHA256": "b5797fc8e5bff21dd67e089c54800a3d3ef86a35357e037ece5552cecb845012",
+      "startedReceipt": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v9-letters-20261012T054627Z/actual-letters-whole-process.json.started.json",
+        "sha256": "5a37424c6f380a7911222d85cbfe2ce7878b1ffaabcbb6999160b5f51af0dfad"
+      },
+      "wholeOutcome": "actual started; final terminal not yet observed",
+      "wholeAcceptance": false
+    },
+    "actualNativeSavedRoutePreflight": {
+      "path": ".local/complete-game-evidence/native-saved-route-reader-20261012T054800Z/actual-preflight-tool-terminal.json",
+      "sha256": "faf292a490b61c26c022c31936c5d2541af89620f6a308db8e2b111a2c9849f3"
+    },
+    "actualLettersV9Preflight": {
+      "path": ".local/complete-game-evidence/guided-boatyard-v9-letters-20261012T054627Z/actual-preflight-tool-terminal.json",
+      "sha256": "217e980faf1b9662c939f35a78cd12676f3ef4a5d3cbcd5db43d33baeaacaeec"
+    },
+    "boatyardCanvasAdmission": "active bounded source-only diagnosis before any fresh beginner retry",
+    "coastalPlayedV9Admission": "active strict explicit8-or9 role admission; unchanged genuine public6",
+    "actualIndependentPublicV6Whole": "genuine0 retained exactly; not relabelled",
+    "actualFourRoleBoatyardCohortAcceptance": false,
+    "fullScopeUnchanged": true,
+    "goalStatus": "active",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "qualifiedNativeHumanOwnerAcceptance": "pending",
+    "diskFreeBytes": 5930479616,
+    "diskReserveBytes": 1610612736,
     "releaseReady": false,
     "published": false
   }

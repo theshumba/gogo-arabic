@@ -1,0 +1,48 @@
+{
+  "sourceOnly": true,
+  "futureResultsOnly": true,
+  "district": "palaceEnding",
+  "browser": "Firefox",
+  "normalEntry": "scripts/palaceEndingRegistration-normal.mjs",
+  "publicEntry": "scripts/palaceEndingRegistration-public.mjs",
+  "normalFiles": [
+    "result.json",
+    "ending-state.json",
+    "final-state.json",
+    "actual-eight-page-ending-backup.json",
+    "exit-code.txt"
+  ],
+  "publicFiles": [
+    "result.json",
+    "actual-palace-ending-public-demo-backup.json",
+    "exit-code.txt"
+  ],
+  "normalRequiredValues": {
+    "mode": "normal",
+    "predecessorFixture": false,
+    "actualWholeScholarPredecessor": true,
+    "actualNormalJourney": true,
+    "actualEightPageEnding": true,
+    "actualNativeReturn": true,
+    "actualPageCount": 8,
+    "normalEarnedPagesAdded": 0,
+    "normalLearningEvidenceCreated": false,
+    "actualPublicBackup": true,
+    "clockFixture": false
+  },
+  "normalRetainedContracts": [
+    "eight separate independent earned-page records",
+    "matching real perfect palaceMaster history and eighth folio receipt",
+    "exact six final manuscript receipts",
+    "all earlier story, page and learning records",
+    "actual native return through the authored door"
+  ],
+  "actualBindings": "20 actual ended, positive-duration, muted, volume-zero records with exact original SHA identities, including nine canonical voice reuses",
+  "publicJourney": "eight actual presets and consequent actions, finite demo completion, reload, public backup and scoped reset with exact normal local and IndexedDB stores",
+  "wholeOutcome": "require actual closed tool and external whole child exit 0, exact source/media/entry/log lineage, and no errors or failed requests",
+  "actualResults": 0,
+  "qualifiedNativeOwnerAcceptance": "pending",
+  "humanAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

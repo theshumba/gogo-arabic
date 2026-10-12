@@ -1,0 +1,7 @@
+The current source readiness receipt is `.local/palaceEndingRegistration/palaceEndingRegistration-ready-source-hashes-v2.json`. It seals the exact existing v4 graph and unchanged normal/public entries. It remains source only, unapplied and unpublished, with no genuine Scholar parent, completed Ending journey or player acceptance.
+
+The first freeze command exited 0 at actual tool `b4ee0a`, but its later read-only integrity audit exited 1 at `613c17`: one of 179 pins differed. Its redirected stdout log had been pinned while empty, before the final summary was written to it. The first ready receipt is therefore inadmissible as current readiness. Its exact receipt, inventory, allowlist and completed log remain unchanged and retained.
+
+The v2 receipt pins the completed first log, first failure record, actual tool outcomes and all existing sources and private artifacts at their final values. The v2 freezer writes its summary to the tool result, outside the inventoried directory. It refuses any other first-receipt mismatch and independently checks every frozen predecessor and candidate. No original guard, runtime entry, source graph, media file, test outcome or failed journey is refreshed or relabelled.
+
+The actual 16 source cases passed with no skips at `ba6e08`. They establish the prepared source contract only. Genuine whole eighth-Scholar ancestry, shared application, compilation, actual silent Firefox journeys, qualified native review, owner taste review and final acceptance remain pending. Root owns local commits and any subsequent application.

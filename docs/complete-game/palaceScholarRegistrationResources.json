@@ -1,0 +1,23 @@
+{
+  "sourceOnly": true,
+  "mediaReceipt": ".local/palaceScholarRegistration/media-v2/media-candidates.json",
+  "mediaReceiptSHA256": "81dac0bfe0e40483f3a85c6cd373f23385a8f7eb902a5f84e7056b5650d99ccf",
+  "applicationMediaReferences": 23,
+  "newPhysicalFiles": 1,
+  "originalSparseReferences": 22,
+  "atlas": ".local/palaceScholarRegistration/media-v1/people-cohort-285.png",
+  "atlasSHA256": "c813b39009559bf3617edc99bcb763c81cb060ad2cac5fca5b0e368b20f43fa9",
+  "priorRowsRGBAExact": 284,
+  "priorDirectionalFramesExact": 4544,
+  "newAuthoredDirectionalFramesExact": 16,
+  "originalArtImages": 3,
+  "originalGroundImages": 1,
+  "originalPCMBindings": 18,
+  "independentlyDecodedBindings": 18,
+  "newAudioGeneration": 0,
+  "playback": 0,
+  "actualBrowserEnds": 0,
+  "nativeHumanRecordings": false,
+  "qualifiedNativeReview": "pending",
+  "ownerVisualAcceptance": "pending"
+}

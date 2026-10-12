@@ -1,0 +1,935 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/reviewInputProtection/before/access231/src/game/scenes/OpeningScene.js": {
+      "sha256": "023e17876b9f19f50a429508d5f2a23e4c0221c74faeef91b3664342bf5864d8",
+      "bytes": 57757
+    },
+    ".local/reviewInputProtection/before/access237/src/game/scenes/OpeningScene.js": {
+      "sha256": "7de99612f04068a4643d908197df8e16d112fe874f9276c7953a2bd1432c8680",
+      "bytes": 58894
+    },
+    ".local/reviewInputProtection/before/life231/src/game/scenes/OpeningScene.js": {
+      "sha256": "a1199cab61b91b252c7868fc16eadaea089833da4e1bf1fefe3934c0dd456198",
+      "bytes": 55491
+    },
+    ".local/reviewInputProtection/before/life237/src/game/scenes/OpeningScene.js": {
+      "sha256": "3fb28136468c395572a0ea4d3e000a18292c30727b7586b42fa93395767c4ee3",
+      "bytes": 56628
+    },
+    ".local/reviewInputProtection/before/nativeRestore/src/game/scenes/OpeningScene.js": {
+      "sha256": "3c8bde39b389717e1bfa1ba2810e98184f87816ef2654d10c45c379e3beeebfb",
+      "bytes": 58141
+    },
+    ".local/reviewInputProtection/before/ordinary/src/game/scenes/OpeningScene.js": {
+      "sha256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+      "bytes": 57949
+    },
+    ".local/reviewInputProtection/before/ordinaryClose/src/game/scenes/OpeningScene.js": {
+      "sha256": "da879b333826e471c3c0ee118472ef75e1d0c28afa379c6cc7bae2c44256079d",
+      "bytes": 57989
+    },
+    ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningLesson.jsx": {
+      "sha256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+      "bytes": 6521
+    },
+    ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningNormalMoment.jsx": {
+      "sha256": "8ca95bda0501c2b30b7b285c569b85fe1e23d67d65f46b6e33923f9479ec7535",
+      "bytes": 11739
+    },
+    ".local/reviewInputProtection/candidates/access231/src/game/scenes/OpeningScene.js": {
+      "sha256": "86d8be46c6e83c9c6353ac5704487e71a5eaf3c86e88fecba4652472b69b1753",
+      "bytes": 58060
+    },
+    ".local/reviewInputProtection/candidates/access237/src/game/scenes/OpeningScene.js": {
+      "sha256": "678dbfc7180363179bd00943a87834cf8a1a223b2154f78328111f60d667408d",
+      "bytes": 59197
+    },
+    ".local/reviewInputProtection/candidates/life231/src/game/scenes/OpeningScene.js": {
+      "sha256": "8b1240c4fcea795b136ec32b4b6801f60c198611577ed22ec5b38f483a93a1c4",
+      "bytes": 55794
+    },
+    ".local/reviewInputProtection/candidates/life237/src/game/scenes/OpeningScene.js": {
+      "sha256": "a9d57e0210f72ad9d581a13ae01c3984000f7e0f60289154ad4ad1340bc07981",
+      "bytes": 56931
+    },
+    ".local/reviewInputProtection/candidates/nativeRestore/src/game/scenes/OpeningScene.js": {
+      "sha256": "76e39aa73d5fc6425a9d006901396415b6ba64f19d0ec766e5f791dc6b48b01e",
+      "bytes": 58444
+    },
+    ".local/reviewInputProtection/candidates/ordinary/src/game/scenes/OpeningScene.js": {
+      "sha256": "cc08675c10e1d826ae040d9ff5c60408604092b7634dc3a44b7175f42f09fb71",
+      "bytes": 58252
+    },
+    ".local/reviewInputProtection/candidates/ordinaryClose/src/game/scenes/OpeningScene.js": {
+      "sha256": "7a156d41275e9a49af74cd8af3b26055791b38abff4d56200b0908848233a6c4",
+      "bytes": 58292
+    },
+    ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningLesson.jsx": {
+      "sha256": "314dac98b9c0bd70318a4fa645ba567840981957e80d613b4b467c6f749ce475",
+      "bytes": 7480
+    },
+    ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningNormalMoment.jsx": {
+      "sha256": "36f9d61b5925107b8b77c3b98f16762ac8fb48cbea885bb11075e20051e59efd",
+      "bytes": 11787
+    },
+    ".local/reviewInputProtection/candidates/shared/src/game/systems/ReviewInputProtection.js": {
+      "sha256": "a3ff9006939ba5805d905575f44b7c78d9353d5514ee3eabdb6d7862a8be39a6",
+      "bytes": 2530
+    },
+    ".local/reviewInputProtection/freeze-source-proof.json": {
+      "sha256": "1d3d955f79f5ecdb495c993e209a5eb786670267878af70db9be25d7d92f8878",
+      "bytes": 4435
+    },
+    ".local/reviewInputProtection/green-first-input-tests.mjs": {
+      "sha256": "01290e1a064c487d84c69f1eda5dc2182e33b073a520e919fffc55c4a3e07c61",
+      "bytes": 14381
+    },
+    ".local/reviewInputProtection/green-first.stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".local/reviewInputProtection/green-first.stdout.txt": {
+      "sha256": "0505c3161ecf9262a42221740a1e21064645f4aa4713d1598ef68a94846b767f",
+      "bytes": 2395
+    },
+    ".local/reviewInputProtection/green-first.terminal.json": {
+      "sha256": "a6accbbce809ea83b0baeb8c89248d6266b7d870316c8e2c912ece86b642e524",
+      "bytes": 909
+    },
+    ".local/reviewInputProtection/green-second.stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".local/reviewInputProtection/green-second.stdout.txt": {
+      "sha256": "bc98749cf9d10cbea4af8f61eefab4de1e9c00cb0bed759770341e21ff7d763b",
+      "bytes": 1666
+    },
+    ".local/reviewInputProtection/green-second.terminal.json": {
+      "sha256": "055d6200bc626184adb813b36cb27ea9502f44406da21818d733bb851bce0357",
+      "bytes": 913
+    },
+    ".local/reviewInputProtection/proposal.json": {
+      "sha256": "45363d0352864ce9433bd77c090ea6ed27160b0129400184a1d532c552b46af4",
+      "bytes": 69563
+    },
+    ".local/reviewInputProtection/protected-before.json": {
+      "sha256": "bbd91249ed02fe28c17844b754d05d0084b107e76e8da5019a792a5e964f6a0b",
+      "bytes": 25686
+    },
+    ".local/reviewInputProtection/red-first-input-DOM.mjs": {
+      "sha256": "80e5f47ed06f599ec98a4bbf241e004e55a9dd23e9f77d57cb8772b1d8a1cb54",
+      "bytes": 2705
+    },
+    ".local/reviewInputProtection/red-first-input-tests.mjs": {
+      "sha256": "1a62cddc37300a84da8bc7a94c921d52659128e4432a81014e5e64fb0daab281",
+      "bytes": 1517
+    },
+    ".local/reviewInputProtection/red-first.stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".local/reviewInputProtection/red-first.stdout.txt": {
+      "sha256": "89289a0f035d3acff5ed8e7b2fd956cd0619da79a7a5c0c1b4700bc79ef248d7",
+      "bytes": 2723
+    },
+    ".local/reviewInputProtection/red-first.terminal.json": {
+      "sha256": "bbe34d3a4c2f46a3ec3c5c1d50497cd7ed84f4e4de8d638e67ed57e720091c55",
+      "bytes": 881
+    },
+    ".local/reviewInputProtection/red-second.stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".local/reviewInputProtection/red-second.stdout.txt": {
+      "sha256": "70b3abc6917b031287a3a987d57743fdbfa66bf9a423b04d0f3fe6c67c783172",
+      "bytes": 2113
+    },
+    ".local/reviewInputProtection/red-second.terminal.json": {
+      "sha256": "47e6b91d44e093d12461405f63d2b394664aae2606773a52c26297532a73479e",
+      "bytes": 915
+    },
+    ".local/reviewInputProtection/source-checks/green-second/observations.json": {
+      "sha256": "9b61b9d2561f0aaa1a2dc8aaea0b1d8e170215698941d132306a3361e4bbd6fe",
+      "bytes": 551
+    }
+  },
+  "privateCount": 38,
+  "logicalBytes": 979229,
+  "cohorts": {
+    "ordinary": {
+      "id": "ordinary",
+      "basis": "Actual ordinary182-row host; no Close proposal applied",
+      "actualApplied": false,
+      "rows": [
+        {
+          "file": "src/game/systems/ReviewInputProtection.js",
+          "beforeSource": null,
+          "beforeSHA256": null,
+          "retainedBefore": null,
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/game/systems/ReviewInputProtection.js",
+          "afterSHA256": "a3ff9006939ba5805d905575f44b7c78d9353d5514ee3eabdb6d7862a8be39a6",
+          "sourceTemplate": "scripts/reviewInputProtectionRuntime.mjs",
+          "sourceOnly": true
+        },
+        {
+          "file": "src/game/scenes/OpeningScene.js",
+          "beforeSource": "src/game/scenes/OpeningScene.js",
+          "beforeSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+          "retainedBefore": ".local/reviewInputProtection/before/ordinary/src/game/scenes/OpeningScene.js",
+          "candidate": ".local/reviewInputProtection/candidates/ordinary/src/game/scenes/OpeningScene.js",
+          "afterSHA256": "cc08675c10e1d826ae040d9ff5c60408604092b7634dc3a44b7175f42f09fb71",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {ReviewInputProtection} from '../systems/ReviewInputProtection.js';\n",
+              "label": "Import only ephemeral automatic review input protection"
+            },
+            {
+              "before": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');",
+              "after": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');\n    this.reviewInputProtection?.destroy();this.reviewInputProtection=new ReviewInputProtection(this.sys.canvas);",
+              "label": "Capture world input before original Phaser pointer delivery"
+            },
+            {
+              "before": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && Date.now()",
+              "after": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && this.reviewInputProtection.canOpen(this.keys) && Date.now()",
+              "label": "Only automatic review waits for actual input to settle"
+            },
+            {
+              "before": "word: id, review: true, map: this.map.id",
+              "after": "word: id, review: true, automaticReview: true, map: this.map.id",
+              "label": "Mark only automatically scheduled presentation, without a save field"
+            },
+            {
+              "before": "  shutdown() {",
+              "after": "  shutdown() {\n    this.reviewInputProtection?.destroy();",
+              "label": "Remove ephemeral DOM listeners at Scene shutdown"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSource": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningLesson.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningLesson.jsx",
+          "afterSHA256": "314dac98b9c0bd70318a4fa645ba567840981957e80d613b4b467c6f749ce475",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {REVIEW_ANSWER_READY_MS} from '../../game/systems/ReviewInputProtection.js';\n",
+              "label": "Use the real automatic review presentation-settling interval"
+            },
+            {
+              "before": "import { useRef, useState } from 'react';",
+              "after": "import { useRef, useState, useEffect } from 'react';",
+              "label": "Add automatic-only presentation readiness state"
+            },
+            {
+              "before": "forceAssisted = false, onDone, onAnswer })",
+              "after": "forceAssisted = false, onDone, onAnswer, automaticReview = false })",
+              "label": "Default teaching manual review and trial calls stay unchanged"
+            },
+            {
+              "before": "  const answer = (chosen) => {",
+              "after": "  const [automaticInputReady,setAutomaticInputReady]=useState(!automaticReview),automaticPress=useRef(null);\n  useEffect(()=>{if(!automaticReview)return;const timer=setTimeout(()=>setAutomaticInputReady(true),REVIEW_ANSWER_READY_MS);return()=>clearTimeout(timer);},[automaticReview]);\n  const markAutomaticInput=(choice,event)=>{if(automaticReview)automaticPress.current={choice,eligible:automaticInputReady&&(event.type!=='keydown'||!event.repeat&&['Enter',' '].includes(event.key))};};\n  const answer = (chosen,event) => {",
+              "label": "Require a fresh answer press after automatic presentation settles"
+            },
+            {
+              "before": "if (feedback || !played) return;",
+              "after": "if (feedback || !played || !automaticInputReady) return;\n    if(automaticReview){const press=automaticPress.current;if(press?press.choice!==chosen||!press.eligible:!(event?.isTrusted&&event.detail===0))return;automaticPress.current=null;}",
+              "label": "Blocked or inherited input never reaches the original answer learning dispatch"
+            },
+            {
+              "before": "onClick={() => answer(choice)} disabled={!played}>",
+              "after": "onPointerDown={event=>markAutomaticInput(choice,event)} onKeyDown={event=>markAutomaticInput(choice,event)} onClick={event=>answer(choice,event)} disabled={!played || !automaticInputReady}>",
+              "label": "Preserve manual and trial defaults; automatic answers require a newly armed press or trusted virtual activation"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSource": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSHA256": "8ca95bda0501c2b30b7b285c569b85fe1e23d67d65f46b6e33923f9479ec7535",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "afterSHA256": "36f9d61b5925107b8b77c3b98f16762ac8fb48cbea885bb11075e20051e59efd",
+          "edits": [
+            {
+              "before": "if (moment.review || stage === 'review') return <OpeningQuestion id={wordId} audio={audio}",
+              "after": "if (moment.review || stage === 'review') return <OpeningQuestion automaticReview={moment.automaticReview===true} id={wordId} audio={audio}",
+              "label": "Pass automatic-only protection, keeping every manual teaching and trial call exact"
+            }
+          ],
+          "sourceOnly": true
+        }
+      ]
+    },
+    "ordinaryClose": {
+      "id": "ordinaryClose",
+      "basis": "Separate unapplied Close-deferral proposal",
+      "actualApplied": false,
+      "rows": [
+        {
+          "file": "src/game/systems/ReviewInputProtection.js",
+          "beforeSource": null,
+          "beforeSHA256": null,
+          "retainedBefore": null,
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/game/systems/ReviewInputProtection.js",
+          "afterSHA256": "a3ff9006939ba5805d905575f44b7c78d9353d5514ee3eabdb6d7862a8be39a6",
+          "sourceTemplate": "scripts/reviewInputProtectionRuntime.mjs",
+          "sourceOnly": true
+        },
+        {
+          "file": "src/game/scenes/OpeningScene.js",
+          "beforeSource": ".local/guidedBoatyard/preparation4-product-candidate/src/game/scenes/OpeningScene.js",
+          "beforeSHA256": "da879b333826e471c3c0ee118472ef75e1d0c28afa379c6cc7bae2c44256079d",
+          "retainedBefore": ".local/reviewInputProtection/before/ordinaryClose/src/game/scenes/OpeningScene.js",
+          "candidate": ".local/reviewInputProtection/candidates/ordinaryClose/src/game/scenes/OpeningScene.js",
+          "afterSHA256": "7a156d41275e9a49af74cd8af3b26055791b38abff4d56200b0908848233a6c4",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {ReviewInputProtection} from '../systems/ReviewInputProtection.js';\n",
+              "label": "Import only ephemeral automatic review input protection"
+            },
+            {
+              "before": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');",
+              "after": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');\n    this.reviewInputProtection?.destroy();this.reviewInputProtection=new ReviewInputProtection(this.sys.canvas);",
+              "label": "Capture world input before original Phaser pointer delivery"
+            },
+            {
+              "before": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && Date.now()",
+              "after": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && this.reviewInputProtection.canOpen(this.keys) && Date.now()",
+              "label": "Only automatic review waits for actual input to settle"
+            },
+            {
+              "before": "word: id, review: true, map: this.map.id",
+              "after": "word: id, review: true, automaticReview: true, map: this.map.id",
+              "label": "Mark only automatically scheduled presentation, without a save field"
+            },
+            {
+              "before": "  shutdown() {",
+              "after": "  shutdown() {\n    this.reviewInputProtection?.destroy();",
+              "label": "Remove ephemeral DOM listeners at Scene shutdown"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSource": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningLesson.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningLesson.jsx",
+          "afterSHA256": "314dac98b9c0bd70318a4fa645ba567840981957e80d613b4b467c6f749ce475",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {REVIEW_ANSWER_READY_MS} from '../../game/systems/ReviewInputProtection.js';\n",
+              "label": "Use the real automatic review presentation-settling interval"
+            },
+            {
+              "before": "import { useRef, useState } from 'react';",
+              "after": "import { useRef, useState, useEffect } from 'react';",
+              "label": "Add automatic-only presentation readiness state"
+            },
+            {
+              "before": "forceAssisted = false, onDone, onAnswer })",
+              "after": "forceAssisted = false, onDone, onAnswer, automaticReview = false })",
+              "label": "Default teaching manual review and trial calls stay unchanged"
+            },
+            {
+              "before": "  const answer = (chosen) => {",
+              "after": "  const [automaticInputReady,setAutomaticInputReady]=useState(!automaticReview),automaticPress=useRef(null);\n  useEffect(()=>{if(!automaticReview)return;const timer=setTimeout(()=>setAutomaticInputReady(true),REVIEW_ANSWER_READY_MS);return()=>clearTimeout(timer);},[automaticReview]);\n  const markAutomaticInput=(choice,event)=>{if(automaticReview)automaticPress.current={choice,eligible:automaticInputReady&&(event.type!=='keydown'||!event.repeat&&['Enter',' '].includes(event.key))};};\n  const answer = (chosen,event) => {",
+              "label": "Require a fresh answer press after automatic presentation settles"
+            },
+            {
+              "before": "if (feedback || !played) return;",
+              "after": "if (feedback || !played || !automaticInputReady) return;\n    if(automaticReview){const press=automaticPress.current;if(press?press.choice!==chosen||!press.eligible:!(event?.isTrusted&&event.detail===0))return;automaticPress.current=null;}",
+              "label": "Blocked or inherited input never reaches the original answer learning dispatch"
+            },
+            {
+              "before": "onClick={() => answer(choice)} disabled={!played}>",
+              "after": "onPointerDown={event=>markAutomaticInput(choice,event)} onKeyDown={event=>markAutomaticInput(choice,event)} onClick={event=>answer(choice,event)} disabled={!played || !automaticInputReady}>",
+              "label": "Preserve manual and trial defaults; automatic answers require a newly armed press or trusted virtual activation"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSource": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSHA256": "8ca95bda0501c2b30b7b285c569b85fe1e23d67d65f46b6e33923f9479ec7535",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "afterSHA256": "36f9d61b5925107b8b77c3b98f16762ac8fb48cbea885bb11075e20051e59efd",
+          "edits": [
+            {
+              "before": "if (moment.review || stage === 'review') return <OpeningQuestion id={wordId} audio={audio}",
+              "after": "if (moment.review || stage === 'review') return <OpeningQuestion automaticReview={moment.automaticReview===true} id={wordId} audio={audio}",
+              "label": "Pass automatic-only protection, keeping every manual teaching and trial call exact"
+            }
+          ],
+          "sourceOnly": true
+        }
+      ]
+    },
+    "nativeRestore": {
+      "id": "nativeRestore",
+      "basis": "Exact finite nativef8b4 retained source, with all streaming and Close stages",
+      "actualApplied": false,
+      "rows": [
+        {
+          "file": "src/game/systems/ReviewInputProtection.js",
+          "beforeSource": null,
+          "beforeSHA256": null,
+          "retainedBefore": null,
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/game/systems/ReviewInputProtection.js",
+          "afterSHA256": "a3ff9006939ba5805d905575f44b7c78d9353d5514ee3eabdb6d7862a8be39a6",
+          "sourceTemplate": "scripts/reviewInputProtectionRuntime.mjs",
+          "sourceOnly": true
+        },
+        {
+          "file": "src/game/scenes/OpeningScene.js",
+          "beforeSource": ".local/nativeRestoreIntegration/root-preparations/root-native-restore-v2-20261012T031932Z/source/src/game/scenes/OpeningScene.js",
+          "beforeSHA256": "3c8bde39b389717e1bfa1ba2810e98184f87816ef2654d10c45c379e3beeebfb",
+          "retainedBefore": ".local/reviewInputProtection/before/nativeRestore/src/game/scenes/OpeningScene.js",
+          "candidate": ".local/reviewInputProtection/candidates/nativeRestore/src/game/scenes/OpeningScene.js",
+          "afterSHA256": "76e39aa73d5fc6425a9d006901396415b6ba64f19d0ec766e5f791dc6b48b01e",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {ReviewInputProtection} from '../systems/ReviewInputProtection.js';\n",
+              "label": "Import only ephemeral automatic review input protection"
+            },
+            {
+              "before": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');",
+              "after": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');\n    this.reviewInputProtection?.destroy();this.reviewInputProtection=new ReviewInputProtection(this.sys.canvas);",
+              "label": "Capture world input before original Phaser pointer delivery"
+            },
+            {
+              "before": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && Date.now()",
+              "after": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && this.reviewInputProtection.canOpen(this.keys) && Date.now()",
+              "label": "Only automatic review waits for actual input to settle"
+            },
+            {
+              "before": "word: id, review: true, map: this.map.id",
+              "after": "word: id, review: true, automaticReview: true, map: this.map.id",
+              "label": "Mark only automatically scheduled presentation, without a save field"
+            },
+            {
+              "before": "  shutdown() {",
+              "after": "  shutdown() {\n    this.reviewInputProtection?.destroy();",
+              "label": "Remove ephemeral DOM listeners at Scene shutdown"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSource": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningLesson.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningLesson.jsx",
+          "afterSHA256": "314dac98b9c0bd70318a4fa645ba567840981957e80d613b4b467c6f749ce475",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {REVIEW_ANSWER_READY_MS} from '../../game/systems/ReviewInputProtection.js';\n",
+              "label": "Use the real automatic review presentation-settling interval"
+            },
+            {
+              "before": "import { useRef, useState } from 'react';",
+              "after": "import { useRef, useState, useEffect } from 'react';",
+              "label": "Add automatic-only presentation readiness state"
+            },
+            {
+              "before": "forceAssisted = false, onDone, onAnswer })",
+              "after": "forceAssisted = false, onDone, onAnswer, automaticReview = false })",
+              "label": "Default teaching manual review and trial calls stay unchanged"
+            },
+            {
+              "before": "  const answer = (chosen) => {",
+              "after": "  const [automaticInputReady,setAutomaticInputReady]=useState(!automaticReview),automaticPress=useRef(null);\n  useEffect(()=>{if(!automaticReview)return;const timer=setTimeout(()=>setAutomaticInputReady(true),REVIEW_ANSWER_READY_MS);return()=>clearTimeout(timer);},[automaticReview]);\n  const markAutomaticInput=(choice,event)=>{if(automaticReview)automaticPress.current={choice,eligible:automaticInputReady&&(event.type!=='keydown'||!event.repeat&&['Enter',' '].includes(event.key))};};\n  const answer = (chosen,event) => {",
+              "label": "Require a fresh answer press after automatic presentation settles"
+            },
+            {
+              "before": "if (feedback || !played) return;",
+              "after": "if (feedback || !played || !automaticInputReady) return;\n    if(automaticReview){const press=automaticPress.current;if(press?press.choice!==chosen||!press.eligible:!(event?.isTrusted&&event.detail===0))return;automaticPress.current=null;}",
+              "label": "Blocked or inherited input never reaches the original answer learning dispatch"
+            },
+            {
+              "before": "onClick={() => answer(choice)} disabled={!played}>",
+              "after": "onPointerDown={event=>markAutomaticInput(choice,event)} onKeyDown={event=>markAutomaticInput(choice,event)} onClick={event=>answer(choice,event)} disabled={!played || !automaticInputReady}>",
+              "label": "Preserve manual and trial defaults; automatic answers require a newly armed press or trusted virtual activation"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSource": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSHA256": "8ca95bda0501c2b30b7b285c569b85fe1e23d67d65f46b6e33923f9479ec7535",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "afterSHA256": "36f9d61b5925107b8b77c3b98f16762ac8fb48cbea885bb11075e20051e59efd",
+          "edits": [
+            {
+              "before": "if (moment.review || stage === 'review') return <OpeningQuestion id={wordId} audio={audio}",
+              "after": "if (moment.review || stage === 'review') return <OpeningQuestion automaticReview={moment.automaticReview===true} id={wordId} audio={audio}",
+              "label": "Pass automatic-only protection, keeping every manual teaching and trial call exact"
+            }
+          ],
+          "sourceOnly": true
+        }
+      ]
+    },
+    "life231": {
+      "id": "life231",
+      "basis": "Declared future ContinuingLife current231 source",
+      "actualApplied": false,
+      "rows": [
+        {
+          "file": "src/game/systems/ReviewInputProtection.js",
+          "beforeSource": null,
+          "beforeSHA256": null,
+          "retainedBefore": null,
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/game/systems/ReviewInputProtection.js",
+          "afterSHA256": "a3ff9006939ba5805d905575f44b7c78d9353d5514ee3eabdb6d7862a8be39a6",
+          "sourceTemplate": "scripts/reviewInputProtectionRuntime.mjs",
+          "sourceOnly": true
+        },
+        {
+          "file": "src/game/scenes/OpeningScene.js",
+          "beforeSource": ".local/continuingLifeIntegration/candidates/current231/src/game/scenes/OpeningScene.js",
+          "beforeSHA256": "a1199cab61b91b252c7868fc16eadaea089833da4e1bf1fefe3934c0dd456198",
+          "retainedBefore": ".local/reviewInputProtection/before/life231/src/game/scenes/OpeningScene.js",
+          "candidate": ".local/reviewInputProtection/candidates/life231/src/game/scenes/OpeningScene.js",
+          "afterSHA256": "8b1240c4fcea795b136ec32b4b6801f60c198611577ed22ec5b38f483a93a1c4",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {ReviewInputProtection} from '../systems/ReviewInputProtection.js';\n",
+              "label": "Import only ephemeral automatic review input protection"
+            },
+            {
+              "before": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');",
+              "after": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');\n    this.reviewInputProtection?.destroy();this.reviewInputProtection=new ReviewInputProtection(this.sys.canvas);",
+              "label": "Capture world input before original Phaser pointer delivery"
+            },
+            {
+              "before": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && Date.now()",
+              "after": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && this.reviewInputProtection.canOpen(this.keys) && Date.now()",
+              "label": "Only automatic review waits for actual input to settle"
+            },
+            {
+              "before": "word: id, review: true, map: this.map.id",
+              "after": "word: id, review: true, automaticReview: true, map: this.map.id",
+              "label": "Mark only automatically scheduled presentation, without a save field"
+            },
+            {
+              "before": "  shutdown() {",
+              "after": "  shutdown() {\n    this.reviewInputProtection?.destroy();",
+              "label": "Remove ephemeral DOM listeners at Scene shutdown"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSource": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningLesson.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningLesson.jsx",
+          "afterSHA256": "314dac98b9c0bd70318a4fa645ba567840981957e80d613b4b467c6f749ce475",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {REVIEW_ANSWER_READY_MS} from '../../game/systems/ReviewInputProtection.js';\n",
+              "label": "Use the real automatic review presentation-settling interval"
+            },
+            {
+              "before": "import { useRef, useState } from 'react';",
+              "after": "import { useRef, useState, useEffect } from 'react';",
+              "label": "Add automatic-only presentation readiness state"
+            },
+            {
+              "before": "forceAssisted = false, onDone, onAnswer })",
+              "after": "forceAssisted = false, onDone, onAnswer, automaticReview = false })",
+              "label": "Default teaching manual review and trial calls stay unchanged"
+            },
+            {
+              "before": "  const answer = (chosen) => {",
+              "after": "  const [automaticInputReady,setAutomaticInputReady]=useState(!automaticReview),automaticPress=useRef(null);\n  useEffect(()=>{if(!automaticReview)return;const timer=setTimeout(()=>setAutomaticInputReady(true),REVIEW_ANSWER_READY_MS);return()=>clearTimeout(timer);},[automaticReview]);\n  const markAutomaticInput=(choice,event)=>{if(automaticReview)automaticPress.current={choice,eligible:automaticInputReady&&(event.type!=='keydown'||!event.repeat&&['Enter',' '].includes(event.key))};};\n  const answer = (chosen,event) => {",
+              "label": "Require a fresh answer press after automatic presentation settles"
+            },
+            {
+              "before": "if (feedback || !played) return;",
+              "after": "if (feedback || !played || !automaticInputReady) return;\n    if(automaticReview){const press=automaticPress.current;if(press?press.choice!==chosen||!press.eligible:!(event?.isTrusted&&event.detail===0))return;automaticPress.current=null;}",
+              "label": "Blocked or inherited input never reaches the original answer learning dispatch"
+            },
+            {
+              "before": "onClick={() => answer(choice)} disabled={!played}>",
+              "after": "onPointerDown={event=>markAutomaticInput(choice,event)} onKeyDown={event=>markAutomaticInput(choice,event)} onClick={event=>answer(choice,event)} disabled={!played || !automaticInputReady}>",
+              "label": "Preserve manual and trial defaults; automatic answers require a newly armed press or trusted virtual activation"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSource": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSHA256": "8ca95bda0501c2b30b7b285c569b85fe1e23d67d65f46b6e33923f9479ec7535",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "afterSHA256": "36f9d61b5925107b8b77c3b98f16762ac8fb48cbea885bb11075e20051e59efd",
+          "edits": [
+            {
+              "before": "if (moment.review || stage === 'review') return <OpeningQuestion id={wordId} audio={audio}",
+              "after": "if (moment.review || stage === 'review') return <OpeningQuestion automaticReview={moment.automaticReview===true} id={wordId} audio={audio}",
+              "label": "Pass automatic-only protection, keeping every manual teaching and trial call exact"
+            }
+          ],
+          "sourceOnly": true
+        }
+      ]
+    },
+    "life237": {
+      "id": "life237",
+      "basis": "Declared future ContinuingLife Boatyard237 source",
+      "actualApplied": false,
+      "rows": [
+        {
+          "file": "src/game/systems/ReviewInputProtection.js",
+          "beforeSource": null,
+          "beforeSHA256": null,
+          "retainedBefore": null,
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/game/systems/ReviewInputProtection.js",
+          "afterSHA256": "a3ff9006939ba5805d905575f44b7c78d9353d5514ee3eabdb6d7862a8be39a6",
+          "sourceTemplate": "scripts/reviewInputProtectionRuntime.mjs",
+          "sourceOnly": true
+        },
+        {
+          "file": "src/game/scenes/OpeningScene.js",
+          "beforeSource": ".local/continuingLifeIntegration/candidates/futureBoatyard237/src/game/scenes/OpeningScene.js",
+          "beforeSHA256": "3fb28136468c395572a0ea4d3e000a18292c30727b7586b42fa93395767c4ee3",
+          "retainedBefore": ".local/reviewInputProtection/before/life237/src/game/scenes/OpeningScene.js",
+          "candidate": ".local/reviewInputProtection/candidates/life237/src/game/scenes/OpeningScene.js",
+          "afterSHA256": "a9d57e0210f72ad9d581a13ae01c3984000f7e0f60289154ad4ad1340bc07981",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {ReviewInputProtection} from '../systems/ReviewInputProtection.js';\n",
+              "label": "Import only ephemeral automatic review input protection"
+            },
+            {
+              "before": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');",
+              "after": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');\n    this.reviewInputProtection?.destroy();this.reviewInputProtection=new ReviewInputProtection(this.sys.canvas);",
+              "label": "Capture world input before original Phaser pointer delivery"
+            },
+            {
+              "before": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && Date.now()",
+              "after": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && this.reviewInputProtection.canOpen(this.keys) && Date.now()",
+              "label": "Only automatic review waits for actual input to settle"
+            },
+            {
+              "before": "word: id, review: true, map: this.map.id",
+              "after": "word: id, review: true, automaticReview: true, map: this.map.id",
+              "label": "Mark only automatically scheduled presentation, without a save field"
+            },
+            {
+              "before": "  shutdown() {",
+              "after": "  shutdown() {\n    this.reviewInputProtection?.destroy();",
+              "label": "Remove ephemeral DOM listeners at Scene shutdown"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSource": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningLesson.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningLesson.jsx",
+          "afterSHA256": "314dac98b9c0bd70318a4fa645ba567840981957e80d613b4b467c6f749ce475",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {REVIEW_ANSWER_READY_MS} from '../../game/systems/ReviewInputProtection.js';\n",
+              "label": "Use the real automatic review presentation-settling interval"
+            },
+            {
+              "before": "import { useRef, useState } from 'react';",
+              "after": "import { useRef, useState, useEffect } from 'react';",
+              "label": "Add automatic-only presentation readiness state"
+            },
+            {
+              "before": "forceAssisted = false, onDone, onAnswer })",
+              "after": "forceAssisted = false, onDone, onAnswer, automaticReview = false })",
+              "label": "Default teaching manual review and trial calls stay unchanged"
+            },
+            {
+              "before": "  const answer = (chosen) => {",
+              "after": "  const [automaticInputReady,setAutomaticInputReady]=useState(!automaticReview),automaticPress=useRef(null);\n  useEffect(()=>{if(!automaticReview)return;const timer=setTimeout(()=>setAutomaticInputReady(true),REVIEW_ANSWER_READY_MS);return()=>clearTimeout(timer);},[automaticReview]);\n  const markAutomaticInput=(choice,event)=>{if(automaticReview)automaticPress.current={choice,eligible:automaticInputReady&&(event.type!=='keydown'||!event.repeat&&['Enter',' '].includes(event.key))};};\n  const answer = (chosen,event) => {",
+              "label": "Require a fresh answer press after automatic presentation settles"
+            },
+            {
+              "before": "if (feedback || !played) return;",
+              "after": "if (feedback || !played || !automaticInputReady) return;\n    if(automaticReview){const press=automaticPress.current;if(press?press.choice!==chosen||!press.eligible:!(event?.isTrusted&&event.detail===0))return;automaticPress.current=null;}",
+              "label": "Blocked or inherited input never reaches the original answer learning dispatch"
+            },
+            {
+              "before": "onClick={() => answer(choice)} disabled={!played}>",
+              "after": "onPointerDown={event=>markAutomaticInput(choice,event)} onKeyDown={event=>markAutomaticInput(choice,event)} onClick={event=>answer(choice,event)} disabled={!played || !automaticInputReady}>",
+              "label": "Preserve manual and trial defaults; automatic answers require a newly armed press or trusted virtual activation"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSource": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSHA256": "8ca95bda0501c2b30b7b285c569b85fe1e23d67d65f46b6e33923f9479ec7535",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "afterSHA256": "36f9d61b5925107b8b77c3b98f16762ac8fb48cbea885bb11075e20051e59efd",
+          "edits": [
+            {
+              "before": "if (moment.review || stage === 'review') return <OpeningQuestion id={wordId} audio={audio}",
+              "after": "if (moment.review || stage === 'review') return <OpeningQuestion automaticReview={moment.automaticReview===true} id={wordId} audio={audio}",
+              "label": "Pass automatic-only protection, keeping every manual teaching and trial call exact"
+            }
+          ],
+          "sourceOnly": true
+        }
+      ]
+    },
+    "access231": {
+      "id": "access231",
+      "basis": "Declared future WorldAccess current231 source",
+      "actualApplied": false,
+      "rows": [
+        {
+          "file": "src/game/systems/ReviewInputProtection.js",
+          "beforeSource": null,
+          "beforeSHA256": null,
+          "retainedBefore": null,
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/game/systems/ReviewInputProtection.js",
+          "afterSHA256": "a3ff9006939ba5805d905575f44b7c78d9353d5514ee3eabdb6d7862a8be39a6",
+          "sourceTemplate": "scripts/reviewInputProtectionRuntime.mjs",
+          "sourceOnly": true
+        },
+        {
+          "file": "src/game/scenes/OpeningScene.js",
+          "beforeSource": ".local/worldAccessIntegration/candidates/current231/src/game/scenes/OpeningScene.js",
+          "beforeSHA256": "023e17876b9f19f50a429508d5f2a23e4c0221c74faeef91b3664342bf5864d8",
+          "retainedBefore": ".local/reviewInputProtection/before/access231/src/game/scenes/OpeningScene.js",
+          "candidate": ".local/reviewInputProtection/candidates/access231/src/game/scenes/OpeningScene.js",
+          "afterSHA256": "86d8be46c6e83c9c6353ac5704487e71a5eaf3c86e88fecba4652472b69b1753",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {ReviewInputProtection} from '../systems/ReviewInputProtection.js';\n",
+              "label": "Import only ephemeral automatic review input protection"
+            },
+            {
+              "before": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');",
+              "after": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');\n    this.reviewInputProtection?.destroy();this.reviewInputProtection=new ReviewInputProtection(this.sys.canvas);",
+              "label": "Capture world input before original Phaser pointer delivery"
+            },
+            {
+              "before": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && Date.now()",
+              "after": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && this.reviewInputProtection.canOpen(this.keys) && Date.now()",
+              "label": "Only automatic review waits for actual input to settle"
+            },
+            {
+              "before": "word: id, review: true, map: this.map.id",
+              "after": "word: id, review: true, automaticReview: true, map: this.map.id",
+              "label": "Mark only automatically scheduled presentation, without a save field"
+            },
+            {
+              "before": "  shutdown() {",
+              "after": "  shutdown() {\n    this.reviewInputProtection?.destroy();",
+              "label": "Remove ephemeral DOM listeners at Scene shutdown"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSource": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningLesson.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningLesson.jsx",
+          "afterSHA256": "314dac98b9c0bd70318a4fa645ba567840981957e80d613b4b467c6f749ce475",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {REVIEW_ANSWER_READY_MS} from '../../game/systems/ReviewInputProtection.js';\n",
+              "label": "Use the real automatic review presentation-settling interval"
+            },
+            {
+              "before": "import { useRef, useState } from 'react';",
+              "after": "import { useRef, useState, useEffect } from 'react';",
+              "label": "Add automatic-only presentation readiness state"
+            },
+            {
+              "before": "forceAssisted = false, onDone, onAnswer })",
+              "after": "forceAssisted = false, onDone, onAnswer, automaticReview = false })",
+              "label": "Default teaching manual review and trial calls stay unchanged"
+            },
+            {
+              "before": "  const answer = (chosen) => {",
+              "after": "  const [automaticInputReady,setAutomaticInputReady]=useState(!automaticReview),automaticPress=useRef(null);\n  useEffect(()=>{if(!automaticReview)return;const timer=setTimeout(()=>setAutomaticInputReady(true),REVIEW_ANSWER_READY_MS);return()=>clearTimeout(timer);},[automaticReview]);\n  const markAutomaticInput=(choice,event)=>{if(automaticReview)automaticPress.current={choice,eligible:automaticInputReady&&(event.type!=='keydown'||!event.repeat&&['Enter',' '].includes(event.key))};};\n  const answer = (chosen,event) => {",
+              "label": "Require a fresh answer press after automatic presentation settles"
+            },
+            {
+              "before": "if (feedback || !played) return;",
+              "after": "if (feedback || !played || !automaticInputReady) return;\n    if(automaticReview){const press=automaticPress.current;if(press?press.choice!==chosen||!press.eligible:!(event?.isTrusted&&event.detail===0))return;automaticPress.current=null;}",
+              "label": "Blocked or inherited input never reaches the original answer learning dispatch"
+            },
+            {
+              "before": "onClick={() => answer(choice)} disabled={!played}>",
+              "after": "onPointerDown={event=>markAutomaticInput(choice,event)} onKeyDown={event=>markAutomaticInput(choice,event)} onClick={event=>answer(choice,event)} disabled={!played || !automaticInputReady}>",
+              "label": "Preserve manual and trial defaults; automatic answers require a newly armed press or trusted virtual activation"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSource": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSHA256": "8ca95bda0501c2b30b7b285c569b85fe1e23d67d65f46b6e33923f9479ec7535",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "afterSHA256": "36f9d61b5925107b8b77c3b98f16762ac8fb48cbea885bb11075e20051e59efd",
+          "edits": [
+            {
+              "before": "if (moment.review || stage === 'review') return <OpeningQuestion id={wordId} audio={audio}",
+              "after": "if (moment.review || stage === 'review') return <OpeningQuestion automaticReview={moment.automaticReview===true} id={wordId} audio={audio}",
+              "label": "Pass automatic-only protection, keeping every manual teaching and trial call exact"
+            }
+          ],
+          "sourceOnly": true
+        }
+      ]
+    },
+    "access237": {
+      "id": "access237",
+      "basis": "Declared future WorldAccess Boatyard237 source",
+      "actualApplied": false,
+      "rows": [
+        {
+          "file": "src/game/systems/ReviewInputProtection.js",
+          "beforeSource": null,
+          "beforeSHA256": null,
+          "retainedBefore": null,
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/game/systems/ReviewInputProtection.js",
+          "afterSHA256": "a3ff9006939ba5805d905575f44b7c78d9353d5514ee3eabdb6d7862a8be39a6",
+          "sourceTemplate": "scripts/reviewInputProtectionRuntime.mjs",
+          "sourceOnly": true
+        },
+        {
+          "file": "src/game/scenes/OpeningScene.js",
+          "beforeSource": ".local/worldAccessIntegration/candidates/futureBoatyard237/src/game/scenes/OpeningScene.js",
+          "beforeSHA256": "7de99612f04068a4643d908197df8e16d112fe874f9276c7953a2bd1432c8680",
+          "retainedBefore": ".local/reviewInputProtection/before/access237/src/game/scenes/OpeningScene.js",
+          "candidate": ".local/reviewInputProtection/candidates/access237/src/game/scenes/OpeningScene.js",
+          "afterSHA256": "678dbfc7180363179bd00943a87834cf8a1a223b2154f78328111f60d667408d",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {ReviewInputProtection} from '../systems/ReviewInputProtection.js';\n",
+              "label": "Import only ephemeral automatic review input protection"
+            },
+            {
+              "before": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');",
+              "after": "this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');\n    this.reviewInputProtection?.destroy();this.reviewInputProtection=new ReviewInputProtection(this.sys.canvas);",
+              "label": "Capture world input before original Phaser pointer delivery"
+            },
+            {
+              "before": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && Date.now()",
+              "after": "if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && this.reviewInputProtection.canOpen(this.keys) && Date.now()",
+              "label": "Only automatic review waits for actual input to settle"
+            },
+            {
+              "before": "word: id, review: true, map: this.map.id",
+              "after": "word: id, review: true, automaticReview: true, map: this.map.id",
+              "label": "Mark only automatically scheduled presentation, without a save field"
+            },
+            {
+              "before": "  shutdown() {",
+              "after": "  shutdown() {\n    this.reviewInputProtection?.destroy();",
+              "label": "Remove ephemeral DOM listeners at Scene shutdown"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSource": "src/components/Opening/OpeningLesson.jsx",
+          "beforeSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningLesson.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningLesson.jsx",
+          "afterSHA256": "314dac98b9c0bd70318a4fa645ba567840981957e80d613b4b467c6f749ce475",
+          "edits": [
+            {
+              "before": "",
+              "after": "import {REVIEW_ANSWER_READY_MS} from '../../game/systems/ReviewInputProtection.js';\n",
+              "label": "Use the real automatic review presentation-settling interval"
+            },
+            {
+              "before": "import { useRef, useState } from 'react';",
+              "after": "import { useRef, useState, useEffect } from 'react';",
+              "label": "Add automatic-only presentation readiness state"
+            },
+            {
+              "before": "forceAssisted = false, onDone, onAnswer })",
+              "after": "forceAssisted = false, onDone, onAnswer, automaticReview = false })",
+              "label": "Default teaching manual review and trial calls stay unchanged"
+            },
+            {
+              "before": "  const answer = (chosen) => {",
+              "after": "  const [automaticInputReady,setAutomaticInputReady]=useState(!automaticReview),automaticPress=useRef(null);\n  useEffect(()=>{if(!automaticReview)return;const timer=setTimeout(()=>setAutomaticInputReady(true),REVIEW_ANSWER_READY_MS);return()=>clearTimeout(timer);},[automaticReview]);\n  const markAutomaticInput=(choice,event)=>{if(automaticReview)automaticPress.current={choice,eligible:automaticInputReady&&(event.type!=='keydown'||!event.repeat&&['Enter',' '].includes(event.key))};};\n  const answer = (chosen,event) => {",
+              "label": "Require a fresh answer press after automatic presentation settles"
+            },
+            {
+              "before": "if (feedback || !played) return;",
+              "after": "if (feedback || !played || !automaticInputReady) return;\n    if(automaticReview){const press=automaticPress.current;if(press?press.choice!==chosen||!press.eligible:!(event?.isTrusted&&event.detail===0))return;automaticPress.current=null;}",
+              "label": "Blocked or inherited input never reaches the original answer learning dispatch"
+            },
+            {
+              "before": "onClick={() => answer(choice)} disabled={!played}>",
+              "after": "onPointerDown={event=>markAutomaticInput(choice,event)} onKeyDown={event=>markAutomaticInput(choice,event)} onClick={event=>answer(choice,event)} disabled={!played || !automaticInputReady}>",
+              "label": "Preserve manual and trial defaults; automatic answers require a newly armed press or trusted virtual activation"
+            }
+          ],
+          "sourceOnly": true
+        },
+        {
+          "file": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSource": "src/components/Opening/OpeningNormalMoment.jsx",
+          "beforeSHA256": "8ca95bda0501c2b30b7b285c569b85fe1e23d67d65f46b6e33923f9479ec7535",
+          "retainedBefore": ".local/reviewInputProtection/before/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "candidate": ".local/reviewInputProtection/candidates/shared/src/components/Opening/OpeningNormalMoment.jsx",
+          "afterSHA256": "36f9d61b5925107b8b77c3b98f16762ac8fb48cbea885bb11075e20051e59efd",
+          "edits": [
+            {
+              "before": "if (moment.review || stage === 'review') return <OpeningQuestion id={wordId} audio={audio}",
+              "after": "if (moment.review || stage === 'review') return <OpeningQuestion automaticReview={moment.automaticReview===true} id={wordId} audio={audio}",
+              "label": "Pass automatic-only protection, keeping every manual teaching and trial call exact"
+            }
+          ],
+          "sourceOnly": true
+        }
+      ]
+    }
+  },
+  "sourceApplicationExecuted": false,
+  "heavyCopies": 0,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

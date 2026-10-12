@@ -1,0 +1,33 @@
+{
+  "sourceOnly": true,
+  "scope": "Normal-only V9 saved and visible trial-frame continuation",
+  "files": [
+    "scripts/boatyardTrialFrameContinuation.mjs",
+    "scripts/boatyardTrialFrameContinuationPrepare.mjs",
+    "scripts/boatyardTrialFrameContinuationFirefox.mjs",
+    "scripts/boatyardTrialFrameContinuationDOM.mjs",
+    "scripts/boatyardTrialFrameContinuation-tests.mjs",
+    "scripts/boatyardTrialFrameContinuationPlan.mjs",
+    "scripts/boatyardTrialFrameContinuationFreeze.mjs",
+    "docs/complete-game/boatyardTrialFrameContinuationHandoff.md",
+    "docs/complete-game/boatyardTrialFrameContinuationResources.json",
+    "docs/complete-game/boatyardTrialFrameContinuationInventory.json",
+    "docs/complete-game/boatyardTrialFrameContinuationOwnedFiles.json"
+  ],
+  "exclusivePrivateNamespace": ".local/boatyardTrialFrameContinuation",
+  "sharedGameSourceWrites": false,
+  "oldPackagesMutable": false,
+  "hashes": {
+    "scripts/boatyardTrialFrameContinuation.mjs": "057bb2de6a0bd382a871e199d40e4f94fbfbd2252a6bfa002c8702049f492bc5",
+    "scripts/boatyardTrialFrameContinuationPrepare.mjs": "7fe5c343513e1124d9a6ca368586dc57ce6939bd2f93574d3b41635e1c142813",
+    "scripts/boatyardTrialFrameContinuationFirefox.mjs": "b5797fc8e5bff21dd67e089c54800a3d3ef86a35357e037ece5552cecb845012",
+    "scripts/boatyardTrialFrameContinuationDOM.mjs": "c556edf5ff23cac42f119ef3814075469673c3f8ad8956926e2f2612d6bf2b57",
+    "scripts/boatyardTrialFrameContinuation-tests.mjs": "84f78f13c0708103e0c911b56459a718f89208f7a3a2f599c3985200e5bcebac",
+    "scripts/boatyardTrialFrameContinuationPlan.mjs": "5ba28a638afc27abae65a61687d04ef90f7743ea7c3d147a2bfc50b7dd4170c0",
+    "scripts/boatyardTrialFrameContinuationFreeze.mjs": "c6529a2a60c34aab86d077a632fd78df0eeb1b897873229674e0e4289486925e",
+    "docs/complete-game/boatyardTrialFrameContinuationHandoff.md": "f3791bef2d5213e490ac2e00862c2d0aaea26f7bb3eec2ed71e8f2ec3202f835",
+    "docs/complete-game/boatyardTrialFrameContinuationResources.json": "a04ac938a2615b7ab2b4edee4e14311292dc1060aa4a53a6133bf6504413784d",
+    "docs/complete-game/boatyardTrialFrameContinuationInventory.json": "6dcd27ab50043bd4e288e826f0f628fac1aa4bea97bf76ca4aac3477cacd445d"
+  },
+  "published": false
+}

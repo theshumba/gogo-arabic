@@ -1,0 +1,21 @@
+{
+  "sourceOnly": true,
+  "futureResultsOnly": true,
+  "district": "palaceScholar",
+  "browser": "Firefox",
+  "normalFiles": ["result.json", "final-state.json", "actual-palace-scholar-backup.json", "trial-state.json", "page-state.json", "page-result.json", "exit-code.txt"],
+  "publicFiles": ["result.json", "actual-palace-scholar-public-demo-backup.json", "exit-code.txt"],
+  "normalKeys": ["actualNormalJourney", "actualPageCollection", "currentDelayedIndependentRecalls", "perfectTrialAnswers", "clockFixture", "actualWholeAudiencePredecessor", "actualPublicBackup", "finalStateSHA256", "publicBackupSHA256", "actualPageCount", "masterTrialId", "folioReceipt", "separateIdempotentPage", "pageEvidence", "actualModelsEnded", "actualBindingDecodes", "actualMediaEnds", "executableProvenance", "sourceAndMediaHashes", "recognizedReviewClosures", "actualGuardedPointers"],
+  "normalRequiredValues": {"mode": "normal", "predecessorFixture": false, "actualWholeAudiencePredecessor": true, "actualNormalJourney": true, "actualPageCollection": true, "currentDelayedIndependentRecalls": 178, "perfectTrialAnswers": 178, "actualPageCount": 8, "clockFixture": false, "separateIdempotentPage": true, "actualPublicBackup": true},
+  "trial": {"actualTrialPassed": true, "noClockOverride": true, "actualCalmTrial": true, "answers": "178 distinct actual answer IDs, exactly the frozen canonical palaceMaster bank", "recalls": "178 observed current-modality independent recall records, distinguishing retained and newly performed public recall"},
+  "folioReceipt": {"world": "royal_palace", "folio": "palaceScholar-folio-card", "trialId": "matching actual perfect palaceMaster history ID", "at": "actual positive collection time", "demo": false},
+  "pageEvidence": "Eight ordered independent earned-page state/result/actual exit-0 receipts, retaining all seven actual parent records and the separate normal eighth-page record",
+  "bindingDecodes": "18 actual ended, positive-duration, muted, volume-zero binding records with exact SHA identities",
+  "publicJourney": ["chapters", "recaps", "travels", "actualChapterCount", "actualDemoTrialCompletion", "actualSeparateDemoPage", "actualReset", "actualReload", "actualArbitraryPublicTravel", "normalLocalAndIndexedDbExact", "normalLearningEvidenceCreated", "normalEarnedPageCountAdded", "actualPublicBackupReceipt"],
+  "acceptance": "Source/demo/partial fixtures cannot be real parents. Require the actual whole child and external tool exit-0 receipts, exact source/media and executable lineage, empty errors/failed lists and complete normal/public results.",
+  "actualResults": 0,
+  "qualifiedNativeOwnerAcceptance": "pending",
+  "humanAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

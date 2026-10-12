@@ -1,0 +1,70 @@
+{
+  "sourceOnly": true,
+  "actualSourceTests": {
+    "tool": "dbf3f1",
+    "initialTool": "11ee93",
+    "session": 21745,
+    "terminal": ".local/boatyardTrialFrameContinuation/green-final.terminal.json",
+    "actualChildPID": 29703,
+    "passed": 19,
+    "failed": 0,
+    "skipped": 0
+  },
+  "sourceObservations": ".local/boatyardTrialFrameContinuation/source-checks/green-final/observations.json",
+  "actualRetainedLettersFailure": {
+    "namespace": ".local/complete-game-evidence/guided-boatyard-v7-letters-20261012T042218Z",
+    "tool": "728db0",
+    "session": 46970,
+    "actualChildPID": 24974,
+    "actualExitCode": 1,
+    "terminalSHA256": "1dab430142cf4cdd03d07b65beeff7499107318cd75e3aebfe5affc7f6d516a4",
+    "processReceiptSHA256": "8f3cd51aae6c8d1d3d1c7b59ec293c0d93944be6734f23b4b3f933d78d6440ed",
+    "failureScreenshotSHA256": "cf089bd3195bfb5dbf29d6615336a321225f0719b864b6d3a61103eaaf863bb8",
+    "finalStoreDumpRetained": false,
+    "partialTrialBackupWholeParent": false,
+    "automaticRetry": false
+  },
+  "syntheticRedOriginal": {
+    "tool": "1718e8",
+    "initialTool": "5142a9",
+    "session": 25065,
+    "actualChildPID": 29488,
+    "actualExitCode": 1,
+    "terminal": ".local/boatyardTrialFrameContinuation/red-original.terminal.json",
+    "failed": 2,
+    "actualGameProof": false
+  },
+  "initialGreenTwoRaces": {
+    "tool": "6675b7",
+    "actualChildPID": 29591,
+    "actualExitCode": 0,
+    "terminal": ".local/boatyardTrialFrameContinuation/green-first.terminal.json",
+    "passed": 2
+  },
+  "sourcePreparation": {
+    "draftTool": "ac5c44",
+    "finalDeclarationTool": "34b6ed",
+    "actualExitCode": 0,
+    "retainedDraftSHA256": "23e382775e5fb04b91ae95b877c3b766ba530709da375a29cedb85a6620fbf8b",
+    "manifest": ".local/boatyardTrialFrameContinuation/preparation9/manifest.json",
+    "manifestSHA256": "ebc509877ebb68e44cb7e2e674c6fd38bde6853f952dd7912c770f968672e965",
+    "entry": "scripts/boatyardTrialFrameContinuationFirefox.mjs",
+    "entrySHA256": "b5797fc8e5bff21dd67e089c54800a3d3ef86a35357e037ece5552cecb845012"
+  },
+  "protectedPins": 574,
+  "canonicalRuntimePins": 240,
+  "retainedV8RuntimeProvenancePins": 34,
+  "privateOverrides": 4,
+  "changedNormalRows": 1,
+  "realTrialFrameTimeoutMilliseconds": 60000,
+  "realTrialFramePollMilliseconds": 100,
+  "syntheticPersistDelayMilliseconds": 75,
+  "minimumReserveBytes": 1610612736,
+  "actualBrowser": 0,
+  "actualBuild": false,
+  "actualApplied": false,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

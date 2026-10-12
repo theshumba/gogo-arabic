@@ -1,0 +1,22 @@
+{
+  "sourceOnly": true,
+  "copiedSourceFilesByRoot": 6923,
+  "exactCopyExceptions": ["src/services/nativeRuntimeEditionAccess.js", "nativeStreamingApplication-vite.config.mjs"],
+  "retainedFiniteMediaFiles": 4035,
+  "compiledSiteFiles": 4262,
+  "shellFiles": 217,
+  "shellBytes": 22092767,
+  "ownedHeavyCopies": 0,
+  "minimumFreeBytes": 1610612736,
+  "rootHost": "http://127.0.0.1:3201/",
+  "rootPlansExcludedFromSourceInventory": true,
+  "rootPreparationsAndActualReceiptsExcludedFromSourceInventory": true,
+  "sourceProcess": ".local/nativeSavedRouteContinuation/tests-final-source-process.json",
+  "rawSourceLog": ".local/nativeSavedRouteContinuation/tests-final-source.log",
+  "actualSourceTool": ".local/nativeSavedRouteContinuation/tests-final-source-tool.json",
+  "actualBrowser": 0,
+  "actualWorkerCompilation": 0,
+  "actualInstalled": false,
+  "actualWholeJourney": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending"
+}

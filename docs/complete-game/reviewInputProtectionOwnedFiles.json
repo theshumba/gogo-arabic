@@ -1,0 +1,30 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/reviewInputProtection-tests.mjs",
+    "scripts/reviewInputProtectionDOM.mjs",
+    "scripts/reviewInputProtectionFreeze.mjs",
+    "scripts/reviewInputProtectionPlan.mjs",
+    "scripts/reviewInputProtectionPrepare.mjs",
+    "scripts/reviewInputProtectionRecipe.mjs",
+    "scripts/reviewInputProtectionRuntime.mjs",
+    "docs/complete-game/reviewInputProtectionHandoff.md",
+    "docs/complete-game/reviewInputProtectionInventory.json",
+    "docs/complete-game/reviewInputProtectionResources.json",
+    "docs/complete-game/reviewInputProtectionOwnedFiles.json"
+  ],
+  "hashes": {
+    "scripts/reviewInputProtection-tests.mjs": "3cb8bb68c3746f5a1d19fc30912a421e3ad93dc788cd86604c446d33512ccc3f",
+    "scripts/reviewInputProtectionDOM.mjs": "905554ea479b73970eebe42b786d261fb6e2e8d4b035966dbae33138a5e97acb",
+    "scripts/reviewInputProtectionFreeze.mjs": "a5244f25d5ed04a43f3b4c473c98e76e46629774c868827eaa0de15bbedd8783",
+    "scripts/reviewInputProtectionPlan.mjs": "c5e296d84e58be4715bd4c8cec94b0e2ae8c03c63523fdd325f0683f1530f680",
+    "scripts/reviewInputProtectionPrepare.mjs": "712af2f007fb8eae3dbf8595f9578fbad8e82003dd3ae118776c9c4653d63c6c",
+    "scripts/reviewInputProtectionRecipe.mjs": "259e6dd100962b466323f0a5c43dc4e06a19b7c8f88bf79d3463e35db34add80",
+    "scripts/reviewInputProtectionRuntime.mjs": "a3ff9006939ba5805d905575f44b7c78d9353d5514ee3eabdb6d7862a8be39a6",
+    "docs/complete-game/reviewInputProtectionHandoff.md": "f0c5ee37dc7159a85466b70b0406ab963a6700543f13ecfaf9bb5b8d173ac34b",
+    "docs/complete-game/reviewInputProtectionInventory.json": "d3c6504d396cedc467e6562d3660b11a741ebde61b7dbffd50adf29a8f884829",
+    "docs/complete-game/reviewInputProtectionResources.json": "ab957b7ab954fdc6f3bbe2745d0bd1227e4447ba4ba1b0e6f4b62f6e6d7490b0"
+  },
+  "scope": "These eleven new source files and only the reviewInputProtection private namespace. No shared game or owner file is changed.",
+  "published": false
+}

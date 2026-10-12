@@ -1,0 +1,70 @@
+{
+  "sourceOnly": true,
+  "actualSourceTests": {
+    "tool": "8a8845",
+    "initialTool": "dcab02",
+    "session": 62044,
+    "terminal": ".local/reviewInputProtection/green-second.terminal.json",
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0,
+    "actualChildPID": 28797
+  },
+  "sourceObservations": ".local/reviewInputProtection/source-checks/green-second/observations.json",
+  "retainedFailures": {
+    "redFirst": {
+      "tool": "78e7fb",
+      "exitCode": 1,
+      "terminal": ".local/reviewInputProtection/red-first.terminal.json",
+      "inputTests": ".local/reviewInputProtection/red-first-input-tests.mjs",
+      "inputDOM": ".local/reviewInputProtection/red-first-input-DOM.mjs",
+      "scope": "One genuine missing world-input guard and a missing Vite fixture BASE_URL."
+    },
+    "redSecond": {
+      "tool": "31401c",
+      "exitCode": 1,
+      "terminal": ".local/reviewInputProtection/red-second.terminal.json",
+      "scope": "Two genuine semantic failures, idle scheduler opens across active pointer and automatic qarib click records wrong unassisted answer."
+    },
+    "greenFirst": {
+      "tool": "1dba86",
+      "exitCode": 1,
+      "terminal": ".local/reviewInputProtection/green-first.terminal.json",
+      "inputTests": ".local/reviewInputProtection/green-first-input-tests.mjs",
+      "scope": "Test-only await in a non-async assertion callback; no runtime candidate changed."
+    },
+    "actualReaderV7": {
+      "terminal": "fe60dd",
+      "session": 35071,
+      "actualExitCode": 1,
+      "sourceAndFailureBytesPreserved": true
+    }
+  },
+  "sourcePreparation": {
+    "tool": "c5f230",
+    "exitCode": 0,
+    "proposal": ".local/reviewInputProtection/proposal.json",
+    "sha256": "45363d0352864ce9433bd77c090ea6ed27160b0129400184a1d532c552b46af4"
+  },
+  "protectedPins": 186,
+  "sourceVariants": [
+    "ordinary",
+    "ordinaryClose",
+    "nativeRestore",
+    "life231",
+    "life237",
+    "access231",
+    "access237"
+  ],
+  "sparseUniqueRows": 10,
+  "worldLookSkill": "/Users/theshumba/.codex/skills/gogo-world-look/SKILL.md",
+  "worldLookReference": "docs/FEEL-GAPS.md measured16-frame movement remains unchanged; no art/still/layout change.",
+  "minimumReserveBytes": 1610612736,
+  "actualBrowser": 0,
+  "actualBuilds": 0,
+  "actualApplied": false,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}
