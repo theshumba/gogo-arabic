@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "e201a85d9f63e32e02338402b9580211623d8211",
+  "currentLocalCheckpoint": "0df479446c36d608304677dd08696856d53da15a",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -397,18 +397,8 @@
     }
   },
   "activeWorkers": [
-    {
-      "agent": "native_catalog_product_compile",
-      "scope": "finish five Focus story source links and honest codec limits"
-    },
-    {
-      "agent": "poststory_distinct_cast",
-      "scope": "connect six professions after actual Focus parent"
-    },
-    {
-      "agent": "poststory_preview_composition",
-      "scope": "derive final streaming after Profession and historical context"
-    }
+    "Profession final source packet sealing",
+    "Final streaming source composition over exact historical parent"
   ],
   "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
   "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
@@ -6155,6 +6145,83 @@
     "event": {
       "path": ".local/complete-game-evidence/historical-context-local-serve-source-checkpoint-20261012T2145Z/event.json",
       "sha256": "5ed9f6c89704b321d6c0b64263602909552c49fc1f8a2636c8528dd97ad97f3f"
+    }
+  },
+  "focusPathsAudioRecoverySourceSaved20261012T2206Z": {
+    "kind": "five-focus-paths-and-pending-audio-source-checkpoint",
+    "sourceOnly": true,
+    "fullProductCompiled": false,
+    "coreSourceCases": 18,
+    "narrowRecoveryCases": 5,
+    "actualPendingReplacementFailureRetained": true,
+    "completedNormalFocusParentBackup": false,
+    "finalHistoricalContextSourceTool": "290ff8",
+    "finalHistoricalContextGeneratorPID": 64271,
+    "finalHistoricalRenderedContexts": 8,
+    "availableBytesBeforeCheckpoint": 893665280,
+    "predictedCheckpointBytesWithHeadroom": 97515525,
+    "fullProductReserveBytesUnchanged": 1610612736,
+    "productCapacityCurrentlyAvailable": false,
+    "sourceOnlyMetadataReserveBytes": 536870912,
+    "desktopLauncherCreated": false,
+    "localPrivateServerStarted": false,
+    "observedAtUTC": "2026-10-12T22:06:47.881342+00:00",
+    "expectedParentHEAD": "0df479446c36d608304677dd08696856d53da15a",
+    "packets": [
+      {
+        "key": "focusPathsSource",
+        "ready": {
+          "path": ".local/focusJourneysCompletePreview/ready-source-hashes.json",
+          "sha256": "3b6d9e14c10b968e8c3c02fe587a68e0a7cf10e31463b91ddb7e6e41ec27dbeb"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/focusJourneysCompletePreviewOwnedFiles.json",
+          "sha256": "c395246b812338665e262a65465749e76071d3bafd589b7e07eef6f7c972b486"
+        },
+        "ownedFiles": 7,
+        "privateFiles": null,
+        "sourceContracts": 18,
+        "parsers": 4,
+        "actualSourceChildPID": 61694,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "focusPendingAudioRecovery",
+        "ready": {
+          "path": ".local/focusJourneysCompletePreview/audio-recovery/ready-source-hashes.json",
+          "sha256": "46b0ce46526437e6e1c5b53e3f52da17879ec664ffec480bb7a1c3ef75f30821"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/focusJourneysCompletePreviewAudioRecoveryOwnedFiles.json",
+          "sha256": "16fd4bbc1218592ecbb697ca321b458e132d649460c8c509eceda3e874b870fe"
+        },
+        "ownedFiles": 7,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": 4,
+        "actualSourceChildPID": 63896,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/focus-paths-audio-source-checkpoint-20261012T2206Z/event.json",
+      "sha256": "1546b96929b222f70dc885c598c9013228335cf497f76769c99d0e2e16f6ef94"
     }
   }
 }

@@ -1,0 +1,17 @@
+# Focus callback source recovery
+
+The ordinary private Focus successor connects the five existing Quran, poetry, classical, fictional news and everyday paths, their ten bounded returns, fifteen stations and thirty activities over the sealed home 384/388 source. This fresh packet changes only the runtime model function and its audio ownership declaration. All remaining initial Focus source and media rows are preserved.
+
+The sealed initial Focus ready manifest is `.local/focusJourneysCompletePreview/ready-source-hashes.json`, SHA256 `3b6d9e14c10b968e8c3c02fe587a68e0a7cf10e31463b91ddb7e6e41ec27dbeb`. Its eighteen cases passed, including actual mounted normal and demo Redux ended callbacks. Its original failure logs and the correctly refused partial normal codec fixtures remain immutable.
+
+The new retained pending-Hear control is `.local/focusJourneysCompletePreview/audio-recovery/source-runs/pending-hear-control-01/source-child.log`, SHA256 `566d68c7d2a2f4b51157ca2237c81d36214e5f8ca9cee51164413159b34182fa`. Actual source runner child 63796 closed with exit 1, tool `f2fa98`: `Stale A must not clear B.onended`, actual type `object`, expected `function`. Its actual source script snapshots preserve the control version despite the new recovery implementation.
+
+Corrected source runner child 63896 and test process 63897 closed successfully, tool `d417bd`, with five cases: pending same-model replacement, shared Focus owners and one-use consumption, stop/destroy and late callbacks, context refusal plus reducer-snapshot consumption, and exact one-row/full/sparse identity. The selected source Audio/native model/adapter bundle was constructed only in memory; its 3,851,932 bytes were not written or used as a product. Tests used explicit Audio completion fixtures and produced no new media.
+
+The original disk refusal is preserved separately, actual tool `393eb7`, before any source child started. Root authorized a new source-only budget of 5 MiB written files and 512 MiB retained free after its full budget. This exception changes no frozen helper or product/media reserve guard. The product reserve was unmet at authorization.
+
+The full corrected source overlay SHA256 is `d6780610c8338e8ff437d337aa635f4f5d58731e918be24493218fe67dd8dfa1`; the corrected home-to-Focus sparse layer is `30e56898a406a4ac06fb67c9cfc612ac2c70b481b231890cdf586b7df38d7d5a`. Both live under `.local/focusJourneysCompletePreview/audio-recovery/compositions/focus-home-v5/`. An optional one-row recovery layer over the already-selected initial Focus source is separately retained, SHA256 `a2436b9d27274784eca51a2e216f7773a612bf4306a3a5217ff82c0b666b6923`.
+
+Normal entry still requires the genuine six Palace passes, Scholar, eight distinct earned pages and played ending. Explicit source-fixture flags refuse normal entry. Normal and demo leaves, chapter/reset/travel isolation, actual stopped adjacent physical snapshots, world clock, original source quotes and current carry/projection lifecycle remain exact.
+
+The completed normal native progress-parent backup remains pending. The fresh unearned normal codec fixture and the progressed demo codec fixtures do not complete it. Source-only ending shapes establish neither a genuine ending nor native, qualified, rights, human, device, player or owner acceptance. No browser, autoplay, full build, installation, publication, main3001 change or owner-save operation was performed.

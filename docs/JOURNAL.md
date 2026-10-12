@@ -2810,3 +2810,11 @@ Where the story stands:37 districts and6 pages retain controlled local acceptanc
 The eight named historical destinations now have small optional About panels with primary sources and chosen period inspiration. Their people and neighbourhoods remain imagined, and the teaching register stays present-day formal Arabic. Root renders the actual information panels and prepares a local-only server helper. Neither step proves a game, historic reconstruction or browser result. The Focus source run exposes two expected strict decoder refusals when a manufactured completed normal save omits earlier Coastal stories. Those failures remain saved; the original decoder stays strict and completed normal Focus backup recovery remains pending. Three workers finish the existing stories and lighter loading before one private compilation. The current game remains on3001, automatic play-throughs stay paused and nothing is published.
 
 Where the story stands:37 districts and6 manuscript pages retain controlled local acceptance.30 main pieces remain, plus optional activities, continuing life, systems and qualified/human/rights/owner requirements. These source additions do not change accepted counts.
+
+### 291. The five paths connect while space tightens
+
+The five optional learning paths joined the larger source world with their existing people, activities and recordings. A real callback failure showed that an earlier recording could clear the next recording. A narrow successor fixes that race, while keeping the failure and the original18 passing cases. The six profession paths also finish their final callbacks, and the city introductions join that exact parent before the last loading work.
+
+Available space fell below one gigabyte again. Small source-only helpers preserve the original limits and leave a half-gigabyte reserve; the full game build still keeps its larger unchanged reserve. A Firefox shortcut generator is prepared but has not created or opened a shortcut. The game on3001 and player saves stay untouched, automatic play-throughs stay paused, and everything remains local.
+
+Where the story stands: the full promise remains unfinished, with30 main pieces and the existing player, qualified language, rights and owner requirements still open.

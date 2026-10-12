@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "files": [
+    "scripts/focusJourneysCompletePreviewCompose.mjs",
+    "scripts/focusJourneysCompletePreview.test.mjs",
+    "scripts/focusJourneysCompletePreviewRun.mjs",
+    "scripts/focusJourneysCompletePreviewFreeze.mjs",
+    "docs/complete-game/focusJourneysCompletePreviewOwnedFiles.json",
+    "docs/complete-game/focusJourneysCompletePreviewRootRecipe.md",
+    "docs/complete-game/focusJourneysCompletePreviewHandoff.md"
+  ],
+  "privateNamespace": ".local/focusJourneysCompletePreview/",
+  "sourceOnly": true,
+  "actualBuild": false,
+  "published": false
+}

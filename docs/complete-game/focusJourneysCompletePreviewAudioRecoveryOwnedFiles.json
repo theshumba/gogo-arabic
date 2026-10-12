@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "files": [
+    "scripts/focusJourneysCompletePreviewAudioRecovery.mjs",
+    "scripts/focusJourneysCompletePreviewAudioRecovery.test.mjs",
+    "scripts/focusJourneysCompletePreviewAudioRecoveryRun.mjs",
+    "scripts/focusJourneysCompletePreviewAudioRecoveryFreeze.mjs",
+    "docs/complete-game/focusJourneysCompletePreviewAudioRecoveryOwnedFiles.json",
+    "docs/complete-game/focusJourneysCompletePreviewAudioRecoveryRootRecipe.md",
+    "docs/complete-game/focusJourneysCompletePreviewAudioRecoveryHandoff.md"
+  ],
+  "privateNamespace": ".local/focusJourneysCompletePreview/audio-recovery/",
+  "maximumNewlyWrittenBytes": 5242880,
+  "minimumFreeBytesAfterEntireBudget": 536870912,
+  "frozenPredecessorUnchanged": true,
+  "sourceOnly": true,
+  "actualBuild": false,
+  "published": false
+}
