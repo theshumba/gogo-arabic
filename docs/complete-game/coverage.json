@@ -11999,7 +11999,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "4a7e2060d14ed6100f25d3ea0e01b1755d894cd2",
+  "currentLocalCheckpoint": "3430410f0e0a32a4a336cd8dcf501227e3bef228",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -13198,7 +13198,7 @@
       "sha256": "dd7427b09ff7e1f79fca663e041f46171c249aa758ae41c20d70608145fd51bd"
     }
   },
-  "updatedAtUTC": "2026-10-12T18:22:11.898085+00:00",
+  "updatedAtUTC": "2026-10-12T18:32:41.764539+00:00",
   "continuingLifeFiniteMediaReady20261012": {
     "observedAtUTC": "2026-10-12T15:16:22.070483+00:00",
     "packets": [
@@ -15111,5 +15111,90 @@
     }
   },
   "effectivePlaythroughPolicy": "paused for owner play, source and private compilation continue",
-  "automatedPlaythroughClarificationPending": true
+  "automatedPlaythroughClarificationPending": true,
+  "normalLifeAndWholeUnitResult20261012": {
+    "observedAtUTC": "2026-10-12T18:32:41.764539+00:00",
+    "expectedParentHEAD": "3430410f0e0a32a4a336cd8dcf501227e3bef228",
+    "normalPublicDriver": {
+      "ready": {
+        "path": ".local/continuingLifeNormalPublicContinuation/ready-source-hashes.json",
+        "sha256": "73c3bd0af675f873aa08bf1620961c0d21029069f29bec9847651fe66c705fb1"
+      },
+      "allowlist": {
+        "path": "docs/complete-game/continuingLifeNormalPublicContinuationOwnedFiles.json",
+        "sha256": "8625c9d139dde4f3f89231ba2386b4551d1db9a8408329a93561430b2eacb81b"
+      },
+      "ownedFiles": 11,
+      "sourceContracts": 21,
+      "parserChecks": 6,
+      "actualSourceChildPID": 39273,
+      "actualSourceToolID": "76e194",
+      "actualSourceSession": 11769,
+      "actualSourceExitCode": 0,
+      "actualGenuineEndingParent": null,
+      "actualApplied304Host": false,
+      "actual292Atlas": false,
+      "actualProductionBinding": false,
+      "actualCompiled": false,
+      "actualRootPlan": false,
+      "actualBrowser": false,
+      "actualWhole": false
+    },
+    "actualWholeUnitResult": {
+      "process": {
+        "path": ".local/complete-game-evidence/after-ending-binding-unit-suite-20261012T1820/actual-unit-suite-process.json",
+        "sha256": "e073a6f019eac8d0c39dc392208482d22ce2f265ad426daed0c796de22a57f38"
+      },
+      "tool": {
+        "path": ".local/complete-game-evidence/after-ending-binding-unit-suite-20261012T1820/actual-final-tool.json",
+        "sha256": "2facb9d73bcce5a7189d4b72ff5d389dfc5fa85c4426f9bba73cb98e6dd67ebd"
+      },
+      "summary": {
+        "path": ".local/complete-game-evidence/after-ending-binding-unit-suite-20261012T1820/actual-unit-suite-summary.json",
+        "sha256": "dc0957c9011ebd22dfbc76d2e147eb232a07cec3c96bad5231a0335308f0e662"
+      },
+      "rawLog": {
+        "path": ".local/complete-game-evidence/after-ending-binding-unit-suite-20261012T1820/actual-unit-suite.log",
+        "sha256": "073054e49547bef2401197f6ef9ec5e03562e4cef1978d1ad56d197d0683628b"
+      },
+      "report": {
+        "path": "docs/complete-game/unit-result-2026-10-12.md",
+        "sha256": "866b718699ac6144fda1dfa90cb2c0b0510b31f5056e4f78a55721f662c8bc11"
+      },
+      "actualExitCode": 1,
+      "actualChildPID": 38912,
+      "actualToolID": "1f506f",
+      "failedTestFiles": 32,
+      "passedTestFiles": 660,
+      "skippedTestFiles": 1,
+      "failedTests": 48,
+      "passedTests": 11255,
+      "skippedTests": 11,
+      "durationSeconds": 452.37,
+      "actualBrowser": false,
+      "failuresRemainUnresolved": true,
+      "sourceContractsNeverWholeSuiteSuccess": true
+    },
+    "currentSourceWorkers": [
+      "continuingLifeAfterEndingRootExecution",
+      "palaceEndingNativeHostComposition",
+      "coastalIsletsRootExecution"
+    ],
+    "ownerGamePort": 3001,
+    "ownerBrowserAndSavesChanged": false,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowserWhilePending": false,
+    "effectivePlaythroughPolicy": "paused for owner play, source and private compilation continue",
+    "status": "active",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "releaseReady": false,
+    "published": false,
+    "event": {
+      "path": ".local/complete-game-evidence/normal-life-and-unit-result-checkpoint-20261012T1833/event.json",
+      "sha256": "ccdb6786e4ea9db8a87d2918d7832d40b4bf3b1f841f353f2508b7e83c687559"
+    }
+  }
 }

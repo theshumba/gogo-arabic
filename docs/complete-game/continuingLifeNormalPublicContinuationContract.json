@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "entry": "scripts/continuingLifeNormalPublicContinuationFirefox.mjs",
+  "preflight": "continuingLifeNormalPublicPreflight(config)",
+  "planBuilder": "createContinuingLifeNormalPublicPlan(request)",
+  "input": {
+    "schemaVersion": 1,
+    "kind": "continuingLifeNormalAfterEnding304",
+    "profile": ["reader", "letters", "beginner"],
+    "parent": "The unchanged AfterEnding14 descriptor, same profile, actual Ending300/286 whole and all eight independently earned page records",
+    "host": {
+      "edition": "continuingLifeAfterEnding304",
+      "index": "actual pinned native index",
+      "binding": "Binding8 CLI runtime-binding.json pin",
+      "sourceManifest": "pre-binding actual source application manifest, preserving default-null Binding.js",
+      "application": "actual process descriptor",
+      "bindingStage": {
+        "request": "Binding8 Root request pin, with parent JSON equal to config.parent",
+        "receipt": "Binding8 CLI binding-application.json pin",
+        "runtimeModule": "Binding8 CLI runtime/continuingLifeAfterEndingCompositionBinding.js pin",
+        "process": "actual Binding8 Root CLI process descriptor"
+      },
+      "cohort": "actual compiled cohort pin, with sourceManifest, bindingStage, requiredCounts and runtimeBindingOverride declared verbatim",
+      "compilation": "actual process descriptor, after source application and binding"
+    },
+    "choices": {"homeCorner": ["clReading", "clHosting"], "eidFirst": ["clSalmaFirst", "clHarunFirst"], "storyDays": {"ramadan": "explicit positive real game day already reached", "eid": "explicit positive real game day already reached"}},
+    "baseURL": "http loopback, port3197 through3299, root path, no credentials/query/fragment",
+    "output": ".local/continuingLifeNormalPublicContinuation/runs/FRESH-NAME"
+  },
+  "pin": "{path,sha256}, relative existing regular file, no symlink or hardlink",
+  "actualProcessDescriptor": "{driver,child,tool,launch,session}: all four exact pins, real closed0 external child/tool, unchanged driver SHA, real PID/time/raw log, matching actual session",
+  "runtimeBindingOverride": "{file:'src/services/continuingLifeAfterEndingCompositionBinding.js',before:{path:actualNullRow.path,sha256:actualNullRow.sha256},after:bindingStage.runtimeModule}",
+  "requiredCounts": {"places": 304, "cast": 292, "definitions": 818, "trials": 56},
+  "sourceStage": "AppliedSource86b: exact eight sparse rows, six parent-derived native surfaces and two unchanged direct parent aliases with byte-exact parentApplied copies. Binding8 separately requires five exact common life rows.",
+  "indexStage": "Execute the unchanged frozen AfterEnding14 schema with Binding10 finite-path API c8606d50 and compare the entire rebuilt index with the actual compiled index. Current229 and metadata fixtures never admit parents.",
+  "normalPrerequisites": ["fresh unearned continuing-life leaf", "real recorded clear home arrangement", "current-modality familiar teaching", "genuinely completed earlier profession installation", "real retained earlier record"],
+  "publicRoute": {"authoredDialogueTurns": 20, "physicalWorkTasks": 16, "matchingReadings": 4, "finitePersonReturns": 6, "publicBackupRestoreCycles": 5},
+  "controls": "Ordinary public ending-backup import, Word book and Visit my continuing home, original collision-safe physical target approach under the unchanged guarded pointer, exact scoped existing moment/model/reply/work controls, public backup download and restore",
+  "stateProtection": "Observe the existing read-only runtime bridge. Only actual public controls alter game progress. Preserve words, letters, trials, FSRS, pages, ending, profession records, inventory and home; real time advances without override. Unknown dialogs remain intact.",
+  "sourceProofOnly": "The21-case source proof uses labelled metadata and source selectors, with no DOM delivery, playback, actual parent, actual host, game or browser.",
+  "wholeEvidence": "Future actual entry/result/partial action files must additionally retain the real external whole child/tool/raw terminal. A partial action or backup is never an eligible whole parent.",
+  "pending": ["genuine Ending300 parent", "actual292 atlas", "actual source application", "actual Binding8 Root outputs", "actual compilation and isolated preview", "owner play-through authorization", "actual normal whole", "native/offline/qualified language/human/rights/owner acceptance"],
+  "published": false
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "minimumFreeBytes": 1610612736,
+  "sourceAllocationGuardBytes": 1048576,
+  "maximumPrivateSourceFileBytes": 4194304,
+  "maximumPrivateSourceInventoryBytes": 16777216,
+  "source03": {"process": ".local/continuingLifeNormalPublicContinuation/source03-process.json", "initialTool": ".local/continuingLifeNormalPublicContinuation/source03-tool-initial.json", "terminalTool": ".local/continuingLifeNormalPublicContinuation/source03-tool-terminal.json", "session": 11769, "childPID": 39273, "toolID": "76e194", "actualExitCode": 0, "elapsedWallMilliseconds": 2416, "contractsPassed": 21, "failed": 0, "skipped": 0},
+  "retainedSource02": {"childPID": 38001, "toolID": "ea9e9b", "actualExitCode": 0, "contractsPassed": 16, "inputs": ".local/continuingLifeNormalPublicContinuation/retained-source02"},
+  "retainedSource01": {"childPID": 37837, "toolID": "2c0847", "actualExitCode": 1, "cause": "Wrong frozen guidedBoatyardGuidance import module", "inputs": ".local/continuingLifeNormalPublicContinuation/retained-source01"},
+  "parserBound": {"maximumMillisecondsPerScript": 15000, "maximumOutputBytesPerScript": 65536},
+  "futureRuntimeBounds": {"publicButtonInputMilliseconds": 1500, "nativeFrameWaitMilliseconds": 60000, "modelOrProgressWaitMilliseconds": 60000, "doorwayLinksPerDestination": 4, "originalPhysicalApproachWaypointsPerCall": 48, "recognizedReviewBarriersPerApproach": 4, "publicStoryActionsPerPath": 40},
+  "futureRuntimeTimingClaim": "This is a new normal-life public route. Total timing is measured in actual future evidence; no unchanged Boatyard13/15 timing or canvas whole identity is claimed.",
+  "audio": "Disposable headless Firefox with existing silenceFirefoxPage and silentFirefoxPrefs. Source work launches no audio/browser.",
+  "materialization": "Reference existing frozen source and100/59 media closure. No media copies, regeneration, atlas materialization, renderer, build or server from this packet.",
+  "proofScope": "Source checks and in-memory metadata only, without actual DOM clicks, model ends, gameplay, installation, offline proof, account mutations or acceptance.",
+  "freezeExclusions": ["active freeze logs/tools", "Root9", "owner browser/saves", "future root-plans/runs", "active builds/games"],
+  "published": false
+}

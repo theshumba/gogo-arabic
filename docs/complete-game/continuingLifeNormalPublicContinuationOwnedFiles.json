@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "exclusivePrefix": "continuingLifeNormalPublicContinuation",
+  "files": [
+    "docs/complete-game/continuingLifeNormalPublicContinuationContract.json",
+    "docs/complete-game/continuingLifeNormalPublicContinuationInventory.json",
+    "docs/complete-game/continuingLifeNormalPublicContinuationOwnedFiles.json",
+    "docs/complete-game/continuingLifeNormalPublicContinuationResources.json",
+    "docs/complete-game/continuingLifeNormalPublicContinuationRootRecipe.md",
+    "scripts/continuingLifeNormalPublicContinuationAppliedSource.mjs",
+    "scripts/continuingLifeNormalPublicContinuationControls.mjs",
+    "scripts/continuingLifeNormalPublicContinuationCore.mjs",
+    "scripts/continuingLifeNormalPublicContinuationFirefox.mjs",
+    "scripts/continuingLifeNormalPublicContinuationFreeze.mjs",
+    "scripts/continuingLifeNormalPublicContinuationSource.mjs"
+  ],
+  "hashes": {
+    "docs/complete-game/continuingLifeNormalPublicContinuationContract.json": "851d5efc6f032963bd45f379d7e081c3c83351c0073b363535142d045ad9ac39",
+    "docs/complete-game/continuingLifeNormalPublicContinuationResources.json": "1b3171748dc092e154900f568ee269630ccadab4143c90f721a5b61d70107d39",
+    "docs/complete-game/continuingLifeNormalPublicContinuationRootRecipe.md": "1e7ab3989d660c83d7cad92ca55b68e7668cd851d79c4bb87f94a906a965cb89",
+    "scripts/continuingLifeNormalPublicContinuationAppliedSource.mjs": "86b3d12257145e27b45c222a48e9abf7e1b13192025d3c0dd50d41395c2f2301",
+    "scripts/continuingLifeNormalPublicContinuationControls.mjs": "5ae266abd0877b6dd42042c73244faa5c71469ed67d95dae9f439ab140bd98ab",
+    "scripts/continuingLifeNormalPublicContinuationCore.mjs": "39f98ef1a2cdabbd426e73b77ba5071842d55629135e75339a672337f3527350",
+    "scripts/continuingLifeNormalPublicContinuationFirefox.mjs": "eac7ba55ab52c367e53bada3933bd40c3d018fb89a86a578e33128e05689637a",
+    "scripts/continuingLifeNormalPublicContinuationFreeze.mjs": "3a6629c362cfc9d7e56e516fe402648dad7de5c72b13bf8dcd1af1993e9b8e64",
+    "scripts/continuingLifeNormalPublicContinuationSource.mjs": "827d2afc3cbaf833b9c0cc8011a3ed021f58d253bdeaa05a703d41372ebe3cc7"
+  },
+  "actualApplication": false,
+  "actualBrowser": false,
+  "published": false
+}
