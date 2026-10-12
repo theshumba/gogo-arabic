@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+| Newer native-edition catalog and registration | Actual Life241 source/index; exact existing worker channel and c860 finite media; declared candidate300/304 rules. | 10 owned files; 20 bounded cases and 6 parsers. Root concrete241 source composition succeeded; no new build, browser or installed update. |
 | Ending and later-home exact save schemas | Existing world progress V2 protocol, source NativeHost16 and RootExecution13/Normal11 admissions. | 20 owned files; 28 bounded source checks; no actual application, browser or configured service. |
 | Recovery save correction | The one-byte whitespace correction preserves the failed save and original evidence. | 30 bounded passes; no browser or full-suite repeat. |
 | Native offline recovery and waiting edition channel | Exact existing WCP state/storage/reader, finite c860 m4a source graph and real retained PNG/WAV; three new recovery/channel/worker modules; actual closed tool source30 | Preserves complete active/previous packs, blocks unknown sources, bounds abort/late/stalled streams and supports pinned waiting-worker transfer. No installed/browser/offline/player acceptance is inferred. |

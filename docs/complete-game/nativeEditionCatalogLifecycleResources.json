@@ -1,0 +1,1766 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "actualBuiltLifeRequest": {
+    "path": ".local/nativeEditionCatalogLifecycle/root-life241-request.json",
+    "sha256": "c8a088b8998bc80e810a896844b39e73d8d542fb3c5838fb73314d9e94127286"
+  },
+  "freshSourceOutput": ".local/nativeEditionCatalogLifecycle/compositions/root-life241-catalog-source-20261012T2015Z",
+  "predecessorPins": [
+    {
+      "role": "actual-built-life-cohort",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/continuingLife-native-cohort.json",
+      "sha256": "e9a839b4888d9de50790a96e1034afa6d7b567be7d8189844d72a52032029e7d"
+    },
+    {
+      "role": "runtime-source",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/runtime-source.json",
+      "sha256": "13e4a54e6c7688bff51a1d39accf1592a6923dbe87f2cc5b5b2f51060ea5a635"
+    },
+    {
+      "role": "applied-source",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/applied-source.json",
+      "sha256": "41d2cd8228ae18e960b442fe0174d695a2ffc378773e92f53113110e945c26d6"
+    },
+    {
+      "role": "connected-source",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-connected-source-stage.json",
+      "sha256": "da14b4376c36a1a87abe7c4951534ef63b6e7662737d73eeed4c2fe43ea1745d"
+    },
+    {
+      "role": "save-schema",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-save-schema-stage.json",
+      "sha256": "52be8cbb4f4949b43a4f7bec5c0432d815f332145c155a3e992b868dc3dbbb3c"
+    },
+    {
+      "role": "runtime-binding",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/runtime-binding.json",
+      "sha256": "0fc38d4b679ad5c290215d07999885ded274e7e53e84f5c3cf7db5c23b55e25a"
+    },
+    {
+      "role": "original-null-binding",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/continuingLifeIntegrationBinding.js",
+      "sha256": "bef7dafeb76484b7ecc16c9982067944b0f2ebacaf837815dc733bb94c71f82a"
+    },
+    {
+      "role": "loaded-non-null-binding",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/runtime/continuingLifeIntegrationBinding.js",
+      "sha256": "934b91d5144bd54b13f3b1b9949ebf68b373486f9a684a2ee4a13820ab51d0d2"
+    },
+    {
+      "role": "original-shell-manifest",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-life-shell-manifest.json",
+      "sha256": "876393975daa62e01d5216d7dfa7dde4281c9821b2319637e1c835ac69eba8ac"
+    },
+    {
+      "role": "original-built-worker",
+      "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/site/sw.js",
+      "sha256": "6d2315adb31321ac7e53ceaf5397a81df1dfc2942b41da6da7cdc515873bf686"
+    }
+  ],
+  "exactRegisteredRows": [
+    {
+      "index": {
+        "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionCurrent.json",
+        "sha256": "f8b8f97594aca0f320297e6d77737509c6108ad59481025af5c53b50827e7fe4"
+      },
+      "id": "current231",
+      "sourceCohort": "13507fb0b92c8a2a7869bdaeac0942a91725e2610b7a526be6cd1c50b9e53fd4",
+      "maps": 231,
+      "cast": 217,
+      "validator": {
+        "file": "src/services/nativeRuntimeEditionIndex.js",
+        "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionIndex.js",
+        "sha256": "dc67ab7967a2aed0f31bb006442265fe5490524e66b17382342c52d6f915589f"
+      },
+      "access": {
+        "file": "src/services/nativeRuntimeEditionAccess.js",
+        "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionAccess.js",
+        "sha256": "137ea57f3e6f4b8d04f3d64433837454573d6ed702a4da4f2629cae39fef7eb4"
+      },
+      "manifest": {
+        "file": "src/services/worldContentPacksManifest.js",
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/worldContentPacksManifest.js",
+        "sha256": "c8606d503b5894734ade4de62bba10950ca5b3288067af8b2ede6fc9c70e5874"
+      },
+      "allSourceInputs": [
+        {
+          "file": "src/services/worldContentPacksManifest.js",
+          "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/worldContentPacksManifest.js",
+          "sha256": "c8606d503b5894734ade4de62bba10950ca5b3288067af8b2ede6fc9c70e5874"
+        },
+        {
+          "file": "src/services/nativeRuntimeEditionIndex.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionIndex.js",
+          "sha256": "dc67ab7967a2aed0f31bb006442265fe5490524e66b17382342c52d6f915589f"
+        },
+        {
+          "file": "src/services/nativeRuntimeEditionAccess.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionAccess.js",
+          "sha256": "137ea57f3e6f4b8d04f3d64433837454573d6ed702a4da4f2629cae39fef7eb4"
+        }
+      ]
+    },
+    {
+      "index": {
+        "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionFutureBoatyard.json",
+        "sha256": "192cce1d9a2b33f528368c49adbdad16f251906c4f74acc6ace9d8aa39511300"
+      },
+      "id": "futureBoatyard237",
+      "sourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+      "maps": 237,
+      "cast": 223,
+      "validator": {
+        "file": "src/services/nativeRuntimeEditionIndex.js",
+        "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionIndex.js",
+        "sha256": "dc67ab7967a2aed0f31bb006442265fe5490524e66b17382342c52d6f915589f"
+      },
+      "access": {
+        "file": "src/services/nativeRuntimeEditionAccess.js",
+        "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionAccess.js",
+        "sha256": "137ea57f3e6f4b8d04f3d64433837454573d6ed702a4da4f2629cae39fef7eb4"
+      },
+      "manifest": {
+        "file": "src/services/worldContentPacksManifest.js",
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/worldContentPacksManifest.js",
+        "sha256": "c8606d503b5894734ade4de62bba10950ca5b3288067af8b2ede6fc9c70e5874"
+      },
+      "allSourceInputs": [
+        {
+          "file": "src/services/worldContentPacksManifest.js",
+          "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/worldContentPacksManifest.js",
+          "sha256": "c8606d503b5894734ade4de62bba10950ca5b3288067af8b2ede6fc9c70e5874"
+        },
+        {
+          "file": "src/services/nativeRuntimeEditionIndex.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionIndex.js",
+          "sha256": "dc67ab7967a2aed0f31bb006442265fe5490524e66b17382342c52d6f915589f"
+        },
+        {
+          "file": "src/services/nativeRuntimeEditionAccess.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionAccess.js",
+          "sha256": "137ea57f3e6f4b8d04f3d64433837454573d6ed702a4da4f2629cae39fef7eb4"
+        }
+      ]
+    },
+    {
+      "index": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/runtime/continuingLife-native-index.json",
+        "sha256": "2f69aa64737be57c166b47e2fbe91b2be6605fe7f04cf42c25415c29a2e31d59"
+      },
+      "id": "futureBoatyard237",
+      "sourceCohort": "97b9c50f079f4bbab3616bfe33d371b57431c3015d7839946d550093a585133c",
+      "maps": 241,
+      "cast": 229,
+      "validator": {
+        "file": "src/services/continuingLifeIntegrationIndex.js",
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/continuingLifeIntegrationIndex.js",
+        "sha256": "7393153ea7391570ac7089a9335fb311d388e34d8a88998b84c5d8cf29109cea"
+      },
+      "access": {
+        "file": "src/services/continuingLifeIntegrationAccess.js",
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/continuingLifeIntegrationAccess.js",
+        "sha256": "1acd64f356690a9d1e62f8b3ab3ce18f27fdadc27022bf4dd4383429bc3477d6"
+      },
+      "manifest": {
+        "file": "src/services/worldContentPacksManifest.js",
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/worldContentPacksManifest.js",
+        "sha256": "c8606d503b5894734ade4de62bba10950ca5b3288067af8b2ede6fc9c70e5874"
+      },
+      "allSourceInputs": [
+        {
+          "file": "src/data/oasis/nativePlaceTools.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/nativePlaceTools.js",
+          "sha256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e"
+        },
+        {
+          "file": "src/data/furniture.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/furniture.js",
+          "sha256": "c1493025a1a9e20404ff97a6db4d080673decb0e576985afacc0d5edb5c4b00e"
+        },
+        {
+          "file": "src/data/oasis/continuingLifePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLifePlaces.js",
+          "sha256": "a7d428f816d50b62ba423ee337edf96e6f2044d7fe6deafd356f79b4772deea2"
+        },
+        {
+          "file": "src/data/oasis/professionDepthArt.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/professionDepthArt.js",
+          "sha256": "8ebc54b14560785f7a182d4df581d03034d60a33795e08bb196fd71d452946d2"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardPlaces.js",
+          "sha256": "a6b25e8bf968044a4c86b2bee0924f1024a414d9708ae64df1fe7710d6ffde87"
+        },
+        {
+          "file": "src/data/oasis/coastalArrivalPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrivalPlaces.js",
+          "sha256": "cf43d6162b8608cae52340687469c4eedb236f07a31e0b370ebc002208b09509"
+        },
+        {
+          "file": "src/data/oasis/coastalArrivalArt.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrivalArt.js",
+          "sha256": "e7e73dc585d9f77e32e84f9be2cb17360460b3a5ec21595fd4ae5025a5264528"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardArt.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardArt.js",
+          "sha256": "daf1360a9d74964bdebcef92eed955e5dc086395736de51957afb0ebb74d4c61"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardWords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardWords.js",
+          "sha256": "95bcc8f434a491e78d115baa31e83251b364b66a75a6591513b109641a3665ad"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardCurriculum.js",
+          "sha256": "5daac4878288390a3b6d73c1650b7ce5faed03c2571f2200682d0f4ccaa32d03"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardTeaching.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardTeaching.js",
+          "sha256": "ede50e875e40430a8ec84db85820a64807913b614aae1a39bbd77b9f631b774b"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardWork.js",
+          "sha256": "aaddd9e81bc427d0ddd40bd99f2fb258165e67fa3343d9f98a6ffa2e67762d3c"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardProjection.js",
+          "sha256": "d0d53366d2ec98869867bba0df85650eba49382509ae42c81b28f9d9b54244a9"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardConnection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardConnection.js",
+          "sha256": "d3bbf2e3f10be854e3c79cfb5e4c2be5d2c97c00291e324e3377d9e222059960"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardPlayerActivities.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardPlayerActivities.js",
+          "sha256": "4f9405d1f0f3446cd20eb2e7e76406bc53070401bc43e234fa686a9796841fa8"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardRegisteredProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardRegisteredProjection.js",
+          "sha256": "9d01a3cb3c266cc36f721ca6c8233330b0c55c0434409a8fc9101078bdfbd374"
+        },
+        {
+          "file": "src/data/oasis/coastalArrivalWords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrivalWords.js",
+          "sha256": "e892b01b33207868465d9725309077fb29c0c7bbd94a910119073b198fc5568b"
+        },
+        {
+          "file": "src/data/oasis/coastalArrivalCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrivalCurriculum.js",
+          "sha256": "2b98521ac0c04ef226b844e937bab9b6bdfe3c5960429316453ef556414f5115"
+        },
+        {
+          "file": "src/data/oasis/coastalArrivalTeaching.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrivalTeaching.js",
+          "sha256": "b05363df859bb24f05d9f3ddb165716428750da68eb75296c1c6db4f6adaa0a8"
+        },
+        {
+          "file": "src/data/oasis/mountainArrivalCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainArrivalCurriculum.js",
+          "sha256": "188bdfbded07a2c6b244d5dd657da205daad035ce928fd8b218425407d54a201"
+        },
+        {
+          "file": "src/data/oasis/mountainHealerCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHealerCurriculum.js",
+          "sha256": "4b5ac0453ca1fa6c55b01f70691613addf5a923ddc72e4d1c8c23a053cc5da85"
+        },
+        {
+          "file": "src/data/oasis/mountainHearthCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHearthCurriculum.js",
+          "sha256": "b430367d39f9b2e44527210582fd63233c97dcca8f8e2d754d0220169fa5fdbd"
+        },
+        {
+          "file": "src/data/oasis/mountainWeatherCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainWeatherCurriculum.js",
+          "sha256": "ed248cdaf0bb9716e0842d0a2c66d8b25f33385d94a5763de2ef0410ebd266af"
+        },
+        {
+          "file": "src/data/oasis/mountainShelterCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainShelterCurriculum.js",
+          "sha256": "aa20ea2bb72e0ebcd44e111d912ae8b6346613065eacf7f66d48c25306a94d8d"
+        },
+        {
+          "file": "src/data/oasis/mountainPassCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainPassCurriculum.js",
+          "sha256": "0d5c1c40ce1c8b5d5f9c732c3be6734a56791965f652d78a756018a12ec454e9"
+        },
+        {
+          "file": "src/data/oasis/mountainScholarCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainScholarCurriculum.js",
+          "sha256": "8bd4956731ff9e9bd1ef98084ed3d71958d0cfa0c8ea7094b5a927435c122c71"
+        },
+        {
+          "file": "src/data/oasis/mountainScholarPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainScholarPlaces.js",
+          "sha256": "425728ff2e25666c4503d411c7ea5ac07ec21ca2ffa8f76b6b425f1a52e3d72b"
+        },
+        {
+          "file": "src/data/oasis/coastalArrivalWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrivalWork.js",
+          "sha256": "52e7baae6215e1cf92695fb997aaefe34bba706fb20bac5c9e8b89915c646587"
+        },
+        {
+          "file": "src/data/oasis/coastalArrivalProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrivalProjection.js",
+          "sha256": "93be70141bca3a58f95e20e385643a9542d4041233f7ca93fd10eb1a9ad4a6d8"
+        },
+        {
+          "file": "src/data/oasis/coastalArrivalConnection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrivalConnection.js",
+          "sha256": "8ba29fc2bf2ca51a10d00ae3e7d5a30fb0319209aec357c01990d4a777ee8503"
+        },
+        {
+          "file": "src/data/oasis/mountainScholarProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainScholarProjection.js",
+          "sha256": "68de466f867789cb6166532ca61d508ce845c22b619f7dfaea31c7d111ad835a"
+        },
+        {
+          "file": "src/data/oasis/mountainPassPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainPassPlaces.js",
+          "sha256": "5a9e5c63f8a7d10974f34cb3574547a0b99dfc17ae400b47cd2c35603f8bfd3f"
+        },
+        {
+          "file": "src/data/oasis/mountainPassWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainPassWork.js",
+          "sha256": "ca54f4f3f654d8e450d0b42e236fdfef0aca756498d3a7ba74f67734b8baffda"
+        },
+        {
+          "file": "src/data/oasis/mountainPassProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainPassProjection.js",
+          "sha256": "47b70231f47879d42c8ef6358f987b6f3b4e0b893e5f669faea73596242a5f45"
+        },
+        {
+          "file": "src/data/oasis/mountainPassTeaching.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainPassTeaching.js",
+          "sha256": "580abe5a78fb1a20dabb660cd99e5592044a60685a52a0e81c8ef09897ada430"
+        },
+        {
+          "file": "src/data/oasis/mountainShelterPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainShelterPlaces.js",
+          "sha256": "f5a7fb6e1302ba2e606b5bfcafd3dad44b3a39c3d4db55744112e47939b5ae6b"
+        },
+        {
+          "file": "src/data/oasis/mountainShelterWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainShelterWork.js",
+          "sha256": "d491d1b5909f003e6b0c79b83ac325c4517f739326d2abf0905af6d874f84cd2"
+        },
+        {
+          "file": "src/data/oasis/mountainShelterProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainShelterProjection.js",
+          "sha256": "0c7590626b327a07c913170bf2a32bf1c1a44f881ff6827dce0bb1af926f9f71"
+        },
+        {
+          "file": "src/data/oasis/mountainWeatherPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainWeatherPlaces.js",
+          "sha256": "be8c70b79bc357d3843d3cecfa2f44c5a1f8791385107fc0c21426853da8b6db"
+        },
+        {
+          "file": "src/data/oasis/mountainWeatherWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainWeatherWork.js",
+          "sha256": "ed4c74a62d20bb66cad7b2149853b963a16e8fb5208a32bded5cdaa9ea353b4d"
+        },
+        {
+          "file": "src/data/oasis/mountainWeatherProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainWeatherProjection.js",
+          "sha256": "50c7ded3572e59f00538143ac14d2960ff3d86ea56871feccaa1547d35932ed2"
+        },
+        {
+          "file": "src/data/oasis/mountainHearthPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHearthPlaces.js",
+          "sha256": "f4310bd5735fc43b823d95bf70e7bde4c15434ce6b74d99829ead420992c0a9d"
+        },
+        {
+          "file": "src/data/oasis/mountainHearthWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHearthWork.js",
+          "sha256": "ae7df093f3a7a8cd2718357f094c975b456b53fddfbe7673558b44f76e1d5c51"
+        },
+        {
+          "file": "src/data/oasis/mountainHearthProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHearthProjection.js",
+          "sha256": "d8c6a33088c056ddf51488158fd7ad31fe13bc97b42fb825bfa81e19f6ccdc34"
+        },
+        {
+          "file": "src/data/oasis/mountainHealerPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHealerPlaces.js",
+          "sha256": "4eb53c1f9a63b68c9a5f7186618f5b11f140cc9e6a921c32f4e3ec8196cde568"
+        },
+        {
+          "file": "src/data/oasis/mountainHealerWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHealerWork.js",
+          "sha256": "903da1a1efd763d30c4fbaf34890bfa789004f050342ff2d7b6cd9b08335e924"
+        },
+        {
+          "file": "src/data/oasis/mountainHealerProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHealerProjection.js",
+          "sha256": "ba182b128cec6eafb46113648c183f02044daeb181092bc477ae9d1cf6428a9d"
+        },
+        {
+          "file": "src/data/oasis/mountainArrivalPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainArrivalPlaces.js",
+          "sha256": "b68b215ce152ef3006dfdeaaa54e4bb0b69bc9c83c8196ad720a7b2c4149dfec"
+        },
+        {
+          "file": "src/data/oasis/mountainArrivalWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainArrivalWork.js",
+          "sha256": "f29b11cec3c9ce17dfe625fb3a4bb2dc4ab6e4408847f0c09f37a674070e077e"
+        },
+        {
+          "file": "src/data/oasis/mountainArrivalProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainArrivalProjection.js",
+          "sha256": "a1f02946ba2c155e6f9881d1936230e9ce499d263d905f5e096982909a35d6c7"
+        },
+        {
+          "file": "src/data/oasis/bedouinDeparturePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinDeparturePlaces.js",
+          "sha256": "3e3231efb1f807763800361a370f30c9c4cccc430cbbaa6b434617a61ca4ee70"
+        },
+        {
+          "file": "src/data/oasis/bedouinDepartureWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinDepartureWork.js",
+          "sha256": "f154dec6c26b1dd9cb30c76774daf36683976dc322cc6e038159bac68ccc728d"
+        },
+        {
+          "file": "src/data/oasis/bedouinDepartureProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinDepartureProjection.js",
+          "sha256": "4f9934a35735e18841042d140e18d3349713c180ad1490305c05c445e2e712ea"
+        },
+        {
+          "file": "src/data/oasis/bedouinStarsPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStarsPlaces.js",
+          "sha256": "51d5ede997b94869cd756e328c3c157d71e0dc322334a0f5e4ec85184e51cb36"
+        },
+        {
+          "file": "src/data/oasis/bedouinStarsWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStarsWork.js",
+          "sha256": "30e261490e25bcee3af6f17bf5d5920f785047d4c0beeec80b0bfbc87e188b0c"
+        },
+        {
+          "file": "src/data/oasis/bedouinStarsProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStarsProjection.js",
+          "sha256": "d5489b223064c97fc431ad995d272ca057f2b19781271f851c3168a4153f93be"
+        },
+        {
+          "file": "src/data/oasis/bedouinStoriesPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStoriesPlaces.js",
+          "sha256": "3f8eff1b41feb50a7b88ed3d69791d2c68522da93790ebd535a6cf9d426b07bc"
+        },
+        {
+          "file": "src/data/oasis/bedouinStoriesWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStoriesWork.js",
+          "sha256": "aeb8566a5607a41c6bfd189f5873e6e339fbf1066a97aeef8472816a3cb4dbaa"
+        },
+        {
+          "file": "src/data/oasis/bedouinStoriesProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStoriesProjection.js",
+          "sha256": "b61eccd3009206e4980af055d0179b1e3d880bd397f1e76d144fc8819fedf3e9"
+        },
+        {
+          "file": "src/data/oasis/bedouinWeaversPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWeaversPlaces.js",
+          "sha256": "823ed7e60fdb49f779662e1bc2a26beb360f3f4f35c8dd35020f6c849c020cf6"
+        },
+        {
+          "file": "src/data/oasis/bedouinWeaversWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWeaversWork.js",
+          "sha256": "2dd269e16f4c548c167e72e53e78eaf475e7cede2b441c3760e99db383b209cc"
+        },
+        {
+          "file": "src/data/oasis/bedouinWeaversProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWeaversProjection.js",
+          "sha256": "9ab2fcf0b8fbbe0097b0f47bc0438031be0744cab5cabd397a28e25e31006937"
+        },
+        {
+          "file": "src/data/oasis/bedouinHerdsPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinHerdsPlaces.js",
+          "sha256": "52e4a856f9bf3e62b4442f8c2bba754385be6a9c3902c3a13739a95a89f0a733"
+        },
+        {
+          "file": "src/data/oasis/bedouinHerdsWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinHerdsWork.js",
+          "sha256": "06ab63231897f09a0124052cbe8eba5cd8e213f246bde1e647d699d609fe543f"
+        },
+        {
+          "file": "src/data/oasis/bedouinHerdsProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinHerdsProjection.js",
+          "sha256": "692581730d61504b753cfc3e20eaf4ec0fe42ae18440c7afbc8e176d32cb1f40"
+        },
+        {
+          "file": "src/data/oasis/bedouinWelcomePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWelcomePlaces.js",
+          "sha256": "2a2c477b0df01c2229d329a7c9f0ef96d82daa0608137b808a449227e8333547"
+        },
+        {
+          "file": "src/data/oasis/bedouinWelcomeWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWelcomeWork.js",
+          "sha256": "a444a4a85234759d6e9bd28fcaaf909300c7304843674913c8c690c53d4f55bd"
+        },
+        {
+          "file": "src/data/oasis/bedouinWelcomeProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWelcomeProjection.js",
+          "sha256": "190ec4dd04cf08c3015e78e3ad07be7c0d376097c47d9e0c46290d4caf37839e"
+        },
+        {
+          "file": "src/data/oasis/harvestPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/harvestPlaces.js",
+          "sha256": "4b88c33da47d1789f7bf2e0b93f79aa1595a40dfce79fe0084e881c15099a589"
+        },
+        {
+          "file": "src/data/oasis/harvestWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/harvestWork.js",
+          "sha256": "87c9d60bbb7987a3f043ad23abaa7873f80a427a9e31a6e2b0203395e457eced"
+        },
+        {
+          "file": "src/data/opening/modelReply.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/opening/modelReply.js",
+          "sha256": "dcf0accf07481346c5a3ad7e8630c21d700e034c043cd2a9a7fb998465b1f839"
+        },
+        {
+          "file": "src/data/oasis/caravanDeparture.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/caravanDeparture.js",
+          "sha256": "e42e1c0fb81b5464d526ada9eb9b546a1f3cd53e23c3120d2fc8c4af83985878"
+        },
+        {
+          "file": "src/data/oasis/harvest.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/harvest.js",
+          "sha256": "877e85a7212215e1e905648cb3f168c4d5270f0a0cb9be9dc5b90b8549bdc93b"
+        },
+        {
+          "file": "src/data/oasis/farmWorkshopsPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/farmWorkshopsPlaces.js",
+          "sha256": "f4576a5faa403b6761d0fe0a157f6ac758010cafcde14a5548676371bf4c0555"
+        },
+        {
+          "file": "src/data/oasis/farmWorkshopsWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/farmWorkshopsWork.js",
+          "sha256": "9e1b4e614f9b91d17e2334f18fab7cfa6352829b9bf423104a38cd78f3dd21f3"
+        },
+        {
+          "file": "src/data/oasis/farmWorkshops.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/farmWorkshops.js",
+          "sha256": "fd52f3a7ac7882a74ad0c3f6a6172d795997557770508eaf42052d9f23fe5208"
+        },
+        {
+          "file": "src/data/oasis/animalCarePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/animalCarePlaces.js",
+          "sha256": "e68263be06d93c9f65b794bd1c9db47fa1ff5d50501bd01e9bbf18ec9073ae6f"
+        },
+        {
+          "file": "src/data/oasis/animalCareWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/animalCareWork.js",
+          "sha256": "96961c3afea93a909e28cabc41b133dde579f5b935be4d5b02986e45c17a9f28"
+        },
+        {
+          "file": "src/data/oasis/animalCare.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/animalCare.js",
+          "sha256": "f3e7f465129508113c2f118242d5531a86c4f8efb452a2d04158ce450f256a0a"
+        },
+        {
+          "file": "src/data/oasis/orchard.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/orchard.js",
+          "sha256": "c6c8052a4191fc4a8d3e56e3d7f6578cb078e19ec9dc300e6fc6414756f281e9"
+        },
+        {
+          "file": "src/data/oasis/orchardPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/orchardPlaces.js",
+          "sha256": "861b7d18610445d69201900827c828dc99c1eed0ef6bb325200355eb3b81ef0f"
+        },
+        {
+          "file": "src/data/oasis/canalJunctionPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/canalJunctionPlaces.js",
+          "sha256": "55f684c9535ffe1e3070a1940d69e87fd3279ba64df2d3449fca42e7a79e5211"
+        },
+        {
+          "file": "src/data/oasis/farmVillage.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/farmVillage.js",
+          "sha256": "148dfcca2b1923ea4ccff9bb45b55b1b83e24fe52c41c0e1e1bcfbe5dbabc4f0"
+        },
+        {
+          "file": "src/data/oasis/farmVillagePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/farmVillagePlaces.js",
+          "sha256": "316005521c743d99b11e1e72f77043ff55272dc09077e0eaae4541de5d6008cd"
+        },
+        {
+          "file": "src/data/oasis/marketScholarPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/marketScholarPlaces.js",
+          "sha256": "3709e75371efe75b61c46548335347ffbbdbc865957c42a40a38932e05743237"
+        },
+        {
+          "file": "src/data/oasis/councilPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/councilPlaces.js",
+          "sha256": "a2dc2f7cc503e177ee1c34efe9abdddf29bcb9f99a2af065b064043ad57fa5a1"
+        },
+        {
+          "file": "src/data/oasis/council.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/council.js",
+          "sha256": "99b8eff5b4dfc56b9abd0cbae25849ed8bd841e41fc01f292fa30d1021086575"
+        },
+        {
+          "file": "src/data/oasis/eveningPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/eveningPlaces.js",
+          "sha256": "b03351af1917f4b37133046ad3b36add24a3781a7bdeb1e1cffb75f751b8f9a6"
+        },
+        {
+          "file": "src/data/oasis/evening.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/evening.js",
+          "sha256": "30ebe8da9dcdca3ae7b1dc279567f69793863e334185505ca55ff012330cefb6"
+        },
+        {
+          "file": "src/data/oasis/provisions.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/provisions.js",
+          "sha256": "ab0248e8d291615d26e70398f0b2f4ed1130cc4342c775441dc23500f27f7456"
+        },
+        {
+          "file": "src/data/oasis/exchange.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/exchange.js",
+          "sha256": "df1498f91cfc5e19739ee6ff6449daff54eb85871bcd755da841a759a3326446"
+        },
+        {
+          "file": "src/data/oasis/exchangePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/exchangePlaces.js",
+          "sha256": "5876c151789b8e33e43c19e20a69b990fc6ba3e142d4a24dbcb8fede068f52c5"
+        },
+        {
+          "file": "src/data/oasis/makers.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/makers.js",
+          "sha256": "261e5283efa14e554b82f5660dc34955add0441387ca86b59298ea03689f8a0c"
+        },
+        {
+          "file": "src/data/oasis/makersPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/makersPlaces.js",
+          "sha256": "e7ba6cc68bf944ace17c27b60227eb1b0e49186aa83e3a1267c486651ee299bd"
+        },
+        {
+          "file": "src/data/oasis/provisionsPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/provisionsPlaces.js",
+          "sha256": "9009df3b98100ce97a6c156429fdb9a3ed8a2f49f19b79278aff3f8afc6bd31f"
+        },
+        {
+          "file": "src/data/oasis/marketArrival.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/marketArrival.js",
+          "sha256": "d4998bb348383f9826b3ebbdee5b1b4d5b0efc902948c0bd2bff7df7e8a50b34"
+        },
+        {
+          "file": "src/data/oasis/marketArrivalPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/marketArrivalPlaces.js",
+          "sha256": "1d9693ab3be806f455a0891efd3bc843f1fc6836505aadbe4838ef25c4fa4637"
+        },
+        {
+          "file": "src/data/oasis/archivesPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/archivesPlaces.js",
+          "sha256": "67e5338f81a35ea0e31d9d382d1256d206913f482364ef4ee5697708600fadfb"
+        },
+        {
+          "file": "src/data/oasis/archives.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/archives.js",
+          "sha256": "31ece6b68f44f84c87b9ae1ab8b3eb76dfd514947fd0ea18dec1add6dd2c98ac"
+        },
+        {
+          "file": "src/data/oasis/observatoryPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/observatoryPlaces.js",
+          "sha256": "e948403632ad3e97f0d2c8d4a480bef2521d3999e3456fc4ddae4549e8edad4a"
+        },
+        {
+          "file": "src/data/oasis/scriptSchool.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/scriptSchool.js",
+          "sha256": "3e2e101b92710e39a6991622a6d49f3ab2da905cd7c0f520bba44e593facfbb2"
+        },
+        {
+          "file": "src/data/oasis/observatory.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/observatory.js",
+          "sha256": "afcae76e314f678f678a5109f1fd211d5d6b83a1e0f3ef0562c40c97cc06d431"
+        },
+        {
+          "file": "src/data/oasis/scriptSchoolPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/scriptSchoolPlaces.js",
+          "sha256": "82e3281743b2260959e698df211b50231ae8409cfb32937aac3cdf26ab8dfed3"
+        },
+        {
+          "file": "src/data/oasis/catalogue.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/catalogue.js",
+          "sha256": "c5de436ea2ab6de1d34f0c2fb5a2e2ee402d3c0bb4d24dcac5c7f12a95152a84"
+        },
+        {
+          "file": "src/data/oasis/cataloguePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/cataloguePlaces.js",
+          "sha256": "c1274d81d716c67c0b524ec308cee74bc33bad179ab6a6929d88dcc079029a4a"
+        },
+        {
+          "file": "src/data/oasis/bindersPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bindersPlaces.js",
+          "sha256": "91cbeb9098aa9a7e694a2a4ed5580921fe7eb636037e455e39bcb6942c84c8f5"
+        },
+        {
+          "file": "src/data/oasis/libraryEntrance.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/libraryEntrance.js",
+          "sha256": "9e047aaefa774af666a6b282258e3e4bb5bed77493bcfe8e8de80906214c49f0"
+        },
+        {
+          "file": "src/data/oasis/libraryArrivalPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/libraryArrivalPlaces.js",
+          "sha256": "946b9ae68e3e929e0336923290d1580a5c6329de8728e4b0e184281007a782ac"
+        },
+        {
+          "file": "src/data/oasis/caravanPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/caravanPlaces.js",
+          "sha256": "3c408e24e75fd3002ecee3ffdc62b714efcd7541ba3bf192be6ee4369b09b5ee"
+        },
+        {
+          "file": "src/data/oasis/scholarsPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/scholarsPlaces.js",
+          "sha256": "af8217f87435838f2b216a559e45ff6f46ceb4ebb5b197ca45450302f0c3cfcf"
+        },
+        {
+          "file": "src/services/playMode.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/playMode.js",
+          "sha256": "a785d7468ca26903708d7ead7ba0b9e006b68d20dc22ad3099e5012e22cfce85"
+        },
+        {
+          "file": "src/data/oasis/soukMarket.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/soukMarket.js",
+          "sha256": "696465c12003ac86741b92bb28fecee2bf5fbc26d318d6e36039f60639c15dc1"
+        },
+        {
+          "file": "src/data/oasis/souk.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/souk.js",
+          "sha256": "4378cae423fb304ffb8e8006582168a4ca67cc5af75c81b5b1df0a1f369cdc83"
+        },
+        {
+          "file": "experiments/five/shared/data.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/experiments/five/shared/data.js",
+          "sha256": "36f89abcff26b87c6aff9d1c9a5eb073878d72d6e7619d77ae4dc9e47f13380a"
+        },
+        {
+          "file": "experiments/five/v1-pixel/assets/atlas.json",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/experiments/five/v1-pixel/assets/atlas.json",
+          "sha256": "6e26fa3ba14ffc9a023d3ff9b68e4580016b83f49c6cc3cf5990b37f6aba8f1a"
+        },
+        {
+          "file": "src/data/oasis/places.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/places.js",
+          "sha256": "534a6b027da8e9ab5306f76611e5fbe0a9cc6b1cef5404e0898e6c481f12f6c4"
+        },
+        {
+          "file": "src/data/oasis/villagePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/villagePlaces.js",
+          "sha256": "9fd06cf22cc255e25ec65bbc8e363105e003330664c2aeec32de004da6566b32"
+        },
+        {
+          "file": "src/game/living/simulation.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/game/living/simulation.js",
+          "sha256": "9cdcece87ed8bf5fc21cbfe1ad961505bf1ef5830eddc461702a9f01c8ac3a52"
+        },
+        {
+          "file": "src/data/oasis/life.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/life.js",
+          "sha256": "d72ed6a649060fb5e732f57551f1c727c3a27524207095656807c0c512c411b6"
+        },
+        {
+          "file": "src/data/oasis/villageLife.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/villageLife.js",
+          "sha256": "3bd46996986ac8f66bae05158e633ba8171263d9e04133295165372172f7a20e"
+        },
+        {
+          "file": "src/data/oasis/soukPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/soukPlaces.js",
+          "sha256": "a436466c04cdaa987f683250e9a452a5623f25187545cf912dcfc22f08bf550c"
+        },
+        {
+          "file": "src/data/oasis/springRoute.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/springRoute.js",
+          "sha256": "43c2b698b9775bced16f66ea0874f8b7463a9c15491dc22b7c857433fd9782c4"
+        },
+        {
+          "file": "src/data/oasis/springPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/springPlaces.js",
+          "sha256": "0284692e0a6296c0f8cd0f2e9f44219b5f3acf0218f42bdbf21461826be13b40"
+        },
+        {
+          "file": "src/data/oasis/spring.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/spring.js",
+          "sha256": "b364806e2c45851bb186303b55c63895ff3cc3b4c5af3a10276c5d5d9701add2"
+        },
+        {
+          "file": "src/data/oasis/grovePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/grovePlaces.js",
+          "sha256": "b3fb83944758bb6366815d890758ffd08b979b8565c210b7b2a50f337b6f1d8d"
+        },
+        {
+          "file": "src/data/oasis/boundedNativeDialogue.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/boundedNativeDialogue.js",
+          "sha256": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyardLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyardLines.js",
+          "sha256": "e96f4be00bc7e7f601e6e392bc9cc97e85e5466c44d428644b862916f8f45725"
+        },
+        {
+          "file": "src/data/oasis/coastalBoatyard.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalBoatyard.js",
+          "sha256": "cc0e9c1c7279cdbcfd06e4e6e52ba2058dc80fef44e249151a1034b2b8d2d697"
+        },
+        {
+          "file": "src/data/oasis/coastalArrivalLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrivalLines.js",
+          "sha256": "fdf2083982410784480225d5e5ce89d40cd3c59532a3157344c184c6da758b5c"
+        },
+        {
+          "file": "src/data/oasis/coastalArrival.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/coastalArrival.js",
+          "sha256": "b91b3c84d180829b44897c1a3f0a5492135bea67f7bac8163765f468e0ffea94"
+        },
+        {
+          "file": "src/data/oasis/mountainArrivalLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainArrivalLines.js",
+          "sha256": "01b5988c88a02d971c3931cebea67c9e940e81d2979f94fd910fd69c10227934"
+        },
+        {
+          "file": "src/data/oasis/mountainHealerLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHealerLines.js",
+          "sha256": "2ee63522c1b0e9a9de6bffdd1b33bc49271b3bfd233a43edf497d60cdb70f6f0"
+        },
+        {
+          "file": "src/data/oasis/mountainHearthLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHearthLines.js",
+          "sha256": "240da8f55e32cce27a92bf1a7269093ee45ab88b3afe7180e3aca54b864ceddb"
+        },
+        {
+          "file": "src/data/oasis/mountainWeatherLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainWeatherLines.js",
+          "sha256": "3791ce23a83a8088e02fc9eafc6cb51e4d1c6a8cf3145929063cb0f5fcc45752"
+        },
+        {
+          "file": "src/data/oasis/mountainShelterLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainShelterLines.js",
+          "sha256": "6ddf55aeade54d321b630078059bed9340ac632172dc3a750a686de9373d7dd4"
+        },
+        {
+          "file": "src/data/oasis/mountainPassLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainPassLines.js",
+          "sha256": "9e42024ef2199bca2a2767315537686255cfbd8ba441ba1b3424b66a6301d240"
+        },
+        {
+          "file": "src/data/oasis/mountainScholar.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainScholar.js",
+          "sha256": "54f81db4f791744518c069c5167e9a56fd00f1bd9aa8bd7e85ecd9b82158a174"
+        },
+        {
+          "file": "src/data/oasis/mountainPass.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainPass.js",
+          "sha256": "13cfeae72b7ed0c811d60e5428e47134307ec9be2040796f5b0a60d9e7b0c085"
+        },
+        {
+          "file": "src/data/oasis/mountainShelter.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainShelter.js",
+          "sha256": "4d1aeb18053faa69d377b1f72751ad41a6a753e527aec9083b988cb211ec0863"
+        },
+        {
+          "file": "src/data/oasis/mountainWeather.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainWeather.js",
+          "sha256": "bb8d1b001e7d03d949f2d547d6f994f1a0f9b7b45894d13d2bbb6664a3469bcd"
+        },
+        {
+          "file": "src/data/oasis/mountainHearth.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHearth.js",
+          "sha256": "851accff94b2ec870f07f6468afe8e308a281b2a4d78d83738f407c0bf62e71b"
+        },
+        {
+          "file": "src/data/oasis/mountainHealer.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainHealer.js",
+          "sha256": "305981fec927de610bc8e56309a1bc4ba9e31636973fd90d9652b6fad69fa1a8"
+        },
+        {
+          "file": "src/data/oasis/mountainArrival.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/mountainArrival.js",
+          "sha256": "1de6abe685614312cd3a6f2903ece5068928520837ac4f09c3f8280801d0eea5"
+        },
+        {
+          "file": "src/data/oasis/bedouinDepartureLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinDepartureLines.js",
+          "sha256": "916f52c8816f22e1ba7291e94d36954f691debd7462a92329c2aed3284d1de0f"
+        },
+        {
+          "file": "src/data/oasis/bedouinDeparture.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinDeparture.js",
+          "sha256": "bdb4b9cd93cd711bf167eaecf1cf8392e1227a9f88991b0f4b428ee2b32a21fe"
+        },
+        {
+          "file": "src/data/oasis/bedouinStarsLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStarsLines.js",
+          "sha256": "37d1b8fd4b5a0d684e9027c66e0d07c94bb9bf0a2f899aba03643b2b2aaf3c32"
+        },
+        {
+          "file": "src/data/oasis/bedouinStars.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStars.js",
+          "sha256": "8a045be98fa189cd647940902e8c71b580fc1b8b41f473ea37cb40ef71dbf201"
+        },
+        {
+          "file": "src/data/oasis/bedouinStories.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStories.js",
+          "sha256": "afae72eccd77ed61000cf56009f987e1f1beaee679503762aa5c648792e469f5"
+        },
+        {
+          "file": "src/data/oasis/bedouinWeavers.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWeavers.js",
+          "sha256": "ef9f5d69f283c8ecb8a0c6d09169895155105c47efcd2ce1836cb1f7abbb0ac5"
+        },
+        {
+          "file": "src/data/oasis/bedouinHerds.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinHerds.js",
+          "sha256": "d68c639b650e6e12f0bcbf0fbc1b60671494d13f5409c4f69b8e6eead7b54ef8"
+        },
+        {
+          "file": "src/data/oasis/bedouinWelcome.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWelcome.js",
+          "sha256": "beabd6d7cf8349db62281365895243e7817877fdefeb3dd34b5c58a89e24724d"
+        },
+        {
+          "file": "src/data/oasis/canalJunction.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/canalJunction.js",
+          "sha256": "307b2fdcf69f75b4798adeb82536f2ed995c8126333ddbe83a33377a19525d0d"
+        },
+        {
+          "file": "src/data/oasis/binders.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/binders.js",
+          "sha256": "b5c420d558936820539bdac9694fa6dd2bd64697ec6954c11ab2a579ed1f1ff3"
+        },
+        {
+          "file": "src/data/oasis/bedouinDepartureCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinDepartureCurriculum.js",
+          "sha256": "b05930934d680b77f2ee5fded9fef2b45c30686b41ae158ca217a0a15bee1920"
+        },
+        {
+          "file": "src/data/oasis/bedouinStarsCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStarsCurriculum.js",
+          "sha256": "99730949b2480311da234ee8bfa5343dacff8b1de60cf27a52f8504e5c07365c"
+        },
+        {
+          "file": "src/data/oasis/bedouinStoriesCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinStoriesCurriculum.js",
+          "sha256": "38777d3de1ee6fce540988405dfa3abea155b77be2ee85f65245e6a6ab72c2bc"
+        },
+        {
+          "file": "src/data/oasis/bedouinWeaversCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWeaversCurriculum.js",
+          "sha256": "3b1df3fde2d6dc7c1893e499fb99c293a6b158f22a297940b16cd0bd3dc4f042"
+        },
+        {
+          "file": "src/data/oasis/bedouinHerdsCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinHerdsCurriculum.js",
+          "sha256": "5042da2347bd63feb715555cd223a0a0f26ce748798205f4ed4dda325885bda9"
+        },
+        {
+          "file": "src/data/oasis/bedouinWelcomeCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bedouinWelcomeCurriculum.js",
+          "sha256": "8e54786c28bacdc635f14937d4dff1a39fbb794b1c40d7c621d2a99fb731a30d"
+        },
+        {
+          "file": "src/data/oasis/harvestCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/harvestCurriculum.js",
+          "sha256": "f3cb628db75e52cceabc37571bf9db7d73eb15c1b5c10d8e59aaa6709734fa80"
+        },
+        {
+          "file": "src/data/oasis/farmWorkshopsCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/farmWorkshopsCurriculum.js",
+          "sha256": "65c9c548f629c11143e83331b7bb41191387f4c4b679cb6450e64d3b9ebdf2d4"
+        },
+        {
+          "file": "src/data/oasis/animalCareCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/animalCareCurriculum.js",
+          "sha256": "8e67bb406b8ab5e7782b16342b64c2096d63c607f4f422c4b53b9c7398e82887"
+        },
+        {
+          "file": "src/data/oasis/orchardCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/orchardCurriculum.js",
+          "sha256": "59f8142876e8d6e5a94c067c84e98293ea6d1965296ea8aea3b43f579d62a08a"
+        },
+        {
+          "file": "src/data/oasis/canalJunctionCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/canalJunctionCurriculum.js",
+          "sha256": "a5852846112249113a4778847d3d64d1b59ddd20cba1a0019152658de750803c"
+        },
+        {
+          "file": "src/data/oasis/farmVillageCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/farmVillageCurriculum.js",
+          "sha256": "f1583adf0d73849410c4dabd7d9ffef0e3bd61aff4f549f042d2233084634058"
+        },
+        {
+          "file": "src/data/oasis/councilCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/councilCurriculum.js",
+          "sha256": "8d94ca63641c22c2b55883ee748feb7e8fcc24c7118aef8ddf33fb3120af7123"
+        },
+        {
+          "file": "src/data/oasis/eveningCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/eveningCurriculum.js",
+          "sha256": "8d093bea1cb3753f031681723330af60f051946bb0d60d50861c4d5a7ad28377"
+        },
+        {
+          "file": "src/data/oasis/exchangeCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/exchangeCurriculum.js",
+          "sha256": "c7a5715c9e4b6275143bd2b8bd77025dc86957f2b4148280a8b3cbfe76bfe57d"
+        },
+        {
+          "file": "src/data/oasis/makersCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/makersCurriculum.js",
+          "sha256": "d3128276780d7975055121d987919daa4c72a659d2a09d18fbdb5ef9caac4647"
+        },
+        {
+          "file": "src/data/oasis/provisionsCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/provisionsCurriculum.js",
+          "sha256": "8d29b1fc9f9dedc7e42162d93824bd72b9623d1bfa673b55ce0af001e0267233"
+        },
+        {
+          "file": "src/data/oasis/marketArrivalCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/marketArrivalCurriculum.js",
+          "sha256": "3571a64dbe78404f209cf39bfd3bf28a87ffdb22051211395473c908d4f92ba0"
+        },
+        {
+          "file": "src/data/oasis/archivesCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/archivesCurriculum.js",
+          "sha256": "d92402f8dcaa8cf518c49f83d42be1a2bf91391569f1311f3509dff828a5e218"
+        },
+        {
+          "file": "src/data/oasis/observatoryCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/observatoryCurriculum.js",
+          "sha256": "43f7ab313a7fac8ebb75f01c027599750d7a288776b707b0d307d79a10581bcd"
+        },
+        {
+          "file": "src/data/oasis/scriptSchoolCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/scriptSchoolCurriculum.js",
+          "sha256": "f406f54bb990c1db5ebd5cea47de58833a837fea1be504091e35f990304e3b4a"
+        },
+        {
+          "file": "src/data/oasis/catalogueCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/catalogueCurriculum.js",
+          "sha256": "124aea1e4f1bae65d65f83fbafe1b88ece901bf23e60f3b2b6c7d037566c3fa4"
+        },
+        {
+          "file": "src/data/oasis/bindersCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/bindersCurriculum.js",
+          "sha256": "4b7ae89c26cf1e4da69b198a7c90118151a3222cb1427ba6a8e1747518bd60fd"
+        },
+        {
+          "file": "src/data/oasis/libraryEntranceCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/libraryEntranceCurriculum.js",
+          "sha256": "d28599474ad1c408b6bdbd1f5e94c8de4d6eb37c78071118b600293d97b26ac5"
+        },
+        {
+          "file": "src/data/oasis/caravanCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/caravanCurriculum.js",
+          "sha256": "47e44e79905da74e35403d936a49e8ed4003e05fa7db5cced40ccee1ecffe995"
+        },
+        {
+          "file": "src/data/oasis/townRecords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/townRecords.js",
+          "sha256": "26fd3582f9df1956bdfc930e40a5d32eda66e53da97e2ec207a1ac8b14de863b"
+        },
+        {
+          "file": "src/data/oasis/scholarsCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/scholarsCurriculum.js",
+          "sha256": "4d672e3ae0d428b64578eceb702d4911c3f94cd9746257b19b793d2c6ddc0124"
+        },
+        {
+          "file": "src/data/oasis/soukCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/soukCurriculum.js",
+          "sha256": "656e3e2a05b0f26f55b033380d882d311668e662ea71a4edaceb9f6f186081a4"
+        },
+        {
+          "file": "src/data/oasis/groveCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/groveCurriculum.js",
+          "sha256": "8a01fe6d3d6d39511b2ecfaf8d703829ddfb89ca7d2e34e0ee80649473f0f098"
+        },
+        {
+          "file": "src/data/oasis/springCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/springCurriculum.js",
+          "sha256": "4531cd2f2f9d89afb7cb3dd7b9b7d03d6b2b978b1d71381271bce41ee0a6d6b4"
+        },
+        {
+          "file": "experiments/five/shared/learning.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/experiments/five/shared/learning.js",
+          "sha256": "f6b72198252a1e55242fc0709b83e4605a4cfcdc9fd6dda88777b5d03bd6f64c"
+        },
+        {
+          "file": "src/data/oasis/roadCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/roadCurriculum.js",
+          "sha256": "54e1fa72f90d442f9e649f20e13eac6c854548ed64d6811680fa081b59533fe7"
+        },
+        {
+          "file": "src/data/oasis/campaignJourney.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/campaignJourney.js",
+          "sha256": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700"
+        },
+        {
+          "file": "src/data/oasis/caravan.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/caravan.js",
+          "sha256": "ba5301360d7f2fc1d1a8df10ef781630f89d661b5da276432b9640a38b66eb24"
+        },
+        {
+          "file": "src/data/oasis/scholars.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/scholars.js",
+          "sha256": "a733c607f7c440e16d0e82b117877b76f0ecb03311379a9d7d75bb06e8f2b622"
+        },
+        {
+          "file": "src/data/oasis/groveReading.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/groveReading.js",
+          "sha256": "1519c9b4ed5d33f170d210f25c0fa8d1037b10e0f91293e466171b8d817f3b1e"
+        },
+        {
+          "file": "src/data/oasis/journey.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/journey.js",
+          "sha256": "49037ccda99e90afb1bd0dd74970a632dea4c7c7aa4b6f222bc8406fb091c150"
+        },
+        {
+          "file": "src/data/oasis/roadPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/roadPlaces.js",
+          "sha256": "3be6a750f9589b36e59443963350eff252f6a21f190ec8c6d97e17bb061553d6"
+        },
+        {
+          "file": "src/data/opening/placements.js",
+          "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/data/opening/placements.js",
+          "sha256": "490e9b0a88044ee229fa260ce3b57777d35ab46da8ad36c96a74d30de2ed71d6"
+        },
+        {
+          "file": "src/data/companions.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/companions.js",
+          "sha256": "993c87590a51ed802782e92e0bbbefdff2b84c4f8904ea8970a2822e5fb55cec"
+        },
+        {
+          "file": "src/data/oasis/continuingLifeScene.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLifeScene.js",
+          "sha256": "8c364e5832accce818505a343e5e0ab470967b8a8dc05a16433195cfebe71a76"
+        },
+        {
+          "file": "src/data/oasis/continuingLifeLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLifeLines.js",
+          "sha256": "9a8bd3463e99302e114e06516b0646d833f31337d0f46f2f718f50b921c42615"
+        },
+        {
+          "file": "node_modules/ts-fsrs/dist/index.mjs",
+          "path": "node_modules/ts-fsrs/dist/index.mjs",
+          "sha256": "e987a1840420b3d20d712044741b90047925ffe17ab02bdc5eab426e274095b7"
+        },
+        {
+          "file": "src/data/opening/learning.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/opening/learning.js",
+          "sha256": "50dd9df0884c42de610a88c29ef3e5eccec13f26efb6904ab6c930d43ac97eb3"
+        },
+        {
+          "file": "src/data/oasis/continuingLifeCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLifeCurriculum.js",
+          "sha256": "06589da6fc0396863d87703904504d0f7b358c2abdaa171abb333a9325860573"
+        },
+        {
+          "file": "src/services/worldContentPacksManifest.js",
+          "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/worldContentPacksManifest.js",
+          "sha256": "c8606d503b5894734ade4de62bba10950ca5b3288067af8b2ede6fc9c70e5874"
+        },
+        {
+          "file": "src/data/oasis/continuingLifeIntegrationSchema.js",
+          "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/data/oasis/continuingLifeIntegrationSchema.js",
+          "sha256": "e29286d7d689a8796e0689eb8146920ab764d44766e9611df7575da8c8737409"
+        },
+        {
+          "file": "src/services/continuingLifeIntegrationIndex.js",
+          "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/continuingLifeIntegrationIndex.js",
+          "sha256": "7393153ea7391570ac7089a9335fb311d388e34d8a88998b84c5d8cf29109cea"
+        },
+        {
+          "file": "src/data/oasis/palaceArrivalLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceArrivalLines.js",
+          "sha256": "19cfda74c1de0443edb99c010074b893f380049560938fa7dd6f90e5a9831932"
+        },
+        {
+          "file": "src/data/oasis/palaceChanceryLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceChanceryLines.js",
+          "sha256": "dc425c49293afddcf03cf5798c18b075047303910ea6f2a7567df9c04882ab16"
+        },
+        {
+          "file": "src/data/oasis/palaceGalleryLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGalleryLines.js",
+          "sha256": "f68713c6a4d9f2cefd49515e362d28f065b861e6c08e2d54396d1648e96c9f01"
+        },
+        {
+          "file": "src/data/oasis/palaceGardensLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGardensLines.js",
+          "sha256": "a3e9dc721be63b58edb2ba8757aa110c3b366045adea467531fa603e8604acfc"
+        },
+        {
+          "file": "src/data/oasis/palaceCouncilLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceCouncilLines.js",
+          "sha256": "ac6636744eee387a9bcb7f372e342a7289534c547383cbaec3d39328f81b7f48"
+        },
+        {
+          "file": "src/data/oasis/palaceAudienceLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceAudienceLines.js",
+          "sha256": "5703602931c5a78a9fe5afa1f9ecda2aef2c5b722bfe264ab234878b37f59724"
+        },
+        {
+          "file": "src/data/oasis/palaceScholarLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceScholarLines.js",
+          "sha256": "3b8541d8c888e3a5153fecf9ed2d4e82070c5d2694b925e0ccbae1e4aadeaf27"
+        },
+        {
+          "file": "src/data/oasis/palaceScholar.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceScholar.js",
+          "sha256": "b3f57eb5e9e88860dfa6c56cfd325784da5ace9912d3a7337dfb90bb0d0755d8"
+        },
+        {
+          "file": "src/data/oasis/palaceArrivalWords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceArrivalWords.js",
+          "sha256": "b94684a2f5afda463b79f184f5ffb512ee04e0477dfecfc194273285e74442ab"
+        },
+        {
+          "file": "src/data/oasis/palaceArrivalCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceArrivalCurriculum.js",
+          "sha256": "56ad5e1da536b79d595a938bd02310aeb59ca38e8a359918402dc0067ed81ae8"
+        },
+        {
+          "file": "src/data/oasis/palaceArrivalWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceArrivalWork.js",
+          "sha256": "015e1322454ccb8248049afb66e901ee09b103a5660a46e8b2fce9bfa3c73d17"
+        },
+        {
+          "file": "src/data/oasis/palaceArrivalPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceArrivalPlaces.js",
+          "sha256": "fb6ba2900704044d82668a69b7582c2adf1f2d0e668faa1f0933a59a9ee855ce"
+        },
+        {
+          "file": "src/data/oasis/palaceArrival.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceArrival.js",
+          "sha256": "bd8144bcad94c90bb1bf08fc85b4f6449dcfdc6d84076f648eeaee84dbe7b227"
+        },
+        {
+          "file": "src/data/oasis/palaceArrivalProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceArrivalProjection.js",
+          "sha256": "ac04b2cef5906d62188e713c628fb058cd34576e1a207e5c48cb60e7bb5a78b1"
+        },
+        {
+          "file": "src/data/oasis/palaceArrivalCommands.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceArrivalCommands.js",
+          "sha256": "b18311ecccb77e7892328383efb64789067c29c48e76c5fa5e336b2c428f0bcc"
+        },
+        {
+          "file": "src/data/oasis/palaceArrivalReadiness.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceArrivalReadiness.js",
+          "sha256": "0311d4d5bc52209dd6493cd8ac9bedc8d60a902044e5e26e32f300867ab73325"
+        },
+        {
+          "file": "src/data/oasis/palaceChanceryWords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceChanceryWords.js",
+          "sha256": "1109a16a37a4f89613e59967eddd1392c2db4b06e98ded60a3c0771b2659b8a6"
+        },
+        {
+          "file": "src/data/oasis/palaceChanceryCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceChanceryCurriculum.js",
+          "sha256": "2a6521d2b50f8cd17026959673491b07a67dd07d52f042152e2874ec0ac36a03"
+        },
+        {
+          "file": "src/data/oasis/palaceChanceryWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceChanceryWork.js",
+          "sha256": "21b9b4893cc11427abaa77c197ed11222a76898c552c810e2d5879b734291809"
+        },
+        {
+          "file": "src/data/oasis/palaceChanceryPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceChanceryPlaces.js",
+          "sha256": "d06ce39dd5ef5eb97fdb365bb3551ab49ce2e859a8e9d4d3ec5ba93c0f964c3a"
+        },
+        {
+          "file": "src/data/oasis/palaceChancery.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceChancery.js",
+          "sha256": "263fe2bcccd5d54494218f7f1c056bf764ae11139faae54afd7cf5f8e3bc72e6"
+        },
+        {
+          "file": "src/data/oasis/palaceChanceryProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceChanceryProjection.js",
+          "sha256": "fc78f062b0ad66ab88e82352c189453c4c9616bd18bb822ec009ca958b7e81c6"
+        },
+        {
+          "file": "src/data/oasis/palaceChanceryCommands.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceChanceryCommands.js",
+          "sha256": "89c38db083ef9dcda2fd2fd25f1e4791ea5cf41f8c066b6e9d21bb35a97c6da1"
+        },
+        {
+          "file": "src/data/oasis/palaceChanceryReadiness.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceChanceryReadiness.js",
+          "sha256": "07f052d3bc76de16c50a746944b579a3949542c1744fb3d2beb8ce8a4418771d"
+        },
+        {
+          "file": "src/data/oasis/palaceGalleryWords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGalleryWords.js",
+          "sha256": "a8d361dd53afeaec4db75d32c33f8d666617d5198391cf51b37aa460e991c54c"
+        },
+        {
+          "file": "src/data/oasis/palaceGalleryCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGalleryCurriculum.js",
+          "sha256": "c9dd23d762956e23ca09ce7b5fa728f888cadb2674ef7de6ea992c03863987ec"
+        },
+        {
+          "file": "src/data/oasis/palaceGalleryWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGalleryWork.js",
+          "sha256": "339622b89490772d199174aa561016c575de4b2a9e3433c3770afb890c473ef1"
+        },
+        {
+          "file": "src/data/oasis/palaceGalleryPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGalleryPlaces.js",
+          "sha256": "a3daea6e15517be2c572c192130d872cb4564f92ab29292aa0841d7ff522b436"
+        },
+        {
+          "file": "src/data/oasis/palaceGallery.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGallery.js",
+          "sha256": "462b16b32554aa3da960f6cfab067c36c4cfc76a42986ad43d72153c232aaf45"
+        },
+        {
+          "file": "src/data/oasis/palaceGalleryProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGalleryProjection.js",
+          "sha256": "94e36fcfbafe450fba7f1e3cd581f24e0f1446bafc394b96fdbc8ead8e09153e"
+        },
+        {
+          "file": "src/data/oasis/palaceGalleryCommands.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGalleryCommands.js",
+          "sha256": "39584fefc2547b68ebc80dff98a566b2c18008e6fbed60a2fd4a350650b83af9"
+        },
+        {
+          "file": "src/data/oasis/palaceGalleryReadiness.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGalleryReadiness.js",
+          "sha256": "5bb9690a6d6c0901fc2244212109f7fe14b80b052eaf4bf276e5564d7048a809"
+        },
+        {
+          "file": "src/data/oasis/palaceGardensWords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGardensWords.js",
+          "sha256": "9782bbbebda23dcad309967aa6966dcb361c488185b92924094036ae8429409c"
+        },
+        {
+          "file": "src/data/oasis/palaceGardensCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGardensCurriculum.js",
+          "sha256": "9ecf349085fc126be875539fb218ea89c0727b0380117c62044200f009f432e4"
+        },
+        {
+          "file": "src/data/oasis/palaceGardensWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGardensWork.js",
+          "sha256": "e3aa4ba0d3d4cfba0a28a339ef2bebfee01241ff8235d7e9c63a24321c44ce07"
+        },
+        {
+          "file": "src/data/oasis/palaceGardens.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGardens.js",
+          "sha256": "3d349764176659dc6df526be7fa12048bf14ad25deda72b065db357c21ccf036"
+        },
+        {
+          "file": "src/data/oasis/palaceGardensPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGardensPlaces.js",
+          "sha256": "e54c365480675691770c4b74514923bd4dfb9fd71d3b8b38e779d74c65b5ec42"
+        },
+        {
+          "file": "src/data/oasis/palaceGardensProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGardensProjection.js",
+          "sha256": "6a11651e780f493f774b7c2d7f785118b9f0c6c5241179885b610ddb99fa2508"
+        },
+        {
+          "file": "src/data/oasis/palaceGardensCommands.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGardensCommands.js",
+          "sha256": "b42eded4a2ca0c1f7fe90902a6d30e8858de33299be6eae6a51955fbc90fb750"
+        },
+        {
+          "file": "src/data/oasis/palaceGardensReadiness.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceGardensReadiness.js",
+          "sha256": "6c3766bdab1b6366e2ebb4690f4ac7f627bd4394f4b5eaa3018441d9dd63b9d1"
+        },
+        {
+          "file": "src/data/oasis/palaceCouncilWords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceCouncilWords.js",
+          "sha256": "e52aed95d13b1541b346730bfe53f4143b3712070c07d378c11d5587d837a110"
+        },
+        {
+          "file": "src/data/oasis/palaceCouncilCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceCouncilCurriculum.js",
+          "sha256": "334989a12af9b0f705877a3a7c26a6aa78369eff6c49da90411f3fcf63016b2a"
+        },
+        {
+          "file": "src/data/oasis/palaceCouncilWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceCouncilWork.js",
+          "sha256": "99df96f07896e4f46b1e5a2b48dcafd2c5a1fef9b736389067af8ba255615f9a"
+        },
+        {
+          "file": "src/data/oasis/palaceCouncil.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceCouncil.js",
+          "sha256": "d6571832e29e8ea995f675f7e9d8d85d5a8b19118cc81e4e74c971945fa4e456"
+        },
+        {
+          "file": "src/data/oasis/palaceCouncilPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceCouncilPlaces.js",
+          "sha256": "22b6f5c0417ad05d57404c753d71a05d99e864e8395f830c8ceb2108db9a9640"
+        },
+        {
+          "file": "src/data/oasis/palaceCouncilProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceCouncilProjection.js",
+          "sha256": "b729565e65d602e2db86e9e7bdede6f490395b95c5e1e55f1c80eee6c5297791"
+        },
+        {
+          "file": "src/data/oasis/palaceCouncilCommands.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceCouncilCommands.js",
+          "sha256": "dd8aba51fe242b553649611ee063e9fa4e54c42d867901698f518fbd45fc4d5d"
+        },
+        {
+          "file": "src/data/oasis/palaceCouncilReadiness.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceCouncilReadiness.js",
+          "sha256": "a2b2b25af6693dbe6914b5bb3d1ee9df78114ca0b1b56a5e3810160cc0abdfaa"
+        },
+        {
+          "file": "src/data/oasis/palaceAudienceWords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceAudienceWords.js",
+          "sha256": "85c3f0ea65af21c874f792daf27478a2ff33f014a15b924528e299b455ea54e6"
+        },
+        {
+          "file": "src/data/oasis/palaceAudienceCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceAudienceCurriculum.js",
+          "sha256": "e0fe6a2b3879ff6159ca7ae9c1d95892a6e5f29aa6cfb0c8503e07c8ed85090f"
+        },
+        {
+          "file": "src/data/oasis/palaceAudienceWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceAudienceWork.js",
+          "sha256": "1b603cfb9b32024fc50009372471ea16106b89e328b9345ed873356c823d55ab"
+        },
+        {
+          "file": "src/data/oasis/palaceAudience.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceAudience.js",
+          "sha256": "0868366c8837c834a75fc9e4aab055366a636100c69eee39094f6e36b09158e8"
+        },
+        {
+          "file": "src/data/oasis/palaceAudiencePlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceAudiencePlaces.js",
+          "sha256": "f5eccedec755f8d929643b25fe7f937d2697162dd47770dc046d1562ada17584"
+        },
+        {
+          "file": "src/data/oasis/palaceAudienceProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceAudienceProjection.js",
+          "sha256": "f45abe6f6fe0ade5f5b4bf07309d730e14a685f9b11dda802acb4ec199fa7a55"
+        },
+        {
+          "file": "src/data/oasis/palaceAudienceCommands.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceAudienceCommands.js",
+          "sha256": "4c3d7d2389583f6ae60c4e42b7e0ea0185a69d0b3d3c330d5ae954ca3b293c91"
+        },
+        {
+          "file": "src/data/oasis/palaceAudienceReadiness.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceAudienceReadiness.js",
+          "sha256": "0b9c6d1b5c7d84b0595b8a9ae22c93e5c627cc7e89a1350e37ec1f244bb4f397"
+        },
+        {
+          "file": "src/data/oasis/palaceScholarCurriculum.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceScholarCurriculum.js",
+          "sha256": "8dd313aa1c6795a32171d68e252afde7987eee21a046d26a87562f32daaa3db9"
+        },
+        {
+          "file": "src/data/oasis/palaceScholarReadiness.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceScholarReadiness.js",
+          "sha256": "1a9babefd6dc8100ebfd21de0a67efa9c21f8db28bcee8a1e3ff6bd36d94ed82"
+        },
+        {
+          "file": "src/data/oasis/palaceScholarPhysical.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceScholarPhysical.js",
+          "sha256": "7e59ad300fc5c8b7dfc045424e82ae85103df2dff3c07bae2bb098c210414dbc"
+        },
+        {
+          "file": "src/data/oasis/palaceEndingPlaces.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceEndingPlaces.js",
+          "sha256": "5c106fe1c07a1f21db0becfbbba14e4d0d5ff8dc20dbdbe9913e89f6b756d13a"
+        },
+        {
+          "file": "src/data/oasis/palaceEndingLines.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceEndingLines.js",
+          "sha256": "c4c52b7d506135c0b33726da70fe5ae1f9b74d400921104301bf9a8f9bab3261"
+        },
+        {
+          "file": "src/data/oasis/palaceEnding.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceEnding.js",
+          "sha256": "66672e6f6a02696498a289664bdaf4befcda621fddee2fcec61164131937edc7"
+        },
+        {
+          "file": "src/data/oasis/palaceEndingProjection.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceEndingProjection.js",
+          "sha256": "6446c8230e9837544edb599bc23ae96aab87f1361a24a3e90477b80e2065191f"
+        },
+        {
+          "file": "src/data/oasis/palaceEndingCommands.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/palaceEndingCommands.js",
+          "sha256": "448611b4f0bf480d23f0e4659cab630e26b97d8f466d56006acfff316a0338ea"
+        },
+        {
+          "file": "src/data/oasis/focusJourneysPreflight.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/focusJourneysPreflight.js",
+          "sha256": "ccadff51ed31d4b65ee0dac80b533df8b58f4622b38e98ae3356b5eae6390fb9"
+        },
+        {
+          "file": "src/data/oasis/continuingHome.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingHome.js",
+          "sha256": "a09290ff1640fd0e45efd46784ee1ab1b619edf0c7187f530d78265d1f153bb0"
+        },
+        {
+          "file": "src/data/professions.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/professions.js",
+          "sha256": "e937366f853393c96dad093b7682809d903eae0bb744982a07f052576022cd59"
+        },
+        {
+          "file": "src/data/oasis/professionDepthDefinitions.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/professionDepthDefinitions.js",
+          "sha256": "19dda1416680bd40a950181561ac96cc57a26e5eb011f2f92b47fa18aa6951cf"
+        },
+        {
+          "file": "src/data/oasis/professionDepthWork.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/professionDepthWork.js",
+          "sha256": "a92e98179ad54f7ab2bebeff2f8c83ff72235d4a6692136a15d3da0036f681a7"
+        },
+        {
+          "file": "src/data/oasis/professionDepthState.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/professionDepthState.js",
+          "sha256": "d3307e137d0319759aa9bfad917be00ed1f5d9b03b760bd82892ddfa61e200db"
+        },
+        {
+          "file": "src/data/oasis/focusJourneysContent.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/focusJourneysContent.js",
+          "sha256": "484c34a0cf7223043b2fc3511716b6c78d09aacba8c6d23598614aa4f5ab4476"
+        },
+        {
+          "file": "src/data/oasis/focusJourneysState.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/focusJourneysState.js",
+          "sha256": "bc8384c72677f04b3586ae2a28513f9a0996d7c47a0e27a7dc5d879d43855a8a"
+        },
+        {
+          "file": "src/data/factions.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/factions.js",
+          "sha256": "c9dc5e42f0ce5ada429092142b46d6d6ac752811fb4d7f46016fd658658adaba"
+        },
+        {
+          "file": "src/data/oasis/continuingLifeRecords.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLifeRecords.js",
+          "sha256": "dc945f3b4039c75640346ed773fa8f43bf86e616a83d4c4b7879001413f56186"
+        },
+        {
+          "file": "src/data/oasis/continuingLife.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLife.js",
+          "sha256": "dfcd22fffe7cb9f5621028317a9b3e13d68d97fe9573a39afdb5d8e40bfb6ea4"
+        },
+        {
+          "file": "src/data/oasis/continuingLifePhysical.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLifePhysical.js",
+          "sha256": "fae7cadf9b0e6fce17cc2531b34e40268de84e8d38314a7874484fbc11467449"
+        },
+        {
+          "file": "src/data/oasis/continuingLifeLearning.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLifeLearning.js",
+          "sha256": "6f1af4a13a8d1a42423a4541b6c4b5136b459b64874a208648d124afe2e0c8ab"
+        },
+        {
+          "file": "src/data/oasis/continuingLifeCommands.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLifeCommands.js",
+          "sha256": "24800fdbf9521d4746a341c0ea5bc4a618ce5cf99e96dad652f7202fa6cbe897"
+        },
+        {
+          "file": "src/services/nativeRuntimeEditionAccess.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/services/nativeRuntimeEditionAccess.js",
+          "sha256": "137ea57f3e6f4b8d04f3d64433837454573d6ed702a4da4f2629cae39fef7eb4"
+        },
+        {
+          "file": "src/data/oasis/continuingLifeRender.js",
+          "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/source/src/data/oasis/continuingLifeRender.js",
+          "sha256": "431846699ff69b96dc12b6f6d3652779eaa3b1814568ca35c3d000332a9c2594"
+        },
+        {
+          "file": "src/data/oasis/continuingLifeIntegrationNative.js",
+          "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/data/oasis/continuingLifeIntegrationNative.js",
+          "sha256": "ae8442eb96c3f712eeb0e0257af6f0475cdc4fdbbbf178c3e5d8c4a2f5239095"
+        },
+        {
+          "file": "src/services/continuingLifeIntegrationAccess.js",
+          "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/source/src/services/continuingLifeIntegrationAccess.js",
+          "sha256": "1acd64f356690a9d1e62f8b3ab3ce18f27fdadc27022bf4dd4383429bc3477d6"
+        }
+      ]
+    }
+  ],
+  "exactRuntimeInputs": [
+    {
+      "file": "src/services/worldContentPacksManifest.js",
+      "path": ".local/nativeOfflineIntegration/preparation12/current231/source/src/services/worldContentPacksManifest.js",
+      "sha256": "c8606d503b5894734ade4de62bba10950ca5b3288067af8b2ede6fc9c70e5874"
+    },
+    {
+      "file": "src/services/worldContentPacksDownload.js",
+      "path": ".local/nativeOfflineIntegration/preparation12/current231/source/src/services/worldContentPacksDownload.js",
+      "sha256": "ed756530346b8a8b92d8a315ec1b6e4c4ee2ed2ba68535e4495b27b57f26534b"
+    },
+    {
+      "file": "src/services/worldContentPacksStorage.js",
+      "path": ".local/nativeOfflineIntegration/preparation12/current231/source/src/services/worldContentPacksStorage.js",
+      "sha256": "ee9fd5af31257c38f2190b90e2b18205fdf65235d6acf94c02b5ce7f25b46722"
+    },
+    {
+      "file": "src/services/worldContentPacksState.js",
+      "path": ".local/nativeOfflineIntegration/preparation12/current231/source/src/services/worldContentPacksState.js",
+      "sha256": "3de0b746160e84c53ef6aa6bd24c202fda461d5d3b2a33255e8d064a8990ce60"
+    },
+    {
+      "file": "src/services/worldContentPacksOffline.js",
+      "path": ".local/nativeOfflineIntegration/preparation12/current231/source/src/services/worldContentPacksOffline.js",
+      "sha256": "67b8383bb2ea82f2b409feb0a13ce5fc70d74fde55487a4f86f935d2e6e9be9e"
+    },
+    {
+      "file": "src/services/worldContentPacksShell.js",
+      "path": ".local/nativeOfflineIntegration/preparation12/current231/source/src/services/worldContentPacksShell.js",
+      "sha256": "0ba49a92cfc514dbf3cbb137ce020cb847a53eb4f5cceb3ef5caf35e67f0aa0d"
+    },
+    {
+      "file": "src/services/worldContentPacksWorker.js",
+      "path": ".local/nativeOfflineIntegration/preparation12/current231/source/src/services/worldContentPacksWorker.js",
+      "sha256": "0cd04571b3d32b3e7627c25c75281e9da89df046106c77130f94adfc8d71f7a2"
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationTransport.js",
+      "path": ".local/nativeOfflineIntegration/preparation12/current231/source/src/services/nativeOfflineIntegrationTransport.js",
+      "sha256": "ca7af22c15196581362c2e9c10392a6fc180c0911befbb1622bab5d7614cedd2"
+    },
+    {
+      "file": "src/services/nativeWorkerEditionRegistration.js",
+      "path": "src/services/nativeWorkerEditionRegistration.js",
+      "sha256": "ce73c24ac4dd3165766a186feae8b149230fc8631c342c02be7b6c13aca51070"
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionCatalogLifecycle.js",
+      "path": "src/services/nativeRuntimeEditionCatalogLifecycle.js",
+      "sha256": "de1dd5a5b2efffdf6e79dcf7c8c57885ce8c79d6506b71094fccd8e99d6a13ec"
+    },
+    {
+      "file": "src/services/nativeRuntimeEditionCatalogLifecycleRegistration.js",
+      "path": "src/services/nativeRuntimeEditionCatalogLifecycleRegistration.js",
+      "sha256": "74ed23cbaba49864377818e541bdcc6e12126a55e02aa371060a0d7d068f30b2"
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationRecovery.js",
+      "path": "src/services/nativeOfflineIntegrationRecovery.js",
+      "sha256": "b47022b10d02cd4ce29cc00be1b94daa1218c29a4b465848083145acb28a6985"
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationRecoveryChannel.js",
+      "path": "src/services/nativeOfflineIntegrationRecoveryChannel.js",
+      "sha256": "dab12e8fd8b918ea6f4d8f4cefa3b93053b974cca14c12696cc3381e808eb368"
+    },
+    {
+      "file": "src/services/nativeOfflineIntegrationRecoveryWorker.js",
+      "path": "src/services/nativeOfflineIntegrationRecoveryWorker.js",
+      "sha256": "4adde7a43e244ffbedb6b585abe038b75423ba527187bfb4d257fa282bd23adf"
+    }
+  ],
+  "laterSourceInputs": {
+    "ending300Index": {
+      "path": ".local/palaceEndingNativeHostComposition/preparation3/candidates/src/services/nativeRuntimeEditionIndex.js",
+      "sha256": "f0f3b16040ab81789de884317ed1732bd99c663a9179d5fa81a1aee721ab7d54"
+    },
+    "ending300Access": {
+      "path": ".local/palaceEndingNativeHostComposition/preparation3/candidates/src/services/nativeRuntimeEditionAccess.js",
+      "sha256": "b4f3b716bfcb7b4027d8e067292d8d2744897fa6af0c3dbbea86db523bf1f723"
+    },
+    "later304Index": {
+      "path": ".local/continuingLifeAfterEndingComposition/candidates/src/services/continuingLifeAfterEndingCompositionIndex.js",
+      "sha256": "104528aef8e8a52a97829a11754d6b52c2cb0e6dc5d80bc4568a4cb3cae8851e"
+    },
+    "later304Access": {
+      "path": ".local/continuingLifeAfterEndingComposition/candidates/src/services/continuingLifeAfterEndingCompositionAccess.js",
+      "sha256": "a6c41ff3c3090fc049bfc79aca29c439a37696d20ecf2b8d0d880ef33b89cc1d"
+    },
+    "later304Schema": {
+      "path": ".local/continuingLifeAfterEndingComposition/candidates/src/data/oasis/continuingLifeAfterEndingCompositionSchema.js",
+      "sha256": "18a59512d744e202c9f2217d2e56f07734894107a73874b4a8f7be871eb8066c"
+    }
+  },
+  "laterIndexesAndPlayedParentsSupplied": false,
+  "actualSourceProof": {
+    "path": ".local/nativeEditionCatalogLifecycle/green10/source-proof.json",
+    "sha256": "fe6eb361cfadd8bc9e6e65742aac76b3549e6785918d53acb67350a83bf87c1f"
+  },
+  "actualSourceChild": {
+    "path": ".local/nativeEditionCatalogLifecycle/green10/child.json",
+    "sha256": "d7f54b9b85651608e343581c4b44e93200087f0d55cb8db7ca5e0946446b6ff3"
+  },
+  "actualSourceTool": {
+    "path": ".local/nativeEditionCatalogLifecycle/green10/tool-terminal.json",
+    "sha256": "6fbb5d0826aee16ebc5c63cdf42e6220813def257347baa569e2de6738abb40f"
+  },
+  "sourceToolID": "a8a18e",
+  "actualSourceChildPID": 47024,
+  "actualTestProcessPID": 47025,
+  "sourceCases": 20,
+  "passed": 20,
+  "failed": 0,
+  "skipped": 0,
+  "retainedRawLog": {
+    "path": ".local/nativeEditionCatalogLifecycle/green10/raw.log",
+    "sha256": "e5d9f44390fd89d2ad8d29b42ce852c5ea223614d01725c0b978d7c508d36813"
+  },
+  "firstCleanLegacyRefusal": {
+    "path": ".local/nativeEditionCatalogLifecycle/red03/child.json",
+    "sha256": "d3afa9f6d172f9cfd198162504c2f1b3051d72f0eb0e45242899b20f184cdb97"
+  },
+  "allEarlierFailureDirectoriesRetained": true,
+  "retainedConcreteCompositionFailure": {
+    "path": ".local/nativeEditionCatalogLifecycle/root-life241-composition-tool.json",
+    "sha256": "5d105bf532d405c84dc20f6d980512d173b150f099af0062acb82527ca778763"
+  },
+  "concreteCompositionSucceeded": false,
+  "compiledWorkerPredecessorBytes": 23630462,
+  "sourceFileLimitBytes": 16777216,
+  "predecessorFileLimitBytes": 33554432,
+  "knownMedia": {
+    "pack": "continuing-life:home-visits:native",
+    "assets": 100,
+    "bytes": 9022195,
+    "source": "Actual retained private Life media, read only in Node fixture storage; no playback"
+  },
+  "frameworkSources": {
+    "esbuild": {
+      "path": "node_modules/esbuild/lib/main.d.ts",
+      "sha256": "161c8e0690c46021506e32fda85956d785b70f309ae97011fd27374c065cac9b"
+    },
+    "tsFsrs": {
+      "path": "node_modules/ts-fsrs/dist/index.mjs",
+      "sha256": "e987a1840420b3d20d712044741b90047925ffe17ab02bdc5eab426e274095b7"
+    }
+  },
+  "originalProducerDeclarationsRetained": {
+    "Life19": {
+      "sourceTargets": 19,
+      "rendererInputs": 33
+    },
+    "NativeHost16": {
+      "effectiveSourceRows": 147,
+      "rendererInputs": 140
+    },
+    "RootExecution13": {
+      "sourceTargets": 21,
+      "parentCopies": 2
+    }
+  },
+  "oldFrozenReceiptsRefreshed": 0,
+  "ownerFiles": 6,
+  "actualGameBuilds": 0,
+  "browserLaunches": 0,
+  "actualInstalled": false,
+  "actualOfflineAcceptance": false,
+  "actualUpdateApplied": false,
+  "actualPlayerAcceptance": false,
+  "fullSuiteRerun": false,
+  "fullGoalCountsReportedByParent": {
+    "districts": 37,
+    "pages": 6,
+    "mainPieces": 30,
+    "unitFailures": 48
+  },
+  "published": false
+}

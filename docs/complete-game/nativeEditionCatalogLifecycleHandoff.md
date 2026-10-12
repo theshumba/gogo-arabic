@@ -1,0 +1,9 @@
+The new catalog resolves the actual built Life241 cohort and uses its exact index, entrance, revision and finite media rules. The registration successor keeps the existing update controls and obtains offered bytes through the pinned waiting worker. All source producers and the six owner files remain unchanged.
+
+The retained local run has 20 passing source cases. It uses the genuine retained Life index and 9,022,195 bytes across its 100 actual assets, a test pack store and Node message channels. It covers a current worker that lacks the offered cohort, source/hash/version rejection, unearned normal life, unlocked demo, damaged active versus valid previous storage, pending refusal, changed saves and waiting-worker replacement. These are local source fixtures, not actual browser installation or play-through acceptance.
+
+`nativeEditionCatalogLifecycleCompose.mjs` emits the exact registry, registration and synchronous worker source connections. `nativeEditionCatalogLifecycleRootRecipe.md` gives its real command and required Life19/NativeHost16/RootExecution13 inputs. The new 300 and 304 validators/access sources are pinned by reference; their genuine new indexes and played parents are still absent.
+
+The owned manifest, private inventory, original protections, final source/tool/child/log receipts and parser results are sealed in `.local/nativeEditionCatalogLifecycle/ready-source-hashes.json`. Earlier failures and generated source packets are retained. Root owns any Git commit; this worker made none.
+
+No browser, actual update, game build, owner save/tab change, download, spending or publication occurred. The whole objective remains unfinished at the parent's current 37 districts, six pages and 30 main pieces. Its reported 48 unit failures remain unresolved; this assignment ran only the bounded catalog tests.

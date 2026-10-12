@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "af75fcd43b74480d6d72cecf2d06a501376beaac",
+  "currentLocalCheckpoint": "3cd375ce60582bc44dd95ce855672e11c4e5883a",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -396,9 +396,7 @@
       "published": false
     }
   },
-  "activeWorkers": [
-    "/root/native_edition_updates"
-  ],
+  "activeWorkers": [],
   "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
   "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
   "independentPlayedArrivalCohortSHA256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c",
@@ -5597,6 +5595,82 @@
     "event": {
       "path": ".local/complete-game-evidence/after-ending-save-source-checkpoint-20261012T200938/event.json",
       "sha256": "340b84463cab382aaf6c43a22cdf6f17e94fd8561cae9aafd658dc8eae56f7cf"
+    }
+  },
+  "nativeCatalogAndAllWorkersSaved20261012": {
+    "nativeEditionCatalogSource": {
+      "ready": {
+        "path": ".local/nativeEditionCatalogLifecycle/ready-source-hashes.json",
+        "sha256": "f660fca5efd747e60d5c7611ab81bcd7b231082152282c151335f4ce32740c22"
+      },
+      "ownedFiles": 10,
+      "sourceCases": 20,
+      "parserChecks": 6,
+      "sourceProof": {
+        "path": ".local/nativeEditionCatalogLifecycle/green10/source-proof.json",
+        "sha256": "fe6eb361cfadd8bc9e6e65742aac76b3549e6785918d53acb67350a83bf87c1f"
+      },
+      "actualSourceChild": {
+        "path": ".local/nativeEditionCatalogLifecycle/green10/child.json",
+        "sha256": "d7f54b9b85651608e343581c4b44e93200087f0d55cb8db7ca5e0946446b6ff3"
+      },
+      "actualSourceTool": {
+        "path": ".local/nativeEditionCatalogLifecycle/green10/tool-terminal.json",
+        "sha256": "6fbb5d0826aee16ebc5c63cdf42e6220813def257347baa569e2de6738abb40f"
+      },
+      "currentConcreteLife241Composition": {
+        "path": ".local/complete-game-evidence/native-catalog-final-source-checkpoint-20261012T201523/actual-life241-source-composition.json",
+        "sha256": "b54c07362ca3e4007a523853a0953a72045d37dea59de1a1e65f21a476b1b301"
+      },
+      "actualGameBuild": false,
+      "actualInstalled": false,
+      "actualUpdateAccepted": false,
+      "actual300Or304Index": false,
+      "actualPlayerAcceptance": false
+    },
+    "allThreeCurrentAssignmentsSavedLocally": true,
+    "currentSourceWorkers": [],
+    "sourceProductionWaitingForOwnerFeedback": true,
+    "automaticPlayThroughState": "paused, awaiting owner feedback",
+    "wholeHistoricalUnitFailures": 48,
+    "actualNewGame": false,
+    "currentTurnClassification": "progress",
+    "observedAtUTC": "2026-10-12T20:15:23.719395+00:00",
+    "expectedParentHEAD": "3cd375ce60582bc44dd95ce855672e11c4e5883a",
+    "packets": [
+      {
+        "key": "nativeEditionCatalogLifecycle",
+        "ready": {
+          "path": ".local/nativeEditionCatalogLifecycle/ready-source-hashes.json",
+          "sha256": "f660fca5efd747e60d5c7611ab81bcd7b231082152282c151335f4ce32740c22"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/nativeEditionCatalogLifecycleOwnedFiles.json",
+          "sha256": "803e3bf00775d338c1900ca8413783e8bf2a467be33167d0de2ff4831121f11d"
+        },
+        "ownedFiles": 10,
+        "privateFiles": 239,
+        "sourceContracts": 20,
+        "parsers": 6,
+        "actualSourceChildPID": 47024,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/native-catalog-final-source-checkpoint-20261012T201523/event.json",
+      "sha256": "d6d4c7309ad4ef07440268b80eba48f6cba9f649bba0a62c1434130e33af6470"
     }
   }
 }
