@@ -1,0 +1,69 @@
+{
+  "sourceOnly": true,
+  "source": {
+    "childReceipt": ".local/ownerFirefoxLocalLauncher/actual-green-process.json",
+    "rawLog": ".local/ownerFirefoxLocalLauncher/actual-green.log",
+    "actualChildPID": 22483,
+    "actualClosedTool": "4bffa0",
+    "rawTool": ".local/ownerFirefoxLocalLauncher/actual-green-tool.json",
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0
+  },
+  "status": {
+    "rawTool": ".local/ownerFirefoxLocalLauncher/actual-status-tool-initial.json",
+    "actualClosedTool": "3b096d",
+    "existingPort": 3001,
+    "currentDistIndexSHA256": "152586c5686dd02f7b1c4d4682eb6535bffecbcc2af40cdf1f4c3b973d1cb08b",
+    "actualServerStarted": false,
+    "actualFirefoxOpened": false,
+    "actualBuild": false,
+    "actualSaveAccess": false
+  },
+  "originalCommands": [
+    {
+      "file": "Open Gogo Arabic.command",
+      "archive": ".local/ownerFirefoxLocalLauncher/before/launcher-0.command",
+      "sha256": "851a2299d1cb34bcadaf8d0e71dd097e3d3ad991dedd6b5ee264733e51d1a786",
+      "bytes": 929,
+      "mode": 493
+    },
+    {
+      "file": "/Users/theshumba/Desktop/Launchers/GoGo - Complete Game.command",
+      "archive": ".local/ownerFirefoxLocalLauncher/before/launcher-1.command",
+      "sha256": "ffcf7bc66698fadb69b55a4155eb2975d23b3e94221142731b4b703d901fb5d2",
+      "bytes": 815,
+      "mode": 493
+    },
+    {
+      "file": "/Users/theshumba/Desktop/Launchers/Gogo Arabic - Explore Everything.command",
+      "archive": ".local/ownerFirefoxLocalLauncher/before/launcher-2.command",
+      "sha256": "d059cff1fb8e152cee000cf28bf453196df254543eece00a0c8268d6cca37b44",
+      "bytes": 78,
+      "mode": 493
+    }
+  ],
+  "protectedOwnerAndCompilePins": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724",
+    "dist/index.html": "152586c5686dd02f7b1c4d4682eb6535bffecbcc2af40cdf1f4c3b973d1cb08b",
+    "node_modules/vite/package.json": "116af0821317eea464b9e69afda7c68b70b1caf51abe3218001b0e2175d3bed6",
+    "node_modules/vite/bin/vite.js": "fa03478846d229651a3c6aa64833ba2c6cbf580a798b92bd8f47c7480bafb5d8",
+    "node_modules/vite/dist/node/cli.js": "6b9001816eb5fb0979cbe380ed2116db93e315ff22ebf7fe55a4fc60458fa067"
+  },
+  "capacity": {
+    "availableBytes": 2915852288,
+    "reserveBytes": 1610612736,
+    "allocationEstimateBytes": 1048576
+  },
+  "maximumFutureOwnedLogBytes": 65536,
+  "maximumFutureStartupRecords": 16,
+  "actualNewPreviewStartup": false,
+  "actualGameAutomation": false,
+  "startupPositivesSourceFixtureOnly": true,
+  "published": false
+}

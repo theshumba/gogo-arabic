@@ -13198,7 +13198,7 @@
       "sha256": "dd7427b09ff7e1f79fca663e041f46171c249aa758ae41c20d70608145fd51bd"
     }
   },
-  "updatedAtUTC": "2026-10-12T15:16:22.070483+00:00",
+  "updatedAtUTC": "2026-10-12T15:32:54.456757+00:00",
   "continuingLifeFiniteMediaReady20261012": {
     "observedAtUTC": "2026-10-12T15:16:22.070483+00:00",
     "packets": [
@@ -13283,6 +13283,150 @@
     "event": {
       "path": ".local/complete-game-evidence/life-media-checkpoint-20261012T1512/event.json",
       "sha256": "5f0e7bdbb39a7af0304a71e91126ac46e446fd8be0f6cdc1a1582942215129ae"
+    }
+  },
+  "localLauncherAndAfterEndingPreparation20261012": {
+    "observedAtUTC": "2026-10-12T15:32:54.456757+00:00",
+    "packets": [
+      {
+        "name": "continuingLifeAfterEndingComposition",
+        "ready": {
+          "path": ".local/continuingLifeAfterEndingComposition/ready-source-hashes.json",
+          "sha256": "02a032671354c5d7e54d41b5b2bcaa620a0f6aca85784a40441de42772d95ba8"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/continuingLifeAfterEndingCompositionOwnedFiles.json",
+          "sha256": "03ab6919370facd4c71f3780b1a9215e50aae76b2f8351f9bd550fc0339aa11b"
+        },
+        "ownedRepoFiles": 14,
+        "sourceOnly": true,
+        "actualPlayedAcceptance": false
+      },
+      {
+        "name": "ownerFirefoxLocalLauncher",
+        "ready": {
+          "path": ".local/ownerFirefoxLocalLauncher/ready-source-hashes.json",
+          "sha256": "c654d2e9325c6513ef7d17ab260fdc6df213c1c607eabd723bf99a7963c25944"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/ownerFirefoxLocalLauncherOwnedFiles.json",
+          "sha256": "b79f6b5ed6d2572cf6055860a19a21597cfca6398a8b3b662114293c7e8c11a4"
+        },
+        "ownedRepoFiles": 11,
+        "sourceOnly": true,
+        "actualPlayedAcceptance": false
+      }
+    ],
+    "launcher": {
+      "normalURL": "http://localhost:3001/?mode=normal",
+      "exploreURL": "http://localhost:3001/?mode=demo",
+      "actualExistingPreviewReadOnlyValidated": true,
+      "actualStatusTool": "3b096d",
+      "actualFirefoxOpened": false,
+      "actualServerStarted": false,
+      "actualBuild": false,
+      "actualSaveAccess": false,
+      "exactDesktopAliasPins": {
+        "/Users/theshumba/Desktop/Launchers/GoGo - Complete Game.command": "d757008e60803f218c6e1ebe1f0611f99b88001b57123d1127582ca8161022f1",
+        "/Users/theshumba/Desktop/Launchers/Gogo Arabic - Explore Everything.command": "e71e1076012d621acd14cda010b440c7bfafbfb03f178ad54a5ba0c84431587f"
+      },
+      "startsOnlyInstalledDirectPreviewWhenAbsent": true,
+      "ownerCurrentPreviewPreserved": true
+    },
+    "afterEndingSource": {
+      "baseMaps": 300,
+      "expandedMaps": 304,
+      "baseRows": 286,
+      "expandedRows": 292,
+      "definitionsUnchanged": 818,
+      "trialsUnchanged": 56,
+      "actualSourceContracts": 13,
+      "parsers": 17,
+      "priorMapsAndCastExact": true,
+      "actualEndingFiniteHost": false,
+      "actualEndingWholeParent": false,
+      "actual292Atlas": false,
+      "requiredActualParentSurfaces": 10,
+      "requiredActualAliasModules": 2,
+      "binding": null,
+      "sourceOnly": true
+    },
+    "retainedBeginner12Failure": {
+      "actualWholeExitCode": 1,
+      "actualWholeTool": "c70cb5",
+      "actualSession": 17868,
+      "actualChildPID": 19384,
+      "startedAtUTC": "2026-10-12T14:42:37.814Z",
+      "finishedAtUTC": "2026-10-12T15:21:14.566Z",
+      "elapsedWallMilliseconds": 2316724,
+      "process": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v12-beginner-20261012T080318Z/actual-beginner-whole-process.json",
+        "sha256": "b51d23c36b4eac8653ee71b60485a5bceb7a22bd5a7ea5afcbf96ee8aa7a201a"
+      },
+      "rawLog": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v12-beginner-20261012T080318Z/actual-beginner-whole.log",
+        "sha256": "4d7c59ffa8ebee4994d4db268f1d6cb84f5f46c8866af1d3f9ec80f1bb977fef"
+      },
+      "lastTarget": "coastalBoatyardRuqayya",
+      "lastIntent": "target",
+      "actualPointerOperations": 555,
+      "partialFiles": 40,
+      "completedWorkSteps": 7,
+      "actualTrialFrames": 0,
+      "lastClickBudgetMilliseconds": 1500,
+      "lastClickElapsedMilliseconds": 4028,
+      "observedPointerEventCount": 0,
+      "finalPoseAndLearningUnchanged": true,
+      "targetRetryRejected": true,
+      "preciseCauseEstablished": false,
+      "wholeAcceptance": false,
+      "failedSaveEligibleAsParent": false
+    },
+    "retainedNativeV2Heap512Failure": {
+      "actualTool": "7ae3f5",
+      "actualExitCode": 1,
+      "actualViteExitCode": null,
+      "actualViteSignal": "SIGABRT",
+      "actualMessage": "JavaScript heap out of memory",
+      "heapLimitMiB": 512,
+      "rawLog": {
+        "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/actual-vite-build.log",
+        "sha256": "a9d8ac8a5a386561d84a4185d7d9eba308cb6d1fb2477247dd48e219eb4bf16b"
+      },
+      "terminal": {
+        "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-resume-20261012144154Z/actual-vite-build.log.terminal.json",
+        "sha256": "a3122915e36214ba4f6febd68d7116fa658953ee8e9626fb06cbdefad48891af"
+      },
+      "siteOutputCreated": false,
+      "wholeAcceptance": false
+    },
+    "freshNativeV2Memory1024": {
+      "prepared": {
+        "path": ".local/nativePlayableOverlayComposition/v2/root-preparations/root-native-playable-overlay-v2-memory1024-20261012152923Z/nativeStreamingApplication-prepared.json",
+        "sha256": "bf832d41d4f680f21928ff1a4324a5cf12992e3dd54430075a14f625c5751a84"
+      },
+      "actualPrepareTool": "8af758",
+      "actualPrepareExitCode": 0,
+      "copiedFiles": 6923,
+      "appliedFiles": 6924,
+      "rendererInputs": 16,
+      "declaredRows": 6,
+      "actualCompileInitialTool": "804247",
+      "actualCompileSession": 73652,
+      "heapLimitMiB": 1024,
+      "outcome": "Last actual Root observation compile active; no success inferred",
+      "actualCompiled": false,
+      "actualWhole": false
+    },
+    "status": "active",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/launcher-ending-checkpoint-20261012T1531/event.json",
+      "sha256": "c2829f23ba7f60d75786d02430f448c55f39dff9b5ab30f157cba6ba51e07d8e"
     }
   }
 }

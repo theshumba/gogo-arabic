@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "privateNamespace": ".local/continuingLifeAfterEndingComposition",
+  "files": [
+    "scripts/continuingLifeAfterEndingCompositionCore.mjs",
+    "scripts/continuingLifeAfterEndingCompositionRuntime.mjs",
+    "scripts/continuingLifeAfterEndingCompositionRecipes.mjs",
+    "scripts/continuingLifeAfterEndingCompositionPrepare.mjs",
+    "scripts/continuingLifeAfterEndingCompositionGraph.mjs",
+    "scripts/continuingLifeAfterEndingCompositionAdmission.mjs",
+    "scripts/continuingLifeAfterEndingCompositionAtlasRecipe.py",
+    "scripts/continuingLifeAfterEndingCompositionTests.mjs",
+    "scripts/continuingLifeAfterEndingCompositionFreeze.mjs",
+    "docs/complete-game/continuingLifeAfterEndingCompositionHandoff.md",
+    "docs/complete-game/continuingLifeAfterEndingCompositionRootRecipe.md",
+    "docs/complete-game/continuingLifeAfterEndingCompositionResources.json",
+    "docs/complete-game/continuingLifeAfterEndingCompositionOwnedFiles.json",
+    "docs/complete-game/continuingLifeAfterEndingCompositionInventory.json"
+  ],
+  "privateArtifactsExcluded": true,
+  "actualEndingParent": false,
+  "actualCompile": false,
+  "published": false
+}

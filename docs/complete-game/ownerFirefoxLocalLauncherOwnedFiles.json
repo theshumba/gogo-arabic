@@ -1,0 +1,57 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "/Users/theshumba/Desktop/Launchers/GoGo - Complete Game.command",
+    "/Users/theshumba/Desktop/Launchers/Gogo Arabic - Explore Everything.command",
+    "Open Gogo Arabic.command",
+    "docs/complete-game/ownerFirefoxLocalLauncherContract.json",
+    "docs/complete-game/ownerFirefoxLocalLauncherHandoff.md",
+    "docs/complete-game/ownerFirefoxLocalLauncherInventory.json",
+    "docs/complete-game/ownerFirefoxLocalLauncherOwnedFiles.json",
+    "docs/complete-game/ownerFirefoxLocalLauncherResources.json",
+    "scripts/ownerFirefoxLocalLauncher.mjs",
+    "scripts/ownerFirefoxLocalLauncherBaseline.mjs",
+    "scripts/ownerFirefoxLocalLauncherFreeze.mjs",
+    "scripts/ownerFirefoxLocalLauncherServer.mjs",
+    "scripts/ownerFirefoxLocalLauncherTests.mjs"
+  ],
+  "hashes": {
+    "/Users/theshumba/Desktop/Launchers/GoGo - Complete Game.command": "d757008e60803f218c6e1ebe1f0611f99b88001b57123d1127582ca8161022f1",
+    "/Users/theshumba/Desktop/Launchers/Gogo Arabic - Explore Everything.command": "e71e1076012d621acd14cda010b440c7bfafbfb03f178ad54a5ba0c84431587f",
+    "Open Gogo Arabic.command": "93b059f7bf6a336eb4ac768055f8996dcfa9d3d938f011807ab7d0984f5a22ac",
+    "docs/complete-game/ownerFirefoxLocalLauncherContract.json": "ff25b20b8c3b466087fc41c82f3d22b78ac5bcbc9d985388f77eb3acd1748af1",
+    "docs/complete-game/ownerFirefoxLocalLauncherHandoff.md": "a1cc3d3e3e9b009ad31543b98b74822a3c83a407122ec28a79794cadb9cbca23",
+    "docs/complete-game/ownerFirefoxLocalLauncherInventory.json": "106e3926f0351017413d655a2dc729cc504aabd053d7c15ae3489a5c52dc4283",
+    "docs/complete-game/ownerFirefoxLocalLauncherResources.json": "bb3cb6e1e605087c1adbef43edd56a8878b45e9efdb654281b0b4a75564f8e86",
+    "scripts/ownerFirefoxLocalLauncher.mjs": "06a7276c52923c3dca439c1e52b70318c9e59bbd4ea50ed9494d7d64641b8da3",
+    "scripts/ownerFirefoxLocalLauncherBaseline.mjs": "1fac17d5e5f32d052371595b4d036f0eaf21b71d1e712fc3d813cc51f03f8872",
+    "scripts/ownerFirefoxLocalLauncherFreeze.mjs": "6bd9ebbb71b8fb7f6f1e10134b15e2b6264bae4f510bec9f5008f9c815343272",
+    "scripts/ownerFirefoxLocalLauncherServer.mjs": "be94625542549b62e23b327015af440c2acd0378ddf682eca636e9981734f4f2",
+    "scripts/ownerFirefoxLocalLauncherTests.mjs": "fd54e44ab31b61767c0d238fa076ed2a22eb96610ea14076405d7931ca0877ac"
+  },
+  "repoCheckpointFiles": [
+    "Open Gogo Arabic.command",
+    "docs/complete-game/ownerFirefoxLocalLauncherContract.json",
+    "docs/complete-game/ownerFirefoxLocalLauncherHandoff.md",
+    "docs/complete-game/ownerFirefoxLocalLauncherInventory.json",
+    "docs/complete-game/ownerFirefoxLocalLauncherOwnedFiles.json",
+    "docs/complete-game/ownerFirefoxLocalLauncherResources.json",
+    "scripts/ownerFirefoxLocalLauncher.mjs",
+    "scripts/ownerFirefoxLocalLauncherBaseline.mjs",
+    "scripts/ownerFirefoxLocalLauncherFreeze.mjs",
+    "scripts/ownerFirefoxLocalLauncherServer.mjs",
+    "scripts/ownerFirefoxLocalLauncherTests.mjs"
+  ],
+  "desktopAliases": [
+    "/Users/theshumba/Desktop/Launchers/GoGo - Complete Game.command",
+    "/Users/theshumba/Desktop/Launchers/Gogo Arabic - Explore Everything.command"
+  ],
+  "exclusivePrivateNamespace": ".local/ownerFirefoxLocalLauncher",
+  "onlyExistingRepoEdit": "Open Gogo Arabic.command",
+  "ownerFilesUnchanged": 6,
+  "currentPrivateSource4CopyUnchanged": true,
+  "actualFirefoxOpened": false,
+  "actualServerStarted": false,
+  "actualBuild": false,
+  "published": false
+}

@@ -1,0 +1,85 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/ownerFirefoxLocalLauncher/actual-baseline-tool.json": {
+      "sha256": "dd33425157b75cd99154261788cbddaaff546788df51a562262f4b0f061564ed",
+      "bytes": 367
+    },
+    ".local/ownerFirefoxLocalLauncher/actual-green-process.json": {
+      "sha256": "7fe12074cc5fb3c89e07d2e6107249786b93d6b4e7a103ca075bdfe5d274553e",
+      "bytes": 786
+    },
+    ".local/ownerFirefoxLocalLauncher/actual-green-process.json.started.json": {
+      "sha256": "602517fc0f9b67a616014dda39e221c473239a40c5a1ed9d1720bbc90654dfc9",
+      "bytes": 459
+    },
+    ".local/ownerFirefoxLocalLauncher/actual-green-tool.json": {
+      "sha256": "f06517cff4019ea37a95f0686e09847333a90c73efbb8763c2ed3e65c28f84f1",
+      "bytes": 317
+    },
+    ".local/ownerFirefoxLocalLauncher/actual-green.log": {
+      "sha256": "870f1efdfe3f44f67a5498c458596a4aecdf3b6eacbfd471fbb0ff315313bfcf",
+      "bytes": 149
+    },
+    ".local/ownerFirefoxLocalLauncher/actual-red-process.json": {
+      "sha256": "3c54797c0343d4122fc7dd9e2cf23b09e5a8354fd21db9fe523ea52ed1cc13fa",
+      "bytes": 785
+    },
+    ".local/ownerFirefoxLocalLauncher/actual-red-process.json.started.json": {
+      "sha256": "870506c52935d635970da3cf517b22e222cdc358be00ffa48ccbaa8eee990fc4",
+      "bytes": 457
+    },
+    ".local/ownerFirefoxLocalLauncher/actual-red-tool.json": {
+      "sha256": "bdf405297ac197f7c415ccd5c6be22696ba7db978f2efa83a301aa3b769ebc9b",
+      "bytes": 315
+    },
+    ".local/ownerFirefoxLocalLauncher/actual-red.log": {
+      "sha256": "2d6aa2b141ab1b0ac4f7c2ef597752f0df43aae9f315eba3898ef2df231b5fab",
+      "bytes": 149
+    },
+    ".local/ownerFirefoxLocalLauncher/actual-status-tool-initial.json": {
+      "sha256": "cc4ea772ec6b04eed745ecb433b42152a5419d16aa3d579c2cd209387f1143d0",
+      "bytes": 786
+    },
+    ".local/ownerFirefoxLocalLauncher/before.json": {
+      "sha256": "c838e8e8b7a0b5fef4223b3b91739bf1fa7cda4176b2c37ac9c1f4b7a9130dbe",
+      "bytes": 2301
+    },
+    ".local/ownerFirefoxLocalLauncher/before/launcher-0.command": {
+      "sha256": "851a2299d1cb34bcadaf8d0e71dd097e3d3ad991dedd6b5ee264733e51d1a786",
+      "bytes": 929
+    },
+    ".local/ownerFirefoxLocalLauncher/before/launcher-1.command": {
+      "sha256": "ffcf7bc66698fadb69b55a4155eb2975d23b3e94221142731b4b703d901fb5d2",
+      "bytes": 815
+    },
+    ".local/ownerFirefoxLocalLauncher/before/launcher-2.command": {
+      "sha256": "d059cff1fb8e152cee000cf28bf453196df254543eece00a0c8268d6cca37b44",
+      "bytes": 78
+    },
+    ".local/ownerFirefoxLocalLauncher/freeze-source-proof.json": {
+      "sha256": "4e59d2ad5b3c5c075aef505748c2c2ff75b9af214deab944ae0eadc60818d852",
+      "bytes": 2154
+    },
+    ".local/ownerFirefoxLocalLauncher/source-checks/green01/observations.json": {
+      "sha256": "d034de3702a001c4c81c22e6f92c8fce4277d98fbe1ff425d888d9fae4e5e10f",
+      "bytes": 2779
+    },
+    ".local/ownerFirefoxLocalLauncher/source-checks/red01/observations.json": {
+      "sha256": "2764ffaa74e15f2d36fbabed7672f47c67801e4e5046d735ed4c9d5d71f6c8d3",
+      "bytes": 3441
+    }
+  },
+  "privateCount": 17,
+  "logicalBytes": 17067,
+  "originalCommandsPreserved": 3,
+  "ownerFilesExact": 6,
+  "currentCompileExact": true,
+  "heavyCopies": 0,
+  "sourceFixturesRemainSynthetic": true,
+  "postFreezeToolsAppendOnlyOutsideFrozenInventory": true,
+  "actualFirefoxOpened": false,
+  "actualServerStarted": false,
+  "actualBuild": false,
+  "published": false
+}

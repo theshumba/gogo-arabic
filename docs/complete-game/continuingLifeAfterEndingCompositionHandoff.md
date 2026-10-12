@@ -1,0 +1,13 @@
+The missing Ending to Continuing Life connection is prepared as a separate explicit palaceEnding300 to continuingLifeAfterEnding304 source variant. The frozen life231/237 variants and their235/241 expansions remain unchanged. Ending35-v2 readinessbf9de8f3 and source429f6549 are retained; the exact life integration readiness isd7f615a9.
+
+The real source graph measures300 places/286 cast to304 places/292 cast. Every earlier map and286 cast row is exact. The818 definitions,56 trials and eight-page ending contract remain unchanged. Four authored life maps and six canonical cast IDs are appended, with no new word, trial, page, learning strength, speaking or religious-date requirement.
+
+Eight sparse source rows provide placement, separate schema/index, qualified host, null binding, required-parent access bridge, atomic commit and native host. Original native lifecycle, download, byte, model, atomic and rollback algorithms retain exact byte deltas. Source recipes cover the actual supplied ending Store, save/load, NativeWord, World and Scene. Ten actual ending host surfaces and two parent alias modules remain required. The frozen ordinary ending World is correctly rejected as an actual finite host.
+
+The three compact definition graphs stay below two megabytes each. Thirteen new source contracts passed with no skips. The initial oversized source graph, virtual-input metadata error and incorrect demo-preset fixture remain retained with their actual failed outcomes. The original continuing-life behavior tests and media proof were not repeated. No materialized asset byte was read, copied or rebuilt.
+
+The current materialized48036d17 atlas has229 rows and cannot support this source variant. The future recipe requires the genuine286-row ending prefix, preserves its raw file and every prior pixel, and appends six exact canonical rows to a separate292-row file. It has not executed. The50 new models, nine canonical reuses,100-asset closure and all36 dynamic prop preloads on all four life maps remain required by reference. Native, qualified and owner review remains pending.
+
+There is no actual Ending300 finite host or genuinely played whole ending parent. Normal play remains closed until eight separate actually earned page records and a genuine complete ending child/tool0 are supplied, with the exact new source/index/atlas/save stages. Binding defaults to null. Demo isolation, earlier campaign/home/account/learning records, public codec rules and cloud migration-required rejection remain intact.
+
+No shared source, actual host, build, server, plan, browser, audio, Git or publication action was performed. The package is a concrete source connection with honestly gated remaining parents, not accepted game progression.
