@@ -1,5 +1,11 @@
 # Complete game progress
 
+## Deliveries uses the exact new island and retained historical source, 12 October
+
+Deliveries now has a concrete source connection to the new island version. An older source requirement is resolved using the exact two files recovered from local Git history, while the earlier mismatch stays recorded. Its checks also reject an old island copy that was previously allowed through. These source exercises pass; completed island accounts and an actual island build remain required before any application or play. The palace worker finishes its current normal/public ending packet, then source production waits for owner feedback. Automatic play-throughs remain paused and the game stays on port 3001. The wider 48 failures remain unresolved.
+
+Thirty-seven districts and six manuscript pages retain controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus systems, continuing life and qualified/native/human/rights/owner requirements. The full local goal is active and unpublished.
+
 ## Island and final home execution are concrete, 12 October
 
 The next island journey now has a concrete connection to the new coastal source. Its source exercises keep the genuine completed sea journey required before entry. The later home also has a concrete application and build route that uses the corrected ending connection and preserves the earlier saves. Their source exercises pass, while no new ending, home or island play-through has taken place. The open game stays on port 3001 and automatic play-throughs remain paused while their clarification is pending. Two workers finish the normal ending route and island deliveries, then this checkpoint waits for owner feedback. The wider 48 failures remain recorded and unresolved.

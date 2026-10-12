@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "6896f529f57e971fbf8b2a9894561e9ca06011d3",
+  "currentLocalCheckpoint": "321e12762bc2a3c3f4ff28686eacab4c4a4628b9",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -397,7 +397,6 @@
     }
   },
   "activeWorkers": [
-    "/root/letters_and_gates",
     "/root/palace_gardens"
   ],
   "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
@@ -5030,6 +5029,89 @@
     "event": {
       "path": ".local/complete-game-evidence/islets-execution-source-checkpoint-20261012T1900/event.json",
       "sha256": "f56188da5da56c6d61424d00c747c36723cc18fd37e85bbc68db799d4ee9a1fb"
+    }
+  },
+  "deliveriesAndRecoveredHistoricalSource20261012": {
+    "deliveriesSource": {
+      "actualSourceChildPID": 43590,
+      "actualSourceToolID": "56d99a",
+      "sourceContracts": 49,
+      "parsers": 13,
+      "worldBefore": "221050c0ad40875332d0d20c3f141aeffaeb1edd26366ffdb6a003258c3d784c",
+      "worldAfter": "a13af9f652d5808596863c75312d6974c40abf87a84fab9f271a118b0abe76dc",
+      "physicalRendererInputs": 659,
+      "actualFourIsletsParents": null,
+      "actualApplication": false,
+      "actualCompile": false,
+      "retainedPreparationFailureTool": "af954b",
+      "retainedSource01FailureTool": "b8099c"
+    },
+    "actualHistoricalSourceRetrieval": {
+      "receipt": {
+        "path": ".local/complete-game-evidence/deliveries-historical-source-retrieval-20261012T1914/actual-historical-retrieval.json",
+        "sha256": "85218f92710464546d259fcb0fdf66c8f4d8096000882ef55b9686606ad30851"
+      },
+      "tool": {
+        "path": ".local/complete-game-evidence/deliveries-historical-source-retrieval-20261012T1914/actual-historical-retrieval-tool.json",
+        "sha256": "da8eec445bec27b91d68ec386a7308ebe6cbadf39e0aba7e0f8fdc09810f9f2e"
+      },
+      "actualToolID": "3ad837",
+      "actualExitCode": 0,
+      "actualGitRevision": "57448845eeb0f88cfec729bd7b8acd0ba9914170",
+      "independentSourceRoot": ".local/complete-game-evidence/deliveries-historical-source-retrieval-20261012T1914/source",
+      "actualRecoveredFiles": 2,
+      "currentSourceChanged": false,
+      "actualHistoricalInputReadTool": "61551d",
+      "actualHistoricalInputReadExitCode": 0,
+      "currentRootHistoricalGuardPassed": false,
+      "actualRecoveredSourceInput": {
+        "file": ".local/coastalDeliveriesRootExecution/historical-host-input-declaration.json",
+        "sha256": "b4f505f5bbeb4854d94be8447ef8de367d1013b5231c3934f3bacb06452187ab",
+        "bytes": 1299
+      }
+    },
+    "wholeUnitFailuresUnresolved": 48,
+    "actualNewGame": false,
+    "currentSourceWorkers": [
+      "palaceEndingNativePublicContinuation"
+    ],
+    "automaticPlayThroughState": "paused, awaiting owner feedback",
+    "observedAtUTC": "2026-10-12T19:22:20.700954+00:00",
+    "expectedParentHEAD": "321e12762bc2a3c3f4ff28686eacab4c4a4628b9",
+    "packets": [
+      {
+        "key": "coastalDeliveriesRootExecution",
+        "ready": {
+          "path": ".local/coastalDeliveriesRootExecution/ready-source-hashes.json",
+          "sha256": "b28af416d8d3469d9b4a000da5ef684f923e73fce6e552232843c48e1f291164"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/coastalDeliveriesRootExecutionOwnedFiles.json",
+          "sha256": "1df3d059ba1d97c8de7db458ddf11fdb2c5981fd4a0dd3f9e75fa62d6b24722f"
+        },
+        "ownedFiles": 18,
+        "privateFiles": 35,
+        "sourceContracts": 49,
+        "parsers": 13,
+        "actualSourceChildPID": 43590,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/deliveries-historical-source-checkpoint-20261012T1922/event.json",
+      "sha256": "9cef015c67c63aecafee562c3d0e6df46b0180ec5ea132546880aca7e40b0f95"
     }
   }
 }

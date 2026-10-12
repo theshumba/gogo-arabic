@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "sourcePreparationReady": true,
+  "originalDeliveries": {
+    "file": ".local/coastalDeliveriesRegistration/coastalDeliveriesRegistration-ready-source-hashes.json",
+    "sha256": "48df174475a096ce2153e930a9924aa05ae341c4f91422126e1865b163357294"
+  },
+  "originalIsletsExecutor": {
+    "file": ".local/coastalIsletsRootExecution/ready-source-hashes.json",
+    "sha256": "00d13d6dc1acb8966923bb17621ae46626d6003eb602223ce15de99ea7d85f79"
+  },
+  "originalProposal": {
+    "file": ".local/coastalDeliveriesRegistration/source-v2/proposal.json",
+    "sha256": "51fefef2a12fe516fb7619d1f5b0712144f40e038605b84e99160736f8b59fcb"
+  },
+  "originalMedia": {
+    "file": ".local/coastalDeliveriesRegistration/media-v1/media-candidates.json",
+    "sha256": "71814510634fe91a93eb64ea0e69be8f54223ecfad1d1de26fabcc1309b96147"
+  },
+  "originalRendererGraph": {
+    "file": ".local/coastalDeliveriesRegistration/graph/browser/metafile.json",
+    "sha256": "b57c645661b8cd9e40369449212a378ddd8b741d865409305847c3ed74cb5413"
+  },
+  "sourceConnection": {
+    "file": ".local/coastalDeliveriesRootExecution/source-connection.json",
+    "sha256": "33856ca5af52ffe8f37b35e33cbd7beedeb855cb7ec4d1221d906be79c481764"
+  },
+  "world": {
+    "file": "src/components/Opening/OpeningWorld.jsx",
+    "beforeSHA256": "221050c0ad40875332d0d20c3f141aeffaeb1edd26366ffdb6a003258c3d784c",
+    "afterSHA256": "a13af9f652d5808596863c75312d6974c40abf87a84fab9f271a118b0abe76dc",
+    "onlyOriginalIsletsEditComposed": true,
+    "legacyGuardRefreshes": 0
+  },
+  "requiredWholeParents": {
+    "district": "coastalIslets",
+    "normalProfiles": [
+      "reader",
+      "letters",
+      "beginner"
+    ],
+    "public": true,
+    "realIslets18SourceApplicationCompiler": true,
+    "travelBoatyardPredecessorVersions": {
+      "reader": 8,
+      "letters": 15,
+      "beginner": 15,
+      "public": 6
+    },
+    "noIsletsRoleNumberProjection": true
+  },
+  "entries": {
+    "parent": "scripts/coastalDeliveriesRootExecutionParent.mjs",
+    "application": "scripts/coastalDeliveriesRootExecutionApply.mjs",
+    "compiler": "scripts/coastalDeliveriesRootExecutionCompile.mjs",
+    "finalize": "scripts/coastalDeliveriesRootExecutionFinalize.mjs"
+  },
+  "runtimeArgument": "isletsWholeRuns[reader|letters|beginner|public]={process:{driver,child,launch,tool},runtimeDeclaration:{file,sha256}}",
+  "rootExecuteEnvironment": "GOGO_ISLETS_ROOT_EXECUTE=1",
+  "requestPinEnvironment": "GOGO_ISLETS_ROOT_REQUEST_PIN",
+  "genuineFourIsletsWholesBeforeAnyOutput": true,
+  "originalWholeNormalPublicLearningTrialBackupAudioAndIsolationBodyExact": true,
+  "realChildToolLaunchRawSessionSourceAndCompilerRequired": true,
+  "writableSourceRequiresIndependentPrivateBeforeIsletsPreparation": true,
+  "preserveCompletedIsletsSourceAndSnapshot": true,
+  "sourceRows": 10,
+  "mediaRows": 162,
+  "retainedPlusNewMediaPins": 635,
+  "sourceProposalRows": 26,
+  "physicalRendererInputs": 659,
+  "separateVirtualSourceReferenceNeverProductionDefineProof": true,
+  "allOther25ProposalAnd9ApplicationRowsExact": true,
+  "all162MediaOriginalReferences": true,
+  "allWordsCountsTrialsCampaignRulesUnchanged": true,
+  "heapMiB": 2048,
+  "actualDeliveriesCompilerSuccess": false,
+  "fullOriginalEngineRoutesAndFeaturesRetained": true,
+  "compiler": "Direct installed Vite7.3.1, original exact config with read-only observer and fresh private output",
+  "worker": "Original exact generate-precache, only private dist path changed",
+  "minimumFreeBytes": 1610612736,
+  "outputAllowanceRequired": true,
+  "originalSparseJournalRollbackRetained": true,
+  "noDeleteOrAutomaticRetry": true,
+  "orderedDistinctParentApplicationCompilerClosed0BeforeAfterPositive": true,
+  "unknownCompilerKeysRequireExactFiniteActualDeclaration": true,
+  "historicalSharedHostInputRequiredBeforeRootExecution": true,
+  "actualRecoveredHistoricalSourceInput": {
+    "file": ".local/coastalDeliveriesRootExecution/historical-host-input-declaration.json",
+    "sha256": "b4f505f5bbeb4854d94be8447ef8de367d1013b5231c3934f3bacb06452187ab",
+    "bytes": 1299
+  },
+  "actualCurrentRootHistoricalGuardPassed": false,
+  "historicalInputExpectedPins": {
+    "docs/stills/sprites.py": "ee3b1a780efdb25f1b8a5b21590725d3a50645d37faaba2d426218641c7ac063",
+    "scripts/build-opening-assets.py": "aaea3e73dcdacd2e32ba76d62f4fa88f3115a6074922c1f1937e96a028153a4d"
+  },
+  "sourceFixtureParentsAllowed": false,
+  "actualRootExecution": false,
+  "actualApplication": false,
+  "actualCompile": false,
+  "actualPlan": false,
+  "actualGame": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

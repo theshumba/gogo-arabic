@@ -1,0 +1,21 @@
+# Current local handoff, 12 October 2026
+
+The full game goal remains active and unfinished. Everything is local and unpublished.
+
+Melusi asked to play himself and pause automatic play-throughs. A later request allows workers and source/build work. The pending question about resuming silent play-throughs has no answer. Keep them paused and preserve his Firefox tabs and saves.
+
+The game runs on port 3001. Fresh entry: http://localhost:3001/?mode=normal. Furthest played save: http://127.0.0.1:3001/opening?mode=normal. The second entry already holds the genuine Reader8 repaired-Boatyard save. Restore backup: ~/Desktop/GoGo Arabic - Furthest Played Save.json. Its SHA256 is cb871a3dfea1710fa87b8b9aa719cfc403d3e81857cb7d0a60b235a0bd29e149.
+
+37 districts and six pages retain controlled local acceptance. 30 main pieces remain: 11 districts, two pages, the ending and 16 post-story destinations. Optional activities, continuing life, systems, qualified language/audio, human/device, asset rights and owner review remain part of the full promise.
+
+The wider unit run closed 1 with 11,255 passes, 48 failures and 11 skipped tests. Its exact failures are in unit-result-2026-10-12.md. Do not silently refresh frozen old hashes or turn failed/partial routes into completed parents.
+
+The actual private 241/229 continuing-life product compiled successfully with the original full engine, all vocabulary, 100 assets and 59 model recordings. The strict compiled preflight passed. Its normal eight-page ending route, installation and complete public play remain unaccepted.
+
+Keyboard15 letters/beginner and private Life15 plans passed their read-only preflights. They have never launched. A clear answer allowing silent play-throughs is required before executing one real whole route at a time. Earlier failures stay closed and retained.
+
+The latest saved source connections are Islets18, AfterEnding RootExecution13 and Deliveries18. The remaining worker finishes NativePublic ending, then stops for owner feedback. Their source exercises never grant actual parent, application, compilation or player acceptance.
+
+Owner six files stay exact and unstaged. Local servers 3001, 3197 and 3203 returned 200 at 19:06 UTC. No push, deployment, paid service, new download or owner browser operation occurred.
+
+The exact two historical delivery source files were recovered from local Git revision 57448845eeb0f88cfec729bd7b8acd0ba9914170 into .local/complete-game-evidence/deliveries-historical-source-retrieval-20261012T1914/source. The retrieval receipt is 85218f92710464546d259fcb0fdf66c8f4d8096000882ef55b9686606ad30851; actual tool 3ad837 closed 0. Current signed source files stay unchanged. This resolves missing historical bytes only; real Islets parent, application and compilation requirements remain.

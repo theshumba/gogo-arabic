@@ -1,0 +1,198 @@
+{
+  "sourceOnly": true,
+  "resources": {
+    "sourceOnly": true,
+    "privateFiles": 35,
+    "privateBytes": 756965,
+    "sourceContracts": 49,
+    "parserChecks": 13,
+    "protectedPins": 1196,
+    "newSourceTreeCopies": 0,
+    "newMediaCopies": 0,
+    "newBuilds": 0,
+    "newFirefox": 0,
+    "newGame": 0,
+    "oneWorldCandidateOnly": true,
+    "minimumFreeBytes": 1610612736,
+    "freeBytesAtFreeze": 4260732928,
+    "scope": "Source/private evidence before ready; later final tool receipts and future Root executions excluded",
+    "published": false
+  },
+  "inventory": [
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-historical-host-read-tool.json",
+      "sha256": "8a9d868fab0e0be3be9f8e40950f5e44d699de15afd01cfbd06133c650299280",
+      "bytes": 688
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-historical-host-read.json",
+      "sha256": "89520b079b678afd5ccac988034e8993aa4efc2b8d75b2e5e59973a5dcab7c1f",
+      "bytes": 1211
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-preparation-qualified-tool.json",
+      "sha256": "8aed021f9149644be1446f326fc7aff658238bd4f7f5c86cd8e85f452d3de401",
+      "bytes": 474
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-preparation-tool.json",
+      "sha256": "0f63e211fa871c2e81842c1ac8ddc476f43fa49015cb0f97775b55a7c1d918b3",
+      "bytes": 957
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source01/child.json",
+      "sha256": "d1071298f66a9971813942232117d0337c102ec9f3ae66abf1dcdbfa4997db80",
+      "bytes": 804
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source01/child.json.started.json",
+      "sha256": "93582a4a7979cd8610e5fd47ac2dc1cf3cc4733ee461f9316d0a8fa8b2dc56d3",
+      "bytes": 476
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source01/core-before-frozen-source-guard.mjs",
+      "sha256": "059db3bc6c83acff9fcfedd4252c3c7344bdb8f483663d8fc4797b3b78821e39",
+      "bytes": 13858
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source01/diagnosis.json",
+      "sha256": "f6540e28d1486cd5358d4f1409c6ce1f83a0bc4abb1e5bfda51bbd77ef52e0d8",
+      "bytes": 601
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source01/launch-tool.json",
+      "sha256": "c3ec04d4c66a87aaa4693887113ca16a79d3ec1b7c13f1ed3bbfbb10d97a3dd5",
+      "bytes": 131
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source01/raw.log",
+      "sha256": "7f6cfd5cc4d19993562064384946bd0e0cf8a14a83f9fa24beca4fca29dfd35c",
+      "bytes": 660
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source01/terminal-tool.json",
+      "sha256": "f1250a8785574ca12e7528b94455aa8a92cb6af1808ac79d1978087c7649412a",
+      "bytes": 375
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source01/test-before-frozen-source-guard.mjs",
+      "sha256": "fc1e9194c485e1b5304010419cd7674a68c6af93a353a3d2b431f841dfe9a4ba",
+      "bytes": 20543
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source02/child.json",
+      "sha256": "96aa186ba464a260d5cbdf2f286b243c29e313e50298a1aef445dda066322be1",
+      "bytes": 804
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source02/child.json.started.json",
+      "sha256": "4dc5f75df3590c2b57aa20807e7eb1834ba168692b2809628274edaadf22bbf8",
+      "bytes": 476
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source02/diagnosis.json",
+      "sha256": "853b68a9be25d3c693627f24c4daeb85cbad4ffa21c155319aa69b09f8176683",
+      "bytes": 699
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source02/launch-tool.json",
+      "sha256": "22d0911157ea8eb2c00b08a35f063104f0c95aaa3ad84a726a9163ce99974835",
+      "bytes": 131
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source02/raw.log",
+      "sha256": "1c6aafe61af938a61709e405977032bb31722e27a168dea045c735d3929af545",
+      "bytes": 776
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source02/terminal-tool.json",
+      "sha256": "1d6394a92cdc7f855d51f326aa32053c81a77ad1d53f9e63d0adc845d44677f1",
+      "bytes": 375
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source02/test-before-parent-name-fixture-correction.mjs",
+      "sha256": "fc1e9194c485e1b5304010419cd7674a68c6af93a353a3d2b431f841dfe9a4ba",
+      "bytes": 20543
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source03/child.json",
+      "sha256": "9be7646f337234965b9fba1c4acf3b88f6133b17d203b0fdfe525326cb2bd60f",
+      "bytes": 805
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source03/child.json.started.json",
+      "sha256": "61f88c1e022dde7371c67cb3d4df5aae66c35901ca52f470151e1ac8b13c4c9d",
+      "bytes": 476
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source03/launch-tool.json",
+      "sha256": "467b7bc1c52a39be81671e7b53aa269a8831f81dae7b3f0135d6caf95dc251e5",
+      "bytes": 131
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source03/raw.log",
+      "sha256": "7d90452b76c0848202c06144d780e5596d986833a510e839985ec7f1f43fcb97",
+      "bytes": 183
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/actual-source03/terminal-tool.json",
+      "sha256": "57d442ccb45d0eb64dcad720072ab0f468e40c2d044bea465408535d4d5b8c40",
+      "bytes": 375
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/compiler-policy.json",
+      "sha256": "ba353d62bb2f95c6d5aa2b9e4098dd7d974c715239e7204d1623c609bb77c5a3",
+      "bytes": 1357
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/composition/candidates/src/components/Opening/OpeningWorld.jsx",
+      "sha256": "a13af9f652d5808596863c75312d6974c40abf87a84fab9f271a118b0abe76dc",
+      "bytes": 86821
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/composition/proposal.json",
+      "sha256": "8b49e5082d7f19bf6d9bdf2a7764df9281ae7aaed3e57b7d18a4a96dafe0da4e",
+      "bytes": 3476
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/executor-recipes.json",
+      "sha256": "fdd93beb996e9b7296e00946f79bea123443313523fdd2bdc316c124993269a4",
+      "bytes": 111606
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/historical-host-input-declaration.json",
+      "sha256": "b4f505f5bbeb4854d94be8447ef8de367d1013b5231c3934f3bacb06452187ab",
+      "bytes": 1299
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/prepare-before-host-qualification.mjs",
+      "sha256": "eaaa1934d903d0c4f10083c5e1cea779bc917a3633d436de8c457fc29552e9d0",
+      "bytes": 8838
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/protected-before.json",
+      "sha256": "12af0c1cf5e38cfbc916bc111bc6624fb5f3cadc1db0700968ace92eefd81348",
+      "bytes": 165942
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/retained-preparation-failure.json",
+      "sha256": "2ef9421ab8af66fedc1168018197efad53075ed5f52700b4078aeb9cf79b6d30",
+      "bytes": 537
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/source-connection.json",
+      "sha256": "33856ca5af52ffe8f37b35e33cbd7beedeb855cb7ec4d1221d906be79c481764",
+      "bytes": 296968
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/source-contracts01/observer-source-fixture.mjs",
+      "sha256": "009248e7acf860d2c080e2d53dab29d4948768bfeadcd527a3132965b927a030",
+      "bytes": 1936
+    },
+    {
+      "file": ".local/coastalDeliveriesRootExecution/source-contracts01/proof.json",
+      "sha256": "915fcb74942341507f0cac5770e65a0eb0db9f99a7fffe92fe48582b27d8d430",
+      "bytes": 11633
+    }
+  ]
+}
