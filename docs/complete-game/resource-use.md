@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+| Fresh native product compiler and separate full-preview construction | Original Life241 measured1227 inputs, full Phaser/full Rex/vocabulary,31 measured of33 old renderer declarations, exact20 new catalog rows; source-only ordinary300 and16-destination paths. | Native13 cases/5 parsers pass; actual large builds unrun for disk capacity; current42 versus waiting100 callback assets. |
 | Newer native-edition catalog and registration | Actual Life241 source/index; exact existing worker channel and c860 finite media; declared candidate300/304 rules. | 10 owned files; 20 bounded cases and 6 parsers. Root concrete241 source composition succeeded; no new build, browser or installed update. |
 | Ending and later-home exact save schemas | Existing world progress V2 protocol, source NativeHost16 and RootExecution13/Normal11 admissions. | 20 owned files; 28 bounded source checks; no actual application, browser or configured service. |
 | Recovery save correction | The one-byte whitespace correction preserves the failed save and original evidence. | 30 bounded passes; no browser or full-suite repeat. |

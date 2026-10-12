@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "files": [
+    "scripts/nativeEditionCatalogLifecycleProductCore.mjs",
+    "scripts/nativeEditionCatalogLifecycleProductCompile.mjs",
+    "scripts/nativeEditionCatalogLifecycleProduct.test.mjs",
+    "scripts/nativeEditionCatalogLifecycleProductRun.mjs",
+    "scripts/nativeEditionCatalogLifecycleProductFreeze.mjs",
+    "docs/complete-game/nativeEditionCatalogLifecycleProductOwnedFiles.json",
+    "docs/complete-game/nativeEditionCatalogLifecycleProductRootRecipe.md",
+    "docs/complete-game/nativeEditionCatalogLifecycleProductHandoff.md"
+  ],
+  "privateNamespace": ".local/nativeEditionCatalogLifecycleProduct",
+  "rootOwnsGit": true,
+  "originalProducerWrites": 0,
+  "ownerWrites": 0,
+  "browserLaunches": 0,
+  "automaticPlayThroughsPaused": true,
+  "published": false
+}

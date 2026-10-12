@@ -1313,7 +1313,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "3cd375ce60582bc44dd95ce855672e11c4e5883a",
+  "currentLocalCheckpoint": "1d208c56ed288360418e4958356c010215d1b2a4",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -5393,6 +5393,95 @@
     "event": {
       "path": ".local/complete-game-evidence/native-catalog-final-source-checkpoint-20261012T201523/event.json",
       "sha256": "d6d4c7309ad4ef07440268b80eba48f6cba9f649bba0a62c1434130e33af6470"
+    }
+  },
+  "nativeProductSourceAndConstructionCapacity20261012": {
+    "previousTurnClassification": "progress",
+    "currentTurnClassification": "progress",
+    "nativeProductCompilerSource": {
+      "ready": {
+        "path": ".local/nativeEditionCatalogLifecycleProduct/ready-source-hashes.json",
+        "sha256": "1383f8c79eef45a32dee8a25ff73eef8919712718279165253cefd5f72c07247"
+      },
+      "ownedFiles": 8,
+      "sourceCases": 13,
+      "parserChecks": 5,
+      "actualSourceChild": {
+        "path": ".local/nativeEditionCatalogLifecycleProduct/green3/child.json",
+        "sha256": "913f29a4e5ef440f54e6303e5fdf5049cc827d5fb70034ac9ccb814c2c101bae"
+      },
+      "actualSourceTool": {
+        "path": ".local/nativeEditionCatalogLifecycleProduct/green3/tool-terminal.json",
+        "sha256": "a6ed62897bd2b4bfde4e749fabe00a33ce0cf1094b0735ab52412ae5ad8dfd91"
+      },
+      "request": {
+        "path": ".local/nativeEditionCatalogLifecycleProduct/requests/root-life241-catalog-product-v3-20261012T2045Z.json",
+        "sha256": "166ddc7a5d1adbbe9adc59775f82976154de57a4e86f46b40e155a47294581fd"
+      },
+      "preservedOldRendererDeclarations": 33,
+      "originalMeasuredRendererRows": 31,
+      "currentPlaceAssets": 42,
+      "waitingUpdateAssets": 100,
+      "countCorrection": {
+        "path": ".local/nativeEditionCatalogLifecycleProduct/callback-count-correction.json",
+        "sha256": "71118875f917c6f97ea797dda5865e9349ce27d065d2743911590d71274f1f3f"
+      },
+      "actualNewProductBuild": false,
+      "actualInstalled": false,
+      "actualPlayerAcceptance": false
+    },
+    "capacity": {
+      "path": ".local/complete-game-evidence/native-product-source-and-capacity-checkpoint-20261012T204124/capacity-observation.json",
+      "sha256": "f73566a13274c1f1c3693b018698adb7037c8e17f636bddd7e6361347a2c3622"
+    },
+    "approvedRecreatedCacheRemoval": {
+      "path": ".local/complete-game-evidence/cache-firefox1538-removal-20261012.json",
+      "sha256": "19209de5bc3d839caa59467ed054040e595546a43b5a35d28f7b27b7657749fc"
+    },
+    "currentSourceWorkers": [
+      "campaign_preview_product",
+      "poststory_preview_composition"
+    ],
+    "constructionPathsPreserveNormalGatesAndDemoIsolation": true,
+    "actualNewGame": false,
+    "automaticPlayThroughState": "paused, awaiting owner feedback",
+    "wholeHistoricalUnitFailures": 48,
+    "observedAtUTC": "2026-10-12T20:41:24.663835+00:00",
+    "expectedParentHEAD": "1d208c56ed288360418e4958356c010215d1b2a4",
+    "packets": [
+      {
+        "key": "nativeEditionCatalogLifecycleProduct",
+        "ready": {
+          "path": ".local/nativeEditionCatalogLifecycleProduct/ready-source-hashes.json",
+          "sha256": "1383f8c79eef45a32dee8a25ff73eef8919712718279165253cefd5f72c07247"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/nativeEditionCatalogLifecycleProductOwnedFiles.json",
+          "sha256": "02ce0f4d2c5023d5ea5a25619ba1c8b4bd247b4b5e209c01ed3b4950400d8c79"
+        },
+        "ownedFiles": 8,
+        "privateFiles": null,
+        "sourceContracts": 13,
+        "parsers": 5,
+        "actualSourceChildPID": 49985,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/native-product-source-and-capacity-checkpoint-20261012T204124/event.json",
+      "sha256": "abd9bfc11fe3211e30fdd1d25ea321f77c38591353b31aa8c7289af08e6d928b"
     }
   }
 }

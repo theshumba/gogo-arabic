@@ -1,5 +1,11 @@
 # Complete game progress
 
+## Private construction continues without earned-parent claims, 12 October
+
+The previous goal turn made progress by saving all three original assignments. A fresh native compiler now preserves the full existing engine and vocabulary and the new download flow. Thirteen bounded source cases and five parser checks pass; the source proof correctly records42 current-place assets and100 waiting-update assets. The new actual product build is still unrun because available space has fallen below its exact capacity requirement. The ordinary300-place campaign and all16 post-story source integration continue through separately named preview construction paths, preserving normal gates and separate demo saves. Their source work is not player acceptance. One recreated unused tool cache from the already approved list was removed; Firefox1522, FFmpeg, projects and owner saves remain. Automated play-throughs stay paused and the game remains on3001.
+
+Thirty-seven districts and six manuscript pages retain controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus systems, continuing life and qualified/native/human/rights/owner requirements. The full local goal is active and unpublished.
+
 ## All current source workers are saved for manual play, 12 October
 
 The new download catalog and registration support are finished as source, with twenty focused cases and six parser checks. Root also successfully composes the exact original built Life241 source with all three earlier/current indexes and ten unchanged predecessors. The earlier file-size failure remains preserved. This is not a new game build, installed update or played ending. All three current assignments are finished and local source production now waits for owner feedback. Automatic play-throughs stay paused and the game remains on port 3001. The original whole suite still records 48 failures.
