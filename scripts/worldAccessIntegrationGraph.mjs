@@ -1,0 +1,8 @@
+import fs from 'node:fs/promises';import path from 'node:path';import {createHash} from 'node:crypto';import {build} from 'esbuild';
+// Source-only sparse overlays, never an app build or dependency/media tree copy.
+export async function worldAccessIntegrationGraph(edition,entry,{execute=true}={}){
+ const root=process.cwd(),origins=['.local/worldAccessIntegration/candidates/'+edition,'.local/continuingLifeIntegration/candidates/'+edition,'.local/nativeOfflineIntegration/preparation12/'+edition+'/source'].map(p=>path.resolve(p));let target;for(const origin of [...origins,root]){try{await fs.access(path.join(origin,entry));target=path.join(origin,entry);break;}catch{}}if(!target)throw Error('Missing sparse entry');
+ const plugin={name:'world-access-life-native-pinned-overlays',setup(b){b.onResolve({filter:/^\./},async a=>{const actual=path.resolve(path.dirname(a.importer),a.path),owner=origins.find(o=>a.importer.startsWith(o+path.sep))||root,rel=path.relative(owner,actual);for(const origin of [...origins,root])for(const ext of ['','.js','.jsx','.json']){try{await fs.access(path.join(origin,rel)+ext);return{path:path.join(origin,rel)+ext};}catch{}}return null;});}};
+ const result=await build({entryPoints:[target],bundle:true,write:false,outdir:origins[0]+'/memory-only',target:'es2022',format:'esm',platform:execute?'node':'browser',plugins:[plugin],metafile:true,logLevel:'silent'}),output=result.outputFiles.find(f=>f.path.endsWith('.js'));
+ return{entry:target,write:false,executed:execute,sha256:createHash('sha256').update(output.contents).digest('hex'),inputs:Object.keys(result.metafile.inputs),exports:execute?await import('data:text/javascript;base64,'+Buffer.from(output.contents).toString('base64')):undefined};
+}

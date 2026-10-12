@@ -1,0 +1,23 @@
+{
+  "files": [
+    "scripts/guidedBoatyardControlsV2.mjs",
+    "scripts/guidedBoatyardControlsV2.test.mjs",
+    "scripts/guidedBoatyardPrepareV2.mjs",
+    "scripts/guidedBoatyardFirefoxV2.mjs",
+    "docs/complete-game/guidedBoatyardV2Evidence.json",
+    "docs/complete-game/guidedBoatyardV2Handoff.md",
+    "docs/complete-game/guidedBoatyardV2OwnedFiles.json"
+  ],
+  "hashes": {
+    "scripts/guidedBoatyardControlsV2.mjs": "8cb53e7f69bde4596a7a4f3063cfd3eb6220818cab68e7c423b9d20e5b126f67",
+    "scripts/guidedBoatyardControlsV2.test.mjs": "007d34f37e8ac477e33b1c8cbcc7b1ed95d6b56ecf2efff74636091ff5ebc056",
+    "scripts/guidedBoatyardPrepareV2.mjs": "a5e72ed69db62a59df7d984cfd6dfb0028e828700c285e046466a4cca1983a32",
+    "scripts/guidedBoatyardFirefoxV2.mjs": "f9f97eaf6649bb114ea5c9b9b210952173ac84392817b3b83e8e4e1cc2654425",
+    "docs/complete-game/guidedBoatyardV2Evidence.json": "e1fad03bdde374b270214c3136d5767d0efa6b386325dfbc38cc61c1731ebce2",
+    "docs/complete-game/guidedBoatyardV2Handoff.md": "867f2d093eeb016cc5b31f77e11a3c3eaebb4ac2546968d364c748d94be271b2"
+  },
+  "selfHashOmitted": true,
+  "originalSignedHostsUnchanged": true,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

@@ -1,0 +1,11 @@
+@import '../../styles/variables.css';
+.host { position:absolute; inset:0; color:var(--ink-primary); }
+.host > :global([data-world-access-world]) { position:absolute; inset:0; }
+.host :global(#world-access-instructions) { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.host :global([lang="ar"]) { font-size:calc(1.75rem * var(--world-access-arabic-scale,1)) !important; line-height:2.05 !important; padding-block:.3em; direction:rtl; unicode-bidi:isolate; letter-spacing:normal; word-spacing:normal; white-space:normal; word-break:normal; overflow-wrap:normal; overflow:visible; height:auto; min-height:0; }
+.host :global([lang="ar"] span) { opacity:1 !important; }
+.host :global(input[lang="ar"]), .host :global(textarea[lang="ar"]) { min-block-size:3em; padding-block:.35em; }
+.guide { display:flex; flex-wrap:wrap; align-items:center; gap:8px; max-inline-size:100%; }
+.guide button, .settings button { min-inline-size:48px; min-block-size:48px; }
+.settings { position:absolute; z-index:4; top:max(12px,env(safe-area-inset-top)); bottom:max(12px,env(safe-area-inset-bottom)); left:max(12px,env(safe-area-inset-left)); right:max(12px,env(safe-area-inset-right)); max-inline-size:600px; margin-inline:auto; background:var(--surface-parchment); border:2px solid var(--border-gold-dark); overflow:auto; padding:12px; }
+.reduced, .reduced * { scroll-behavior:auto !important; animation:none !important; transition:none !important; }

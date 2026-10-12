@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "manifest": ".local/guidedBoatyard/preparation2/manifest.json",
+  "manifestSHA256": "7295921af11b573b5a32498795ab847ce3435feefe1b7903e3c8e685878d87c7",
+  "exactPrivateExecutableDerivatives": 2,
+  "originalSignedHostsUnchanged": true,
+  "actualRegression": {
+    "originalThreeAndNewReturningReviewGroups": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "actualGreenToolExitCode": 0,
+    "actualRedToolExitCode": 1,
+    "retainedFirstGreenFixtureFailure": true,
+    "limits": "Installed Firefox DOM fixtures, not played progress or learning evidence",
+    "proof": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-launch.json"
+  },
+  "retainedFailedWholes": [
+    {
+      "session": 74064,
+      "actualToolExitCode": 1,
+      "receipt": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/actual-reader-whole-process.json",
+      "sourceAltered": false
+    },
+    {
+      "session": 82556,
+      "actualToolExitCode": 1,
+      "receipt": ".local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-whole-process.json",
+      "sourceAltered": false,
+      "actualPublicReviewClosures": 1,
+      "creditedLearning": false
+    }
+  ],
+  "reader": {
+    "session": 74201,
+    "status": "running, actual terminal pending",
+    "district": "coastalBoatyard",
+    "profile": "reader",
+    "variant": "two-piece",
+    "evidence": ".local/guidedBoatyard/runs/reader-two-piece-v2-20261011T235655Z",
+    "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-process.json",
+    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-launch.json",
+    "acceptedDistrict": false,
+    "actualTerminalExitCode": null
+  },
+  "sceneStoreClockWrites": false,
+  "creditedLearning": false,
+  "actualPlayerAcceptance": false,
+  "releaseReady": false,
+  "published": false
+}

@@ -66,14 +66,14 @@
     "published": false
   },
   "latestGuidedBoatyardReader": {
-    "session": 82556,
+    "session": 74201,
     "status": "running, actual terminal pending",
     "district": "coastalBoatyard",
     "profile": "reader",
     "variant": "two-piece",
-    "evidence": ".local/guidedBoatyard/runs/reader-two-piece-20261011T235027Z",
-    "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-whole-process.json",
-    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-launch2.json",
+    "evidence": ".local/guidedBoatyard/runs/reader-two-piece-v2-20261011T235655Z",
+    "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-process.json",
+    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-launch.json",
     "acceptedDistrict": false,
     "actualTerminalExitCode": null
   },
@@ -88,8 +88,40 @@
     "reason": "A due-word public review hid movement guidance; exact failure screenshot/log retained",
     "acceptedDistrict": false
   },
-  "lastSourceCheckpointBeforeThisBatch": "16a7fceca890e9c85a49522bab1719090a27c6ad",
-  "currentBoatyardReaderSession": 82556,
+  "lastSourceCheckpointBeforeThisBatch": "e7aecf80e509a2109e7ac2996ec8cd3aa296822e",
+  "currentBoatyardReaderSession": 74201,
   "currentBoatyardReaderActualToolExitCode": null,
-  "wholeCurrentBoatyardReaderAcceptance": false
+  "wholeCurrentBoatyardReaderAcceptance": false,
+  "retainedBoatyardFailures": [
+    {
+      "session": 74064,
+      "actualToolExitCode": 1,
+      "receipt": ".local/complete-game-evidence/coastalBoatyard-after-whole-arrival-20261011T232730Z/actual-reader-whole-process.json",
+      "sourceAltered": false
+    },
+    {
+      "session": 82556,
+      "actualToolExitCode": 1,
+      "receipt": ".local/complete-game-evidence/guided-boatyard-20261011T235027Z/actual-reader-whole-process.json",
+      "sourceAltered": false,
+      "actualPublicReviewClosures": 1,
+      "creditedLearning": false
+    }
+  ],
+  "worldAccessIntegration": {
+    "namespace": "worldAccessIntegration",
+    "ownedFilesExact": 22,
+    "allowlist": "docs/complete-game/worldAccessIntegrationOwnedFiles.json",
+    "allowlistSHA256": "60c5a6adbeb28b5ea133f73cea5c379e5af280b84f31dd1ab83466557a3ed48c",
+    "privateReceipt": ".local/worldAccessIntegration/ready-source-hashes.json",
+    "privateReceiptSHA256": "f7ca3c87aa4f521eb19e6b0e74a8379cc675be8078d37d0f3a28c11471fe5a75",
+    "retainedPrivatePins": 33,
+    "rootPrivateRowsChecked": 33,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualNodeChecks": 10,
+    "actualMountedChecks": 9,
+    "actualBrowser": false,
+    "actualPlayerAcceptance": false
+  }
 }
