@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "namespace": "boatyardTargetPointerContinuation",
+  "sourceOnly": true,
+  "diagnosticOnly": true,
+  "files": [
+    "docs/complete-game/boatyardTargetPointerContinuationHandoff.md",
+    "scripts/boatyardTargetPointerContinuation.mjs",
+    "scripts/boatyardTargetPointerContinuationCore.mjs",
+    "scripts/boatyardTargetPointerContinuationFixture.mjs",
+    "scripts/boatyardTargetPointerContinuationFreeze.mjs",
+    "scripts/boatyardTargetPointerContinuationPrepare.mjs",
+    "scripts/boatyardTargetPointerContinuationRun.mjs",
+    "scripts/boatyardTargetPointerContinuationSource.mjs",
+    "scripts/boatyardTargetPointerContinuationTrace.mjs",
+    "docs/complete-game/boatyardTargetPointerContinuationOwnedFiles.json"
+  ],
+  "hashes": {
+    "docs/complete-game/boatyardTargetPointerContinuationHandoff.md": "9bb42527aca7097efdbd46bc24108997863237c3924d4014d4d93a9fcf6ae875",
+    "scripts/boatyardTargetPointerContinuation.mjs": "80b0d80fafa1030d073b9ddc60eae8c1867831e6224f3b60a43136923c5bd1a7",
+    "scripts/boatyardTargetPointerContinuationCore.mjs": "8edabf7e0e1e1eb55cec601399ab478b6f288d7702e82adce2748cc8567913d5",
+    "scripts/boatyardTargetPointerContinuationFixture.mjs": "3189f14f88bac3127550190f4ed4e23785a6b94cfc7e6d43f28690090839d4f6",
+    "scripts/boatyardTargetPointerContinuationFreeze.mjs": "231b1df86f9cd86a1020541145ab39a584c08ceef64df253b6d693bf21f2979b",
+    "scripts/boatyardTargetPointerContinuationPrepare.mjs": "6d5ccc89c7a7d35aa3f1ef54af3aaf436e7aa3d6a0670073182c8bcf4bd8ec43",
+    "scripts/boatyardTargetPointerContinuationRun.mjs": "c8fe5f9efde31250fcc8b38d01f6ecdb889f14b51c72f7e05d9511d0c9758a4f",
+    "scripts/boatyardTargetPointerContinuationSource.mjs": "8acff9ce5f7bbc39d2431c3e051ea8cee98ea674e2155c6587f496cf759240e4",
+    "scripts/boatyardTargetPointerContinuationTrace.mjs": "a291c9d2e6043547505226e56cdc73608bc441995ec6fbb4cfa4355fe8b4ce96"
+  },
+  "privateNamespace": ".local/boatyardTargetPointerContinuation",
+  "runtimeCandidate": null,
+  "normalSuccessorVersion": null,
+  "activeLetters13Excluded": true,
+  "actualWholeJourney": false,
+  "published": false
+}

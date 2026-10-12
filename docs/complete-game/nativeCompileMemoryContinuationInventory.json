@@ -1,0 +1,225 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/nativeCompileMemoryContinuation/actual-engine-api/child.json": {
+      "sha256": "f1eae2ce03112e51a9ec113d89f2c23acc6af2ce006b102ff35521fc93280eca",
+      "bytes": 816
+    },
+    ".local/nativeCompileMemoryContinuation/actual-engine-api/child.json.started.json": {
+      "sha256": "40a52341665c531036e4e3daf8399252feeeec44a3f6f08e08d0a1a38cd2c480",
+      "bytes": 488
+    },
+    ".local/nativeCompileMemoryContinuation/actual-engine-api/launch-tool.json": {
+      "sha256": "ffc7d5befb8e801deff01fec42d6964d895d88bce9a5872d44fefe961e023841",
+      "bytes": 347
+    },
+    ".local/nativeCompileMemoryContinuation/actual-engine-api/raw.log": {
+      "sha256": "79313bc4a8ddbe7b4ed9123abaa17797b36349267e67546b1298ab588db335fe",
+      "bytes": 233
+    },
+    ".local/nativeCompileMemoryContinuation/actual-engine-api/terminal-tool.json": {
+      "sha256": "ffc7d5befb8e801deff01fec42d6964d895d88bce9a5872d44fefe961e023841",
+      "bytes": 347
+    },
+    ".local/nativeCompileMemoryContinuation/actual-json/child.json": {
+      "sha256": "1dfdc27cdfbe155416859949905d7c2e27f477ba15cb2a18b42b994951306e58",
+      "bytes": 807
+    },
+    ".local/nativeCompileMemoryContinuation/actual-json/child.json.started.json": {
+      "sha256": "9df1af25805bff8872ac99810b33e904e85c2706841536411bcb1753460344d1",
+      "bytes": 479
+    },
+    ".local/nativeCompileMemoryContinuation/actual-json/launch-tool.json": {
+      "sha256": "9605fb2e47ddcd076fdf28e11ebf34c587f9a15fda629ba06ebfeaeb92111f10",
+      "bytes": 130
+    },
+    ".local/nativeCompileMemoryContinuation/actual-json/raw.log": {
+      "sha256": "9c1edcfb954cb90bd7d356ebc39d51eab6e9045d8d5c5d4c98dda9da421de798",
+      "bytes": 1305
+    },
+    ".local/nativeCompileMemoryContinuation/actual-json/terminal-tool.json": {
+      "sha256": "1948adf411d75cb42ed519295901ee1e3a6381a629c6e6416d38c13e1a6ef47e",
+      "bytes": 341
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-minified/child.json": {
+      "sha256": "2239c3c7cb8f8d36673b265192f4de3d752181750b4b4ced88dfc756501801e9",
+      "bytes": 819
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-minified/child.json.started.json": {
+      "sha256": "31d0def7cd4f42a418dc71d56133d8888ccd5ba05092bcf44fd9c1b1fc86669e",
+      "bytes": 490
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-minified/launch-tool.json": {
+      "sha256": "b59ef168c438576f5bf16424425bfd29cd97d3786543ef5670f089234d0a3549",
+      "bytes": 131
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-minified/raw.log": {
+      "sha256": "dcc2161943cac7d6d4056ea7d6b9f1f0956c12317740cd89ef2692cf9cb0f524",
+      "bytes": 1315
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-minified/terminal-tool.json": {
+      "sha256": "2d71e9c9ef8b8a4748ff1a0885f7b6010fbc6503337979b2f7a8981d5413ac74",
+      "bytes": 352
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original/child.json": {
+      "sha256": "1272f20c784736b013db175ca5475988220fa20abb93843ded685e589266a5d1",
+      "bytes": 818
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original/child.json.started.json": {
+      "sha256": "70b10faf89dfd62f82a8d54c8dce1f42039d3a075e4ad625f33b8b5af580c9e5",
+      "bytes": 490
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original/launch-tool.json": {
+      "sha256": "ef0ca9d887c3332c6f5ae80847b4d6194fed376e87f28eaa26108c50e0e8f6e1",
+      "bytes": 352
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original/raw.log": {
+      "sha256": "899625474dde39d8d81a9964788d44e2895021a83169906a2d69189098871f69",
+      "bytes": 4369
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original/terminal-tool.json": {
+      "sha256": "ef0ca9d887c3332c6f5ae80847b4d6194fed376e87f28eaa26108c50e0e8f6e1",
+      "bytes": 352
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original02/child.json": {
+      "sha256": "c81f9591508cb283d90dbdd9a434dce87dcd6f0adaccd2722060f2ddd2b56848",
+      "bytes": 820
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original02/child.json.started.json": {
+      "sha256": "65f70de6daceb95067449c9eec7da3099ae75af67bc389eff2de11a87c2eda41",
+      "bytes": 492
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original02/launch-tool.json": {
+      "sha256": "3184e6e7336d45e12e6bb3663b2a6650aa25a60fd6e36eaed141818e5409eaaf",
+      "bytes": 354
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original02/raw.log": {
+      "sha256": "83712f78e60b092b8407cca914e98653973d0e32fb2a97a89a9ab7701671aeae",
+      "bytes": 3529
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original02/terminal-tool.json": {
+      "sha256": "3184e6e7336d45e12e6bb3663b2a6650aa25a60fd6e36eaed141818e5409eaaf",
+      "bytes": 354
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original03/child.json": {
+      "sha256": "d0d89294907a906143711eb0252edb8230a108670d6af055a60f9e8f7952cad6",
+      "bytes": 829
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original03/child.json.started.json": {
+      "sha256": "f28c6a1974e25c293429aab5e6a40c50b35742b45bcaa0513d14897334998d3b",
+      "bytes": 492
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original03/launch-tool.json": {
+      "sha256": "9ddcef90483a6bf77c7c0158937c40d49e6c32a7f08737e541764f60e2519bc7",
+      "bytes": 131
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original03/raw.log": {
+      "sha256": "59ee5ff4ad39d8c62e2feaaf944b2ffb561bf3630f322f98a4ce6c33979d73ff",
+      "bytes": 7418
+    },
+    ".local/nativeCompileMemoryContinuation/actual-phaser-original03/terminal-tool.json": {
+      "sha256": "134d3c4126324b2441361bc6c6640fedde0ae66a98d6be6f86a04d550f4ea674",
+      "bytes": 364
+    },
+    ".local/nativeCompileMemoryContinuation/actual-source/child.json": {
+      "sha256": "0c30c51ef5b6c5d608a4a6fc8ebd7c40ce34ecfc3342523d22c452540eade1c6",
+      "bytes": 805
+    },
+    ".local/nativeCompileMemoryContinuation/actual-source/child.json.started.json": {
+      "sha256": "eb09d636149f1763eaa4c038fe2a4398862fd88226e829ad858c19ce62794746",
+      "bytes": 477
+    },
+    ".local/nativeCompileMemoryContinuation/actual-source/launch-tool.json": {
+      "sha256": "7d36e2f65ef2c7063e9a8bcd637d65f363ac7f807b53ac4347c98406eea73515",
+      "bytes": 342
+    },
+    ".local/nativeCompileMemoryContinuation/actual-source/raw.log": {
+      "sha256": "fd9845fe1699cf4403ffa39787b77e77bfe9bfaf2a82d40f6a9969f4d3b2ad6e",
+      "bytes": 243
+    },
+    ".local/nativeCompileMemoryContinuation/actual-source/terminal-tool.json": {
+      "sha256": "7d36e2f65ef2c7063e9a8bcd637d65f363ac7f807b53ac4347c98406eea73515",
+      "bytes": 342
+    },
+    ".local/nativeCompileMemoryContinuation/compiler-candidate/scripts/nativeStreamingApplicationCompile.mjs": {
+      "sha256": "27254cd5f5d73360db93ad43ec6d49e97f8849327b20a19d74b2c307af4127e5",
+      "bytes": 6301
+    },
+    ".local/nativeCompileMemoryContinuation/engine-api01/proof.json": {
+      "sha256": "175623bfb8307695f8da82c60f74a469577dc51dc97bf3a1046a2be0498e8957",
+      "bytes": 7337
+    },
+    ".local/nativeCompileMemoryContinuation/freeze-source-proof.json": {
+      "sha256": "dc17acbbb287f9b58dddf7304bc656ec504764f61139b485612d50024c4f7bb5",
+      "bytes": 9293
+    },
+    ".local/nativeCompileMemoryContinuation/json-shape01/proof.json": {
+      "sha256": "205854777fecba5d8c68a598298152e844ab2d4e929a5aaaa2df590cfb0fe58f",
+      "bytes": 2824
+    },
+    ".local/nativeCompileMemoryContinuation/life19-frozen-reference.json": {
+      "sha256": "90a75b84e3ba2e6393c716ee50a3aa4ad6019ceed9bc883149bde6864152babd",
+      "bytes": 9533
+    },
+    ".local/nativeCompileMemoryContinuation/manifest.json": {
+      "sha256": "c93403e4e2881b70e039dee4a922eca136de86900e5ab4972f397a3dd5abcdab",
+      "bytes": 5053
+    },
+    ".local/nativeCompileMemoryContinuation/phaser-minified01/proof.json": {
+      "sha256": "e7a0950532cabef0da05e0c497ef98fccc4a8188f07dc314646cfe9a47b33d14",
+      "bytes": 3555
+    },
+    ".local/nativeCompileMemoryContinuation/protected-before.json": {
+      "sha256": "d74d796936f1eacc4667387f635715eb1001b4b8e008cc0efddc573501cf229f",
+      "bytes": 12869
+    },
+    ".local/nativeCompileMemoryContinuation/retained-diagnostic-v1.mjs": {
+      "sha256": "1a484c0d4b8d0dcc42ddc8d16bdee5ab6c7a8701bce5c397bf3d837e1da852f5",
+      "bytes": 4910
+    },
+    ".local/nativeCompileMemoryContinuation/retained-diagnostic-v2.mjs": {
+      "sha256": "91e7f07b16e3f96ce1ed09fd3c6f2ec4da560549c8a1ba3062727bb6921ca346",
+      "bytes": 5004
+    },
+    ".local/nativeCompileMemoryContinuation/retained-prepare01/actual-tool-excerpt.json": {
+      "sha256": "3f115a7b7c2349417c992092b030e8cd2512a06f1baa102aee9cfb8e486323c4",
+      "bytes": 227
+    },
+    ".local/nativeCompileMemoryContinuation/retained-prepare01/nativeCompileMemoryContinuationPrepare.mjs": {
+      "sha256": "e26a3d3288fa9f230d648bcf95b76ed07bd6f303709f79e6c1ddeb967480eef7",
+      "bytes": 7069
+    },
+    ".local/nativeCompileMemoryContinuation/retained-prepare01/nativeCompileMemoryContinuationRecipes.mjs": {
+      "sha256": "11653c14c731f6669e1725921cb421055a45935931696790c810406d4f49bce9",
+      "bytes": 4593
+    },
+    ".local/nativeCompileMemoryContinuation/source-config/config.mjs": {
+      "sha256": "0a66d4075b78a6d0d3add041bab2a6f1651e3cc857e42acbdc95cc2af72c0456",
+      "bytes": 8495
+    },
+    ".local/nativeCompileMemoryContinuation/source-config/declaration.json": {
+      "sha256": "860a9107616f727ba9f77f5a38b58e1a4fb1c23afbdd3c8d84d39dfeeca37467",
+      "bytes": 804
+    },
+    ".local/nativeCompileMemoryContinuation/source01/inputs.json": {
+      "sha256": "582036a67d147016ab1c5de7e48185458819b4f32f4b8fbe165bea19f2d9f27a",
+      "bytes": 2146
+    },
+    ".local/nativeCompileMemoryContinuation/source01/proof.json": {
+      "sha256": "cd8d5e49ed82ee33fdc7dd7ee7ffd73f664d936d966045d8224ba17b21ec93de",
+      "bytes": 2684
+    }
+  },
+  "privateCount": 52,
+  "logicalBytes": 124470,
+  "sourceAndMediaCopies": 0,
+  "actualRootCopies": 0,
+  "largeSnapshotCopies": 0,
+  "excludedFutureActualRootNamespaces": [
+    "root-compiles",
+    "final-actual-receipts"
+  ],
+  "actualNewCompile": false,
+  "actualWholeJourney": false,
+  "published": false
+}
