@@ -2818,3 +2818,11 @@ The five optional learning paths joined the larger source world with their exist
 Available space fell below one gigabyte again. Small source-only helpers preserve the original limits and leave a half-gigabyte reserve; the full game build still keeps its larger unchanged reserve. A Firefox shortcut generator is prepared but has not created or opened a shortcut. The game on3001 and player saves stay untouched, automatic play-throughs stay paused, and everything remains local.
 
 Where the story stands: the full promise remains unfinished, with30 main pieces and the existing player, qualified language, rights and owner requirements still open.
+
+### 292. The full source world joins up
+
+The six profession paths, five Focus paths, later home and city introductions now join the same private source world. The loading work retains all384 rooms and388 people while dividing the character picture into three smaller pages. The final combined source checks pass, and the helpers stop with their files and failures preserved.
+
+The larger build still needs more room than the computer currently has. It was not attempted, and the new Firefox shortcut waits for the actual product. A read-only request confirms that the existing game on3001 and the furthest genuinely played save are unchanged. Melusi can keep playing that version while the capacity reply is pending. Everything remains local and unpublished.
+
+Where the story stands: all selected source packets are saved; the whole game remains unfinished, with30 main acceptance pieces and the existing language, human, rights, systems and owner requirements still open.

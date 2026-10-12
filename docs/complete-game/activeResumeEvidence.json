@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "0df479446c36d608304677dd08696856d53da15a",
+  "currentLocalCheckpoint": "ceee356c41759ea56f32fae076c691769329dfae",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -396,10 +396,7 @@
       "published": false
     }
   },
-  "activeWorkers": [
-    "Profession final source packet sealing",
-    "Final streaming source composition over exact historical parent"
-  ],
+  "activeWorkers": [],
   "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
   "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
   "independentPlayedArrivalCohortSHA256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c",
@@ -6222,6 +6219,88 @@
     "event": {
       "path": ".local/complete-game-evidence/focus-paths-audio-source-checkpoint-20261012T2206Z/event.json",
       "sha256": "1546b96929b222f70dc885c598c9013228335cf497f76769c99d0e2e16f6ef94"
+    }
+  },
+  "professionStreamingFinalSourceSaved20261012T2210Z": {
+    "kind": "profession-streaming-and-six-layer-final-source-checkpoint",
+    "sourceOnly": true,
+    "actualFinalSourcePreparationExitCode": 0,
+    "actualFinalSourceCases": 18,
+    "sourceParsedModules": 1217,
+    "sourceMaps": 384,
+    "sourceRoles": 388,
+    "privateMediaFiles": 7582,
+    "declaredPrivateMediaBytes": 493183234,
+    "actualNewProductCompiled": false,
+    "actualNewProductBuildAttempted": false,
+    "sourceAvailableBytesBeforeProduct": 811106304,
+    "requiredProductAdmissionBytes": 2170904834,
+    "fullProductReserveBytesUnchanged": 1610612736,
+    "newPrivateServerStarted": false,
+    "desktopShortcutCreated": false,
+    "owner3001HTTPStatus": 200,
+    "owner3001HTMLExact": true,
+    "genuineFurthestPlayedBackupExact": true,
+    "availableBytesBeforeCheckpoint": 798740480,
+    "predictedCheckpointBytesWithHeadroom": 91809859,
+    "allThreeWorkersStopped": true,
+    "observedAtUTC": "2026-10-12T22:10:59.078592+00:00",
+    "expectedParentHEAD": "ceee356c41759ea56f32fae076c691769329dfae",
+    "packets": [
+      {
+        "key": "professionDepthFinalSource",
+        "ready": {
+          "path": ".local/complete-game-evidence/profession-streaming-final-source-checkpoint-20261012T2210Z/profession-ready-wrapper.json",
+          "sha256": "65567c41dec1bcc7d9a374f96106c5c686ca34caaa94db51b9c5ec085719e668"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/profession-streaming-final-source-checkpoint-20261012T2210Z/profession-owned-wrapper.json",
+          "sha256": "15e983259d970feae1dd819b79e02b2faa5cae13fc8993241865c4dda57cdc1d"
+        },
+        "ownedFiles": 7,
+        "privateFiles": 102,
+        "sourceContracts": 27,
+        "parsers": 11,
+        "actualSourceChildPID": 64237,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "campaignStreamingFinalSource",
+        "ready": {
+          "path": ".local/complete-game-evidence/profession-streaming-final-source-checkpoint-20261012T2210Z/streaming-ready-wrapper.json",
+          "sha256": "0b287a12851916c42adb114b9491255fb747c1269f49028a754b33354f18ca1d"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/profession-streaming-final-source-checkpoint-20261012T2210Z/streaming-owned-wrapper.json",
+          "sha256": "f000169beac51b96fc400ff677e2576f3936847d792d4fcddaedfdcd88f2d1e6"
+        },
+        "ownedFiles": 7,
+        "privateFiles": 41,
+        "sourceContracts": 13,
+        "parsers": 5,
+        "actualSourceChildPID": 64339,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/profession-streaming-final-source-checkpoint-20261012T2210Z/event.json",
+      "sha256": "879f735dd65330536898e7cd21a2782fe0a71fd3feaa4948a0ac32eee16b5fe4"
     }
   }
 }

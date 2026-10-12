@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "ownership": {
+    "scripts": [
+      "scripts/professionDepthCompletePreviewTemplates.mjs",
+      "scripts/professionDepthCompletePreviewCompose.mjs",
+      "scripts/professionDepthCompletePreviewCheck.mjs",
+      "scripts/professionDepthCompletePreviewBoundedSource.mjs",
+      "scripts/professionDepthCompletePreviewSeal.mjs"
+    ],
+    "docs": [
+      "docs/complete-game/professionDepthCompletePreview.md",
+      "docs/complete-game/professionDepthCompletePreviewOwnedFiles.json"
+    ],
+    "privatePrefix": ".local/professionDepthCompletePreview/"
+  },
+  "scripts": [
+    {
+      "path": "scripts/professionDepthCompletePreviewTemplates.mjs",
+      "sha256": "a948b24ed642f9ec74feed327b87d9b941a83b09d829a4a44267b1591b7759e5"
+    },
+    {
+      "path": "scripts/professionDepthCompletePreviewCompose.mjs",
+      "sha256": "6c9a5bdc28ff42b9497534d8879328c9ebbcaa096ba5bb939717e5c888c0b59e"
+    },
+    {
+      "path": "scripts/professionDepthCompletePreviewCheck.mjs",
+      "sha256": "ffe00ceffe55d76aab334769ebc8a4666a57087c8e101c8df41fdeb1eb3a5b85"
+    },
+    {
+      "path": "scripts/professionDepthCompletePreviewBoundedSource.mjs",
+      "sha256": "f9c7897ba28eadcb483469dbacda1a8b93922988556a524904a1558a6d53cebf"
+    },
+    {
+      "path": "scripts/professionDepthCompletePreviewSeal.mjs",
+      "sha256": "bf4d2f70711a2596009f7941c80c0eecf164f3d6015965e46eb57ae6232acc80"
+    }
+  ],
+  "handoff": {
+    "path": "docs/complete-game/professionDepthCompletePreview.md",
+    "sha256": "ae03866520bd4992f4ca79263de7830ee86923ef1971d71424d91e092d93acc4"
+  },
+  "sourceOnly": true,
+  "allExistingFilesReadOnly": true,
+  "main3001Unchanged": true,
+  "ownerSixUnchanged": true,
+  "otherSealedCastJarHomeFocusUnchanged": true,
+  "actualGit": false,
+  "actualBrowser": false,
+  "actualBuild": false,
+  "actualPlayed": false,
+  "ownerAcceptance": false
+}
