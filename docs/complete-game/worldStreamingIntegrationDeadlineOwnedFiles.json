@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "ownership": "Only these new worldStreamingIntegrationDeadline files and private namespace. All legacy tests, production files and guards remain unowned and frozen.",
+  "sourceOnly": true,
+  "files": [
+    {
+      "file": "docs/complete-game/worldStreamingIntegrationDeadlineEvidence.json",
+      "sha256": "3a689b3946da4baf0ad6bf3c5e471a0670814ed9d62d92d788cf0be85316f68d",
+      "bytes": 5875
+    },
+    {
+      "file": "docs/complete-game/worldStreamingIntegrationDeadlineHandoff.md",
+      "sha256": "10f1ebe16283abae9220dc141f5a8fa77cf66988dfcfb03c5be599e9f65cec29",
+      "bytes": 3085
+    },
+    {
+      "file": "docs/complete-game/worldStreamingIntegrationDeadlineResources.json",
+      "sha256": "9d2ea535f91ad3a632d9e4f0f21b8b89936b4125d87a8b4fe6e3523b93497377",
+      "bytes": 1653
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationDeadlineFreeze.mjs",
+      "sha256": "35ea92d6a0358f728c7d1b826ed3bc40878edee4f24346546e51db60d0d0b690",
+      "bytes": 5374
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationDeadlineRun.mjs",
+      "sha256": "01fdda6678310b55f4ed4b63fcc0d83d7f4404af4c2c125654456ffc82311269",
+      "bytes": 2046
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationDeadlineSetup.mjs",
+      "sha256": "20615152493fca4623ac6c5eb95acdfdc2f44d49850026046ccd9aef336b573f",
+      "bytes": 677
+    },
+    {
+      "file": "scripts/worldStreamingIntegrationDeadlineTestConfig.mjs",
+      "sha256": "ddf54f95f24623df870a325cd0190db1bda3c08c255fb5245092b6ba6f36127e",
+      "bytes": 961
+    },
+    {
+      "file": "src/services/worldStreamingIntegrationDeadline.test.js",
+      "sha256": "63dd2627c4999a408561021141963b10327e6c4c2fbf5e3deabb87c10c0af3ed",
+      "bytes": 9292
+    }
+  ],
+  "fileCountIncludingSelf": 9,
+  "self": "docs/complete-game/worldStreamingIntegrationDeadlineOwnedFiles.json",
+  "selfExcludedFromHashes": true,
+  "privateInventory": {
+    "path": ".local/worldStreamingIntegrationDeadline/private-inventory.json",
+    "sha256": "d23a9f43b3ecb5c41edcd61e6f65aa353082edb31e734707b1a41e0b304f6217",
+    "files": 10
+  },
+  "protectedReceipt": {
+    "path": ".local/worldStreamingIntegrationDeadline/protected-after.json",
+    "sha256": "cb39e5c41106bfebd61d6bc74262a6cdc966e3964bff0504e42a286fd6d17248",
+    "immutableExactFiles": 44,
+    "ownerSixExact": true,
+    "fixtureFiles": 89
+  },
+  "root9ExternalObservations": [],
+  "originalTestEdited": false,
+  "originalTestTransformed": false,
+  "originalGuardsRefreshed": false,
+  "timeoutRaised": false,
+  "skippedAssertions": false,
+  "actualBrowser": false,
+  "actualBuild": false,
+  "sharedApplication": false,
+  "fullSuiteRerun": false
+}

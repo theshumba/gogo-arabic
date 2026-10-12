@@ -1,0 +1,69 @@
+{
+  "sourceOnly": true,
+  "actualSourceChanged": false,
+  "actualLearnerEvidenceChanged": false,
+  "observedSourceToolID": "d05f72",
+  "observedSourceToolExitCode": 0,
+  "actualImportObservation": {
+    "path": ".local/complete-game-evidence/current-palace-noun-collision-20261012T1940/actual-palace-source-collisions.json",
+    "sha256": "db1b249ddecccff9efb326a3da772185ef1415a6d8b63e2d5f19615ffd799bec"
+  },
+  "currentInputPins": {
+    "src/data/oasis/roadCurriculum.js": "54e1fa72f90d442f9e649f20e13eac6c854548ed64d6811680fa081b59533fe7",
+    "src/data/oasis/palaceArrivalWords.js": "b94684a2f5afda463b79f184f5ffb512ee04e0477dfecfc194273285e74442ab",
+    "src/data/oasis/palaceChanceryWords.js": "1109a16a37a4f89613e59967eddd1392c2db4b06e98ded60a3c0771b2659b8a6",
+    "src/data/oasis/palaceGalleryWords.js": "a8d361dd53afeaec4db75d32c33f8d666617d5198391cf51b37aa460e991c54c",
+    "src/data/oasis/palaceGardensWords.js": "9782bbbebda23dcad309967aa6966dcb361c488185b92924094036ae8429409c",
+    "src/data/oasis/palaceCouncilWords.js": "e52aed95d13b1541b346730bfe53f4143b3712070c07d378c11d5587d837a110",
+    "src/data/oasis/palaceAudienceWords.js": "85c3f0ea65af21c874f792daf27478a2ff33f014a15b924528e299b455ea54e6",
+    "docs/complete-game/palaceChanceryLexicon.json": "2022e28f7e8041c4f86f87fe1b1bd9512a7a911c1f6a0071f53d0ebd5d411cca",
+    "docs/complete-game/palaceGardensLexicon.json": "58fe2f66c3ef7410c3682108151dace683fe91a6586c077b24128924929423c1",
+    "docs/complete-game/palaceAudienceLexicon.json": "2fcb8d2c81dd594fc0fb1f8f5981f764778088e583e1f1ac80438130d49bcf55",
+    "docs/complete-game/coastalArrivalLexicon.json": "154de767d80cb97226ba3fd234acd32decc3254646b9605740fdd07235d8a306",
+    "docs/complete-game/coastalBoatyardLexicon.json": "cc0194a4017970357c01d32448e73279d3108dc4a6cc2793ec2fb5087b154732"
+  },
+  "exactMarkedDuplicates": 2,
+  "normalizerCollisionsWithDifferentMarkedForms": 1,
+  "rows": [
+    {
+      "district": "chancery",
+      "wordID": "palaceChanceryExpression",
+      "earlierID": "abbara",
+      "wordForm": "\u0639\u0650\u0628\u064e\u0627\u0631\u064e\u0629\u064c",
+      "earlierForm": "\u0639\u064e\u0628\u064e\u0651\u0627\u0631\u064e\u0629\u064c",
+      "exactMarkedFormCollision": false,
+      "stripAllMarksCreatesCollision": true,
+      "wordSource": "docs/complete-game/palaceChanceryLexicon.json:words.palaceChanceryExpression",
+      "earlierSource": "docs/complete-game/coastalArrivalLexicon.json:words.abbara",
+      "qualifiedLanguageReview": "pending"
+    },
+    {
+      "district": "gardens",
+      "wordID": "palaceGardensMaintenance",
+      "earlierID": "siyana",
+      "wordForm": "\u0635\u0650\u064a\u064e\u0627\u0646\u064e\u0629\u064c",
+      "earlierForm": "\u0635\u0650\u064a\u064e\u0627\u0646\u064e\u0629\u064c",
+      "exactMarkedFormCollision": true,
+      "stripAllMarksCreatesCollision": false,
+      "wordSource": "docs/complete-game/palaceGardensLexicon.json:words.palaceGardensMaintenance",
+      "earlierSource": "docs/complete-game/coastalBoatyardLexicon.json:words.siyana",
+      "qualifiedLanguageReview": "pending"
+    },
+    {
+      "district": "audience",
+      "wordID": "palaceAudienceFrame",
+      "earlierID": "itar",
+      "wordForm": "\u0625\u0650\u0637\u064e\u0627\u0631\u064c",
+      "earlierForm": "\u0625\u0650\u0637\u064e\u0627\u0631\u064c",
+      "exactMarkedFormCollision": true,
+      "stripAllMarksCreatesCollision": false,
+      "wordSource": "docs/complete-game/palaceAudienceLexicon.json:words.palaceAudienceFrame",
+      "earlierSource": "docs/complete-game/coastalBoatyardLexicon.json:words.itar",
+      "qualifiedLanguageReview": "pending"
+    }
+  ],
+  "correctionRequired": "Two newly allocated terms need deliberate canonical reuse reconciliation. The Chancery comparator must preserve meaningful marks rather than treating different full forms as exact duplicates. Frozen allocation/old guard evidence remains unchanged.",
+  "actualParent": false,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "installedVersions": {
+    "vitest": "3.2.4",
+    "@vitest/runner": "3.2.4",
+    "phaser": "3.90.0",
+    "fake-indexeddb": "6.2.5",
+    "jsdom": "25.0.1"
+  },
+  "installedAPIReferences": [
+    {
+      "file": "node_modules/@vitest/runner/dist/index.d.ts",
+      "purpose": "Installed beforeEach registration order and TestContext argument"
+    },
+    {
+      "file": "node_modules/@vitest/runner/dist/tasks.d-CkscK4of.d.ts",
+      "purpose": "Installed task.file.filepath, task.suite and TestContext.task types; setupFiles list sequence"
+    },
+    {
+      "file": "node_modules/@vitest/runner/dist/chunk-hooks.js",
+      "purpose": "Installed sequential setup import implementation"
+    },
+    {
+      "file": "node_modules/vitest/dist/config.d.ts",
+      "purpose": "Installed defineConfig API"
+    },
+    {
+      "file": "node_modules/fake-indexeddb/build/esm/lib/scheduling.js",
+      "purpose": "Actual asynchronous IndexedDB transaction scheduling outside the fake deadline clock"
+    }
+  ],
+  "reuse": [
+    "Existing default vitest.config.js and src/test/setup.js without modification",
+    "Frozen legacy integration test and installed Phaser LoaderPlugin/File/Texture/Image/SpriteSheet source APIs",
+    "Existing WorldContentPacks manifest SHA verification, atomic storage, state transitions and real-ended audio service",
+    "Frozen preparation12 current231 native index and actual local PNG/WAV bytes",
+    "Existing canonical caUnderstood to mhUnderstood recording reuse"
+  ],
+  "newExternalResources": 0,
+  "network": false,
+  "purchases": false,
+  "acceptance": "Source fixture evidence only"
+}

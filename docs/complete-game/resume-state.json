@@ -1313,7 +1313,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "10ad0019bfe379c75a207406209cd51945ee5705",
+  "currentLocalCheckpoint": "bdd2df07f6250c5770d78a0108c598bd0f35b86b",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -4928,6 +4928,137 @@
     "event": {
       "path": ".local/complete-game-evidence/native-public-ending-final-source-checkpoint-20261012T1929/event.json",
       "sha256": "9bae3647e138392bd4d6ae8de9749db2f4c6a709f6dffece39451a7baa17078c"
+    }
+  },
+  "deadlineClockAndPalaceCollisionSource20261012": {
+    "previousGoalTurnClassification": "progress: three local source checkpoints, actual historical file recovery and source execution evidence changed authoritative state",
+    "deadlineHarness": {
+      "actualSourceSuccessor": {
+        "exitCode": 0,
+        "passed": 12,
+        "failed": 0,
+        "skipped": 0,
+        "unchangedOriginalChecks": 7,
+        "successorChecks": 5,
+        "childPID": 45136,
+        "toolChunkID": "4d197e",
+        "process": {
+          "path": ".local/worldStreamingIntegrationDeadline/actual-successor-first-process.json",
+          "sha256": "1b7939b77635b6b7710250ba3e91454c0d19a35f7aa65d1e509bed466c5d6923"
+        },
+        "tool": {
+          "path": ".local/worldStreamingIntegrationDeadline/actual-successor-first-tool.json",
+          "sha256": "4d6e844bb9ffc72ddf1d776739681515c0324fb73b9637d2ad166201a99e16cc"
+        },
+        "raw": {
+          "path": ".local/worldStreamingIntegrationDeadline/actual-successor-first.log",
+          "sha256": "2fc6f8658210ea0e56934500b2e50489dcbca1902d79a610381c566e72c1138b"
+        }
+      },
+      "actualUnmodifiedDefault": {
+        "exitCode": 1,
+        "passed": 6,
+        "failed": 1,
+        "skipped": 0,
+        "childPID": 45209,
+        "toolChunkID": "d40b8b",
+        "process": {
+          "path": ".local/worldStreamingIntegrationDeadline/actual-default-seven-process.json",
+          "sha256": "db4864f39ef6f5a298047aa8abb0d6c5c8053d48e686c20086460f1871cb77ec"
+        },
+        "tool": {
+          "path": ".local/worldStreamingIntegrationDeadline/actual-default-seven-tool.json",
+          "sha256": "91bd6402ffc75b358f7ff22ec9713bb7b57569bf499918f570ba752c2f6a8eb4"
+        },
+        "raw": {
+          "path": ".local/worldStreamingIntegrationDeadline/actual-default-seven.log",
+          "sha256": "77f7b54786ba64525d0585fde577f568664dd1916d908802a198184286dc134b"
+        }
+      },
+      "originalTestUnchanged": true,
+      "productionUnchanged": true,
+      "sourceOptInOnly": true,
+      "fullSuiteRerun": false
+    },
+    "actualPalaceWordCollision": {
+      "sourceReport": {
+        "path": "docs/complete-game/palaceNounCollisionCurrent.json",
+        "sha256": "c247567a4e57c6be81d4e3ed7841a2bda46c90564f69938181409d48bc8d04f3"
+      },
+      "exactMarkedDuplicates": 2,
+      "differentMarkedFormNormalizerCollision": 1,
+      "actualSourceImport": {
+        "path": ".local/complete-game-evidence/current-palace-noun-collision-20261012T1940/actual-palace-source-collisions.json",
+        "sha256": "db1b249ddecccff9efb326a3da772185ef1415a6d8b63e2d5f19615ffd799bec"
+      },
+      "actualVocabularyChanged": false,
+      "actualLearningEvidenceChanged": false,
+      "qualifiedLanguageReview": "pending"
+    },
+    "wholeHistoricalUnitFailures": 48,
+    "currentSourceWorkers": [
+      "native_edition_updates",
+      "native_transport_recovery",
+      "ending_save_schema"
+    ],
+    "actualNewGame": false,
+    "automaticPlayThroughState": "paused, awaiting owner feedback",
+    "retainedRootPreparationFailure": {
+      "tool": {
+        "path": ".local/complete-game-evidence/deadline-and-palace-word-source-checkpoint-20261012T1950/actual-preparation-failed-tool.json",
+        "sha256": "698b5536bec4defcccfcc628cb98179053d3b47ae0afc8f042ddb9f14b34134b"
+      },
+      "actualExitCode": 1,
+      "cause": "Nine explicitly unowned mutable Root records were incorrectly included in the Root immutable baseline. Exact failed snapshots remain saved; only Root-owned records were restored from the current Git parent, and the corrected wrapper excludes those records without changing the original frozen worker receipt.",
+      "originalWorkerSourceAndReceiptsChanged": false,
+      "excludedMutableRootRecords": {
+        "docs/JOURNAL.md": "5e8d21fc81c1bc6ee39d6e7d8958d92f76603b699ffd5f6ea8015c32709a6b45",
+        "docs/complete-game/progress.md": "c356b29c669b204f3f0b9c0a84991ab8d07b5d7e22de668d6584affe41165e17",
+        "docs/complete-game/resource-use.md": "a9ab629af97effc8ccef72b85091da9f38818912e74327a9eb5652eb3e6c9d87",
+        "docs/complete-game/activeExecutionQueue.json": "ec95c7a3d6aae63c497fdb6fb7da5a0c51459fb1a9bc4d296f21206488b4afec",
+        "docs/complete-game/activeResumeEvidence.json": "ee729b82234343886476b561982981a71d72c0909a5dd562944470e6f0158be6",
+        "docs/complete-game/completedSourceSystemsEvidence.json": "bec33b95c4c9d151c4056494e078b1ec2c0f03974f718c6494299f28c23af7ed",
+        "docs/complete-game/coverage.json": "4ff047f49984d6a05c6a51eaec7b370ae59ca81febd40c2dffaad5285340c9c9",
+        "docs/complete-game/processTerminalEvidence.json": "7934fa437b44827d336b02b71e5c55977cf68d77cb6a2797242144e55e9d5d86",
+        "docs/complete-game/resume-state.json": "6f07491906f8ada9d30fedf205271e3b9638444c50c2cd0aa67a0419f16750f4"
+      }
+    },
+    "observedAtUTC": "2026-10-12T19:49:25.924180+00:00",
+    "expectedParentHEAD": "bdd2df07f6250c5770d78a0108c598bd0f35b86b",
+    "packets": [
+      {
+        "key": "worldStreamingIntegrationDeadline",
+        "ready": {
+          "path": ".local/complete-game-evidence/deadline-and-palace-word-corrected-checkpoint-20261012T1953/verified-source-ready-reference.json",
+          "sha256": "527a7e1b1609e36a23bb32c6df8432949e11d9933a9023192544accb207fe454"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/worldStreamingIntegrationDeadlineOwnedFiles.json",
+          "sha256": "271249b8d34b4caf3892e4110791b2d1bfc2a875ea7c5ac63600a6cdfb21793e"
+        },
+        "ownedFiles": 9,
+        "privateFiles": 11,
+        "sourceContracts": 12,
+        "parsers": null,
+        "actualSourceChildPID": 45136,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/deadline-and-palace-word-corrected-checkpoint-20261012T1953/event-v2.json",
+      "sha256": "a9bdcd7a298e472d208a646482245933c3315de2596e6b308a8b2f06b53f5552"
     }
   }
 }

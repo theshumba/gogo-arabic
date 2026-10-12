@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "scope": "One frozen worldStreamingIntegration deadline harness timeout, with unchanged production and original test source.",
+  "cause": "src/test/setup.js beforeEach freezes timers. The original test awaits its unchanged 5 ms rejection without advancing that clock, so the framework reaches its real 5000 ms test timeout.",
+  "successor": "One sequential extra Vitest beforeEach selects the exact original file, suite and test name and calls vi.useRealTimers(). Original test source, deadline, rejection assertion and old guards stay unchanged.",
+  "actualDefault": {
+    "exitCode": 1,
+    "passed": 6,
+    "failed": 1,
+    "skipped": 0,
+    "childPID": 45209,
+    "toolChunkID": "d40b8b",
+    "process": {
+      "path": ".local/worldStreamingIntegrationDeadline/actual-default-seven-process.json",
+      "sha256": "db4864f39ef6f5a298047aa8abb0d6c5c8053d48e686c20086460f1871cb77ec"
+    },
+    "tool": {
+      "path": ".local/worldStreamingIntegrationDeadline/actual-default-seven-tool.json",
+      "sha256": "91bd6402ffc75b358f7ff22ec9713bb7b57569bf499918f570ba752c2f6a8eb4"
+    },
+    "raw": {
+      "path": ".local/worldStreamingIntegrationDeadline/actual-default-seven.log",
+      "sha256": "77f7b54786ba64525d0585fde577f568664dd1916d908802a198184286dc134b"
+    }
+  },
+  "actualSuccessor": {
+    "exitCode": 0,
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0,
+    "unchangedOriginalChecks": 7,
+    "successorChecks": 5,
+    "childPID": 45136,
+    "toolChunkID": "4d197e",
+    "process": {
+      "path": ".local/worldStreamingIntegrationDeadline/actual-successor-first-process.json",
+      "sha256": "1b7939b77635b6b7710250ba3e91454c0d19a35f7aa65d1e509bed466c5d6923"
+    },
+    "tool": {
+      "path": ".local/worldStreamingIntegrationDeadline/actual-successor-first-tool.json",
+      "sha256": "4d6e844bb9ffc72ddf1d776739681515c0324fb73b9637d2ad166201a99e16cc"
+    },
+    "raw": {
+      "path": ".local/worldStreamingIntegrationDeadline/actual-successor-first.log",
+      "sha256": "2fc6f8658210ea0e56934500b2e50489dcbca1902d79a610381c566e72c1138b"
+    }
+  },
+  "initialNarrowReproduction": {
+    "process": {
+      "path": ".local/worldStreamingIntegrationDeadline/actual-original-process.json",
+      "sha256": "5b853373fdec3677a7a44116f417e9a3b27a6540ed80231a576493bd45342c5e"
+    },
+    "raw": {
+      "path": ".local/worldStreamingIntegrationDeadline/actual-original-timeout.log",
+      "sha256": "9f82e3025bfb365cc5348cb5ed7128ae2a4f8ee2d58f8d9ef644d0f33520d3e6"
+    },
+    "exitCode": 1,
+    "intentionalNameFilter": true
+  },
+  "retainedFullSuiteContext": {
+    "process": {
+      "path": ".local/complete-game-evidence/after-ending-binding-unit-suite-20261012T1820/actual-unit-suite-process.json",
+      "sha256": "e073a6f019eac8d0c39dc392208482d22ce2f265ad426daed0c796de22a57f38"
+    },
+    "tool": {
+      "path": ".local/complete-game-evidence/after-ending-binding-unit-suite-20261012T1820/actual-final-tool.json",
+      "sha256": "2facb9d73bcce5a7189d4b72ff5d389dfc5fa85c4426f9bba73cb98e6dd67ebd"
+    },
+    "raw": {
+      "path": ".local/complete-game-evidence/after-ending-binding-unit-suite-20261012T1820/actual-unit-suite.log",
+      "sha256": "073054e49547bef2401197f6ef9ec5e03562e4cef1978d1ad56d197d0683628b"
+    },
+    "summary": {
+      "path": ".local/complete-game-evidence/after-ending-binding-unit-suite-20261012T1820/actual-unit-suite-summary.json",
+      "sha256": "dc0957c9011ebd22dfbc76d2e147eb232a07cec3c96bad5231a0335308f0e662"
+    },
+    "historicalPassed": 11255,
+    "historicalFailed": 48,
+    "historicalSkipped": 11,
+    "rerun": false
+  },
+  "fixture": {
+    "nativeEdition": "current231",
+    "sourceCohort": "13507fb0b92c8a2a7869bdaeac0942a91725e2610b7a526be6cd1c50b9e53fd4",
+    "completeControlledPackAssets": 89,
+    "completeControlledPackBytes": 247324,
+    "oneCanonicalModel": "mhUnderstood",
+    "existingReuse": "caUnderstood resolves through existing canonical mapping, no alias row",
+    "audioBytes": 35588,
+    "audioSHA256": "d8c8bc32723d845e5db639914188f18387696388a384d68983e0eca3b987ceae",
+    "storage": "Existing worldContentPacksStorage and state transitions with a new isolated installed fake-indexeddb IDBFactory. All 89 real local asset bytes are verified and atomically installed. No owner database is read or written.",
+    "media": "Real jsdom Audio ended/error property handlers and EventTarget visibilitychange dispatch. Only unsupported media decode/play/pause and Blob URL allocation are declared transports. No actual audio playback or browser decode.",
+    "clock": "Independent regression boundary remains pending at 4 ms, rejects at 5 ms, clears URL/event handlers/deadline, preserves installed state, and keeps a cancelled earlier timer from stopping the next model. Other tests retain the shared frozen clock."
+  },
+  "originalTest": {
+    "path": "src/services/worldStreamingIntegration.test.js",
+    "sha256": "5de10f6257cd6e92c93043f379ba73f0cc5dd09a1a82d6d2bcbd5a20ddf5519a",
+    "edited": false,
+    "transformed": false,
+    "timeoutRaised": false,
+    "assertionWeakened": false,
+    "skipAdded": false
+  },
+  "usage": "node scripts/worldStreamingIntegrationDeadlineRun.mjs fresh-evidence-name, or node node_modules/vitest/vitest.mjs run --config scripts/worldStreamingIntegrationDeadlineTestConfig.mjs",
+  "limits": [
+    "Opt-in successor. The original default invocation still fails, as retained actual-default evidence shows.",
+    "No claim that all 48 historical suite failures are resolved. No full suite rerun.",
+    "No production source change, shared application, full build, browser/game automation, owner tab/save access, download, spend, Git, push, deploy or deletion.",
+    "No native playback, offline app, hardware/performance, player, learning, qualified language or owner acceptance. The manual-play pause remains."
+  ]
+}
