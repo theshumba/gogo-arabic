@@ -1,0 +1,87 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/nativeLifecycleAwait/actual-firefox-fixture-final/observations.json": {
+      "sha256": "db064ccf2062b2cc9b0aacf47c0861ac57109eeb66d4cbec15d24a035babe1bc",
+      "bytes": 3798
+    },
+    ".local/nativeLifecycleAwait/actual-firefox-fixture-final/original-async-false-probe.json": {
+      "sha256": "2ffc41e08a4fe5711e357f3adea63bfecc10ffe517e399b2da6282e730ee91e7",
+      "bytes": 278
+    },
+    ".local/nativeLifecycleAwait/actual-firefox-fixture-permitted/fixture-failure.json": {
+      "sha256": "9df408df1a3f0258240e2a8afe10fc0e779c203d1b13fe8ec1c98d153482dc16",
+      "bytes": 2584
+    },
+    ".local/nativeLifecycleAwait/actual-firefox-fixture-permitted/original-async-false-probe.json": {
+      "sha256": "b08d0223057c1c06133fe3d92652e197896ed4e74d12befe722841a0a752a4b9",
+      "bytes": 279
+    },
+    ".local/nativeLifecycleAwait/candidates/scripts/nativeRestoreIntegrationFirefox.mjs": {
+      "sha256": "6a0d19f1d2a5c92e0a66860f91d2093d9857b34fc96f1b8253a218b6281a5793",
+      "bytes": 4882
+    },
+    ".local/nativeLifecycleAwait/candidates/scripts/nativeUpdateSettlementObserve.mjs": {
+      "sha256": "b1c86ef239e16f0bea5c2798feed4eb5dba13eb126d9e9ada5ec8fb015120b16",
+      "bytes": 4350
+    },
+    ".local/nativeLifecycleAwait/final-firefox-terminal-tool.json": {
+      "sha256": "58a5aba6735b0d35939d7c71a63889e99e2a10f5b3680a6689fe0619e54c2ed8",
+      "bytes": 375
+    },
+    ".local/nativeLifecycleAwait/first-firefox-launch-failure.json": {
+      "sha256": "224c059f605d71dba228f0c3a9f5b0b00200a74381efbc135b7edbdc80cf84ec",
+      "bytes": 491
+    },
+    ".local/nativeLifecycleAwait/first-firefox-launch-fixture.mjs": {
+      "sha256": "9cc9315fc6fc7d590e326eb9aaad76b54403bae1c715585e3f1fa7d0d56658ff",
+      "bytes": 11279
+    },
+    ".local/nativeLifecycleAwait/first-permitted-firefox-fixture.mjs": {
+      "sha256": "58f9eaa7f9e3017809463cdbed272ad895af81e2f50122595a74f97b4d6df827",
+      "bytes": 11527
+    },
+    ".local/nativeLifecycleAwait/first-permitted-firefox-terminal-tool.json": {
+      "sha256": "19d6ad984813f4537a98ef814491fc41b64d8bbe3015b350fda20ec176cf18dd",
+      "bytes": 1065
+    },
+    ".local/nativeLifecycleAwait/freeze-source-proof.json": {
+      "sha256": "179b06f9909c45c980a70692b0709f6ab262715ca56d2c6610e5ed1dd17fa6e2",
+      "bytes": 2626
+    },
+    ".local/nativeLifecycleAwait/manifest.json": {
+      "sha256": "7149ac1416770d394124e19c0b33ceb41a28d79bed5313b650aa74ee458abfed",
+      "bytes": 4967
+    },
+    ".local/nativeLifecycleAwait/preparation-first/manifest.json": {
+      "sha256": "4dbb03dc1c06a82874678fd70aca29e408fdd46e3ca719af792a205fecf9ee55",
+      "bytes": 4967
+    },
+    ".local/nativeLifecycleAwait/preparation-first/nativeLifecycleAwaitPrepare.mjs": {
+      "sha256": "345def538e648faec9a7a90e4bb4e4d785be99d7e88250163c8815f9312741e7",
+      "bytes": 8717
+    },
+    ".local/nativeLifecycleAwait/protected-before.json": {
+      "sha256": "b7d49fccceb8eb78a918c949e03a0658d08683238e537321a5708027b18269e8",
+      "bytes": 34023
+    },
+    ".local/nativeLifecycleAwait/source-gates.stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".local/nativeLifecycleAwait/source-gates.stdout.txt": {
+      "sha256": "5857372a5fa8f609a5414ed926139ca99473d60a92ac9bf00d37a6b58b8d20e5",
+      "bytes": 885
+    },
+    ".local/nativeLifecycleAwait/source-gates.terminal.json": {
+      "sha256": "6c87e3c252bab1b5badb2c3c076d074845f7b2eb578552023700228d28339f28",
+      "bytes": 880
+    }
+  },
+  "privateCount": 19,
+  "logicalBytes": 97973,
+  "rootActualPlansAndRunsExcluded": true,
+  "heavyCopies": 0,
+  "actualGame": false,
+  "published": false
+}

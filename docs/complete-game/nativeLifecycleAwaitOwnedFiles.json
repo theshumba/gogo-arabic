@@ -1,0 +1,32 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "docs/complete-game/nativeLifecycleAwaitHandoff.md",
+    "docs/complete-game/nativeLifecycleAwaitInventory.json",
+    "docs/complete-game/nativeLifecycleAwaitOwnedFiles.json",
+    "docs/complete-game/nativeLifecycleAwaitResources.json",
+    "scripts/nativeLifecycleAwaitFirefox.mjs",
+    "scripts/nativeLifecycleAwaitFixture.mjs",
+    "scripts/nativeLifecycleAwaitFreeze.mjs",
+    "scripts/nativeLifecycleAwaitGate.test.mjs",
+    "scripts/nativeLifecycleAwaitPlan.mjs",
+    "scripts/nativeLifecycleAwaitPoll.mjs",
+    "scripts/nativeLifecycleAwaitPrepare.mjs",
+    "scripts/nativeLifecycleAwaitRecipe.mjs"
+  ],
+  "hashes": {
+    "docs/complete-game/nativeLifecycleAwaitHandoff.md": "dafd605f831bdb9b8fb1e768ccd57357dca656d99c1adcd01116cf5a772bbb4e",
+    "docs/complete-game/nativeLifecycleAwaitInventory.json": "0b183102d64445d175cb3b78895dc09863268db3d2ec17e5c6f8f4c54249e2bb",
+    "docs/complete-game/nativeLifecycleAwaitResources.json": "ff4b0e0eddea5fb15427f985dc99f3275cdadc3da6103b402c073d6578afed28",
+    "scripts/nativeLifecycleAwaitFirefox.mjs": "13d9ee1c7cdde0758891a5ffcc3dffa6f20d47354515b3a0a1f935d099cc96a7",
+    "scripts/nativeLifecycleAwaitFixture.mjs": "1da6056d1099eef14db048f0b39d7e046c7ad589a14c4b0c4e5f6085357dcace",
+    "scripts/nativeLifecycleAwaitFreeze.mjs": "4adfc40150052cbdf23f8006bc58327a179082164af4f2a36a041cdb7099fa59",
+    "scripts/nativeLifecycleAwaitGate.test.mjs": "0595de3d23a3b0b2a4de22d955fe677116185eb4290537652f1ce277b043bc61",
+    "scripts/nativeLifecycleAwaitPlan.mjs": "b528e40c1bcb5120613c7d5cb15924d0abc33f8661af43d813a9b18a87080eb0",
+    "scripts/nativeLifecycleAwaitPoll.mjs": "876758c94cf8789a7b42b883b915dfdebfd522601eb5866fcc4a12b47154bb7f",
+    "scripts/nativeLifecycleAwaitPrepare.mjs": "bcb0c8055d81caaaf43eb0a43565baa062f97df9897e7de707d4ee7fc1458648",
+    "scripts/nativeLifecycleAwaitRecipe.mjs": "061b360389adeabae34bf275a749cf44d2c2b78b549469bb3d55536d74bbd824"
+  },
+  "exclusiveScope": "Only new NativeLifecycleAwait source files and its private candidates.",
+  "published": false
+}

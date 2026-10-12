@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "files": [
+    "scripts/guardedBoatyardPointer.mjs",
+    "scripts/guardedBoatyardPointer.test.mjs",
+    "scripts/guardedBoatyardPointerPrepare.mjs",
+    "scripts/guardedBoatyardPointerFirefox.mjs",
+    "docs/complete-game/guardedBoatyardPointerHandoff.md",
+    "docs/complete-game/guardedBoatyardPointerIntegration.json",
+    "docs/complete-game/guardedBoatyardPointerResources.json",
+    "docs/complete-game/guardedBoatyardPointerOwnedFiles.json"
+  ],
+  "fileCount": 8,
+  "hashesExceptSelf": {
+    "scripts/guardedBoatyardPointer.mjs": "0e5863079b870c2f4c8aee5b1ea9af0482fdf5733c3dfe2c1abd3295b30594f6",
+    "scripts/guardedBoatyardPointer.test.mjs": "eae8c891e7afb54ed1e59806f6432c6fa45337339c5ed528db88f72c1c4101a9",
+    "scripts/guardedBoatyardPointerPrepare.mjs": "245f3948fcf1f2bc22c795770abdaf8e21ab05cad981624eff2d40d8454bf796",
+    "scripts/guardedBoatyardPointerFirefox.mjs": "0d2f42472dea87850b49c01e2a5ccad68f4d5d82ab29c160b7a2ca627ed929fb",
+    "docs/complete-game/guardedBoatyardPointerHandoff.md": "5acef49aee0fb57d45df292542c71d5d72ff29803a14765badb2c4d770298c8d",
+    "docs/complete-game/guardedBoatyardPointerIntegration.json": "e8024457d7b50e29024eb853a8ab87ce40ae178173ec05a2d29c85edc6a99851",
+    "docs/complete-game/guardedBoatyardPointerResources.json": "c006810f243aee162ae5000cfc156bbb779f352c84c73da0172e40e5ca40deab"
+  },
+  "manifest": {
+    "path": ".local/guidedBoatyard/preparation8-guarded-pointer/manifest.json",
+    "sha256": "5040e6326131275c1bc55c80d6c0afebc8ed5705c2195a39159415b7df8ab92c"
+  },
+  "actualPlayerAcceptance": false,
+  "published": false
+}

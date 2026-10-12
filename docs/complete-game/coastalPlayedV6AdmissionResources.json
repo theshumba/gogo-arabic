@@ -1,0 +1,47 @@
+{
+  "sourceOnly": true,
+  "exactV6Manifest": {
+    "file": ".local/guidedBoatyard/preparation6-public-travel/manifest.json",
+    "sha256": "24cd45eed7ba1b8612bd8639c9162e4530b9f57927216585a0656a717e6b083d"
+  },
+  "exactV6WholeEntry": {
+    "file": "scripts/boatyardPublicTravelFirefox.mjs",
+    "sha256": "c277fef52cebbadf1dea3f2779b25a707fdbfb02281d0c2fdc4e5d06dd9dc375"
+  },
+  "actualSourceTools": {
+    "prepare": {
+      "chunkID": "58af3b",
+      "exitCode": 0
+    },
+    "derive": {
+      "chunkID": "6d602a",
+      "exitCode": 0
+    },
+    "red": {
+      "chunkID": "deec0d",
+      "exitCode": 1,
+      "terminal": ".local/coastalPlayedV6Admission/red-first.terminal.json",
+      "originalInput": ".local/coastalPlayedV6Admission/red-first-input-tests.mjs"
+    },
+    "green": {
+      "chunkID": "5faf4b",
+      "exitCode": 0,
+      "terminal": ".local/coastalPlayedV6Admission/green-first.terminal.json",
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "proofScope": "Source identity, exact loaded hooks, negative terminal/config/provenance fixtures and a 24-byte real independent copy. No positive V6 run is created.",
+  "originalRuntimeSourcePins": 240,
+  "inheritedV5RuntimePins": 18,
+  "exactPrivateAdmissionOverrides": 5,
+  "actualPlayedParents": 0,
+  "actualBrowser": 0,
+  "actualBuilds": 0,
+  "sharedWrites": 0,
+  "actualWholeAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

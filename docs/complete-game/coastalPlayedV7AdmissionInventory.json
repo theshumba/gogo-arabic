@@ -1,0 +1,82 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/coastalPlayedV7Admission/admission-v1/policy.json": {
+      "sha256": "b46a2301cb1f5872b2f016305f547842393ad1b354f684e7f43f32d24dffae29",
+      "bytes": 59686
+    },
+    ".local/coastalPlayedV7Admission/candidates-v1/derivatives.json": {
+      "sha256": "802c94acd078cc2c4535f0291817c94e50d659da46ed28aa68519df8ea38a033",
+      "bytes": 2407
+    },
+    ".local/coastalPlayedV7Admission/candidates-v1/scripts/coastalPlayedHostGates-cohort.mjs": {
+      "sha256": "41ef0efebd70e431feecfd227392925ed36d89a3ae14d690c1e46723f6936d6a",
+      "bytes": 9383
+    },
+    ".local/coastalPlayedV7Admission/candidates-v1/scripts/coastalPlayedHostGates-collector.mjs": {
+      "sha256": "cedc4cd7fc28754b427c95b3c28fedb2438827b1cfcea2f0f66f9c80793ce3f5",
+      "bytes": 9830
+    },
+    ".local/coastalPlayedV7Admission/candidates-v1/scripts/coastalPlayedHostGates-copy.mjs": {
+      "sha256": "2f98f97a2f459b218f7be7371971b38eaef31bfdc73ee3fac17a15ae9ef04f9a",
+      "bytes": 2136
+    },
+    ".local/coastalPlayedV7Admission/candidates-v1/scripts/coastalPlayedHostGates-core.mjs": {
+      "sha256": "8dce4ebab76f9ed7fdc723ac247bbdc37eb3020c1dd05cb2393e9ec62b4c2455",
+      "bytes": 12078
+    },
+    ".local/coastalPlayedV7Admission/candidates-v1/scripts/coastalPlayedHostGates-evidence.mjs": {
+      "sha256": "1371a9539254f494bf4ae043dcd57c8c1313748824c1eca1a4f6922f187426fc",
+      "bytes": 10014
+    },
+    ".local/coastalPlayedV7Admission/freeze-source-proof.json": {
+      "sha256": "af52b8f42f2b6c9ff1b2d73f21ea10b680ee3de740fce6b985f5e4b6c52897b4",
+      "bytes": 11144
+    },
+    ".local/coastalPlayedV7Admission/green-first.stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".local/coastalPlayedV7Admission/green-first.stdout.txt": {
+      "sha256": "c66ba4e9e8fa345d2e9ee9773375e7d4faf9e710a8fdced9240c87a7633f02da",
+      "bytes": 1476
+    },
+    ".local/coastalPlayedV7Admission/green-first.terminal.json": {
+      "sha256": "67c189fb7edd4adc765e7a47cd7cd775e0833129cab3925ecf1694a98308cfb5",
+      "bytes": 898
+    },
+    ".local/coastalPlayedV7Admission/red-first-input-tests.mjs": {
+      "sha256": "e293df82aeb4e859ff73dfe489d694477b11025db988fe4a151f3144d0bacaa4",
+      "bytes": 1153
+    },
+    ".local/coastalPlayedV7Admission/red-first.stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".local/coastalPlayedV7Admission/red-first.stdout.txt": {
+      "sha256": "682f83f4a04b110e2723f7633342506827e7963782064d226c866064fa54ea17",
+      "bytes": 2385
+    },
+    ".local/coastalPlayedV7Admission/red-first.terminal.json": {
+      "sha256": "f036cedb4774c3d06dc82587a8f08bc2ffeb089b6c92e0d05b690dd592e99322",
+      "bytes": 895
+    },
+    ".local/coastalPlayedV7Admission/source-checks/green-first/actual-source-hooks.json": {
+      "sha256": "ef0c0ce16ec11d829cf588b6df6691c56e4a0458a8109bd35c2743c67c9dc48a",
+      "bytes": 2011
+    },
+    ".local/coastalPlayedV7Admission/source-checks/green-first/source-copy-fixture.txt": {
+      "sha256": "92baeb5d6327b919e88f47bafb0e516cee833e38eaf8420254c05ecfcd8578cf",
+      "bytes": 25
+    },
+    ".local/coastalPlayedV7Admission/source-checks/green-first/target-copy-fixture.txt": {
+      "sha256": "92baeb5d6327b919e88f47bafb0e516cee833e38eaf8420254c05ecfcd8578cf",
+      "bytes": 25
+    }
+  },
+  "privateCount": 18,
+  "logicalBytes": 125546,
+  "heavyCopies": 0,
+  "positivePlayedParents": 0,
+  "published": false
+}

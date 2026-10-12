@@ -1,0 +1,71 @@
+{
+  "sourceOnly": true,
+  "normal": {
+    "manifest": {
+      "file": ".local/guidedBoatyard/preparation7-authored-turns/manifest.json",
+      "sha256": "e91e7fce13901308827716ba39a34c95e5a43af487e7884f521a43acd2555968"
+    },
+    "wholeEntry": {
+      "file": "scripts/boatyardAuthoredTurnsFirefox.mjs",
+      "sha256": "c29b1d5735714215d55cf65a764a8ac99cf3e57286aae9f7473614522d7f4883"
+    },
+    "requiredFullRoles": [
+      "reader",
+      "letters",
+      "beginner"
+    ],
+    "effectiveOverrides": 4
+  },
+  "public": {
+    "version": 6,
+    "manifest": {
+      "file": ".local/guidedBoatyard/preparation6-public-travel/manifest.json",
+      "sha256": "24cd45eed7ba1b8612bd8639c9162e4530b9f57927216585a0656a717e6b083d"
+    },
+    "wholeEntry": {
+      "file": "scripts/boatyardPublicTravelFirefox.mjs",
+      "sha256": "c277fef52cebbadf1dea3f2779b25a707fdbfb02281d0c2fdc4e5d06dd9dc375"
+    },
+    "independentFullRole": true,
+    "effectiveOverrides": 3,
+    "relabelledAsV7": false
+  },
+  "actualSourceTools": {
+    "prepare": {
+      "chunkID": "266ee1",
+      "exitCode": 0
+    },
+    "derive": {
+      "chunkID": "95191c",
+      "exitCode": 0
+    },
+    "red": {
+      "chunkID": "e0bc48",
+      "exitCode": 1,
+      "terminal": ".local/coastalPlayedV7Admission/red-first.terminal.json",
+      "originalInput": ".local/coastalPlayedV7Admission/red-first-input-tests.mjs",
+      "expectedFailures": 2
+    },
+    "green": {
+      "chunkID": "d05774",
+      "exitCode": 0,
+      "terminal": ".local/coastalPlayedV7Admission/green-first.terminal.json",
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "proofScope": "Actual five source hooks, per-role exact executable provenance, source-only public equivalence, authentic historical Arrival terminal shape with both new whole identities rejected, negative gates and a real 24-byte independent copy.",
+  "originalRuntimeSourcePins": 240,
+  "inheritedV5RuntimePins": 18,
+  "inheritedV6RuntimePins": 24,
+  "exactPrivateAdmissionOverrides": 5,
+  "actualPlayedParents": 0,
+  "actualBrowser": 0,
+  "actualBuilds": 0,
+  "sharedWrites": 0,
+  "actualWholeAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

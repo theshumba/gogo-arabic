@@ -1,0 +1,9 @@
+// New source policy, no played result or positive terminal fixture.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {verifyV7Frozen,v7Space,v7Bytes as bytes,v7SHA as sha} from './coastalPlayedV7Admission-core.mjs';
+import {v6Policy} from './coastalPlayedV6Admission-core.mjs';
+import {V7_ADMISSION_POLICY,V7_V6_RECEIPT,V7_AUTHORED_RECEIPT} from './coastalPlayedV7Admission-policy.mjs';
+await v7Space();const frozen=await verifyV7Frozen(),old=await v6Policy();for(const [file,hash] of Object.entries(old.originalRuntimePins))assert.equal(sha(await bytes(file)),hash,file);assert.equal(Object.keys(old.originalRuntimePins).length,240);assert.equal(sha(await bytes(old.genuineArrival.file)),old.genuineArrival.sha256);assert.equal(sha(await bytes(old.genuineArrival.actualTerminals.file)),old.genuineArrival.actualTerminals.sha256);
+const policy={schemaVersion:1,sourceOnly:true,originalPolicy:old.originalPolicy,originalReceipt:old.originalReceipt,frozenV6Receipt:V7_V6_RECEIPT,frozenAuthoredReceipt:V7_AUTHORED_RECEIPT,roleDeclarations:frozen.declarations,publicExecutableEquivalence:frozen.publicEquivalence,originalRuntimePins:old.originalRuntimePins,genuineArrival:old.genuineArrival,normalVersion:7,publicVersion:6,publicRelabelledAsV7:false,oldGuardsRefreshed:0,actualPlayedParents:0,actualWholeAcceptance:false,sharedWrites:0,browsers:0,builds:0,published:false};await fs.mkdir(path.dirname(V7_ADMISSION_POLICY),{recursive:true});await fs.writeFile(V7_ADMISSION_POLICY,JSON.stringify(policy,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({policy:V7_ADMISSION_POLICY,sha256:sha(await bytes(V7_ADMISSION_POLICY)),originalRuntimePins:240,inheritedV5Pins:18,inheritedV6Pins:24,normalVersion:7,publicVersion:6,sourceOnly:true,positiveParents:0}));

@@ -1,0 +1,30 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "docs/complete-game/coastalPlayedV6AdmissionHandoff.md",
+    "docs/complete-game/coastalPlayedV6AdmissionInventory.json",
+    "docs/complete-game/coastalPlayedV6AdmissionOwnedFiles.json",
+    "docs/complete-game/coastalPlayedV6AdmissionResources.json",
+    "scripts/coastalPlayedV6Admission-core.mjs",
+    "scripts/coastalPlayedV6Admission-derive.mjs",
+    "scripts/coastalPlayedV6Admission-entry.mjs",
+    "scripts/coastalPlayedV6Admission-freeze.mjs",
+    "scripts/coastalPlayedV6Admission-policy.mjs",
+    "scripts/coastalPlayedV6Admission-prepare.mjs",
+    "scripts/coastalPlayedV6Admission-tests.mjs"
+  ],
+  "hashes": {
+    "docs/complete-game/coastalPlayedV6AdmissionHandoff.md": "710066ca0d4d876c12e86be87e0efa2bdaebc9f9bdd7e5d84c046769254a5b0b",
+    "docs/complete-game/coastalPlayedV6AdmissionInventory.json": "40052ec97a4f36acc654e619a6531dfe2ee1d3544c495602216d1ecbbb5a086f",
+    "docs/complete-game/coastalPlayedV6AdmissionResources.json": "06c86535747db7a1f09e66c2114ba5b592b2d81ae922b8bac3e2a8b192d73dca",
+    "scripts/coastalPlayedV6Admission-core.mjs": "16e15f1a7fdaad1047163432e35c9e2be9d008f02cc942a70e9e82157c8175d6",
+    "scripts/coastalPlayedV6Admission-derive.mjs": "af29e9c91e9ef589caf18e94af9497e6b0f58f65c35c856d843771113b082352",
+    "scripts/coastalPlayedV6Admission-entry.mjs": "16c8a523dbaaca1724d64b9c15d31dd192d500b5596012940fc78b26fac13749",
+    "scripts/coastalPlayedV6Admission-freeze.mjs": "f1d8d33fbeb1524b2d891f486b98a1b4a8e7884bdb6ac0016d09e763f81ff340",
+    "scripts/coastalPlayedV6Admission-policy.mjs": "15352b4b29f66e02f8aeda233386cbf7986251ff4c99998ef7dee1f19c04e8fa",
+    "scripts/coastalPlayedV6Admission-prepare.mjs": "ab9e6a30d9741fbfc07fda587223e8f14f8bea38c8813cdc83dcdae422500533",
+    "scripts/coastalPlayedV6Admission-tests.mjs": "0ce86e82c2cbf9939154bb304c617e9c63288443eba83cc13d05fa8d3cd47b60"
+  },
+  "scope": "Exactly these eleven new source files; separate private V6 admission namespace only.",
+  "published": false
+}

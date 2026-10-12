@@ -1,0 +1,17 @@
+// Fresh-process exact hooks. Source work never permits a browser import.
+import fsSync from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {registerHooks} from 'node:module';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {V6_ROOT as ROOT,verifyV6Frozen,v6Policy,v6ExecutablePins,v6Bytes as bytes,v6SHA as sha} from './coastalPlayedV6Admission-core.mjs';
+import {V6_DERIVATIVES,V6_DERIVATIVES_SHA256,V6_ADMISSION_POLICY_SHA256,V6_MANIFEST,V6_WHOLE_ENTRY} from './coastalPlayedV6Admission-policy.mjs';
+export async function installCoastalPlayedV6Admission({allowBrowser=false}={}){
+ await verifyV6Frozen();await v6Policy();await v6ExecutablePins();const b=await bytes(V6_DERIVATIVES);assert.equal(sha(b),V6_DERIVATIVES_SHA256);const rows=new Map();for(const row of JSON.parse(b).rows)rows.set(pathToFileURL(path.join(ROOT,row.file)).href,row);
+ const loaded=[],imports=[];const hooks=registerHooks({load(url,context,next){const u=new URL(url);u.search='';u.hash='';const row=rows.get(u.href);if(row){assert.equal(sha(fsSync.readFileSync(path.join(ROOT,row.file))),row.beforeSHA256);const candidate=fsSync.readFileSync(path.join(ROOT,row.candidate));assert.equal(sha(candidate),row.afterSHA256);loaded.push({file:row.file,originalCanonicalSHA256:row.beforeSHA256,loadedCandidate:row.candidate,actualLoadedSHA256:row.afterSHA256});return {format:'module',source:candidate.toString(),shortCircuit:true};}imports.push(url);if(!allowBrowser)assert(!/\/node_modules\/playwright(?:-core)?\//.test(url),'No browser import in source admission');return next(url,context);}});return {loaded,imports,close:()=>hooks.deregister()};
+}
+export async function runCoastalPlayedV6Admission({action='preflight',config,cohortFile,...options}={}){
+ assert(['collect','verify','preflight','plan','apply','runtime','normal','public'].includes(action));if(['normal','public'].includes(action))assert.equal(options.allowBrowser,true,'Root explicitly allocates actual browser work');const hook=await installCoastalPlayedV6Admission({allowBrowser:options.allowBrowser===true});
+ try{let result;if(action==='collect')result=await(await import('./coastalPlayedHostGates-collector.mjs')).collectPlayedBoatyardCohort(config);else if(action==='verify')result=await(await import('./coastalPlayedHostGates-cohort.mjs')).verifyPlayedBoatyardCohort(cohortFile);else if(action==='apply')result=await(await import('./coastalPlayedHostGates-apply.mjs')).applyCoastalPlayedHostStage(options);else result=await(await import('./coastalPlayedHostGates-entry.mjs')).runCoastalPlayedHostGates({...options,action});return {result,v6Admission:{policySHA256:V6_ADMISSION_POLICY_SHA256,exactManifest:V6_MANIFEST,exactWholeEntry:V6_WHOLE_ENTRY,loadedOverrides:hook.loaded,onlyExactV6Wholes:true,oldGuardsRefreshed:0,actualHumanOwnerAcceptance:'pending'}};}finally{hook.close();}
+}
+if(process.argv[1]===fileURLToPath(import.meta.url)){const action=process.env.GOGO_V6_ACTION||'preflight',config=action==='collect'?JSON.parse(await bytes(process.argv[2])):undefined;console.log(JSON.stringify(await runCoastalPlayedV6Admission({action,config,cohortFile:process.env.GOGO_V6_COHORT,boatyardCohort:process.env.GOGO_PLAYED_BOATYARD_COHORT,parentCohort:process.env.GOGO_PLAYED_TRAVEL_COHORT,stage:process.env.GOGO_PLAYED_HOST_STAGE||'Travel',profile:process.env.GOGO_PROFILE||'reader',phase:process.env.GOGO_PLAYED_HOST_PHASE||'before-application'})));}

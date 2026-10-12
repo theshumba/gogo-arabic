@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "manifest": {
+    "path": ".local/guidedBoatyard/preparation8-guarded-pointer/manifest.json",
+    "sha256": "5040e6326131275c1bc55c80d6c0afebc8ed5705c2195a39159415b7df8ab92c"
+  },
+  "inheritedV7": {
+    "path": ".local/guidedBoatyard/preparation7-authored-turns/manifest.json",
+    "sha256": "e91e7fce13901308827716ba39a34c95e5a43af487e7884f521a43acd2555968",
+    "provenancePins": 29
+  },
+  "normalOnlyPointerGuard": true,
+  "demoPointerBranchExact": true,
+  "allStoryWorkTrialAssertionsPreserved": true,
+  "unknownDialogsRetained": true,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

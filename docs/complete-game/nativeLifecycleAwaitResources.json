@@ -1,0 +1,72 @@
+{
+  "sourceOnly": true,
+  "actualSourceGates": {
+    "tool": "323a87",
+    "terminal": ".local/nativeLifecycleAwait/source-gates.terminal.json",
+    "passed": 7,
+    "skipped": 0
+  },
+  "actualFixture": {
+    "sourceFixture": true,
+    "syntheticRegistrationAndWorkers": true,
+    "actualFirefox": true,
+    "passed": 6,
+    "terminalTool": ".local/nativeLifecycleAwait/final-firefox-terminal-tool.json",
+    "observations": ".local/nativeLifecycleAwait/actual-firefox-fixture-final/observations.json",
+    "originalFalseProbe": ".local/nativeLifecycleAwait/actual-firefox-fixture-final/original-async-false-probe.json",
+    "productionTimeoutMilliseconds": 60000,
+    "productionPollMilliseconds": 100,
+    "realTimeoutExercised": true,
+    "deliberateSyntheticPageerrorsRetained": 3,
+    "actualGame": false,
+    "realWorkerInstalled": false
+  },
+  "actualFixtureLaunch": {
+    "tool": "0e5800",
+    "session": 31343,
+    "terminalTool": "dc2547",
+    "actualExitCode": 0
+  },
+  "retainedFailures": {
+    "genuineNativeWhole": {
+      "tool": "c73b53",
+      "session": 88885,
+      "childPID": 24821,
+      "actualExitCode": 1
+    },
+    "sandboxFixtureLaunch": {
+      "tool": "1b3c49",
+      "actualExitCode": 1,
+      "firefoxPID": 25906,
+      "signal": "SIGABRT",
+      "phase": "before-document"
+    },
+    "firstPermittedFixture": {
+      "launch": "0c2d15",
+      "session": 61493,
+      "terminal": "bdb973",
+      "actualExitCode": 1,
+      "actualPassedCases": 6,
+      "finalFixtureAssertionFailed": true,
+      "fixtureFailure": ".local/nativeLifecycleAwait/actual-firefox-fixture-permitted/fixture-failure.json",
+      "fixtureInput": ".local/nativeLifecycleAwait/first-permitted-firefox-fixture.mjs",
+      "runtimeCandidatesUnchanged": true
+    }
+  },
+  "sourcePreparation": {
+    "firstTool": "7905e6",
+    "firstManifestRetained": ".local/nativeLifecycleAwait/preparation-first/manifest.json",
+    "finalManifestTool": "8f259f",
+    "finalManifestSHA256": "7149ac1416770d394124e19c0b33ceb41a28d79bed5313b650aa74ee458abfed"
+  },
+  "protectedPins": 230,
+  "ordinaryBuilds": 0,
+  "sharedWrites": 0,
+  "actualGameBrowser": 0,
+  "rootPlanCreated": false,
+  "actualInstalled": false,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

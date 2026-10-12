@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "sourceOnly": true,
+  "actualSourceFirefoxContracts": 7,
+  "skips": 0,
+  "syntheticLearning": true,
+  "gameLoadedInFixtures": false,
+  "installedPlaywright": "1.60.0",
+  "installedTypes": "node_modules/playwright-core/types/types.d.ts:13243",
+  "installedHitTargetSource": "node_modules/playwright-core/lib/coreBundle.js:16316",
+  "toolLibraryPins": {
+    "node_modules/playwright/package.json": "8be9edc5642a8c761b677e7af8b9937f36c0443a91e14765877716d70034e5bf",
+    "node_modules/playwright-core/package.json": "6f7b58cc55449321279f11ca97d4e451c391738b77db32cdbcedf02851e3f097",
+    "node_modules/playwright-core/lib/coreBundle.js": "f74353fcb8e406756a70a6af0dfc4a5069acd577e35ec9d923ccf36ac009c2f5"
+  },
+  "originalFailedReader": ".local/complete-game-evidence/guided-boatyard-v7-reader-20261012T040535Z/actual-reader-whole-process.json",
+  "redActualExitCode": 1,
+  "greenActualExitCode": 0,
+  "parserChecks": 5,
+  "gameAudioSilent": true,
+  "minimumFreeGiB": 1.5,
+  "noNewMedia": true,
+  "published": false
+}

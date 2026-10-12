@@ -4,7 +4,11 @@
   "status": "active",
   "maximumConcurrentAgents": 4,
   "primaryIncluded": true,
-  "activeWorkers": 3,
+  "activeWorkers": [
+    "/root/beginner_journey",
+    "/root/letters_and_gates",
+    "/root/palace_gardens"
+  ],
   "ownerAuthorizesWorkflowsAndMaximumSubagents": true,
   "scopeUnchanged": true,
   "published": false,
@@ -927,6 +931,306 @@
       "gameAudioSilent": true
     }
   },
-  "currentLocalCheckpoint": "78e4c35b84956543eb2d1b4dd29395591af1e0fe",
-  "actualCapacityLatestObservationKiB": 2163588
+  "currentLocalCheckpoint": "5775b6444af8b224c1db50e242d9676524206d95",
+  "actualCapacityLatestObservationKiB": 2163588,
+  "latestGuardedPointerContinuation": {
+    "recordedAtUTC": "2026-10-12T05:00:52.947366+00:00",
+    "sourceCheckpointBeforeBatch": "5775b6444af8b224c1db50e242d9676524206d95",
+    "frozenSourcePackages": [
+      {
+        "ready": {
+          "path": ".local/coastalPlayedV6Admission/coastalPlayedV6Admission-ready-source-hashes.json",
+          "sha256": "7b974001632adaa02794129ac231a13ed3d46f78e12da040fb7913bf79700885"
+        },
+        "sourceFiles": 11,
+        "sourceOnly": true,
+        "actualWholeAcceptance": false,
+        "published": false
+      },
+      {
+        "ready": {
+          "path": ".local/coastalPlayedV7Admission/coastalPlayedV7Admission-ready-source-hashes.json",
+          "sha256": "5623ef7f615e9afb47c09e75998124585b15caa5ca3643cd4c289ee1fb701673"
+        },
+        "sourceFiles": 11,
+        "sourceOnly": true,
+        "actualWholeAcceptance": false,
+        "published": false
+      },
+      {
+        "ready": {
+          "path": ".local/coastalPlayedV8Admission/coastalPlayedV8Admission-ready-source-hashes.json",
+          "sha256": "28081584567235e6ad30e930c04607f97cb99fc74831a4ed992834f38d1430c2"
+        },
+        "sourceFiles": 11,
+        "sourceOnly": true,
+        "actualWholeAcceptance": false,
+        "published": false
+      },
+      {
+        "ready": {
+          "path": ".local/guardedBoatyardPointer/ready-source-hashes.json",
+          "sha256": "91d762751bac730106503dd7b19fced0fb038a6bb39adb8f1981732595e1f247"
+        },
+        "sourceFiles": 8,
+        "sourceOnly": true,
+        "actualWholeAcceptance": false,
+        "published": false
+      },
+      {
+        "ready": {
+          "path": ".local/nativeLifecycleAwait/ready-source-hashes.json",
+          "sha256": "e8534305e7586e64674f2afc5f3bf1bc78018407bba5dae2771ceccef3fa01a1"
+        },
+        "sourceFiles": 12,
+        "sourceOnly": true,
+        "actualWholeAcceptance": false,
+        "published": false
+      }
+    ],
+    "actualPublicV6Whole": {
+      "profile": "reader",
+      "version": 6,
+      "mode": "public",
+      "session": 48699,
+      "actualChildPID": 22435,
+      "startedAtUTC": "2026-10-12T04:01:31.591Z",
+      "script": "scripts/boatyardPublicTravelFirefox.mjs",
+      "scriptSHA256": "c277fef52cebbadf1dea3f2779b25a707fdbfb02281d0c2fdc4e5d06dd9dc375",
+      "processReceipt": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole-process.json",
+      "startedReceiptSHA256": "00d6f8f34f2eebb6f3690d5efc4c9d761c441253422883d6b5a89a9d176c8032",
+      "wholeAcceptance": true,
+      "published": false,
+      "childExitCode": 0,
+      "actualSignal": null,
+      "finishedAtUTC": "2026-10-12T04:26:10.595Z",
+      "receiptSHA256": "431b44afe5078c822b58a97d8bbb30debf351e337c872b0d1fb97fc3e312de52",
+      "sourceAltered": false,
+      "rawLogSHA256": "9622c6d6b654be3b12b455b9c6883a6615b081537c7ebfa0f6814435ebd6e952",
+      "status": "closed",
+      "actualToolTerminal": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole-tool-terminal.json",
+        "sha256": "099228c8424a19347a1631eb6b06233040c4a8af71f6535d4615483a98a45237",
+        "chunk": "cafc5d",
+        "exitCode": 0
+      }
+    },
+    "retainedReaderV7Failure": {
+      "profile": "reader",
+      "version": 7,
+      "mode": "normal",
+      "session": 35071,
+      "actualChildPID": 22851,
+      "startedAtUTC": "2026-10-12T04:05:47.858Z",
+      "script": "scripts/boatyardAuthoredTurnsFirefox.mjs",
+      "scriptSHA256": "c29b1d5735714215d55cf65a764a8ac99cf3e57286aae9f7473614522d7f4883",
+      "processReceipt": ".local/complete-game-evidence/guided-boatyard-v7-reader-20261012T040535Z/actual-reader-whole-process.json",
+      "startedReceiptSHA256": "d0c4bfe5f385676ab6116a8a2a89e1a6fda5f7804838ffacbc9952d380025856",
+      "wholeAcceptance": false,
+      "published": false,
+      "childExitCode": 1,
+      "actualSignal": null,
+      "finishedAtUTC": "2026-10-12T04:18:37.211Z",
+      "receiptSHA256": "2547619150df04a5412542e38a288d13b6512dd92da2096d35664545c1075626",
+      "sourceAltered": false,
+      "rawLogSHA256": "03f9860d2680c117ce992489f8bc97e5b355a5ecd66ddcf42857eb0d14f1ae79",
+      "status": "closed",
+      "actualToolTerminal": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v7-reader-20261012T040535Z/actual-reader-whole-tool-terminal.json",
+        "sha256": "4d3e61f6d67bd20708a78b788c115ad8def062311150c3de650d81827cccda39",
+        "chunk": "fe60dd",
+        "exitCode": 1
+      }
+    },
+    "retainedNativeSettlementFailure": {
+      "profile": "reader",
+      "version": 1,
+      "mode": "native-settlement",
+      "session": 88885,
+      "actualChildPID": 24821,
+      "startedAtUTC": "2026-10-12T04:20:31.880Z",
+      "script": "scripts/nativeUpdateSettlementFirefox.mjs",
+      "scriptSHA256": "de233e2e99372691007dde59697028306bee76dad80eb88cbd0cc304274927b6",
+      "processReceipt": ".local/complete-game-evidence/native-update-settlement-reader-20261012T041408Z/actual-native-whole-process.json",
+      "startedReceiptSHA256": "7cde6b9eaf66bbfa21b9b61de47eeb21390cdc4189b35efdd0b1325eb928aea6",
+      "wholeAcceptance": false,
+      "published": false,
+      "childExitCode": 1,
+      "actualSignal": null,
+      "finishedAtUTC": "2026-10-12T04:20:41.465Z",
+      "receiptSHA256": "8c9c91d18bf2b7c6db0f5f9c6adf496c5c4c5b5657e5da095e7a452cd9565572",
+      "sourceAltered": false,
+      "rawLogSHA256": "fbda7611eeca745b049fa00f48e322a20e90f02ee1a9ca1b2c1b0f6362507835",
+      "status": "closed",
+      "actualToolTerminal": {
+        "path": ".local/complete-game-evidence/native-update-settlement-reader-20261012T041408Z/actual-native-whole-tool-terminal.json",
+        "sha256": "c5bae6b49d690aef2470837f91ad022d654154bfb2dbad7b0d8a3b35ce0b2593",
+        "chunk": "c73b53",
+        "exitCode": 1
+      }
+    },
+    "currentActualWholeRuns": [
+      {
+        "profile": "reader",
+        "version": 8,
+        "mode": "normal",
+        "session": 2095,
+        "actualChildPID": 26696,
+        "startedAtUTC": "2026-10-12T04:48:10.561Z",
+        "script": "scripts/guardedBoatyardPointerFirefox.mjs",
+        "scriptSHA256": "0d2f42472dea87850b49c01e2a5ccad68f4d5d82ab29c160b7a2ca627ed929fb",
+        "processReceipt": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-whole-process.json",
+        "startedReceiptSHA256": "0f7f979c64964367c6186db7698fb40b13c4bc050d803c42509177923159ee12",
+        "wholeAcceptance": false,
+        "published": false,
+        "status": "actual started; whole outcome not yet observed"
+      },
+      {
+        "profile": "beginner",
+        "version": 8,
+        "mode": "normal",
+        "session": 74022,
+        "actualChildPID": 27291,
+        "startedAtUTC": "2026-10-12T04:56:21.012Z",
+        "script": "scripts/guardedBoatyardPointerFirefox.mjs",
+        "scriptSHA256": "0d2f42472dea87850b49c01e2a5ccad68f4d5d82ab29c160b7a2ca627ed929fb",
+        "processReceipt": ".local/complete-game-evidence/guided-boatyard-v8-beginner-20261012T045608Z/actual-beginner-whole-process.json",
+        "startedReceiptSHA256": "9d2edeac28d51911aad4e425b3ea063bcb0ff3441839117740cbb6081ac831c3",
+        "wholeAcceptance": false,
+        "published": false,
+        "status": "actual started; whole outcome not yet observed"
+      },
+      {
+        "profile": "letters",
+        "version": 7,
+        "mode": "normal",
+        "session": 46970,
+        "actualChildPID": 24974,
+        "startedAtUTC": "2026-10-12T04:22:36.808Z",
+        "script": "scripts/boatyardAuthoredTurnsFirefox.mjs",
+        "scriptSHA256": "c29b1d5735714215d55cf65a764a8ac99cf3e57286aae9f7473614522d7f4883",
+        "processReceipt": ".local/complete-game-evidence/guided-boatyard-v7-letters-20261012T042218Z/actual-letters-whole-process.json",
+        "startedReceiptSHA256": "7e11bcda902e8586ee31a1291cd66253a599c1e62a33a0937289e2ad3f64cd9b",
+        "wholeAcceptance": false,
+        "published": false,
+        "status": "actual started; whole outcome not yet observed"
+      },
+      {
+        "profile": "reader",
+        "version": 2,
+        "mode": "native-lifecycle",
+        "session": 39733,
+        "actualChildPID": 27411,
+        "startedAtUTC": "2026-10-12T04:57:36.383Z",
+        "script": "scripts/nativeLifecycleAwaitFirefox.mjs",
+        "scriptSHA256": "13d9ee1c7cdde0758891a5ffcc3dffa6f20d47354515b3a0a1f935d099cc96a7",
+        "processReceipt": ".local/complete-game-evidence/native-lifecycle-await-reader-20261012T045725Z/actual-native-lifecycle-whole-process.json",
+        "startedReceiptSHA256": "52b12587d8e4ef1128473e33dc80416b72fe072fc0d7269e76b4fb513fe77f98",
+        "wholeAcceptance": false,
+        "published": false,
+        "childExitCode": 1,
+        "actualSignal": null,
+        "finishedAtUTC": "2026-10-12T04:58:49.240Z",
+        "receiptSHA256": "f016c5cdc0d16c94dde4e030769025b79d4fc4828fa1dd65b5c6451df256b440",
+        "sourceAltered": false,
+        "rawLogSHA256": "bc0ec942b8980dc68de5f7afdaa71e4d86a146e28ea202ee69578e19d4e8d270",
+        "status": "closed",
+        "actualToolTerminal": {
+          "path": ".local/complete-game-evidence/native-lifecycle-await-reader-20261012T045725Z/actual-native-lifecycle-whole-tool-terminal.json",
+          "sha256": "8d661fc8469caaf51912270835c46e87841051551daf1d3938db954038b6b599",
+          "chunk": "7e0f7e",
+          "exitCode": 1
+        }
+      }
+    ],
+    "v8MovementFixScope": "private normal-only trusted canvas delivery; actual product automatic-review input fix is separately being prepared",
+    "v8NormalManifest": {
+      "path": ".local/guidedBoatyard/preparation8-guarded-pointer/manifest.json",
+      "sha256": "5040e6326131275c1bc55c80d6c0afebc8ed5705c2195a39159415b7df8ab92c"
+    },
+    "v8CohortAdmission": "requires reader8 and beginner8 plus explicitly declared letters7 or8 and unchanged independent public6; no normal whole accepted yet",
+    "nativeLifecycleRootPlan": {
+      "plan": ".local/nativeLifecycleAwait/root-plans/reader-lifecycle-20261012T045735Z/reader-lifecycle-authorized-plan.json",
+      "sha256": "c35bff221f7c6c75a8a408d0e4d16d3a3023b4a16a386b05e6d4167aab6317ae",
+      "output": ".local/nativeStreamingApplication/runs/native-settlement-lifecycle-reader-lifecycle-20261012T045735Z",
+      "compiledCohort": {
+        "path": ".local/nativeRestoreIntegration/root-preparations/root-native-restore-v2-20261012T031932Z/nativeStreamingApplication-cohort.json",
+        "sha256": "f8b4ef585ae6c167b87190b24eeb2528b621ffd3fd91d1e8c23478cebb480369"
+      },
+      "actualBrowser": false,
+      "actualInstalled": false,
+      "published": false,
+      "externalPreflightActuallyClosed": 0,
+      "actualBrowserStarted": false,
+      "gameAudioSilent": true,
+      "sourceRebuilt": false,
+      "failedSettlementNotResumed": true
+    },
+    "nativeLifecycleActualObservation": {
+      "path": ".local/nativeStreamingApplication/runs/native-settlement-lifecycle-reader-lifecycle-20261012T045735Z/result.json",
+      "sha256": "493ddf0663050cba8cf07a7883128487a01ea5da9be95c090a1e2d58a3d48396",
+      "actualInstalled": true,
+      "actualOffline": false,
+      "actualRuntime": false,
+      "initialWorker": {
+        "type": "NATIVE_WORKER_EDITION_STATUS",
+        "schema": 1,
+        "requestID": "1a790d5b-ca54-456c-b963-fbddbeb044db",
+        "sourceCohort": "fb0eb6bd094f81b2c0b76879d274f592230b757287919033848a93a50cf97015",
+        "shellVersion": "b614ef95ef93fd9d79d9ec92e04186d2d065f191fde41ea95da26b5b27495671",
+        "scriptURL": "http://127.0.0.1:3200/sw.js"
+      },
+      "coldFailure": {
+        "observed": true,
+        "originalMap": "counciltent",
+        "lifeAndLearningRetained": true
+      },
+      "phases": [
+        {
+          "phase": "controlled-cold-offline-destination",
+          "observedUTC": "2026-10-12T04:57:47.432Z",
+          "monotonicMs": 11038.210125
+        },
+        {
+          "phase": "cold-online-retry",
+          "observedUTC": "2026-10-12T04:57:48.714Z",
+          "monotonicMs": 12320.363375
+        }
+      ],
+      "failures": [
+        {
+          "type": "terminal-failure",
+          "phase": "cold-online-retry",
+          "message": "TimeoutError: page.waitForFunction: Timeout 60000ms exceeded.",
+          "stack": "page.waitForFunction: Timeout 60000ms exceeded.\n    at ready (/Users/theshumba/Documents/GitHub/gogo-arabic/scripts/nativeStreamingApplicationJourney.mjs:22:75)\n    at async runNativeStreamingApplication (/Users/theshumba/Documents/GitHub/gogo-arabic/scripts/nativeStreamingApplicationJourney.mjs:44:607)\n    at async file:///Users/theshumba/Documents/GitHub/gogo-arabic/scripts/nativeRestoreIntegrationFirefox.mjs:27:102"
+        }
+      ],
+      "wholeAcceptance": false,
+      "disposableBrowserClosed": true
+    },
+    "actualNativePreflight": {
+      "path": ".local/complete-game-evidence/native-lifecycle-await-reader-20261012T045725Z/actual-preflight-tool-terminal.json",
+      "sha256": "4b0cf69e18c047cdbad4a965502cce813e35e75ce061ef4e3309149a49c9a652",
+      "toolExitCode": 0
+    },
+    "nativeLifecycleFixtureScope": "synthetic local DOM and real bounded wait only; grants no installed/offline game acceptance",
+    "approvedCacheCleanup": {
+      "path": ".local/complete-game-evidence/guided-boatyard-v7-reader-20261012T040535Z/approved-cache-cleanup/actual-cleanup.json",
+      "sha256": "161c3bc3f35f7360123c28adc571c4998d77a12791499fbf4a29734c29d0824d",
+      "exactUserApprovedEightPathsOnly": true
+    },
+    "diskFreeBytes": 3828809728,
+    "diskReserveBytes": 1610612736,
+    "palaceScholarRegistration": "active source and public-only journey preparation; no ready package yet",
+    "palaceEndingRegistration": "active independent source preparation; waiting for exact Scholar graph",
+    "reviewInputProtection": "independent source preparation; no shared application yet",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "actualFourRoleBoatyardCohortAcceptance": false,
+    "qualifiedNativeHumanOwnerAcceptance": "pending",
+    "goalStatus": "active",
+    "releaseReady": false,
+    "published": false
+  }
 }

@@ -1,0 +1,30 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/coastalPlayedV8Admission-core.mjs",
+    "scripts/coastalPlayedV8Admission-derive.mjs",
+    "scripts/coastalPlayedV8Admission-entry.mjs",
+    "scripts/coastalPlayedV8Admission-freeze.mjs",
+    "scripts/coastalPlayedV8Admission-policy.mjs",
+    "scripts/coastalPlayedV8Admission-prepare.mjs",
+    "scripts/coastalPlayedV8Admission-tests.mjs",
+    "docs/complete-game/coastalPlayedV8AdmissionHandoff.md",
+    "docs/complete-game/coastalPlayedV8AdmissionInventory.json",
+    "docs/complete-game/coastalPlayedV8AdmissionResources.json",
+    "docs/complete-game/coastalPlayedV8AdmissionOwnedFiles.json"
+  ],
+  "hashes": {
+    "scripts/coastalPlayedV8Admission-core.mjs": "8df8d3f16e4740dad7db61378997b2c5ac6ca40b99aaa170f453c1ace19cc342",
+    "scripts/coastalPlayedV8Admission-derive.mjs": "2d0cf277c2601566087c51aaed08d0dd0e68bc06b4aa22824bbf21becfbc543f",
+    "scripts/coastalPlayedV8Admission-entry.mjs": "35ffabc5220529c8d42259c6077d4b001226dd54c529fd7e0f841824cc41eaee",
+    "scripts/coastalPlayedV8Admission-freeze.mjs": "d57a299d19c53c2f58b01456aedde99b58a65761f844e0846ea26e701e8386b7",
+    "scripts/coastalPlayedV8Admission-policy.mjs": "33731c37a6ccbcf23a97e9744467854083ca4a886fb7a20cf3b4dde8aba57ce6",
+    "scripts/coastalPlayedV8Admission-prepare.mjs": "c086eabb322a0b1d9bd7da2431cb1ec5f0da8411337bb7f92559cb75d7a17889",
+    "scripts/coastalPlayedV8Admission-tests.mjs": "e38f2ded48d8711a8877f48136956a04f2768d444164624dfe16e0ec7890bfad",
+    "docs/complete-game/coastalPlayedV8AdmissionHandoff.md": "1866ae6e2f88b4a603345f262e8423699043a4bd66bc0a11a9e03438cb006be0",
+    "docs/complete-game/coastalPlayedV8AdmissionInventory.json": "4f9be9c5a61e4b64591b39a004cf2f1f2fa07101618dfa32458e284f68a3e8e9",
+    "docs/complete-game/coastalPlayedV8AdmissionResources.json": "590399eaa7231c26f2d69622821942ded1f21e4e05b0e3634fd53dcebfe10ebd"
+  },
+  "scope": "These eleven new source files and private V8 admission artifacts only.",
+  "published": false
+}

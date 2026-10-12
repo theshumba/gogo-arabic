@@ -1,0 +1,32 @@
+// Source-only freeze. No live run, compiler, browser or positive parent is admitted here.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+import {V6_ROOT as ROOT,v6Bytes as bytes,v6SHA as sha,v6Space,v6Regular,verifyV6Frozen,v6Policy,v6ExecutablePins,v6VerifyRunBackupPointers} from './coastalPlayedV6Admission-core.mjs';
+import {V6_MANIFEST,V6_WHOLE_ENTRY,V6_ADMISSION_POLICY_SHA256,V6_DERIVATIVES,V6_DERIVATIVES_SHA256} from './coastalPlayedV6Admission-policy.mjs';
+const allow='docs/complete-game/coastalPlayedV6AdmissionOwnedFiles.json',inventory='docs/complete-game/coastalPlayedV6AdmissionInventory.json',ready='.local/coastalPlayedV6Admission/coastalPlayedV6Admission-ready-source-hashes.json',proof='.local/coastalPlayedV6Admission/freeze-source-proof.json';
+const json=async file=>JSON.parse(await bytes(file)),write=async(file,value,flag='wx')=>fs.writeFile(path.join(ROOT,file),JSON.stringify(value,null,2)+'\n',{flag});
+async function pins(map){for(const [file,hash] of Object.entries(map)){await v6Regular(file);assert.equal(sha(await bytes(file)),hash,file);}}
+async function tree(dir){const files=[];for(const d of await fs.readdir(path.join(ROOT,dir),{withFileTypes:true})){assert(!d.isSymbolicLink());const file=dir+'/'+d.name;if(d.isDirectory())files.push(...await tree(file));else{assert(d.isFile());await v6Regular(file);files.push(file);}}return files.sort();}
+await v6Space();await verifyV6Frozen();const p=await v6Policy();await v6ExecutablePins();
+if(process.argv.includes('--check')){const r=await json(ready);await pins(r.files);await pins(r.privateArtifactPins);assert.equal(sha(await bytes(allow)),r.allowlistSHA256);assert.equal(sha(await bytes(inventory)),r.inventorySHA256);assert.equal(r.actualPlayedParents,0);console.log(JSON.stringify({ownedFiles:Object.keys(r.files).length,privatePins:Object.keys(r.privateArtifactPins).length,sourceOnly:true,actualWholeAcceptance:false,published:false}));}
+else{
+ assert.equal(await fs.stat(path.join(ROOT,ready)).catch(()=>null),null);assert.equal(await fs.stat(path.join(ROOT,'.local/coastalPlayedV6Admission/cohorts')).catch(()=>null),null);
+ const owned=await json(allow);assert.equal(owned.files.length,11);assert.equal(new Set(owned.files).size,11);for(const file of owned.files)assert(/^(scripts|docs\/complete-game)\/coastalPlayedV6Admission[^/]+$/.test(file));
+ const resources=await json('docs/complete-game/coastalPlayedV6AdmissionResources.json');
+ for(const phase of ['red','green']){const t=await json(resources.actualSourceTools[phase].terminal);assert.equal(t.actualExitCode,phase==='green'?0:1);assert.equal(t.sourceAltered,false);assert.equal(t.actualBrowser,0);assert.equal(t.positiveV6TerminalsCreated,0);assert.equal(t.entrySHA256Before,t.entrySHA256After);for(const stream of ['stdout','stderr'])assert.equal(sha(await bytes(t[stream+'File'])),t[stream+'SHA256']);const input=phase==='green'?'scripts/coastalPlayedV6Admission-tests.mjs':resources.actualSourceTools.red.originalInput;assert.equal(sha(await bytes(input)),t.entrySHA256Before);}
+ const greenText=(await bytes((await json(resources.actualSourceTools.green.terminal)).stdoutFile)).toString();assert(greenText.includes('tests 10')&&greenText.includes('pass 10')&&greenText.includes('fail 0')&&greenText.includes('skipped 0'));
+ const derivatives=await json(V6_DERIVATIVES),parserFiles=[...owned.files.filter(file=>file.endsWith('.mjs')),...derivatives.rows.map(row=>row.candidate)];assert.equal(parserFiles.length,12);
+ const parsers=[];for(const file of parserFiles){const r=spawnSync(process.execPath,['--check',path.join(ROOT,file)],{encoding:'utf8'});assert.equal(r.status,0,r.stderr);assert.equal(r.signal,null);parsers.push({file,sha256:sha(await bytes(file)),actualChildPID:r.pid,actualExitCode:r.status});}
+ await assert.rejects(()=>v6VerifyRunBackupPointers({mode:'demo',actualPublicBackupReceipt:{path:'.local/coastalPlayedV6Admission/foreign-whole/actual-coastal-boatyard-public-demo-backup.json',sha256:'0'.repeat(64)}},path.join(ROOT,'.local/coastalPlayedV6Admission/own-whole')),/No stitched backup pointer/);
+ const externalPins={};for(const pin of [p.genuineArrival,p.genuineArrival.actualTerminals]){await v6Regular(pin.file);assert.equal(sha(await bytes(pin.file)),pin.sha256);externalPins[pin.file]=pin.sha256;}
+ await write(proof,{sourceOnly:true,actualFreezeChildPID:process.pid,parsers,stitchedBackupPointerRejectedBeforeFileRead:true,externalPins,sourceTests:{passed:10,failed:0,skipped:0,actualTool:'5faf4b'},retainedRedActualTool:'deec0d',actualBrowser:0,actualBuilds:0,positiveWholeReceiptsCreated:0});
+ const privateFiles={};for(const file of await tree('.local/coastalPlayedV6Admission'))privateFiles[file]={sha256:sha(await bytes(file)),bytes:(await fs.stat(path.join(ROOT,file))).size};
+ const privateArtifactPins=Object.fromEntries(Object.entries(privateFiles).map(([file,record])=>[file,record.sha256]));const logicalBytes=Object.values(privateFiles).reduce((n,row)=>n+row.bytes,0);
+ await write(inventory,{sourceOnly:true,privateFiles,privateCount:Object.keys(privateFiles).length,logicalBytes,heavyCopies:0,positivePlayedParents:0,published:false});
+ owned.hashes={};for(const file of owned.files.filter(file=>file!==allow))owned.hashes[file]=sha(await bytes(file));await write(allow,owned,'w');
+ const files={...owned.hashes,[allow]:sha(await bytes(allow))};
+ await write(ready,{sourceOnly:true,sourcePreparationReady:true,files,allowlistSHA256:files[allow],inventorySHA256:files[inventory],privateArtifactPins,exactManifest:V6_MANIFEST,exactWholeEntry:V6_WHOLE_ENTRY,originalRuntimePins:240,inheritedV5Pins:18,originalHostAndFrozenPackagesExact:true,sourceTests:{passed:10,failed:0,skipped:0,actualTool:'5faf4b'},parserChecks:12,actualLoadedSourceOverrides:5,oldGuardsRefreshed:0,actualWholeAcceptance:false,actualPlayedParents:0,applicationExecuted:false,sharedWrites:0,browserLaunches:0,network:0,audioPlayback:0,ordinaryBuilds:0,qualifiedNativeHumanOwnerAcceptance:'pending',releaseReady:false,published:false});
+ console.log(JSON.stringify({ready,readySHA256:sha(await bytes(ready)),allowlistSHA256:files[allow],inventorySHA256:files[inventory],ownedFiles:Object.keys(files).length,privateFiles:Object.keys(privateFiles).length,logicalBytes,policySHA256:V6_ADMISSION_POLICY_SHA256,derivativesSHA256:V6_DERIVATIVES_SHA256,parserChecks:12,actualWholeAcceptance:false}));
+}

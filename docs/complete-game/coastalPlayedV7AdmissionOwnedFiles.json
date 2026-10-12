@@ -1,0 +1,30 @@
+{
+  "sourceOnly": true,
+  "files": [
+    "scripts/coastalPlayedV7Admission-core.mjs",
+    "scripts/coastalPlayedV7Admission-derive.mjs",
+    "scripts/coastalPlayedV7Admission-entry.mjs",
+    "scripts/coastalPlayedV7Admission-freeze.mjs",
+    "scripts/coastalPlayedV7Admission-policy.mjs",
+    "scripts/coastalPlayedV7Admission-prepare.mjs",
+    "scripts/coastalPlayedV7Admission-tests.mjs",
+    "docs/complete-game/coastalPlayedV7AdmissionHandoff.md",
+    "docs/complete-game/coastalPlayedV7AdmissionInventory.json",
+    "docs/complete-game/coastalPlayedV7AdmissionResources.json",
+    "docs/complete-game/coastalPlayedV7AdmissionOwnedFiles.json"
+  ],
+  "hashes": {
+    "scripts/coastalPlayedV7Admission-core.mjs": "e43390b94a99e68312eb86ea4bd5d4572e4195b0335036142a40593a78168624",
+    "scripts/coastalPlayedV7Admission-derive.mjs": "297ff5f4dcb79d64b1128006af758d67831cb91765d7228d49309277447cc5f0",
+    "scripts/coastalPlayedV7Admission-entry.mjs": "5a9bfe2ca75c84dd741954787ac790faf18b288dae12ffe6955f3e7ba81ab1b2",
+    "scripts/coastalPlayedV7Admission-freeze.mjs": "8ebf0c9ad0c7d90875181b338f5840ed721358460e87ff54c02f5f94802efc4a",
+    "scripts/coastalPlayedV7Admission-policy.mjs": "95d1e4ebe8a21a2324fa818ddce141654bd0a30dd1b1a942908e37d07c4e2007",
+    "scripts/coastalPlayedV7Admission-prepare.mjs": "be89b31e2ace1b0a892f5c0bb692dfcec4fa065bf2fc5b2af24cfcbd6f541d85",
+    "scripts/coastalPlayedV7Admission-tests.mjs": "bb482eb3b8fb963bb875a719c32cca850e2312b75fd557bc76fda7abfec093e6",
+    "docs/complete-game/coastalPlayedV7AdmissionHandoff.md": "c66348693764d01ae4ccbf52361ede1bb97d9b9d7b4e0f75823f19a94d8726d0",
+    "docs/complete-game/coastalPlayedV7AdmissionInventory.json": "12df180f37572b74ae962cbafa67527684cc046a52b4e6aaec2b60978be66391",
+    "docs/complete-game/coastalPlayedV7AdmissionResources.json": "92e1f7bbb07dd6f7961a9f1d3ca7fcb311b46800b20b3d37fbefafb1a40469af"
+  },
+  "scope": "These eleven new source files and separate private V7 admission files only. Existing V6 is immutable.",
+  "published": false
+}

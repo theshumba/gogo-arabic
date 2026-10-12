@@ -1,0 +1,87 @@
+{
+  "sourceOnly": true,
+  "roles": {
+    "reader": 8,
+    "beginner": 8,
+    "letters": [
+      7,
+      8
+    ],
+    "public": 6
+  },
+  "explicitLettersVersionRequired": "config.normal.letters.declaredVersion must be integer7 or8 and is bound to actual manifest/entry and closed whole child.",
+  "publicRelabelledAsV8": false,
+  "originalRuntimePins": 240,
+  "inheritedV5Pins": 18,
+  "inheritedV6Pins": 24,
+  "inheritedV7Pins": 29,
+  "actualSourceTools": {
+    "prepare": {
+      "chunkID": "bb40a7",
+      "exitCode": 0
+    },
+    "derive": {
+      "chunkID": "6c0f96",
+      "exitCode": 0
+    },
+    "red": {
+      "chunkID": "d17a56",
+      "exitCode": 1,
+      "terminal": ".local/coastalPlayedV8Admission/red-first.terminal.json",
+      "originalInput": ".local/coastalPlayedV8Admission/red-first-input-tests.mjs",
+      "expectedFailures": 2
+    },
+    "green": {
+      "chunkID": "03bbe8",
+      "exitCode": 0,
+      "terminal": ".local/coastalPlayedV8Admission/green-first.terminal.json",
+      "passed": 14,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "existingActualPublicV6": {
+    "existingRunOnly": true,
+    "readOnlyValidatedByNewEvidenceLoader": true,
+    "validationReceipt": ".local/coastalPlayedV8Admission/source-checks/green-first/existing-real-public-v6-validation.json",
+    "actualClosedTool": "cafc5d",
+    "actualChildPID": 22435,
+    "actualSession": 48699,
+    "pins": [
+      {
+        "file": ".local/guidedBoatyard/runs/public-reader-two-piece-v6-20261012T040114Z/result.json",
+        "sha256": "4932e0cfbeccc8e2cf927be2ba958cef72b1521036f9e3ea3a59544d9e2fa029"
+      },
+      {
+        "file": ".local/guidedBoatyard/runs/public-reader-two-piece-v6-20261012T040114Z/actual-coastal-boatyard-public-demo-backup.json",
+        "sha256": "8f1ccf3ecab6fc876d5c49c0810a56969a1cab74467292c0010adb85633135bc"
+      },
+      {
+        "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole.log",
+        "sha256": "9622c6d6b654be3b12b455b9c6883a6615b081537c7ebfa0f6814435ebd6e952"
+      },
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole-process.json",
+        "sha256": "431b44afe5078c822b58a97d8bbb30debf351e337c872b0d1fb97fc3e312de52"
+      },
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole-tool-terminal.json",
+        "sha256": "099228c8424a19347a1631eb6b06233040c4a8af71f6535d4615483a98a45237"
+      },
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-launch-tool.json",
+        "sha256": "015dbc284c0b56b40483caf64d0bcb7f7c88b8bb7aae83c0eea155a71bc89aef"
+      }
+    ],
+    "fullFourRoleParentCreated": false
+  },
+  "actualBrowser": 0,
+  "actualBuilds": 0,
+  "sharedWrites": 0,
+  "actualPlayedParents": 0,
+  "actualWholeAcceptance": false,
+  "normalFullParentsPending": true,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}
