@@ -1,0 +1,133 @@
+{
+  "sourceOnly": true,
+  "resources": {
+    "sourceOnly": true,
+    "privateFiles": 22,
+    "privateBytes": 562388,
+    "sourceContracts": 46,
+    "parserChecks": 13,
+    "protectedPins": 910,
+    "newSourceTreeCopies": 0,
+    "newMediaCopies": 0,
+    "newBuilds": 0,
+    "newFirefox": 0,
+    "newGame": 0,
+    "oneWorldCandidateOnly": true,
+    "minimumFreeBytes": 1610612736,
+    "freeBytesAtFreeze": 4304891904,
+    "scope": "Source/private evidence before ready; later final tool receipts and future Root executions excluded",
+    "published": false
+  },
+  "inventory": [
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-preparation-tool.json",
+      "sha256": "18f4c10ca22aea0c8d5d2b610d1bfcbdb04c780a7974bb7955767436b1fe5a57",
+      "bytes": 733
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source01/child.json",
+      "sha256": "bfb98871b31f6b9404a57748584b64f4a7bd66541fbb38a6040dd251aaba13b9",
+      "bytes": 796
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source01/child.json.started.json",
+      "sha256": "fe7941d06aaaa41ce6eec092afa9571de047f6df7540785e3e8f9fdd568e934b",
+      "bytes": 468
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source01/diagnosis.json",
+      "sha256": "38eb6f20c2b8d655b0227c5369e8ef6c565bcf53a5f5fefeba1b119bcece9560",
+      "bytes": 706
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source01/launch-tool.json",
+      "sha256": "60fd83b3276762dceb6468f0be861fc597ac45f0819f98fe0e566a20c5e3906c",
+      "bytes": 131
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source01/raw.log",
+      "sha256": "be4fd2652b93535706fe13eae83152b8d5a125bac3e53c3724a9d40737dc1593",
+      "bytes": 1563
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source01/terminal-tool.json",
+      "sha256": "4d13244b54dba4d6168e7e1b0112c6834284932a4a36511d56d4e36df527bbac",
+      "bytes": 371
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source01/test-before-fixture-correction.mjs",
+      "sha256": "beaeebc399e14daf5b726e041aea0771c7a6c773e1f6344e21355c8a84127390",
+      "bytes": 18779
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source02/child.json",
+      "sha256": "68ef8086be41b47ee06678a3cf84eb61d4f33526879ba7d3aa029c852f253bf8",
+      "bytes": 796
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source02/child.json.started.json",
+      "sha256": "522054920b0c2fd81cf74a00b95b9350bec3345d25d3250fb5bf760d43e964dc",
+      "bytes": 468
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source02/launch-tool.json",
+      "sha256": "c1b9da0db35904a96ef30d02abfe7573c21d59f8f4052eda62f2e2020a792b72",
+      "bytes": 131
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source02/raw.log",
+      "sha256": "f7975aedb4bfd5cb00449cc3cc187c2b5bc882cc40641ca5710ba52cd22b0a05",
+      "bytes": 182
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/actual-source02/terminal-tool.json",
+      "sha256": "a5dde478ac65028ce430a46fefd2cfcfb00a4f830f38a4c0ff4774888472cc08",
+      "bytes": 371
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/compiler-policy.json",
+      "sha256": "79cfac0a895cfdb68149ebc8afc1168483331f48ce04b12927999903dbb81fe4",
+      "bytes": 1346
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/composition/candidates/src/components/Opening/OpeningWorld.jsx",
+      "sha256": "221050c0ad40875332d0d20c3f141aeffaeb1edd26366ffdb6a003258c3d784c",
+      "bytes": 86801
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/composition/proposal.json",
+      "sha256": "a90228431015965131ac99d9df6223e3bd9558dec8ca95a5f35aa9052867b7c7",
+      "bytes": 3231
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/executor-recipes.json",
+      "sha256": "e0f30ad7cab0314c865f490dae942bc348ebaacb35feafc4e86a177058261eb9",
+      "bytes": 50039
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/protected-before.json",
+      "sha256": "6ac5570868296df1ff6cc2f8552f9f80c0fa89d1feaa73908f899fd5e7669d77",
+      "bytes": 116733
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/source-connection.json",
+      "sha256": "29ea12521c8dad830daa431251c3e51a5ed7a999e3692cd60cea053407bf61f6",
+      "bytes": 250091
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/source-contracts01/observer-source-fixture.mjs",
+      "sha256": "9468936f9c56d47b9a3e4e80fe505f927ec024302e12acaf391ea41528b5b7a2",
+      "bytes": 1924
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/source-contracts01/proof.json",
+      "sha256": "ff6a4e6eee423a6fd1aab149cb4b21e72b6b47cc09cce46f2579c9bf6c649f79",
+      "bytes": 10836
+    },
+    {
+      "file": ".local/coastalIsletsRootExecution/whole-parent-recipe.json",
+      "sha256": "fc56f9d46ea84976f9210119b20599959d470915a7aff1d117e1ff9915c94210",
+      "bytes": 15892
+    }
+  ]
+}

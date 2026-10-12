@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "exclusivePrefix": "continuingLifeAfterEndingRootExecution",
+  "files": [
+    "docs/complete-game/continuingLifeAfterEndingRootExecutionContract.json",
+    "docs/complete-game/continuingLifeAfterEndingRootExecutionInventory.json",
+    "docs/complete-game/continuingLifeAfterEndingRootExecutionOwnedFiles.json",
+    "docs/complete-game/continuingLifeAfterEndingRootExecutionResources.json",
+    "docs/complete-game/continuingLifeAfterEndingRootExecutionRootRecipe.md",
+    "scripts/continuingLifeAfterEndingRootExecutionApply.mjs",
+    "scripts/continuingLifeAfterEndingRootExecutionCompiler.mjs",
+    "scripts/continuingLifeAfterEndingRootExecutionCore.mjs",
+    "scripts/continuingLifeAfterEndingRootExecutionFinalize.mjs",
+    "scripts/continuingLifeAfterEndingRootExecutionFreeze.mjs",
+    "scripts/continuingLifeAfterEndingRootExecutionOverlay.mjs",
+    "scripts/continuingLifeAfterEndingRootExecutionProtocol.mjs",
+    "scripts/continuingLifeAfterEndingRootExecutionSource.mjs"
+  ],
+  "hashes": {
+    "docs/complete-game/continuingLifeAfterEndingRootExecutionContract.json": "c45a426537044db84b934a6fc3d9731cf67524f1dbaa644f1807909c0a8300d0",
+    "docs/complete-game/continuingLifeAfterEndingRootExecutionResources.json": "9660c0e96f22dfb8e83d31bb040fc4b31d35d946f2a92f096b038ee83970034d",
+    "docs/complete-game/continuingLifeAfterEndingRootExecutionRootRecipe.md": "5c1cffcf28032b78f2d4dfc1da3d677260ba0230c8392565c1d98df3fa466149",
+    "scripts/continuingLifeAfterEndingRootExecutionApply.mjs": "09f72ad819fa43f16fbe0bf6bc24283c4f951ef74a07c53e8fb24a706e0f3a0d",
+    "scripts/continuingLifeAfterEndingRootExecutionCompiler.mjs": "92294b137a5a8baf7f66b1d4f348f0afe1a92956a946ded173f4f446a9605247",
+    "scripts/continuingLifeAfterEndingRootExecutionCore.mjs": "f8864bedf3a2511474ce707bbe246dea71da3fd691e03d4fc1174836c93deed5",
+    "scripts/continuingLifeAfterEndingRootExecutionFinalize.mjs": "b49781b2a318f4199fff746b88df0ea3c4ed932e77551620d7f1de9df9fd761a",
+    "scripts/continuingLifeAfterEndingRootExecutionFreeze.mjs": "d1f72f52a6f045440c26c52da112140148be48792a7939e62f408a16021bcec5",
+    "scripts/continuingLifeAfterEndingRootExecutionOverlay.mjs": "c4c49426fe6efb6b97db3a259929fea58c22ef94f9ef9940a712b9db5f37231d",
+    "scripts/continuingLifeAfterEndingRootExecutionProtocol.mjs": "a1dca38cd1a86cea08959577526ded235800aea3ce460ee952a7642763c60ff1",
+    "scripts/continuingLifeAfterEndingRootExecutionSource.mjs": "c4bb27af12cdfcd6e6d9a7bdc0d1f9200ac70462ecfa93989fee197e5675a62a"
+  },
+  "sharedApplication": false,
+  "published": false
+}

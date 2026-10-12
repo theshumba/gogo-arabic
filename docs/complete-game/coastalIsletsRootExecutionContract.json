@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "sourcePreparationReady": true,
+  "originalIslets": {
+    "file": ".local/coastalIsletsRegistration/coastalIsletsRegistration-ready-source-hashes.json",
+    "sha256": "0e7f6b9d32b5e1d7dff3fb80c17724fa56a78091d05480dc684cea5e9c80dbf6"
+  },
+  "originalTravelExecutor": {
+    "file": ".local/coastalTravelV15RootExecution/ready-source-hashes.json",
+    "sha256": "7489d70c50a2c2a02b087ba73bc93cbde4914f45e8a7527df11341b09b97ed8f"
+  },
+  "originalProposal": {
+    "file": ".local/coastalIsletsRegistration/source-v2/proposal.json",
+    "sha256": "122dd069ed807416f8a5fc0f3fd527bc1a942196a6dee20ed7d77c3f300e356f"
+  },
+  "originalMedia": {
+    "file": ".local/coastalIsletsRegistration/media-v1/media-candidates.json",
+    "sha256": "f9086ffac60a589192349c75b5283792bdbb9fa2bcd5039bff8fde6d926119fb"
+  },
+  "originalRendererGraph": {
+    "file": ".local/coastalIsletsRegistration/graph/browser/metafile.json",
+    "sha256": "2d827638473fa0d2cefc16db1646a6dc794183c24b15b14530a25421ecf21aa8"
+  },
+  "sourceConnection": {
+    "file": ".local/coastalIsletsRootExecution/source-connection.json",
+    "sha256": "29ea12521c8dad830daa431251c3e51a5ed7a999e3692cd60cea053407bf61f6"
+  },
+  "world": {
+    "file": "src/components/Opening/OpeningWorld.jsx",
+    "beforeSHA256": "cc2520ac6e67fb00f94b55332d3f9f30fd71b13dd2f0291c096a7481c5fc1941",
+    "afterSHA256": "221050c0ad40875332d0d20c3f141aeffaeb1edd26366ffdb6a003258c3d784c",
+    "onlyOriginalIsletsEditComposed": true,
+    "legacyGuardRefreshes": 0
+  },
+  "requiredWholeParents": {
+    "district": "coastalTravel",
+    "normalProfiles": [
+      "reader",
+      "letters",
+      "beginner"
+    ],
+    "public": true,
+    "realTravel15SourceApplicationCompiler": true,
+    "travelBoatyardPredecessorVersions": {
+      "reader": 8,
+      "letters": 15,
+      "beginner": 15,
+      "public": 6
+    },
+    "noTravelRoleNumberProjection": true
+  },
+  "entries": {
+    "parent": "scripts/coastalIsletsRootExecutionParent.mjs",
+    "application": "scripts/coastalIsletsRootExecutionApply.mjs",
+    "compiler": "scripts/coastalIsletsRootExecutionCompile.mjs",
+    "finalize": "scripts/coastalIsletsRootExecutionFinalize.mjs"
+  },
+  "runtimeArgument": "travelWholeRuns[reader|letters|beginner|public]={process:{driver,child,launch,tool},runtimeDeclaration:{file,sha256}}",
+  "rootExecuteEnvironment": "GOGO_ISLETS_ROOT_EXECUTE=1",
+  "requestPinEnvironment": "GOGO_ISLETS_ROOT_REQUEST_PIN",
+  "genuineFourTravelWholesBeforeAnyOutput": true,
+  "originalWholeNormalPublicLearningTrialBackupAudioAndIsolationBodyExact": true,
+  "realChildToolLaunchRawSessionSourceAndCompilerRequired": true,
+  "writableSourceRequiresIndependentPrivateBeforeIsletsPreparation": true,
+  "preserveCompletedTravelSourceAndSnapshot": true,
+  "sourceRows": 10,
+  "mediaRows": 156,
+  "retainedPlusNewMediaPins": 473,
+  "sourceProposalRows": 26,
+  "physicalRendererInputs": 659,
+  "separateVirtualSourceReferenceNeverProductionDefineProof": true,
+  "allOther25ProposalAnd9ApplicationRowsExact": true,
+  "all156MediaOriginalReferences": true,
+  "allWordsCountsTrialsCampaignRulesUnchanged": true,
+  "heapMiB": 2048,
+  "actualIsletsCompilerSuccess": false,
+  "fullOriginalEngineRoutesAndFeaturesRetained": true,
+  "compiler": "Direct installed Vite7.3.1, original exact config with read-only observer and fresh private output",
+  "worker": "Original exact generate-precache, only private dist path changed",
+  "minimumFreeBytes": 1610612736,
+  "outputAllowanceRequired": true,
+  "originalSparseJournalRollbackRetained": true,
+  "noDeleteOrAutomaticRetry": true,
+  "orderedDistinctParentApplicationCompilerClosed0BeforeAfterPositive": true,
+  "unknownCompilerKeysRequireExactFiniteActualDeclaration": true,
+  "sourceFixtureParentsAllowed": false,
+  "actualRootExecution": false,
+  "actualApplication": false,
+  "actualCompile": false,
+  "actualPlan": false,
+  "actualGame": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

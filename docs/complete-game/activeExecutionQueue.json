@@ -4,7 +4,10 @@
   "status": "active",
   "maximumConcurrentAgents": 4,
   "primaryIncluded": true,
-  "activeWorkers": [],
+  "activeWorkers": [
+    "/root/letters_and_gates",
+    "/root/palace_gardens"
+  ],
   "ownerAuthorizesWorkflowsAndMaximumSubagents": true,
   "scopeUnchanged": true,
   "published": false,
@@ -902,7 +905,7 @@
       "gameAudioSilent": true
     }
   },
-  "currentLocalCheckpoint": "0d19e6026600ff0198147872059c5479e5741f09",
+  "currentLocalCheckpoint": "6896f529f57e971fbf8b2a9894561e9ca06011d3",
   "actualCapacityLatestObservationKiB": 2163588,
   "latestGuardedPointerContinuation": {
     "recordedAtUTC": "2026-10-12T05:00:52.947366+00:00",
@@ -4553,6 +4556,92 @@
     "event": {
       "path": ".local/complete-game-evidence/native-ending-recorder-and-private-preparation-checkpoint-20261012T1857/event.json",
       "sha256": "710d61f510f37075a28866d22fa47001fe671122ec512b050635280f1b604f53"
+    }
+  },
+  "isletsAndFinalHomeExecutionSource20261012": {
+    "isletsExecution": {
+      "actualSourceToolID": "8b7c86",
+      "sourceContracts": 46,
+      "parsers": 13,
+      "sourceWorldBefore": "cc2520ac6e67fb00f94b55332d3f9f30fd71b13dd2f0291c096a7481c5fc1941",
+      "sourceWorldAfter": "221050c0ad40875332d0d20c3f141aeffaeb1edd26366ffdb6a003258c3d784c",
+      "physicalRendererInputs": 659,
+      "actualFourTravelParents": null,
+      "actualApplication": false,
+      "actualCompile": false
+    },
+    "finalHomeExecution": {
+      "actualSourceToolID": "8ad1af",
+      "sourceContracts": 15,
+      "parsers": 8,
+      "sourcePlaces": 304,
+      "sourceAtlasRows": 292,
+      "sparseRows": 8,
+      "surfaceRecipes": 6,
+      "parentAliases": 2,
+      "selectedRootOldSpaceMiB": 2048,
+      "retainedSource01Child": 41867,
+      "retainedSource01ExitCode": 1,
+      "actualPlayedEndingParent": null,
+      "actualApplication": false,
+      "actualCompile": false
+    },
+    "wholeUnitFailuresUnresolved": 48,
+    "observedAtUTC": "2026-10-12T19:05:12.716517+00:00",
+    "expectedParentHEAD": "6896f529f57e971fbf8b2a9894561e9ca06011d3",
+    "packets": [
+      {
+        "key": "coastalIsletsRootExecution",
+        "ready": {
+          "path": ".local/coastalIsletsRootExecution/ready-source-hashes.json",
+          "sha256": "00d13d6dc1acb8966923bb17621ae46626d6003eb602223ce15de99ea7d85f79"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/coastalIsletsRootExecutionOwnedFiles.json",
+          "sha256": "f1d70234be3697b97dacab0a4719bb167f7208f5a177abd9b2d7ff835a80e8e5"
+        },
+        "ownedFiles": 18,
+        "privateFiles": 22,
+        "sourceContracts": 46,
+        "parsers": 13,
+        "actualSourceChildPID": 42349,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "continuingLifeAfterEndingRootExecution",
+        "ready": {
+          "path": ".local/continuingLifeAfterEndingRootExecution/ready-source-hashes.json",
+          "sha256": "0dabab22b6c507a0923a6973dc61be7007137c964f6a36c505c22f560fb0d90a"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/continuingLifeAfterEndingRootExecutionOwnedFiles.json",
+          "sha256": "1c5baa451be3c2d67013f99c2c1a9948dc24f51218dadba2a759952543b3a140"
+        },
+        "ownedFiles": 13,
+        "privateFiles": 34,
+        "sourceContracts": 15,
+        "parsers": 8,
+        "actualSourceChildPID": 42580,
+        "actualSourceExitCode": 0,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/islets-execution-source-checkpoint-20261012T1900/event.json",
+      "sha256": "f56188da5da56c6d61424d00c747c36723cc18fd37e85bbc68db799d4ee9a1fb"
     }
   }
 }

@@ -1,0 +1,18 @@
+{
+  "sourceOnly": true,
+  "privateFiles": 22,
+  "privateBytes": 562388,
+  "sourceContracts": 46,
+  "parserChecks": 13,
+  "protectedPins": 910,
+  "newSourceTreeCopies": 0,
+  "newMediaCopies": 0,
+  "newBuilds": 0,
+  "newFirefox": 0,
+  "newGame": 0,
+  "oneWorldCandidateOnly": true,
+  "minimumFreeBytes": 1610612736,
+  "freeBytesAtFreeze": 4304891904,
+  "scope": "Source/private evidence before ready; later final tool receipts and future Root executions excluded",
+  "published": false
+}
