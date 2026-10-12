@@ -1,0 +1,156 @@
+{
+  "sourceOnly": true,
+  "diagnosticsOnly": true,
+  "privateFiles": {
+    ".local/boatyardCanvasAdmission/actual-contract-after-final-tool.json": {
+      "sha256": "503625f8a9ecd37fa65493fde3987e6078bb81750352e0fcaf2973e33f65d532",
+      "bytes": 345
+    },
+    ".local/boatyardCanvasAdmission/actual-contract-after-launch-tool.json": {
+      "sha256": "c63af027b3ed664c99cd4e3063815390dbbd447c528d40b2484a6f6931cf995a",
+      "bytes": 131
+    },
+    ".local/boatyardCanvasAdmission/actual-contract-after-process.json": {
+      "sha256": "f3e0c1ad81093f46f8f5a90bb880f18f5ba84498c562335f09d62329770b645b",
+      "bytes": 798
+    },
+    ".local/boatyardCanvasAdmission/actual-contract-after-process.json.started.json": {
+      "sha256": "7de3ae965dd2c138b34b2d537b497bd5a467bfe6f9916658ad51c98290a2a0fd",
+      "bytes": 469
+    },
+    ".local/boatyardCanvasAdmission/actual-contract-after.log": {
+      "sha256": "e9b0b11009da6234c7b0e608f7a0c7411e3275c637e9b4675d70cb31ec90ee47",
+      "bytes": 877
+    },
+    ".local/boatyardCanvasAdmission/actual-contract-before-final-tool.json": {
+      "sha256": "2f4c22cb414c62e3025d13c523859817bbf3cf234114074f0b1b8f5d654ca5b3",
+      "bytes": 344
+    },
+    ".local/boatyardCanvasAdmission/actual-contract-before-launch-tool.json": {
+      "sha256": "2703df03fc961fdced7be0dd866ad06261c9bedecc583f584b6ee38ff707cab6",
+      "bytes": 131
+    },
+    ".local/boatyardCanvasAdmission/actual-contract-before-process.json": {
+      "sha256": "21df106eac9f8d06b7c615b906f326750413fab794125f257e3e98d9ebaceb8a",
+      "bytes": 799
+    },
+    ".local/boatyardCanvasAdmission/actual-contract-before-process.json.started.json": {
+      "sha256": "0a3de9357b64f983b517a744edfd082ec7435773bbae201f8c3d50940c1b3ccf",
+      "bytes": 470
+    },
+    ".local/boatyardCanvasAdmission/actual-contract-before.log": {
+      "sha256": "fa81dc15354ad12fde842f674e12b361698448ce2d71d61d2f5fff79274323c3",
+      "bytes": 687
+    },
+    ".local/boatyardCanvasAdmission/actual-dom-diagnosis-final-tool.json": {
+      "sha256": "ba2ba60ca80f9d294e9532842fa59378991acb9922c5bfaee6c9ba97076e1bfa",
+      "bytes": 351
+    },
+    ".local/boatyardCanvasAdmission/actual-dom-diagnosis-launch-tool.json": {
+      "sha256": "c1200f8eb3d8987da1b7b6d704f9f3ecb45cc6a443abe4ff39484eea18a84c5c",
+      "bytes": 131
+    },
+    ".local/boatyardCanvasAdmission/actual-dom-diagnosis-process.json": {
+      "sha256": "18c76e0333d809b69219df446d25a4f84bb6be00c7adeab6968527d7a220acd0",
+      "bytes": 798
+    },
+    ".local/boatyardCanvasAdmission/actual-dom-diagnosis-process.json.started.json": {
+      "sha256": "8bc791c13d275f413f12f10689ceebeb1f2d23ab7fefbc3dfe79495d97e51a59",
+      "bytes": 468
+    },
+    ".local/boatyardCanvasAdmission/actual-dom-diagnosis.log": {
+      "sha256": "1e463faf6a57b59759ddd52febc0794709186030771ae57fa0a96dc6cfaa4eee",
+      "bytes": 14073
+    },
+    ".local/boatyardCanvasAdmission/actual-preparation-tool.json": {
+      "sha256": "87e7f5a45370928592bc6a333085246c38789f38bdf79ad53f6d4c9b91ec320b",
+      "bytes": 507
+    },
+    ".local/boatyardCanvasAdmission/actual-source-contract-first-tool.json": {
+      "sha256": "22b032358de767f819044cb2b8732d3028b13a4731280f27639f2f789201a99c",
+      "bytes": 346
+    },
+    ".local/boatyardCanvasAdmission/actual-source-contract-process.json": {
+      "sha256": "c1e11adb257c3b8e7e9f69731cd9103375f9783d229d8159bd866971131da900",
+      "bytes": 805
+    },
+    ".local/boatyardCanvasAdmission/actual-source-contract-process.json.started.json": {
+      "sha256": "e25a22c7161a2582162266f288baf1346dea8708a274786e25395efbc4d57d1b",
+      "bytes": 477
+    },
+    ".local/boatyardCanvasAdmission/actual-source-contract-v2-final-tool.json": {
+      "sha256": "99dd64b08ccf0d76f152ea6e9a397e3b9e8136f3eaf10533e8868762f677be11",
+      "bytes": 349
+    },
+    ".local/boatyardCanvasAdmission/actual-source-contract-v2-launch-tool.json": {
+      "sha256": "97b2d7db4491b289b32a36535d2cc6cd91840ecd4fd31762f5659a136b877496",
+      "bytes": 131
+    },
+    ".local/boatyardCanvasAdmission/actual-source-contract-v2-process.json": {
+      "sha256": "d0208c00f56731c617cce2832a885c54018038c133d51fc9f16025e9cde3c1cb",
+      "bytes": 812
+    },
+    ".local/boatyardCanvasAdmission/actual-source-contract-v2-process.json.started.json": {
+      "sha256": "07d0709744447402e7b9d5e3cca6dd1caab05710c6df99990bfd17ab785f44ab",
+      "bytes": 483
+    },
+    ".local/boatyardCanvasAdmission/actual-source-contract-v2.log": {
+      "sha256": "81092936a9ff3230f67aeee1044e0104c043aeb236d9748fe38072e30ba1d42a",
+      "bytes": 2302
+    },
+    ".local/boatyardCanvasAdmission/actual-source-contract.log": {
+      "sha256": "5dd0522b0963f0709db0d76599f43f4860c0f8174a8e08e03432183102102527",
+      "bytes": 1044
+    },
+    ".local/boatyardCanvasAdmission/contracts/after-20261012T055408Z/observations.json": {
+      "sha256": "df1e5bb3462bbdc80ca68c85200d03a004166ff4c69a504dcaaf02e4ea7145d8",
+      "bytes": 27806
+    },
+    ".local/boatyardCanvasAdmission/contracts/before-20261012T055324Z/1-failure.png": {
+      "sha256": "7e46e0b782cbd2f5991efc4c0ffed8a726014987f10f04b3ba611c763dae67ab",
+      "bytes": 14607
+    },
+    ".local/boatyardCanvasAdmission/contracts/before-20261012T055324Z/observations.json": {
+      "sha256": "25dd85953b0456acd35fffce4a88843e8c9c89b0876a81557c327c042a95a097",
+      "bytes": 901
+    },
+    ".local/boatyardCanvasAdmission/diagnosis/first-20261012T054939Z/observations.json": {
+      "sha256": "0312658fa0b579a6fd957742fc17a1bacb3e51a9ecfa70cf38bec5edaa3eaa37",
+      "bytes": 17597
+    },
+    ".local/boatyardCanvasAdmission/freeze-source-proof.json": {
+      "sha256": "6b3e1551b3f95a0894ab26ce441586ccc7ea5adfd628c9dece89bc8b6fcbff31",
+      "bytes": 2786
+    },
+    ".local/boatyardCanvasAdmission/preparation10/before/scripts/coastalBoatyardBrowserHelpers.mjs": {
+      "sha256": "487b008239a10ec3a54df25b73402b805cd65b98370dba669ee97aab30c3b142",
+      "bytes": 7751
+    },
+    ".local/boatyardCanvasAdmission/preparation10/candidates/scripts/coastalBoatyardBrowserHelpers.mjs": {
+      "sha256": "0924ac77befdab806fc4cb27be630258e976916680cc49b4b2edd3e03d550146",
+      "bytes": 7776
+    },
+    ".local/boatyardCanvasAdmission/preparation10/manifest.json": {
+      "sha256": "790010a704cdafd35cab642190032f18d0143e3e58e833693cc11d2778c2d705",
+      "bytes": 16545
+    },
+    ".local/boatyardCanvasAdmission/protected-before.json": {
+      "sha256": "6d3b064e1fff05cbd550adca582d2ef6409ad3b475c531b82227e463934077e1",
+      "bytes": 84132
+    },
+    ".local/boatyardCanvasAdmission/source-contract-proof-v2.json": {
+      "sha256": "fadc02e4a577ca486a0f989671f984473937d608e5f4863ea69f262fdd8f24ab",
+      "bytes": 1711
+    }
+  },
+  "privateCount": 35,
+  "logicalBytes": 209740,
+  "retainedBeforeAndFirstSourceFailures": true,
+  "manifest": {
+    "file": ".local/boatyardCanvasAdmission/preparation10/manifest.json",
+    "sha256": "790010a704cdafd35cab642190032f18d0143e3e58e833693cc11d2778c2d705"
+  },
+  "actualWholeJourney": false,
+  "actualFailureCauseEstablished": false,
+  "published": false
+}

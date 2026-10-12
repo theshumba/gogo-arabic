@@ -1,0 +1,33 @@
+{
+  "sourceOnly": true,
+  "scope": "Exact explicit V8 or V9 normal roles, unchanged actual V6 public, future strict Coastal application admission",
+  "files": [
+    "scripts/coastalPlayedV9Admission-core.mjs",
+    "scripts/coastalPlayedV9Admission-derive.mjs",
+    "scripts/coastalPlayedV9Admission-entry.mjs",
+    "scripts/coastalPlayedV9Admission-freeze.mjs",
+    "scripts/coastalPlayedV9Admission-policy.mjs",
+    "scripts/coastalPlayedV9Admission-prepare.mjs",
+    "scripts/coastalPlayedV9Admission-tests.mjs",
+    "docs/complete-game/coastalPlayedV9AdmissionHandoff.md",
+    "docs/complete-game/coastalPlayedV9AdmissionInventory.json",
+    "docs/complete-game/coastalPlayedV9AdmissionResources.json",
+    "docs/complete-game/coastalPlayedV9AdmissionOwnedFiles.json"
+  ],
+  "exclusivePrivateNamespace": ".local/coastalPlayedV9Admission",
+  "allExistingPackagesImmutable": true,
+  "sharedGameSourceWrites": false,
+  "hashes": {
+    "scripts/coastalPlayedV9Admission-core.mjs": "e6033c503ddb8367c676d0eb1e8bcee966f895fad7891874f82bcd2ed83077f1",
+    "scripts/coastalPlayedV9Admission-derive.mjs": "2e4cfca62d5b99e9614371b0ae47e1177a34943cac62ecb0ef1f122aca8e2021",
+    "scripts/coastalPlayedV9Admission-entry.mjs": "086384322bc9cb9649a8a4bc6114505b6a8514d4942ae06f2fe1488222ba5ea3",
+    "scripts/coastalPlayedV9Admission-freeze.mjs": "72846783d8a0801ab57c42bfee39f86eb41015fb98e8fccf9e4c309dc2c68d13",
+    "scripts/coastalPlayedV9Admission-policy.mjs": "88dfb89c5c54643b3eee557c852be8e914f01542e93c29d91f7bac8444aae114",
+    "scripts/coastalPlayedV9Admission-prepare.mjs": "920d418117c2b8cb583ac0987357eb4edb31d753c006c36ce813291e5cf9d645",
+    "scripts/coastalPlayedV9Admission-tests.mjs": "82afb21a84c1341caf2f01db36acc405558a2f5281f576dd5390be7b26baf585",
+    "docs/complete-game/coastalPlayedV9AdmissionHandoff.md": "78498a0f02ae3a663921633186756843df4270d573c1f54663fa7f46e6675ea4",
+    "docs/complete-game/coastalPlayedV9AdmissionInventory.json": "54e0e383898dd00c5eb16465690f541235a97b3eff773a5c0efdca7eeedfeb94",
+    "docs/complete-game/coastalPlayedV9AdmissionResources.json": "69c4b5f90fdfd097460044be5bf35c46d909761386d3e678bf4c2c41cdbd4c4b"
+  },
+  "published": false
+}

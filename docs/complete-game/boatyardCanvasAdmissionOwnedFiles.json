@@ -1,0 +1,27 @@
+{
+  "sourceOnly": true,
+  "diagnosticsOnly": true,
+  "files": [
+    "docs/complete-game/boatyardCanvasAdmissionHandoff.md",
+    "docs/complete-game/boatyardCanvasAdmissionIntegration.md",
+    "docs/complete-game/boatyardCanvasAdmissionInventory.json",
+    "docs/complete-game/boatyardCanvasAdmissionOwnedFiles.json",
+    "docs/complete-game/boatyardCanvasAdmissionResources.json",
+    "scripts/boatyardCanvasAdmission-bootstrap.mjs",
+    "scripts/boatyardCanvasAdmission-contracts.mjs",
+    "scripts/boatyardCanvasAdmission-diagnosis.mjs",
+    "scripts/boatyardCanvasAdmission-source-contracts-v2.mjs",
+    "scripts/boatyardCanvasAdmission-source-contracts.mjs",
+    "scripts/boatyardCanvasAdmission.mjs",
+    "scripts/boatyardCanvasAdmissionFirefox.mjs",
+    "scripts/boatyardCanvasAdmissionFreeze.mjs",
+    "scripts/boatyardCanvasAdmissionPlan.mjs",
+    "scripts/boatyardCanvasAdmissionPrepare.mjs"
+  ],
+  "previousFrozenV9Exact": true,
+  "frozenEndingV2Exact": true,
+  "actualOriginalFailureCauseEstablished": false,
+  "actualTimingFix": false,
+  "actualWholeJourney": false,
+  "published": false
+}

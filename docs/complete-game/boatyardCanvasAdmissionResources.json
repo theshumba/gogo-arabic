@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "diagnosticsOnly": true,
+  "manifest": {
+    "file": ".local/boatyardCanvasAdmission/preparation10/manifest.json",
+    "sha256": "790010a704cdafd35cab642190032f18d0143e3e58e833693cc11d2778c2d705"
+  },
+  "entry": {
+    "file": "scripts/boatyardCanvasAdmissionFirefox.mjs",
+    "sha256": "52df3e6710407bf36bedb363f9497207a15d017332af578230e4b250a3827cff"
+  },
+  "inheritedV9": {
+    "manifest": ".local/boatyardTrialFrameContinuation/preparation9/manifest.json",
+    "manifestSHA256": "ebc509877ebb68e44cb7e2e674c6fd38bde6853f952dd7912c770f968672e965",
+    "entry": "scripts/boatyardTrialFrameContinuationFirefox.mjs",
+    "entrySHA256": "b5797fc8e5bff21dd67e089c54800a3d3ef86a35357e037ece5552cecb845012"
+  },
+  "actualFailedBeginnerV8": {
+    "namespace": ".local/complete-game-evidence/guided-boatyard-v8-beginner-20261012T045608Z",
+    "output": ".local/guidedBoatyard/runs/beginner-two-piece-v8-20261012T045608Z",
+    "child": 27291,
+    "session": 74022,
+    "finalTool": "ea019f",
+    "exitCode": 1,
+    "actualPointRecorded": false,
+    "actualHitTargetRecorded": false,
+    "actualFailureCauseEstablished": false,
+    "originalFailureRetained": true
+  },
+  "actualDOMDistinctions": {
+    "tool": "02a37c",
+    "childReceipt": ".local/boatyardCanvasAdmission/actual-dom-diagnosis-process.json",
+    "actualTool": ".local/boatyardCanvasAdmission/actual-dom-diagnosis-final-tool.json",
+    "observations": ".local/boatyardCanvasAdmission/diagnosis/first-20261012T054939Z/observations.json",
+    "passed": 6,
+    "failed": 0,
+    "skips": 0,
+    "syntheticLearning": true,
+    "actualGame": false
+  },
+  "actualWrapperContracts": {
+    "before": {
+      "tool": "380893",
+      "actualExitCode": 1,
+      "childReceipt": ".local/boatyardCanvasAdmission/actual-contract-before-process.json",
+      "actualTool": ".local/boatyardCanvasAdmission/actual-contract-before-final-tool.json",
+      "observations": ".local/boatyardCanvasAdmission/contracts/before-20261012T055324Z/observations.json",
+      "failure": "The old helper omitted the attempted point/frame/hit-target record"
+    },
+    "after": {
+      "tool": "954f41",
+      "actualExitCode": 0,
+      "childReceipt": ".local/boatyardCanvasAdmission/actual-contract-after-process.json",
+      "actualTool": ".local/boatyardCanvasAdmission/actual-contract-after-final-tool.json",
+      "observations": ".local/boatyardCanvasAdmission/contracts/after-20261012T055408Z/observations.json",
+      "passed": 7,
+      "failed": 0,
+      "skips": 0
+    },
+    "originalCanvasClickBudgetMilliseconds": 1500,
+    "originalTrustedReviewAndLearningRulesPreserved": true
+  },
+  "actualSourceContracts": {
+    "tool": "6a65af",
+    "actualExitCode": 0,
+    "childReceipt": ".local/boatyardCanvasAdmission/actual-source-contract-v2-process.json",
+    "actualTool": ".local/boatyardCanvasAdmission/actual-source-contract-v2-final-tool.json",
+    "proof": ".local/boatyardCanvasAdmission/source-contract-proof-v2.json",
+    "passed": 8,
+    "failed": 0,
+    "skips": 0,
+    "actualGame": false,
+    "actualBrowser": false,
+    "genuineArrivalReadOnlyPreflights": 3
+  },
+  "retainedFirstSourceCheck": {
+    "tool": "e31b27",
+    "actualExitCode": 1,
+    "childReceipt": ".local/boatyardCanvasAdmission/actual-source-contract-process.json",
+    "actualTool": ".local/boatyardCanvasAdmission/actual-source-contract-first-tool.json",
+    "cause": "One millisecond of independent UTC and monotonic duration rounding: 1811 versus 1812.",
+    "originalReceiptChanged": false,
+    "originalSourceChanged": false,
+    "sourceOnlySuccessorRoundingBoundMilliseconds": 2,
+    "gameReceiptGatesChanged": false
+  },
+  "resourceUse": {
+    "newAssets": 0,
+    "generatedAudio": 0,
+    "mediaCopies": 0,
+    "gameBuilds": 0,
+    "sourceAssetReferencesOnly": "Native OpeningWorld guide CSS and authored Nabil guide text",
+    "thirdPartyAPI": "Installed Playwright 1.60.0 declarations and action implementation read locally",
+    "firefox": "Installed disposable headless Firefox only, unchanged silent helper",
+    "network": "DOM fixtures block network and load no game",
+    "ownerProfileAccess": 0,
+    "microphoneAccess": 0,
+    "systemVolumeChanges": 0
+  },
+  "actualTimingFix": false,
+  "actualOriginalFailureCauseEstablished": false,
+  "actualSharedApplication": false,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}

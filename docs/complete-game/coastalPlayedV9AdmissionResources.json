@@ -1,0 +1,153 @@
+{
+  "sourceOnly": true,
+  "normalRoles": {
+    "reader": [
+      8,
+      9
+    ],
+    "letters": [
+      8,
+      9
+    ],
+    "beginner": [
+      8,
+      9
+    ]
+  },
+  "explicitIntegerNormalVersionsRequired": true,
+  "publicVersion": 6,
+  "publicRelabelledAs9": false,
+  "originalRuntimePins": 240,
+  "inheritedV5Pins": 18,
+  "inheritedV6Pins": 24,
+  "inheritedV7Pins": 29,
+  "inheritedV8Pins": 34,
+  "protectedPins": 318,
+  "actualSourceTools": {
+    "prepare": {
+      "chunkID": "32676d",
+      "exitCode": 0
+    },
+    "derive": {
+      "chunkID": "f4103e",
+      "exitCode": 0
+    },
+    "red": {
+      "chunkID": "553938",
+      "exitCode": 1,
+      "terminal": ".local/coastalPlayedV9Admission/red-first.terminal.json",
+      "originalInput": ".local/coastalPlayedV9Admission/red-first-input-tests.mjs",
+      "expectedFailures": 2
+    },
+    "green": {
+      "chunkID": "a0e73f",
+      "initialChunkID": "5e102c",
+      "session": 53765,
+      "actualChildPID": 31277,
+      "exitCode": 0,
+      "terminal": ".local/coastalPlayedV9Admission/green-first.terminal.json",
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "sourceObservations": ".local/coastalPlayedV9Admission/source-checks/green-first/observations.json",
+  "policy": {
+    "file": ".local/coastalPlayedV9Admission/admission-v1/policy.json",
+    "sha256": "e614af5c2604aa6a3494a8e58ab02eb238a1e7a681be230925416aefbc497ce7"
+  },
+  "derivatives": {
+    "file": ".local/coastalPlayedV9Admission/candidates-v1/derivatives.json",
+    "sha256": "a5c8eeace865740540d0b202e5826c189879918bfbc1f95c176e22554ab6ef61"
+  },
+  "existingActualReaderV8": {
+    "readOnlyValidatedByNewEvidenceLoader": true,
+    "validationReceipt": ".local/coastalPlayedV9Admission/source-checks/green-first/existing-real-reader8-validation.json",
+    "actualClosedTool": "50eb72",
+    "actualChildPID": 26696,
+    "actualSession": 2095,
+    "pins": [
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-whole-process.json",
+        "sha256": "d3ec5c801c1e65bd88e1653df7fc4a493b451bd0328d42971c09a78054786ad1"
+      },
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-whole-tool-terminal.json",
+        "sha256": "6585e3b584b7ed3cf0a0b5cdebdee8ad47eea0169766bd949726eb700948b78e"
+      },
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-launch-tool.json",
+        "sha256": "f661ce6c790477a5faa1806f934af1752b29f28bab38ab79575f5423c2285850"
+      },
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v8-reader-20261012T044618Z/actual-reader-whole.log",
+        "sha256": "31e7d956d6f3a95b9c76f70da795019e0a289a8dcfd9837e6e2fd9505de93f85"
+      },
+      {
+        "file": ".local/guidedBoatyard/runs/reader-two-piece-v8-20261012T044618Z/result.json",
+        "sha256": "9f5016da830294d2d06f18b43747f01ede92424b3112569ec9ff6aebb827a08d"
+      },
+      {
+        "file": ".local/guidedBoatyard/runs/reader-two-piece-v8-20261012T044618Z/actual-coastal-boatyard-backup.json",
+        "sha256": "cb871a3dfea1710fa87b8b9aa719cfc403d3e81857cb7d0a60b235a0bd29e149"
+      }
+    ],
+    "readerRelabelledAs9": false,
+    "newRunCreated": false
+  },
+  "existingActualPublicV6": {
+    "readOnlyValidatedByNewEvidenceLoader": true,
+    "validationReceipt": ".local/coastalPlayedV9Admission/source-checks/green-first/existing-real-public6-validation.json",
+    "actualClosedTool": "cafc5d",
+    "actualChildPID": 22435,
+    "actualSession": 48699,
+    "pins": [
+      {
+        "file": ".local/guidedBoatyard/runs/public-reader-two-piece-v6-20261012T040114Z/result.json",
+        "sha256": "4932e0cfbeccc8e2cf927be2ba958cef72b1521036f9e3ea3a59544d9e2fa029"
+      },
+      {
+        "file": ".local/guidedBoatyard/runs/public-reader-two-piece-v6-20261012T040114Z/actual-coastal-boatyard-public-demo-backup.json",
+        "sha256": "8f1ccf3ecab6fc876d5c49c0810a56969a1cab74467292c0010adb85633135bc"
+      },
+      {
+        "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole.log",
+        "sha256": "9622c6d6b654be3b12b455b9c6883a6615b081537c7ebfa0f6814435ebd6e952"
+      },
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole-process.json",
+        "sha256": "431b44afe5078c822b58a97d8bbb30debf351e337c872b0d1fb97fc3e312de52"
+      },
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-whole-tool-terminal.json",
+        "sha256": "099228c8424a19347a1631eb6b06233040c4a8af71f6535d4615483a98a45237"
+      },
+      {
+        "file": ".local/complete-game-evidence/guided-boatyard-v6-public-20261012T040114Z/actual-public-launch-tool.json",
+        "sha256": "015dbc284c0b56b40483caf64d0bcb7f7c88b8bb7aae83c0eea155a71bc89aef"
+      }
+    ],
+    "publicRelabelledAs9": false,
+    "newRunCreated": false
+  },
+  "requiredV9TrialEvidence": {
+    "orderedPublicAnswers": 20,
+    "coherentObservations": 41,
+    "epochMatchesTrial11PublicBackup": true,
+    "epochMatchesFinalPassedHistory": true,
+    "realMaximumFrameWaitMilliseconds": 60000,
+    "realPollMilliseconds": 100
+  },
+  "retainedActualFailedWholes": 6,
+  "minimumReserveBytes": 1610612736,
+  "actualBrowser": 0,
+  "actualBuilds": 0,
+  "sharedWrites": 0,
+  "actualPlansCreated": 0,
+  "actualCohortsCreated": 0,
+  "actualPlayedParents": 0,
+  "actualWholeAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}
