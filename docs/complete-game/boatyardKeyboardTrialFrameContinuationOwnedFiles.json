@@ -1,0 +1,32 @@
+{
+  "sourceOnly": true,
+  "scope": "Strict normal15 trial-frame post-whole admission only",
+  "files": [
+    "docs/complete-game/boatyardKeyboardTrialFrameContinuationContract.json",
+    "docs/complete-game/boatyardKeyboardTrialFrameContinuationHandoff.md",
+    "docs/complete-game/boatyardKeyboardTrialFrameContinuationInventory.json",
+    "docs/complete-game/boatyardKeyboardTrialFrameContinuationOwnedFiles.json",
+    "scripts/boatyardKeyboardTrialFrameContinuationFrames.mjs",
+    "scripts/boatyardKeyboardTrialFrameContinuationFreeze.mjs",
+    "scripts/boatyardKeyboardTrialFrameContinuationPrepare.mjs",
+    "scripts/boatyardKeyboardTrialFrameContinuationRecipes.mjs",
+    "scripts/boatyardKeyboardTrialFrameContinuationSource.mjs",
+    "scripts/boatyardKeyboardTrialFrameContinuationWhole.mjs"
+  ],
+  "hashes": {
+    "docs/complete-game/boatyardKeyboardTrialFrameContinuationContract.json": "4585ca9b7a41bf31197a5f9b856d8744ab87f6263e4d4b90e0a54e6bfbcbd7b4",
+    "docs/complete-game/boatyardKeyboardTrialFrameContinuationHandoff.md": "1d14145fe5e2515869c75538cf3d9ca59512c99501849232de79692d0569f399",
+    "docs/complete-game/boatyardKeyboardTrialFrameContinuationInventory.json": "62d255b4d66d0858d3225f141580544ca88e6b6f2d02ccc566c34abf38a19134",
+    "scripts/boatyardKeyboardTrialFrameContinuationFrames.mjs": "1de7f89e694037221e84f58c4b7d2cfd5ac3ce1a734c6adaf79153953403c544",
+    "scripts/boatyardKeyboardTrialFrameContinuationFreeze.mjs": "16293fdaea047b0100f3fec4083a1c9c6a0dda2a40dffd0c29d00ae8ca4368a0",
+    "scripts/boatyardKeyboardTrialFrameContinuationPrepare.mjs": "b5524f15c49a1bbb25f12721bf4f00fcd5c26625b7ede5826724a14d40c89711",
+    "scripts/boatyardKeyboardTrialFrameContinuationRecipes.mjs": "c8d3a8b7f1389826da013769393ae8b8938df75c51aee5fbf4ca58b9f1ae9dba",
+    "scripts/boatyardKeyboardTrialFrameContinuationSource.mjs": "89931c99a4560bd5065eb6dc44d53742e9055aaa23fbaad0162be84a69be67c3",
+    "scripts/boatyardKeyboardTrialFrameContinuationWhole.mjs": "999bb73e9cc2ad6a88846a7923454d5575e05deec7585f84a0e57f4b6f1e2219"
+  },
+  "exclusivePrivateNamespace": ".local/boatyardKeyboardTrialFrameContinuation",
+  "originalKeyboard15And9Through13Immutable": true,
+  "sharedWrites": false,
+  "actualWhole": false,
+  "published": false
+}

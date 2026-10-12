@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "normalVersion": 15,
+  "postWholeAdmissionOnly": true,
+  "declaration": {
+    "file": ".local/boatyardKeyboardTrialFrameContinuation/entry-admission-declaration.json",
+    "sha256": "97a4078fd82642947641fa73267efdcda06414ca0373523bed83bcb87bcb83e2"
+  },
+  "originalReady": {
+    "file": ".local/boatyardKeyboardControlContinuation/ready-source-hashes.json",
+    "sha256": "a10cf385b051f77df6388493b968012370022dbcb04e17cb35ad41c7326ab321"
+  },
+  "originalFrames": {
+    "file": "scripts/coastalPlayedV13Admission-frames.mjs",
+    "sha256": "286079895203c4ae57bd4d2d7f6c2a70a0efabb724f0a86c007baac673080211"
+  },
+  "originalNegativeWhole": {
+    "file": "scripts/boatyardKeyboardControlContinuationResult.mjs",
+    "sha256": "669c6a0cda339bb68930a068adc4fde916fdf41c5b83f36d9e191dd519fc55a1"
+  },
+  "entry": {
+    "file": "scripts/boatyardKeyboardControlContinuationFirefox.mjs",
+    "sha256": "1c133a3735a96d5eeecf06c7702b6a8e3b0c9e1aa7d9fb17a98ac0dbd627bf5b"
+  },
+  "manifest": {
+    "file": ".local/boatyardKeyboardControlContinuation/preparation15/manifest.json",
+    "sha256": "75a26451ae4db7b91413d87dac617fab3f663b9b161c46454b6ec2445823ffb8"
+  },
+  "frames": {
+    "file": "scripts/boatyardKeyboardTrialFrameContinuationFrames.mjs",
+    "sha256": "1de7f89e694037221e84f58c4b7d2cfd5ac3ce1a734c6adaf79153953403c544",
+    "frameExport": "validateKeyboard15TrialFrames",
+    "stateExport": "validateKeyboard15TrialState",
+    "backupExport": "verifyKeyboard15RunBackupPointers"
+  },
+  "predicate": {
+    "file": "scripts/boatyardKeyboardTrialFrameContinuationWhole.mjs",
+    "sha256": "999bb73e9cc2ad6a88846a7923454d5575e05deec7585f84a0e57f4b6f1e2219",
+    "export": "validateBoatyardKeyboardTrialFrameContinuationRuntime",
+    "synchronousDataOnly": true,
+    "arguments": {
+      "operations": "result.guidedContinuation.actualKeyboardControlOperations",
+      "result": "genuine whole15 result",
+      "child": "genuine closed external normal15 child"
+    }
+  },
+  "neverWholeSourceFixtureExport": "validateBoatyardKeyboardTrialFrameContinuationSourceFixture",
+  "operationsField": "actualKeyboardControlOperations",
+  "guidedLiterals": {
+    "keyboardControlVersion": 15,
+    "normalInputIdentity": "native-keyboard-single-step-and-native-Enter-on-Look",
+    "keyboardInputBudgetMilliseconds": 1500,
+    "keyboardReadBudgetMilliseconds": 1000,
+    "keyboardOperationBudgetMilliseconds": 6000,
+    "keyboardMaximumAttempts": 2,
+    "keyboardRequestedHoldMilliseconds": 200,
+    "keyboardMaximumObservedHoldMilliseconds": 250,
+    "keyboardFinallyReleaseRequired": true,
+    "keyboardDeliveredInputNeverRetried": true,
+    "keyboardExactFacingTargetAtRequired": true,
+    "keyboardUnexpectedKeydownCancelledBeforeAppListeners": true,
+    "keyboardKeyupNeverCancelled": true,
+    "targetRetriesAdded": 0,
+    "old13CanvasDeliveryClaimed": false,
+    "original13And14RemainImmutable": true,
+    "claimUnchangedWholeTiming": false,
+    "actualHistoricalKeyboardFailureCauseEstablished": false,
+    "originalNormal24Learning20Answers41FramesExact": true
+  },
+  "newRuntimeOverrides": 0,
+  "unchangedGameOverrideRows": 4,
+  "newGameEntry": false,
+  "allOtherOriginalWholeGuardsRequired": true,
+  "oldVersionsProjected": 0,
+  "originalNormal15SourceHashMapUnchanged": true,
+  "newAdmissionModulesPinnedSeparatelyByCollector": true,
+  "sourceFixtureIsolation": {
+    "explicitResultAndChildLabels": true,
+    "syntheticReceiptTemplate": true,
+    "actualClosedChild": false,
+    "untrustedEvents": true,
+    "syntheticDOM": true,
+    "sameFinalWholeImplementation": true,
+    "genuineWholeExportRejectsFixture": true,
+    "actualGame": false,
+    "neverPlayedParent": true
+  },
+  "sourceOnlyCompleteFixture": ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/complete-labelled-whole-fixture.json",
+  "sourceOnlyBackupFixture": ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/labelled-backup-pointer-fixture.json",
+  "retainedFrozenNegativeBoundary": ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/frozen-negative-boundary.json",
+  "stages": {
+    "prepare": {
+      "script": "scripts/boatyardKeyboardTrialFrameContinuationPrepare.mjs",
+      "scriptSHA256": "b5524f15c49a1bbb25f12721bf4f00fcd5c26625b7ede5826724a14d40c89711",
+      "actualChildPID": 36346,
+      "launchTool": "67cfe5",
+      "actualTool": "67cfe5",
+      "launchClosedInInitialTool": true,
+      "session": null,
+      "launch": ".local/boatyardKeyboardTrialFrameContinuation/prepare-tool-initial.json",
+      "tool": ".local/boatyardKeyboardTrialFrameContinuation/prepare-tool-terminal.json",
+      "childReceipt": ".local/boatyardKeyboardTrialFrameContinuation/prepare-process.json",
+      "rawLog": ".local/boatyardKeyboardTrialFrameContinuation/prepare.log",
+      "rawLogSHA256": "120e5a318dd022e7af3f4ccdddab0290f20d59a551e088d5f0845b2f25d343ae",
+      "observations": ".local/boatyardKeyboardTrialFrameContinuation/entry-admission-declaration.json",
+      "passed": null,
+      "actualExitCode": 0
+    },
+    "source": {
+      "script": "scripts/boatyardKeyboardTrialFrameContinuationSource.mjs",
+      "scriptSHA256": "89931c99a4560bd5065eb6dc44d53742e9055aaa23fbaad0162be84a69be67c3",
+      "actualChildPID": 36471,
+      "launchTool": "a328ce",
+      "actualTool": "a328ce",
+      "launchClosedInInitialTool": true,
+      "session": null,
+      "launch": ".local/boatyardKeyboardTrialFrameContinuation/source-tool-initial.json",
+      "tool": ".local/boatyardKeyboardTrialFrameContinuation/source-tool-terminal.json",
+      "childReceipt": ".local/boatyardKeyboardTrialFrameContinuation/source-process.json",
+      "rawLog": ".local/boatyardKeyboardTrialFrameContinuation/source.log",
+      "rawLogSHA256": "f1bb49b2442c5313d44f20c28e04c993436619434971249f5406c5310c90797f",
+      "observations": ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/proof.json",
+      "passed": 24,
+      "actualExitCode": 0
+    }
+  },
+  "limits": {
+    "minimumFreeBytes": 1610612736,
+    "maximumOwnedFiles": 10,
+    "maximumPrivateFiles": 32,
+    "maximumPrivateFileBytes": 1048576,
+    "maximumPrivateLogicalBytes": 2097152,
+    "maximumParserOutputBytes": 16384
+  },
+  "actualNativeInput": false,
+  "actualClosedWholeChild": false,
+  "actualWholeAcceptance": false,
+  "actualGame": false,
+  "actualBrowser": 0,
+  "actualBuild": false,
+  "actualPlan": false,
+  "actualCohort": false,
+  "sharedWrites": 0,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

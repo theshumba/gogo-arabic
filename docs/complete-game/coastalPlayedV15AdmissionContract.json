@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "requiredRoleVersions": {
+    "reader": 8,
+    "letters": 15,
+    "beginner": 15,
+    "public": 6
+  },
+  "parents": [
+    {
+      "file": ".local/coastalPlayedV13Admission/ready-source-hashes.json",
+      "sha256": "ab12150d285cbc89e949dfefbeb1ca94d58d758e49230dd4e25bd574c8bd6d0b"
+    },
+    {
+      "file": ".local/coastalPlayedV14Admission/ready-source-hashes.json",
+      "sha256": "19266982965719669cabf02a17b10a7e3b233d5269ec7144ce41ef6ce50d5b2c"
+    },
+    {
+      "file": ".local/boatyardKeyboardControlContinuation/ready-source-hashes.json",
+      "sha256": "a10cf385b051f77df6388493b968012370022dbcb04e17cb35ad41c7326ab321"
+    },
+    {
+      "file": ".local/coastalTravelV13Connection/ready-source-hashes.json",
+      "sha256": "4a33e3a3795a62e8a7b349a8fc5bb6d64853ab99ecce85db0a8ad2480b6ddc2c"
+    },
+    {
+      "file": ".local/boatyardKeyboardTrialFrameContinuation/ready-source-hashes.json",
+      "sha256": "a8c1e832cf6ce6a15314ef755f371a46f7797852e7d0310c91e95b1bc0cffc1d"
+    }
+  ],
+  "manifest": {
+    "file": ".local/boatyardKeyboardControlContinuation/preparation15/manifest.json",
+    "sha256": "75a26451ae4db7b91413d87dac617fab3f663b9b161c46454b6ec2445823ffb8"
+  },
+  "entry": {
+    "file": "scripts/boatyardKeyboardControlContinuationFirefox.mjs",
+    "hash": "1c133a3735a96d5eeecf06c7702b6a8e3b0c9e1aa7d9fb17a98ac0dbd627bf5b"
+  },
+  "wholePredicate": {
+    "file": "scripts/boatyardKeyboardTrialFrameContinuationWhole.mjs",
+    "sha256": "999bb73e9cc2ad6a88846a7923454d5575e05deec7585f84a0e57f4b6f1e2219",
+    "export": "validateBoatyardKeyboardTrialFrameContinuationRuntime",
+    "synchronousDataOnly": true,
+    "arguments": {
+      "operations": "result.guidedContinuation.actualKeyboardControlOperations",
+      "result": "genuine whole15 result",
+      "child": "genuine closed external normal15 child"
+    },
+    "synchronous": true
+  },
+  "frames": {
+    "file": "scripts/boatyardKeyboardTrialFrameContinuationFrames.mjs",
+    "sha256": "1de7f89e694037221e84f58c4b7d2cfd5ac3ce1a734c6adaf79153953403c544",
+    "frameExport": "validateKeyboard15TrialFrames",
+    "stateExport": "validateKeyboard15TrialState",
+    "backupExport": "verifyKeyboard15RunBackupPointers",
+    "exports": {
+      "trialFrames": "validateKeyboard15TrialFrames",
+      "trialState": "validateKeyboard15TrialState",
+      "backupPointers": "verifyKeyboard15RunBackupPointers"
+    }
+  },
+  "operationsField": "actualKeyboardControlOperations",
+  "requiredGuidedLiteralFields": {
+    "keyboardControlVersion": 15,
+    "normalInputIdentity": "native-keyboard-single-step-and-native-Enter-on-Look",
+    "keyboardInputBudgetMilliseconds": 1500,
+    "keyboardReadBudgetMilliseconds": 1000,
+    "keyboardOperationBudgetMilliseconds": 6000,
+    "keyboardMaximumAttempts": 2,
+    "keyboardRequestedHoldMilliseconds": 200,
+    "keyboardMaximumObservedHoldMilliseconds": 250,
+    "keyboardFinallyReleaseRequired": true,
+    "keyboardDeliveredInputNeverRetried": true,
+    "keyboardExactFacingTargetAtRequired": true,
+    "keyboardUnexpectedKeydownCancelledBeforeAppListeners": true,
+    "keyboardKeyupNeverCancelled": true,
+    "targetRetriesAdded": 0,
+    "old13CanvasDeliveryClaimed": false,
+    "original13And14RemainImmutable": true,
+    "claimUnchangedWholeTiming": false,
+    "actualHistoricalKeyboardFailureCauseEstablished": false,
+    "originalNormal24Learning20Answers41FramesExact": true,
+    "resourceDrainReadOnly": true,
+    "resourceDrainQuietMilliseconds": 500,
+    "resourceDrainMaximumWaitMilliseconds": 60000,
+    "originalUnexpectedRequestAndPNGGuardsExact": true,
+    "actualHistoricalLetters9TransitionEstablished": false,
+    "actualSameTrial20Answers": true,
+    "originalDiskSourcesUnchanged": true,
+    "sceneStoreClockWrites": false,
+    "creditedLearning": false
+  },
+  "emptyOldCanvasFields": [
+    "actualGuardedPointers",
+    "actualCanvasAdmissions",
+    "actualPointerStabilityOperations"
+  ],
+  "wholePredicateSynchronous": true,
+  "wholePredicateRequiresActualClosedChild": true,
+  "observationsAndSourcePredicatesNeverWhole": true,
+  "oldWrongFramePredicatePreserved": {
+    "file": "scripts/boatyardKeyboardControlContinuationResult.mjs",
+    "sha256": "669c6a0cda339bb68930a068adc4fde916fdf41c5b83f36d9e191dd519fc55a1",
+    "wholeExport": "validateBoatyardKeyboardControlContinuationRuntime",
+    "wholeArguments": {
+      "operations": "result.guidedContinuation.actualKeyboardControlOperations",
+      "result": "actual original whole result",
+      "child": "actual closed external normal15 child"
+    },
+    "observationsOnlyExport": "validateBoatyardKeyboardControlObservations",
+    "neverWholeSourceFixtureExport": "validateBoatyardKeyboardControlContinuationSourceFixture",
+    "synchronousDataOnly": true,
+    "doesNotReplaceOriginalFullCohortGuards": true
+  },
+  "correctionPostWholeAdmissionOnly": true,
+  "unchangedGameManifestEntryAndFourRows": true,
+  "canonicalRuntimePins": 240,
+  "collectorRows": 5,
+  "originalGuardsRefreshed": 0,
+  "oldV13V14AndTravel12Unchanged": true,
+  "unknownVersionsRejected": true,
+  "travelConnection": {
+    "file": ".local/coastalPlayedV15Admission/Travel/source-connection.json",
+    "sha256": "a5542386b62af85d87a018e9b569b4f2f0bea888bcfe998b01b59fd50d87b9ad"
+  },
+  "travel": {
+    "sourceRows": 15,
+    "unchangedApplicationRows": 14,
+    "mediaRows": 157,
+    "proposalRows": 26,
+    "worldSHA256": "cc2520ac6e67fb00f94b55332d3f9f30fd71b13dd2f0291c096a7481c5fc1941",
+    "physicalRendererInputs": 659,
+    "rendererReferenceInputs": 660,
+    "rendererDigest": "909e872c4520a7e5fc47ea7744b2fca7e9ae0557d4220ea38bca724dd1261afe",
+    "virtualReferenceNeverPhysicalOrProductionCompilerProof": true,
+    "originalCurrentSourceGuardBeforeApplication": true,
+    "actualOrderedThreeProcessRootAfterDeclarationRequired": true,
+    "historical3cbcAfterGuardUnchanged": true,
+    "native3beeWorldRejected": true
+  },
+  "wholeRequirements": [
+    "four distinct genuine closed0 external child/tool/session/raw outcomes",
+    "same-profile genuine independent Arrival",
+    "24 authored turns",
+    "7 worksteps",
+    "4 readings",
+    "6 returns",
+    "20 ordered answers",
+    "41 coherent frames",
+    "one epoch",
+    "97% current words",
+    "reload7",
+    "public backup11",
+    "all work backups",
+    "original audio/art/recovery/isolation/source rules",
+    "actual15 trusted native input and finally release/pose/learning/child-bound timing",
+    "empty old canvas arrays"
+  ],
+  "actualParents": 0,
+  "actualCohort": false,
+  "actualConfig": false,
+  "actualPlan": false,
+  "actualApplication": false,
+  "actualCompile": false,
+  "actualAfterSourcePositive": false,
+  "actualWholeTravel": false,
+  "actualNativeKeyboardInput": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

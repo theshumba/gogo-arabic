@@ -1,0 +1,2 @@
+import v8 from 'node:v8';import {continuingLifeNativeCompileTraceHeapGuard} from './continuingLifeNativeCompileTraceHeapGuard.mjs';
+const r=continuingLifeNativeCompileTraceHeapGuard();console.log(JSON.stringify({schemaVersion:1,sourceOnly:true,actualTinyRuntimeChild:true,actualChildPID:process.pid,execArgv:process.execArgv,nodeVersion:process.version,execPath:process.execPath,heapSizeLimit:v8.getHeapStatistics().heap_size_limit,guard:r,actualViteBuild:false,actualRootDiagnostic:false,actualProductCompile:false,published:false}));

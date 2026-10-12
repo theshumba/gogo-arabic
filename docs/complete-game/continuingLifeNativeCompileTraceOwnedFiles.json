@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "exclusivePrefix": "continuingLifeNativeCompileTrace",
+  "files": [
+    "docs/complete-game/continuingLifeNativeCompileTraceHandoff.md",
+    "docs/complete-game/continuingLifeNativeCompileTraceOwnedFiles.json",
+    "docs/complete-game/continuingLifeNativeCompileTraceRootRecipe.md",
+    "scripts/continuingLifeNativeCompileTraceCore.mjs",
+    "scripts/continuingLifeNativeCompileTraceExecute.mjs",
+    "scripts/continuingLifeNativeCompileTraceFreeze.mjs",
+    "scripts/continuingLifeNativeCompileTraceHooks.mjs",
+    "scripts/continuingLifeNativeCompileTracePrepare.mjs",
+    "scripts/continuingLifeNativeCompileTraceRoot.mjs",
+    "scripts/continuingLifeNativeCompileTraceRun.mjs",
+    "scripts/continuingLifeNativeCompileTraceSource.mjs",
+    "scripts/continuingLifeNativeCompileTraceWriter.mjs"
+  ],
+  "hashes": {
+    "scripts/continuingLifeNativeCompileTraceCore.mjs": "aece80f591b4718a00829e5e40489471058c8bcc24ff545d772d63f54a53864c",
+    "scripts/continuingLifeNativeCompileTraceExecute.mjs": "dee0e4a391df3657abab1df73385f5b96036ad73248f5f70926d7fff6d6bd237",
+    "scripts/continuingLifeNativeCompileTraceFreeze.mjs": "8ce7009e4184db514a9876ab4aa8554c60475e5f871cc494311d1e03f9cc6fd7",
+    "scripts/continuingLifeNativeCompileTraceHooks.mjs": "f7ced279a63759ea04365db401af87320f4f60a76299f30ba7104189fa43eccf",
+    "scripts/continuingLifeNativeCompileTracePrepare.mjs": "024db45cff374c5958dc0e7bbec5ba58d7195a021022bd7f7b7e33b13300eac6",
+    "scripts/continuingLifeNativeCompileTraceRoot.mjs": "56849518322663c6df67454188f8daa5054358e0bd7c845e5b3394e178da9276",
+    "scripts/continuingLifeNativeCompileTraceRun.mjs": "b5865200cddd83742ce5a405b5fe48da633e9e3e4372f4ad4d424c5c156e7d13",
+    "scripts/continuingLifeNativeCompileTraceSource.mjs": "02df8fa920fdad482f2ad2c26a60ad8ca86f5335fcbd836b8785b9a6f5e96669",
+    "scripts/continuingLifeNativeCompileTraceWriter.mjs": "7c4bd342047361e40767a6edd061d9a8375be610280fb06d25c735d4d10b0e1f",
+    "docs/complete-game/continuingLifeNativeCompileTraceHandoff.md": "9cabe7fdd0eb581fc7a0a8dfb977781f1250ab99458ea3d3365befc6ad4277b9",
+    "docs/complete-game/continuingLifeNativeCompileTraceRootRecipe.md": "f0201382238afc9a37c83c63a52fdb575b7769a6a287422bbf551490dd580fb7"
+  },
+  "published": false
+}

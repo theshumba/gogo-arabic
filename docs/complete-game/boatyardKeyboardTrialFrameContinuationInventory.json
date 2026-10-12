@@ -1,0 +1,102 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/boatyardKeyboardTrialFrameContinuation/entry-admission-declaration.json": {
+      "bytes": 3066,
+      "sha256": "97a4078fd82642947641fa73267efdcda06414ca0373523bed83bcb87bcb83e2"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/freeze-source-proof.json": {
+      "bytes": 1768,
+      "sha256": "431fc6fe4e9ebfcad636e6449ccd7aba60630e1fae69125740ca3da0c6e9e649"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/prepare-process.json": {
+      "bytes": 811,
+      "sha256": "dd90992e579f012210906f626af83310404329b7ebcf86e8523a85479d814039"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/prepare-process.json.started.json": {
+      "bytes": 482,
+      "sha256": "1e3703a6d1f943dc1a91eb5765ac16ce2b4a748482a04f53141582202a1c7396"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/prepare-tool-initial.json": {
+      "bytes": 346,
+      "sha256": "22e67a6ab8c373e117a200754f5fbd9359dce068417d07370071c38c62426429"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/prepare-tool-terminal.json": {
+      "bytes": 346,
+      "sha256": "22e67a6ab8c373e117a200754f5fbd9359dce068417d07370071c38c62426429"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/prepare.log": {
+      "bytes": 591,
+      "sha256": "120e5a318dd022e7af3f4ccdddab0290f20d59a551e088d5f0845b2f25d343ae"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/protected-before.json": {
+      "bytes": 320267,
+      "sha256": "d83eacec023382f98701c3de7eef8a08f4d0a79f5b6a4194adf2753e9ae8ba2d"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-process.json": {
+      "bytes": 809,
+      "sha256": "c15a601b3f183b1ea866bd45f08425ad0a683e53489c967d301515a860989d2d"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-process.json.started.json": {
+      "bytes": 480,
+      "sha256": "e5d924e9d0272bd2d63ef76babaffe308f76bd7b439501d3bfa6830120ef41de"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/complete-labelled-whole-fixture.json": {
+      "bytes": 95494,
+      "sha256": "8687f5bdb6330d428b9e0a080f39887e0b37422cee022210a7d16fa6da1a5d27"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/frozen-negative-boundary.json": {
+      "bytes": 673,
+      "sha256": "a7226cd1b680e58b0a07b4a71fca8a4d60c772be8d8c8aebb6f368813217c6cc"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/labelled-backup-pointer-fixture.json": {
+      "bytes": 82056,
+      "sha256": "b165f75586b3b6cd2b3bc25eee2f1aae0f50c5c09e447a435ff115ac8ed5c52f"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/labelled-backups/actual-coastal-boatyard-backup.json": {
+      "bytes": 231,
+      "sha256": "1d2449e0b75c8feee06507d46cd855d4d64de6cc95f8b185cefcee249b6760f8"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/labelled-backups/actual-cut-patch-backup.json": {
+      "bytes": 231,
+      "sha256": "1d2449e0b75c8feee06507d46cd855d4d64de6cc95f8b185cefcee249b6760f8"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/labelled-backups/actual-eleven-answer-trial-backup.json": {
+      "bytes": 663,
+      "sha256": "db8cae24bfc8962dfd1cceab8b6e6b029c977ae0828a004dd0f81bf2c665fc80"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/labelled-backups/actual-mount-sail-backup.json": {
+      "bytes": 231,
+      "sha256": "1d2449e0b75c8feee06507d46cd855d4d64de6cc95f8b185cefcee249b6760f8"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/labelled-backups/actual-take-kit-backup.json": {
+      "bytes": 231,
+      "sha256": "1d2449e0b75c8feee06507d46cd855d4d64de6cc95f8b185cefcee249b6760f8"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/proof.json": {
+      "bytes": 3912,
+      "sha256": "498a980b2820ae528bd4be1f39d00e9212b5fa758ac1003242b543cff7ff975a"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-tool-initial.json": {
+      "bytes": 345,
+      "sha256": "6b05d6eb03b44f6166c6b38c08295f7a2c8005459e3d651384a75eeab5a92efd"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source-tool-terminal.json": {
+      "bytes": 345,
+      "sha256": "6b05d6eb03b44f6166c6b38c08295f7a2c8005459e3d651384a75eeab5a92efd"
+    },
+    ".local/boatyardKeyboardTrialFrameContinuation/source.log": {
+      "bytes": 200,
+      "sha256": "f1bb49b2442c5313d44f20c28e04c993436619434971249f5406c5310c90797f"
+    }
+  },
+  "privateCount": 22,
+  "logicalBytes": 513578,
+  "sourceFixtureFilesNeverPlayedParents": true,
+  "originalSourcesReferencedOnly": true,
+  "sourceAndMediaCopies": 0,
+  "activeRootGameOrBuildOutputsPinned": false,
+  "root9Included": false,
+  "postFreezeToolsExcludedFromOwnReadyPins": true,
+  "published": false
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "exclusivePrefix": "continuingLifeNativeCompileHeap",
+  "files": [
+    "docs/complete-game/continuingLifeNativeCompileHeapOwnedFiles.json",
+    "docs/complete-game/continuingLifeNativeCompileHeapRootRecipe.md",
+    "scripts/continuingLifeNativeCompileHeapCore.mjs",
+    "scripts/continuingLifeNativeCompileHeapFreeze.mjs",
+    "scripts/continuingLifeNativeCompileHeapGate.mjs",
+    "scripts/continuingLifeNativeCompileHeapLife15.mjs",
+    "scripts/continuingLifeNativeCompileHeapPreflight.mjs",
+    "scripts/continuingLifeNativeCompileHeapPrepare.mjs",
+    "scripts/continuingLifeNativeCompileHeapRootCompile.mjs",
+    "scripts/continuingLifeNativeCompileHeapRun.mjs",
+    "scripts/continuingLifeNativeCompileHeapRuntime.mjs",
+    "scripts/continuingLifeNativeCompileHeapSource.mjs"
+  ],
+  "hashes": {
+    "scripts/continuingLifeNativeCompileHeapCore.mjs": "b01f1290242bf2c0443d6693217d75cac7268adfd5ece6b2a527322e022b2924",
+    "scripts/continuingLifeNativeCompileHeapFreeze.mjs": "fcb76aa135f6a964c4096b5f421a171a7f885d25d8f035312557fc707c9e2570",
+    "scripts/continuingLifeNativeCompileHeapGate.mjs": "63104672b609432facb3b08bc9768d17faedcfba0c7a6759d09c8f4b38dbd63c",
+    "scripts/continuingLifeNativeCompileHeapLife15.mjs": "f1255fff37ad226308d00992a7f6f2ba856f24aa5ece3ea0335b32fa36094c98",
+    "scripts/continuingLifeNativeCompileHeapPreflight.mjs": "c32e5d28b9617a5b2e2f5e8fef659287c2945c6ea40d4b0cc17d94398715e929",
+    "scripts/continuingLifeNativeCompileHeapPrepare.mjs": "42bdd3ad6e7eff8cfb63ded0a3afbc7d0b849b004a524758910811e225183552",
+    "scripts/continuingLifeNativeCompileHeapRootCompile.mjs": "c7a37f3b1dedf12d41e78ee9b21f0124d42467e6abd05048c5d8ecaf084ab318",
+    "scripts/continuingLifeNativeCompileHeapRun.mjs": "a9d92d5437409340e73f7e69c69d827ef438df10ebe955ab005975b6b43cdd90",
+    "scripts/continuingLifeNativeCompileHeapRuntime.mjs": "4fac5270b099dcda9f738b0c19dfe44f6f94bdfe3319da4df5c43ff666e2394b",
+    "scripts/continuingLifeNativeCompileHeapSource.mjs": "5cfe1940d60513fe02236e32d1bd7776d9e6e12a930ed97eefc3bd637f54d0a6",
+    "docs/complete-game/continuingLifeNativeCompileHeapRootRecipe.md": "26b8290887299ad4b7fc88165011fa300e3f4a7483e9a11c6bf24d0a23b7da42"
+  },
+  "published": false
+}

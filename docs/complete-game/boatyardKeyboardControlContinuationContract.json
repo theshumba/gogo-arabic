@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "normalVersion": 15,
+  "normalOnly": true,
+  "publicVersion": 6,
+  "inputIdentity": "native-keyboard-single-step-and-native-Enter-on-Look",
+  "manifest": {
+    "file": ".local/boatyardKeyboardControlContinuation/preparation15/manifest.json",
+    "sha256": "75a26451ae4db7b91413d87dac617fab3f663b9b161c46454b6ec2445823ffb8"
+  },
+  "entry": {
+    "file": "scripts/boatyardKeyboardControlContinuationFirefox.mjs",
+    "sha256": "1c133a3735a96d5eeecf06c7702b6a8e3b0c9e1aa7d9fb17a98ac0dbd627bf5b"
+  },
+  "helper": {
+    "file": ".local/boatyardKeyboardControlContinuation/preparation15/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+    "sha256": "8beedc10319a4e9f488169ea90018d3845e250ee1a73d70969851916bb702a0b"
+  },
+  "runtime": {
+    "file": "scripts/boatyardKeyboardControlContinuation.mjs",
+    "sha256": "fcf699da98533126252a668f828a2dd6cb72b848c0d54c435b49218e29c0006e"
+  },
+  "validator": {
+    "file": "scripts/boatyardKeyboardControlContinuationResult.mjs",
+    "sha256": "669c6a0cda339bb68930a068adc4fde916fdf41c5b83f36d9e191dd519fc55a1",
+    "wholeExport": "validateBoatyardKeyboardControlContinuationRuntime",
+    "wholeArguments": {
+      "operations": "result.guidedContinuation.actualKeyboardControlOperations",
+      "result": "actual original whole result",
+      "child": "actual closed external normal15 child"
+    },
+    "observationsOnlyExport": "validateBoatyardKeyboardControlObservations",
+    "neverWholeSourceFixtureExport": "validateBoatyardKeyboardControlContinuationSourceFixture",
+    "synchronousDataOnly": true,
+    "doesNotReplaceOriginalFullCohortGuards": true
+  },
+  "operationsField": "actualKeyboardControlOperations",
+  "guidedLiterals": {
+    "keyboardControlVersion": 15,
+    "normalInputIdentity": "native-keyboard-single-step-and-native-Enter-on-Look",
+    "keyboardInputBudgetMilliseconds": 1500,
+    "keyboardReadBudgetMilliseconds": 1000,
+    "keyboardOperationBudgetMilliseconds": 6000,
+    "keyboardMaximumAttempts": 2,
+    "keyboardRequestedHoldMilliseconds": 200,
+    "keyboardMaximumObservedHoldMilliseconds": 250,
+    "keyboardFinallyReleaseRequired": true,
+    "keyboardDeliveredInputNeverRetried": true,
+    "keyboardExactFacingTargetAtRequired": true,
+    "keyboardUnexpectedKeydownCancelledBeforeAppListeners": true,
+    "keyboardKeyupNeverCancelled": true,
+    "targetRetriesAdded": 0,
+    "old13CanvasDeliveryClaimed": false,
+    "original13And14RemainImmutable": true,
+    "claimUnchangedWholeTiming": false,
+    "actualHistoricalKeyboardFailureCauseEstablished": false,
+    "originalNormal24Learning20Answers41FramesExact": true
+  },
+  "retainedGuidedLiterals": {
+    "resourceDrainReadOnly": true,
+    "resourceDrainQuietMilliseconds": 500,
+    "resourceDrainMaximumWaitMilliseconds": 60000,
+    "originalUnexpectedRequestAndPNGGuardsExact": true,
+    "actualHistoricalLetters9TransitionEstablished": false,
+    "actualSameTrial20Answers": true,
+    "originalDiskSourcesUnchanged": true,
+    "sceneStoreClockWrites": false,
+    "creditedLearning": false
+  },
+  "requiredEmptyOldCanvasFields": [
+    "actualGuardedPointers",
+    "actualCanvasAdmissions",
+    "actualPointerStabilityOperations"
+  ],
+  "rows": [
+    {
+      "file": "scripts/coastalBoatyardBrowserHelpers.mjs",
+      "originalSHA256": "72f8a8078c64e30afb2c97d59079893598a54f281922906d3e265bddde4c7af5",
+      "candidate": ".local/boatyardKeyboardControlContinuation/preparation15/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+      "loadedSHA256": "8beedc10319a4e9f488169ea90018d3845e250ee1a73d70969851916bb702a0b"
+    },
+    {
+      "file": "scripts/coastalBoatyardFirefoxDriver.mjs",
+      "originalSHA256": "4ea23b41bc1fc833c07c1780e4155367b48b375264fc89cf985ba139b575e6f7",
+      "candidate": ".local/boatyardResourceDrainContinuation/preparation11/candidates/scripts/coastalBoatyardFirefoxDriver.mjs",
+      "loadedSHA256": "501ab614c4f961336e5b46ec90ecc0c89161a3f6a483986e691c0831f8464723"
+    },
+    {
+      "file": "scripts/coastalBoatyard-player-public-journey.mjs",
+      "originalSHA256": "8b7d82906a199f761e6bcac6868b03570755faecc6c592cf966a6aaac4fa8fb1",
+      "candidate": ".local/guidedBoatyard/preparation6-public-travel/candidates/scripts/coastalBoatyard-player-public-journey.mjs",
+      "loadedSHA256": "b312663b5f96fda6d21b3375cee09b647dbb62ad6597698cd7167808dd72ba08"
+    },
+    {
+      "file": "scripts/coastalBoatyardNormalJourney.mjs",
+      "originalSHA256": "83b6f0e0812dde1029926f46c373bd91a0118bca0248aa3e302050e524e5a25d",
+      "candidate": ".local/boatyardTrialFrameContinuation/preparation9/candidates/scripts/coastalBoatyardNormalJourney.mjs",
+      "loadedSHA256": "4ce44dc01cfd8ed6415444aaeeffb455a205146094351144c9f2ff6c60871579"
+    }
+  ],
+  "effectiveOverrideRows": 4,
+  "changedHelperRows": 1,
+  "operationRecord": {
+    "orderedSequence": true,
+    "mode": "normal",
+    "kinds": [
+      "step",
+      "look"
+    ],
+    "status": "delivered",
+    "error": null,
+    "forced": false,
+    "actualCanvasPointer": false,
+    "budgets": {
+      "requestedInputMilliseconds": 1500,
+      "readBudgetMilliseconds": 1000,
+      "operationBudgetMilliseconds": 6000,
+      "maximumAttempts": 2,
+      "maximumObservedHoldMilliseconds": 250
+    },
+    "requiredFields": [
+      "startedAtUTC",
+      "finishedAtUTC",
+      "elapsedMilliseconds",
+      "key",
+      "beforePose",
+      "beforeLearningSHA256",
+      "semanticTarget",
+      "attempts",
+      "beforeFrame",
+      "finalPose",
+      "finalLearningSHA256",
+      "finalFrame"
+    ],
+    "normalizedPose": {
+      "map": "actual map id",
+      "position": {
+        "x": "integer",
+        "y": "integer",
+        "dir": "up/down/left/right"
+      }
+    },
+    "semanticTarget": {
+      "action": "approach/carry",
+      "map": "actual before map",
+      "id": "exact requested actor/object for approach",
+      "goal": "exact requested carry destination for carry",
+      "storySHA256": "actual story hash"
+    },
+    "unchangedLearningFields": [
+      "words",
+      "letters",
+      "trial",
+      "trialHistory"
+    ],
+    "step": {
+      "walkingVerified": true,
+      "requestedHoldMilliseconds": 200,
+      "actualHoldMilliseconds": "real monotonic keydown to keyup, 0 to 250 inclusive",
+      "expectedPose": "exact one orthogonal cell with arrived facing",
+      "keys": [
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ],
+      "events": [
+        "keydown",
+        "keyup"
+      ],
+      "maximumAttempts": 2,
+      "safeRetry": "One first installed-API TimeoutError before any keydown/other input, only after unchanged pose/learning/story and clear DOM resample"
+    },
+    "look": {
+      "requestedHoldMilliseconds": 0,
+      "nativeLookButtonEnter": true,
+      "key": "Enter",
+      "targetRetries": 0,
+      "actualFrontTargetID": "exact requested semanticTarget.id after real facing arrival",
+      "events": [
+        "keydown",
+        "keyup",
+        "click"
+      ],
+      "nativeClickCount": 1,
+      "attempts": 1,
+      "pointerEvents": 0,
+      "ordinaryTargetOutcome": "same saved pose and actual Opening moment dialog",
+      "warpOutcome": "exact authored destination and pose"
+    },
+    "eachAttempt": {
+      "orderedNumber": true,
+      "requestedTimeoutMilliseconds": 1500,
+      "releaseAttempted": true,
+      "releaseCompleted": true,
+      "actualUTCWithinOperation": true
+    },
+    "forbiddenFields": [
+      "observerCleanupError",
+      "observerCleanupFallback",
+      "observerCleanupFallbackError",
+      "finallyReleaseRecovery",
+      "releaseError"
+    ],
+    "beforeDOM": {
+      "documentVisible": true,
+      "documentFocused": true,
+      "canvasCount": 1,
+      "guideCount": 1,
+      "dialogCount": 0,
+      "learningCount": 0
+    },
+    "finalFrame": {
+      "required": [
+        "observedAtUTC",
+        "pageURL",
+        "timeOrigin",
+        "syntheticDocument",
+        "events",
+        "heldCodes",
+        "observerCompletion"
+      ],
+      "pageURL": "http loopback port3197 /opening?mode=normal",
+      "syntheticDocument": false,
+      "timeOrigin": "same actual document as beforeFrame",
+      "heldCodes": [],
+      "observerCompletion": {
+        "removed": true,
+        "removedListenerCount": 5,
+        "registryEntryAbsent": true,
+        "sameBrowserEvaluate": true,
+        "passiveObservations": true,
+        "unexpectedKeydownCancelled": true,
+        "keyupNeverCancelled": true,
+        "noDispatch": true,
+        "noGameWrites": true
+      }
+    },
+    "event": {
+      "trusted": true,
+      "blocked": false,
+      "modifiers": false,
+      "keydownRepeat": false,
+      "keydownPublicPoseUnchanged": true,
+      "keydownPublicLearningUnchanged": true,
+      "nonKeyupDialogs": 0,
+      "nonKeyupLearning": 0,
+      "nonKeyupDocumentVisible": true,
+      "nonKeyupDocumentFocused": true,
+      "keyDownCount": 1,
+      "keyUpCount": "1 to 3, release always reaches app",
+      "actualUTCWithinOperation": true
+    }
+  },
+  "genuineWholeRequirements": [
+    "Exact normal15 entry and manifest plus four actual load rows",
+    "Actual closed-0 external child with entry hash unchanged, no signal, no launch error and genuine PID/start/end",
+    "Actual launch/session/final returned tools, complete raw log and all original provenance checks",
+    "No failed/partial/synthetic/source or different-profile parents",
+    "Original full 24 replies, seven tasks, four readings, delayed independent recalls and all models",
+    "Perfect 20 actual trial answers, 41 coherent same-epoch frames and real 11-answer restore",
+    "Original reload/isolation/recovery/PNG/source/media/backup/final-state/role guards",
+    "Resource11 actual requestfinished/body/fresh quiet and every unexpected failure preserved",
+    "Original genuine Reader8/Public6 retained, new separate Letters15/Beginner15 whole identities"
+  ],
+  "retainedInputs": [
+    {
+      "file": ".local/boatyardPointerObserverCompletion/ready-source-hashes.json",
+      "sha256": "998e178bc892264452a8c796cd5b771ae72f26505928f2647cf22f47604895f1"
+    },
+    {
+      "file": ".local/coastalPlayedV13Admission/ready-source-hashes.json",
+      "sha256": "ab12150d285cbc89e949dfefbeb1ca94d58d758e49230dd4e25bd574c8bd6d0b"
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/ready-source-hashes.json",
+      "sha256": "ebcaff60afb52702479069f22f45a78317d80de91ff2f1ebdb91ea4b8002ced4"
+    }
+  ],
+  "actualNativeInput": false,
+  "actualGame": false,
+  "actualBrowser": 0,
+  "actualPlan": false,
+  "actualCohort": false,
+  "actualWhole": false,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

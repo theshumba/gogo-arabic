@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "4b8b0f7d22331a5aa99016f904f043f5d62dc59a",
+  "currentLocalCheckpoint": "8f260dd5e4a5b7c2f6d64d4358c60e5b44d6cc93",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -2794,7 +2794,7 @@
       "sha256": "dd7427b09ff7e1f79fca663e041f46171c249aa758ae41c20d70608145fd51bd"
     }
   },
-  "updatedAtUTC": "2026-10-12T17:20:25.661527+00:00",
+  "updatedAtUTC": "2026-10-12T17:52:59.610185+00:00",
   "continuingLifeFiniteMediaReady20261012": {
     "observedAtUTC": "2026-10-12T15:16:22.070483+00:00",
     "packets": [
@@ -4213,6 +4213,365 @@
     "event": {
       "path": ".local/complete-game-evidence/data-and-v14-admission-checkpoint-20261012T1720/event.json",
       "sha256": "ed9ae89eabe4b40d2ebaa5418da9e0c9b2e5bae8fa566fd116977d8d43b78d7a"
+    }
+  },
+  "builtLifeAndStrictKeyboard15Source20261012": {
+    "observedAtUTC": "2026-10-12T17:52:59.610185+00:00",
+    "expectedParentHEAD": "8f260dd5e4a5b7c2f6d64d4358c60e5b44d6cc93",
+    "packets": [
+      {
+        "key": "boatyardKeyboardControlContinuation",
+        "ready": {
+          "path": ".local/boatyardKeyboardControlContinuation/ready-source-hashes.json",
+          "sha256": "a10cf385b051f77df6388493b968012370022dbcb04e17cb35ad41c7326ab321"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/boatyardKeyboardControlContinuationOwnedFiles.json",
+          "sha256": "18a4eb00b563b7b450aa764c94644b0ba6f48ce702fe53c709d2f2fac1f7bd4b"
+        },
+        "ownedFiles": 16,
+        "privateFiles": 23,
+        "sourceContracts": {
+          "script": "scripts/boatyardKeyboardControlContinuationTests.mjs",
+          "scriptSHA256": "904b98a9316f1659f197e20deeb9c03093b37bbf68575c3a9745c7bb1976cc74",
+          "actualChildPID": 35154,
+          "launchTool": "3768de",
+          "session": 88143,
+          "actualTool": "98d9fb",
+          "launch": ".local/boatyardKeyboardControlContinuation/source-tool-initial.json",
+          "tool": ".local/boatyardKeyboardControlContinuation/source-tool-terminal.json",
+          "childReceipt": ".local/boatyardKeyboardControlContinuation/source-process.json",
+          "rawLog": ".local/boatyardKeyboardControlContinuation/source.log",
+          "rawLogSHA256": "015e01d921fc682495bad5cb1b27f7492541cdb8fd25527a004cd4617b16af41",
+          "observations": ".local/boatyardKeyboardControlContinuation/source-contracts01/proof.json",
+          "passed": 26,
+          "actualExitCode": 0,
+          "sourceAltered": false,
+          "failed": 0,
+          "skipped": 0
+        },
+        "parserChecks": 11
+      },
+      {
+        "key": "boatyardKeyboardTrialFrameContinuation",
+        "ready": {
+          "path": ".local/boatyardKeyboardTrialFrameContinuation/ready-source-hashes.json",
+          "sha256": "a8c1e832cf6ce6a15314ef755f371a46f7797852e7d0310c91e95b1bc0cffc1d"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/boatyardKeyboardTrialFrameContinuationOwnedFiles.json",
+          "sha256": "d4e0ace1f1895d9c6595a567d3ee4f9d2e63d6bd54a0021926fe0c5d0038bc12"
+        },
+        "ownedFiles": 10,
+        "privateFiles": 22,
+        "sourceContracts": {
+          "script": "scripts/boatyardKeyboardTrialFrameContinuationSource.mjs",
+          "scriptSHA256": "89931c99a4560bd5065eb6dc44d53742e9055aaa23fbaad0162be84a69be67c3",
+          "actualChildPID": 36471,
+          "launchTool": "a328ce",
+          "actualTool": "a328ce",
+          "launchClosedInInitialTool": true,
+          "session": null,
+          "launch": ".local/boatyardKeyboardTrialFrameContinuation/source-tool-initial.json",
+          "tool": ".local/boatyardKeyboardTrialFrameContinuation/source-tool-terminal.json",
+          "childReceipt": ".local/boatyardKeyboardTrialFrameContinuation/source-process.json",
+          "rawLog": ".local/boatyardKeyboardTrialFrameContinuation/source.log",
+          "rawLogSHA256": "f1bb49b2442c5313d44f20c28e04c993436619434971249f5406c5310c90797f",
+          "observations": ".local/boatyardKeyboardTrialFrameContinuation/source-proof01/proof.json",
+          "passed": 24,
+          "actualExitCode": 0,
+          "failed": 0,
+          "skipped": 0
+        },
+        "parserChecks": 6
+      },
+      {
+        "key": "coastalPlayedV15Admission",
+        "ready": {
+          "path": ".local/coastalPlayedV15Admission/ready-source-hashes.json",
+          "sha256": "c3ed4ad8b23c825201cec45a18805b2c6ebf1a8d318b0486ff5689b10999ea0c"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/coastalPlayedV15AdmissionOwnedFiles.json",
+          "sha256": "0f52cd13d399ff1387e65c6c676af0df6906334fa375eeb084ccf94bb9889af1"
+        },
+        "ownedFiles": 18,
+        "privateFiles": 25,
+        "sourceContracts": 43,
+        "parserChecks": 16
+      },
+      {
+        "key": "continuingLifeNativeCompileTrace",
+        "ready": {
+          "path": ".local/continuingLifeNativeCompileTrace/ready-source-hashes.json",
+          "sha256": "56410b18b27e07afe403cec9f327f3e3360c1f587886131533d87cdb2a30e4ff"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/continuingLifeNativeCompileTraceOwnedFiles.json",
+          "sha256": "e610c76947a8ea9fe63cb42edbb4efab0beb06742439de7302e46a5dbc0c3cd2"
+        },
+        "ownedFiles": 12,
+        "privateFiles": 9,
+        "sourceContracts": 24,
+        "parserChecks": 10
+      },
+      {
+        "key": "continuingLifeNativeCompileTraceHeap",
+        "ready": {
+          "path": ".local/continuingLifeNativeCompileTraceHeap/ready-source-hashes.json",
+          "sha256": "660843cfd72ffc4e6475bcd95aca0a6516aa926e27a3dde49d5d2c3d778fae43"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/continuingLifeNativeCompileTraceHeapOwnedFiles.json",
+          "sha256": "84296ce472c3dc073d43c3e12f428cd1209517bb9322e1109f0506b4d356e164"
+        },
+        "ownedFiles": 10,
+        "privateFiles": 12,
+        "sourceContracts": 20,
+        "parserChecks": 8
+      },
+      {
+        "key": "continuingLifeNativeCompileHeap",
+        "ready": {
+          "path": ".local/continuingLifeNativeCompileHeap/ready-source-hashes.json",
+          "sha256": "7fa6c40a6639de6e569928cae41d03239ac7b5b001ed377d964d11f7c55d319c"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/continuingLifeNativeCompileHeapOwnedFiles.json",
+          "sha256": "ff403b223f86431bed9ce7136f3efc8dc523c4f78cc6bc3c371c7f3e379b11c1"
+        },
+        "ownedFiles": 12,
+        "privateFiles": 11,
+        "sourceContracts": 32,
+        "parserChecks": 12
+      }
+    ],
+    "actualBuiltLife": {
+      "runtime": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/runtime-source.json",
+        "sha256": "13e4a54e6c7688bff51a1d39accf1592a6923dbe87f2cc5b5b2f51060ea5a635"
+      },
+      "index": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/runtime/continuingLife-native-index.json",
+        "sha256": "2f69aa64737be57c166b47e2fbe91b2be6605fe7f04cf42c25415c29a2e31d59"
+      },
+      "sourceProof": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-source-proof.json",
+        "sha256": "167679277217e128a83bd665a6f70573cd99389e300fe9e4844fefbc29fa835c"
+      },
+      "sourceChild": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-source-run.child.json",
+        "sha256": "e5470c176f684b4c7f9f112bf2ba59e89a0d754fa2899214c620499638f68fb0"
+      },
+      "sourceTool": {
+        "path": ".local/complete-game-evidence/root-life-native-source-20261012T173919Z/actual-source-proof-final-tool.json",
+        "sha256": "cad117a37b7b621bb1fb2f67142b3ed24306bafc18202ae627f8f0bcaccd9095"
+      },
+      "summary": {
+        "path": ".local/complete-game-evidence/root-life-native-source-20261012T173919Z/actual-compiled-summary.json",
+        "sha256": "fbc18804166ccc7b4daa8d5637fe705d774ae70a90a21e6b88ca6bfc3151b7b7"
+      },
+      "cohort": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/continuingLife-native-cohort.json",
+        "sha256": "e9a839b4888d9de50790a96e1034afa6d7b567be7d8189844d72a52032029e7d"
+      },
+      "compileProcess": {
+        "path": ".local/complete-game-evidence/root-life-native-source-20261012T173919Z/actual-heap-compile-process.json",
+        "sha256": "58f8d5acf3f276f3a8919da40ad659bfefdfe2026cf982bea70be4472026a2bb"
+      },
+      "compileTerminal": {
+        "schemaVersion": 1,
+        "cwd": "/Users/theshumba/Documents/GitHub/gogo-arabic",
+        "script": "scripts/continuingLifeNativeCompileHeapRootCompile.mjs",
+        "scriptSHA256": "c7a37f3b1dedf12d41e78ee9b21f0124d42467e6abd05048c5d8ecaf084ab318",
+        "actualChildPID": 37268,
+        "startedAtUTC": "2026-10-12T17:49:48.807Z",
+        "rawLog": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/root-life-native-source-20261012T173919Z/actual-heap-compile.log",
+        "sourceAltered": false,
+        "published": false,
+        "finishedAtUTC": "2026-10-12T17:50:06.683Z",
+        "elapsedWallMilliseconds": 17875,
+        "actualExitCode": 0,
+        "actualSignal": null,
+        "launchError": null,
+        "scriptSHA256After": "c7a37f3b1dedf12d41e78ee9b21f0124d42467e6abd05048c5d8ecaf084ab318",
+        "rawLogSHA256": "52e6d74252fbb8f5e09229d8ea78f4ae17d275d8cb199f4ee30834c5b062e07a"
+      },
+      "compileTool": {
+        "path": ".local/complete-game-evidence/root-life-native-source-20261012T173919Z/actual-heap-compile-final-tool.json",
+        "sha256": "1a49cea2375f4049d4612c9a7279a7c0290fe1669398c43a44793b6fb4ae8418"
+      },
+      "actualCompileTool": "bacfcb",
+      "actualCompileExitCode": 0,
+      "actualPreflightTool": {
+        "path": ".local/complete-game-evidence/root-life-native-source-20261012T173919Z/actual-compiled-preflight-final-tool.json",
+        "sha256": "6d84f4723f5ddbcab0aaeb36b9d0b9e4ea1eac70a64d5a02e6a6b6373a9f3b84"
+      },
+      "actualPreflightToolID": "3be104",
+      "actualPreflightExitCode": 0,
+      "memoryPolicy": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-native-compile-memory-policy-completed.json",
+        "sha256": "e7aecd8843859b15bc85a2c81a18a19f65b0b2873920c212d724679eaa1492ea"
+      },
+      "dataPolicy": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-native-compile-data-transform.json",
+        "sha256": "5777eb5cfbcf26155e2a234fd22a8786cfb8dc26f1f295e37da50f8c9de59fe4"
+      },
+      "heapPolicy": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-native-compile-heap-completed.json",
+        "sha256": "bfc9e7bd3ec1d7178099bf74ad7c9e47b57b4fbb63b58d40274fc395b37ffbea"
+      },
+      "innerVite": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-life-vite.log.terminal.json",
+        "sha256": "607c034b8e421e1079cad7feff7a0948e0d4210ee82da166683223be84e5ce7e"
+      },
+      "innerWorker": {
+        "path": ".local/continuingLifeNativeHostComposition/root-preparations/root-life-native-source-20261012T173919Z/actual-life-worker.log.terminal.json",
+        "sha256": "7ba3bb19bb24fb7fb7d0cfdc3c2acc620cfc47e1b1532cc1884cfbeae3d7a27a"
+      },
+      "actualPrivateCompiled": true,
+      "compiledFiles": 4353,
+      "rendererInputs": 33,
+      "physicalMediaFiles": 4126,
+      "maps": 241,
+      "atlasRows": 229,
+      "assetClosure": 100,
+      "packModels": 59,
+      "actualInstalled": false,
+      "actualBrowser": false,
+      "actualWhole": false,
+      "actualPlayerAcceptance": false,
+      "normalEightPagesAndActuallyPlayedEndingRequired": true,
+      "originalDefaultNullUnchanged": true,
+      "bulkSourceCopies": 0,
+      "ownerBrowserOrSavesChanged": false
+    },
+    "actualBoundedBuildDiagnosis": {
+      "firstTraceFailedBoundary": {
+        "path": ".local/complete-game-evidence/life-build-phase-diagnostic-20261012T172806Z/actual-phase-final-tool-failed.json",
+        "sha256": "fb74dd127c8dc98a782fa97235466a6dc8cddc8dbe6702e013b9682dc10f5478"
+      },
+      "realTraceObservation": {
+        "path": ".local/complete-game-evidence/life-build-phase-diagnostic-20261012T173404Z/actual-diagnostic-observation.json",
+        "sha256": "5649f545db60aa46973291afd09161edd68d7fc2c1800b4e132d1ecabf40b082"
+      },
+      "actualTraceTool": "1860ea",
+      "actualTraceExitCode": 1,
+      "diagnosticOnly": true,
+      "actualProductAcceptance": false,
+      "lastObservedModule": "node_modules/phaser3-rex-plugins/plugins/utils/input/GetPointerWorldXY.js",
+      "lastModuleNeverBlame": true,
+      "realSourceSizedRexEvidence": {
+        "path": ".local/continuingLifeNativeCompileRex/evidence.json",
+        "sha256": "5fdfba9dd47bcfa95de8cf1ab97316e13383a0077d17e1fe0eb93efbcf63912b"
+      },
+      "rexModules": 13,
+      "rexSourceBytes": 25132,
+      "noBroadUIImporterIdentified": true,
+      "duplicateFullEngineGloballyExcluded": false,
+      "originalEngineRexAndDataImplementationsRetained": true
+    },
+    "explicitBuildCapacity": {
+      "observation": {
+        "path": ".local/complete-game-evidence/life-build-capacity-20261012T1739/read-only-resource-observation.json",
+        "sha256": "e0ce4cec034ef897621e1063e01cd211a94d963f20c7b126786afccb3c1e85a9"
+      },
+      "actualReadOnlyTool": {
+        "path": ".local/complete-game-evidence/life-build-capacity-20261012T1739/actual-read-only-probe-tool.json",
+        "sha256": "1332e412a1fabe5c3fa9039d60fb91415e97f6fa5469b2e18ae74cdce55dbec6"
+      },
+      "oldSpaceMiB": 2048,
+      "oldPolicyMiB": 1024,
+      "reserveBytes": 1610612736,
+      "additionalHeadroomBytes": 1073741824,
+      "actualCapacityAndCommandCoupled": true,
+      "hardwarePerformanceProof": false,
+      "original1024AndEveryFailurePreserved": true
+    },
+    "keyboard15Source": {
+      "sourceContracts": 26,
+      "parsers": 11,
+      "readOnlyProfilePreflightCases": 7,
+      "profiles": 3,
+      "wholeVersion": 15,
+      "originalCanvas13Unchanged": true,
+      "publicPhysicalKeyPulseMilliseconds": 200,
+      "oneCellArrivalAndFacingRequired": true,
+      "originalClickReadOperationMilliseconds": [
+        1500,
+        1000,
+        6000
+      ],
+      "originalMaxAttempts": 2,
+      "nativeInputRetryAfterDelivery": false,
+      "fortyAuthoredFacingRoutes": true,
+      "sourceAndNodeDOMOnly": true,
+      "actualTrustedHardwareDelivery": false,
+      "actualWhole": false,
+      "oldCanvasTimingFixClaim": false
+    },
+    "strict15FrameCorrection": {
+      "sourceContracts": 24,
+      "parsers": 6,
+      "original15EntryAndManifestAndFourOverridesUnchanged": true,
+      "runtimeOverridesAdded": 0,
+      "oldWrongBoundaryPredicateRetainedAndIneligible": true,
+      "newVersion15Only": true,
+      "originalTwentyAnswersFortyOneFramesRecallsRestoresArtRecoveryIsolationRequired": true,
+      "labelledPositiveFixtureBothVariants": true,
+      "genuineExportRejectsSyntheticFixtures": true,
+      "actualNewWhole": false
+    },
+    "strict15TravelConnection": {
+      "sourceContracts": 43,
+      "parsers": 16,
+      "actualFiveHooksLoaded": true,
+      "requiredRoles": {
+        "reader": 8,
+        "letters": 15,
+        "beginner": 15,
+        "public": 6
+      },
+      "originalReader8Public6Retained": true,
+      "sourceRows": 15,
+      "mediaRows": 157,
+      "proposalRows": 26,
+      "physicalRendererInputs": 659,
+      "worldAfter": "cc252 original Travel declaration",
+      "separateVirtualReference": true,
+      "actualCohort": false,
+      "actualApplication": false,
+      "actualCompiler": false,
+      "actualAfterSourcePositive": false,
+      "firstFailedSourceFixtureRetained": true
+    },
+    "automatedPlaythroughClarification": {
+      "record": {
+        "path": ".local/complete-game-evidence/continued-source-and-play-pause-20261012T1714/actual-continued-state.json",
+        "sha256": "9ccf644a9b40e0c33429a8d6894c08e37b365f1fd1fef93af70d24b936843244"
+      },
+      "pending": true,
+      "newBrowserWhilePending": false,
+      "elapsedTimeNeverAuthorization": true,
+      "manualGame3001Retained": true
+    },
+    "nextWork": [
+      "Save the exact private4353-file Life site and compiled policies; allocate only a separate local preview/read-only plan while owner play-through question remains pending.",
+      "When clearly authorized, exercise real15 native keys/Look and collect Reader8/Letters15/Beginner15/Public6 only after all genuine whole children close0.",
+      "Then apply the explicitly declared sparse future Travel source/compiler connection; no partial or fixture may substitute.",
+      "Complete the concrete normal continuing-life public driver using real eight-page played-ending304/292 prerequisites, without admitting current241/229/demo parents.",
+      "Continue all eleven districts/two pages/ending/sixteen destinations, systems/cloud and qualified/native/human/rights/owner requirements."
+    ],
+    "status": "active",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "fullGoalUnchanged": true,
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/keyboard-and-built-life-checkpoint-20261012T1752/event.json",
+      "sha256": "1e1095300851ed786df4919ed4456da7b003f07becf6f6088b35fb21ebcf34b9"
     }
   }
 }

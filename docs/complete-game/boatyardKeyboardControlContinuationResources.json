@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "scope": "Bounded source-only normal15 input route on unchanged Main54bd",
+  "limits": {
+    "minimumFreeBytes": 1610612736,
+    "maximumOwnedFiles": 16,
+    "maximumPrivateFiles": 40,
+    "maximumPrivateFileBytes": 1048576,
+    "maximumPrivateLogicalBytes": 2097152,
+    "maximumParserOutputBytes": 16384
+  },
+  "stages": {
+    "prepare": {
+      "script": "scripts/boatyardKeyboardControlContinuationPrepare.mjs",
+      "scriptSHA256": "dc0f59e4487ac121d26e094186643ed38892915a6df62e4276a10db513b744e5",
+      "actualChildPID": 34956,
+      "launchTool": "0338fa",
+      "session": 74427,
+      "actualTool": "bdb929",
+      "launch": ".local/boatyardKeyboardControlContinuation/prepare-tool-initial.json",
+      "tool": ".local/boatyardKeyboardControlContinuation/prepare-tool-terminal.json",
+      "childReceipt": ".local/boatyardKeyboardControlContinuation/prepare-process.json",
+      "rawLog": ".local/boatyardKeyboardControlContinuation/prepare.log",
+      "rawLogSHA256": "e01babb382a3fd36979e55c7d949f3ebcd64120753fd4b6d8a646dc326b6dab0",
+      "observations": ".local/boatyardKeyboardControlContinuation/preparation15/manifest.json",
+      "passed": null,
+      "actualExitCode": 0,
+      "sourceAltered": false
+    },
+    "source": {
+      "script": "scripts/boatyardKeyboardControlContinuationTests.mjs",
+      "scriptSHA256": "904b98a9316f1659f197e20deeb9c03093b37bbf68575c3a9745c7bb1976cc74",
+      "actualChildPID": 35154,
+      "launchTool": "3768de",
+      "session": 88143,
+      "actualTool": "98d9fb",
+      "launch": ".local/boatyardKeyboardControlContinuation/source-tool-initial.json",
+      "tool": ".local/boatyardKeyboardControlContinuation/source-tool-terminal.json",
+      "childReceipt": ".local/boatyardKeyboardControlContinuation/source-process.json",
+      "rawLog": ".local/boatyardKeyboardControlContinuation/source.log",
+      "rawLogSHA256": "015e01d921fc682495bad5cb1b27f7492541cdb8fd25527a004cd4617b16af41",
+      "observations": ".local/boatyardKeyboardControlContinuation/source-contracts01/proof.json",
+      "passed": 26,
+      "actualExitCode": 0,
+      "sourceAltered": false
+    },
+    "preflight": {
+      "script": "scripts/boatyardKeyboardControlContinuationPreflightProof.mjs",
+      "scriptSHA256": "ed55dddf35ae9618a0599114a551c4623f23258853806ce0959f81b3ff49781f",
+      "actualChildPID": 35447,
+      "launchTool": "5b5836",
+      "session": 90826,
+      "actualTool": "9c3c7c",
+      "launch": ".local/boatyardKeyboardControlContinuation/preflight-tool-initial.json",
+      "tool": ".local/boatyardKeyboardControlContinuation/preflight-tool-terminal.json",
+      "childReceipt": ".local/boatyardKeyboardControlContinuation/preflight-process.json",
+      "rawLog": ".local/boatyardKeyboardControlContinuation/preflight.log",
+      "rawLogSHA256": "5deffb4d9b45d40363d12799aac5c5d0815229999aaec08b0f838f91c8b975cd",
+      "observations": ".local/boatyardKeyboardControlContinuation/preflight-proof01.json",
+      "passed": 7,
+      "actualExitCode": 0,
+      "sourceAltered": false
+    }
+  },
+  "installedSourcePins": {
+    "node_modules/phaser/package.json": "2761e48ade77d19cbe2560cbec3cc2c52a4c666fdaae7fe39d6949f7e1738993",
+    "node_modules/phaser/src/input/keyboard/KeyboardManager.js": "a68bcfe8171662bbfbeb41235f7879a124e6b97af06f84d027fc8ab48ea1ca58",
+    "node_modules/playwright/package.json": "8be9edc5642a8c761b677e7af8b9937f36c0443a91e14765877716d70034e5bf",
+    "node_modules/playwright-core/package.json": "6f7b58cc55449321279f11ca97d4e451c391738b77db32cdbcedf02851e3f097",
+    "node_modules/playwright-core/types/types.d.ts": "e5b810845dedef5aa0d682efa61be20dcb2e28c27a64ff5cc4cfc122f3f3980f",
+    "node_modules/playwright-core/lib/coreBundle.js": "f74353fcb8e406756a70a6af0dfc4a5069acd577e35ec9d923ccf36ac009c2f5",
+    "node_modules/jsdom/package.json": "a6c20d5b30fe842827dcad2866ba234d5c98e9f901d84ea35939f14167e2ea27"
+  },
+  "protectedInputs": [
+    {
+      "file": ".local/boatyardPointerObserverCompletion/ready-source-hashes.json",
+      "sha256": "998e178bc892264452a8c796cd5b771ae72f26505928f2647cf22f47604895f1"
+    },
+    {
+      "file": ".local/coastalPlayedV13Admission/ready-source-hashes.json",
+      "sha256": "ab12150d285cbc89e949dfefbeb1ca94d58d758e49230dd4e25bd574c8bd6d0b"
+    },
+    {
+      "file": ".local/boatyardInspectorDiagnosticJourney/ready-source-hashes.json",
+      "sha256": "ebcaff60afb52702479069f22f45a78317d80de91ff2f1ebdb91ea4b8002ced4"
+    }
+  ],
+  "normalRuntimeManifest": {
+    "file": ".local/boatyardKeyboardControlContinuation/preparation15/manifest.json",
+    "sha256": "75a26451ae4db7b91413d87dac617fab3f663b9b161c46454b6ec2445823ffb8"
+  },
+  "contract": "docs/complete-game/boatyardKeyboardControlContinuationContract.json",
+  "sourceProof": {
+    "nodeNativeDirectionFacingCases": 16,
+    "authoredFacingTargets": 40,
+    "maximumAuthoredStartRouteSteps": 46,
+    "syntheticDOMOnly": true,
+    "simulatedTrustedFlagsLabelled": true,
+    "actualNativeEvents": false
+  },
+  "preflightProof": {
+    "actualExistingArrivalParentsReadOnlyValidated": 3,
+    "checks": 7,
+    "originalRuntimeFilesExact": 240,
+    "outputCreated": false,
+    "browserOpened": false
+  },
+  "previousFrozen13And14Unchanged": true,
+  "actualNewPlayedParents": 0,
+  "actualNativeKeyboardInput": false,
+  "actualGame": false,
+  "actualBrowser": 0,
+  "actualWhole": false,
+  "actualBuild": false,
+  "actualPlan": false,
+  "actualCohort": false,
+  "sourceAndMediaCopies": 0,
+  "activeRootGameOrBuildOutputsPinned": false,
+  "root9Included": false,
+  "sharedWrites": 0,
+  "published": false
+}

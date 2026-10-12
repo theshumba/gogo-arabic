@@ -1,0 +1,21 @@
+This is a future local Root recipe. It has not allocated a real game, cohort, application, compiler or plan. Keep the 1.5GiB reserve, all original source/owner bytes and silent separate Firefox requirements. Resolve the pending owner pause clarification before allocating any real play-through.
+
+Read `.local/coastalPlayedV15Admission/ready-source-hashes.json` and verify its exact hashes. The manifest and entry stay the frozen normal keyboard15 identities. The policy additionally binds the separately frozen corrected post-whole predicate; the original Result that rejects15 remains immutable.
+
+Require four distinct original closed0 child/tool/session/raw outcomes: genuine Reader8, fresh Letters15, fresh Beginner15 and genuine Public6. Normal15 must start from the original same-profile independent played Arrival parent. Every full authored story, learning, trial, reload7, backup11, audio, art, isolation, source, recovery and timing gate remains mandatory. A read-only preflight or source fixture is never a whole. Preserve each actual failed run unchanged.
+
+Future collector config fields follow the unchanged current V13 schema. Each normal account declares `directory`, `childReceipt`, `toolReceipt`, `launchReceipt`, positive actual `session` and integer `declaredVersion`; the public record uses the same fields. Actual nested raw-tool selectors use `toolPath` and `launchPath`. Declare exactly `{reader:8, letters:15, beginner:15, public:6}`. Output must be a fresh immediate directory below `.local/coastalPlayedV15Admission/cohorts/`.
+
+After all four genuine wholes close0, run the collector locally with `GOGO_V15_ACTION=collect node scripts/coastalPlayedV15Admission-entry.mjs <actual-config.json>`, and preserve its external child/tool/launch/raw receipts. No config is created by this packet. The collector validates all original runs before creating output, makes independent snapshots and retains every original result key and private source identity.
+
+Verify the real cohort separately with `GOGO_V15_ACTION=verify GOGO_V15_COHORT=<actual-cohort.json> node scripts/coastalPlayedV15Admission-entry.mjs`. Do not project15 as13/14 or replace either failed12/13 terminal with a partial result. Neither old Travel12 nor the separate14 connection accepts15.
+
+Consume the genuine cohort before application through `GOGO_TRAVEL_V15_BOATYARD_COHORT=<actual-cohort.json> GOGO_PROFILE=<profile> node scripts/coastalPlayedV15Admission-TravelParent.mjs`, again recording the genuine external process. This calls the original generic Travel before-parent preflight through the five exact new collector rows. No application or compiler is performed by this child.
+
+The sparse API is `scripts/coastalPlayedV15Admission-Travel.mjs`: `declaration()`, `composedProposal(original,d)`, `verifyDeclaredSourceBoundary(...)`, `verifyActualFutureDeclaration(pin)` and `checkDeclaredSourceShape(...)`. Inherited 15 source rows, 157 media rows, 26 proposal rows, cc252 World and all 659 physical renderer inputs are exact references. Never copy another renderer/content package for this source connection.
+
+Observe the original current-source guard and `verifyDeclaredSourceBoundary({phase:'before-application'})` before any actual source change. Root must use a separately declared concrete application/compiler, preserving every original source/media/owner input and producing genuinely new compiled bytes. The old historical World after guard cannot be recast as a cc252 proof.
+
+After real application and compilation, provide a separate exact `rootExecutionDeclaration:{file,sha256}` to `verifyDeclaredSourceBoundary({phase:'after-application',sourceRoot,compiledRoot,rootExecutionDeclaration})`. The existing sparse Travel API specifies the full declaration: three distinct ordered genuine closed processes, real parent/cohort reference, application receipt, compiler receipt, source/media/owner/renderer before-and-after pins and actual compiled files. A shape-only source child or virtual environment reference cannot satisfy these gates.
+
+Source readiness never changes district/page acceptance, creates earned learning or supplies native/human/owner approval. Root must retain all actual receipts, honest failures and unpublished local checkpoint work.
