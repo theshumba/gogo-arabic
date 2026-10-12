@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "source": {
+    "childReceipt": ".local/boatyardPointerStabilityContinuation/actual-source-process.json",
+    "toolReceipt": ".local/boatyardPointerStabilityContinuation/actual-source-tool-terminal.json",
+    "launchReceipt": ".local/boatyardPointerStabilityContinuation/actual-source-tool-launch.json",
+    "actualTool": "07ef5f",
+    "launchTool": "c5bf74",
+    "session": 59056,
+    "actualChildPID": 48057,
+    "observations": ".local/boatyardPointerStabilityContinuation/source-checks/final01/observations.json",
+    "sourceHooks": ".local/boatyardPointerStabilityContinuation/source-checks/final01/source-hooks.json",
+    "passed": 22,
+    "failed": 0
+  },
+  "actualDOMTools": [
+    {
+      "childReceipt": ".local/boatyardPointerStabilityContinuation/actual-dom01-process.json",
+      "toolReceipt": ".local/boatyardPointerStabilityContinuation/actual-dom01-tool-terminal.json",
+      "actualTool": "eb58a2",
+      "actualExitCode": 1,
+      "actualChildPID": 39073,
+      "actualFirefoxFixtureOnly": false,
+      "sandboxLaunchAbortOnly": true,
+      "syntheticDOM": true,
+      "syntheticPose": true,
+      "actualGame": false,
+      "actualPlayedAcceptance": false
+    },
+    {
+      "childReceipt": ".local/boatyardPointerStabilityContinuation/actual-dom02-process.json",
+      "toolReceipt": ".local/boatyardPointerStabilityContinuation/actual-dom02-tool-terminal.json",
+      "actualTool": "9ea10d",
+      "actualExitCode": 1,
+      "actualChildPID": 39153,
+      "actualFirefoxFixtureOnly": true,
+      "sandboxLaunchAbortOnly": false,
+      "syntheticDOM": true,
+      "syntheticPose": true,
+      "actualGame": false,
+      "actualPlayedAcceptance": false
+    },
+    {
+      "childReceipt": ".local/boatyardPointerStabilityContinuation/actual-dom03-process.json",
+      "toolReceipt": ".local/boatyardPointerStabilityContinuation/actual-dom03-tool-terminal.json",
+      "actualTool": "e66a1c",
+      "actualExitCode": 0,
+      "actualChildPID": 39292,
+      "actualFirefoxFixtureOnly": true,
+      "sandboxLaunchAbortOnly": false,
+      "syntheticDOM": true,
+      "syntheticPose": true,
+      "actualGame": false,
+      "actualPlayedAcceptance": false
+    },
+    {
+      "childReceipt": ".local/boatyardPointerStabilityContinuation/actual-dom04-process.json",
+      "toolReceipt": ".local/boatyardPointerStabilityContinuation/actual-dom04-tool-terminal.json",
+      "actualTool": "d3491f",
+      "actualExitCode": 0,
+      "actualChildPID": 41475,
+      "actualFirefoxFixtureOnly": true,
+      "sandboxLaunchAbortOnly": false,
+      "syntheticDOM": true,
+      "syntheticPose": true,
+      "actualGame": false,
+      "actualPlayedAcceptance": false
+    }
+  ],
+  "actualFinalDOMObservations": ".local/boatyardPointerStabilityContinuation/dom-contracts04/proof.json",
+  "actualFinalDOMCases": 13,
+  "actualFinalDOMEntryInputs": {
+    "sourceOnly": true,
+    "syntheticDOM": true,
+    "files": {
+      "scripts/boatyardPointerStabilityContinuation-bootstrap.mjs": "a77a191036c29dbeebcc5a00c7ab6ffa57f2c01f6216d93e318111ab1b601a47",
+      "scripts/boatyardPointerStabilityContinuation.mjs": "caf7b1bee217a347cb4d986c209504f780f5761001aa270a2d746d090cec7b14",
+      "scripts/boatyardPointerStabilityContinuation-result.mjs": "c1d94700e455ee9b809abd7ea1e30538ab278716c67a3a43a051dc536d0e5380",
+      "scripts/boatyardPointerStabilityContinuation-fixture.mjs": "9f5685d6c3f7b83501e5b38f84405f021b8ead10994e5ee596821acc1c4834d1"
+    }
+  },
+  "finalWrapperSHA256": "caf7b1bee217a347cb4d986c209504f780f5761001aa270a2d746d090cec7b14",
+  "currentPredicateSHA256": "66e27720d2229169196456d786ec3f48e32c883e5003b23b8b206d6839f60c51",
+  "predicateSourceOnlySuccessorAfterDOM": {
+    "originalDOMPredicateSHA256": "c1d94700e455ee9b809abd7ea1e30538ab278716c67a3a43a051dc536d0e5380",
+    "separateUnrelabeledSyntheticSourceAPI": true,
+    "stricterAdmissionClockOrder": true,
+    "actualSourceContractsPassed": 12,
+    "actualGameProof": false
+  },
+  "actualFinalDOMBrowserLaunches": 3,
+  "sandboxLaunchAborts": 1,
+  "sourceParserFailuresRetained": [
+    ".local/boatyardPointerStabilityContinuation/source-failure01",
+    ".local/boatyardPointerStabilityContinuation/source-failure02"
+  ],
+  "allOriginalFailedBeginner10InputsPinned": 47,
+  "historicalCauseEstablished": false,
+  "guideInterceptionEstablished": false,
+  "actualGameBrowser": false,
+  "actualBuild": false,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "published": false
+}

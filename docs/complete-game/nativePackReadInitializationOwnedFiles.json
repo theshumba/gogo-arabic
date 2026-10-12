@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "files": [
+    "scripts/nativePackReadInitializationDOM.mjs",
+    "scripts/nativePackReadInitializationTests.mjs",
+    "scripts/nativePackReadInitializationPrepare.mjs",
+    "scripts/nativePackReadInitializationSourceTests.mjs",
+    "scripts/nativePackReadInitializationFreeze.mjs",
+    "docs/complete-game/nativePackReadInitializationHandoff.md",
+    "docs/complete-game/nativePackReadInitializationOwnedFiles.json",
+    "docs/complete-game/nativePackReadInitializationInventory.json",
+    "docs/complete-game/nativePackReadInitializationResources.json"
+  ],
+  "hashes": {
+    "scripts/nativePackReadInitializationDOM.mjs": "c26145abdd9e915aedec751f2c221f5a683aa6508b3eb6a5adbbe0c74dc117bd",
+    "scripts/nativePackReadInitializationTests.mjs": "8fc4d080f1231ac0767f5ffae31059fad55a3f0185acae063019cd7602dd01f2",
+    "scripts/nativePackReadInitializationPrepare.mjs": "1ce2b25acf2510406c300aeec9fda9237b2be3d4fc9c7fed003f7579afff1309",
+    "scripts/nativePackReadInitializationSourceTests.mjs": "123c59074808a00add3f1e3c663bcb85575e4753ad4e913d464c361858d7d1e3",
+    "scripts/nativePackReadInitializationFreeze.mjs": "65fa8f32e725b6963ad631697b63203148ce179aa456769e06f62310344bc279",
+    "docs/complete-game/nativePackReadInitializationHandoff.md": "d95aaaecfac0e71d50fc253bf0fc4e7385ed319091daaec7db41c8a9e71ece77",
+    "docs/complete-game/nativePackReadInitializationInventory.json": "d210e96cc64ec6bf7a7d85e516428130ba8891549a7c7d16872d2469ff9df2e8",
+    "docs/complete-game/nativePackReadInitializationResources.json": "13a316e6161fef6cebace94c4bf6555dd156f894b2e123375a81af5c938f888a"
+  },
+  "privateArtifactsExcluded": true,
+  "actualApplication": false,
+  "published": false
+}

@@ -1,0 +1,42 @@
+{
+  "sourceOnly": true,
+  "scope": "Normal12 bounded unfinished movement actionability continuation on exact frozen ResourceDrain11",
+  "files": [
+    "scripts/boatyardPointerStabilityContinuation-bootstrap.mjs",
+    "scripts/boatyardPointerStabilityContinuation-contracts.mjs",
+    "scripts/boatyardPointerStabilityContinuation-fixture.mjs",
+    "scripts/boatyardPointerStabilityContinuation-result.mjs",
+    "scripts/boatyardPointerStabilityContinuation-source.mjs",
+    "scripts/boatyardPointerStabilityContinuation.mjs",
+    "scripts/boatyardPointerStabilityContinuationFirefox.mjs",
+    "scripts/boatyardPointerStabilityContinuationFreeze.mjs",
+    "scripts/boatyardPointerStabilityContinuationPlan.mjs",
+    "scripts/boatyardPointerStabilityContinuationPrepare.mjs",
+    "docs/complete-game/boatyardPointerStabilityContinuationHandoff.md",
+    "docs/complete-game/boatyardPointerStabilityContinuationResources.json",
+    "docs/complete-game/boatyardPointerStabilityContinuationContract.json",
+    "docs/complete-game/boatyardPointerStabilityContinuationInventory.json",
+    "docs/complete-game/boatyardPointerStabilityContinuationOwnedFiles.json"
+  ],
+  "exclusivePrivateNamespace": ".local/boatyardPointerStabilityContinuation",
+  "previousPackagesImmutable": true,
+  "sharedGameSourceWrites": false,
+  "actualWholeJourney": false,
+  "published": false,
+  "hashes": {
+    "scripts/boatyardPointerStabilityContinuation-bootstrap.mjs": "a77a191036c29dbeebcc5a00c7ab6ffa57f2c01f6216d93e318111ab1b601a47",
+    "scripts/boatyardPointerStabilityContinuation-contracts.mjs": "99ac6748193b1bc853badfc8ea72b6dc2cb2fa57cf6b9b88aa28d953ec41e9c3",
+    "scripts/boatyardPointerStabilityContinuation-fixture.mjs": "9f5685d6c3f7b83501e5b38f84405f021b8ead10994e5ee596821acc1c4834d1",
+    "scripts/boatyardPointerStabilityContinuation-result.mjs": "66e27720d2229169196456d786ec3f48e32c883e5003b23b8b206d6839f60c51",
+    "scripts/boatyardPointerStabilityContinuation-source.mjs": "192b82119cbdb359bc60f9cbe0b52036a3b30c513823e0b41433eda70fc94f94",
+    "scripts/boatyardPointerStabilityContinuation.mjs": "caf7b1bee217a347cb4d986c209504f780f5761001aa270a2d746d090cec7b14",
+    "scripts/boatyardPointerStabilityContinuationFirefox.mjs": "aa24b4bc9510f545c6e238cad1cce7bd818071f61d6898eb64b062b78d1efa6a",
+    "scripts/boatyardPointerStabilityContinuationFreeze.mjs": "275f0206c5b62730d0f381cebcbd44ba729eff989e2b880162724481d958b8e3",
+    "scripts/boatyardPointerStabilityContinuationPlan.mjs": "9ed64bb46ba75d59f29faf0fcc25d675a4448e5dc47cafd670ab5d7b31284c88",
+    "scripts/boatyardPointerStabilityContinuationPrepare.mjs": "7956e88f7a10b8c51bbcd6c132de0a9a95d25d47b5eb5ac38f58c47f8ebf0784",
+    "docs/complete-game/boatyardPointerStabilityContinuationHandoff.md": "af86b4fd3c7138f9d9e504f2256bcef247e04cfa82e375492104c8f22e055cfa",
+    "docs/complete-game/boatyardPointerStabilityContinuationResources.json": "ef96cadc31fe6ff14e4da8719a8f5ce00e2ca9760a149bbc50784cc539e88abd",
+    "docs/complete-game/boatyardPointerStabilityContinuationContract.json": "e9174d2fa195ac541f9ea902b7e90e85808282bea7aaa4727acc355b17883f25",
+    "docs/complete-game/boatyardPointerStabilityContinuationInventory.json": "ad9e94c1cd5a39bce7ed5c5d4e568dcdfa0b7b75ec01845f6d678b18dae0471c"
+  }
+}

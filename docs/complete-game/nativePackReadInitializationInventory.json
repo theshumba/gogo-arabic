@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "privateArtifactPins": {
+    ".local/nativePackReadInitialization/actual-allocation-tool.json": "a74096bfeee27496d114dbd276c066b2c53fa2fcbd23ca1de1cca5b9c71e0d61",
+    ".local/nativePackReadInitialization/actual-before-log-read-tool.json": "b41389c4dac0b71aa2f2b49c33ee5f7ae33f0e849d7c2a3da12a3b5ca62f4a74",
+    ".local/nativePackReadInitialization/actual-preparation-tool.json": "50d9f8bec7df388b5c4c8d20135b23be413a12d3f1db5cf7a70b67cadce2178f",
+    ".local/nativePackReadInitialization/actual-source-after-tool.json": "e26146b19d0aebbde924e31baaa02307af5ad1b517a0cc97506de65c246a737a",
+    ".local/nativePackReadInitialization/actual-source-before-tool.json": "d8d6a17c1ca657fd8a6a6423f503915680d8e22681b4f53e015b941a04e8ee30",
+    ".local/nativePackReadInitialization/actual-source-final-tool.json": "16384232fd730170ff91bbce9764b0cbc57ed740594400a3fd31ed5337d61c96",
+    ".local/nativePackReadInitialization/candidate/src/components/Opening/WorldContentPacksConnectedDownload.jsx": "27b976f34af248681cf89ef867a48fed5eeb4d7f996eacb2f51bef35f6e8e588",
+    ".local/nativePackReadInitialization/contracts/after-first/observations.json": "dc19bc1f468238f0f4d7af63ad23349a42ced6c4a515a57156d6c2f952889046",
+    ".local/nativePackReadInitialization/contracts/before-first/observations.json": "d9d77c88f5af2d07d4107cef9cdca336d04ac92f109296b1b8205d83e3e2157d",
+    ".local/nativePackReadInitialization/source-after-process.json": "52c8da7c759d2b57842106324671766aee285ac2bdbe31e4105f8cb832e4426f",
+    ".local/nativePackReadInitialization/source-after-process.json.started.json": "95e6f4922aceb2ffff8507c0ce789d959f1712430f8b9443f036aef69eb233a6",
+    ".local/nativePackReadInitialization/source-after.log": "a63e10147df9367e61a0817454dd4bd12553ea2dd2493e02e2e174d305f9dde4",
+    ".local/nativePackReadInitialization/source-before-process.json": "965851640d22f43d1d6c13e686b067b5b700e61e645c9e2b70d7499bf47be48e",
+    ".local/nativePackReadInitialization/source-before-process.json.started.json": "f3c241b52e5bf4dd1d03b4bcd1de60c6da650ac34d6793a606a94f18eebcccb8",
+    ".local/nativePackReadInitialization/source-before.log": "c3d7fab3b897a0eb9f1e0e36e44825b0e3e26c8736477dbceaa42baec379fdc4",
+    ".local/nativePackReadInitialization/source-final-process.json": "abadcd54d1ec31e938abc1fe09929547d6c5ed0abeef9b7f363bc7c18f96e69c",
+    ".local/nativePackReadInitialization/source-final-process.json.started.json": "1d0d98b16c82b5f5e9e1379bd3a3f430b8a39b6f4c72757fd4eaf494b4914988",
+    ".local/nativePackReadInitialization/source-final.log": "2ea5388b6bc99c5790c8d2e1fe097610f7eb3d5ff17c55213729b25a47db8917",
+    ".local/nativePackReadInitialization/source-inputs.json": "243b30d234c2391e75af0bddfc7034600d3724ad3d1bf43f1eb399225aaa237d",
+    ".local/nativePackReadInitialization/source-proposal.json": "b9e828bfad42f9e64a6ccacf894f0dc8b421df5e9e802f4fcca5d706ca46ee7b"
+  },
+  "privateFiles": 20,
+  "logicalBytes": 32089,
+  "proposal": {
+    "path": ".local/nativePackReadInitialization/source-proposal.json",
+    "sha256": "b9e828bfad42f9e64a6ccacf894f0dc8b421df5e9e802f4fcca5d706ca46ee7b"
+  },
+  "actualApplication": false,
+  "actualCompile": 0,
+  "actualWholeJourney": false,
+  "published": false
+}

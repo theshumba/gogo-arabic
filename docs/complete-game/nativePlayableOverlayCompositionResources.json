@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "dependenciesByReference": {
+    "review": "90e99ddc13670eb56cedb0efd70b7a7bb71059a52f464c79101a268d73675be2",
+    "menu": "8e1258124c8c91af1094fd5fb3f2751b69d808ddfa74fcef6e55a03e4330ecbc",
+    "packV3": "14aa8293a7e7b2f9b5c297e9c7650f98d024728d1ef6c7048e75c1c58d2585dc"
+  },
+  "basePreparedSHA256": "209640ad0c6fd7653348325c9cbbd0b8d41163b337a8eee53673a9bb8a064253",
+  "baseCohortSHA256": "dd7c2703a73650308f4c13febe3d14f39e693172fcac975bff01dcfc412e69f0",
+  "combinedRendererSHA256": "29f090bda13a7c979d24b17969b424a75130fe11282602153cc1e271f74a009b",
+  "productRows": 5,
+  "adapterInputs": 15,
+  "addedHelperFiles": 1,
+  "finiteMediaFiles": 4035,
+  "sourceAndMediaCandidatesCopied": 0,
+  "newSourceContracts": 12,
+  "oldBehaviorTestsRepeated": false,
+  "actualApplication": false,
+  "actualCompile": 0,
+  "actualGameBrowser": false,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "initialReadCorrection": "pending separately declared fourth-dependency successor",
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false
+}

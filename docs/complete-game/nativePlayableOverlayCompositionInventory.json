@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "privateNamespace": ".local/nativePlayableOverlayComposition",
+  "closedPrivateInventory": ".local/nativePlayableOverlayComposition/private-inventory.json",
+  "manifest": ".local/nativePlayableOverlayComposition/manifest.json",
+  "referenceOnlyRendererRows": 5,
+  "privateDriverDerivatives": 3,
+  "largeSnapshotsCopied": 0,
+  "rendererAndMediaCandidatesCopied": 0,
+  "futureRootCopiesExcluded": true,
+  "futureV2Excluded": true,
+  "actualRootPreparation": false,
+  "actualCompile": false,
+  "actualWholeJourney": false,
+  "published": false
+}

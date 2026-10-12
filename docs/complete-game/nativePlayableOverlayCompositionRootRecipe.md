@@ -1,0 +1,17 @@
+This recipe describes future Root operations only. This version preserves the three-dependency renderer and is not the next actual allocation: the initial-read component requires a separate fourth-dependency successor. Importing these modules does not apply or compile them.
+
+The original ready files90e99ddc,8e125812 and valid14aa8293 must remain exact. Start only from Source4 prepared209640ad and cohortdd7c2703. Never use the invalid original pack readiness347, any failed whole, source fixture or older renderer as new compilation proof.
+
+Root may explicitly call nativePlayableOverlayCompositionRootPrepare('nativeControls237', 'root-native-playable-overlay-NAME') with NATIVE_PLAYABLE_OVERLAY_ROOT_PREPARE=1. The function makes one fresh independent private source copy, verifies all6923 originals, applies only the five declared rows, retains all original restore3, Access1 and controls2 declarations, and records6924 source files. It does not compile or open a browser.
+
+Root may then call nativePlayableOverlayCompositionRootCompile with the same edition and name and NATIVE_PLAYABLE_OVERLAY_ROOT_COMPILE=1. The guarded namespace-only compiler retains the native Vite config, actual direct Vite and worker terminals, finite media closure, single fetch handler, sync tail, bounded shell and source before/after proof. Retain the genuine closed0 compile tool as a separate exact pin. A prepared source file is never a compile terminal.
+
+Create a small private descriptor containing id:'nativeControls237', preparedSource, cohort and rootClosedTool, each with actual path and SHA256. The actual cohort and prepared paths must be within this version's own root-preparations directory. The compiled preflight checks every copied source, output file, actual compiler terminal and original protected source interval. An original Source4 cohort cannot satisfy it.
+
+Root may explicitly call nativePlayableOverlayCompositionRootPlan(NAME, descriptor, 'http://127.0.0.1:PORT') with NATIVE_PLAYABLE_OVERLAY_ROOT_PLAN=1. The fresh plan preserves the actual original parent, profile, model, voice, route and every previous declaration, while declaring the new combined renderer and exact pack observer separately. It requires a fresh private output and same-origin profile isolation. No source preparation can allocate this plan automatically.
+
+Set GOGO_NATIVE_RESTORE_PLAN and GOGO_NATIVE_RESTORE_PLAN_SHA256 to that actual plan. Run scripts/nativePlayableOverlayCompositionFirefox.mjs --preflight and retain its genuine closed0 tool, including its actual source provenance and unchanged one-file inner preflight. No browser or output is created in this step.
+
+Only after that real closed0 result, record one fresh actual silent Firefox whole through recordWholeGoalProcess.mjs with --cwd . --receipt FRESH-PRIVATE-PROCESS.json --log FRESH-PRIVATE.log --script scripts/nativePlayableOverlayCompositionFirefox.mjs. Preserve the actual launch session, raw final tool, child receipt and raw log. Do not retry automatically, resume a partial save or relabel a failed version.
+
+The future nativePlayableOverlayCompositionWhole validator requires that genuine preflight tool, actual plan pin, child0, tool0 and actual launch session, unchanged entry hash, raw log hash, new compiled host, exact loaded overrides, original unmodified result, result compiled-cohort/helper pins and exit-code0. Player, native, human and owner acceptance remain separate and pending.

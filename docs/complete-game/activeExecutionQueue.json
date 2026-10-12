@@ -1,43 +1,14 @@
 {
   "schemaVersion": 1,
   "objective": "docs/COMPLETE-GAME-EXECUTION-PROMPT.md",
-  "status": "active",
+  "status": "paused",
   "maximumConcurrentAgents": 4,
   "primaryIncluded": true,
-  "activeWorkers": [
-    "/root/beginner_journey",
-    "/root/letters_and_gates",
-    "/root/palace_gardens"
-  ],
+  "activeWorkers": [],
   "ownerAuthorizesWorkflowsAndMaximumSubagents": true,
   "scopeUnchanged": true,
   "published": false,
-  "jobs": [
-    {
-      "owner": "/root",
-      "work": "Fresh silent Letters11 and native pack-storage wholes, exact local source checkpoints",
-      "status": "active",
-      "sessions": [
-        42912,
-        43165
-      ]
-    },
-    {
-      "owner": "/root/beginner_journey",
-      "work": "Strict explicit V12 whole and copied-cohort admission",
-      "status": "active"
-    },
-    {
-      "owner": "/root/letters_and_gates",
-      "work": "Separate native review, menu and raw-pack composition",
-      "status": "active"
-    },
-    {
-      "owner": "/root/palace_gardens",
-      "work": "Explicit bounded movement-only pointer-stability successor",
-      "status": "active"
-    }
-  ],
+  "jobs": [],
   "fullScopeRemaining": "All unfinished campaign,16 post-story destinations, optional activities, continuing life and promised systems/native/qualified/human/owner requirements from the full objective; source checks never substitute for playable completion",
   "waitingFor": null,
   "actualCapacityRecoveredBytes": 8200974336,
@@ -931,7 +902,7 @@
       "gameAudioSilent": true
     }
   },
-  "currentLocalCheckpoint": "6b65bc3da928f5082549910ad7e9a1b977541bef",
+  "currentLocalCheckpoint": "36d664d747f6c2edaf3b1ba13def3ed406dd6e93",
   "actualCapacityLatestObservationKiB": 2163588,
   "latestGuardedPointerContinuation": {
     "recordedAtUTC": "2026-10-12T05:00:52.947366+00:00",
@@ -2101,6 +2072,221 @@
     "published": false,
     "releaseReady": false,
     "diskFreeBytes": 4133732352,
+    "diskReserveBytes": 1610612736
+  },
+  "ownerManualPlayPause": {
+    "userDirective": "Pause automated play-throughs, save first, open a local manual game on3001 in Firefox, preserve a fresh start and furthest played save, and wait for feedback.",
+    "automatedPlayThroughsPaused": true,
+    "workersStopped": true,
+    "noActualWholesActive": true,
+    "manualPreview": {
+      "namespace": ".local/complete-game-evidence/manual-play-pause-20261012T081138Z",
+      "previousLocalCommit": "36d664d747f6c2edaf3b1ba13def3ed406dd6e93",
+      "backup": {
+        "original": ".local/guidedBoatyard/runs/reader-two-piece-v8-20261012T044618Z/actual-coastal-boatyard-backup.json",
+        "file": "/Users/theshumba/Desktop/GoGo Arabic - Furthest Played Save.json",
+        "sha256": "cb871a3dfea1710fa87b8b9aa719cfc403d3e81857cb7d0a60b235a0bd29e149",
+        "map": "coastalBoatyardLaunch",
+        "position": {
+          "x": 29,
+          "y": 31,
+          "dir": "up"
+        },
+        "actualReaderWhole0": true,
+        "allProfileBoatyardAcceptance": false
+      },
+      "manualOrigins": {
+        "fresh": "http://localhost:3001/?mode=normal",
+        "saved": "http://127.0.0.1:3001/opening?mode=normal",
+        "restore": "http://127.0.0.1:3001/save-load?mode=normal"
+      },
+      "fullGoalStatus": "paused",
+      "automatedPlayThroughs": "paused until owner feedback",
+      "manualServerStarted": false,
+      "published": false
+    },
+    "retainedLatestLetters11Failure": {
+      "path": ".local/complete-game-evidence/guided-boatyard-v11-letters-20261012T072543Z/actual-letters-v11-failure-evidence.json",
+      "sha256": "06f3bb162d4e337886b834b58754cfba251b98d811a9019bb1e01c2cd5cbd23f"
+    },
+    "retainedLatestNativePackFailure": {
+      "path": ".local/complete-game-evidence/native-pack-storage-reader-20261012T071823Z/actual-pack-storage-failure-evidence.json",
+      "sha256": "21dfce7fd44a50757b8f2cd8f2942fa521d1f4357a9e2e2f63ee364b2dda71ec"
+    },
+    "futureNormal12": {
+      "lettersPlan": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v12-letters-20261012T080318Z/launch-plan.json",
+        "sha256": "058c29c92d249338ae7392b3ea9ee29ed9038d5142e16d19c3ee7a4260d9a3e4"
+      },
+      "lettersActualPreflightTool": "69ad73",
+      "lettersActualPreflightExitCode": 0,
+      "beginnerPlan": {
+        "path": ".local/complete-game-evidence/guided-boatyard-v12-beginner-20261012T080318Z/launch-plan.json",
+        "sha256": "7ded86a19640e492ec1ac196fbb15ce8d583a65bb521bfca68cba333f8ba0fc2"
+      },
+      "beginnerActualPreflightTool": "324251",
+      "beginnerActualPreflightExitCode": 0,
+      "currentRuntimeProvenancePins": 56,
+      "actualBrowsers": 0,
+      "actualWholes": 0,
+      "pausedBeforeLaunch": true
+    },
+    "lifeFiniteMediaInProgress": {
+      "savedSourceFiles": {
+        "scripts/continuingLifeFiniteMediaInputs.mjs": "370c8809f1d16139bb3c7289b1e4173672735dbf1c826ef9b0eaeace6633999a",
+        "scripts/continuingLifeFiniteMediaMaterialize.py": "774a035c8ee09c789e3f72fb83e42d967e5a1ade0b357ad927d46da29559da16"
+      },
+      "inputs": {
+        "path": ".local/continuingLifeFiniteMedia/preparation3/inputs.json",
+        "sha256": "0f5423d645bc7c50b50db2acdfc887f7acc313be5623f4774aaed3d085f2002b"
+      },
+      "materializedManifest": {
+        "path": ".local/continuingLifeFiniteMedia/preparation3/materialized-manifest.json",
+        "sha256": "48036d1718e2849cb81b09330fa26b0b524242e8ac9b16bc5c3c738b6d8b85af"
+      },
+      "actualMaterializationTool": "fb7639",
+      "actualMaterializationExitCode": 0,
+      "newPrivateFiles": 91,
+      "pictures": 41,
+      "newDevelopmentWAVs": 50,
+      "canonicalReuses": 9,
+      "nativeAtlasRows": 229,
+      "old223PrefixPixelsExact": true,
+      "wholeMapStills": 4,
+      "qualifiedHumanReview": "pending",
+      "actualRegistration": false,
+      "sourceProofAndFreeze": "not executed before owner pause",
+      "binding": "unimplemented; worker created no files before pause",
+      "knownLaterFormatBoundary": "Generic pack validator excludes m4a while exact retained native canonical bayt is m4a; future binder must preserve the actual finite native API and bytes."
+    },
+    "completedSourcePackages": [
+      {
+        "path": ".local/nativePlayableOverlayComposition/ready-source-hashes.json",
+        "sha256": "ef9507e581b5bf3a5caec4967bfdd1b7f7c65621793955c42e6a9cc759a700ee",
+        "sourceFiles": 20,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourceChecksPassed": 12,
+          "actualWholeJourney": false,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/nativePlayableOverlayComposition/v2/ready-source-hashes.json",
+        "sha256": "4ecfdf6078249add9fa24c68ebb653bfbab52a91851d307eaee16eab56c085ee",
+        "sourceFiles": 21,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourceChecksPassed": 9,
+          "actualWholeJourney": false,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/boatyardPointerStabilityContinuation/ready-source-hashes.json",
+        "sha256": "d47ebc9fb208f882b9a8263f50fb9092255fcef9bf0693231a94eba2c0de48ba",
+        "sourceFiles": 15,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourcePreparationReady": true,
+          "actualV12WholeJourney": false,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/nativePackReadInitialization/ready-source-hashes.json",
+        "sha256": "3151264224f4819d00676d7d470ae0a685ca3a7dbd3d1abf81a6770434855c6e",
+        "sourceFiles": 9,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourcePreparationReady": true,
+          "sourceTests": 13,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/coastalPlayedV12Admission/ready-source-hashes.json",
+        "sha256": "c8d6343802099f0f03408232e7e38c180ffbcd6f829f4adb7f64c9509c266e02",
+        "sourceFiles": 21,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourcePreparationReady": true,
+          "actualWholeJourney": false,
+          "published": false
+        }
+      }
+    ],
+    "checkpointReceipt": ".local/complete-game-evidence/manual-play-pause-20261012T081138Z/actual-local-commit.json",
+    "nextAction": "Wait for owner feedback after manual preview. No automated runs or feature work may resume until the owner authorizes them.",
+    "acceptedCountsUnchanged": true,
+    "recordedAtUTC": "2026-10-12T08:13:18.415880+00:00",
+    "sourceCheckpointBeforeBatch": "36d664d747f6c2edaf3b1ba13def3ed406dd6e93",
+    "frozenSourcePackages": [
+      {
+        "path": ".local/nativePlayableOverlayComposition/ready-source-hashes.json",
+        "sha256": "ef9507e581b5bf3a5caec4967bfdd1b7f7c65621793955c42e6a9cc759a700ee",
+        "sourceFiles": 20,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourceChecksPassed": 12,
+          "actualWholeJourney": false,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/nativePlayableOverlayComposition/v2/ready-source-hashes.json",
+        "sha256": "4ecfdf6078249add9fa24c68ebb653bfbab52a91851d307eaee16eab56c085ee",
+        "sourceFiles": 21,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourceChecksPassed": 9,
+          "actualWholeJourney": false,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/boatyardPointerStabilityContinuation/ready-source-hashes.json",
+        "sha256": "d47ebc9fb208f882b9a8263f50fb9092255fcef9bf0693231a94eba2c0de48ba",
+        "sourceFiles": 15,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourcePreparationReady": true,
+          "actualV12WholeJourney": false,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/nativePackReadInitialization/ready-source-hashes.json",
+        "sha256": "3151264224f4819d00676d7d470ae0a685ca3a7dbd3d1abf81a6770434855c6e",
+        "sourceFiles": 9,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourcePreparationReady": true,
+          "sourceTests": 13,
+          "published": false
+        }
+      },
+      {
+        "path": ".local/coastalPlayedV12Admission/ready-source-hashes.json",
+        "sha256": "c8d6343802099f0f03408232e7e38c180ffbcd6f829f4adb7f64c9509c266e02",
+        "sourceFiles": 21,
+        "sourceOnly": true,
+        "readyFields": {
+          "sourcePreparationReady": true,
+          "actualWholeJourney": false,
+          "published": false
+        }
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "fullGoalStatus": "paused",
+    "fullScopeUnchanged": true,
+    "qualifiedNativeHumanOwnerAcceptance": "pending",
+    "published": false,
+    "releaseReady": false,
+    "diskFreeBytes": 6111678464,
     "diskReserveBytes": 1610612736
   }
 }

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "privateNamespace": ".local/nativePlayableOverlayComposition",
+  "files": [
+    "scripts/nativePlayableOverlayCompositionCore.mjs",
+    "scripts/nativePlayableOverlayCompositionPrepare.mjs",
+    "scripts/nativePlayableOverlayCompositionRecipe.mjs",
+    "scripts/nativePlayableOverlayCompositionRootPrepare.mjs",
+    "scripts/nativePlayableOverlayCompositionRootCompile.mjs",
+    "scripts/nativePlayableOverlayCompositionPreflight.mjs",
+    "scripts/nativePlayableOverlayCompositionAdmission.mjs",
+    "scripts/nativePlayableOverlayCompositionPlan.mjs",
+    "scripts/nativePlayableOverlayCompositionFirefox.mjs",
+    "scripts/nativePlayableOverlayCompositionRuntime.mjs",
+    "scripts/nativePlayableOverlayCompositionWhole.mjs",
+    "scripts/nativePlayableOverlayCompositionDerive.py",
+    "scripts/nativePlayableOverlayComposition-red.mjs",
+    "scripts/nativePlayableOverlayCompositionTests.mjs",
+    "scripts/nativePlayableOverlayCompositionFreeze.mjs",
+    "docs/complete-game/nativePlayableOverlayCompositionHandoff.md",
+    "docs/complete-game/nativePlayableOverlayCompositionRootRecipe.md",
+    "docs/complete-game/nativePlayableOverlayCompositionResources.json",
+    "docs/complete-game/nativePlayableOverlayCompositionOwnedFiles.json",
+    "docs/complete-game/nativePlayableOverlayCompositionInventory.json"
+  ],
+  "privateArtifactsExcluded": true,
+  "sourceAndMediaCandidatesCopied": 0,
+  "actualApplication": false,
+  "actualCompile": false,
+  "actualWholeJourney": false,
+  "published": false
+}

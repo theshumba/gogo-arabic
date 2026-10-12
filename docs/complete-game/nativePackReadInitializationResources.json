@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "feature": "Wait for current saved-download metadata before offering an action",
+  "originalComponent": {
+    "path": "src/components/Opening/WorldContentPacksConnectedDownload.jsx",
+    "sha256": "3663b7cf6fd032e9241ea982b30e411b3203c09b73740522193ac7393d3dd394"
+  },
+  "immutableSource4Component": {
+    "path": ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/src/components/Opening/WorldContentPacksConnectedDownload.jsx",
+    "sha256": "3663b7cf6fd032e9241ea982b30e411b3203c09b73740522193ac7393d3dd394"
+  },
+  "actualSource4": {
+    "path": ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/nativeStreamingApplication-cohort.json",
+    "sha256": "dd7c2703a73650308f4c13febe3d14f39e693172fcac975bff01dcfc412e69f0"
+  },
+  "retainedActualFailure": {
+    "process": {
+      "path": ".local/complete-game-evidence/native-pack-storage-reader-20261012T071823Z/actual-native-pack-storage-whole-process.json",
+      "sha256": "8180489f75f6d3081f1dd53283fdd1e309a6c49471fdc523923856feebd4189e"
+    },
+    "tool": {
+      "path": ".local/complete-game-evidence/native-pack-storage-reader-20261012T071823Z/actual-whole-tool-terminal.json",
+      "sha256": "1232f7bae9d37870b7575fc183320629b9593d5ee27dbeccc4d9ddccc10c16a0"
+    },
+    "log": {
+      "path": ".local/complete-game-evidence/native-pack-storage-reader-20261012T071823Z/actual-native-pack-storage-whole.log",
+      "sha256": "14a55cde30dbf138fc142e4836f9e565a115dc48c9b77c16a5e21dd70be51856"
+    },
+    "result": {
+      "path": ".local/nativeStreamingApplication/runs/native-settlement-lifecycle-saved-route-download-controls-reader-pack-storage-reader-pack-storage-20261012T071823Z/result.json",
+      "sha256": "b8742ecbfd3aa92ef79388034f98dc3800107d35c5ad02b8dab554aafa55297a"
+    },
+    "terminalImage": {
+      "path": ".local/nativeStreamingApplication/runs/native-settlement-lifecycle-saved-route-download-controls-reader-pack-storage-reader-pack-storage-20261012T071823Z/terminal.png",
+      "sha256": "8524b2169dd75b8551f0b46882adee2f164ce8845e449ef82d6a40f035419320"
+    }
+  },
+  "actualRedTool": "b8d091",
+  "actualMountedTool": "0edbe7",
+  "actualSourceTool": "abafb0",
+  "mountedSourceCases": 7,
+  "provenanceCases": 6,
+  "parserChecks": 6,
+  "actualGame": false,
+  "actualBrowser": false,
+  "actualBuild": false,
+  "published": false
+}

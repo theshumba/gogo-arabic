@@ -1,0 +1,370 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/boatyardPointerStabilityContinuation/actual-dom01-process.json": {
+      "sha256": "f44c76a786ea5b1cd264dc5cc06de166d9aeb72c1d93f3529d8f23839a90fde6",
+      "bytes": 812
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom01-process.json.started.json": {
+      "sha256": "2fc91972b7c4ab47190e0c85310e110a466437ca7e5ff2e62582072fadb840b3",
+      "bytes": 484
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom01-tool-terminal.json": {
+      "sha256": "1b8df21ba04e4243ca926c3480097d8cc098b1c92b774aba0601a729614b3248",
+      "bytes": 349
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom01.log": {
+      "sha256": "0e8d46a75e92e8c7837069ebe29712024bdb55b5356d1f8b58d19c2c54c356ea",
+      "bytes": 1543
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom02-process.json": {
+      "sha256": "27b3f4a73941a6d595ee14b04b2ba3d5935a3f9b71f3f88ab18566fbc6fc5476",
+      "bytes": 813
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom02-process.json.started.json": {
+      "sha256": "b506963ec344e321e052785cc78e6c454eb8703dd42bed69a68e9ea9f1fd948b",
+      "bytes": 484
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom02-tool-launch.json": {
+      "sha256": "7700d6082599109e4e6c14922c5bd1351acd909880fc859921dc1eabb1f476b2",
+      "bytes": 130
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom02-tool-terminal.json": {
+      "sha256": "0232e027ab25be1818b2d87e86dd4a93769eed5ed70ec2a9b686d1ecc4664fba",
+      "bytes": 349
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom02.log": {
+      "sha256": "22d60962a748ab189ba98e6e959fa849614f4c1a0260d72d3e69d205067546be",
+      "bytes": 434
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom03-process.json": {
+      "sha256": "77dfb62386c09cdce7ad35b2fae31e70d9d47fc339eee41f8d6002c447f1809b",
+      "bytes": 814
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom03-process.json.started.json": {
+      "sha256": "7a494cef42d1be855ffc254e97b902105dd11062bd80a529f776669bda73e676",
+      "bytes": 484
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom03-tool-launch.json": {
+      "sha256": "09b5117ea900a21fb8d589176f6fe491207c33e0780ad51ea82cbfa1346120fa",
+      "bytes": 130
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom03-tool-terminal.json": {
+      "sha256": "03288978a423561e3d6d936f8209cb70233429158579e1df57aabe5aa6707b8b",
+      "bytes": 349
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom03.log": {
+      "sha256": "3b561d586e3d3ba5c16e1280624362e444a697ecd722b01ffebb28f59a2a1870",
+      "bytes": 273
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom04-process.json": {
+      "sha256": "6cdcb3b05f8d633163b499ce935f56622ad3e106290b1f1f1cf08334a0b07fe8",
+      "bytes": 814
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom04-process.json.started.json": {
+      "sha256": "68dddc313d681a3b7e9f8156d6f1f16208c058a38dbcec1e463f33c4e376eeaf",
+      "bytes": 484
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom04-tool-launch.json": {
+      "sha256": "932133a350a5db005030b1cc4edc585e6affd9c1f978bd29d001ca3dfcd5c061",
+      "bytes": 131
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom04-tool-terminal.json": {
+      "sha256": "9de6f75903c87ec7d0101f86949cb55f139a86e07cb12fe738f060b75371ba99",
+      "bytes": 349
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-dom04.log": {
+      "sha256": "5a7840870e3bb6d98580b43118b37053fe74a79da9d086f890d3924975f12aa2",
+      "bytes": 273
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-source-process.json": {
+      "sha256": "f1f49cead1086deb3ce8417a4a0f3c5525739a28fe3cc96458a4174c518aa71f",
+      "bytes": 813
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-source-process.json.started.json": {
+      "sha256": "43d5a0d587a9d34acc8747e499df576a35314d22520258408269a9ac09a75c6e",
+      "bytes": 484
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-source-tool-launch.json": {
+      "sha256": "0031c1c3abb086998b3e485932c32f24295c842db85696c84b487c75bf3a880d",
+      "bytes": 131
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-source-tool-terminal.json": {
+      "sha256": "b7aa3a0110cea730565b95f7b1807b47179c6bf0ccca38a69b53e48b346df4c2",
+      "bytes": 350
+    },
+    ".local/boatyardPointerStabilityContinuation/actual-source.log": {
+      "sha256": "7d27f8d5df9ef9b0c43aa54c46e67c4063be7700c7c37d65578159c7506db621",
+      "bytes": 201
+    },
+    ".local/boatyardPointerStabilityContinuation/completed-source-inputs.json": {
+      "sha256": "4a24856854ec1957ef6cacbde2e699a744b2578fb9b62cfd3f33528ee89b9cea",
+      "bytes": 2200
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts02/delayed.json": {
+      "sha256": "4d4222494271fec79e0e5ecc002e7e7180a0bb1d75f6dc552cf959f7461698ec",
+      "bytes": 21222
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts02/failure.json": {
+      "sha256": "c8c08ec38b545e1552a94875a05b931ca4b17e35fbc9d71bd6b1b3fa0ff9379b",
+      "bytes": 448
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts02/immediate.json": {
+      "sha256": "c65de69811875fce32a716d79085a01c18cfa7fde9741906a5b20359320e1daf",
+      "bytes": 7839
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/active-trial.json": {
+      "sha256": "50d4d5157170bd6dcf1cf5de90ffe07dce033fa799634066a839a1f547e2a749",
+      "bytes": 21528
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/changed-learning.json": {
+      "sha256": "7bafb3a33e3f7b05966f1f8a84269072a50bf481ebfecdb2a87565136913fef3",
+      "bytes": 21531
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/changed-pose.json": {
+      "sha256": "d02c9ea1c43a77da39328bec5c4fafbe0d82e7f57bb2cc9f11e4cee516bcbfb8",
+      "bytes": 21527
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/changed-target.json": {
+      "sha256": "07eb2f29a676a36b3440455e6dbb4c7c3eb728bec23574df2a183359ec25f3e7",
+      "bytes": 33986
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/continuous-instability.json": {
+      "sha256": "edf2be6271d3f3c14cfb6b4a8c2ef1ccb41005d9775d99af70b287c34c7dde94",
+      "bytes": 36105
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/delayed.json": {
+      "sha256": "db799b9ab75db179bbd3b4617d77bc578568f571221ce32bc385999d761cc478",
+      "bytes": 32294
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/dialog.json": {
+      "sha256": "ff5314c4acc4986e36ffcd043cf5ebdbfde6f0ced1a5357c142fbc388b7fe9b9",
+      "bytes": 22912
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/immediate.json": {
+      "sha256": "fec6c29b3a703b28acdd7493a8515691e0109cdc76ca1f3ec3ff90be3ff5340f",
+      "bytes": 7839
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/interception.json": {
+      "sha256": "b026e5de4196e334ecd3cf02fbbbb99184d12893cb70bd6515272a1f9ef62fd3",
+      "bytes": 34071
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/proof.json": {
+      "sha256": "01134d32aa73bc10ec5d495f8377d3c13c1725ebb51e472972f5011f7da4d3de",
+      "bytes": 548
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/target-interaction.json": {
+      "sha256": "17f3c0f1ecf1ce0ccb22ae3f654097068adce1712a8967ea9b589c49dc5d6e80",
+      "bytes": 21260
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts03/teaching.json": {
+      "sha256": "39f3d9a70391d3639cb2d92db85058e396c5fc1771fb7ce323d8c77b4e0316b3",
+      "bytes": 22784
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/active-trial.json": {
+      "sha256": "fea856505ab38ab11f5d0f0fd1170446c5cd651eed7d5f15d400a87b20ebf343",
+      "bytes": 21828
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/bounded-final-observation.json": {
+      "sha256": "33e6f93ce8e077c219ffa773a0f0ac32b66ce146a5190c1fd2bc32a4182ece98",
+      "bytes": 9397
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/changed-learning.json": {
+      "sha256": "580ab4c62a6e2128d7c4a9c20ab337cb41e0058c6436b568b7de59c86440830a",
+      "bytes": 21830
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/changed-pose.json": {
+      "sha256": "8431c3d4dd26dd06772ef72f23a710fbf0fe20bef2bacb70ab7da8b593e795df",
+      "bytes": 21796
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/changed-target.json": {
+      "sha256": "3f2ce8c7640b6cd92e0933bc5b8d57e7cf4e0c05322377415525e7688ffddb2a",
+      "bytes": 34870
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/continuous-instability.json": {
+      "sha256": "032f43da84723e8c6d09d49da7db3f228463cd13572b402ecfd66216664e07bf",
+      "bytes": 37062
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/delayed.json": {
+      "sha256": "39497ccaf2a78c3b9dfcdc3040b234df768d2f9da2154e540686a1bbb46740bd",
+      "bytes": 33156
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/dialog.json": {
+      "sha256": "2a8333cd39a8c061a6be307d8be743178a9f9ebc9a62e0e3a49996ad50bf8912",
+      "bytes": 23219
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/immediate.json": {
+      "sha256": "1206ab256ab6594ade422e8b26377435d5ed2da25b4cf64159299a8580ae4250",
+      "bytes": 8133
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/interception.json": {
+      "sha256": "f93655c53b573ff0a4aa0dbf2fa615a143fda5b1642b9600747d2fcb629f4633",
+      "bytes": 34797
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/proof.json": {
+      "sha256": "5a2aa02c19c0e97152285d3b1e8741052c743ab8813d7bbc3aa8636812319c0c",
+      "bytes": 548
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/recognized-review.json": {
+      "sha256": "4b0bc19ac887278052bff0ae46964c4c004587241c445c7ff59e324cb7340fd7",
+      "bytes": 7984
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/target-interaction.json": {
+      "sha256": "08d33312d6e2607685c88fc7e1853a86c406c8f03933afebaf7e3ab3229c08ef",
+      "bytes": 21561
+    },
+    ".local/boatyardPointerStabilityContinuation/dom-contracts04/teaching.json": {
+      "sha256": "beef5c83e1eccf438b2ee4c04b2b9c1bfb85a0d7f8133471cbc1695a4dc474bf",
+      "bytes": 23091
+    },
+    ".local/boatyardPointerStabilityContinuation/dom01-inputs.json": {
+      "sha256": "5b5feca56493d659672c4ad3c73617241db8232ce1299053021279de4b22cdf3",
+      "bytes": 587
+    },
+    ".local/boatyardPointerStabilityContinuation/dom01-source/scripts/boatyardPointerStabilityContinuation-bootstrap.mjs": {
+      "sha256": "a77a191036c29dbeebcc5a00c7ab6ffa57f2c01f6216d93e318111ab1b601a47",
+      "bytes": 7007
+    },
+    ".local/boatyardPointerStabilityContinuation/dom01-source/scripts/boatyardPointerStabilityContinuation-fixture.mjs": {
+      "sha256": "1b866dc230d1fa899eedda52dfd32477aad45d06f8b77e1803fbad3cfd7a37fe",
+      "bytes": 7879
+    },
+    ".local/boatyardPointerStabilityContinuation/dom01-source/scripts/boatyardPointerStabilityContinuation-result.mjs": {
+      "sha256": "4c22d7d50111887184d1ae9b7133908649596c9c2e23988f72883fe1dc99d573",
+      "bytes": 6667
+    },
+    ".local/boatyardPointerStabilityContinuation/dom01-source/scripts/boatyardPointerStabilityContinuation.mjs": {
+      "sha256": "06996e3e4b531c9937c433d7ec16d2ae59e69f9cfc067c246637e643f7daae78",
+      "bytes": 15042
+    },
+    ".local/boatyardPointerStabilityContinuation/dom03-inputs.json": {
+      "sha256": "fa818149ad5b83a93510e403da19bc8589737e03131c3ecb7f1c631fbab57f3e",
+      "bytes": 587
+    },
+    ".local/boatyardPointerStabilityContinuation/dom03-source/scripts/boatyardPointerStabilityContinuation-bootstrap.mjs": {
+      "sha256": "a77a191036c29dbeebcc5a00c7ab6ffa57f2c01f6216d93e318111ab1b601a47",
+      "bytes": 7007
+    },
+    ".local/boatyardPointerStabilityContinuation/dom03-source/scripts/boatyardPointerStabilityContinuation-fixture.mjs": {
+      "sha256": "1b866dc230d1fa899eedda52dfd32477aad45d06f8b77e1803fbad3cfd7a37fe",
+      "bytes": 7879
+    },
+    ".local/boatyardPointerStabilityContinuation/dom03-source/scripts/boatyardPointerStabilityContinuation-result.mjs": {
+      "sha256": "4c22d7d50111887184d1ae9b7133908649596c9c2e23988f72883fe1dc99d573",
+      "bytes": 6667
+    },
+    ".local/boatyardPointerStabilityContinuation/dom03-source/scripts/boatyardPointerStabilityContinuation.mjs": {
+      "sha256": "6f641a57101c0a66867a2bbbcfc0d09174ab89c1b200b612870e51259d91aa2f",
+      "bytes": 15518
+    },
+    ".local/boatyardPointerStabilityContinuation/dom04-inputs.json": {
+      "sha256": "b059acfa3cc5084cd52078302efa6fb61ce3e7b7c1b9593a52ac868f928f7639",
+      "bytes": 587
+    },
+    ".local/boatyardPointerStabilityContinuation/dom04-source/scripts/boatyardPointerStabilityContinuation-bootstrap.mjs": {
+      "sha256": "a77a191036c29dbeebcc5a00c7ab6ffa57f2c01f6216d93e318111ab1b601a47",
+      "bytes": 7007
+    },
+    ".local/boatyardPointerStabilityContinuation/dom04-source/scripts/boatyardPointerStabilityContinuation-fixture.mjs": {
+      "sha256": "9f5685d6c3f7b83501e5b38f84405f021b8ead10994e5ee596821acc1c4834d1",
+      "bytes": 9246
+    },
+    ".local/boatyardPointerStabilityContinuation/dom04-source/scripts/boatyardPointerStabilityContinuation-result.mjs": {
+      "sha256": "c1d94700e455ee9b809abd7ea1e30538ab278716c67a3a43a051dc536d0e5380",
+      "bytes": 9354
+    },
+    ".local/boatyardPointerStabilityContinuation/dom04-source/scripts/boatyardPointerStabilityContinuation.mjs": {
+      "sha256": "caf7b1bee217a347cb4d986c209504f780f5761001aa270a2d746d090cec7b14",
+      "bytes": 16879
+    },
+    ".local/boatyardPointerStabilityContinuation/freeze-source-proof.json": {
+      "sha256": "23cbe53aac32d9fa62b816f42ef58bc5613dce34b93f159ef5c772aacb67a675",
+      "bytes": 3646
+    },
+    ".local/boatyardPointerStabilityContinuation/installed-api-evidence.json": {
+      "sha256": "c55472eae9c3e9ebd0d1220d903d8b364b93941597564350fda56569cd2f3be2",
+      "bytes": 8483
+    },
+    ".local/boatyardPointerStabilityContinuation/preparation12-closed/before/scripts/coastalBoatyardBrowserHelpers.mjs": {
+      "sha256": "0924ac77befdab806fc4cb27be630258e976916680cc49b4b2edd3e03d550146",
+      "bytes": 7776
+    },
+    ".local/boatyardPointerStabilityContinuation/preparation12-closed/candidates/scripts/coastalBoatyardBrowserHelpers.mjs": {
+      "sha256": "66872d2893c3c14555568915817f653e637b161248bb238d1c121ffb886aabb3",
+      "bytes": 9700
+    },
+    ".local/boatyardPointerStabilityContinuation/preparation12-closed/manifest.json": {
+      "sha256": "2c6113250688025a04bb7139dd613b6d4159a770e55fab38827c811661c34ec3",
+      "bytes": 22945
+    },
+    ".local/boatyardPointerStabilityContinuation/preparation12-final/before/scripts/coastalBoatyardBrowserHelpers.mjs": {
+      "sha256": "0924ac77befdab806fc4cb27be630258e976916680cc49b4b2edd3e03d550146",
+      "bytes": 7776
+    },
+    ".local/boatyardPointerStabilityContinuation/preparation12-final/candidates/scripts/coastalBoatyardBrowserHelpers.mjs": {
+      "sha256": "66872d2893c3c14555568915817f653e637b161248bb238d1c121ffb886aabb3",
+      "bytes": 9700
+    },
+    ".local/boatyardPointerStabilityContinuation/preparation12-final/manifest.json": {
+      "sha256": "36fbff15812f213fd0404cf2d3f587173206ca0a84df42df36baafb5fe2895ec",
+      "bytes": 22943
+    },
+    ".local/boatyardPointerStabilityContinuation/preparation12/before/scripts/coastalBoatyardBrowserHelpers.mjs": {
+      "sha256": "0924ac77befdab806fc4cb27be630258e976916680cc49b4b2edd3e03d550146",
+      "bytes": 7776
+    },
+    ".local/boatyardPointerStabilityContinuation/preparation12/candidates/scripts/coastalBoatyardBrowserHelpers.mjs": {
+      "sha256": "66872d2893c3c14555568915817f653e637b161248bb238d1c121ffb886aabb3",
+      "bytes": 9700
+    },
+    ".local/boatyardPointerStabilityContinuation/preparation12/manifest.json": {
+      "sha256": "8c4403577e8a3e588aedb5387d73631cc3cd4eecfd0f838fc327d1bc2150f772",
+      "bytes": 22931
+    },
+    ".local/boatyardPointerStabilityContinuation/protected-before.json": {
+      "sha256": "05ab164c149f7698e7fdead3f53a2b3815d5050353dffa8862a58499a35f8dfd",
+      "bytes": 34173
+    },
+    ".local/boatyardPointerStabilityContinuation/source-checks/final01/actual-read-only-preflights.json": {
+      "sha256": "d8335bccb5728d9adf33e18b4acab255af33299739aced5e5577c1edb4b5b1b2",
+      "bytes": 2584
+    },
+    ".local/boatyardPointerStabilityContinuation/source-checks/final01/observations.json": {
+      "sha256": "b16821dcc0a0619c346e338c6d94aa0cf5bb0a2887e76ecccd73831f9fc3bd4b",
+      "bytes": 5818
+    },
+    ".local/boatyardPointerStabilityContinuation/source-checks/final01/source-hooks.json": {
+      "sha256": "c00d536f6c22ca0b6826ab9dd22ab97b21216eb092f27a27051fcb13c0dc166c",
+      "bytes": 1306
+    },
+    ".local/boatyardPointerStabilityContinuation/source-failure01/actual-tool-terminal.json": {
+      "sha256": "8a45bbcb9ecd6539576fcabe59a9cf65042713867a67de009215a008350e9e63",
+      "bytes": 1557
+    },
+    ".local/boatyardPointerStabilityContinuation/source-failure01/contracts.mjs": {
+      "sha256": "c48fcd1cadec3442434ff3e6ae93f9c3e6bb5442398e0a010f72a4db5cac7d51",
+      "bytes": 8948
+    },
+    ".local/boatyardPointerStabilityContinuation/source-failure02/actual-tool-terminal.json": {
+      "sha256": "dc6c133ca41b6b7c315a45a650884ec701589acd9bd46994dfdbb6b8dcd1df96",
+      "bytes": 929
+    },
+    ".local/boatyardPointerStabilityContinuation/source-failure02/contracts.mjs": {
+      "sha256": "99ac6748193b1bc853badfc8ea72b6dc2cb2fa57cf6b9b88aa28d953ec41e9c3",
+      "bytes": 8980
+    },
+    ".local/boatyardPointerStabilityContinuation/source-failure02/result.mjs": {
+      "sha256": "f779b001e789755c959b339e1f1d0d30ba03f4f261cf1309467f0a3bf857e46b",
+      "bytes": 9906
+    }
+  },
+  "privateCount": 89,
+  "logicalBytes": 944334,
+  "heavyCopies": 0,
+  "syntheticFixturesUnearned": true,
+  "originalFailedWholeIneligible": true,
+  "previewManifestsRetained": true,
+  "actualWholeJourney": false,
+  "actualPlayerAcceptance": false,
+  "published": false
+}
