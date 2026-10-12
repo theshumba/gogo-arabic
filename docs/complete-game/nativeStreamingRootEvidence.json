@@ -1,0 +1,15 @@
+{
+  "privateRootLaunchPlan": ".local/nativeStreamingApplication/root-plans/20261012T003717Z/reader-root-authorized-plan.json",
+  "privateRootLaunchPlanSHA256": "cc71780b67d5828cf0a82435c773e4f95090090944d44dea0f32dbac2110637f",
+  "actualPreflightTool": ".local/nativeStreamingApplication/root-plans/20261012T003717Z/actual-root-preflight-tool.json",
+  "actualPreflightToolSHA256": "47ecf373585818cfcf7bc1685cc71ec11c8f0021272fe94949295d26855f6db8",
+  "actualPreflightToolExitCode": 0,
+  "actualPrivateCompiled": true,
+  "actualInstalled": false,
+  "actualOffline": false,
+  "actualPlayerAcceptance": false,
+  "pendingSerialAllocationAfterAllParallelBoatyardProfilesClose": true,
+  "sourceOnly": true,
+  "sharedApplied": false,
+  "published": false
+}

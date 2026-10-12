@@ -1,0 +1,32 @@
+{
+  "sourceOnly": true,
+  "original182AndCompiledHostUnchanged": true,
+  "manifest": ".local/guidedBoatyard/preparation3/manifest.json",
+  "manifestSHA256": "5763983c3eeff35af383d41a5d0393adc7eb777a96325db87182d359c33d8414",
+  "requestedTileUsesActualSceneTargetAt": true,
+  "actualSceneSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+  "actualRedToolExitCode": 1,
+  "actualCorrectedRedToolExitCode": 1,
+  "actualGreenToolExitCode": 0,
+  "tests": 5,
+  "skips": 0,
+  "retainedFirstFixtureCorrection": "The first remnant fixture omitted its work argument; both original fixture and failure remain exact.",
+  "actualPreparationToolExitCode": 0,
+  "actualGenuineArrivalPreflightExitCode": 0,
+  "originalSourcePins": 240,
+  "extraExecutablePins": 10,
+  "actualReaderSession": 6169,
+  "actualReaderTerminal": "pending",
+  "actualWholeAcceptance": false,
+  "externalReceipt": ".local/complete-game-evidence/guided-boatyard-v3-20261012003535Z/actual-reader-whole-process.json",
+  "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v3-20261012003535Z/actual-reader-launch.json",
+  "readerOutput": ".local/guidedBoatyard/runs/reader-two-piece-v3-20261012003535Z",
+  "earlierFailuresRetained": [
+    74064,
+    82556,
+    74201
+  ],
+  "sceneStoreClockWrites": false,
+  "creditedLearning": false,
+  "published": false
+}

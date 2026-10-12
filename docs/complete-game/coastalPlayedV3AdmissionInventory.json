@@ -1,0 +1,103 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/coastalPlayedV3Admission/admission-v1/policy.json": {
+      "sha256": "a931425c4f6d050d7319ee7813000997a61d2ceaccf6ac1da0f984ecba726f63",
+      "bytes": 4709
+    },
+    ".local/coastalPlayedV3Admission/candidates-v1/derivatives.json": {
+      "sha256": "50b0dc83d0c746499d047853ff5ad9dd897d126951e715e53dca115724394a52",
+      "bytes": 2620
+    },
+    ".local/coastalPlayedV3Admission/candidates-v1/scripts/coastalPlayedHostGates-cohort.mjs": {
+      "sha256": "10c259085fd31a7c5a753cbce89ad27493fd29f839452a4e9424b2a4b55c18a7",
+      "bytes": 9512
+    },
+    ".local/coastalPlayedV3Admission/candidates-v1/scripts/coastalPlayedHostGates-collector.mjs": {
+      "sha256": "e450802c4cbf5200725b41e97ddce40a59a93562a37508bab45c89a479c6777b",
+      "bytes": 9770
+    },
+    ".local/coastalPlayedV3Admission/candidates-v1/scripts/coastalPlayedHostGates-copy.mjs": {
+      "sha256": "9adf840eac2d5e8bfdff07e25d8eb9d8a2facfc1144a538ebf233e4ad2ae8273",
+      "bytes": 2136
+    },
+    ".local/coastalPlayedV3Admission/candidates-v1/scripts/coastalPlayedHostGates-core.mjs": {
+      "sha256": "58cb3a289dda98681b0c6d71a13cf6d49a86ace08af8cf37f7db54da4a8fbcee",
+      "bytes": 11797
+    },
+    ".local/coastalPlayedV3Admission/candidates-v1/scripts/coastalPlayedHostGates-evidence.mjs": {
+      "sha256": "bd331a541f519a781365e96dedee3fe3003242f089fabbb5d77f6d527914873f",
+      "bytes": 11107
+    },
+    ".local/coastalPlayedV3Admission/pre-root-declaration.json": {
+      "sha256": "3ef0e3393dad0e3af9d0e0e2fa05dec5cb784961bf3a809c024d701cd797e50f",
+      "bytes": 422
+    },
+    ".local/coastalPlayedV3Admission/source-check-a-tool.log": {
+      "sha256": "645f44cdc4714eac42a289b2dfd839b8b008628d87c401ba0ee25a39cfd60900",
+      "bytes": 679
+    },
+    ".local/coastalPlayedV3Admission/source-checks/check-20261012-a/actual-source-hook-overrides.json": {
+      "sha256": "06ccac9aab099782f1b33c7cd3b5d66a71c13e26ab94e1b27c66e2e072085cd2",
+      "bytes": 2643
+    },
+    ".local/coastalPlayedV3Admission/source-checks/check-20261012-a/independent-copy-fixture.txt": {
+      "sha256": "51f30b7600b7e292ef77c54a2dea4ca20fe12c3678a76075b853712ddf7c26e6",
+      "bytes": 30
+    },
+    ".local/coastalPlayedV3Admission/source-checks/check-20261012-a/independent-source-fixture.txt": {
+      "sha256": "4bdb2044f77bfac814591cdb1d6d9da184822b8e39b2dc0d21f2231e1a7820b5",
+      "bytes": 35
+    },
+    ".local/coastalPlayedV3Admission/source-checks/check-20261012-a/observations.json": {
+      "sha256": "555d8607ec62aadb6ca46fdaa07889dd1795fba84f824222d8b671f7def04df4",
+      "bytes": 2524
+    }
+  },
+  "privateBytes": 57984,
+  "unchangedExternalRootManifest": {
+    "file": ".local/guidedBoatyard/preparation3/manifest.json",
+    "sha256": "5763983c3eeff35af383d41a5d0393adc7eb777a96325db87182d359c33d8414",
+    "executables": {
+      "scripts/guidedBoatyardTargetsV3.mjs": "8d840af4a76ee5cbc2098e82b4da6712d4e24cedb5127a36bc532dc651932eec",
+      "scripts/guidedBoatyardControlsV2.mjs": "8cb53e7f69bde4596a7a4f3063cfd3eb6220818cab68e7c423b9d20e5b126f67",
+      "scripts/guidedBoatyardControls.mjs": "44539db427866d22e48c20ec889fdefaefcb8632622902a3bf0f4cfb045c918c",
+      "scripts/guidedBoatyardPrepareV3.mjs": "0125244631009222e8225589ed8bfb2318b41c8de3a03135ef7ea5026724c80d",
+      "scripts/guidedBoatyardFirefoxV3.mjs": "35b3b55f8477b171ad45631a79ebdfbe33daf0c5515e47261738b8ee45af9957",
+      "scripts/silent-firefox.mjs": "c6878a4d5c7ad84411ee19e0c92e9e5e2454fd79966c70c2968f403e194df5cb",
+      "scripts/recordWholeGoalProcess.mjs": "00b9fac2ed023c0ec63d17aa4d483c170abf72f16d4d6ac17a4635c76a523f18"
+    },
+    "rows": [
+      {
+        "file": "scripts/coastalBoatyardBrowserHelpers.mjs",
+        "originalSHA256": "72f8a8078c64e30afb2c97d59079893598a54f281922906d3e265bddde4c7af5",
+        "retained": ".local/guidedBoatyard/preparation3/before/scripts/coastalBoatyardBrowserHelpers.mjs",
+        "candidate": ".local/guidedBoatyard/preparation3/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+        "loadedSHA256": "e930d2e5e26c55dd7775735f6d1e1137377e596f8f5dea5d9cde00b1fe71d3c5",
+        "originalDiskSourceUnchanged": true
+      },
+      {
+        "file": "scripts/coastalBoatyardFirefoxDriver.mjs",
+        "originalSHA256": "4ea23b41bc1fc833c07c1780e4155367b48b375264fc89cf985ba139b575e6f7",
+        "retained": ".local/guidedBoatyard/preparation3/before/scripts/coastalBoatyardFirefoxDriver.mjs",
+        "candidate": ".local/guidedBoatyard/preparation3/candidates/scripts/coastalBoatyardFirefoxDriver.mjs",
+        "loadedSHA256": "cfa305719fe8c0ba5d99580450d32fb99205ea59c2778b5e89a4b5736ad453ed",
+        "originalDiskSourceUnchanged": true
+      }
+    ]
+  },
+  "unchangedExternalFailure": {
+    "file": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-process.json",
+    "sha256": "dac34fcaf6d8a1a92a362ca9988cd1dae6652a9835e27819e702e7ea023a196a",
+    "actualExitCode": 1,
+    "actualChildPID": 29604,
+    "startedAtUTC": "2026-10-11T23:57:46.345Z",
+    "finishedAtUTC": "2026-10-12T00:21:09.701Z",
+    "rawLog": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole.log",
+    "rawLogSHA256": "52a816d41b3650d1aae5541fd4b51e2e063473832b44438bd0deb39d7d3644ba"
+  },
+  "independentCopiesNoHardlinks": true,
+  "reserveBytes": 1610612736,
+  "actualWholeBoatyardAcceptance": false,
+  "published": false
+}

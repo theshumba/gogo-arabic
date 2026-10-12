@@ -1,0 +1,21 @@
+{
+  "namespace": "workSurfaceIntegration",
+  "sourceOnly": true,
+  "files": [
+    "docs/complete-game/workSurfaceIntegrationHandoff.md",
+    "docs/complete-game/workSurfaceIntegrationOwnedFiles.json",
+    "docs/complete-game/workSurfaceIntegrationResources.json",
+    "scripts/workSurfaceIntegrationBaseline.mjs",
+    "scripts/workSurfaceIntegrationCandidates.mjs",
+    "scripts/workSurfaceIntegrationCore.test.mjs",
+    "scripts/workSurfaceIntegrationFinalize.mjs",
+    "scripts/workSurfaceIntegrationFixtures.mjs",
+    "scripts/workSurfaceIntegrationMounted.test.jsx",
+    "scripts/workSurfaceIntegrationRed.test.jsx",
+    "scripts/workSurfaceIntegrationResources.mjs",
+    "scripts/workSurfaceIntegrationSetup.js",
+    "scripts/workSurfaceIntegrationVitest.config.mjs"
+  ],
+  "sharedApplied": false,
+  "publication": false
+}

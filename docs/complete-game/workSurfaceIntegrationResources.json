@@ -1,0 +1,132 @@
+{
+  "sourceOnly": true,
+  "resourcePolicy": "Only existing authored sources, installed local tools and genuine retained receipts. No network/media/new art/dependency/browser/server or copied production trees.",
+  "installedPrimarySources": {
+    "node_modules/react/package.json": "e60b92f6031f023907bbfab8f96e63e44307776ec1488f310ba61d41b8cda8cc",
+    "node_modules/react/README.md": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+    "node_modules/@testing-library/react/package.json": "67974b165512b3f03785a70ce8228c1df0ab84408f02d2185aafac171621ed6e",
+    "node_modules/@testing-library/react/README.md": "296fee4c7ce44391339c6c40e4710194bc2c7f26ab9ac0f7d46caed7f80d0df5",
+    "node_modules/esbuild/package.json": "24655ca1d9c91fe7517a99ec27bf1125b46efae71b54a55125d2a930b6ad61f9",
+    "node_modules/esbuild/README.md": "6d481cd60ec3c679e5e395f547ab4221147f35642894f6b95a8df38fd25c87bd"
+  },
+  "exactCandidate": {
+    "sourceOnly": true,
+    "capacity": {
+      "availableBytes": 7797563392,
+      "reserveBytes": 1610612736,
+      "actualFilesystem": true
+    },
+    "target": "src/components/Opening/CoastalBoatyardMoment.jsx",
+    "beforeSHA256": "5a3a77f8fac02ab9985d637017250d6d9e154f97a97cde3f0677cfcd4143d923",
+    "candidate": ".local/workSurfaceIntegration/candidates/CoastalBoatyardMoment.jsx",
+    "candidateSHA256": "60399f154f6202b399be0fb1c07f906362f46a23611b9d0e13d73909903ef3ae",
+    "executable": ".local/workSurfaceIntegration/candidates/WorkSurfaceIntegrationMoment.jsx",
+    "executableSHA256": "8da4ee90744270589ea90a45f691434ce9322d14e802c6cdd40603114334ac88",
+    "oldPredicate": "target?.object===moment.id",
+    "newPredicate": "workSurfaceIntegrationSelected(moment,s,target)",
+    "helper": "export function workSurfaceIntegrationSelected(moment,state,target){\n if(!target||target.map!==moment?.map)return false;\n const map=getOpeningMap(moment.map,{},null,undefined,{coastalBoatyard:state});\n const selected=map?.interactions.find(item=>item.id===moment.id);\n return Boolean(selected&&(selected.id===target.object||selected.on===target.object));\n}\n",
+    "onlyChanges": [
+      "getOpeningMap import",
+      "exact selected interaction/current target direct-support helper",
+      "one work button visibility predicate"
+    ],
+    "graphs": [
+      {
+        "entry": ".local/workSurfaceIntegration/candidates/WorkSurfaceIntegrationMoment.jsx",
+        "inputs": 201,
+        "sha256": [
+          "940b9310ba1edc135fd906f2ddd103839fd9255c38f95ba5455a29ebf3c49856",
+          "3a9f5882f7a819ca088f1909d9eed9ba46bda66cb1aba1539fcc9a4bbd2f5306"
+        ],
+        "write": false,
+        "compiledPlayerGraph": true
+      },
+      {
+        "entry": "src/components/Opening/CoastalBoatyardPlayerMoment.jsx",
+        "inputs": 500,
+        "sha256": [
+          "42fd71db5b3f706ee303193bf7196536b5478739a3b196695bb7bb2ac85ce8f5",
+          "a853871bc3deea0e5717a26adefddc5316b00245320ae5172523c96b8f1ebfa2"
+        ],
+        "write": false,
+        "compiledPlayerGraph": true
+      }
+    ],
+    "sharedApplied": false,
+    "sourceOnlyFixture": true,
+    "actualPlayerAcceptance": false
+  },
+  "actualFailure": {
+    "child": 29604,
+    "exit": 1,
+    "rawLogSHA256": "52a816d41b3650d1aae5541fd4b51e2e063473832b44438bd0deb39d7d3644ba",
+    "retainedPins": {
+      ".local/guidedBoatyard/runs/reader-two-piece-v2-20261011T235655Z/failure.txt": "cc6ff82127b05e7f9d1149d75cea59ea097f966bc239eb73cef66ec37b92f2ce",
+      ".local/guidedBoatyard/runs/reader-two-piece-v2-20261011T235655Z/failure.png": "207a276d2d337213e490642bda9edcc0edfbc262fb3d95e24ec7cb4f264cc923",
+      ".local/guidedBoatyard/runs/reader-two-piece-v2-20261011T235655Z/network-at-failure.json": "87c3c5f867f54a396a40d44189bcb4623b0a310986a7b7b4ab95031962c1bf90",
+      ".local/guidedBoatyard/runs/reader-two-piece-v2-20261011T235655Z/actual-public-review-closures.json": "2dc3bb86889c9af3061b824bce5eb876f1b11aeff68437cbbec1e59ad9d8f17d",
+      ".local/guidedBoatyard/runs/reader-two-piece-v2-20261011T235655Z/exit-code.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-process.json": "dac34fcaf6d8a1a92a362ca9988cd1dae6652a9835e27819e702e7ea023a196a",
+      ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole.log": "52a816d41b3650d1aae5541fd4b51e2e063473832b44438bd0deb39d7d3644ba"
+    },
+    "wholeBackupReached": false
+  },
+  "actualParentInputPins": [
+    {
+      "profile": "reader",
+      "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/evidence/gogo-coastal-arrival-reader-warehouse-first/actual-coastal-arrival-backup.json",
+      "sha256": "f9317404e9d21fe6fa87999ddb792bc13081fd89a3512b074c8a4a1abdd29ec9"
+    },
+    {
+      "profile": "letters",
+      "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/evidence/gogo-coastal-arrival-letters-court-first/actual-coastal-arrival-backup.json",
+      "sha256": "16a2c024e5e3a9f2b88025bef52fcb1a9308fef46feb51db8254282731133dda"
+    },
+    {
+      "profile": "beginner",
+      "file": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/evidence/gogo-coastal-arrival-beginner-warehouse-first/actual-coastal-arrival-backup.json",
+      "sha256": "c48c651c4fdcc395a82ddddc3b7ef4cbc6a99ee183c221060484a1e90cec7036"
+    }
+  ],
+  "fixtureLimits": "explicit authored synthetic source fixtures, never played acceptance",
+  "commands": [
+    {
+      "command": "./node_modules/.bin/vitest run --config scripts/workSurfaceIntegrationVitest.config.mjs scripts/workSurfaceIntegrationRed.test.jsx",
+      "log": ".local/workSurfaceIntegration/red-original.log",
+      "exit": 1,
+      "checks": 1,
+      "deliberateBaselineFailure": true
+    },
+    {
+      "command": "./node_modules/.bin/vitest run --config scripts/workSurfaceIntegrationVitest.config.mjs scripts/workSurfaceIntegrationMounted.test.jsx",
+      "log": ".local/workSurfaceIntegration/green-first.log",
+      "exit": 0,
+      "checks": 8
+    },
+    {
+      "command": "node --test scripts/workSurfaceIntegrationCore.test.mjs",
+      "log": ".local/workSurfaceIntegration/core-ready.log",
+      "exit": 0,
+      "checks": 7
+    },
+    {
+      "command": "node scripts/workSurfaceIntegrationCandidates.mjs",
+      "log": ".local/workSurfaceIntegration/candidates-first.log",
+      "exit": 0,
+      "memoryGraphs": 2
+    }
+  ],
+  "retainedHarnessFailures": [
+    ".local/workSurfaceIntegration/core-first.log",
+    ".local/workSurfaceIntegration/core-second.log",
+    ".local/workSurfaceIntegration/core-third.log"
+  ],
+  "sharedApplied": false,
+  "normalSaveChanged": false,
+  "originalGameSourcesChanged": false,
+  "actualPlayerAcceptance": false,
+  "nativeAcceptance": false,
+  "humanAcceptance": false,
+  "ownerAcceptance": false,
+  "published": false
+}

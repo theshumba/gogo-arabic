@@ -2587,3 +2587,15 @@ Where the story stands: thirty-seven districts and six manuscript pages have con
 The quiet reader learns the boatyard words and reaches the repair story. Its whole account stops when the pointer selects the kit covering its workbench. The actual failed run and partial progress are retained while a precise public interaction correction is prepared. A finite private edition finishes compiling with only its selected pictures, models and shell. Its installation and offline journeys remain for the actual player. The palace threshold also completes its source preparation, preserving the earlier coast and people while waiting for a genuine seventh manuscript page. Both packages keep their exact records and earlier failures. The coastal account keeper, chancery and complete-save migration freeze their local source records. The workers continue strict continuation admission, the authored Palace Gallery and a natural supported-item work action. Nothing is published.
 
 Where the story stands: thirty-seven districts and six manuscript pages have controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus continuing life, systems and qualified/native/human/owner requirements. The complete local goal remains active.
+
+## 254. The visible workbench
+
+The kit rests on one side of its workbench. The quiet pointer now chooses the free side that the real world recognizes as the bench. Cloth and its remaining piece receive the same precise treatment. The original world stays unchanged while a fresh full reader journey starts from its genuine Arrival save. The failed attempts remain saved beside the corrected local route.
+
+Where the story stands: thirty-seven districts and six manuscript pages have controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus the full systems, life and qualified/native/human/owner requirements. The complete local goal remains active.
+
+## 255. The gallery and the quiet routes
+
+The workbench correction gains a natural supported-item action in a separate private source candidate. The next authored palace gallery also freezes its records after the chancery, preserving the route into the gardens. A strict new account keeper records the third quiet pointer continuation without changing earlier results. The reader journey continues while a separate worker takes the letters route through the same unchanged world. The finite private edition has its actual launch preparation ready, with installation still to come after those routes close.
+
+Where the story stands: thirty-seven districts and six manuscript pages have controlled local acceptance. Eleven districts, two pages, sixteen post-story destinations and the ending remain thirty main pieces, plus systems, continuing life and qualified/native/human/owner requirements. Nothing is published and the complete local goal stays active.

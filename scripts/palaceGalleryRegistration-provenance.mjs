@@ -1,0 +1,3 @@
+// Every separately executed public-control bridge keeps its exact original source provenance.
+import fs from'node:fs/promises';import assert from'node:assert/strict';import{palaceGalleryRegistrationSHA as sha}from'./palaceGalleryRegistration-graph.mjs';
+export async function palaceGalleryRegistrationExecutableProvenance(){const record=JSON.parse(await fs.readFile('.local/palaceGalleryRegistration/executable-inputs.json'));for(const[f,h]of Object.entries(record.pins))assert.equal(sha(await fs.readFile(f)),h,f);return{publicReviewBridge:record.publicReviewBridge,actualChildLoadedSourceHashes:record.pins,declaredDirectModuleImports:true,creditedLearning:false,originalFirstPalaceDriverExecuted:false};}

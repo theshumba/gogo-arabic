@@ -1,0 +1,1 @@
+import {defineConfig} from 'vitest/config';import react from '@vitejs/plugin-react';export default defineConfig({plugins:[react()],test:{environment:'jsdom',include:['scripts/workSurfaceIntegration*.test.jsx'],globals:true,setupFiles:['./scripts/workSurfaceIntegrationSetup.js'],maxWorkers:1,fileParallelism:false}});

@@ -1,0 +1,153 @@
+{
+  "sourceOnly": true,
+  "applied": false,
+  "proposal": ".local/palaceGalleryRegistration/source-v3/proposal.json",
+  "proposalSHA256": "68f582ef84235e51189903444eacb15e7e0729a6c99e03b56e7e82a5b71c1043",
+  "cumulativeSourceRows": 39,
+  "incrementalSourceRows": 19,
+  "incrementalMediaRows": 102,
+  "applicationRows": [
+    {
+      "file": "src/data/oasis/journey.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/oasis/journey.js",
+      "beforeSHA256": "aad33b48019e9225baf1695165ca45322623b8ea212ca52841aeb92f365b6c97",
+      "afterSHA256": "1053108bf667f7ebdd6c80d90bdfb97e2f8f2904a603760ec8c417a126f09dbb"
+    },
+    {
+      "file": "src/data/oasis/districtTrials.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/oasis/districtTrials.js",
+      "beforeSHA256": "9f89bb74b65ca11f3b593c001e345038bdb051b5f006a84b5bb8b46df8eb37f4",
+      "afterSHA256": "10d871240ddfe51c2ddc71bdeb346d1857e092e6916669b81de4507763c61e7d"
+    },
+    {
+      "file": "src/data/oasis/roadCurriculum.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "72a4b0dbc339454ae4b2e7096dac269bc9788c774cf2092f03c753f24385e92a",
+      "afterSHA256": "20da6313219b9f06e968c46ab24b732661f0c05a55785109349fdd651dc8b899"
+    },
+    {
+      "file": "src/data/opening/placements.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/opening/placements.js",
+      "beforeSHA256": "85d7ffa243c705ac4fed8c161f924df2f0e8312b5d5a35cbfbdf1200ef9ada14",
+      "afterSHA256": "e07beab1ebcee74dac742e8ae0728542ab6dc91194e8a674fedab90db947256f"
+    },
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "ff9b6b7841022b50c8b0e3bcb1f6356b68b5fc20deae9acc04e17a74439f23eb",
+      "afterSHA256": "25b68108d8d60e667a90e82b71d4ed6bcaff7ecc83e227a5d0b02161caeabb83"
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "1eabb70d0be2645fbda52ef72d40a89aa554c049ddb93d250bac27552930c502",
+      "afterSHA256": "1f99c96e665de4e31f6d27b980e748ab3df164fafc5a4e23b80eae8d96ce5b7f"
+    },
+    {
+      "file": "src/store/slices/oasisJourneySlice.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "6e5e6386e79841997848f81abe3068ad573a59c0147cb5a7537be3fecf2336c2",
+      "afterSHA256": "3f30dbc5153ac3381754fb6f581dd75a1ad5e79b1b9fafc8b94fbe17137247bb"
+    },
+    {
+      "file": "src/store/slices/demoSlice.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/store/slices/demoSlice.js",
+      "beforeSHA256": "f02359402ef21fa0b3a525bbe83e6bfc637b6b6fd9862e483a0bcd4e1a0db5fa",
+      "afterSHA256": "ed39a38086c662fc433185b79a09cbf0faa9ffacbcb02e2ad78bcbdcb2815a0f"
+    },
+    {
+      "file": "src/components/Opening/NativeWord.jsx",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/components/Opening/NativeWord.jsx",
+      "beforeSHA256": "31f850750c55af07bfd0bddf88bd2b5e2acdb57111708f2c83c109aeaf662d8f",
+      "afterSHA256": "55437a24b61e8a8ea6f0a6d16122214d3bef9c813bb9e851e1a26d17bacd7833"
+    },
+    {
+      "file": "src/store/slices/openingSlice.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/store/slices/openingSlice.js",
+      "beforeSHA256": "3e538ef5938e3e1dc6ffc8faacff7c605c9173a0653c74fc0a8d4a10f4326ffb",
+      "afterSHA256": "5027391d7362a60772c26dea92a86e2cd2a2f16e440b88a82b113f1e0c684fa7"
+    },
+    {
+      "file": "src/data/oasis/coastalPlayerIntegrationRegistry.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/oasis/coastalPlayerIntegrationRegistry.js",
+      "beforeSHA256": "6bc009dd34a3d9a3385ded8a7d28057bfc456476bfc41cafaee78695b87ebecf",
+      "afterSHA256": "1ddc334713861bd5e2d09b60d9a7595b10f81da382e3f872faceb0352f2c44e5"
+    },
+    {
+      "file": "src/data/oasis/coastalPlayerIntegrationSpaces.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/oasis/coastalPlayerIntegrationSpaces.js",
+      "beforeSHA256": "b9f07819ad54ccf44695c1b52a97c182c4f658b839d68b8c116c3c10debb9adc",
+      "afterSHA256": "3c6f98eb2dd0b8ec397f70be93960d457c9375f81df486adc0d0b2b86ab70798"
+    },
+    {
+      "file": "src/data/oasis/coastalPlayerIntegrationScene.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/oasis/coastalPlayerIntegrationScene.js",
+      "beforeSHA256": "558e2a04366ec1b175584cefe6e6e573f37d6c58aff724866e58d7dc376d8715",
+      "afterSHA256": "e68ea6625ec81578f8724f53744eb27f054284d6034859b89310c0bba56ede36"
+    },
+    {
+      "file": "src/data/oasis/coastalPlayerIntegrationWords.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/oasis/coastalPlayerIntegrationWords.js",
+      "beforeSHA256": "f5778600e37136e10bf94d887e54e5369bfc9b307878b1b35e60a8611a017d3d",
+      "afterSHA256": "0c3f1396ad317dd9273d8fd82c0fe41d50319a8c2f768290d367900871dccf98"
+    },
+    {
+      "file": "src/components/Opening/CoastalPlayerIntegrationMoment.jsx",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/components/Opening/CoastalPlayerIntegrationMoment.jsx",
+      "beforeSHA256": "c819ad08ba73b57019a88e9992bac8ee166c08ea2857053d6972fe695a8d6f43",
+      "afterSHA256": "69a9d552cb49cd1c2839a06c7ca61adc16f4cada8c98698e0550ba88179fbadc"
+    },
+    {
+      "file": "src/data/oasis/PalaceGalleryRegistrationBridge.js",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/oasis/PalaceGalleryRegistrationBridge.js",
+      "beforeSHA256": null,
+      "afterSHA256": "9a755c2f7170c3393cdd689b5e9a3d97061731819e0a8432a189b8e9a25cd38e"
+    },
+    {
+      "file": "src/components/Opening/PalaceGalleryRegistrationConnectedMoment.jsx",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/components/Opening/PalaceGalleryRegistrationConnectedMoment.jsx",
+      "beforeSHA256": null,
+      "afterSHA256": "637fa6d4b334c9b2ad260ad5c455857f8ef8d26843c09d7c53fd9f20d5fde6e2"
+    },
+    {
+      "file": "src/data/opening/coastalPlayerIntegrationAudioModels.json",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/opening/coastalPlayerIntegrationAudioModels.json",
+      "beforeSHA256": "8f4d93e032aab0a12a5c3ed5faf6549bffe196410cf9e24fa24c4a3e5d50ce08",
+      "afterSHA256": "61bbbcf5b22a255640b5c21be78bf30b06f48a506cf9bbe93e57283db2be3fce"
+    },
+    {
+      "file": "src/data/opening/coastalPlayerIntegrationAudioBindings.json",
+      "candidate": ".local/palaceGalleryRegistration/source-v3/candidates/src/data/opening/coastalPlayerIntegrationAudioBindings.json",
+      "beforeSHA256": "170218267b62bad8897b6d3f155ab65b7a2fe344f690dbd6429d7578b56ab531",
+      "afterSHA256": "47315b808bfd13f34f5f6eadf6eca6cdfbfc58e3a1e9e677cc418c5d12e0f9a3"
+    }
+  ],
+  "inheritedValidatorCorrection": "Exact Chancery source-v2 coastalPlayerIntegrationSave.js d.trialId||d.id, no new compatibility bypass",
+  "order": [
+    "Preserve all frozen first-Palace22/Chancery22 source/private pins, their failures and owner6. No Gardens predecessor delta.",
+    "Complete and retain actual whole Chancery normal reader/letters/beginner and public demo journeys with genuine first-Palace parents and inherited seven pages, real public backup, exact independent source/media/run helper cohorts and actual exit0 receipts. No source fixture parent.",
+    "Invoke palaceGalleryRegistrationApplicationPlan against those genuine parents. Apply only19 incremental guarded source rows and102 additive exact media rows. Preserve original people.png/full260-row prefix. No global asset builders.",
+    "Root compiles the exact applied Gallery graph and records schema1 district palaceGallery compiler cohort, proposal/source/media/dist hashes and actual tool terminal. No game compilation occurred here.",
+    "Root runs the prepared silent Firefox normal/public entry serially after before-browser preflight; persist result/backups/tool terminals/failures. Actual player/native/owner acceptance remains pending."
+  ],
+  "requiredEnvironment": {
+    "GOGO_GALLERY_CHANCERY_COHORT": "Private schema2 genuine whole Chancery cohort with three normal profiles/public actual exit0",
+    "GOGO_GALLERY_PLAYER_COHORT": "Private schema1 palaceGallery compiler cohort matching proposal/source/media/dist and actual tool terminal",
+    "GOGO_PROFILE": "reader | letters | beginner",
+    "GOGO_GALLERY_VARIANT": "book-to-line | line-to-book",
+    "GOGO_GALLERY_MODE": "normal | public",
+    "GOGO_GALLERY_BASE_URL": "Root local compiled host URL only",
+    "GOGO_GALLERY_OUTPUT": ".local/palaceGalleryRegistration/player/<fresh-unique-run>"
+  },
+  "futureCommand": "node scripts/palaceGalleryRegistration-firefox.mjs",
+  "executableProvenance": ".local/palaceGalleryRegistration/executable-inputs.json",
+  "separatelyExecutedReviewBridge": "scripts/guidedBoatyardControlsV2.mjs",
+  "actualPlayedParents": 0,
+  "actualBrowser": 0,
+  "actualPlayerAcceptance": false,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "oldGuardRefreshes": 0,
+  "releaseReady": false,
+  "published": false
+}

@@ -66,17 +66,16 @@
     "published": false
   },
   "latestGuidedBoatyardReader": {
-    "session": 74201,
-    "status": "closed1, retained actual failure; next private pointer continuation in preparation",
+    "session": 6169,
+    "status": "running, actual terminal pending",
     "district": "coastalBoatyard",
     "profile": "reader",
     "variant": "two-piece",
-    "evidence": ".local/guidedBoatyard/runs/reader-two-piece-v2-20261011T235655Z",
-    "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-process.json",
-    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-launch.json",
+    "evidence": ".local/guidedBoatyard/runs/reader-two-piece-v3-20261012003535Z",
+    "externalProcessReceipt": ".local/complete-game-evidence/guided-boatyard-v3-20261012003535Z/actual-reader-whole-process.json",
+    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v3-20261012003535Z/actual-reader-launch.json",
     "acceptedDistrict": false,
-    "actualTerminalExitCode": 1,
-    "actualToolTerminal": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-tool-terminal.json"
+    "actualTerminalExitCode": null
   },
   "retainedBoatyardFailure": {
     "session": 74064,
@@ -89,9 +88,9 @@
     "reason": "A due-word public review hid movement guidance; exact failure screenshot/log retained",
     "acceptedDistrict": false
   },
-  "lastSourceCheckpointBeforeThisBatch": "b5b05af4ede39c3bfdeefa5b3fe4362699f26bf2",
-  "currentBoatyardReaderSession": null,
-  "currentBoatyardReaderActualToolExitCode": 1,
+  "lastSourceCheckpointBeforeThisBatch": "2492fa4f7496c4ae0369ffcbe25ec67744e9f0fe",
+  "currentBoatyardReaderSession": 6169,
+  "currentBoatyardReaderActualToolExitCode": null,
   "wholeCurrentBoatyardReaderAcceptance": false,
   "retainedBoatyardFailures": [
     {
@@ -209,6 +208,83 @@
     "sourceOnly": true,
     "sharedApplied": false,
     "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "guidedBoatyardV3": {
+    "sourceOnly": true,
+    "original182AndCompiledHostUnchanged": true,
+    "manifest": ".local/guidedBoatyard/preparation3/manifest.json",
+    "manifestSHA256": "5763983c3eeff35af383d41a5d0393adc7eb777a96325db87182d359c33d8414",
+    "requestedTileUsesActualSceneTargetAt": true,
+    "actualSceneSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+    "actualRedToolExitCode": 1,
+    "actualCorrectedRedToolExitCode": 1,
+    "actualGreenToolExitCode": 0,
+    "tests": 5,
+    "skips": 0,
+    "retainedFirstFixtureCorrection": "The first remnant fixture omitted its work argument; both original fixture and failure remain exact.",
+    "actualPreparationToolExitCode": 0,
+    "actualGenuineArrivalPreflightExitCode": 0,
+    "originalSourcePins": 240,
+    "extraExecutablePins": 10,
+    "actualReaderSession": 6169,
+    "actualReaderTerminal": "pending",
+    "actualWholeAcceptance": false,
+    "externalReceipt": ".local/complete-game-evidence/guided-boatyard-v3-20261012003535Z/actual-reader-whole-process.json",
+    "actualLaunchTool": ".local/complete-game-evidence/guided-boatyard-v3-20261012003535Z/actual-reader-launch.json",
+    "readerOutput": ".local/guidedBoatyard/runs/reader-two-piece-v3-20261012003535Z",
+    "earlierFailuresRetained": [
+      74064,
+      82556,
+      74201
+    ],
+    "sceneStoreClockWrites": false,
+    "creditedLearning": false,
+    "published": false
+  },
+  "workSurfaceIntegration": {
+    "receipt": ".local/workSurfaceIntegration/ready-source-hashes.json",
+    "receiptSHA256": "83d9c1991bbbf8ae89dd6d0ae9c0d8455bc7f12986596335d0e0fdb5cf1ba4cd",
+    "ownedFilesExact": 13,
+    "privateRowsChecked": 13,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "palaceGalleryRegistration": {
+    "receipt": ".local/palaceGalleryRegistration/palaceGalleryRegistration-ready-source-hashes.json",
+    "receiptSHA256": "141dcee3036e4539820dd4ac6abf396803abe6eafd132464455c4586daa8ec25",
+    "ownedFilesExact": 22,
+    "privateRowsChecked": 100,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "coastalPlayedV3Admission": {
+    "receipt": ".local/coastalPlayedV3Admission/coastalPlayedV3Admission-ready-source-hashes.json",
+    "receiptSHA256": "0a3ba6135ee3822b2fe9a7277ebd12f3e7e96a00f754386402bd1355d053c4fa",
+    "ownedFilesExact": 11,
+    "privateRowsChecked": 13,
+    "sourceOnly": true,
+    "sharedApplied": false,
+    "actualPlayerAcceptance": false,
+    "published": false
+  },
+  "nativeStreamingRoot": {
+    "privateRootLaunchPlan": ".local/nativeStreamingApplication/root-plans/20261012T003717Z/reader-root-authorized-plan.json",
+    "privateRootLaunchPlanSHA256": "cc71780b67d5828cf0a82435c773e4f95090090944d44dea0f32dbac2110637f",
+    "actualPreflightTool": ".local/nativeStreamingApplication/root-plans/20261012T003717Z/actual-root-preflight-tool.json",
+    "actualPreflightToolSHA256": "47ecf373585818cfcf7bc1685cc71ec11c8f0021272fe94949295d26855f6db8",
+    "actualPreflightToolExitCode": 0,
+    "actualPrivateCompiled": true,
+    "actualInstalled": false,
+    "actualOffline": false,
+    "actualPlayerAcceptance": false,
+    "pendingSerialAllocationAfterAllParallelBoatyardProfilesClose": true,
+    "sourceOnly": true,
+    "sharedApplied": false,
     "published": false
   }
 }

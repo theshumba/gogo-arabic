@@ -1,0 +1,103 @@
+{
+  "sourceOnly": true,
+  "sourceChecks": ".local/coastalPlayedV3Admission/source-checks/check-20261012-a/observations.json",
+  "actualTools": {
+    "sourceTests": {
+      "actualExitCode": 0,
+      "passed": 6,
+      "failed": 0,
+      "toolChunk": "06b3fd",
+      "rawLog": ".local/coastalPlayedV3Admission/source-check-a-tool.log",
+      "rawLogSHA256": "645f44cdc4714eac42a289b2dfd839b8b008628d87c401ba0ee25a39cfd60900"
+    },
+    "prepare": {
+      "session": 44523,
+      "actualExitCode": 0,
+      "sourceOnly": true,
+      "realRows": 182,
+      "compiled": "54bd1f937caf"
+    }
+  },
+  "rootManifest": {
+    "file": ".local/guidedBoatyard/preparation3/manifest.json",
+    "sha256": "5763983c3eeff35af383d41a5d0393adc7eb777a96325db87182d359c33d8414",
+    "executables": {
+      "scripts/guidedBoatyardTargetsV3.mjs": "8d840af4a76ee5cbc2098e82b4da6712d4e24cedb5127a36bc532dc651932eec",
+      "scripts/guidedBoatyardControlsV2.mjs": "8cb53e7f69bde4596a7a4f3063cfd3eb6220818cab68e7c423b9d20e5b126f67",
+      "scripts/guidedBoatyardControls.mjs": "44539db427866d22e48c20ec889fdefaefcb8632622902a3bf0f4cfb045c918c",
+      "scripts/guidedBoatyardPrepareV3.mjs": "0125244631009222e8225589ed8bfb2318b41c8de3a03135ef7ea5026724c80d",
+      "scripts/guidedBoatyardFirefoxV3.mjs": "35b3b55f8477b171ad45631a79ebdfbe33daf0c5515e47261738b8ee45af9957",
+      "scripts/silent-firefox.mjs": "c6878a4d5c7ad84411ee19e0c92e9e5e2454fd79966c70c2968f403e194df5cb",
+      "scripts/recordWholeGoalProcess.mjs": "00b9fac2ed023c0ec63d17aa4d483c170abf72f16d4d6ac17a4635c76a523f18"
+    },
+    "rows": [
+      {
+        "file": "scripts/coastalBoatyardBrowserHelpers.mjs",
+        "originalSHA256": "72f8a8078c64e30afb2c97d59079893598a54f281922906d3e265bddde4c7af5",
+        "retained": ".local/guidedBoatyard/preparation3/before/scripts/coastalBoatyardBrowserHelpers.mjs",
+        "candidate": ".local/guidedBoatyard/preparation3/candidates/scripts/coastalBoatyardBrowserHelpers.mjs",
+        "loadedSHA256": "e930d2e5e26c55dd7775735f6d1e1137377e596f8f5dea5d9cde00b1fe71d3c5",
+        "originalDiskSourceUnchanged": true
+      },
+      {
+        "file": "scripts/coastalBoatyardFirefoxDriver.mjs",
+        "originalSHA256": "4ea23b41bc1fc833c07c1780e4155367b48b375264fc89cf985ba139b575e6f7",
+        "retained": ".local/guidedBoatyard/preparation3/before/scripts/coastalBoatyardFirefoxDriver.mjs",
+        "candidate": ".local/guidedBoatyard/preparation3/candidates/scripts/coastalBoatyardFirefoxDriver.mjs",
+        "loadedSHA256": "cfa305719fe8c0ba5d99580450d32fb99205ea59c2778b5e89a4b5736ad453ed",
+        "originalDiskSourceUnchanged": true
+      }
+    ]
+  },
+  "rootPlanner": {
+    "file": "scripts/guidedBoatyardTargetsV3.mjs",
+    "sha256": "8d840af4a76ee5cbc2098e82b4da6712d4e24cedb5127a36bc532dc651932eec",
+    "actualSceneSourceSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+    "sourceOnly": true
+  },
+  "originalFreeze": {
+    "file": ".local/coastalPlayedHostGates/coastalPlayedHostGates-ready-source-hashes.json",
+    "sha256": "791e1c9b88d1a932f80a412e20f34432c3856fa1d0bf1d45bc21986e45dde10f"
+  },
+  "currentPolicy": {
+    "file": ".local/coastalPlayedV3Admission/admission-v1/policy.json",
+    "sha256": "a931425c4f6d050d7319ee7813000997a61d2ceaccf6ac1da0f984ecba726f63"
+  },
+  "currentDerivatives": {
+    "file": ".local/coastalPlayedV3Admission/candidates-v1/derivatives.json",
+    "sha256": "50b0dc83d0c746499d047853ff5ad9dd897d126951e715e53dca115724394a52",
+    "rows": 5,
+    "canonicalSourcesUnchanged": true
+  },
+  "retainedActual74201": {
+    "file": ".local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole-process.json",
+    "sha256": "dac34fcaf6d8a1a92a362ca9988cd1dae6652a9835e27819e702e7ea023a196a",
+    "actualExitCode": 1,
+    "actualChildPID": 29604,
+    "startedAtUTC": "2026-10-11T23:57:46.345Z",
+    "finishedAtUTC": "2026-10-12T00:21:09.701Z",
+    "rawLog": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/guided-boatyard-v2-20261011T235655Z/actual-reader-whole.log",
+    "rawLogSHA256": "52a816d41b3650d1aae5541fd4b51e2e063473832b44438bd0deb39d7d3644ba"
+  },
+  "rootReportedTargetTests": {
+    "actualRootTool": "4f51ef",
+    "sourceFixturesOnly": true,
+    "baselineFailure": "4/5 first-tile assertions failed, Root retains originals",
+    "laterPassed": 5,
+    "executedByThisAgent": false
+  },
+  "copyFallback": "ordinary-independent-exact-copy",
+  "forcedCloneFailure": "ENOSYS",
+  "sourceFixturesEarnedLearning": false,
+  "actualWholeBoatyardParents": 0,
+  "browserLaunches": 0,
+  "applicationExecuted": false,
+  "sharedWrites": 0,
+  "network": 0,
+  "audioPlayback": 0,
+  "ordinaryBuilds": 0,
+  "actualPlayerAcceptance": false,
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "published": false
+}
