@@ -1,0 +1,36 @@
+{
+  "sourceOnly": true,
+  "scope": "Existing continuing-life image/audio/source artifact proof only",
+  "files": [
+    "docs/complete-game/continuingLifeFiniteMediaProofContract.json",
+    "docs/complete-game/continuingLifeFiniteMediaProofHandoff.md",
+    "docs/complete-game/continuingLifeFiniteMediaProofInventory.json",
+    "docs/complete-game/continuingLifeFiniteMediaProofOwnedFiles.json",
+    "docs/complete-game/continuingLifeFiniteMediaProofResources.json",
+    "scripts/continuingLifeFiniteMediaFreeze.mjs",
+    "scripts/continuingLifeFiniteMediaProofAssets.py",
+    "scripts/continuingLifeFiniteMediaProofBaseline.mjs",
+    "scripts/continuingLifeFiniteMediaProofContracts.mjs",
+    "scripts/continuingLifeFiniteMediaProofSource.mjs"
+  ],
+  "hashes": {
+    "docs/complete-game/continuingLifeFiniteMediaProofContract.json": "f91f8f6e8d6c8a1a613ff8864ce226d0452b6780d637d7ad6e663f3cb1202d96",
+    "docs/complete-game/continuingLifeFiniteMediaProofHandoff.md": "75d9e0490bd0655d5ecb5b3c56d38081131fd83e9d376b8b345548b26092cdf2",
+    "docs/complete-game/continuingLifeFiniteMediaProofInventory.json": "e27609ec8ce4a63bec7f6f1bf8c06f11d5abb6c3830091829f6271f16246e3de",
+    "docs/complete-game/continuingLifeFiniteMediaProofResources.json": "75d08b020d3c98f121aab6453c77ee408de7ef78b919be6c9dccbe7ed23851e3",
+    "scripts/continuingLifeFiniteMediaFreeze.mjs": "3d86519134de370e9b0feed264816f66cce33afc5d1c9e94ce77569bb88f8925",
+    "scripts/continuingLifeFiniteMediaProofAssets.py": "37b4b8b03f1c3f5aeafbf1223f67b20af88fe195e1a5db83b2a9be6205049fc0",
+    "scripts/continuingLifeFiniteMediaProofBaseline.mjs": "66f00dad4e3cd7728f374c398305aad9faa3fd8edcf2126a4dda2d9609306979",
+    "scripts/continuingLifeFiniteMediaProofContracts.mjs": "50acc31d5d46aa4863aea90ab269ce4deea09617b15c06429c242032dd8dd380",
+    "scripts/continuingLifeFiniteMediaProofSource.mjs": "76cfe04873ff0ec9ddcbcd93ad2a9ea15a0005036f609f763f1f32a73bc8986b"
+  },
+  "exclusivePrivateNamespace": ".local/continuingLifeFiniteMediaProof",
+  "originalNamespacesImmutable": true,
+  "root9Excluded": true,
+  "bindingNamespaceExcluded": true,
+  "noMediaCopies": true,
+  "actualGame": false,
+  "actualPlayback": false,
+  "actualNativeHumanAcceptance": false,
+  "published": false
+}

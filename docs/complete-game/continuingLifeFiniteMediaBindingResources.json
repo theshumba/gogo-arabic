@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "sourceOnly": true,
+  "actualTool": "f732d7",
+  "childReceipt": ".local/continuingLifeFiniteMediaBinding/actual-source-process.json",
+  "toolReceipt": ".local/continuingLifeFiniteMediaBinding/actual-source-tool-terminal.json",
+  "observations": ".local/continuingLifeFiniteMediaBinding/proof/observations.json",
+  "actualChildPID": 20863,
+  "sourceContracts": 10,
+  "artifactReady": {
+    "path": ".local/continuingLifeFiniteMediaProof/ready-source-hashes.json",
+    "sha256": "6f777752aba06a4e3c459b7fbec7c34743bc54f37c5dc095df2f567371ae0122"
+  },
+  "retainedFirstFailure": ".local/continuingLifeFiniteMediaBinding/capacity-first-failure.json",
+  "blueprint": ".local/continuingLifeFiniteMediaBinding/reference-blueprint.json",
+  "blueprintSHA256": "153e8475e40e62642c1429310a0808f14896e9235c39e63d0e1b98b3a00973de",
+  "currentBinding": null,
+  "productionBindingReady": false,
+  "stageProtocolAdditionalRequiredFields": {
+    "baseMapCount": 237,
+    "expandedMapCount": 241,
+    "baseAtlasRows": 223,
+    "expandedAtlasRows": 229
+  },
+  "sameBoundsRequiredInEachActualStageProof": true,
+  "requiredSourceRootFormat": ".local/<Root-namespace>/source",
+  "actualFiniteSource4API_SHA256": "c8606d503b5894734ade4de62bba10950ca5b3288067af8b2ede6fc9c70e5874",
+  "frozenLifeSchemaStateMenuHostLifecycleMustRemainByteExact": true,
+  "onlyFourNativeAccessIndexCommitHostAdaptersMayHaveSeparatelyDeclaredSparseSource4Composition": true,
+  "all19DeclaredSourceTargetsAndExactAppliedFilesRequired": true,
+  "connectedAndSaveSchemaStages": "pending genuine supplied Root stages",
+  "sourceOrMediaCopies": 0,
+  "afterEndingComposition": "pending separate source/index and actual292-row atlas",
+  "actualBuild": false,
+  "actualGame": false,
+  "actualPlayback": false,
+  "actualNativeHumanAcceptance": false,
+  "published": false
+}

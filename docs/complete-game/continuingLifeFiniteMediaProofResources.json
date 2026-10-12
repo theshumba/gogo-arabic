@@ -1,0 +1,1151 @@
+{
+  "sourceOnly": true,
+  "source": {
+    "childReceipt": ".local/continuingLifeFiniteMediaProof/actual-source-process.json",
+    "rawToolReceipt": ".local/continuingLifeFiniteMediaProof/actual-source-tool-initial.json",
+    "rawLog": ".local/continuingLifeFiniteMediaProof/actual-source.log",
+    "actualChildPID": 20348,
+    "actualClosedTool": "42fc1c",
+    "actualExitCode": 0,
+    "observations": ".local/continuingLifeFiniteMediaProof/source-checks/final01/observations.json"
+  },
+  "artifact": {
+    "file": ".local/continuingLifeFiniteMediaProof/source-checks/final01/artifact-proof.json",
+    "sha256": "161864c16a60f903b60ce7536c8f29ab7d4c576ee57d6a32c83fa9e99a73fe64",
+    "childReceipt": ".local/continuingLifeFiniteMediaProof/source-checks/final01/actual-artifact-child.json",
+    "actualChildPID": 20371,
+    "actualExitCode": 0,
+    "sourceCases": 11,
+    "artifactCases": 14,
+    "actualPeakResidentBytes": 139198464,
+    "boundedInputReadBytes": 39816170
+  },
+  "resourceFiles": {
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/people-cohort-229-life.png": {
+      "path": "assets/opening/people-cohort-229-life.png",
+      "sha256": "cde2c91d9243cacec8cdcc280df04874c6db54a55ea85b91ea7f18eb588e161c",
+      "bytes": 160037,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/ground-continuingLifehome.png": {
+      "path": "assets/opening/ground-continuingLifehome.png",
+      "sha256": "ececb4885b758812b3ca2092f1014a9e8f89e0961387e44824d589641cc5f0ea",
+      "bytes": 4422,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/ground-continuingLifehall.png": {
+      "path": "assets/opening/ground-continuingLifehall.png",
+      "sha256": "8cb4ee021455841d1765208e69f6a14d87641a3248bd0c5e43a6b4f7de7efcb5",
+      "bytes": 6458,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/ground-continuingLifegarden.png": {
+      "path": "assets/opening/ground-continuingLifegarden.png",
+      "sha256": "b864f022a02fa323766301afc951210018705b1395aed50c64fbf04a13222800",
+      "bytes": 2297,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/ground-continuingLifevisiting.png": {
+      "path": "assets/opening/ground-continuingLifevisiting.png",
+      "sha256": "c108fb09832ff37a840f9973f6cc2513c5ae5462123db8422b4323a0d24a324b",
+      "bytes": 2237,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-empty-cell.png": {
+      "path": "assets/opening/continuingLife-empty-cell.png",
+      "sha256": "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320",
+      "bytes": 76,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-bookshelf.png": {
+      "path": "assets/opening/continuingLife-furniture-bookshelf.png",
+      "sha256": "360a609fc5aa70d91133693775b7b0a9de9adfe7b65527bb3f7f0ea8617cf7b5",
+      "bytes": 186,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-lantern.png": {
+      "path": "assets/opening/continuingLife-furniture-lantern.png",
+      "sha256": "9366973e443f5d557f1f325f3f2eb4d8da3ab2a571dc22da8653d6742fb65ce3",
+      "bytes": 140,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-pot.png": {
+      "path": "assets/opening/continuingLife-furniture-pot.png",
+      "sha256": "35c011207b3e0cdbeff76b2885b875a25ce9333b474f2ae19c4475e1c0f771d6",
+      "bytes": 140,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-chest.png": {
+      "path": "assets/opening/continuingLife-furniture-chest.png",
+      "sha256": "b572545871fe2865f610cb0c85150134a183832a483b89329347b90ae3cff339",
+      "bytes": 144,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-barrel.png": {
+      "path": "assets/opening/continuingLife-furniture-barrel.png",
+      "sha256": "b572545871fe2865f610cb0c85150134a183832a483b89329347b90ae3cff339",
+      "bytes": 144,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-crate.png": {
+      "path": "assets/opening/continuingLife-furniture-crate.png",
+      "sha256": "b572545871fe2865f610cb0c85150134a183832a483b89329347b90ae3cff339",
+      "bytes": 144,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-painting.png": {
+      "path": "assets/opening/continuingLife-furniture-painting.png",
+      "sha256": "88064f74bd8f4bb3b4632485cbe7224961732eae2d79f5435617d4bbb5e72725",
+      "bytes": 173,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-prayer_rug.png": {
+      "path": "assets/opening/continuingLife-furniture-prayer_rug.png",
+      "sha256": "a5a0acad2a88973bbe3b6d24ac58a07919b632fa8b70d9d8a53de5613df85c7e",
+      "bytes": 150,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-study_desk.png": {
+      "path": "assets/opening/continuingLife-furniture-study_desk.png",
+      "sha256": "145dfc552ccba05dcad7826ce78453336c4ecbf1e3cc7ad5c45cb34c443512cd",
+      "bytes": 130,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-cushion_set.png": {
+      "path": "assets/opening/continuingLife-furniture-cushion_set.png",
+      "sha256": "4bd2a7ed2e3ce10bfa40e7ba11e5b403fcf0d72c6854eb0fc8e23ed868d0c449",
+      "bytes": 149,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-incense_burner.png": {
+      "path": "assets/opening/continuingLife-furniture-incense_burner.png",
+      "sha256": "9366973e443f5d557f1f325f3f2eb4d8da3ab2a571dc22da8653d6742fb65ce3",
+      "bytes": 140,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-plan.png": {
+      "path": "assets/opening/continuingLife-plan.png",
+      "sha256": "919b756ab77bec86c1780501b1452484d48cc477746b6cdfd99eb4a7fa951c19",
+      "bytes": 161,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-plan-kept.png": {
+      "path": "assets/opening/continuingLife-plan-kept.png",
+      "sha256": "ac6e64560d3cdfa3bc184d3638a6136394571acc00ad2102c9274b122020ce98",
+      "bytes": 168,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-place-reading.png": {
+      "path": "assets/opening/continuingLife-place-reading.png",
+      "sha256": "ea8d56c7acb05335610b790ff448f0b3fba5b1d26b3912571c82430eb0556dce",
+      "bytes": 181,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-place-table.png": {
+      "path": "assets/opening/continuingLife-place-table.png",
+      "sha256": "919b756ab77bec86c1780501b1452484d48cc477746b6cdfd99eb4a7fa951c19",
+      "bytes": 161,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-local-invitation.png": {
+      "path": "assets/opening/continuingLife-local-invitation.png",
+      "sha256": "919b756ab77bec86c1780501b1452484d48cc477746b6cdfd99eb4a7fa951c19",
+      "bytes": 161,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-record.png": {
+      "path": "assets/opening/continuingLife-record.png",
+      "sha256": "919b756ab77bec86c1780501b1452484d48cc477746b6cdfd99eb4a7fa951c19",
+      "bytes": 161,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-nature-memory.png": {
+      "path": "assets/opening/continuingLife-nature-memory.png",
+      "sha256": "806a88592f90ae5e6b8a1d600d23d3805a72295ee0d0f6ab43b68eb43e5cdb07",
+      "bytes": 225,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-setting.png": {
+      "path": "assets/opening/continuingLife-setting.png",
+      "sha256": "9551aaba576263efeaf61e8759c2dff5071b33e794df8df35a738841cc55bc21",
+      "bytes": 179,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-cup-on-tray.png": {
+      "path": "assets/opening/continuingLife-cup-on-tray.png",
+      "sha256": "9551aaba576263efeaf61e8759c2dff5071b33e794df8df35a738841cc55bc21",
+      "bytes": 179,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-cup-returned.png": {
+      "path": "assets/opening/continuingLife-cup-returned.png",
+      "sha256": "9551aaba576263efeaf61e8759c2dff5071b33e794df8df35a738841cc55bc21",
+      "bytes": 179,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-reading-corner.png": {
+      "path": "assets/opening/continuingLife-reading-corner.png",
+      "sha256": "ea8d56c7acb05335610b790ff448f0b3fba5b1d26b3912571c82430eb0556dce",
+      "bytes": 181,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-hosting-corner.png": {
+      "path": "assets/opening/continuingLife-hosting-corner.png",
+      "sha256": "fe4ef2d09723866510c37cffe8c368d4c6015e617e7e3bfcc941815734c97c14",
+      "bytes": 180,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-held-setting.png": {
+      "path": "assets/opening/continuingLife-held-setting.png",
+      "sha256": "9dab17b6f790ed6bd1b0cba6a17dda4545b3a516d5d46265b074f277cb522bf0",
+      "bytes": 114,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-display-account.png": {
+      "path": "assets/opening/continuingLife-display-account.png",
+      "sha256": "c025eea08b0b0d4d6f26bf185c6efd776483f767c1205e7b9ba1dffe6af3d83b",
+      "bytes": 101,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-display-discovery.png": {
+      "path": "assets/opening/continuingLife-display-discovery.png",
+      "sha256": "2b3c8099f99d14feea378869f8e2574ec43994a6365e1eb484f3993fd71acb13",
+      "bytes": 116,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-display-crafted-object.png": {
+      "path": "assets/opening/continuingLife-display-crafted-object.png",
+      "sha256": "c025eea08b0b0d4d6f26bf185c6efd776483f767c1205e7b9ba1dffe6af3d83b",
+      "bytes": 101,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-display-manuscript.png": {
+      "path": "assets/opening/continuingLife-display-manuscript.png",
+      "sha256": "c025eea08b0b0d4d6f26bf185c6efd776483f767c1205e7b9ba1dffe6af3d83b",
+      "bytes": 101,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-record.png": {
+      "path": "assets/opening/professionDepth-record.png",
+      "sha256": "2168ee750bff1b615ee40856e88388fdf1c0f1ceb28541c01dfbcde326cf315f",
+      "bytes": 112,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-bread.png": {
+      "path": "assets/opening/professionDepth-bread.png",
+      "sha256": "daa66dae65bfb4efbbfb6bde3cbd27a37d3ee77833546e867c16e28d43349308",
+      "bytes": 114,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-fish.png": {
+      "path": "assets/opening/professionDepth-fish.png",
+      "sha256": "2be3241ee2b174c25ed6af8d8073215330d0548556bdb67aea1b408e95bad363",
+      "bytes": 115,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-fitting.png": {
+      "path": "assets/opening/professionDepth-fitting.png",
+      "sha256": "96ae03429b45612bb508dbb018ef4e37390d524636079e14e9f0d1625af08890",
+      "bytes": 107,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-plant.png": {
+      "path": "assets/opening/professionDepth-plant.png",
+      "sha256": "f31701e9715e1d807f5d4d1b1cd1d7a063306b3990fa61b05fd8917658281754",
+      "bytes": 115,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-cloth.png": {
+      "path": "assets/opening/professionDepth-cloth.png",
+      "sha256": "a70c0400102763d30a0907712ff3a763e44c62df43ac9fafed738885403848d6",
+      "bytes": 90,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-shelf.png": {
+      "path": "assets/opening/professionDepth-shelf.png",
+      "sha256": "adf46dc0f1b53651af26b34fedb429e7831783ac15a0afe6c844687e259c95b2",
+      "bytes": 100,
+      "kind": "image",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clHomeQuestion.wav": {
+      "path": "assets/opening/audio/continuingLife-clHomeQuestion.wav",
+      "sha256": "adc75862e70f7dbb83aef8eea612376a680e8346563789bab5c56a02f40e96e3",
+      "bytes": 85812,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clOwned.wav": {
+      "path": "assets/opening/audio/continuingLife-clOwned.wav",
+      "sha256": "40f7c6d5819441929c30d837222b344010050feb2c07f1b5bffe53fe260ed958",
+      "bytes": 217626,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clInvent.wav": {
+      "path": "assets/opening/audio/continuingLife-clInvent.wav",
+      "sha256": "a5bbe14a7dceadd125db150bbd12a3b4118123b638fa331acf583fa96bfcdefe",
+      "bytes": 162842,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clCorner.wav": {
+      "path": "assets/opening/audio/continuingLife-clCorner.wav",
+      "sha256": "46b801baff818866fa8fdfa94b4c07eaf22c7571fa67964c2bdf7e5046c32550",
+      "bytes": 74322,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReading.wav": {
+      "path": "assets/opening/audio/continuingLife-clReading.wav",
+      "sha256": "80e0a90be99cdff3f66d4d4b317dc485faa6bd949a7d60e12228582dd54d443d",
+      "bytes": 102692,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clHosting.wav": {
+      "path": "assets/opening/audio/continuingLife-clHosting.wav",
+      "sha256": "1d19292476f07a8a3c749a3c71fa00675bba27d27fedc61747516eee0008ce38",
+      "bytes": 152356,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clClarify.wav": {
+      "path": "assets/opening/audio/continuingLife-clClarify.wav",
+      "sha256": "437e49953a3256f2e99baf86f9d42f450aca660808a3314ff00099c3b265c8e3",
+      "bytes": 153930,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clKeep.wav": {
+      "path": "assets/opening/audio/continuingLife-clKeep.wav",
+      "sha256": "6e30c0dc6831a988ddbae30aa36d3289201d80cc072b8c6c8a545e6a4eb350b7",
+      "bytes": 208924,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clErase.wav": {
+      "path": "assets/opening/audio/continuingLife-clErase.wav",
+      "sha256": "f5e131c89aef6bb7d6fbe3a832a656e440d22aabded8ce5df2a8dd2e9fbdf101",
+      "bytes": 89126,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clAckQuestion.wav": {
+      "path": "assets/opening/audio/continuingLife-clAckQuestion.wav",
+      "sha256": "f988723fc3ec60b3243b0dec37f74d9a9c91ef59422741add529d39896ede06c",
+      "bytes": 104720,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clHomeAck.wav": {
+      "path": "assets/opening/audio/continuingLife-clHomeAck.wav",
+      "sha256": "521a5c78c12d4efe6103f33c820e7b11dfd0cdadf744130c82b17c7a3d67183f",
+      "bytes": 227126,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clBlocked.wav": {
+      "path": "assets/opening/audio/continuingLife-clBlocked.wav",
+      "sha256": "d8fe1b5339c8381c8701aad1ed5b957547c08c69b6f412e0ab09003a4602d1e2",
+      "bytes": 141596,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnQuestion.wav": {
+      "path": "assets/opening/audio/continuingLife-clReturnQuestion.wav",
+      "sha256": "f764aa7aab7b8459b1af19fceec53be1abd5c1fc7a4655f3efc993fed2585329",
+      "bytes": 137192,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnYes.wav": {
+      "path": "assets/opening/audio/continuingLife-clReturnYes.wav",
+      "sha256": "319daefba154f42b85e52da886190ab239bd8bd5de0dbef9eb4fa340d1ef1b07",
+      "bytes": 187844,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReward.wav": {
+      "path": "assets/opening/audio/continuingLife-clReward.wav",
+      "sha256": "05a6450ac2b4c49f23dd25c7a2bf5b2a7f44213fdf4fc1470455cc49b411998e",
+      "bytes": 189978,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clVisitQuestion.wav": {
+      "path": "assets/opening/audio/continuingLife-clVisitQuestion.wav",
+      "sha256": "a1801647a17cde45ae67a3edd618f605d373272977c723f1b11cbfe39c3c08f8",
+      "bytes": 104242,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clNeeds.wav": {
+      "path": "assets/opening/audio/continuingLife-clNeeds.wav",
+      "sha256": "7c61679b5e012be09b43367e992a60d60a82ad47ceae29add4180f7fa1293f81",
+      "bytes": 221486,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clSame.wav": {
+      "path": "assets/opening/audio/continuingLife-clSame.wav",
+      "sha256": "af98920c54ebe08b6090faac506bced26afa4938d3287fe8e7c71ec353a05b7f",
+      "bytes": 150550,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clVisitPlan.wav": {
+      "path": "assets/opening/audio/continuingLife-clVisitPlan.wav",
+      "sha256": "999025a1abd84f5eb6c8d4ee6b8a43c909fd04bf6bc754a424c6893877d81d44",
+      "bytes": 123196,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clSplit.wav": {
+      "path": "assets/opening/audio/continuingLife-clSplit.wav",
+      "sha256": "6f2a7442f19f9d9965099a00934310faad78a159565fe466e3456dbc04f1d5f2",
+      "bytes": 219674,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clTogether.wav": {
+      "path": "assets/opening/audio/continuingLife-clTogether.wav",
+      "sha256": "e8d3cf3d94dc25f712ae6db0dd81d018189b000d6b73c4b47285190d70e47908",
+      "bytes": 254998,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clVisitAck.wav": {
+      "path": "assets/opening/audio/continuingLife-clVisitAck.wav",
+      "sha256": "fae3050b44ca6e3d27c7851693b97456146d168f86a5a1668671e5b6c7337196",
+      "bytes": 251912,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clLost.wav": {
+      "path": "assets/opening/audio/continuingLife-clLost.wav",
+      "sha256": "5785161d8e36622ab1d3627c4c131b6669c0656400a77bf9f3e33f19ca50ffa2",
+      "bytes": 165702,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clRamadanQuestion.wav": {
+      "path": "assets/opening/audio/continuingLife-clRamadanQuestion.wav",
+      "sha256": "b9ff2b67536917ed0ee882076740323cc143198cfd88d8db0a80659540326ad6",
+      "bytes": 161588,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clLocal.wav": {
+      "path": "assets/opening/audio/continuingLife-clLocal.wav",
+      "sha256": "dffcc439a3ef41559412ddf6089d6f3831f478aea5ef65afb60bf93115099af9",
+      "bytes": 290330,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clGuessDate.wav": {
+      "path": "assets/opening/audio/continuingLife-clGuessDate.wav",
+      "sha256": "1c01a9aef7a99a784076d863bc41b2e204ba62b827fcad761d16dff772f4c681",
+      "bytes": 155672,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clScheduleQuestion.wav": {
+      "path": "assets/opening/audio/continuingLife-clScheduleQuestion.wav",
+      "sha256": "c16981a4e955a2e516fae7198eaed0a82d5fa42e64868672be18bf95bae8ec6e",
+      "bytes": 154384,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clNoExpiry.wav": {
+      "path": "assets/opening/audio/continuingLife-clNoExpiry.wav",
+      "sha256": "80014150a9a3df26a267f41fa503f87f2fe2e6aee6fab4e9d69725b318304992",
+      "bytes": 207388,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clExpire.wav": {
+      "path": "assets/opening/audio/continuingLife-clExpire.wav",
+      "sha256": "8f4406b9a3c900201efc3f849e8d6eaff5e3f2aa2464a78dd8d7b2d188102f65",
+      "bytes": 211996,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clRamadanAck.wav": {
+      "path": "assets/opening/audio/continuingLife-clRamadanAck.wav",
+      "sha256": "8bb18d84dc01f672ff66f79dde3d6488533146d10995972f98e2c2c6c44c79b0",
+      "bytes": 205098,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clEidQuestion.wav": {
+      "path": "assets/opening/audio/continuingLife-clEidQuestion.wav",
+      "sha256": "da95c9407d8bf3180aa3d7281edb8aec7ec2ba40895d190ce00ad7139ca293ca",
+      "bytes": 129844,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clTwoVisits.wav": {
+      "path": "assets/opening/audio/continuingLife-clTwoVisits.wav",
+      "sha256": "fe8dbd2ac53cf8882dae210b7ae6c58871c77dee5c58e4019e93c6db02e970bd",
+      "bytes": 232470,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clOneVisit.wav": {
+      "path": "assets/opening/audio/continuingLife-clOneVisit.wav",
+      "sha256": "d446dcad88a3752a534d5894abf323001b31b7793cbfe59fbfa605e9131b4d49",
+      "bytes": 88600,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clEidOrder.wav": {
+      "path": "assets/opening/audio/continuingLife-clEidOrder.wav",
+      "sha256": "8dfab8ebd3d82b7c054320d1bc0e9d73768bbea3dc5078cb68f090941c24e48a",
+      "bytes": 83766,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clSalmaFirst.wav": {
+      "path": "assets/opening/audio/continuingLife-clSalmaFirst.wav",
+      "sha256": "b5cd6b9df31ac9f64f2d5e0cfebf9ef21266d901dcbc307ccc9b79a53523ba53",
+      "bytes": 156704,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clHarunFirst.wav": {
+      "path": "assets/opening/audio/continuingLife-clHarunFirst.wav",
+      "sha256": "68d00f86376800ba67f48e74c3d408e4526bb1792e2f64c40580159e7ff76678",
+      "bytes": 154650,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clEidAck.wav": {
+      "path": "assets/opening/audio/continuingLife-clEidAck.wav",
+      "sha256": "4a419b6ddc5142884ecfc00390a6209234f9cb8613d2ea24fc886f5e9f13ac0d",
+      "bytes": 150094,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clAbsent.wav": {
+      "path": "assets/opening/audio/continuingLife-clAbsent.wav",
+      "sha256": "c0d42cdc7b6d7e888a8a55ead722dfdd1c12c7459e66588dd2865861acdd6a9c",
+      "bytes": 222518,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clRecord.wav": {
+      "path": "assets/opening/audio/continuingLife-clRecord.wav",
+      "sha256": "3989483fea241bf1a63fee97574f277b3735b0e44af177b613f98a1ddde5b5a6",
+      "bytes": 271336,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clRecordWrong.wav": {
+      "path": "assets/opening/audio/continuingLife-clRecordWrong.wav",
+      "sha256": "9f18c1cb8d49cfe22c47637f3cc324e6ae35e9ddd1aaee49efd3955c7fa710c4",
+      "bytes": 205850,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReadingHome.wav": {
+      "path": "assets/opening/audio/continuingLife-clReadingHome.wav",
+      "sha256": "132a19fbabbc86654feb800dd34cdb90f61090145cf24cd27a3a038037945371",
+      "bytes": 171804,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReadingVisit.wav": {
+      "path": "assets/opening/audio/continuingLife-clReadingVisit.wav",
+      "sha256": "bc9b245baffff4596f722b16dc6455f23a2da629d46a3f132f2f7248d18377ea",
+      "bytes": 213796,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReadingStock.wav": {
+      "path": "assets/opening/audio/continuingLife-clReadingStock.wav",
+      "sha256": "1d198a07c186389514dc40a0f6233d8c747ae95aaa9a80a09ffc9d4d8751506c",
+      "bytes": 190246,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReadingLocal.wav": {
+      "path": "assets/opening/audio/continuingLife-clReadingLocal.wav",
+      "sha256": "c771b4be77a4e7800ca8b3f6f79408b447d5833beea119654b6c44d27c095b8f",
+      "bytes": 231718,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnHost.wav": {
+      "path": "assets/opening/audio/continuingLife-clReturnHost.wav",
+      "sha256": "fdb15d19136ab80ca7095bb0d663b0c0acdcab97c7d2020781b3f0b1431c12d5",
+      "bytes": 119588,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnSalma.wav": {
+      "path": "assets/opening/audio/continuingLife-clReturnSalma.wav",
+      "sha256": "ef819dda5ca58b5dd43cb492feb8509983c38815688f058628a4e2be763b16ef",
+      "bytes": 145204,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnHarun.wav": {
+      "path": "assets/opening/audio/continuingLife-clReturnHarun.wav",
+      "sha256": "1f70fcf60264786563298bd2c2b40ed14d3d571bb0121735ea9d5137a0675f6e",
+      "bytes": 122376,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnMaker.wav": {
+      "path": "assets/opening/audio/continuingLife-clReturnMaker.wav",
+      "sha256": "12dc4134ef364301e11e6fd33c4bc7c5d0d92e41d9a623e852016f6d7d7f4265",
+      "bytes": 159244,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnKeeper.wav": {
+      "path": "assets/opening/audio/continuingLife-clReturnKeeper.wav",
+      "sha256": "a44039f54c4de20b54d8f09d1a33390116cf22a4c1371990bd29acc8ca9f39d9",
+      "bytes": 122908,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnGardener.wav": {
+      "path": "assets/opening/audio/continuingLife-clReturnGardener.wav",
+      "sha256": "2eaa6db91f3c1596480816aacdb3df8375bd320af9b0a9fc71388b9ddfe7c167",
+      "bytes": 193402,
+      "kind": "audio",
+      "provenance": "already-materialized-private"
+    },
+    ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/public/assets/opening/audio/bayt.m4a": {
+      "path": "assets/opening/audio/bayt.m4a",
+      "sha256": "9861114ceb6df7069eda8fab3f67a44ca7a8f7877baa7d910cf98f73e6bfe305",
+      "bytes": 36145,
+      "kind": "audio",
+      "provenance": "exact-native-canonical-reference"
+    },
+    ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/public/assets/opening/audio/kursi.wav": {
+      "path": "assets/opening/audio/kursi.wav",
+      "sha256": "415fcbb63ad01ade984be839e08c632acacef922c6a6b13b96e6fb51ed402f64",
+      "bytes": 42468,
+      "kind": "audio",
+      "provenance": "exact-native-canonical-reference"
+    },
+    ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/public/assets/opening/audio/tawila.m4a": {
+      "path": "assets/opening/audio/tawila.m4a",
+      "sha256": "2b44317bb013d2953f633760f271d18129452669450eb3b8335d31b71d14f5f1",
+      "bytes": 35838,
+      "kind": "audio",
+      "provenance": "exact-native-canonical-reference"
+    },
+    ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/public/assets/opening/audio/tartib.wav": {
+      "path": "assets/opening/audio/tartib.wav",
+      "sha256": "69e58c838d1c30e226c73f4d750b6a1ff93fe699c78980dee4274770186c8ab1",
+      "bytes": 44456,
+      "kind": "audio",
+      "provenance": "exact-native-canonical-reference"
+    },
+    ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/public/assets/opening/audio/kitab.m4a": {
+      "path": "assets/opening/audio/kitab.m4a",
+      "sha256": "d209fcd440002aa91ac7c3bc10aed2b4e6740c91d568aa4ca7b1d60293603fb0",
+      "bytes": 36694,
+      "kind": "audio",
+      "provenance": "exact-native-canonical-reference"
+    },
+    ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/public/assets/opening/audio/sual.wav": {
+      "path": "assets/opening/audio/sual.wav",
+      "sha256": "108dd803e1653df9fbc271f39962eb01b61b342cffb15f484d6a6124c3e1fef0",
+      "bytes": 43752,
+      "kind": "audio",
+      "provenance": "exact-native-canonical-reference"
+    },
+    ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/public/assets/opening/audio/mountain-pass-tawdih.wav": {
+      "path": "assets/opening/audio/mountain-pass-tawdih.wav",
+      "sha256": "d7a6574f76e5a6f5e7eaa630a1f7cf16bb40296c698e8cfe1a5918ce424f55b4",
+      "bytes": 44968,
+      "kind": "audio",
+      "provenance": "exact-native-canonical-reference"
+    },
+    ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/public/assets/opening/audio/maa.m4a": {
+      "path": "assets/opening/audio/maa.m4a",
+      "sha256": "1f9e9bd00721e99515abdf4c1eaa963bf17479fe7bbc7b0cf0ef953ff5d3cae0",
+      "bytes": 36717,
+      "kind": "audio",
+      "provenance": "exact-native-canonical-reference"
+    },
+    ".local/nativeRestoreIntegration/root-preparations/root-native-download-controls-v1-20261012T062621Z/source/public/assets/opening/audio/sijill.wav": {
+      "path": "assets/opening/audio/sijill.wav",
+      "sha256": "9ce429056cafd9ad71e130f36df2abdd59ca74cf743b6622bf8515cbcfbb8cec",
+      "bytes": 40168,
+      "kind": "audio",
+      "provenance": "exact-native-canonical-reference"
+    }
+  },
+  "resourceCount": 100,
+  "resourceBytes": 9022195,
+  "originalMaterializationFiles": {
+    ".local/continuingLifeFiniteMedia/failed-first/actual-tool.json": {
+      "sha256": "64ad733ff1bd19d9435121e3e2fd556547a90bb8fcf243092e905d9dff09a2b1",
+      "bytes": 716
+    },
+    ".local/continuingLifeFiniteMedia/failed-first/continuingLifeFiniteMediaInputs.mjs": {
+      "sha256": "303ed53cafefe7ed77d4868ea17d0707f1e6ae9616e12616887131eb33d894fc",
+      "bytes": 6160
+    },
+    ".local/continuingLifeFiniteMedia/failed-second/actual-tool.json": {
+      "sha256": "a22e415ba0d75e1d2884818dd4431ec49b87d10166aa7018f83e0043051bc8e1",
+      "bytes": 1334
+    },
+    ".local/continuingLifeFiniteMedia/failed-second/continuingLifeFiniteMediaInputs.mjs": {
+      "sha256": "0f31cf292ac321a37026ef72454800015dcae6fd5b480e6809466d95d93ad29c",
+      "bytes": 6189
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/inputs.json": {
+      "sha256": "0f5423d645bc7c50b50db2acdfc887f7acc313be5623f4774aaed3d085f2002b",
+      "bytes": 150052
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized-manifest.json": {
+      "sha256": "48036d1718e2849cb81b09330fa26b0b524242e8ac9b16bc5c3c738b6d8b85af",
+      "bytes": 119942
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clAbsent.wav": {
+      "sha256": "c0d42cdc7b6d7e888a8a55ead722dfdd1c12c7459e66588dd2865861acdd6a9c",
+      "bytes": 222518
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clAckQuestion.wav": {
+      "sha256": "f988723fc3ec60b3243b0dec37f74d9a9c91ef59422741add529d39896ede06c",
+      "bytes": 104720
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clBlocked.wav": {
+      "sha256": "d8fe1b5339c8381c8701aad1ed5b957547c08c69b6f412e0ab09003a4602d1e2",
+      "bytes": 141596
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clClarify.wav": {
+      "sha256": "437e49953a3256f2e99baf86f9d42f450aca660808a3314ff00099c3b265c8e3",
+      "bytes": 153930
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clCorner.wav": {
+      "sha256": "46b801baff818866fa8fdfa94b4c07eaf22c7571fa67964c2bdf7e5046c32550",
+      "bytes": 74322
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clEidAck.wav": {
+      "sha256": "4a419b6ddc5142884ecfc00390a6209234f9cb8613d2ea24fc886f5e9f13ac0d",
+      "bytes": 150094
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clEidOrder.wav": {
+      "sha256": "8dfab8ebd3d82b7c054320d1bc0e9d73768bbea3dc5078cb68f090941c24e48a",
+      "bytes": 83766
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clEidQuestion.wav": {
+      "sha256": "da95c9407d8bf3180aa3d7281edb8aec7ec2ba40895d190ce00ad7139ca293ca",
+      "bytes": 129844
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clErase.wav": {
+      "sha256": "f5e131c89aef6bb7d6fbe3a832a656e440d22aabded8ce5df2a8dd2e9fbdf101",
+      "bytes": 89126
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clExpire.wav": {
+      "sha256": "8f4406b9a3c900201efc3f849e8d6eaff5e3f2aa2464a78dd8d7b2d188102f65",
+      "bytes": 211996
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clGuessDate.wav": {
+      "sha256": "1c01a9aef7a99a784076d863bc41b2e204ba62b827fcad761d16dff772f4c681",
+      "bytes": 155672
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clHarunFirst.wav": {
+      "sha256": "68d00f86376800ba67f48e74c3d408e4526bb1792e2f64c40580159e7ff76678",
+      "bytes": 154650
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clHomeAck.wav": {
+      "sha256": "521a5c78c12d4efe6103f33c820e7b11dfd0cdadf744130c82b17c7a3d67183f",
+      "bytes": 227126
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clHomeQuestion.wav": {
+      "sha256": "adc75862e70f7dbb83aef8eea612376a680e8346563789bab5c56a02f40e96e3",
+      "bytes": 85812
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clHosting.wav": {
+      "sha256": "1d19292476f07a8a3c749a3c71fa00675bba27d27fedc61747516eee0008ce38",
+      "bytes": 152356
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clInvent.wav": {
+      "sha256": "a5bbe14a7dceadd125db150bbd12a3b4118123b638fa331acf583fa96bfcdefe",
+      "bytes": 162842
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clKeep.wav": {
+      "sha256": "6e30c0dc6831a988ddbae30aa36d3289201d80cc072b8c6c8a545e6a4eb350b7",
+      "bytes": 208924
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clLocal.wav": {
+      "sha256": "dffcc439a3ef41559412ddf6089d6f3831f478aea5ef65afb60bf93115099af9",
+      "bytes": 290330
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clLost.wav": {
+      "sha256": "5785161d8e36622ab1d3627c4c131b6669c0656400a77bf9f3e33f19ca50ffa2",
+      "bytes": 165702
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clNeeds.wav": {
+      "sha256": "7c61679b5e012be09b43367e992a60d60a82ad47ceae29add4180f7fa1293f81",
+      "bytes": 221486
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clNoExpiry.wav": {
+      "sha256": "80014150a9a3df26a267f41fa503f87f2fe2e6aee6fab4e9d69725b318304992",
+      "bytes": 207388
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clOneVisit.wav": {
+      "sha256": "d446dcad88a3752a534d5894abf323001b31b7793cbfe59fbfa605e9131b4d49",
+      "bytes": 88600
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clOwned.wav": {
+      "sha256": "40f7c6d5819441929c30d837222b344010050feb2c07f1b5bffe53fe260ed958",
+      "bytes": 217626
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clRamadanAck.wav": {
+      "sha256": "8bb18d84dc01f672ff66f79dde3d6488533146d10995972f98e2c2c6c44c79b0",
+      "bytes": 205098
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clRamadanQuestion.wav": {
+      "sha256": "b9ff2b67536917ed0ee882076740323cc143198cfd88d8db0a80659540326ad6",
+      "bytes": 161588
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReading.wav": {
+      "sha256": "80e0a90be99cdff3f66d4d4b317dc485faa6bd949a7d60e12228582dd54d443d",
+      "bytes": 102692
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReadingHome.wav": {
+      "sha256": "132a19fbabbc86654feb800dd34cdb90f61090145cf24cd27a3a038037945371",
+      "bytes": 171804
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReadingLocal.wav": {
+      "sha256": "c771b4be77a4e7800ca8b3f6f79408b447d5833beea119654b6c44d27c095b8f",
+      "bytes": 231718
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReadingStock.wav": {
+      "sha256": "1d198a07c186389514dc40a0f6233d8c747ae95aaa9a80a09ffc9d4d8751506c",
+      "bytes": 190246
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReadingVisit.wav": {
+      "sha256": "bc9b245baffff4596f722b16dc6455f23a2da629d46a3f132f2f7248d18377ea",
+      "bytes": 213796
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clRecord.wav": {
+      "sha256": "3989483fea241bf1a63fee97574f277b3735b0e44af177b613f98a1ddde5b5a6",
+      "bytes": 271336
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clRecordWrong.wav": {
+      "sha256": "9f18c1cb8d49cfe22c47637f3cc324e6ae35e9ddd1aaee49efd3955c7fa710c4",
+      "bytes": 205850
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnGardener.wav": {
+      "sha256": "2eaa6db91f3c1596480816aacdb3df8375bd320af9b0a9fc71388b9ddfe7c167",
+      "bytes": 193402
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnHarun.wav": {
+      "sha256": "1f70fcf60264786563298bd2c2b40ed14d3d571bb0121735ea9d5137a0675f6e",
+      "bytes": 122376
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnHost.wav": {
+      "sha256": "fdb15d19136ab80ca7095bb0d663b0c0acdcab97c7d2020781b3f0b1431c12d5",
+      "bytes": 119588
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnKeeper.wav": {
+      "sha256": "a44039f54c4de20b54d8f09d1a33390116cf22a4c1371990bd29acc8ca9f39d9",
+      "bytes": 122908
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnMaker.wav": {
+      "sha256": "12dc4134ef364301e11e6fd33c4bc7c5d0d92e41d9a623e852016f6d7d7f4265",
+      "bytes": 159244
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnQuestion.wav": {
+      "sha256": "f764aa7aab7b8459b1af19fceec53be1abd5c1fc7a4655f3efc993fed2585329",
+      "bytes": 137192
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnSalma.wav": {
+      "sha256": "ef819dda5ca58b5dd43cb492feb8509983c38815688f058628a4e2be763b16ef",
+      "bytes": 145204
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReturnYes.wav": {
+      "sha256": "319daefba154f42b85e52da886190ab239bd8bd5de0dbef9eb4fa340d1ef1b07",
+      "bytes": 187844
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clReward.wav": {
+      "sha256": "05a6450ac2b4c49f23dd25c7a2bf5b2a7f44213fdf4fc1470455cc49b411998e",
+      "bytes": 189978
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clSalmaFirst.wav": {
+      "sha256": "b5cd6b9df31ac9f64f2d5e0cfebf9ef21266d901dcbc307ccc9b79a53523ba53",
+      "bytes": 156704
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clSame.wav": {
+      "sha256": "af98920c54ebe08b6090faac506bced26afa4938d3287fe8e7c71ec353a05b7f",
+      "bytes": 150550
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clScheduleQuestion.wav": {
+      "sha256": "c16981a4e955a2e516fae7198eaed0a82d5fa42e64868672be18bf95bae8ec6e",
+      "bytes": 154384
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clSplit.wav": {
+      "sha256": "6f2a7442f19f9d9965099a00934310faad78a159565fe466e3456dbc04f1d5f2",
+      "bytes": 219674
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clTogether.wav": {
+      "sha256": "e8d3cf3d94dc25f712ae6db0dd81d018189b000d6b73c4b47285190d70e47908",
+      "bytes": 254998
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clTwoVisits.wav": {
+      "sha256": "fe8dbd2ac53cf8882dae210b7ae6c58871c77dee5c58e4019e93c6db02e970bd",
+      "bytes": 232470
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clVisitAck.wav": {
+      "sha256": "fae3050b44ca6e3d27c7851693b97456146d168f86a5a1668671e5b6c7337196",
+      "bytes": 251912
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clVisitPlan.wav": {
+      "sha256": "999025a1abd84f5eb6c8d4ee6b8a43c909fd04bf6bc754a424c6893877d81d44",
+      "bytes": 123196
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/audio/continuingLife-clVisitQuestion.wav": {
+      "sha256": "a1801647a17cde45ae67a3edd618f605d373272977c723f1b11cbfe39c3c08f8",
+      "bytes": 104242
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-cup-on-tray.png": {
+      "sha256": "9551aaba576263efeaf61e8759c2dff5071b33e794df8df35a738841cc55bc21",
+      "bytes": 179
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-cup-returned.png": {
+      "sha256": "9551aaba576263efeaf61e8759c2dff5071b33e794df8df35a738841cc55bc21",
+      "bytes": 179
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-display-account.png": {
+      "sha256": "c025eea08b0b0d4d6f26bf185c6efd776483f767c1205e7b9ba1dffe6af3d83b",
+      "bytes": 101
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-display-crafted-object.png": {
+      "sha256": "c025eea08b0b0d4d6f26bf185c6efd776483f767c1205e7b9ba1dffe6af3d83b",
+      "bytes": 101
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-display-discovery.png": {
+      "sha256": "2b3c8099f99d14feea378869f8e2574ec43994a6365e1eb484f3993fd71acb13",
+      "bytes": 116
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-display-manuscript.png": {
+      "sha256": "c025eea08b0b0d4d6f26bf185c6efd776483f767c1205e7b9ba1dffe6af3d83b",
+      "bytes": 101
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-empty-cell.png": {
+      "sha256": "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320",
+      "bytes": 76
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-barrel.png": {
+      "sha256": "b572545871fe2865f610cb0c85150134a183832a483b89329347b90ae3cff339",
+      "bytes": 144
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-bookshelf.png": {
+      "sha256": "360a609fc5aa70d91133693775b7b0a9de9adfe7b65527bb3f7f0ea8617cf7b5",
+      "bytes": 186
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-chest.png": {
+      "sha256": "b572545871fe2865f610cb0c85150134a183832a483b89329347b90ae3cff339",
+      "bytes": 144
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-crate.png": {
+      "sha256": "b572545871fe2865f610cb0c85150134a183832a483b89329347b90ae3cff339",
+      "bytes": 144
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-cushion_set.png": {
+      "sha256": "4bd2a7ed2e3ce10bfa40e7ba11e5b403fcf0d72c6854eb0fc8e23ed868d0c449",
+      "bytes": 149
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-incense_burner.png": {
+      "sha256": "9366973e443f5d557f1f325f3f2eb4d8da3ab2a571dc22da8653d6742fb65ce3",
+      "bytes": 140
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-lantern.png": {
+      "sha256": "9366973e443f5d557f1f325f3f2eb4d8da3ab2a571dc22da8653d6742fb65ce3",
+      "bytes": 140
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-painting.png": {
+      "sha256": "88064f74bd8f4bb3b4632485cbe7224961732eae2d79f5435617d4bbb5e72725",
+      "bytes": 173
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-pot.png": {
+      "sha256": "35c011207b3e0cdbeff76b2885b875a25ce9333b474f2ae19c4475e1c0f771d6",
+      "bytes": 140
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-prayer_rug.png": {
+      "sha256": "a5a0acad2a88973bbe3b6d24ac58a07919b632fa8b70d9d8a53de5613df85c7e",
+      "bytes": 150
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-furniture-study_desk.png": {
+      "sha256": "145dfc552ccba05dcad7826ce78453336c4ecbf1e3cc7ad5c45cb34c443512cd",
+      "bytes": 130
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-held-setting.png": {
+      "sha256": "9dab17b6f790ed6bd1b0cba6a17dda4545b3a516d5d46265b074f277cb522bf0",
+      "bytes": 114
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-hosting-corner.png": {
+      "sha256": "fe4ef2d09723866510c37cffe8c368d4c6015e617e7e3bfcc941815734c97c14",
+      "bytes": 180
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-local-invitation.png": {
+      "sha256": "919b756ab77bec86c1780501b1452484d48cc477746b6cdfd99eb4a7fa951c19",
+      "bytes": 161
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-nature-memory.png": {
+      "sha256": "806a88592f90ae5e6b8a1d600d23d3805a72295ee0d0f6ab43b68eb43e5cdb07",
+      "bytes": 225
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-place-reading.png": {
+      "sha256": "ea8d56c7acb05335610b790ff448f0b3fba5b1d26b3912571c82430eb0556dce",
+      "bytes": 181
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-place-table.png": {
+      "sha256": "919b756ab77bec86c1780501b1452484d48cc477746b6cdfd99eb4a7fa951c19",
+      "bytes": 161
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-plan-kept.png": {
+      "sha256": "ac6e64560d3cdfa3bc184d3638a6136394571acc00ad2102c9274b122020ce98",
+      "bytes": 168
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-plan.png": {
+      "sha256": "919b756ab77bec86c1780501b1452484d48cc477746b6cdfd99eb4a7fa951c19",
+      "bytes": 161
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-reading-corner.png": {
+      "sha256": "ea8d56c7acb05335610b790ff448f0b3fba5b1d26b3912571c82430eb0556dce",
+      "bytes": 181
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-record.png": {
+      "sha256": "919b756ab77bec86c1780501b1452484d48cc477746b6cdfd99eb4a7fa951c19",
+      "bytes": 161
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/continuingLife-setting.png": {
+      "sha256": "9551aaba576263efeaf61e8759c2dff5071b33e794df8df35a738841cc55bc21",
+      "bytes": 179
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/ground-continuingLifegarden.png": {
+      "sha256": "b864f022a02fa323766301afc951210018705b1395aed50c64fbf04a13222800",
+      "bytes": 2297
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/ground-continuingLifehall.png": {
+      "sha256": "8cb4ee021455841d1765208e69f6a14d87641a3248bd0c5e43a6b4f7de7efcb5",
+      "bytes": 6458
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/ground-continuingLifehome.png": {
+      "sha256": "ececb4885b758812b3ca2092f1014a9e8f89e0961387e44824d589641cc5f0ea",
+      "bytes": 4422
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/ground-continuingLifevisiting.png": {
+      "sha256": "c108fb09832ff37a840f9973f6cc2513c5ae5462123db8422b4323a0d24a324b",
+      "bytes": 2237
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/people-cohort-229-life.png": {
+      "sha256": "cde2c91d9243cacec8cdcc280df04874c6db54a55ea85b91ea7f18eb588e161c",
+      "bytes": 160037
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-bread.png": {
+      "sha256": "daa66dae65bfb4efbbfb6bde3cbd27a37d3ee77833546e867c16e28d43349308",
+      "bytes": 114
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-cloth.png": {
+      "sha256": "a70c0400102763d30a0907712ff3a763e44c62df43ac9fafed738885403848d6",
+      "bytes": 90
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-fish.png": {
+      "sha256": "2be3241ee2b174c25ed6af8d8073215330d0548556bdb67aea1b408e95bad363",
+      "bytes": 115
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-fitting.png": {
+      "sha256": "96ae03429b45612bb508dbb018ef4e37390d524636079e14e9f0d1625af08890",
+      "bytes": 107
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-plant.png": {
+      "sha256": "f31701e9715e1d807f5d4d1b1cd1d7a063306b3990fa61b05fd8917658281754",
+      "bytes": 115
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-record.png": {
+      "sha256": "2168ee750bff1b615ee40856e88388fdf1c0f1ceb28541c01dfbcde326cf315f",
+      "bytes": 112
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/assets/opening/professionDepth-shelf.png": {
+      "sha256": "adf46dc0f1b53651af26b34fedb429e7831783ac15a0afe6c844687e259c95b2",
+      "bytes": 100
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/stills/continuingLifegarden-full.png": {
+      "sha256": "934574e1768a280d019e20b3ca45fc3189594b9721549d091c6bfd7ab9c5d1e0",
+      "bytes": 41627
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/stills/continuingLifehall-full.png": {
+      "sha256": "c1bbefefc15c123aab79c3d66b41954b07e372ae69a55b8fb242387e3dbfed0f",
+      "bytes": 20496
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/stills/continuingLifehome-full.png": {
+      "sha256": "127a9e224381ea6710417e84f8906389402704b5e4f606fc0e0fdbce774be90f",
+      "bytes": 15087
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/stills/continuingLifevisiting-full.png": {
+      "sha256": "4f0035156347bcc949f180bd97e2d931c429c52924931b17bb141ffa9ec04d08",
+      "bytes": 37324
+    },
+    ".local/continuingLifeFiniteMedia/preparation3/materialized/stills/things.json": {
+      "sha256": "8e3a9686db5086a9598e656e4a3cea5c526e24615cb7281d091ac6ae824ad582",
+      "bytes": 70524
+    }
+  },
+  "originalNamespaceCount": 102,
+  "protectedInputs": 339,
+  "capacity": {
+    "availableBytes": 3012059136,
+    "reserveBytes": 1610612736,
+    "allocationEstimateBytes": 2097152,
+    "actualFilesystem": true
+  },
+  "mediaCopies": 0,
+  "mediaRegenerated": false,
+  "actualGame": false,
+  "actualPlayback": false,
+  "actualNativeHumanAcceptance": false,
+  "published": false
+}

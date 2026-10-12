@@ -1,0 +1,33 @@
+{
+  "sourceOnly": true,
+  "scope": "Exact Source4 futureBoatyard237 continuing-life media references and guarded stage-dependent binding",
+  "files": [
+    "scripts/continuingLifeFiniteMediaBinding-core.mjs",
+    "scripts/continuingLifeFiniteMediaBindingPrepare.mjs",
+    "scripts/continuingLifeFiniteMediaBindingRootRecipe.mjs",
+    "scripts/continuingLifeFiniteMediaBindingSourceProof.mjs",
+    "scripts/continuingLifeFiniteMediaBindingFreeze.mjs",
+    "docs/complete-game/continuingLifeFiniteMediaBindingHandoff.md",
+    "docs/complete-game/continuingLifeFiniteMediaBindingContract.json",
+    "docs/complete-game/continuingLifeFiniteMediaBindingResources.json",
+    "docs/complete-game/continuingLifeFiniteMediaBindingInventory.json",
+    "docs/complete-game/continuingLifeFiniteMediaBindingOwnedFiles.json"
+  ],
+  "exclusivePrivateNamespace": ".local/continuingLifeFiniteMediaBinding",
+  "immutableAncestors": true,
+  "sourceOrMediaCopies": 0,
+  "productionBindingReady": false,
+  "actualGame": false,
+  "published": false,
+  "hashes": {
+    "scripts/continuingLifeFiniteMediaBinding-core.mjs": "32f3356aae1bf30f9e2b7431f187f1ae53f107bb6ff332d1adade918164a6773",
+    "scripts/continuingLifeFiniteMediaBindingPrepare.mjs": "281cad5424c58221df0388d119addae195166cca2af99508a975b276c3c7401d",
+    "scripts/continuingLifeFiniteMediaBindingRootRecipe.mjs": "1e64c7575c650dbfbc8ef4547c8a249e596112d7930966b90a046010e4f2c508",
+    "scripts/continuingLifeFiniteMediaBindingSourceProof.mjs": "5dcbf9e057d2846420aa8f09ddf26842fd9e916b78b442de883c49684833cc4c",
+    "scripts/continuingLifeFiniteMediaBindingFreeze.mjs": "e9d2a6ae07757c68345c518758ef85c57fdb779cf1580ab4e76516c80f798c17",
+    "docs/complete-game/continuingLifeFiniteMediaBindingHandoff.md": "c9e9f24b91ea5e55fe81b0650c1d89c6df6455ae5f990707c9df59c70d757fae",
+    "docs/complete-game/continuingLifeFiniteMediaBindingContract.json": "f74d4bab2f3b8a0e867ebf5a1258c23af3629db085a4aae5e6cbf98e10ac33ba",
+    "docs/complete-game/continuingLifeFiniteMediaBindingResources.json": "e2052d875fb60ffbe25a669b7fd56013b9ab1fba02b935a05683d808dac2b8b1",
+    "docs/complete-game/continuingLifeFiniteMediaBindingInventory.json": "c302b83256594fa40699cdf605cd954bac25fa3c739ee34eef0bec3bd7e7fa41"
+  }
+}

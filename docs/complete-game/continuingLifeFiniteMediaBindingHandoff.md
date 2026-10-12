@@ -1,0 +1,19 @@
+# Continuing-life finite media binding
+
+This is reference-only preparation on actual Source4, futureBoatyard237. The four additional life maps produce241 places, with the actual223-row prefix and six canonical appended cast IDs producing229 rows. Source300/304 and atlas286/292 remain outside this packet. The later after-ending composition needs its own source/index declaration and genuinely materialized292-row atlas; the229-row atlas cannot be reused for it.
+
+The100-asset closure contains41 images,50 unchanged authored development WAV files and nine byte-exact canonical audio references. The36 dynamic pictures preload on all four life maps; the atlas is available on every map and each ground belongs to its corresponding life map. Pack.models contains all59 full rows, while binding.models contains only the50 new authored rows. All registered Arabic, English and canonical model bytes remain unchanged. The source descriptor for each new model is taken from its retained registeredRow.source.
+
+Source4's pinned finite worldContentPacksManifest API already admits the four canonical .m4a paths for bayt, tawila, kitab and maa. This packet references those actual files without renaming them, creating aliases or changing the generic shared validator. Only the exact100 declared paths, hashes and sizes are admitted by the new closure guard.
+
+The blueprint is metadata about existing bytes. It does not register them, apply any source, install a shell, declare a connected world or make a save schema ready. Current binding stays null. Native recording, qualified language, rights, human and owner acceptance remain pending.
+
+Root recipe:
+
+1. Preserve the frozen Integration28 and the actual materialized manifest48036d1718e2849cb81b09330fa26b0b524242e8ac9b16bc5c3c738b6d8b85af, inputs0f5423d645bc7c50b50db2acdfc887f7acc313be5623f4774aaed3d085f2002b and separate actual artifact proof/freeze.
+2. Supply a separately frozen Source4 connection package declaring every frozen life additive module and all seven sparse targets. Its exact candidates must retain Source4's existing native, saved-route, restore, menu, input, model and rendering deltas. Do not replace them with the historical whole candidates. Declare each integration origin, prepared candidate and actually applied private-source file, with exact hashes.
+3. Supply the genuine connected-source and unified local save-schema application stages in the contract described by continuingLifeFiniteMediaBindingContract.json. Both must share the same actual source root, stage identity and exact source hashes. Each requires a real closed0 child/tool/log and source proof, with no synthetic fixture, missing target or metadata-only readiness. Store/loadSave/saveManager/public-codec integration must preserve earlier unknown progress. Cloud migration remains required independently.
+4. Create a Root-owned references JSON with exact path/sha256 objects under artifactReady, connectedStage and saveSchemaStage. Run node scripts/continuingLifeFiniteMediaBindingRootRecipe.mjs REFERENCES_JSON. It prints the guarded binding and pack only after every supplied reference passes; it creates no plan, source, media, host or output file.
+5. Root may then apply the identical binding to store, atomic root, index, host and menu, regenerate a separately pinned selective shell/pack cohort, and retain actual compile and preflight terminals. This packet does none of those operations.
+
+The original schema, null default, source-only parent rejection, normal eight distinct earned pages and actually played ending stay mandatory. No normal parent is produced from source or artifact proof. Failed download/update must retain the earlier completed content. Actual public controls, same-profile normal paths, all models, backups, demo isolation, offline/reload and recovery remain later real journey requirements. No current game success, playback, installation, clearance or player acceptance is granted here.

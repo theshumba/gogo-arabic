@@ -2512,5 +2512,91 @@
       "sha256": "dd7427b09ff7e1f79fca663e041f46171c249aa758ae41c20d70608145fd51bd"
     }
   },
-  "updatedAtUTC": "2026-10-12T14:53:56.430620+00:00"
+  "updatedAtUTC": "2026-10-12T15:16:22.070483+00:00",
+  "continuingLifeFiniteMediaReady20261012": {
+    "observedAtUTC": "2026-10-12T15:16:22.070483+00:00",
+    "packets": [
+      {
+        "name": "continuingLifeFiniteMediaProof",
+        "ready": {
+          "path": ".local/continuingLifeFiniteMediaProof/ready-source-hashes.json",
+          "sha256": "6f777752aba06a4e3c459b7fbec7c34743bc54f37c5dc095df2f567371ae0122"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/continuingLifeFiniteMediaProofOwnedFiles.json",
+          "sha256": "5c31ece5758f6f2b1d8425018f8e51249da6e14180dfa9e90e2aa5cb43cfe8fc"
+        },
+        "files": [
+          "docs/complete-game/continuingLifeFiniteMediaProofContract.json",
+          "docs/complete-game/continuingLifeFiniteMediaProofHandoff.md",
+          "docs/complete-game/continuingLifeFiniteMediaProofInventory.json",
+          "docs/complete-game/continuingLifeFiniteMediaProofOwnedFiles.json",
+          "docs/complete-game/continuingLifeFiniteMediaProofResources.json",
+          "scripts/continuingLifeFiniteMediaFreeze.mjs",
+          "scripts/continuingLifeFiniteMediaProofAssets.py",
+          "scripts/continuingLifeFiniteMediaProofBaseline.mjs",
+          "scripts/continuingLifeFiniteMediaProofContracts.mjs",
+          "scripts/continuingLifeFiniteMediaProofSource.mjs"
+        ],
+        "sourceOnly": true,
+        "actualGame": false,
+        "actualNativeHumanAcceptance": false
+      },
+      {
+        "name": "continuingLifeFiniteMediaBinding",
+        "ready": {
+          "path": ".local/continuingLifeFiniteMediaBinding/ready-source-hashes.json",
+          "sha256": "d201bbd2dc8af391280f9eb699a4aa9fd4bc73e303645f47de9cfef19dd818a5"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/continuingLifeFiniteMediaBindingOwnedFiles.json",
+          "sha256": "3c9dcdc78f6f0f819ccf74ac33d7b23f9fe496170c57dc37b04ea356bb16d78b"
+        },
+        "files": [
+          "scripts/continuingLifeFiniteMediaBinding-core.mjs",
+          "scripts/continuingLifeFiniteMediaBindingPrepare.mjs",
+          "scripts/continuingLifeFiniteMediaBindingRootRecipe.mjs",
+          "scripts/continuingLifeFiniteMediaBindingSourceProof.mjs",
+          "scripts/continuingLifeFiniteMediaBindingFreeze.mjs",
+          "docs/complete-game/continuingLifeFiniteMediaBindingHandoff.md",
+          "docs/complete-game/continuingLifeFiniteMediaBindingContract.json",
+          "docs/complete-game/continuingLifeFiniteMediaBindingResources.json",
+          "docs/complete-game/continuingLifeFiniteMediaBindingInventory.json",
+          "docs/complete-game/continuingLifeFiniteMediaBindingOwnedFiles.json"
+        ],
+        "sourceOnly": true,
+        "actualGame": false,
+        "actualNativeHumanAcceptance": false
+      }
+    ],
+    "actualAvailableAssets": 100,
+    "actualMaterializedAssets": 91,
+    "actualCanonicalReferences": 9,
+    "packModels": 59,
+    "newBindingModels": 50,
+    "actualSourceCases": 21,
+    "actualArtifactCases": 14,
+    "parserChecks": 10,
+    "atlasPrefixRowsPixelExact": 223,
+    "separateAtlasRows": 229,
+    "fullMapStillsPixelExact": 4,
+    "currentBinding": null,
+    "productionBindingReady": false,
+    "actualSourceApplication": false,
+    "actualCompiled": false,
+    "actualGame": false,
+    "actualPlayback": false,
+    "actualNativeHumanAcceptance": false,
+    "qualifiedNativeHumanOwnerAcceptance": "pending",
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "status": "active",
+    "published": false,
+    "next": "Compose the19 actual native host/save targets after the new six-row source; separately complete the after-ending variant and one-operation observer completion. Close beginner12 before the next heavy game/build.",
+    "event": {
+      "path": ".local/complete-game-evidence/life-media-checkpoint-20261012T1512/event.json",
+      "sha256": "5f0e7bdbb39a7af0304a71e91126ac46e446fd8be0f6cdc1a1582942215129ae"
+    }
+  }
 }

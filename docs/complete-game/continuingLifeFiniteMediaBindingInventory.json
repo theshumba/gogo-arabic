@@ -1,0 +1,61 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/continuingLifeFiniteMediaBinding/actual-freeze-first-tool-terminal.json": {
+      "sha256": "0d6d852a8c0a8da7bb552611e93f296ca451d6a8a7c489507ce66b63d6e9ccb1",
+      "bytes": 565
+    },
+    ".local/continuingLifeFiniteMediaBinding/actual-source-process.json": {
+      "sha256": "48c2a0650fae92f3f362619cc1a1be9d2e71d4480009f726d61c3892e3dfa4b1",
+      "bytes": 808
+    },
+    ".local/continuingLifeFiniteMediaBinding/actual-source-process.json.started.json": {
+      "sha256": "9f273f9f9ca84e8f1e669d6a97f359afc11e8d086d8e1a5349b795ad02144cab",
+      "bytes": 480
+    },
+    ".local/continuingLifeFiniteMediaBinding/actual-source-tool-terminal.json": {
+      "sha256": "67e32abc60511ac35f72018482b72553aead2d8230bbb2bfbd4937b95aac0459",
+      "bytes": 346
+    },
+    ".local/continuingLifeFiniteMediaBinding/actual-source.log": {
+      "sha256": "c3b1e8b219bd2afa98c1c758abe7051ac3ea836f6a80f10acc8903873cdeaa19",
+      "bytes": 192
+    },
+    ".local/continuingLifeFiniteMediaBinding/capacity-first-failure.json": {
+      "sha256": "480fddef13357cfecf981ced28940d9a6deed3d14bee4f81a674faec8d7d3194",
+      "bytes": 415
+    },
+    ".local/continuingLifeFiniteMediaBinding/freeze-proof.json": {
+      "sha256": "116e2656774d9c7c4c8ed3a7013273753c31794fa53d7768a18550f56398cbcc",
+      "bytes": 1605
+    },
+    ".local/continuingLifeFiniteMediaBinding/proof-source-inputs-before-freeze-count-correction.json": {
+      "sha256": "d0512990728084dc224dad965f7915a575683c3fe40d2e11e3d4d916610099f9",
+      "bytes": 981
+    },
+    ".local/continuingLifeFiniteMediaBinding/proof-source-inputs.json": {
+      "sha256": "5a8fc3ad4cc9b7a9b014b1620217773c8706c89e8d8216488778e962caa781fd",
+      "bytes": 1659
+    },
+    ".local/continuingLifeFiniteMediaBinding/proof/observations.json": {
+      "sha256": "a66e9eb2ad0c6004903e67d60e62e69a0cfb7f60b5a6a5a09909f04a942797f4",
+      "bytes": 3008
+    },
+    ".local/continuingLifeFiniteMediaBinding/protected-source-inputs.json": {
+      "sha256": "b4be312d7c280cd1f37c916d008c939e4ffe7b4a7b317ee47252789898dc98d1",
+      "bytes": 41939
+    },
+    ".local/continuingLifeFiniteMediaBinding/reference-blueprint.json": {
+      "sha256": "153e8475e40e62642c1429310a0808f14896e9235c39e63d0e1b98b3a00973de",
+      "bytes": 202212
+    }
+  },
+  "privateCount": 12,
+  "logicalBytes": 254210,
+  "sourceOrMediaCopies": 0,
+  "noFullHostCopied": true,
+  "actualGame": false,
+  "actualPlayback": false,
+  "productionBindingReady": false,
+  "published": false
+}

@@ -1,0 +1,106 @@
+{
+  "sourceOnly": true,
+  "privateFiles": {
+    ".local/continuingLifeFiniteMediaProof/actual-baseline-process.json": {
+      "sha256": "5cdbf5bfc5516e3fed0123d33e894c356724e7af0a1b5bf665a222a10d4c1dc1",
+      "bytes": 802
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-baseline-process.json.started.json": {
+      "sha256": "a07cdcc2303840817e6618829ef2373c6db23ef463104cf07e92b4c6a3ee420a",
+      "bytes": 475
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-baseline-tool-initial.json": {
+      "sha256": "ffe73bbbaa1e9295af7abf0df133d36e9d1cf69241c637cca47695a3a36661b8",
+      "bytes": 325
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-baseline-v2-process.json": {
+      "sha256": "8f2260e265fe52687b1d88fea23992586af8121d0c0b7ee2bfd8f163c6f4419e",
+      "bytes": 806
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-baseline-v2-process.json.started.json": {
+      "sha256": "a5c626d61f43b01e1225246addc0b3b595bcf55f4ee0aa0f7478889ff49e4d93",
+      "bytes": 478
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-baseline-v2-tool-initial.json": {
+      "sha256": "3ddf2974d0ee5302a2ef3b077f3d80feccfcdc4363c978bfebc006ba29884479",
+      "bytes": 325
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-baseline-v2.log": {
+      "sha256": "b9266912a379b55dbce137583dc2e190ef8a6cc1e366fe5fc65084650fae732c",
+      "bytes": 186
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-baseline.log": {
+      "sha256": "5558d913d6e44cdd7a4d7e7c9a236208d3eac22607912c35f562023f769f493d",
+      "bytes": 892
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-readonly-diagnostic0.json": {
+      "sha256": "217c5b52c48b6a88fcced9fa56657e8b984bf569f009a6b142f0fd84e6a02026",
+      "bytes": 374
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-readonly-diagnostic1.json": {
+      "sha256": "ce9df41885782b0c0af8104783567b110794ff019a2f9bea87b3a15680e2de70",
+      "bytes": 330
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-readonly-diagnostic2.json": {
+      "sha256": "ba3a7ed3fba7208cd7ee3db40e546a8a6eb3a35a6d02c7a2d0aed76fd3369373",
+      "bytes": 778
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-readonly-diagnostic3.json": {
+      "sha256": "a4d318e7de8f781af54e8db996e0c5238e21a99ef3d1bb267544e39a294c8636",
+      "bytes": 837
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-source-process.json": {
+      "sha256": "00faf1db10f3de8f42c6ff07097ad63e4f2f517efb0736a9fa6c8225851fd3bd",
+      "bytes": 799
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-source-process.json.started.json": {
+      "sha256": "4f3cfbb6df126eaaca081f794426af372c1c9b8f07f2eebd7c2ef4820c2bef49",
+      "bytes": 471
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-source-tool-initial.json": {
+      "sha256": "13bff4e8a75261ceb4fc32fb26abe72dcda9cd753eb0819b6975432aaf49db9c",
+      "bytes": 323
+    },
+    ".local/continuingLifeFiniteMediaProof/actual-source.log": {
+      "sha256": "a2ccb1292900ed4a5cc339b612263a0101a4797987bfd789788936d6c5b2f397",
+      "bytes": 272
+    },
+    ".local/continuingLifeFiniteMediaProof/freeze-source-proof.json": {
+      "sha256": "13aa5e2161db2d7dc22cd4822919354fa246aae6b8fb23a69cd2738e0899f451",
+      "bytes": 1821
+    },
+    ".local/continuingLifeFiniteMediaProof/protected-before.json": {
+      "sha256": "6c22207df69efba7667be84df6b80052bd16766f66f7d3e87f65854925f43984",
+      "bytes": 62214
+    },
+    ".local/continuingLifeFiniteMediaProof/source-checks/final01/actual-artifact-child.json": {
+      "sha256": "af94ba1a99e7344a99c6777bd8600b6977e3fda40aa95512f608e359037e7df4",
+      "bytes": 904
+    },
+    ".local/continuingLifeFiniteMediaProof/source-checks/final01/artifact-proof.json": {
+      "sha256": "161864c16a60f903b60ce7536c8f29ab7d4c576ee57d6a32c83fa9e99a73fe64",
+      "bytes": 354619
+    },
+    ".local/continuingLifeFiniteMediaProof/source-checks/final01/asset-availability-closure.json": {
+      "sha256": "a6b8566155d07e392c9d16672f1d4981403f0993b78d1d7510e9decf33230979",
+      "bytes": 43128
+    },
+    ".local/continuingLifeFiniteMediaProof/source-checks/final01/observations.json": {
+      "sha256": "7f3e48c25bc3c77bfbc2827763a60889f0ba367ebb0af90c5d7808985cf966cf",
+      "bytes": 3997
+    }
+  },
+  "privateCount": 22,
+  "logicalBytes": 475156,
+  "resourceCount": 100,
+  "resourceBytes": 9022195,
+  "originalNamespaceFilesReadOnly": 102,
+  "protectedInputs": 339,
+  "heavyCopies": 0,
+  "sourceFixturesUnearned": true,
+  "postFreezeToolsAreAppendOnlyUnpinnedRawReceipts": true,
+  "actualGame": false,
+  "actualPlayback": false,
+  "actualNativeHumanAcceptance": false,
+  "published": false
+}
