@@ -1259,7 +1259,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "fac0278830875911819d31905e46e3b72b346412",
+  "currentLocalCheckpoint": "f3d8a8e9d76eafc817a98d918815d7332b235ea3",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -5672,6 +5672,79 @@
     "event": {
       "path": ".local/complete-game-evidence/poststory-functional-cast-checkpoint-20261012T2120Z/event.json",
       "sha256": "239eb6b6f670b7f1d747b5d59f6e743fd51d8362107e1b00aefcf0f5a970e3e9"
+    }
+  },
+  "postStoryHome384Source20261012T2125Z": {
+    "kind": "authored-home-four-room-ordinary-private-source-integration",
+    "sourceCases": 14,
+    "parserChecks": 5,
+    "actualSourceChildPID": 59102,
+    "actualSourceToolID": "5bdd01",
+    "actualSourceExitCode": 0,
+    "homeMaps": 4,
+    "homeRoles": 6,
+    "totalMaps": 384,
+    "totalRoles": 388,
+    "actualSourceAtlasMaterialized": true,
+    "prior382RGBAExact": true,
+    "homeSixAuthoredRGBAExact": true,
+    "normalEndingNativeParentRecipesUnchanged": true,
+    "homeCompilerLayer": {
+      "path": ".local/postStoryHomeCompletePreview/compositions/home-distinct-v1/layer-overlay.json",
+      "sha256": "1ea442e461aca2dee17698a4943c25eab99e4ee9b680b171fb16e6f8492770ef"
+    },
+    "rootActualTwoLayerPreparationToolID": "f2742c",
+    "rootActualTwoLayerPreparationExitCode": 0,
+    "rootActualSourceCases": 18,
+    "rootActualSourceToolID": "20afc1",
+    "rootActualSourceExitCode": 0,
+    "rootParsedSourceModules": 1158,
+    "rootDeclaredPrivateMediaFiles": 7231,
+    "rootDeclaredPrivateMediaBytes": 432697799,
+    "actualCombinedGameCompiled": false,
+    "actualSourceApplied": false,
+    "actualWholeJourney": false,
+    "actualNativeParent": false,
+    "actualNativeInstalled": false,
+    "actualOfflineAcceptance": false,
+    "actualDevelopmentAudioOnly": true,
+    "observedAtUTC": "2026-10-12T21:25:04.194590+00:00",
+    "expectedParentHEAD": "f3d8a8e9d76eafc817a98d918815d7332b235ea3",
+    "packets": [
+      {
+        "key": "postStoryHomeCompletePreview8",
+        "ready": {
+          "path": ".local/postStoryHomeCompletePreview/ready-source-hashes.json",
+          "sha256": "51ca70219457f9c8d9da60526488da1f86f77c056a40ca61fe3a75066d66e572"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/postStoryHomeCompletePreviewOwnedFiles.json",
+          "sha256": "c417db8e6d29adaa22a1b4e01b12bb1274451bf5c248b4bd08924fd86d48643a"
+        },
+        "ownedFiles": 8,
+        "privateFiles": null,
+        "sourceContracts": 14,
+        "parsers": 5,
+        "actualSourceChildPID": 59102,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": true,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": true,
+    "actualNewBrowser": false,
+    "ownerBrowserAndSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/poststory-home384-source-checkpoint-20261012T2125Z/event.json",
+      "sha256": "d766c6c0e501a626f689fff0e1007799eb228342692b283c3115255faf0ab725"
     }
   }
 }

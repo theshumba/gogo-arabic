@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "files": [
+    "scripts/postStoryHomeCompletePreviewCompose.mjs",
+    "scripts/postStoryHomeCompletePreviewMaterialize.mjs",
+    "scripts/postStoryHomeCompletePreview.test.mjs",
+    "scripts/postStoryHomeCompletePreviewRun.mjs",
+    "scripts/postStoryHomeCompletePreviewFreeze.mjs",
+    "docs/complete-game/postStoryHomeCompletePreviewOwnedFiles.json",
+    "docs/complete-game/postStoryHomeCompletePreviewRootRecipe.md",
+    "docs/complete-game/postStoryHomeCompletePreviewHandoff.md"
+  ],
+  "privateNamespace": ".local/postStoryHomeCompletePreview/",
+  "sourceOnly": true,
+  "actualBuild": false,
+  "published": false
+}
