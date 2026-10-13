@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "namespace": "campaignCompleteCloudSource",
+  "sourceOnly": true,
+  "frozen": true,
+  "allowlist": [
+    "scripts/campaignCompleteCloudSourcePrepare.mjs",
+    "scripts/campaignCompleteCloudSourceTemplates.mjs",
+    "scripts/campaignCompleteCloudSourceSeal.mjs",
+    "docs/complete-game/campaignCompleteCloudSourceHandoff.md",
+    "docs/complete-game/campaignCompleteCloudSourceOwnedFiles.json"
+  ],
+  "publicFiles": [
+    {
+      "path": "scripts/campaignCompleteCloudSourcePrepare.mjs",
+      "sha256": "283ca0f2a37c3c9f4129adbe4f79afbdad76387485c06377182faa59344abeb4",
+      "bytes": 26255
+    },
+    {
+      "path": "scripts/campaignCompleteCloudSourceTemplates.mjs",
+      "sha256": "a198233ad2da7a5ec90c60ba065130e586ea2c46b173c7ec1c8608c4f8024b27",
+      "bytes": 17269
+    },
+    {
+      "path": "scripts/campaignCompleteCloudSourceSeal.mjs",
+      "sha256": "676fd6b5d8e5a79deb6514fc92bc798cb6d3b04258026ea7981c0451f217fc29",
+      "bytes": 3049
+    },
+    {
+      "path": "docs/complete-game/campaignCompleteCloudSourceHandoff.md",
+      "sha256": "ee2e754c47c6b56acf3bf284f3e0f9a5819f28e989f4be61c9a60b36f6d32a8f",
+      "bytes": 6543
+    }
+  ],
+  "selfHashExcluded": true,
+  "privatePacket": {
+    "layer": {
+      "path": ".local/campaignCompleteCloudSource/complete384-cloud-v5/layer-overlay.json",
+      "sha256": "07ba41aa31e9dd8fcb5971fb37d3517978a0fed4dfbc031165bc8d32307d9e6a",
+      "bytes": 8500
+    },
+    "descriptor": {
+      "path": ".local/campaignCompleteCloudSource/complete384-cloud-v5/source-descriptor.json",
+      "sha256": "b297b04d089c26a557877a228347d7a125e7dee7f98ea4b31eb94b8ddeaca5a4",
+      "bytes": 4104
+    },
+    "sourceReceipt": {
+      "path": ".local/campaignCompleteCloudSource/complete384-cloud-v5/source-receipt.json",
+      "sha256": "53a8d5063b059a3fbe1cc5d5f145aafc95cc7fdbe61a44e7055ad3472c8ae868",
+      "bytes": 2359382
+    }
+  },
+  "sourceRows": 20,
+  "serverRows": 1,
+  "parentProduct": {
+    "path": ".local/campaignCompletePlayableProduct/builds/complete384-v3-20261013T0000Z/final-product.json",
+    "sha256": "abbb10dece383dc6290528b43a1d43a2db2058881a7fb5c5e012b24b85b7988d"
+  },
+  "registry": {
+    "file": "src/services/campaignCompleteCloudRegistry.json",
+    "path": ".local/campaignCompleteCloudSource/complete384-cloud-v5/source/src/services/campaignCompleteCloudRegistry.json",
+    "sha256": "6fd5695ebef47ff4dfa20d5b7ae8c27ad3aaa553311e28e1f152ee4e530726fd",
+    "fingerprint": "038eaf32593f5e1bc64e4147100b747df29e1ebba139c35b707075d4dcc272ac"
+  },
+  "actualSourceCompilation": true,
+  "testsRun": false,
+  "browserLaunches": 0,
+  "playThroughs": 0,
+  "networkActions": 0,
+  "listeners": 0,
+  "configured": false,
+  "actualCloudService": false,
+  "actualAccount": false,
+  "actualCompanion": false,
+  "actualSecondDevice": false,
+  "playerAcceptance": false,
+  "ownerAcceptance": false,
+  "published": false
+}

@@ -1259,7 +1259,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "63adeb8343c3f1da575ba93a722fc7fec6190b8b",
+  "currentLocalCheckpoint": "f89da290dad49008061d5fe43a50d5009fef13a2",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -6139,5 +6139,63 @@
   },
   "automatedPlaythroughsPaused": true,
   "testsSkippedByUser": true,
-  "activeWorkers": []
+  "activeWorkers": [
+    "complete_controller_access_build",
+    "complete_cloud_source_build",
+    "complete_asset_records_producer"
+  ],
+  "waitingFor": "No disk blocker. Controller, full384 cloud/companion source and exact asset-record construction continue locally. Real hosting/accounts, qualified review, rights clearance and hands-on/offline acceptance remain external or intentionally unrun.",
+  "remainingSystemsSource20261013": {
+    "priorGoalTurn": "progress",
+    "actualControllerSourceCompiled": true,
+    "actualCloudSourceCompiled": true,
+    "actualAssetRecordsBuilt": true,
+    "newFullProductCompiled": false,
+    "nextOrigin": "http://127.0.0.1:3250/",
+    "existing3248ProductPreserved": true,
+    "actualCloudConfigured": false,
+    "unresolvedAssetRecords": 7583,
+    "unresolvedPlaces": 384,
+    "actualPlayerAcceptance": false,
+    "testsSkippedByUser": true,
+    "automatedPlaythroughsPaused": true,
+    "observedAtUTC": "2026-10-13T00:18:53.061115+00:00",
+    "expectedParentHEAD": "f89da290dad49008061d5fe43a50d5009fef13a2",
+    "packets": [
+      {
+        "key": "controller-cloud-rights-origin-source",
+        "ready": {
+          "path": ".local/complete-game-evidence/remaining-systems-source-checkpoint-20261013/ready-adapter.json",
+          "sha256": "7ef5e908c8a8fbd6fdcc21f92466ca6888e36b7680cdd9bf205f8c53a84e96e5"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/remaining-systems-source-checkpoint-20261013/allowlist-adapter.json",
+          "sha256": "3d7b5d692a5377a9c50af426e3e3f473bde697fd227f775c3d34b7bf9df7db78"
+        },
+        "ownedFiles": 18,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": null,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": false,
+    "actualNewBrowser": false,
+    "ownerNormalSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/remaining-systems-source-checkpoint-20261013/saved/event.json",
+      "sha256": "ded54e312747ccbbc51bc8feca39dad39d07e4f68d3902832de5e97063f0534c"
+    }
+  }
 }

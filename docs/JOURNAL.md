@@ -2852,3 +2852,13 @@ The Desktop shortcut opens Firefox. Root opened only the new title, without pres
 Where the story stands: the local source build and entrance exist;37 districts and6 pages retain their earlier controlled acceptance.30 main acceptance pieces and the remaining human, qualified language, rights, cloud, device and owner requirements are still open.
 
 The literal existing-meaning producer finds no exact bilingual join for439 phrase model IDs. All439 remain unresolved with exact source evidence; no translation or runtime change is invented.
+
+### 296. Remaining controls and complete saves get connected
+
+The active goal continues from the actual384-map local product. Read-only source inspection shows that controllers are disabled in its current scene, and its dormant cloud systems reject five meaningful later-game roots. Those implementation gaps can be completed locally.
+
+The controller source now connects native walking, running and one talk perpress, plus reduced-motion bodies and held grips. A separate successor finishes existing menus and choices. The full384 cloud source now provides current public validation, complete transfer/companion calls, interruption hooks and a locked backend candidate, while remaining unconfigured. No shortened save or local fixture is called real cloud service.
+
+An exact asset producer records7583 media and384 places with rights and provenance separately. All remain unresolved for release. A next3250 origin is prepared to preserve the running3248 game and its saves. Independent source progress is saved before one combined compilation; Playwright, suites and automated journeys remain skipped.
+
+Where the story stands: the full goal remains active and unpublished.37 districts and6 pages retain earlier controlled acceptance, with30 main acceptance pieces and the remaining actual-service, language, human, rights, device and owner requirements still open.
