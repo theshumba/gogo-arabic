@@ -1,0 +1,168 @@
+{
+ "screens": {
+  "01-bedroom.png": {
+   "label": "Bedroom, Look Bible version",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "window",
+     "kind": "window",
+     "x": 11.25,
+     "y": 2.19,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "window",
+     "kind": "window",
+     "x": 12.75,
+     "y": 2.19,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "painting of the oasis at home",
+     "kind": "wall picture",
+     "x": 7.69,
+     "y": 2.19,
+     "w": 2.12,
+     "h": 1.5,
+     "note": "readable: palm, house, dune, sun; word shown in the text box when looked at"
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 5.25,
+     "y": 2.38,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "writing desk",
+     "kind": "table",
+     "x": 7.75,
+     "y": 3.62,
+     "w": 1.88,
+     "h": 1.31,
+     "note": ""
+    },
+    {
+     "name": "open book",
+     "kind": "item on desk",
+     "x": 8.25,
+     "y": 3.62,
+     "w": 0.56,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "candle",
+     "kind": "item on desk",
+     "x": 9.12,
+     "y": 3.69,
+     "w": 0.31,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stool",
+     "kind": "chair",
+     "x": 8.25,
+     "y": 5.12,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "bed",
+     "kind": "bed",
+     "x": 13.88,
+     "y": 3.75,
+     "w": 0.88,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "bedside drawers",
+     "kind": "drawers",
+     "x": 12.81,
+     "y": 3.88,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "water jug",
+     "kind": "item on drawers",
+     "x": 12.94,
+     "y": 3.38,
+     "w": 0.5,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "chest",
+     "kind": "chest",
+     "x": 13.81,
+     "y": 5.88,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "small plant",
+     "kind": "plant",
+     "x": 10.25,
+     "y": 3.75,
+     "w": 1.0,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "rug",
+     "kind": "rug",
+     "x": 8.5,
+     "y": 6.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "potted tree",
+     "kind": "plant",
+     "x": 5.38,
+     "y": 7.88,
+     "w": 0.81,
+     "h": 1.56,
+     "note": ""
+    },
+    {
+     "name": "stairs down",
+     "kind": "exit",
+     "x": 13.5,
+     "y": 8.38,
+     "w": 1.25,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amal",
+     "kind": "person",
+     "x": 7.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  }
+ }
+}
