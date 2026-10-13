@@ -1,0 +1,824 @@
+[
+  {
+    "file": "01-oasis-overview.png",
+    "label": "The Oasis · six connected districts",
+    "group": "Overview",
+    "view": "Overview",
+    "width": 1440,
+    "height": 896,
+    "zoom": 2,
+    "nativeWidth": 720,
+    "nativeHeight": 448,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "Opus-style symbolic cartography matching the six district layouts and water channels.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "02-village-full.png",
+    "label": "Palm Village · full district",
+    "group": "Palm Village",
+    "view": "Full district",
+    "width": 1152,
+    "height": 768,
+    "zoom": 1,
+    "nativeWidth": 1152,
+    "nativeHeight": 768,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "72 × 48 squares at 1×. Romestead-style walled courtyards, tall date palms and one pixel scale throughout.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "03-village-phone.png",
+    "label": "Palm Village · phone",
+    "group": "Palm Village",
+    "view": "Phone",
+    "width": 704,
+    "height": 384,
+    "zoom": 2,
+    "nativeWidth": 352,
+    "nativeHeight": 192,
+    "camera": [
+      336,
+      320
+    ],
+    "caption": "Same player position and camera centre (22 × 12 squares at 2×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "04-village-laptop.png",
+    "label": "Palm Village · laptop",
+    "group": "Palm Village",
+    "view": "Laptop",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      272,
+      264
+    ],
+    "caption": "Same player position and camera centre (30 × 19 squares at 3×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "05-village-monitor.png",
+    "label": "Palm Village · monitor",
+    "group": "Palm Village",
+    "view": "Monitor",
+    "width": 2560,
+    "height": 1408,
+    "zoom": 4,
+    "nativeWidth": 640,
+    "nativeHeight": 352,
+    "camera": [
+      192,
+      240
+    ],
+    "caption": "Same player position and camera centre (40 × 22 squares at 4×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "06-village-moment-1.png",
+    "label": "Coming home to Palm Village",
+    "group": "Palm Village",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      192,
+      232
+    ],
+    "caption": "Umm Amal welcomes Amal at the blue house threshold, with the shared well and Fatima’s shop in view.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "07-village-moment-2.png",
+    "label": "First word at the village well",
+    "group": "Palm Village",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      256,
+      248
+    ],
+    "caption": "Sound-first presentation for a learner who cannot read Arabic yet, with verified Quran 21:30 root tag.",
+    "overlay": {
+      "type": "beginner",
+      "id": "water_1",
+      "title": "Look at the water first. Then hear its name.",
+      "action": "Next: connect the sound to the water · Quran 21:30 root tag",
+      "status": "Heard at the well · not yet tested",
+      "arabic": "مَاءٌ",
+      "english": "water",
+      "pronunciation": "maa'",
+      "source": "src/data/vocabulary.json#water_1"
+    },
+    "evening": false
+  },
+  {
+    "file": "08-village-interior.png",
+    "label": "Palm Village · interior",
+    "group": "Palm Village",
+    "view": "Interior",
+    "width": 1280,
+    "height": 768,
+    "zoom": 4,
+    "nativeWidth": 320,
+    "nativeHeight": 192,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "Built to the 13 Oct 2026 Look Bible: 3-row patterned wall, frieze, wainscot, arched window light and furniture sized to the 16×24 person.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "09-groves-full.png",
+    "label": "Palm Groves · full district",
+    "group": "Palm Groves",
+    "view": "Full district",
+    "width": 1152,
+    "height": 768,
+    "zoom": 1,
+    "nativeWidth": 1152,
+    "nativeHeight": 768,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "72 × 48 squares at 1×. Romestead-style walled courtyards, tall date palms and one pixel scale throughout.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "10-groves-phone.png",
+    "label": "Palm Groves · phone",
+    "group": "Palm Groves",
+    "view": "Phone",
+    "width": 704,
+    "height": 384,
+    "zoom": 2,
+    "nativeWidth": 352,
+    "nativeHeight": 192,
+    "camera": [
+      432,
+      256
+    ],
+    "caption": "Same player position and camera centre (22 × 12 squares at 2×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "11-groves-laptop.png",
+    "label": "Palm Groves · laptop",
+    "group": "Palm Groves",
+    "view": "Laptop",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      368,
+      200
+    ],
+    "caption": "Same player position and camera centre (30 × 19 squares at 3×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "12-groves-monitor.png",
+    "label": "Palm Groves · monitor",
+    "group": "Palm Groves",
+    "view": "Monitor",
+    "width": 2560,
+    "height": 1408,
+    "zoom": 4,
+    "nativeWidth": 640,
+    "nativeHeight": 352,
+    "camera": [
+      288,
+      176
+    ],
+    "caption": "Same player position and camera centre (40 × 22 squares at 4×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "13-groves-moment-1.png",
+    "label": "Sorting the date harvest",
+    "group": "Palm Groves",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      48,
+      344
+    ],
+    "caption": "Picked dates move from woven basket to sorting tray to crate and waiting cart under the tall palms.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "14-groves-moment-2.png",
+    "label": "Opening the falaj sluice gate",
+    "group": "Palm Groves",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      320,
+      168
+    ],
+    "caption": "Omar and Salim direct water from the settling basin through the stone-lined channel to the young palms.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "15-groves-interior.png",
+    "label": "Palm Groves · interior",
+    "group": "Palm Groves",
+    "view": "Interior",
+    "width": 1152,
+    "height": 768,
+    "zoom": 3,
+    "nativeWidth": 384,
+    "nativeHeight": 256,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "Built to the 13 Oct 2026 Look Bible: 3-row patterned wall, frieze, wainscot, arched window light and furniture sized to the 16×24 person.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "16-spring-full.png",
+    "label": "The Spring · full district",
+    "group": "The Spring",
+    "view": "Full district",
+    "width": 1024,
+    "height": 768,
+    "zoom": 1,
+    "nativeWidth": 1024,
+    "nativeHeight": 768,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "64 × 48 squares at 1×. Romestead-style walled courtyards, tall date palms and one pixel scale throughout.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "17-spring-phone.png",
+    "label": "The Spring · phone",
+    "group": "The Spring",
+    "view": "Phone",
+    "width": 704,
+    "height": 384,
+    "zoom": 2,
+    "nativeWidth": 352,
+    "nativeHeight": 192,
+    "camera": [
+      480,
+      240
+    ],
+    "caption": "Same player position and camera centre (22 × 12 squares at 2×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "18-spring-laptop.png",
+    "label": "The Spring · laptop",
+    "group": "The Spring",
+    "view": "Laptop",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      416,
+      184
+    ],
+    "caption": "Same player position and camera centre (30 × 19 squares at 3×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "19-spring-monitor.png",
+    "label": "The Spring · monitor",
+    "group": "The Spring",
+    "view": "Monitor",
+    "width": 2560,
+    "height": 1408,
+    "zoom": 4,
+    "nativeWidth": 640,
+    "nativeHeight": 352,
+    "camera": [
+      336,
+      160
+    ],
+    "caption": "Same player position and camera centre (40 × 22 squares at 4×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "20-spring-moment-1.png",
+    "label": "The dry stone route behind the falls",
+    "group": "The Spring",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      448,
+      152
+    ],
+    "caption": "Carved stone steps and a timber bridge lead safely to the cave mouth beside the double waterfall.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "21-spring-moment-2.png",
+    "label": "Khadija’s sanctuary and herb garden",
+    "group": "The Spring",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      480,
+      464
+    ],
+    "caption": "Khadija and Halima prepare mountain herbs on a raised stone terrace beside the reed pool.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "22-spring-interior.png",
+    "label": "The Spring · interior",
+    "group": "The Spring",
+    "view": "Interior",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "Built to the 13 Oct 2026 Look Bible: 3-row patterned wall, frieze, wainscot, arched window light and furniture sized to the 16×24 person.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "23-souk-full.png",
+    "label": "The Souk · full district",
+    "group": "The Souk",
+    "view": "Full district",
+    "width": 1152,
+    "height": 768,
+    "zoom": 1,
+    "nativeWidth": 1152,
+    "nativeHeight": 768,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "72 × 48 squares at 1×. Romestead-style walled courtyards, tall date palms and one pixel scale throughout.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "24-souk-phone.png",
+    "label": "The Souk · phone",
+    "group": "The Souk",
+    "view": "Phone",
+    "width": 704,
+    "height": 384,
+    "zoom": 2,
+    "nativeWidth": 352,
+    "nativeHeight": 192,
+    "camera": [
+      384,
+      304
+    ],
+    "caption": "Same player position and camera centre (22 × 12 squares at 2×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "25-souk-laptop.png",
+    "label": "The Souk · laptop",
+    "group": "The Souk",
+    "view": "Laptop",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      320,
+      248
+    ],
+    "caption": "Same player position and camera centre (30 × 19 squares at 3×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "26-souk-monitor.png",
+    "label": "The Souk · monitor",
+    "group": "The Souk",
+    "view": "Monitor",
+    "width": 2560,
+    "height": 1408,
+    "zoom": 4,
+    "nativeWidth": 640,
+    "nativeHeight": 352,
+    "camera": [
+      240,
+      224
+    ],
+    "caption": "Same player position and camera centre (40 × 22 squares at 4×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "27-souk-moment-1.png",
+    "label": "Fresh bread at Noor’s counter",
+    "group": "The Souk",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      80,
+      232
+    ],
+    "caption": "A properly scaled 8 × 5 loaf rests in Amal’s hand while Noor and Saeed work the bakery counter and clay oven.",
+    "overlay": {
+      "type": "word",
+      "id": "bread_1",
+      "title": "Noor hands over warm bread for the road.",
+      "action": "Next: carry the loaf to Captain Rashid’s caravan",
+      "status": "Met in the Souk · practise to unlock recall",
+      "arabic": "خُبْزٌ",
+      "english": "bread",
+      "pronunciation": "khubz",
+      "source": "src/data/vocabulary.json#bread_1"
+    },
+    "evening": false
+  },
+  {
+    "file": "28-souk-moment-2.png",
+    "label": "The last batch at dusk",
+    "group": "The Souk",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      80,
+      232
+    ],
+    "caption": "Evening falls over the Souk: the clay bread oven and crossbar post lanterns cast warm pools of light.",
+    "overlay": null,
+    "evening": true
+  },
+  {
+    "file": "29-souk-interior.png",
+    "label": "The Souk · interior",
+    "group": "The Souk",
+    "view": "Interior",
+    "width": 1152,
+    "height": 768,
+    "zoom": 3,
+    "nativeWidth": 384,
+    "nativeHeight": 256,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "Built to the 13 Oct 2026 Look Bible: 3-row patterned wall, frieze, wainscot, arched window light and furniture sized to the 16×24 person.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "30-scholars-full.png",
+    "label": "Scholars’ Quarter · full district",
+    "group": "Scholars’ Quarter",
+    "view": "Full district",
+    "width": 1152,
+    "height": 768,
+    "zoom": 1,
+    "nativeWidth": 1152,
+    "nativeHeight": 768,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "72 × 48 squares at 1×. Romestead-style walled courtyards, tall date palms and one pixel scale throughout.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "31-scholars-phone.png",
+    "label": "Scholars’ Quarter · phone",
+    "group": "Scholars’ Quarter",
+    "view": "Phone",
+    "width": 704,
+    "height": 384,
+    "zoom": 2,
+    "nativeWidth": 352,
+    "nativeHeight": 192,
+    "camera": [
+      384,
+      240
+    ],
+    "caption": "Same player position and camera centre (22 × 12 squares at 2×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "32-scholars-laptop.png",
+    "label": "Scholars’ Quarter · laptop",
+    "group": "Scholars’ Quarter",
+    "view": "Laptop",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      320,
+      184
+    ],
+    "caption": "Same player position and camera centre (30 × 19 squares at 3×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "33-scholars-monitor.png",
+    "label": "Scholars’ Quarter · monitor",
+    "group": "Scholars’ Quarter",
+    "view": "Monitor",
+    "width": 2560,
+    "height": 1408,
+    "zoom": 4,
+    "nativeWidth": 640,
+    "nativeHeight": 352,
+    "camera": [
+      240,
+      160
+    ],
+    "caption": "Same player position and camera centre (40 × 22 squares at 4×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "34-scholars-moment-1.png",
+    "label": "A book in its place",
+    "group": "Scholars’ Quarter",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      80,
+      392
+    ],
+    "caption": "A complete vowelled Classical Arabic sentence belongs to the visible book and scholar in the garden court.",
+    "overlay": {
+      "type": "sentence",
+      "id": "small_1",
+      "title": "Ibrahim points out the vowelled manuscript on the reading table.",
+      "action": "Next: read word by word from right to left",
+      "status": "Contextual sentence · full harakat",
+      "arabic": "هٰذَا كِتَابٌ صَغِيرٌ",
+      "english": "This is a small book",
+      "pronunciation": "haadha kitaabun saghiir",
+      "source": "src/data/vocabulary.json#small_1"
+    },
+    "evening": false
+  },
+  {
+    "file": "35-scholars-moment-2.png",
+    "label": "Studying herbs and letters in the court",
+    "group": "Scholars’ Quarter",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      224,
+      456
+    ],
+    "caption": "Students gather between the mosque fountain, the hedged reading terrace and the library entrance.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "36-scholars-interior.png",
+    "label": "Scholars’ Quarter · interior",
+    "group": "Scholars’ Quarter",
+    "view": "Interior",
+    "width": 1248,
+    "height": 816,
+    "zoom": 3,
+    "nativeWidth": 416,
+    "nativeHeight": 272,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "Built to the 13 Oct 2026 Look Bible: 3-row patterned wall, frieze, wainscot, arched window light and furniture sized to the 16×24 person.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "37-caravan-full.png",
+    "label": "Caravan Road · full district",
+    "group": "Caravan Road",
+    "view": "Full district",
+    "width": 1408,
+    "height": 768,
+    "zoom": 1,
+    "nativeWidth": 1408,
+    "nativeHeight": 768,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "88 × 48 squares at 1×. Romestead-style walled courtyards, tall date palms and one pixel scale throughout.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "38-caravan-phone.png",
+    "label": "Caravan Road · phone",
+    "group": "Caravan Road",
+    "view": "Phone",
+    "width": 704,
+    "height": 384,
+    "zoom": 2,
+    "nativeWidth": 352,
+    "nativeHeight": 192,
+    "camera": [
+      416,
+      272
+    ],
+    "caption": "Same player position and camera centre (22 × 12 squares at 2×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "39-caravan-laptop.png",
+    "label": "Caravan Road · laptop",
+    "group": "Caravan Road",
+    "view": "Laptop",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      352,
+      216
+    ],
+    "caption": "Same player position and camera centre (30 × 19 squares at 3×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "40-caravan-monitor.png",
+    "label": "Caravan Road · monitor",
+    "group": "Caravan Road",
+    "view": "Monitor",
+    "width": 2560,
+    "height": 1408,
+    "zoom": 4,
+    "nativeWidth": 640,
+    "nativeHeight": 352,
+    "camera": [
+      272,
+      192
+    ],
+    "caption": "Same player position and camera centre (40 × 22 squares at 4×). Larger screens reveal more of the world.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "41-caravan-moment-1.png",
+    "label": "Ready to depart at the Caravan Gate",
+    "group": "Caravan Road",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      352,
+      168
+    ],
+    "caption": "Captain Rashid, loaded carts and rested camels face the twin waystones and stone departure arch.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "42-caravan-moment-2.png",
+    "label": "Steps down to the old fort cellar",
+    "group": "Caravan Road",
+    "view": "Moment",
+    "width": 1440,
+    "height": 912,
+    "zoom": 3,
+    "nativeWidth": 480,
+    "nativeHeight": 304,
+    "camera": [
+      896,
+      168
+    ],
+    "caption": "A clear sandstone track leads onto the raised fort plateau and down the recessed cellar stairway.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "43-caravan-interior.png",
+    "label": "Caravan Road · interior",
+    "group": "Caravan Road",
+    "view": "Interior",
+    "width": 1056,
+    "height": 768,
+    "zoom": 3,
+    "nativeWidth": 352,
+    "nativeHeight": 256,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "Built to the 13 Oct 2026 Look Bible: 3-row patterned wall, frieze, wainscot, arched window light and furniture sized to the 16×24 person.",
+    "overlay": null,
+    "evening": false
+  },
+  {
+    "file": "44-oasis-cast.png",
+    "label": "The people of the Oasis · 24 cast members",
+    "group": "Cast",
+    "view": "Cast",
+    "width": 2112,
+    "height": 1488,
+    "zoom": 3,
+    "nativeWidth": 704,
+    "nativeHeight": 496,
+    "camera": [
+      0,
+      0
+    ],
+    "caption": "All 24 distinct hand-authored 16×24 faceless people used across the Oasis districts and interiors.",
+    "overlay": null,
+    "evening": false
+  }
+]
