@@ -22,6 +22,10 @@ The feeling of the DS-era Pokémon games he grew up with (Platinum's opening abo
 4. **Review every still by eye before showing it.** Look for: trees or props standing in water, people hidden behind stalls, wells or other people, speech balloons cut off by the screen edge or overlapping props, the text box covering the thing the screen is about, and targets or tap markers on solid objects.
 5. **Only then change the game,** following `docs/REBUILD-PLAN.md`.
 
+## Proportion (Melusi, 13 Oct 2026)
+
+He rejected a bedroom where the Kenmi bed was too short for the person and the jug and candle were huge on a tiny desk: "how could her body fit in that bed?" Every piece of furniture is checked against the 16x24 person before use (bed about 26x40 so she fits lying down, desk about 38x26, small items 3 to 9 px at true scale), and items sit on their furniture's top surface. Kenmi beds fail this check. Room shells follow Pokémon HGSS and Platinum: a tall 3-row patterned wall with a frieze and wainscot, furniture backed against the wall line, arched windows with floor light, stairs as a railed hole in the floor. The Look Bible is at `~/Desktop/Gogo-Look-Check-2026-10-13/LOOK-BIBLE.md`; the builder is `docs/stills-look-bible/build.py`.
+
 ## Characters
 
 - Hand-author them as pixel grids in `docs/stills/sprites.py` (one letter per pixel, palette per person). Do not resize large drawings or stamp blocks on heads; that caused the mixed pixel sizes.
