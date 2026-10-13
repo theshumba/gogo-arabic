@@ -12,7 +12,7 @@ export function createCampaignCompleteControllerAccess(scene) {
   const releaseRun = () => {
     if (!runOwned && !pendingRunRelease) return;
     pendingRunRelease = true;
-    if (scene.worldStreamingBusy || scene.worldStreamingDisposed || scene.postStoryLoading && !scene.map) return;
+    if (scene.worldEntryPending || scene.placeTransition?.blocksInput || scene.worldStreamingBusy || scene.worldStreamingDisposed || scene.postStoryLoading && !scene.map) return;
     scene.commandHandler({ command: 'walk' });
     runOwned = false; pendingRunRelease = false;
   };
@@ -42,7 +42,7 @@ export function createCampaignCompleteControllerAccess(scene) {
     sample() {
       if (closed) return neutral();
       if (pendingRunRelease) releaseRun();
-      if (window.__GOGO_CAMPAIGN_CONTROLLER_MENU_V1__?.blocksWorld() || !focused || document.hidden || !scene.walker || scene.loadFailed || scene.frozen || scene.worldStreamingBusy || scene.worldStreamingDisposed || scene.postStoryLoading) {
+      if (window.__GOGO_CAMPAIGN_CONTROLLER_MENU_V1__?.blocksWorld() || !focused || document.hidden || !scene.walker || scene.loadFailed || scene.frozen || scene.worldEntryPending || scene.placeTransition?.blocksInput || scene.worldStreamingBusy || scene.worldStreamingDisposed || scene.postStoryLoading) {
         reset(); return neutral();
       }
       const pads = plugin?.getAll().filter(pad => pad.connected) || [];

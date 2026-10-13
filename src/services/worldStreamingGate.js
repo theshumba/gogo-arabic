@@ -11,6 +11,7 @@ export function createWorldStreamingGate({
   validate,
   commit,
   rollback,
+  beforeDraw,
   onStatus = () => {},
 }) {
   let revision = 0,
@@ -98,6 +99,16 @@ export function createWorldStreamingGate({
             throw Error('Journey or pose changed while media loaded');
           cache.pin(token, receipt.keys);
           newPinned = true;
+          if (beforeDraw) {
+            await worldStreamingAbortable(beforeDraw(scene, id, { signal: controller.signal }), controller.signal);
+            // Presentation is asynchronous too. Recheck the same access and
+            // previous-place guarantees before replacing anything visible.
+            if (controller.signal.aborted || epoch !== revision || destroyed ||
+              !canEnter(id, context()) || context() !== original.context ||
+              scene.map?.id !== original.map ||
+              JSON.stringify(scene.walker?.position) !== JSON.stringify(original.position))
+              throw Error('Journey or pose changed during the room transition');
+          }
           drawn = true;
           const outcome = draw(scene, id, position);
           validate(scene, receipt);

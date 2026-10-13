@@ -83,6 +83,8 @@ import { SOUK_MAP_IDS } from '../../data/oasis/soukPlaces.js';
 import Phaser from 'phaser';
 import { OPENING_PLACEMENTS, getOpeningMap, openingBlocked } from '../../data/opening/placements.js';
 import { NativeGridWalker, GRID_DIRECTIONS } from '../systems/NativeGridWalker.js';
+import { createOpeningLifeStamp } from '../systems/OpeningLifeStamp.js';
+import { createOpeningPlaceTransition } from '../systems/OpeningPlaceTransition.js';
 import { store } from '../../store/store.js';
 import { DEMO_OPENING_DEFAULT, setDemoOpeningPosition } from '../../store/slices/demoSlice.js';
 import { EventBus } from '../../utils/eventBus.js';
@@ -111,7 +113,12 @@ export class OpeningScene extends Phaser.Scene {
   create() {
     if (this.loadFailed) return;
     this.worldStreamingDisposed=false;
+    this.worldEntryPending=false;this.worldEntryRevision=0;
+    this.motionQuery=window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.lifeStampFor=createOpeningLifeStamp();
+    this.placeTransition=createOpeningPlaceTransition(this,()=>Boolean(store.getState().settings.reducedMotion||this.motionQuery.matches),OPENING_PLACEMENTS.palette.void);
     this.worldStreaming=createCampaignStreamingCompletePreview(this,{
+      beforeDraw:(_scene,id,options)=>this.placeTransition.beforeDraw(id,options),
       canEnter:id=>Boolean(OPENING_PLACEMENTS.maps[id])&&!(!professionDepthCompletePreviewWarpAllowed(this,id,store.getState(),{demo:IS_DEMO}))&&!(!postStoryDestinationAllowed(store.getState(),id,IS_DEMO))&&!(!coastalPlayerIntegrationDestinationAllowed(store.getState(),id,IS_DEMO)),
       context:()=>JSON.stringify({mode:IS_DEMO?'demo':'normal',profile:this.openingSave.profile,facts:this.openingSave.facts,ending:store.getState().oasisJourney.campaign,leafRevisions:Object.entries(store.getState().oasisJourney).map(([key,value])=>[key,value?.revision??value?.main?.revision??null]),profession:store.getState().professionDepth?.revision,focus:store.getState().focusJourneys?.revision}),
       project:id=>this.campaignStreamingProject(id),
@@ -128,6 +135,7 @@ export class OpeningScene extends Phaser.Scene {
       if(command==='freeze'||command==='travel')this.controllerAccess?.reset();
       if(this.worldStreamingBusy&&(command==='close'||command==='freeze')){this.worldStreamingResumeFrozen=command==='freeze';return;}
       if(this.worldStreamingBusy&&command!=='travel')return;
+      if((this.worldEntryPending||this.placeTransition.blocksInput)&&!['close','freeze','travel'].includes(command))return;
       if(command==='profession-depth-guide'){this.frozen=false;this.lastInteraction=null;professionDepthCompletePreviewGuide(this,path,professionDepthCompletePreviewPlayer(store.getState(),{demo:IS_DEMO}).professionDepth);return;}
       if(this.postStoryLoading&&!this.map&&['close','freeze','talk','run','walk'].includes(command))return;
       if (command === 'close') { this.campaignStreamingRefreshFailureStamp=null;this.frozen = false; this.lastInteraction = null; this.refreshFacts(); this.refreshLife(); }
@@ -273,7 +281,10 @@ export class OpeningScene extends Phaser.Scene {
     return map;
   }
   enter(id,position) {
-    return this.worldStreaming.gate.enter(this,id,position).catch(error=>{if(!this.worldStreamingDisposed)EventBus.emit(EVENTS.OPENING_LOAD_FAILED,{message:error.message+'. Your previous place and progress are retained.'});return false;});
+    const revision=++this.worldEntryRevision;
+    this.worldEntryPending=true;
+    this.controllerAccess?.reset();
+    return this.worldStreaming.gate.enter(this,id,position).catch(error=>{if(!this.worldStreamingDisposed)EventBus.emit(EVENTS.OPENING_LOAD_FAILED,{message:error.message+'. Your previous place and progress are retained.'});return false;}).finally(()=>{if(revision===this.worldEntryRevision)this.worldEntryPending=false;});
   }
   createPeople(map) {
     for (const art of this.peopleArts.values()) art.destroy();
@@ -293,7 +304,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawCampPeople() {
     if(!BEDOUIN_WELCOME_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     for(const person of this.map.people){
       const d=this.presentationDisplay(this.campWorkers?.display(person.id,this.map.id)||{x:person.x,y:person.y,dir:person.dir,frame:0});
       const art=this.peopleArts.get(person.id);if(!art)continue;
@@ -304,7 +315,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawMountainPassPeople() {
     if(!MOUNTAIN_PASS_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     this.passBookArt?.setVisible(false);
     for(const person of this.map.people){
       const d=(person.id===MOUNTAIN_PASS_GUIDE.person&&this.passGuide?.displayGuide(this.map.id))||person,art=this.peopleArts.get(person.id);if(!art)continue;
@@ -316,7 +327,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawMountainShelterPeople() {
     if(!MOUNTAIN_SHELTER_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     for(const [role,cargo] of this.shelterCargoArts||[])cargo.setVisible(false);
     for(const person of this.map.people){
       const role=Object.keys(MOUNTAIN_SHELTER_ACTORS).find(role=>MOUNTAIN_SHELTER_ACTORS[role].person===person.id);
@@ -330,7 +341,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawMountainWeatherPeople() {
     if(!MOUNTAIN_WEATHER_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     for(const [role,cargo] of this.weatherCargoArts||[])cargo.setVisible(false);
     for(const person of this.map.people){
       const role=Object.keys(MOUNTAIN_WEATHER_ACTORS).find(role=>MOUNTAIN_WEATHER_ACTORS[role].person===person.id);
@@ -344,7 +355,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawMountainHearthPeople() {
     if(!MOUNTAIN_HEARTH_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     for(const [role,cargo] of this.hearthCargoArts||[])cargo.setVisible(false);
     for(const person of this.map.people){
       const role=Object.keys(MOUNTAIN_HEARTH_ACTORS).find(role=>MOUNTAIN_HEARTH_ACTORS[role].person===person.id);
@@ -358,7 +369,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawMountainHealerPeople() {
     if(!MOUNTAIN_HEALER_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     const work=store.getState().oasisJourney.mountainHealer.work;
     const carrier=this.map.people.find(p=>p.id===MOUNTAIN_HEALER_ACTORS.steward.person);
     this.healerTowelArt?.setVisible(Boolean(carrier&&work.towel.carried));
@@ -373,7 +384,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawMountainArrivalPeople() {
     if(!MOUNTAIN_ARRIVAL_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     for(const person of this.map.people){
       const d=person.id==='ridgekamaltraveller'?(this.arrivalTraveller?.displayTraveller(this.map.id)||person):person,art=this.peopleArts.get(person.id);if(!art)continue;
       const pose=person.poseAsset,frame=pose?undefined:OPENING_PLACEMENTS.peopleRows.indexOf(person.look)*16+directionRows[d.dir]*4+(reduced?0:d.frame||0);
@@ -382,7 +393,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawDepartureWork() {
     if(!BEDOUIN_DEPARTURE_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     const work=store.getState().oasisJourney.campDeparture.work;
     const person=this.map.people.find(p=>p.id==='muradcompanion');
     const pose=person&&(this.departureCompanion?.displayCompanion(this.map.id)||{...person,frame:0});
@@ -397,7 +408,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawStarsPeople() {
     if(!BEDOUIN_STARS_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     for(const person of this.map.people){
       const d=person.id==='mahdiguide'?this.starsGuide?.displayGuide(this.map.id)||{...person,frame:0}:{...person,frame:0};
       const x=Math.round(d.x*16),y=Math.round(d.y*16)-8;
@@ -407,7 +418,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawStoriesPeople() {
     if(!BEDOUIN_STORIES_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     for(const person of this.map.people){
       const d=this.storiesWorkers?.displayActor(person.id,this.map.id)||{...person,frame:0};
       const x=Math.round(d.x*16),y=Math.round(d.y*16)-8;
@@ -417,7 +428,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawWeaversWork() {
     if(!BEDOUIN_WEAVERS_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     const person=this.map.people.find(p=>p.id==='haniyaweaver');
     const d=person&&(this.weaversWorkers?.displayWorker(this.map.id)||{...person,frame:0,poseFrame:0});
     this.weaversCargoArt?.setVisible(Boolean(d?.carryAsset));
@@ -429,7 +440,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   drawHerdsWork() {
     if(!BEDOUIN_HERDS_IDS[this.map?.id])return;
-    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced=store.getState().settings.reducedMotion||this.motionQuery.matches;
     const person=this.map.people.find(p=>p.id==='sahlaherder');
     const d=person&&(this.herdsWorkers?.displayWorker(this.map.id)||{...person,frame:0});
     this.herdsFeedArt?.setVisible(Boolean(d?.carryAsset));
@@ -459,8 +470,8 @@ export class OpeningScene extends Phaser.Scene {
   }
   refreshLife() {
     if (!this.map) return;
-    const life = store.getState().oasisLife, town = life.town;
-    const stamp = JSON.stringify([professionDepthCompletePreviewPlayer(store.getState(),{demo:IS_DEMO}).professionDepth.revision,town && [town.phase, town.stock, town.channelRepaired, town.deliveries, town.lastDeliveryDay, Math.floor(town.minute / 60), householdBreadServed(town, life.deliveryMinute)], store.getState().villageLife, store.getState().oasisJourney,store.getState().storyConnection]);
+    const state=store.getState(), life=state.oasisLife, town=life.town;
+    const stamp=this.lifeStampFor(state,professionDepthCompletePreviewPlayer(state,{demo:IS_DEMO}).professionDepth.revision,town&&householdBreadServed(town,life.deliveryMinute));
     if (stamp === this.lifeStamp) return;
     if(stamp===this.campaignStreamingRefreshFailureStamp)return;
     const professionDepthParentupdated = getOpeningMap(this.map.id, this.openingSave.facts, life, store.getState().villageLife, store.getState().oasisJourney);
@@ -486,7 +497,7 @@ export class OpeningScene extends Phaser.Scene {
     this.drawPlayer();
   }
   presentationDisplay(display) {
-    return campaignCompletePresentationDisplay(display, Boolean(store.getState().settings.reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches));
+    return campaignCompletePresentationDisplay(display, Boolean(store.getState().settings.reducedMotion || this.motionQuery.matches));
   }
   drawPlayer() {
     this.storyConnectionParty?.draw();
@@ -603,7 +614,7 @@ export class OpeningScene extends Phaser.Scene {
     } else this.enter(target.warp.to, { x: target.warp.x, y: target.warp.y, dir: target.warp.dir });
   }
   tap(x, y) {
-    if (this.frozen || this.walker.motion) return;
+    if (this.frozen || this.worldEntryPending || this.worldStreamingBusy || this.placeTransition.blocksInput || !this.walker || this.walker.motion) return;
     const target = this.targetAt(x, y);
     const position = this.walker.position;
     const avoidOtherDoors = (tx,ty) => this.map.interactions.some((item) => item.warp && !item.locked && item.id !== target?.id && item.x === tx && item.y === ty);
@@ -627,17 +638,17 @@ export class OpeningScene extends Phaser.Scene {
     }
   }
   talk() {
-    if (this.frozen || this.walker.motion) return;
+    if (this.frozen || this.worldEntryPending || this.worldStreamingBusy || this.placeTransition.blocksInput || !this.walker || this.walker.motion) return;
     const { x, y, dir } = this.walker.position, [dx, dy] = GRID_DIRECTIONS[dir];
     const target = this.targetAt(x + dx, y + dy);
     if (target) this.interact(target);
   }
   update(_time, delta) {
-    if(!document.hidden)this.storyConnectionParty?.tick(delta);
     const controller=this.controllerAccess?.sample()||{direction:null,talkPressed:false};
-    if(this.worldStreamingBusy||this.worldStreamingDisposed)return;
+    if(this.worldStreamingBusy||this.worldEntryPending||this.worldStreamingDisposed||this.placeTransition.blocksInput||document.hidden)return;
     if (!this.walker || this.loadFailed || this.postStoryLoading) return;
-    for (const item of this.map.sprites.filter((p) => p.animated)) this.objectArts.get(item.id)?.setFrame(store.getState().settings.reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : this.presentationDisplay({frame:Math.floor(_time / (item.frameMs || 240)) % item.frames}).frame);
+    this.storyConnectionParty?.tick(delta);
+    for (const item of this.map.sprites.filter((p) => p.animated)) this.objectArts.get(item.id)?.setFrame(store.getState().settings.reducedMotion || this.motionQuery.matches ? 0 : this.presentationDisplay({frame:Math.floor(_time / (item.frameMs || 240)) % item.frames}).frame);
     if (this.frozen) { this.refreshLife(); this.drawMountainPassPeople(); this.drawMountainShelterPeople(); this.drawMountainWeatherPeople(); this.drawMountainHearthPeople(); this.drawMountainHealerPeople(); this.drawMountainArrivalPeople(); this.drawDepartureWork(); this.drawStarsPeople(); this.drawStoriesPeople(); this.drawWeaversWork(); this.drawHerdsWork(); this.drawPlayer(); return; }
     if (!document.hidden) this.timeSystem.update(_time, Math.min(delta, 50));
     const state=store.getState();
@@ -658,6 +669,7 @@ export class OpeningScene extends Phaser.Scene {
     if(!document.hidden)this.arrivalTraveller?.tick(delta);
     if(!document.hidden)this.departureCompanion?.tick(delta);
     this.refreshLife();
+    if(this.worldEntryPending||this.worldStreamingBusy||this.worldStreamingDisposed)return;
     let direction = null;
     if (this.keys.UP.isDown || this.keys.W.isDown) direction = 'up';
     else if (this.keys.DOWN.isDown || this.keys.S.isDown) direction = 'down';
@@ -665,7 +677,10 @@ export class OpeningScene extends Phaser.Scene {
     else if (this.keys.RIGHT.isDown || this.keys.D.isDown) direction = 'right';
     if (!direction) direction=controller.direction;
     const running = store.getState().oasisJourney.road.introduced && !this.map.interior && (this.runToggle || this.keys.SHIFT.isDown);
-    this.walker.tick(delta, direction, running); this.drawPlayer();
+    const walker=this.walker;
+    walker.tick(delta,direction,running,()=>this.walker===walker&&!this.frozen&&!this.worldEntryPending&&!this.worldStreamingBusy&&!this.worldStreamingDisposed);
+    this.drawPlayer();
+    if(this.worldEntryPending||this.worldStreamingBusy||this.worldStreamingDisposed)return;
     if (this.workers) {
       this.workers.tick(delta, oasisWorkerGoals(store.getState().oasisLife.town, this.map.workplaces));
       for (const [id, walker] of this.workers.walkers) {
@@ -712,6 +727,7 @@ export class OpeningScene extends Phaser.Scene {
     this.storyConnectionParty?.destroy();
     if(this.campaignStreamingShutdown)return;this.campaignStreamingShutdown=true;
     this.controllerAccess?.destroy();this.controllerAccess=null;
+    this.placeTransition?.destroy();
     if(!this.worldStreamingDisposed){this.worldStreamingDisposed=true;this.worldStreaming?.destroy().catch(error=>{this.campaignStreamingDisposalError=error;});}
     professionDepthCompletePreviewDestroy(this);
     this.focusJourneysBinding?.destroy();this.focusJourneysBinding=null;

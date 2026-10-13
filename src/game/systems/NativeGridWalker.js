@@ -27,17 +27,21 @@ export class NativeGridWalker {
     this.motion = { from: { x, y }, to: { x: destination.x, y: destination.y }, elapsed: 0, kind: destination.kind, running: Boolean(running && destination.kind !== 'jump'), duration: destination.kind === 'jump' ? GRID_FEEL.jumpMs : running ? GRID_FEEL.runMs : GRID_FEEL.stepMs };
     return true;
   }
-  tick(delta, direction = null, running = false) {
-    const dt = Math.max(0, Math.min(delta, 50));
+  tick(delta, direction = null, running = false, canContinue = () => true) {
+    let dt = Math.max(0, Math.min(delta, 50));
+    let landed = false;
     if (this.motion) {
-      this.motion.elapsed = Math.min(this.motion.duration, this.motion.elapsed + dt);
-      if (this.motion.elapsed >= this.motion.duration) {
-        const destination = this.motion.to, movement = { running: this.motion.running, kind: this.motion.kind };
-        this.position = { ...this.position, ...destination };
-        this.motion = null;
-        this.arrived({ ...this.position }, movement);
-      }
-      return;
+      const remaining = this.motion.duration - this.motion.elapsed;
+      // Floating point rounding must not add a whole rendered frame to a step.
+      if (dt + 1e-7 < remaining) { this.motion.elapsed += dt; return; }
+      dt = Math.max(0, dt - remaining);
+      const destination = this.motion.to, movement = { running: this.motion.running, kind: this.motion.kind };
+      this.position = { ...this.position, ...destination };
+      this.motion = null;
+      this.arrived({ ...this.position }, movement);
+      landed = true;
+      // Landing can open a conversation, enter a door or replace this walker.
+      if (!canContinue() || this.motion) return;
     }
     if (this.bumpMs > 0) { this.bumpMs = Math.max(0, this.bumpMs - dt); return; }
     if (direction !== this.heldDirection) {
@@ -48,13 +52,16 @@ export class NativeGridWalker {
     this.heldMs += dt;
     if (direction) {
       this.path = [];
-      if (this.turning && this.heldMs < GRID_FEEL.turnMs) return;
+      if (this.turning && this.heldMs + 1e-7 < GRID_FEEL.turnMs) return;
       this.step(direction, running);
     } else if (this.path.length) {
       const next = this.path.shift();
       const dx = next.x - this.position.x, dy = next.y - this.position.y;
       this.step(dx < 0 ? 'left' : dx > 0 ? 'right' : dy < 0 ? 'up' : 'down', running);
     }
+    // Begin a held or queued step at the landing boundary, without a standing
+    // frame between squares. Collision and arrival still run once per square.
+    if (landed && this.motion) this.motion.elapsed = Math.min(dt, this.motion.duration);
   }
   get display() {
     if (!this.motion) return { x: this.position.x, y: this.position.y, lift: 0, frame: this.bumpMs > 0 ? 1 : 0 };
