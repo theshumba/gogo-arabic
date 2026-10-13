@@ -2862,3 +2862,13 @@ The controller source now connects native walking, running and one talk perpress
 An exact asset producer records7583 media and384 places with rights and provenance separately. All remain unresolved for release. A next3250 origin is prepared to preserve the running3248 game and its saves. Independent source progress is saved before one combined compilation; Playwright, suites and automated journeys remain skipped.
 
 Where the story stands: the full goal remains active and unpublished.37 districts and6 pages retain earlier controlled acceptance, with30 main acceptance pieces and the remaining actual-service, language, human, rights, device and owner requirements still open.
+
+### 297. The next game compiles while the phone app gets built
+
+The combined controller, menu, reduced-motion and full384 cloud-source edition actually compiles with1279 source modules. Its native worker and finalizer also complete successfully, preserving the original caps and all27 native inputs.38 shell files total26,583,923 bytes. The initial private source-anchor refusal is retained, with no worker failure or weakened gate.
+
+Root holds that3250 product privately while the actual Gogo Pocket phone application is constructed. A specific source inspection confirms existing companion calls supply sync operations but no handset app. The approved home-screen web app still needs review, known-word battles, durable rewards, recitation and complete-save controls. Separate helpers now construct its UI/schema and exact local verse-audio/download support.
+
+Current3001/3248 games and saves stay unchanged. No browser, suite or automated journey is started. The full objective remains active and unpublished, with language, rights, actual service/device/offline/player and owner requirements still open.
+
+Where the story stands:37 districts and6 pages retain earlier controlled acceptance.30 main acceptance pieces remain; source compilation and an adapter cannot substitute for the complete promised game or phone app.

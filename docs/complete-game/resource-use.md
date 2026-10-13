@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+| Actual full v4 and remaining Pocket implementation | Real core/native compiler and finalizer receipts;1279 modules/38 shell files/26,583,923 bytes; approved Pocket daily-card/review source | Built v4 held privately; Pocket UI/schema and finite verse audio/download construction remain active, no service/device/player claim |
 | Remaining controller, full384 cloud and exact asset records | Installed Phaser3.90 APIs, exact current/historical decoder source, immutable complete protocols and7583 pinned media records | Controller11/cloud20 source candidates compiled; final combined build next, service and all release acceptance remain unclaimed |
 | Final bound local product and Firefox launcher | Actual native binder/worker compilation, 38 shell files and 22,612,123 bytes; 7,615 pinned final files; six HTTP deliveries; title-only Firefox open | Running privately on3248, original3001 preserved; no automated play, installation or new acceptance |
 | Resumed full game compilation and bounded index sharing | Actual preview and normal/exploration core builds; 384 maps, 388 roles, 1,256 compiled source modules, exact original index digests | Native worker binding pending; no tests or automated play-throughs, no publication or new acceptance |

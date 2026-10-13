@@ -1,0 +1,58 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {transform} from 'esbuild';
+import {parse} from '@babel/parser';
+import {campaignCompleteControllerMenuStandaloneSource,campaignCompleteControllerMenuRuntimeSource,campaignCompleteControllerMenuBootstrapTailSource,campaignCompleteControllerMenuComponentSource,campaignCompleteControllerMenuWorldSource,campaignCompleteControllerMenuWorldInputSource,campaignCompleteControllerMenuShellSource,campaignCompleteControllerMenuApplicationSource} from './campaignCompleteControllerMenuTemplates.mjs';
+
+const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),OUT='.local/campaignCompleteControllerMenu';
+const PRODUCT={path:'.local/campaignCompletePlayableProduct/builds/complete384-v3-20261013T0000Z/final-product.json',sha256:'abbb10dece383dc6290528b43a1d43a2db2058881a7fb5c5e012b24b85b7988d'};
+const CONTROLLER={path:'.local/campaignCompleteControllerAccess/controller-access-v1/layer-overlay.json',sha256:'d281c231514d4e545fb5b8e84c3beaa3e3408cedc64abd09119f780f38db6d23'};
+const CLOUD={path:'.local/campaignCompleteCloudSource/complete384-cloud-v5/layer-overlay.json',sha256:'07ba41aa31e9dd8fcb5971fb37d3517978a0fed4dfbc031165bc8d32307d9e6a'};
+const BASE_SHA='429f6549e17dca808184100c7faaa38089b0dc09f69e46549bb13aa8cd3c58c0',RESERVE=1610612736,BUDGET=2097152;
+const WORLD='src/components/Opening/OpeningWorld.jsx',INPUT='src/game/systems/CampaignCompleteControllerAccess.js',SHELL='src/components/Opening/CampaignCompletePlayableEntry.jsx',APPLICATION='src/components/Opening/CampaignCompletePlayableApplication.jsx',RUNTIME='src/services/campaignCompleteControllerMenuRuntime.js',COMPONENT='src/components/Opening/CampaignCompleteControllerMenu.jsx';
+const sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex'),stable=value=>JSON.stringify(value,null,2)+'\n';
+function physical(file){if(typeof file!=='string'||path.posix.normalize(file)!==file||path.isAbsolute(file)||file.startsWith('../')||file.includes('\\')||file.includes('\0'))throw Error('Use an exact repository-relative source path');const absolute=path.resolve(ROOT,file);if(!absolute.startsWith(ROOT+path.sep))throw Error('Source path escaped the repository');return absolute;}
+async function read(file){const absolute=physical(file),stat=await fs.lstat(absolute);if(!stat.isFile()||stat.isSymbolicLink()||await fs.realpath(absolute)!==absolute)throw Error('Pinned source must be an ordinary file: '+file);return fs.readFile(absolute);}
+async function pin(ref){const bytes=await read(ref.path);if(sha(bytes)!==ref.sha256||ref.bytes!==undefined&&bytes.length!==ref.bytes)throw Error('Pinned input changed: '+ref.path);return bytes;}
+async function capacity(extra=0){const stats=await fs.statfs(ROOT),free=Number(stats.bavail)*Number(stats.bsize);if(free<RESERVE+extra)throw Error('Keep the existing 1.5GiB reserve plus bounded menu source output');return free;}
+async function write(file,contents){if(!file.startsWith(OUT+'/'))throw Error('Private construction must remain within its owned directory');await capacity(Buffer.byteLength(contents));await fs.mkdir(path.dirname(physical(file)),{recursive:true});await fs.writeFile(physical(file),contents,{flag:'wx'});return {path:file,sha256:sha(Buffer.from(contents)),bytes:Buffer.byteLength(contents)};}
+const flags={sourceOnly:true,actualProductBuild:false,actualControllerPlayed:false,actualBrowser:false,actualTests:false,actualPlayed:false,actualLearningProgress:false,actualNativeInstallation:false,actualOfflineAcceptance:false,playerAcceptance:false,qualifiedAcceptance:false,rightsAcceptance:false,ownerAcceptance:false,published:false};
+
+export async function prepareCampaignCompleteControllerMenu({id='controller-menu-v1'}={}){
+  if(!/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$/.test(id))throw Error('Use a fresh private menu source edition name');
+  const out=OUT+'/'+id;if(await fs.stat(physical(out)).then(()=>true,()=>false))throw Error('An existing menu source packet must remain immutable');
+  const freeBytesBefore=await capacity(BUDGET),startedAtUTC=new Date().toISOString(),product=JSON.parse(await pin(PRODUCT));
+  if(!product.actualProductCompiled||product.published)throw Error('The actual unpublished complete384 product is required');
+  const actualInputs=JSON.parse(await pin(product.actualCompilerInputs)),effective=new Map(actualInputs.inputs.filter(row=>row.file).map(row=>[row.file,row]));
+  await pin(product.sourceManifest);for(const layer of product.layers)await pin(layer);
+  const predecessorPins=[],controllerPins=[];
+  for(const ref of [CONTROLLER,CLOUD]){
+    const layer=JSON.parse(await pin(ref));if(layer.schemaVersion!==1||layer.baseProposalSHA256!==BASE_SHA)throw Error('The predecessor layer schema or proposal changed');
+    if(ref===CONTROLLER&&layer.files.length!==11)throw Error('All eleven original controller candidate pins are required');
+    for(const row of layer.files){
+      const before=effective.get(row.file)?.sha256||null;if((row.beforeSHA256||null)!==before)throw Error('Predecessor before-hash changed: '+row.file);
+      const pinRef={file:row.file,path:row.candidate,sha256:row.afterSHA256,bytes:row.bytes};await pin(pinRef);predecessorPins.push(pinRef);if(ref===CONTROLLER)controllerPins.push(pinRef);effective.set(row.file,pinRef);
+    }
+  }
+  const selectedPins=[],outputs=new Map([[RUNTIME,campaignCompleteControllerMenuRuntimeSource],[COMPONENT,campaignCompleteControllerMenuComponentSource]]);
+  for(const [file,produce] of [[WORLD,campaignCompleteControllerMenuWorldSource],[INPUT,campaignCompleteControllerMenuWorldInputSource],[SHELL,campaignCompleteControllerMenuShellSource],[APPLICATION,campaignCompleteControllerMenuApplicationSource]]){
+    const row=effective.get(file);if(!row)throw Error('Effective predecessor is missing '+file);const bytes=await pin(row);selectedPins.push({file,path:row.path,sha256:row.sha256,bytes:bytes.length});outputs.set(file,produce(bytes.toString()));
+  }
+  for(const file of [RUNTIME,COMPONENT])if(effective.has(file)||await fs.stat(physical(file)).then(()=>true,()=>false))throw Error('A new menu source file already has a predecessor: '+file);
+  const sourceBytes=[...outputs.values()].reduce((sum,source)=>sum+Buffer.byteLength(source),0);if(sourceBytes>BUDGET)throw Error('Menu source exceeded its bounded output budget');
+  const construction=[],files=[];
+  for(const [file,source] of outputs){parse(source,{sourceType:'module',plugins:file.endsWith('.jsx')?['jsx']:[]});const result=await transform(source,{loader:file.endsWith('.jsx')?'jsx':'js',format:'esm',target:'firefox128',sourcefile:file});construction.push({file,construction:'Actual installed esbuild in-memory candidate module compilation',compiledSHA256:sha(Buffer.from(result.code)),compiledBytes:Buffer.byteLength(result.code),warnings:result.warnings.map(w=>w.text),exercised:false});const candidate=await write(out+'/source/'+file,source);files.push({file,candidate:candidate.path,beforeSHA256:effective.get(file)?.sha256||null,afterSHA256:candidate.sha256,bytes:candidate.bytes});}
+  const standalone=await write(out+'/bootstrap/controller-menu-standalone.js',campaignCompleteControllerMenuStandaloneSource),tailSource=campaignCompleteControllerMenuBootstrapTailSource();parse(tailSource,{sourceType:'script'});const compiledTail=await transform(tailSource,{loader:'js',target:'firefox128',sourcefile:'controller-menu-bootstrap-tail.js'}),tail=await write(out+'/bootstrap/controller-menu-bootstrap-tail.js',tailSource);
+  construction.push({file:tail.path,construction:'Actual installed esbuild in-memory classic bootstrap-tail compilation',compiledSHA256:sha(Buffer.from(compiledTail.code)),compiledBytes:Buffer.byteLength(compiledTail.code),warnings:compiledTail.warnings.map(w=>w.text),exercised:false});
+  const orderedPredecessorLayers=[...product.layers,CONTROLLER,CLOUD];
+  const registryContract={component:{file:COMPONENT,export:'default'},runtime:{file:RUNTIME,export:'campaignCompleteControllerMenuRuntime',singleton:'window.__GOGO_CAMPAIGN_CONTROLLER_MENU_V1__'},bootstrapTail:{...tail,appendAfterExistingClassicBootstrap:true,sourceExport:'campaignCompleteControllerMenuBootstrapTailSource',template:'scripts/campaignCompleteControllerMenuTemplates.mjs',pureBeforeReactStoreAndMode:true},standalone,contexts:['bootstrap-title','application-audio','application-recovery','campaign-shell','opening-world'],contextMethods:['attach','takeoverBootstrap','refresh','holdWorldInput','blocksWorld'],oneDOMPollingLoop:true,explicitWorldBoundary:true};
+  const descriptorRef=await write(out+'/layer-overlay.json',stable({schemaVersion:1,baseProposalSHA256:BASE_SHA,label:'Complete384 existing menu, choice and title controller access',parentProduct:PRODUCT,sourceManifest:product.sourceManifest,actualCompilerInputs:product.actualCompilerInputs,orderedPredecessorLayers,controllerCandidatePins:controllerPins,registryContract,files,media:[],...flags}));
+  const ownedFiles=[];for(const file of ['scripts/campaignCompleteControllerMenuPrepare.mjs','scripts/campaignCompleteControllerMenuTemplates.mjs','docs/complete-game/campaignCompleteControllerMenu.md']){const bytes=await read(file);ownedFiles.push({path:file,sha256:sha(bytes),bytes:bytes.length});}
+  const installedAPIPins=[];for(const file of ['node_modules/react/package.json','node_modules/react/cjs/react.development.js','node_modules/react-dom/cjs/react-dom-client.development.js','node_modules/phaser/src/input/gamepad/Gamepad.js']){const bytes=await read(file);installedAPIPins.push({path:file,sha256:sha(bytes),bytes:bytes.length});}
+  const readyRef=await write(out+'/ready.json',stable({schemaVersion:1,kind:'campaign-complete-controller-menu-private-construction',startedAtUTC,finishedAtUTC:new Date().toISOString(),sourceToolPID:process.pid,constructionReady:true,parentProduct:PRODUCT,sourceManifest:product.sourceManifest,actualCompilerInputs:product.actualCompilerInputs,orderedPredecessorLayers,descriptor:descriptorRef,registryContract,ownedFiles,controllerCandidatePins:controllerPins,predecessorPins,selectedPins,sparseSourceRows:files,sourceRows:files.length,actualConstruction:construction,installedAPIPins,oneDOMPollingLoop:true,worldAndDOMInputMutuallyExclusive:true,oneActionPerPress:true,neutralRearmingRetained:true,inputReset:['hidden','blur','disconnect','context change','unmount'],focusUsesExistingSemanticTokens:true,keyboardTouchHandlersUnchanged:true,timersRecallAndLearningSemanticsUnchanged:true,noSyntheticTypingRecordingAnswersOrMastery:true,existingActionsOnly:true,ports3001And3248Untouched:true,newMediaBytes:0,testsSkippedByUser:true,browserSkippedByUser:true,retainedErrors:[],freeBytesBefore,freeBytesAfter:await capacity(),...flags}));
+  return {ready:readyRef,descriptor:descriptorRef,bootstrapTail:tail,registryContract,pid:process.pid,sourceRows:files.length,actualCandidateModulesCompiled:true,actualProductBuild:false,actualControllerPlayed:false};
+}
+
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){const index=process.argv.indexOf('--id');try{console.log(JSON.stringify(await prepareCampaignCompleteControllerMenu({id:index<0?'controller-menu-v1':process.argv[index+1]})));}catch(error){const failure={failure:'CONTROLLER_MENU_CONSTRUCTION_REFUSED',message:error.message,pid:process.pid,atUTC:new Date().toISOString(),...flags};try{failure.retainedError=await write(OUT+'/failures/'+Date.now()+'-'+process.pid+'.json',stable(failure));}catch(retainError){failure.retainedErrorMessage=retainError.message;}console.error(JSON.stringify(failure));process.exitCode=1;}}
