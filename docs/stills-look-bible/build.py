@@ -249,21 +249,38 @@ def arch_window(sc, x, y):
     d.rectangle([x - 2, y + 24, x + 21, y + 27], fill=Fl); d.line([(x - 2, y + 27), (x + 21, y + 27)], fill=F)
 
 
-def stair_hole(sc, x, y):
-    """Stairs going down through the floor, with a railing, 30x30 (like Pokémon's)."""
-    d = ImageDraw.Draw(sc.img)
-    d.rectangle([x, y, x + 29, y + 29], fill=(48, 28, 24))
-    for i in range(5):
-        top = y + 3 + i * 5
-        c = 170 - i * 22
-        d.rectangle([x + 4, top, x + 25, top + 3], fill=(c, int(c * 0.66), int(c * 0.44)))
-        d.line([(x + 4, top), (x + 25, top)], fill=(min(255, c + 40), int(c * 0.8), int(c * 0.55)))
-    rail, rl = (110, 62, 40), (196, 132, 84)
-    d.rectangle([x, y, x + 2, y + 29], fill=rail); d.line([(x, y), (x, y + 29)], fill=rl)
-    d.rectangle([x, y + 27, x + 29, y + 29], fill=rail); d.line([(x, y + 27), (x + 29, y + 27)], fill=rl)
-    for px in range(x + 6, x + 29, 7):
-        d.line([(px, y + 22), (px, y + 27)], fill=rail)
-    d.rectangle([x + 27, y, x + 29, y + 29], fill=rail)
+def stair_well(open_side='left'):
+    """Stairs down, redrawn after Pokémon HeartGold's: a C-shaped mint frame (light top
+    faces, dark inner faces), a grey lip, a dark well with tan steps rising towards the open
+    side, and a red striped mat at the opening. Our own pixels, 30x26 plus a 14x22 mat."""
+    K, ML, MD, GR, VOID, ST, SR, SD = (31, 31, 31), (119, 199, 159), (71, 119, 95), (127, 127, 127), \
+        (71, 71, 87), (183, 160, 120), (150, 122, 84), (96, 70, 40)
+    im, d = _canvas(30, 26)
+    d.rectangle([0, 0, 29, 25], fill=K)
+    d.rectangle([1, 1, 28, 24], fill=ML)                          # frame top faces
+    d.rectangle([5, 4, 28, 6], fill=MD); d.rectangle([5, 19, 28, 21], fill=MD)  # inner faces
+    d.rectangle([4, 4, 5, 21], fill=MD)
+    d.rectangle([6, 7, 28, 8], fill=GR)                           # grey lip
+    d.rectangle([6, 9, 28, 18], fill=VOID)                        # the well
+    for i in range(6):                                            # steps rising to the right
+        x0 = 8 + i * 3
+        top = 17 - i * 2
+        d.rectangle([x0, top, 28, 18], fill=ST)
+        d.line([(x0, top), (x0, 18)], fill=SR)
+        d.line([(x0 + 1, top), (x0 + 1, 18)], fill=SD if i % 2 else SR)
+    d.rectangle([27, 9, 28, 18], fill=SR)
+    d.rectangle([1, 22, 28, 23], fill=GR); d.line([(1, 24), (28, 24)], fill=K)
+    d.rectangle([29, 7, 29, 18], fill=(0, 0, 0, 0)); d.rectangle([28, 7, 28, 18], fill=K)   # open side
+    d.rectangle([28, 9, 29, 18], fill=(0, 0, 0, 0))
+    mat, m = _canvas(14, 22)
+    m.rectangle([0, 0, 13, 21], fill=K)
+    for y in range(1, 21):
+        m.line([(1, y), (12, y)], fill=(223, 87, 63) if (y // 3) % 2 else (199, 63, 55))
+    for x in (2, 6, 10):
+        m.rectangle([x, 1, x + 1, 2], fill=K); m.rectangle([x, 19, x + 1, 20], fill=K)
+    if open_side == 'left':
+        im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    return im, mat
 
 
 def on_top(sc, name, kind, item, under, ux, uy, dx, surface=6):
@@ -297,11 +314,12 @@ def bedroom():
     on_top(sc, 'ink and pen', 'item on desk', small('ink'), desk, dx, dy, 21, 7)
     on_top(sc, 'candle', 'item on desk', small('candle'), desk, dx, dy, 29, 7)
     sc.place('stool', 'chair', piece('chairs.png', 160, 48, 16, 16), dx + 9, dy + desk.height - 4)
-    chest = piece('indoor-decor.png', 80, 16, 16, 16)
-    sc.place('chest', 'chest', chest, ox + 124, fy + 4 - chest.height)
-
-    stair_hole(sc, ox + 126, fy + 2)
-    sc.thing('stairs down', 'exit', ox + 126, fy + 2, 30, 30)
+    well, mat = stair_well('left')
+    sx, sy = ox + 128, fy - 6
+    sc.ground(well, sx, sy)
+    sc.thing('stairs down', 'exit', sx, sy, well.width, well.height)
+    sc.ground(mat, sx - mat.width - 1, sy + 3)
+    sc.thing('stair mat', 'mat', sx - mat.width - 1, sy + 3, mat.width, mat.height)
 
     bed = bed_big()
     bx, by = ox + 5, oy + 120 - bed.height
@@ -312,6 +330,8 @@ def bedroom():
     sc.place('bedside drawers', 'drawers', drw, rx, ry)
     on_top(sc, 'water jug', 'item on drawers', small('jug'), drw, rx, ry, 3, 4)
     on_top(sc, 'cup', 'item on drawers', small('cup'), drw, rx, ry, 10, 4)
+    chest = piece('indoor-decor.png', 80, 16, 16, 16)
+    sc.place('chest', 'chest', chest, ox + 160 - 4 - chest.width, sy + well.height + 10)
 
     B.rug(sc, 'green', ox + 56, oy + 80)
     sc.thing('rug', 'rug', ox + 56, oy + 80, 48, 32)
