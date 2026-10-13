@@ -78,6 +78,94 @@ def painting():
     return im
 
 
+# ------------------------------------------------------------ furniture drawn to the person
+# A person is 16x24 (about 1.7 m, so 1 px is about 7 cm). Furniture is sized against that,
+# the way Pokémon sizes a bed about two people wide and longer than a person is tall.
+INK, WOOD, WOOD_L, WOOD_D, WOOD_T = (44, 24, 21), (150, 90, 56), (204, 140, 88), (110, 62, 40), (196, 132, 84)
+
+
+def _canvas(w, h):
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    return im, ImageDraw.Draw(im)
+
+
+def bed_big():
+    """Single bed 26x40: headboard, pillow, turned-down sheet, teal quilt with a gold border."""
+    im, d = _canvas(26, 40)
+    d.rectangle([0, 0, 25, 39], fill=INK)
+    d.rectangle([1, 1, 24, 7], fill=WOOD); d.line([(1, 1), (24, 1)], fill=WOOD_L)
+    for x in (4, 9, 14, 19):
+        d.line([(x, 3), (x, 6)], fill=WOOD_D)
+    d.rectangle([2, 8, 23, 36], fill=(238, 234, 226))
+    d.rectangle([5, 9, 20, 15], fill=(250, 248, 242)); d.line([(5, 15), (20, 15)], fill=(206, 200, 192))
+    d.rectangle([4, 9, 4, 14], fill=INK); d.rectangle([21, 9, 21, 14], fill=INK)
+    d.line([(5, 8), (20, 8)], fill=INK)
+    d.rectangle([2, 17, 23, 19], fill=(244, 240, 232)); d.line([(2, 19), (23, 19)], fill=(206, 200, 192))
+    d.rectangle([2, 20, 23, 35], fill=(52, 138, 150))
+    d.rectangle([2, 20, 3, 35], fill=(36, 104, 118)); d.rectangle([22, 20, 23, 35], fill=(36, 104, 118))
+    d.rectangle([5, 22, 20, 33], outline=(214, 168, 72))
+    for x in range(8, 19, 5):
+        for y in (25, 30):
+            d.point([(x, y), (x - 1, y + 1), (x + 1, y + 1), (x, y + 2)], fill=(214, 168, 72))
+    d.rectangle([1, 35, 24, 38], fill=WOOD); d.line([(1, 35), (24, 35)], fill=WOOD_L)
+    d.rectangle([0, 0, 2, 39], fill=INK); d.rectangle([23, 0, 25, 39], fill=INK)
+    d.line([(1, 0), (1, 38)], fill=WOOD_D); d.line([(24, 0), (24, 38)], fill=WOOD_D)
+    return im
+
+
+def desk_big():
+    """Writing desk 38x26: top surface, front with a drawer bank and knee space, legs."""
+    im, d = _canvas(38, 26)
+    d.rectangle([0, 0, 37, 21], fill=INK)
+    d.rectangle([1, 1, 36, 9], fill=WOOD_T); d.line([(1, 1), (36, 1)], fill=(224, 164, 110))
+    d.line([(1, 9), (36, 9)], fill=WOOD_D)
+    d.rectangle([1, 10, 36, 20], fill=WOOD)
+    d.rectangle([4, 11, 23, 20], fill=(70, 40, 30))
+    d.rectangle([26, 11, 35, 15], outline=WOOD_D); d.rectangle([26, 16, 35, 20], outline=WOOD_D)
+    d.point([(30, 13), (31, 13), (30, 18), (31, 18)], fill=(232, 196, 110))
+    d.rectangle([1, 21, 3, 25], fill=INK); d.rectangle([2, 21, 2, 24], fill=WOOD_D)
+    d.rectangle([34, 21, 36, 25], fill=INK); d.rectangle([35, 21, 35, 24], fill=WOOD_D)
+    return im
+
+
+def drawers_small():
+    """Bedside drawers 16x18."""
+    im, d = _canvas(16, 18)
+    d.rectangle([0, 0, 15, 16], fill=INK)
+    d.rectangle([1, 1, 14, 5], fill=WOOD_T); d.line([(1, 1), (14, 1)], fill=(224, 164, 110))
+    d.rectangle([1, 6, 14, 15], fill=WOOD)
+    d.line([(2, 10), (13, 10)], fill=WOOD_D)
+    d.point([(7, 8), (8, 8), (7, 13), (8, 13)], fill=(232, 196, 110))
+    d.rectangle([1, 16, 2, 17], fill=INK); d.rectangle([13, 16, 14, 17], fill=INK)
+    return im
+
+
+def small(kind):
+    """Small things at true scale but still readable (outlined, two or three colours)."""
+    if kind == 'book':
+        im, d = _canvas(9, 6)
+        d.rectangle([0, 1, 8, 5], fill=(120, 40, 36)); d.rectangle([1, 0, 3, 4], fill=(246, 240, 224))
+        d.rectangle([5, 0, 7, 4], fill=(246, 240, 224)); d.line([(4, 0), (4, 4)], fill=(150, 120, 100))
+        d.line([(2, 2), (3, 2)], fill=(150, 140, 130)); d.line([(5, 2), (6, 2)], fill=(150, 140, 130))
+    elif kind == 'candle':
+        im, d = _canvas(5, 8)
+        d.point([(2, 0)], fill=(255, 220, 110)); d.point([(2, 1)], fill=(250, 150, 60))
+        d.rectangle([1, 2, 3, 5], fill=(246, 238, 214)); d.line([(3, 2), (3, 5)], fill=(214, 200, 170))
+        d.rectangle([0, 6, 4, 7], fill=(200, 150, 60)); d.line([(0, 7), (4, 7)], fill=(140, 96, 40))
+    elif kind == 'ink':
+        im, d = _canvas(5, 7)
+        d.line([(3, 0), (1, 4)], fill=(240, 236, 228)); d.rectangle([2, 4, 4, 6], fill=(40, 40, 60))
+    elif kind == 'jug':
+        im, d = _canvas(7, 9)
+        d.rectangle([1, 0, 3, 1], fill=INK); d.rectangle([1, 2, 4, 8], fill=INK)
+        d.rectangle([2, 1, 2, 1], fill=(196, 110, 70)); d.rectangle([2, 3, 3, 7], fill=(196, 110, 70))
+        d.line([(2, 3), (2, 7)], fill=(222, 144, 96)); d.line([(5, 3), (6, 4)], fill=INK); d.line([(6, 5), (5, 6)], fill=INK)
+    elif kind == 'cup':
+        im, d = _canvas(4, 4)
+        d.rectangle([0, 0, 3, 3], fill=INK); d.rectangle([1, 1, 2, 2], fill=(196, 110, 70)); d.point([(1, 1)], fill=(120, 60, 40))
+    return im
+
+
 def window_light(sc, x, y, w, h, slant=10, alpha=46):
     lay = Image.new('RGBA', (B.W, B.H), (0, 0, 0, 0))
     ImageDraw.Draw(lay).polygon([(x, y), (x + w, y), (x + w + slant, y + h), (x + slant, y + h)],
@@ -202,33 +290,37 @@ def bedroom():
 
     shelf = piece('bookshelves.png', 16, 0, 32, 32)
     sc.place('bookshelf', 'shelf', shelf, ox + 6, fy + 6 - shelf.height)
-    desk = piece('tables.png', 0, 8, 32, 24)
-    dx, dy = ox + 50, fy + 12 - desk.height
+    desk = desk_big()
+    dx, dy = ox + 46, fy + 10 - desk.height
     sc.place('writing desk', 'table', desk, dx, dy)
-    on_top(sc, 'open book', 'item on desk', piece('placeable-decoration.png', 80, 48, 16, 16), desk, dx, dy, 4)
-    on_top(sc, 'candle', 'item on desk', piece('placeable-decoration.png', 32, 64, 16, 16), desk, dx, dy, 20)
-    sc.place('stool', 'chair', piece('chairs.png', 160, 48, 16, 16), dx + 8, dy + desk.height)
+    on_top(sc, 'open book', 'item on desk', small('book'), desk, dx, dy, 8, 8)
+    on_top(sc, 'ink and pen', 'item on desk', small('ink'), desk, dx, dy, 21, 7)
+    on_top(sc, 'candle', 'item on desk', small('candle'), desk, dx, dy, 29, 7)
+    sc.place('stool', 'chair', piece('chairs.png', 160, 48, 16, 16), dx + 9, dy + desk.height - 4)
     chest = piece('indoor-decor.png', 80, 16, 16, 16)
     sc.place('chest', 'chest', chest, ox + 124, fy + 4 - chest.height)
 
     stair_hole(sc, ox + 126, fy + 2)
     sc.thing('stairs down', 'exit', ox + 126, fy + 2, 30, 30)
 
-    bed = B.cut(B.BEDS, 32, 32, 16, 32)
-    sc.place('bed', 'bed', bed, ox + 6, oy + 128 - 4 - bed.height)
-    drw = piece('drawers.png', 0, 48, 16, 16)
-    rx, ry = ox + 22, oy + 128 - 4 - bed.height
+    bed = bed_big()
+    bx, by = ox + 5, oy + 120 - bed.height
+    sc.place('bed', 'bed', bed, bx, by)
+    shade(sc, [bx + 2, by + bed.height, bx + bed.width + 1, by + bed.height + 1], (40, 20, 16, 70))
+    drw = drawers_small()
+    rx, ry = bx + bed.width + 2, by
     sc.place('bedside drawers', 'drawers', drw, rx, ry)
-    on_top(sc, 'water jug', 'item on drawers', piece('placeable-decoration.png', 96, 0, 16, 16), drw, rx, ry, 1, 5)
+    on_top(sc, 'water jug', 'item on drawers', small('jug'), drw, rx, ry, 3, 4)
+    on_top(sc, 'cup', 'item on drawers', small('cup'), drw, rx, ry, 10, 4)
 
-    B.rug(sc, 'green', ox + 66, oy + 80)
-    sc.thing('rug', 'rug', ox + 66, oy + 80, 48, 32)
+    B.rug(sc, 'green', ox + 56, oy + 80)
+    sc.thing('rug', 'rug', ox + 56, oy + 80, 48, 32)
     tree = B.cut(B.DECOR, 32, 96, 16, 32)
     sc.place('potted tree', 'plant', tree, ox + 142, oy + 126 - tree.height)
 
-    shadow(sc, 8 * 16 + 8, 7 * 16 + 15, 12)
-    B.put_person(sc, 'amal', 8, 7, 'up', 'g')
-    sc.thing('Amal', 'person', 8 * 16, 6 * 16 + 8, 16, 24)
+    shadow(sc, 9 * 16 + 8, 7 * 16 + 15, 12)
+    B.put_person(sc, 'amal', 9, 7, 'up', 'g')
+    sc.thing('Amal', 'person', 9 * 16, 6 * 16 + 8, 16, 24)
     return sc.save('01-bedroom.png', 'Bedroom, Look Bible version')
 
 
