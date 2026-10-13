@@ -172,8 +172,8 @@ export class OpeningScene extends Phaser.Scene {
     this.campaignStreamingRefreshFailureStamp=null;
     if(!professionDepthCompletePreviewWarpAllowed(this,id,store.getState(),{demo:IS_DEMO})){this.frozen=true;EventBus.emit(EVENTS.OPENING_INTERACT,{map:this.map?.id,id:'profession-ride-travel',gateMessage:'Return to the horse stand and dismount before travelling.'});return false;}
     if(!postStoryDestinationAllowed(store.getState(),id,IS_DEMO)){this.frozen=true;EventBus.emit(EVENTS.OPENING_INTERACT,{map:this.map?.id,id:'post-story-entry',gateMessage:'Complete the genuine eight-page manuscript story and its played ending before visiting this destination.'});return false;}
-    
-    
+
+
     if(!coastalPlayerIntegrationDestinationAllowed(store.getState(),id,IS_DEMO)){emit({gateMessage:'The genuine earlier Coastal account and trial are required before entering this place.'});return false;}
     if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore', 'springpool', 'waterfallledge', 'reedbanks', 'caveentry', 'cavepool'].concat(Object.keys(SOUK_MAP_IDS),Object.keys(SCHOLARS_MAP_IDS)).includes(id)) this.worldStreamingDeferredEffects.push(()=>store.dispatch(startOasisLife(store.getState().time.totalGameMinutes)));
     const facts = this.openingSave.facts || {};
@@ -561,6 +561,11 @@ export class OpeningScene extends Phaser.Scene {
       const person = this.map.people.find((item) => item.id === target.id);
       if (!person && (MOUNTAIN_SHELTER_IDS[this.map.id]||MOUNTAIN_WEATHER_IDS[this.map.id]||MOUNTAIN_HEARTH_IDS[this.map.id]||MOUNTAIN_ARRIVAL_IDS[this.map.id]||MOUNTAIN_HEALER_IDS[this.map.id])) return;
       if (person && Math.abs(person.x - this.walker.position.x) + Math.abs(person.y - this.walker.position.y) > 1) { this.tap(person.x, person.y); return; }
+    }
+    if(target.bounds){
+      const p=this.walker.position,b=target.bounds;
+      const x=Math.max(b.x,Math.min(p.x,b.x+b.width-1)),y=Math.max(b.y,Math.min(p.y,b.y+b.height-1));
+      if(Math.abs(x-p.x)+Math.abs(y-p.y)===1){p.dir=x<p.x?'left':x>p.x?'right':y<p.y?'up':'down';this.savePosition(this.map.id,p);this.drawPlayer();}
     }
     this.frozen = true;
     if (this.map.id === 'pondedge' && store.getState().villageLife.pond.heard && POND_WORDS.includes(target.word)) {

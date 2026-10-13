@@ -71,7 +71,7 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave, headline = "
 
   function showFeedback(type, msg) {
     setFeedback({ type, msg });
-    
+
   }
 
   // ── Save ──────────────────────────────────────────────────────────────────
