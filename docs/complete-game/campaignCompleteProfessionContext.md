@@ -1,0 +1,11 @@
+# Profession context reconciliation
+
+The current v8 compiler-selected source supplies144 exact Profession model-ID and byte-identical Arabic joins,36 each for request, clarify, offer and report. Its English is copied as existing commission context. All439 missing sentence meanings remain unresolved: Garden97, Focus198 and Profession144. No translation or review verdict was invented.
+
+The prior literal-only harvest remains sealed and unchanged. Its zero literal-field joins do not mean that computed Profession context is absent. This successor interprets only the selected finite AST/data graph, reconstructs the exact2904-model compact registry and binds each target to its model digest, unchanged Arabic digest, recorded audio-file digest and source pointers. It also preserves the Garden author-key projection separately from the registered model key.
+
+For example, calligrapher:0:clarify has Arabic about two distinct labels while its existing English says "Keep the original draft and correct only the second label." Offer context omits the Arabic question. These source differences prevent treating the existing en field as a verified full sentence translation. Selected Garden and Focus line rows have no English meaning field; Quran word glosses do not supply meanings for these fictional sentences.
+
+The immutable private packet is `.local/campaignCompleteProfessionContext/context-v1/descriptor.json`. `model-registry.json` contains all2904 exact decoded rows; `unresolved-targets.json` covers all439; `profession-structural-joins.json` holds144 contextual joins; `source-graph.json` binds the finite selected source graph. Every target keeps `literalEnglishMeaning:null` and empty human-review fields. The qualified handoff must preserve those distinctions and the exact source hashes.
+
+Construct with `node --max-old-space-size=512 scripts/campaignCompleteProfessionContextPrepare.mjs --id <fresh-edition>`. Seal using the actual constructor tool receipt and `scripts/campaignCompleteProfessionContextSeal.mjs`. Source parsing and data construction were performed. Tests, fixtures, browser work, audio operations, play-throughs, reviewer evaluation, contact, network, publishing and runtime integration were not performed. No native, language, rights, player or owner acceptance is claimed.

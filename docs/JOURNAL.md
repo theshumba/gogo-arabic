@@ -2894,3 +2894,11 @@ Root commits the full source checkpoint39fe0b9f before starting3250. Default san
 The single Desktop shortcut is atomically updated05412d after archiving its original bytes; it opens Firefox only when the owner clicks. The eight-line guide explains the bedroom opening, separate unlocked demo, world visits, Pocket and manual saves. All current saves and browser tabs are preserved. The game remains local and unpublished.
 
 The entire objective is still active: qualified language and voice, art and rights, actual accounts and second-device transfer, installed/offline/controller/player and owner acceptance remain open. Source compilation and HTTP delivery cannot close those requirements. Automated runs stay paused while the owner plays.
+
+## Chapter 301: Courtyard connection and exact local review handoff
+
+The original courtyard now has a mode-labelled manual export route on the still-running 3001 preview. New V6 source mounts comparison, explicit copy, undo and native return in the complete campaign, preserving all original saves and historical cloud protocol fingerprints. The portable public validator and guarded server candidate compile without browser/store execution.
+
+The full next core compiled in actual PID87332, source1,340 and physical1,379. Its emitted core is33,197,206bytes, projecting a34,372,641byte shell against the unchanged33,554,432byte limit. The duplicated portable codec is being removed from browser client imports through a new sparse layer. The initial core and native-source preparation remain retained, unbound and unpublished.
+
+The exact V8 qualified-review packet covers851campaign words,30letters,39,661Arabic source units,2,591opening audio IDs,2,904Native models,169story episodes,22recitations,7,610media records and384places. All439English meanings remain unverified;144 profession notes are contextual joins, not approved translations. Reviewer claims have an append-only local intake and cannot grant owner, qualification or rights approval. Native/current product composition remains active. No test, browser, audio or play-through ran.

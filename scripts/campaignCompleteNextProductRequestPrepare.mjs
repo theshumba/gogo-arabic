@@ -1,0 +1,25 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {pin,ref,physical,stable} from './campaignCompletePreviewCore.mjs';
+
+const parentRequest={path:'.local/campaignCompletePlayableProduct/requests/complete384-story-pocket-v8.json',sha256:'8edda72a9c127d7c1b54d51d501785bd5cdaac344c79ed7c2e48eb0507be68be'};
+const originEntry={path:'.local/campaignCompleteNextProduct/origin-3252-v1/entry-descriptor.json',sha256:'85aa437fe25323179a3a3956e6d8e289f159cfaa4835163e6cc57ad07487eccb'};
+const courtyardDescriptor={path:'.local/campaignCompleteCourtyard/courtyard-v6/source-descriptor.json',sha256:'808825285f6365cba6aba2086a9561173358f4d1a86ce974c168ed92c391521b'};
+const courtyardLayer={path:'.local/campaignCompleteCourtyard/courtyard-v6/layer-overlay.json',sha256:'b8337a33a628cb232642b3978c55349b950ab0ce1694d99c943fbaabd33b2247'};
+const originLayer={path:'.local/campaignCompleteNextProduct/origin-3252-v1/layer-overlay.json',sha256:'ca8b738f21e2919d7811124cdd3388adae68cc981b3edff41c712f8713ddaf8f'};
+const nativePreparation={path:'.local/campaignCompleteNextNative/preparations/courtyard-v6-native-07/preparation.json',sha256:'4175748447c850ecaacf6d35405569708f3fb1491b7da3aa454d85609d793150'};
+const native=JSON.parse(await pin(nativePreparation));
+const parent=JSON.parse(await pin(parentRequest)),entry=JSON.parse(await pin(originEntry)),courtyard=JSON.parse(await pin(courtyardLayer));
+await pin(courtyardDescriptor);await pin(originLayer);await pin(native.layer);
+assert.equal(native.sourceCohort,'07e8d7aee00d4cc84e6f90d4f95600c597d592c0231cde267e02fca1061070d2');
+assert.deepEqual(entry.origins,['http://127.0.0.1:3252']);
+const layers=[...parent.layers,courtyardLayer,originLayer,native.layer];
+for(const layer of layers)await pin(layer);
+const write=async(file,value)=>{await fs.mkdir(path.dirname(physical(file)),{recursive:true});await fs.writeFile(physical(file),stable(value),{flag:'wx'});return ref(file);};
+const world=courtyard.files.find(row=>row.file==='src/components/Opening/OpeningWorld.jsx');
+assert(world);const worldRef={path:world.candidate,sha256:world.afterSHA256};await pin(worldRef);await pin(native.bootstrap);
+const directory='.local/campaignCompleteNextProduct/request-v1';
+const entryDescriptor=await write(directory+'/entry-descriptor.json',{...entry,world:worldRef,parentOriginEntry:originEntry,courtyardDescriptor,finalNativePreparation:nativePreparation,nativeGate:{...entry.nativeGate,sourceLayer:native.layer,effectiveSource:native.bootstrap},effectiveFinalLayers:layers,ordinaryMaps:384,ordinaryCastRows:422,addedMaps:0,addedCastRows:34,newMediaFiles:0,newMediaBytes:0,constructor:await ref('scripts/campaignCompleteNextProductRequestPrepare.mjs'),finalMetadataComposition:{actualChildPID:process.pid,atUTC:new Date().toISOString(),sourceOnly:true,method:'Exact V8 graph plus Courtyard V6, 3252 origin and seventh native source'},actualProductCompiled:false,testsRun:false,browserLaunches:0,published:false});
+const request=await write(directory+'/build-request.json',{...parent,parentRequest,previousCoreBuild:{path:'.local/campaignCompletePlayableProduct/builds/complete384-story-pocket-v8-20261013T0103Z/core-product.json',sha256:'a571b953e08a89bc3f82f116914482eebc42b3df8d5bc16b45e57051647bed98'},entryDescriptor,layers,outputDirectory:'.local/campaignCompletePlayableProduct/builds/complete384-courtyard-v9-20261013T0140Z',localOrigin:'http://127.0.0.1:3252',courtyardDescriptor,finalNativePreparation:nativePreparation,finalNativeSourceCohort:native.sourceCohort,finalNativeIndexStableSHA256:native.indexSHA256,previousNativePreparation:parent.finalNativePreparation,owner3001Unchanged:true,owner3250Unchanged:true,testsRun:false,browserRuns:false,published:false});
+console.log(JSON.stringify({request,entryDescriptor,layers:layers.length,actualProductCompiled:false,published:false}));

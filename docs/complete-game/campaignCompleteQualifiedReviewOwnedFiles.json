@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "kind": "qualified-review-owned-source-and-local-handoff",
+  "publicFiles": [
+    {
+      "path": "scripts/campaignCompleteQualifiedReviewCore.mjs",
+      "sha256": "b9602560cf783e03dd6531ac05a12004e6378995878717c54802ca3f0c97846b",
+      "bytes": 4189
+    },
+    {
+      "path": "scripts/campaignCompleteQualifiedReviewBuild.mjs",
+      "sha256": "29f99dcc860dcd5e72e6c8d7025c3b3fe84eef4f4cf2f54a02f3d83b10d9ecbf",
+      "bytes": 30498
+    },
+    {
+      "path": "scripts/campaignCompleteQualifiedReviewForm.mjs",
+      "sha256": "1da2f129621f855ac29207a6c13b4fc40688c4f7e0ce4044e4bd70d6a24b9e4d",
+      "bytes": 13548
+    },
+    {
+      "path": "scripts/campaignCompleteQualifiedReviewIntake.mjs",
+      "sha256": "a92df73bed055c6d0eaeb6f1e5f48da4f9d60321358f1d4064da650faa8dfd11",
+      "bytes": 9925
+    },
+    {
+      "path": "scripts/campaignCompleteQualifiedReviewSuccessor.mjs",
+      "sha256": "ef0c6b47c79522436f6f886be7ccb9ae96cc2ffa79aab208b847b85ab79f0b9c",
+      "bytes": 8239
+    },
+    {
+      "path": "scripts/campaignCompleteQualifiedReviewSeal.mjs",
+      "sha256": "c736b0828bcec07eed442421ad54e49575a17a03b8f2f38f2d7ea32d64238aac",
+      "bytes": 8394
+    },
+    {
+      "path": "docs/complete-game/campaignCompleteQualifiedReviewHandoff.md",
+      "sha256": "0c4cc2536d46037727b372f53e4d65b8f1f467e20debaa8fbf425cc29bb1effc",
+      "bytes": 4454
+    }
+  ],
+  "ownershipSelfReference": {
+    "path": "docs/complete-game/campaignCompleteQualifiedReviewOwnedFiles.json",
+    "sha256ExcludedToAvoidRecursion": true
+  },
+  "exactProduct": {
+    "path": ".local/campaignCompletePlayableProduct/builds/complete384-story-pocket-v8-20261013T0103Z/final-product.json",
+    "sha256": "329bdba484bfcfa6f4e9ff5af49fd060b19d142c8f9a9073e162202d2cc944c0"
+  },
+  "descriptor": {
+    "path": ".local/campaignCompleteQualifiedReview/v8-review-v3/qualified-review-descriptor.json",
+    "sha256": "399f4dd79e8137042bc791f978618001b2f64cfedc4758949e17a6ce65c4c6c8"
+  },
+  "constructorReceipt": {
+    "path": ".local/campaignCompleteQualifiedReview/v8-review-v3/construction-receipt.json",
+    "sha256": "5b714d4a31dd7ba365cf6fdb6d14b2fe51de681417769592dace61a3ad3efc76",
+    "bytes": 7880
+  },
+  "packet": {
+    "path": ".local/campaignCompleteQualifiedReview/v8-review-v3/review-packet.json",
+    "sha256": "714a57248d2199ac6ba4c0e68a4b1e329ccfc9e7a2c5cec8d8c49a28e650bca5",
+    "bytes": 6521
+  },
+  "sourceSet": {
+    "path": ".local/campaignCompleteQualifiedReview/v8-review-v3/actual-source-set.json",
+    "sha256": "6efa55191f6e7a7bf6c7abae8804ff6aef4cc8e5eaacc1a6623921ac0c4e1f21",
+    "bytes": 2177803
+  },
+  "audioIndex": {
+    "path": ".local/campaignCompleteQualifiedReview/v8-review-v3/exact-audio-bindings.json",
+    "sha256": "bc145a4037fa60ec7a0c4b27bc910d406e0db60a0aa2b01a3f75fbc50c912da1",
+    "bytes": 12684
+  },
+  "itemIndex": {
+    "path": ".local/campaignCompleteQualifiedReview/v8-review-v3/review-item-index.json",
+    "sha256": "b8bb4b6eea5307699f089e6a28323c665ef7207a7eeed77a3ded3988d60b2ed6",
+    "bytes": 19652348
+  },
+  "privateOutputRoot": ".local/campaignCompleteQualifiedReview/v8-review-v3",
+  "privateScope": ".local/campaignCompleteQualifiedReview/",
+  "includesMediaCopies": false,
+  "ownsRuntime": false,
+  "ownsPorts": false,
+  "ownsSaves": false,
+  "ownsOwnerVerdicts": false,
+  "successorEntryExecuted": false,
+  "ownerAcceptance": false,
+  "identityVerified": false,
+  "qualificationEvidenceVerified": false,
+  "reviewerAuthority": false,
+  "qualifiedVerified": false,
+  "qualifiedAcceptance": false,
+  "ownerApproved": false,
+  "rightsCleared": false,
+  "releaseReady": false
+}

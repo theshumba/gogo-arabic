@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "namespace": "campaignCompleteProfessionContext",
+  "edition": "context-v1",
+  "frozen": true,
+  "sourceOnly": true,
+  "allowlist": [
+    "scripts/campaignCompleteProfessionContextPrepare.mjs",
+    "scripts/campaignCompleteProfessionContextSeal.mjs",
+    "docs/complete-game/campaignCompleteProfessionContext.md",
+    "docs/complete-game/campaignCompleteProfessionContextOwnedFiles.json"
+  ],
+  "publicFiles": [
+    {
+      "path": "scripts/campaignCompleteProfessionContextPrepare.mjs",
+      "sha256": "0c3fce0f4091bda20d02fc78ee8239ef7bce29502c15add12658bacea708bf21",
+      "bytes": 31623
+    },
+    {
+      "path": "scripts/campaignCompleteProfessionContextSeal.mjs",
+      "sha256": "d4a3a0c53a8b9e15ecdc78eeaa0034f599733bf454fb4b31312369f0906707d5",
+      "bytes": 5180
+    },
+    {
+      "path": "docs/complete-game/campaignCompleteProfessionContext.md",
+      "sha256": "c72ffda6339c3ab07a0a9a00dc6cf785fdd46b0e6f8af6a8b003aadb03d0cd5c",
+      "bytes": 2307
+    }
+  ],
+  "selfHashExcluded": true,
+  "privatePacket": {
+    "descriptor": {
+      "path": ".local/campaignCompleteProfessionContext/context-v1/descriptor.json",
+      "sha256": "b2ba1200e7c4ccb34332a4212b027a705374a85f5f4f87237b790ae744a953df",
+      "bytes": 4325
+    },
+    "sourceReceipt": {
+      "path": ".local/campaignCompleteProfessionContext/context-v1/source-receipt.json",
+      "sha256": "a0fc5873332da27f5d653cd26a8cd02aed169c92dac4bb4c459e9548f437a52d",
+      "bytes": 4650
+    },
+    "closedConstructorReceipt": {
+      "path": ".local/campaignCompleteProfessionContext/context-v1/closed-tool.json",
+      "sha256": "4bc6b70bdb5b4ad08b786294a7542e1b346448395893d7882517c2502322fd45",
+      "bytes": 4370
+    },
+    "modelRegistry": {
+      "path": ".local/campaignCompleteProfessionContext/context-v1/model-registry.json",
+      "sha256": "8a575db851db37c2d6792dfa3f2b674233322d8f08bc08fd8d9e80af2195e4fe",
+      "bytes": 16715083
+    },
+    "unresolvedTargets": {
+      "path": ".local/campaignCompleteProfessionContext/context-v1/unresolved-targets.json",
+      "sha256": "0e7a905186cc728faabe7ab55e164355319d538db7fabf37473b81ed57460b57",
+      "bytes": 4246569
+    },
+    "professionStructuralJoins": {
+      "path": ".local/campaignCompleteProfessionContext/context-v1/profession-structural-joins.json",
+      "sha256": "1f505f7f7ca9cce749d7b6c9d90b90e22eb31c9e0a40936ff54b233e472aa1bc",
+      "bytes": 2061153
+    },
+    "sourceGraph": {
+      "path": ".local/campaignCompleteProfessionContext/context-v1/source-graph.json",
+      "sha256": "3d70391e31dd753e6e4ba4cdc27de0854a91c897e3d80ca01fab97e659d26ab3",
+      "bytes": 43214
+    }
+  },
+  "parentProduct": {
+    "path": ".local/campaignCompletePlayableProduct/builds/complete384-story-pocket-v8-20261013T0103Z/final-product.json",
+    "sha256": "329bdba484bfcfa6f4e9ff5af49fd060b19d142c8f9a9073e162202d2cc944c0"
+  },
+  "priorLiteralHarvest": {
+    "path": ".local/campaignCompleteExistingMeaningHarvest/existing-meaning-v1/descriptor.json",
+    "sha256": "6313a1bc43dcd15edb0cf702572efd65aacae1a6856fed626079aad333584e36"
+  },
+  "modelCount": 2904,
+  "targetCount": 439,
+  "structuralJoinCount": 144,
+  "resolvedLiteralEnglishMeanings": 0,
+  "remainingUnresolvedMeanings": 439,
+  "namespaceCounts": {
+    "gardenOfHarmony": 97,
+    "focusJourneys": 198,
+    "professionDepth": 144
+  },
+  "phaseCounts": {
+    "request": 36,
+    "clarify": 36,
+    "offer": 36,
+    "report": 36
+  },
+  "actualASTDataConstruction": true,
+  "testsRun": false,
+  "fixtures": 0,
+  "browserLaunches": 0,
+  "audioOperations": 0,
+  "playThroughs": 0,
+  "reviewFanOuts": 0,
+  "networkActions": 0,
+  "published": false,
+  "runtimeEdits": 0,
+  "selectorEdits": 0,
+  "fsrsEdits": 0,
+  "qualifiedAcceptance": false,
+  "nativeHumanAcceptance": false,
+  "rightsAcceptance": false,
+  "playerAcceptance": false,
+  "ownerAcceptance": false
+}

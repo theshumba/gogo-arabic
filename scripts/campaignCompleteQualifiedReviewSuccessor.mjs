@@ -1,0 +1,62 @@
+// Explicit later-product entry. Freezes derived constructor/intake source under a
+// NEW private name. It never edits the V8 constructor, packet or decisions.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {spawn} from 'node:child_process';
+import assert from 'node:assert/strict';
+import {ROOT, AUTHORITY, safe, actual, pin, json, digest, serialize, newOutput, createOutput, capacity} from './campaignCompleteQualifiedReviewCore.mjs';
+
+assert.equal(process.argv.length, 9, 'Supply NEW output, exact product path/SHA256, rights descriptor path/SHA256 and newly product-bound context descriptor path/SHA256');
+const originalArgv = process.argv.slice(1), startedAtUTC = new Date().toISOString();
+const output = newOutput(process.argv[2]);
+const productRef = {path: process.argv[3], sha256: process.argv[4]}, rightsRef = {path: process.argv[5], sha256: process.argv[6]}, contextRef = {path: process.argv[7], sha256: process.argv[8]};
+assert(/^\.local\/campaignCompletePlayableProduct\/builds\/[A-Za-z0-9_-]+\/final-product\.json$/.test(productRef.path));
+assert(/^\.local\/campaignCompleteAssetRecords\/[A-Za-z0-9_-]+\/asset-records-descriptor\.json$/.test(rightsRef.path));
+assert(/^\.local\/campaignCompleteProfessionContext\/[A-Za-z0-9_-]+\/[^/]+\.json$/.test(contextRef.path));
+const product = await json(productRef), rights = await json(rightsRef), context = await json(contextRef);
+assert.equal(product.actualProductCompiled, true); assert.equal(product.nativeArtifactsBuilt, true); assert.equal(product.published, false);
+await pin(product.actualCompilerInputs); await pin(product.nativeArtifacts); await pin(product.sourceManifest); await pin(product.servedFiles);
+assert.equal(rights.product.sha256, productRef.sha256); assert.equal(context.product.sha256, productRef.sha256);
+assert.equal(context.actualCompilerInputs.sha256, product.actualCompilerInputs.sha256);
+assert.equal(context.actualASTDataConstruction, true);
+assert.equal(context.modelCount, 2904); assert.equal(context.targetCount, 439); assert.equal(context.structuralJoinCount, 144);
+assert.equal(rights.totals.placeRecords, 384);
+assert(Number.isSafeInteger(rights.totals.mediaRecords) && rights.totals.mediaRecords >= 7610 && rights.totals.mediaRecords <= 12000);
+await pin(rights.ledger); await pin(rights.placeLedger); await pin(context.allModelRegistry); await pin(context.allUnresolvedTargets); await pin(context.professionStructuralJoins); await pin(context.currentNativeIndex);
+const frozenV8Descriptor = {path: '.local/campaignCompleteQualifiedReview/v8-review-v3/qualified-review-descriptor.json', sha256: '399f4dd79e8137042bc791f978618001b2f64cfedc4758949e17a6ce65c4c6c8'};
+const v8 = await json(frozenV8Descriptor);
+let constructor = await pin(v8.producer, true);
+const intakeRef = v8.intakeScript, intakeSource = await pin(intakeRef, true);
+for (const ref of v8.producerDependencies) await pin(ref);
+const sourceOutput = newOutput(output + '-producer'); await createOutput(sourceOutput);
+const constructorPath = sourceOutput + '/campaignCompleteQualifiedReviewBuild.mjs', intakePath = sourceOutput + '/campaignCompleteQualifiedReviewIntake.mjs';
+const coreURL = pathToFileURL(safe('scripts/campaignCompleteQualifiedReviewCore.mjs')).href;
+const formURL = pathToFileURL(safe('scripts/campaignCompleteQualifiedReviewForm.mjs')).href;
+function replaceExactly(source, before, after) {assert.equal(source.split(before).length, 2, 'Frozen constructor anchor changed: ' + before); return source.replace(before, after);}
+constructor = replaceExactly(constructor, 'ROOT, PRODUCT, RIGHTS, AUTHORITY', 'ROOT, AUTHORITY');
+constructor = replaceExactly(constructor, "from './campaignCompleteQualifiedReviewCore.mjs';", 'from ' + JSON.stringify(coreURL) + ';');
+constructor = replaceExactly(constructor, "from './campaignCompleteQualifiedReviewForm.mjs';", 'from ' + JSON.stringify(formURL) + ';\nconst PRODUCT=' + JSON.stringify(productRef) + ';\nconst RIGHTS=' + JSON.stringify(rightsRef) + ';');
+constructor = replaceExactly(constructor, "await actual('scripts/campaignCompleteQualifiedReviewBuild.mjs')", 'await actual(' + JSON.stringify(constructorPath) + ')');
+constructor = replaceExactly(constructor, "'scripts/campaignCompleteQualifiedReviewIntake.mjs'", JSON.stringify(intakePath));
+constructor = replaceExactly(constructor, "'scripts/campaignCompleteQualifiedReviewCore.mjs','scripts/campaignCompleteQualifiedReviewForm.mjs'", "'scripts/campaignCompleteQualifiedReviewSuccessor.mjs','scripts/campaignCompleteQualifiedReviewBuild.mjs','scripts/campaignCompleteQualifiedReviewIntake.mjs','scripts/campaignCompleteQualifiedReviewCore.mjs','scripts/campaignCompleteQualifiedReviewForm.mjs'");
+constructor = constructor.replaceAll('rights.totals.mediaRecords, 7610', 'rights.totals.mediaRecords, ' + rights.totals.mediaRecords).replaceAll('rightsRows.length, 7610', 'rightsRows.length, ' + rights.totals.mediaRecords).replaceAll('mediaByFile.size, 7610', 'mediaByFile.size, ' + rights.totals.mediaRecords);
+constructor = replaceExactly(constructor, "'actual-v8-local-qualified-review-packet'", "'actual-explicit-successor-local-qualified-review-packet'");
+let intake = replaceExactly(intakeSource, 'PRODUCT, AUTHORITY', 'AUTHORITY');
+intake = replaceExactly(intake, "from './campaignCompleteQualifiedReviewCore.mjs';", 'from ' + JSON.stringify(coreURL) + ';\nconst PRODUCT=' + JSON.stringify(productRef) + ';');
+intake = replaceExactly(intake, "await actual('scripts/campaignCompleteQualifiedReviewIntake.mjs')", 'await actual(' + JSON.stringify(intakePath) + ')');
+assert(Buffer.byteLength(constructor) + Buffer.byteLength(intake) < 131072, 'Derived source byte bound');
+await capacity(268435456);
+await fs.writeFile(safe(constructorPath), constructor, {flag: 'wx'}); await fs.writeFile(safe(intakePath), intake, {flag: 'wx'});
+const constructorRef = await actual(constructorPath), successorIntakeRef = await actual(intakePath), producer = await actual('scripts/campaignCompleteQualifiedReviewSuccessor.mjs');
+const request = {schemaVersion: 1, kind: 'explicit-exact-product-qualified-review-successor-request', product: productRef, rightsDescriptor: rightsRef, contextDescriptor: contextRef, frozenV8Descriptor, inheritedConstructor: v8.producer, inheritedIntake: intakeRef, derivedConstructor: constructorRef, derivedIntake: successorIntakeRef, producer, originalArgv, sourceOutput, output, meaningScope: '439 unresolved meanings remain unresolved; new context must independently bind this exact successor product', ...AUTHORITY};
+const requestPath = sourceOutput + '/successor-request.json'; await fs.writeFile(safe(requestPath), serialize(request), {flag: 'wx'});
+const requestRef = await actual(requestPath);
+const childArgs = ['--max-old-space-size=1024', safe(constructorPath), output, contextRef.path, contextRef.sha256];
+const exitCode = await new Promise((resolve, reject) => {const child = spawn(process.execPath, childArgs, {cwd: ROOT, stdio: 'inherit'}); child.on('error', reject); child.on('exit', code => resolve(code));});
+const receiptPath = sourceOutput + '/successor-entry-receipt.json';
+const receipt = {schemaVersion: 1, kind: 'actual-explicit-successor-constructor-entry-receipt', producer, request: requestRef, derivedConstructor: constructorRef, derivedIntake: successorIntakeRef, actualParentPID: process.pid, actualChildArgs: childArgs, actualConstructorExitCode: exitCode, startedAtUTC, finishedAtUTC: new Date().toISOString(), existingV8PacketChanged: false, existingV8DecisionsChanged: false, oldReviewDecisionsCopied: false, testsRun: false, fixturesRun: false, browserLaunches: 0, audioPlayed: false, listenersStarted: 0, published: false, ...AUTHORITY};
+if (exitCode === 0) {receipt.descriptor = await actual(output + '/qualified-review-descriptor.json'); receipt.constructionReceipt = await actual(output + '/construction-receipt.json');}
+await fs.writeFile(safe(receiptPath), serialize(receipt), {flag: 'wx'});
+console.log(JSON.stringify({request: requestRef, successorEntryReceipt: await actual(receiptPath), output, actualConstructorExitCode: exitCode, oldDecisionsCopied: false, sourceOnlyReviewerAuthority: false}));
+if (exitCode !== 0) process.exitCode = 1;

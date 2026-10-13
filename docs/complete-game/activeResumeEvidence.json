@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "currentLocalCheckpoint": "39fe0b9f27da0b7371fd8168ce34c45b3273a46a",
+  "currentLocalCheckpoint": "bd8f5fc1aacd9fe6bda64927e2e8af760759217e",
   "status": "active",
   "privateEvidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z",
   "parentFilesCopiedExact": 36,
@@ -396,7 +396,11 @@
       "published": false
     }
   },
-  "activeWorkers": [],
+  "activeWorkers": [
+    "courtyard-browser-size-correction",
+    "native-seventh-corrected-binding",
+    "current-qualified-review-composition"
+  ],
   "actualArrivalWholeAcceptance": "docs/complete-game/coastalArrivalPlayedCohortEvidence.json",
   "independentPlayedArrivalCohort": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/reader-after-disk-recovery-20261011T225509Z/independent-played-arrival-cohort/cohort.json",
   "independentPlayedArrivalCohortSHA256": "9e129a272529e83339be89bd4ba91ae9e7615b72e8a710fc70a0183d851f644c",
@@ -6845,6 +6849,65 @@
     "event": {
       "path": ".local/complete-game-evidence/story-pocket-running-handoff-20261013/saved/event.json",
       "sha256": "754767d712fad7d2bec23b0b6651df7fd7f523b0844e8ca64144caf7f858ff67"
+    }
+  },
+  "courtyardReviewSource20261013": {
+    "kind": "courtyard-and-review-source-saved-before-size-correction",
+    "actualCore": {
+      "path": ".local/campaignCompletePlayableProduct/builds/complete384-courtyard-v9-20261013T0140Z/core-product.json",
+      "sha256": "957c40293ec1afa4d677d7773533d26d9bab0bbc731b7ce58c9d00c723df8110"
+    },
+    "actualCorePID": 87332,
+    "actualSourceModules": 1340,
+    "nativeShellProjectionBytes": 34372641,
+    "nativeShellLimitBytes": 33554432,
+    "nativeWorkerBound": false,
+    "qualifiedReviewPacket": {
+      "path": ".local/campaignCompleteQualifiedReview/v8-review-v3/qualified-review-descriptor.json",
+      "sha256": "399f4dd79e8137042bc791f978618001b2f64cfedc4758949e17a6ce65c4c6c8"
+    },
+    "englishMeaningsUnresolved": 439,
+    "existingEnglishContextJoins": 144,
+    "allApprovalFlagsRemainFalse": true,
+    "observedAtUTC": "2026-10-13T01:37:39.508305+00:00",
+    "expectedParentHEAD": "bd8f5fc1aacd9fe6bda64927e2e8af760759217e",
+    "packets": [
+      {
+        "key": "court-review-source",
+        "ready": {
+          "path": ".local/complete-game-evidence/courtyard-review-source-20261013/ready-adapter.json",
+          "sha256": "84537fc47cd276ba8f0594942616546b3431591b6ccb65b4e0dba7af13171ab8"
+        },
+        "allowlist": {
+          "path": "docs/complete-game/campaignCompleteNextProductSourceOwnedFiles.json",
+          "sha256": "636e8e25d29300ba7d6c750f43dc832de5a796adfab1d00accb275999191a81d"
+        },
+        "ownedFiles": 28,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": false,
+    "automatedPlaythroughsPaused": true,
+    "testsSkippedByUser": true,
+    "actualNewBrowser": false,
+    "ownerNormalSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/courtyard-review-source-20261013/saved/event.json",
+      "sha256": "445a7ef9c9ec44b0c4ae551700447d3d95a65e3d8e8fd01fe717fbcf65ad4fcf"
     }
   }
 }

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "kind": "campaign-complete-courtyard-source-checkpoint",
+  "references": {
+    "descriptor": {
+      "path": ".local/campaignCompleteCourtyard/courtyard-v6/source-descriptor.json",
+      "sha256": "808825285f6365cba6aba2086a9561173358f4d1a86ce974c168ed92c391521b",
+      "bytes": 21548
+    },
+    "layer": {
+      "path": ".local/campaignCompleteCourtyard/courtyard-v6/layer-overlay.json",
+      "sha256": "b8337a33a628cb232642b3978c55349b950ab0ce1694d99c943fbaabd33b2247",
+      "bytes": 13713
+    },
+    "publicOwnership": {
+      "path": ".local/campaignCompleteCourtyard/courtyard-v6/public-ownership.json",
+      "sha256": "6502292d366054821dc7f47a23994599b4ca7c778595759d57196f5ee237629f",
+      "bytes": 10058
+    },
+    "exporter": {
+      "path": "public/tools/campaignCompleteCourtyardTransfer.html",
+      "sha256": "03453d19b7d3d9246e6775d77f3ec699dadd71b446de257501cd3294a2745867",
+      "bytes": 5665
+    },
+    "handoff": {
+      "path": "docs/complete-game/campaignCompleteCourtyardHandoff.md",
+      "sha256": "f5ed3491294ba2789e80c0962a017a6d2a55bdecfc4ff2b74f8341572a71ce15",
+      "bytes": 4400
+    }
+  },
+  "parentProduct": {
+    "path": ".local/campaignCompletePlayableProduct/builds/complete384-story-pocket-v8-20261013T0103Z/final-product.json",
+    "sha256": "329bdba484bfcfa6f4e9ff5af49fd060b19d142c8f9a9073e162202d2cc944c0"
+  },
+  "parentRequest": {
+    "path": ".local/campaignCompletePlayableProduct/requests/complete384-story-pocket-v8.json",
+    "sha256": "8edda72a9c127d7c1b54d51d501785bd5cdaac344c79ed7c2e48eb0507be68be"
+  },
+  "sourceRows": 34,
+  "registryFingerprint": "b62fe400a4b6dbdf9502b77f376e88c84c6e365a02c09fb1770b06659cf1601a",
+  "historicalVersionFingerprints": {
+    "4": "8c8296da54d5e5977f18aa369543f23867be99d0b88009fe36e3f27e0a7d36eb",
+    "5": "cc691a1bf4b0488ce00b6852f50637d40e6fe273bce297273479902317edb43b",
+    "6": "b62fe400a4b6dbdf9502b77f376e88c84c6e365a02c09fb1770b06659cf1601a"
+  },
+  "compilerReceipts": [
+    {
+      "kind": "actual-installed-esbuild-sparse-successor-compilation",
+      "entry": "src/services/campaignCompleteCourtyardPublicEntry.js",
+      "output": {
+        "path": ".local/campaignCompleteCourtyard/courtyard-v6/compiler/public-validator.mjs",
+        "sha256": "0e02c3663fbda008fba90eb52e53887b3e5c60e3507ac22728031ac2a49e8c45",
+        "bytes": 10214605
+      },
+      "metafile": {
+        "path": ".local/campaignCompleteCourtyard/courtyard-v6/compiler/public-validator-metafile.json",
+        "sha256": "7ecf55022606533fe51575c1593619c8224f8c19eceb9740968a1da9c205fb7d",
+        "bytes": 474748
+      },
+      "actualInputs": {
+        "path": ".local/campaignCompleteCourtyard/courtyard-v6/compiler/public-validator-actual-inputs.json",
+        "sha256": "cf2d3198e4ba0829887f46f86fd1999694fd77e48caf60880d47308f659f2e93",
+        "bytes": 671838
+      },
+      "actuallyCompiled": true,
+      "executed": false,
+      "browserFree": true,
+      "storeFree": true,
+      "serverStarted": false,
+      "listener": false
+    },
+    {
+      "kind": "actual-installed-esbuild-sparse-successor-compilation",
+      "entry": "src/services/campaignCompleteCourtyardCloudHost.js",
+      "output": {
+        "path": ".local/campaignCompleteCourtyard/courtyard-v6/compiler/guarded-server-candidate.mjs",
+        "sha256": "f7159c42eb4e37c015e4ed4eb7605c533417f0e13470537ab0059d2264b48efb",
+        "bytes": 20529327
+      },
+      "metafile": {
+        "path": ".local/campaignCompleteCourtyard/courtyard-v6/compiler/guarded-server-candidate-metafile.json",
+        "sha256": "94d3ce1968c2667db51e8c8740455a43484ce6524b244fbc62b6677f57b38786",
+        "bytes": 489173
+      },
+      "actualInputs": {
+        "path": ".local/campaignCompleteCourtyard/courtyard-v6/compiler/guarded-server-candidate-actual-inputs.json",
+        "sha256": "77416c61b88e3ebc8b9a3235e94a434af1080c4d13c127f4ba626f908b8e58b1",
+        "bytes": 679103
+      },
+      "actuallyCompiled": true,
+      "executed": false,
+      "browserFree": false,
+      "storeFree": false,
+      "serverStarted": false,
+      "listener": false
+    }
+  ],
+  "resourceUse": [
+    {
+      "feature": "Mode-separated comparison, copy, undo and native return",
+      "source": "src/services/courtyardCampaignIntegration.js",
+      "boundary": "src/services/courtyardCampaignBoundary.js",
+      "player": "src/components/Opening/CourtyardCampaignPlayer.jsx",
+      "geometry": {
+        "path": "public/assets/living-world/world.json",
+        "sha256": "5da2c8ba9a542830e09c4c02f4c1b6d0519cc91a92f9a0b244a0be8681b4719d"
+      }
+    },
+    {
+      "feature": "Historical whole-save cloud protocol preservation",
+      "source": ".local/campaignCompleteStoryConnection/continuity-successor-v2/source/src/services/campaignCompleteStoryConnectionCloudPolicy.js",
+      "historicalFingerprint": "cc691a1bf4b0488ce00b6852f50637d40e6fe273bce297273479902317edb43b"
+    }
+  ],
+  "sourceHashConstruction": {
+    "source": "public/assets/living-world/world.json",
+    "bytes": 28223,
+    "nodeSHA256": "5da2c8ba9a542830e09c4c02f4c1b6d0519cc91a92f9a0b244a0be8681b4719d",
+    "constructedTransferSHA256": "5da2c8ba9a542830e09c4c02f4c1b6d0519cc91a92f9a0b244a0be8681b4719d",
+    "browserStorageRead": false,
+    "executedPublicValidator": false
+  },
+  "originalStandaloneSaveSeparate": true,
+  "owner3001Unchanged": true,
+  "existing3248And3250Unchanged": true,
+  "actualSourceConstructed": true,
+  "actualFullProductCompiled": false,
+  "actualNativeArtifactsBuilt": false,
+  "actualServiceConfigured": false,
+  "actualAccountAccepted": false,
+  "actualCompanionAccepted": false,
+  "actualDeviceAccepted": false,
+  "actualPlayerAcceptance": false,
+  "actualOfflineAcceptance": false,
+  "qualifiedAcceptance": false,
+  "rightsAcceptance": false,
+  "ownerAcceptance": false,
+  "testsRun": false,
+  "browserRuns": 0,
+  "playThroughs": 0,
+  "listeners": 0,
+  "audioPlayed": false,
+  "published": false
+}
