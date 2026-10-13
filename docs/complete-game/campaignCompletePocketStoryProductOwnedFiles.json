@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "namespace": "campaignCompletePocketStoryProduct",
+  "supersedes": {
+    "path": "docs/complete-game/campaignCompletePocketProductV2OwnedFiles.json",
+    "sha256": "3c3d4edcb9005d86fce28dbc776c76024b9b0924fb4d1a39e6b88df165a13bb3",
+    "bytes": 4956
+  },
+  "mediaAncestorOwnership": {
+    "path": "docs/complete-game/campaignCompletePocketProductOwnedFiles.json",
+    "sha256": "e417d48e3db34e1843c6ec5e837c0cdb9b1ce84864f59cc89262074247e6c788",
+    "bytes": 4969
+  },
+  "sourceOnly": true,
+  "frozen": true,
+  "allowlist": [
+    "scripts/campaignCompletePocketStoryProductMedia.mjs",
+    "scripts/campaignCompletePocketStoryProductBuild.mjs",
+    "scripts/campaignCompletePocketStoryProductServe.mjs",
+    "scripts/campaignCompletePocketStoryProductSeal.mjs",
+    "docs/complete-game/campaignCompletePocketStoryProductHandoff.md",
+    "docs/complete-game/campaignCompletePocketStoryProductOwnedFiles.json"
+  ],
+  "publicFiles": [
+    {
+      "path": "scripts/campaignCompletePocketStoryProductMedia.mjs",
+      "sha256": "5d3087e5eafdf77d94088d0d50804123a5217663aa4ca0bc68c4325359155dd6",
+      "bytes": 10382
+    },
+    {
+      "path": "scripts/campaignCompletePocketStoryProductBuild.mjs",
+      "sha256": "40cad9f1bd6c99d280c501cdd7287655729e5def6a554c8f3fa81ea7447783b3",
+      "bytes": 10186
+    },
+    {
+      "path": "scripts/campaignCompletePocketStoryProductServe.mjs",
+      "sha256": "c6d8b89c5e32ec9f4759d97eb1f6ef49e99f3a6996c8e414011221df5b3a2679",
+      "bytes": 13918
+    },
+    {
+      "path": "scripts/campaignCompletePocketStoryProductSeal.mjs",
+      "sha256": "aeddd7a8259d95d4c25373c61ba12235bfc90aa16be5462ed06f820681f33565",
+      "bytes": 7808
+    },
+    {
+      "path": "docs/complete-game/campaignCompletePocketStoryProductHandoff.md",
+      "sha256": "a591f1b519da7508158b4d661d0e308c170ab96dd2ddcdc8e2c430c1275b0d49",
+      "bytes": 5233
+    }
+  ],
+  "selfHashExcluded": true,
+  "privatePacket": {
+    "sourceReceipt": {
+      "path": ".local/campaignCompletePocketProduct/story-compiler-source-v1/source-receipt.json",
+      "sha256": "0805e3fd339c0293b650c88fa23e7c82b80e64821452db88f3b4def2d8681b46",
+      "bytes": 22100
+    },
+    "sourceCompiler": {
+      "path": ".local/campaignCompletePocketProduct/story-compiler-source-v1/source-compiler.json",
+      "sha256": "41ecafc064e5c5df2d985cac8721bb1baba31044fb254550385140a4dab75424",
+      "bytes": 24858
+    },
+    "normalizedRecitationLayer": {
+      "path": ".local/campaignCompletePocketProduct/media-abi-v1/layer-overlay.json",
+      "sha256": "9e21ae49bd7cd670dec30ad01a2a4f7e208d39aa612f566f4878dfb04ff11d14",
+      "bytes": 51059
+    },
+    "recitationMediaABI": {
+      "path": ".local/campaignCompletePocketProduct/media-abi-v1/media-abi.json",
+      "sha256": "5c32bccaa93b8a7902cf4cb6a5e0462f6c74bdd96aab6a48427a9fa4e1e17cff",
+      "bytes": 1795
+    }
+  },
+  "parentRequest": {
+    "path": ".local/campaignCompletePlayableProduct/requests/complete384-story-pocket-v8.json",
+    "sha256": "8edda72a9c127d7c1b54d51d501785bd5cdaac344c79ed7c2e48eb0507be68be"
+  },
+  "packets": {
+    "recitations": {
+      "path": ".local/campaignCompletePocketRecitations/preparations/pocket-recitations-01/recitations-preparation.json",
+      "sha256": "30f8914d692fae02661ce57a008f13a87ee8cc7abb060c537383d5ff4c4371f9"
+    },
+    "finiteRecitations": {
+      "path": ".local/campaignCompletePocketRecitations/preparations/pocket-recitations-01/finite-media.json",
+      "sha256": "5d8eef906c0e076b3f2b82f46a10f5617d85de0bc3dd54e2412fd5854bbccfab"
+    },
+    "recitationLayer": {
+      "path": ".local/campaignCompletePocketRecitations/preparations/pocket-recitations-01/layer-overlay.json",
+      "sha256": "53dbcb81c25f019055de92b6476bf4b595d610a8d92c17c7c0b76debb0791027"
+    },
+    "pocket": {
+      "path": ".local/campaignCompletePocket/pocket-source-v2/source-descriptor.json",
+      "sha256": "fb5a9ee54a6e61f5fabe6dc8d6b317a335a160c8d4e9583d6968725fa73abb18"
+    },
+    "storyDescriptor": {
+      "path": ".local/campaignCompleteStoryConnection/compositions/story-pocket-v2/source-descriptor.json",
+      "sha256": "4ffa1364211f79818c8a1a83d80098e98d417ff60300392ca8c4f7201bc14740",
+      "bytes": 11876
+    },
+    "storyFiniteMedia": {
+      "path": ".local/campaignCompleteStoryConnection/compositions/story-pocket-v2/finite-media.json",
+      "sha256": "79d20d6a171a7bf366f1ed1fd19e550210701078bc3c87fb65b38ad9ea8cf5d5",
+      "bytes": 3184
+    },
+    "storyLayer": {
+      "path": ".local/campaignCompleteStoryConnection/compositions/story-pocket-v2/layer-overlay.json",
+      "sha256": "5801eafc7e4839e1cea611dbfefc750ccfa9a80b4ceca78f486253263cc442e2",
+      "bytes": 16487
+    },
+    "storyContinuityLayer": {
+      "path": ".local/campaignCompleteStoryConnection/continuity-successor-v2/layer-overlay.json",
+      "sha256": "14e26fca83cfe134fd90cdd37cc24262b69d63e8dd51d9ccdf254f2ba2d87b81"
+    },
+    "storyNativeSixBaseLayer": {
+      "path": ".local/campaignCompletePocketRecitations/story-native-six-v1/layer-overlay.json",
+      "sha256": "7407742dc4412332e4ffe5672b8ae23315905088d0b7195b76161fa7258c84b4",
+      "bytes": 3771
+    },
+    "storyPhysicalReturnLayer": {
+      "path": ".local/campaignCompleteStoryConnection/physical-return-v2/layer-overlay.json",
+      "sha256": "cae6a2ed4b9f053e121a6e79ad754954d8caf648b7f3751d73718c34eb2ea9bb"
+    },
+    "storyNativeReturnIdentityLayer": {
+      "path": ".local/campaignCompletePocketRecitations/story-native-six-return-v2/layer-overlay.json",
+      "sha256": "50f86323eb2a9378dcf0e0a867c2c46ab3daa54d1c18286347f00b66be94377d",
+      "bytes": 2023
+    },
+    "storyReciprocalReservationLayer": {
+      "path": ".local/campaignCompleteStoryConnection/reciprocal-reservation-v1/layer-overlay.json",
+      "sha256": "acf5281cc850a74d3eee9304a9d1aa56ea8e8cae6a0fed7ba4f0085277a9bd89"
+    },
+    "storyNativeFinalLayer": {
+      "path": ".local/campaignCompletePocketRecitations/story-native-six-collision-v3/layer-overlay.json",
+      "sha256": "d0aeb984788e2489c3e727a1ca78aa73ba956a8e2a5f2220691bc2183228586a",
+      "bytes": 2059
+    }
+  },
+  "frozenOriginals": [
+    {
+      "path": "scripts/campaignCompletePlayableProductBuild.mjs",
+      "sha256": "b5c7084a60fe970a9be56504273e80e39669a5410224b77ee6bb213ad2740349",
+      "bytes": 7709
+    },
+    {
+      "path": "scripts/campaignCompletePlayableProductNextServe.mjs",
+      "sha256": "d052732b8a522de2f4694d637badb824ca39622e83d81a183481e3fa2ca5c206",
+      "bytes": 9325
+    },
+    {
+      "path": "scripts/campaignCompletePlayableProductNextLauncher.mjs",
+      "sha256": "639f952fa5f1718d26e6e5b04612e3897b453915826f15ee14619f513907c65d",
+      "bytes": 7275
+    },
+    {
+      "path": "scripts/campaignCompletePlayableProductNextFinalize.mjs",
+      "sha256": "e3b1073c7b50b53d7db5060479ac15706c859d7f9431ff7324d8f1612e60ca88",
+      "bytes": 3026
+    },
+    {
+      "path": "scripts/campaignCompletePreviewCore.mjs",
+      "sha256": "ccd466e6dd2b28471d68552827822d573a4e63225abfc32c3c428e73f5da5d3d",
+      "bytes": 22702
+    }
+  ],
+  "finiteMediaFiles": 28,
+  "storyMediaFiles": 4,
+  "totalAdditiveBytes": 3157158,
+  "actualSourceCompilation": true,
+  "fullGameBuildsRun": 0,
+  "serverListeners": 0,
+  "testsRun": false,
+  "fixtures": 0,
+  "browserLaunches": 0,
+  "playThroughs": 0,
+  "networkActions": 0,
+  "downloads": 0,
+  "published": false
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "scope": "closed-actual-six-index-worker-final-handoff",
+  "files": [
+    "scripts/campaignCompletePocketRecitationsStoryBindingSeal.mjs",
+    "docs/complete-game/campaignCompletePocketRecitationsStoryBindingOwnedFiles.json",
+    "docs/complete-game/campaignCompletePocketRecitationsStoryBindingHandoff.md"
+  ]
+}

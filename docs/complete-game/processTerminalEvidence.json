@@ -1259,7 +1259,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "8faa3dd8f624056d80cb7973a32a3e49dc5ae255",
+  "currentLocalCheckpoint": "16bef7bbbd5a92d151eb024ed5bda68c98dcf07f",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -6139,12 +6139,12 @@
   },
   "automatedPlaythroughsPaused": true,
   "testsSkippedByUser": true,
-  "activeWorkers": [
-    "complete_cloud_source_build",
-    "native_catalog_product_compile",
-    "complete_story_party_build"
+  "activeWorkers": [],
+  "waitingFor": [
+    "Root local server and Desktop shortcut update",
+    "Qualified Arabic and voice review, asset rights and owner feedback",
+    "Actual configured account service, phone and second-device continuity, install/offline acceptance"
   ],
-  "waitingFor": "Pocket app/schema, finite recitation/offline support and established story/party source construction are active. Full v4 is built privately. No disk blocker; automated journeys and suites remain skipped. Actual cloud/human/language/rights/device/owner acceptance stays pending.",
   "remainingSystemsSource20261013": {
     "priorGoalTurn": "progress",
     "actualControllerSourceCompiled": true,
@@ -6305,6 +6305,124 @@
     "event": {
       "path": ".local/complete-game-evidence/pocket-and-recitation-source-checkpoint-20261013/saved/event.json",
       "sha256": "23e56cc9c8f14eb50f1e76b2b3b21de6662559234723bff730f879efe433d385"
+    }
+  },
+  "latestLocalBuild": {
+    "kind": "actual-complete-story-pocket-v8-local-build",
+    "request": {
+      "path": ".local/campaignCompletePlayableProduct/requests/complete384-story-pocket-v8.json",
+      "sha256": "8edda72a9c127d7c1b54d51d501785bd5cdaac344c79ed7c2e48eb0507be68be"
+    },
+    "finalProduct": {
+      "path": ".local/campaignCompletePlayableProduct/builds/complete384-story-pocket-v8-20261013T0103Z/final-product.json",
+      "sha256": "329bdba484bfcfa6f4e9ff5af49fd060b19d142c8f9a9073e162202d2cc944c0"
+    },
+    "sourceModules": 1314,
+    "maps": 384,
+    "castRows": 422,
+    "newStoryEpisodes": 169,
+    "additiveMedia": 28,
+    "actualWorkerInputs": 40,
+    "shellFiles": 43,
+    "shellBytes": 27536261,
+    "actualCoreBuildExitCode": 0,
+    "actualWorkerBuildExitCode": 0,
+    "actualFinalizerExitCode": 0,
+    "testsSkippedByUser": true,
+    "automatedPlaythroughsPaused": true,
+    "actualBrowser": false,
+    "actualServerStarted": false,
+    "actualPlayerAcceptance": false,
+    "published": false,
+    "goalComplete": false
+  },
+  "actualStoryPocketV8Build20261013": {
+    "kind": "actual-full-story-pocket-v8-local-core-native-final",
+    "finalProduct": {
+      "path": ".local/campaignCompletePlayableProduct/builds/complete384-story-pocket-v8-20261013T0103Z/final-product.json",
+      "sha256": "329bdba484bfcfa6f4e9ff5af49fd060b19d142c8f9a9073e162202d2cc944c0"
+    },
+    "actualCoreTool": "3750ca",
+    "actualNativeTool": "f45cd9",
+    "actualFinalizerTool": "8a26db",
+    "actualAssetRecordTool": "836ff9",
+    "sourceModules": 1314,
+    "maps": 384,
+    "castRows": 422,
+    "newStoryEpisodes": 169,
+    "nativeIndexes": 6,
+    "nativeInputs": 40,
+    "shellFiles": 43,
+    "shellBytes": 27536261,
+    "finiteAdditions": 28,
+    "copiedBuildMediaBytes": 0,
+    "actualCoreExitCode": 0,
+    "actualNativeExitCode": 0,
+    "actualFinalizerExitCode": 0,
+    "actualServerStarted": false,
+    "actualPlayerAcceptance": false,
+    "actualPhoneAcceptance": false,
+    "actualRealCloud": false,
+    "actualRightsAcceptance": false,
+    "observedAtUTC": "2026-10-13T01:09:56.163983+00:00",
+    "expectedParentHEAD": "16bef7bbbd5a92d151eb024ed5bda68c98dcf07f",
+    "packets": [
+      {
+        "key": "combinedSource",
+        "ready": {
+          "path": ".local/complete-game-evidence/pocket-story-final-checkpoint-20261013/combined-ready-root-path-adapter.json",
+          "sha256": "88a287dcc61e054d415f7658cf9b8b6b1ec5d460a9560235e835be7ef0eb1d37"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/pocket-story-final-checkpoint-20261013/source-packet/allowlist-adapter.json",
+          "sha256": "f248722a9fd91d84b37bce9718254d94afdd1509d830717372d803e47b448b7c"
+        },
+        "ownedFiles": 19,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": null,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "storyNativeRootSource",
+        "ready": {
+          "path": ".local/complete-game-evidence/pocket-story-final-checkpoint-20261013/all-other-ready-adapter.json",
+          "sha256": "96cc32f5df0c934a91bb16e12c339a7ac5563fec462c00b2e896b707bb22dd23"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/pocket-story-final-checkpoint-20261013/all-other-allowlist-adapter.json",
+          "sha256": "08249d51818b70b1f9a5803d7f77b9358c36eb67db30a93346480f0177989ee9"
+        },
+        "ownedFiles": 31,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": false,
+    "automatedPlaythroughsPaused": true,
+    "testsSkippedByUser": true,
+    "actualNewBrowser": false,
+    "ownerNormalSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/pocket-story-final-checkpoint-20261013/saved/event.json",
+      "sha256": "af7f3f1446c4bc953376a647c7f637d1f51a476184b48072c9738221496970a8"
     }
   }
 }

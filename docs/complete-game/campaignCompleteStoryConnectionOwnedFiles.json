@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "task": "additive complete story and party source",
+  "files": [
+    {
+      "file": "scripts/campaignCompleteStoryConnectionArt.mjs",
+      "sha256": "cca99f5114a26a9cf823f2faaa460f6f6cf12626096c51b07a64917140e0e921",
+      "bytes": 9139
+    },
+    {
+      "file": "scripts/campaignCompleteStoryConnectionCompose.mjs",
+      "sha256": "03d62e64f75e3baf0bec9a223a25f0b295178da6a5bccdfc4091fc9fb9960180",
+      "bytes": 20011
+    },
+    {
+      "file": "scripts/campaignCompleteStoryConnectionContent.mjs",
+      "sha256": "dcf3c8c8321a309afb5c94a98acc724263c45c010e2aeadba650786b71668910",
+      "bytes": 23842
+    },
+    {
+      "file": "scripts/campaignCompleteStoryConnectionContinuity.mjs",
+      "sha256": "a0a5fac69269bdc0779b5eedb1f3ec4091cc20c60ce71d0e9649ec79b1f789a7",
+      "bytes": 6971
+    },
+    {
+      "file": "scripts/campaignCompleteStoryConnectionPrepare.mjs",
+      "sha256": "ead379f30107f5311c90e7b11e52ef9bcba1aefc3465bcf3098f034a0cbfadff",
+      "bytes": 11860
+    },
+    {
+      "file": "scripts/campaignCompleteStoryConnectionReturns.mjs",
+      "sha256": "536eaa701103eedb7fefd00467e2714cb7f237e9c9b14a6ec59ee7cc26a82c58",
+      "bytes": 6984
+    },
+    {
+      "file": "scripts/campaignCompleteStoryConnectionSuccessor.mjs",
+      "sha256": "1187c9510649c8c30ced60f2500499eeb07cf64986c7770c19c3e96af68805e2",
+      "bytes": 5998
+    },
+    {
+      "file": "scripts/campaignCompleteStoryConnectionTemplates.mjs",
+      "sha256": "e578d0ec7ece59fb3303410e4b949cbab90ea2eeb6367f57b8ed9a8c763cb841",
+      "bytes": 31392
+    },
+    {
+      "file": "docs/complete-game/campaignCompleteStoryConnectionHandoff.md",
+      "sha256": "83490973614a562e9f73947a2432fa9dc9c9d484ce4f07c52b2065332e322303",
+      "bytes": 8819
+    }
+  ],
+  "sharedRepositoryFilesChanged": false,
+  "localOnly": true,
+  "testsRun": false,
+  "browserLaunches": 0,
+  "playThroughs": 0,
+  "published": false
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scope": "final-six-index-story422-reciprocal-reservation-source-and-binder",
+  "files": [
+    "scripts/campaignCompletePocketRecitationsStoryCollision.mjs",
+    "scripts/campaignCompletePocketRecitationsStoryBind.mjs",
+    "scripts/campaignCompletePocketRecitationsStoryFinalSeal.mjs",
+    "docs/complete-game/campaignCompletePocketRecitationsStoryFinalOwnedFiles.json",
+    "docs/complete-game/campaignCompletePocketRecitationsStoryFinal.md"
+  ]
+}

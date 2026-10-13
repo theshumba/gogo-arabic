@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "scope": "source-only-sixth-native-index-and-physical-return-identity",
+  "files": [
+    "scripts/campaignCompletePocketRecitationsStoryCore.mjs",
+    "scripts/campaignCompletePocketRecitationsStoryTemplates.mjs",
+    "scripts/campaignCompletePocketRecitationsStoryPrepare.mjs",
+    "scripts/campaignCompletePocketRecitationsStoryReturn.mjs",
+    "scripts/campaignCompletePocketRecitationsStorySeal.mjs",
+    "docs/complete-game/campaignCompletePocketRecitationsStoryOwnedFiles.json",
+    "docs/complete-game/campaignCompletePocketRecitationsStoryHandoff.md"
+  ]
+}
