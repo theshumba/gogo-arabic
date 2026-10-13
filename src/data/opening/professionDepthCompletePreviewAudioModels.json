@@ -1,0 +1,1010 @@
+{
+  "waraqa": {
+    "ar": "وَرَقَةٌ",
+    "file": "waraqa.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "hibr": {
+    "ar": "حِبْرٌ",
+    "file": "hibr.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "qalam": {
+    "ar": "قَلَمٌ",
+    "file": "qalam.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "tartib": {
+    "ar": "تَرْتِيبٌ",
+    "file": "tartib.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "thaman": {
+    "ar": "ثَمَنٌ",
+    "file": "thaman.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "khubz": {
+    "ar": "خُبْزٌ",
+    "file": "khubz.m4a",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "daqiq": {
+    "ar": "دَقِيقٌ",
+    "file": "daqiq.m4a",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "maa": {
+    "ar": "مَاءٌ",
+    "file": "maa.m4a",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "samaka": {
+    "ar": "سَمَكَةٌ",
+    "file": "samaka.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "milh": {
+    "ar": "مِلْحٌ",
+    "file": "milh.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "hadid": {
+    "ar": "حَدِيدٌ",
+    "file": "hadid.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "mismar": {
+    "ar": "مِسْمَارٌ",
+    "file": "mismar.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "adah": {
+    "ar": "أَدَاةٌ",
+    "file": "adah.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "khashab": {
+    "ar": "خَشَبٌ",
+    "file": "khashab.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "badhra": {
+    "ar": "بَذْرَةٌ",
+    "file": "badhra.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "turab": {
+    "ar": "تُرَابٌ",
+    "file": "turab.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "nabta": {
+    "ar": "نَبْتَةٌ",
+    "file": "nabta.m4a",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "salla": {
+    "ar": "سَلَّةٌ",
+    "file": "salla.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "khayt": {
+    "ar": "خَيْطٌ",
+    "file": "khayt.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "qumash": {
+    "ar": "قُمَاشٌ",
+    "file": "qumash.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "qutn": {
+    "ar": "قُطْنٌ",
+    "file": "qutn.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "miqyas": {
+    "ar": "مِقْيَاسٌ",
+    "file": "mountain-weather-miqyas.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "masar": {
+    "ar": "مَسَارٌ",
+    "file": "masar.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "hisan": {
+    "ar": "حِصَانٌ",
+    "file": "hisan.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:0:request": {
+    "ar": "أُرِيدُ بَطَاقَتَيْنِ لِلرَّفَّيْنِ.",
+    "file": "professionDepth--calligrapher--0--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:0:clarify": {
+    "ar": "أَعْنِي بَطَاقَتَيْنِ مُخْتَلِفَتَيْنِ، لَا نُسْخَتَيْنِ مُتَشَابِهَتَيْنِ.",
+    "file": "professionDepth--calligrapher--0--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:0:offer": {
+    "ar": "الثَّمَنُ أَرْبَعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--calligrapher--0--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:0:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--calligrapher--0--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:1:request": {
+    "ar": "أُرِيدُ نُسْخَةً وَاضِحَةً مِنْ هَذِهِ الْوَرَقَةِ.",
+    "file": "professionDepth--calligrapher--1--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:1:clarify": {
+    "ar": "أَعْنِي أَنْ تَأْتِيَ مُلَاحَظَةُ الْقَلَمِ بَعْدَ مُلَاحَظَةِ الْحِبْرِ.",
+    "file": "professionDepth--calligrapher--1--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:1:offer": {
+    "ar": "الثَّمَنُ ثَلَاثُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--calligrapher--1--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:1:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--calligrapher--1--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:2:request": {
+    "ar": "أُرِيدُ وَرَقَةً تَحْفَظُ الثَّمَنَ الْمُتَّفَقَ عَلَيْهِ.",
+    "file": "professionDepth--calligrapher--2--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:2:clarify": {
+    "ar": "أَعْنِي أَنَّ الْوَرَقَةَ دَاخِلَةٌ فِي الثَّمَنِ.",
+    "file": "professionDepth--calligrapher--2--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:2:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--calligrapher--2--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:2:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--calligrapher--2--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:3:request": {
+    "ar": "أُرِيدُ بَطَاقَتَيْنِ لِلرَّفَّيْنِ.",
+    "file": "professionDepth--calligrapher--3--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:3:clarify": {
+    "ar": "أَعْنِي بَطَاقَتَيْنِ مُخْتَلِفَتَيْنِ، لَا نُسْخَتَيْنِ مُتَشَابِهَتَيْنِ.",
+    "file": "professionDepth--calligrapher--3--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:3:offer": {
+    "ar": "الثَّمَنُ سِتُّ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--calligrapher--3--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:3:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--calligrapher--3--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:4:request": {
+    "ar": "أُرِيدُ نُسْخَةً وَاضِحَةً مِنْ هَذِهِ الْوَرَقَةِ.",
+    "file": "professionDepth--calligrapher--4--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:4:clarify": {
+    "ar": "أَعْنِي أَنْ تَأْتِيَ مُلَاحَظَةُ الْقَلَمِ بَعْدَ مُلَاحَظَةِ الْحِبْرِ.",
+    "file": "professionDepth--calligrapher--4--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:4:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--calligrapher--4--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:4:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--calligrapher--4--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:5:request": {
+    "ar": "أُرِيدُ وَرَقَةً تَحْفَظُ الثَّمَنَ الْمُتَّفَقَ عَلَيْهِ.",
+    "file": "professionDepth--calligrapher--5--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:5:clarify": {
+    "ar": "أَعْنِي أَنَّ الْوَرَقَةَ دَاخِلَةٌ فِي الثَّمَنِ.",
+    "file": "professionDepth--calligrapher--5--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:5:offer": {
+    "ar": "الثَّمَنُ سَبْعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--calligrapher--5--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:calligrapher:5:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--calligrapher--5--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:0:request": {
+    "ar": "أُرِيدُ قِطْعَتَيْنِ مِنَ الْخُبْزِ لِهَذِهِ الْمَائِدَةِ.",
+    "file": "professionDepth--cook--0--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:0:clarify": {
+    "ar": "أَعْنِي قِطْعَتَيْنِ مُنْفَصِلَتَيْنِ، لَا قِطْعَةً وَاحِدَةً كَبِيرَةً.",
+    "file": "professionDepth--cook--0--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:0:offer": {
+    "ar": "الثَّمَنُ أَرْبَعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--cook--0--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:0:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--cook--0--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:1:request": {
+    "ar": "أُرِيدُ سَمَكَةً وَاحِدَةً لِهَذِهِ الْوَجْبَةِ.",
+    "file": "professionDepth--cook--1--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:1:clarify": {
+    "ar": "أَعْنِي سَمَكَةً وَاحِدَةً فَقَطْ.",
+    "file": "professionDepth--cook--1--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:1:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--cook--1--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:1:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--cook--1--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:2:request": {
+    "ar": "أُرِيدُ الْخُبْزَ، وَلَا أُرِيدُ سَمَكَةً أُخْرَى.",
+    "file": "professionDepth--cook--2--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:2:clarify": {
+    "ar": "أَعْنِي الْخُبْزَ فَقَطْ فِي هَذَا الطَّلَبِ.",
+    "file": "professionDepth--cook--2--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:2:offer": {
+    "ar": "الثَّمَنُ ثَلَاثُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--cook--2--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:2:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--cook--2--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:3:request": {
+    "ar": "أُرِيدُ قِطْعَتَيْنِ مِنَ الْخُبْزِ لِهَذِهِ الْمَائِدَةِ.",
+    "file": "professionDepth--cook--3--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:3:clarify": {
+    "ar": "أَعْنِي قِطْعَتَيْنِ مُنْفَصِلَتَيْنِ، لَا قِطْعَةً وَاحِدَةً كَبِيرَةً.",
+    "file": "professionDepth--cook--3--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:3:offer": {
+    "ar": "الثَّمَنُ سِتُّ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--cook--3--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:3:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--cook--3--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:4:request": {
+    "ar": "أُرِيدُ سَمَكَةً وَاحِدَةً لِهَذِهِ الْوَجْبَةِ.",
+    "file": "professionDepth--cook--4--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:4:clarify": {
+    "ar": "أَعْنِي سَمَكَةً وَاحِدَةً فَقَطْ.",
+    "file": "professionDepth--cook--4--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:4:offer": {
+    "ar": "الثَّمَنُ سَبْعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--cook--4--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:4:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--cook--4--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:5:request": {
+    "ar": "أُرِيدُ الْخُبْزَ، وَلَا أُرِيدُ سَمَكَةً أُخْرَى.",
+    "file": "professionDepth--cook--5--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:5:clarify": {
+    "ar": "أَعْنِي الْخُبْزَ فَقَطْ فِي هَذَا الطَّلَبِ.",
+    "file": "professionDepth--cook--5--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:5:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--cook--5--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:cook:5:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--cook--5--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:0:request": {
+    "ar": "أُرِيدُ مِسْمَارَيْنِ لِهَذِهِ الْمَائِدَةِ.",
+    "file": "professionDepth--blacksmith--0--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:0:clarify": {
+    "ar": "أَعْنِي مِسْمَارَيْنِ يُوَافِقَانِ هَذِهِ الْفَتْحَتَيْنِ.",
+    "file": "professionDepth--blacksmith--0--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:0:offer": {
+    "ar": "الثَّمَنُ أَرْبَعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--blacksmith--0--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:0:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--blacksmith--0--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:1:request": {
+    "ar": "أُرِيدُ إِصْلَاحَ هَذِهِ الْأَدَاةِ.",
+    "file": "professionDepth--blacksmith--1--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:1:clarify": {
+    "ar": "أَعْنِي إِصْلَاحَ التَّثْبِيتِ، لَا صُنْعَ أَدَاةٍ جَدِيدَةٍ.",
+    "file": "professionDepth--blacksmith--1--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:1:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--blacksmith--1--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:1:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--blacksmith--1--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:2:request": {
+    "ar": "أُرِيدُ قِطْعَتَيْنِ مُتَوَافِقَتَيْنِ مِنَ الْحَدِيدِ.",
+    "file": "professionDepth--blacksmith--2--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:2:clarify": {
+    "ar": "أَعْنِي زَوْجًا يَبْقَى مَعًا.",
+    "file": "professionDepth--blacksmith--2--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:2:offer": {
+    "ar": "الثَّمَنُ سِتُّ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--blacksmith--2--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:2:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--blacksmith--2--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:3:request": {
+    "ar": "أُرِيدُ مِسْمَارَيْنِ لِهَذِهِ الْمَائِدَةِ.",
+    "file": "professionDepth--blacksmith--3--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:3:clarify": {
+    "ar": "أَعْنِي مِسْمَارَيْنِ يُوَافِقَانِ هَذِهِ الْفَتْحَتَيْنِ.",
+    "file": "professionDepth--blacksmith--3--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:3:offer": {
+    "ar": "الثَّمَنُ سِتُّ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--blacksmith--3--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:3:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--blacksmith--3--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:4:request": {
+    "ar": "أُرِيدُ إِصْلَاحَ هَذِهِ الْأَدَاةِ.",
+    "file": "professionDepth--blacksmith--4--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:4:clarify": {
+    "ar": "أَعْنِي إِصْلَاحَ التَّثْبِيتِ، لَا صُنْعَ أَدَاةٍ جَدِيدَةٍ.",
+    "file": "professionDepth--blacksmith--4--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:4:offer": {
+    "ar": "الثَّمَنُ سَبْعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--blacksmith--4--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:4:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--blacksmith--4--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:5:request": {
+    "ar": "أُرِيدُ قِطْعَتَيْنِ مُتَوَافِقَتَيْنِ مِنَ الْحَدِيدِ.",
+    "file": "professionDepth--blacksmith--5--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:5:clarify": {
+    "ar": "أَعْنِي زَوْجًا يَبْقَى مَعًا.",
+    "file": "professionDepth--blacksmith--5--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:5:offer": {
+    "ar": "الثَّمَنُ ثَمَانِي وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--blacksmith--5--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:blacksmith:5:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--blacksmith--5--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:0:request": {
+    "ar": "أُرِيدُ زَرْعَ هَذِهِ الْبَذْرَةِ فِي هَذَا التُّرَابِ.",
+    "file": "professionDepth--herbalist--0--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:0:clarify": {
+    "ar": "أَعْنِي هَذِهِ الْبَذْرَةَ، لَا الْمَحْصُولَ الْقَدِيمَ.",
+    "file": "professionDepth--herbalist--0--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:0:offer": {
+    "ar": "الثَّمَنُ ثَلَاثُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--herbalist--0--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:0:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--herbalist--0--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:1:request": {
+    "ar": "أُرِيدُ فَصْلَ هَاتَيْنِ النَّبْتَتَيْنِ.",
+    "file": "professionDepth--herbalist--1--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:1:clarify": {
+    "ar": "أَعْنِي فَصْلَ الْعَيِّنَتَيْنِ، لَا وَصْفَ عِلَاجٍ.",
+    "file": "professionDepth--herbalist--1--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:1:offer": {
+    "ar": "الثَّمَنُ أَرْبَعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--herbalist--1--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:1:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--herbalist--1--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:2:request": {
+    "ar": "أُرِيدُ مُقَارَنَةَ النَّبْتَةِ بِسِجِلِّهَا السَّابِقِ.",
+    "file": "professionDepth--herbalist--2--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:2:clarify": {
+    "ar": "أَعْنِي أَنْ يَبْقَى السِّجِلُّ الْقَدِيمُ مَعَ الْمُلَاحَظَةِ الْجَدِيدَةِ.",
+    "file": "professionDepth--herbalist--2--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:2:offer": {
+    "ar": "الثَّمَنُ أَرْبَعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--herbalist--2--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:2:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--herbalist--2--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:3:request": {
+    "ar": "أُرِيدُ زَرْعَ هَذِهِ الْبَذْرَةِ فِي هَذَا التُّرَابِ.",
+    "file": "professionDepth--herbalist--3--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:3:clarify": {
+    "ar": "أَعْنِي هَذِهِ الْبَذْرَةَ، لَا الْمَحْصُولَ الْقَدِيمَ.",
+    "file": "professionDepth--herbalist--3--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:3:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--herbalist--3--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:3:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--herbalist--3--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:4:request": {
+    "ar": "أُرِيدُ فَصْلَ هَاتَيْنِ النَّبْتَتَيْنِ.",
+    "file": "professionDepth--herbalist--4--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:4:clarify": {
+    "ar": "أَعْنِي فَصْلَ الْعَيِّنَتَيْنِ، لَا وَصْفَ عِلَاجٍ.",
+    "file": "professionDepth--herbalist--4--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:4:offer": {
+    "ar": "الثَّمَنُ سِتُّ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--herbalist--4--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:4:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--herbalist--4--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:5:request": {
+    "ar": "أُرِيدُ مُقَارَنَةَ النَّبْتَةِ بِسِجِلِّهَا السَّابِقِ.",
+    "file": "professionDepth--herbalist--5--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:5:clarify": {
+    "ar": "أَعْنِي أَنْ يَبْقَى السِّجِلُّ الْقَدِيمُ مَعَ الْمُلَاحَظَةِ الْجَدِيدَةِ.",
+    "file": "professionDepth--herbalist--5--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:5:offer": {
+    "ar": "الثَّمَنُ سِتُّ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--herbalist--5--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:herbalist:5:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--herbalist--5--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:0:request": {
+    "ar": "أُرِيدُ قُمَاشًا يُوَافِقُ هَذَا الْمِقْيَاسَ.",
+    "file": "professionDepth--weaver--0--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:0:clarify": {
+    "ar": "أَعْنِي هَذَا الْعَرْضَ الْمُقَاسَ.",
+    "file": "professionDepth--weaver--0--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:0:offer": {
+    "ar": "الثَّمَنُ أَرْبَعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--weaver--0--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:0:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--weaver--0--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:1:request": {
+    "ar": "أُرِيدُ إِصْلَاحَ هَذَا الْقُمَاشِ.",
+    "file": "professionDepth--weaver--1--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:1:clarify": {
+    "ar": "أَعْنِي الْقُمَاشَ نَفْسَهُ، لَا قُمَاشًا جَدِيدًا.",
+    "file": "professionDepth--weaver--1--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:1:offer": {
+    "ar": "الثَّمَنُ ثَلَاثُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--weaver--1--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:1:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--weaver--1--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:2:request": {
+    "ar": "أُرِيدُ قِطْعَتَيْنِ بِتَرْتِيبَيْنِ مُخْتَلِفَيْنِ.",
+    "file": "professionDepth--weaver--2--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:2:clarify": {
+    "ar": "أَعْنِي أَنْ يَخْتَلِفَ تَرْتِيبُ الْقِطْعَةِ الثَّانِيَةِ.",
+    "file": "professionDepth--weaver--2--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:2:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--weaver--2--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:2:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--weaver--2--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:3:request": {
+    "ar": "أُرِيدُ قُمَاشًا يُوَافِقُ هَذَا الْمِقْيَاسَ.",
+    "file": "professionDepth--weaver--3--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:3:clarify": {
+    "ar": "أَعْنِي هَذَا الْعَرْضَ الْمُقَاسَ.",
+    "file": "professionDepth--weaver--3--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:3:offer": {
+    "ar": "الثَّمَنُ سِتُّ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--weaver--3--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:3:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--weaver--3--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:4:request": {
+    "ar": "أُرِيدُ إِصْلَاحَ هَذَا الْقُمَاشِ.",
+    "file": "professionDepth--weaver--4--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:4:clarify": {
+    "ar": "أَعْنِي الْقُمَاشَ نَفْسَهُ، لَا قُمَاشًا جَدِيدًا.",
+    "file": "professionDepth--weaver--4--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:4:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--weaver--4--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:4:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--weaver--4--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:5:request": {
+    "ar": "أُرِيدُ قِطْعَتَيْنِ بِتَرْتِيبَيْنِ مُخْتَلِفَيْنِ.",
+    "file": "professionDepth--weaver--5--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:5:clarify": {
+    "ar": "أَعْنِي أَنْ يَخْتَلِفَ تَرْتِيبُ الْقِطْعَةِ الثَّانِيَةِ.",
+    "file": "professionDepth--weaver--5--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:5:offer": {
+    "ar": "الثَّمَنُ سَبْعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--weaver--5--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:weaver:5:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--weaver--5--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:0:request": {
+    "ar": "أُرِيدُ رَفًّا لَهُ دِعَامَتَانِ.",
+    "file": "professionDepth--builder--0--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:0:clarify": {
+    "ar": "أَعْنِي أَنْ تَكُونَ الدِّعَامَتَانِ مَوْجُودَتَيْنِ أَوَّلًا.",
+    "file": "professionDepth--builder--0--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:0:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--builder--0--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:0:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--builder--0--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:1:request": {
+    "ar": "أُرِيدُ فَحْصَ نُقْطَتَيْنِ عَلَى هَذَا الْمَسَارِ.",
+    "file": "professionDepth--builder--1--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:1:clarify": {
+    "ar": "أَعْنِي أَنْ تَفْحَصَ النُّقْطَتَيْنِ ثُمَّ تَرْجِعَ.",
+    "file": "professionDepth--builder--1--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:1:offer": {
+    "ar": "الثَّمَنُ سِتُّ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--builder--1--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:1:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--builder--1--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:2:request": {
+    "ar": "أُرِيدُ إِصْلَاحَ هَذِهِ الْقِطْعَةِ مِنَ الْخَشَبِ.",
+    "file": "professionDepth--builder--2--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:2:clarify": {
+    "ar": "أَعْنِي هَذِهِ الْقِطْعَةَ فَقَطْ، لَا الْمَسَارَ كُلَّهُ.",
+    "file": "professionDepth--builder--2--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:2:offer": {
+    "ar": "الثَّمَنُ خَمْسُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--builder--2--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:2:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--builder--2--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:3:request": {
+    "ar": "أُرِيدُ رَفًّا لَهُ دِعَامَتَانِ.",
+    "file": "professionDepth--builder--3--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:3:clarify": {
+    "ar": "أَعْنِي أَنْ تَكُونَ الدِّعَامَتَانِ مَوْجُودَتَيْنِ أَوَّلًا.",
+    "file": "professionDepth--builder--3--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:3:offer": {
+    "ar": "الثَّمَنُ سَبْعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--builder--3--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:3:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--builder--3--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:4:request": {
+    "ar": "أُرِيدُ فَحْصَ نُقْطَتَيْنِ عَلَى هَذَا الْمَسَارِ.",
+    "file": "professionDepth--builder--4--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:4:clarify": {
+    "ar": "أَعْنِي أَنْ تَفْحَصَ النُّقْطَتَيْنِ ثُمَّ تَرْجِعَ.",
+    "file": "professionDepth--builder--4--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:4:offer": {
+    "ar": "الثَّمَنُ ثَمَانِي وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--builder--4--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:4:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--builder--4--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:5:request": {
+    "ar": "أُرِيدُ إِصْلَاحَ هَذِهِ الْقِطْعَةِ مِنَ الْخَشَبِ.",
+    "file": "professionDepth--builder--5--request.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:5:clarify": {
+    "ar": "أَعْنِي هَذِهِ الْقِطْعَةَ فَقَطْ، لَا الْمَسَارَ كُلَّهُ.",
+    "file": "professionDepth--builder--5--clarify.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:5:offer": {
+    "ar": "الثَّمَنُ سَبْعُ وَحَدَاتٍ. هَلْ نَتَّفِقُ؟",
+    "file": "professionDepth--builder--5--offer.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  },
+  "professionDepth:builder:5:report": {
+    "ar": "هَذَا هُوَ الْعَمَلُ الْمُتَّفَقُ عَلَيْهِ. بَقِيَ السِّجِلُّ الْأَصْلِيُّ مَعَ التَّصْحِيحِ.",
+    "file": "professionDepth--builder--5--report.wav",
+    "review": "pending-native-review",
+    "nativeHumanRecording": false
+  }
+}

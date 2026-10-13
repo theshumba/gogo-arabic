@@ -72,7 +72,7 @@ export const PALACE_GARDENS_WORDS={
     "review": "pending-native-review",
     "source": "docs/complete-game/palaceGardensLexicon.json:words.palaceGardensWatering"
   },
-  "palaceGardensMaintenance": {
+  "siyana": {
     "ar": "صِيَانَةٌ",
     "tr": "ṣiyānatun",
     "en": "maintenance",

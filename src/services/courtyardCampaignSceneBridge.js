@@ -52,7 +52,7 @@ export function createCourtyardCampaignSceneBridge({
               current.frozen ||
               current.walker.motion ||
               opening.map !== command.map ||
-              !p ||
+              !p || p.x!==command.position.x || p.y!==command.position.y || p.dir!==command.position.dir ||
               opening.position.x !== p.x ||
               opening.position.y !== p.y ||
               opening.position.dir !== p.dir ||

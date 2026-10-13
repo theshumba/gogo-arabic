@@ -17,7 +17,7 @@ export function createWorldContentPacksShell({ caches, fetch, baseURL }) {
       throw Error('Invalid offline game shell');
     for (const f of m.files)
       if (
-        !/^(index\.html|assets\/[A-Za-z0-9_./-]+\.(js|css|woff2?|ttf|otf))$/.test(f.path) ||
+        !/^(index\.html|bootstrap\.js|assets\/[A-Za-z0-9_./-]+\.(js|css|woff2?|ttf|otf))$/.test(f.path) ||
         f.path.includes('..') ||
         f.path.includes('//') ||
         !/^[a-f0-9]{64}$/.test(f.sha256) ||

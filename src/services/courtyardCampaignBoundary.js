@@ -1,3 +1,4 @@
+import {courtyardTransferRead,courtyardTransferSHA256,courtyardTransferEnvelope} from './campaignCompleteCourtyardTransfer.js';
 import { COURTYARD_CAMPAIGN_ORIGINAL_GEOMETRY as geometry } from './courtyardCampaignGeometry.js';
 import { makeGrid, walkable } from '../game/living/navigation.js';
 import { newTown, restoreTown, dayOf } from '../game/living/simulation.js';
@@ -71,42 +72,8 @@ export function courtyardCampaignReadTown(text) {
     throw Error('This original courtyard position is outside its walkable world.');
   return town;
 }
-export function courtyardCampaignReadFile(text, mode) {
-  courtyardCampaignText(text);
-  courtyardCampaignMode(mode);
-  let value;
-  try {
-    value = JSON.parse(text);
-  } catch {
-    throw Error('This courtyard file cannot be read.');
-  }
-  if (value?.format === 'gogo-courtyard-copy') {
-    if (
-      Object.keys(value).sort().join() !== 'format,mode,sourceText,version' ||
-      value.version !== 1 ||
-      value.mode !== mode
-    )
-      throw Error('This courtyard file belongs to a different mode or version.');
-    courtyardCampaignReadTown(value.sourceText);
-    return value.sourceText;
-  }
-  if (mode !== 'normal')
-    throw Error(
-      'An unlabelled original courtyard file belongs to normal play. Export a demo copy from the demo first.'
-    );
-  courtyardCampaignReadTown(text);
-  return text;
-}
-export function courtyardCampaignExportCopy(text, mode) {
-  courtyardCampaignReadTown(text);
-  const out = JSON.stringify({
-    format: 'gogo-courtyard-copy',
-    version: 1,
-    mode: courtyardCampaignMode(mode),
-    sourceText: text,
-  });
-  return courtyardCampaignText(out);
-}
+export function courtyardCampaignReadFile(text,mode){courtyardCampaignText(text);courtyardCampaignMode(mode);let value;try{value=JSON.parse(text);}catch{throw Error('This courtyard transfer file cannot be read.');}const transfer=courtyardTransferRead(value,mode);courtyardCampaignReadTown(transfer.sourceText);return transfer.sourceText;}
+export function courtyardCampaignExportCopy(text,mode,sourceOrigin){courtyardCampaignReadTown(text);return courtyardCampaignText(JSON.stringify(courtyardTransferEnvelope(text,mode,sourceOrigin)));}
 export function courtyardCampaignOpening(root, mode) {
   courtyardCampaignMode(mode);
   if (mode === 'demo') {
@@ -144,6 +111,9 @@ export function courtyardCampaignPreview(text, root, { mode, origin = 'file' } =
     sourceText,
     sourceKey: courtyardCampaignSourceKey(mode),
     guard: courtyardCampaignLifeGuard(root, mode),
+    transfer:origin==='file'?JSON.parse(text):{format:'gogo-courtyard-device',version:1,mode,sourceKey:courtyardCampaignSourceKey(mode),sourceOrigin:'same-origin-device',sourceSHA256:courtyardTransferSHA256(sourceText)},
+    targetSummary:(()=>{const town=validateOasisLife(root.oasisLife).town;return town?town.deliveries+' bread deliveries, '+town.batches+' batches, channel '+(town.channelRepaired?'clear':'blocked')+'. Stock: '+town.stock.bread+' loaves, '+town.stock.water+' water and '+town.stock.flour+' flour. Carried: '+town.bag.bread+' loaves and '+town.bag.water+' jug.':'No courtyard work has been copied into this campaign workyard.';})(),
+    sourceStock:'Stock: '+source.stock.bread+' loaves, '+source.stock.water+' water and '+source.stock.flour+' flour.',
     sourceMinute: source.minute,
     summary: copied.summary,
     legacyLabelExposure,

@@ -38,7 +38,7 @@ export async function createNativeRuntimeEditionCatalogLifecycle(rows) {
     if (await digest(edition) !== row.indexSHA256 || edition.sourceCohort !== row.sourceCohort
       || edition.schema !== 1 || !edition.maps || !edition.packs || !edition.models
       || await digest(edition.sourceHashes) !== edition.sourceCohort) throw Error('Validated native index differs from its supplied pins');
-    sources.set(edition.sourceCohort, { edition: freeze(edition), canEnter: row.canEnter, revision: row.revision, verifyManifest: row.verifyManifest });
+    sources.set(edition.sourceCohort, { edition: freeze(edition), canEnter: row.canEnter, revision: row.revision, verifyManifest: row.verifyManifest, project: row.project });
     registeredIndexes.add(edition);
   }
   const resolve = source => {
@@ -67,13 +67,17 @@ export async function createNativeRuntimeEditionCatalogLifecycle(rows) {
     return row.verifyManifest(raw, expectedVersion);
   };
   async function updateManifest(edition, state, demo, map, ids = []) {
-    member(edition);
+    const owner = member(edition);
     if (!canEnter(edition, map, state, demo)) throw Error('The actual saved place is not available in this edition');
     if (!Array.isArray(ids)) throw Error('Choose current-place teaching models only');
     ids = [...new Set(ids)].sort();
     if (ids.length > 64 || ids.some(id => !edition.maps[map].models.includes(id))) throw Error('Choose current-place teaching models only');
     const { version: ignored, ...body } = edition.packs[edition.maps[map].district];
     const assets = body.assets.map(asset => structuredClone(asset)), models = ids.map(id => edition.models[id]);
+    for (const asset of owner.project?.(edition,map,state,demo)||[]) {
+      if(stable(edition.projectionPictures?.[asset.path])!==stable(asset))throw Error('Current projection picture differs from its actual indexed source');
+      if(!assets.some(row=>row.path===asset.path))assets.push(structuredClone(asset));
+    }
     for (const row of models) {
       if (row.wordPicture && !assets.some(asset => asset.path === row.wordPicture.path)) assets.push(structuredClone(row.wordPicture));
       if (!assets.some(asset => asset.path === row.path)) assets.push({ path: row.path, bytes: row.bytes, sha256: row.sha256, kind: 'audio' });
@@ -85,6 +89,7 @@ export async function createNativeRuntimeEditionCatalogLifecycle(rows) {
   async function completedPlace({ edition, storage, state, demo, map }) {
     member(edition);
     if (!canEnter(edition, map, state, demo)) return false;
+    const required=member(edition).project?.(edition,map,state,demo)||[];
     const base = edition.packs[edition.maps[map]?.district];
     if (!base) return false;
     const pack = (await storage.read()).packs[base.id];
@@ -94,9 +99,11 @@ export async function createNativeRuntimeEditionCatalogLifecycle(rows) {
       try { manifest = await verifyManifest(edition, candidate, candidate.version); } catch { continue; }
       if (manifest.id !== base.id || manifest.world !== base.world || manifest.district !== base.district
         || stable(manifest.maps) !== stable(base.maps) || stable(manifest.nativePeopleAtlas) !== stable(base.nativePeopleAtlas)
+        || !required.every(asset=>manifest.assets.some(value=>value.path===asset.path&&value.sha256===asset.sha256&&value.bytes===asset.bytes))
         || !base.assets.every(asset => manifest.assets.some(value => stable(asset) === stable(value)))
         || !manifest.models.every(row => stable(row) === stable(edition.models[row.id]))) continue;
       if (!manifest.assets.every(asset => base.assets.some(value => stable(asset) === stable(value))
+        || stable(edition.projectionPictures?.[asset.path])===stable(asset)
         || manifest.models.some(row => (asset.kind === 'audio' && asset.path === row.path && asset.sha256 === row.sha256 && asset.bytes === row.bytes) || stable(row.wordPicture) === stable(asset)))) continue;
       let valid = true;
       for (const asset of manifest.assets) {

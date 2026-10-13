@@ -1,3 +1,15 @@
+import {courtyardCampaignWrap} from '../services/courtyardCampaignIntegration.js';
+import {createCourtyardCampaignPersistStorage} from '../services/courtyardCampaignPersistStorage.js';
+import {storyConnectionRootReducer} from '../services/campaignCompleteStoryConnectionRuntime.js';
+import {campaignCompleteCourtyardReadBackup} from '../services/campaignCompleteCourtyardPublicEntry.js';
+import {withCampaignCompletePocket} from '../services/campaignCompletePocketState.js';
+import {campaignCompletePocketReadBackup} from '../services/campaignCompletePocketPublicCodec.js';
+import {campaignCompleteCloudObserve} from '../services/campaignCompleteCloudLifecycle.js';
+import {withProfessionDepthCompletePreview,professionDepthCompletePreviewPassiveReducer} from '../data/oasis/professionDepthCompletePreviewState.js';
+import {readBackup as professionDepthReadBackup} from '../services/saveManager.js';
+import {focusJourneysCompleteRootReducer} from '../data/oasis/focusJourneysCompletePreviewRuntime.js';
+import {postStoryHomeRootReducer} from '../data/oasis/postStoryHomeCompletePreviewRuntime.js';
+import {postStoryRootReducer,freshGardenOfHarmony} from '../data/oasis/postStoryCompletePreviewRuntime.js';
 import { configureStore, combineReducers } from '@reduxjs/toolkit';
 import { persistStore, persistReducer } from 'redux-persist';
 import storage from 'redux-persist/lib/storage';
@@ -226,17 +238,23 @@ const persistedFactionReducer = persistReducer(factionPersistConfig, factionRedu
 const persistedPoetryReducer = persistReducer(poetryPersistConfig, poetryReducer);
 
 // Root persist config (localStorage) — vocabulary, battle, magic, inventory, crafting excluded (they have nested configs)
+export const courtyardCampaignStorageGuard=createCourtyardCampaignPersistStorage(scopedStorage(storage),IS_DEMO?'demo':'normal');
 const persistConfig = {
   key: 'gogo-arabic',
-  storage: scopedStorage(storage), // Separate demo namespace; normal key is unchanged
+  storage: courtyardCampaignStorageGuard, // Existing scoped mode storage, with preservation on invalid courtyard records
   version: CURRENT_VERSION,
   migrate,
   whitelist: [
     ...(IS_DEMO ? ['demo'] : []),
-    ...(!IS_DEMO ? ['opening'] : []),
+    ...(!IS_DEMO ? ['opening','campaignCompletePocket'] : []),
+    'storyConnection',
+    'courtyardCampaign',
     'oasisLife',
     'villageLife',
     'oasisJourney',
+    ...(!IS_DEMO?['professionDepth']:[]),
+    ...(!IS_DEMO?['continuingLife','focusJourneys','focusJourneysReturns']:[]),
+    ...(!IS_DEMO ? ['gardenOfHarmony'] : []),
     'player',
     'quests',
     'alphabet',
@@ -289,7 +307,9 @@ const persistConfig = {
   // NOTE: vocabulary, battle, magic, inventory, companions, crafting REMOVED from whitelist — they use nested persistReducer with IndexedDB
 };
 
-const rootReducer = combineReducers({
+const baseRootReducer = combineReducers({
+  professionDepth: professionDepthCompletePreviewPassiveReducer,
+  gardenOfHarmony:(state=freshGardenOfHarmony())=>state,
   demo: demoReducer,
   opening: openingReducer,
   oasisLife: oasisLifeReducer,
@@ -360,6 +380,10 @@ const rootReducer = combineReducers({
   devicePerformance: devicePerformanceReducer, // Plan 102-07 (OBS-06)
 });
 
+const pocketParentRootReducer = withProfessionDepthCompletePreview(focusJourneysCompleteRootReducer(postStoryHomeRootReducer(postStoryRootReducer(baseRootReducer),{demo:IS_DEMO}),{demo:IS_DEMO}),{demo:IS_DEMO,readBackup:professionDepthReadBackup});
+
+const rootReducer=courtyardCampaignWrap(storyConnectionRootReducer(withCampaignCompletePocket(pocketParentRootReducer,{demo:IS_DEMO,readBackup:campaignCompleteCourtyardReadBackup}),{demo:IS_DEMO}),IS_DEMO?'demo':'normal');
+
 export const createFreshGameState = () => rootReducer(undefined, { type: '@@demo/fresh' });
 
 const persistedReducer = persistReducer(persistConfig, withLoadSave(rootReducer));
@@ -372,7 +396,7 @@ export const store = configureStore({
         // Ignore all redux-persist actions (root + nested persistReducers generate their own)
         ignoredActions: ['persist/PERSIST', 'persist/REHYDRATE', 'persist/REGISTER', 'persist/PURGE', 'persist/FLUSH'],
       },
-    }).concat(createDemoGuard(), oasisLifeMiddleware, worldTimeMiddleware, ...(IS_DEMO ? [storageQuotaMiddleware, worldStateMiddleware] : [alphabetGateMiddleware, foundationMiddleware, achievementMiddleware, dailyGoalsMiddleware, quizDailyGoalsMiddleware, storageQuotaMiddleware, rootFsrsSyncMiddleware, battleRewardsMiddleware, craftingVocabMiddleware, statusEffectVocabMiddleware, friendshipMiddleware, utilityBonusMiddleware, worldStateMiddleware, factionMiddleware, gossipMiddleware, poetryRewardsMiddleware, learningProgressMiddleware, offlineFsrsMiddleware, grammarFsrsMiddleware, divergentExperienceMiddleware, relationshipMiddleware, loreMiddleware, difficultyMiddleware, economyMiddleware, economyDecayMiddleware, cefrProgressMiddleware, relationshipDecayMiddleware, seasonalAutomationMiddleware, zoneReviewMiddleware, zoneEntryReviewMiddleware, zoneIntroMiddleware, antiFrustrationMiddleware, questChainMiddleware, loginRewardMiddleware, leechDetectionMiddleware, dailyQuestMiddleware, analyticsMiddleware, tutorialMiddleware, dialogueChoiceMiddleware, questTimerMiddleware, telemetryMiddleware, devicePerformancePersistMiddleware])),
+    }).concat(campaignCompleteCloudObserve, createDemoGuard(), oasisLifeMiddleware, worldTimeMiddleware, ...(IS_DEMO ? [storageQuotaMiddleware, worldStateMiddleware] : [alphabetGateMiddleware, foundationMiddleware, achievementMiddleware, dailyGoalsMiddleware, quizDailyGoalsMiddleware, storageQuotaMiddleware, rootFsrsSyncMiddleware, battleRewardsMiddleware, craftingVocabMiddleware, statusEffectVocabMiddleware, friendshipMiddleware, utilityBonusMiddleware, worldStateMiddleware, factionMiddleware, gossipMiddleware, poetryRewardsMiddleware, learningProgressMiddleware, offlineFsrsMiddleware, grammarFsrsMiddleware, divergentExperienceMiddleware, relationshipMiddleware, loreMiddleware, difficultyMiddleware, economyMiddleware, economyDecayMiddleware, cefrProgressMiddleware, relationshipDecayMiddleware, seasonalAutomationMiddleware, zoneReviewMiddleware, zoneEntryReviewMiddleware, zoneIntroMiddleware, antiFrustrationMiddleware, questChainMiddleware, loginRewardMiddleware, leechDetectionMiddleware, dailyQuestMiddleware, analyticsMiddleware, tutorialMiddleware, dialogueChoiceMiddleware, questTimerMiddleware, telemetryMiddleware, devicePerformancePersistMiddleware])),
 });
 
 export const persistor = persistStore(store);

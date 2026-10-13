@@ -1,0 +1,26 @@
+import PostStoryHistoricalContextMoment from './PostStoryHistoricalContextMoment.jsx';
+import ContinuingLifeIntegrationMoment from './ContinuingLifeIntegrationMoment.jsx';
+import BaghdadConnectedMoment from './BaghdadConnectedMoment.jsx';
+import CordobaConnectedMoment from './CordobaConnectedMoment.jsx';
+import TimbuktuConnectedMoment from './TimbuktuConnectedMoment.jsx';
+import DamascusConnectedMoment from './DamascusConnectedMoment.jsx';
+import CairoConnectedMoment from './CairoConnectedMoment.jsx';
+import FezConnectedMoment from './FezConnectedMoment.jsx';
+import SamarkandConnectedMoment from './SamarkandConnectedMoment.jsx';
+import GranadaConnectedMoment from './GranadaConnectedMoment.jsx';
+import StarOasisConnectedMoment from './StarOasisConnectedMoment.jsx';
+import MountainOfWordsConnectedMoment from './MountainOfWordsConnectedMoment.jsx';
+import ForestOfTalesConnectedMoment from './ForestOfTalesConnectedMoment.jsx';
+import DesertOfSilenceConnectedMoment from './DesertOfSilenceConnectedMoment.jsx';
+import MerchantsIslandConnectedMoment from './MerchantsIslandConnectedMoment.jsx';
+import FortressOfMemoryConnectedMoment from './FortressOfMemoryConnectedMoment.jsx';
+import {useEffect,useMemo} from 'react';
+import {IS_DEMO} from '../../services/playMode.js';
+import {postStoryDestination} from '../../data/oasis/postStoryCompletePreviewPlaces.js';
+import {postStoryPhysical,postStoryModels} from '../../data/oasis/postStoryCompletePreviewRuntime.js';
+import SeaOfInkNativeConnectedMoment from './SeaOfInkNativeConnectedMoment.jsx';
+import GardenOfHarmonyPlayerMoment from './GardenOfHarmonyPlayerMoment.jsx';
+import postAudio from '../../data/opening/postStoryCompletePreviewAudio.json' with {type:'json'};
+import {store} from '../../store/store.js';
+const components={baghdad:BaghdadConnectedMoment,cordoba:CordobaConnectedMoment,timbuktu:TimbuktuConnectedMoment,damascus:DamascusConnectedMoment,cairo:CairoConnectedMoment,fez:FezConnectedMoment,samarkand:SamarkandConnectedMoment,granada:GranadaConnectedMoment,starOasis:StarOasisConnectedMoment,mountainOfWords:MountainOfWordsConnectedMoment,forestOfTales:ForestOfTalesConnectedMoment,desertOfSilence:DesertOfSilenceConnectedMoment,merchantsIsland:MerchantsIslandConnectedMoment,fortressOfMemory:FortressOfMemoryConnectedMoment};
+export default function PostStoryCompletePreviewMoment({moment,audio,scene,onClose}){const d=postStoryDestination(moment.map),models=useMemo(()=>postStoryModels(audio),[audio]);useEffect(()=>()=>models.destroy(),[models]);if(!d)return null;const wrapHistorical=child=><><PostStoryHistoricalContextMoment world={d.key}/>{child}</>;audio.setDestination(d.key);const physical=()=>postStoryPhysical(scene(),store.getState(),IS_DEMO,globalThis.document?.hidden);if(d.key==='continuingLife')return wrapHistorical(<ContinuingLifeIntegrationMoment moment={moment} audio={audio} readPhysical={physical} onClose={onClose}/>);if(d.key==='seaOfInk')return wrapHistorical(<SeaOfInkNativeConnectedMoment moment={moment} audio={audio} registeredAudio={audio.registeredModels()} readPhysical={physical} onClose={onClose}/>);if(d.key==='gardenOfHarmony')return wrapHistorical(<GardenOfHarmonyPlayerMoment moment={moment} demo={IS_DEMO} audio={audio} models={models} physical={physical} clock={()=>Date.now()} onClose={onClose}/>);const Component=components[d.key];return wrapHistorical(<Component moment={moment} audio={audio} readPhysical={physical} onClose={onClose}/>);}

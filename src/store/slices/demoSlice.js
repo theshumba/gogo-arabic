@@ -1,3 +1,7 @@
+import {freshGardenOfHarmony} from '../../data/oasis/gardenOfHarmonyState.js';
+const coastalPlayerIntegrationDistrict=id=>{const d=coastalPlayerIntegrationDistrict_ALL(id);return d&&["coastalTravel","coastalIslets","coastalDeliveries","coastalVoyage","coastalScholar","palaceArrival","palaceChancery","palaceGallery","palaceGardens","palaceCouncil","palaceAudience","palaceScholar"].includes(d.id)?d:null;};
+import {current as coastalPlayerIntegrationDraftCurrent} from '@reduxjs/toolkit';
+import {coastalPlayerIntegrationDistrict as coastalPlayerIntegrationDistrict_ALL} from '../../data/oasis/coastalPlayerIntegrationRegistry.js';
 import {IS_DEMO} from '../../services/playMode.js';
 import { createSlice } from '@reduxjs/toolkit';
 import { OPENING_PLACE_IDS } from '../../data/opening/placements.js';
@@ -6,7 +10,7 @@ export const DEMO_OPENING_DEFAULT = freshOpening();
 
 const demoSlice = createSlice({
   name: 'demo',
-  initialState: { version: 1, initialized: false, profile: 'beginner', completedChecks: {}, opening: freshOpening() },
+  initialState: { gardenOfHarmony:freshGardenOfHarmony('demo'), version: 1, initialized: false, profile: 'beginner', completedChecks: {}, opening: freshOpening() },
   reducers: {
     initializeDemo(state) { state.initialized = true; },
     setDemoProfile(state, action) {
@@ -26,8 +30,8 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if(['campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed','mountainHearthPassed','mountainWeatherPassed','mountainShelterPassed','mountainPassPassed','mountainMasterPassed','coastalArrivalReady','coastalArrivalPassed','coastalBoatyardReady','coastalBoatyardPassed'].includes(action.payload)&&!IS_DEMO)return;
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed','campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed','mountainHearthPassed','mountainWeatherPassed','mountainShelterPassed','mountainPassPassed','mountainMasterPassed','coastalArrivalReady','coastalArrivalPassed','coastalBoatyardReady','coastalBoatyardPassed'].includes(action.payload)) return;
+      if(['campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed','mountainHearthPassed','mountainWeatherPassed','mountainShelterPassed','mountainPassPassed','mountainMasterPassed','coastalArrivalReady','coastalArrivalPassed','coastalBoatyardReady','coastalBoatyardPassed','coastalTravelReady','coastalTravelPassed','coastalIsletsReady','coastalIsletsPassed','coastalDeliveriesReady','coastalDeliveriesPassed','coastalVoyageReady','coastalVoyagePassed','coastalMasterPassed'].includes(action.payload)&&!IS_DEMO)return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed','campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed','mountainHearthPassed','mountainWeatherPassed','mountainShelterPassed','mountainPassPassed','mountainMasterPassed','coastalArrivalReady','coastalArrivalPassed','coastalBoatyardReady','coastalBoatyardPassed','coastalTravelReady','coastalTravelPassed','coastalIsletsReady','coastalIsletsPassed','coastalDeliveriesReady','coastalDeliveriesPassed','coastalVoyageReady','coastalVoyagePassed','coastalMasterPassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -41,6 +45,8 @@ const demoSlice = createSlice({
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
     resetDemoMountainArrivalChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainArrival:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainArrivalReady','mountainArrivalPassed'])delete state.opening.facts[key];},
+    resetDemoPalaceEndingRegistrationChecks(state){if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('palaceEnding:'))delete state.completedChecks[key];},
+    resetDemoCoastalPlayerIntegrationChecks(state,{payload}){if(!IS_DEMO)return;const d=coastalPlayerIntegrationDistrict(payload);if(!d)return;const result=d.demoReset({demo:coastalPlayerIntegrationDraftCurrent(state)});state.opening=result.opening;for(const key of Object.keys(state.completedChecks))if(key.startsWith(d.id+':'))delete state.completedChecks[key];},
     resetDemoCoastalBoatyardChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('coastalBoatyard:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['coastalBoatyardReady','coastalBoatyardPassed'])delete state.opening.facts[key];},
     resetDemoCoastalArrivalChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('coastalArrival:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['coastalArrivalReady','coastalArrivalPassed'])delete state.opening.facts[key];},
     resetDemoMountainPassChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainPass:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainPassReady','mountainPassPassed'])delete state.opening.facts[key];},
@@ -150,4 +156,6 @@ export const {resetDemoBedouinDepartureChecks}=demoSlice.actions;
 
 export const {resetDemoBedouinScholarChecks}=demoSlice.actions;
 export const {resetDemoMountainArrivalChecks}=demoSlice.actions;
-export const {resetDemoCoastalBoatyardChecks,resetDemoCoastalArrivalChecks,resetDemoMountainPassChecks,resetDemoMountainShelterChecks,resetDemoMountainWeatherChecks,resetDemoMountainHearthChecks,resetDemoMountainHealerChecks}=demoSlice.actions;
+export const {resetDemoCoastalPlayerIntegrationChecks,resetDemoCoastalBoatyardChecks,resetDemoCoastalArrivalChecks,resetDemoMountainPassChecks,resetDemoMountainShelterChecks,resetDemoMountainWeatherChecks,resetDemoMountainHearthChecks,resetDemoMountainHealerChecks}=demoSlice.actions;
+
+export const {resetDemoPalaceEndingRegistrationChecks}=demoSlice.actions;

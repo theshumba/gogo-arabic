@@ -1,0 +1,157 @@
+{
+  "format": "gogo-campaign-complete-cloud-registry",
+  "version": 1,
+  "id": "complete384-public-normal-v3",
+  "ordinaryMaps": 384,
+  "ordinaryCastRows": 388,
+  "baseProposalSHA256": "429f6549e17dca808184100c7faaa38089b0dc09f69e46549bb13aa8cd3c58c0",
+  "parentProduct": {
+    "path": ".local/campaignCompletePlayableProduct/builds/complete384-v3-20261013T0000Z/final-product.json",
+    "sha256": "abbb10dece383dc6290528b43a1d43a2db2058881a7fb5c5e012b24b85b7988d"
+  },
+  "sourceManifest": {
+    "path": ".local/campaignCompletePreview/preparations/20261012220721331-64434/source-manifest.json",
+    "sha256": "a004e0fd5b96b7b7b6f3c4e6e4c0f067100fedab15a7101141348bf0400f3467"
+  },
+  "orderedLayers": [
+    {
+      "path": ".local/campaignCompletePlayableEntry/entry-v2/layer-overlay.json",
+      "sha256": "c1170dedf958c5347d56cc91e74b37a48a49dcfc17bab1bb2a688a19f3f90558"
+    },
+    {
+      "path": ".local/campaignCompleteSaveRecovery/save-recovery-v1/layer-overlay.json",
+      "sha256": "c15d010c5ba1bee8ffaa2f9fcd6723e409f977f2013705b0794a2ab991c5a727"
+    },
+    {
+      "path": ".local/campaignCompletePlayableProduct/requests/native-layer-schema-adapter.json",
+      "sha256": "8f6c8844aa0649279307b7dc8b5caca436a28dfa6d5a2b1b7fd290f379952ea4"
+    },
+    {
+      "path": ".local/campaignCompletePlayableProduct/requests/native-compact-schema-adapter.json",
+      "sha256": "6e0d10598b7793309ba7c3ff14119a7660fcd6e33a2418b7e4ab94218d76b4e1"
+    }
+  ],
+  "actualCompilerInputs": {
+    "path": ".local/campaignCompletePlayableProduct/builds/complete384-v3-20261013T0000Z/actual-compiler-inputs.json",
+    "sha256": "631574dfed22ef7d1fcad0b069aaca2c00cb92785560a0d90a277d5f1cfb15c3",
+    "bytes": 1840122
+  },
+  "publicDecoder": {
+    "file": "src/services/saveManager.js",
+    "path": ".local/professionDepthCompletePreview/focus-source-final01/source/src/services/saveManager.js",
+    "sha256": "392f9e407dbb40ea11534ff19c0d68c5fa7c9a980f4528e8a9b72c093c072338",
+    "compiled": {
+      "path": ".local/campaignCompleteCloudSource/complete384-cloud-v5/source/src/services/campaignCompleteCloudPublicCodec.js",
+      "sha256": "dbb0bc739feb962e4d2c574bdaf803e720d18d2b3e5470dbcc7b9ee62910ddf8",
+      "bytes": 3900297
+    }
+  },
+  "historicalDecoder": {
+    "file": "src/services/saveManager.js",
+    "path": "src/services/saveManager.js",
+    "sha256": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "bytes": 9530,
+    "compiled": {
+      "path": ".local/campaignCompleteCloudSource/complete384-cloud-v5/source/src/services/campaignCompleteCloudHistoricalCodec.js",
+      "sha256": "c93580cb1550ac766b32eebb04b3fce61acc4c33deb91e2d4d55a5c3c50824e9",
+      "bytes": 1982443
+    }
+  },
+  "allowedSlices": [
+    "opening",
+    "oasisLife",
+    "villageLife",
+    "oasisJourney",
+    "player",
+    "vocabulary",
+    "quests",
+    "npc",
+    "alphabet",
+    "settings",
+    "achievements",
+    "dailyGoals",
+    "grammar",
+    "battle",
+    "narrative",
+    "magic",
+    "inventory",
+    "economy",
+    "companions",
+    "crafting",
+    "arena",
+    "time",
+    "weather",
+    "worldState",
+    "home",
+    "stats",
+    "skillTree",
+    "faction",
+    "poetry",
+    "journal",
+    "codex",
+    "endgame",
+    "placement",
+    "cefrProgress",
+    "event",
+    "lore",
+    "dailyChallenge",
+    "reading",
+    "writing",
+    "conversation",
+    "miniGame",
+    "seasonalEvent",
+    "difficulty",
+    "leaderboard",
+    "onboarding2",
+    "phonetics",
+    "idiom",
+    "linguisticCombat",
+    "worldTime",
+    "decks",
+    "alphabetProgress",
+    "coreVocabulary",
+    "rootKnowledge",
+    "foundation",
+    "zoneVocabIntro",
+    "zoneIntro",
+    "zoneGrammar",
+    "gardenOfHarmony",
+    "continuingLife",
+    "focusJourneys",
+    "focusJourneysReturns",
+    "professionDepth"
+  ],
+  "addedSlices": [
+    "gardenOfHarmony",
+    "continuingLife",
+    "focusJourneys",
+    "focusJourneysReturns",
+    "professionDepth"
+  ],
+  "excludedSlices": [
+    "demo",
+    "ui",
+    "sync",
+    "gossip",
+    "notifications",
+    "dailyQuest",
+    "analyticsEventQueue",
+    "microReview",
+    "analytics",
+    "extendedAnalytics",
+    "devicePerformance"
+  ],
+  "validatedReceiptRoots": [
+    "oasisJourney",
+    "gardenOfHarmony",
+    "continuingLife",
+    "focusJourneys",
+    "focusJourneysReturns",
+    "professionDepth"
+  ],
+  "existingCountsAndEarnedParentsUnchanged": true,
+  "noStateMigration": true,
+  "originalBytesRetained": true,
+  "sourceOnly": false,
+  "fingerprint": "038eaf32593f5e1bc64e4147100b747df29e1ebba139c35b707075d4dcc272ac"
+}

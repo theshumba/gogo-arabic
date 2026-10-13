@@ -1,9 +1,9 @@
 /**
- * SaveLoadMenu.jsx — 3-slot save/load UI
+ * SaveLoadMenu.jsx , 3-slot save/load UI
  *
  * Props:
- *   onClose        — called when the menu should be dismissed
- *   onLoad         — optional; receives the loaded slice data. Defaults to applySave, which puts
+ *   onClose        , called when the menu should be dismissed
+ *   onLoad         , optional; receives the loaded slice data. Defaults to applySave, which puts
  *                    the save into the live store and restarts the game screen.
  *
  * The component reads slot metadata on mount and after every mutating action.
@@ -28,7 +28,7 @@ import styles from './SaveLoadMenu.module.css';
 // ─────────────────────────────────────────────────────────────────────────────
 
 function formatTimestamp(ts) {
-  if (!ts) return '—';
+  if (!ts) return 'Not recorded';
   const d = new Date(ts);
   return d.toLocaleDateString(undefined, {
     month: 'short',
@@ -40,7 +40,7 @@ function formatTimestamp(ts) {
 }
 
 function formatZone(zone) {
-  if (!zone) return '—';
+  if (!zone) return 'Not recorded';
   return zone
     .split('_')
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
@@ -51,7 +51,7 @@ function formatZone(zone) {
 // Component
 // ─────────────────────────────────────────────────────────────────────────────
 
-export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
+export default function SaveLoadMenu({ onClose, onLoad = applySave, headline = "Save / Load", introduction = null, children = null, panelClassName = "", readSlots = getSlotMetadata, saveSlot = saveToSlot, backupText = buildBackup, onExportCurrent = null, onExportSlot = null, allowDelete = true, showAllActions = false, maxFileBytes = 64 * 1024 * 1024 }) {
   const fileInput = useRef(null);
   const [slots, setSlots] = useState([]);
   const [selectedSlot, setSelectedSlot] = useState(null);
@@ -62,8 +62,8 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
 
   // Reload slot metadata from localStorage
   const refreshSlots = useCallback(() => {
-    setSlots(getSlotMetadata());
-  }, []);
+    setSlots(readSlots());
+  }, [readSlots]);
 
   useEffect(() => {
     refreshSlots();
@@ -71,7 +71,7 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
 
   function showFeedback(type, msg) {
     setFeedback({ type, msg });
-    setTimeout(() => setFeedback(null), 2500);
+    
   }
 
   // ── Save ──────────────────────────────────────────────────────────────────
@@ -79,12 +79,12 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
     if (busy) return;
     setBusy(true);
     try {
-      await saveToSlot(slotNumber, store);
+      await saveSlot(slotNumber, store);
       refreshSlots();
       showFeedback('success', `Saved to Slot ${slotNumber}`);
     } catch (err) {
       console.error('[SaveLoadMenu] save error', err);
-      showFeedback('error', 'Save failed — storage may be full');
+      showFeedback('error', err.message || 'Save failed, storage may be full');
     } finally {
       setBusy(false);
     }
@@ -113,8 +113,9 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
   // ── Backup file ───────────────────────────────────────────────────────────
   function handleBackup() {
     try {
+      if (onExportCurrent) { onExportCurrent(); showFeedback("success", "Backup download started. Keep the file outside your browser."); return; }
       const state = store.getState();
-      const blob = new Blob([buildBackup(state)], { type: 'application/json' });
+      const blob = new Blob([backupText(state)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       const name = (state.player?.name || 'player').replace(/[^\p{L}\p{N}_-]+/gu, '-');
@@ -125,7 +126,7 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
       showFeedback('success', 'Backup file saved');
     } catch (err) {
       console.error('[SaveLoadMenu] backup error', err);
-      showFeedback('error', 'Backup failed');
+      showFeedback('error', err.message || 'Backup failed');
     }
   }
 
@@ -135,6 +136,7 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
     if (!file || busy) return;
     setBusy(true);
     try {
+      if (file.size > maxFileBytes) throw new Error("This backup is too large to load safely.");
       const save = readBackup(await file.text());
       showFeedback('success', `Restoring ${save.playerName || 'your game'}…`);
       await onLoad(save.data);
@@ -184,16 +186,17 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
   // ─────────────────────────────────────────────────────────────────────────
 
   return (
-    <div className={styles.overlay} role="dialog" aria-modal="true" aria-label="Save / Load">
-      <div className={styles.panel}>
+    <div className={styles.overlay} role="dialog" aria-modal="true" aria-label={headline}>
+      <div className={styles.panel + " " + panelClassName}>
         {/* Header */}
         <div className={styles.header}>
-          <h2 className={styles.title}>Save / Load</h2>
+          <h2 className={styles.title}>{headline}</h2>
           <button className={styles.closeBtn} onClick={onClose} aria-label="Close menu">
-            ✕
+            Close
           </button>
         </div>
 
+        {introduction}
         {/* Feedback banner */}
         {feedback && (
           <div className={`${styles.feedback} ${styles[feedback.type]}`} role="status">
@@ -204,15 +207,15 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
         {/* Slot list */}
         <ul className={styles.slotList} role="list">
           {slots.map((slot) => {
-            const isSelected = selectedSlot === slot.slot;
+            const isSelected = showAllActions || selectedSlot === slot.slot;
             return (
               <li
                 key={slot.slot}
                 className={`${styles.slotItem} ${isSelected ? styles.slotSelected : ''} ${slot.empty ? styles.slotEmpty : ''}`}
                 onClick={() => setSelectedSlot(slot.slot)}
-                role="option"
-                aria-selected={isSelected}
-                tabIndex={0}
+                role={showAllActions ? undefined : "option"}
+                aria-selected={showAllActions ? undefined : isSelected}
+                tabIndex={showAllActions ? undefined : 0}
                 onKeyDown={(e) => e.key === 'Enter' && setSelectedSlot(slot.slot)}
               >
                 {/* Slot label */}
@@ -221,7 +224,7 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
                 {/* Slot info */}
                 <div className={styles.slotInfo}>
                   {slot.empty ? (
-                    <span className={styles.emptyText}>— Empty Slot —</span>
+                    <span className={styles.emptyText}>Empty slot</span>
                   ) : (
                     <>
                       <span className={styles.playerName}>{slot.playerName || 'Unknown'}</span>
@@ -235,6 +238,8 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
                   )}
                 </div>
 
+                {slot.error && <p role="status">{slot.error} The original record is kept.</p>}
+                {onExportSlot && !slot.empty && <button className={styles.btnLoad} disabled={busy} onClick={(event)=>{event.stopPropagation();try{onExportSlot(slot.slot);showFeedback('success','Saved-record download started.');}catch(error){showFeedback('error',error.message||'This record could not be downloaded.');}}}>Download slot record</button>}
                 {/* Slot actions (shown when selected) */}
                 {isSelected && (
                   <div className={styles.slotActions}>
@@ -261,7 +266,7 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
                         Load
                       </button>
                     )}
-                    {!slot.empty && (
+                    {allowDelete && !slot.empty && (
                       <button
                         className={styles.btnDelete}
                         onClick={(e) => { e.stopPropagation(); requestDelete(slot.slot); }}
@@ -296,6 +301,7 @@ export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
           />
         </div>
 
+        {children}
         {/* Overwrite confirmation dialog */}
         {confirmOverwrite !== null && (
           <div className={styles.confirmOverlay} role="alertdialog" aria-modal="true">

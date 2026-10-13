@@ -1,0 +1,1735 @@
+{
+  "schema": 1,
+  "kind": "exact-local-per-ayah-pocket-recitation-catalog",
+  "rows": [
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-001001",
+      "chapter": 1,
+      "surah": 1,
+      "ayah": 1,
+      "title": "Quran 1:1",
+      "verseKey": "1:1",
+      "verses": [
+        {
+          "ayah": 1,
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+        }
+      ],
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001001.mp3",
+      "binding": "1c753201156a1df616e53e41dde3b19bd3313c2b928b65e87eb6108c027ed7ba",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001001.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 7.83675,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001001.mp3",
+        "sha256": "f4dff7d7b3624f4ad760f147425d6b63381d12852e258717641f9b605944dcb6",
+        "bytes": 126986,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-001",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-001.json",
+          "sha256": "ddeb591c5e6d7a8ddea8e8e68f44b3d1125d4abb6b399015b72fc32377211968",
+          "bytes": 12751
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "1:1",
+          "line": 1,
+          "textSHA256": "ac1e6f8f64c2e83d0b5087625a5e1eb0067b99d4a8962d3ad30528709dcf3dd6"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001001.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/001001.mp3",
+          "sha256": "f4dff7d7b3624f4ad760f147425d6b63381d12852e258717641f9b605944dcb6",
+          "bytes": 126986
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-001002",
+      "chapter": 1,
+      "surah": 1,
+      "ayah": 2,
+      "title": "Quran 1:2",
+      "verseKey": "1:2",
+      "verses": [
+        {
+          "ayah": 2,
+          "text": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+        }
+      ],
+      "text": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001002.mp3",
+      "binding": "75fcf5def070a57a271fe6dea24900f65fb828616df7fde14910b279f3743efe",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001002.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 8.254688,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001002.mp3",
+        "sha256": "9717bbf9cf97e0ab38c59890e4e56a5533078073d7bcf34a9a51b7b4f89ef863",
+        "bytes": 133130,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-001",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-001.json",
+          "sha256": "ddeb591c5e6d7a8ddea8e8e68f44b3d1125d4abb6b399015b72fc32377211968",
+          "bytes": 12751
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "1:2",
+          "line": 2,
+          "textSHA256": "5abcd9e1410e57f62499e3ee2cbe2d3e094cd520aa3a8c625f01cae755997017"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001002.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/001002.mp3",
+          "sha256": "9717bbf9cf97e0ab38c59890e4e56a5533078073d7bcf34a9a51b7b4f89ef863",
+          "bytes": 133130
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-001003",
+      "chapter": 1,
+      "surah": 1,
+      "ayah": 3,
+      "title": "Quran 1:3",
+      "verseKey": "1:3",
+      "verses": [
+        {
+          "ayah": 3,
+          "text": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+        }
+      ],
+      "text": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001003.mp3",
+      "binding": "789e7b8080d1ecd899dc03365b66256d584105cb930ca41ff46f44da8e571bd2",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001003.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 5.903688,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001003.mp3",
+        "sha256": "f58ae5ff1f7b056d22d29d17161d84e1e6ec3232d35099e2ec92ded07d49e56b",
+        "bytes": 96266,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-001",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-001.json",
+          "sha256": "ddeb591c5e6d7a8ddea8e8e68f44b3d1125d4abb6b399015b72fc32377211968",
+          "bytes": 12751
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "1:3",
+          "line": 3,
+          "textSHA256": "d9ae5659f8dff44d603b8c11ea95dd0604d5324d43a7e160190a288137d5ab12"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001003.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/001003.mp3",
+          "sha256": "f58ae5ff1f7b056d22d29d17161d84e1e6ec3232d35099e2ec92ded07d49e56b",
+          "bytes": 96266
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-001004",
+      "chapter": 1,
+      "surah": 1,
+      "ayah": 4,
+      "title": "Quran 1:4",
+      "verseKey": "1:4",
+      "verses": [
+        {
+          "ayah": 4,
+          "text": "مَٰلِكِ يَوْمِ ٱلدِّينِ"
+        }
+      ],
+      "text": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001004.mp3",
+      "binding": "529d8811ebe736931ab93ad1cc3dae8371cbcdcfa4dee8a232df608363cfc77d",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001004.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 5.903625,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001004.mp3",
+        "sha256": "4c0c5741098f0599a3133492e6dd8a2cdf3c716ff732a78064c4a3749284cccd",
+        "bytes": 96266,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-001",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-001.json",
+          "sha256": "ddeb591c5e6d7a8ddea8e8e68f44b3d1125d4abb6b399015b72fc32377211968",
+          "bytes": 12751
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "1:4",
+          "line": 4,
+          "textSHA256": "b504f2c65018b7e9aaae6927947d59a6ad6078eb3c2406924c62af74d5b61b8a"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001004.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/001004.mp3",
+          "sha256": "4c0c5741098f0599a3133492e6dd8a2cdf3c716ff732a78064c4a3749284cccd",
+          "bytes": 96266
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-001005",
+      "chapter": 1,
+      "surah": 1,
+      "ayah": 5,
+      "title": "Quran 1:5",
+      "verseKey": "1:5",
+      "verses": [
+        {
+          "ayah": 5,
+          "text": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+        }
+      ],
+      "text": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001005.mp3",
+      "binding": "167366a6804ebdfe1b576455ed00afa59e689d3ca6bd587ddfffb38b792194c5",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001005.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 9.22125,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001005.mp3",
+        "sha256": "26ce1573bf520355a77b7cf674b162cb98769558436f87dfb4abeddd11d3db68",
+        "bytes": 149514,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-001",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-001.json",
+          "sha256": "ddeb591c5e6d7a8ddea8e8e68f44b3d1125d4abb6b399015b72fc32377211968",
+          "bytes": 12751
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "1:5",
+          "line": 5,
+          "textSHA256": "c44ba775d0ba7689a0d97e83a27cd9b5d917cb569f98013518018b591b42c015"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001005.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/001005.mp3",
+          "sha256": "26ce1573bf520355a77b7cf674b162cb98769558436f87dfb4abeddd11d3db68",
+          "bytes": 149514
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-001006",
+      "chapter": 1,
+      "surah": 1,
+      "ayah": 6,
+      "title": "Quran 1:6",
+      "verseKey": "1:6",
+      "verses": [
+        {
+          "ayah": 6,
+          "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+        }
+      ],
+      "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001006.mp3",
+      "binding": "c0632672008283a7a21eddb056daa1d02ec00f841cb6e85c3f124ced9759273b",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001006.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 7.157563,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001006.mp3",
+        "sha256": "e13a1b33937d53fa3236d00b054ed0ddf8f5ff49b21ecebc2f98dc4f294af839",
+        "bytes": 114698,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-001",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-001.json",
+          "sha256": "ddeb591c5e6d7a8ddea8e8e68f44b3d1125d4abb6b399015b72fc32377211968",
+          "bytes": 12751
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "1:6",
+          "line": 6,
+          "textSHA256": "e257cf2a178fab0948da4af9d74b8b6152ba03a5d8c0e7179f46203cd3864c39"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001006.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/001006.mp3",
+          "sha256": "e13a1b33937d53fa3236d00b054ed0ddf8f5ff49b21ecebc2f98dc4f294af839",
+          "bytes": 114698
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-001007",
+      "chapter": 1,
+      "surah": 1,
+      "ayah": 7,
+      "title": "Quran 1:7",
+      "verseKey": "1:7",
+      "verses": [
+        {
+          "ayah": 7,
+          "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+        }
+      ],
+      "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001007.mp3",
+      "binding": "8b4e2e2d0621be1439611af42c2d57194ddd63ce121d38e4f0b4dd4704f1fb0f",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001007.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 20.498063,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/001007.mp3",
+        "sha256": "b9dd9a11289b55bbdd6c0e8d739a6340c22093fa7366c971710194a55206b77e",
+        "bytes": 329738,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-001",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-001.json",
+          "sha256": "ddeb591c5e6d7a8ddea8e8e68f44b3d1125d4abb6b399015b72fc32377211968",
+          "bytes": 12751
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "1:7",
+          "line": 7,
+          "textSHA256": "4a564d7b057f073d907a3faad63bd2b01eeee4c509d505e5ecf03ec803397eea"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/001007.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/001007.mp3",
+          "sha256": "b9dd9a11289b55bbdd6c0e8d739a6340c22093fa7366c971710194a55206b77e",
+          "bytes": 329738
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-112001",
+      "chapter": 112,
+      "surah": 112,
+      "ayah": 1,
+      "title": "Quran 112:1",
+      "verseKey": "112:1",
+      "verses": [
+        {
+          "ayah": 1,
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+        }
+      ],
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/112001.mp3",
+      "binding": "2aa68ef12111c40749f877003b678720d6f1e3c559969bb43d52ec5b9154179e",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/112001.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 6.008188,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/112001.mp3",
+        "sha256": "0b16ecd06a0fc6542000fa22943cf71d248ad085606abdae93ff30ae9b887a93",
+        "bytes": 98314,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-112",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-112.json",
+          "sha256": "5f2f8f69a5e86e84c48ed373a5dfe3c9d3b3fc979fd358759218de45daa95879",
+          "bytes": 6472
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "112:1",
+          "line": 6222,
+          "textSHA256": "65ab18f07109d84090950d7bce5ebd842a5be184d829de92e661796c6c111cd7"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/112001.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/112001.mp3",
+          "sha256": "0b16ecd06a0fc6542000fa22943cf71d248ad085606abdae93ff30ae9b887a93",
+          "bytes": 98314
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-112002",
+      "chapter": 112,
+      "surah": 112,
+      "ayah": 2,
+      "title": "Quran 112:2",
+      "verseKey": "112:2",
+      "verses": [
+        {
+          "ayah": 2,
+          "text": "ٱللَّهُ ٱلصَّمَدُ"
+        }
+      ],
+      "text": "ٱللَّهُ ٱلصَّمَدُ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/112002.mp3",
+      "binding": "9d77a74b23f91e1dc4053c5bdd74f9003c9a71a836e4f53d60185efb441f876d",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/112002.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 5.877563,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/112002.mp3",
+        "sha256": "14e9cfdd371e7aae4f6e259e28a7e66244445fd0552badaaa2ffe9219be746b2",
+        "bytes": 94218,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-112",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-112.json",
+          "sha256": "5f2f8f69a5e86e84c48ed373a5dfe3c9d3b3fc979fd358759218de45daa95879",
+          "bytes": 6472
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "112:2",
+          "line": 6223,
+          "textSHA256": "a30b680c0f56ff9a29c1384eac94f728f9cfd0e8f1d3798a2e4916d91e57f57e"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/112002.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/112002.mp3",
+          "sha256": "14e9cfdd371e7aae4f6e259e28a7e66244445fd0552badaaa2ffe9219be746b2",
+          "bytes": 94218
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-112003",
+      "chapter": 112,
+      "surah": 112,
+      "ayah": 3,
+      "title": "Quran 112:3",
+      "verseKey": "112:3",
+      "verses": [
+        {
+          "ayah": 3,
+          "text": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+        }
+      ],
+      "text": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/112003.mp3",
+      "binding": "80fc53b1443c4d579abf4786a974b26e1c79f84a0fce87e4ecd4d29e13d17049",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/112003.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 6.112625,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/112003.mp3",
+        "sha256": "a6d10a34e788750ab2ca578d0e05b0d4e70c1985fdd45ae8f704dc917fbd7eca",
+        "bytes": 98314,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-112",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-112.json",
+          "sha256": "5f2f8f69a5e86e84c48ed373a5dfe3c9d3b3fc979fd358759218de45daa95879",
+          "bytes": 6472
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "112:3",
+          "line": 6224,
+          "textSHA256": "fe38e7c9006a6b6032988cba2fbf80978274b83513edc6338bd33cdf8cda5e30"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/112003.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/112003.mp3",
+          "sha256": "a6d10a34e788750ab2ca578d0e05b0d4e70c1985fdd45ae8f704dc917fbd7eca",
+          "bytes": 98314
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-112004",
+      "chapter": 112,
+      "surah": 112,
+      "ayah": 4,
+      "title": "Quran 112:4",
+      "verseKey": "112:4",
+      "verses": [
+        {
+          "ayah": 4,
+          "text": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ"
+        }
+      ],
+      "text": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/112004.mp3",
+      "binding": "6027cc58c73f12834de980eed13576577785263cfd696faae6018289649a4dc9",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/112004.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 8.455625,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/112004.mp3",
+        "sha256": "47f4d7a3e1999ca99588caccd271e788dc5eacd2a311dedc312f33c12ea1941e",
+        "bytes": 137226,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-112",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-112.json",
+          "sha256": "5f2f8f69a5e86e84c48ed373a5dfe3c9d3b3fc979fd358759218de45daa95879",
+          "bytes": 6472
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "112:4",
+          "line": 6225,
+          "textSHA256": "501757e7e551d18bc11deafa6e6fc4e5290fc31931b59ac5d12d89716efe273d"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/112004.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/112004.mp3",
+          "sha256": "47f4d7a3e1999ca99588caccd271e788dc5eacd2a311dedc312f33c12ea1941e",
+          "bytes": 137226
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-113001",
+      "chapter": 113,
+      "surah": 113,
+      "ayah": 1,
+      "title": "Quran 113:1",
+      "verseKey": "113:1",
+      "verses": [
+        {
+          "ayah": 1,
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"
+        }
+      ],
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113001.mp3",
+      "binding": "8d46477fa3c4c3a83477709cdcb58701ab0f4bacc87eb0ad4aea1f73a91e19a9",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113001.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 6.4,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113001.mp3",
+        "sha256": "b4b381cd16a87dda3f45f923e6388e6e44787a10bfc6992c19389be147991d81",
+        "bytes": 104458,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-113",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-113.json",
+          "sha256": "f2ee00a0f2790d58c8c5888d037e012fd82a88c1f9046b1aa820f2829033ba4c",
+          "bytes": 9396
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "113:1",
+          "line": 6226,
+          "textSHA256": "3af5f9a51b318624f4d798192b6f44685a47592beee195a8ec212de076d4b2dd"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113001.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/113001.mp3",
+          "sha256": "b4b381cd16a87dda3f45f923e6388e6e44787a10bfc6992c19389be147991d81",
+          "bytes": 104458
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-113002",
+      "chapter": 113,
+      "surah": 113,
+      "ayah": 2,
+      "title": "Quran 113:2",
+      "verseKey": "113:2",
+      "verses": [
+        {
+          "ayah": 2,
+          "text": "مِن شَرِّ مَا خَلَقَ"
+        }
+      ],
+      "text": "مِن شَرِّ مَا خَلَقَ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113002.mp3",
+      "binding": "603913ea6ee422d8483a44fd354297d734cb55d929b4cef4befb8398622fe07a",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113002.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 5.903688,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113002.mp3",
+        "sha256": "1a82d339ba76d91b12ffd582d5586878d451f4c08eb6c899c045ffdb68b70b81",
+        "bytes": 96266,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-113",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-113.json",
+          "sha256": "f2ee00a0f2790d58c8c5888d037e012fd82a88c1f9046b1aa820f2829033ba4c",
+          "bytes": 9396
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "113:2",
+          "line": 6227,
+          "textSHA256": "e20c1399e94c41de16f60f608354faed7eed0a2fb0e9e5b934979b1cfa963190"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113002.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/113002.mp3",
+          "sha256": "1a82d339ba76d91b12ffd582d5586878d451f4c08eb6c899c045ffdb68b70b81",
+          "bytes": 96266
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-113003",
+      "chapter": 113,
+      "surah": 113,
+      "ayah": 3,
+      "title": "Quran 113:3",
+      "verseKey": "113:3",
+      "verses": [
+        {
+          "ayah": 3,
+          "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+        }
+      ],
+      "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113003.mp3",
+      "binding": "a79afc758584250b2f3243e40e94c885044e42ffa2c98f7ac9c62c69b23ba4e1",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113003.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 7.7845,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113003.mp3",
+        "sha256": "194d28136f236c5800f4709d78e0bfd145b4ebb7728d54cf78812ce3ff9f3575",
+        "bytes": 124938,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-113",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-113.json",
+          "sha256": "f2ee00a0f2790d58c8c5888d037e012fd82a88c1f9046b1aa820f2829033ba4c",
+          "bytes": 9396
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "113:3",
+          "line": 6228,
+          "textSHA256": "b3501f9b1a17ac364b30a1e43e18f08c874a06bf01fb355061b6dec1da750a7b"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113003.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/113003.mp3",
+          "sha256": "194d28136f236c5800f4709d78e0bfd145b4ebb7728d54cf78812ce3ff9f3575",
+          "bytes": 124938
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-113004",
+      "chapter": 113,
+      "surah": 113,
+      "ayah": 4,
+      "title": "Quran 113:4",
+      "verseKey": "113:4",
+      "verses": [
+        {
+          "ayah": 4,
+          "text": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ"
+        }
+      ],
+      "text": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113004.mp3",
+      "binding": "c8ca7dae2d6004d3689b667128138d1f3d85f5e8b18bcd419e44217219005671",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113004.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 8.620438,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113004.mp3",
+        "sha256": "4e570d4c4fed9cf890eb47f090ff083c30d3d987a47b94941b0c5d3a6360205d",
+        "bytes": 139274,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-113",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-113.json",
+          "sha256": "f2ee00a0f2790d58c8c5888d037e012fd82a88c1f9046b1aa820f2829033ba4c",
+          "bytes": 9396
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "113:4",
+          "line": 6229,
+          "textSHA256": "00cebba9c3056ff9355a1f3acc99a4732914149de79e57c311ebc09faf52307a"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113004.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/113004.mp3",
+          "sha256": "4e570d4c4fed9cf890eb47f090ff083c30d3d987a47b94941b0c5d3a6360205d",
+          "bytes": 139274
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-113005",
+      "chapter": 113,
+      "surah": 113,
+      "ayah": 5,
+      "title": "Quran 113:5",
+      "verseKey": "113:5",
+      "verses": [
+        {
+          "ayah": 5,
+          "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+        }
+      ],
+      "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113005.mp3",
+      "binding": "69b45f960e5abc5297b75e4074d437cc49252b49c2824d930ddb4d16b3199a67",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113005.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 8.955563,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/113005.mp3",
+        "sha256": "98f6b4afb7e69a3c2051cbbda0e7167a5ab8c4435889dd9fcb7a8d6a880f7b1b",
+        "bytes": 145418,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-113",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-113.json",
+          "sha256": "f2ee00a0f2790d58c8c5888d037e012fd82a88c1f9046b1aa820f2829033ba4c",
+          "bytes": 9396
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "113:5",
+          "line": 6230,
+          "textSHA256": "2a974f26ea539b4ce14e2d0d8e9b3d63768255658a5cfcfb2cbfeb74117f4daa"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/113005.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/113005.mp3",
+          "sha256": "98f6b4afb7e69a3c2051cbbda0e7167a5ab8c4435889dd9fcb7a8d6a880f7b1b",
+          "bytes": 145418
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-114001",
+      "chapter": 114,
+      "surah": 114,
+      "ayah": 1,
+      "title": "Quran 114:1",
+      "verseKey": "114:1",
+      "verses": [
+        {
+          "ayah": 1,
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+        }
+      ],
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114001.mp3",
+      "binding": "1c1ecd26766f987e94ddac128fb75d5fa44a1d2334f988e750e2bd0e06178edc",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114001.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 7.497125,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114001.mp3",
+        "sha256": "9dd08d9b862257f7a41b516a9208e34e3456b9e90ca142127555c2dd9620969b",
+        "bytes": 120842,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-114",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-114.json",
+          "sha256": "dd1fd79cf64680a5efe3388742a553b45afd914676db570efce356c7933f5351",
+          "bytes": 9146
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "114:1",
+          "line": 6231,
+          "textSHA256": "ef4f6bd569e89ded6259695a55acc364268c6a15856f11bb7518313921ceb8a8"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114001.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/114001.mp3",
+          "sha256": "9dd08d9b862257f7a41b516a9208e34e3456b9e90ca142127555c2dd9620969b",
+          "bytes": 120842
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-114002",
+      "chapter": 114,
+      "surah": 114,
+      "ayah": 2,
+      "title": "Quran 114:2",
+      "verseKey": "114:2",
+      "verses": [
+        {
+          "ayah": 2,
+          "text": "مَلِكِ ٱلنَّاسِ"
+        }
+      ],
+      "text": "مَلِكِ ٱلنَّاسِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114002.mp3",
+      "binding": "d61d43ac53c313ef9d5028dc426d0182cae2bcc2b5819d091af57366c9f202b1",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114002.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 4.937125,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114002.mp3",
+        "sha256": "05c66f80d669635393847b7eebbd1c5263d33dc90d59fe05269c5ddc2c3741ba",
+        "bytes": 79882,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-114",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-114.json",
+          "sha256": "dd1fd79cf64680a5efe3388742a553b45afd914676db570efce356c7933f5351",
+          "bytes": 9146
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "114:2",
+          "line": 6232,
+          "textSHA256": "ee43221a2d70da314a28481e2858b355b84ea76cc5505a17b6d6d8f592ce3dce"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114002.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/114002.mp3",
+          "sha256": "05c66f80d669635393847b7eebbd1c5263d33dc90d59fe05269c5ddc2c3741ba",
+          "bytes": 79882
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-114003",
+      "chapter": 114,
+      "surah": 114,
+      "ayah": 3,
+      "title": "Quran 114:3",
+      "verseKey": "114:3",
+      "verses": [
+        {
+          "ayah": 3,
+          "text": "إِلَٰهِ ٱلنَّاسِ"
+        }
+      ],
+      "text": "إِلَٰهِ ٱلنَّاسِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114003.mp3",
+      "binding": "72ab029fd4cd7c2ea45cdc77bd91475853ab40df7a7d7b9139c1fd1df5c2f831",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114003.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 4.989375,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114003.mp3",
+        "sha256": "d9bb596223119389fb7fa33d46c75c6f2c309b109ead9fecd48a25aede0b1233",
+        "bytes": 81930,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-114",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-114.json",
+          "sha256": "dd1fd79cf64680a5efe3388742a553b45afd914676db570efce356c7933f5351",
+          "bytes": 9146
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "114:3",
+          "line": 6233,
+          "textSHA256": "83ea524a3332531b96d8b06c387410ac2371c0e79d79602356646d7c1b8151f1"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114003.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/114003.mp3",
+          "sha256": "d9bb596223119389fb7fa33d46c75c6f2c309b109ead9fecd48a25aede0b1233",
+          "bytes": 81930
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-114004",
+      "chapter": 114,
+      "surah": 114,
+      "ayah": 4,
+      "title": "Quran 114:4",
+      "verseKey": "114:4",
+      "verses": [
+        {
+          "ayah": 4,
+          "text": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ"
+        }
+      ],
+      "text": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114004.mp3",
+      "binding": "943c0e27cb683f57029440f9f7c2d1598a7e5da8ba469dab522112fa7b154a22",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114004.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 8.568188,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114004.mp3",
+        "sha256": "912105b3dac55d6922ec48a3ad45fe9a12c58759506f0faa4078085f076f1393",
+        "bytes": 139274,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-114",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-114.json",
+          "sha256": "dd1fd79cf64680a5efe3388742a553b45afd914676db570efce356c7933f5351",
+          "bytes": 9146
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "114:4",
+          "line": 6234,
+          "textSHA256": "cdb6f393a56ccaa9a72aae865781f619f99768ac74efb2931761b968a3d60d82"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114004.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/114004.mp3",
+          "sha256": "912105b3dac55d6922ec48a3ad45fe9a12c58759506f0faa4078085f076f1393",
+          "bytes": 139274
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-114005",
+      "chapter": 114,
+      "surah": 114,
+      "ayah": 5,
+      "title": "Quran 114:5",
+      "verseKey": "114:5",
+      "verses": [
+        {
+          "ayah": 5,
+          "text": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ"
+        }
+      ],
+      "text": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114005.mp3",
+      "binding": "cb7c9d1d252370570d081436b3543428b30ef92aeb57a8938b5936bd6906005a",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114005.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 9.195125,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114005.mp3",
+        "sha256": "6e1249cc5e48e9c8376b961380e0593875d2b7cf6200b24f5b9709321a0fe2e4",
+        "bytes": 147466,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-114",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-114.json",
+          "sha256": "dd1fd79cf64680a5efe3388742a553b45afd914676db570efce356c7933f5351",
+          "bytes": 9146
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "114:5",
+          "line": 6235,
+          "textSHA256": "f8578dc798a33711fa495cb49159b90a9267111f19f5aaa3189c3c184bcd14dd"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114005.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/114005.mp3",
+          "sha256": "6e1249cc5e48e9c8376b961380e0593875d2b7cf6200b24f5b9709321a0fe2e4",
+          "bytes": 147466
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    },
+    {
+      "id": "pocket-quran-Husary_Muallim_128kbps-114006",
+      "chapter": 114,
+      "surah": 114,
+      "ayah": 6,
+      "title": "Quran 114:6",
+      "verseKey": "114:6",
+      "verses": [
+        {
+          "ayah": 6,
+          "text": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ"
+        }
+      ],
+      "text": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "file": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114006.mp3",
+      "binding": "34e233d412b7cc81d9720fbafbcd7a6f67d7bb2ab198b7b2b4fe183d474c1fd6",
+      "sourceURL": "https://tanzil.net",
+      "audioSourceURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114006.mp3",
+      "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+      "durationSeconds": 11.57225,
+      "reciterCollection": "Husary_Muallim_128kbps",
+      "playback": {
+        "path": "assets/opening/pocket/recitation/Husary_Muallim_128kbps/114006.mp3",
+        "sha256": "010db0dcd7fda9f2339e8ae46c361b3d9c0c0cb39e87891f9896cb3cde5c7b54",
+        "bytes": 186378,
+        "type": "audio/mpeg",
+        "scope": "ayah",
+        "ayahTimings": null
+      },
+      "recording": {
+        "deviceOnly": true,
+        "assessed": false,
+        "maxDurationSeconds": 15,
+        "uploadAllowed": false
+      },
+      "sourceevidence": {
+        "kind": "existing-local-per-ayah-download",
+        "downloadScript": {
+          "path": "scripts/asset-library/fetch-quran-audio.sh",
+          "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+          "bytes": 2305
+        },
+        "completedChapterMarker": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-114",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "localQuranAPIChapterPages": {
+          "path": "asset-library/data/quran/words/chapter-114.json",
+          "sha256": "dd1fd79cf64680a5efe3388742a553b45afd914676db570efce356c7933f5351",
+          "bytes": 9146
+        },
+        "authoritativeText": {
+          "path": "asset-library/data/quran/quran-uthmani.txt",
+          "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+          "reference": "114:6",
+          "line": 6236,
+          "textSHA256": "afe439d2346201551930d0c231ab3a35f2c90f1a5ebb09fc797707059732d756"
+        },
+        "resolvedDownloadURL": "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/114006.mp3",
+        "originalFile": {
+          "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/114006.mp3",
+          "sha256": "010db0dcd7fda9f2339e8ae46c361b3d9c0c0cb39e87891f9896cb3cde5c7b54",
+          "bytes": 186378
+        },
+        "publisherSuppliedFileDigest": null,
+        "independentClipAudition": false,
+        "reciterCollection": "Husary_Muallim_128kbps",
+        "audioRightsLocallyEstablished": false
+      },
+      "qualifiedAcceptance": false,
+      "rightsAcceptance": false,
+      "humanAcceptance": false
+    }
+  ],
+  "chapterMetadata": [
+    {
+      "chapter": 1,
+      "verseCount": 7,
+      "localQuranAPIChapterPages": {
+        "path": "asset-library/data/quran/words/chapter-001.json",
+        "sha256": "ddeb591c5e6d7a8ddea8e8e68f44b3d1125d4abb6b399015b72fc32377211968",
+        "bytes": 12751
+      },
+      "completedAudioDownloadMarker": {
+        "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-001",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "authoritativeText": {
+        "path": "asset-library/data/quran/quran-uthmani.txt",
+        "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
+      }
+    },
+    {
+      "chapter": 112,
+      "verseCount": 4,
+      "localQuranAPIChapterPages": {
+        "path": "asset-library/data/quran/words/chapter-112.json",
+        "sha256": "5f2f8f69a5e86e84c48ed373a5dfe3c9d3b3fc979fd358759218de45daa95879",
+        "bytes": 6472
+      },
+      "completedAudioDownloadMarker": {
+        "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-112",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "authoritativeText": {
+        "path": "asset-library/data/quran/quran-uthmani.txt",
+        "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
+      }
+    },
+    {
+      "chapter": 113,
+      "verseCount": 5,
+      "localQuranAPIChapterPages": {
+        "path": "asset-library/data/quran/words/chapter-113.json",
+        "sha256": "f2ee00a0f2790d58c8c5888d037e012fd82a88c1f9046b1aa820f2829033ba4c",
+        "bytes": 9396
+      },
+      "completedAudioDownloadMarker": {
+        "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-113",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "authoritativeText": {
+        "path": "asset-library/data/quran/quran-uthmani.txt",
+        "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
+      }
+    },
+    {
+      "chapter": 114,
+      "verseCount": 6,
+      "localQuranAPIChapterPages": {
+        "path": "asset-library/data/quran/words/chapter-114.json",
+        "sha256": "dd1fd79cf64680a5efe3388742a553b45afd914676db570efce356c7933f5351",
+        "bytes": 9146
+      },
+      "completedAudioDownloadMarker": {
+        "path": "asset-library/audio/quran/ayah/Husary_Muallim_128kbps/.done-114",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "authoritativeText": {
+        "path": "asset-library/data/quran/quran-uthmani.txt",
+        "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
+      }
+    }
+  ],
+  "authoritativeText": {
+    "path": "asset-library/data/quran/quran-uthmani.txt",
+    "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
+  },
+  "textSource": {
+    "path": "asset-library/data/quran/SOURCE.txt",
+    "sha256": "ce9141ec653d9f2cd6c1bb48ba46b2271a6b356243d9346bb4c334a113840bd0",
+    "bytes": 103
+  },
+  "textDownload": {
+    "path": "scripts/asset-library/fetch-quran-data.sh",
+    "sha256": "5f824924e03f789752096539d91408951ab141d3ffa25c2c549fb443dd8c774e",
+    "bytes": 1211
+  },
+  "sourceURL": "https://tanzil.net",
+  "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n",
+  "downloadScript": {
+    "path": "scripts/asset-library/fetch-quran-audio.sh",
+    "sha256": "222e8b99f17fb0fc0ac0253ccff7cd054167cf1901fdf6d3c78bfad7d65acf9f",
+    "bytes": 2305
+  },
+  "reciterCollection": "Husary_Muallim_128kbps",
+  "audioRightsLocallyEstablished": false,
+  "qualifiedAcceptance": false,
+  "rightsAcceptance": false,
+  "humanAcceptance": false,
+  "published": false
+}

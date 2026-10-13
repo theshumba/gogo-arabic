@@ -20,12 +20,12 @@ export const PALACE_AUDIENCE_LINES={
     "en": "Where is the original after the correction?",
     "authoring": "Original fictional fusha; no quotation/history; qualified/native review pending."
   },
-  "paKeep": {
+  "pauKeep": {
     "ar": "يَبْقَى الْأَصْلُ بِجَانِبِ التَّصْحِيحِ، لِتَظْهَرَ الْمُقَارَنَةُ.",
     "en": "The original stays beside the correction so the comparison is visible.",
     "authoring": "Original fictional fusha; no quotation/history; qualified/native review pending."
   },
-  "paErase": {
+  "pauErase": {
     "ar": "أَحْذِفُ الْأَصْلَ كَيْ لَا يَظْهَرَ الْخَطَأُ.",
     "en": "I delete the original so the error is not visible.",
     "authoring": "Original fictional fusha; no quotation/history; qualified/native review pending."

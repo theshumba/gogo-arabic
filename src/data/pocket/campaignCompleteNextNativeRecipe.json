@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "id": "campaignFull384Courtyard422",
+  "parentID": "campaignFull384PocketStory422",
+  "parentSourceCohort": "05725afaf1dcd46b2da534e4889d6a6aef298ddea64cb740df02cbab9b1a9858",
+  "parentIndexSHA256": "aebaa500c437462faf73833680bc254089b28e4286dedbbbeb8275bdcdec4dae",
+  "sourceCohort": "c07c8f3b08004d72244c2629aa706ca68038b65cad45bec56f5a764e39eda308",
+  "indexSHA256": "a1a4b4b9a109a74e610fbc3965ef0ed8f84a332195c8e34b972061dcc59a1b4b",
+  "sourceHashPatches": {
+    "src/services/campaignCompleteCourtyardTransfer.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "679b813d85c204cbb9886ad7fa0144700b44a88faeaf12c501e76a5f963d892a"
+    },
+    "src/services/courtyardCampaignGeometry.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "d79f4353d36f97ebd41b3b6b5bb3d15c5a07431c9a78f9d9430cada33f45847d"
+    },
+    "src/services/courtyardCampaignBoundary.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "331f326f7e8e199ff4c456aa2fea8a4b63bc3b33de755bba54d74f479afe7662"
+    },
+    "src/services/courtyardCampaignState.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "fda1d101d8eea58acc02593ed19660f6b2e02f29f688171500ff799d6ba83c9b"
+    },
+    "src/services/courtyardCampaignIntegration.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "e0a2d702f6381626afa51aa9cdd5e843297f1c55e9d9afa7f0a7af8ee484e8c7"
+    },
+    "src/services/courtyardCampaignController.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "874841e50aec23466327ae9ca51b10c06865f70e8146d82e282b81bdff380f4e"
+    },
+    "src/services/courtyardCampaignSceneBridge.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "dbbe5b70d287e31a3ce64cf581146a6301522819d1dba0acf2b53f09d22b3449"
+    },
+    "src/services/courtyardCampaignPersistStorage.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "ad91ded709e3d1b99a7ab5de0143eeeed21a9d892a69cc49da5271cf3310262c"
+    },
+    "src/services/courtyardCampaignBackup.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "95570b918666777f6b5481dafe245050cec2a2c272a2d269f36325f4ea81af49"
+    },
+    "src/components/Opening/CourtyardCampaignPlayer.jsx": {
+      "beforeSHA256": null,
+      "afterSHA256": "9a65282b458b09568035b5123ee703eebbe8a13a53ea07ebd782a219f9f96ac9"
+    },
+    "src/components/Opening/CourtyardCampaignConnected.jsx": {
+      "beforeSHA256": null,
+      "afterSHA256": "c30a6fd6b20f3185ad142bfb0aa0048e6ab6a38c9834e517fe3ea56a40b80f8b"
+    },
+    "src/components/Opening/CourtyardCampaignRecovery.jsx": {
+      "beforeSHA256": null,
+      "afterSHA256": "5591c669a7f55f448768b7fc133c7c4562e526b51a86e972821042cda5bff4f3"
+    },
+    "src/components/Opening/CourtyardCampaignImport.jsx": {
+      "beforeSHA256": null,
+      "afterSHA256": "8958f79aa619d48938013395bde4d492f46e234e193c52a3e3c9adbeb7a9ceb8"
+    },
+    "src/services/campaignCompleteCourtyardPublicEntry.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "032a1fc725989eae0260e329716f48cbba36528a23515a9563b781b627ba38e1"
+    },
+    "src/services/campaignCompleteCourtyardCloudRegistry.json": {
+      "beforeSHA256": null,
+      "afterSHA256": "11426e891f05f7f09ba89743b3647c0c609a041cf5878ba136ab82db4e263815"
+    },
+    "src/services/campaignCompleteCourtyardCloudPolicy.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "ee1bbf794d25d49ab9a75f71775e35ecbd3f0bfe51a4816a99b56331c7e84be0"
+    },
+    "src/services/campaignCompleteCourtyardCloudDatabase.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "ac51db4c10ff48e49f43f678282f387672363aa923925edb3ab8cb0b48b7de50"
+    },
+    "src/services/campaignCompleteCourtyardCloudStorage.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "97014325cfd980daafd29db579cf36b27c761b7f555377e38c1eecd49afd24bb"
+    },
+    "src/services/campaignCompleteCourtyardCloudController.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "f9e0fd833451665b970236cbd84cf0b868b72c010f7a67337996e4e94bb387d3"
+    },
+    "src/services/campaignCompleteCourtyardCloudTransport.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "d181840807dd3f221f9bdd6db1b67d43a9b932be2592153cf17c68c7189228ca"
+    },
+    "src/services/campaignCompleteCourtyardCloudSave.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "85076ce26da32620529dde4bd9ca9b6fc3e5c7b7a9e753758cb25080af140b09"
+    },
+    "src/services/campaignCompleteCourtyardCloudCompanion.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "962d09da313b6ff780e889ed1d90ea7b574ec8def2450d28e3a9ecf34d5ff7d5"
+    },
+    "src/services/campaignCompleteCourtyardCloudBackend.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "2f4deb56a750061eb7f3f97d641ae7166e509b2b834444228332e4cb6dcf2a8c"
+    },
+    "src/services/campaignCompleteCourtyardCloudRoutes.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "9ee228be3f158736348759abebc4c6c06e016380a05fe9e17846f47fd70888c0"
+    },
+    "src/services/campaignCompleteCourtyardCloudValidate.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "eee1daa6962a7e67b0a504b544c85592e8f5f139368e9a8026da2a6f0d730dcc"
+    },
+    "src/services/campaignCompleteCourtyardCloudDurableRepository.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "2ee1ff3c05173a155cfd540430225029dad8a2a29ec45b98af5c138f207f3029"
+    },
+    "src/services/campaignCompleteCourtyardCloudHost.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "c656d773ff7ea42736b090e197b48a09fbd5119c5892f1df530072a06c11490b"
+    },
+    "src/components/Opening/CampaignCompleteCourtyardCloudConnected.jsx": {
+      "beforeSHA256": null,
+      "afterSHA256": "52a489543732473eb74861a1a82754af2f1193e6c0c1de31a2e1b6ab6a7317aa"
+    },
+    "src/components/SaveLoad/CampaignCompleteSaveRecovery.jsx": {
+      "beforeSHA256": null,
+      "afterSHA256": "f0ce505b1969a2865571194a6eb2d601bb2c368bf9cda9879cd49ec3f77d5539"
+    },
+    "src/store/store.js": {
+      "beforeSHA256": "ab943b02ae4c371caca58a226290db6b414ad479dcfa9c9509a530a6cf2941c2",
+      "afterSHA256": "8cef8dbb570870ea1fe6b223a3985f1b6952e2a8c898e003c5611a33d3a14a75"
+    },
+    "src/store/loadSave.js": {
+      "beforeSHA256": "bb130fbceb339d30c4b7950f598bca91c679cc717d2e733931ee61a2def5866e",
+      "afterSHA256": "77ec742639bd3da1a53f61bbca60de1745f5d0f30e33f236d1a11d8167b62549"
+    },
+    "src/services/saveManager.js": {
+      "beforeSHA256": "392f9e407dbb40ea11534ff19c0d68c5fa7c9a980f4528e8a9b72c093c072338",
+      "afterSHA256": "d1d08b74e8ce6d01ecf77940e2f6f6ef8685c218477fdf28f53fd51d233442f7"
+    },
+    "src/components/Opening/OpeningWorld.jsx": {
+      "beforeSHA256": "ad7446080aecbdf1c05e379b2a69040d83d1d24171dfa2449571e2b91a1a336e",
+      "afterSHA256": "6bf2d6f87a25d57513a9fd41a86e8acca175a4bf8c1a9ceee2d58f603dae3b29"
+    },
+    "src/services/campaignCompleteCourtyardPublicCodec.js": {
+      "beforeSHA256": null,
+      "afterSHA256": "0e02c3663fbda008fba90eb52e53887b3e5c60e3507ac22728031ac2a49e8c45"
+    },
+    "source-evidence:complete-courtyard-v6": {
+      "beforeSHA256": null,
+      "afterSHA256": "808825285f6365cba6aba2086a9561173358f4d1a86ce974c168ed92c391521b"
+    },
+    "source-evidence:next-native-origin-gate": {
+      "beforeSHA256": null,
+      "afterSHA256": "63c3138051a04cedfa31757c559f467ddb84dda856752e145349eda67377d7d1"
+    },
+    "public/tools/campaignCompleteCourtyardTransfer.html": {
+      "beforeSHA256": null,
+      "afterSHA256": "03453d19b7d3d9246e6775d77f3ec699dadd71b446de257501cd3294a2745867"
+    },
+    "source-evidence:courtyard-shared-browser-validator": {
+      "beforeSHA256": null,
+      "afterSHA256": "4c57272ed5e085951b51040a6e2adfbdf9256c27f1476edc92a648e3e0ffdc3a"
+    }
+  },
+  "packVersions": {
+    "mountain_village:departure": "b22653879bb22d2d303e7381872d97e379bbb8d8492c79007fc7e5df87fb56fb",
+    "mountain_village:shelter": "4be10489b679aafd81b709a37370bd9ff401e094209b26c74c44bbe149027f5b",
+    "mountain_village:weather": "a3e81c87753565419cd85a69721156963b19b126a35cd95740cdb88a838c5859",
+    "mountain_village:hearth_lane": "8743f90542a6fa56e6331e650176b9a23794c2d30c85660e6b197aeb842921a7",
+    "mountain_village:healers_court": "50a80a3838c5e070b18d569ec66e7f4e6f289d471f49c57d0468c653c1b46273",
+    "mountain_village:ridge_arrival": "6acf3b6eabbe7c154e36c2151a332fe7062593c24f03572eb01bb85cc5249cd0",
+    "bedouin_camp:departure": "4c6639ee702e1634c1017446daa9f032ee22c09892a54a4785343c27e5b0cdc4",
+    "bedouin_camp:stories": "f720ef692358135a1008c17543a52cffff913b89f665ea9620e9046a8cb686eb",
+    "bedouin_camp:stars": "444a3d5a9b581ce4b1dea34d25ee33293ea4084cefd49d5d219d35a37e4b5312",
+    "bedouin_camp:weavers": "8cb379dd066885a9c2964e246cf88d61d054dc45c4055fbeb546069756e68494",
+    "bedouin_camp:herds": "4f689831154c9584f199c45029c03e9ce1f30c2e303fbd8e2453b7bc5098ffbb",
+    "bedouin_camp:welcome": "4147a4e5e56711dcdfd9dbc72929982add7a69427f2581c06eb50fc3531e51de",
+    "farmland:harvest": "4b51b5522464ef13cd271fb9cad995f5c96662f903d3b04d49de37a0eb04151e",
+    "farmland:workshops": "e5a9c22d51534db03859fd56539a7e9af3f1621fe3014501eab9288d087a2e6e",
+    "farmland:animals": "f42083c8ec28c725d97e76dd0ad360a515a75339e54c46229ccf60ca0f2e9b3f",
+    "farmland:orchard": "11fd3a6e9078cb4ab1942e570e90e6d27c637829e3b86702a28063775608196c",
+    "farmland:water": "401cccc402bed4b55be6520588d7728dd6cd728770f13dcfd07be48472f449a5",
+    "farmland:village": "c3cf388fa136736258d6bb3e5c0b9e7558f96c27abf7f75e1a29edf82e43d006",
+    "oasis_village:palm_village": "d62774625229a9dfac2aa5b5f19d1be9140dfa4085a264db7c16130cab4e0108",
+    "oasis_village:palm_groves": "34511d0f38076e1b5acd365e08d7f0faba5989ed2898d1181fdb041fd2234ed8",
+    "oasis_village:spring": "3cbdc7a5879eba9382d39654dcdeba9547458bf49fb3a4247de0216aaac94d14",
+    "oasis_village:souk": "51d2225e11c02c9f41b9bfa755313113c4e215aefa2609a0088141c7b1ac8793",
+    "oasis_village:scholars_quarter": "b15446d016011b806d4af1334041f560017c1bb9baf9b0fd9a3ebf9b3c1ae003",
+    "oasis_village:caravan_road": "edf2ff47eaaf9611ac77ef59400e011ab44e51b23e049bbcdbca23ff0bbdca6d",
+    "ancient_library:entrance": "0664d2fb969072bdf637928aa89fde0e94a15b823e8262db591414bf92dab81b",
+    "ancient_library:binders": "aff9ef10d8518790d63380246852ee001959687c976ac6a317e52e0c1059317d",
+    "ancient_library:catalogue": "4ee87b46f34ed7219a625ce4ddc29589dee00a3d491aec032d9d4e51f0c66398",
+    "ancient_library:script": "8bb07218f22feebf678c3bc94e55297ecb1464c667d1f263cf42e742089f2e80",
+    "ancient_library:observatory": "e431f7697e9cf329def14a761d2ae74f484d5764965f0e6e2c92acf535d07f41",
+    "ancient_library:archives": "a9aacf2809e5f5e0f56c8212b23a36dc85d6f5082d6bc05532ff39a121547698",
+    "desert_marketplace:arrival": "db65b8e9f2aea5d1f1fe82492b5880f856bc1c864cb1cd46c6e8644cd80c1eca",
+    "desert_marketplace:provisions": "e191701098d9d28efcea4f4f147543ac02e53104de775b8dd84d197cdc305dc4",
+    "desert_marketplace:exchange": "d9c067852e8783b2d571ba2677741f0801c9be4f80c31bcccab9bee8d878f9cc",
+    "desert_marketplace:crafts": "e3ff5988f27a387264dec807a78ecf53b9024c653a9693503e8cdfb79f0aa59e",
+    "desert_marketplace:night_market": "c0b1b2bd8a67a7cb1fe66e3e359e1bd565a8e53e7c8bbfca3aa646ff4381e103",
+    "desert_marketplace:agreement": "f9ba23cee55411130d3237ad157a46bfe110ef5f1e3e0737d40cefb798557344",
+    "mountain_village:scholar": "3ade076f9d84332569be6ab1560f15a1c158c8abfb6556f7f631e725fcf829cc",
+    "coastal_port:arrival_quay": "1cdc697ec2e5fab5d0e7ced5edadb6e766683bc2316f3b8a36bb5e2e199d9753",
+    "coastal_port:shipwrights": "73b37ad47e402aa3315cd153246e63a4aae8442e3971292805d7a8ef1a950f65",
+    "coastal_port:travel_office": "6b967a039294607c911b02eebfb4e2bb45bf34ae9f2d22395f5546dc26110327",
+    "coastal_port:islets": "f3a93bcf715f9615f8b044aec767d15caa7ba7df7343a6098d22357696e9f8e2",
+    "coastal_port:deliveries": "c2bb4d0462892e18431a7d64c761f091e562f2ab0c52ba9ddd08cd99b0d81bf9",
+    "coastal_port:voyage": "9315c09e162e7329dd628f429ec702e7bb07a58dec66066ca4d4ef19d109fb03",
+    "coastal_port:scholar": "afe90cc76d05309f61870e20b4ebdedd888a5009307aa9d6f892b60a67a4e6bd",
+    "royal_palace:petition_court": "531f43c15898c20075129092e68951643518ca12e97a679b80fd420dd2d02ffc",
+    "royal_palace:letter_chancery": "e0dc6f8db13774671a5f1821aae127c2a67d0977d0bd1e867d4422321d86a1d3",
+    "royal_palace:reading_gallery": "833a604d39f167e3c7be6609ba5e68bd778bd860441b7c8060340ec9260722c1",
+    "royal_palace:gardens": "72f776146e39fe5a5d727838f9c24333d317606585d91dfc322dc62e25977a22",
+    "royal_palace:council": "7658bb6b05e5ebf1d4375cb3e7bb808474c39acd0d66ec459966763cad0f93ae",
+    "royal_palace:audience": "d02c305b69813e68e3cf6ff56f7fa411bf69bc5bbf1d2e731079395a88dbcf67",
+    "royal_palace:master-scholar": "7676700b339aeee1a5a4bea3f04d682f127d613cc7b73213bbc123a4bca2fb23",
+    "royal_palace:ending": "7f2730e2f18a2d3909112f14087400c89850186f6c4b4c582e7e4c674c1fa28f",
+    "baghdad:copy-commission": "28044a464a973e55b91fc97ad5078fc7567b763aa0af18a8af7805894ddbc7fb",
+    "cordoba:shared-cloth": "ccc0cc09aad5796fc91295dc162485d27527c746d74751bf76d157ec472be098",
+    "timbuktu:study-circle": "9c93d8102851693954f87eb48a69a4f592f0f4be2b94bec6dcd7688213e23958",
+    "damascus:commission": "d89112817f8616d5b28e20b0cfea4e18f0fbf389ba9308a2e86e3fb89944d43e",
+    "cairo:record-search": "badbc96d8e66bfc93297cb0b9eeb7467cf3fbac1dc2e0a930d184c23419eb899",
+    "fez:shared-craft": "7b12d7cc373a84f8c8131d84d987ea2d3c5bf3c4fa4735160a59a10f8328929d",
+    "samarkand:observation-account": "852f9f603a9638bc12488ae99856c59374fd6684b9ee6c55f27d7a75870dad53",
+    "granada:garden-mediation": "620ba58c1a8b1e81f78a0a1519f7a4cbed106b2cd5d5274e3379a9362b936918",
+    "star_oasis:clarified-route": "757ceb4bb0e61076609d4feca7c0e93dc0825e6758fd135436f131240c710e17",
+    "mountain_of_words:ascent-explanation": "32f6bf69bbf2c22292ed9c56cbad2186592114d84ae0a11ec0a486df17d2a6d1",
+    "sea_of_ink:finite-edition": "3e1a49a27402b500e4a02d63f85a19515dd994a923f737b7347e0312fd1f90b7",
+    "forest_of_tales:remembered-tales": "e631604a64459e556f48e18bf98ca401a5090e690558664f0d186ceb8fe83ce7",
+    "desert_of_silence:route-requests": "c8a24cafb693d9f796300c095c1697cf1066e6fa2dde04a8a0a1b761e8030dcc",
+    "merchants_island:finite-trade": "1872c4619272b118a6a92f98f104162c563c48a662fa9e54747efac4e6bf6d30",
+    "fortress_of_secrets:evidence-inscription": "4e5970d380e24f55d1b0bb9ffeaf707ed2a0a057dd39489a3fe2c8d0e7296f88",
+    "garden_of_spirits": "1fb122e5314418426c6ff69e2c55f284830dbea656e0faf361ed35d43a90f73f",
+    "continuing-life:home-visits": "af64ea27d2b9ed8af1c614ddbff6f3ab3418df8c1579687078a76562c27839f3"
+  },
+  "parentPackVersions": {
+    "mountain_village:departure": "a929414d8231b52f42ffd9c334954a591169390aa6796ce9ec25b3ecfd1f23a3",
+    "mountain_village:shelter": "8bc0613045f15a395bd0093ae466afaf9965770f401fcc2ea9225dcae82bba47",
+    "mountain_village:weather": "4c6372ad6c740822495a578f1392b2544ba241e465230abf220bb77f88f562e6",
+    "mountain_village:hearth_lane": "19ff6a504aebca34931f74aae948ae88c46de5bb26ac894f1f067321f6dbfe9f",
+    "mountain_village:healers_court": "8575c88fd8dc89edef789fa83e730aaaba31b9385d8c05dce7cb01ece67447a8",
+    "mountain_village:ridge_arrival": "124f4a5a762f0726aa5db4828224b3dcc7e2c60669c9df997f8cc9f77be26330",
+    "bedouin_camp:departure": "4ae6ae97141fb9ce288c39178e94ca3a02f9db3b6858e1f277e384ba9a52b4b0",
+    "bedouin_camp:stories": "cc0026dbb2300bef4c22608dc581e6f6dc06f4cbd82a35b19bed9ae7854be4c4",
+    "bedouin_camp:stars": "e3b128657487311af13bac524274ae862a0c43fa3aff3acbde0f0cdb37497889",
+    "bedouin_camp:weavers": "1f6fdf3fb052dd3ebb81736abe7c8320162f2794439a093145332f1bf5f6e20c",
+    "bedouin_camp:herds": "d4cdfc2a498ad5f6264abe8eee28a9ab5b94113958b7610b38a5bbaa485e02d0",
+    "bedouin_camp:welcome": "1d2b38c2f9e8b494014269acc8eb9263b8a243a20cdfcedca994a0b58a0d2abf",
+    "farmland:harvest": "5bfd0261373e11eb5fffc95cc4450ed773b04fcc4c3491f083f2b75104064c01",
+    "farmland:workshops": "87c4544f5d5a281ae2a40c0bbee0182b7d64370ab1f0aa212356bef1ac3162d9",
+    "farmland:animals": "80256dc65942559396a49aed3a7789e89ad505e368de23309a29b5d9f47e3063",
+    "farmland:orchard": "242c3987d378bb12630258e409bb2922d0c4821917a3e1ea2eb06456f2f6f7c9",
+    "farmland:water": "19914997ea63a5b33ce9d7c67e7daae7ce0a176fc1bbb22970c25803e6cd9109",
+    "farmland:village": "9f2333d819d6fdfc26766ab71f5729360ebbef7e3578d917f8f228c769c64f9e",
+    "oasis_village:palm_village": "5fc79c878a2f3fe509efad9a5f45366bcaf1196bb1262deec53ee4e6f3880801",
+    "oasis_village:palm_groves": "ade6326351510aeb26c0f635fa347e6f2a135d09800c85c40a522658b792d3d5",
+    "oasis_village:spring": "d78eec9761e1f9c7119df00d682122796c927754aeb095bed3b7576a358c7f19",
+    "oasis_village:souk": "a56ae8472932892ec11f61699dc5c3d937871f29f72c3e01c17ae2e46076b00b",
+    "oasis_village:scholars_quarter": "408cd7796a960b200f827e1fe1eb7a545833b40ac56bcfbe7897193dc74fb99c",
+    "oasis_village:caravan_road": "bdb98cfcdc750b46a74b7bb836b7daf1cc8788afbb982d6fb02afac59e3a9bab",
+    "ancient_library:entrance": "f7627f494ba620541d1434e727e77dd6955945ef47d3013f07591e4c8e4586d2",
+    "ancient_library:binders": "c2a1871ed7033d5caa69f962710c3a04e28aceee841b2b0ad3288c72e6c3b21e",
+    "ancient_library:catalogue": "6493f04e5ddba5b3402c381c7d5ac8be4ec710ff4881fdb81e13c9c1e2822562",
+    "ancient_library:script": "473f4f543f0e8179941e08c071ef0c6d83c979b80fe4359c26852b5134cf9026",
+    "ancient_library:observatory": "07380ed5c91ab2817409873ca49d2b5afee0477b247b7092a705876a463619cd",
+    "ancient_library:archives": "963bfedaa8f0aa471710d210b4cc22a46ea27887647ebf54c431254c812fa22a",
+    "desert_marketplace:arrival": "46d86ab51f5d2b789cf33e937ba8fd39abb7d493ab16b28c06252efffaf7bd79",
+    "desert_marketplace:provisions": "da764db66c40db0a9f7569eded30e8a7e897e87cc33d6312ca82caf42e073f1d",
+    "desert_marketplace:exchange": "5294e5735b89298cf36124db8f4537a750f2eff2097c6a77c234c6e4b2ab6562",
+    "desert_marketplace:crafts": "1f4920ef8a9ffb2cabd2264428e59dc38f2fc9dbc585e9f8c75459e89a04440b",
+    "desert_marketplace:night_market": "f6a1ba049675eb95472d041cc54569105c0017fb1ebfcd7efc65e149ff4ee267",
+    "desert_marketplace:agreement": "4d50b37829fd8acb7980ee800743549d1f578d3310254874af60bc8e1f7348d7",
+    "mountain_village:scholar": "9ae696fa7945cbea62504ee45e91fe0a3365fce7b82ade1badb0f471a3e7b4be",
+    "coastal_port:arrival_quay": "ad4155b5606a8417a3a13a7b0e58bffb46366c4d51327b0e5c10bf9940548984",
+    "coastal_port:shipwrights": "a5ebded0c7c902353316e16dc403562f4e67f6d9386932ec2cde7225fc1e248b",
+    "coastal_port:travel_office": "27dd36c4bdee90e3003fb14a28432ff8b79afe04c8535f0f85dce4adbcd53245",
+    "coastal_port:islets": "6bad6ecb63cdf257528d44e79075deb51142ecfb7591358f4e4b4763ff30c8ca",
+    "coastal_port:deliveries": "408a70d7ed5f5394ce3af2f9c5cff576fca47daa1a13a7a04c2800c1ec82028a",
+    "coastal_port:voyage": "47b7af42eea8de502cae84bde713d2ff18da5ba8be0f7cee86b08a9cd1d5b5e8",
+    "coastal_port:scholar": "70444beac4b26b10f2b1794925fc6285b4e4a8ea7c0689cbf47817e66a344a43",
+    "royal_palace:petition_court": "5b9df2720cbc251e9323f1a1e032c5bc169d9d043d066e01785b051fe4c4e714",
+    "royal_palace:letter_chancery": "ac33e5b0040579d68333916122db107d40280f756a4f83a48bff48e3abb0b2d5",
+    "royal_palace:reading_gallery": "4675768e9e196e59d23cd8a0d71a9d6a4dc41fe616c9d8263a35e443931f5d35",
+    "royal_palace:gardens": "b8675830ad404b670cc336b9389d8937a44765da239035590490923b34d9ec4f",
+    "royal_palace:council": "b2092d8bfdec30062453b25df57b2e02d055b0fa3ab561f17993d8e50821189d",
+    "royal_palace:audience": "309ff1afe13bfce90422421c76713529b3ccfe2cf0c40d6ccbae8a682558f166",
+    "royal_palace:master-scholar": "a93789fecf72ba388aaed6d0be500ca69a6e4cedcc54362e4db6c511a3b5d9de",
+    "royal_palace:ending": "ba420b357e8ed419aeb2b2db48fe0918a00cb9e1046c2b57188e5a8c8c8a4265",
+    "baghdad:copy-commission": "fb7a300eda2dc6a57e4207efa5438f31db4b03dc0d638522047b7755cec85b30",
+    "cordoba:shared-cloth": "6db710cea49efe4465fb9fc3adfa98b0ee23e7ed6a8204621e1d3c9919bc7e85",
+    "timbuktu:study-circle": "1874dd64f79968b625092747e39529dc6d2639169723436d4e0587b23fb2574f",
+    "damascus:commission": "7465038c2097ee548ba09a3617e567301cbaf9980c7d5cd7ef5b59cadcea1c5c",
+    "cairo:record-search": "9f62525814e6173bb4a2eeee0f260e0624bc8841066ba118e650127222033c47",
+    "fez:shared-craft": "eecc1127a1aeb16315868908650b5377b5908b6044da56944969844f796db636",
+    "samarkand:observation-account": "7a13abe391b7bb3181a2f79e781e1d921914fe3e4fe55ae3343f4d74c1fdee35",
+    "granada:garden-mediation": "d1a319476772ea717e2bfefceabb417f6743976848e11d5ac7b8c2c60fc66583",
+    "star_oasis:clarified-route": "7cc816fcb82635f5c35c6fedce074790b08b6e8f76886b53b5fd10df8633f571",
+    "mountain_of_words:ascent-explanation": "e023f12efa91771203c6ad8de3ab5bb824ce17485ec5ebeef501ecd5fce9075a",
+    "sea_of_ink:finite-edition": "12c73a85319cc396a7fbbcc46cc3eb633c78df391d3f09d14af983effb31c41c",
+    "forest_of_tales:remembered-tales": "c07384cb317fa21ce931cc2c5e5c3d95cc0965395fc529e16cde8c59f4f87cd3",
+    "desert_of_silence:route-requests": "5d74a658080f6b4ca0686da32d31e5dcbf0988da8094db4d84d6e503ab8c39d6",
+    "merchants_island:finite-trade": "6baae0cdcf162d7b218c5a7e79ac07f4e169f326f6b2fd633ee5c761410faf32",
+    "fortress_of_secrets:evidence-inscription": "a8e861d09ccb1806f6d226c38c74eff5188f721ff555b2b663746008f352f90c",
+    "garden_of_spirits": "803ad057b30a79694dcc22f0cb78f908e6780d3ec10dfc7376cdce5c952d59d7",
+    "continuing-life:home-visits": "6687eaaa2d3a86e99bac8cad00c93ec288a992ed3f415fc373ea1e3c196d5853"
+  },
+  "courtyardCampaign": {
+    "schema": 1,
+    "stateRoot": "courtyardCampaign",
+    "modeScope": "actual root leaf is normal or demo according to the selected store",
+    "revisionFields": [
+      "version",
+      "mode",
+      "revision",
+      "copy",
+      "visit"
+    ],
+    "descriptor": {
+      "path": ".local/campaignCompleteCourtyard/courtyard-v6/source-descriptor.json",
+      "sha256": "808825285f6365cba6aba2086a9561173358f4d1a86ce974c168ed92c391521b"
+    },
+    "layer": {
+      "path": ".local/campaignCompleteCourtyard/courtyard-v6/layer-overlay.json",
+      "sha256": "b8337a33a628cb232642b3978c55349b950ab0ce1694d99c943fbaabd33b2247"
+    },
+    "exporter": {
+      "path": "public/tools/campaignCompleteCourtyardTransfer.html",
+      "sha256": "03453d19b7d3d9246e6775d77f3ec699dadd71b446de257501cd3294a2745867",
+      "bytes": 5665
+    },
+    "sourceOnly": true,
+    "actualPlayerAcceptance": false,
+    "actualOfflineAcceptance": false,
+    "browserSharedDescriptor": {
+      "path": ".local/campaignCompleteCourtyard/browser-shared-v1/source-successor.json",
+      "sha256": "4c57272ed5e085951b51040a6e2adfbdf9256c27f1476edc92a648e3e0ffdc3a"
+    }
+  }
+}

@@ -17,7 +17,7 @@ export function coastalDeliveriesPlayerDraw(work,display){
 export function coastalDeliveriesDrawCarry(scene,sprite,work){
  if(!sprite)return false;
  if(!COASTAL_DELIVERIES_IDS[scene?.map?.id]||!scene.walker){sprite.setVisible(false);return false;}
- validateCoastalDeliveriesWork(work);const d=coastalDeliveriesPlayerDraw(work,{...scene.walker.display,dir:scene.walker.position.dir});if(!d){sprite.setVisible(false);return false;}
+ validateCoastalDeliveriesWork(work);const d=coastalDeliveriesPlayerDraw(work,{...scene.presentationDisplay(scene.walker.display),dir:scene.walker.position.dir});if(!d){sprite.setVisible(false);return false;}
  if(!scene.textures?.exists('opening:'+d.asset))throw Error('Register exact native world-held Deliveries texture before drawing');
  sprite.setTexture('opening:'+d.asset).setPosition(d.x,d.y).setScale(1).setDepth(d.depth).setVisible(true);return true;
 }

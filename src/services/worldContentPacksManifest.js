@@ -32,7 +32,7 @@ export async function worldContentPacksSHA(bytes) {
 export function worldContentPacksPath(path) {
   if (
     typeof path !== 'string' ||
-    !/^assets\/[A-Za-z0-9_./-]+\.(png|webp|jpg|jpeg|wav|ogg|mp3|woff2?)$/.test(path) ||
+    !/^assets\/[A-Za-z0-9_./-]+\.(png|webp|jpg|jpeg|wav|ogg|mp3|m4a|woff2?)$/.test(path) ||
     path.includes('..') ||
     path.includes('//') ||
     path.split('/').some((x) => !x)

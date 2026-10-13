@@ -1,3 +1,5 @@
+import{validatePalaceEndingCampaign}from'./palaceEndingCampaign.js';
+import{validatePalaceScholar}from'./palaceScholar.js';import{PALACE_SCHOLAR_PREVIOUS_PAGES}from'./palaceScholarCurriculum.js';
 import { OASIS_WORDS } from './roadCurriculum.js';
 
 export const CAMPAIGN_WORLDS = [
@@ -17,18 +19,18 @@ export function applyCampaignEvent(state,event){
   }
   if(event.type==='arrive'&&['ancient_library','desert_marketplace','farmland'].includes(event.world)&&!state.arrivals.includes(event.world))state.arrivals.push(event.world);
 }
-export function validateCampaignJourney(value){
+export function validateCampaignJourney(value,{demo=false,scholar,ending}={}){
   if(value===undefined)return freshCampaignJourney();
   const fail=()=>{throw new Error('This manuscript journey record is invalid. Your current game has not changed.');};
-  if(!value||typeof value!=='object')fail();
+  if(!value||typeof value!=='object'||Array.isArray(value)||Object.keys(value).some(key=>!['met','pages','arrivals','ending'].includes(key)))fail();
   const out={};
   for(const key of ['met','pages','arrivals']){
-    const allowed=key==='arrivals'?['ancient_library','desert_marketplace','farmland']:PAGE_WORLDS;
+    const allowed=key==='arrivals'?['ancient_library','desert_marketplace','farmland']:[...PAGE_WORLDS,'coastal_port','royal_palace'];
     if(!Array.isArray(value[key])||value[key].length>allowed.length||new Set(value[key]).size!==value[key].length||value[key].some(id=>!allowed.includes(id)))fail();
     out[key]=[...value[key]];
   }
-  if(out.pages.some(id=>!out.met.includes(id)))fail();
-  return out;
+  if(out.pages.some(id=>!out.met.includes(id)))fail();const s=validatePalaceScholar(scholar,{demo});if(Boolean(s.pageReceipt)!==out.pages.includes("royal_palace")||s.met&&!out.met.includes("royal_palace")||out.pages.includes("royal_palace")&&!demo&&!PALACE_SCHOLAR_PREVIOUS_PAGES.every(id=>out.pages.includes(id)))fail();
+  return validatePalaceEndingCampaign({...out,...(value.ending?{ending:value.ending}:{})},{demo,scholar,ending});
 }
 
 export function campaignObjective(map,campaign=freshCampaignJourney(),facts={}){

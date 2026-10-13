@@ -1,3 +1,4 @@
+import {courtyardTransferRead,courtyardTransferSHA256} from './campaignCompleteCourtyardTransfer.js';
 import {
   courtyardCampaignPreview,
   courtyardCampaignLifeGuard,
@@ -53,8 +54,8 @@ export function courtyardCampaignReduce(root, command, mode) {
       !['device', 'file'].includes(command.origin)
     )
       throw Error('The courtyard preview changed. Show it again before copying.');
-    if (leaf.copy?.sourceText === p.sourceText)
-      throw Error('This exact courtyard record has already been copied.');
+    if(leaf.copy||root.oasisLife.importBackup)throw Error('Restore the previous workyard before copying another courtyard record.');
+    let transfer;if(command.origin==='file'){const checked=courtyardTransferRead({...command.transfer,sourceText:p.sourceText},mode);const {sourceText,...metadata}=checked;transfer=metadata;}else{transfer={format:'gogo-courtyard-device',version:1,mode,sourceKey:p.sourceKey,sourceOrigin:'same-origin-device',sourceSHA256:courtyardTransferSHA256(p.sourceText)};if(courtyardCampaignCanonical(command.transfer)!==courtyardCampaignCanonical(transfer))throw Error('The local source binding changed.');}
     if (!Number.isSafeInteger(command.at) || command.at <= 0)
       throw Error('This copy time is invalid.');
     const { importBackup, ...previous } = validateOasisLife(root.oasisLife);
@@ -77,6 +78,7 @@ export function courtyardCampaignReduce(root, command, mode) {
       sourceKey: p.sourceKey,
       at: command.at,
       legacyLabelExposure: p.legacyLabelExposure,
+      transfer,
     };
   } else if (command.type === 'undo-copy') {
     if (!root.oasisLife.importBackup) throw Error('There is no previous workyard to restore.');
@@ -100,8 +102,7 @@ export function courtyardCampaignReduce(root, command, mode) {
     if (!leaf.visit || leaf.visit.profile !== opening.profile)
       throw Error('This visit belongs to a different learner profile.');
     const target = leaf.visit.phase === 'returning' ? leaf.visit.from.map : 'backlanes';
-    if (opening.map !== target)
-      throw Error('The actual scene has not reached this courtyard route.');
+    if(opening.map!==target||leaf.visit.phase==='returning'&&courtyardCampaignCanonical(opening.position)!==courtyardCampaignCanonical(leaf.visit.from.position))throw Error('The actual scene has not reached this exact courtyard return point.');
     checkPose(root, opening.map, opening.position, mode);
     nextLeaf.visit = leaf.visit.phase === 'returning' ? null : { ...leaf.visit, phase: 'visiting' };
   } else if (command.type === 'return') {
@@ -129,8 +130,8 @@ export function courtyardCampaignWrap(baseReducer, mode) {
       action.type === 'oasisLife/undoCourtyardImport'
     )
       throw Error('Use the previewed courtyard campaign controls for this change.');
-    const loaded =
-      action.type === 'save/load' ? courtyardCampaignApplySave(action.payload, mode) : null;
+    const loaded=action.type==='save/load'?courtyardCampaignApplySave(action.payload,mode):null;
+    if(action.type==='save/load/applied')root=courtyardCampaignApplySave(root,mode);
     const { courtyardCampaign, ...baseRoot } = root || {};
     if (loaded) action = { ...action, payload: loaded };
     const next = baseReducer(root ? baseRoot : undefined, action);

@@ -11,7 +11,7 @@ import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
 const noOp = () => {};
 const readOnlyDevice = { getItem: (key) => window.localStorage.getItem(key) };
-function downloadFile({ filename, text }) {
+export function downloadCourtyardFile({ filename, text }) {
   const url = URL.createObjectURL(new Blob([text], { type: 'application/json' })),
     a = document.createElement('a');
   a.href = url;
@@ -67,7 +67,7 @@ export default function CourtyardCampaignPlayer({ mode, getScene, onBeforeRoute 
       storage={readOnlyDevice}
       canEnter={canEnter}
       sendTravel={sendTravel}
-      downloadFile={downloadFile}
+      downloadFile={downloadCourtyardFile}
     />
   );
 }

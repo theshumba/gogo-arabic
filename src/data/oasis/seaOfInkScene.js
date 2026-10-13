@@ -37,7 +37,7 @@ export function seaOfInkDrawCarry(scene, sprite, work) {
     sprite.setVisible(false);
     return false;
   }
-  const d = seaOfInkPlayerDraw(work, { ...scene.walker.display, dir: scene.walker.position.dir });
+  const d = seaOfInkPlayerDraw(work, { ...scene.presentationDisplay(scene.walker.display), dir: scene.walker.position.dir });
   if (!d) {
     sprite.setVisible(false);
     return false;

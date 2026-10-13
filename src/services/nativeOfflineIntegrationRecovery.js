@@ -16,7 +16,7 @@ function samePack(edition, manifest) {
   if (!base || manifest.id !== base.id || manifest.world !== base.world || manifest.sourceCohort !== edition.sourceCohort || stable(manifest.maps) !== stable(base.maps) || stable(manifest.nativePeopleAtlas) !== stable(base.nativePeopleAtlas)) return false;
   if (!base.assets.every(row => manifest.assets.some(asset => stable(asset) === stable(row)))) return false;
   if (!manifest.models.every(row => stable(row) === stable(edition.models[row.id]) && manifest.maps.some(map => edition.maps[map]?.models.includes(row.id)))) return false;
-  return manifest.assets.every(asset => base.assets.some(row => stable(asset) === stable(row)) || manifest.models.some(row => stable(row.wordPicture) === stable(asset) || stable({ path: row.path, bytes: row.bytes, sha256: row.sha256, kind: 'audio' }) === stable(asset)));
+  return manifest.assets.every(asset => base.assets.some(row => stable(asset) === stable(row)) || stable(edition.projectionPictures?.[asset.path])===stable(asset) || manifest.models.some(row => stable(row.wordPicture) === stable(asset) || stable({ path: row.path, bytes: row.bytes, sha256: row.sha256, kind: 'audio' }) === stable(asset)));
 }
 async function completedResponse(storage, catalog, edition, selection, signal) {
   const state = await storage.read();

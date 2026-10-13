@@ -17,7 +17,7 @@ export const PALACE_COUNCIL_LINES={
     "source": "Original fictional fusha, authored for Council; qualified/native review pending.",
     "review": "pending-native-review"
   },
-  "pcKeepQuestion": {
+  "pcoKeepQuestion": {
     "ar": "هَلْ نَحْتَفِظُ بِالدَّعْوَى الْأَصْلِيَّةِ؟",
     "en": "Do we retain the original claim?",
     "source": "Original fictional fusha, authored for Council; qualified/native review pending.",
@@ -125,7 +125,7 @@ export const PALACE_COUNCIL_LINES={
     "source": "Original fictional fusha, authored for Council; qualified/native review pending.",
     "review": "pending-native-review"
   },
-  "pcRepeat": {
+  "pcoRepeat": {
     "ar": "أَعِيدِي تَوْضِيحَ الِاعْتِرَاضِ مِنْ فَضْلِكِ.",
     "en": "Please repeat the explanation of the objection.",
     "source": "Original fictional fusha, authored for Council; qualified/native review pending.",

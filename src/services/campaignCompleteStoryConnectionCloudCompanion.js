@@ -1,0 +1,4 @@
+
+import {cloudContinuityNormal,cloudContinuitySlot} from './cloudContinuityPolicy.js';
+import {CAMPAIGN_COMPLETE_CLOUD_REGISTRY} from './campaignCompleteStoryConnectionCloudPolicy.js';
+export function campaignCompleteCloudCompanion({mode,controller}){cloudContinuityNormal(mode);if(!controller?.inspect||!controller?.keepCloud)throw Error('The actual complete account controller is required');const slot=n=>cloudContinuitySlot(n);return Object.freeze({contract:'gogo-campaign-story-pocket-continuation-v5',registrySHA256:CAMPAIGN_COMPLETE_CLOUD_REGISTRY.fingerprint,compare:n=>controller.inspect(slot(n)),upload:(n,confirmed)=>controller.queue(slot(n),{confirmed}),retry:n=>controller.retry(slot(n)),keepLocal:(n,confirmed)=>controller.keepLocal(slot(n),{confirmed}),keepCloud:(n,confirmed)=>controller.keepCloud(slot(n),{confirmed}),disconnect:()=>controller.stop(),liveLoadAutomatic:false});}

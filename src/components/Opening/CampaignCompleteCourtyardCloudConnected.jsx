@@ -1,0 +1,14 @@
+
+import {useEffect,useMemo} from 'react';
+import {PLAY_MODE,gameStorage} from '../../services/playMode.js';
+import {readBackup} from '../../services/saveManager.js';
+import {cloudContinuityRegister} from '../../services/cloudContinuityBoundary.js';
+import {cloudContinuityListeners} from '../../services/cloudContinuityController.js';
+import {cloudSnapshotContinuationController} from '../../services/campaignCompleteCourtyardCloudController.js';
+import {cloudSnapshotContinuationStorage} from '../../services/campaignCompleteCourtyardCloudStorage.js';
+import {cloudSnapshotContinuationTransport} from '../../services/campaignCompleteCourtyardCloudTransport.js';
+import {campaignCompleteCloudSave} from '../../services/campaignCompleteCourtyardCloudSave.js';
+import {campaignCompleteCloudPolicy,CAMPAIGN_COMPLETE_CLOUD_REGISTRY as registry} from '../../services/campaignCompleteCourtyardCloudPolicy.js';
+import {campaignCompleteCloudCompanion} from '../../services/campaignCompleteCourtyardCloudCompanion.js';
+import CloudSnapshotContinuationPanel from './CloudSnapshotContinuationPanel.jsx';
+export default function CampaignCompleteCourtyardCloudConnected({configured=false,servicePrerequisites=null,observedLegacy={}}){const ready=PLAY_MODE==='normal'&&configured===true&&servicePrerequisites?.authenticatedSameOriginHTTPS===true&&servicePrerequisites?.sharedDurableVaultInstalled===true&&servicePrerequisites?.immutableSourceValidationInstalled===true&&servicePrerequisites?.retainedBindingMigrationVerified===true&&servicePrerequisites?.sourceCohort===registry.fingerprint&&globalThis.location?.protocol==='https:',c=useMemo(()=>ready?cloudSnapshotContinuationController({mode:PLAY_MODE,sourceCohort:registry.fingerprint,transport:cloudSnapshotContinuationTransport({mode:PLAY_MODE,configured:true}),storage:cloudSnapshotContinuationStorage({mode:PLAY_MODE,name:'cloudSnapshotContinuation-complete384-courtyard-story-pocket-v6-normal'}),save:campaignCompleteCloudSave({mode:PLAY_MODE,storage:gameStorage,validatePublicBackup:readBackup}),progressPolicy:campaignCompleteCloudPolicy}):null,[ready]);useEffect(()=>{if(!c)return;const off=cloudContinuityRegister(c),stop=cloudContinuityListeners(c,window);const companion=campaignCompleteCloudCompanion({mode:PLAY_MODE,controller:c});servicePrerequisites?.onCompanionAdapter?.(companion);return()=>{off();stop();servicePrerequisites?.onCompanionAdapter?.(null);};},[c]);if(PLAY_MODE!=='normal')return null;return <CloudSnapshotContinuationPanel controller={c} configured={ready} mode={PLAY_MODE} observedLegacy={observedLegacy} onExportOriginal={async(raw,slot)=>{const url=URL.createObjectURL(new Blob([raw],{type:'application/json'}));try{const a=document.createElement('a');a.href=url;a.download='gogo-exact-original-slot-'+slot+'.json';a.click();}finally{URL.revokeObjectURL(url);}}}/>;}

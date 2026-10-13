@@ -1,0 +1,215 @@
+{
+  "format": "gogo-campaign-pocket-cloud-registry",
+  "version": 1,
+  "id": "complete384-pocket-public-normal-v4",
+  "parentProduct": {
+    "path": ".local/campaignCompletePlayableProduct/builds/complete384-v4-20261013T0020Z/final-product.json",
+    "sha256": "488c196ab06d4229bf16a5753bd04046928abdf53f8b532ba301faef538ed844"
+  },
+  "sourceManifest": {
+    "path": ".local/campaignCompletePreview/preparations/20261012220721331-64434/source-manifest.json",
+    "sha256": "a004e0fd5b96b7b7b6f3c4e6e4c0f067100fedab15a7101141348bf0400f3467"
+  },
+  "orderedLayers": [
+    {
+      "path": ".local/campaignCompletePlayableEntry/entry-v2/layer-overlay.json",
+      "sha256": "c1170dedf958c5347d56cc91e74b37a48a49dcfc17bab1bb2a688a19f3f90558"
+    },
+    {
+      "path": ".local/campaignCompleteSaveRecovery/save-recovery-v1/layer-overlay.json",
+      "sha256": "c15d010c5ba1bee8ffaa2f9fcd6723e409f977f2013705b0794a2ab991c5a727"
+    },
+    {
+      "path": ".local/campaignCompletePlayableProduct/requests/native-layer-schema-adapter.json",
+      "sha256": "8f6c8844aa0649279307b7dc8b5caca436a28dfa6d5a2b1b7fd290f379952ea4"
+    },
+    {
+      "path": ".local/campaignCompletePlayableProduct/requests/native-compact-schema-adapter.json",
+      "sha256": "6e0d10598b7793309ba7c3ff14119a7660fcd6e33a2418b7e4ab94218d76b4e1"
+    },
+    {
+      "path": ".local/campaignCompleteControllerAccess/controller-access-v1/layer-overlay.json",
+      "sha256": "d281c231514d4e545fb5b8e84c3beaa3e3408cedc64abd09119f780f38db6d23"
+    },
+    {
+      "path": ".local/campaignCompleteCloudSource/complete384-cloud-v5/layer-overlay.json",
+      "sha256": "07ba41aa31e9dd8fcb5971fb37d3517978a0fed4dfbc031165bc8d32307d9e6a"
+    },
+    {
+      "path": ".local/campaignCompleteControllerMenu/controller-menu-v2/layer-overlay.json",
+      "sha256": "2ad4be8032782f3b73c657d89461bc059ca632519241546a3e97173e52c792cc"
+    },
+    {
+      "path": ".local/campaignCompletePlayableProduct/next-origin/3250-v1/layer-overlay.json",
+      "sha256": "ae5ed9633e68d95f5f539933979dda5cdbb0948afe162aa77fadbd89ff401a9e"
+    }
+  ],
+  "recitationLayer": {
+    "path": ".local/campaignCompletePocketRecitations/preparations/pocket-recitations-01/layer-overlay.json",
+    "sha256": "53dbcb81c25f019055de92b6476bf4b595d610a8d92c17c7c0b76debb0791027"
+  },
+  "actualCompilerInputs": {
+    "path": ".local/campaignCompletePlayableProduct/builds/complete384-v4-20261013T0020Z/actual-compiler-inputs.json",
+    "sha256": "38ff20496b107794e5a5a180d37cfa042d32f7a9e3fcbdcfac58c3fa3ef97c11",
+    "bytes": 1866990
+  },
+  "parentPolicy": {
+    "file": "src/services/campaignCompleteCloudPolicy.js",
+    "path": ".local/campaignCompleteCloudSource/complete384-cloud-v5/source/src/services/campaignCompleteCloudPolicy.js",
+    "sha256": "db0228153245604ead8852637d09f9fb5d178b5addb0a03a768125032fb21545",
+    "bytes": 8519,
+    "registered": true,
+    "overlay": "Complete384 separately pinned normal cloud, companion and save lifecycle source",
+    "rawCompilerInput": "campaign-preview-source:src/services/campaignCompleteCloudPolicy.js",
+    "imports": [
+      {
+        "path": "campaign-preview-source:src/services/campaignCompleteCloudRegistry.json",
+        "kind": "import-statement",
+        "original": "./campaignCompleteCloudRegistry.json",
+        "with": {
+          "type": "json"
+        }
+      },
+      {
+        "path": "campaign-preview-source:src/services/cloudContinuitySlices.json",
+        "kind": "import-statement",
+        "original": "./cloudContinuitySlices.json",
+        "with": {
+          "type": "json"
+        }
+      },
+      {
+        "path": "campaign-preview-source:src/services/cloudContinuityPolicy.js",
+        "kind": "import-statement",
+        "original": "./cloudContinuityPolicy.js"
+      },
+      {
+        "path": "campaign-preview-source:src/services/campaignCompleteCloudPublicCodec.js",
+        "kind": "import-statement",
+        "original": "./campaignCompleteCloudPublicCodec.js"
+      },
+      {
+        "path": "campaign-preview-source:src/services/campaignCompleteCloudHistoricalCodec.js",
+        "kind": "import-statement",
+        "original": "./campaignCompleteCloudHistoricalCodec.js"
+      },
+      {
+        "path": "campaign-preview-source:src/services/cloudSnapshotContinuationPolicy.js",
+        "kind": "import-statement",
+        "original": "./cloudSnapshotContinuationPolicy.js"
+      },
+      {
+        "path": "<define:import.meta.env>",
+        "kind": "import-statement",
+        "external": true
+      }
+    ]
+  },
+  "currentPublicDecoder": {
+    "file": "src/services/campaignCompleteCloudPublicCodec.js",
+    "path": ".local/campaignCompleteCloudSource/complete384-cloud-v5/source/src/services/campaignCompleteCloudPublicCodec.js",
+    "sha256": "dbb0bc739feb962e4d2c574bdaf803e720d18d2b3e5470dbcc7b9ee62910ddf8",
+    "bytes": 3900297,
+    "registered": true,
+    "overlay": "Complete384 separately pinned normal cloud, companion and save lifecycle source",
+    "rawCompilerInput": "campaign-preview-source:src/services/campaignCompleteCloudPublicCodec.js",
+    "imports": [
+      {
+        "path": "node_modules/ts-fsrs/dist/index.mjs",
+        "kind": "import-statement",
+        "original": "ts-fsrs"
+      },
+      {
+        "path": "node_modules/@reduxjs/toolkit/dist/redux-toolkit.modern.mjs",
+        "kind": "import-statement",
+        "original": "@reduxjs/toolkit"
+      },
+      {
+        "path": "node_modules/@reduxjs/toolkit/dist/redux-toolkit.modern.mjs",
+        "kind": "import-statement",
+        "original": "@reduxjs/toolkit"
+      },
+      {
+        "path": "node_modules/@reduxjs/toolkit/dist/redux-toolkit.modern.mjs",
+        "kind": "import-statement",
+        "original": "@reduxjs/toolkit"
+      },
+      {
+        "path": "<define:import.meta.env>",
+        "kind": "import-statement",
+        "external": true
+      }
+    ]
+  },
+  "learningSource": {
+    "file": "src/data/opening/learning.js",
+    "path": ".local/postStoryCompletePreview/source/src/data/opening/learning.js",
+    "sha256": "50dd9df0884c42de610a88c29ef3e5eccec13f26efb6904ab6c930d43ac97eb3",
+    "bytes": 5889,
+    "registered": true,
+    "overlay": "Private380 source successor with84 original native cast rows and actual-frame hand anchors",
+    "rawCompilerInput": "campaign-preview-source:src/data/opening/learning.js",
+    "imports": [
+      {
+        "path": "node_modules/ts-fsrs/dist/index.mjs",
+        "kind": "import-statement",
+        "original": "ts-fsrs"
+      },
+      {
+        "path": "campaign-preview-source:experiments/five/shared/data.js",
+        "kind": "import-statement",
+        "original": "../../../experiments/five/shared/data.js"
+      },
+      {
+        "path": "campaign-preview-source:src/data/oasis/roadCurriculum.js",
+        "kind": "import-statement",
+        "original": "../oasis/roadCurriculum.js"
+      },
+      {
+        "path": "campaign-preview-source:src/data/oasis/springCurriculum.js",
+        "kind": "import-statement",
+        "original": "../oasis/springCurriculum.js"
+      },
+      {
+        "path": "campaign-preview-source:src/data/oasis/groveCurriculum.js",
+        "kind": "import-statement",
+        "original": "../oasis/groveCurriculum.js"
+      },
+      {
+        "path": "<define:import.meta.env>",
+        "kind": "import-statement",
+        "external": true
+      }
+    ]
+  },
+  "pocketState": {
+    "path": ".local/campaignCompletePocket/pocket-source-v2/source/src/services/campaignCompletePocketState.js",
+    "sha256": "a5097e34ae55b637ecaf548ec2c942c8153bf73d1c74873e7550c27ef95adbbc",
+    "bytes": 10234
+  },
+  "pocketPublicDecoder": {
+    "path": ".local/campaignCompletePocket/pocket-source-v2/source/src/services/campaignCompletePocketPublicCodec.js",
+    "sha256": "4c10ebaa3cdd93cb0e9683c0ece25908435b03354a5946fe6e6b0b3fabae2548",
+    "bytes": 539
+  },
+  "recitationCatalog": {
+    "file": "src/data/pocket/campaignCompletePocketRecitations.json",
+    "path": ".local/campaignCompletePocketRecitations/preparations/pocket-recitations-01/source/src/data/pocket/campaignCompletePocketRecitations.json",
+    "sha256": "75470f76c228b0a39c41894adcbf1f6d5c2f159ae70d56556c25f16c542c6cf5",
+    "bytes": 97573
+  },
+  "newMeaningfulRoot": "campaignCompletePocket",
+  "earnedRewardRule": {
+    "distinctDelayedRecalls": 3,
+    "dirhams": 5,
+    "chestDirhams": 3,
+    "maximumAwardsPerUTCDate": 1
+  },
+  "sourceOnly": false,
+  "normalModeOnly": true,
+  "wholeCampaign": true,
+  "noMergeOrSummary": true,
+  "noSpeakingAssessment": true,
+  "noWorldBossPageScholarAwards": true,
+  "fingerprint": "8c8296da54d5e5977f18aa369543f23867be99d0b88009fe36e3f27e0a7d36eb"
+}

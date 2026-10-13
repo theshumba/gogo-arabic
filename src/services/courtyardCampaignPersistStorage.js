@@ -16,7 +16,7 @@ export function courtyardCampaignValidatePersisted(text, mode) {
   const leaf = JSON.parse(rows.courtyardCampaign);
   validateCourtyardCampaign(leaf, mode);
   const root = { courtyardCampaign: leaf };
-  for (const key of ['opening', 'demo', 'oasisLife', 'time'])
+  for(const key of ['opening','demo','oasisLife','time','villageLife','oasisJourney'])
     if (rows[key] !== undefined) root[key] = JSON.parse(rows[key]);
   courtyardCampaignApplySave(root, mode);
 }

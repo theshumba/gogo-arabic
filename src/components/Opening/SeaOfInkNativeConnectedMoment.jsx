@@ -1,4 +1,4 @@
-import { useSelector, useDispatch } from 'react-redux';
+import { useSelector, useDispatch, shallowEqual } from 'react-redux';
 import { SEA_OF_INK_MEDIA_BINDINGS } from '../../data/oasis/seaOfInkMediaBindings.js';
 import { IS_DEMO } from '../../services/playMode.js';
 import NativeWord from './NativeWord.jsx';
@@ -15,7 +15,7 @@ export default function SeaOfInkNativeConnectedMoment({
   onClose,
 }) {
   const dispatch = useDispatch(),
-    snapshot = useSelector((s) => s);
+    snapshot = useSelector((s) => ({opening:s.opening,demo:s.demo,oasisJourney:s.oasisJourney,time:s.time}),shallowEqual);
   return (
     <SeaOfInkConnectedMoment
       moment={moment}

@@ -1,3 +1,5 @@
+const COASTAL_PLAYER_INTEGRATION_DISTRICTS=COASTAL_PLAYER_INTEGRATION_DISTRICTS_ALL.filter(d=>["coastalTravel","coastalIslets","coastalDeliveries","coastalVoyage","coastalScholar","palaceArrival","palaceChancery","palaceGallery","palaceGardens","palaceCouncil","palaceAudience","palaceScholar"].includes(d.id));
+import {COASTAL_PLAYER_INTEGRATION_DISTRICTS as COASTAL_PLAYER_INTEGRATION_DISTRICTS_ALL} from './coastalPlayerIntegrationRegistry.js';
 import {COASTAL_BOATYARD_TRIAL} from './coastalBoatyardReadiness.js';
 import {COASTAL_ARRIVAL_TRIAL} from './coastalArrivalReadiness.js';
 import {MOUNTAIN_SCHOLAR_TRIAL} from './mountainScholarCurriculum.js';
@@ -43,7 +45,7 @@ import { DISTRICT } from '../../../experiments/five/shared/data.js';
 import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
-export const NATIVE_TRIALS = {
+export const NATIVE_TRIALS = { ...Object.fromEntries(COASTAL_PLAYER_INTEGRATION_DISTRICTS.map(d=>[d.trialId||d.id,d.trial])),
   coastalBoatyard:COASTAL_BOATYARD_TRIAL,
   coastalArrival:COASTAL_ARRIVAL_TRIAL,
   mountainShelter:MOUNTAIN_SHELTER_TRIAL,
@@ -91,7 +93,7 @@ export const NATIVE_TRIALS = {
 };
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
-export const NATIVE_TRIAL_MOMENTS = {
+export const NATIVE_TRIAL_MOMENTS = { palaceMaster:{id:"palaceScholarRashida",activity:"palace-scholar",map:"palaceScholarRoom",trial:true}, palace_audience:{id:"palaceAudienceRafid",activity:"palace-audience-assessor",map:"palaceAudienceHomeward",trial:true}, palace_council:{id:"palaceCouncilAbeer",activity:"palace-council-assessor",map:"palaceCouncilWaiting",trial:true}, palace_gardens:{id:"palaceGardensMaysa",activity:"palace-gardens-assessor",map:"palaceGardensShelter",trial:true}, palace_gallery:{id:"palaceGallerySuhail",activity:"palace-gallery-assessor",map:"palaceGalleryProof",trial:true}, palace_chancery:{id:"palaceChanceryTalal",activity:"palace-chancery-assessor",map:"palaceChanceryCollation",trial:true}, palace_arrival:{id:"palaceArrivalSami",activity:"palace-arrival-assessor",map:"palaceArrivalAudit",trial:true}, coastalTravel:{id:'coastalTravelBashir',activity:'coastal-travel-trial',map:'coastalTravelCharts',trial:true},coastalIslets:{id:'coastalIsletsQasim',activity:'coastal-islets-trial',map:'coastalIsletsCabin',trial:true},coastalDeliveries:{id:'coastalDeliveriesHani',activity:'coastal-deliveries-trial',map:'coastalDeliveriesHome',trial:true},coastalVoyage:{id:'coastalVoyageSafiya',activity:'coastal-voyage-trial',map:'coastalVoyageCabin',trial:true},coastalMaster:{id:'coastalScholarMaryam',activity:'coastal-scholar',map:'coastalScholarRoom',trial:true},
   coastalBoatyard:{id:'coastalBoatyardMarwan',activity:'coastal-boatyard-trial',map:'coastalBoatyardLaunch',trial:true},
   mountainShelter:{id:'shelterbasimcoordinator',activity:'shelter-trial',map:'sheltercourt',trial:true},
   mountainPass:{id:'passnabilcoordinator',activity:'pass-trial',map:'passcourt',trial:true},

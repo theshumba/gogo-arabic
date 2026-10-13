@@ -17,7 +17,7 @@ export function coastalVoyagePlayerDraw(work,display){
 export function coastalVoyageDrawCarry(scene,sprite,work){
  if(!sprite)return false;
  if(!COASTAL_VOYAGE_IDS[scene?.map?.id]||!scene.walker){sprite.setVisible(false);return false;}
- validateCoastalVoyageWork(work);const d=coastalVoyagePlayerDraw(work,{...scene.walker.display,dir:scene.walker.position.dir});if(!d){sprite.setVisible(false);return false;}
+ validateCoastalVoyageWork(work);const d=coastalVoyagePlayerDraw(work,{...scene.presentationDisplay(scene.walker.display),dir:scene.walker.position.dir});if(!d){sprite.setVisible(false);return false;}
  if(!scene.textures?.exists('opening:'+d.asset))throw Error('Register exact native world-held Voyage texture before drawing');
  sprite.setTexture('opening:'+d.asset).setPosition(d.x,d.y).setScale(1).setDepth(d.depth).setVisible(true);return true;
 }

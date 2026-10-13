@@ -1,3 +1,11 @@
+import{PALACE_ENDING_IDS,PALACE_ENDING_CAST,PALACE_ENDING_ART}from'./palaceEndingPlaces.js';
+import{PALACE_SCHOLAR_REGISTRATION_DISTRICT}from'./PalaceScholarRegistrationBridge.js';
+import{PALACE_AUDIENCE_REGISTRATION_DISTRICT}from'./PalaceAudienceRegistrationBridge.js';
+import{PALACE_COUNCIL_REGISTRATION_DISTRICT}from'./PalaceCouncilRegistrationBridge.js';
+import{PALACE_GARDENS_REGISTRATION_DISTRICT}from'./PalaceGardensRegistrationBridge.js';
+import{PALACE_GALLERY_REGISTRATION_DISTRICT}from'./PalaceGalleryRegistrationBridge.js';
+import{PALACE_CHANCERY_REGISTRATION_DISTRICT}from'./PalaceChanceryRegistrationBridge.js';
+import{PALACE_REGISTRATION_DISTRICT}from'./PalaceArrivalRegistrationBridge.js';
 // New unapplied integration interfaces, every earlier authored namespace stays frozen.
 import{freshCoastalTravel,validateCoastalTravel,coastalTravelObjective,coastalTravelWorkTarget,coastalTravelReadings}from'./coastalTravel.js';
 import{COASTAL_TRAVEL_TRIAL,coastalTravelReadiness,coastalTravelStoryReady}from'./coastalTravelReadiness.js';
@@ -38,8 +46,15 @@ export const COASTAL_PLAYER_INTEGRATION_DISTRICTS=[
  {id:'coastalDeliveries',prefix:'coastal-deliveries-',fresh:freshCoastalDeliveries,validate:validateCoastalDeliveries,objective:coastalDeliveriesObjective,workTarget:coastalDeliveriesWorkTarget,readings:coastalDeliveriesReadings,trial:COASTAL_DELIVERIES_TRIAL,readiness:coastalDeliveriesReadiness,storyReady:coastalDeliveriesStoryReady,available:coastalDeliveriesAvailable,commandAction:coastalDeliveriesCommandAction,trialAction:coastalDeliveriesTrialAction,ids:COASTAL_DELIVERIES_IDS,cast:COASTAL_DELIVERIES_CAST,art:COASTAL_DELIVERIES_ART,chapters:COASTAL_DELIVERIES_DEMO_MOMENTS,demoPreset:coastalDeliveriesDemoMoment,demoPose:coastalDeliveriesDemoPose,demoReset:coastalDeliveriesDemoResetCandidate},
  {id:'coastalVoyage',prefix:'coastal-voyage-',fresh:freshCoastalVoyage,validate:validateCoastalVoyage,objective:coastalVoyageObjective,workTarget:coastalVoyageWorkTarget,readings:coastalVoyageReadings,trial:COASTAL_VOYAGE_TRIAL,readiness:coastalVoyageReadiness,storyReady:coastalVoyageStoryReady,available:coastalVoyageAvailable,commandAction:coastalVoyageCommandAction,trialAction:coastalVoyageTrialAction,ids:COASTAL_VOYAGE_IDS,cast:COASTAL_VOYAGE_CAST,art:COASTAL_VOYAGE_ART,chapters:COASTAL_VOYAGE_DEMO_MOMENTS,demoPreset:coastalVoyageDemoMoment,demoPose:coastalVoyageDemoPose,demoReset:coastalVoyageDemoResetCandidate},
  {id:'coastalScholar',objective:leaf=>leaf.pageVisited?'The seventh page is retained. Return to the six Coastal people and their work.':'Prepare the exact six-district word bank and meet Maryam. Her separate folio follows a perfect calm scholar challenge.',trialId:'coastalMaster',prefix:'coastal-scholar',fresh:freshCoastalScholar,validate:validateCoastalScholar,trial:COASTAL_SCHOLAR_TRIAL,readiness:coastalScholarReadiness,available:coastalScholarPrerequisites,ids:COASTAL_SCHOLAR_IDS,cast:COASTAL_SCHOLAR_CAST,art:COASTAL_SCHOLAR_ART,chapters:Object.fromEntries(COASTAL_SCHOLAR_DEMO_CHAPTERS.map(id=>[id,{title:id.replaceAll('-',' ')}])),demoPreset:coastalScholarDemoPreset,demoPose:coastalScholarDemoPose,demoReset:coastalScholarDemoResetCandidate},
+ PALACE_REGISTRATION_DISTRICT,
+ PALACE_CHANCERY_REGISTRATION_DISTRICT,
+ PALACE_GALLERY_REGISTRATION_DISTRICT,
+ PALACE_GARDENS_REGISTRATION_DISTRICT,
+ PALACE_COUNCIL_REGISTRATION_DISTRICT,
+ PALACE_AUDIENCE_REGISTRATION_DISTRICT,
+ PALACE_SCHOLAR_REGISTRATION_DISTRICT,
 ];
 export const coastalPlayerIntegrationDistrict=id=>COASTAL_PLAYER_INTEGRATION_DISTRICTS.find(d=>d.id===id||d.trialId===id)||null;
-export const COASTAL_PLAYER_INTEGRATION_IDS=Object.assign({},...COASTAL_PLAYER_INTEGRATION_DISTRICTS.map(d=>d.ids));
-export const COASTAL_PLAYER_INTEGRATION_CAST=COASTAL_PLAYER_INTEGRATION_DISTRICTS.flatMap(d=>d.cast);
-export const COASTAL_PLAYER_INTEGRATION_ART=Object.assign({},...COASTAL_PLAYER_INTEGRATION_DISTRICTS.map(d=>d.art));
+export const COASTAL_PLAYER_INTEGRATION_IDS=Object.assign({},...COASTAL_PLAYER_INTEGRATION_DISTRICTS.map(d=>d.ids),PALACE_ENDING_IDS);
+export const COASTAL_PLAYER_INTEGRATION_CAST=[...COASTAL_PLAYER_INTEGRATION_DISTRICTS.flatMap(d=>d.cast),...PALACE_ENDING_CAST];
+export const COASTAL_PLAYER_INTEGRATION_ART=Object.assign({},...COASTAL_PLAYER_INTEGRATION_DISTRICTS.map(d=>d.art),PALACE_ENDING_ART);

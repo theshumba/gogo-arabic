@@ -5,7 +5,6 @@ import {
   PALACE_ENDING_CAST,
   PALACE_ENDING_ART,
 } from './palaceEndingPlaces.js';
-import { PALACE_PLAYER_MODULES } from './palacePlayerIntegrationRegistry.js';
 import { validatePalaceEndingCampaign } from './palaceEndingCampaign.js';
 import { validateOasisJourney } from './journey.js';
 import { SEA_OF_INK_IDS, SEA_OF_INK_CAST, SEA_OF_INK_ART } from './seaOfInkPlaces.js';
@@ -66,28 +65,7 @@ export const seaOfInkSourceCompilerInputs = (leaf = freshSeaOfInk()) => ({
   assets: { ...PALACE_ENDING_ART, ...SEA_OF_INK_ART },
   explicitEndingRoomSourceFixture: true,
 });
-export function seaOfInkValidateJourney(value, { demo = false } = {}) {
-  // Pure schema composition, matching the guarded Palace candidate without importing its private store.
-  if (!value || typeof value !== 'object' || Array.isArray(value)) throw Error('Invalid journey');
-  const leaves = Object.fromEntries(
-    Object.values(PALACE_PLAYER_MODULES).map((d) => [d.key, d.validate(value[d.key], { demo })])
-  );
-  const campaign = validatePalaceEndingCampaign(value.campaign, {
-    demo,
-    scholar: leaves.palaceScholar,
-    ending: leaves.palaceEnding,
-  });
-  const legacy = {
-    ...value,
-    campaign: {
-      met: campaign.met.filter((p) => !['coastal_port', 'royal_palace'].includes(p)),
-      pages: campaign.pages.filter((p) => !['coastal_port', 'royal_palace'].includes(p)),
-      arrivals: campaign.arrivals,
-    },
-  };
-  const prior = { ...value, ...validateOasisJourney(legacy, { demo }), ...leaves, campaign };
-  return { ...prior, seaOfInk: validateSeaOfInk(value.seaOfInk, { demo }) };
-}
+export function seaOfInkValidateJourney(value,{demo=false}={}){return validateOasisJourney(value,{demo});}
 export const seaOfInkRestoreRoot = (root, options = {}) => {
   const next = { ...root, oasisJourney: seaOfInkValidateJourney(root.oasisJourney, options) };
   validateSeaOfInkRoot(next, options);

@@ -1,3 +1,13 @@
+import {courtyardCampaignApplySave} from './courtyardCampaignIntegration.js';
+import {validateStoryConnection} from '../data/oasis/campaignCompleteStoryConnection.js';
+import {campaignCompletePocketValidateRoot} from './campaignCompletePocketState.js';
+import {cloudContinuityLocalSaved} from './cloudContinuityBoundary.js';
+import {professionDepthCompletePreviewValidate} from '../data/oasis/professionDepthCompletePreviewState.js';
+import {focusJourneysCompleteValidate} from '../data/oasis/focusJourneysCompletePreviewRuntime.js';
+import {postStoryHomeValidate} from '../data/oasis/postStoryHomeCompletePreviewRuntime.js';
+import {postStoryValidateRoot,postStoryBackup,postStoryReadBackup} from '../data/oasis/postStoryCompletePreviewRuntime.js';
+import {freshGardenOfHarmony} from '../data/oasis/gardenOfHarmonyState.js';
+import {coastalPlayerIntegrationValidateRoot} from '../data/oasis/coastalPlayerIntegrationSave.js';
 import { gameStorage, PLAY_MODE } from './playMode.js';
 import { validateOasisLife } from '../data/oasis/save.js';
 import { validateVillageLife } from '../data/oasis/villageLife.js';
@@ -30,8 +40,13 @@ export const SAVE_SLOTS = 3;
 export const SAVE_VERSION = 1;
 
 function buildSaveData(state) {
+  state=courtyardCampaignApplySave(state,PLAY_MODE);
+  validateStoryConnection(state.storyConnection,{mode:PLAY_MODE,root:state});
+  state=professionDepthCompletePreviewValidate(state,{demo:PLAY_MODE==='demo'});
+  state=focusJourneysCompleteValidate(postStoryHomeValidate(state,{demo:PLAY_MODE==='demo'}),{demo:PLAY_MODE==='demo'});
   // Capture all slices except transient/session-only ones.
   // This stays in sync automatically as new slices are added to the store.
+  if(PLAY_MODE==='normal')campaignCompletePocketValidateRoot(state);
   const sliceData = {};
   for (const key of Object.keys(state)) {
     if (!TRANSIENT_SLICES.has(key)) {
@@ -115,6 +130,7 @@ export async function saveToSlot(slotNumber, store) {
     }
   }
 
+  if(PLAY_MODE==='normal'){try{await cloudContinuityLocalSaved(slotNumber);}catch{}}
   return saveData;
 }
 
@@ -130,7 +146,7 @@ export function loadSlot(slotNumber) {
   const saveData = JSON.parse(raw);
   return {
     ...saveData,
-    data: decompressState(saveData.data),
+    data: migrateState({...saveData,data:decompressState(saveData.data)}).data,
   };
 }
 
@@ -191,7 +207,7 @@ const BACKUP_FORMAT = 'gogo-arabic-save';
  * @returns {string} JSON text for the file
  */
 export function buildBackup(state) {
-  return JSON.stringify({ format: BACKUP_FORMAT, ...buildSaveData(state) });
+  return postStoryBackup(state,root=>JSON.stringify({ format: BACKUP_FORMAT, ...buildSaveData(root) }));
 }
 
 /**
@@ -234,10 +250,13 @@ export function migrateState(saveData) {
   if ((saveData.mode || 'normal') !== PLAY_MODE) {
     throw new Error('This save belongs to the other play mode. Open that mode from the title screen first.');
   }
-  let state = saveData.data;
+  let state = courtyardCampaignApplySave(saveData.data,PLAY_MODE);
   let version = saveData.version;
+  validateStoryConnection(state.storyConnection,{mode:PLAY_MODE,root:state});
   if (!state || typeof state !== 'object' || Array.isArray(state)) throw new Error('This save does not contain a game record.');
   if (state.oasisJourney !== undefined) state = { ...state, oasisJourney: validateOasisJourney(state.oasisJourney,{demo:PLAY_MODE==='demo'}) };
+  coastalPlayerIntegrationValidateRoot(state,{demo:PLAY_MODE==='demo'});
+  if (state.oasisJourney !== undefined) {state=PLAY_MODE==='demo'?{...state,demo:{...state.demo,gardenOfHarmony:state.demo?.gardenOfHarmony||freshGardenOfHarmony('demo')}}:{...state,gardenOfHarmony:state.gardenOfHarmony||freshGardenOfHarmony()};postStoryValidateRoot(state,{demo:PLAY_MODE==='demo'});}
   if (state.oasisLife !== undefined) validateOasisLife(state.oasisLife);
   if (state.villageLife !== undefined) state = { ...state, villageLife: validateVillageLife(state.villageLife) };
 
@@ -279,5 +298,8 @@ export function migrateState(saveData) {
   // Future migrations go here:
   // if (version < 2) { ... version = 2; }
 
+  state=focusJourneysCompleteValidate(postStoryHomeValidate(state,{demo:PLAY_MODE==='demo'}),{demo:PLAY_MODE==='demo'});
+  state=professionDepthCompletePreviewValidate(state,{demo:PLAY_MODE==='demo'});
+  if(PLAY_MODE==='normal')campaignCompletePocketValidateRoot(state);
   return { ...saveData, data: state, version };
 }

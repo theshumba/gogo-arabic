@@ -25,7 +25,8 @@ export function createCourtyardCampaignController({
       payload: { ...payload, revision: revision() },
     });
   return {
-    state: () => store.getState().courtyardCampaign,
+    state:()=>store.getState().courtyardCampaign,
+    hasUndo:()=>Boolean(store.getState().oasisLife.importBackup),
     previewDevice() {
       const text = storage.getItem(courtyardCampaignSourceKey(mode));
       if (text === null) throw Error('No original courtyard record was found in this play mode.');
@@ -50,6 +51,7 @@ export function createCourtyardCampaignController({
         sourceKey: p.sourceKey,
         origin: p.origin,
         guard: p.guard,
+        transfer:(()=>{const {sourceText,...metadata}=p.transfer;return metadata;})(),
         at: now(),
       });
       offered = null;
@@ -58,14 +60,14 @@ export function createCourtyardCampaignController({
     exportOriginal() {
       const text = storage.getItem(courtyardCampaignSourceKey(mode));
       courtyardCampaignReadTown(text);
-      return { filename: 'original-courtyard-' + mode + '.json', text };
+      return { filename: 'original-courtyard-' + mode + '-exact.json', text };
     },
     exportCopy() {
       const copy = store.getState().courtyardCampaign?.copy;
       if (!copy) throw Error('There is no copied courtyard record to export.');
       return {
         filename: 'courtyard-copy-' + mode + '.json',
-        text: courtyardCampaignExportCopy(copy.sourceText, mode),
+        text:copy.origin==='file'?courtyardCampaignExportCopy(copy.sourceText,mode,copy.transfer.sourceOrigin):JSON.stringify({format:'gogo-courtyard-device-copy',version:1,mode,sourceKey:copy.sourceKey,sourceSHA256:copy.transfer.sourceSHA256,sourceText:copy.sourceText}),
       };
     },
     undoCopy() {
@@ -91,9 +93,8 @@ export function createCourtyardCampaignController({
       // sendTravel must settle after the real scene's safe arrival callback updates opening.position.
       return dispatch({ type: 'arrived' });
     },
-    confirmArrival() {
-      return dispatch({ type: 'arrived' });
-    },
+    async resumeRoute(){const command=courtyardCampaignTravel(store.getState(),mode,canEnter);if(!command)throw Error('There is no pending courtyard route.');await sendTravel(command);return dispatch({type:'arrived'});},
+    cancelRoute(){return dispatch({type:'cancel-route'});},
     resetDemo() {
       offered = null;
       return dispatch({ type: 'reset-demo' });

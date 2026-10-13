@@ -1,3 +1,4 @@
+import {courtyardTransferRead,courtyardTransferSHA256} from './campaignCompleteCourtyardTransfer.js';
 import {
   courtyardCampaignMode,
   courtyardCampaignReadTown,
@@ -36,13 +37,15 @@ export function validateCourtyardCampaign(value, mode) {
     const c = value.copy;
     if (
       !c ||
-      Object.keys(c).sort().join() !== 'at,legacyLabelExposure,origin,sourceKey,sourceText' ||
+      Object.keys(c).sort().join() !== 'at,legacyLabelExposure,origin,sourceKey,sourceText,transfer' ||
       !['device', 'file'].includes(c.origin) ||
       c.sourceKey !== courtyardCampaignSourceKey(mode) ||
       !Number.isSafeInteger(c.at) ||
       c.at <= 0
     )
       throw Error('This courtyard copy provenance is invalid.');
+    if(c.origin==='file'){const transfer=courtyardTransferRead({...c.transfer,sourceText:c.sourceText},mode);if(transfer.sourceKey!==c.sourceKey)throw Error('The copied courtyard source key changed.');}
+    else if(!c.transfer||Object.keys(c.transfer).sort().join()!=='format,mode,sourceKey,sourceOrigin,sourceSHA256,version'||c.transfer.format!=='gogo-courtyard-device'||c.transfer.version!==1||c.transfer.mode!==mode||c.transfer.sourceKey!==c.sourceKey||c.transfer.sourceOrigin!=='same-origin-device'||c.transfer.sourceSHA256!==courtyardTransferSHA256(c.sourceText))throw Error('The local courtyard source binding changed.');
     const source = courtyardCampaignReadTown(c.sourceText);
     const expected = source.heard.map((id) => ({
       sourceId: id,

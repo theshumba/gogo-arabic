@@ -1,6 +1,6 @@
 // Exact local-source draft candidates, no registration or language approval.
 export const PALACE_AUDIENCE_WORDS={
-  "palaceAudienceSequence": {
+  "tasalsul": {
     "ar": "تَسَلْسُلٌ",
     "tr": "tasalsulun",
     "en": "sequence",
@@ -32,9 +32,9 @@ export const PALACE_AUDIENCE_WORDS={
     "review": "pending-native-review",
     "source": "docs/complete-game/palaceAudienceLexicon.json:words.palaceAudienceFile"
   },
-  "palaceAudienceFrame": {
+  "itar": {
     "ar": "إِطَارٌ",
-    "tr": "iṭārun",
+    "tr": "ʔiṭārun",
     "en": "frame",
     "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending.",
     "review": "pending-native-review",
@@ -136,10 +136,10 @@ export const PALACE_AUDIENCE_WORDS={
     "review": "pending-native-review",
     "source": "docs/complete-game/palaceAudienceLexicon.json:words.palaceAudienceImpression"
   },
-  "palaceAudiencePurpose": {
+  "maqsid": {
     "ar": "مَقْصِدٌ",
     "tr": "maqṣidun",
-    "en": "purpose",
+    "en": "goal",
     "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending.",
     "review": "pending-native-review",
     "source": "docs/complete-game/palaceAudienceLexicon.json:words.palaceAudiencePurpose"

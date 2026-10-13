@@ -17,6 +17,7 @@ export function nativeOfflineIntegrationAllowlist(editions) {
     };
     for (const pack of Object.values(edition.packs)) for (const row of pack.assets) add(row);
     for (const row of Object.values(edition.models)) { add(row); if (row.wordPicture) add(row.wordPicture); }
+    for (const row of edition.transportAssets || []) add(row);
     table.set(edition.sourceCohort, paths);
   }
   return table;

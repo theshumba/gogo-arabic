@@ -1,3 +1,9 @@
+import{freshPalaceEnding,palaceEndingContract}from'../../data/oasis/palaceEnding.js';import{palaceEndingDemoMoment}from'../../data/oasis/palaceEndingDemo.js';import{palaceEndingRegistrationCommandAction,palaceEndingRegistrationRetainsEarlier}from'../../data/oasis/PalaceEndingRegistrationBridge.js';
+const coastalPlayerIntegrationDistrict=id=>{const d=coastalPlayerIntegrationDistrict_ALL(id);return d&&["coastalTravel","coastalIslets","coastalDeliveries","coastalVoyage","coastalScholar","palaceArrival","palaceChancery","palaceGallery","palaceGardens","palaceCouncil","palaceAudience","palaceScholar"].includes(d.id)?d:null;};
+const COASTAL_PLAYER_INTEGRATION_DISTRICTS=COASTAL_PLAYER_INTEGRATION_DISTRICTS_ALL.filter(d=>["coastalTravel","coastalIslets","coastalDeliveries","coastalVoyage","coastalScholar","palaceArrival","palaceChancery","palaceGallery","palaceGardens","palaceCouncil","palaceAudience","palaceScholar"].includes(d.id));
+import {COASTAL_PLAYER_INTEGRATION_DISTRICTS as COASTAL_PLAYER_INTEGRATION_DISTRICTS_ALL,coastalPlayerIntegrationDistrict as coastalPlayerIntegrationDistrict_ALL} from '../../data/oasis/coastalPlayerIntegrationRegistry.js';
+import {coastalPlayerIntegrationCommand as connectedCoastalCommand,coastalPlayerIntegrationTrial} from '../../data/oasis/coastalPlayerIntegrationActions.js';
+import {rememberCoastalPlayerIntegration} from './openingSlice.js';
 import {freshCoastalBoatyard,validateCoastalBoatyard} from '../../data/oasis/coastalBoatyard.js';
 import {coastalBoatyardDemoMoment} from '../../data/oasis/coastalBoatyardDemo.js';
 import {coastalBoatyardStoryReady} from '../../data/oasis/coastalBoatyardReadiness.js';
@@ -124,7 +130,7 @@ import { freshMarket,MARKET_GOODS,MARKET_PRICES,marketPrice,marketReady,writtenM
 import { freshSpringRoute, SPRING_ROUTE_TALK, SPRING_OUTLETS, springRouteReady, routeAnswer } from '../../data/oasis/springRoute.js';
 import { freshSpring, SPRING_ECHO_WORDS } from '../../data/oasis/spring.js';
 import { createSlice } from '@reduxjs/toolkit';
-import { freshOasisJourney, freshGroves } from '../../data/oasis/journey.js';
+import { freshOasisJourney, freshGroves,validateOasisJourney } from '../../data/oasis/journey.js';
 import { IS_DEMO } from '../../services/playMode.js';
 import { freshGroveReading, GROVE_ARTICLES, GROVE_LABELS, groveReadingReady, groveStudySpec } from '../../data/oasis/groveReading.js';
 const readingOf = (state) => { state.groves ??= freshGroves(); return state.groves.reading ??= freshGroveReading(); };
@@ -133,6 +139,12 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  setPalaceEndingRegistrationState(state,{payload}){const next=validateOasisJourney(payload,{demo:IS_DEMO});if(!palaceEndingRegistrationRetainsEarlier(state,next))return;state.palaceEnding=next.palaceEnding;state.campaign=next.campaign;},
+  setDemoPalaceEndingRegistrationMoment(state,{payload}){if(!IS_DEMO)return;const leaf=palaceEndingDemoMoment(payload);if(!leaf)return;state.palaceEnding=leaf;const ending=palaceEndingContract(leaf,{demo:true});if(ending)state.campaign.ending=ending;else delete state.campaign.ending;},
+  resetDemoPalaceEndingRegistration(state){if(!IS_DEMO)return;state.palaceEnding=freshPalaceEnding();delete state.campaign.ending;},
+  setCoastalPlayerIntegrationState(state,{payload}){const d=coastalPlayerIntegrationDistrict(payload?.id);if(!d)return;if(d.id==="palaceScholar"&&payload.account){const next=validateOasisJourney(payload.account,{demo:IS_DEMO});state.palaceScholar=next.palaceScholar;state.campaign=next.campaign;return;}state[d.id]=d.validate(payload.leaf,{demo:IS_DEMO});if(d.id==='coastalScholar'&&!IS_DEMO&&payload.campaign)state.campaign=payload.campaign;},
+  setDemoCoastalPlayerIntegrationMoment(state,{payload}){if(!IS_DEMO)return;const d=coastalPlayerIntegrationDistrict(payload?.id),leaf=d?.demoPreset(payload.chapter,payload.variant);if(leaf){state[d.id]=leaf;if(d.id==="palaceScholar")state.campaign=d.demoCampaign(state.campaign,leaf);}},
+  resetDemoCoastalPlayerIntegration(state,{payload}){if(!IS_DEMO)return;const d=coastalPlayerIntegrationDistrict(payload);if(d){state[d.id]=d.fresh();if(d.id==="palaceScholar")state.campaign=d.demoCampaign(state.campaign,state[d.id]);}},
   setCoastalBoatyardState(state,{payload}) {state.coastalBoatyard=validateCoastalBoatyard(payload,{demo:IS_DEMO});},
   resetDemoCoastalBoatyard(state) {if(IS_DEMO)state.coastalBoatyard=freshCoastalBoatyard();},
   setDemoCoastalBoatyardMoment(state,{payload}) {if(IS_DEMO){const next=coastalBoatyardDemoMoment(payload?.id,payload?.variant);if(next)state.coastalBoatyard=next;}},
@@ -1013,6 +1025,9 @@ export const startMountainShelterTrial=payload=>(dispatch,getState)=>{
  dispatch(startOpeningTrial(payload));
 };
 
+export const {setDemoCoastalPlayerIntegrationMoment,resetDemoCoastalPlayerIntegration}=slice.actions;
+export const coastalPlayerIntegrationCommand=({id,event,physical})=>(dispatch,getState)=>{const d=coastalPlayerIntegrationDistrict(id);if(!d)return false;const changed=dispatch(connectedCoastalCommand(id,event,physical,{demo:IS_DEMO,replaceLeaf:leaf=>slice.actions.setCoastalPlayerIntegrationState({id,leaf}),replaceAccount:account=>slice.actions.setCoastalPlayerIntegrationState({id,...account})}));if(changed&&!IS_DEMO&&d.storyReady&&d.available(getState())&&d.storyReady(getState().oasisJourney[id]))dispatch(rememberCoastalPlayerIntegration(id));return changed;};
+export const startCoastalPlayerIntegrationTrial=({id,payload,physical})=>coastalPlayerIntegrationTrial(id,payload,physical,{demo:IS_DEMO,startTrial:startOpeningTrial});
 export const {resetDemoCoastalBoatyard,setDemoCoastalBoatyardMoment}=slice.actions;
 export const coastalBoatyardCommand=(event,physical)=>(dispatch,getState)=>{
  const changed=dispatch(coastalBoatyardCommandAction(event,physical,{demo:IS_DEMO,replaceLeaf:leaf=>slice.actions.setCoastalBoatyardState(leaf)}));
@@ -1045,3 +1060,6 @@ export const startMountainPassTrial=payload=>(dispatch,getState)=>{
  if(IS_DEMO||payload?.district!=='mountainPass'||!Number.isFinite(payload.at)||!mountainPassReadiness(state,payload.at).ready||o.map!=='passcourt'||!p||Math.abs(p.x-49)+Math.abs(p.y-29)>1)return;
  dispatch(startOpeningTrial(payload));
 };
+
+export const {setDemoPalaceEndingRegistrationMoment,resetDemoPalaceEndingRegistration}=slice.actions;
+export const palaceEndingRegistrationCommand=({event,physical})=>(dispatch,getState)=>dispatch(palaceEndingRegistrationCommandAction(event,physical,{demo:IS_DEMO,replaceJourney:account=>slice.actions.setPalaceEndingRegistrationState(account)}));

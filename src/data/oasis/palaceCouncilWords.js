@@ -1,9 +1,9 @@
 // Exact local-source draft candidates, no registration or language approval.
 export const PALACE_COUNCIL_WORDS={
-  "palaceCouncilProposal": {
+  "iqtirah": {
     "ar": "اِقْتِرَاحٌ",
     "tr": "iqtirāḥun",
-    "en": "proposal",
+    "en": "suggestion",
     "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending.",
     "review": "pending-native-review",
     "source": "docs/complete-game/palaceCouncilLexicon.json:words.palaceCouncilProposal"

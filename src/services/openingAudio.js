@@ -1,3 +1,5 @@
+import postStoryAudio from '../data/opening/postStoryCompletePreviewAudio.json' with {type:'json'};
+import coastalPlayerIntegrationManifest from '../data/opening/coastalPlayerIntegrationAudioModels.json' with {type:'json'};
 import coastalBoatyardManifest from '../data/opening/coastalBoatyardAudioModels.json' with { type: 'json' };
 import {COASTAL_BOATYARD_AUDIO_REUSES} from '../data/oasis/coastalBoatyardAudio.js';
 import coastalArrivalManifest from '../data/opening/coastalArrivalAudioModels.json' with { type: 'json' };
@@ -7,21 +9,25 @@ import healerManifest from '../data/opening/mountainHealerAudioModels.json' with
 import hearthManifest from '../data/opening/mountainHearthAudioModels.json' with { type: 'json' };
 import weatherManifest from '../data/opening/mountainWeatherAudioModels.json' with { type: 'json' };
 import shelterManifest from '../data/opening/mountainShelterAudioModels.json' with { type: 'json' };
-const manifest={...earlierManifest,...healerManifest,...hearthManifest,...weatherManifest,...shelterManifest,...passManifest,...coastalArrivalManifest,...coastalBoatyardManifest};
+const manifest={...earlierManifest,...healerManifest,...hearthManifest,...weatherManifest,...shelterManifest,...passManifest,...coastalArrivalManifest,...coastalBoatyardManifest,...coastalPlayerIntegrationManifest};
 // Existing generated Majed clips. Native recordings and review remain required before release.
 export function createOpeningAudio() {
+  let destination=null;
   let current = null, cancel = null;
   const stop = () => { current?.pause(); cancel?.(); current = null; cancel = null; };
   return {
     stop,
+    setDestination(key){destination=key;},
+    registeredModels(){return {...manifest,...Object.fromEntries(Object.entries(postStoryAudio.bindings[destination]||{}).map(([id,b])=>[id,b.existing?manifest[b.existing]:postStoryAudio.rows[b.row]]))};},
     play(id) {
       // The exact familiar model retains its earlier audio ID and clip bytes.
       if(id==='caUnderstood')id='mhUnderstood';
       if(COASTAL_BOATYARD_AUDIO_REUSES[id])id=COASTAL_BOATYARD_AUDIO_REUSES[id];
       stop();
-      if (!manifest[id]) return Promise.reject(new Error('This model voice is not available.'));
+      const binding=postStoryAudio.bindings[destination]?.[id];const row=binding?(binding.existing?manifest[binding.existing]:postStoryAudio.rows[binding.row]):manifest[id];
+      if (!row) return Promise.reject(new Error('This model voice is not available.'));
       return new Promise((resolve, reject) => {
-        const audio = new Audio(`${import.meta.env.BASE_URL}assets/opening/audio/${manifest[id].file}`);
+        const audio = new Audio(`${import.meta.env.BASE_URL}assets/opening/${row.destination?row.file:'audio/'+row.file}`);
         current = audio;
         const finish = (error) => {
           audio.onended = null; audio.onerror = null;
