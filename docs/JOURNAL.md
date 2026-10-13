@@ -2905,3 +2905,15 @@ The exact V8 qualified-review packet covers851campaign words,30letters,39,661Ara
 
 
 13 October 2026: The direct local build is complete on port 3250, with the duplicated download data removed and a 26.6 MB download. Completed courtyard, travel, story-control and Pocket changes are committed on feat/oasis-visual-direction. The Desktop shortcut opens the current build in Firefox. Owner saves and the 3001 and 3248 games were left untouched. Helpers, review work and automated play-throughs are stopped. Work ends here at the owner’s instruction.
+
+### 301. The look gets its own rulebook
+
+On the night of 13 October Melusi looked at the complete local game and said it felt "ugly and choppy", and that the look was the thing that mattered most to him. A check of the running build in Firefox showed why: the bedroom was close to the approved still, but every outdoor place was flat sand or a grey grid with signboards on tables, the player and the people they met often shared one sprite, the screens looked like a web form, and the bedroom picture was a 14 by 11 pixel blob nobody could read.
+
+He stopped Codex adding new places and asked for the whole look to be redone, maximalist but sensible, with nothing too big or too small, "a combination of Romestead and Pokémon" with "a sense of 3D". He named the seven games from the October Romestead research as the ones he loved, and said he disliked Mosslight, Rain Harbor and Amberfall.
+
+Three research passes gathered his verdicts, measured every art pack against a person, and measured Pokémon Platinum, Tuxemon and Romestead for sizes, fullness and room layouts. The art itself turned out mostly fine: the old engine had drawn the same art at three different zoom levels. The findings became a Look Bible: one pixel size, a size table for every object, placement rules (bread on tables, never on the floor), fullness targets per screen, room templates, and the cues that give Romestead its depth (three-quarter buildings, one light direction, ground in patches, raised ground with faces, warm local light).
+
+The first still built to it is the bedroom, with a readable painting of the oasis at home, a writing desk with a book and candle, a bedside chest of drawers with a jug, a chest at the foot of the bed and window light across the floor. It sits next to the old look in `docs/stills-look-bible/`.
+
+Where the story stands: the Look Bible exists and the bedroom still waits for Melusi's verdict; nothing in the playable game has changed yet.
