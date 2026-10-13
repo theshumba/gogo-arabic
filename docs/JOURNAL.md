@@ -2917,3 +2917,11 @@ Three research passes gathered his verdicts, measured every art pack against a p
 The first still built to it is the bedroom, with a readable painting of the oasis at home, a writing desk with a book and candle, a bedside chest of drawers with a jug, a chest at the foot of the bed and window light across the floor. It sits next to the old look in `docs/stills-look-bible/`.
 
 Where the story stands: the Look Bible exists and the bedroom still waits for Melusi's verdict; nothing in the playable game has changed yet.
+
+### 302. Building continues with how the game moves
+
+Melusi asked to continue Gogo Arabic after the local build had been marked achieved. The new Look Bible and bedroom still were already in progress, so the next work picked up the rough movement in the existing game while leaving the artwork for his verdict.
+
+A source timing measurement found a real pause after every square. Walking configured for about 267 milliseconds took about 300 at thirty and sixty updates a second, and running was slower than its configured pace too. The walker landed, returned to its standing pose, then waited for another update to start the next step. The chosen correction carries remaining time into the next step, while still saving only landed squares and stopping for doors and conversations. Room changes will use the measured sixteen-frame fade, and the full story state will stop being serialized on every rendered frame.
+
+Where the story stands: local construction has resumed. The movement correction and room fades are being built; the new bedroom still and the wider game remain subject to Melusi's verdict.
