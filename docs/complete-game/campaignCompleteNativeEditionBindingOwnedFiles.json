@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "kind": "fresh-full384-native-binding-source",
+  "files": [
+    "scripts/campaignCompleteNativeEditionCompact.mjs",
+    "scripts/campaignCompleteNativeEditionBuild.mjs",
+    "scripts/campaignCompleteNativeEditionBindingSeal.mjs",
+    "docs/complete-game/campaignCompleteNativeEditionBindingOwnedFiles.json",
+    "docs/complete-game/campaignCompleteNativeEditionBindingHandoff.md"
+  ],
+  "frozenOriginalNativeSourceReady": ".local/campaignCompleteNativeEdition/source-ready.json",
+  "privateNamespace": ".local/campaignCompleteNativeEdition/",
+  "published": false
+}

@@ -11999,7 +11999,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "70f44a563d3813514bce93fd1e933f6acff367d1",
+  "currentLocalCheckpoint": "63adeb8343c3f1da575ba93a722fc7fec6190b8b",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -15111,7 +15111,7 @@
     }
   },
   "effectivePlaythroughPolicy": "paused for owner play, source and private compilation continue",
-  "automatedPlaythroughClarificationPending": true,
+  "automatedPlaythroughClarificationPending": false,
   "normalLifeAndWholeUnitResult20261012": {
     "observedAtUTC": "2026-10-12T18:32:41.764539+00:00",
     "expectedParentHEAD": "3430410f0e0a32a4a336cd8dcf501227e3bef228",
@@ -16790,5 +16790,94 @@
       "path": ".local/complete-game-evidence/resumed-build-checkpoint-20261013/saved/event.json",
       "sha256": "9cd1bb0df8a1014626be0023f773c86b477326a991dd4cc3fe3c528d4aa313aa"
     }
-  }
+  },
+  "finalBoundLocalProduct20261013": {
+    "actualFinalProductCompiled": true,
+    "actualNativeWorkerCompiled": true,
+    "actualArtifactConstruction": true,
+    "actualLocalProductServing": true,
+    "localURL": "http://127.0.0.1:3248/",
+    "actualServerPID": 75236,
+    "actualServerSession": 65392,
+    "actualPinnedHTTPResponses": 6,
+    "owner3001Status": 200,
+    "actualFirefoxTitleOpened": true,
+    "actualNativeInstallation": false,
+    "actualOfflineAcceptance": false,
+    "actualPlayerAcceptance": false,
+    "testsSkippedByUser": true,
+    "automatedPlaythroughsPaused": true,
+    "actualDesktopLauncherCreated": true,
+    "finalProduct": {
+      "path": ".local/campaignCompletePlayableProduct/builds/complete384-v3-20261013T0000Z/final-product.json",
+      "sha256": "abbb10dece383dc6290528b43a1d43a2db2058881a7fb5c5e012b24b85b7988d"
+    },
+    "existingExactMeaningJoins": 0,
+    "unresolvedMeaningRecords": 439,
+    "allWorkersFinished": true,
+    "observedAtUTC": "2026-10-13T00:01:41.731939+00:00",
+    "expectedParentHEAD": "63adeb8343c3f1da575ba93a722fc7fec6190b8b",
+    "packets": [
+      {
+        "key": "final-native-artifact-source",
+        "ready": {
+          "path": ".local/complete-game-evidence/final-local-build-checkpoint-20261013/native-ready-adapter.json",
+          "sha256": "b892b6e3cc5e5563a75b1f6358114a9b71f0ed9951772c88ac1e772e1c62b3fa"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/final-local-build-checkpoint-20261013/native-allowlist-adapter.json",
+          "sha256": "4843fc4106a32219e61fbc1033edf20b143e8197d3167b719a5672e1817f17e8"
+        },
+        "ownedFiles": 4,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": null,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      },
+      {
+        "key": "exact-existing-meaning-source",
+        "ready": {
+          "path": ".local/complete-game-evidence/final-local-build-checkpoint-20261013/meaning-ready-adapter.json",
+          "sha256": "ac1e852cb069e06293929e049b1c5993c055697196cdbd1d5cc9dfbd270b3537"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/final-local-build-checkpoint-20261013/meaning-allowlist-adapter.json",
+          "sha256": "58f076f3ac62c0c9c8ffd6a87c19e3091676a144f2aa748926199e2933b8c3e0"
+        },
+        "ownedFiles": 2,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": null,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": false,
+    "actualNewBrowser": true,
+    "actualTitleOpenOnly": true,
+    "actualNewGameInteractions": false,
+    "ownerNormalSavesChanged": false,
+    "ownerRequestedFirefoxTitleOpened": true,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/final-local-build-checkpoint-20261013/saved/event.json",
+      "sha256": "fd7ed4b9cd9a92e420fd9fa444a0603a568196dedf26d187a771215a9a46eb4e"
+    }
+  },
+  "automatedPlaythroughsPaused": true,
+  "testsSkippedByUser": true,
+  "activeWorkers": []
 }

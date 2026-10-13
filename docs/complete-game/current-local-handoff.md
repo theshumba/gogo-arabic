@@ -1,6 +1,6 @@
 # Current local handoff, 13 October 2026
 
-The owner resumed local construction with helpers and asked to skip Playwright and automated play-throughs. The disk block is resolved. The full384-map/388-role preview and fresh normal/exploration core actually compile with save recovery and the expanded download catalog. Native worker binding and the final local entrance remain next. Earlier failures and every original index field remain saved. The full local goal is active and unfinished. Nothing is pushed or published.
+The owner resumed local construction with helpers and asked to skip Playwright and automated play-throughs. The disk block is resolved. The full384-map/388-role preview and fresh normal/exploration core actually compile with save recovery and the expanded download catalog. The bound local edition is now running at http://127.0.0.1:3248/ with Play normally and Explore everything. The Desktop shortcut GoGo Arabic - Complete Local Game.command opens Firefox. The title was opened without pressing game controls; no automated journey ran. The original game on3001 still answers. Native installation, offline lifecycle and player/qualified/human/rights/owner acceptance remain pending. Earlier failures and every original index field remain saved. The full local goal is active and unfinished. Nothing is pushed or published.
 
 Automatic play-throughs remain paused for owner feedback. The later request authorizes independent workers, source construction and private builds. Preserve Firefox tabs and normal saves.
 

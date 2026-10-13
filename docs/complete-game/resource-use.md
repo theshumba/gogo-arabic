@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+| Final bound local product and Firefox launcher | Actual native binder/worker compilation, 38 shell files and 22,612,123 bytes; 7,615 pinned final files; six HTTP deliveries; title-only Firefox open | Running privately on3248, original3001 preserved; no automated play, installation or new acceptance |
 | Resumed full game compilation and bounded index sharing | Actual preview and normal/exploration core builds; 384 maps, 388 roles, 1,256 compiled source modules, exact original index digests | Native worker binding pending; no tests or automated play-throughs, no publication or new acceptance |
 | Capacity recovery and genuine stopping point | Removed the two recreated caches from the exact approved list, recovering about312MB; all eight are now absent | Full product still needs more space; no build, browser or player progress claimed |
 | Final profession, streaming and combined source | Existing22 work stations/44 activities, original profession assets and388 exact cast rows across three bounded pages;27 profession/13 streaming/18 Root source cases | Full product capacity unavailable; browser, normal full-parent backups, installed/offline/human and owner acceptance pending |

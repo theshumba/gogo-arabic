@@ -2842,3 +2842,13 @@ The owner restored enough disk space and resumed local construction with helpers
 A real native shell size refusal led to a separate index producer that shares identical values across bounded files, preserving every original field and digest. The final worker and local entrance are being built next. Nothing is published; game3001, owner files and genuine saves remain unchanged.
 
 Where the story stands: construction is active again.37 districts and6 pages retain their earlier controlled acceptance, with30 main acceptance pieces and the existing player, systems, qualified language, human, rights and owner requirements still open.
+
+### 295. The complete source edition runs locally
+
+The full384-map,388-role normal/exploration core now has its actual compiled download worker and final pinned files. Its unchanged shell caps admit38 files totalling22,612,123 bytes. The final server runs privately on3248, with no media copied. Six read-only HTTP deliveries match their backing files and the existing owner game on3001 still answers.
+
+The Desktop shortcut opens Firefox. Root opened only the new title, without pressing game controls or starting an automated journey. The owner requested building only, so Playwright, suites and automated play-throughs remain skipped. No installed/offline/player or completed normal-parent evidence is manufactured, and nothing is published.
+
+Where the story stands: the local source build and entrance exist;37 districts and6 pages retain their earlier controlled acceptance.30 main acceptance pieces and the remaining human, qualified language, rights, cloud, device and owner requirements are still open.
+
+The literal existing-meaning producer finds no exact bilingual join for439 phrase model IDs. All439 remain unresolved with exact source evidence; no translation or runtime change is invented.
