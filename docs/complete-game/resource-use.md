@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+| 2026-10-13 | Running full Story/Pocket owner handoff | Local3250/7648 files;8 read-only exact responses; old3001/3248 available. One Firefox shortcut promoted with old bytes retained. No browser, speech, tests or publication. |
 | 2026-10-13 | Complete384/422 Story and Pocket v8 | Actual core/native/finalizer0;1314 modules,40 native inputs,28 finite additions, no borrowed media copies. Source/metadata refusals retained; suites, browser and play-throughs skipped. |
 | 2026-10-13 | Pocket, exact local verse audio and normal phone entry | Three sealed/constructed source packets; no playback, suites, browser, download or publication. Full combined core and story connection remain in progress. |
 | Actual full v4 and remaining Pocket implementation | Real core/native compiler and finalizer receipts;1279 modules/38 shell files/26,583,923 bytes; approved Pocket daily-card/review source | Built v4 held privately; Pocket UI/schema and finite verse audio/download construction remain active, no service/device/player claim |

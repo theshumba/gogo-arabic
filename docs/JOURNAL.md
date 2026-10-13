@@ -2886,3 +2886,11 @@ The combined game actually compiles1314 source modules. Its169 new story episode
 The actual six-index worker and finalizer both end0. All40 required native inputs remain measured;43 shell files total27,536,261 bytes under the unchanged caps.28 exact additions reuse local recitations and native art without copying borrowed media. The first media-context refusal and metadata-only old-experiment assertion remain archived. The corrected asset record step ends0, recording7610 media and384 places without granting rights or human approval.
 
 Root saves the source and actual artifacts before starting3250 and updating the one Desktop shortcut. Owner3001/3248 games, all saves and browser tabs remain untouched. No suite, browser or automated journey restarts. The full objective remains active and unpublished, with actual accounts, device/offline/player, qualified Arabic/voice, rights and owner acceptance still open.
+
+### 300. The latest local game is running behind one Firefox shortcut
+
+Root commits the full source checkpoint39fe0b9f before starting3250. Default sandbox socket permission is refused; the authorised loopback escalation starts actual server84991/session33136 and verifies all7648 backing files. Eight read-only HTTP responses match the final product, including the worker, Pocket manifest, actual mp3 and new cast page. No JavaScript, audio, browser or game journey is executed. The old3001 and3248 games still answer200, with the exact original3248 product.
+
+The single Desktop shortcut is atomically updated05412d after archiving its original bytes; it opens Firefox only when the owner clicks. The eight-line guide explains the bedroom opening, separate unlocked demo, world visits, Pocket and manual saves. All current saves and browser tabs are preserved. The game remains local and unpublished.
+
+The entire objective is still active: qualified language and voice, art and rights, actual accounts and second-device transfer, installed/offline/controller/player and owner acceptance remain open. Source compilation and HTTP delivery cannot close those requirements. Automated runs stay paused while the owner plays.

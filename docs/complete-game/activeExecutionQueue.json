@@ -11,9 +11,9 @@
   "jobs": [],
   "fullScopeRemaining": "All unfinished campaign,16 post-story destinations, optional activities, continuing life and promised systems/native/qualified/human/owner requirements from the full objective; source checks never substitute for playable completion",
   "waitingFor": [
-    "Root local server and Desktop shortcut update",
-    "Qualified Arabic and voice review, asset rights and owner feedback",
-    "Actual configured account service, phone and second-device continuity, install/offline acceptance"
+    "Owner feedback and actual player, controller, phone and offline acceptance",
+    "Qualified Arabic and voice review, art and exact asset rights",
+    "Real configured account service and second-device whole-save continuity"
   ],
   "actualCapacityRecoveredBytes": 8200974336,
   "resumedAtUTC": "2026-10-12T14:34:17Z",
@@ -906,7 +906,7 @@
       "gameAudioSilent": true
     }
   },
-  "currentLocalCheckpoint": "16bef7bbbd5a92d151eb024ed5bda68c98dcf07f",
+  "currentLocalCheckpoint": "39fe0b9f27da0b7371fd8168ce34c45b3273a46a",
   "actualCapacityLatestObservationKiB": 2163588,
   "latestGuardedPointerContinuation": {
     "recordedAtUTC": "2026-10-12T05:00:52.947366+00:00",
@@ -6273,7 +6273,7 @@
     "testsSkippedByUser": true,
     "automatedPlaythroughsPaused": true,
     "actualBrowser": false,
-    "actualServerStarted": false,
+    "actualServerStarted": true,
     "actualPlayerAcceptance": false,
     "published": false,
     "goalComplete": false
@@ -6365,6 +6365,97 @@
     "event": {
       "path": ".local/complete-game-evidence/pocket-story-final-checkpoint-20261013/saved/event.json",
       "sha256": "af7f3f1446c4bc953376a647c7f637d1f51a476184b48072c9738221496970a8"
+    }
+  },
+  "latestLocalRunningHandoff": {
+    "kind": "running-full-story-pocket-v8-local-handoff",
+    "atUTC": "2026-10-13T01:14:04.283610+00:00",
+    "sourceCommit": "39fe0b9f27da0b7371fd8168ce34c45b3273a46a",
+    "url": "http://127.0.0.1:3250/",
+    "serverPID": 84991,
+    "serverSession": 33136,
+    "serverStartTool": "c46cd1",
+    "serverLiveTool": "e3e7c5",
+    "directHttpTool": "788bb5",
+    "exactHttpResponses": 8,
+    "serverFilesVerified": 7648,
+    "old3001HTTP": 200,
+    "old3248HTTP": 200,
+    "old3248ProductSHA256": "abbb10dece383dc6290528b43a1d43a2db2058881a7fb5c5e012b24b85b7988d",
+    "launcherPromotion": {
+      "path": ".local/campaignCompletePlayableProduct/launcher-promotions/20261013T011224887Z-85091/promotion-receipt.json",
+      "sha256": "5f72fa5692f66b3d7789173d9b7400fb0218a37895e0332599546d527a2be37a"
+    },
+    "oneDesktopLauncherUpdated": true,
+    "oldLauncherArchived": true,
+    "opensFirefoxWhenOwnerClicks": true,
+    "browserOpenedNow": false,
+    "audioPlayed": false,
+    "testsSkippedByUser": true,
+    "automatedPlaythroughsPaused": true,
+    "ownerSavesChanged": false,
+    "published": false,
+    "fullGoalComplete": false
+  },
+  "ownerFeedbackPending": true,
+  "noAutomatedRunsUntilOwnerRequests": true,
+  "actualStoryPocketV8Running20261013": {
+    "kind": "actual-running-full-story-pocket-v8-owner-handoff",
+    "sourceCommit": "39fe0b9f27da0b7371fd8168ce34c45b3273a46a",
+    "serverPID": 84991,
+    "serverSession": 33136,
+    "url": "http://127.0.0.1:3250/",
+    "directHttpResponses": 8,
+    "httpTool": "788bb5",
+    "launcherPromotionTool": "05412d",
+    "oneDesktopLauncherUpdated": true,
+    "oldLauncherArchived": true,
+    "actualBrowserOpened": false,
+    "audioPlayed": false,
+    "old3001Available": true,
+    "old3248Available": true,
+    "actualServiceConfigured": false,
+    "actualHumanAcceptance": false,
+    "actualPlayerAcceptance": false,
+    "observedAtUTC": "2026-10-13T01:15:09.874002+00:00",
+    "expectedParentHEAD": "39fe0b9f27da0b7371fd8168ce34c45b3273a46a",
+    "packets": [
+      {
+        "key": "localRunningHandoff",
+        "ready": {
+          "path": ".local/complete-game-evidence/story-pocket-running-handoff-20261013/ready-adapter.json",
+          "sha256": "134a9c87049bdd5609d769201ee0c3a26b2d1f229b694b6983c5c89fe2d4c88f"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/story-pocket-running-handoff-20261013/allowlist-adapter.json",
+          "sha256": "95137d75b3c277eb082973520138fd41c0f40a616f82df936ed6949aa362b4a7"
+        },
+        "ownedFiles": 1,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": null,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": false,
+    "automatedPlaythroughsPaused": true,
+    "testsSkippedByUser": true,
+    "actualNewBrowser": false,
+    "ownerNormalSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/story-pocket-running-handoff-20261013/saved/event.json",
+      "sha256": "754767d712fad7d2bec23b0b6651df7fd7f523b0844e8ca64144caf7f858ff67"
     }
   }
 }
