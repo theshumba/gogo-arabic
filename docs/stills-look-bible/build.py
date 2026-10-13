@@ -78,59 +78,157 @@ def painting():
     return im
 
 
-def window_light(sc, x, y, w, h, slant=8):
+def window_light(sc, x, y, w, h, slant=10, alpha=46):
     lay = Image.new('RGBA', (B.W, B.H), (0, 0, 0, 0))
     ImageDraw.Draw(lay).polygon([(x, y), (x + w, y), (x + w + slant, y + h), (x + slant, y + h)],
-                                fill=(255, 232, 176, 52))
+                                fill=(255, 236, 184, alpha))
     sc.img.alpha_composite(lay)
+
+
+def shade(sc, box, rgba):
+    lay = Image.new('RGBA', (B.W, B.H), (0, 0, 0, 0))
+    ImageDraw.Draw(lay).rectangle(box, fill=rgba)
+    sc.img.alpha_composite(lay)
+
+
+# ------------------------------------------------------------ room shell, Pokémon-style
+# A tall wall (3 rows) with patterned plaster, a tiled frieze, a wooden rail and skirting;
+# a plank floor that darkens towards the walls; furniture sits against the wall line.
+WALL_ROWS = 3
+
+
+def room_shell(sc, ox, oy, tw, th):
+    d = ImageDraw.Draw(sc.img)
+    w, h = tw * SQ, th * SQ
+    wall_h = WALL_ROWS * SQ
+    fy = oy + wall_h
+    # plaster with soft vertical bands and a small repeating eight-point star
+    for x in range(ox, ox + w):
+        band = (x - ox) // 4 % 2
+        d.line([(x, oy), (x, fy - 1)], fill=(240, 206, 160) if band else (233, 197, 151))
+    for x in range(ox + 6, ox + w - 4, 16):
+        for y in (oy + 14, oy + 30):
+            cx, cy = x + 2, y
+            d.point([(cx, cy - 1), (cx - 1, cy), (cx + 1, cy), (cx, cy + 1)], fill=(214, 168, 116))
+            d.point([(cx, cy)], fill=(196, 140, 92))
+    # ceiling beam and tiled frieze
+    d.rectangle([ox, oy, ox + w - 1, oy + 3], fill=(96, 56, 40)); d.line([(ox, oy + 3), (ox + w, oy + 3)], fill=(140, 86, 56))
+    for x in range(ox, ox + w, 6):
+        d.rectangle([x, oy + 4, x + 5, oy + 7], fill=(44, 120, 128))
+        d.rectangle([x + 2, oy + 5, x + 3, oy + 6], fill=(240, 206, 120))
+    d.line([(ox, oy + 8), (ox + w, oy + 8)], fill=(200, 150, 100))
+    # wooden wainscot: rail, panels, skirting
+    wy = fy - 13
+    d.rectangle([ox, wy, ox + w - 1, fy - 1], fill=(150, 90, 56))
+    d.line([(ox, wy), (ox + w, wy)], fill=(204, 140, 88)); d.line([(ox, wy + 1), (ox + w, wy + 1)], fill=(110, 62, 40))
+    for x in range(ox + 3, ox + w - 6, 12):
+        d.rectangle([x, wy + 4, x + 8, fy - 5], outline=(124, 72, 44))
+    d.rectangle([ox, fy - 3, ox + w - 1, fy - 1], fill=(92, 52, 36))
+    # plank floor, staggered, with seams and a few knots
+    for row, y in enumerate(range(fy, oy + h, 8)):
+        off = (row % 2) * 12
+        for x in range(ox - off, ox + w, 24):
+            col = (198, 136, 88) if (x // 24 + row) % 3 else (190, 128, 82)
+            d.rectangle([max(x, ox), y, min(x + 23, ox + w - 1), min(y + 7, oy + h - 1)], fill=col)
+            if x > ox:
+                d.line([(x, y), (x, y + 7)], fill=(150, 96, 62))
+        d.line([(ox, y + 7), (ox + w - 1, y + 7)], fill=(164, 108, 70))
+        if row % 3 == 1:
+            d.point([(ox + 37 + row * 11 % 90, y + 3)], fill=(150, 96, 62))
+    # ambient shade: floor darkens under the wall and along the side walls
+    for i, a in enumerate((90, 60, 36, 18)):
+        shade(sc, [ox, fy + i, ox + w - 1, fy + i], (60, 30, 20, a))
+        shade(sc, [ox + i, fy, ox + i, oy + h - 1], (60, 30, 20, a))
+        shade(sc, [ox + w - 1 - i, fy, ox + w - 1 - i, oy + h - 1], (60, 30, 20, a))
+    ink = (14, 10, 18, 255)
+    sc.rect(ox - 3, oy - 3, w + 6, 3, ink); sc.rect(ox - 3, oy + h, w + 6, 3, ink)
+    sc.rect(ox - 3, oy, 3, h, ink); sc.rect(ox + w, oy, 3, h, ink)
+    return fy
+
+
+def arch_window(sc, x, y):
+    """Arched window, 20x28, with wooden frame, shutters' shadow, sky glass and a sill."""
+    d = ImageDraw.Draw(sc.img)
+    F, Fl, glass, glass2 = (92, 52, 36), (176, 112, 68), (150, 214, 236), (118, 188, 222)
+    d.rectangle([x, y + 8, x + 19, y + 25], fill=F)
+    d.ellipse([x, y, x + 19, y + 18], fill=F)
+    d.rectangle([x + 2, y + 9, x + 17, y + 23], fill=glass)
+    d.ellipse([x + 2, y + 2, x + 17, y + 16], fill=glass)
+    d.rectangle([x + 2, y + 16, x + 17, y + 23], fill=glass2)
+    d.line([(x + 9, y + 3), (x + 9, y + 23)], fill=F); d.line([(x + 10, y + 3), (x + 10, y + 23)], fill=Fl)
+    d.line([(x + 2, y + 14), (x + 17, y + 14)], fill=F)
+    d.point([(x + 5, y + 6), (x + 6, y + 5), (x + 13, y + 10)], fill=(232, 248, 252))
+    d.rectangle([x - 2, y + 24, x + 21, y + 27], fill=Fl); d.line([(x - 2, y + 27), (x + 21, y + 27)], fill=F)
+
+
+def stair_hole(sc, x, y):
+    """Stairs going down through the floor, with a railing, 30x30 (like Pokémon's)."""
+    d = ImageDraw.Draw(sc.img)
+    d.rectangle([x, y, x + 29, y + 29], fill=(48, 28, 24))
+    for i in range(5):
+        top = y + 3 + i * 5
+        c = 170 - i * 22
+        d.rectangle([x + 4, top, x + 25, top + 3], fill=(c, int(c * 0.66), int(c * 0.44)))
+        d.line([(x + 4, top), (x + 25, top)], fill=(min(255, c + 40), int(c * 0.8), int(c * 0.55)))
+    rail, rl = (110, 62, 40), (196, 132, 84)
+    d.rectangle([x, y, x + 2, y + 29], fill=rail); d.line([(x, y), (x, y + 29)], fill=rl)
+    d.rectangle([x, y + 27, x + 29, y + 29], fill=rail); d.line([(x, y + 27), (x + 29, y + 27)], fill=rl)
+    for px in range(x + 6, x + 29, 7):
+        d.line([(px, y + 22), (px, y + 27)], fill=rail)
+    d.rectangle([x + 27, y, x + 29, y + 29], fill=rail)
+
+
+def on_top(sc, name, kind, item, under, ux, uy, dx, surface=6):
+    """Put item on furniture `under` placed at (ux, uy): item base rests `surface` px below its top."""
+    x = ux + dx
+    y = uy + surface - item.height
+    sc.place(name, kind, item, x, y, depth=uy + under.height + 1)
 
 
 def bedroom():
     sc = Scene(B.VOID)
-    B.room(sc, 5, 2, 10, 8)
     ox, oy = 80, 32
-    floor_top = oy + 32
-    # depth: soft shade where wall meets floor, darker band under the ceiling
-    lay = Image.new('RGBA', (B.W, B.H), (0, 0, 0, 0))
-    ImageDraw.Draw(lay).rectangle([ox, floor_top, ox + 159, floor_top + 3], fill=(70, 36, 24, 70))
-    sc.img.alpha_composite(lay)
-    sc.rect(ox, oy, 160, 2, (60, 34, 28, 255))
+    fy = room_shell(sc, ox, oy, 10, 8)
 
-    # back wall: two windows with light falling across the floor
-    for wx in (ox + 100, ox + 124):
-        B.window(sc, wx, oy + 3)
-        sc.thing('window', 'window', wx, oy + 3, 16, 16)
-        window_light(sc, wx + 1, floor_top, 14, 30)
+    win = (ox + 98, oy + 10)
+    arch_window(sc, *win)
+    sc.thing('window', 'window', win[0], win[1], 20, 28)
+    window_light(sc, win[0] + 2, fy, 16, 34)
+
     pic = painting()
-    sc.ground(pic, ox + 43, oy + 3)
-    sc.thing('painting of the oasis at home', 'wall picture', ox + 43, oy + 3, pic.width, pic.height,
+    sc.ground(pic, ox + 48, oy + 11)
+    sc.thing('painting of the oasis at home', 'wall picture', ox + 48, oy + 11, pic.width, pic.height,
              'readable: palm, house, dune, sun; word shown in the text box when looked at')
 
-    # top-left corner: full bookshelf against the wall
-    sc.place('bookshelf', 'shelf', piece('bookshelves.png', 16, 0, 32, 32), ox + 4, oy + 6)
-    # writing desk under the painting, with a stool, an open book and a candle on it
+    shelf = piece('bookshelves.png', 16, 0, 32, 32)
+    sc.place('bookshelf', 'shelf', shelf, ox + 6, fy + 6 - shelf.height)
     desk = piece('tables.png', 0, 8, 32, 24)
-    sc.place('writing desk', 'table', desk, ox + 44, oy + 26)
-    sc.place('open book', 'item on desk', piece('placeable-decoration.png', 80, 48, 16, 16), ox + 52, oy + 26, depth=oy + 60)
-    sc.place('candle', 'item on desk', piece('placeable-decoration.png', 32, 64, 16, 16), ox + 66, oy + 27, depth=oy + 61)
-    sc.place('stool', 'chair', piece('chairs.png', 160, 48, 16, 16), ox + 52, oy + 50)
-    # right: bed in the corner with a small plant beside it
-    sc.place('bed', 'bed', B.cut(B.BEDS, 32, 32, 16, 32), ox + 142, oy + 28)
-    sc.place('bedside drawers', 'drawers', piece('drawers.png', 0, 48, 16, 16), ox + 125, oy + 30)
-    sc.place('water jug', 'item on drawers', piece('placeable-decoration.png', 96, 0, 16, 16), ox + 127, oy + 22, depth=oy + 47)
-    sc.place('chest', 'chest', piece('indoor-decor.png', 80, 16, 16, 16), ox + 141, oy + 62)
-    sc.place('small plant', 'plant', B.cut(B.DECOR, 64, 112, 16, 16), ox + 84, oy + 28)
-    # floor: rug in the middle, potted tree bottom left, stairs bottom right
-    B.rug(sc, 'green', ox + 56, oy + 66)
-    sc.thing('rug', 'rug', ox + 56, oy + 66, 48, 32)
-    sc.place('potted tree', 'plant', B.cut(B.DECOR, 32, 96, 16, 32), ox + 6, oy + 94)
-    B.stairs(sc, ox + 136, oy + 102)
-    sc.thing('stairs down', 'exit', ox + 136, oy + 102, 20, 24)
+    dx, dy = ox + 50, fy + 12 - desk.height
+    sc.place('writing desk', 'table', desk, dx, dy)
+    on_top(sc, 'open book', 'item on desk', piece('placeable-decoration.png', 80, 48, 16, 16), desk, dx, dy, 4)
+    on_top(sc, 'candle', 'item on desk', piece('placeable-decoration.png', 32, 64, 16, 16), desk, dx, dy, 20)
+    sc.place('stool', 'chair', piece('chairs.png', 160, 48, 16, 16), dx + 8, dy + desk.height)
+    chest = piece('indoor-decor.png', 80, 16, 16, 16)
+    sc.place('chest', 'chest', chest, ox + 124, fy + 4 - chest.height)
 
-    # Amal on the rug, looking at the painting, with a contact shadow
-    shadow(sc, 7 * 16 + 8 + 0, 6 * 16 + 16, 12)
-    B.put_person(sc, 'amal', 7, 6, 'up', 'g')
-    sc.thing('Amal', 'person', 7 * 16, 5 * 16 + 8, 16, 24)
+    stair_hole(sc, ox + 126, fy + 2)
+    sc.thing('stairs down', 'exit', ox + 126, fy + 2, 30, 30)
+
+    bed = B.cut(B.BEDS, 32, 32, 16, 32)
+    sc.place('bed', 'bed', bed, ox + 6, oy + 128 - 4 - bed.height)
+    drw = piece('drawers.png', 0, 48, 16, 16)
+    rx, ry = ox + 22, oy + 128 - 4 - bed.height
+    sc.place('bedside drawers', 'drawers', drw, rx, ry)
+    on_top(sc, 'water jug', 'item on drawers', piece('placeable-decoration.png', 96, 0, 16, 16), drw, rx, ry, 1, 5)
+
+    B.rug(sc, 'green', ox + 66, oy + 80)
+    sc.thing('rug', 'rug', ox + 66, oy + 80, 48, 32)
+    tree = B.cut(B.DECOR, 32, 96, 16, 32)
+    sc.place('potted tree', 'plant', tree, ox + 142, oy + 126 - tree.height)
+
+    shadow(sc, 8 * 16 + 8, 7 * 16 + 15, 12)
+    B.put_person(sc, 'amal', 8, 7, 'up', 'g')
+    sc.thing('Amal', 'person', 8 * 16, 6 * 16 + 8, 16, 24)
     return sc.save('01-bedroom.png', 'Bedroom, Look Bible version')
 
 
