@@ -1,0 +1,34 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {pin,ref,physical,stable,requireCapacity} from './campaignCompletePreviewCore.mjs';
+
+const parentRef={path:'.local/campaignCompletePlayableProduct/next-origin/3250-v2/entry-descriptor.json',sha256:'9667522bebd26e51046c1045d87d2af4c11c4ef800dcfc1e949c3ff7224054d7'};
+const pocketRef={path:'.local/campaignCompletePocket/pocket-source-v2/source-descriptor.json',sha256:'fb5a9ee54a6e61f5fabe6dc8d6b317a335a160c8d4e9583d6968725fa73abb18'};
+const directory='.local/campaignCompletePocketRoute/pocket-route-v3';
+await assert.rejects(fs.access(physical(directory)),{code:'ENOENT'});
+await requireCapacity(1024*1024);
+const parent=JSON.parse(await pin(parentRef)),pocket=JSON.parse(await pin(pocketRef));
+await pin(pocket.layer);await pin(pocket.integrationLayer);
+const write=async(file,bytes)=>{await fs.mkdir(path.dirname(physical(file)),{recursive:true});await fs.writeFile(physical(file),bytes,{flag:'wx'});return ref(file);};
+const replace=(text,before,after)=>{assert.equal(text.split(before).length,2,'Unique route source anchor required');return text.replace(before,after);};
+let shell=(await pin(parent.shell)).toString();
+shell=replace(shell,"const CampaignCompleteSaveRecovery=lazy", "const CampaignCompletePocket=lazy(()=>import('../Pocket/CampaignCompletePocket.jsx'));\nconst CampaignCompleteSaveRecovery=lazy");
+shell=replace(shell,"const [panel,setPanel]=useState(initial==='saves'||initial==='offline'?initial:null);", "const pocketActive=initial==='pocket'&&PLAY_MODE==='normal';\n  const [panel,setPanel]=useState(initial==='saves'||initial==='offline'?initial:null);");
+shell=replace(shell,"const startedFromTitle=initial==='saves'||initial==='offline';", "const startedFromTitle=pocketActive||initial==='saves'||initial==='offline';");
+shell=replace(shell,"const chooseMode=async()=>", "const navigate=async(view)=>{setLeaving(true);try{await persistor.flush();window.location.assign('/?mode=normal'+(view?'&view='+view:''));}catch(error){setNotice(error.message||'The current save could not be written.');setLeaving(false);}};\n  const chooseMode=async()=>");
+shell=replace(shell,"{worldStarted&&<WorldBoundary", "{pocketActive&&<div className=\"campaign-complete-pocket-root\"><CampaignCompleteControllerMenu id=\"campaign-pocket\" priority={90} rootSelector=\".campaign-complete-pocket-root\" active onCancel={()=>navigate(null)}/><WorldBoundary onRecover={()=>navigate('saves')} onTitle={chooseMode}><Suspense fallback={<main className=\"campaign-complete-recovery\" role=\"status\">Opening Pocket...</main>}><CampaignCompletePocket store={store} persistor={persistor} onWorld={()=>navigate(null)} onSaves={()=>navigate('saves')} cloudConfiguration={null}/></Suspense></WorldBoundary>{notice&&<p role=\"status\">{notice}</p>}</div>}\n    {worldStarted&&<WorldBoundary");
+shell=replace(shell,"<button onClick={()=>{setNotice('');setPanel('offline');}}>Offline and install</button>", "<button onClick={()=>{setNotice('');setPanel('offline');}}>Offline and install</button>{PLAY_MODE==='normal'&&<button disabled={leaving} onClick={()=>navigate('pocket')}>Gogo Pocket</button>}");
+let application=(await pin(parent.application)).toString();
+application=replace(application,"if(selected!==PLAY_MODE)throw", "const pocketActive=selected==='normal'&&new URLSearchParams(window.location.search).get('view')==='pocket';\n  if(selected!==PLAY_MODE)throw");
+application=replace(application,"<AccessibilityBridge/><AudioUnlockOverlay/>","<AccessibilityBridge/>{!pocketActive&&<AudioUnlockOverlay/>}");
+let bootstrap=(await pin(parent.bootstrap)).toString();
+bootstrap=replace(bootstrap,"main.append(heading,subtitle,choices);root.append(main);", "const pocketLink=document.createElement('a');pocketLink.href='/?mode=normal&view=pocket';pocketLink.textContent='Gogo Pocket: five minutes with your words';main.append(heading,subtitle,choices,pocketLink);root.append(main);");
+const files=[];
+for(const [file,bytes,before]of [['src/components/Opening/CampaignCompletePlayableEntry.jsx',Buffer.from(shell),parent.shell],['src/components/Opening/CampaignCompletePlayableApplication.jsx',Buffer.from(application),parent.application]]){const candidate=await write(directory+'/source/'+file,bytes);files.push({file,candidate:candidate.path,beforeSHA256:before.sha256,afterSHA256:candidate.sha256,bytes:candidate.bytes});}
+const layer=await write(directory+'/layer-overlay.json',Buffer.from(stable({schemaVersion:1,baseProposalSHA256:'429f6549e17dca808184100c7faaa38089b0dc09f69e46549bb13aa8cd3c58c0',label:'Normal-only Pocket route with initial world unmounted',files,media:[]})));
+const bootstrapRef=await write(directory+'/bootstrap.js',Buffer.from(bootstrap));
+const template=await write(directory+'/entry-template.mjs',Buffer.from("import {campaignCompletePlayableEntryHTMLSource as parentHTML} from '../../../scripts/campaignCompletePlayableEntryTemplates.mjs';\nexport function campaignCompletePlayableEntryHTMLSource(options){return parentHTML(options).replace('</head>',`<script>if(new URLSearchParams(location.search).get('mode')==='normal'&&new URLSearchParams(location.search).get('view')==='pocket')document.querySelector('link[rel=manifest]').href='/pocket.webmanifest';</script></head>`);}\n"));
+const descriptor={...parent,directory,parentRouteDescriptor:parentRef,pocketDescriptor:pocketRef,layer,bootstrap:bootstrapRef,template,application:await ref(files[1].candidate),shell:await ref(files[0].candidate),constructor:await ref('scripts/campaignCompletePocketRoutePrepare.mjs'),actualChildPID:process.pid,finishedAtUTC:new Date().toISOString(),pocketRoute:{path:'/?mode=normal&view=pocket',normalOnly:true,worldInitiallyMounted:false,cloudConfigured:false,userGestureAudioOnly:true},testsRun:false,browserLaunches:0,published:false};
+const entry=await write(directory+'/entry-descriptor.json',Buffer.from(stable(descriptor)));
+console.log(JSON.stringify({entryDescriptor:entry,routeLayer:layer,bootstrap:bootstrapRef,testsRun:false,published:false}));

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "kind": "exact-local-pocket-recitations-source",
+  "files": [
+    "scripts/campaignCompletePocketRecitationsCore.mjs",
+    "scripts/campaignCompletePocketRecitationsTemplates.mjs",
+    "scripts/campaignCompletePocketRecitationsPrepare.mjs",
+    "scripts/campaignCompletePocketRecitationsSeal.mjs",
+    "docs/complete-game/campaignCompletePocketRecitationsOwnedFiles.json",
+    "docs/complete-game/campaignCompletePocketRecitationsHandoff.md"
+  ],
+  "privateNamespace": ".local/campaignCompletePocketRecitations/",
+  "sourceOnly": true,
+  "published": false
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "namespace": "campaignCompletePocket",
+  "sourceOnly": true,
+  "frozen": true,
+  "allowlist": [
+    "scripts/campaignCompletePocketPrepare.mjs",
+    "scripts/campaignCompletePocketTemplates.mjs",
+    "scripts/campaignCompletePocketSeal.mjs",
+    "docs/complete-game/campaignCompletePocketHandoff.md",
+    "docs/complete-game/campaignCompletePocketOwnedFiles.json"
+  ],
+  "publicFiles": [
+    {
+      "path": "scripts/campaignCompletePocketPrepare.mjs",
+      "sha256": "f04802db61039e5d9bcf499d851c0c339e7f31e21960c37a489562e1fb7952a9",
+      "bytes": 23920
+    },
+    {
+      "path": "scripts/campaignCompletePocketTemplates.mjs",
+      "sha256": "dbc78f50f615c7db9ea65a897858f646c583bd0d77115d7560b233155e56f073",
+      "bytes": 37794
+    },
+    {
+      "path": "scripts/campaignCompletePocketSeal.mjs",
+      "sha256": "a40b003d39dfbfe67c78ac2f96c11272306c025301b7fc6cb480bf253b246ec2",
+      "bytes": 3376
+    },
+    {
+      "path": "docs/complete-game/campaignCompletePocketHandoff.md",
+      "sha256": "ec5b299586a297ff09196f6db865f4209714cd7c0c2c5ad3b59f9d4d93df5072",
+      "bytes": 7193
+    }
+  ],
+  "selfHashExcluded": true,
+  "parentProduct": {
+    "path": ".local/campaignCompletePlayableProduct/builds/complete384-v4-20261013T0020Z/final-product.json",
+    "sha256": "488c196ab06d4229bf16a5753bd04046928abdf53f8b532ba301faef538ed844"
+  },
+  "recitationsOwnedSeparately": {
+    "path": ".local/campaignCompletePocketRecitations/preparations/pocket-recitations-01/layer-overlay.json",
+    "sha256": "53dbcb81c25f019055de92b6476bf4b595d610a8d92c17c7c0b76debb0791027"
+  },
+  "privatePacket": {
+    "layer": {
+      "path": ".local/campaignCompletePocket/pocket-source-v2/layer-overlay.json",
+      "sha256": "f180337172c99dfa2e7de180f532ceb9845f58d3414b85d82028ed181a5e916b",
+      "bytes": 9866
+    },
+    "integrationLayer": {
+      "path": ".local/campaignCompletePocket/pocket-source-v2/integration-layer-overlay.json",
+      "sha256": "c942f8c5043c7234c51a41a492cef8105c663fa1bf7d7b43bcb9e01e4b9bb4d6",
+      "bytes": 2073
+    },
+    "descriptor": {
+      "path": ".local/campaignCompletePocket/pocket-source-v2/source-descriptor.json",
+      "sha256": "fb5a9ee54a6e61f5fabe6dc8d6b317a335a160c8d4e9583d6968725fa73abb18",
+      "bytes": 5195
+    },
+    "sourceReceipt": {
+      "path": ".local/campaignCompletePocket/pocket-source-v2/source-receipt.json",
+      "sha256": "90b2766fb325a61bad8fe9eeeac6ed35f181fbe3c2d1f080ea63f26db2f7844b",
+      "bytes": 91240
+    },
+    "actualCompilerReceipts": [
+      {
+        "path": ".local/campaignCompletePocket/pocket-source-v2/compiler-CampaignCompletePocket.jsx.json",
+        "sha256": "eb896826b0dde9112bbb8cf550b4577c4fd1fe40890d1963a0f24ffe420afee7",
+        "bytes": 1999883
+      },
+      {
+        "path": ".local/campaignCompletePocket/pocket-source-v2/compiler-campaignCompletePocketCloudHost.js.json",
+        "sha256": "514c388f137ceda0deb3a1b9dd927757b41519db577bb66192412579fa953e53",
+        "bytes": 999422
+      },
+      {
+        "path": ".local/campaignCompletePocket/pocket-source-v2/compiler-campaignCompletePocketPublicCodec.js.json",
+        "sha256": "cbb8445f3a96f381e82061a926b68208b0ff478422d327f336df96b19c6560df",
+        "bytes": 986288
+      }
+    ]
+  },
+  "sourceRows": 20,
+  "integrationRows": 4,
+  "homeScreenMedia": [
+    {
+      "destination": "assets/opening/pocket/pocket-icon.svg",
+      "path": ".local/campaignCompletePocket/pocket-source-v2/home-screen/pocket-icon.svg",
+      "sha256": "59e86c391bf49774b6c4e8a038528c07eee3466f858d994322161bde75ae3b1f",
+      "bytes": 378
+    },
+    {
+      "destination": "pocket.webmanifest",
+      "path": ".local/campaignCompletePocket/pocket-source-v2/home-screen/pocket.webmanifest",
+      "sha256": "2ba8c8eeb5852124f461f045a1eae65350ee7b27a8247342ee9cdcbf4a6d26dd",
+      "bytes": 372
+    }
+  ],
+  "registry": {
+    "path": ".local/campaignCompletePocket/pocket-source-v2/source/src/services/campaignCompletePocketCloudRegistry.json",
+    "sha256": "be7e2c3b61836af0ce2433ced53ce1c389e01016f90450544ef246d2e4e8ce27",
+    "fingerprint": "8c8296da54d5e5977f18aa369543f23867be99d0b88009fe36e3f27e0a7d36eb"
+  },
+  "actualSourceCompilation": true,
+  "configured": false,
+  "testsRun": false,
+  "browserLaunches": 0,
+  "playThroughs": 0,
+  "fixtures": 0,
+  "networkActions": 0,
+  "listeners": 0,
+  "actualPhoneAppAccepted": false,
+  "actualHomeScreenInstallation": false,
+  "actualCloudAccount": false,
+  "actualCompanionContinuity": false,
+  "nativeHumanAcceptance": false,
+  "qualifiedAcceptance": false,
+  "rightsAcceptance": false,
+  "playerAcceptance": false,
+  "ownerAcceptance": false,
+  "published": false
+}

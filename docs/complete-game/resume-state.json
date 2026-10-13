@@ -105,7 +105,7 @@
     "acceptedDistrict": false,
     "mustNotBecomeEarnedPredecessorBeforeWholeCohortGate": true
   },
-  "waitingFor": "No disk blocker. Controller, full384 cloud/companion source and exact asset-record construction continue locally. Real hosting/accounts, qualified review, rights clearance and hands-on/offline acceptance remain external or intentionally unrun.",
+  "waitingFor": "Pocket app/schema, finite recitation/offline support and established story/party source construction are active. Full v4 is built privately. No disk blocker; automated journeys and suites remain skipped. Actual cloud/human/language/rights/device/owner acceptance stays pending.",
   "diskCapacityCheckpoint": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/resumed-after-checkpoint-f5768972-20261011T221110Z/disk-capacity-checkpoint",
   "retainedDiskFailedReader": {
     "session": 92894,
@@ -1313,7 +1313,7 @@
     "releaseReady": false,
     "published": false
   },
-  "currentLocalCheckpoint": "40604c9711fb368aedb876d17a634a4bc82d6177",
+  "currentLocalCheckpoint": "8faa3dd8f624056d80cb7973a32a3e49dc5ae255",
   "latestScholarInputAndSavedRouteContinuation": {
     "recordedAtUTC": "2026-10-12T05:20:04.924797+00:00",
     "sourceCheckpointBeforeBatch": "29144d4b7bd5a3d9efb56f3ad15fe156ab43c99a",
@@ -6058,9 +6058,9 @@
   },
   "fullGoalComplete": false,
   "activeWorkers": [
-    "complete_controller_access_build",
     "complete_cloud_source_build",
-    "complete_asset_records_producer"
+    "native_catalog_product_compile",
+    "complete_story_party_build"
   ],
   "resumedActualLocalBuild20261013": {
     "ownerResumed": true,
@@ -6305,6 +6305,59 @@
     "event": {
       "path": ".local/complete-game-evidence/built-v4-and-pocket-source-handoff-20261013/saved/event.json",
       "sha256": "4db036f9ffb3b3f0a36941605361b35dbaf8dde78ebd679381266d36b02baac0"
+    }
+  },
+  "pocketRecitationRouteSource20261013": {
+    "kind": "pocket-recitations-normal-route-source",
+    "pocketSourceRows": 20,
+    "normalPersistenceCallsites": 4,
+    "routeCallsites": 2,
+    "localVerseClips": 22,
+    "copiedAudioBytes": 0,
+    "wholeSaveSchema": 4,
+    "actualPocketFullCoreCompiled": false,
+    "actualPhoneInstallation": false,
+    "actualPlayerAcceptance": false,
+    "storyConnectionPending": true,
+    "observedAtUTC": "2026-10-13T00:41:14.797198+00:00",
+    "expectedParentHEAD": "8faa3dd8f624056d80cb7973a32a3e49dc5ae255",
+    "packets": [
+      {
+        "key": "pocketRecitationRouteSource",
+        "ready": {
+          "path": ".local/complete-game-evidence/pocket-and-recitation-source-checkpoint-20261013/ready-adapter.json",
+          "sha256": "dac603a9be13c4c7ac59e81ce9015541a238faa28728303eb4080b515dfca67c"
+        },
+        "allowlist": {
+          "path": ".local/complete-game-evidence/pocket-and-recitation-source-checkpoint-20261013/allowlist-adapter.json",
+          "sha256": "e615cb2cc88e0a1ca53397d544aba5714005a7e1b8c482ff548e4f1adec2d768"
+        },
+        "ownedFiles": 13,
+        "privateFiles": null,
+        "sourceContracts": null,
+        "parsers": null,
+        "actualSourceChildPID": null,
+        "actualSourceExitCode": 0,
+        "actualSourceToolCaptured": false,
+        "actualPlayerAcceptance": false,
+        "published": false
+      }
+    ],
+    "acceptedDistricts": 37,
+    "acceptedPages": 6,
+    "mainPiecesRemaining": 30,
+    "entireScopeUnchanged": true,
+    "automatedPlaythroughClarificationPending": false,
+    "automatedPlaythroughsPaused": true,
+    "testsSkippedByUser": true,
+    "actualNewBrowser": false,
+    "ownerNormalSavesChanged": false,
+    "status": "active",
+    "published": false,
+    "releaseReady": false,
+    "event": {
+      "path": ".local/complete-game-evidence/pocket-and-recitation-source-checkpoint-20261013/saved/event.json",
+      "sha256": "23e56cc9c8f14eb50f1e76b2b3b21de6662559234723bff730f879efe433d385"
     }
   }
 }

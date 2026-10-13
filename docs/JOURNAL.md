@@ -2872,3 +2872,9 @@ Root holds that3250 product privately while the actual Gogo Pocket phone applica
 Current3001/3248 games and saves stay unchanged. No browser, suite or automated journey is started. The full objective remains active and unpublished, with language, rights, actual service/device/offline/player and owner requirements still open.
 
 Where the story stands:37 districts and6 pages retain earlier controlled acceptance.30 main acceptance pieces remain; source compilation and an adapter cannot substitute for the complete promised game or phone app.
+
+### 298. Pocket and its recitations have a way into the game
+
+Pocket source construction and its browser/backend/public-validator source graphs finish successfully. Exact local verse audio adds22 measured clips without new downloads or copies; the original four native index digests remain unchanged and a fifth successor is constructed. Root adds a normal-only Pocket route, title link and menu button, with the world left unmounted at initial phone entry. Whole-save V4 keeps the same campaign deck and durable rewards. Real accounts and transfer remain disabled.
+
+A concrete source inspection also found existing main, faction and companion definitions disconnected from the current world. A separate worker connects conversations, choices, recruitment, physical party travel and remembered returns. Root retains the active full scope and saves this checkpoint while core/media/native composition proceeds. All original owner saves and the running3001/3248 games stay unchanged. No suite, browser or automated journey is started. Nothing is published.

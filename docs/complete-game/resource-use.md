@@ -4,6 +4,7 @@ The ledger links implemented work to the evidence actually used. Catalogued, dow
 
 | Addition | Local evidence used | What it contributes |
 |---|---|---|
+| 2026-10-13 | Pocket, exact local verse audio and normal phone entry | Three sealed/constructed source packets; no playback, suites, browser, download or publication. Full combined core and story connection remain in progress. |
 | Actual full v4 and remaining Pocket implementation | Real core/native compiler and finalizer receipts;1279 modules/38 shell files/26,583,923 bytes; approved Pocket daily-card/review source | Built v4 held privately; Pocket UI/schema and finite verse audio/download construction remain active, no service/device/player claim |
 | Remaining controller, full384 cloud and exact asset records | Installed Phaser3.90 APIs, exact current/historical decoder source, immutable complete protocols and7583 pinned media records | Controller11/cloud20 source candidates compiled; final combined build next, service and all release acceptance remain unclaimed |
 | Final bound local product and Firefox launcher | Actual native binder/worker compilation, 38 shell files and 22,612,123 bytes; 7,615 pinned final files; six HTTP deliveries; title-only Firefox open | Running privately on3248, original3001 preserved; no automated play, installation or new acceptance |
