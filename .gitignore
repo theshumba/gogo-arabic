@@ -46,3 +46,6 @@ docs/complete-game/opening-references.jpg
 docs/stills-bedouin-welcome-study/assets/
 docs/stills-bedouin-welcome-study/placements.json
 docs/complete-game/bedouin-welcome-reference-brief.jpg
+
+# Local working files and archived untracked Codex output
+/.local/
