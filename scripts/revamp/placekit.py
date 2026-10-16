@@ -55,13 +55,19 @@ class Place:
         if name:
             self._thing(name, kind, x, y, img.width, img.height, note)
 
-    def obj(self, name, kind, img, x, y, solid='base', look=None, depth=None, note=''):
+    def obj(self, name, kind, img, x, y, solid='base', look=None, depth=None, note='', frames=None, fps=6, flat=False):
         """A standing thing. solid='base' blocks the squares under its bottom 16 px;
-        a list of (sx, sy) blocks exactly those squares; None blocks nothing."""
+        a list of (sx, sy) blocks exactly those squares; None blocks nothing.
+        frames: extra images of the same size for something that moves (fire, water, cloth);
+        flat=True draws it on the ground, under every person and standing thing."""
         img = img.convert('RGBA')
         x, y = int(x), int(y)
         base = depth if depth is not None else y + img.height
-        self.objects.append({'name': name, 'kind': kind, 'img': img, 'x': x, 'y': y, 'depth': base})
+        if flat:
+            base = -100000 + y
+        anim = [img] + [f.convert('RGBA') for f in (frames or [])]
+        self.objects.append({'name': name, 'kind': kind, 'img': img, 'x': x, 'y': y, 'depth': base,
+                             'frames': anim if len(anim) > 1 else None, 'fps': fps})
         squares = []
         if solid == 'base':
             for sx in range(x // SQ, (x + img.width - 1) // SQ + 1):
@@ -176,22 +182,32 @@ class Place:
         out.mkdir(parents=True, exist_ok=True)
         self.ground.save(out / 'ground.png')
         # pack standing things into one atlas, one shelf per row of similar height
-        objs = sorted(self.objects, key=lambda o: -o['img'].height)
-        width = max(256, max((o['img'].width for o in objs), default=1))
+        cells = []                      # (object index, frame index, image)
+        for i, o in enumerate(self.objects):
+            for j, im in enumerate(o['frames'] or [o['img']]):
+                cells.append((i, j, im))
+        cells.sort(key=lambda c: -c[2].height)
+        width = max(256, max((c[2].width for c in cells), default=1))
         x = y = shelf = 0
-        frames = []
-        for o in objs:
-            if x + o['img'].width > width:
+        placed = {}
+        for i, j, im in cells:
+            if x + im.width > width:
                 x, y, shelf = 0, y + shelf, 0
-            frames.append((o, x, y))
-            x += o['img'].width
-            shelf = max(shelf, o['img'].height)
+            placed[(i, j)] = (x, y, im)
+            x += im.width
+            shelf = max(shelf, im.height)
         atlas = Image.new('RGBA', (width, max(1, y + shelf)), (0, 0, 0, 0))
         objects = []
-        for o, fx, fy in frames:
-            atlas.alpha_composite(o['img'], (fx, fy))
-            objects.append({'name': o['name'], 'kind': o['kind'], 'frame': [fx, fy, o['img'].width, o['img'].height],
-                            'x': o['x'], 'y': o['y'], 'depth': o['depth']})
+        for i, o in enumerate(self.objects):
+            rects = []
+            for j in range(len(o['frames'] or [o['img']])):
+                fx, fy, im = placed[(i, j)]
+                atlas.alpha_composite(im, (fx, fy))
+                rects.append([fx, fy, im.width, im.height])
+            entry = {'name': o['name'], 'kind': o['kind'], 'frame': rects[0], 'x': o['x'], 'y': o['y'], 'depth': o['depth']}
+            if len(rects) > 1:
+                entry['frames'], entry['fps'] = rects, o['fps']
+            objects.append(entry)
         atlas.save(out / 'objects.png')
         data = {'id': self.id, 'label': self.label, 'labelAr': self.label_ar, 'width': self.w, 'height': self.h, 'squarePx': SQ,
                 'start': self.start_at, 'solid': sorted([list(s) for s in self.solid]), 'doors': self.doors,

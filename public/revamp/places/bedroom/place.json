@@ -352,19 +352,6 @@
  "water": [],
  "objects": [
   {
-   "name": "bed",
-   "kind": "bed",
-   "frame": [
-    0,
-    0,
-    26,
-    40
-   ],
-   "x": 5,
-   "y": 80,
-   "depth": 120
-  },
-  {
    "name": "bookshelf",
    "kind": "shelf",
    "frame": [
@@ -391,81 +378,16 @@
    "depth": 58
   },
   {
-   "name": "potted tree",
-   "kind": "plant",
-   "frame": [
-    94,
-    0,
-    13,
-    25
-   ],
-   "x": 144,
-   "y": 101,
-   "depth": 126
-  },
-  {
-   "name": "bedside drawers",
-   "kind": "drawers",
-   "frame": [
-    107,
-    0,
-    16,
-    18
-   ],
-   "x": 33,
-   "y": 80,
-   "depth": 98
-  },
-  {
-   "name": "chest",
-   "kind": "chest",
-   "frame": [
-    123,
-    0,
-    16,
-    16
-   ],
-   "x": 144,
-   "y": 78,
-   "depth": 94
-  },
-  {
-   "name": "stool",
-   "kind": "chair",
-   "frame": [
-    139,
-    0,
-    10,
-    13
-   ],
-   "x": 55,
-   "y": 54,
-   "depth": 67
-  },
-  {
-   "name": "water jug",
-   "kind": "item on drawers",
-   "frame": [
-    149,
-    0,
-    7,
-    9
-   ],
-   "x": 36,
-   "y": 75,
-   "depth": 99
-  },
-  {
-   "name": "candle",
+   "name": "open book",
    "kind": "item on desk",
    "frame": [
-    156,
+    166,
     0,
-    5,
-    8
+    9,
+    6
    ],
-   "x": 75,
-   "y": 31,
+   "x": 54,
+   "y": 34,
    "depth": 59
   },
   {
@@ -482,17 +404,69 @@
    "depth": 59
   },
   {
-   "name": "open book",
+   "name": "candle",
    "kind": "item on desk",
    "frame": [
-    166,
+    156,
     0,
-    9,
-    6
+    5,
+    8
    ],
-   "x": 54,
-   "y": 34,
+   "x": 75,
+   "y": 31,
    "depth": 59
+  },
+  {
+   "name": "stool",
+   "kind": "chair",
+   "frame": [
+    139,
+    0,
+    10,
+    13
+   ],
+   "x": 55,
+   "y": 54,
+   "depth": 67
+  },
+  {
+   "name": "bed",
+   "kind": "bed",
+   "frame": [
+    0,
+    0,
+    26,
+    40
+   ],
+   "x": 5,
+   "y": 80,
+   "depth": 120
+  },
+  {
+   "name": "bedside drawers",
+   "kind": "drawers",
+   "frame": [
+    107,
+    0,
+    16,
+    18
+   ],
+   "x": 33,
+   "y": 80,
+   "depth": 98
+  },
+  {
+   "name": "water jug",
+   "kind": "item on drawers",
+   "frame": [
+    149,
+    0,
+    7,
+    9
+   ],
+   "x": 36,
+   "y": 75,
+   "depth": 99
   },
   {
    "name": "cup",
@@ -506,6 +480,32 @@
    "x": 43,
    "y": 80,
    "depth": 99
+  },
+  {
+   "name": "chest",
+   "kind": "chest",
+   "frame": [
+    123,
+    0,
+    16,
+    16
+   ],
+   "x": 144,
+   "y": 78,
+   "depth": 94
+  },
+  {
+   "name": "potted tree",
+   "kind": "plant",
+   "frame": [
+    94,
+    0,
+    13,
+    25
+   ],
+   "x": 144,
+   "y": 101,
+   "depth": 126
   }
  ]
 }

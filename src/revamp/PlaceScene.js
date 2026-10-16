@@ -53,10 +53,13 @@ export class PlaceScene extends Phaser.Scene {
 
     this.add.image(0, 0, `ground:${place.id}`).setOrigin(0).setDepth(-1e6);
     const atlas = this.textures.get(`objects:${place.id}`);
+    this.moving = [];
     place.objects.forEach((o, index) => {
-      const frame = `o${index}`;
-      if (!atlas.has(frame)) atlas.add(frame, 0, ...o.frame);
-      this.add.image(o.x, o.y, `objects:${place.id}`, frame).setOrigin(0).setDepth(o.depth);
+      const rects = o.frames || [o.frame];
+      rects.forEach((rect, j) => { const name = `o${index}.${j}`; if (!atlas.has(name)) atlas.add(name, 0, ...rect); });
+      const image = this.add.image(o.x, o.y, `objects:${place.id}`, `o${index}.0`).setOrigin(0).setDepth(o.depth);
+      // Things that move (water, fire, cloth) cycle their frames; each starts at its own point.
+      if (rects.length > 1) this.moving.push({ image, index, count: rects.length, ms: 1000 / (o.fps || 6), t: (o.x * 7 + o.y * 13) % 997 });
     });
 
     this.people = place.people.map((p) => this.createPerson(p));
@@ -245,6 +248,12 @@ export class PlaceScene extends Phaser.Scene {
     for (const person of this.people) {
       if (this.frozen) person.walker.tick(delta); else this.wander(person, delta);
       this.drawWalker(person.sprite, person.walker, person.row);
+    }
+    if (!this.reducedMotion) {
+      for (const m of this.moving) {
+        m.t += delta;
+        m.image.setFrame(`o${m.index}.${Math.floor(m.t / m.ms) % m.count}`);
+      }
     }
     this.drawWalker(this.player, this.walker, this.playerRow);
     this.drawMarker();
