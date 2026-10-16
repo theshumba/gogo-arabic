@@ -1,0 +1,124 @@
+{
+ "screens": {
+  "ui-01-arrival.png": {
+   "label": "Arriving: the place name on a wood plate",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Arriving: the place name on a wood plate",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "fades after two seconds; nothing else on screen"
+    }
+   ]
+  },
+  "ui-02-look.png": {
+   "label": "Looking at something: its line first",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Looking at something: its line first",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "English appears at the fast Platinum text speed"
+    }
+   ]
+  },
+  "ui-03-word.png": {
+   "label": "Then the word: large, first letter lit, sound first",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Then the word: large, first letter lit, sound first",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the recording plays as the word appears; the note says it went into the word book"
+    }
+   ]
+  },
+  "ui-04-menu.png": {
+   "label": "The menu, once there is something in it",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "The menu, once there is something in it",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "only unlocked things are listed"
+    }
+   ]
+  },
+  "ui-05-word-book.png": {
+   "label": "The word book: heard and learned kept apart",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "The word book: heard and learned kept apart",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "Quran verses come later, from verified data only"
+    }
+   ]
+  },
+  "ui-06-phone.png": {
+   "label": "On a phone held upright",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "On a phone held upright",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "twelve squares across like a DS; one round Talk button; tap a square to walk"
+    }
+   ]
+  }
+ }
+}
