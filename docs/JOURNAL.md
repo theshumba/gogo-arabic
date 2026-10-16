@@ -2955,3 +2955,15 @@ The first day went on clearing the ground. Codex's district study pictures moved
 The bedroom from the Look Bible was the first place through it. It now plays at `/play`: square-by-square walking at the measured Platinum pace, bumping into the desk and bed, the text box in the approved style with Arabic arriving word by word, and every looked-at thing with a word going into the word book. The screen shows about thirty squares across on a laptop and forty on a big monitor, and a phone held upright shows twelve across, like a DS.
 
 Where the story stands: the rebuild has its own engine and one playable room. Next come the look kit (every object sized against a person, the full cast and the menus), which Melusi sees before anything else is built.
+
+### 306. The look kit, and the opening you can walk through
+
+The same day, the rebuild reached its first stop: the look kit. Two Sonnet builders worked side by side from tight written briefs, one on everything indoors and one on everything outdoors, while Opus built the screens and checked every picture before it went further.
+
+Indoors, the family room became a warm kitchen with a hearth whose fire moves, a hood with real depth, a majlis table set with tea and dates, shelves of jars and plates and a doorway spilling daylight onto the mat. Fatima's bakery got a domed oven, a tiled counter, shelves of bread and a customer waiting her turn. Outdoors, the first try at the village was a big step up from the flat sand, with houses that finally show their roofs, but the ground looked like camouflage and the middle was empty. The second try gave the paths a purpose, from each door to the well and on to the way out, and filled the empty side with a shaded seat where two old men drink coffee, date mats drying in the sun and a channel running from the pond to the palms.
+
+The screens came in at the same time, following the stills Melusi approved in September: the place name on a wood plate, the look line and then the word large with its first letter lit and its sound played first, a note when a word joins the word book, a menu that only appears once there is something in it, and on a phone a round Talk button with tap-to-walk.
+
+By the end of the day the doors were joined up. A player can wake in the bedroom, go down the stairs to Mum, step out into the village, buy bread at Fatima's and walk home again. Melusi also asked for the test runs to stop speaking Arabic out loud on his Mac, and every automated browser now runs muted.
+
+Where the story stands: the look kit is in Stillroom and the first four places are playable at `/play`, waiting for Melusi's verdict before the opening's story and the rest of the Oasis are built.
