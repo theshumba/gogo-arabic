@@ -1,0 +1,984 @@
+{
+ "screens": {
+  "kit-exteriors-buildings.png": {
+   "label": "Exterior kit: buildings and walls",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "home 4x4",
+     "kind": "building",
+     "x": 0.25,
+     "y": 2.25,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "door square (1, 3); whole footprint solid except the door"
+    },
+    {
+     "name": "home 5x5",
+     "kind": "building",
+     "x": 8.06,
+     "y": 1.25,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "door square (1, 4); upstairs room, terrace, ladder"
+    },
+    {
+     "name": "bakery 6x5",
+     "kind": "building",
+     "x": 17.38,
+     "y": 1.25,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "door square (2, 4); chimney smoke anchored at x 54, y 4"
+    },
+    {
+     "name": "chimney smoke frame 0",
+     "kind": "animation",
+     "x": 27.69,
+     "y": 4.5,
+     "w": 0.88,
+     "h": 1.62,
+     "note": "3 frames, loop; place above the bakery chimney"
+    },
+    {
+     "name": "chimney smoke frame 1",
+     "kind": "animation",
+     "x": 28.75,
+     "y": 4.5,
+     "w": 0.88,
+     "h": 1.62,
+     "note": "3 frames, loop; place above the bakery chimney"
+    },
+    {
+     "name": "chimney smoke frame 2",
+     "kind": "animation",
+     "x": 29.81,
+     "y": 4.5,
+     "w": 0.88,
+     "h": 1.62,
+     "note": "3 frames, loop; place above the bakery chimney"
+    },
+    {
+     "name": "wall and gate 6x3",
+     "kind": "building",
+     "x": 0.25,
+     "y": 7.81,
+     "w": 6.0,
+     "h": 3.0,
+     "note": "walk through (2, 2) and (3, 2)"
+    },
+    {
+     "name": "low wall frame 0",
+     "kind": "wall",
+     "x": 9.62,
+     "y": 9.56,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "left, mid, post, drain spout, right columns; solid"
+    },
+    {
+     "name": "low wall frame 1",
+     "kind": "wall",
+     "x": 10.81,
+     "y": 9.56,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "left, mid, post, drain spout, right columns; solid"
+    },
+    {
+     "name": "low wall frame 2",
+     "kind": "wall",
+     "x": 12.0,
+     "y": 9.56,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "left, mid, post, drain spout, right columns; solid"
+    },
+    {
+     "name": "low wall frame 3",
+     "kind": "wall",
+     "x": 13.19,
+     "y": 9.56,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "left, mid, post, drain spout, right columns; solid"
+    },
+    {
+     "name": "low wall frame 4",
+     "kind": "wall",
+     "x": 14.38,
+     "y": 9.56,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "left, mid, post, drain spout, right columns; solid"
+    },
+    {
+     "name": "timber gate 2x1",
+     "kind": "gate",
+     "x": 18.0,
+     "y": 9.56,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "closed gate set in a wall, solid"
+    },
+    {
+     "name": "wall shade",
+     "kind": "shade",
+     "x": 22.62,
+     "y": 9.44,
+     "w": 4.0,
+     "h": 1.25,
+     "note": "translucent shade patch over a wall"
+    },
+    {
+     "name": "palm crown",
+     "kind": "tree",
+     "x": 27.12,
+     "y": 8.81,
+     "w": 2.0,
+     "h": 1.88,
+     "note": "crown only, for palms looking over a wall"
+    },
+    {
+     "name": "low wall single",
+     "kind": "wall",
+     "x": 0.25,
+     "y": 12.5,
+     "w": 4.0,
+     "h": 1.25,
+     "note": "a run of 4"
+    },
+    {
+     "name": "door mat",
+     "kind": "ground detail",
+     "x": 6.88,
+     "y": 12.88,
+     "w": 1.5,
+     "h": 0.75,
+     "note": "Flat ground decal."
+    }
+   ]
+  },
+  "kit-exteriors-nature.png": {
+   "label": "Exterior kit: nature",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "date palm 2x4",
+     "kind": "tree",
+     "x": 0.25,
+     "y": 1.25,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "solid (1, 3); fronds draw over people behind"
+    },
+    {
+     "name": "young palm 2x3",
+     "kind": "tree",
+     "x": 6.06,
+     "y": 2.25,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia 4x3",
+     "kind": "tree",
+     "x": 11.44,
+     "y": 2.25,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "solid trunk (2, 2)"
+    },
+    {
+     "name": "bush frame 0",
+     "kind": "plant",
+     "x": 18.81,
+     "y": 4.38,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush frame 1",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 4.38,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush frame 2",
+     "kind": "plant",
+     "x": 21.19,
+     "y": 4.38,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "grass tuft frame 0",
+     "kind": "ground detail",
+     "x": 24.62,
+     "y": 4.62,
+     "w": 0.69,
+     "h": 0.56,
+     "note": "Grass tuft, no collision."
+    },
+    {
+     "name": "grass tuft frame 1",
+     "kind": "ground detail",
+     "x": 25.5,
+     "y": 4.62,
+     "w": 0.69,
+     "h": 0.56,
+     "note": "Grass tuft, no collision."
+    },
+    {
+     "name": "grass tuft frame 2",
+     "kind": "ground detail",
+     "x": 26.38,
+     "y": 4.62,
+     "w": 0.69,
+     "h": 0.56,
+     "note": "Grass tuft, no collision."
+    },
+    {
+     "name": "flowers frame 0",
+     "kind": "ground detail",
+     "x": 27.56,
+     "y": 4.62,
+     "w": 0.56,
+     "h": 0.56,
+     "note": "Desert flowers, no collision."
+    },
+    {
+     "name": "flowers frame 1",
+     "kind": "ground detail",
+     "x": 28.31,
+     "y": 4.62,
+     "w": 0.56,
+     "h": 0.56,
+     "note": "Desert flowers, no collision."
+    },
+    {
+     "name": "flowers frame 2",
+     "kind": "ground detail",
+     "x": 29.06,
+     "y": 4.62,
+     "w": 0.56,
+     "h": 0.56,
+     "note": "Desert flowers, no collision."
+    },
+    {
+     "name": "flowers frame 3",
+     "kind": "ground detail",
+     "x": 29.81,
+     "y": 4.62,
+     "w": 0.56,
+     "h": 0.56,
+     "note": "Desert flowers, no collision."
+    },
+    {
+     "name": "rock small frame 0",
+     "kind": "rock",
+     "x": 0.25,
+     "y": 8.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock small frame 1",
+     "kind": "rock",
+     "x": 1.25,
+     "y": 8.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock large 2x2",
+     "kind": "rock",
+     "x": 4.38,
+     "y": 7.06,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "ledge big 4x2",
+     "kind": "ledge",
+     "x": 9.38,
+     "y": 6.88,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "raised ledge: lit top face, clear front face; solid"
+    },
+    {
+     "name": "ledge 4 wide",
+     "kind": "ledge",
+     "x": 16.31,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 1.88,
+     "note": "autotile: left, mid, right, single columns"
+    },
+    {
+     "name": "ledge columns frame 0",
+     "kind": "ledge",
+     "x": 23.19,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 1.88,
+     "note": "Raised ledge column 16x30. Lit top, visible front face, strata, dark foot. Solid."
+    },
+    {
+     "name": "ledge columns frame 1",
+     "kind": "ledge",
+     "x": 24.38,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 1.88,
+     "note": "Raised ledge column 16x30. Lit top, visible front face, strata, dark foot. Solid."
+    },
+    {
+     "name": "ledge columns frame 2",
+     "kind": "ledge",
+     "x": 25.56,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 1.88,
+     "note": "Raised ledge column 16x30. Lit top, visible front face, strata, dark foot. Solid."
+    },
+    {
+     "name": "ledge columns frame 3",
+     "kind": "ledge",
+     "x": 26.75,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 1.88,
+     "note": "Raised ledge column 16x30. Lit top, visible front face, strata, dark foot. Solid."
+    },
+    {
+     "name": "reeds frame 0",
+     "kind": "plant",
+     "x": 0.25,
+     "y": 10.62,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds frame 1",
+     "kind": "plant",
+     "x": 1.31,
+     "y": 10.62,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    }
+   ]
+  },
+  "kit-exteriors-props.png": {
+   "label": "Exterior kit: props",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "well 2x2.5",
+     "kind": "well",
+     "x": 0.25,
+     "y": 1.75,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "solid (0, 2) (1, 2); bucket on rope, water jar"
+    },
+    {
+     "name": "market stall 3x3",
+     "kind": "stall",
+     "x": 5.44,
+     "y": 1.25,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall 3x3 with awning, counter and goods. Whole piece solid. Serve from the front (bottom)."
+    },
+    {
+     "name": "cart 3x2",
+     "kind": "cart",
+     "x": 11.81,
+     "y": 2.19,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "cart empty",
+     "kind": "cart",
+     "x": 17.75,
+     "y": 2.19,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "lantern post",
+     "kind": "light",
+     "x": 23.69,
+     "y": 2.19,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern glow",
+     "kind": "light",
+     "x": 27.62,
+     "y": 1.62,
+     "w": 2.5,
+     "h": 2.5,
+     "note": "Glow overlay, centre at the lantern."
+    },
+    {
+     "name": "laundry line frame 0",
+     "kind": "laundry",
+     "x": 0.25,
+     "y": 6.06,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "2 frames"
+    },
+    {
+     "name": "laundry line frame 1",
+     "kind": "laundry",
+     "x": 3.44,
+     "y": 6.06,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "2 frames"
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 9.38,
+     "y": 5.81,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "shade cloth 3",
+     "kind": "shade",
+     "x": 13.44,
+     "y": 6.06,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "shade cloth 4",
+     "kind": "shade",
+     "x": 19.38,
+     "y": 6.06,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "4 wide: a bench fits between the poles"
+    },
+    {
+     "name": "coffee brazier",
+     "kind": "brazier",
+     "x": 26.31,
+     "y": 6.94,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "date mat",
+     "kind": "ground detail",
+     "x": 0.25,
+     "y": 9.69,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Drying mat with dates, flat ground decal."
+    },
+    {
+     "name": "plank bridge",
+     "kind": "bridge",
+     "x": 5.06,
+     "y": 10.69,
+     "w": 1.0,
+     "h": 1.0,
+     "note": "Flat footbridge, walkable."
+    },
+    {
+     "name": "channel frame 0",
+     "kind": "water",
+     "x": 8.38,
+     "y": 10.69,
+     "w": 4.0,
+     "h": 1.0,
+     "note": "irrigation channel, 4 frames"
+    },
+    {
+     "name": "channel frame 1",
+     "kind": "water",
+     "x": 12.56,
+     "y": 10.69,
+     "w": 4.0,
+     "h": 1.0,
+     "note": "irrigation channel, 4 frames"
+    },
+    {
+     "name": "channel frame 2",
+     "kind": "water",
+     "x": 16.75,
+     "y": 10.69,
+     "w": 4.0,
+     "h": 1.0,
+     "note": "irrigation channel, 4 frames"
+    },
+    {
+     "name": "channel frame 3",
+     "kind": "water",
+     "x": 20.94,
+     "y": 10.69,
+     "w": 4.0,
+     "h": 1.0,
+     "note": "irrigation channel, 4 frames"
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 26.75,
+     "y": 10.62,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "frond fence frame 0",
+     "kind": "fence",
+     "x": 0.25,
+     "y": 13.38,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "frond fence frame 1",
+     "kind": "fence",
+     "x": 1.44,
+     "y": 13.38,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "frond fence frame 2",
+     "kind": "fence",
+     "x": 2.62,
+     "y": 13.38,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 6.31,
+     "y": 13.88,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "jar frame 0",
+     "kind": "jar",
+     "x": 10.81,
+     "y": 13.81,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "jar frame 1",
+     "kind": "jar",
+     "x": 11.69,
+     "y": 13.81,
+     "w": 0.88,
+     "h": 0.81,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "jar frame 2",
+     "kind": "jar",
+     "x": 12.75,
+     "y": 13.81,
+     "w": 0.81,
+     "h": 1.12,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "sack frame 0",
+     "kind": "sack",
+     "x": 16.12,
+     "y": 13.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack frame 1",
+     "kind": "sack",
+     "x": 17.19,
+     "y": 13.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack frame 2",
+     "kind": "sack",
+     "x": 18.25,
+     "y": 13.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate frame 0",
+     "kind": "crate",
+     "x": 21.56,
+     "y": 13.81,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate frame 1",
+     "kind": "crate",
+     "x": 22.69,
+     "y": 13.81,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "basket frame 0",
+     "kind": "basket",
+     "x": 26.06,
+     "y": 14.06,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "basket frame 1",
+     "kind": "basket",
+     "x": 27.06,
+     "y": 14.06,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "basket frame 2",
+     "kind": "basket",
+     "x": 28.06,
+     "y": 14.06,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "basket frame 3",
+     "kind": "basket",
+     "x": 29.06,
+     "y": 14.06,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "bucket",
+     "kind": "tool",
+     "x": 0.25,
+     "y": 17.12,
+     "w": 0.5,
+     "h": 0.56,
+     "note": "Bucket."
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 3.06,
+     "y": 16.62,
+     "w": 0.56,
+     "h": 1.06,
+     "note": "Broom, no collision."
+    },
+    {
+     "name": "hen frame 0",
+     "kind": "animal",
+     "x": 6.12,
+     "y": 17.12,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "frames 0 stand, 1 peck; 3 colours"
+    },
+    {
+     "name": "hen frame 1",
+     "kind": "animal",
+     "x": 7.0,
+     "y": 17.12,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "frames 0 stand, 1 peck; 3 colours"
+    },
+    {
+     "name": "hen frame 2",
+     "kind": "animal",
+     "x": 7.88,
+     "y": 17.12,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "frames 0 stand, 1 peck; 3 colours"
+    },
+    {
+     "name": "hen frame 3",
+     "kind": "animal",
+     "x": 8.75,
+     "y": 17.12,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "frames 0 stand, 1 peck; 3 colours"
+    },
+    {
+     "name": "goat frame 0",
+     "kind": "animal",
+     "x": 11.75,
+     "y": 16.88,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "2 frames"
+    },
+    {
+     "name": "goat frame 1",
+     "kind": "animal",
+     "x": 12.94,
+     "y": 16.88,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "2 frames"
+    }
+   ]
+  },
+  "kit-exteriors-ground.png": {
+   "label": "Exterior kit: ground",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "sand light",
+     "kind": "ground",
+     "x": 0.25,
+     "y": 1.25,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "sand mid",
+     "kind": "ground",
+     "x": 6.75,
+     "y": 1.25,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "sand dark",
+     "kind": "ground",
+     "x": 13.25,
+     "y": 1.25,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "sand deep",
+     "kind": "ground",
+     "x": 19.75,
+     "y": 1.25,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "path",
+     "kind": "ground",
+     "x": 26.25,
+     "y": 1.25,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "earth",
+     "kind": "ground",
+     "x": 0.25,
+     "y": 6.94,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "wet",
+     "kind": "ground",
+     "x": 6.75,
+     "y": 6.94,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "grass",
+     "kind": "ground",
+     "x": 13.25,
+     "y": 6.94,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "straw",
+     "kind": "ground",
+     "x": 19.75,
+     "y": 6.94,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "shade",
+     "kind": "ground",
+     "x": 26.25,
+     "y": 6.94,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Ground patch: soft organic edge, lit rim top left, shaded rim bottom right."
+    },
+    {
+     "name": "paving",
+     "kind": "ground",
+     "x": 0.25,
+     "y": 12.62,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Flagstone paving with a raised kerb on its lower right edge"
+    },
+    {
+     "name": "footprints",
+     "kind": "ground detail",
+     "x": 6.75,
+     "y": 12.62,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Trail of prints leading to a door"
+    },
+    {
+     "name": "pebbles",
+     "kind": "ground detail",
+     "x": 10.25,
+     "y": 13.62,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Scattered pebbles"
+    },
+    {
+     "name": "sand drift",
+     "kind": "ground detail",
+     "x": 13.75,
+     "y": 14.62,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "A low drift, lit ridge, shaded lee"
+    },
+    {
+     "name": "one flat sheet",
+     "kind": "ground",
+     "x": 17.25,
+     "y": 12.62,
+     "w": 8.0,
+     "h": 4.0,
+     "note": "paint_patch(ground, squares, kind, seed) paints a natural patch"
+    },
+    {
+     "name": "paint_patch() at work",
+     "kind": "ground",
+     "x": 0.25,
+     "y": 18.31,
+     "w": 8.0,
+     "h": 4.0,
+     "note": "paint_patch(ground, squares, kind, seed) paints a natural patch"
+    },
+    {
+     "name": "pond frame 0",
+     "kind": "water",
+     "x": 8.75,
+     "y": 19.31,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Oasis pond with stone rim and ripples, 4 frames"
+    },
+    {
+     "name": "pond frame 1",
+     "kind": "water",
+     "x": 14.25,
+     "y": 19.31,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Oasis pond with stone rim and ripples, 4 frames"
+    },
+    {
+     "name": "pond frame 2",
+     "kind": "water",
+     "x": 19.75,
+     "y": 19.31,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Oasis pond with stone rim and ripples, 4 frames"
+    },
+    {
+     "name": "pond frame 3",
+     "kind": "water",
+     "x": 25.25,
+     "y": 19.31,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Oasis pond with stone rim and ripples, 4 frames"
+    }
+   ]
+  }
+ }
+}

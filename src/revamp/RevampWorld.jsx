@@ -107,6 +107,8 @@ export default function RevampWorld() {
       scene: [],
     });
     game.current.registry.set('places', BUILT_PLACES);
+    // Development only: lets the automated play-through drive the scene. Never in a build.
+    if (import.meta.env.DEV) window.__gogoRevamp = { scene: () => game.current?.scene.getScene('PlaceScene') };
     game.current.scene.add('PlaceScene', PlaceScene, true, { placeId: saved.id, position: saved.position, bus: events, playerRow: 0, reducedMotion });
     return () => {
       Object.entries(listeners).forEach(([type, fn]) => events.removeEventListener(type, fn));

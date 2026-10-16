@@ -1538,13 +1538,94 @@
    ],
    "things": [
     {
+     "name": "date drying mat",
+     "kind": "ground detail",
+     "x": 22.0,
+     "y": 6.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "dates drying in the sun"
+    },
+    {
+     "name": "date drying mat",
+     "kind": "ground detail",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "dates drying in the sun"
+    },
+    {
      "name": "village wall",
      "kind": "wall",
      "x": 0.0,
      "y": 0.0,
-     "w": 30.0,
+     "w": 16.0,
      "h": 1.25,
      "note": "Low wall n squares wide."
+    },
+    {
+     "name": "timber gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "closed gate in the village wall"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 0.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "palm shade on the wall",
+     "kind": "shade",
+     "x": 18.0,
+     "y": 0.0,
+     "w": 5.0,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 7.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 18.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 24.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 28.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
     },
     {
      "name": "Amal's house",
@@ -1571,7 +1652,7 @@
      "y": -0.31,
      "w": 0.88,
      "h": 1.62,
-     "note": "3 frames in the kit sheet"
+     "note": "chimney smoke, 3 frames at 5 fps"
     },
     {
      "name": "date palm",
@@ -1610,15 +1691,6 @@
      "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
     },
     {
-     "name": "young palm",
-     "kind": "tree",
-     "x": 5.0,
-     "y": 16.0,
-     "w": 2.0,
-     "h": 3.0,
-     "note": "Young palm 2x3."
-    },
-    {
      "name": "date palm",
      "kind": "tree",
      "x": 28.0,
@@ -1628,9 +1700,36 @@
      "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
     },
     {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 9.0,
+     "y": 14.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
      "name": "young palm",
      "kind": "tree",
-     "x": 21.0,
+     "x": 11.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 22.0,
      "y": 16.0,
      "w": 2.0,
      "h": 3.0,
@@ -1639,20 +1738,11 @@
     {
      "name": "acacia",
      "kind": "tree",
-     "x": 13.0,
+     "x": 13.56,
      "y": 14.0,
      "w": 4.0,
      "h": 3.0,
      "note": "shade over the south of the square"
-    },
-    {
-     "name": "acacia",
-     "kind": "tree",
-     "x": 20.0,
-     "y": 7.0,
-     "w": 4.0,
-     "h": 3.0,
-     "note": "Acacia 4x3. Canopy draws over people behind it."
     },
     {
      "name": "well",
@@ -1667,7 +1757,7 @@
      "name": "stone bench",
      "kind": "seat",
      "x": 9.25,
-     "y": 11.88,
+     "y": 11.62,
      "w": 2.0,
      "h": 1.12,
      "note": "Bench 2x1."
@@ -1694,7 +1784,7 @@
      "name": "painted jar",
      "kind": "jar",
      "x": 13.12,
-     "y": 11.88,
+     "y": 11.25,
      "w": 0.81,
      "h": 1.12,
      "note": "Amphora with handles."
@@ -1703,10 +1793,10 @@
      "name": "basket of dates",
      "kind": "basket",
      "x": 14.12,
-     "y": 11.62,
+     "y": 11.5,
      "w": 0.81,
      "h": 0.69,
-     "note": "Basket, sits on a table or the ground; solid only if placed alone."
+     "note": "Basket, sits on a table or the ground."
     },
     {
      "name": "Fatima's stall",
@@ -1729,7 +1819,7 @@
     {
      "name": "crate of dates",
      "kind": "crate",
-     "x": 18.38,
+     "x": 19.12,
      "y": 6.12,
      "w": 0.94,
      "h": 0.94,
@@ -1738,11 +1828,20 @@
     {
      "name": "banner",
      "kind": "banner",
-     "x": 21.0,
-     "y": 4.75,
+     "x": 15.0,
+     "y": 2.75,
      "w": 1.0,
      "h": 2.25,
      "note": "Banner on a pole."
+    },
+    {
+     "name": "basket of dates",
+     "kind": "basket",
+     "x": 21.12,
+     "y": 7.81,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "for the mats"
     },
     {
      "name": "water jar",
@@ -1770,15 +1869,6 @@
      "w": 3.0,
      "h": 2.0,
      "note": "Laundry line, 2 frames (0, 1). Posts solid, walk under the cloths."
-    },
-    {
-     "name": "low wall",
-     "kind": "wall",
-     "x": 0.0,
-     "y": 8.12,
-     "w": 2.0,
-     "h": 1.25,
-     "note": "yard wall"
     },
     {
      "name": "hen",
@@ -1814,7 +1904,25 @@
      "y": 15.0,
      "w": 5.0,
      "h": 3.0,
-     "note": "water squares ripple in the game"
+     "note": "water ripples, 4 frames at 4 fps"
+    },
+    {
+     "name": "irrigation channel",
+     "kind": "water",
+     "x": 5.0,
+     "y": 16.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "plank bridge",
+     "kind": "bridge",
+     "x": 7.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": "walkable"
     },
     {
      "name": "reeds",
@@ -1907,76 +2015,103 @@
      "note": "Sack, tied neck."
     },
     {
-     "name": "sand ledge",
-     "kind": "ledge",
-     "x": 17.0,
-     "y": 17.25,
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 19.0,
+     "y": 8.12,
      "w": 4.0,
-     "h": 1.88,
-     "note": "Ledge n squares wide."
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 20.0,
+     "y": 10.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "bench drawn over the old men so they sit"
+    },
+    {
+     "name": "coffee pot on a brazier",
+     "kind": "brazier",
+     "x": 22.0,
+     "y": 10.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "raised ledge",
+     "kind": "ledge",
+     "x": 18.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 18.38,
+     "y": 17.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 20.5,
+     "y": 17.5,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 19.5,
+     "y": 17.56,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 21.38,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
     },
     {
      "name": "large rock",
      "kind": "rock",
-     "x": 24.0,
-     "y": 9.88,
+     "x": 25.0,
+     "y": 9.12,
      "w": 2.12,
      "h": 1.88,
      "note": "Large rock, solid."
     },
     {
-     "name": "rock on the ledge",
-     "kind": "rock",
-     "x": 19.25,
-     "y": 17.31,
-     "w": 0.81,
-     "h": 0.62,
-     "note": ""
-    },
-    {
-     "name": "rock on the ledge",
-     "kind": "rock",
-     "x": 17.38,
-     "y": 17.44,
-     "w": 0.81,
-     "h": 0.62,
-     "note": ""
-    },
-    {
-     "name": "tuft on the ledge",
-     "kind": "plant",
-     "x": 18.38,
-     "y": 17.44,
-     "w": 0.69,
-     "h": 0.56,
-     "note": ""
-    },
-    {
-     "name": "tuft on the ledge",
-     "kind": "plant",
-     "x": 19.88,
-     "y": 17.31,
-     "w": 0.69,
-     "h": 0.56,
-     "note": ""
-    },
-    {
      "name": "rock",
      "kind": "rock",
-     "x": 28.12,
-     "y": 13.25,
+     "x": 29.12,
+     "y": 15.31,
      "w": 0.81,
      "h": 0.62,
      "note": "Small rock, solid."
     },
     {
-     "name": "rock",
-     "kind": "rock",
-     "x": 6.25,
-     "y": 3.25,
-     "w": 0.81,
-     "h": 0.62,
-     "note": "Small rock, solid."
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
     },
     {
      "name": "bush",
@@ -1990,62 +2125,8 @@
     {
      "name": "bush",
      "kind": "plant",
-     "x": 16.0,
-     "y": 12.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 25.0,
-     "y": 6.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 19.0,
-     "y": 8.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 5.0,
-     "y": 13.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 10.0,
-     "y": 14.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 27.0,
-     "y": 9.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 23.0,
-     "y": 14.0,
+     "x": 0.0,
+     "y": 4.0,
      "w": 1.0,
      "h": 0.88,
      "note": "Bush 1x1, three variants."
@@ -2054,7 +2135,25 @@
      "name": "bush",
      "kind": "plant",
      "x": 0.0,
-     "y": 4.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 14.0,
      "w": 1.0,
      "h": 0.88,
      "note": "Bush 1x1, three variants."
@@ -2103,33 +2202,6 @@
      "w": 0.81,
      "h": 0.62,
      "note": "Small rock, solid."
-    },
-    {
-     "name": "date palm",
-     "kind": "tree",
-     "x": 28.0,
-     "y": 13.0,
-     "w": 2.0,
-     "h": 4.0,
-     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
-    },
-    {
-     "name": "rock",
-     "kind": "rock",
-     "x": 29.12,
-     "y": 15.31,
-     "w": 0.81,
-     "h": 0.62,
-     "note": "Small rock, solid."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 29.0,
-     "y": 17.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
     },
     {
      "name": "Mum",
@@ -2184,6 +2256,24 @@
      "w": 1.0,
      "h": 1.5,
      "note": "sweeping the bakery step"
+    },
+    {
+     "name": "Tariq",
+     "kind": "person",
+     "x": 20.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sitting in the shade, waiting for the coffee"
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 21.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sitting in the shade, talking"
     }
    ]
   },
@@ -2197,13 +2287,94 @@
    ],
    "things": [
     {
+     "name": "date drying mat",
+     "kind": "ground detail",
+     "x": 22.0,
+     "y": 6.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "dates drying in the sun"
+    },
+    {
+     "name": "date drying mat",
+     "kind": "ground detail",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "dates drying in the sun"
+    },
+    {
      "name": "village wall",
      "kind": "wall",
      "x": 0.0,
      "y": 0.0,
-     "w": 30.0,
+     "w": 16.0,
      "h": 1.25,
      "note": "Low wall n squares wide."
+    },
+    {
+     "name": "timber gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "closed gate in the village wall"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 0.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "palm shade on the wall",
+     "kind": "shade",
+     "x": 18.0,
+     "y": 0.0,
+     "w": 5.0,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 7.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 18.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 24.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 28.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
     },
     {
      "name": "Amal's house",
@@ -2230,7 +2401,7 @@
      "y": -0.31,
      "w": 0.88,
      "h": 1.62,
-     "note": "3 frames in the kit sheet"
+     "note": "chimney smoke, 3 frames at 5 fps"
     },
     {
      "name": "date palm",
@@ -2269,15 +2440,6 @@
      "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
     },
     {
-     "name": "young palm",
-     "kind": "tree",
-     "x": 5.0,
-     "y": 16.0,
-     "w": 2.0,
-     "h": 3.0,
-     "note": "Young palm 2x3."
-    },
-    {
      "name": "date palm",
      "kind": "tree",
      "x": 28.0,
@@ -2287,9 +2449,36 @@
      "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
     },
     {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 9.0,
+     "y": 14.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
      "name": "young palm",
      "kind": "tree",
-     "x": 21.0,
+     "x": 11.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 22.0,
      "y": 16.0,
      "w": 2.0,
      "h": 3.0,
@@ -2298,20 +2487,11 @@
     {
      "name": "acacia",
      "kind": "tree",
-     "x": 13.0,
+     "x": 13.56,
      "y": 14.0,
      "w": 4.0,
      "h": 3.0,
      "note": "shade over the south of the square"
-    },
-    {
-     "name": "acacia",
-     "kind": "tree",
-     "x": 20.0,
-     "y": 7.0,
-     "w": 4.0,
-     "h": 3.0,
-     "note": "Acacia 4x3. Canopy draws over people behind it."
     },
     {
      "name": "well",
@@ -2326,7 +2506,7 @@
      "name": "stone bench",
      "kind": "seat",
      "x": 9.25,
-     "y": 11.88,
+     "y": 11.62,
      "w": 2.0,
      "h": 1.12,
      "note": "Bench 2x1."
@@ -2353,7 +2533,7 @@
      "name": "painted jar",
      "kind": "jar",
      "x": 13.12,
-     "y": 11.88,
+     "y": 11.25,
      "w": 0.81,
      "h": 1.12,
      "note": "Amphora with handles."
@@ -2362,10 +2542,10 @@
      "name": "basket of dates",
      "kind": "basket",
      "x": 14.12,
-     "y": 11.62,
+     "y": 11.5,
      "w": 0.81,
      "h": 0.69,
-     "note": "Basket, sits on a table or the ground; solid only if placed alone."
+     "note": "Basket, sits on a table or the ground."
     },
     {
      "name": "Fatima's stall",
@@ -2388,7 +2568,7 @@
     {
      "name": "crate of dates",
      "kind": "crate",
-     "x": 18.38,
+     "x": 19.12,
      "y": 6.12,
      "w": 0.94,
      "h": 0.94,
@@ -2397,11 +2577,20 @@
     {
      "name": "banner",
      "kind": "banner",
-     "x": 21.0,
-     "y": 4.75,
+     "x": 15.0,
+     "y": 2.75,
      "w": 1.0,
      "h": 2.25,
      "note": "Banner on a pole."
+    },
+    {
+     "name": "basket of dates",
+     "kind": "basket",
+     "x": 21.12,
+     "y": 7.81,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "for the mats"
     },
     {
      "name": "water jar",
@@ -2429,15 +2618,6 @@
      "w": 3.0,
      "h": 2.0,
      "note": "Laundry line, 2 frames (0, 1). Posts solid, walk under the cloths."
-    },
-    {
-     "name": "low wall",
-     "kind": "wall",
-     "x": 0.0,
-     "y": 8.12,
-     "w": 2.0,
-     "h": 1.25,
-     "note": "yard wall"
     },
     {
      "name": "hen",
@@ -2473,7 +2653,25 @@
      "y": 15.0,
      "w": 5.0,
      "h": 3.0,
-     "note": "water squares ripple in the game"
+     "note": "water ripples, 4 frames at 4 fps"
+    },
+    {
+     "name": "irrigation channel",
+     "kind": "water",
+     "x": 5.0,
+     "y": 16.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "plank bridge",
+     "kind": "bridge",
+     "x": 7.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": "walkable"
     },
     {
      "name": "reeds",
@@ -2566,76 +2764,103 @@
      "note": "Sack, tied neck."
     },
     {
-     "name": "sand ledge",
-     "kind": "ledge",
-     "x": 17.0,
-     "y": 17.25,
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 19.0,
+     "y": 8.12,
      "w": 4.0,
-     "h": 1.88,
-     "note": "Ledge n squares wide."
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 20.0,
+     "y": 10.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "bench drawn over the old men so they sit"
+    },
+    {
+     "name": "coffee pot on a brazier",
+     "kind": "brazier",
+     "x": 22.0,
+     "y": 10.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "raised ledge",
+     "kind": "ledge",
+     "x": 18.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 18.38,
+     "y": 17.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 20.5,
+     "y": 17.5,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 19.5,
+     "y": 17.56,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 21.38,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
     },
     {
      "name": "large rock",
      "kind": "rock",
-     "x": 24.0,
-     "y": 9.88,
+     "x": 25.0,
+     "y": 9.12,
      "w": 2.12,
      "h": 1.88,
      "note": "Large rock, solid."
     },
     {
-     "name": "rock on the ledge",
-     "kind": "rock",
-     "x": 19.25,
-     "y": 17.31,
-     "w": 0.81,
-     "h": 0.62,
-     "note": ""
-    },
-    {
-     "name": "rock on the ledge",
-     "kind": "rock",
-     "x": 17.38,
-     "y": 17.44,
-     "w": 0.81,
-     "h": 0.62,
-     "note": ""
-    },
-    {
-     "name": "tuft on the ledge",
-     "kind": "plant",
-     "x": 18.38,
-     "y": 17.44,
-     "w": 0.69,
-     "h": 0.56,
-     "note": ""
-    },
-    {
-     "name": "tuft on the ledge",
-     "kind": "plant",
-     "x": 19.88,
-     "y": 17.31,
-     "w": 0.69,
-     "h": 0.56,
-     "note": ""
-    },
-    {
      "name": "rock",
      "kind": "rock",
-     "x": 28.12,
-     "y": 13.25,
+     "x": 29.12,
+     "y": 15.31,
      "w": 0.81,
      "h": 0.62,
      "note": "Small rock, solid."
     },
     {
-     "name": "rock",
-     "kind": "rock",
-     "x": 6.25,
-     "y": 3.25,
-     "w": 0.81,
-     "h": 0.62,
-     "note": "Small rock, solid."
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
     },
     {
      "name": "bush",
@@ -2649,62 +2874,8 @@
     {
      "name": "bush",
      "kind": "plant",
-     "x": 16.0,
-     "y": 12.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 25.0,
-     "y": 6.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 19.0,
-     "y": 8.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 5.0,
-     "y": 13.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 10.0,
-     "y": 14.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 27.0,
-     "y": 9.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 23.0,
-     "y": 14.0,
+     "x": 0.0,
+     "y": 4.0,
      "w": 1.0,
      "h": 0.88,
      "note": "Bush 1x1, three variants."
@@ -2713,7 +2884,25 @@
      "name": "bush",
      "kind": "plant",
      "x": 0.0,
-     "y": 4.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 14.0,
      "w": 1.0,
      "h": 0.88,
      "note": "Bush 1x1, three variants."
@@ -2762,33 +2951,6 @@
      "w": 0.81,
      "h": 0.62,
      "note": "Small rock, solid."
-    },
-    {
-     "name": "date palm",
-     "kind": "tree",
-     "x": 28.0,
-     "y": 13.0,
-     "w": 2.0,
-     "h": 4.0,
-     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
-    },
-    {
-     "name": "rock",
-     "kind": "rock",
-     "x": 29.12,
-     "y": 15.31,
-     "w": 0.81,
-     "h": 0.62,
-     "note": "Small rock, solid."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 29.0,
-     "y": 17.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
     },
     {
      "name": "Mum",
@@ -2843,6 +3005,24 @@
      "w": 1.0,
      "h": 1.5,
      "note": "sweeping the bakery step"
+    },
+    {
+     "name": "Tariq",
+     "kind": "person",
+     "x": 20.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sitting in the shade, waiting for the coffee"
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 21.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sitting in the shade, talking"
     }
    ]
   },
@@ -2856,13 +3036,94 @@
    ],
    "things": [
     {
+     "name": "date drying mat",
+     "kind": "ground detail",
+     "x": 22.0,
+     "y": 6.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "dates drying in the sun"
+    },
+    {
+     "name": "date drying mat",
+     "kind": "ground detail",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "dates drying in the sun"
+    },
+    {
      "name": "village wall",
      "kind": "wall",
      "x": 0.0,
      "y": 0.0,
-     "w": 30.0,
+     "w": 16.0,
      "h": 1.25,
      "note": "Low wall n squares wide."
+    },
+    {
+     "name": "timber gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "closed gate in the village wall"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 0.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "palm shade on the wall",
+     "kind": "shade",
+     "x": 18.0,
+     "y": 0.0,
+     "w": 5.0,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 7.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 18.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 24.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 28.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
     },
     {
      "name": "Amal's house",
@@ -2889,7 +3150,7 @@
      "y": -0.31,
      "w": 0.88,
      "h": 1.62,
-     "note": "3 frames in the kit sheet"
+     "note": "chimney smoke, 3 frames at 5 fps"
     },
     {
      "name": "date palm",
@@ -2928,15 +3189,6 @@
      "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
     },
     {
-     "name": "young palm",
-     "kind": "tree",
-     "x": 5.0,
-     "y": 16.0,
-     "w": 2.0,
-     "h": 3.0,
-     "note": "Young palm 2x3."
-    },
-    {
      "name": "date palm",
      "kind": "tree",
      "x": 28.0,
@@ -2946,9 +3198,36 @@
      "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
     },
     {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 9.0,
+     "y": 14.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
      "name": "young palm",
      "kind": "tree",
-     "x": 21.0,
+     "x": 11.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 22.0,
      "y": 16.0,
      "w": 2.0,
      "h": 3.0,
@@ -2957,20 +3236,11 @@
     {
      "name": "acacia",
      "kind": "tree",
-     "x": 13.0,
+     "x": 13.56,
      "y": 14.0,
      "w": 4.0,
      "h": 3.0,
      "note": "shade over the south of the square"
-    },
-    {
-     "name": "acacia",
-     "kind": "tree",
-     "x": 20.0,
-     "y": 7.0,
-     "w": 4.0,
-     "h": 3.0,
-     "note": "Acacia 4x3. Canopy draws over people behind it."
     },
     {
      "name": "well",
@@ -2985,7 +3255,7 @@
      "name": "stone bench",
      "kind": "seat",
      "x": 9.25,
-     "y": 11.88,
+     "y": 11.62,
      "w": 2.0,
      "h": 1.12,
      "note": "Bench 2x1."
@@ -3012,7 +3282,7 @@
      "name": "painted jar",
      "kind": "jar",
      "x": 13.12,
-     "y": 11.88,
+     "y": 11.25,
      "w": 0.81,
      "h": 1.12,
      "note": "Amphora with handles."
@@ -3021,10 +3291,10 @@
      "name": "basket of dates",
      "kind": "basket",
      "x": 14.12,
-     "y": 11.62,
+     "y": 11.5,
      "w": 0.81,
      "h": 0.69,
-     "note": "Basket, sits on a table or the ground; solid only if placed alone."
+     "note": "Basket, sits on a table or the ground."
     },
     {
      "name": "Fatima's stall",
@@ -3047,7 +3317,7 @@
     {
      "name": "crate of dates",
      "kind": "crate",
-     "x": 18.38,
+     "x": 19.12,
      "y": 6.12,
      "w": 0.94,
      "h": 0.94,
@@ -3056,11 +3326,20 @@
     {
      "name": "banner",
      "kind": "banner",
-     "x": 21.0,
-     "y": 4.75,
+     "x": 15.0,
+     "y": 2.75,
      "w": 1.0,
      "h": 2.25,
      "note": "Banner on a pole."
+    },
+    {
+     "name": "basket of dates",
+     "kind": "basket",
+     "x": 21.12,
+     "y": 7.81,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "for the mats"
     },
     {
      "name": "water jar",
@@ -3088,15 +3367,6 @@
      "w": 3.0,
      "h": 2.0,
      "note": "Laundry line, 2 frames (0, 1). Posts solid, walk under the cloths."
-    },
-    {
-     "name": "low wall",
-     "kind": "wall",
-     "x": 0.0,
-     "y": 8.12,
-     "w": 2.0,
-     "h": 1.25,
-     "note": "yard wall"
     },
     {
      "name": "hen",
@@ -3132,7 +3402,25 @@
      "y": 15.0,
      "w": 5.0,
      "h": 3.0,
-     "note": "water squares ripple in the game"
+     "note": "water ripples, 4 frames at 4 fps"
+    },
+    {
+     "name": "irrigation channel",
+     "kind": "water",
+     "x": 5.0,
+     "y": 16.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "plank bridge",
+     "kind": "bridge",
+     "x": 7.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": "walkable"
     },
     {
      "name": "reeds",
@@ -3225,76 +3513,103 @@
      "note": "Sack, tied neck."
     },
     {
-     "name": "sand ledge",
-     "kind": "ledge",
-     "x": 17.0,
-     "y": 17.25,
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 19.0,
+     "y": 8.12,
      "w": 4.0,
-     "h": 1.88,
-     "note": "Ledge n squares wide."
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 20.0,
+     "y": 10.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "bench drawn over the old men so they sit"
+    },
+    {
+     "name": "coffee pot on a brazier",
+     "kind": "brazier",
+     "x": 22.0,
+     "y": 10.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "raised ledge",
+     "kind": "ledge",
+     "x": 18.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 18.38,
+     "y": 17.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 20.5,
+     "y": 17.5,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 19.5,
+     "y": 17.56,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 21.38,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
     },
     {
      "name": "large rock",
      "kind": "rock",
-     "x": 24.0,
-     "y": 9.88,
+     "x": 25.0,
+     "y": 9.12,
      "w": 2.12,
      "h": 1.88,
      "note": "Large rock, solid."
     },
     {
-     "name": "rock on the ledge",
-     "kind": "rock",
-     "x": 19.25,
-     "y": 17.31,
-     "w": 0.81,
-     "h": 0.62,
-     "note": ""
-    },
-    {
-     "name": "rock on the ledge",
-     "kind": "rock",
-     "x": 17.38,
-     "y": 17.44,
-     "w": 0.81,
-     "h": 0.62,
-     "note": ""
-    },
-    {
-     "name": "tuft on the ledge",
-     "kind": "plant",
-     "x": 18.38,
-     "y": 17.44,
-     "w": 0.69,
-     "h": 0.56,
-     "note": ""
-    },
-    {
-     "name": "tuft on the ledge",
-     "kind": "plant",
-     "x": 19.88,
-     "y": 17.31,
-     "w": 0.69,
-     "h": 0.56,
-     "note": ""
-    },
-    {
      "name": "rock",
      "kind": "rock",
-     "x": 28.12,
-     "y": 13.25,
+     "x": 29.12,
+     "y": 15.31,
      "w": 0.81,
      "h": 0.62,
      "note": "Small rock, solid."
     },
     {
-     "name": "rock",
-     "kind": "rock",
-     "x": 6.25,
-     "y": 3.25,
-     "w": 0.81,
-     "h": 0.62,
-     "note": "Small rock, solid."
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
     },
     {
      "name": "bush",
@@ -3308,62 +3623,8 @@
     {
      "name": "bush",
      "kind": "plant",
-     "x": 16.0,
-     "y": 12.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 25.0,
-     "y": 6.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 19.0,
-     "y": 8.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 5.0,
-     "y": 13.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 10.0,
-     "y": 14.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 27.0,
-     "y": 9.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 23.0,
-     "y": 14.0,
+     "x": 0.0,
+     "y": 4.0,
      "w": 1.0,
      "h": 0.88,
      "note": "Bush 1x1, three variants."
@@ -3372,7 +3633,25 @@
      "name": "bush",
      "kind": "plant",
      "x": 0.0,
-     "y": 4.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 14.0,
      "w": 1.0,
      "h": 0.88,
      "note": "Bush 1x1, three variants."
@@ -3421,33 +3700,6 @@
      "w": 0.81,
      "h": 0.62,
      "note": "Small rock, solid."
-    },
-    {
-     "name": "date palm",
-     "kind": "tree",
-     "x": 28.0,
-     "y": 13.0,
-     "w": 2.0,
-     "h": 4.0,
-     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
-    },
-    {
-     "name": "rock",
-     "kind": "rock",
-     "x": 29.12,
-     "y": 15.31,
-     "w": 0.81,
-     "h": 0.62,
-     "note": "Small rock, solid."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 29.0,
-     "y": 17.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
     },
     {
      "name": "Mum",
@@ -3502,6 +3754,24 @@
      "w": 1.0,
      "h": 1.5,
      "note": "sweeping the bakery step"
+    },
+    {
+     "name": "Tariq",
+     "kind": "person",
+     "x": 20.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sitting in the shade, waiting for the coffee"
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 21.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sitting in the shade, talking"
     }
    ]
   },
@@ -3515,13 +3785,94 @@
    ],
    "things": [
     {
+     "name": "date drying mat",
+     "kind": "ground detail",
+     "x": 22.0,
+     "y": 6.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "dates drying in the sun"
+    },
+    {
+     "name": "date drying mat",
+     "kind": "ground detail",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "dates drying in the sun"
+    },
+    {
      "name": "village wall",
      "kind": "wall",
      "x": 0.0,
      "y": 0.0,
-     "w": 30.0,
+     "w": 16.0,
      "h": 1.25,
      "note": "Low wall n squares wide."
+    },
+    {
+     "name": "timber gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "closed gate in the village wall"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 0.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "palm shade on the wall",
+     "kind": "shade",
+     "x": 18.0,
+     "y": 0.0,
+     "w": 5.0,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 7.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 18.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 24.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "palm looking over the wall",
+     "kind": "tree",
+     "x": 28.0,
+     "y": -0.25,
+     "w": 2.0,
+     "h": 1.88,
+     "note": ""
     },
     {
      "name": "Amal's house",
@@ -3548,7 +3899,7 @@
      "y": -0.31,
      "w": 0.88,
      "h": 1.62,
-     "note": "3 frames in the kit sheet"
+     "note": "chimney smoke, 3 frames at 5 fps"
     },
     {
      "name": "date palm",
@@ -3587,15 +3938,6 @@
      "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
     },
     {
-     "name": "young palm",
-     "kind": "tree",
-     "x": 5.0,
-     "y": 16.0,
-     "w": 2.0,
-     "h": 3.0,
-     "note": "Young palm 2x3."
-    },
-    {
      "name": "date palm",
      "kind": "tree",
      "x": 28.0,
@@ -3605,9 +3947,36 @@
      "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
     },
     {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 9.0,
+     "y": 14.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
      "name": "young palm",
      "kind": "tree",
-     "x": 21.0,
+     "x": 11.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 22.0,
      "y": 16.0,
      "w": 2.0,
      "h": 3.0,
@@ -3616,20 +3985,11 @@
     {
      "name": "acacia",
      "kind": "tree",
-     "x": 13.0,
+     "x": 13.56,
      "y": 14.0,
      "w": 4.0,
      "h": 3.0,
      "note": "shade over the south of the square"
-    },
-    {
-     "name": "acacia",
-     "kind": "tree",
-     "x": 20.0,
-     "y": 7.0,
-     "w": 4.0,
-     "h": 3.0,
-     "note": "Acacia 4x3. Canopy draws over people behind it."
     },
     {
      "name": "well",
@@ -3644,7 +4004,7 @@
      "name": "stone bench",
      "kind": "seat",
      "x": 9.25,
-     "y": 11.88,
+     "y": 11.62,
      "w": 2.0,
      "h": 1.12,
      "note": "Bench 2x1."
@@ -3671,7 +4031,7 @@
      "name": "painted jar",
      "kind": "jar",
      "x": 13.12,
-     "y": 11.88,
+     "y": 11.25,
      "w": 0.81,
      "h": 1.12,
      "note": "Amphora with handles."
@@ -3680,10 +4040,10 @@
      "name": "basket of dates",
      "kind": "basket",
      "x": 14.12,
-     "y": 11.62,
+     "y": 11.5,
      "w": 0.81,
      "h": 0.69,
-     "note": "Basket, sits on a table or the ground; solid only if placed alone."
+     "note": "Basket, sits on a table or the ground."
     },
     {
      "name": "Fatima's stall",
@@ -3706,7 +4066,7 @@
     {
      "name": "crate of dates",
      "kind": "crate",
-     "x": 18.38,
+     "x": 19.12,
      "y": 6.12,
      "w": 0.94,
      "h": 0.94,
@@ -3715,11 +4075,20 @@
     {
      "name": "banner",
      "kind": "banner",
-     "x": 21.0,
-     "y": 4.75,
+     "x": 15.0,
+     "y": 2.75,
      "w": 1.0,
      "h": 2.25,
      "note": "Banner on a pole."
+    },
+    {
+     "name": "basket of dates",
+     "kind": "basket",
+     "x": 21.12,
+     "y": 7.81,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "for the mats"
     },
     {
      "name": "water jar",
@@ -3747,15 +4116,6 @@
      "w": 3.0,
      "h": 2.0,
      "note": "Laundry line, 2 frames (0, 1). Posts solid, walk under the cloths."
-    },
-    {
-     "name": "low wall",
-     "kind": "wall",
-     "x": 0.0,
-     "y": 8.12,
-     "w": 2.0,
-     "h": 1.25,
-     "note": "yard wall"
     },
     {
      "name": "hen",
@@ -3791,7 +4151,25 @@
      "y": 15.0,
      "w": 5.0,
      "h": 3.0,
-     "note": "water squares ripple in the game"
+     "note": "water ripples, 4 frames at 4 fps"
+    },
+    {
+     "name": "irrigation channel",
+     "kind": "water",
+     "x": 5.0,
+     "y": 16.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "plank bridge",
+     "kind": "bridge",
+     "x": 7.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": "walkable"
     },
     {
      "name": "reeds",
@@ -3884,76 +4262,103 @@
      "note": "Sack, tied neck."
     },
     {
-     "name": "sand ledge",
-     "kind": "ledge",
-     "x": 17.0,
-     "y": 17.25,
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 19.0,
+     "y": 8.12,
      "w": 4.0,
-     "h": 1.88,
-     "note": "Ledge n squares wide."
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 20.0,
+     "y": 10.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "bench drawn over the old men so they sit"
+    },
+    {
+     "name": "coffee pot on a brazier",
+     "kind": "brazier",
+     "x": 22.0,
+     "y": 10.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "raised ledge",
+     "kind": "ledge",
+     "x": 18.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 18.38,
+     "y": 17.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 20.5,
+     "y": 17.5,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 19.5,
+     "y": 17.56,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 21.38,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
     },
     {
      "name": "large rock",
      "kind": "rock",
-     "x": 24.0,
-     "y": 9.88,
+     "x": 25.0,
+     "y": 9.12,
      "w": 2.12,
      "h": 1.88,
      "note": "Large rock, solid."
     },
     {
-     "name": "rock on the ledge",
-     "kind": "rock",
-     "x": 19.25,
-     "y": 17.31,
-     "w": 0.81,
-     "h": 0.62,
-     "note": ""
-    },
-    {
-     "name": "rock on the ledge",
-     "kind": "rock",
-     "x": 17.38,
-     "y": 17.44,
-     "w": 0.81,
-     "h": 0.62,
-     "note": ""
-    },
-    {
-     "name": "tuft on the ledge",
-     "kind": "plant",
-     "x": 18.38,
-     "y": 17.44,
-     "w": 0.69,
-     "h": 0.56,
-     "note": ""
-    },
-    {
-     "name": "tuft on the ledge",
-     "kind": "plant",
-     "x": 19.88,
-     "y": 17.31,
-     "w": 0.69,
-     "h": 0.56,
-     "note": ""
-    },
-    {
      "name": "rock",
      "kind": "rock",
-     "x": 28.12,
-     "y": 13.25,
+     "x": 29.12,
+     "y": 15.31,
      "w": 0.81,
      "h": 0.62,
      "note": "Small rock, solid."
     },
     {
-     "name": "rock",
-     "kind": "rock",
-     "x": 6.25,
-     "y": 3.25,
-     "w": 0.81,
-     "h": 0.62,
-     "note": "Small rock, solid."
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
     },
     {
      "name": "bush",
@@ -3967,62 +4372,8 @@
     {
      "name": "bush",
      "kind": "plant",
-     "x": 16.0,
-     "y": 12.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 25.0,
-     "y": 6.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 19.0,
-     "y": 8.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 5.0,
-     "y": 13.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 10.0,
-     "y": 14.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 27.0,
-     "y": 9.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 23.0,
-     "y": 14.0,
+     "x": 0.0,
+     "y": 4.0,
      "w": 1.0,
      "h": 0.88,
      "note": "Bush 1x1, three variants."
@@ -4031,7 +4382,25 @@
      "name": "bush",
      "kind": "plant",
      "x": 0.0,
-     "y": 4.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 14.0,
      "w": 1.0,
      "h": 0.88,
      "note": "Bush 1x1, three variants."
@@ -4080,33 +4449,6 @@
      "w": 0.81,
      "h": 0.62,
      "note": "Small rock, solid."
-    },
-    {
-     "name": "date palm",
-     "kind": "tree",
-     "x": 28.0,
-     "y": 13.0,
-     "w": 2.0,
-     "h": 4.0,
-     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
-    },
-    {
-     "name": "rock",
-     "kind": "rock",
-     "x": 29.12,
-     "y": 15.31,
-     "w": 0.81,
-     "h": 0.62,
-     "note": "Small rock, solid."
-    },
-    {
-     "name": "bush",
-     "kind": "plant",
-     "x": 29.0,
-     "y": 17.0,
-     "w": 1.0,
-     "h": 0.88,
-     "note": "Bush 1x1, three variants."
     },
     {
      "name": "Mum",
@@ -4161,6 +4503,24 @@
      "w": 1.0,
      "h": 1.5,
      "note": "sweeping the bakery step"
+    },
+    {
+     "name": "Tariq",
+     "kind": "person",
+     "x": 20.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sitting in the shade, waiting for the coffee"
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 21.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sitting in the shade, talking"
     }
    ]
   },

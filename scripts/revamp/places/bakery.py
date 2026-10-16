@@ -64,7 +64,7 @@ def build():
     for x in range(11):
         if x != 5:
             p.block((x, 7))
-    p.door((5, 7), to='village-corner', at=(20, 9), facing='down', kind='door')
+    p.door((5, 7), to='village-corner', at=(11, 6), facing='down', kind='door')
     p.start(5, 6, 'up')
 
     # ---- things to look at (real NATIVE_WORDS ids)

@@ -24,6 +24,10 @@ const NAMES = {
   'stills-v2-swe2': 'SWE-2 (big districts)',
   'stills-v2-fusion': 'Fusion (big districts)',
   'stills-v2-opus61': 'Opus 6.1 (big districts)',
+  'stills-revamp': 'Revamp · the playable places',
+  'stills-revamp-kit-interiors': 'Revamp kit · indoor pieces',
+  'stills-revamp-kit-exteriors': 'Revamp kit · outdoor pieces',
+  'stills-revamp-kit-ui': 'Revamp kit · screens',
 };
 const MIME = { '.html': 'text/html; charset=utf-8', '.png': 'image/png', '.json': 'application/json', '.js': 'text/javascript', '.md': 'text/markdown; charset=utf-8' };
 

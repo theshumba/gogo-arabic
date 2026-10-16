@@ -104,7 +104,7 @@ def build():
         if x != 5:
             p.block((x, 8))
     p.door((7, 2), to='bedroom', at=(7, 3), facing='down', kind='stairs')
-    p.door((5, 8), to='village-corner', at=(4, 6), facing='down', kind='door')
+    p.door((5, 8), to='village-corner', at=(2, 6), facing='down', kind='door')
     p.start(7, 3, 'down')
 
     # ---- things to look at (eight, with words that exist in NATIVE_WORDS)
