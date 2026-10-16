@@ -175,8 +175,21 @@ export class PlaceScene extends Phaser.Scene {
     const here = this.walker.position, ahead = facingSquare(here);
     const someone = this.occupiedBy(ahead.x, ahead.y, 'player');
     if (someone && someone !== 'player') { this.talkTo(someone); return; }
+    // Across a counter, as in Pokémon shops: a solid square with someone just behind it.
+    if (this.solid.has(key(ahead.x, ahead.y))) {
+      const beyond = facingSquare({ ...ahead, dir: here.dir });
+      const keeper = this.occupiedBy(beyond.x, beyond.y, 'player');
+      if (keeper && keeper !== 'player' && /counter|stall/i.test(this.thingAt(ahead)?.kind || '')) { this.talkTo(keeper); return; }
+    }
     const look = this.place.looks.find((l) => l.squares.some(([x, y]) => (x === ahead.x && y === ahead.y) || (l.walkable && x === here.x && y === here.y)));
     if (look) this.emit('look', look);
+  }
+
+  thingAt({ x, y }) {
+    return this.place.objects.find((o) => {
+      const [, , w, h] = o.frame;
+      return x * SQUARE >= o.x - 8 && x * SQUARE < o.x + w - 8 && y * SQUARE + 8 >= o.y && y * SQUARE + 8 < o.y + h;
+    });
   }
 
   talkTo(person) {

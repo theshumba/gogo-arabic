@@ -701,7 +701,7 @@
      10
     ]
    ],
-   "word": null,
+   "word": "bir",
    "text": "The well. The bucket is at the end of its rope."
   },
   {
@@ -744,7 +744,7 @@
      5
     ]
    ],
-   "word": null,
+   "word": "khubz",
    "text": "Fatima's bread: round loaves and flat bread, still warm."
   },
   {
@@ -792,6 +792,242 @@
    ],
    "word": null,
    "text": "A cart half loaded with sacks of flour."
+  },
+  {
+   "name": "water jar",
+   "squares": [
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "word": "jarra",
+   "text": "A tall jar of water by your door, cool even at midday."
+  },
+  {
+   "name": "storage jar",
+   "squares": [
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "word": "jarra",
+   "text": "Mum keeps grain in this one. The lid is heavy."
+  },
+  {
+   "name": "dates",
+   "squares": [
+    [
+     14,
+     11
+    ],
+    [
+     21,
+     7
+    ],
+    [
+     19,
+     6
+    ],
+    [
+     20,
+     7
+    ]
+   ],
+   "word": "tamr",
+   "text": "Dates from the groves, drying sweet in the sun."
+  },
+  {
+   "name": "your house",
+   "squares": [
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "word": "bayt",
+   "text": "Your house. The roof is where everyone sleeps on hot nights."
+  },
+  {
+   "name": "bakery oven",
+   "squares": [
+    [
+     13,
+     5
+    ],
+    [
+     14,
+     5
+    ]
+   ],
+   "word": "furn",
+   "text": "Fatima's oven. You can feel the heat from here."
+  },
+  {
+   "name": "date palm",
+   "squares": [
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     19,
+     5
+    ],
+    [
+     20,
+     5
+    ],
+    [
+     28,
+     5
+    ],
+    [
+     29,
+     5
+    ],
+    [
+     0,
+     13
+    ],
+    [
+     1,
+     13
+    ],
+    [
+     9,
+     17
+    ],
+    [
+     10,
+     17
+    ]
+   ],
+   "word": "nakhla",
+   "text": "A date palm, taller than any house in the village."
+  },
+  {
+   "name": "pond",
+   "squares": [
+    [
+     0,
+     15
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     17
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     1,
+     16
+    ],
+    [
+     1,
+     17
+    ],
+    [
+     2,
+     15
+    ],
+    [
+     2,
+     16
+    ],
+    [
+     2,
+     17
+    ],
+    [
+     3,
+     15
+    ],
+    [
+     3,
+     16
+    ],
+    [
+     3,
+     17
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     16
+    ],
+    [
+     4,
+     17
+    ]
+   ],
+   "word": "birka",
+   "text": "The pond that feeds the groves. Frogs sing here at night."
+  },
+  {
+   "name": "large rock",
+   "squares": [
+    [
+     25,
+     9
+    ],
+    [
+     26,
+     9
+    ],
+    [
+     27,
+     9
+    ],
+    [
+     25,
+     10
+    ],
+    [
+     26,
+     10
+    ],
+    [
+     27,
+     10
+    ]
+   ],
+   "word": "sakhra",
+   "text": "A great warm rock. Children dare each other to climb it."
   }
  ],
  "people": [

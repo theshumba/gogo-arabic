@@ -101,3 +101,19 @@
   border: 3px solid var(--surface-frame); box-shadow: 0 4px 0 var(--surface-frame-deep); cursor: pointer; }
 .btn-dark { background: var(--surface-frame); color: var(--ink-on-dark); }
 @media (max-width: 720px) { .wb { grid-template-columns: 1fr; grid-template-rows: 1fr auto; padding: 12px; } }
+
+/* Choices inside the text box (approved stills 10 and 11) */
+.tb.tb-choice { padding: 14px 22px 18px; cursor: default; }
+.tb .ar-line.on { opacity: 1; }
+.tb .ar-line .lit, .tb-word .lit { color: var(--accent-red); }
+.choices { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 10px; }
+.choice { min-width: 96px; padding: 4px 22px 8px; background: var(--surface-panel-light); border: 3px solid var(--surface-frame);
+  box-shadow: 0 4px 0 var(--surface-frame-deep); font: 15px var(--font-ui); color: var(--ink); cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.choice.is-ar span { font: 600 clamp(24px, 4.5vw, 34px)/1.4 var(--font-ar); }
+.choice small { font: 12px var(--font-ui); color: var(--ink-muted); }
+.choice.on { border-color: var(--accent-dark); background: #fbe3a6; }
+.tb-note { text-align: center; font: 14px var(--font-ui); color: var(--accent-red); margin-top: 8px; }
+.tb-picture { display: block; margin: 0 auto 4px; height: 64px; image-rendering: pixelated; }
+.tb .en-line.centred { text-align: center; }
+.tb-choice .tb-word { text-align: center; }

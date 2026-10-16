@@ -1,0 +1,137 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { store } from '../../store/store.js';
+import { WORDS, LETTERS, wordModality } from '../../data/opening/learning.js';
+import { PHRASES } from '../../../experiments/five/shared/data.js';
+import { litWord } from '../../../experiments/five/shared/learning.js';
+import { hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningLetter, recordOpeningExchange } from '../../store/slices/openingSlice.js';
+import { taughtOpeningDistractors } from '../../data/opening/questionChoices.js';
+import { TextBox } from './TextBox.jsx';
+import { playWord, stopWord } from './sound.js';
+
+const ICONS = `${import.meta.env.BASE_URL}assets/opening/`;
+const shuffled = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i -= 1) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const profile = () => store.getState().opening?.profile || 'beginner';
+
+// A phrase line as the player's level allows: readers get no English line (approved still 12).
+export function phrasePage(who, whoAr, id) {
+  const p = PHRASES[id];
+  return { who, whoAr, ar: p.ar, tr: profile() === 'reader' ? undefined : p.tr, en: profile() === 'reader' ? undefined : p.en, sound: id };
+}
+
+function Box({ who, whoAr, children, onPlay }) {
+  return (
+    <div className="tb tb-choice" role="dialog" aria-live="polite">
+      {who && <div className="who">{who}{whoAr && <span className="ar">{whoAr}</span>}</div>}
+      {children}
+      {onPlay && <button type="button" className="tb-play" aria-label="Hear it" onPointerDown={(e) => { e.stopPropagation(); onPlay(); }} />}
+    </div>
+  );
+}
+
+// Pick one: replies, the level question, words for a picture. A wrong pick is never a red
+// cross; the step says something gentle and asks again (approved still 10).
+function Choice({ step, onDone }) {
+  const [options] = useState(() => (step.keepOrder ? step.options : shuffled(step.options)));
+  const [note, setNote] = useState(null);
+  // No option is lit until the player moves between them, so nothing looks like a hint.
+  const [focus, setFocus] = useState(-1);
+  useEffect(() => { if (step.sound) playWord(step.sound, step.ar || ''); return () => stopWord(); }, [step.sound, step.ar]);
+  const pick = (option) => {
+    if (option.correct === false) { setNote(option.gentle || step.gentle || 'Not quite. Try again.'); return; }
+    option.then?.();
+    onDone(option);
+  };
+  useEffect(() => {
+    const onKey = (e) => {
+      if (['ArrowLeft', 'ArrowUp'].includes(e.key)) setFocus((f) => (f <= 0 ? options.length - 1 : f - 1));
+      if (['ArrowRight', 'ArrowDown'].includes(e.key)) setFocus((f) => (f + 1) % options.length);
+      if (['Space', 'Enter', 'KeyZ'].includes(e.code)) { e.preventDefault(); if (focus >= 0) pick(options[focus]); }
+      if (e.code === 'KeyR' && step.sound) playWord(step.sound, step.ar || '');
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
+  return (
+    <Box who={step.who} whoAr={step.whoAr} onPlay={step.sound ? () => playWord(step.sound, step.ar || '') : null}>
+      {step.picture && <img className="tb-picture" src={`${ICONS}word-${step.picture}.png`} alt="" />}
+      {step.lit && <div className="tb-word" lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: step.lit }} />}
+      {step.ar && !step.lit && <div className="ar-line on" lang="ar">{step.ar}</div>}
+      {step.en && <div className={`en-line${step.lit ? ' centred' : ''}`}>{step.en}</div>}
+      <div className="choices" role="group">
+        {options.map((o, i) => (
+          <button type="button" key={o.key || o.label} className={`choice${i === focus ? ' on' : ''}${o.ar ? ' is-ar' : ''}`}
+            onPointerDown={(e) => { e.stopPropagation(); pick(o); }} onMouseEnter={() => setFocus(i)}>
+            {o.ar ? <span lang="ar">{o.ar}</span> : o.label}
+            {o.tr && <small>{o.tr}</small>}
+          </button>
+        ))}
+      </div>
+      {note && <div className="tb-note" role="status">{note}</div>}
+    </Box>
+  );
+}
+
+// Expand the story's high-level steps into what the player sees, in order.
+function expand(step) {
+  const s = store.getState().opening;
+  if (step.kind === 'lesson') {
+    // See and hear, then connect the word to its picture (the see, hear, connect, practise steps).
+    const id = step.word, word = WORDS[id], modality = wordModality(s, id);
+    const decoys = shuffled(taughtOpeningDistractors(s, id, 'read')).slice(0, 2);
+    const token = crypto.randomUUID();
+    return [
+      { kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.intro || `This is ${word.en}.` } },
+      { kind: 'page', page: { word, wordId: id }, run: () => store.dispatch(hearOpeningWord({ id, at: Date.now() })) },
+      { kind: 'run', run: () => store.dispatch(teachOpeningWord({ id, modality, at: Date.now(), context: step.context })) },
+      { kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: id, en: 'Which word is this?', sound: id, ar: decoys.length ? undefined : word.ar,
+        options: [{ key: id, ar: word.ar, tr: s.profile === 'reader' ? undefined : word.tr }, ...decoys.map((d) => ({ key: d, ar: WORDS[d].ar, correct: false, gentle: `That is ${WORDS[d].en}. Listen once more.` }))],
+        onPick: () => store.dispatch(answerOpeningWord({ id, modality: 'read', correct: true, assisted: true, at: Date.now(), token, context: step.context })) } },
+    ];
+  }
+  if (step.kind === 'letter') {
+    const L = LETTERS[step.index];
+    if (s.letters?.[L.letter]?.recognized) return [];
+    const ar = WORDS[L.word].ar;
+    const lit = litWord(ar, L.letter);
+    return [{ kind: 'choice', step: { who: step.who, whoAr: step.whoAr, ar, lit, sound: L.word, en: `${WORDS[L.word].tr}, ${WORDS[L.word].en}. Find the letter ${L.name}. ${L.tip}`,
+      options: [{ key: L.letter, ar: L.letter }, { key: L.twin, ar: L.twin, correct: false, gentle: `That one is ${L.twin}. ${L.tip}` }],
+      onPick: () => store.dispatch(recognizeOpeningLetter({ letter: L.letter, correct: true })) } }];
+  }
+  if (step.kind === 'reply') {
+    const right = PHRASES[step.answer], reader = profile() === 'reader';
+    return [{ kind: 'choice', step: { who: step.prompt ? undefined : step.who, en: step.prompt, gentle: `Try ${right.ar}.`,
+      options: [{ key: step.answer, ar: right.ar, tr: reader ? undefined : right.tr },
+        ...step.wrong.map((w) => ({ key: w, ar: PHRASES[w].ar, tr: reader ? undefined : PHRASES[w].tr, correct: false, gentle: step.gentle || `Not that one. Try ${right.ar}.` }))],
+      onPick: () => store.dispatch(recordOpeningExchange({ id: step.answer, modality: 'selected', at: Date.now() })) } }];
+  }
+  if (step.kind === 'say') return [{ kind: 'page', page: phrasePage(step.who, step.whoAr, step.phrase), sound: step.phrase }];
+  if (step.kind === 'line') return [{ kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.en, ar: step.ar } }];
+  if (step.kind === 'ask') return [{ kind: 'choice', step: { ...step, keepOrder: true } }];
+  return [step];
+}
+
+/** Plays one story moment: a list of steps from src/revamp/story/. */
+export function Moment({ steps, onDone }) {
+  const queue = useRef(null);
+  if (!queue.current) queue.current = steps.flatMap(expand);
+  const [index, setIndex] = useState(0);
+  const next = () => setIndex((i) => i + 1);
+  const current = queue.current[index];
+
+  useEffect(() => {
+    if (!current) { onDone(); return; }
+    if (current.kind === 'run') { current.run(); next(); }
+    else if (current.kind === 'do') { const more = current.run?.() || []; queue.current.splice(index + 1, 0, ...more.flatMap(expand)); next(); }
+    else if (current.kind === 'page') { current.run?.(); if (current.sound) playWord(current.sound, current.page.ar || ''); }
+  }, [current, index, onDone]);
+
+  const pages = useMemo(() => (current?.kind === 'page' ? [current.page] : null), [current]);
+  if (!current || current.kind === 'run' || current.kind === 'do') return null;
+  if (current.kind === 'page') return <TextBox key={index} pages={pages} onDone={next} />;
+  return <Choice key={index} step={current.step} onDone={(option) => {
+    current.step.onPick?.(option);
+    const more = current.step.then?.(option) || [];
+    queue.current.splice(index + 1, 0, ...more.flatMap(expand));
+    next();
+  }} />;
+}

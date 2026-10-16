@@ -5,6 +5,8 @@ import { BUILT_PLACES, FIRST_PLACE } from './places.js';
 import { TextBox } from './shell/TextBox.jsx';
 import { Toast, PlacePlate, TouchControls } from './shell/Overlays.jsx';
 import { WordBook, Menu } from './shell/WordBook.jsx';
+import { Moment } from './shell/Moment.jsx';
+import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
 import { hearOpeningWord } from '../store/slices/openingSlice.js';
 import { WORDS } from '../data/opening/learning.js';
@@ -49,6 +51,8 @@ export default function RevampWorld() {
   const sound = useRef(null);
   if (!sound.current) sound.current = new SoundScape();
   const [pages, setPages] = useState(null);
+  const [moment, setMoment] = useState(null);
+  const placeId = useRef(null);
   const [toast, setToast] = useState(null);
   const [place, setPlace] = useState(null);
   const [panel, setPanel] = useState(null);
@@ -58,6 +62,13 @@ export default function RevampWorld() {
   const scene = () => game.current?.scene.getScene('PlaceScene');
 
   const open = useCallback((type, detail) => {
+    const story = type === 'door-missing' ? null : storyFor(type, placeId.current, type === 'talk' ? detail.id : detail.name);
+    if (story?.length) {
+      scene()?.freeze();
+      release.current = detail.release || null;
+      setMoment({ steps: story, at: Date.now() });
+      return;
+    }
     const next = pagesFor(type, detail);
     if (!next.length) return;
     scene()?.freeze();
@@ -73,6 +84,7 @@ export default function RevampWorld() {
 
   const close = useCallback(() => {
     setPages(null);
+    setMoment(null);
     release.current?.();
     release.current = null;
     // Release on the next frame so the key that closed the box does not also open it again.
@@ -84,11 +96,11 @@ export default function RevampWorld() {
 
   useEffect(() => {
     const onKey = (e) => {
-      if (e.code === 'Escape' && !pages && !panel) openPanel('menu');
+      if (e.code === 'Escape' && !pages && !moment && !panel) openPanel('menu');
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [pages, panel, anyHeard, openPanel]);
+  }, [pages, moment, panel, anyHeard, openPanel]);
 
   useEffect(() => {
     const events = bus.current;
@@ -96,7 +108,7 @@ export default function RevampWorld() {
       look: (e) => open('look', e.detail),
       talk: (e) => open('talk', e.detail),
       'door-missing': (e) => open('door-missing', e.detail),
-      place: (e) => { writePlace(e.detail.id, e.detail.position); setPlace({ label: e.detail.label, labelAr: e.detail.labelAr, at: Date.now() }); },
+      place: (e) => { placeId.current = e.detail.id; writePlace(e.detail.id, e.detail.position); setPlace({ label: e.detail.label, labelAr: e.detail.labelAr, at: Date.now() }); },
       moved: (e) => writePlace(e.detail.id, e.detail.position),
     };
     Object.entries(listeners).forEach(([type, fn]) => events.addEventListener(type, fn));
@@ -132,8 +144,9 @@ export default function RevampWorld() {
       <div className="revamp-stage" ref={mount} />
       <PlacePlate place={place} />
       <Toast toast={toast} />
-      {!pages && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady={anyHeard} />}
+      {!pages && !moment && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady={anyHeard} />}
       {pages && <TextBox pages={pages} onDone={close} />}
+      {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} />}
       {panel === 'menu' && <Menu items={menuItems} onPick={(id) => { if (id === 'sound') { sound.current.setMuted(!sound.current.muted); setPanel(null); requestAnimationFrame(() => scene()?.release()); return; } sound.current.shot('page'); setPanel(id); }} onClose={closePanel} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
     </div>

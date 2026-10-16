@@ -278,6 +278,25 @@ def build():
         shadows.append((sh, pe['x'] * SQ, pe['y'] * SQ - 8))
     for sh, x, y in shadows:
         blit(p.ground, sh, x, y)
+
+    # Things to look at carry the village's words (DISTRICT in src/data/opening/learning.js).
+    # Earlier entries win where squares overlap, so small things come before big ones.
+    words = {'well': 'bir', "Fatima's stall": 'khubz'}
+    for look in p.looks:
+        look['word'] = look.get('word') or words.get(look['name'])
+    extra = [
+        ('water jar', [(1, 5), (1, 6)], 'jarra', 'A tall jar of water by your door, cool even at midday.'),
+        ('storage jar', [(4, 5), (5, 6)], 'jarra', 'Mum keeps grain in this one. The lid is heavy.'),
+        ('dates', [(14, 11), (21, 7), (19, 6), (20, 7)], 'tamr', 'Dates from the groves, drying sweet in the sun.'),
+        ('your house', [(1, 5), (3, 5), (4, 5), (5, 5)], 'bayt', 'Your house. The roof is where everyone sleeps on hot nights.'),
+        ('bakery oven', [(13, 5), (14, 5)], 'furn', "Fatima's oven. You can feel the heat from here."),
+        ('date palm', [(6, 5), (7, 5), (19, 5), (20, 5), (28, 5), (29, 5), (0, 13), (1, 13), (9, 17), (10, 17)], 'nakhla',
+         'A date palm, taller than any house in the village.'),
+        ('pond', [(x, y) for x in range(0, 5) for y in range(15, 18)], 'birka', 'The pond that feeds the groves. Frogs sing here at night.'),
+        ('large rock', [(25, 9), (26, 9), (27, 9), (25, 10), (26, 10), (27, 10)], 'sakhra', 'A great warm rock. Children dare each other to climb it.'),
+    ]
+    for name, squares, word, text in extra:
+        p.look(name, squares, word=word, text=text)
     return p
 
 
