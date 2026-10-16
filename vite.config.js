@@ -1,5 +1,4 @@
 /* global process */
-import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { defineConfig } from 'vite';
@@ -7,23 +6,6 @@ import react from '@vitejs/plugin-react';
 import { visualizer } from 'rollup-plugin-visualizer';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-
-function validateDialoguePlugin() {
-  return {
-    name: 'validate-dialogue-data',
-    async buildStart() {
-      if (process.env.NODE_ENV !== 'production' && !process.argv.includes('build')) return;
-      const { validateDialogueData } = await import('./src/data/dialogueSchema.js');
-      const npcsPath = path.resolve(__dirname, 'src/data/npcs.json');
-      const npcsData = JSON.parse(fs.readFileSync(npcsPath, 'utf-8'));
-      const result = validateDialogueData(npcsData);
-      if (!result.success) {
-        throw new Error(`Dialogue data validation failed:\n${result.errors.join('\n')}`);
-      }
-      console.log('[validate-dialogue] NPC data validated successfully');
-    },
-  };
-}
 
 // GitHub Pages serves project sites from /<repo>/, so hashed asset URLs must be
 // prefixed with the repo path. The deploy workflow sets GH_PAGES=true; local dev
@@ -34,7 +16,6 @@ export default defineConfig({
   base,
   plugins: [
     react({ jsxRuntime: 'automatic' }),
-    validateDialoguePlugin(),
     process.env.ANALYZE === 'true' && visualizer({
       template: 'treemap',
       open: true,

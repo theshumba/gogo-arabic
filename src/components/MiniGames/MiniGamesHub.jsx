@@ -88,7 +88,7 @@ export default function MiniGamesHub() {
                 if (game.launchCalligraphy) {
                   // Navigate to game world, then GameLayout will launch CalligraphyScene
                   window.__pendingCalligraphyLaunch = { letterId: 'alif' };
-                  goTo('/game');
+                  goTo('/opening');
                   return;
                 }
                 goTo(game.path);

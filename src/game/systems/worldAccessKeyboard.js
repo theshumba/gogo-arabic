@@ -1,3 +1,0 @@
-// Phaser 3.90 documents global capture on KeyboardPlugin. Restore only the lease we acquired.
-const leases=new WeakMap();
-export function worldAccessKeyboardLease(keyboard){const manager=keyboard?.manager;if(!manager)return {destroy(){}};if(leases.has(manager))throw Error('World input already owns this keyboard capture lease');const previous=manager.preventDefault,token={};leases.set(manager,token);keyboard.disableGlobalCapture();let closed=false;return {destroy(){if(closed)return;closed=true;if(leases.get(manager)!==token)return;leases.delete(manager);if(manager.preventDefault===false)manager.preventDefault=previous;}};}

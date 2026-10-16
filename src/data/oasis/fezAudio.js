@@ -1,5 +1,0 @@
-import {FEZ_WORDS} from './fezCurriculum.js';
-import {FEZ_LINES} from './fezLines.js';
-export const fezAudioSources=()=>({...FEZ_WORDS,...FEZ_LINES});
-// Caller-supplied local clips only. No production manifest, native recording or network synthesis.
-export function createFezLocalAudio(clips,AudioClass=globalThis.Audio){let current=null,cancel=null;const stop=()=>{current?.pause();cancel?.();current=null;cancel=null;};return {stop,play(id){stop();if(!clips?.[id]||!AudioClass)return Promise.reject(new Error('This Fez model is not connected.'));return new Promise((resolve,reject)=>{const a=new AudioClass(clips[id]);a.muted=true;a.volume=0;current=a;const finish=error=>{a.onended=null;a.onerror=null;if(current===a){current=null;cancel=null;}error?reject(error):resolve();};cancel=()=>finish(new Error('Playback stopped.'));a.onended=()=>finish();a.onerror=()=>finish(new Error('The Fez model could not play.'));try{Promise.resolve(a.play()).catch(()=>finish(new Error('The Fez model could not play.')));}catch{finish(new Error('The Fez model could not play.'));}});}};}

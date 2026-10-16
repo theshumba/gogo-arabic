@@ -1,7 +1,0 @@
-import {starOasisAvailable,validateStarOasis} from './starOasis.js';
-import {STAR_OASIS_SPACES,STAR_OASIS_IDS,STAR_OASIS_ART,STAR_OASIS_ARRIVAL} from './starOasisPlaces.js';
-import {nativeSpaceBlocked} from './nativePlaceTools.js';
-// A destination’s optional stock does not expand campaign or scholar requirements.
-export function starOasisEntryPlan(root,demo=false){if(!starOasisAvailable(root,demo))return {ready:false,reason:'genuine-eight-page-ending-required'};try{validateStarOasis(root?.oasisJourney?.starOasis,{demo:demo===true});}catch{return {ready:false,reason:'invalid-owned-save'};}return {ready:true,destination:'star_oasis',arrival:structuredClone(STAR_OASIS_ARRIVAL),sourceOnly:true,playerAccepted:false};}
-export function starOasisSafePose(map,position,physical){const s=STAR_OASIS_SPACES[map];return Boolean(s&&position&&!nativeSpaceBlocked(s,position.x,position.y)&&!s.people.some(p=>p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.entityTargets)&&!physical.entityTargets.some(p=>p.map===map&&p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.people)&&!physical.people.some(p=>p.map===map&&p.x===position.x&&p.y===position.y));}
-export const starOasisRegistrationRequirements=()=>({destination:'star_oasis',ids:STAR_OASIS_IDS,assets:Object.keys(STAR_OASIS_ART),sharedApplied:false,normalPredecessorSatisfied:false,productionMediaMaterialised:false,playerJourneys:0,nativeLanguageAccepted:false,humanAccepted:false});

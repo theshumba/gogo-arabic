@@ -1,9 +1,0 @@
-// Authored demo positions only. Normal routes use actual native player movement.
-import{PALACE_PLAYER_MODULES}from'./palacePlayerIntegrationRegistry.js';import{nativeSpaceBlocked}from'./nativePlaceTools.js';
-const variants={palaceArrival:['library-first','garden-first'],palaceChancery:['morning-to-evening','evening-to-morning'],palaceGallery:['book-to-line','line-to-book'],palaceGardens:['east-work','west-work'],palaceCouncil:['one-window','two-windows'],palaceAudience:['reversed-order','overclaimed-ending']};
-export const PALACE_PLAYER_DEMO_VARIANTS=variants;
-export function palacePlayerDemoPose(scope,chapter,variant){const d=PALACE_PLAYER_MODULES[scope];if(!d)return null;const leaf=d.demoMoment(chapter,variant);if(!leaf)return null;if(d.demoPose)return d.demoPose(chapter,variant);
- const map=Object.keys(d.spaces)[0],space=d.projectSpace?.(map,leaf.work)||d.spaces[map],id=scope==='palaceScholar'?['folio','collected'].includes(chapter)?'palaceScholar-folio-card':chapter==='recaps'?'palaceScholar-arrival-card':'palaceScholarRashida':chapter==='assemble'?'palaceEnding-assembly-card':chapter==='take'?'palaceEnding-manuscript':chapter==='place'?'palaceEnding-presentation-table':'palaceEndingSakina',obj=[...space.people,...space.objects].find(o=>o.id===id),target=obj?.on?space.objects.find(o=>o.id===obj.on):obj;if(!target)return null;
- const p=[[target.x-1,target.y,'right'],[target.x,target.y+1,'up'],[target.x,target.y-1,'down'],[target.x+(target.w||1),target.y,'left']].find(([x,y])=>!nativeSpaceBlocked(space,x,y)&&!space.people.some(p=>p.x===x&&p.y===y));return p?{map,position:{x:p[0],y:p[1],dir:p[2]},authoredDemoOnly:true}:null;
-}
-export const palacePlayerDemoChapters=scope=>scope==='palaceScholar'?['meeting','trial','folio','collected','recaps']:scope==='palaceEnding'?['idle','recount','clarify','assemble','take','place','acknowledge','complete']:Object.keys(PALACE_PLAYER_MODULES[scope]?.demoMoments||{});

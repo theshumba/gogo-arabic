@@ -1,7 +1,0 @@
-import {damascusAvailable,validateDamascus} from './damascus.js';
-import {DAMASCUS_SPACES,DAMASCUS_IDS,DAMASCUS_ART} from './damascusPlaces.js';
-import {nativeSpaceBlocked} from './nativePlaceTools.js';
-// A destination’s optional stock does not expand campaign or scholar requirements.
-export function damascusEntryPlan(root,demo=false){if(!damascusAvailable(root,demo))return {ready:false,reason:'genuine-eight-page-ending-required'};try{validateDamascus(root?.oasisJourney?.damascus,{demo:demo===true});}catch{return {ready:false,reason:'invalid-owned-save'};}return {ready:true,destination:'damascus',arrival:{map:'damascussquare',position:{x:23,y:22,dir:'up'}},sourceOnly:true,playerAccepted:false};}
-export function damascusSafePose(map,position,physical){const s=DAMASCUS_SPACES[map];return Boolean(s&&position&&!nativeSpaceBlocked(s,position.x,position.y)&&!s.people.some(p=>p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.entityTargets)&&!physical.entityTargets.some(p=>p.map===map&&p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.people)&&!physical.people.some(p=>p.map===map&&p.x===position.x&&p.y===position.y));}
-export const damascusRegistrationRequirements=()=>({destination:'damascus',ids:DAMASCUS_IDS,assets:Object.keys(DAMASCUS_ART),sharedApplied:false,normalPredecessorSatisfied:false,productionMediaMaterialised:false,playerJourneys:0,nativeLanguageAccepted:false,humanAccepted:false});

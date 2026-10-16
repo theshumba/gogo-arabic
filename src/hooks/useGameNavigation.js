@@ -17,7 +17,7 @@ export function useGameNavigation() {
   }, [navigate]);
 
   const goToGame = useCallback(() => {
-    navigate('/game');
+    navigate('/opening');
   }, [navigate]);
 
   const goToAlphabet = useCallback(() => {
@@ -33,7 +33,7 @@ export function useGameNavigation() {
   }, [navigate]);
 
   const goToWorldMap = useCallback(() => {
-    navigate('/game/map');
+    navigate('/opening');
   }, [navigate]);
 
   const goToStats = useCallback(() => {

@@ -11,9 +11,6 @@ import PageTransition from './components/UI/PageTransition.jsx';
 import { ProtectedRoute, CharacterCreationGuard } from './components/Router/ProtectedRoute.jsx';
 import { useGameNavigation } from './hooks/useGameNavigation.js';
 
-// Lazy-load GameLayout so all game system code (Phaser scenes, store reducers via hooks,
-// overlays) is deferred until the user navigates to /game — keeps the main menu bundle lean.
-const GameLayout = lazy(() => import('./components/Router/GameLayout.jsx'));
 
 // Eager-load MainMenu (keep in main bundle for fast initial load)
 import MainMenu from './components/Menu/MainMenu.jsx';
@@ -23,7 +20,6 @@ const CharacterCreation = lazy(() => import('./components/Character/CharacterCre
 const AlphabetModule = lazy(() => import('./components/Alphabet/AlphabetModule.jsx'));
 const ReviewSession = lazy(() => import('./components/Review/ReviewSession.jsx'));
 const SettingsMenu = lazy(() => import('./components/Menu/SettingsMenu.jsx'));
-const WorldMap = lazy(() => import('./components/World/WorldMap.jsx'));
 const WordDuel = lazy(() => import('./components/Battle/WordDuel.jsx'));
 const GrammarModule = lazy(() => import('./components/Grammar/GrammarModule.jsx'));
 const GrammarLesson = lazy(() => import('./components/Grammar/GrammarLesson.jsx'));
@@ -157,27 +153,6 @@ function SettingsRoute() {
         </Suspense>
       </ErrorBoundary>
     </PageTransition>
-  );
-}
-
-function WorldMapRoute() {
-  const { goBack } = useGameNavigation();
-
-  return (
-    <div
-      style={{
-        position: 'absolute',
-        inset: 0,
-        zIndex: 15,
-        background: 'rgba(0, 0, 0, 0.3)',
-      }}
-    >
-      <ErrorBoundary>
-        <Suspense fallback={<LoadingScreen />}>
-          <WorldMap onBack={goBack} />
-        </Suspense>
-      </ErrorBoundary>
-    </div>
   );
 }
 
@@ -536,21 +511,9 @@ export const router = createBrowserRouter([
     errorElement: <RouteErrorBoundary />,
   },
   {
-    path: '/game',
-    element: (
-      <ProtectedRoute>
-        <Suspense fallback={<LoadingScreen />}>
-          <GameLayout />
-        </Suspense>
-      </ProtectedRoute>
-    ),
-    errorElement: <RouteErrorBoundary />,
-    children: [
-      {
-        path: 'map',
-        element: <WorldMapRoute />,
-      },
-    ],
+    // The old July world engine is retired (docs/revamp/README.md); old links land in the game.
+    path: '/game/*',
+    element: <Navigate to="/opening" replace />,
   },
   {
     path: '/404',

@@ -14,8 +14,8 @@ function entry(state) {
   </Routes></MemoryRouter></Provider>);
 }
 describe('preserved normal entry', () => {
-  it('keeps an existing campaign without an opening save on its old route', () => {
-    entry({ player: { name: 'Existing learner' } }); expect(screen.getByText('Existing campaign')).toBeInTheDocument();
+  it('sends an existing campaign without an opening save to the game, now the old engine is retired', () => {
+    entry({ player: { name: 'Existing learner' } }); expect(screen.getByText('Opening world')).toBeInTheDocument();
   });
   it('resumes the newly created character in an unfinished opening', () => {
     entry({ player: { name: 'New learner' }, opening: { started: true, facts: {} } }); expect(screen.getByText('Opening world')).toBeInTheDocument();
@@ -23,7 +23,7 @@ describe('preserved normal entry', () => {
   it('keeps empty characters at creation', () => {
     entry({ player: { name: '' }, opening: { started: false, facts: {} } }); expect(screen.getByText('Create character')).toBeInTheDocument();
   });
-  it('returns a completed opening to the existing campaign', () => {
-    entry({ player: { name: 'Continuing learner' }, opening: { started: true, facts: { roadOpen: true } } }); expect(screen.getByText('Existing campaign')).toBeInTheDocument();
+  it('returns a completed opening to the game', () => {
+    entry({ player: { name: 'Continuing learner' }, opening: { started: true, facts: { roadOpen: true } } }); expect(screen.getByText('Opening world')).toBeInTheDocument();
   });
 });

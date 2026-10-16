@@ -25,7 +25,7 @@ export function CharacterCreationGuard({ children }) {
   const openingActive = useSelector((state) => state.opening?.started && !state.opening?.facts.roadOpen);
 
   if (playerName && playerName.trim() !== '') {
-    return <Navigate to={!IS_DEMO && openingActive ? '/opening' : '/game'} replace />;
+    return <Navigate to={!IS_DEMO && openingActive ? '/opening' : '/opening'} replace />;
   }
 
   return children;

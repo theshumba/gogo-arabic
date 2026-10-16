@@ -30,12 +30,12 @@ export default function DemoPractice() {
     EventBus.on(EVENTS.POETRY_BATTLE_END, closePoetry);
     return () => { EventBus.off(EVENTS.POETRY_BATTLE_END, closePoetry); dispatch(cancelPoetryBattle()); };
   }, [dispatch]);
-  if (!IS_DEMO) return <Navigate to="/game" replace />;
+  if (!IS_DEMO) return <Navigate to="/opening" replace />;
   const close = async () => { await persistor.flush(); window.location.assign(modeURL('demo', 'game')); };
   if (Activity) return <Suspense fallback={<p>Opening practice...</p>}><Activity onClose={close} /></Suspense>;
   if (activity === 'idiom') return <main className={styles.practice}><button onClick={close}>Return to the world</button>
     <Suspense fallback={<p>Opening idioms...</p>}><Idiom count={5} onBack={close} /></Suspense></main>;
-  if (activity !== 'poetry') return <Navigate to="/game" replace />;
+  if (activity !== 'poetry') return <Navigate to="/opening" replace />;
   if (poemId) return <Suspense fallback={<p>Opening poetry...</p>}><Poetry key={poemId} /></Suspense>;
   return <main className={styles.practice}>
     <button onClick={close}>Return to the world</button>

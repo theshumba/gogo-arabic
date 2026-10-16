@@ -1,6 +1,0 @@
-import {freshFalconryJourney,skipFalconryJourney} from './falconryJourney.js';
-import {falconryJourneyPlayerRoot} from './falconryJourneyCommands.js';import {falconryJourneyNear} from './falconryJourneyPhysical.js';
-import {FALCONRY_JOURNEY_ARRIVAL} from './falconryJourneyPlaces.js';
-export const falconryJourneyDemoPreset=(profile='beginner',phase='start')=>{if(!['beginner','letters','reader'].includes(profile)||!['start','complete'].includes(phase))throw Error('Unknown falconry demo preset');const state=freshFalconryJourney('demo',profile);if(phase==='complete')skipFalconryJourney(state);return {state,pose:FALCONRY_JOURNEY_ARRIVAL,sourceOnly:true,normalEvidence:false};};
-export function falconryJourneyDemoReset(root,demo=false){return demo?{...root,demo:{...root.demo,falconryJourney:freshFalconryJourney('demo',root.demo?.profile||'beginner')}}:root;}
-export const falconryJourneyDemoSkip=(revision,readPhysical,target,physicalTargetId)=>(dispatch,getState)=>{const raw=getState(),r=falconryJourneyPlayerRoot(raw,true),s=r.falconryJourney;if(s.revision!==revision||r.time?.isPaused||!falconryJourneyNear(r,target,s,readPhysical?.(s),physicalTargetId||target))return false;dispatch({type:'falconryJourney/demoSkip',payload:{revision}});return getState().demo.falconryJourney.revision!==revision;};

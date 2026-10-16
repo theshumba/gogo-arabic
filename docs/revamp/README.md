@@ -28,3 +28,9 @@ The old `/opening` route keeps running every place not yet rebuilt. Each place m
 ## Archive
 
 Codex's district study renders moved out of Stillroom's view on 16 October: tracked files to `docs/archive/codex-2026-10/`, untracked ones to `.local/codex-archive-2026-10/` (ignored). `docs/complete-game/` stays for now because the old build still reads from it.
+
+## Old engine retired (16 October)
+
+The July `WorldScene` engine and everything only it used are gone: 673 source files that no entry point (`src/main.jsx`, `src/localGame.jsx`, the courtyard, or the build scripts) reached, found with an esbuild module graph rather than by hand. `/game` now redirects to `/opening`, and the main menu's Start goes there too. The build-time NPC dialogue check went with the old NPC data. Tests that imported removed modules moved to `docs/archive/codex-2026-10/retired-tests/`.
+
+Known, not caused by the revamp: `node scripts/build-opening.mjs` stops at "Missing native word art for matn: baghdad-source-volume", and `/opening` on the dev server shows "Place media exceeds its declared bound". Both are the same on Codex's last commit `9edace26`. Codex's compiled 3250 build and Desktop shortcut are separate and untouched.

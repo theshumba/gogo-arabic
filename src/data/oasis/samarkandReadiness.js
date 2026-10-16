@@ -1,7 +1,0 @@
-import {samarkandAvailable,validateSamarkand} from './samarkand.js';
-import {SAMARKAND_SPACES,SAMARKAND_IDS,SAMARKAND_ART} from './samarkandPlaces.js';
-import {nativeSpaceBlocked} from './nativePlaceTools.js';
-// A destination’s optional stock does not expand campaign or scholar requirements.
-export function samarkandEntryPlan(root,demo=false){if(!samarkandAvailable(root,demo))return {ready:false,reason:'genuine-eight-page-ending-required'};try{validateSamarkand(root?.oasisJourney?.samarkand,{demo:demo===true});}catch{return {ready:false,reason:'invalid-owned-save'};}return {ready:true,destination:'samarkand',arrival:{map:'samarkandcourt',position:{x:23,y:22,dir:'up'}},sourceOnly:true,playerAccepted:false};}
-export function samarkandSafePose(map,position,physical){const s=SAMARKAND_SPACES[map];return Boolean(s&&position&&!nativeSpaceBlocked(s,position.x,position.y)&&!s.people.some(p=>p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.entityTargets)&&!physical.entityTargets.some(p=>p.map===map&&p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.people)&&!physical.people.some(p=>p.map===map&&p.x===position.x&&p.y===position.y));}
-export const samarkandRegistrationRequirements=()=>({destination:'samarkand',ids:SAMARKAND_IDS,assets:Object.keys(SAMARKAND_ART),sharedApplied:false,normalPredecessorSatisfied:false,productionMediaMaterialised:false,playerJourneys:0,nativeLanguageAccepted:false,humanAccepted:false});

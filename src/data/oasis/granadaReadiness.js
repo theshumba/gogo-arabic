@@ -1,7 +1,0 @@
-import {granadaAvailable,validateGranada} from './granada.js';
-import {GRANADA_SPACES,GRANADA_IDS,GRANADA_ART,GRANADA_ARRIVAL} from './granadaPlaces.js';
-import {nativeSpaceBlocked} from './nativePlaceTools.js';
-// A destination’s optional stock does not expand campaign or scholar requirements.
-export function granadaEntryPlan(root,demo=false){if(!granadaAvailable(root,demo))return {ready:false,reason:'genuine-eight-page-ending-required'};try{validateGranada(root?.oasisJourney?.granada,{demo:demo===true});}catch{return {ready:false,reason:'invalid-owned-save'};}return {ready:true,destination:'granada',arrival:structuredClone(GRANADA_ARRIVAL),sourceOnly:true,playerAccepted:false};}
-export function granadaSafePose(map,position,physical){const s=GRANADA_SPACES[map];return Boolean(s&&position&&!nativeSpaceBlocked(s,position.x,position.y)&&!s.people.some(p=>p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.entityTargets)&&!physical.entityTargets.some(p=>p.map===map&&p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.people)&&!physical.people.some(p=>p.map===map&&p.x===position.x&&p.y===position.y));}
-export const granadaRegistrationRequirements=()=>({destination:'granada',ids:GRANADA_IDS,assets:Object.keys(GRANADA_ART),sharedApplied:false,normalPredecessorSatisfied:false,productionMediaMaterialised:false,playerJourneys:0,nativeLanguageAccepted:false,humanAccepted:false});

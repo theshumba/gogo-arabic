@@ -1,5 +1,0 @@
-import {TIMBUKTU_WORDS} from './timbuktuCurriculum.js';
-import {TIMBUKTU_LINES} from './timbuktuLines.js';
-export const timbuktuAudioSources=()=>({...TIMBUKTU_WORDS,...TIMBUKTU_LINES});
-// Caller-supplied local clips only. No production manifest, native recording or network synthesis.
-export function createTimbuktuLocalAudio(clips,AudioClass=globalThis.Audio){let current=null,cancel=null;const stop=()=>{current?.pause();cancel?.();current=null;cancel=null;};return {stop,play(id){stop();if(!clips?.[id]||!AudioClass)return Promise.reject(new Error('This Timbuktu model is not connected.'));return new Promise((resolve,reject)=>{const a=new AudioClass(clips[id]);a.muted=true;a.volume=0;current=a;const finish=error=>{a.onended=null;a.onerror=null;if(current===a){current=null;cancel=null;}error?reject(error):resolve();};cancel=()=>finish(new Error('Playback stopped.'));a.onended=()=>finish();a.onerror=()=>finish(new Error('The Timbuktu model could not play.'));try{Promise.resolve(a.play()).catch(()=>finish(new Error('The Timbuktu model could not play.')));}catch{finish(new Error('The Timbuktu model could not play.'));}});}};}
