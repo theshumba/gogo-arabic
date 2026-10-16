@@ -475,6 +475,4422 @@
      "note": ""
     }
    ]
+  },
+  "downstairs-full.png": {
+   "label": "Home, downstairs · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "majlis carpet",
+     "kind": "rug",
+     "x": 2.5,
+     "y": 3.94,
+     "w": 5.5,
+     "h": 3.62,
+     "note": "flat, walk-on"
+    },
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": "in the doorway"
+    },
+    {
+     "name": "hanging herbs",
+     "kind": "wall detail",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.44,
+     "note": ""
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 0.19,
+     "y": 1.5,
+     "w": 0.94,
+     "h": 2.31,
+     "note": "broom leaning in the corner"
+    },
+    {
+     "name": "hearth",
+     "kind": "hearth",
+     "x": 1.0,
+     "y": 0.88,
+     "w": 3.12,
+     "h": 2.94,
+     "note": "pot and dallah on the slab, fire, wood niche"
+    },
+    {
+     "name": "chimney breast",
+     "kind": "wall",
+     "x": 1.88,
+     "y": 0.12,
+     "w": 1.19,
+     "h": 0.75,
+     "note": "plaster column up into the beam"
+    },
+    {
+     "name": "wall picture",
+     "kind": "wall picture",
+     "x": 9.0,
+     "y": 0.31,
+     "w": 2.0,
+     "h": 1.5,
+     "note": "camel and crescent moon"
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 4.0,
+     "y": 2.0,
+     "w": 2.31,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 4.19,
+     "y": 1.69,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "flour bowl",
+     "kind": "cookware",
+     "x": 5.19,
+     "y": 2.06,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "window",
+     "kind": "window",
+     "x": 5.44,
+     "y": 0.38,
+     "w": 1.5,
+     "h": 1.88,
+     "note": "lattice window, light falls on the floor"
+    },
+    {
+     "name": "stairs from the bedroom",
+     "kind": "stairs",
+     "x": 6.81,
+     "y": 0.0,
+     "w": 1.69,
+     "h": 3.38,
+     "note": "the way up; arrive at (7, 3)"
+    },
+    {
+     "name": "lantern",
+     "kind": "lantern",
+     "x": 8.25,
+     "y": 0.69,
+     "w": 1.12,
+     "h": 1.88,
+     "note": "bracket lantern, glow painted on the floor"
+    },
+    {
+     "name": "flour sack",
+     "kind": "sack",
+     "x": 8.0,
+     "y": 2.5,
+     "w": 1.19,
+     "h": 1.31,
+     "note": ""
+    },
+    {
+     "name": "wall shelf",
+     "kind": "shelf",
+     "x": 3.88,
+     "y": 0.25,
+     "w": 2.25,
+     "h": 1.75,
+     "note": "jars, plates and bowls"
+    },
+    {
+     "name": "water jar and basin",
+     "kind": "water",
+     "x": 9.0,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "majlis seat",
+     "kind": "seat",
+     "x": 0.0,
+     "y": 3.88,
+     "w": 1.38,
+     "h": 4.31,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 4.0,
+     "y": 4.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea tray",
+     "kind": "food",
+     "x": 4.56,
+     "y": 5.0,
+     "w": 1.56,
+     "h": 0.75,
+     "note": "cups of tea and a bowl of dates"
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 2.75,
+     "y": 5.5,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 6.62,
+     "y": 5.5,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 4.5,
+     "y": 4.31,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 4.5,
+     "y": 6.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "sandals",
+     "kind": "detail",
+     "x": 4.12,
+     "y": 7.44,
+     "w": 0.94,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "herb pot",
+     "kind": "plant",
+     "x": 8.06,
+     "y": 6.75,
+     "w": 1.12,
+     "h": 1.44,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jars",
+     "x": 8.81,
+     "y": 6.69,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": "the way out to the village"
+    },
+    {
+     "name": "Umm Amal",
+     "kind": "person",
+     "x": 2.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "cooking at the hearth"
+    }
+   ]
+  },
+  "downstairs-phone.png": {
+   "label": "Home, downstairs · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -88,
+    -24
+   ],
+   "things": [
+    {
+     "name": "majlis carpet",
+     "kind": "rug",
+     "x": 2.5,
+     "y": 3.94,
+     "w": 5.5,
+     "h": 3.62,
+     "note": "flat, walk-on"
+    },
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": "in the doorway"
+    },
+    {
+     "name": "hanging herbs",
+     "kind": "wall detail",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.44,
+     "note": ""
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 0.19,
+     "y": 1.5,
+     "w": 0.94,
+     "h": 2.31,
+     "note": "broom leaning in the corner"
+    },
+    {
+     "name": "hearth",
+     "kind": "hearth",
+     "x": 1.0,
+     "y": 0.88,
+     "w": 3.12,
+     "h": 2.94,
+     "note": "pot and dallah on the slab, fire, wood niche"
+    },
+    {
+     "name": "chimney breast",
+     "kind": "wall",
+     "x": 1.88,
+     "y": 0.12,
+     "w": 1.19,
+     "h": 0.75,
+     "note": "plaster column up into the beam"
+    },
+    {
+     "name": "wall picture",
+     "kind": "wall picture",
+     "x": 9.0,
+     "y": 0.31,
+     "w": 2.0,
+     "h": 1.5,
+     "note": "camel and crescent moon"
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 4.0,
+     "y": 2.0,
+     "w": 2.31,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 4.19,
+     "y": 1.69,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "flour bowl",
+     "kind": "cookware",
+     "x": 5.19,
+     "y": 2.06,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "window",
+     "kind": "window",
+     "x": 5.44,
+     "y": 0.38,
+     "w": 1.5,
+     "h": 1.88,
+     "note": "lattice window, light falls on the floor"
+    },
+    {
+     "name": "stairs from the bedroom",
+     "kind": "stairs",
+     "x": 6.81,
+     "y": 0.0,
+     "w": 1.69,
+     "h": 3.38,
+     "note": "the way up; arrive at (7, 3)"
+    },
+    {
+     "name": "lantern",
+     "kind": "lantern",
+     "x": 8.25,
+     "y": 0.69,
+     "w": 1.12,
+     "h": 1.88,
+     "note": "bracket lantern, glow painted on the floor"
+    },
+    {
+     "name": "flour sack",
+     "kind": "sack",
+     "x": 8.0,
+     "y": 2.5,
+     "w": 1.19,
+     "h": 1.31,
+     "note": ""
+    },
+    {
+     "name": "wall shelf",
+     "kind": "shelf",
+     "x": 3.88,
+     "y": 0.25,
+     "w": 2.25,
+     "h": 1.75,
+     "note": "jars, plates and bowls"
+    },
+    {
+     "name": "water jar and basin",
+     "kind": "water",
+     "x": 9.0,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "majlis seat",
+     "kind": "seat",
+     "x": 0.0,
+     "y": 3.88,
+     "w": 1.38,
+     "h": 4.31,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 4.0,
+     "y": 4.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea tray",
+     "kind": "food",
+     "x": 4.56,
+     "y": 5.0,
+     "w": 1.56,
+     "h": 0.75,
+     "note": "cups of tea and a bowl of dates"
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 2.75,
+     "y": 5.5,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 6.62,
+     "y": 5.5,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 4.5,
+     "y": 4.31,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 4.5,
+     "y": 6.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "sandals",
+     "kind": "detail",
+     "x": 4.12,
+     "y": 7.44,
+     "w": 0.94,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "herb pot",
+     "kind": "plant",
+     "x": 8.06,
+     "y": 6.75,
+     "w": 1.12,
+     "h": 1.44,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jars",
+     "x": 8.81,
+     "y": 6.69,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": "the way out to the village"
+    },
+    {
+     "name": "Umm Amal",
+     "kind": "person",
+     "x": 2.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "cooking at the hearth"
+    }
+   ]
+  },
+  "downstairs-laptop.png": {
+   "label": "Home, downstairs · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -152,
+    -80
+   ],
+   "things": [
+    {
+     "name": "majlis carpet",
+     "kind": "rug",
+     "x": 2.5,
+     "y": 3.94,
+     "w": 5.5,
+     "h": 3.62,
+     "note": "flat, walk-on"
+    },
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": "in the doorway"
+    },
+    {
+     "name": "hanging herbs",
+     "kind": "wall detail",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.44,
+     "note": ""
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 0.19,
+     "y": 1.5,
+     "w": 0.94,
+     "h": 2.31,
+     "note": "broom leaning in the corner"
+    },
+    {
+     "name": "hearth",
+     "kind": "hearth",
+     "x": 1.0,
+     "y": 0.88,
+     "w": 3.12,
+     "h": 2.94,
+     "note": "pot and dallah on the slab, fire, wood niche"
+    },
+    {
+     "name": "chimney breast",
+     "kind": "wall",
+     "x": 1.88,
+     "y": 0.12,
+     "w": 1.19,
+     "h": 0.75,
+     "note": "plaster column up into the beam"
+    },
+    {
+     "name": "wall picture",
+     "kind": "wall picture",
+     "x": 9.0,
+     "y": 0.31,
+     "w": 2.0,
+     "h": 1.5,
+     "note": "camel and crescent moon"
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 4.0,
+     "y": 2.0,
+     "w": 2.31,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 4.19,
+     "y": 1.69,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "flour bowl",
+     "kind": "cookware",
+     "x": 5.19,
+     "y": 2.06,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "window",
+     "kind": "window",
+     "x": 5.44,
+     "y": 0.38,
+     "w": 1.5,
+     "h": 1.88,
+     "note": "lattice window, light falls on the floor"
+    },
+    {
+     "name": "stairs from the bedroom",
+     "kind": "stairs",
+     "x": 6.81,
+     "y": 0.0,
+     "w": 1.69,
+     "h": 3.38,
+     "note": "the way up; arrive at (7, 3)"
+    },
+    {
+     "name": "lantern",
+     "kind": "lantern",
+     "x": 8.25,
+     "y": 0.69,
+     "w": 1.12,
+     "h": 1.88,
+     "note": "bracket lantern, glow painted on the floor"
+    },
+    {
+     "name": "flour sack",
+     "kind": "sack",
+     "x": 8.0,
+     "y": 2.5,
+     "w": 1.19,
+     "h": 1.31,
+     "note": ""
+    },
+    {
+     "name": "wall shelf",
+     "kind": "shelf",
+     "x": 3.88,
+     "y": 0.25,
+     "w": 2.25,
+     "h": 1.75,
+     "note": "jars, plates and bowls"
+    },
+    {
+     "name": "water jar and basin",
+     "kind": "water",
+     "x": 9.0,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "majlis seat",
+     "kind": "seat",
+     "x": 0.0,
+     "y": 3.88,
+     "w": 1.38,
+     "h": 4.31,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 4.0,
+     "y": 4.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea tray",
+     "kind": "food",
+     "x": 4.56,
+     "y": 5.0,
+     "w": 1.56,
+     "h": 0.75,
+     "note": "cups of tea and a bowl of dates"
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 2.75,
+     "y": 5.5,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 6.62,
+     "y": 5.5,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 4.5,
+     "y": 4.31,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 4.5,
+     "y": 6.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "sandals",
+     "kind": "detail",
+     "x": 4.12,
+     "y": 7.44,
+     "w": 0.94,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "herb pot",
+     "kind": "plant",
+     "x": 8.06,
+     "y": 6.75,
+     "w": 1.12,
+     "h": 1.44,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jars",
+     "x": 8.81,
+     "y": 6.69,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": "the way out to the village"
+    },
+    {
+     "name": "Umm Amal",
+     "kind": "person",
+     "x": 2.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "cooking at the hearth"
+    }
+   ]
+  },
+  "downstairs-monitor.png": {
+   "label": "Home, downstairs · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -232,
+    -104
+   ],
+   "things": [
+    {
+     "name": "majlis carpet",
+     "kind": "rug",
+     "x": 2.5,
+     "y": 3.94,
+     "w": 5.5,
+     "h": 3.62,
+     "note": "flat, walk-on"
+    },
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": "in the doorway"
+    },
+    {
+     "name": "hanging herbs",
+     "kind": "wall detail",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.44,
+     "note": ""
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 0.19,
+     "y": 1.5,
+     "w": 0.94,
+     "h": 2.31,
+     "note": "broom leaning in the corner"
+    },
+    {
+     "name": "hearth",
+     "kind": "hearth",
+     "x": 1.0,
+     "y": 0.88,
+     "w": 3.12,
+     "h": 2.94,
+     "note": "pot and dallah on the slab, fire, wood niche"
+    },
+    {
+     "name": "chimney breast",
+     "kind": "wall",
+     "x": 1.88,
+     "y": 0.12,
+     "w": 1.19,
+     "h": 0.75,
+     "note": "plaster column up into the beam"
+    },
+    {
+     "name": "wall picture",
+     "kind": "wall picture",
+     "x": 9.0,
+     "y": 0.31,
+     "w": 2.0,
+     "h": 1.5,
+     "note": "camel and crescent moon"
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 4.0,
+     "y": 2.0,
+     "w": 2.31,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 4.19,
+     "y": 1.69,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "flour bowl",
+     "kind": "cookware",
+     "x": 5.19,
+     "y": 2.06,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "window",
+     "kind": "window",
+     "x": 5.44,
+     "y": 0.38,
+     "w": 1.5,
+     "h": 1.88,
+     "note": "lattice window, light falls on the floor"
+    },
+    {
+     "name": "stairs from the bedroom",
+     "kind": "stairs",
+     "x": 6.81,
+     "y": 0.0,
+     "w": 1.69,
+     "h": 3.38,
+     "note": "the way up; arrive at (7, 3)"
+    },
+    {
+     "name": "lantern",
+     "kind": "lantern",
+     "x": 8.25,
+     "y": 0.69,
+     "w": 1.12,
+     "h": 1.88,
+     "note": "bracket lantern, glow painted on the floor"
+    },
+    {
+     "name": "flour sack",
+     "kind": "sack",
+     "x": 8.0,
+     "y": 2.5,
+     "w": 1.19,
+     "h": 1.31,
+     "note": ""
+    },
+    {
+     "name": "wall shelf",
+     "kind": "shelf",
+     "x": 3.88,
+     "y": 0.25,
+     "w": 2.25,
+     "h": 1.75,
+     "note": "jars, plates and bowls"
+    },
+    {
+     "name": "water jar and basin",
+     "kind": "water",
+     "x": 9.0,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "majlis seat",
+     "kind": "seat",
+     "x": 0.0,
+     "y": 3.88,
+     "w": 1.38,
+     "h": 4.31,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 4.0,
+     "y": 4.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea tray",
+     "kind": "food",
+     "x": 4.56,
+     "y": 5.0,
+     "w": 1.56,
+     "h": 0.75,
+     "note": "cups of tea and a bowl of dates"
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 2.75,
+     "y": 5.5,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 6.62,
+     "y": 5.5,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 4.5,
+     "y": 4.31,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 4.5,
+     "y": 6.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "sandals",
+     "kind": "detail",
+     "x": 4.12,
+     "y": 7.44,
+     "w": 0.94,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "herb pot",
+     "kind": "plant",
+     "x": 8.06,
+     "y": 6.75,
+     "w": 1.12,
+     "h": 1.44,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jars",
+     "x": 8.81,
+     "y": 6.69,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": "the way out to the village"
+    },
+    {
+     "name": "Umm Amal",
+     "kind": "person",
+     "x": 2.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "cooking at the hearth"
+    }
+   ]
+  },
+  "village-corner-full.png": {
+   "label": "The village outside your house · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 30.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "Amal's house",
+     "kind": "building",
+     "x": 1.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "door square (2, 5)"
+    },
+    {
+     "name": "Fatima's bakery",
+     "kind": "building",
+     "x": 9.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "door square (11, 5)"
+    },
+    {
+     "name": "bakery chimney smoke",
+     "kind": "animation",
+     "x": 12.31,
+     "y": -0.31,
+     "w": 0.88,
+     "h": 1.62,
+     "note": "3 frames in the kit sheet"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 10.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "shade over the south of the square"
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3. Canopy draws over people behind it."
+    },
+    {
+     "name": "well",
+     "kind": "well",
+     "x": 11.0,
+     "y": 8.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "stone bench",
+     "kind": "seat",
+     "x": 9.25,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 13.88,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.06,
+     "y": 5.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "painted jar",
+     "kind": "jar",
+     "x": 13.12,
+     "y": 11.88,
+     "w": 0.81,
+     "h": 1.12,
+     "note": "Amphora with handles."
+    },
+    {
+     "name": "basket of dates",
+     "kind": "basket",
+     "x": 14.12,
+     "y": 11.62,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground; solid only if placed alone."
+    },
+    {
+     "name": "Fatima's stall",
+     "kind": "stall",
+     "x": 16.0,
+     "y": 3.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall 3x3 with awning, counter and goods. Whole piece solid. Serve from the front (bottom)."
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 12.5,
+     "y": 5.88,
+     "w": 0.56,
+     "h": 1.06,
+     "note": "Broom, no collision."
+    },
+    {
+     "name": "crate of dates",
+     "kind": "crate",
+     "x": 18.38,
+     "y": 6.12,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 21.0,
+     "y": 4.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 1.06,
+     "y": 5.88,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "storage jar",
+     "kind": "jar",
+     "x": 4.38,
+     "y": 5.94,
+     "w": 0.88,
+     "h": 0.81,
+     "note": "Squat storage jar with lid."
+    },
+    {
+     "name": "laundry line",
+     "kind": "laundry",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Laundry line, 2 frames (0, 1). Posts solid, walk under the cloths."
+    },
+    {
+     "name": "low wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 8.12,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "yard wall"
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 7.19,
+     "y": 11.38,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 8.12,
+     "y": 12.56,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 7.56,
+     "y": 13.06,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "oasis pond",
+     "kind": "water",
+     "x": 0.0,
+     "y": 15.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "water squares ripple in the game"
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 4.38,
+     "y": 14.5,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 14.38,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.12,
+     "y": 3.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 23.0,
+     "y": 2.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 22.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 23.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 24.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 26.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 27.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "sack of feed",
+     "kind": "sack",
+     "x": 22.12,
+     "y": 1.38,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sand ledge",
+     "kind": "ledge",
+     "x": 17.0,
+     "y": 17.25,
+     "w": 4.0,
+     "h": 1.88,
+     "note": "Ledge n squares wide."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 24.0,
+     "y": 9.88,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 19.25,
+     "y": 17.31,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 17.38,
+     "y": 17.44,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 18.38,
+     "y": 17.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 19.88,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 28.12,
+     "y": 13.25,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 6.25,
+     "y": 3.25,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 10.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 26.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 24.06,
+     "y": 15.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 24.12,
+     "y": 15.25,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 24.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 24.12,
+     "y": 17.62,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 29.12,
+     "y": 15.31,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Mum",
+     "kind": "person",
+     "x": 4.0,
+     "y": 10.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "hanging the washing"
+    },
+    {
+     "name": "Fatima",
+     "kind": "person",
+     "x": 15.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "serving at her stall"
+    },
+    {
+     "name": "Yasmin",
+     "kind": "person",
+     "x": 13.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "drawing water at the well"
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 6.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "chasing the hens"
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 25.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "loading the cart, blocks the way out"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 13.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sweeping the bakery step"
+    }
+   ]
+  },
+  "village-corner-phone.png": {
+   "label": "The village outside your house · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    8
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 30.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "Amal's house",
+     "kind": "building",
+     "x": 1.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "door square (2, 5)"
+    },
+    {
+     "name": "Fatima's bakery",
+     "kind": "building",
+     "x": 9.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "door square (11, 5)"
+    },
+    {
+     "name": "bakery chimney smoke",
+     "kind": "animation",
+     "x": 12.31,
+     "y": -0.31,
+     "w": 0.88,
+     "h": 1.62,
+     "note": "3 frames in the kit sheet"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 10.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "shade over the south of the square"
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3. Canopy draws over people behind it."
+    },
+    {
+     "name": "well",
+     "kind": "well",
+     "x": 11.0,
+     "y": 8.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "stone bench",
+     "kind": "seat",
+     "x": 9.25,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 13.88,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.06,
+     "y": 5.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "painted jar",
+     "kind": "jar",
+     "x": 13.12,
+     "y": 11.88,
+     "w": 0.81,
+     "h": 1.12,
+     "note": "Amphora with handles."
+    },
+    {
+     "name": "basket of dates",
+     "kind": "basket",
+     "x": 14.12,
+     "y": 11.62,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground; solid only if placed alone."
+    },
+    {
+     "name": "Fatima's stall",
+     "kind": "stall",
+     "x": 16.0,
+     "y": 3.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall 3x3 with awning, counter and goods. Whole piece solid. Serve from the front (bottom)."
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 12.5,
+     "y": 5.88,
+     "w": 0.56,
+     "h": 1.06,
+     "note": "Broom, no collision."
+    },
+    {
+     "name": "crate of dates",
+     "kind": "crate",
+     "x": 18.38,
+     "y": 6.12,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 21.0,
+     "y": 4.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 1.06,
+     "y": 5.88,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "storage jar",
+     "kind": "jar",
+     "x": 4.38,
+     "y": 5.94,
+     "w": 0.88,
+     "h": 0.81,
+     "note": "Squat storage jar with lid."
+    },
+    {
+     "name": "laundry line",
+     "kind": "laundry",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Laundry line, 2 frames (0, 1). Posts solid, walk under the cloths."
+    },
+    {
+     "name": "low wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 8.12,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "yard wall"
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 7.19,
+     "y": 11.38,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 8.12,
+     "y": 12.56,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 7.56,
+     "y": 13.06,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "oasis pond",
+     "kind": "water",
+     "x": 0.0,
+     "y": 15.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "water squares ripple in the game"
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 4.38,
+     "y": 14.5,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 14.38,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.12,
+     "y": 3.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 23.0,
+     "y": 2.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 22.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 23.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 24.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 26.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 27.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "sack of feed",
+     "kind": "sack",
+     "x": 22.12,
+     "y": 1.38,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sand ledge",
+     "kind": "ledge",
+     "x": 17.0,
+     "y": 17.25,
+     "w": 4.0,
+     "h": 1.88,
+     "note": "Ledge n squares wide."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 24.0,
+     "y": 9.88,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 19.25,
+     "y": 17.31,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 17.38,
+     "y": 17.44,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 18.38,
+     "y": 17.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 19.88,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 28.12,
+     "y": 13.25,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 6.25,
+     "y": 3.25,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 10.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 26.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 24.06,
+     "y": 15.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 24.12,
+     "y": 15.25,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 24.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 24.12,
+     "y": 17.62,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 29.12,
+     "y": 15.31,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Mum",
+     "kind": "person",
+     "x": 4.0,
+     "y": 10.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "hanging the washing"
+    },
+    {
+     "name": "Fatima",
+     "kind": "person",
+     "x": 15.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "serving at her stall"
+    },
+    {
+     "name": "Yasmin",
+     "kind": "person",
+     "x": 13.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "drawing water at the well"
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 6.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "chasing the hens"
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 25.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "loading the cart, blocks the way out"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 13.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sweeping the bakery step"
+    }
+   ]
+  },
+  "village-corner-laptop.png": {
+   "label": "The village outside your house · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 30.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "Amal's house",
+     "kind": "building",
+     "x": 1.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "door square (2, 5)"
+    },
+    {
+     "name": "Fatima's bakery",
+     "kind": "building",
+     "x": 9.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "door square (11, 5)"
+    },
+    {
+     "name": "bakery chimney smoke",
+     "kind": "animation",
+     "x": 12.31,
+     "y": -0.31,
+     "w": 0.88,
+     "h": 1.62,
+     "note": "3 frames in the kit sheet"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 10.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "shade over the south of the square"
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3. Canopy draws over people behind it."
+    },
+    {
+     "name": "well",
+     "kind": "well",
+     "x": 11.0,
+     "y": 8.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "stone bench",
+     "kind": "seat",
+     "x": 9.25,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 13.88,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.06,
+     "y": 5.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "painted jar",
+     "kind": "jar",
+     "x": 13.12,
+     "y": 11.88,
+     "w": 0.81,
+     "h": 1.12,
+     "note": "Amphora with handles."
+    },
+    {
+     "name": "basket of dates",
+     "kind": "basket",
+     "x": 14.12,
+     "y": 11.62,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground; solid only if placed alone."
+    },
+    {
+     "name": "Fatima's stall",
+     "kind": "stall",
+     "x": 16.0,
+     "y": 3.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall 3x3 with awning, counter and goods. Whole piece solid. Serve from the front (bottom)."
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 12.5,
+     "y": 5.88,
+     "w": 0.56,
+     "h": 1.06,
+     "note": "Broom, no collision."
+    },
+    {
+     "name": "crate of dates",
+     "kind": "crate",
+     "x": 18.38,
+     "y": 6.12,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 21.0,
+     "y": 4.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 1.06,
+     "y": 5.88,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "storage jar",
+     "kind": "jar",
+     "x": 4.38,
+     "y": 5.94,
+     "w": 0.88,
+     "h": 0.81,
+     "note": "Squat storage jar with lid."
+    },
+    {
+     "name": "laundry line",
+     "kind": "laundry",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Laundry line, 2 frames (0, 1). Posts solid, walk under the cloths."
+    },
+    {
+     "name": "low wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 8.12,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "yard wall"
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 7.19,
+     "y": 11.38,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 8.12,
+     "y": 12.56,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 7.56,
+     "y": 13.06,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "oasis pond",
+     "kind": "water",
+     "x": 0.0,
+     "y": 15.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "water squares ripple in the game"
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 4.38,
+     "y": 14.5,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 14.38,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.12,
+     "y": 3.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 23.0,
+     "y": 2.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 22.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 23.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 24.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 26.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 27.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "sack of feed",
+     "kind": "sack",
+     "x": 22.12,
+     "y": 1.38,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sand ledge",
+     "kind": "ledge",
+     "x": 17.0,
+     "y": 17.25,
+     "w": 4.0,
+     "h": 1.88,
+     "note": "Ledge n squares wide."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 24.0,
+     "y": 9.88,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 19.25,
+     "y": 17.31,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 17.38,
+     "y": 17.44,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 18.38,
+     "y": 17.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 19.88,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 28.12,
+     "y": 13.25,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 6.25,
+     "y": 3.25,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 10.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 26.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 24.06,
+     "y": 15.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 24.12,
+     "y": 15.25,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 24.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 24.12,
+     "y": 17.62,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 29.12,
+     "y": 15.31,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Mum",
+     "kind": "person",
+     "x": 4.0,
+     "y": 10.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "hanging the washing"
+    },
+    {
+     "name": "Fatima",
+     "kind": "person",
+     "x": 15.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "serving at her stall"
+    },
+    {
+     "name": "Yasmin",
+     "kind": "person",
+     "x": 13.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "drawing water at the well"
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 6.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "chasing the hens"
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 25.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "loading the cart, blocks the way out"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 13.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sweeping the bakery step"
+    }
+   ]
+  },
+  "village-corner-monitor.png": {
+   "label": "The village outside your house · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -80,
+    -24
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 30.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "Amal's house",
+     "kind": "building",
+     "x": 1.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "door square (2, 5)"
+    },
+    {
+     "name": "Fatima's bakery",
+     "kind": "building",
+     "x": 9.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "door square (11, 5)"
+    },
+    {
+     "name": "bakery chimney smoke",
+     "kind": "animation",
+     "x": 12.31,
+     "y": -0.31,
+     "w": 0.88,
+     "h": 1.62,
+     "note": "3 frames in the kit sheet"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 10.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "shade over the south of the square"
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3. Canopy draws over people behind it."
+    },
+    {
+     "name": "well",
+     "kind": "well",
+     "x": 11.0,
+     "y": 8.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "stone bench",
+     "kind": "seat",
+     "x": 9.25,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 13.88,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.06,
+     "y": 5.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "painted jar",
+     "kind": "jar",
+     "x": 13.12,
+     "y": 11.88,
+     "w": 0.81,
+     "h": 1.12,
+     "note": "Amphora with handles."
+    },
+    {
+     "name": "basket of dates",
+     "kind": "basket",
+     "x": 14.12,
+     "y": 11.62,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground; solid only if placed alone."
+    },
+    {
+     "name": "Fatima's stall",
+     "kind": "stall",
+     "x": 16.0,
+     "y": 3.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall 3x3 with awning, counter and goods. Whole piece solid. Serve from the front (bottom)."
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 12.5,
+     "y": 5.88,
+     "w": 0.56,
+     "h": 1.06,
+     "note": "Broom, no collision."
+    },
+    {
+     "name": "crate of dates",
+     "kind": "crate",
+     "x": 18.38,
+     "y": 6.12,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 21.0,
+     "y": 4.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 1.06,
+     "y": 5.88,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "storage jar",
+     "kind": "jar",
+     "x": 4.38,
+     "y": 5.94,
+     "w": 0.88,
+     "h": 0.81,
+     "note": "Squat storage jar with lid."
+    },
+    {
+     "name": "laundry line",
+     "kind": "laundry",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Laundry line, 2 frames (0, 1). Posts solid, walk under the cloths."
+    },
+    {
+     "name": "low wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 8.12,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "yard wall"
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 7.19,
+     "y": 11.38,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 8.12,
+     "y": 12.56,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "hen",
+     "kind": "animal",
+     "x": 7.56,
+     "y": 13.06,
+     "w": 0.69,
+     "h": 0.62,
+     "note": "Hen, 2 frames (0 stand, 1 peck). No face."
+    },
+    {
+     "name": "oasis pond",
+     "kind": "water",
+     "x": 0.0,
+     "y": 15.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "water squares ripple in the game"
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 4.38,
+     "y": 14.5,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 14.38,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.12,
+     "y": 3.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 23.0,
+     "y": 2.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 22.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 23.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 24.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 26.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "palm-frond fence",
+     "kind": "fence",
+     "x": 27.0,
+     "y": 4.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "sack of feed",
+     "kind": "sack",
+     "x": 22.12,
+     "y": 1.38,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sand ledge",
+     "kind": "ledge",
+     "x": 17.0,
+     "y": 17.25,
+     "w": 4.0,
+     "h": 1.88,
+     "note": "Ledge n squares wide."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 24.0,
+     "y": 9.88,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 19.25,
+     "y": 17.31,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock on the ledge",
+     "kind": "rock",
+     "x": 17.38,
+     "y": 17.44,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 18.38,
+     "y": 17.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "tuft on the ledge",
+     "kind": "plant",
+     "x": 19.88,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 28.12,
+     "y": 13.25,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 6.25,
+     "y": 3.25,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 10.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 26.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 24.06,
+     "y": 15.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 24.12,
+     "y": 15.25,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 24.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 24.12,
+     "y": 17.62,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 29.12,
+     "y": 15.31,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Mum",
+     "kind": "person",
+     "x": 4.0,
+     "y": 10.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "hanging the washing"
+    },
+    {
+     "name": "Fatima",
+     "kind": "person",
+     "x": 15.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "serving at her stall"
+    },
+    {
+     "name": "Yasmin",
+     "kind": "person",
+     "x": 13.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "drawing water at the well"
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 6.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "chasing the hens"
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 25.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "loading the cart, blocks the way out"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 13.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sweeping the bakery step"
+    }
+   ]
+  },
+  "bakery-full.png": {
+   "label": "Fatima's bakery · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": "in the doorway"
+    },
+    {
+     "name": "flour sacks",
+     "kind": "sack",
+     "x": 0.12,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 0.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": "jars of oil and grain"
+    },
+    {
+     "name": "crate of dates",
+     "kind": "crate",
+     "x": 2.12,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate of onions",
+     "kind": "crate",
+     "x": 3.25,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate on top",
+     "kind": "crate",
+     "x": 2.5,
+     "y": 1.81,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 0.06,
+     "w": 3.25,
+     "h": 2.25,
+     "note": "loaves, flat bread and a basket of rolls"
+    },
+    {
+     "name": "loaf sign",
+     "kind": "sign",
+     "x": 5.0,
+     "y": 0.31,
+     "w": 2.12,
+     "h": 1.5,
+     "note": "one big loaf, no writing"
+    },
+    {
+     "name": "water jar",
+     "kind": "water",
+     "x": 5.38,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "bread oven",
+     "kind": "oven",
+     "x": 7.12,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": "domed oven with a live fire"
+    },
+    {
+     "name": "baker's peel",
+     "kind": "tool",
+     "x": 10.25,
+     "y": 1.38,
+     "w": 0.81,
+     "h": 2.5,
+     "note": "leaning beside the oven"
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 2.5,
+     "y": 4.62,
+     "w": 5.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 2.75,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 4.75,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 6.62,
+     "y": 4.44,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "rolls in a cane basket"
+    },
+    {
+     "name": "baker's table",
+     "kind": "table",
+     "x": 8.0,
+     "y": 4.44,
+     "w": 2.31,
+     "h": 1.69,
+     "note": "dough, rolling pin and flour"
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": "the way out to the village"
+    },
+    {
+     "name": "Fatima",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting at the counter"
+    }
+   ]
+  },
+  "bakery-phone.png": {
+   "label": "Fatima's bakery · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -88,
+    -32
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": "in the doorway"
+    },
+    {
+     "name": "flour sacks",
+     "kind": "sack",
+     "x": 0.12,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 0.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": "jars of oil and grain"
+    },
+    {
+     "name": "crate of dates",
+     "kind": "crate",
+     "x": 2.12,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate of onions",
+     "kind": "crate",
+     "x": 3.25,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate on top",
+     "kind": "crate",
+     "x": 2.5,
+     "y": 1.81,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 0.06,
+     "w": 3.25,
+     "h": 2.25,
+     "note": "loaves, flat bread and a basket of rolls"
+    },
+    {
+     "name": "loaf sign",
+     "kind": "sign",
+     "x": 5.0,
+     "y": 0.31,
+     "w": 2.12,
+     "h": 1.5,
+     "note": "one big loaf, no writing"
+    },
+    {
+     "name": "water jar",
+     "kind": "water",
+     "x": 5.38,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "bread oven",
+     "kind": "oven",
+     "x": 7.12,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": "domed oven with a live fire"
+    },
+    {
+     "name": "baker's peel",
+     "kind": "tool",
+     "x": 10.25,
+     "y": 1.38,
+     "w": 0.81,
+     "h": 2.5,
+     "note": "leaning beside the oven"
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 2.5,
+     "y": 4.62,
+     "w": 5.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 2.75,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 4.75,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 6.62,
+     "y": 4.44,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "rolls in a cane basket"
+    },
+    {
+     "name": "baker's table",
+     "kind": "table",
+     "x": 8.0,
+     "y": 4.44,
+     "w": 2.31,
+     "h": 1.69,
+     "note": "dough, rolling pin and flour"
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": "the way out to the village"
+    },
+    {
+     "name": "Fatima",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting at the counter"
+    }
+   ]
+  },
+  "bakery-laptop.png": {
+   "label": "Fatima's bakery · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -152,
+    -88
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": "in the doorway"
+    },
+    {
+     "name": "flour sacks",
+     "kind": "sack",
+     "x": 0.12,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 0.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": "jars of oil and grain"
+    },
+    {
+     "name": "crate of dates",
+     "kind": "crate",
+     "x": 2.12,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate of onions",
+     "kind": "crate",
+     "x": 3.25,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate on top",
+     "kind": "crate",
+     "x": 2.5,
+     "y": 1.81,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 0.06,
+     "w": 3.25,
+     "h": 2.25,
+     "note": "loaves, flat bread and a basket of rolls"
+    },
+    {
+     "name": "loaf sign",
+     "kind": "sign",
+     "x": 5.0,
+     "y": 0.31,
+     "w": 2.12,
+     "h": 1.5,
+     "note": "one big loaf, no writing"
+    },
+    {
+     "name": "water jar",
+     "kind": "water",
+     "x": 5.38,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "bread oven",
+     "kind": "oven",
+     "x": 7.12,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": "domed oven with a live fire"
+    },
+    {
+     "name": "baker's peel",
+     "kind": "tool",
+     "x": 10.25,
+     "y": 1.38,
+     "w": 0.81,
+     "h": 2.5,
+     "note": "leaning beside the oven"
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 2.5,
+     "y": 4.62,
+     "w": 5.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 2.75,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 4.75,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 6.62,
+     "y": 4.44,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "rolls in a cane basket"
+    },
+    {
+     "name": "baker's table",
+     "kind": "table",
+     "x": 8.0,
+     "y": 4.44,
+     "w": 2.31,
+     "h": 1.69,
+     "note": "dough, rolling pin and flour"
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": "the way out to the village"
+    },
+    {
+     "name": "Fatima",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting at the counter"
+    }
+   ]
+  },
+  "bakery-monitor.png": {
+   "label": "Fatima's bakery · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -232,
+    -112
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": "in the doorway"
+    },
+    {
+     "name": "flour sacks",
+     "kind": "sack",
+     "x": 0.12,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 0.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": "jars of oil and grain"
+    },
+    {
+     "name": "crate of dates",
+     "kind": "crate",
+     "x": 2.12,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate of onions",
+     "kind": "crate",
+     "x": 3.25,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate on top",
+     "kind": "crate",
+     "x": 2.5,
+     "y": 1.81,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 0.06,
+     "w": 3.25,
+     "h": 2.25,
+     "note": "loaves, flat bread and a basket of rolls"
+    },
+    {
+     "name": "loaf sign",
+     "kind": "sign",
+     "x": 5.0,
+     "y": 0.31,
+     "w": 2.12,
+     "h": 1.5,
+     "note": "one big loaf, no writing"
+    },
+    {
+     "name": "water jar",
+     "kind": "water",
+     "x": 5.38,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "bread oven",
+     "kind": "oven",
+     "x": 7.12,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": "domed oven with a live fire"
+    },
+    {
+     "name": "baker's peel",
+     "kind": "tool",
+     "x": 10.25,
+     "y": 1.38,
+     "w": 0.81,
+     "h": 2.5,
+     "note": "leaning beside the oven"
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 2.5,
+     "y": 4.62,
+     "w": 5.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 2.75,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 4.75,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": "on the counter, never the floor"
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 6.62,
+     "y": 4.44,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "rolls in a cane basket"
+    },
+    {
+     "name": "baker's table",
+     "kind": "table",
+     "x": 8.0,
+     "y": 4.44,
+     "w": 2.31,
+     "h": 1.69,
+     "note": "dough, rolling pin and flour"
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": "the way out to the village"
+    },
+    {
+     "name": "Fatima",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting at the counter"
+    }
+   ]
   }
  }
 }

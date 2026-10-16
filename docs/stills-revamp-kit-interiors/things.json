@@ -1,0 +1,656 @@
+{
+ "screens": {
+  "kit-interiors.png": {
+   "label": "Interior kit: family room, bakery, floors",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "hearth, flame 1",
+     "kind": "hearth",
+     "x": 1.38,
+     "y": 0.88,
+     "w": 3.12,
+     "h": 2.94,
+     "note": "50x47 px; floor line y=43; clay hearth with pot and dallah on the slab, 3 flame frames, wood niche"
+    },
+    {
+     "name": "hearth, flame 2",
+     "kind": "hearth",
+     "x": 6.19,
+     "y": 0.88,
+     "w": 3.12,
+     "h": 2.94,
+     "note": "50x47 px; floor line y=43; clay hearth with pot and dallah on the slab, 3 flame frames, wood niche"
+    },
+    {
+     "name": "hearth, flame 3",
+     "kind": "hearth",
+     "x": 11.0,
+     "y": 0.88,
+     "w": 3.12,
+     "h": 2.94,
+     "note": "50x47 px; floor line y=43; clay hearth with pot and dallah on the slab, 3 flame frames, wood niche"
+    },
+    {
+     "name": "dallah",
+     "kind": "cookware",
+     "x": 15.81,
+     "y": 2.62,
+     "w": 0.88,
+     "h": 1.06,
+     "note": "14x17 px; floor line y=15; "
+    },
+    {
+     "name": "cooking pot",
+     "kind": "cookware",
+     "x": 18.38,
+     "y": 2.75,
+     "w": 1.19,
+     "h": 0.94,
+     "note": "19x15 px; floor line y=13; "
+    },
+    {
+     "name": "water jar and basin",
+     "kind": "water",
+     "x": 21.25,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": "34x34 px; floor line y=30; big jar on a stand with tap, ladle and a stone basin"
+    },
+    {
+     "name": "kitchen counter",
+     "kind": "counter",
+     "x": 1.38,
+     "y": 5.25,
+     "w": 2.31,
+     "h": 1.81,
+     "note": "37x29 px; floor line y=25; prep counter 32x24, items stand on its top face"
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 5.38,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "16x14 px; floor line y=13; "
+    },
+    {
+     "name": "flour bowl",
+     "kind": "food",
+     "x": 8.06,
+     "y": 6.38,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "12x8 px; floor line y=7; "
+    },
+    {
+     "name": "rolling pin",
+     "kind": "tool",
+     "x": 10.5,
+     "y": 6.56,
+     "w": 0.88,
+     "h": 0.31,
+     "note": "14x5 px; floor line y=4; "
+    },
+    {
+     "name": "flour sack",
+     "kind": "sack",
+     "x": 13.06,
+     "y": 5.75,
+     "w": 1.19,
+     "h": 1.31,
+     "note": "19x21 px; floor line y=17; burlap sack 14x16, wheat stamp"
+    },
+    {
+     "name": "flour sack, open",
+     "kind": "sack",
+     "x": 15.94,
+     "y": 6.19,
+     "w": 1.19,
+     "h": 1.12,
+     "note": "19x18 px; floor line y=10; open sack with a heap of flour"
+    },
+    {
+     "name": "sacks pile",
+     "kind": "sack",
+     "x": 18.81,
+     "y": 4.62,
+     "w": 2.12,
+     "h": 2.25,
+     "note": "34x36 px; floor line y=35; three sacks, 26x28"
+    },
+    {
+     "name": "broom",
+     "kind": "tool",
+     "x": 22.62,
+     "y": 4.75,
+     "w": 0.94,
+     "h": 2.31,
+     "note": "15x37 px; floor line y=33; straw broom leaning against the wall"
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 1.38,
+     "y": 8.38,
+     "w": 2.81,
+     "h": 1.81,
+     "note": "45x29 px; floor line y=25; majlis table 40x24, top 14 deep"
+    },
+    {
+     "name": "tray, cups, dates",
+     "kind": "food",
+     "x": 5.88,
+     "y": 9.25,
+     "w": 1.56,
+     "h": 0.75,
+     "note": "25x12 px; floor line y=11; "
+    },
+    {
+     "name": "cushion teal",
+     "kind": "cushion",
+     "x": 9.12,
+     "y": 9.25,
+     "w": 1.31,
+     "h": 0.94,
+     "note": "21x15 px; floor line y=11; walk-on cushion 16x11"
+    },
+    {
+     "name": "cushion rust",
+     "kind": "cushion",
+     "x": 12.12,
+     "y": 9.25,
+     "w": 1.31,
+     "h": 0.94,
+     "note": "21x15 px; floor line y=11; walk-on cushion 16x11"
+    },
+    {
+     "name": "cushion plum",
+     "kind": "cushion",
+     "x": 15.12,
+     "y": 9.25,
+     "w": 1.31,
+     "h": 0.94,
+     "note": "21x15 px; floor line y=11; walk-on cushion 16x11"
+    },
+    {
+     "name": "cushion olive",
+     "kind": "cushion",
+     "x": 18.12,
+     "y": 9.25,
+     "w": 1.31,
+     "h": 0.94,
+     "note": "21x15 px; floor line y=11; walk-on cushion 16x11"
+    },
+    {
+     "name": "majlis seat, back wall",
+     "kind": "seat",
+     "x": 21.12,
+     "y": 8.88,
+     "w": 3.31,
+     "h": 1.31,
+     "note": "53x21 px; floor line y=17; long seat for the back wall, 3 squares"
+    },
+    {
+     "name": "majlis seat, side wall",
+     "kind": "seat",
+     "x": 1.38,
+     "y": 11.5,
+     "w": 1.38,
+     "h": 3.31,
+     "note": "22x53 px; floor line y=49; long seat for a side wall, 3 squares"
+    },
+    {
+     "name": "carpet",
+     "kind": "rug",
+     "x": 4.44,
+     "y": 11.0,
+     "w": 5.5,
+     "h": 3.62,
+     "note": "88x58 px; floor line y=57; flat, walk-on"
+    },
+    {
+     "name": "stairs from the bedroom",
+     "kind": "stairs",
+     "x": 1.38,
+     "y": 16.44,
+     "w": 1.69,
+     "h": 3.38,
+     "note": "27x54 px; floor line y=50; stairs to the bedroom; lane is 16 wide at piece x 3; arrival square is the floor in front"
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.75,
+     "y": 18.5,
+     "w": 1.88,
+     "h": 1.12,
+     "note": "30x18 px; floor line y=17; open south doorway: jambs, worn threshold, daylight; lay the mat on the threshold"
+    },
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 8.31,
+     "y": 18.94,
+     "w": 1.0,
+     "h": 0.69,
+     "note": "16x11 px; floor line y=10; flat; sits on the doorway threshold"
+    },
+    {
+     "name": "sandals",
+     "kind": "detail",
+     "x": 11.0,
+     "y": 19.25,
+     "w": 0.94,
+     "h": 0.56,
+     "note": "15x9 px; floor line y=5; pair left by the door"
+    },
+    {
+     "name": "wall shelf",
+     "kind": "shelf",
+     "x": 13.62,
+     "y": 16.12,
+     "w": 2.25,
+     "h": 1.75,
+     "note": "36x28 px; floor line y=25; two planks: jars, plates, bowls; true scale (jar 7x9)"
+    },
+    {
+     "name": "wall picture",
+     "kind": "wall picture",
+     "x": 17.56,
+     "y": 16.25,
+     "w": 2.0,
+     "h": 1.5,
+     "note": "32x24 px; floor line y=21; 28x20 camel and crescent moon, one clear image"
+    },
+    {
+     "name": "lantern, glow 1",
+     "kind": "lantern",
+     "x": 21.25,
+     "y": 16.69,
+     "w": 1.12,
+     "h": 1.88,
+     "note": "18x30 px; floor line y=22; bracket lantern, 2 glow frames; use lantern_glow() under it"
+    },
+    {
+     "name": "lantern, glow 2",
+     "kind": "lantern",
+     "x": 24.06,
+     "y": 16.69,
+     "w": 1.12,
+     "h": 1.88,
+     "note": "18x30 px; floor line y=22; bracket lantern, 2 glow frames; use lantern_glow() under it"
+    },
+    {
+     "name": "window",
+     "kind": "window",
+     "x": 1.38,
+     "y": 20.62,
+     "w": 1.5,
+     "h": 1.88,
+     "note": "24x30 px; floor line y=27; lattice window with a sill, 20x26"
+    },
+    {
+     "name": "hanging herbs",
+     "kind": "wall detail",
+     "x": 4.56,
+     "y": 21.25,
+     "w": 1.0,
+     "h": 1.44,
+     "note": "16x23 px; floor line y=19; dried herbs tied with twine on a peg"
+    },
+    {
+     "name": "herb pot",
+     "kind": "plant",
+     "x": 7.25,
+     "y": 22.88,
+     "w": 1.12,
+     "h": 1.44,
+     "note": "18x23 px; floor line y=17; a pot of mint by the door or window"
+    },
+    {
+     "name": "storage jars",
+     "kind": "jars",
+     "x": 10.06,
+     "y": 22.81,
+     "w": 2.19,
+     "h": 1.94,
+     "note": "35x31 px; floor line y=18; two big storage jars for flour and grain"
+    },
+    {
+     "name": "counter, 5 long",
+     "kind": "counter",
+     "x": 1.38,
+     "y": 26.94,
+     "w": 5.31,
+     "h": 1.69,
+     "note": "85x27 px; floor line y=22; counter, 1 deep, 5 long"
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 8.38,
+     "y": 27.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": "28x14 px; floor line y=13; tray with two rows of loaves, stands on the counter"
+    },
+    {
+     "name": "oven, fire 1",
+     "kind": "oven",
+     "x": 11.81,
+     "y": 25.5,
+     "w": 3.06,
+     "h": 3.06,
+     "note": "49x49 px; floor line y=45; tannour-style domed oven, 3 fire frames"
+    },
+    {
+     "name": "oven, fire 2",
+     "kind": "oven",
+     "x": 16.56,
+     "y": 25.5,
+     "w": 3.06,
+     "h": 3.06,
+     "note": "49x49 px; floor line y=45; tannour-style domed oven, 3 fire frames"
+    },
+    {
+     "name": "oven, fire 3",
+     "kind": "oven",
+     "x": 21.31,
+     "y": 25.5,
+     "w": 3.06,
+     "h": 3.06,
+     "note": "49x49 px; floor line y=45; tannour-style domed oven, 3 fire frames"
+    },
+    {
+     "name": "wooden peel",
+     "kind": "tool",
+     "x": 26.06,
+     "y": 26.12,
+     "w": 0.81,
+     "h": 2.5,
+     "note": "13x40 px; floor line y=35; wooden peel leaning beside the oven"
+    },
+    {
+     "name": "dough table",
+     "kind": "table",
+     "x": 1.38,
+     "y": 31.88,
+     "w": 2.31,
+     "h": 1.69,
+     "note": "37x27 px; floor line y=23; dough, rolling pin and flour on a floury table"
+    },
+    {
+     "name": "crate of dates",
+     "kind": "crate",
+     "x": 5.38,
+     "y": 32.38,
+     "w": 1.44,
+     "h": 1.19,
+     "note": "23x19 px; floor line y=15; open crate with goods"
+    },
+    {
+     "name": "crate of onions",
+     "kind": "crate",
+     "x": 8.5,
+     "y": 32.38,
+     "w": 1.44,
+     "h": 1.19,
+     "note": "23x19 px; floor line y=15; open crate with goods"
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 11.62,
+     "y": 29.38,
+     "w": 3.25,
+     "h": 2.25,
+     "note": "52x36 px; floor line y=33; wall shelf, 48 wide, loaves and baskets"
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 16.56,
+     "y": 29.88,
+     "w": 2.0,
+     "h": 1.75,
+     "note": "32x28 px; floor line y=25; jars of oil and grain"
+    },
+    {
+     "name": "loaf sign",
+     "kind": "sign",
+     "x": 20.25,
+     "y": 29.88,
+     "w": 2.12,
+     "h": 1.5,
+     "note": "34x24 px; floor line y=21; 30x20: one big loaf and wheat, no text"
+    },
+    {
+     "name": "round loaf",
+     "kind": "food",
+     "x": 24.06,
+     "y": 33.0,
+     "w": 0.56,
+     "h": 0.38,
+     "note": "9x6 px; floor line y=5; "
+    },
+    {
+     "name": "flat bread",
+     "kind": "food",
+     "x": 26.31,
+     "y": 33.06,
+     "w": 0.75,
+     "h": 0.31,
+     "note": "12x5 px; floor line y=4; "
+    },
+    {
+     "name": "long loaf",
+     "kind": "food",
+     "x": 1.38,
+     "y": 35.5,
+     "w": 0.81,
+     "h": 0.38,
+     "note": "13x6 px; floor line y=5; "
+    },
+    {
+     "name": "kitchen shell",
+     "kind": "shell",
+     "x": 1.38,
+     "y": 37.38,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "112x112 px; floor line y=111; whitewash, beam ends, teal tiles, terracotta floor, south wall with a gap"
+    },
+    {
+     "name": "bakery shell",
+     "kind": "shell",
+     "x": 10.06,
+     "y": 37.38,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "112x112 px; floor line y=111; mudbrick wall, stone plinth, packed earth floor, south wall with a gap"
+    }
+   ]
+  },
+  "bakery-preview.png": {
+   "label": "Bakery composed from the kit (preview)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "flour sacks",
+     "kind": "sack",
+     "x": 0.12,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 0.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "crates",
+     "kind": "crate",
+     "x": 2.12,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 3.25,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "crate on top",
+     "kind": "crate",
+     "x": 2.5,
+     "y": 1.81,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 0.06,
+     "w": 3.25,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "loaf sign",
+     "kind": "sign",
+     "x": 5.38,
+     "y": 0.31,
+     "w": 2.12,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "water jar",
+     "kind": "water",
+     "x": 5.38,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "bread oven",
+     "kind": "oven",
+     "x": 7.12,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": ""
+    },
+    {
+     "name": "peel",
+     "kind": "tool",
+     "x": 10.25,
+     "y": 1.38,
+     "w": 0.81,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 2.5,
+     "y": 4.88,
+     "w": 5.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 2.75,
+     "y": 4.75,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 4.75,
+     "y": 4.75,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "bread basket",
+     "kind": "food",
+     "x": 6.62,
+     "y": 4.69,
+     "w": 1.0,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "baker table",
+     "kind": "table",
+     "x": 8.12,
+     "y": 4.44,
+     "w": 2.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.19,
+     "y": 6.88,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "Fatima",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "a customer",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  }
+ }
+}
