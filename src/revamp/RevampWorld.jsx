@@ -8,6 +8,7 @@ import { WordBook, Menu } from './shell/WordBook.jsx';
 import { store } from '../store/store.js';
 import { hearOpeningWord } from '../store/slices/openingSlice.js';
 import { WORDS } from '../data/opening/learning.js';
+import { SoundScape } from './sound/SoundScape.js';
 import './shell/revamp.css';
 
 const SAVE_KEY = 'gogo-revamp:place';
@@ -45,6 +46,8 @@ export default function RevampWorld() {
   const game = useRef(null);
   const bus = useRef(new EventTarget());
   const release = useRef(null);
+  const sound = useRef(null);
+  if (!sound.current) sound.current = new SoundScape();
   const [pages, setPages] = useState(null);
   const [toast, setToast] = useState(null);
   const [place, setPlace] = useState(null);
@@ -63,7 +66,7 @@ export default function RevampWorld() {
       if (!page.wordId) continue;
       const before = store.getState().opening?.words?.[page.wordId]?.heardAt;
       store.dispatch(hearOpeningWord({ id: page.wordId, at: Date.now() }));
-      if (!before) setToast({ text: `${page.word.en} added to your word book · heard`, at: Date.now() });
+      if (!before) { setToast({ text: `${page.word.en} added to your word book · heard`, at: Date.now() }); sound.current.shot('word-added'); }
     }
     setPages(next);
   }, []);
@@ -76,12 +79,12 @@ export default function RevampWorld() {
     requestAnimationFrame(() => scene()?.release());
   }, []);
 
-  const openPanel = useCallback((name) => { scene()?.freeze(); setPanel(name); }, []);
+  const openPanel = useCallback((name) => { scene()?.freeze(); sound.current.shot('book-open'); setPanel(name); }, []);
   const closePanel = useCallback(() => { setPanel(null); requestAnimationFrame(() => scene()?.release()); }, []);
 
   useEffect(() => {
     const onKey = (e) => {
-      if (e.code === 'Escape' && !pages && !panel && anyHeard) openPanel('menu');
+      if (e.code === 'Escape' && !pages && !panel) openPanel('menu');
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -107,17 +110,22 @@ export default function RevampWorld() {
       scene: [],
     });
     game.current.registry.set('places', BUILT_PLACES);
+    game.current.registry.set('sound', sound.current);
     // Development only: lets the automated play-through drive the scene. Never in a build.
     if (import.meta.env.DEV) window.__gogoRevamp = { scene: () => game.current?.scene.getScene('PlaceScene') };
     game.current.scene.add('PlaceScene', PlaceScene, true, { placeId: saved.id, position: saved.position, bus: events, playerRow: 0, reducedMotion });
     return () => {
       Object.entries(listeners).forEach(([type, fn]) => events.removeEventListener(type, fn));
+      sound.current.stopAll();
       game.current?.destroy(true);
       game.current = null;
     };
   }, [open]);
 
-  const menuItems = [anyHeard && { id: 'words', label: 'Word book', ar: 'دَفْتَرُ الْكَلِمَاتِ' }].filter(Boolean);
+  const menuItems = [
+    anyHeard && { id: 'words', label: 'Word book', ar: 'دَفْتَرُ الْكَلِمَاتِ' },
+    { id: 'sound', label: sound.current.muted ? 'Sound: off' : 'Sound: on', ar: '' },
+  ].filter(Boolean);
 
   return (
     <div className="revamp">
@@ -126,7 +134,7 @@ export default function RevampWorld() {
       <Toast toast={toast} />
       {!pages && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady={anyHeard} />}
       {pages && <TextBox pages={pages} onDone={close} />}
-      {panel === 'menu' && <Menu items={menuItems} onPick={(id) => setPanel(id)} onClose={closePanel} />}
+      {panel === 'menu' && <Menu items={menuItems} onPick={(id) => { if (id === 'sound') { sound.current.setMuted(!sound.current.muted); setPanel(null); requestAnimationFrame(() => scene()?.release()); return; } sound.current.shot('page'); setPanel(id); }} onClose={closePanel} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
     </div>
   );

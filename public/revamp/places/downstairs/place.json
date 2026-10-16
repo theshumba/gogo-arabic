@@ -789,5 +789,16 @@
    "y": 127,
    "depth": 140
   }
- ]
+ ],
+ "sounds": [
+  {
+   "name": "fire",
+   "x": 2,
+   "y": 2,
+   "radius": 7,
+   "volume": 1.0
+  }
+ ],
+ "ambience": [],
+ "outdoor": false
 }

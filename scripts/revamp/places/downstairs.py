@@ -118,6 +118,7 @@ def build():
     p.look('door', [(5, 8)], word='bab', text='The door to the village. Your sandals are by the mat.', walkable=True)
 
     # ---- Mum at work, facing the pot
+    p.sound('fire', (2, 2), radius=7)
     p.person('umm', 'umm', 2, 4, 'up', 'Umm Amal', talk=['Stirring the pot. Breakfast will not wait for anyone.'],
              note='cooking at the hearth')
     return p

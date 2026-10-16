@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { NativeGridWalker, GRID_DIRECTIONS } from '../game/systems/NativeGridWalker.js';
 import { SQUARE, zoomFor, viewCentre } from './camera.js';
+import { lightFor, currentHour } from './daylight.js';
 
 // Door timing from docs/FEEL-GAPS.md: sixteen frames at sixty per second for each half.
 export const DOOR_FADE_MS = 1000 * 16 / 60;
@@ -79,6 +80,9 @@ export class PlaceScene extends Phaser.Scene {
     this.fitCamera();
     if (!this.reducedMotion) this.cameras.main.fadeIn(DOOR_FADE_MS, 14, 10, 18);
     this.marker = this.add.graphics().setDepth(1e6);
+    this.createLight(place);
+    this.sound = this.registry.get('sound');
+    this.lastBump = 0;
     this.emit('place', { id: place.id, label: place.label, labelAr: place.labelAr, position: { ...this.walker.position } });
   }
 
@@ -132,6 +136,7 @@ export class PlaceScene extends Phaser.Scene {
 
   // ---------------------------------------------------------------- player
   arrived(position) {
+    this.sound?.shot('step');
     this.emit('moved', { id: this.place.id, position: { ...position } });
     const door = this.doors.get(key(position.x, position.y));
     if (door) this.leave(door);
@@ -141,6 +146,7 @@ export class PlaceScene extends Phaser.Scene {
     if (this.leaving) return;
     this.leaving = true;
     this.walker.path = [];
+    this.sound?.shot(door.kind === 'stairs' ? 'stairs' : 'door-open');
     const go = () => {
       if (!this.registry.get('places')?.includes(door.to)) {
         this.leaving = false;
@@ -195,6 +201,41 @@ export class PlaceScene extends Phaser.Scene {
     }
     this.pendingFace = null;
     this.tapTarget = this.walker.walkTo({ x, y }, this.place.width, this.place.height) ? { x, y } : null;
+  }
+
+  // Light: the whole place is tinted by the hour; lamps, ovens and fires glow when it is dark.
+  createLight(place) {
+    const w = place.width * SQUARE, h = place.height * SQUARE;
+    this.shade = this.add.rectangle(-w, -h, w * 3, h * 3, 0xffffff).setOrigin(0).setDepth(2e6).setBlendMode(Phaser.BlendModes.MULTIPLY);
+    if (!this.textures.exists('glow')) {
+      // A soft warm light that fades to nothing at its edge (no hard disc).
+      const tex = this.textures.createCanvas('glow', 64, 64), ctx = tex.getContext();
+      const grad = ctx.createRadialGradient(32, 32, 0, 32, 32, 32);
+      grad.addColorStop(0, 'rgba(255, 196, 120, 1)'); grad.addColorStop(0.35, 'rgba(255, 170, 90, 0.55)');
+      grad.addColorStop(0.7, 'rgba(255, 150, 70, 0.15)'); grad.addColorStop(1, 'rgba(255, 140, 60, 0)');
+      ctx.fillStyle = grad; ctx.fillRect(0, 0, 64, 64); tex.refresh();
+    }
+    const warm = /lantern|lamp|light|oven|hearth|fire|brazier/i;
+    this.glows = place.objects.filter((o) => warm.test(`${o.kind} ${o.name}`)).map((o) => {
+      const [, , fw, fh] = o.frame;
+      const fire = /oven|hearth|fire|brazier/i.test(`${o.kind} ${o.name}`);
+      const r = fire ? 34 : 26;
+      const g = this.add.image(o.x + fw / 2, o.y + fh * (fire ? 0.7 : 0.35), 'glow').setDisplaySize(r * 2, r * 2)
+        .setDepth(2e6 + 1).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0);
+      return { g, fire, seed: o.x * 31 + o.y };
+    });
+    this.lightClock = 0;
+    this.applyLight(0);
+  }
+
+  applyLight(time) {
+    const { colour, glow } = lightFor(currentHour(), this.place.outdoor);
+    this.shade.setFillStyle(colour, 1);
+    this.shade.setVisible(colour !== 0xffffff);
+    for (const l of this.glows) {
+      const flicker = l.fire && !this.reducedMotion ? 0.85 + 0.15 * Math.sin(time / 90 + l.seed) : 1;
+      l.g.setAlpha(glow * (l.fire ? 0.75 : 0.6) * flicker);
+    }
   }
 
   // Approved still 22: a square on the tapped spot and small dots along the way there.
@@ -257,6 +298,11 @@ export class PlaceScene extends Phaser.Scene {
     }
     this.drawWalker(this.player, this.walker, this.playerRow);
     this.drawMarker();
+    if (this.walker.bumped && this.walker.bumped !== this.lastBump) { this.lastBump = this.walker.bumped; this.sound?.shot('bump'); }
+    this.lightClock += delta;
+    this.applyLight(this.lightClock);
+    const d = this.walker.display;
+    this.sound?.update(this.place, { x: d.x, y: d.y }, currentHour(), delta);
     this.follow();
   }
 

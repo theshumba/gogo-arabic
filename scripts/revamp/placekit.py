@@ -47,6 +47,7 @@ class Place:
         self.solid = set()
         self.start_at = {'x': 0, 'y': 0, 'dir': 'down'}
         self.things = []
+        self.sounds, self.ambience, self.outdoor = [], [], False
 
     # ------------------------------------------------------------------ building
     def paint(self, img, x, y, name=None, kind='ground', note=''):
@@ -104,6 +105,16 @@ class Place:
     def flowing(self, *squares):
         """Water squares that ripple in the game."""
         self.water.extend([list(s) for s in squares])
+
+    def sound(self, name, square, radius=6, volume=1.0):
+        """A looping sound coming from one spot (fire, water, hens): louder as the player gets closer."""
+        self.sounds.append({'name': name, 'x': square[0], 'y': square[1], 'radius': radius, 'volume': volume})
+
+    def background(self, *names, outdoor=None):
+        """Place-wide loops. Outdoor places also get birds by day and insects by night."""
+        self.ambience.extend(names)
+        if outdoor is not None:
+            self.outdoor = outdoor
 
     def start(self, x, y, facing='down'):
         self.start_at = {'x': x, 'y': y, 'dir': facing}
@@ -211,7 +222,8 @@ class Place:
         atlas.save(out / 'objects.png')
         data = {'id': self.id, 'label': self.label, 'labelAr': self.label_ar, 'width': self.w, 'height': self.h, 'squarePx': SQ,
                 'start': self.start_at, 'solid': sorted([list(s) for s in self.solid]), 'doors': self.doors,
-                'looks': self.looks, 'people': self.people, 'water': self.water, 'objects': objects}
+                'looks': self.looks, 'people': self.people, 'water': self.water, 'objects': objects,
+                'sounds': self.sounds, 'ambience': self.ambience, 'outdoor': self.outdoor}
         (out / 'place.json').write_text(json.dumps(data, indent=1, ensure_ascii=False))
 
         # stills: full map, the three screen sizes around the start, then any named moments

@@ -507,5 +507,8 @@
    "y": 101,
    "depth": 126
   }
- ]
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
 }

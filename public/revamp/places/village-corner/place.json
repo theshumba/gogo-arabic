@@ -836,7 +836,12 @@
    "y": 12,
    "dir": "right",
    "name": "Sami",
-   "wander": null,
+   "wander": [
+    5,
+    11,
+    8,
+    13
+   ],
    "talk": []
   },
   {
@@ -1997,5 +2002,30 @@
    "y": 282,
    "depth": 292
   }
- ]
+ ],
+ "sounds": [
+  {
+   "name": "water",
+   "x": 2,
+   "y": 16,
+   "radius": 9,
+   "volume": 1.0
+  },
+  {
+   "name": "water",
+   "x": 7,
+   "y": 16,
+   "radius": 6,
+   "volume": 0.6
+  },
+  {
+   "name": "hens",
+   "x": 7,
+   "y": 12,
+   "radius": 7,
+   "volume": 1.0
+  }
+ ],
+ "ambience": [],
+ "outdoor": true
 }

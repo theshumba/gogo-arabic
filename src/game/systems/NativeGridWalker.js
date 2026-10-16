@@ -13,6 +13,8 @@ export class NativeGridWalker {
     this.heldDirection = null;
     this.bumpMs = 0;
     this.path = [];
+    // Pokémon alternates feet: one stride per square, left then right.
+    this.strides = 0;
   }
   destination(from, direction) {
     const [dx, dy] = GRID_DIRECTIONS[direction];
@@ -23,7 +25,12 @@ export class NativeGridWalker {
     const { x, y } = this.position;
     const destination = this.destination(this.position, direction);
     this.position.dir = direction;
-    if (this.blocked(destination.x, destination.y)) { this.bumpMs = GRID_FEEL.bumpMs; this.path = []; return false; }
+    if (this.blocked(destination.x, destination.y)) {
+      if (this.bumpMs <= 0) { this.bumpMs = GRID_FEEL.bumpMs; this.bumped = (this.bumped || 0) + 1; }
+      this.path = [];
+      return false;
+    }
+    this.strides += 1;
     this.motion = { from: { x, y }, to: { x: destination.x, y: destination.y }, elapsed: 0, kind: destination.kind, running: Boolean(running && destination.kind !== 'jump'), duration: destination.kind === 'jump' ? GRID_FEEL.jumpMs : running ? GRID_FEEL.runMs : GRID_FEEL.stepMs };
     return true;
   }
@@ -63,10 +70,18 @@ export class NativeGridWalker {
     // frame between squares. Collision and arrival still run once per square.
     if (landed && this.motion) this.motion.elapsed = Math.min(dt, this.motion.duration);
   }
+  // Walk frames per direction: 0 standing, 1 and 3 the two strides, 2 standing.
+  // A step shows one stride for its first half, then stands (pokeemerald walk animation);
+  // walking into a wall walks on the spot slowly for 32 frames, both feet once.
   get display() {
-    if (!this.motion) return { x: this.position.x, y: this.position.y, lift: 0, frame: this.bumpMs > 0 ? 1 : 0 };
+    if (!this.motion) {
+      if (this.bumpMs <= 0) return { x: this.position.x, y: this.position.y, lift: 0, frame: 0 };
+      const t = 1 - this.bumpMs / GRID_FEEL.bumpMs;
+      return { x: this.position.x, y: this.position.y, lift: 0, frame: t < 0.25 ? 1 : t < 0.5 ? 0 : t < 0.75 ? 3 : 0 };
+    }
     const ratio = this.motion.elapsed / this.motion.duration;
-    return { x: this.motion.from.x + (this.motion.to.x - this.motion.from.x) * ratio, y: this.motion.from.y + (this.motion.to.y - this.motion.from.y) * ratio, lift: this.motion.kind === 'jump' ? Math.round(Math.sin(Math.PI * ratio) * 6) : 0, frame: Math.floor(ratio * 4) % 4 };
+    const stride = this.strides % 2 ? 1 : 3;
+    return { x: this.motion.from.x + (this.motion.to.x - this.motion.from.x) * ratio, y: this.motion.from.y + (this.motion.to.y - this.motion.from.y) * ratio, lift: this.motion.kind === 'jump' ? Math.round(Math.sin(Math.PI * ratio) * 6) : 0, frame: ratio < 0.5 ? stride : 0 };
   }
   // A tap follows collision-valid orthogonal squares, never a straight line through furniture.
   walkTo(target, width, height, avoid = () => false) {

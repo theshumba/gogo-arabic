@@ -58,3 +58,23 @@ describe('native grid movement', () => {
     expect(occupied.step('down')).toBe(false); expect(occupied.position.y).toBe(0);
   });
 });
+
+describe('NativeGridWalker walk frames (pokeemerald)', () => {
+  const frame = 1000 / 60;
+  it('shows one stride per square and alternates feet', () => {
+    const walker = new NativeGridWalker({ x: 0, y: 0, dir: 'right' }, () => false);
+    const seen = [];
+    for (let i = 0; i < 32; i += 1) { walker.tick(frame, 'right'); seen.push(walker.display.frame); }
+    const strides = seen.filter((f) => f === 1 || f === 3);
+    expect(new Set(strides).size).toBe(2);
+    expect(seen.filter((f, i) => f !== seen[i - 1] && f !== 0).length).toBeLessThanOrEqual(3);
+  });
+  it('walks on the spot against a wall, slowly, and counts the bump once', () => {
+    const walker = new NativeGridWalker({ x: 0, y: 0, dir: 'right' }, () => true);
+    const seen = [];
+    for (let i = 0; i < 31; i += 1) { walker.tick(frame, 'right'); seen.push(walker.display.frame); }
+    expect(walker.bumped).toBe(1);
+    expect(seen).toContain(1); expect(seen).toContain(3);
+    expect(walker.position).toMatchObject({ x: 0, y: 0 });
+  });
+});

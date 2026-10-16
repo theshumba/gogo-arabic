@@ -257,10 +257,14 @@ def build():
     p.block((25, 17), (25, 18), (29, 18))
 
     # ------------------------------------------------------------------ people, each with a reason
+    p.background(outdoor=True)
+    p.sound('water', (2, 16), radius=9)
+    p.sound('water', (7, 16), radius=6, volume=0.6)
+    p.sound('hens', (7, 12), radius=7)
     p.person('umm', 'umm', 4, 11, 'up', 'Mum', note='hanging the washing')
     p.person('fatima', 'fatima', 15, 5, 'right', 'Fatima', note='serving at her stall')
     p.person('yasmin', 'yasmin', 13, 10, 'left', 'Yasmin', note='drawing water at the well')
-    p.person('sami', 'sami', 6, 12, 'right', 'Sami', note='chasing the hens')
+    p.person('sami', 'sami', 6, 12, 'right', 'Sami', wander=[5, 11, 8, 13], note='chasing the hens')
     p.person('omar', 'omar', 25, 16, 'right', 'Omar', note='loading the cart, blocks the way out')
     p.person('maryam', 'maryam', 13, 6, 'left', 'Maryam', note='sweeping the bakery step')
     p.person('tariq', 'tariq', 20, 10, 'right', 'Tariq', note='sitting in the shade, waiting for the coffee')

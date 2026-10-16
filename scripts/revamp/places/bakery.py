@@ -78,6 +78,7 @@ def build():
     p.look('door', [(5, 7)], word='bab', text='The door back to the village.', walkable=True)
 
     # ---- people
+    p.sound('fire', (8, 2), radius=8)
     p.person('fatima', 'fatima', 5, 4, 'down', 'Fatima', talk=['Bread is ready. Take what you need.'], note='behind the counter')
     p.person('customer', 'zahra', 3, 6, 'up', 'Zahra', talk=['I come every morning. Nothing else tastes like this.'],
              note='waiting at the counter')
