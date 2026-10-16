@@ -1,0 +1,33 @@
+@font-face { font-family: 'Pixeloid'; src: url('/assets/fonts/PixeloidSans.ttf') format('truetype'); font-display: block; }
+@font-face { font-family: 'Noto Naskh Arabic'; src: url('/assets/living-world/NotoNaskhArabic.ttf') format('truetype'); font-display: block; }
+
+/* Approved tokens from docs/stills/index.html (29 Sep 2026). A theme change is a token flip. */
+.revamp {
+  --p-parch: #f3ddb2; --p-parch-light: #fff0ce; --p-wood: #4a2920; --p-wood-deep: #241310;
+  --p-ink: #2c1815; --p-ink-muted: #6f5140; --p-gold: #d4a843; --p-gold-dark: #8b5b24;
+  --surface-app: #0e0a12; --surface-panel: var(--p-parch); --surface-frame: var(--p-wood); --surface-frame-deep: var(--p-wood-deep);
+  --ink: var(--p-ink); --ink-muted: var(--p-ink-muted); --ink-on-dark: #fbeed2; --accent-dark: var(--p-gold-dark);
+  --shadow-panel: 0 0 0 3px var(--surface-frame-deep), 6px 6px 0 rgba(31, 15, 11, .45);
+  --font-ui: 'Pixeloid', monospace; --font-ar: 'Noto Naskh Arabic', serif;
+  position: fixed; inset: 0; background: var(--surface-app); overflow: hidden; touch-action: none; user-select: none;
+}
+.revamp-stage { position: absolute; inset: 0; }
+.revamp-stage canvas { image-rendering: pixelated; display: block; }
+
+/* The text box: DS style strip along the bottom, Arabic above English, arrow to continue. */
+.tb { position: absolute; left: 50%; transform: translateX(-50%); bottom: max(16px, env(safe-area-inset-bottom));
+  width: min(960px, calc(100% - 32px)); background: var(--surface-panel); border: 4px solid var(--surface-frame);
+  box-shadow: var(--shadow-panel); padding: 12px 22px 16px; min-height: 112px; cursor: pointer; }
+.tb .who { position: absolute; top: -30px; left: 14px; background: var(--surface-frame); color: var(--ink-on-dark);
+  font: 14px var(--font-ui); padding: 6px 12px 5px; box-shadow: 0 0 0 3px var(--surface-frame-deep); }
+.tb .who .ar { font-family: var(--font-ar); font-size: 18px; margin-left: 8px; }
+.tb .ar-line { font-family: var(--font-ar); font-size: clamp(26px, 4.5vw, 36px); line-height: 1.6; color: var(--ink);
+  direction: rtl; text-align: right; font-weight: 600; }
+.tb .ar-line .w { display: inline-block; opacity: 0; transition: opacity 120ms steps(2); margin-left: .25em; }
+.tb .ar-line .w.on { opacity: 1; }
+.tb .tr { font: 13px var(--font-ui); color: var(--ink-muted); text-align: right; margin-top: -4px; }
+.tb .en-line { font: clamp(14px, 2.4vw, 18px)/1.5 var(--font-ui); color: var(--ink-muted); }
+.tb .more { position: absolute; right: 16px; bottom: 10px; width: 0; height: 0; border-left: 8px solid transparent;
+  border-right: 8px solid transparent; border-top: 11px solid var(--accent-dark); animation: tb-bob 1s steps(4) infinite; }
+@keyframes tb-bob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(4px) } }
+@media (prefers-reduced-motion: reduce) { .tb .more { animation: none; } .tb .ar-line .w { transition: none; } }

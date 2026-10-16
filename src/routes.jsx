@@ -47,6 +47,8 @@ const MemoryMatchGame = lazy(() => import('./components/MiniGames/MemoryMatchGam
 const ReadingExercise = lazy(() => import('./components/Reading/ReadingExercise.jsx'));
 const DemoPractice = lazy(() => import('./components/Demo/DemoPractice.jsx'));
 const OpeningWorld = lazy(() => import('./components/Opening/OpeningWorld.jsx'));
+// The revamp: places rebuilt to the Look Bible (docs/revamp/README.md).
+const RevampWorld = lazy(() => import('./revamp/RevampWorld.jsx'));
 const RootExplorer = lazy(() => import('./components/Roots/RootExplorer.jsx'));
 
 // Disconnected systems — now wired in
@@ -461,6 +463,11 @@ export const router = createBrowserRouter([
   {
     path: '/battle',
     element: <BattleRoute />,
+    errorElement: <RouteErrorBoundary />,
+  },
+  {
+    path: '/play',
+    element: <ErrorBoundary><Suspense fallback={<LoadingScreen />}><RevampWorld /></Suspense></ErrorBoundary>,
     errorElement: <RouteErrorBoundary />,
   },
   {

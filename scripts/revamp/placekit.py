@@ -1,0 +1,219 @@
+"""Place kit: one description of a place becomes both the Stillroom stills and the game data.
+
+A place is composed at native 16 px. Flat things (floor, walls, rugs, paintings) are painted
+into the ground layer. Standing things (furniture, trees, buildings) are separate objects drawn
+in order of their base line, so the player can walk in front of and behind them. People come
+from the shared cast atlas. Solid squares, doors and things to look at are declared next to
+the art they belong to, so collision always matches the drawing.
+
+Outputs for place <id>:
+  public/revamp/places/<id>/ground.png, objects.png, place.json   (the game reads these)
+  docs/stills-revamp/png/<id>-*.png and docs/stills-revamp/things.json   (Stillroom reads these)
+"""
+import json
+from pathlib import Path
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[2]
+SQ = 16
+ZOOM = 4
+PUBLIC = ROOT / 'public/revamp/places'
+STILLS = ROOT / 'docs/stills-revamp'
+CAST_ATLAS = ROOT / 'public/assets/opening/people.png'
+CAST_ROWS = json.loads((ROOT / 'public/assets/opening/placements.json').read_text())['peopleRows']
+DIRS = {'down': 0, 'left': 1, 'right': 2, 'up': 3}
+# Visible squares per screen class (gogo-world-look: phone ~22x11, laptop ~30x19, monitor ~40x22).
+VIEWS = {'phone': (22, 12), 'laptop': (30, 19), 'monitor': (40, 22)}
+
+_cast_sheet = None
+
+
+def cast_frame(cast, direction='down', frame=0):
+    global _cast_sheet
+    if _cast_sheet is None:
+        _cast_sheet = Image.open(CAST_ATLAS).convert('RGBA')
+    row = CAST_ROWS.index(cast)
+    col = DIRS[direction] * 4 + frame
+    return _cast_sheet.crop((col * 16, row * 24, col * 16 + 16, row * 24 + 24))
+
+
+class Place:
+    def __init__(self, pid, label, width, height, void=(14, 10, 18, 255)):
+        self.id, self.label, self.w, self.h = pid, label, width, height
+        self.ground = Image.new('RGBA', (width * SQ, height * SQ), void)
+        self.objects, self.people, self.doors, self.looks, self.water = [], [], [], [], []
+        self.solid = set()
+        self.start_at = {'x': 0, 'y': 0, 'dir': 'down'}
+        self.things = []
+
+    # ------------------------------------------------------------------ building
+    def paint(self, img, x, y, name=None, kind='ground', note=''):
+        """Flat art in the ground layer, never in front of the player."""
+        self.ground.alpha_composite(img.convert('RGBA'), (int(x), int(y)))
+        if name:
+            self._thing(name, kind, x, y, img.width, img.height, note)
+
+    def obj(self, name, kind, img, x, y, solid='base', look=None, depth=None, note=''):
+        """A standing thing. solid='base' blocks the squares under its bottom 16 px;
+        a list of (sx, sy) blocks exactly those squares; None blocks nothing."""
+        img = img.convert('RGBA')
+        x, y = int(x), int(y)
+        base = depth if depth is not None else y + img.height
+        self.objects.append({'name': name, 'kind': kind, 'img': img, 'x': x, 'y': y, 'depth': base})
+        squares = []
+        if solid == 'base':
+            for sx in range(x // SQ, (x + img.width - 1) // SQ + 1):
+                for sy in range(max(0, (y + img.height - SQ) // SQ), (y + img.height - 1) // SQ + 1):
+                    squares.append((sx, sy))
+        elif solid:
+            squares = list(solid)
+        self.solid.update(squares)
+        if look:
+            self.looks.append({'name': name, 'squares': [list(s) for s in squares] or look.get('squares', []), **look})
+        self._thing(name, kind, x, y, img.width, img.height, note)
+        return squares
+
+    def block(self, *squares):
+        self.solid.update(squares)
+
+    def block_rect(self, x0, y0, x1, y1):
+        for sx in range(x0, x1 + 1):
+            for sy in range(y0, y1 + 1):
+                self.solid.add((sx, sy))
+
+    def look(self, name, squares, word=None, text='', **extra):
+        """Something flat to look at (a painting, a window): faced from any neighbouring square."""
+        self.looks.append({'name': name, 'squares': [list(s) for s in squares], 'word': word, 'text': text, **extra})
+
+    def door(self, square, to, at, facing='down', kind='door'):
+        self.doors.append({'x': square[0], 'y': square[1], 'to': to, 'at': {'x': at[0], 'y': at[1], 'dir': facing}, 'kind': kind})
+
+    def person(self, pid, cast, x, y, facing='down', name='', wander=None, talk=None, note=''):
+        self.people.append({'id': pid, 'cast': cast, 'row': CAST_ROWS.index(cast), 'x': x, 'y': y, 'dir': facing,
+                            'name': name, 'wander': wander, 'talk': talk or []})
+        self._thing(name or pid, 'person', x * SQ, y * SQ - 8, 16, 24, note)
+
+    def flowing(self, *squares):
+        """Water squares that ripple in the game."""
+        self.water.extend([list(s) for s in squares])
+
+    def start(self, x, y, facing='down'):
+        self.start_at = {'x': x, 'y': y, 'dir': facing}
+
+    def _thing(self, name, kind, x, y, w, h, note):
+        self.things.append({'name': name, 'kind': kind, 'x': round(x / SQ, 2), 'y': round(y / SQ, 2),
+                            'w': round(w / SQ, 2), 'h': round(h / SQ, 2), 'note': note})
+
+    # ------------------------------------------------------------------ checks
+    def check(self):
+        """Hard rules from the gogo-world-look skill, applied to the data, not the picture."""
+        problems = []
+        taken = set(self.solid)
+        for p in self.people:
+            if (p['x'], p['y']) in taken:
+                problems.append(f"{p['id']} stands on a solid square {(p['x'], p['y'])}")
+            taken.add((p['x'], p['y']))
+        s = (self.start_at['x'], self.start_at['y'])
+        if s in self.solid:
+            problems.append(f'player starts on a solid square {s}')
+        for d in self.doors:
+            if (d['x'], d['y']) in self.solid:
+                problems.append(f"door to {d['to']} is on a solid square")
+        # every door and person must be reachable from the start
+        reach, todo = {s}, [s]
+        while todo:
+            cx, cy = todo.pop()
+            for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
+                if 0 <= nx < self.w and 0 <= ny < self.h and (nx, ny) not in self.solid and (nx, ny) not in reach:
+                    reach.add((nx, ny)); todo.append((nx, ny))
+        for d in self.doors:
+            if (d['x'], d['y']) not in reach:
+                problems.append(f"door to {d['to']} cannot be reached")
+        for p in self.people:
+            if not any((p['x'] + dx, p['y'] + dy) in reach for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+                problems.append(f"nobody can walk up to {p['id']}")
+        if problems:
+            raise SystemExit(f'{self.id}: ' + '; '.join(problems))
+
+    # ------------------------------------------------------------------ rendering
+    def compose(self, player=None):
+        """Whole place at native size, standing things and people sorted by base line."""
+        img = self.ground.copy()
+        draws = [(o['depth'], o['img'], o['x'], o['y']) for o in self.objects]
+        for p in self.people:
+            draws.append((p['y'] * SQ + SQ, cast_frame(p['cast'], p['dir']), p['x'] * SQ, p['y'] * SQ - 8))
+        if player:
+            cast, x, y, facing = player
+            draws.append((y * SQ + SQ, cast_frame(cast, facing), x * SQ, y * SQ - 8))
+        for _, im, x, y in sorted(draws, key=lambda d: d[0]):
+            img.alpha_composite(im, (x, y))
+        return img
+
+    def view(self, img, centre, cols, rows):
+        """Camera crop the way the game does it: centred on a square, clamped to the place."""
+        vw, vh = cols * SQ, rows * SQ
+        canvas = Image.new('RGBA', (vw, vh), (14, 10, 18, 255))
+        cx = centre[0] * SQ + 8 - vw // 2
+        cy = centre[1] * SQ + 8 - vh // 2
+        if img.width <= vw:
+            cx = -(vw - img.width) // 2
+        else:
+            cx = max(0, min(cx, img.width - vw))
+        if img.height <= vh:
+            cy = -(vh - img.height) // 2
+        else:
+            cy = max(0, min(cy, img.height - vh))
+        canvas.alpha_composite(img, (max(0, -cx), max(0, -cy)), (max(0, cx), max(0, cy)))
+        return canvas, (cx, cy)
+
+    # ------------------------------------------------------------------ export
+    def export(self, player_cast='amal', moments=()):
+        """Write the game files and the Stillroom stills. moments: (file_suffix, label, centre, player)."""
+        self.check()
+        out = PUBLIC / self.id
+        out.mkdir(parents=True, exist_ok=True)
+        self.ground.save(out / 'ground.png')
+        # pack standing things into one atlas, one shelf per row of similar height
+        objs = sorted(self.objects, key=lambda o: -o['img'].height)
+        width = max(256, max((o['img'].width for o in objs), default=1))
+        x = y = shelf = 0
+        frames = []
+        for o in objs:
+            if x + o['img'].width > width:
+                x, y, shelf = 0, y + shelf, 0
+            frames.append((o, x, y))
+            x += o['img'].width
+            shelf = max(shelf, o['img'].height)
+        atlas = Image.new('RGBA', (width, max(1, y + shelf)), (0, 0, 0, 0))
+        objects = []
+        for o, fx, fy in frames:
+            atlas.alpha_composite(o['img'], (fx, fy))
+            objects.append({'name': o['name'], 'kind': o['kind'], 'frame': [fx, fy, o['img'].width, o['img'].height],
+                            'x': o['x'], 'y': o['y'], 'depth': o['depth']})
+        atlas.save(out / 'objects.png')
+        data = {'id': self.id, 'label': self.label, 'width': self.w, 'height': self.h, 'squarePx': SQ,
+                'start': self.start_at, 'solid': sorted([list(s) for s in self.solid]), 'doors': self.doors,
+                'looks': self.looks, 'people': self.people, 'water': self.water, 'objects': objects}
+        (out / 'place.json').write_text(json.dumps(data, indent=1, ensure_ascii=False))
+
+        # stills: full map, the three screen sizes around the start, then any named moments
+        (STILLS / 'png').mkdir(parents=True, exist_ok=True)
+        things_file = STILLS / 'things.json'
+        record = json.loads(things_file.read_text()) if things_file.exists() else {'screens': {}}
+        start = (self.start_at['x'], self.start_at['y'])
+        player = (player_cast, start[0], start[1], self.start_at['dir'])
+        full = self.compose(player)
+        shots = [(f'{self.id}-full.png', f'{self.label} · whole place', full, (0, 0))]
+        for name, (cols, rows) in VIEWS.items():
+            im, cam = self.view(full, start, cols, rows)
+            shots.append((f'{self.id}-{name}.png', f'{self.label} · {name}', im, cam))
+        for suffix, label, centre, who in moments:
+            im, cam = self.view(self.compose(who), centre, *VIEWS['laptop'])
+            shots.append((f'{self.id}-{suffix}.png', f'{self.label} · {label}', im, cam))
+        for file, label, im, cam in shots:
+            im.resize((im.width * ZOOM, im.height * ZOOM), Image.NEAREST).save(STILLS / 'png' / file)
+            record['screens'][file] = {'label': label, 'squarePx': SQ, 'zoom': ZOOM,
+                                       'camera': [cam[0], cam[1]],
+                                       'things': self.things}
+        things_file.write_text(json.dumps(record, indent=1, ensure_ascii=False))
+        return [s[0] for s in shots]

@@ -135,7 +135,7 @@ export class OpeningScene extends Phaser.Scene {
       if(command==='freeze'||command==='travel')this.controllerAccess?.reset();
       if(this.worldStreamingBusy&&(command==='close'||command==='freeze')){this.worldStreamingResumeFrozen=command==='freeze';return;}
       if(this.worldStreamingBusy&&command!=='travel')return;
-      if((this.worldEntryPending||this.placeTransition.blocksInput)&&!['close','freeze','travel'].includes(command))return;
+      if((this.worldEntryPending||this.placeTransition?.blocksInput)&&!['close','freeze','travel'].includes(command))return;
       if(command==='profession-depth-guide'){this.frozen=false;this.lastInteraction=null;professionDepthCompletePreviewGuide(this,path,professionDepthCompletePreviewPlayer(store.getState(),{demo:IS_DEMO}).professionDepth);return;}
       if(this.postStoryLoading&&!this.map&&['close','freeze','talk','run','walk'].includes(command))return;
       if (command === 'close') { this.campaignStreamingRefreshFailureStamp=null;this.frozen = false; this.lastInteraction = null; this.refreshFacts(); this.refreshLife(); }
@@ -614,7 +614,7 @@ export class OpeningScene extends Phaser.Scene {
     } else this.enter(target.warp.to, { x: target.warp.x, y: target.warp.y, dir: target.warp.dir });
   }
   tap(x, y) {
-    if (this.frozen || this.worldEntryPending || this.worldStreamingBusy || this.placeTransition.blocksInput || !this.walker || this.walker.motion) return;
+    if (this.frozen || this.worldEntryPending || this.worldStreamingBusy || this.placeTransition?.blocksInput || !this.walker || this.walker.motion) return;
     const target = this.targetAt(x, y);
     const position = this.walker.position;
     const avoidOtherDoors = (tx,ty) => this.map.interactions.some((item) => item.warp && !item.locked && item.id !== target?.id && item.x === tx && item.y === ty);
@@ -638,14 +638,14 @@ export class OpeningScene extends Phaser.Scene {
     }
   }
   talk() {
-    if (this.frozen || this.worldEntryPending || this.worldStreamingBusy || this.placeTransition.blocksInput || !this.walker || this.walker.motion) return;
+    if (this.frozen || this.worldEntryPending || this.worldStreamingBusy || this.placeTransition?.blocksInput || !this.walker || this.walker.motion) return;
     const { x, y, dir } = this.walker.position, [dx, dy] = GRID_DIRECTIONS[dir];
     const target = this.targetAt(x + dx, y + dy);
     if (target) this.interact(target);
   }
   update(_time, delta) {
     const controller=this.controllerAccess?.sample()||{direction:null,talkPressed:false};
-    if(this.worldStreamingBusy||this.worldEntryPending||this.worldStreamingDisposed||this.placeTransition.blocksInput||document.hidden)return;
+    if(this.worldStreamingBusy||this.worldEntryPending||this.worldStreamingDisposed||this.placeTransition?.blocksInput||document.hidden)return;
     if (!this.walker || this.loadFailed || this.postStoryLoading) return;
     this.storyConnectionParty?.tick(delta);
     for (const item of this.map.sprites.filter((p) => p.animated)) this.objectArts.get(item.id)?.setFrame(store.getState().settings.reducedMotion || this.motionQuery.matches ? 0 : this.presentationDisplay({frame:Math.floor(_time / (item.frameMs || 240)) % item.frames}).frame);

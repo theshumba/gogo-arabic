@@ -1,0 +1,480 @@
+{
+ "screens": {
+  "bedroom-full.png": {
+   "label": "Your room · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.38,
+     "y": 1.5,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "writing desk",
+     "kind": "table",
+     "x": 2.88,
+     "y": 2.0,
+     "w": 2.38,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "open book",
+     "kind": "item on desk",
+     "x": 3.38,
+     "y": 2.12,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "ink and pen",
+     "kind": "item on desk",
+     "x": 4.19,
+     "y": 2.0,
+     "w": 0.31,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "candle",
+     "kind": "item on desk",
+     "x": 4.69,
+     "y": 1.94,
+     "w": 0.31,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "stool",
+     "kind": "chair",
+     "x": 3.44,
+     "y": 3.38,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "bed",
+     "kind": "bed",
+     "x": 0.31,
+     "y": 5.0,
+     "w": 1.62,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "bedside drawers",
+     "kind": "drawers",
+     "x": 2.06,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "water jug",
+     "kind": "item on drawers",
+     "x": 2.25,
+     "y": 4.69,
+     "w": 0.44,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "cup",
+     "kind": "item on drawers",
+     "x": 2.69,
+     "y": 5.0,
+     "w": 0.25,
+     "h": 0.25,
+     "note": ""
+    },
+    {
+     "name": "chest",
+     "kind": "chest",
+     "x": 9.0,
+     "y": 4.88,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "potted tree",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 6.31,
+     "w": 0.81,
+     "h": 1.56,
+     "note": ""
+    }
+   ]
+  },
+  "bedroom-phone.png": {
+   "label": "Your room · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -96,
+    -32
+   ],
+   "things": [
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.38,
+     "y": 1.5,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "writing desk",
+     "kind": "table",
+     "x": 2.88,
+     "y": 2.0,
+     "w": 2.38,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "open book",
+     "kind": "item on desk",
+     "x": 3.38,
+     "y": 2.12,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "ink and pen",
+     "kind": "item on desk",
+     "x": 4.19,
+     "y": 2.0,
+     "w": 0.31,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "candle",
+     "kind": "item on desk",
+     "x": 4.69,
+     "y": 1.94,
+     "w": 0.31,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "stool",
+     "kind": "chair",
+     "x": 3.44,
+     "y": 3.38,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "bed",
+     "kind": "bed",
+     "x": 0.31,
+     "y": 5.0,
+     "w": 1.62,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "bedside drawers",
+     "kind": "drawers",
+     "x": 2.06,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "water jug",
+     "kind": "item on drawers",
+     "x": 2.25,
+     "y": 4.69,
+     "w": 0.44,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "cup",
+     "kind": "item on drawers",
+     "x": 2.69,
+     "y": 5.0,
+     "w": 0.25,
+     "h": 0.25,
+     "note": ""
+    },
+    {
+     "name": "chest",
+     "kind": "chest",
+     "x": 9.0,
+     "y": 4.88,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "potted tree",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 6.31,
+     "w": 0.81,
+     "h": 1.56,
+     "note": ""
+    }
+   ]
+  },
+  "bedroom-laptop.png": {
+   "label": "Your room · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -160,
+    -88
+   ],
+   "things": [
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.38,
+     "y": 1.5,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "writing desk",
+     "kind": "table",
+     "x": 2.88,
+     "y": 2.0,
+     "w": 2.38,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "open book",
+     "kind": "item on desk",
+     "x": 3.38,
+     "y": 2.12,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "ink and pen",
+     "kind": "item on desk",
+     "x": 4.19,
+     "y": 2.0,
+     "w": 0.31,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "candle",
+     "kind": "item on desk",
+     "x": 4.69,
+     "y": 1.94,
+     "w": 0.31,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "stool",
+     "kind": "chair",
+     "x": 3.44,
+     "y": 3.38,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "bed",
+     "kind": "bed",
+     "x": 0.31,
+     "y": 5.0,
+     "w": 1.62,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "bedside drawers",
+     "kind": "drawers",
+     "x": 2.06,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "water jug",
+     "kind": "item on drawers",
+     "x": 2.25,
+     "y": 4.69,
+     "w": 0.44,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "cup",
+     "kind": "item on drawers",
+     "x": 2.69,
+     "y": 5.0,
+     "w": 0.25,
+     "h": 0.25,
+     "note": ""
+    },
+    {
+     "name": "chest",
+     "kind": "chest",
+     "x": 9.0,
+     "y": 4.88,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "potted tree",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 6.31,
+     "w": 0.81,
+     "h": 1.56,
+     "note": ""
+    }
+   ]
+  },
+  "bedroom-monitor.png": {
+   "label": "Your room · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -240,
+    -112
+   ],
+   "things": [
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.38,
+     "y": 1.5,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "writing desk",
+     "kind": "table",
+     "x": 2.88,
+     "y": 2.0,
+     "w": 2.38,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "open book",
+     "kind": "item on desk",
+     "x": 3.38,
+     "y": 2.12,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "ink and pen",
+     "kind": "item on desk",
+     "x": 4.19,
+     "y": 2.0,
+     "w": 0.31,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "candle",
+     "kind": "item on desk",
+     "x": 4.69,
+     "y": 1.94,
+     "w": 0.31,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "stool",
+     "kind": "chair",
+     "x": 3.44,
+     "y": 3.38,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "bed",
+     "kind": "bed",
+     "x": 0.31,
+     "y": 5.0,
+     "w": 1.62,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "bedside drawers",
+     "kind": "drawers",
+     "x": 2.06,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "water jug",
+     "kind": "item on drawers",
+     "x": 2.25,
+     "y": 4.69,
+     "w": 0.44,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "cup",
+     "kind": "item on drawers",
+     "x": 2.69,
+     "y": 5.0,
+     "w": 0.25,
+     "h": 0.25,
+     "note": ""
+    },
+    {
+     "name": "chest",
+     "kind": "chest",
+     "x": 9.0,
+     "y": 4.88,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "potted tree",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 6.31,
+     "w": 0.81,
+     "h": 1.56,
+     "note": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,244 @@
+import Phaser from 'phaser';
+import { NativeGridWalker, GRID_DIRECTIONS } from '../game/systems/NativeGridWalker.js';
+import { SQUARE, zoomFor, viewCentre } from './camera.js';
+
+// Door timing from docs/FEEL-GAPS.md: sixteen frames at sixty per second for each half.
+export const DOOR_FADE_MS = 1000 * 16 / 60;
+// People pause between 32 and 128 frames before their next wander step (Platinum, FEEL-GAPS).
+const WANDER_PAUSE_MS = [1000 * 32 / 60, 1000 * 128 / 60];
+const DIRECTION_COLUMN = { down: 0, left: 1, right: 2, up: 3 };
+const VOID = 0x0e0a12;
+const ROOT = `${import.meta.env.BASE_URL}revamp/places/`;
+const CAST = `${import.meta.env.BASE_URL}assets/opening/people.png`;
+
+const key = (x, y) => `${x},${y}`;
+const facingSquare = ({ x, y, dir }) => ({ x: x + GRID_DIRECTIONS[dir][0], y: y + GRID_DIRECTIONS[dir][1] });
+
+/**
+ * Draws any rebuilt place from its place.json and walks the player through it.
+ * The React shell talks to it through `bus` (an EventTarget): the scene sends
+ * 'look', 'talk', 'door-missing' and 'place'; the shell calls freeze() and release().
+ */
+export class PlaceScene extends Phaser.Scene {
+  constructor() { super('PlaceScene'); }
+
+  init(data) {
+    this.placeId = data.placeId;
+    this.arrival = data.position || null;
+    this.bus = data.bus || this.registry.get('bus');
+    this.playerRow = data.playerRow ?? this.registry.get('playerRow') ?? 0;
+    this.reducedMotion = data.reducedMotion ?? this.registry.get('reducedMotion') ?? false;
+    this.registry.set('bus', this.bus);
+    this.registry.set('playerRow', this.playerRow);
+    this.registry.set('reducedMotion', this.reducedMotion);
+    this.frozen = false;
+    this.leaving = false;
+  }
+
+  preload() {
+    const id = this.placeId;
+    if (!this.textures.exists('cast')) this.load.spritesheet('cast', CAST, { frameWidth: 16, frameHeight: 24 });
+    if (!this.cache.json.exists(`place:${id}`)) this.load.json(`place:${id}`, `${ROOT}${id}/place.json`);
+    if (!this.textures.exists(`ground:${id}`)) this.load.image(`ground:${id}`, `${ROOT}${id}/ground.png`);
+    if (!this.textures.exists(`objects:${id}`)) this.load.image(`objects:${id}`, `${ROOT}${id}/objects.png`);
+  }
+
+  create() {
+    const place = this.cache.json.get(`place:${this.placeId}`);
+    this.place = place;
+    this.solid = new Set(place.solid.map(([x, y]) => key(x, y)));
+    this.doors = new Map(place.doors.map((d) => [key(d.x, d.y), d]));
+    this.cameras.main.setBackgroundColor(VOID);
+    this.cameras.main.setRoundPixels(true);
+
+    this.add.image(0, 0, `ground:${place.id}`).setOrigin(0).setDepth(-1e6);
+    const atlas = this.textures.get(`objects:${place.id}`);
+    place.objects.forEach((o, index) => {
+      const frame = `o${index}`;
+      if (!atlas.has(frame)) atlas.add(frame, 0, ...o.frame);
+      this.add.image(o.x, o.y, `objects:${place.id}`, frame).setOrigin(0).setDepth(o.depth);
+    });
+
+    this.people = place.people.map((p) => this.createPerson(p));
+    const start = this.arrival || place.start;
+    this.walker = new NativeGridWalker({ ...start }, (x, y) => this.blocked(x, y, 'player'), (pos) => this.arrived(pos));
+    this.player = this.add.sprite(0, 0, 'cast').setOrigin(0);
+    this.drawWalker(this.player, this.walker, this.playerRow);
+
+    this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SHIFT,SPACE,ENTER,Z');
+    this.input.keyboard.on('keydown', (event) => {
+      if (['Space', 'Enter', 'KeyZ'].includes(event.code)) this.interact();
+    });
+    this.input.on('pointerdown', (pointer) => this.tap(Math.floor(pointer.worldX / SQUARE), Math.floor(pointer.worldY / SQUARE)));
+    this.fit = () => this.fitCamera();
+    this.scale.on('resize', this.fit);
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.scale.off('resize', this.fit));
+    this.fitCamera();
+    if (!this.reducedMotion) this.cameras.main.fadeIn(DOOR_FADE_MS, 14, 10, 18);
+    this.emit('place', { id: place.id, label: place.label, position: { ...this.walker.position } });
+  }
+
+  // ---------------------------------------------------------------- people
+  createPerson(p) {
+    const person = { ...p, sprite: this.add.sprite(0, 0, 'cast').setOrigin(0), pause: this.wanderPause() };
+    person.walker = new NativeGridWalker({ x: p.x, y: p.y, dir: p.dir }, (x, y) => this.blocked(x, y, person));
+    this.drawWalker(person.sprite, person.walker, p.row);
+    return person;
+  }
+
+  wanderPause() { return Phaser.Math.Between(...WANDER_PAUSE_MS); }
+
+  wander(person, delta) {
+    if (!person.wander || person.talking) { person.walker.tick(delta); return; }
+    if (person.walker.motion) { person.walker.tick(delta); return; }
+    person.pause -= delta;
+    if (person.pause > 0) { person.walker.tick(delta); return; }
+    person.pause = this.wanderPause();
+    const [x0, y0, x1, y1] = person.wander;
+    const dirs = Object.keys(GRID_DIRECTIONS);
+    const dir = dirs[Phaser.Math.Between(0, 3)];
+    const next = facingSquare({ ...person.walker.position, dir });
+    if (next.x < x0 || next.x > x1 || next.y < y0 || next.y > y1) { person.walker.position.dir = dir; return; }
+    person.walker.step(dir);
+    person.walker.tick(delta);
+  }
+
+  // ---------------------------------------------------------------- squares
+  occupiedBy(x, y, except) {
+    if (except !== 'player' && this.walker) {
+      const p = this.walker.position, m = this.walker.motion;
+      if ((p.x === x && p.y === y) || (m && m.to.x === x && m.to.y === y)) return 'player';
+    }
+    for (const person of this.people || []) {
+      if (person === except) continue;
+      const p = person.walker.position, m = person.walker.motion;
+      if ((p.x === x && p.y === y) || (m && m.to.x === x && m.to.y === y)) return person;
+    }
+    return null;
+  }
+
+  blocked(x, y, who) {
+    const { width, height } = this.place;
+    if (x < 0 || y < 0 || x >= width || y >= height) return true;
+    if (this.solid.has(key(x, y))) return true;
+    // People never walk onto doors, so nobody stands in a doorway.
+    if (who !== 'player' && this.doors.has(key(x, y))) return true;
+    return Boolean(this.occupiedBy(x, y, who));
+  }
+
+  // ---------------------------------------------------------------- player
+  arrived(position) {
+    this.emit('moved', { id: this.place.id, position: { ...position } });
+    const door = this.doors.get(key(position.x, position.y));
+    if (door) this.leave(door);
+  }
+
+  leave(door) {
+    if (this.leaving) return;
+    this.leaving = true;
+    this.walker.path = [];
+    const go = () => {
+      if (!this.registry.get('places')?.includes(door.to)) {
+        this.leaving = false;
+        this.cameras.main.resetFX();
+        this.emit('door-missing', { to: door.to });
+        return;
+      }
+      this.scene.restart({ placeId: door.to, position: door.at, bus: this.bus });
+    };
+    if (this.reducedMotion) { go(); return; }
+    this.cameras.main.once('camerafadeoutcomplete', go);
+    this.cameras.main.fadeOut(DOOR_FADE_MS, 14, 10, 18);
+  }
+
+  heldDirection() {
+    const k = this.keys;
+    if (k.LEFT.isDown || k.A.isDown) return 'left';
+    if (k.RIGHT.isDown || k.D.isDown) return 'right';
+    if (k.UP.isDown || k.W.isDown) return 'up';
+    if (k.DOWN.isDown || k.S.isDown) return 'down';
+    return null;
+  }
+
+  interact() {
+    if (this.frozen || this.leaving || this.walker.motion) return;
+    const here = this.walker.position, ahead = facingSquare(here);
+    const someone = this.occupiedBy(ahead.x, ahead.y, 'player');
+    if (someone && someone !== 'player') { this.talkTo(someone); return; }
+    const look = this.place.looks.find((l) => l.squares.some(([x, y]) => (x === ahead.x && y === ahead.y) || (l.walkable && x === here.x && y === here.y)));
+    if (look) this.emit('look', look);
+  }
+
+  talkTo(person) {
+    const opposite = { up: 'down', down: 'up', left: 'right', right: 'left' };
+    person.walker.position.dir = opposite[this.walker.position.dir];
+    person.talking = true;
+    this.drawWalker(person.sprite, person.walker, person.row);
+    this.emit('talk', { id: person.id, name: person.name, lines: person.talk, release: () => { person.talking = false; } });
+  }
+
+  // Tap: walk there along open squares. Tapping a person or a thing walks next to it, then faces it and acts.
+  tap(x, y) {
+    if (this.frozen || this.leaving) return;
+    const target = this.occupiedBy(x, y, 'player');
+    const thing = this.place.looks.find((l) => l.squares.some(([sx, sy]) => sx === x && sy === y));
+    if ((target && target !== 'player') || (thing && !thing.walkable) || this.solid.has(key(x, y))) {
+      const sides = Object.entries(GRID_DIRECTIONS).map(([dir, [dx, dy]]) => ({ x: x - dx, y: y - dy, dir }));
+      const best = sides.find((s) => s.x === this.walker.position.x && s.y === this.walker.position.y)
+        || sides.find((s) => !this.blocked(s.x, s.y, 'player') && this.walker.walkTo(s, this.place.width, this.place.height));
+      if (best) this.pendingFace = { ...best, act: Boolean((target && target !== 'player') || thing) };
+      return;
+    }
+    this.pendingFace = null;
+    this.walker.walkTo({ x, y }, this.place.width, this.place.height);
+  }
+
+  // ---------------------------------------------------------------- drawing and camera
+  drawWalker(sprite, walker, row) {
+    const d = walker.display;
+    sprite.setPosition(Math.round(d.x * SQUARE), Math.round(d.y * SQUARE - 8 - d.lift));
+    sprite.setFrame(row * 16 + DIRECTION_COLUMN[walker.position.dir || 'down'] * 4 + d.frame);
+    sprite.setDepth(Math.round(d.y * SQUARE + SQUARE));
+  }
+
+  fitCamera() {
+    const cam = this.cameras.main, { width, height } = this.scale;
+    this.zoom = zoomFor(width, height);
+    cam.setSize(width, height);
+    cam.setZoom(this.zoom);
+    this.follow();
+  }
+
+  follow() {
+    const cam = this.cameras.main, d = this.walker.display;
+    const centre = viewCentre({ x: d.x * SQUARE + 8, y: d.y * SQUARE + 4 },
+      { width: this.place.width * SQUARE, height: this.place.height * SQUARE },
+      { width: cam.width / this.zoom, height: cam.height / this.zoom }, this.zoom);
+    cam.centerOn(centre.x, centre.y);
+  }
+
+  update(_time, delta) {
+    const busy = this.frozen || this.leaving;
+    const direction = busy ? null : this.heldDirection();
+    this.walker.tick(delta, direction, Boolean(this.keys.SHIFT.isDown), () => !this.frozen && !this.leaving);
+    if (this.pendingFace && !this.walker.motion && !this.walker.path.length && !busy) {
+      const { dir, act, x, y } = this.pendingFace;
+      if (this.walker.position.x === x && this.walker.position.y === y) {
+        this.walker.position.dir = dir;
+        this.pendingFace = null;
+        if (act) this.interact();
+      } else this.pendingFace = null;
+    }
+    for (const person of this.people) {
+      if (this.frozen) person.walker.tick(delta); else this.wander(person, delta);
+      this.drawWalker(person.sprite, person.walker, person.row);
+    }
+    this.drawWalker(this.player, this.walker, this.playerRow);
+    this.follow();
+  }
+
+  // ---------------------------------------------------------------- shell link
+  emit(type, detail) { this.bus?.dispatchEvent(new CustomEvent(type, { detail })); }
+  freeze() { this.frozen = true; this.walker.path = []; }
+  release() { this.frozen = false; }
+}
