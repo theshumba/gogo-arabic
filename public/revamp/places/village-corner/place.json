@@ -1032,24 +1032,26 @@
  ],
  "people": [
   {
-   "id": "umm",
-   "cast": "umm",
-   "row": 1,
+   "id": "khadija",
+   "cast": "khadija",
+   "row": 10,
    "x": 4,
    "y": 11,
    "dir": "up",
-   "name": "Mum",
+   "name": "Khadija",
    "wander": null,
-   "talk": []
+   "talk": [
+    "Your mother's washing always dries before mine. She says the wind likes your side of the street."
+   ]
   },
   {
-   "id": "fatima",
-   "cast": "fatima",
-   "row": 2,
+   "id": "noor",
+   "cast": "noor",
+   "row": 6,
    "x": 15,
    "y": 5,
    "dir": "right",
-   "name": "Fatima",
+   "name": "Noor",
    "wander": null,
    "talk": []
   },
@@ -1062,7 +1064,9 @@
    "dir": "left",
    "name": "Yasmin",
    "wander": null,
-   "talk": []
+   "talk": [
+    "The well water is the coldest in the Oasis. My grandmother says it runs under the mountains to get here."
+   ]
   },
   {
    "id": "sami",
@@ -1078,7 +1082,9 @@
     8,
     13
    ],
-   "talk": []
+   "talk": [
+    "The hens keep running away from me! One, two... where did the third one go?"
+   ]
   },
   {
    "id": "omar",
@@ -1089,7 +1095,9 @@
    "dir": "right",
    "name": "Omar",
    "wander": null,
-   "talk": []
+   "talk": [
+    "Careful, the cart is fully loaded. Nobody takes the road north until Shaykh Tariq says they are ready."
+   ]
   },
   {
    "id": "maryam",
@@ -1100,7 +1108,9 @@
    "dir": "left",
    "name": "Maryam",
    "wander": null,
-   "talk": []
+   "talk": [
+    "Fatima wants this step clean before the morning crowd. Mind the flour on your feet!"
+   ]
   },
   {
    "id": "tariq",
@@ -1109,7 +1119,7 @@
    "x": 20,
    "y": 10,
    "dir": "right",
-   "name": "Tariq",
+   "name": "Shaykh Tariq",
    "wander": null,
    "talk": []
   },
@@ -1122,7 +1132,9 @@
    "dir": "left",
    "name": "Ibrahim",
    "wander": null,
-   "talk": []
+   "talk": [
+    "Sit with us one day, Amal. Tariq tells the best stories after the second cup of coffee."
+   ]
   }
  ],
  "water": [

@@ -261,14 +261,20 @@ def build():
     p.sound('water', (2, 16), radius=9)
     p.sound('water', (7, 16), radius=6, volume=0.6)
     p.sound('hens', (7, 12), radius=7)
-    p.person('umm', 'umm', 4, 11, 'up', 'Mum', note='hanging the washing')
-    p.person('fatima', 'fatima', 15, 5, 'right', 'Fatima', note='serving at her stall')
-    p.person('yasmin', 'yasmin', 13, 10, 'left', 'Yasmin', note='drawing water at the well')
-    p.person('sami', 'sami', 6, 12, 'right', 'Sami', wander=[5, 11, 8, 13], note='chasing the hens')
-    p.person('omar', 'omar', 25, 16, 'right', 'Omar', note='loading the cart, blocks the way out')
-    p.person('maryam', 'maryam', 13, 6, 'left', 'Maryam', note='sweeping the bakery step')
-    p.person('tariq', 'tariq', 20, 10, 'right', 'Tariq', note='sitting in the shade, waiting for the coffee')
-    p.person('ibrahim', 'ibrahim', 21, 10, 'left', 'Ibrahim', note='sitting in the shade, talking')
+    p.person('khadija', 'khadija', 4, 11, 'up', 'Khadija', note='hanging the washing',
+             talk=["Your mother's washing always dries before mine. She says the wind likes your side of the street."])
+    p.person('noor', 'noor', 15, 5, 'right', 'Noor', note='selling raisins and bread at the stall')
+    p.person('yasmin', 'yasmin', 13, 10, 'left', 'Yasmin', note='drawing water at the well',
+             talk=['The well water is the coldest in the Oasis. My grandmother says it runs under the mountains to get here.'])
+    p.person('sami', 'sami', 6, 12, 'right', 'Sami', wander=[5, 11, 8, 13], note='chasing the hens',
+             talk=['The hens keep running away from me! One, two... where did the third one go?'])
+    p.person('omar', 'omar', 25, 16, 'right', 'Omar', note='loading the cart, blocks the way out',
+             talk=['Careful, the cart is fully loaded. Nobody takes the road north until Shaykh Tariq says they are ready.'])
+    p.person('maryam', 'maryam', 13, 6, 'left', 'Maryam', note='sweeping the bakery step',
+             talk=['Fatima wants this step clean before the morning crowd. Mind the flour on your feet!'])
+    p.person('tariq', 'tariq', 20, 10, 'right', 'Shaykh Tariq', note='sitting in the shade; he opens the road north')
+    p.person('ibrahim', 'ibrahim', 21, 10, 'left', 'Ibrahim', note='sitting in the shade, talking',
+             talk=['Sit with us one day, Amal. Tariq tells the best stories after the second cup of coffee.'])
 
     # shadows of people fall down and to the right like everything else, then every cast shadow
     # goes onto the ground layer

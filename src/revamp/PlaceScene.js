@@ -279,12 +279,32 @@ export class PlaceScene extends Phaser.Scene {
     this.follow();
   }
 
+  // While a text box is open, the view is the part of the screen above it, so the box
+  // never covers the player or the person they are talking to (Look Bible rule 4).
+  setInset(px) {
+    const next = Math.max(0, px || 0);
+    if (next !== this.inset) this.easeUntil = this.time.now + 250;
+    this.inset = next;
+  }
+
   follow() {
     const cam = this.cameras.main, d = this.walker.display;
     const centre = viewCentre({ x: d.x * SQUARE + 8, y: d.y * SQUARE + 4 },
       { width: this.place.width * SQUARE, height: this.place.height * SQUARE },
       { width: cam.width / this.zoom, height: cam.height / this.zoom }, this.zoom);
-    cam.centerOn(centre.x, centre.y);
+    let cy = centre.y;
+    const inset = (this.inset || 0) / this.zoom;
+    if (inset > 0) {
+      // Fit the player into the strip above the box: the top of the view follows the
+      // player within the place, and the box covers only what lies below it.
+      const full = cam.height / this.zoom, above = full - inset, h = this.place.height * SQUARE, py = d.y * SQUARE + 4;
+      const top = h <= above ? (h - above) / 2 : Math.min(Math.max(py - above / 2, 0), h - above);
+      cy = Math.max(cy, top + full / 2);
+    }
+    // Walking stays locked to the player; only the lift for a text box glides.
+    if (this.easeUntil && this.time.now < this.easeUntil && this.camY != null) cy = this.camY + (cy - this.camY) * 0.25;
+    this.camY = cy;
+    cam.centerOn(centre.x, Math.round(cy * this.zoom) / this.zoom);
   }
 
   update(_time, delta) {

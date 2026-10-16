@@ -34,6 +34,14 @@ function trial(calm) {
   } }];
 }
 
+const NOOR = { who: 'Noor', whoAr: 'نُور' };
+function noor(o) {
+  const f = o.facts || {};
+  if (!f.delivered) return [{ kind: 'line', ...NOOR, en: 'Take your mother her bread first. Then come back and taste my raisins.' }];
+  if (o.words?.zabib?.taughtAt) return [{ kind: 'line', ...NOOR, en: 'Raisins from our own vines, dried on the roof. Your mother buys them every Thursday.' }];
+  return [{ kind: 'lesson', ...NOOR, word: 'zabib', context: 'stall', intro: 'Noor tips a handful of dark, wrinkled fruit into your palm.' }];
+}
+
 function tariq(o) {
   const f = o.facts || {};
   if (f.roadOpen) return [{ kind: 'line', ...TARIQ, en: 'The road is open. Go well, and come home often.' }];
@@ -114,7 +122,7 @@ const STORY = {
   bedroom: { look: { 'writing desk': sign } },
   downstairs: { talk: { umm: mum } },
   bakery: { talk: { fatima } },
-  'village-corner': { talk: { tariq } },
+  'village-corner': { talk: { tariq, noor } },
 };
 
 export function storyFor(type, placeId, key) {

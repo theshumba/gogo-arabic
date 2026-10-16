@@ -37,7 +37,7 @@ function pagesFor(type, detail) {
     if (word) pages.push({ word, wordId: detail.word });
     return pages;
   }
-  if (type === 'talk') return (detail.lines.length ? detail.lines : [{ en: '...' }]).map((line) => ({ who: detail.name, ...line }));
+  if (type === 'talk') return (detail.lines.length ? detail.lines : ['...']).map((line) => ({ who: detail.name, ...(typeof line === 'string' ? { en: line } : line) }));
   if (type === 'door-missing') return [{ en: 'This way is still being rebuilt. Come back soon.' }];
   return [];
 }
@@ -103,6 +103,19 @@ export default function RevampWorld() {
     scene()?.freeze();
     setMoment({ steps: ids.map((id, i) => ({ kind: 'quiz', word: id, counter: `${i + 1} / ${ids.length}`, prompt: undefined })).concat([{ kind: 'line', en: 'Reviewed. These words come back just before you would forget them.' }]), at: Date.now() });
   }, []);
+
+  // Tell the scene how tall the open text box is, so the camera keeps the moment above it.
+  useEffect(() => {
+    const sc = scene();
+    if (!sc?.setInset) return undefined;
+    if (!pages && !moment) { sc.setInset(0); return undefined; }
+    const measure = () => {
+      const box = document.querySelector('.revamp .tb');
+      sc.setInset(box ? window.innerHeight - box.getBoundingClientRect().top + 8 : 0);
+    };
+    const frame = requestAnimationFrame(measure);
+    return () => cancelAnimationFrame(frame);
+  });
 
   const openPanel = useCallback((name) => { scene()?.freeze(); sound.current.shot('book-open'); setPanel(name); }, []);
   const closePanel = useCallback(() => { setPanel(null); requestAnimationFrame(() => scene()?.release()); }, []);

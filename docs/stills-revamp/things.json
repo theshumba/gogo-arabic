@@ -2204,7 +2204,7 @@
      "note": "Small rock, solid."
     },
     {
-     "name": "Mum",
+     "name": "Khadija",
      "kind": "person",
      "x": 4.0,
      "y": 10.5,
@@ -2213,13 +2213,13 @@
      "note": "hanging the washing"
     },
     {
-     "name": "Fatima",
+     "name": "Noor",
      "kind": "person",
      "x": 15.0,
      "y": 4.5,
      "w": 1.0,
      "h": 1.5,
-     "note": "serving at her stall"
+     "note": "selling raisins and bread at the stall"
     },
     {
      "name": "Yasmin",
@@ -2258,13 +2258,13 @@
      "note": "sweeping the bakery step"
     },
     {
-     "name": "Tariq",
+     "name": "Shaykh Tariq",
      "kind": "person",
      "x": 20.0,
      "y": 9.5,
      "w": 1.0,
      "h": 1.5,
-     "note": "sitting in the shade, waiting for the coffee"
+     "note": "sitting in the shade; he opens the road north"
     },
     {
      "name": "Ibrahim",
@@ -2953,7 +2953,7 @@
      "note": "Small rock, solid."
     },
     {
-     "name": "Mum",
+     "name": "Khadija",
      "kind": "person",
      "x": 4.0,
      "y": 10.5,
@@ -2962,13 +2962,13 @@
      "note": "hanging the washing"
     },
     {
-     "name": "Fatima",
+     "name": "Noor",
      "kind": "person",
      "x": 15.0,
      "y": 4.5,
      "w": 1.0,
      "h": 1.5,
-     "note": "serving at her stall"
+     "note": "selling raisins and bread at the stall"
     },
     {
      "name": "Yasmin",
@@ -3007,13 +3007,13 @@
      "note": "sweeping the bakery step"
     },
     {
-     "name": "Tariq",
+     "name": "Shaykh Tariq",
      "kind": "person",
      "x": 20.0,
      "y": 9.5,
      "w": 1.0,
      "h": 1.5,
-     "note": "sitting in the shade, waiting for the coffee"
+     "note": "sitting in the shade; he opens the road north"
     },
     {
      "name": "Ibrahim",
@@ -3702,7 +3702,7 @@
      "note": "Small rock, solid."
     },
     {
-     "name": "Mum",
+     "name": "Khadija",
      "kind": "person",
      "x": 4.0,
      "y": 10.5,
@@ -3711,13 +3711,13 @@
      "note": "hanging the washing"
     },
     {
-     "name": "Fatima",
+     "name": "Noor",
      "kind": "person",
      "x": 15.0,
      "y": 4.5,
      "w": 1.0,
      "h": 1.5,
-     "note": "serving at her stall"
+     "note": "selling raisins and bread at the stall"
     },
     {
      "name": "Yasmin",
@@ -3756,13 +3756,13 @@
      "note": "sweeping the bakery step"
     },
     {
-     "name": "Tariq",
+     "name": "Shaykh Tariq",
      "kind": "person",
      "x": 20.0,
      "y": 9.5,
      "w": 1.0,
      "h": 1.5,
-     "note": "sitting in the shade, waiting for the coffee"
+     "note": "sitting in the shade; he opens the road north"
     },
     {
      "name": "Ibrahim",
@@ -4451,7 +4451,7 @@
      "note": "Small rock, solid."
     },
     {
-     "name": "Mum",
+     "name": "Khadija",
      "kind": "person",
      "x": 4.0,
      "y": 10.5,
@@ -4460,13 +4460,13 @@
      "note": "hanging the washing"
     },
     {
-     "name": "Fatima",
+     "name": "Noor",
      "kind": "person",
      "x": 15.0,
      "y": 4.5,
      "w": 1.0,
      "h": 1.5,
-     "note": "serving at her stall"
+     "note": "selling raisins and bread at the stall"
     },
     {
      "name": "Yasmin",
@@ -4505,13 +4505,13 @@
      "note": "sweeping the bakery step"
     },
     {
-     "name": "Tariq",
+     "name": "Shaykh Tariq",
      "kind": "person",
      "x": 20.0,
      "y": 9.5,
      "w": 1.0,
      "h": 1.5,
-     "note": "sitting in the shade, waiting for the coffee"
+     "note": "sitting in the shade; he opens the road north"
     },
     {
      "name": "Ibrahim",
