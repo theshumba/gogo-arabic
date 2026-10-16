@@ -3,7 +3,7 @@ import { store } from '../../store/store.js';
 import { WORDS, LETTERS, wordModality } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
 import { litWord } from '../../../experiments/five/shared/learning.js';
-import { hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningLetter, recordOpeningExchange } from '../../store/slices/openingSlice.js';
+import { hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningLetter, recordOpeningExchange, answerOpeningTrial } from '../../store/slices/openingSlice.js';
 import { taughtOpeningDistractors } from '../../data/opening/questionChoices.js';
 import { TextBox } from './TextBox.jsx';
 import { playWord, stopWord } from './sound.js';
@@ -38,7 +38,6 @@ function Choice({ step, onDone }) {
   useEffect(() => { if (step.sound) playWord(step.sound, step.ar || ''); return () => stopWord(); }, [step.sound, step.ar]);
   const pick = (option) => {
     if (option.correct === false) { setNote(option.gentle || step.gentle || 'Not quite. Try again.'); return; }
-    option.then?.();
     onDone(option);
   };
   useEffect(() => {
@@ -53,6 +52,7 @@ function Choice({ step, onDone }) {
   });
   return (
     <Box who={step.who} whoAr={step.whoAr} onPlay={step.sound ? () => playWord(step.sound, step.ar || '') : null}>
+      {step.counter && <div className="tb-counter">{step.counter}</div>}
       {step.picture && <img className="tb-picture" src={`${ICONS}word-${step.picture}.png`} alt="" />}
       {step.lit && <div className="tb-word" lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: step.lit }} />}
       {step.ar && !step.lit && <div className="ar-line on" lang="ar">{step.ar}</div>}
@@ -61,6 +61,7 @@ function Choice({ step, onDone }) {
         {options.map((o, i) => (
           <button type="button" key={o.key || o.label} className={`choice${i === focus ? ' on' : ''}${o.ar ? ' is-ar' : ''}`}
             onPointerDown={(e) => { e.stopPropagation(); pick(o); }} onMouseEnter={() => setFocus(i)}>
+            {o.picture && <img className="choice-picture" src={`${ICONS}word-${o.picture}.png`} alt="" />}
             {o.ar ? <span lang="ar">{o.ar}</span> : o.label}
             {o.tr && <small>{o.tr}</small>}
           </button>
@@ -104,6 +105,30 @@ function expand(step) {
         ...step.wrong.map((w) => ({ key: w, ar: PHRASES[w].ar, tr: reader ? undefined : PHRASES[w].tr, correct: false, gentle: step.gentle || `Not that one. Try ${right.ar}.` }))],
       onPick: () => store.dispatch(recordOpeningExchange({ id: step.answer, modality: 'selected', at: Date.now() })) } }];
   }
+  if (step.kind === 'quiz') {
+    // Asked the way it was learned: by reading (picture, pick the word) or by listening
+    // (hear it, pick the picture). In a trial a wrong pick is recorded, never shamed.
+    const id = step.word, word = WORDS[id], modality = s.words?.[id]?.primary || wordModality(s, id);
+    const decoys = shuffled(taughtOpeningDistractors(s, id, modality)).slice(0, 2);
+    const token = crypto.randomUUID();
+    // With nothing to choose between yet, it is practice with support, not recall (Codex's rule).
+    const limited = !decoys.length && !step.trial;
+    const record = (correct) => {
+      const at = Date.now();
+      if (limited) { store.dispatch(answerOpeningWord({ id, modality, correct: true, assisted: true, at, token, context: step.context || 'review' })); return; }
+      if (step.trial) store.dispatch(answerOpeningTrial({ id, correct, assisted: false, at, token, context: 'trial' }));
+      else store.dispatch(answerOpeningWord({ id, modality, correct, assisted: false, at, token, context: step.context || 'review' }));
+    };
+    const read = modality === 'read';
+    const option = (k, correct) => (read
+      ? { key: k, ar: WORDS[k].ar, correct: true, isRight: correct }
+      : { key: k, label: WORDS[k].en, picture: k, correct: true, isRight: correct });
+    return [{ kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: read ? id : undefined, sound: read ? undefined : id, ar: read ? undefined : '',
+      en: limited ? `Learn another word before practising ${word.en} from memory. Hear it once more.` : step.prompt || (read ? 'Which word is this?' : 'Listen. Which is it?'), counter: step.counter,
+      options: [option(id, true), ...decoys.map((d) => option(d, false))],
+      onPick: (o) => record(o.isRight),
+      then: (o) => (o.isRight ? [] : [{ kind: 'line', who: step.who, en: `That one was ${word.en}: ${word.ar}. It will come back in your reviews.` }]) } }];
+  }
   if (step.kind === 'say') return [{ kind: 'page', page: phrasePage(step.who, step.whoAr, step.phrase), sound: step.phrase }];
   if (step.kind === 'line') return [{ kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.en, ar: step.ar } }];
   if (step.kind === 'ask') return [{ kind: 'choice', step: { ...step, keepOrder: true } }];
@@ -130,7 +155,9 @@ export function Moment({ steps, onDone }) {
   if (current.kind === 'page') return <TextBox key={index} pages={pages} onDone={next} />;
   return <Choice key={index} step={current.step} onDone={(option) => {
     current.step.onPick?.(option);
-    const more = current.step.then?.(option) || [];
+    // An option or the step may continue the story with more steps (the trial, a gentle retry).
+    const list = (v) => (Array.isArray(v) ? v : []);
+    const more = [...list(option.then?.()), ...list(current.step.then?.(option))];
     queue.current.splice(index + 1, 0, ...more.flatMap(expand));
     next();
   }} />;

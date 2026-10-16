@@ -1,6 +1,6 @@
 import { store } from '../../store/store.js';
-import { setOpeningProfile, setOpeningFact } from '../../store/slices/openingSlice.js';
-import { LETTERS } from '../../data/opening/learning.js';
+import { setOpeningProfile, setOpeningFact, startOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
+import { LETTERS, WORDS, DISTRICT, openingProgress } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
 
 // The opening's story, kept from Codex's normal play (src/components/Opening/OpeningNormalMoment.jsx)
@@ -9,6 +9,47 @@ import { PHRASES } from '../../../experiments/five/shared/data.js';
 const fact = (id) => ({ kind: 'run', run: () => store.dispatch(setOpeningFact(id)) });
 const MUM = { who: 'Mum', whoAr: 'أُمِّي' };
 const FATIMA = { who: 'Fatima', whoAr: 'فَاطِمَة' };
+const TARIQ = { who: 'Shaykh Tariq', whoAr: 'الشَّيْخ طَارِق' };
+
+// The district trial (approved stills 16 to 18): only words that were taught, each asked the
+// way it was learned, no mistakes, generous time or a calm mode without a timer.
+function trial(calm) {
+  return [{ kind: 'do', run: () => {
+    const words = [...DISTRICT.words].sort(() => Math.random() - 0.5);
+    store.dispatch(leaveOpeningTrial());
+    store.dispatch(startOpeningTrial({ at: Date.now(), token: crypto.randomUUID(), calm, words }));
+    const t = store.getState().opening.trial;
+    if (t?.status !== 'active') return [{ kind: 'line', ...TARIQ, en: 'Not today. Come back when the words are strong.' }];
+    return [
+      ...t.words.map((id, i) => ({ kind: 'quiz', ...TARIQ, word: id, trial: true, counter: `${i + 1} / ${t.words.length}` })),
+      { kind: 'do', run: () => {
+        const done = store.getState().opening.trial;
+        if (done?.status === 'passed') {
+          return [{ kind: 'say', ...TARIQ, phrase: 'tariqTrial' }, { kind: 'line', ...TARIQ, en: 'You know the village now, every word of it. The road north is open to you.' }];
+        }
+        const missed = (done?.missed || []).map((id) => WORDS[id]?.en).filter(Boolean).join(', ');
+        return [{ kind: 'line', ...TARIQ, en: `Not yet, and nothing is lost. ${missed ? `Practise ${missed}, ` : ''}they go into your reviews. When they are strong, come back to me.` }];
+      } },
+    ];
+  } }];
+}
+
+function tariq(o) {
+  const f = o.facts || {};
+  if (f.roadOpen) return [{ kind: 'line', ...TARIQ, en: 'The road is open. Go well, and come home often.' }];
+  if (!f.delivered) return [{ kind: 'line', ...TARIQ, en: 'Your mother is waiting for her bread, child. Duty first, then we talk.' }];
+  const p = openingProgress(o);
+  if (!p.ready) {
+    return [{ kind: 'say', ...TARIQ, phrase: 'tariqTrial' },
+      { kind: 'line', ...TARIQ, en: `You have learned ${p.taught} of the village's ${p.total} words, and ${p.strong} are strong. Learn them all, keep them strong in your reviews, and I will open the road.` }];
+  }
+  return [{ kind: 'say', ...TARIQ, phrase: 'tariqTrial' },
+    { kind: 'ask', ...TARIQ, en: 'You are ready. Take the Oasis trial now?', options: [
+      { key: 'go', label: 'Yes', then: () => trial(false) },
+      { key: 'calm', label: 'Yes, with no timer', then: () => trial(true) },
+      { key: 'later', label: 'Not yet' },
+    ] }];
+}
 
 function sign(o) {
   if (o.profile) return null;
@@ -73,6 +114,7 @@ const STORY = {
   bedroom: { look: { 'writing desk': sign } },
   downstairs: { talk: { umm: mum } },
   bakery: { talk: { fatima } },
+  'village-corner': { talk: { tariq } },
 };
 
 export function storyFor(type, placeId, key) {

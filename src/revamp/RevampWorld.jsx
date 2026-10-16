@@ -9,11 +9,13 @@ import { Moment } from './shell/Moment.jsx';
 import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
 import { hearOpeningWord } from '../store/slices/openingSlice.js';
-import { WORDS } from '../data/opening/learning.js';
+import { WORDS, openingDueWords } from '../data/opening/learning.js';
 import { SoundScape } from './sound/SoundScape.js';
 import './shell/revamp.css';
 
 const SAVE_KEY = 'gogo-revamp:place';
+const SEEN_KEY = 'gogo-revamp:last-seen';
+const AWAY_MS = 6 * 60 * 60 * 1000;
 
 function readPlace() {
   try {
@@ -56,6 +58,8 @@ export default function RevampWorld() {
   const [toast, setToast] = useState(null);
   const [place, setPlace] = useState(null);
   const [panel, setPanel] = useState(null);
+  const [welcome, setWelcome] = useState(null);
+  const due = openingDueWords(store.getState().opening || { words: {} });
   const words = useSyncExternalStore(subscribe, openingWords);
   const anyHeard = Object.keys(words).some((id) => WORDS[id] && words[id]?.heardAt);
 
@@ -91,6 +95,15 @@ export default function RevampWorld() {
     requestAnimationFrame(() => scene()?.release());
   }, []);
 
+  // Review cards (approved still 14): due words, asked the way they were learned.
+  const startReview = useCallback(() => {
+    const ids = openingDueWords(store.getState().opening).slice(0, 10);
+    setPanel(null); setWelcome(null);
+    if (!ids.length) return;
+    scene()?.freeze();
+    setMoment({ steps: ids.map((id, i) => ({ kind: 'quiz', word: id, counter: `${i + 1} / ${ids.length}`, prompt: undefined })).concat([{ kind: 'line', en: 'Reviewed. These words come back just before you would forget them.' }]), at: Date.now() });
+  }, []);
+
   const openPanel = useCallback((name) => { scene()?.freeze(); sound.current.shot('book-open'); setPanel(name); }, []);
   const closePanel = useCallback(() => { setPanel(null); requestAnimationFrame(() => scene()?.release()); }, []);
 
@@ -113,6 +126,13 @@ export default function RevampWorld() {
     };
     Object.entries(listeners).forEach(([type, fn]) => events.addEventListener(type, fn));
     const saved = readPlace();
+    // Welcome back (approved still 15): after a long break, one small panel with what is waiting.
+    try {
+      const last = Number(localStorage.getItem(SEEN_KEY) || 0);
+      const waiting = openingDueWords(store.getState().opening || { words: {} }).length;
+      if (last && Date.now() - last > AWAY_MS && waiting) setWelcome({ waiting });
+      localStorage.setItem(SEEN_KEY, String(Date.now()));
+    } catch { /* first visit or storage blocked */ }
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     game.current = new Phaser.Game({
       type: Phaser.AUTO, parent: mount.current, backgroundColor: '#0e0a12', pixelArt: true, roundPixels: true,
@@ -136,6 +156,7 @@ export default function RevampWorld() {
 
   const menuItems = [
     anyHeard && { id: 'words', label: 'Word book', ar: 'دَفْتَرُ الْكَلِمَاتِ' },
+    due.length > 0 && { id: 'review', label: `Review (${due.length})`, ar: 'مُرَاجَعَة' },
     { id: 'sound', label: sound.current.muted ? 'Sound: off' : 'Sound: on', ar: '' },
   ].filter(Boolean);
 
@@ -146,8 +167,14 @@ export default function RevampWorld() {
       <Toast toast={toast} />
       {!pages && !moment && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady={anyHeard} />}
       {pages && <TextBox pages={pages} onDone={close} />}
+      {welcome && !moment && !pages && (
+        <div className="welcome" role="dialog">
+          <p>Welcome back. {welcome.waiting} {welcome.waiting === 1 ? 'word is' : 'words are'} ready to review.</p>
+          <div className="wb-actions"><button type="button" className="btn btn-dark" onClick={startReview}>Review first</button><button type="button" className="btn" onClick={() => setWelcome(null)}>Carry on</button></div>
+        </div>
+      )}
       {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} />}
-      {panel === 'menu' && <Menu items={menuItems} onPick={(id) => { if (id === 'sound') { sound.current.setMuted(!sound.current.muted); setPanel(null); requestAnimationFrame(() => scene()?.release()); return; } sound.current.shot('page'); setPanel(id); }} onClose={closePanel} />}
+      {panel === 'menu' && <Menu items={menuItems} onPick={(id) => { if (id === 'review') { startReview(); return; } if (id === 'sound') { sound.current.setMuted(!sound.current.muted); setPanel(null); requestAnimationFrame(() => scene()?.release()); return; } sound.current.shot('page'); setPanel(id); }} onClose={closePanel} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
     </div>
   );
