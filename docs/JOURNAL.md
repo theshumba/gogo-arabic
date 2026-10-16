@@ -2937,3 +2937,11 @@ Every interior in the six districts was built with the new Look Bible room shell
 All forty-four stills were inspected by eye and checked automatically so no sacks or jars sit on open floors, no crops or people touch water channels, every canal crossing has a bridge, and all 3,944 object bounds are recorded in `things.json` for Stillroom.
 
 Where the story stands: the 44-still Gemini 4 Argon Oasis set (`docs/stills-v2-argon/`) is built, validated and ready in Stillroom alongside the Look Bible bedroom still, waiting for Melusi's verdict.
+
+### 304. HeartGold becomes a much more complete reference
+
+On 16 October 2026 Melusi shared `ctrl-cheeb-del/pokeheartgold` and said it felt like the most complete game repository he had shown. He asked how new it was and what it meant for Gogo Arabic. GitHub's public API dates this copy to 17 September 2026, with the latest default-branch commit on 15 October; the original pret repository dates to 18 June 2021. The README identifies this as an independent fork built with LLM agents and asks contributors not to send its code upstream.
+
+The inspected source exposes player movement and collision, random looking and walking, camera presets, and the links between maps, scripts, messages and events. Its checked-in report records 99.25 percent of mapped code bytes as clean C/C++, with a separate 100 percent measure that excludes original assembly and other categories. Its matching-ROM claim is documented by the maintainer, not independently rebuilt in this review. This makes it a strong reference for the precise DS feeling Melusi wants, while Gogo still needs its own world, Arabic teaching and original implementation. The DS build also requires separately supplied proprietary compiler and SDK files.
+
+Where the story stands: Melusi has introduced a substantial new reference for assessment. No engine replacement, copied game material, playable change or new art direction has been approved by this conversation.
