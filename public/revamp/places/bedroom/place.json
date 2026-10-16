@@ -1,6 +1,7 @@
 {
  "id": "bedroom",
  "label": "Your room",
+ "labelAr": "غُرْفَتِي",
  "width": 10,
  "height": 8,
  "squarePx": 16,
@@ -202,7 +203,7 @@
    "to": "downstairs",
    "at": {
     "x": 7,
-    "y": 1,
+    "y": 3,
     "dir": "down"
    },
    "kind": "stairs"

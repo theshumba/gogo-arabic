@@ -20,7 +20,7 @@ OX, OY = 80, 32             # where the Look Bible drew the room on its 320x192 
 
 
 def build():
-    p = Place('bedroom', 'Your room', 10, 8)
+    p = Place('bedroom', 'Your room', 10, 8, label_ar='غُرْفَتِي')
 
     # ---- flat layer, drawn exactly as the approved still, then cut to the room
     sc = LB.Scene(B.VOID)
@@ -74,7 +74,7 @@ def build():
 
     # ---- the stairs: the mat leads into the well, the well is the way down
     p.block((9, 3))
-    p.door((8, 3), to='downstairs', at=(7, 1), facing='down', kind='stairs')
+    p.door((8, 3), to='downstairs', at=(7, 3), facing='down', kind='stairs')
     p.start(4, 5, 'up')
     return p
 

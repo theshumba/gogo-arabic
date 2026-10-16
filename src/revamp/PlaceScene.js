@@ -75,7 +75,8 @@ export class PlaceScene extends Phaser.Scene {
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.scale.off('resize', this.fit));
     this.fitCamera();
     if (!this.reducedMotion) this.cameras.main.fadeIn(DOOR_FADE_MS, 14, 10, 18);
-    this.emit('place', { id: place.id, label: place.label, position: { ...this.walker.position } });
+    this.marker = this.add.graphics().setDepth(1e6);
+    this.emit('place', { id: place.id, label: place.label, labelAr: place.labelAr, position: { ...this.walker.position } });
   }
 
   // ---------------------------------------------------------------- people
@@ -186,11 +187,23 @@ export class PlaceScene extends Phaser.Scene {
       const sides = Object.entries(GRID_DIRECTIONS).map(([dir, [dx, dy]]) => ({ x: x - dx, y: y - dy, dir }));
       const best = sides.find((s) => s.x === this.walker.position.x && s.y === this.walker.position.y)
         || sides.find((s) => !this.blocked(s.x, s.y, 'player') && this.walker.walkTo(s, this.place.width, this.place.height));
-      if (best) this.pendingFace = { ...best, act: Boolean((target && target !== 'player') || thing) };
+      if (best) { this.pendingFace = { ...best, act: Boolean((target && target !== 'player') || thing) }; this.tapTarget = { x, y }; }
       return;
     }
     this.pendingFace = null;
-    this.walker.walkTo({ x, y }, this.place.width, this.place.height);
+    this.tapTarget = this.walker.walkTo({ x, y }, this.place.width, this.place.height) ? { x, y } : null;
+  }
+
+  // Approved still 22: a square on the tapped spot and small dots along the way there.
+  drawMarker() {
+    const g = this.marker;
+    g.clear();
+    if (!this.tapTarget || this.frozen) return;
+    if (!this.walker.motion && !this.walker.path.length && !this.pendingFace) { this.tapTarget = null; return; }
+    g.lineStyle(1, 0xfff8e8, 1);
+    g.strokeRect(this.tapTarget.x * SQUARE + 0.5, this.tapTarget.y * SQUARE + 0.5, SQUARE - 1, SQUARE - 1);
+    g.fillStyle(0xfff8e8, 1);
+    for (const step of this.walker.path.slice(0, -1)) g.fillRect(step.x * SQUARE + 7, step.y * SQUARE + 7, 2, 2);
   }
 
   // ---------------------------------------------------------------- drawing and camera
@@ -234,6 +247,7 @@ export class PlaceScene extends Phaser.Scene {
       this.drawWalker(person.sprite, person.walker, person.row);
     }
     this.drawWalker(this.player, this.walker, this.playerRow);
+    this.drawMarker();
     this.follow();
   }
 

@@ -1,8 +1,10 @@
-import { useEffect, useRef, useState, useCallback } from 'react';
+import { useEffect, useRef, useState, useCallback, useSyncExternalStore } from 'react';
 import Phaser from 'phaser';
 import { PlaceScene } from './PlaceScene.js';
 import { BUILT_PLACES, FIRST_PLACE } from './places.js';
 import { TextBox } from './shell/TextBox.jsx';
+import { Toast, PlacePlate, TouchControls } from './shell/Overlays.jsx';
+import { WordBook, Menu } from './shell/WordBook.jsx';
 import { store } from '../store/store.js';
 import { hearOpeningWord } from '../store/slices/openingSlice.js';
 import { WORDS } from '../data/opening/learning.js';
@@ -22,24 +24,33 @@ function writePlace(id, position) {
   try { localStorage.setItem(SAVE_KEY, JSON.stringify({ id, position })); } catch { /* not saved this time */ }
 }
 
-// Turn a look or a conversation into the pages the text box shows.
+// Show the thing, then say the word: the look text first, then the word moment.
 function pagesFor(type, detail) {
   if (type === 'look') {
     const word = detail.word && WORDS[detail.word];
-    if (word) return [{ ar: word.ar, tr: word.tr, en: `${detail.text}`, wordId: detail.word }];
-    return [{ en: detail.text }];
+    const pages = detail.text ? [{ en: detail.text }] : [];
+    if (word) pages.push({ word, wordId: detail.word });
+    return pages;
   }
   if (type === 'talk') return (detail.lines.length ? detail.lines : [{ en: '...' }]).map((line) => ({ who: detail.name, ...line }));
   if (type === 'door-missing') return [{ en: 'This way is still being rebuilt. Come back soon.' }];
   return [];
 }
 
+const subscribe = (fn) => store.subscribe(fn);
+const openingWords = () => store.getState().opening?.words || {};
+
 export default function RevampWorld() {
   const mount = useRef(null);
   const game = useRef(null);
   const bus = useRef(new EventTarget());
-  const [pages, setPages] = useState(null);
   const release = useRef(null);
+  const [pages, setPages] = useState(null);
+  const [toast, setToast] = useState(null);
+  const [place, setPlace] = useState(null);
+  const [panel, setPanel] = useState(null);
+  const words = useSyncExternalStore(subscribe, openingWords);
+  const anyHeard = Object.keys(words).some((id) => WORDS[id] && words[id]?.heardAt);
 
   const scene = () => game.current?.scene.getScene('PlaceScene');
 
@@ -48,7 +59,12 @@ export default function RevampWorld() {
     if (!next.length) return;
     scene()?.freeze();
     release.current = detail.release || null;
-    for (const page of next) if (page.wordId) store.dispatch(hearOpeningWord({ id: page.wordId, at: Date.now() }));
+    for (const page of next) {
+      if (!page.wordId) continue;
+      const before = store.getState().opening?.words?.[page.wordId]?.heardAt;
+      store.dispatch(hearOpeningWord({ id: page.wordId, at: Date.now() }));
+      if (!before) setToast({ text: `${page.word.en} added to your word book · heard`, at: Date.now() });
+    }
     setPages(next);
   }, []);
 
@@ -60,13 +76,24 @@ export default function RevampWorld() {
     requestAnimationFrame(() => scene()?.release());
   }, []);
 
+  const openPanel = useCallback((name) => { scene()?.freeze(); setPanel(name); }, []);
+  const closePanel = useCallback(() => { setPanel(null); requestAnimationFrame(() => scene()?.release()); }, []);
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.code === 'Escape' && !pages && !panel && anyHeard) openPanel('menu');
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [pages, panel, anyHeard, openPanel]);
+
   useEffect(() => {
     const events = bus.current;
     const listeners = {
       look: (e) => open('look', e.detail),
       talk: (e) => open('talk', e.detail),
       'door-missing': (e) => open('door-missing', e.detail),
-      place: (e) => writePlace(e.detail.id, e.detail.position),
+      place: (e) => { writePlace(e.detail.id, e.detail.position); setPlace({ label: e.detail.label, labelAr: e.detail.labelAr, at: Date.now() }); },
       moved: (e) => writePlace(e.detail.id, e.detail.position),
     };
     Object.entries(listeners).forEach(([type, fn]) => events.addEventListener(type, fn));
@@ -88,10 +115,17 @@ export default function RevampWorld() {
     };
   }, [open]);
 
+  const menuItems = [anyHeard && { id: 'words', label: 'Word book', ar: 'دَفْتَرُ الْكَلِمَاتِ' }].filter(Boolean);
+
   return (
     <div className="revamp">
       <div className="revamp-stage" ref={mount} />
+      <PlacePlate place={place} />
+      <Toast toast={toast} />
+      {!pages && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady={anyHeard} />}
       {pages && <TextBox pages={pages} onDone={close} />}
+      {panel === 'menu' && <Menu items={menuItems} onPick={(id) => setPanel(id)} onClose={closePanel} />}
+      {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
     </div>
   );
 }

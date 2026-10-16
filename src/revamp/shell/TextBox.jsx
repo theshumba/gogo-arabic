@@ -1,9 +1,27 @@
 import { useEffect, useState, useCallback } from 'react';
+import { splitFirstLetter } from './letters.js';
+import { playWord, stopWord } from './sound.js';
 
 // Text speed from docs/FEEL-GAPS.md: Platinum offers 8, 4 or 1 frames per letter; the game
 // uses the fast setting. Arabic appears word by word (never letter by letter), 8 frames per word.
 const LETTER_MS = 1000 * 1 / 60;
 const ARABIC_WORD_MS = 1000 * 8 / 60;
+
+// A word moment: the word large in the middle, its first letter lit, sound first.
+function WordPage({ page }) {
+  const { first, rest, name } = splitFirstLetter(page.word.ar);
+  useEffect(() => { playWord(page.wordId, page.word.ar); return () => stopWord(); }, [page.wordId, page.word.ar]);
+  return (
+    <>
+      <div className="tb-word" lang="ar" dir="rtl"><span className="first">{first}</span>{rest}</div>
+      <div className="tb-word-line">
+        {`"${page.word.tr}"`} · {page.word.en}{name ? <> · it starts with the letter {name}</> : null}
+      </div>
+      <button type="button" className="tb-play" aria-label="Hear the word"
+        onPointerDown={(e) => { e.stopPropagation(); playWord(page.wordId, page.word.ar); }} />
+    </>
+  );
+}
 
 export function TextBox({ pages, onDone }) {
   const [index, setIndex] = useState(0);
@@ -12,7 +30,7 @@ export function TextBox({ pages, onDone }) {
   const arWords = page.ar ? page.ar.split(/\s+/) : [];
   const en = page.en || '';
   const reduced = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const total = arWords.length + en.length;
+  const total = page.word ? 0 : arWords.length + en.length;
   const finished = reduced || shown >= total;
 
   useEffect(() => { setShown(0); }, [index, pages]);
@@ -32,22 +50,28 @@ export function TextBox({ pages, onDone }) {
   useEffect(() => {
     const onKey = (event) => {
       if (['Space', 'Enter', 'KeyZ', 'Escape', 'KeyX'].includes(event.code)) { event.preventDefault(); advance(); }
+      if (event.code === 'KeyR' && page.word) playWord(page.wordId, page.word.ar);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [advance]);
+  }, [advance, page]);
 
   const enShown = reduced ? en : en.slice(0, Math.max(0, shown - arWords.length));
   return (
-    <div className="tb" role="dialog" aria-live="polite" onPointerDown={(e) => { e.stopPropagation(); advance(); }}>
+    <div className={`tb${page.word ? ' tb-is-word' : ''}`} role="dialog" aria-live="polite"
+      onPointerDown={(e) => { e.stopPropagation(); advance(); }}>
       {page.who && <div className="who">{page.who}{page.whoAr && <span className="ar">{page.whoAr}</span>}</div>}
-      {arWords.length > 0 && (
-        <div className="ar-line" lang="ar">
-          {arWords.map((w, i) => <span key={i} className={`w${reduced || i < shown ? ' on' : ''}`}>{w}</span>)}
-        </div>
+      {page.word ? <WordPage page={page} /> : (
+        <>
+          {arWords.length > 0 && (
+            <div className="ar-line" lang="ar">
+              {arWords.map((w, i) => <span key={i} className={`w${reduced || i < shown ? ' on' : ''}`}>{w}</span>)}
+            </div>
+          )}
+          {page.tr && (reduced || shown >= arWords.length) && <div className="tr">{page.tr}</div>}
+          {en && <div className="en-line">{enShown}</div>}
+        </>
       )}
-      {page.tr && (reduced || shown >= arWords.length) && <div className="tr">{page.tr}</div>}
-      {en && <div className="en-line">{enShown}</div>}
       {finished && <div className="more" aria-hidden="true" />}
     </div>
   );

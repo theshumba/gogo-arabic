@@ -10,6 +10,7 @@ Outputs for place <id>:
   public/revamp/places/<id>/ground.png, objects.png, place.json   (the game reads these)
   docs/stills-revamp/png/<id>-*.png and docs/stills-revamp/things.json   (Stillroom reads these)
 """
+import fcntl
 import json
 from pathlib import Path
 from PIL import Image
@@ -38,8 +39,9 @@ def cast_frame(cast, direction='down', frame=0):
 
 
 class Place:
-    def __init__(self, pid, label, width, height, void=(14, 10, 18, 255)):
+    def __init__(self, pid, label, width, height, void=(14, 10, 18, 255), label_ar=None):
         self.id, self.label, self.w, self.h = pid, label, width, height
+        self.label_ar = label_ar
         self.ground = Image.new('RGBA', (width * SQ, height * SQ), void)
         self.objects, self.people, self.doors, self.looks, self.water = [], [], [], [], []
         self.solid = set()
@@ -191,7 +193,7 @@ class Place:
             objects.append({'name': o['name'], 'kind': o['kind'], 'frame': [fx, fy, o['img'].width, o['img'].height],
                             'x': o['x'], 'y': o['y'], 'depth': o['depth']})
         atlas.save(out / 'objects.png')
-        data = {'id': self.id, 'label': self.label, 'width': self.w, 'height': self.h, 'squarePx': SQ,
+        data = {'id': self.id, 'label': self.label, 'labelAr': self.label_ar, 'width': self.w, 'height': self.h, 'squarePx': SQ,
                 'start': self.start_at, 'solid': sorted([list(s) for s in self.solid]), 'doors': self.doors,
                 'looks': self.looks, 'people': self.people, 'water': self.water, 'objects': objects}
         (out / 'place.json').write_text(json.dumps(data, indent=1, ensure_ascii=False))
@@ -199,7 +201,6 @@ class Place:
         # stills: full map, the three screen sizes around the start, then any named moments
         (STILLS / 'png').mkdir(parents=True, exist_ok=True)
         things_file = STILLS / 'things.json'
-        record = json.loads(things_file.read_text()) if things_file.exists() else {'screens': {}}
         start = (self.start_at['x'], self.start_at['y'])
         player = (player_cast, start[0], start[1], self.start_at['dir'])
         full = self.compose(player)
@@ -212,8 +213,12 @@ class Place:
             shots.append((f'{self.id}-{suffix}.png', f'{self.label} · {label}', im, cam))
         for file, label, im, cam in shots:
             im.resize((im.width * ZOOM, im.height * ZOOM), Image.NEAREST).save(STILLS / 'png' / file)
-            record['screens'][file] = {'label': label, 'squarePx': SQ, 'zoom': ZOOM,
-                                       'camera': [cam[0], cam[1]],
-                                       'things': self.things}
-        things_file.write_text(json.dumps(record, indent=1, ensure_ascii=False))
+        # Several builders may export at once: lock the shared Stillroom record while updating it.
+        with open(STILLS / '.things.lock', 'w') as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            record = json.loads(things_file.read_text()) if things_file.exists() else {'screens': {}}
+            for file, label, im, cam in shots:
+                record['screens'][file] = {'label': label, 'squarePx': SQ, 'zoom': ZOOM,
+                                           'camera': [cam[0], cam[1]], 'things': self.things}
+            things_file.write_text(json.dumps(record, indent=1, ensure_ascii=False))
         return [s[0] for s in shots]

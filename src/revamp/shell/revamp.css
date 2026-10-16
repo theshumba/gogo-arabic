@@ -31,3 +31,73 @@
   border-right: 8px solid transparent; border-top: 11px solid var(--accent-dark); animation: tb-bob 1s steps(4) infinite; }
 @keyframes tb-bob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(4px) } }
 @media (prefers-reduced-motion: reduce) { .tb .more { animation: none; } .tb .ar-line .w { transition: none; } }
+
+/* Word moment (approved still 08): the word large, first letter lit, sound button, one line under it. */
+.revamp { --accent-red: #a64232; --good: #477947; --surface-panel-light: var(--p-parch-light); --p-parch-shade: #d7ad72; }
+.tb.tb-is-word { text-align: center; padding: 6px 60px 14px; }
+.tb-word { font: 700 clamp(44px, 8vw, 64px)/1.35 var(--font-ar); color: var(--ink); }
+.tb-word .first { color: var(--accent-red); }
+.tb-word-line { font: clamp(13px, 2.2vw, 17px)/1.5 var(--font-ui); color: var(--ink-muted); }
+.tb-play { position: absolute; left: 16px; bottom: 14px; width: 32px; height: 32px; border-radius: 50%; border: 0;
+  background: var(--surface-frame); display: grid; place-items: center; cursor: pointer; }
+.tb-play::before { content: ''; border-top: 7px solid transparent; border-bottom: 7px solid transparent;
+  border-left: 11px solid var(--ink-on-dark); margin-left: 3px; }
+
+/* Toast and place plate */
+.toast { position: absolute; top: 16px; right: 16px; background: var(--surface-panel); border: 3px solid var(--surface-frame);
+  box-shadow: var(--shadow-panel); padding: 6px 14px; font: 14px var(--font-ui); color: var(--ink); max-width: calc(100% - 32px); }
+.toast .plus { color: var(--good); }
+.plate { position: absolute; top: 16px; left: 16px; background: var(--surface-frame); color: var(--ink-on-dark);
+  box-shadow: 0 0 0 3px var(--surface-frame-deep); padding: 7px 14px 8px; font: 15px var(--font-ui); animation: plate-in 200ms steps(3); }
+.plate .ar { font-family: var(--font-ar); font-size: 19px; margin-left: 10px; }
+@keyframes plate-in { from { opacity: 0; transform: translateY(-6px) } }
+
+/* Touch controls (approved still 22) */
+.act-btn { position: absolute; right: 20px; bottom: 150px; width: 84px; height: 84px; border-radius: 50%; border: 0;
+  background: rgba(74, 41, 32, .82); box-shadow: 0 0 0 4px var(--surface-frame-deep); color: var(--ink-on-dark); font: 15px var(--font-ui); }
+.menu-btn { position: absolute; right: 16px; top: 16px; width: 56px; height: 56px; border: 0; background: rgba(74, 41, 32, .86);
+  box-shadow: 0 0 0 4px var(--surface-frame-deep); display: grid; place-items: center; cursor: pointer; }
+.menu-btn i { display: block; width: 28px; height: 4px; background: var(--ink-on-dark); box-shadow: 0 9px 0 var(--ink-on-dark), 0 -9px 0 var(--ink-on-dark); }
+
+/* Menu: a parchment column at the right edge, never over the player in the middle */
+.menu { position: absolute; right: 16px; top: 84px; display: flex; flex-direction: column; gap: 6px; background: var(--surface-panel);
+  border: 4px solid var(--surface-frame); box-shadow: var(--shadow-panel); padding: 10px; min-width: 220px; }
+.menu-item { text-align: left; font: 16px var(--font-ui); color: var(--ink); background: var(--surface-panel-light);
+  border: 3px solid var(--surface-frame); box-shadow: 0 3px 0 var(--surface-frame-deep); padding: 8px 12px; cursor: pointer;
+  display: flex; justify-content: space-between; gap: 16px; }
+.menu-item .ar { font-family: var(--font-ar); font-size: 18px; }
+.menu-item.quiet { background: transparent; box-shadow: none; border-color: transparent; color: var(--ink-muted); }
+.menu-item:focus-visible, .wb-card:focus-visible, .btn:focus-visible { outline: 3px solid var(--p-gold); outline-offset: 2px; }
+
+/* Word book (approved still 13) */
+.wb { position: absolute; inset: 0; background: rgba(36, 19, 16, .92); display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; padding: 24px; }
+.wb-page { background: var(--surface-panel); border: 4px solid var(--surface-frame-deep); box-shadow: var(--shadow-panel); padding: 20px; overflow: auto; min-width: 0; }
+.wb-tabs { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.wb-tab { font: 15px var(--font-ui); padding: 7px 12px; background: var(--p-parch-shade); color: var(--ink); }
+.wb-tab.on { background: var(--surface-frame); color: var(--ink-on-dark); }
+.wb-tab [lang=ar] { font-family: var(--font-ar); margin-left: 8px; }
+.wb-count { margin-left: auto; font: 14px var(--font-ui); color: var(--ink); }
+.wb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+.wb-card { position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 22px 6px 8px;
+  background: var(--surface-panel-light); border: 3px solid var(--p-parch-shade); cursor: pointer; font: 13px var(--font-ui); color: var(--ink); }
+.wb-card.on { border-color: var(--surface-frame); background: #fbe3a6; }
+.wb-num { position: absolute; top: 4px; left: 6px; font-size: 11px; color: var(--ink-muted); }
+.wb-status { position: absolute; top: 4px; right: 6px; font-size: 11px; color: var(--good); }
+.wb-status.heard { color: var(--ink-muted); }
+.wb-icon { image-rendering: pixelated; display: block; object-fit: contain; }
+.wb-icon-card { width: 64px; height: 64px; }
+.wb-icon-big { width: 128px; height: 128px; }
+.wb-icon-missing { background: var(--p-parch-shade); border-radius: 50%; }
+.wb-ar { font: 600 24px/1.4 var(--font-ar); }
+.wb-en { color: var(--ink-muted); }
+.wb-empty { font: 14px/1.6 var(--font-ui); color: var(--ink-muted); grid-column: 1 / -1; }
+.wb-head { display: flex; gap: 16px; align-items: center; }
+.wb-big { font: 700 52px/1.3 var(--font-ar); color: var(--ink); }
+.wb-big-en { font: 22px var(--font-ui); color: var(--ink-muted); }
+.wb-say { font: 16px var(--font-ui); color: var(--ink); margin: 14px 0 6px; }
+.wb-note { font: 14px/1.6 var(--font-ui); color: var(--ink-muted); }
+.wb-actions { display: flex; gap: 12px; margin-top: 22px; }
+.btn { font: 16px var(--font-ui); padding: 9px 16px; background: var(--surface-panel-light); color: var(--ink);
+  border: 3px solid var(--surface-frame); box-shadow: 0 4px 0 var(--surface-frame-deep); cursor: pointer; }
+.btn-dark { background: var(--surface-frame); color: var(--ink-on-dark); }
+@media (max-width: 720px) { .wb { grid-template-columns: 1fr; grid-template-rows: 1fr auto; padding: 12px; } }
