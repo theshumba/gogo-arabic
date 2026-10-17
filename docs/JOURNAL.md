@@ -2967,3 +2967,12 @@ The screens came in at the same time, following the stills Melusi approved in Se
 By the end of the day the doors were joined up. A player can wake in the bedroom, go down the stairs to Mum, step out into the village, buy bread at Fatima's and walk home again. Melusi also asked for the test runs to stop speaking Arabic out loud on his Mac, and every automated browser now runs muted.
 
 Where the story stands: the look kit is in Stillroom and the first four places are playable at `/play`, waiting for Melusi's verdict before the opening's story and the rest of the Oasis are built.
+
+
+### 307. The village gets real generated voices
+
+On 17 October Melusi supplied two ElevenLabs keys and asked for every character and narrator to use the latest v4 model, replacing the old audio and using all available credits. Both accounts successfully generated an Arabic sample with `eleven_v4`. Their remaining balances totalled 19,712 credits after those samples. The catalogue found 1,910 distinct ordinary speech jobs requiring 44,398 characters before batch separators, so the available credits could only cover part of the request.
+
+The opening takes priority: Mum, Fatima, Shaykh Tariq, the village neighbours, the player's Arabic replies and a separate narrator for descriptions. Existing dialogue is retained. A resumable generator saves each clip with its model, voice, source text and file hash, then the game selects those replacements as they become available. The credentials stay outside saved files. Original placeholder recordings remain available for lines that the balances cannot cover. Generated Arabic remains pending a native speaker's pronunciation review.
+
+Where the story stands: Eleven v4 generation is underway for the opening and as much of the existing campaign dialogue as the two balances allow. This does not approve the new world look or publish the game.
