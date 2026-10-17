@@ -1,3 +1,4 @@
+import {generatedReplacement} from './elevenV4Audio.js';
 import postStoryAudio from '../data/opening/postStoryCompletePreviewAudio.json' with {type:'json'};
 import coastalPlayerIntegrationManifest from '../data/opening/coastalPlayerIntegrationAudioModels.json' with {type:'json'};
 import coastalBoatyardManifest from '../data/opening/coastalBoatyardAudioModels.json' with { type: 'json' };
@@ -10,7 +11,7 @@ import hearthManifest from '../data/opening/mountainHearthAudioModels.json' with
 import weatherManifest from '../data/opening/mountainWeatherAudioModels.json' with { type: 'json' };
 import shelterManifest from '../data/opening/mountainShelterAudioModels.json' with { type: 'json' };
 const manifest={...earlierManifest,...healerManifest,...hearthManifest,...weatherManifest,...shelterManifest,...passManifest,...coastalArrivalManifest,...coastalBoatyardManifest,...coastalPlayerIntegrationManifest};
-// Existing generated Majed clips. Native recordings and review remain required before release.
+// Canonical source clips are retained; completed v4 recordings override playback. Native pronunciation review remains pending.
 export function createOpeningAudio() {
   let destination=null;
   let current = null, cancel = null;
@@ -27,7 +28,8 @@ export function createOpeningAudio() {
       const binding=postStoryAudio.bindings[destination]?.[id];const row=binding?(binding.existing?manifest[binding.existing]:postStoryAudio.rows[binding.row]):manifest[id];
       if (!row) return Promise.reject(new Error('This model voice is not available.'));
       return new Promise((resolve, reject) => {
-        const audio = new Audio(`${import.meta.env.BASE_URL}assets/opening/${row.destination?row.file:'audio/'+row.file}`);
+        const generated=generatedReplacement(row.destination?'public/'+row.destination:'public/assets/opening/audio/'+row.file);
+        const audio = new Audio(generated ? `${import.meta.env.BASE_URL}${generated.file}` : `${import.meta.env.BASE_URL}assets/opening/${row.destination?row.file:'audio/'+row.file}`);
         current = audio;
         const finish = (error) => {
           audio.onended = null; audio.onerror = null;

@@ -4,6 +4,7 @@ import models from '../../data/opening/audioModels.json';
 import healerModels from '../../data/opening/mountainHealerAudioModels.json';
 import {openingModelSources} from '../../../scripts/opening-audio-manifest.mjs';
 import {createOpeningAudio} from '../openingAudio.js';
+import {generatedReplacement} from '../elevenV4Audio.js';
 
 afterEach(()=>vi.unstubAllGlobals());
 describe('native source voice models',()=>{
@@ -18,7 +19,8 @@ describe('native source voice models',()=>{
   const sound=createOpeningAudio();
   for(const[id,model]of Object.entries({...models,...healerModels})){
    const done=vi.fn(),playing=sound.play(id).then(done);
-   expect(current.src.endsWith('/assets/opening/audio/'+model.file)).toBe(true);
+   const generated=generatedReplacement('public/assets/opening/audio/'+model.file);
+   expect(current.src.endsWith(generated?'/'+generated.file:'/assets/opening/audio/'+model.file)).toBe(true);
    await Promise.resolve();expect(done).not.toHaveBeenCalled();
    current.onended();await playing;expect(done).toHaveBeenCalledOnce();
   }

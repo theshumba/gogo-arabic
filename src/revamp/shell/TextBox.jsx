@@ -1,6 +1,6 @@
 import { useEffect, useState, useCallback } from 'react';
 import { splitFirstLetter } from './letters.js';
-import { playWord, stopWord } from './sound.js';
+import { playWord, playPage, stopWord } from './sound.js';
 
 // Text speed from docs/FEEL-GAPS.md: Platinum offers 8, 4 or 1 frames per letter; the game
 // uses the fast setting. Arabic appears word by word (never letter by letter), 8 frames per word.
@@ -34,6 +34,7 @@ export function TextBox({ pages, onDone }) {
   const finished = reduced || shown >= total;
 
   useEffect(() => { setShown(0); }, [index, pages]);
+  useEffect(() => { playPage(page); return () => stopWord(); }, [page]);
   useEffect(() => {
     if (finished) return undefined;
     const delay = shown < arWords.length ? ARABIC_WORD_MS : LETTER_MS;

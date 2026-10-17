@@ -2,13 +2,13 @@
 """Generate resumable v4 clips from the catalogue, using only existing account credits.
 Pass ELEVENLABS_API_KEYS as a JSON array through the process environment. Never writes keys.
 """
-import base64, hashlib, json, os, pathlib, subprocess, time, urllib.request, urllib.error
+import base64, hashlib, json, os, pathlib, re, subprocess, time, urllib.request, urllib.error
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 os.chdir(ROOT)
-QUEUE = json.loads(pathlib.Path('.local/elevenlabs-v4/queue.json').read_text())
+QUEUE = json.loads(pathlib.Path(os.environ.get('VOICE_QUEUE', '.local/elevenlabs-v4/queue.json')).read_text())
 OUT = pathlib.Path('public/assets/voices/v4')
-REGISTRY = pathlib.Path('src/data/opening/elevenV4Audio.json')
-REPORT = pathlib.Path('.local/elevenlabs-v4/run.json')
+REGISTRY = pathlib.Path(os.environ.get('VOICE_REGISTRY', 'src/data/opening/elevenV4Audio.json'))
+REPORT = pathlib.Path(os.environ.get('VOICE_REPORT', '.local/elevenlabs-v4/run.json'))
 keys = json.loads(os.environ['ELEVENLABS_API_KEYS'])
 registry = json.loads(REGISTRY.read_text()) if REGISTRY.exists() else {'model':'eleven_v4','nativeReviewed':False,'clips':{},'lookups':{},'replacements':{}}
 run = {'model':'eleven_v4','started':time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()),'accounts':[], 'errors':[]}
@@ -92,9 +92,12 @@ while pending:
         run['errors'].append({'job':job['id'],'slot':i+1,'http':e.code,'status':status})
         print(json.dumps({'http':e.code,'status':status,'slot':i+1}),flush=True)
         if status=='quota_exceeded':
-            run['accounts'][i]=balance(i)
-            # Account for per-request costs reported by the API, never loop on rejection.
-            if run['accounts'][i]['remaining']>=length: raise RuntimeError('Quota rejected despite reported remaining balance') from None
+            message=detail.get('message','') if isinstance(detail,dict) else str(detail)
+            found=re.search(r'([\d,]+)\s+(?:credits?|characters?)\s+remaining',message,re.I)
+            remaining=int(found.group(1).replace(',','')) if found else run['accounts'][i]['remaining']//2
+            run['accounts'][i]['remaining']=max(0,min(remaining,length-1))
+            run['errors'][-1]['message']=message
+            save()
         else:
             save()
             raise RuntimeError('Generation stopped on API error; see local run report') from None
@@ -102,9 +105,12 @@ while pending:
         run['errors'].append({'job':job['id'],'slot':i+1,'error':type(e).__name__})
         save()
         raise
-for i in range(len(keys)): run['accounts'][i]=balance(i)
+for i in range(len(keys)):
+    reported=balance(i)
+    run['accounts'][i]['reportedRemaining']=reported['remaining']
+    run['accounts'][i]['remaining']=min(run['accounts'][i]['remaining'],reported['remaining'])
 run['finished']=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())
-run['pendingJobs']=len(QUEUE['jobs'])-len(registry['clips'])
+run['pendingJobs']=sum(j['id'] not in registry['clips'] for j in QUEUE['jobs'])
 run['reason']='existing credits exhausted or too small for remaining clips' if run['pendingJobs'] else 'catalogue complete'
 save()
 print(json.dumps({'finished':run}),flush=True)

@@ -3,6 +3,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { parse } from 'acorn';
 import { WORDS, PHRASES, LETTER_SOUNDS } from '../../experiments/five/shared/data.js';
+import { NATIVE_WORDS } from '../../src/data/oasis/roadCurriculum.js';
 
 // Casting choices, not native-speaker or pronunciation approval.
 const voices = {
@@ -48,6 +49,16 @@ for (const dir of fs.readdirSync('public/revamp/places')) {
   const file = `public/revamp/places/${dir}/place.json`;
   if (!fs.existsSync(file)) continue;
   const place = JSON.parse(fs.readFileSync(file));
+  for (const look of place.looks || []) {
+    const word = NATIVE_WORDS[look.word];
+    if (!word) continue;
+    let recorded = false;
+    for (const ext of ['m4a', 'wav']) {
+      const target = `public/assets/opening/audio/${look.word}.${ext}`;
+      if (fs.existsSync(target)) { add(word.ar, 'Arabic teacher', 'ar', file, target, 1); recorded = true; }
+    }
+    if (!recorded) add(word.ar, 'Arabic teacher', 'ar', file, `public/assets/opening/audio/${look.word}.wav`, 1);
+  }
   for (const look of place.looks || []) add(look.text, 'Narrator', 'en', file, null, 0);
   for (const person of place.people || []) for (const line of person.talk || []) {
     if (typeof line === 'string') add(line, person.name, 'en', file, null, 0);

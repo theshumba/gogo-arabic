@@ -35,7 +35,7 @@ function Choice({ step, onDone }) {
   const [note, setNote] = useState(null);
   // No option is lit until the player moves between them, so nothing looks like a hint.
   const [focus, setFocus] = useState(-1);
-  useEffect(() => { if (step.sound) playWord(step.sound, step.ar || ''); return () => stopWord(); }, [step.sound, step.ar]);
+  useEffect(() => { if (step.sound) playWord(step.sound, step.ar || '', step.who); return () => stopWord(); }, [step.sound, step.ar]);
   const pick = (option) => {
     if (option.correct === false) { setNote(option.gentle || step.gentle || 'Not quite. Try again.'); return; }
     onDone(option);
@@ -45,13 +45,13 @@ function Choice({ step, onDone }) {
       if (['ArrowLeft', 'ArrowUp'].includes(e.key)) setFocus((f) => (f <= 0 ? options.length - 1 : f - 1));
       if (['ArrowRight', 'ArrowDown'].includes(e.key)) setFocus((f) => (f + 1) % options.length);
       if (['Space', 'Enter', 'KeyZ'].includes(e.code)) { e.preventDefault(); if (focus >= 0) pick(options[focus]); }
-      if (e.code === 'KeyR' && step.sound) playWord(step.sound, step.ar || '');
+      if (e.code === 'KeyR' && step.sound) playWord(step.sound, step.ar || '', step.who);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   });
   return (
-    <Box who={step.who} whoAr={step.whoAr} onPlay={step.sound ? () => playWord(step.sound, step.ar || '') : null}>
+    <Box who={step.who} whoAr={step.whoAr} onPlay={step.sound ? () => playWord(step.sound, step.ar || '', step.who) : null}>
       {step.counter && <div className="tb-counter">{step.counter}</div>}
       {step.picture && <img className="tb-picture" src={`${ICONS}word-${step.picture}.png`} alt="" />}
       {step.lit && <div className="tb-word" lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: step.lit }} />}
@@ -81,7 +81,7 @@ function expand(step) {
     const decoys = shuffled(taughtOpeningDistractors(s, id, 'read')).slice(0, 2);
     const token = crypto.randomUUID();
     return [
-      { kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.intro || `This is ${word.en}.` } },
+      { kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.intro || `This is ${word.en}.`, voiceSpeaker: 'Narrator' } },
       { kind: 'page', page: { word, wordId: id }, run: () => store.dispatch(hearOpeningWord({ id, at: Date.now() })) },
       { kind: 'run', run: () => store.dispatch(teachOpeningWord({ id, modality, at: Date.now(), context: step.context })) },
       { kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: id, en: 'Which word is this?', sound: id, ar: decoys.length ? undefined : word.ar,
@@ -147,7 +147,7 @@ export function Moment({ steps, onDone }) {
     if (!current) { onDone(); return; }
     if (current.kind === 'run') { current.run(); next(); }
     else if (current.kind === 'do') { const more = current.run?.() || []; queue.current.splice(index + 1, 0, ...more.flatMap(expand)); next(); }
-    else if (current.kind === 'page') { current.run?.(); if (current.sound) playWord(current.sound, current.page.ar || ''); }
+    else if (current.kind === 'page') { current.run?.(); }
   }, [current, index, onDone]);
 
   const pages = useMemo(() => (current?.kind === 'page' ? [current.page] : null), [current]);
