@@ -13,6 +13,12 @@ const ROOT = `${import.meta.env.BASE_URL}revamp/places/`;
 const CAST = `${import.meta.env.BASE_URL}assets/opening/people.png`;
 
 const key = (x, y) => `${x},${y}`;
+// A thing, person, door or look with `when: 'fact'` (or '!fact') exists only in that story state.
+export const activeIn = (entry, facts) => {
+  const w = entry?.when;
+  if (!w) return true;
+  return w.startsWith('!') ? !facts[w.slice(1)] : Boolean(facts[w]);
+};
 const facingSquare = ({ x, y, dir }) => ({ x: x + GRID_DIRECTIONS[dir][0], y: y + GRID_DIRECTIONS[dir][1] });
 
 /**
@@ -47,8 +53,7 @@ export class PlaceScene extends Phaser.Scene {
   create() {
     const place = this.cache.json.get(`place:${this.placeId}`);
     this.place = place;
-    this.solid = new Set(place.solid.map(([x, y]) => key(x, y)));
-    this.doors = new Map(place.doors.map((d) => [key(d.x, d.y), d]));
+    this.baseSolid = place.solid.map(([x, y]) => key(x, y));
     this.cameras.main.setBackgroundColor(VOID);
     this.cameras.main.setRoundPixels(true);
 
@@ -59,11 +64,13 @@ export class PlaceScene extends Phaser.Scene {
       const rects = o.frames || [o.frame];
       rects.forEach((rect, j) => { const name = `o${index}.${j}`; if (!atlas.has(name)) atlas.add(name, 0, ...rect); });
       const image = this.add.image(o.x, o.y, `objects:${place.id}`, `o${index}.0`).setOrigin(0).setDepth(o.depth);
+      o.image = image;
       // Things that move (water, fire, cloth) cycle their frames; each starts at its own point.
       if (rects.length > 1) this.moving.push({ image, index, count: rects.length, ms: 1000 / (o.fps || 6), t: (o.x * 7 + o.y * 13) % 997 });
     });
 
-    this.people = place.people.map((p) => this.createPerson(p));
+    this.allPeople = place.people.map((p) => this.createPerson(p));
+    this.applyFacts();
     const start = this.arrival || place.start;
     this.walker = new NativeGridWalker({ ...start }, (x, y) => this.blocked(x, y, 'player'), (pos) => this.arrived(pos));
     this.player = this.add.sprite(0, 0, 'cast').setOrigin(0);
@@ -84,6 +91,23 @@ export class PlaceScene extends Phaser.Scene {
     this.sound = this.registry.get('sound');
     this.lastBump = 0;
     this.emit('place', { id: place.id, label: place.label, labelAr: place.labelAr, position: { ...this.walker.position } });
+  }
+
+  // ---------------------------------------------------------------- story state
+  /** Show, hide and block whatever depends on the story (called again after every story moment). */
+  applyFacts() {
+    const facts = this.registry.get('facts')?.() || {};
+    const place = this.place;
+    this.solid = new Set(this.baseSolid);
+    for (const o of place.objects) {
+      const on = activeIn(o, facts);
+      o.image?.setVisible(on);
+      if (on && o.solid) o.solid.forEach(([x, y]) => this.solid.add(key(x, y)));
+    }
+    this.doors = new Map(place.doors.filter((d) => activeIn(d, facts)).map((d) => [key(d.x, d.y), d]));
+    this.looks = place.looks.filter((l) => activeIn(l, facts));
+    for (const person of this.allPeople) person.sprite.setVisible(activeIn(person, facts));
+    this.people = this.allPeople.filter((person) => activeIn(person, facts));
   }
 
   // ---------------------------------------------------------------- people
@@ -181,12 +205,13 @@ export class PlaceScene extends Phaser.Scene {
       const keeper = this.occupiedBy(beyond.x, beyond.y, 'player');
       if (keeper && keeper !== 'player' && /counter|stall/i.test(this.thingAt(ahead)?.kind || '')) { this.talkTo(keeper); return; }
     }
-    const look = this.place.looks.find((l) => l.squares.some(([x, y]) => (x === ahead.x && y === ahead.y) || (l.walkable && x === here.x && y === here.y)));
+    const look = this.looks.find((l) => l.squares.some(([x, y]) => (x === ahead.x && y === ahead.y) || (l.walkable && x === here.x && y === here.y)));
     if (look) this.emit('look', look);
   }
 
   thingAt({ x, y }) {
     return this.place.objects.find((o) => {
+      if (o.image && !o.image.visible) return false;
       const [, , w, h] = o.frame;
       return x * SQUARE >= o.x - 8 && x * SQUARE < o.x + w - 8 && y * SQUARE + 8 >= o.y && y * SQUARE + 8 < o.y + h;
     });
@@ -204,7 +229,7 @@ export class PlaceScene extends Phaser.Scene {
   tap(x, y) {
     if (this.frozen || this.leaving) return;
     const target = this.occupiedBy(x, y, 'player');
-    const thing = this.place.looks.find((l) => l.squares.some(([sx, sy]) => sx === x && sy === y));
+    const thing = this.looks.find((l) => l.squares.some(([sx, sy]) => sx === x && sy === y));
     if ((target && target !== 'player') || (thing && !thing.walkable) || this.solid.has(key(x, y))) {
       const sides = Object.entries(GRID_DIRECTIONS).map(([dir, [dx, dy]]) => ({ x: x - dx, y: y - dy, dir }));
       const best = sides.find((s) => s.x === this.walker.position.x && s.y === this.walker.position.y)

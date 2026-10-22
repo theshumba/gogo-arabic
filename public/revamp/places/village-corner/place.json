@@ -397,10 +397,6 @@
   ],
   [
    16,
-   0
-  ],
-  [
-   16,
    3
   ],
   [
@@ -410,10 +406,6 @@
   [
    16,
    5
-  ],
-  [
-   17,
-   0
   ],
   [
    17,
@@ -592,14 +584,6 @@
    10
   ],
   [
-   26,
-   15
-  ],
-  [
-   26,
-   16
-  ],
-  [
    27,
    0
   ],
@@ -608,24 +592,8 @@
    5
   ],
   [
-   27,
-   15
-  ],
-  [
-   27,
-   16
-  ],
-  [
    28,
    0
-  ],
-  [
-   28,
-   15
-  ],
-  [
-   28,
-   16
   ],
   [
    29,
@@ -678,9 +646,85 @@
     "dir": "up"
    },
    "kind": "door"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "to": "north-road",
+   "at": {
+    "x": 17,
+    "y": 24,
+    "dir": "up"
+   },
+   "kind": "gate",
+   "when": "roadOpen"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "to": "north-road",
+   "at": {
+    "x": 18,
+    "y": 24,
+    "dir": "up"
+   },
+   "kind": "gate",
+   "when": "roadOpen"
+  },
+  {
+   "x": 26,
+   "y": 18,
+   "to": "groves",
+   "at": {
+    "x": 26,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "roadOpen"
+  },
+  {
+   "x": 27,
+   "y": 18,
+   "to": "groves",
+   "at": {
+    "x": 27,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "roadOpen"
+  },
+  {
+   "x": 28,
+   "y": 18,
+   "to": "groves",
+   "at": {
+    "x": 28,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "roadOpen"
   }
  ],
  "looks": [
+  {
+   "name": "timber gate",
+   "squares": [
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     0
+    ]
+   ],
+   "word": "bab",
+   "text": "The gate in the village wall. It opens onto the road north, when Shaykh Tariq says you are ready.",
+   "when": "!roadOpen"
+  },
   {
    "name": "well",
    "squares": [
@@ -791,7 +835,24 @@
     ]
    ],
    "word": null,
-   "text": "A cart half loaded with sacks of flour."
+   "text": "A cart half loaded with sacks of flour.",
+   "when": "!roadOpen"
+  },
+  {
+   "name": "Omar's camel",
+   "squares": [
+    [
+     22,
+     15
+    ],
+    [
+     23,
+     15
+    ]
+   ],
+   "word": "jamal",
+   "text": "Omar's camel, resting until the cart is loaded. It chews slowly and ignores you.",
+   "when": "!roadOpen"
   },
   {
    "name": "water jar",
@@ -1028,6 +1089,38 @@
    ],
    "word": "sakhra",
    "text": "A great warm rock. Children dare each other to climb it."
+  },
+  {
+   "name": "desert flowers",
+   "squares": [
+    [
+     18,
+     14
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     24,
+     9
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     21,
+     16
+    ],
+    [
+     4,
+     15
+    ]
+   ],
+   "word": "zahra",
+   "text": "Little desert flowers, open only in the morning.",
+   "walkable": true
   }
  ],
  "people": [
@@ -1097,7 +1190,8 @@
    "wander": null,
    "talk": [
     "Careful, the cart is fully loaded. Nobody takes the road north until Shaykh Tariq says they are ready."
-   ]
+   ],
+   "when": "!roadOpen"
   },
   {
    "id": "maryam",
@@ -1169,7 +1263,7 @@
    "kind": "wall",
    "frame": [
     0,
-    342,
+    367,
     256,
     20
    ],
@@ -1182,20 +1276,46 @@
    "kind": "gate",
    "frame": [
     0,
-    362,
+    387,
     32,
     20
    ],
    "x": 256,
    "y": 0,
-   "depth": 20
+   "depth": 20,
+   "when": "!roadOpen",
+   "solid": [
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "open gate",
+   "kind": "gate",
+   "frame": [
+    32,
+    387,
+    32,
+    20
+   ],
+   "x": 256,
+   "y": 0,
+   "depth": 20,
+   "when": "roadOpen",
+   "solid": []
   },
   {
    "name": "village wall",
    "kind": "wall",
    "frame": [
-    32,
-    362,
+    64,
+    387,
     192,
     20
    ],
@@ -1208,7 +1328,7 @@
    "kind": "shade",
    "frame": [
     0,
-    382,
+    407,
     80,
     20
    ],
@@ -1220,8 +1340,8 @@
    "name": "palm looking over the wall",
    "kind": "tree",
    "frame": [
-    112,
-    280,
+    224,
+    281,
     32,
     30
    ],
@@ -1233,8 +1353,8 @@
    "name": "palm looking over the wall",
    "kind": "tree",
    "frame": [
-    144,
-    280,
+    0,
+    313,
     32,
     30
    ],
@@ -1246,8 +1366,8 @@
    "name": "palm looking over the wall",
    "kind": "tree",
    "frame": [
-    176,
-    280,
+    32,
+    313,
     32,
     30
    ],
@@ -1259,8 +1379,8 @@
    "name": "palm looking over the wall",
    "kind": "tree",
    "frame": [
-    208,
-    280,
+    64,
+    313,
     32,
     30
    ],
@@ -1298,8 +1418,8 @@
    "name": "bakery chimney smoke",
    "kind": "animation",
    "frame": [
-    34,
-    312,
+    206,
+    313,
     14,
     26
    ],
@@ -1308,20 +1428,20 @@
    "depth": 216,
    "frames": [
     [
-     34,
-     312,
+     206,
+     313,
      14,
      26
     ],
     [
-     48,
-     312,
+     220,
+     313,
      14,
      26
     ],
     [
-     62,
-     312,
+     234,
+     313,
      14,
      26
     ]
@@ -1462,7 +1582,7 @@
    "name": "well",
    "kind": "well",
    "frame": [
-    0,
+    64,
     240,
     32,
     40
@@ -1476,7 +1596,7 @@
    "kind": "seat",
    "frame": [
     108,
-    382,
+    407,
     32,
     18
    ],
@@ -1488,7 +1608,7 @@
    "name": "lantern",
    "kind": "light",
    "frame": [
-    48,
+    165,
     240,
     16,
     32
@@ -1501,7 +1621,7 @@
    "name": "lantern",
    "kind": "light",
    "frame": [
-    64,
+    181,
     240,
     16,
     32
@@ -1515,7 +1635,7 @@
    "kind": "jar",
    "frame": [
     140,
-    382,
+    407,
     13,
     18
    ],
@@ -1528,7 +1648,7 @@
    "kind": "basket",
    "frame": [
     14,
-    434,
+    459,
     13,
     11
    ],
@@ -1554,7 +1674,7 @@
    "kind": "tool",
    "frame": [
     205,
-    382,
+    407,
     9,
     17
    ],
@@ -1567,7 +1687,7 @@
    "kind": "crate",
    "frame": [
     48,
-    418,
+    443,
     15,
     15
    ],
@@ -1579,7 +1699,7 @@
    "name": "banner",
    "kind": "banner",
    "frame": [
-    32,
+    149,
     240,
     16,
     36
@@ -1593,7 +1713,7 @@
    "kind": "basket",
    "frame": [
     27,
-    434,
+    459,
     13,
     11
    ],
@@ -1606,7 +1726,7 @@
    "kind": "jar",
    "frame": [
     214,
-    382,
+    407,
     11,
     16
    ],
@@ -1619,7 +1739,7 @@
    "kind": "jar",
    "frame": [
     0,
-    434,
+    459,
     14,
     13
    ],
@@ -1631,7 +1751,7 @@
    "name": "laundry line",
    "kind": "laundry",
    "frame": [
-    80,
+    197,
     240,
     48,
     32
@@ -1641,14 +1761,14 @@
    "depth": 176,
    "frames": [
     [
-     80,
+     197,
      240,
      48,
      32
     ],
     [
-     128,
-     240,
+     0,
+     281,
      48,
      32
     ]
@@ -1660,7 +1780,7 @@
    "kind": "animal",
    "frame": [
     40,
-    434,
+    459,
     11,
     10
    ],
@@ -1670,13 +1790,13 @@
    "frames": [
     [
      40,
-     434,
+     459,
      11,
      10
     ],
     [
      51,
-     434,
+     459,
      11,
      10
     ]
@@ -1688,7 +1808,7 @@
    "kind": "animal",
    "frame": [
     62,
-    434,
+    459,
     11,
     10
    ],
@@ -1698,13 +1818,13 @@
    "frames": [
     [
      62,
-     434,
+     459,
      11,
      10
     ],
     [
      73,
-     434,
+     459,
      11,
      10
     ]
@@ -1716,7 +1836,7 @@
    "kind": "animal",
    "frame": [
     84,
-    434,
+    459,
     11,
     10
    ],
@@ -1726,13 +1846,13 @@
    "frames": [
     [
      84,
-     434,
+     459,
      11,
      10
     ],
     [
      95,
-     434,
+     459,
      11,
      10
     ]
@@ -1784,7 +1904,7 @@
    "kind": "water",
    "frame": [
     0,
-    402,
+    427,
     64,
     16
    ],
@@ -1794,25 +1914,25 @@
    "frames": [
     [
      0,
-     402,
+     427,
      64,
      16
     ],
     [
      64,
-     402,
+     427,
      64,
      16
     ],
     [
      128,
-     402,
+     427,
      64,
      16
     ],
     [
      192,
-     402,
+     427,
      64,
      16
     ]
@@ -1824,7 +1944,7 @@
    "kind": "bridge",
    "frame": [
     0,
-    418,
+    443,
     16,
     16
    ],
@@ -1837,7 +1957,7 @@
    "kind": "plant",
    "frame": [
     80,
-    382,
+    407,
     14,
     20
    ],
@@ -1850,7 +1970,7 @@
    "kind": "plant",
    "frame": [
     94,
-    382,
+    407,
     14,
     20
    ],
@@ -1863,7 +1983,7 @@
    "kind": "animal",
    "frame": [
     120,
-    418,
+    443,
     16,
     14
    ],
@@ -1873,13 +1993,13 @@
    "frames": [
     [
      120,
-     418,
+     443,
      16,
      14
     ],
     [
      136,
-     418,
+     443,
      16,
      14
     ]
@@ -1891,7 +2011,7 @@
    "kind": "trough",
    "frame": [
     16,
-    418,
+    443,
     32,
     16
    ],
@@ -1903,8 +2023,8 @@
    "name": "palm-frond fence",
    "kind": "fence",
    "frame": [
-    76,
-    312,
+    0,
+    343,
     16,
     24
    ],
@@ -1916,8 +2036,8 @@
    "name": "palm-frond fence",
    "kind": "fence",
    "frame": [
-    92,
-    312,
+    16,
+    343,
     16,
     24
    ],
@@ -1929,8 +2049,8 @@
    "name": "palm-frond fence",
    "kind": "fence",
    "frame": [
-    108,
-    312,
+    32,
+    343,
     16,
     24
    ],
@@ -1942,8 +2062,8 @@
    "name": "palm-frond fence",
    "kind": "fence",
    "frame": [
-    124,
-    312,
+    48,
+    343,
     16,
     24
    ],
@@ -1955,8 +2075,8 @@
    "name": "palm-frond fence",
    "kind": "fence",
    "frame": [
-    140,
-    312,
+    64,
+    343,
     16,
     24
    ],
@@ -1969,7 +2089,7 @@
    "kind": "sack",
    "frame": [
     63,
-    418,
+    443,
     14,
     15
    ],
@@ -1981,8 +2101,8 @@
    "name": "shade cloth",
    "kind": "shade",
    "frame": [
-    176,
-    240,
+    48,
+    281,
     64,
     32
    ],
@@ -1995,7 +2115,7 @@
    "kind": "seat",
    "frame": [
     153,
-    382,
+    407,
     32,
     18
    ],
@@ -2008,7 +2128,7 @@
    "kind": "brazier",
    "frame": [
     185,
-    382,
+    407,
     20,
     18
    ],
@@ -2020,8 +2140,8 @@
    "name": "raised ledge",
    "kind": "ledge",
    "frame": [
-    0,
-    280,
+    112,
+    281,
     64,
     32
    ],
@@ -2034,7 +2154,7 @@
    "kind": "rock",
    "frame": [
     106,
-    434,
+    459,
     13,
     10
    ],
@@ -2047,7 +2167,7 @@
    "kind": "rock",
    "frame": [
     119,
-    434,
+    459,
     13,
     10
    ],
@@ -2060,7 +2180,7 @@
    "kind": "plant",
    "frame": [
     158,
-    434,
+    459,
     11,
     9
    ],
@@ -2073,7 +2193,7 @@
    "kind": "plant",
    "frame": [
     169,
-    434,
+    459,
     11,
     9
    ],
@@ -2085,8 +2205,8 @@
    "name": "large rock",
    "kind": "rock",
    "frame": [
-    0,
-    312,
+    96,
+    313,
     34,
     30
    ],
@@ -2099,7 +2219,7 @@
    "kind": "rock",
    "frame": [
     132,
-    434,
+    459,
     13,
     10
    ],
@@ -2112,7 +2232,7 @@
    "kind": "plant",
    "frame": [
     152,
-    418,
+    443,
     16,
     14
    ],
@@ -2125,7 +2245,7 @@
    "kind": "plant",
    "frame": [
     168,
-    418,
+    443,
     16,
     14
    ],
@@ -2138,7 +2258,7 @@
    "kind": "plant",
    "frame": [
     184,
-    418,
+    443,
     16,
     14
    ],
@@ -2151,7 +2271,7 @@
    "kind": "plant",
    "frame": [
     200,
-    418,
+    443,
     16,
     14
    ],
@@ -2164,7 +2284,7 @@
    "kind": "plant",
    "frame": [
     216,
-    418,
+    443,
     16,
     14
    ],
@@ -2177,7 +2297,7 @@
    "kind": "plant",
    "frame": [
     232,
-    418,
+    443,
     16,
     14
    ],
@@ -2186,24 +2306,120 @@
    "depth": 238
   },
   {
+   "name": "cart shadow",
+   "kind": "shadow",
+   "frame": [
+    0,
+    240,
+    64,
+    41
+   ],
+   "x": 416,
+   "y": 240,
+   "depth": -99760,
+   "when": "!roadOpen",
+   "solid": []
+  },
+  {
    "name": "cart",
    "kind": "cart",
    "frame": [
-    64,
-    280,
+    176,
+    281,
     48,
     32
    ],
    "x": 416,
    "y": 240,
-   "depth": 272
+   "depth": 272,
+   "when": "!roadOpen",
+   "solid": [
+    [
+     26,
+     15
+    ],
+    [
+     26,
+     16
+    ],
+    [
+     27,
+     15
+    ],
+    [
+     27,
+     16
+    ],
+    [
+     28,
+     15
+    ],
+    [
+     28,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "Omar's camel shadow",
+   "kind": "shadow",
+   "frame": [
+    96,
+    240,
+    53,
+    39
+   ],
+   "x": 336,
+   "y": 218,
+   "depth": -99782,
+   "when": "!roadOpen",
+   "solid": []
+  },
+  {
+   "name": "Omar's camel",
+   "kind": "animal",
+   "frame": [
+    130,
+    313,
+    38,
+    30
+   ],
+   "x": 336,
+   "y": 218,
+   "depth": 248,
+   "when": "!roadOpen",
+   "solid": [
+    [
+     22,
+     15
+    ],
+    [
+     23,
+     15
+    ]
+   ],
+   "frames": [
+    [
+     130,
+     313,
+     38,
+     30
+    ],
+    [
+     168,
+     313,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
   },
   {
    "name": "sacks",
    "kind": "sack",
    "frame": [
     77,
-    418,
+    443,
     14,
     15
    ],
@@ -2216,7 +2432,7 @@
    "kind": "sack",
    "frame": [
     91,
-    418,
+    443,
     14,
     15
    ],
@@ -2229,7 +2445,7 @@
    "kind": "crate",
    "frame": [
     105,
-    418,
+    443,
     15,
     15
    ],
@@ -2242,7 +2458,7 @@
    "kind": "rock",
    "frame": [
     145,
-    434,
+    459,
     13,
     10
    ],

@@ -91,6 +91,8 @@ export default function RevampWorld() {
     setMoment(null);
     release.current?.();
     release.current = null;
+    // A story moment may have changed the world (the road opens after the trial).
+    scene()?.applyFacts?.();
     // Release on the next frame so the key that closed the box does not also open it again.
     requestAnimationFrame(() => scene()?.release());
   }, []);
@@ -156,6 +158,7 @@ export default function RevampWorld() {
     });
     game.current.registry.set('places', BUILT_PLACES);
     game.current.registry.set('sound', sound.current);
+    game.current.registry.set('facts', () => store.getState().opening?.facts || {});
     // Development only: lets the automated play-through drive the scene. Never in a build.
     if (import.meta.env.DEV) window.__gogoRevamp = { scene: () => game.current?.scene.getScene('PlaceScene') };
     game.current.scene.add('PlaceScene', PlaceScene, true, { placeId: saved.id, position: saved.position, bus: events, playerRow: 0, reducedMotion });

@@ -42,11 +42,39 @@ function noor(o) {
   return [{ kind: 'lesson', ...NOOR, word: 'zabib', context: 'stall', intro: 'Noor tips a handful of dark, wrinkled fruit into your palm.' }];
 }
 
+// Where each village word can be found, for Tariq's hint. Looking at a thing only hears a word;
+// Tariq teaches the words the player has found, a few at a time (see, hear, connect, practise).
+const FIND = {
+  khubz: "at Fatima's stall", bab: 'at any door', zabib: "from Noor at the stall", bayt: 'at your own house', maa: 'in the water jars',
+  tamr: 'on the date mats', tawila: 'at home, on the table', jarra: 'by your door', bir: 'at the well', nakhla: 'under the palms',
+  birka: 'at the pond', zahra: 'among the flowers', jamal: "beside Omar's cart", sakhra: 'at the big rock', furn: "at Fatima's oven", daqiq: 'from Fatima, in the bakery',
+};
+export const TEACH_AT_ONCE = 3;
+
+export function tariqTeaching(o) {
+  const words = o.words || {};
+  const heard = DISTRICT.words.filter((id) => words[id]?.heardAt && !words[id]?.taughtAt);
+  const unheard = DISTRICT.words.filter((id) => !words[id]?.heardAt);
+  return { teach: heard.slice(0, TEACH_AT_ONCE), unheard };
+}
+
 function tariq(o) {
   const f = o.facts || {};
   if (f.roadOpen) return [{ kind: 'line', ...TARIQ, en: 'The road is open. Go well, and come home often.' }];
   if (!f.delivered) return [{ kind: 'line', ...TARIQ, en: 'Your mother is waiting for her bread, child. Duty first, then we talk.' }];
   const p = openingProgress(o);
+  const { teach, unheard } = tariqTeaching(o);
+  if (teach.length) {
+    return [
+      { kind: 'line', ...TARIQ, en: teach.length === 1 ? 'You have found a word in the village. Sit, and I will teach it to you properly.' : `You have found ${teach.length === TEACH_AT_ONCE ? 'some' : teach.length} words in the village. Sit, and I will teach them to you properly.` },
+      ...teach.map((id) => ({ kind: 'lesson', ...TARIQ, word: id, context: 'village', intro: `Shaykh Tariq draws the ${WORDS[id].en} in the sand with his stick, then says its name slowly.` })),
+      { kind: 'line', ...TARIQ, en: 'Good. They will come back in your reviews. Bring me more when you find them.' },
+    ];
+  }
+  if (!p.ready && unheard.length) {
+    const hints = unheard.slice(0, 2).map((id) => FIND[id]).filter(Boolean).join(', and ');
+    return [{ kind: 'line', ...TARIQ, en: `There ${unheard.length === 1 ? 'is one word' : `are ${unheard.length} words`} in the village you have not found yet. Look closely: ${hints}. Then come back, and I will teach you.` }];
+  }
   if (!p.ready) {
     return [{ kind: 'say', ...TARIQ, phrase: 'tariqTrial' },
       { kind: 'line', ...TARIQ, en: `You have learned ${p.taught} of the village's ${p.total} words, and ${p.strong} are strong. Learn them all, keep them strong in your reviews, and I will open the road.` }];

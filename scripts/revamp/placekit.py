@@ -56,19 +56,22 @@ class Place:
         if name:
             self._thing(name, kind, x, y, img.width, img.height, note)
 
-    def obj(self, name, kind, img, x, y, solid='base', look=None, depth=None, note='', frames=None, fps=6, flat=False):
+    def obj(self, name, kind, img, x, y, solid='base', look=None, depth=None, note='', frames=None, fps=6, flat=False, when=None):
         """A standing thing. solid='base' blocks the squares under its bottom 16 px;
         a list of (sx, sy) blocks exactly those squares; None blocks nothing.
         frames: extra images of the same size for something that moves (fire, water, cloth);
-        flat=True draws it on the ground, under every person and standing thing."""
+        flat=True draws it on the ground, under every person and standing thing.
+        when: 'fact' or '!fact': the thing (and its solid squares) exists only while that story fact
+        is set (or not set), e.g. when='!roadOpen' for a cart that leaves once the road opens."""
         img = img.convert('RGBA')
         x, y = int(x), int(y)
         base = depth if depth is not None else y + img.height
         if flat:
             base = -100000 + y
         anim = [img] + [f.convert('RGBA') for f in (frames or [])]
-        self.objects.append({'name': name, 'kind': kind, 'img': img, 'x': x, 'y': y, 'depth': base,
-                             'frames': anim if len(anim) > 1 else None, 'fps': fps})
+        entry = {'name': name, 'kind': kind, 'img': img, 'x': x, 'y': y, 'depth': base,
+                 'frames': anim if len(anim) > 1 else None, 'fps': fps, 'when': when, 'solid': []}
+        self.objects.append(entry)
         squares = []
         if solid == 'base':
             for sx in range(x // SQ, (x + img.width - 1) // SQ + 1):
@@ -76,9 +79,13 @@ class Place:
                     squares.append((sx, sy))
         elif solid:
             squares = list(solid)
-        self.solid.update(squares)
+        if when:
+            entry['solid'] = squares
+        else:
+            self.solid.update(squares)
         if look:
-            self.looks.append({'name': name, 'squares': [list(s) for s in squares] or look.get('squares', []), **look})
+            self.looks.append({'name': name, 'squares': [list(s) for s in squares] or look.get('squares', []), **look,
+                               **({'when': when} if when else {})})
         self._thing(name, kind, x, y, img.width, img.height, note)
         return squares
 
@@ -90,16 +97,22 @@ class Place:
             for sy in range(y0, y1 + 1):
                 self.solid.add((sx, sy))
 
-    def look(self, name, squares, word=None, text='', **extra):
+    def look(self, name, squares, word=None, text='', **extra):  # extra may carry when='fact'
         """Something flat to look at (a painting, a window): faced from any neighbouring square."""
         self.looks.append({'name': name, 'squares': [list(s) for s in squares], 'word': word, 'text': text, **extra})
 
-    def door(self, square, to, at, facing='down', kind='door'):
-        self.doors.append({'x': square[0], 'y': square[1], 'to': to, 'at': {'x': at[0], 'y': at[1], 'dir': facing}, 'kind': kind})
+    def door(self, square, to, at, facing='down', kind='door', when=None):
+        d = {'x': square[0], 'y': square[1], 'to': to, 'at': {'x': at[0], 'y': at[1], 'dir': facing}, 'kind': kind}
+        if when:
+            d['when'] = when
+        self.doors.append(d)
 
-    def person(self, pid, cast, x, y, facing='down', name='', wander=None, talk=None, note=''):
-        self.people.append({'id': pid, 'cast': cast, 'row': CAST_ROWS.index(cast), 'x': x, 'y': y, 'dir': facing,
-                            'name': name, 'wander': wander, 'talk': talk or []})
+    def person(self, pid, cast, x, y, facing='down', name='', wander=None, talk=None, note='', when=None):
+        p = {'id': pid, 'cast': cast, 'row': CAST_ROWS.index(cast), 'x': x, 'y': y, 'dir': facing,
+             'name': name, 'wander': wander, 'talk': talk or []}
+        if when:
+            p['when'] = when
+        self.people.append(p)
         self._thing(name or pid, 'person', x * SQ, y * SQ - 8, 16, 24, note)
 
     def flowing(self, *squares):
@@ -124,42 +137,77 @@ class Place:
                             'w': round(w / SQ, 2), 'h': round(h / SQ, 2), 'note': note})
 
     # ------------------------------------------------------------------ checks
+    def facts_used(self):
+        names = set()
+        for e in self.objects + self.people + self.doors + self.looks:
+            if e.get('when'):
+                names.add(e['when'].lstrip('!'))
+        return sorted(names)
+
+    def states(self):
+        """Every combination of the story facts this place reacts to (one empty state if none)."""
+        names = self.facts_used()
+        return [{n for i, n in enumerate(names) if mask >> i & 1} for mask in range(2 ** len(names))]
+
+    @staticmethod
+    def active(entry, facts):
+        w = entry.get('when')
+        if not w:
+            return True
+        return (w[1:] not in facts) if w.startswith('!') else (w in facts)
+
+    def solid_in(self, facts):
+        solid = set(self.solid)
+        for o in self.objects:
+            if o['when'] and self.active(o, facts):
+                solid.update(o['solid'])
+        return solid
+
     def check(self):
-        """Hard rules from the gogo-world-look skill, applied to the data, not the picture."""
+        """Hard rules from the gogo-world-look skill, applied to the data, not the picture,
+        in every story state the place can be in."""
+        for facts in self.states():
+            self._check(facts)
+
+    def _check(self, facts):
         problems = []
-        taken = set(self.solid)
-        for p in self.people:
+        solid = self.solid_in(facts)
+        people = [p for p in self.people if self.active(p, facts)]
+        doors = [d for d in self.doors if self.active(d, facts)]
+        taken = set(solid)
+        for p in people:
             if (p['x'], p['y']) in taken:
                 problems.append(f"{p['id']} stands on a solid square {(p['x'], p['y'])}")
             taken.add((p['x'], p['y']))
         s = (self.start_at['x'], self.start_at['y'])
-        if s in self.solid:
+        if s in solid:
             problems.append(f'player starts on a solid square {s}')
-        for d in self.doors:
-            if (d['x'], d['y']) in self.solid:
+        for d in doors:
+            if (d['x'], d['y']) in solid:
                 problems.append(f"door to {d['to']} is on a solid square")
         # every door and person must be reachable from the start
         reach, todo = {s}, [s]
         while todo:
             cx, cy = todo.pop()
             for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
-                if 0 <= nx < self.w and 0 <= ny < self.h and (nx, ny) not in self.solid and (nx, ny) not in reach:
+                if 0 <= nx < self.w and 0 <= ny < self.h and (nx, ny) not in solid and (nx, ny) not in reach:
                     reach.add((nx, ny)); todo.append((nx, ny))
-        for d in self.doors:
+        for d in doors:
             if (d['x'], d['y']) not in reach:
                 problems.append(f"door to {d['to']} cannot be reached")
-        for p in self.people:
+        for p in people:
             if not any((p['x'] + dx, p['y'] + dy) in reach for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
                 problems.append(f"nobody can walk up to {p['id']}")
         if problems:
-            raise SystemExit(f'{self.id}: ' + '; '.join(problems))
+            state = f" (with {', '.join(sorted(facts))})" if facts else ''
+            raise SystemExit(f'{self.id}{state}: ' + '; '.join(problems))
 
     # ------------------------------------------------------------------ rendering
-    def compose(self, player=None):
+    def compose(self, player=None, facts=frozenset()):
         """Whole place at native size, standing things and people sorted by base line."""
         img = self.ground.copy()
-        draws = [(o['depth'], o['img'], o['x'], o['y']) for o in self.objects]
-        for p in self.people:
+        draws = [(o['depth'], o['img'], o['x'], o['y']) for o in self.objects if self.active(o, facts)]
+        for p in [q for q in self.people if self.active(q, facts)]:
             draws.append((p['y'] * SQ + SQ, cast_frame(p['cast'], p['dir']), p['x'] * SQ, p['y'] * SQ - 8))
         if player:
             cast, x, y, facing = player
@@ -216,6 +264,8 @@ class Place:
                 atlas.alpha_composite(im, (fx, fy))
                 rects.append([fx, fy, im.width, im.height])
             entry = {'name': o['name'], 'kind': o['kind'], 'frame': rects[0], 'x': o['x'], 'y': o['y'], 'depth': o['depth']}
+            if o['when']:
+                entry['when'], entry['solid'] = o['when'], sorted([list(q) for q in o['solid']])
             if len(rects) > 1:
                 entry['frames'], entry['fps'] = rects, o['fps']
             objects.append(entry)
@@ -236,8 +286,9 @@ class Place:
         for name, (cols, rows) in VIEWS.items():
             im, cam = self.view(full, start, cols, rows)
             shots.append((f'{self.id}-{name}.png', f'{self.label} · {name}', im, cam))
-        for suffix, label, centre, who in moments:
-            im, cam = self.view(self.compose(who), centre, *VIEWS['laptop'])
+        for suffix, label, centre, who, *rest in moments:
+            facts = frozenset(rest[0]) if rest else frozenset()
+            im, cam = self.view(self.compose(who, facts), centre, *VIEWS['laptop'])
             shots.append((f'{self.id}-{suffix}.png', f'{self.label} · {label}', im, cam))
         for file, label, im, cam in shots:
             im.resize((im.width * ZOOM, im.height * ZOOM), Image.NEAREST).save(STILLS / 'png' / file)

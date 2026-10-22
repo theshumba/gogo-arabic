@@ -16,6 +16,7 @@ sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE.parent / 'art'))
 from PIL import Image                                # noqa: E402
 import exterior_kit as K                             # noqa: E402
+import road_kit as R                                 # noqa: E402
 from placekit import Place, SQ, cast_frame           # noqa: E402
 
 W, H = 30, 19
@@ -116,15 +117,19 @@ def build():
     p.ground = g
 
     # ------------------------------------------------------------------ standing things
-    def stand(name, kind, piece, x, y, solid=None, shadow=True, look=None, note='', frames=None, fps=6, depth=None, **skw):
+    def stand(name, kind, piece, x, y, solid=None, shadow=True, look=None, note='', frames=None, fps=6, depth=None, when=None, **skw):
         img, m = piece
-        if shadow:
+        if shadow and not when:
             if kind == 'building':
                 skw = dict(dict(reach=0.52, drop=0.2, alpha=108), **skw)
             sh, _ = K.cast_shadow(img, m['anchor'], foot=m.get('foot'), **skw)
             shadows.append((sh, x, y))
         sq = 'base' if solid is None else solid
-        return p.obj(name, kind, img, x, y, solid=sq, look=look, note=note or m.get('notes', ''), frames=frames, fps=fps, depth=depth)
+        if shadow and when:
+            # a thing that comes and goes carries its shadow with it, drawn just under it
+            sh, _ = K.cast_shadow(img, m['anchor'], foot=m.get('foot'), **skw)
+            p.obj(name + ' shadow', 'shadow', sh, x, y, solid=None, flat=True, when=when)
+        return p.obj(name, kind, img, x, y, solid=sq, look=look, note=note or m.get('notes', ''), frames=frames, fps=fps, depth=depth, when=when)
 
     def at(col, row):
         return col * SQ, row * SQ
@@ -137,7 +142,10 @@ def build():
     wa = K.low_wall_run(16, 0, specials={7: 'spout', 12: 'spout'})
     stand('village wall', 'wall', wa, 0, 0, solid=[(i, 0) for i in range(16)], shadow=False)
     wd = K.wall_door()
-    stand('timber gate', 'gate', wd, 16 * SQ, 0, solid=[(16, 0), (17, 0)], shadow=False, note='closed gate in the village wall')
+    stand('timber gate', 'gate', wd, 16 * SQ, 0, solid=[(16, 0), (17, 0)], shadow=False, note='closed gate in the village wall',
+          when='!roadOpen', look={'word': 'bab', 'text': 'The gate in the village wall. It opens onto the road north, when Shaykh Tariq says you are ready.'})
+    stand('open gate', 'gate', R.wall_door_open(), 16 * SQ, 0, solid=[], shadow=False, note='the gate standing open after the trial',
+          when='roadOpen')
     wb = K.low_wall_run(12, 1, specials={6: 'spout'})
     stand('village wall', 'wall', wb, 18 * SQ, 0, solid=[(18 + i, 0) for i in range(12)], shadow=False)
     shade, _ = K.wall_shade(5)
@@ -158,6 +166,11 @@ def build():
           frames=smoke[1:], fps=5, note='chimney smoke, 3 frames at 5 fps')
     p.door((2, 5), 'downstairs', (5, 7), 'up')
     p.door((11, 5), 'bakery', (5, 6), 'up')
+    # after the trial: the north gate opens onto the road north, and the cart's way leads to the groves
+    p.door((16, 0), 'north-road', (17, 24), 'up', kind='gate', when='roadOpen')
+    p.door((17, 0), 'north-road', (18, 24), 'up', kind='gate', when='roadOpen')
+    for c in (26, 27, 28):
+        p.door((c, 18), 'groves', (c, 1), 'down', kind='path', when='roadOpen')
     p.start(2, 6, 'down')
 
     # palms
@@ -245,11 +258,15 @@ def build():
     for c, r, v in ((8, 5, 1), (0, 4, 1), (0, 8, 2), (11, 14, 0), (5, 14, 1)):
         stand('bush', 'plant', K.bush(v), c * SQ, r * SQ, solid=[(c, r)])
 
-    # the way out: a man loading a cart
+    # the way out: a man loading a cart, his camel resting beside the sacks. Once the road opens,
+    # Omar, the cart and the camel have gone ahead up the road north.
     ct = K.cart(True)
     cx_, cy_ = at(26, 15)
-    stand('cart', 'cart', ct, cx_, cy_, solid=abs_squares(ct[1], cx_, cy_),
+    stand('cart', 'cart', ct, cx_, cy_, solid=abs_squares(ct[1], cx_, cy_), when='!roadOpen',
           look={'word': None, 'text': 'A cart half loaded with sacks of flour.'})
+    cm = R.camel_lying(0)
+    stand("Omar's camel", 'animal', cm, 21 * SQ, 14 * SQ - 6, solid=[(22, 15), (23, 15)], when='!roadOpen',
+          frames=[R.camel_lying(1)[0]], fps=1, look={'word': 'jamal', 'text': "Omar's camel, resting until the cart is loaded. It chews slowly and ignores you."})
     stand('sacks', 'sack', K.sack(0), 24 * SQ + 1, 16 * SQ - 2, solid=[(24, 16)])
     stand('sacks', 'sack', K.sack(1), 24 * SQ + 2, 15 * SQ + 4, solid=[])
     stand('crate', 'crate', K.crate(0), 24 * SQ + 1, 17 * SQ - 1, solid=[(24, 17)])
@@ -268,7 +285,7 @@ def build():
              talk=['The well water is the coldest in the Oasis. My grandmother says it runs under the mountains to get here.'])
     p.person('sami', 'sami', 6, 12, 'right', 'Sami', wander=[5, 11, 8, 13], note='chasing the hens',
              talk=['The hens keep running away from me! One, two... where did the third one go?'])
-    p.person('omar', 'omar', 25, 16, 'right', 'Omar', note='loading the cart, blocks the way out',
+    p.person('omar', 'omar', 25, 16, 'right', 'Omar', note='loading the cart, blocks the way out', when='!roadOpen',
              talk=['Careful, the cart is fully loaded. Nobody takes the road north until Shaykh Tariq says they are ready.'])
     p.person('maryam', 'maryam', 13, 6, 'left', 'Maryam', note='sweeping the bakery step',
              talk=['Fatima wants this step clean before the morning crowd. Mind the flour on your feet!'])
@@ -303,10 +320,17 @@ def build():
     ]
     for name, squares, word, text in extra:
         p.look(name, squares, word=word, text=text)
+    # flowers grow where they were painted on the ground: stand on them or face them
+    p.look('desert flowers', [(18, 14), (7, 6), (24, 9), (1, 7), (21, 16), (4, 15)], word='zahra',
+           text='Little desert flowers, open only in the morning.', walkable=True)
     return p
 
 
 if __name__ == '__main__':
     pl = build()
-    files = pl.export('amal')
+    files = pl.export('amal', moments=[
+        ('camel', "Omar's camel by the cart", (23, 14), ('amal', 22, 13, 'down')),
+        ('road-open', 'after the trial: the gate open, the cart gone', (18, 6), ('amal', 17, 2, 'up'), {'roadOpen'}),
+        ('road-open-south', 'after the trial: the way to the groves', (24, 14), ('amal', 27, 16, 'down'), {'roadOpen'}),
+    ])
     print('wrote', files)
