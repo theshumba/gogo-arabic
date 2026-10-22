@@ -11,6 +11,7 @@ const BASE = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
 const OUT = path.resolve('docs/stills-revamp/png');
 const problems = [];
 let retries = 0;
+let lastPrice = null;
 const log = (...a) => console.log(...a);
 
 const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale': '0.0', 'media.webspeech.synth.enabled': false, 'media.autoplay.default': 5 } });
@@ -38,12 +39,18 @@ async function answer(prefer) {
     if (welcome) { await welcome.click(); await page.waitForTimeout(300); continue; }
     if (!(await page.$('.revamp .tb'))) return;
     const choices = await page.$$('.revamp .choice');
-    if (!choices.length) { await page.keyboard.press('Space'); await page.waitForTimeout(260); continue; }
+    if (!choices.length) {
+      const said = await page.$eval('.revamp .tb', (el) => el.innerText).catch(() => '');
+      const heard = said.match(/costs (\d+) dirhams/);
+      if (heard) lastPrice = heard[1];
+      await page.keyboard.press('Space'); await page.waitForTimeout(260); continue;
+    }
     const texts = await Promise.all(choices.map((c) => c.innerText()));
     const pic = await page.$eval('.revamp .tb-picture', (img) => img.getAttribute('src')).catch(() => null);
     const id = pic?.match(/word-([a-zA-Z]+)\.png/)?.[1];
     let pickIdx = -1;
     if (prefer) pickIdx = texts.findIndex((t) => prefer.test(t));
+    if (pickIdx < 0 && lastPrice) pickIdx = texts.findIndex((t) => t.includes(`${lastPrice} dirhams`));
     if (pickIdx < 0 && id && WORDS[id]) pickIdx = texts.findIndex((t) => t.includes(WORDS[id].ar) || t.trim() === WORDS[id].en);
     if (pickIdx < 0) {
       // A reply or a listening question: try each option until the box moves on (a wrong reply only asks again).
@@ -99,6 +106,18 @@ async function go(to) {
     await page.waitForFunction((t) => window.__gogoRevamp.scene()?.placeId === t && window.__gogoRevamp.scene()?.walker && !window.__gogoRevamp.scene()?.leaving, to, { timeout: 30000 });
   } catch { problems.push(`could not walk to ${to}`); }
   await page.waitForTimeout(900);
+}
+async function progress(label, mod, name) {
+  const r = await page.evaluate(async ([m, n]) => {
+    const L = await import('/src/data/opening/learning.js');
+    const d = m ? (await import(m))[n] : L.DISTRICT;
+    const o = window.__gogoRevamp.store.getState().opening, at = Date.now();
+    const p = L.openingProgress(o, at, d);
+    const weak = d.words.filter((id) => L.modalityStrength(o.words[id]?.modalities?.[L.wordModality(o, id)], at) < d.strong);
+    return { ...p, weak };
+  }, [mod, name]);
+  log(`${label}: taught ${r.taught}/${r.total}, strong ${r.strong}, ready ${r.ready}${r.weak.length ? `, weak: ${r.weak.join(' ')}` : ''}`);
+  return r;
 }
 const shot = (name) => page.screenshot({ path: path.join(OUT, `play-opening-${name}.png`) });
 
@@ -187,6 +206,7 @@ for (let round = 0; round < 6; round += 1) {
   await review.click(); await page.waitForTimeout(500);
   await answer(); log('groves reviewed round', round + 1);
 }
+await progress('groves', '/src/data/oasis/groveCurriculum.js', 'GROVE_DISTRICT');
 await talk('omar', /no timer/i);
 if (!(await state()).facts.grovesPassed) problems.push("Omar's Groves trial was not passed");
 await shot('6-groves-trial');
@@ -226,9 +246,41 @@ for (let round = 0; round < 6; round += 1) {
   await review.click(); await page.waitForTimeout(500);
   await answer(); log('spring reviewed round', round + 1);
 }
+await progress('spring', '/src/data/oasis/springCurriculum.js', 'SPRING_DISTRICT');
 await talk('khadija', /no timer/i);
 if (!(await state()).facts.springPassed) problems.push("Khadija's Spring trial was not passed");
 await shot('10-spring-trial');
+
+// ------------------------------------------------------------------ the Souk, down the cart road from the village
+await go('palm-groves'); await go('north-road'); await go('village-corner'); await go('souk'); log('souk');
+await talk('hassan');
+if (!(await state()).facts.price_asal) problems.push("Hassan's honey price was not taken");
+await talk('maryam'); await talk('spicer'); await talk('hassan');
+if (!(await state()).facts.priceCard) problems.push("Hassan's price card was not finished");
+await talk('smith'); await talk('keeper');
+for (const n of ['banner', "Hassan's honey stall", "Maryam's cloth stall", "the spicer's stall", 'the thread stall', 'coins', 'key', 'fountain']) await look(n);
+await go('smith-workshop'); await look('keys'); await shot('11-smithy'); await go('souk');
+const soukIds = ['suq', 'shukran', 'thaman', 'dirham', 'asal', 'jarra', 'tamr', 'num_2', 'num_4', 'num_5', 'num_8', 'qumash', 'khayt', 'tawila', 'haddad', 'miftah', 'sabun', 'daqiq', 'khubz', 'dayf'];
+for (let round = 0; round < 10; round += 1) {
+  const st = await state();
+  const untaught = soukIds.filter((id) => !st.words[id]?.taughtAt);
+  log('souk untaught', untaught.join(' ') || 'none');
+  if (!untaught.length) break;
+  await talk('hassan');
+}
+for (let round = 0; round < 6; round += 1) {
+  if ((await progress('souk', '/src/data/oasis/soukCurriculum.js', 'SOUK_DISTRICT')).ready) break;
+  await page.clock.fastForward('02:00');
+  await page.waitForTimeout(500);
+  await page.keyboard.press('Escape'); await page.waitForTimeout(500);
+  const review = await page.$('.revamp [role="menuitem"]:has-text("Review")');
+  if (!review) { problems.push('no review in the menu at the Souk'); await page.keyboard.press('Escape'); break; }
+  await review.click(); await page.waitForTimeout(500);
+  await answer(); log('souk reviewed round', round + 1);
+}
+await talk('hassan', /no timer/i);
+if (!(await state()).facts.soukPassed) problems.push("Hassan's Souk trial was not passed");
+await shot('12-souk-trial');
 
 await browser.close();
 console.log(`taps that needed a second try: ${retries}`);

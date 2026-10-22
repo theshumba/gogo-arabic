@@ -1,0 +1,355 @@
+{
+ "id": "weaver-room",
+ "label": "Maryam's weaving room",
+ "labelAr": "غُرْفَةُ النَّسِيجِ",
+ "width": 9,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 2,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   4
+  ],
+  [
+   6,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   6
+  ],
+  [
+   8,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 2,
+   "y": 7,
+   "to": "souk",
+   "at": {
+    "x": 34,
+    "y": 14,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     2,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Souk.",
+   "walkable": true
+  },
+  {
+   "name": "loom",
+   "squares": [
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "word": "qumash",
+   "text": "Half a cloth on the loom, red and gold, growing a row at a time."
+  },
+  {
+   "name": "thread",
+   "squares": [
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     6
+    ]
+   ],
+   "word": "khayt",
+   "text": "Spools of thread, dyed with the Spring's colours."
+  }
+ ],
+ "people": [
+  {
+   "id": "haniya",
+   "cast": "haniyaweaver",
+   "row": 150,
+   "x": 5,
+   "y": 5,
+   "dir": "up",
+   "name": "Haniya",
+   "wander": null,
+   "talk": [
+    "Maryam sells, I weave. One day it will be the other way round."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    121,
+    0,
+    30,
+    18
+   ],
+   "x": 25,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "loom",
+   "kind": "loom",
+   "frame": [
+    0,
+    0,
+    40,
+    34
+   ],
+   "x": 60,
+   "y": 32,
+   "depth": 66
+  },
+  {
+   "name": "shelf",
+   "kind": "shelf",
+   "frame": [
+    85,
+    0,
+    36,
+    28
+   ],
+   "x": 8,
+   "y": 1,
+   "depth": 29
+  },
+  {
+   "name": "table",
+   "kind": "table",
+   "frame": [
+    40,
+    0,
+    45,
+    29
+   ],
+   "x": 96,
+   "y": 79,
+   "depth": 108
+  },
+  {
+   "name": "cloth",
+   "kind": "goods",
+   "frame": [
+    151,
+    0,
+    14,
+    8
+   ],
+   "x": 102,
+   "y": 77,
+   "depth": 109
+  },
+  {
+   "name": "thread",
+   "kind": "goods",
+   "frame": [
+    165,
+    0,
+    7,
+    7
+   ],
+   "x": 120,
+   "y": 78,
+   "depth": 109
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

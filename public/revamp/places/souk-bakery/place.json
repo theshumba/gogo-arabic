@@ -1,0 +1,449 @@
+{
+ "id": "souk-bakery",
+ "label": "The Souk bakery",
+ "labelAr": "مَخْبَزُ السُّوقِ",
+ "width": 10,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   4
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "souk",
+   "at": {
+    "x": 16,
+    "y": 14,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Souk.",
+   "walkable": true
+  },
+  {
+   "name": "flour",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "word": "daqiq",
+   "text": "Flour from the groves mill, in sacks taller than you."
+  },
+  {
+   "name": "oven",
+   "squares": [
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "word": null,
+   "text": "A bigger oven than Fatima's. It never quite goes out."
+  },
+  {
+   "name": "bread",
+   "squares": [
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "word": "khubz",
+   "text": "Round loaves and flat bread, warm from the oven."
+  }
+ ],
+ "people": [
+  {
+   "id": "suha",
+   "cast": "suhabaker",
+   "row": 66,
+   "x": 3,
+   "y": 4,
+   "dir": "down",
+   "name": "Suha",
+   "wander": null,
+   "talk": [
+    "Bread for the road? Travellers buy ten loaves and eat three before the gate."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    106,
+    49,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "flour sacks",
+   "kind": "sack",
+   "frame": [
+    147,
+    0,
+    34,
+    36
+   ],
+   "x": 2,
+   "y": 22,
+   "depth": 58
+  },
+  {
+   "name": "bread shelf",
+   "kind": "shelf",
+   "frame": [
+    181,
+    0,
+    52,
+    36
+   ],
+   "x": 34,
+   "y": 1,
+   "depth": 37
+  },
+  {
+   "name": "bread oven",
+   "kind": "oven",
+   "frame": [
+    0,
+    0,
+    49,
+    49
+   ],
+   "x": 110,
+   "y": 12,
+   "depth": 61,
+   "frames": [
+    [
+     0,
+     0,
+     49,
+     49
+    ],
+    [
+     49,
+     0,
+     49,
+     49
+    ],
+    [
+     98,
+     0,
+     49,
+     49
+    ]
+   ],
+   "fps": 8
+  },
+  {
+   "name": "counter",
+   "kind": "counter",
+   "frame": [
+    0,
+    49,
+    69,
+    27
+   ],
+   "x": 32,
+   "y": 74,
+   "depth": 101
+  },
+  {
+   "name": "bread tray",
+   "kind": "food",
+   "frame": [
+    136,
+    49,
+    28,
+    14
+   ],
+   "x": 36,
+   "y": 72,
+   "depth": 300
+  },
+  {
+   "name": "bread tray",
+   "kind": "food",
+   "frame": [
+    164,
+    49,
+    28,
+    14
+   ],
+   "x": 68,
+   "y": 72,
+   "depth": 300
+  },
+  {
+   "name": "baker's table",
+   "kind": "table",
+   "frame": [
+    69,
+    49,
+    37,
+    27
+   ],
+   "x": 120,
+   "y": 71,
+   "depth": 98
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

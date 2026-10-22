@@ -1216,7 +1216,7 @@
    "to": "omar-hut",
    "at": {
     "x": 5,
-    "y": 7,
+    "y": 6,
     "dir": "up"
    },
    "kind": "door"
@@ -1226,8 +1226,8 @@
    "y": 5,
    "to": "date-store",
    "at": {
-    "x": 7,
-    "y": 9,
+    "x": 1,
+    "y": 6,
     "dir": "up"
    },
    "kind": "door"

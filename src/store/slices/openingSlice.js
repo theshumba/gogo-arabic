@@ -68,6 +68,10 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     // The Spring (src/revamp/story/spring.js)
     if (payload === 'metKhadija' && state.facts.grovesPassed) state.facts.metKhadija = true;
     if (payload === 'springFlowing' && state.facts.metKhadija) state.facts.springFlowing = true;
+    // The Souk (src/revamp/story/souk.js)
+    if (payload === 'metHassanSouk' && state.facts.springPassed) state.facts.metHassanSouk = true;
+    if (['price_asal', 'price_qumash', 'price_sabun'].includes(payload) && state.facts.metHassanSouk) state.facts[payload] = true;
+    if (payload === 'priceCard' && ['price_asal', 'price_qumash', 'price_sabun'].every((f) => state.facts[f])) state.facts.priceCard = true;
   },
   hearOpeningWord(state, { payload }) {
     const { id, at } = payload || {};

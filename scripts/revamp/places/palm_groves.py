@@ -233,8 +233,8 @@ def build():
     for c in (26, 27, 28):
         p.door((c, H - 1), 'north-road', (c - 15, 1), 'down', kind='path')
     p.start(27, H - 2, 'up')
-    p.door(hut_door, 'omar-hut', (5, 7), 'up')
-    p.door(store_door, 'date-store', (7, 9), 'up')
+    p.door(hut_door, 'omar-hut', (5, 6), 'up')
+    p.door(store_door, 'date-store', (1, 6), 'up')
     # once the Groves trial is passed, the path past the farm climbs to the Spring
     for c in (27, 28):
         p.door((c, 0), 'spring', (c - 3, 32), 'up', kind='path', when='grovesPassed')

@@ -169,8 +169,9 @@ def build():
     # after the trial: the north gate opens onto the road north, and the cart's way leads to the groves
     p.door((16, 0), 'north-road', (16, 24), 'up', kind='gate', when='roadOpen')
     p.door((17, 0), 'north-road', (17, 24), 'up', kind='gate', when='roadOpen')
+    # the cart road leads on to the Souk, once the Spring trial is passed
     for c in (26, 27, 28):
-        p.door((c, 18), 'groves', (c, 1), 'down', kind='path', when='roadOpen')
+        p.door((c, 18), 'souk', (c - 20, 1), 'down', kind='path', when='roadOpen&springPassed')
     p.start(2, 6, 'down')
 
     # palms

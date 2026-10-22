@@ -141,7 +141,7 @@ class Place:
         names = set()
         for e in self.objects + self.people + self.doors + self.looks:
             if e.get('when'):
-                names.add(e['when'].lstrip('!'))
+                names.update(t.lstrip('!') for t in e['when'].split('&'))
         return sorted(names)
 
     def states(self):
@@ -151,10 +151,11 @@ class Place:
 
     @staticmethod
     def active(entry, facts):
+        """when: 'fact', '!fact', or several joined with '&' (all must hold)."""
         w = entry.get('when')
         if not w:
             return True
-        return (w[1:] not in facts) if w.startswith('!') else (w in facts)
+        return all((t[1:] not in facts) if t.startswith('!') else (t in facts) for t in w.split('&'))
 
     def solid_in(self, facts):
         solid = set(self.solid)

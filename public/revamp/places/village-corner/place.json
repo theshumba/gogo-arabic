@@ -674,38 +674,38 @@
   {
    "x": 26,
    "y": 18,
-   "to": "groves",
+   "to": "souk",
    "at": {
-    "x": 26,
+    "x": 6,
     "y": 1,
     "dir": "down"
    },
    "kind": "path",
-   "when": "roadOpen"
+   "when": "roadOpen&springPassed"
   },
   {
    "x": 27,
    "y": 18,
-   "to": "groves",
+   "to": "souk",
    "at": {
-    "x": 27,
+    "x": 7,
     "y": 1,
     "dir": "down"
    },
    "kind": "path",
-   "when": "roadOpen"
+   "when": "roadOpen&springPassed"
   },
   {
    "x": 28,
    "y": 18,
-   "to": "groves",
+   "to": "souk",
    "at": {
-    "x": 28,
+    "x": 8,
     "y": 1,
     "dir": "down"
    },
    "kind": "path",
-   "when": "roadOpen"
+   "when": "roadOpen&springPassed"
   }
  ],
  "looks": [

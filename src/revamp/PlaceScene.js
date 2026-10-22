@@ -13,11 +13,11 @@ const ROOT = `${import.meta.env.BASE_URL}revamp/places/`;
 const CAST = `${import.meta.env.BASE_URL}assets/opening/people.png`;
 
 const key = (x, y) => `${x},${y}`;
-// A thing, person, door or look with `when: 'fact'` (or '!fact') exists only in that story state.
+// A thing, person, door or look with `when: 'fact'` (or '!fact', or several joined by '&') exists only in that story state.
 export const activeIn = (entry, facts) => {
   const w = entry?.when;
   if (!w) return true;
-  return w.startsWith('!') ? !facts[w.slice(1)] : Boolean(facts[w]);
+  return w.split('&').every((t) => (t.startsWith('!') ? !facts[t.slice(1)] : Boolean(facts[t])));
 };
 const facingSquare = ({ x, y, dir }) => ({ x: x + GRID_DIRECTIONS[dir][0], y: y + GRID_DIRECTIONS[dir][1] });
 

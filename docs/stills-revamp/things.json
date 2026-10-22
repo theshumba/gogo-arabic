@@ -33808,6 +33808,7582 @@
      "note": ""
     }
    ]
+  },
+  "souk-full.png": {
+   "label": "The Souk · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the bakery",
+     "kind": "building",
+     "x": 15.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the spice shop",
+     "kind": "building",
+     "x": 20.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the travellers' inn",
+     "kind": "building",
+     "x": 26.0,
+     "y": 7.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "The travellers' inn, door (3, 6)."
+    },
+    {
+     "name": "Maryam's weaving room",
+     "kind": "building",
+     "x": 34.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (0, 4)."
+    },
+    {
+     "name": "the smith's workshop",
+     "kind": "building",
+     "x": 39.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 44.0,
+     "y": 13.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Anvil."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 9.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 14.0,
+     "y": 3.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 36.0,
+     "y": 2.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 7.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 10.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 2.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 19.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 25.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 33.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 38.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 24.0,
+     "y": 11.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 28.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "Hassan's honey stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling honey."
+    },
+    {
+     "name": "Maryam's cloth stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling cloth."
+    },
+    {
+     "name": "the spicer's stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling soap."
+    },
+    {
+     "name": "the thread stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling thread."
+    },
+    {
+     "name": "coins",
+     "kind": "goods",
+     "x": 25.25,
+     "y": 19.19,
+     "w": 0.38,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 43.19,
+     "y": 15.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 31.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 12.06,
+     "y": 14.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 16.06,
+     "y": 17.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 13.06,
+     "y": 18.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 17.12,
+     "y": 15.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 18.12,
+     "y": 18.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 47.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 50.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 53.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 54.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 14.0,
+     "y": 29.0,
+     "w": 13.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 33.0,
+     "y": 29.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 16.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 21.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 40.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 29.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 33.0,
+     "y": 33.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 26.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 31.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 35.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 18.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 30.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 31.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 17.06,
+     "y": 34.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 22.0,
+     "y": 36.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 0.0,
+     "w": 51.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 34.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 52.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 56.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 53.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 30.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 42.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 25.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 17.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 42.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 55.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 23.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the trader, at his honey stall; gives the Souk trial"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 36.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the weaver at her cloth stall"
+    },
+    {
+     "name": "Rashida",
+     "kind": "person",
+     "x": 23.0,
+     "y": 23.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the spicer, beside her soap"
+    },
+    {
+     "name": "Kamal",
+     "kind": "person",
+     "x": 45.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith, taking the air by his anvil"
+    },
+    {
+     "name": "Sahl",
+     "kind": "person",
+     "x": 28.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper in front of the inn"
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 17.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Souk baker"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 26.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 33.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 30.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 28.0,
+     "y": 31.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "souk-phone.png": {
+   "label": "The Souk · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the bakery",
+     "kind": "building",
+     "x": 15.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the spice shop",
+     "kind": "building",
+     "x": 20.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the travellers' inn",
+     "kind": "building",
+     "x": 26.0,
+     "y": 7.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "The travellers' inn, door (3, 6)."
+    },
+    {
+     "name": "Maryam's weaving room",
+     "kind": "building",
+     "x": 34.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (0, 4)."
+    },
+    {
+     "name": "the smith's workshop",
+     "kind": "building",
+     "x": 39.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 44.0,
+     "y": 13.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Anvil."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 9.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 14.0,
+     "y": 3.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 36.0,
+     "y": 2.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 7.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 10.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 2.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 19.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 25.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 33.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 38.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 24.0,
+     "y": 11.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 28.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "Hassan's honey stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling honey."
+    },
+    {
+     "name": "Maryam's cloth stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling cloth."
+    },
+    {
+     "name": "the spicer's stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling soap."
+    },
+    {
+     "name": "the thread stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling thread."
+    },
+    {
+     "name": "coins",
+     "kind": "goods",
+     "x": 25.25,
+     "y": 19.19,
+     "w": 0.38,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 43.19,
+     "y": 15.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 31.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 12.06,
+     "y": 14.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 16.06,
+     "y": 17.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 13.06,
+     "y": 18.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 17.12,
+     "y": 15.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 18.12,
+     "y": 18.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 47.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 50.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 53.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 54.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 14.0,
+     "y": 29.0,
+     "w": 13.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 33.0,
+     "y": 29.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 16.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 21.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 40.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 29.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 33.0,
+     "y": 33.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 26.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 31.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 35.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 18.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 30.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 31.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 17.06,
+     "y": 34.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 22.0,
+     "y": 36.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 0.0,
+     "w": 51.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 34.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 52.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 56.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 53.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 30.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 42.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 25.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 17.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 42.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 55.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 23.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the trader, at his honey stall; gives the Souk trial"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 36.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the weaver at her cloth stall"
+    },
+    {
+     "name": "Rashida",
+     "kind": "person",
+     "x": 23.0,
+     "y": 23.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the spicer, beside her soap"
+    },
+    {
+     "name": "Kamal",
+     "kind": "person",
+     "x": 45.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith, taking the air by his anvil"
+    },
+    {
+     "name": "Sahl",
+     "kind": "person",
+     "x": 28.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper in front of the inn"
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 17.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Souk baker"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 26.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 33.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 30.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 28.0,
+     "y": 31.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "souk-laptop.png": {
+   "label": "The Souk · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the bakery",
+     "kind": "building",
+     "x": 15.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the spice shop",
+     "kind": "building",
+     "x": 20.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the travellers' inn",
+     "kind": "building",
+     "x": 26.0,
+     "y": 7.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "The travellers' inn, door (3, 6)."
+    },
+    {
+     "name": "Maryam's weaving room",
+     "kind": "building",
+     "x": 34.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (0, 4)."
+    },
+    {
+     "name": "the smith's workshop",
+     "kind": "building",
+     "x": 39.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 44.0,
+     "y": 13.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Anvil."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 9.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 14.0,
+     "y": 3.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 36.0,
+     "y": 2.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 7.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 10.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 2.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 19.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 25.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 33.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 38.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 24.0,
+     "y": 11.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 28.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "Hassan's honey stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling honey."
+    },
+    {
+     "name": "Maryam's cloth stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling cloth."
+    },
+    {
+     "name": "the spicer's stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling soap."
+    },
+    {
+     "name": "the thread stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling thread."
+    },
+    {
+     "name": "coins",
+     "kind": "goods",
+     "x": 25.25,
+     "y": 19.19,
+     "w": 0.38,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 43.19,
+     "y": 15.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 31.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 12.06,
+     "y": 14.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 16.06,
+     "y": 17.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 13.06,
+     "y": 18.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 17.12,
+     "y": 15.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 18.12,
+     "y": 18.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 47.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 50.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 53.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 54.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 14.0,
+     "y": 29.0,
+     "w": 13.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 33.0,
+     "y": 29.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 16.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 21.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 40.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 29.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 33.0,
+     "y": 33.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 26.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 31.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 35.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 18.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 30.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 31.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 17.06,
+     "y": 34.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 22.0,
+     "y": 36.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 0.0,
+     "w": 51.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 34.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 52.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 56.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 53.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 30.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 42.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 25.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 17.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 42.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 55.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 23.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the trader, at his honey stall; gives the Souk trial"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 36.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the weaver at her cloth stall"
+    },
+    {
+     "name": "Rashida",
+     "kind": "person",
+     "x": 23.0,
+     "y": 23.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the spicer, beside her soap"
+    },
+    {
+     "name": "Kamal",
+     "kind": "person",
+     "x": 45.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith, taking the air by his anvil"
+    },
+    {
+     "name": "Sahl",
+     "kind": "person",
+     "x": 28.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper in front of the inn"
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 17.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Souk baker"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 26.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 33.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 30.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 28.0,
+     "y": 31.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "souk-monitor.png": {
+   "label": "The Souk · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the bakery",
+     "kind": "building",
+     "x": 15.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the spice shop",
+     "kind": "building",
+     "x": 20.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the travellers' inn",
+     "kind": "building",
+     "x": 26.0,
+     "y": 7.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "The travellers' inn, door (3, 6)."
+    },
+    {
+     "name": "Maryam's weaving room",
+     "kind": "building",
+     "x": 34.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (0, 4)."
+    },
+    {
+     "name": "the smith's workshop",
+     "kind": "building",
+     "x": 39.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 44.0,
+     "y": 13.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Anvil."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 9.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 14.0,
+     "y": 3.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 36.0,
+     "y": 2.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 7.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 10.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 2.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 19.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 25.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 33.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 38.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 24.0,
+     "y": 11.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 28.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "Hassan's honey stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling honey."
+    },
+    {
+     "name": "Maryam's cloth stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling cloth."
+    },
+    {
+     "name": "the spicer's stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling soap."
+    },
+    {
+     "name": "the thread stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling thread."
+    },
+    {
+     "name": "coins",
+     "kind": "goods",
+     "x": 25.25,
+     "y": 19.19,
+     "w": 0.38,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 43.19,
+     "y": 15.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 31.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 12.06,
+     "y": 14.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 16.06,
+     "y": 17.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 13.06,
+     "y": 18.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 17.12,
+     "y": 15.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 18.12,
+     "y": 18.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 47.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 50.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 53.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 54.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 14.0,
+     "y": 29.0,
+     "w": 13.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 33.0,
+     "y": 29.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 16.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 21.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 40.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 29.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 33.0,
+     "y": 33.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 26.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 31.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 35.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 18.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 30.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 31.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 17.06,
+     "y": 34.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 22.0,
+     "y": 36.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 0.0,
+     "w": 51.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 34.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 52.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 56.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 53.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 30.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 42.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 25.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 17.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 42.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 55.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 23.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the trader, at his honey stall; gives the Souk trial"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 36.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the weaver at her cloth stall"
+    },
+    {
+     "name": "Rashida",
+     "kind": "person",
+     "x": 23.0,
+     "y": 23.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the spicer, beside her soap"
+    },
+    {
+     "name": "Kamal",
+     "kind": "person",
+     "x": 45.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith, taking the air by his anvil"
+    },
+    {
+     "name": "Sahl",
+     "kind": "person",
+     "x": 28.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper in front of the inn"
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 17.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Souk baker"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 26.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 33.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 30.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 28.0,
+     "y": 31.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "souk-fountain.png": {
+   "label": "The Souk · the fountain and the stalls",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    248,
+    176
+   ],
+   "things": [
+    {
+     "name": "the bakery",
+     "kind": "building",
+     "x": 15.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the spice shop",
+     "kind": "building",
+     "x": 20.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the travellers' inn",
+     "kind": "building",
+     "x": 26.0,
+     "y": 7.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "The travellers' inn, door (3, 6)."
+    },
+    {
+     "name": "Maryam's weaving room",
+     "kind": "building",
+     "x": 34.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (0, 4)."
+    },
+    {
+     "name": "the smith's workshop",
+     "kind": "building",
+     "x": 39.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 44.0,
+     "y": 13.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Anvil."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 9.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 14.0,
+     "y": 3.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 36.0,
+     "y": 2.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 7.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 10.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 2.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 19.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 25.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 33.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 38.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 24.0,
+     "y": 11.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 28.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "Hassan's honey stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling honey."
+    },
+    {
+     "name": "Maryam's cloth stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling cloth."
+    },
+    {
+     "name": "the spicer's stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling soap."
+    },
+    {
+     "name": "the thread stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling thread."
+    },
+    {
+     "name": "coins",
+     "kind": "goods",
+     "x": 25.25,
+     "y": 19.19,
+     "w": 0.38,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 43.19,
+     "y": 15.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 31.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 12.06,
+     "y": 14.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 16.06,
+     "y": 17.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 13.06,
+     "y": 18.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 17.12,
+     "y": 15.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 18.12,
+     "y": 18.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 47.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 50.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 53.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 54.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 14.0,
+     "y": 29.0,
+     "w": 13.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 33.0,
+     "y": 29.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 16.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 21.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 40.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 29.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 33.0,
+     "y": 33.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 26.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 31.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 35.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 18.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 30.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 31.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 17.06,
+     "y": 34.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 22.0,
+     "y": 36.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 0.0,
+     "w": 51.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 34.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 52.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 56.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 53.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 30.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 42.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 25.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 17.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 42.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 55.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 23.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the trader, at his honey stall; gives the Souk trial"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 36.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the weaver at her cloth stall"
+    },
+    {
+     "name": "Rashida",
+     "kind": "person",
+     "x": 23.0,
+     "y": 23.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the spicer, beside her soap"
+    },
+    {
+     "name": "Kamal",
+     "kind": "person",
+     "x": 45.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith, taking the air by his anvil"
+    },
+    {
+     "name": "Sahl",
+     "kind": "person",
+     "x": 28.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper in front of the inn"
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 17.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Souk baker"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 26.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 33.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 30.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 28.0,
+     "y": 31.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "souk-yard.png": {
+   "label": "The Souk · the caravanserai yard",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    248,
+    336
+   ],
+   "things": [
+    {
+     "name": "the bakery",
+     "kind": "building",
+     "x": 15.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the spice shop",
+     "kind": "building",
+     "x": 20.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "the travellers' inn",
+     "kind": "building",
+     "x": 26.0,
+     "y": 7.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "The travellers' inn, door (3, 6)."
+    },
+    {
+     "name": "Maryam's weaving room",
+     "kind": "building",
+     "x": 34.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (0, 4)."
+    },
+    {
+     "name": "the smith's workshop",
+     "kind": "building",
+     "x": 39.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 44.0,
+     "y": 13.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Anvil."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 9.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 14.0,
+     "y": 3.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 36.0,
+     "y": 2.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 7.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 10.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 51.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 2.0,
+     "y": 18.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 19.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 25.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 33.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 38.06,
+     "y": 13.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "banner",
+     "kind": "banner",
+     "x": 24.0,
+     "y": 11.75,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Banner on a pole."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 28.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "Hassan's honey stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling honey."
+    },
+    {
+     "name": "Maryam's cloth stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling cloth."
+    },
+    {
+     "name": "the spicer's stall",
+     "kind": "stall",
+     "x": 22.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling soap."
+    },
+    {
+     "name": "the thread stall",
+     "kind": "stall",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling thread."
+    },
+    {
+     "name": "coins",
+     "kind": "goods",
+     "x": 25.25,
+     "y": 19.19,
+     "w": 0.38,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 43.19,
+     "y": 15.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 31.0,
+     "y": 22.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 12.06,
+     "y": 14.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 16.06,
+     "y": 17.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of fruit",
+     "kind": "crate",
+     "x": 13.06,
+     "y": 18.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 17.12,
+     "y": 15.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 18.12,
+     "y": 18.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 47.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 50.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 53.06,
+     "y": 13.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 54.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 14.0,
+     "y": 29.0,
+     "w": 13.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "yard wall",
+     "kind": "wall",
+     "x": 33.0,
+     "y": 29.0,
+     "w": 12.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 16.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 21.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 30.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 40.0,
+     "y": 33.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 29.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "cart",
+     "kind": "cart",
+     "x": 33.0,
+     "y": 33.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 26.06,
+     "y": 30.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 25.06,
+     "y": 31.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 35.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 18.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 35.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 30.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 31.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 17.06,
+     "y": 34.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 22.0,
+     "y": 36.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 0.0,
+     "w": 51.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 35.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 33.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 34.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 52.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 57.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 56.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 47.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 53.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 30.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 42.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 25.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 17.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 42.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 51.0,
+     "y": 31.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 55.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 38.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 23.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the trader, at his honey stall; gives the Souk trial"
+    },
+    {
+     "name": "Maryam",
+     "kind": "person",
+     "x": 36.0,
+     "y": 18.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the weaver at her cloth stall"
+    },
+    {
+     "name": "Rashida",
+     "kind": "person",
+     "x": 23.0,
+     "y": 23.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the spicer, beside her soap"
+    },
+    {
+     "name": "Kamal",
+     "kind": "person",
+     "x": 45.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith, taking the air by his anvil"
+    },
+    {
+     "name": "Sahl",
+     "kind": "person",
+     "x": 28.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper in front of the inn"
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 17.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Souk baker"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 26.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 33.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Sami",
+     "kind": "person",
+     "x": 30.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 28.0,
+     "y": 31.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "souk-bakery-full.png": {
+   "label": "The Souk bakery · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "flour sacks",
+     "kind": "sack",
+     "x": 0.12,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 0.06,
+     "w": 3.25,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "bread oven",
+     "kind": "oven",
+     "x": 6.88,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 2.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 2.25,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 4.25,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "baker's table",
+     "kind": "table",
+     "x": 7.5,
+     "y": 4.44,
+     "w": 2.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "Suha",
+     "kind": "person",
+     "x": 3.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    }
+   ]
+  },
+  "souk-bakery-phone.png": {
+   "label": "The Souk bakery · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -96,
+    -32
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "flour sacks",
+     "kind": "sack",
+     "x": 0.12,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 0.06,
+     "w": 3.25,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "bread oven",
+     "kind": "oven",
+     "x": 6.88,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 2.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 2.25,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 4.25,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "baker's table",
+     "kind": "table",
+     "x": 7.5,
+     "y": 4.44,
+     "w": 2.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "Suha",
+     "kind": "person",
+     "x": 3.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    }
+   ]
+  },
+  "souk-bakery-laptop.png": {
+   "label": "The Souk bakery · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -160,
+    -88
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "flour sacks",
+     "kind": "sack",
+     "x": 0.12,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 0.06,
+     "w": 3.25,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "bread oven",
+     "kind": "oven",
+     "x": 6.88,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 2.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 2.25,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 4.25,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "baker's table",
+     "kind": "table",
+     "x": 7.5,
+     "y": 4.44,
+     "w": 2.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "Suha",
+     "kind": "person",
+     "x": 3.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    }
+   ]
+  },
+  "souk-bakery-monitor.png": {
+   "label": "The Souk bakery · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -240,
+    -112
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "flour sacks",
+     "kind": "sack",
+     "x": 0.12,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "bread shelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 0.06,
+     "w": 3.25,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "bread oven",
+     "kind": "oven",
+     "x": 6.88,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 2.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 2.25,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "bread tray",
+     "kind": "food",
+     "x": 4.25,
+     "y": 4.5,
+     "w": 1.75,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "baker's table",
+     "kind": "table",
+     "x": 7.5,
+     "y": 4.44,
+     "w": 2.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "Suha",
+     "kind": "person",
+     "x": 3.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    }
+   ]
+  },
+  "spice-shop-full.png": {
+   "label": "The spice shop · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 0.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 2.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 7.0,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 4.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 8.75,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 3.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 3.38,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 4.25,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 5.12,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 6.0,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "Bashir",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    }
+   ]
+  },
+  "spice-shop-phone.png": {
+   "label": "The spice shop · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -96,
+    -32
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 0.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 2.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 7.0,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 4.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 8.75,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 3.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 3.38,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 4.25,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 5.12,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 6.0,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "Bashir",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    }
+   ]
+  },
+  "spice-shop-laptop.png": {
+   "label": "The spice shop · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -160,
+    -88
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 0.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 2.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 7.0,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 4.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 8.75,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 3.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 3.38,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 4.25,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 5.12,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 6.0,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "Bashir",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    }
+   ]
+  },
+  "spice-shop-monitor.png": {
+   "label": "The spice shop · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -240,
+    -112
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 0.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 2.19,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 7.0,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 4.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 8.75,
+     "y": 1.38,
+     "w": 2.12,
+     "h": 2.25,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 3.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 3.38,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 4.25,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 5.12,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "soap",
+     "kind": "goods",
+     "x": 6.0,
+     "y": 4.56,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "Bashir",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind the counter"
+    }
+   ]
+  },
+  "travellers-inn-full.png": {
+   "label": "The travellers' inn · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "carpet",
+     "kind": "rug",
+     "x": 2.5,
+     "y": 4.5,
+     "w": 6.5,
+     "h": 3.62,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.38,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "water station",
+     "kind": "water",
+     "x": 9.38,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 3.75,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 2.12,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.0,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 4.5,
+     "y": 4.69,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 5.12,
+     "y": 4.56,
+     "w": 1.56,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 3.5,
+     "y": 6.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 7.75,
+     "y": 6.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 5.62,
+     "y": 4.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 8.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper, by the water jar"
+    },
+    {
+     "name": "Khawla",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a guest resting"
+    }
+   ]
+  },
+  "travellers-inn-phone.png": {
+   "label": "The travellers' inn · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -80,
+    -24
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "carpet",
+     "kind": "rug",
+     "x": 2.5,
+     "y": 4.5,
+     "w": 6.5,
+     "h": 3.62,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.38,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "water station",
+     "kind": "water",
+     "x": 9.38,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 3.75,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 2.12,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.0,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 4.5,
+     "y": 4.69,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 5.12,
+     "y": 4.56,
+     "w": 1.56,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 3.5,
+     "y": 6.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 7.75,
+     "y": 6.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 5.62,
+     "y": 4.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 8.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper, by the water jar"
+    },
+    {
+     "name": "Khawla",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a guest resting"
+    }
+   ]
+  },
+  "travellers-inn-laptop.png": {
+   "label": "The travellers' inn · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -144,
+    -80
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "carpet",
+     "kind": "rug",
+     "x": 2.5,
+     "y": 4.5,
+     "w": 6.5,
+     "h": 3.62,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.38,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "water station",
+     "kind": "water",
+     "x": 9.38,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 3.75,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 2.12,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.0,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 4.5,
+     "y": 4.69,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 5.12,
+     "y": 4.56,
+     "w": 1.56,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 3.5,
+     "y": 6.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 7.75,
+     "y": 6.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 5.62,
+     "y": 4.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 8.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper, by the water jar"
+    },
+    {
+     "name": "Khawla",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a guest resting"
+    }
+   ]
+  },
+  "travellers-inn-monitor.png": {
+   "label": "The travellers' inn · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -224,
+    -104
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "carpet",
+     "kind": "rug",
+     "x": 2.5,
+     "y": 4.5,
+     "w": 6.5,
+     "h": 3.62,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.38,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "water station",
+     "kind": "water",
+     "x": 9.38,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 3.75,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 2.12,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.0,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 4.5,
+     "y": 4.69,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 5.12,
+     "y": 4.56,
+     "w": 1.56,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 3.5,
+     "y": 6.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 7.75,
+     "y": 6.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 5.62,
+     "y": 4.56,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 8.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the innkeeper, by the water jar"
+    },
+    {
+     "name": "Khawla",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a guest resting"
+    }
+   ]
+  },
+  "weaver-room-full.png": {
+   "label": "Maryam's weaving room · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 2.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 1.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "loom",
+     "kind": "loom",
+     "x": 3.75,
+     "y": 2.0,
+     "w": 2.5,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 6.0,
+     "y": 4.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "cloth",
+     "kind": "goods",
+     "x": 6.38,
+     "y": 4.81,
+     "w": 0.88,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "thread",
+     "kind": "goods",
+     "x": 7.5,
+     "y": 4.88,
+     "w": 0.44,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "Haniya",
+     "kind": "person",
+     "x": 5.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Maryam's apprentice, at the loom"
+    }
+   ]
+  },
+  "weaver-room-phone.png": {
+   "label": "Maryam's weaving room · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -104,
+    -32
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 2.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 1.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "loom",
+     "kind": "loom",
+     "x": 3.75,
+     "y": 2.0,
+     "w": 2.5,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 6.0,
+     "y": 4.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "cloth",
+     "kind": "goods",
+     "x": 6.38,
+     "y": 4.81,
+     "w": 0.88,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "thread",
+     "kind": "goods",
+     "x": 7.5,
+     "y": 4.88,
+     "w": 0.44,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "Haniya",
+     "kind": "person",
+     "x": 5.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Maryam's apprentice, at the loom"
+    }
+   ]
+  },
+  "weaver-room-laptop.png": {
+   "label": "Maryam's weaving room · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -168,
+    -88
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 2.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 1.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "loom",
+     "kind": "loom",
+     "x": 3.75,
+     "y": 2.0,
+     "w": 2.5,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 6.0,
+     "y": 4.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "cloth",
+     "kind": "goods",
+     "x": 6.38,
+     "y": 4.81,
+     "w": 0.88,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "thread",
+     "kind": "goods",
+     "x": 7.5,
+     "y": 4.88,
+     "w": 0.44,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "Haniya",
+     "kind": "person",
+     "x": 5.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Maryam's apprentice, at the loom"
+    }
+   ]
+  },
+  "weaver-room-monitor.png": {
+   "label": "Maryam's weaving room · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -248,
+    -112
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 2.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 1.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "loom",
+     "kind": "loom",
+     "x": 3.75,
+     "y": 2.0,
+     "w": 2.5,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 6.0,
+     "y": 4.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "cloth",
+     "kind": "goods",
+     "x": 6.38,
+     "y": 4.81,
+     "w": 0.88,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "thread",
+     "kind": "goods",
+     "x": 7.5,
+     "y": 4.88,
+     "w": 0.44,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "Haniya",
+     "kind": "person",
+     "x": 5.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Maryam's apprentice, at the loom"
+    }
+   ]
+  },
+  "smith-workshop-full.png": {
+   "label": "The smith's workshop · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "forge",
+     "kind": "forge",
+     "x": 0.5,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 4.38,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 8.75,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 4.5,
+     "y": 4.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 7.0,
+     "y": 4.69,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 7.38,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 8.06,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 8.75,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith's son, minding the forge"
+    }
+   ]
+  },
+  "smith-workshop-phone.png": {
+   "label": "The smith's workshop · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -96,
+    -32
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "forge",
+     "kind": "forge",
+     "x": 0.5,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 4.38,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 8.75,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 4.5,
+     "y": 4.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 7.0,
+     "y": 4.69,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 7.38,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 8.06,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 8.75,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith's son, minding the forge"
+    }
+   ]
+  },
+  "smith-workshop-laptop.png": {
+   "label": "The smith's workshop · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -160,
+    -88
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "forge",
+     "kind": "forge",
+     "x": 0.5,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 4.38,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 8.75,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 4.5,
+     "y": 4.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 7.0,
+     "y": 4.69,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 7.38,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 8.06,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 8.75,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith's son, minding the forge"
+    }
+   ]
+  },
+  "smith-workshop-monitor.png": {
+   "label": "The smith's workshop · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -240,
+    -112
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "forge",
+     "kind": "forge",
+     "x": 0.5,
+     "y": 0.75,
+     "w": 3.06,
+     "h": 3.06,
+     "note": ""
+    },
+    {
+     "name": "goods shelf",
+     "kind": "shelf",
+     "x": 4.38,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 8.75,
+     "y": 2.62,
+     "w": 1.44,
+     "h": 1.19,
+     "note": ""
+    },
+    {
+     "name": "anvil",
+     "kind": "tool",
+     "x": 4.5,
+     "y": 4.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 7.0,
+     "y": 4.69,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 7.38,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 8.06,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "key",
+     "kind": "goods",
+     "x": 8.75,
+     "y": 4.75,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "Idris",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the smith's son, minding the forge"
+    }
+   ]
   }
  }
 }
