@@ -207,6 +207,13 @@ class Place:
             ok = ok or any((x + dx, y + dy) in stand_on for x, y in sq for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))
             if not ok:
                 problems.append(f"nobody can look at {lk['name']} {sq[:3]}")
+        # a thing whose every square already belongs to an earlier thing can never be looked at
+        active_looks = [l for l in self.looks if self.active(l, facts)]
+        for i, lk in enumerate(active_looks):
+            own = {tuple(q) for q in lk['squares']}
+            earlier = {tuple(q) for l in active_looks[:i] if not l.get('when') for q in l['squares']}  # story-state cover is temporary
+            if own and own <= earlier and lk.get('word'):
+                problems.append(f"{lk['name']} is hidden behind something looked at first {sorted(own)[:3]}")
         if problems:
             state = f" (with {', '.join(sorted(facts))})" if facts else ''
             raise SystemExit(f'{self.id}{state}: ' + '; '.join(problems))

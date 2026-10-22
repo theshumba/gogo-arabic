@@ -1,0 +1,562 @@
+{
+ "id": "binding-workshop",
+ "label": "Farid's binding workshop",
+ "labelAr": "وَرْشَةُ التَّجْلِيدِ",
+ "width": 11,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   7
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "binders-yard",
+   "at": {
+    "x": 14,
+    "y": 11,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Souk.",
+   "walkable": true
+  },
+  {
+   "name": "marks board",
+   "squares": [
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "word": null,
+   "text": ""
+  },
+  {
+   "name": "binding bench",
+   "squares": [
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "Thread, a needle, scissors and a ruler, laid out in a row."
+  },
+  {
+   "name": "thread",
+   "squares": [
+    [
+     2,
+     6
+    ]
+   ],
+   "word": "khayt",
+   "text": "Strong red thread for sewing pages.",
+   "walkable": true
+  },
+  {
+   "name": "needle",
+   "squares": [
+    [
+     3,
+     6
+    ]
+   ],
+   "word": "ibra",
+   "text": "A long binding needle.",
+   "walkable": true
+  },
+  {
+   "name": "scissors",
+   "squares": [
+    [
+     4,
+     6
+    ]
+   ],
+   "word": "maqass",
+   "text": "Heavy scissors for trimming pages.",
+   "walkable": true
+  },
+  {
+   "name": "ruler",
+   "squares": [
+    [
+     1,
+     5
+    ]
+   ],
+   "word": "mistara",
+   "text": "A ruler, so every page is cut the same."
+  },
+  {
+   "name": "cover",
+   "squares": [
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "word": "ghilaf",
+   "text": "A new leather cover, waiting for its book."
+  },
+  {
+   "name": "glue",
+   "squares": [
+    [
+     8,
+     5
+    ]
+   ],
+   "word": "samgh",
+   "text": "Glue for the spine."
+  },
+  {
+   "name": "leather",
+   "squares": [
+    [
+     0,
+     3
+    ]
+   ],
+   "word": "jild",
+   "text": "Soft leather for covers."
+  },
+  {
+   "name": "book press",
+   "squares": [
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "word": "mikbas",
+   "text": "A smaller press for single books."
+  }
+ ],
+ "people": [
+  {
+   "id": "farid-in",
+   "cast": "faridbinder",
+   "row": 33,
+   "x": 6,
+   "y": 4,
+   "dir": "down",
+   "name": "Farid",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    166,
+    0,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "marks board",
+   "kind": "board",
+   "frame": [
+    122,
+    0,
+    44,
+    24
+   ],
+   "x": 64,
+   "y": -6,
+   "depth": 18
+  },
+  {
+   "name": "leather",
+   "kind": "leather",
+   "frame": [
+    206,
+    0,
+    16,
+    12
+   ],
+   "x": 8,
+   "y": 45,
+   "depth": 57
+  },
+  {
+   "name": "book press",
+   "kind": "press",
+   "frame": [
+    0,
+    0,
+    32,
+    34
+   ],
+   "x": 140,
+   "y": 24,
+   "depth": 58
+  },
+  {
+   "name": "binding bench",
+   "kind": "table",
+   "frame": [
+    32,
+    0,
+    45,
+    29
+   ],
+   "x": 40,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "thread",
+   "kind": "tool",
+   "frame": [
+    236,
+    0,
+    12,
+    6
+   ],
+   "x": 42,
+   "y": 72,
+   "depth": 101
+  },
+  {
+   "name": "needle",
+   "kind": "tool",
+   "frame": [
+    0,
+    34,
+    12,
+    6
+   ],
+   "x": 51,
+   "y": 72,
+   "depth": 101
+  },
+  {
+   "name": "scissors",
+   "kind": "tool",
+   "frame": [
+    12,
+    34,
+    12,
+    6
+   ],
+   "x": 60,
+   "y": 72,
+   "depth": 101
+  },
+  {
+   "name": "ruler",
+   "kind": "tool",
+   "frame": [
+    24,
+    34,
+    12,
+    6
+   ],
+   "x": 69,
+   "y": 72,
+   "depth": 101
+  },
+  {
+   "name": "cover table",
+   "kind": "table",
+   "frame": [
+    77,
+    0,
+    45,
+    29
+   ],
+   "x": 104,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "cover",
+   "kind": "book",
+   "frame": [
+    222,
+    0,
+    14,
+    10
+   ],
+   "x": 116,
+   "y": 67,
+   "depth": 101
+  },
+  {
+   "name": "glue",
+   "kind": "glue",
+   "frame": [
+    196,
+    0,
+    10,
+    13
+   ],
+   "x": 134,
+   "y": 65,
+   "depth": 101
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

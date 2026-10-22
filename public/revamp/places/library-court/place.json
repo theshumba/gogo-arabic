@@ -1366,8 +1366,8 @@
    "y": 13,
    "to": "binders-yard",
    "at": {
-    "x": 46,
-    "y": 13,
+    "x": 42,
+    "y": 12,
     "dir": "left"
    },
    "kind": "path",
@@ -1378,8 +1378,8 @@
    "y": 14,
    "to": "binders-yard",
    "at": {
-    "x": 46,
-    "y": 14,
+    "x": 42,
+    "y": 13,
     "dir": "left"
    },
    "kind": "path",
@@ -1390,8 +1390,8 @@
    "y": 15,
    "to": "binders-yard",
    "at": {
-    "x": 46,
-    "y": 15,
+    "x": 42,
+    "y": 14,
     "dir": "left"
    },
    "kind": "path",

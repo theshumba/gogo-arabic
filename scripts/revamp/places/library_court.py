@@ -118,7 +118,7 @@ def build():
     for c in (20, 21, 22, 23):
         p.door((c, H - 1), 'caravan-road', (c + 3, 1), 'down', kind='path')
     for r in (13, 14, 15):
-        p.door((0, r), 'binders-yard', (46, r), 'left', kind='path', when='libraryEntrancePassed')
+        p.door((0, r), 'binders-yard', (42, r - 1), 'left', kind='path', when='libraryEntrancePassed')
     p.start(21, H - 2, 'up')
     p.background(outdoor=True)
     p.person('huda', 'hudaregistrar', 25, 14, 'up', 'Huda', note='the registrar at the welcome desk; gives the trial')

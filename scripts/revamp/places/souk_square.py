@@ -95,7 +95,7 @@ def build():
                  look={'word': 'bayt', 'text': 'A house on the edge of the Souk. Its door is shut against the noise.'})
     for c in (19, 25, 33, 38):
         stand('lantern', 'light', K.lantern_post(), c * SQ + 1, 14 * SQ - 15, solid=[(c, 14)])
-    stand('banner', 'banner', K.banner(), 24 * SQ, 13 * SQ - 20, solid=[(24, 12)],
+    stand('banner', 'banner', K.banner(), 25 * SQ, 13 * SQ - 20, solid=[(25, 12)],
           look={'word': 'suq', 'text': 'The Souk banner: everyone in the Oasis meets here sooner or later.'})
 
     # ------------------------------------------------------------------ the fountain and the stalls round it

@@ -86,6 +86,15 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
       if (payload === `sent_${v}` && state.facts.metHuda) state.facts[payload] = true;
       if (payload === `met_${v}` && state.facts[`sent_${v}`]) state.facts[payload] = true;
     }
+    // The rest of the Ancient Library (src/revamp/story/binders, catalogue, script, observatory, archives)
+    const chain = {
+      metRafiq: 'libraryEntrancePassed', gotPages: 'metRafiq', driedPages: 'gotPages', boundBook: 'driedPages',
+      metDima: 'bindersPassed', copy_a: 'metDima', copy_b: 'metDima', copy_c: 'metDima', given_a: 'copy_a', given_b: 'copy_b', given_c: 'copy_c',
+      metTasnim: 'cataloguePassed', notesWritten: 'metTasnim', note_salim: 'notesWritten', note_wafa: 'notesWritten', note_hamid: 'notesWritten', studiedAgreement: 'metTasnim',
+      metHani: 'scriptPassed', publishedViews: 'metHani',
+      metLatif: 'observatoryPassed', dateRestored: 'metLatif', accountsFiled: 'metLatif', sealsMatched: 'metLatif', recordsStudied: 'metLatif',
+    };
+    if (chain[payload] && state.facts[chain[payload]]) state.facts[payload] = true;
   },
   hearOpeningWord(state, { payload }) {
     const { id, at } = payload || {};

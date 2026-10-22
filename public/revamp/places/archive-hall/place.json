@@ -1,0 +1,777 @@
+{
+ "id": "archive-hall",
+ "label": "The archive hall",
+ "labelAr": "قَاعَةُ الْمَحْفُوظَاتِ",
+ "width": 16,
+ "height": 10,
+ "squarePx": 16,
+ "start": {
+  "x": 8,
+  "y": 8,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   9
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   9
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   3
+  ],
+  [
+   10,
+   9
+  ],
+  [
+   11,
+   0
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   11,
+   2
+  ],
+  [
+   11,
+   3
+  ],
+  [
+   11,
+   7
+  ],
+  [
+   11,
+   9
+  ],
+  [
+   12,
+   0
+  ],
+  [
+   12,
+   1
+  ],
+  [
+   12,
+   2
+  ],
+  [
+   12,
+   3
+  ],
+  [
+   12,
+   7
+  ],
+  [
+   12,
+   9
+  ],
+  [
+   13,
+   0
+  ],
+  [
+   13,
+   1
+  ],
+  [
+   13,
+   2
+  ],
+  [
+   13,
+   3
+  ],
+  [
+   13,
+   7
+  ],
+  [
+   13,
+   9
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   14,
+   1
+  ],
+  [
+   14,
+   2
+  ],
+  [
+   14,
+   3
+  ],
+  [
+   14,
+   9
+  ],
+  [
+   15,
+   0
+  ],
+  [
+   15,
+   1
+  ],
+  [
+   15,
+   2
+  ],
+  [
+   15,
+   3
+  ],
+  [
+   15,
+   9
+  ]
+ ],
+ "doors": [
+  {
+   "x": 8,
+   "y": 9,
+   "to": "archive-gate",
+   "at": {
+    "x": 19,
+    "y": 12,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     8,
+     9
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Souk.",
+   "walkable": true
+  },
+  {
+   "name": "registers",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     3
+    ]
+   ],
+   "word": "sijill",
+   "text": "Registers: every arrival, every book, every year, in order."
+  },
+  {
+   "name": "boxes",
+   "squares": [
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ]
+   ],
+   "word": "wathiqa",
+   "text": "Boxes of documents, each tied with a ribbon."
+  },
+  {
+   "name": "conservation bench",
+   "squares": [
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "word": null,
+   "text": ""
+  },
+  {
+   "name": "accounts table",
+   "squares": [
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "word": null,
+   "text": ""
+  },
+  {
+   "name": "seal table",
+   "squares": [
+    [
+     11,
+     7
+    ],
+    [
+     12,
+     7
+    ],
+    [
+     13,
+     7
+    ]
+   ],
+   "word": null,
+   "text": ""
+  },
+  {
+   "name": "short records",
+   "squares": [
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "word": null,
+   "text": ""
+  }
+ ],
+ "people": [
+  {
+   "id": "latif-in",
+   "cast": "latifkeeper",
+   "row": 53,
+   "x": 9,
+   "y": 5,
+   "dir": "down",
+   "name": "Latif",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    136,
+    30,
+    30,
+    18
+   ],
+   "x": 121,
+   "y": 143,
+   "depth": 172
+  },
+  {
+   "name": "registers",
+   "kind": "shelf",
+   "frame": [
+    0,
+    0,
+    30,
+    30
+   ],
+   "x": 2,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "registers",
+   "kind": "shelf",
+   "frame": [
+    30,
+    0,
+    30,
+    30
+   ],
+   "x": 34,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "registers",
+   "kind": "shelf",
+   "frame": [
+    60,
+    0,
+    30,
+    30
+   ],
+   "x": 66,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "registers",
+   "kind": "shelf",
+   "frame": [
+    90,
+    0,
+    30,
+    30
+   ],
+   "x": 160,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "registers",
+   "kind": "shelf",
+   "frame": [
+    120,
+    0,
+    30,
+    30
+   ],
+   "x": 192,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "registers",
+   "kind": "shelf",
+   "frame": [
+    150,
+    0,
+    30,
+    30
+   ],
+   "x": 224,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "box",
+   "kind": "crate",
+   "frame": [
+    90,
+    30,
+    23,
+    19
+   ],
+   "x": 112,
+   "y": 42,
+   "depth": 61
+  },
+  {
+   "name": "box",
+   "kind": "crate",
+   "frame": [
+    113,
+    30,
+    23,
+    19
+   ],
+   "x": 128,
+   "y": 42,
+   "depth": 61
+  },
+  {
+   "name": "conservation bench",
+   "kind": "table",
+   "frame": [
+    180,
+    0,
+    45,
+    29
+   ],
+   "x": 24,
+   "y": 87,
+   "depth": 116
+  },
+  {
+   "name": "conservation bench item",
+   "kind": "paper",
+   "frame": [
+    166,
+    30,
+    12,
+    9
+   ],
+   "x": 30,
+   "y": 88,
+   "depth": 117
+  },
+  {
+   "name": "conservation bench item",
+   "kind": "paper",
+   "frame": [
+    178,
+    30,
+    12,
+    9
+   ],
+   "x": 46,
+   "y": 88,
+   "depth": 117
+  },
+  {
+   "name": "accounts table",
+   "kind": "table",
+   "frame": [
+    0,
+    30,
+    45,
+    29
+   ],
+   "x": 104,
+   "y": 87,
+   "depth": 116
+  },
+  {
+   "name": "accounts table item",
+   "kind": "paper",
+   "frame": [
+    190,
+    30,
+    12,
+    9
+   ],
+   "x": 110,
+   "y": 88,
+   "depth": 117
+  },
+  {
+   "name": "accounts table item",
+   "kind": "paper",
+   "frame": [
+    202,
+    30,
+    12,
+    9
+   ],
+   "x": 126,
+   "y": 88,
+   "depth": 117
+  },
+  {
+   "name": "seal table",
+   "kind": "table",
+   "frame": [
+    45,
+    30,
+    45,
+    29
+   ],
+   "x": 184,
+   "y": 87,
+   "depth": 116
+  },
+  {
+   "name": "seal table item",
+   "kind": "paper",
+   "frame": [
+    214,
+    30,
+    12,
+    9
+   ],
+   "x": 190,
+   "y": 88,
+   "depth": 117
+  },
+  {
+   "name": "seal table item",
+   "kind": "paper",
+   "frame": [
+    226,
+    30,
+    12,
+    9
+   ],
+   "x": 206,
+   "y": 88,
+   "depth": 117
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

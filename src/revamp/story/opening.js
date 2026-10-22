@@ -8,6 +8,11 @@ import { SOUK_STORY } from './souk.js';
 import { SCHOLARS_STORY } from './scholars.js';
 import { CARAVAN_STORY } from './caravan.js';
 import { LIBRARY_STORY } from './library.js';
+import { BINDERS_STORY } from './binders.js';
+import { CATALOGUE_STORY } from './catalogue.js';
+import { SCRIPT_STORY } from './script.js';
+import { OBSERVATORY_STORY } from './observatory.js';
+import { ARCHIVES_STORY } from './archives.js';
 
 // The opening's story, kept from Codex's normal play (src/components/Opening/OpeningNormalMoment.jsx)
 // and the approved September stills: the sign that finds your level quietly, Mum's good
@@ -200,6 +205,11 @@ const STORY = {
   ...SCHOLARS_STORY,
   ...CARAVAN_STORY,
   ...LIBRARY_STORY,
+  ...BINDERS_STORY,
+  ...CATALOGUE_STORY,
+  ...SCRIPT_STORY,
+  ...OBSERVATORY_STORY,
+  ...ARCHIVES_STORY,
 };
 
 export function storyFor(type, placeId, key) {

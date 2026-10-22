@@ -1,0 +1,572 @@
+{
+ "id": "observatory-roof",
+ "label": "The observatory roof",
+ "labelAr": "سَطْحُ الْمَرْصَدِ",
+ "width": 16,
+ "height": 12,
+ "squarePx": 16,
+ "start": {
+  "x": 2,
+  "y": 10,
+  "dir": "right"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   8
+  ],
+  [
+   0,
+   9
+  ],
+  [
+   0,
+   11
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   11,
+   0
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   11,
+   2
+  ],
+  [
+   11,
+   7
+  ],
+  [
+   11,
+   11
+  ],
+  [
+   12,
+   0
+  ],
+  [
+   12,
+   1
+  ],
+  [
+   12,
+   2
+  ],
+  [
+   12,
+   11
+  ],
+  [
+   13,
+   0
+  ],
+  [
+   13,
+   1
+  ],
+  [
+   13,
+   2
+  ],
+  [
+   13,
+   5
+  ],
+  [
+   13,
+   11
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   14,
+   1
+  ],
+  [
+   14,
+   2
+  ],
+  [
+   14,
+   11
+  ],
+  [
+   15,
+   0
+  ],
+  [
+   15,
+   1
+  ],
+  [
+   15,
+   2
+  ],
+  [
+   15,
+   3
+  ],
+  [
+   15,
+   4
+  ],
+  [
+   15,
+   5
+  ],
+  [
+   15,
+   6
+  ],
+  [
+   15,
+   7
+  ],
+  [
+   15,
+   8
+  ],
+  [
+   15,
+   9
+  ],
+  [
+   15,
+   10
+  ],
+  [
+   15,
+   11
+  ]
+ ],
+ "doors": [
+  {
+   "x": 1,
+   "y": 10,
+   "to": "observatory-court",
+   "at": {
+    "x": 28,
+    "y": 11,
+    "dir": "down"
+   },
+   "kind": "stairs"
+  }
+ ],
+ "looks": [
+  {
+   "name": "telescope",
+   "squares": [
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ]
+   ],
+   "word": "najm",
+   "text": "The telescope. At night it shows stars nobody can see with their eyes alone."
+  },
+  {
+   "name": "star chart",
+   "squares": [
+    [
+     11,
+     7
+    ]
+   ],
+   "word": "rasm",
+   "text": "A drawing of the night sky, every star in its place."
+  },
+  {
+   "name": "sun",
+   "squares": [
+    [
+     12,
+     2
+    ],
+    [
+     13,
+     2
+    ]
+   ],
+   "word": "shams",
+   "text": "The sun, too bright to look at for long."
+  },
+  {
+   "name": "moon",
+   "squares": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "word": "qamar",
+   "text": "The moon, pale in the daytime sky."
+  },
+  {
+   "name": "clouds",
+   "squares": [
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "word": "sahab",
+   "text": "White clouds drifting east."
+  },
+  {
+   "name": "sky",
+   "squares": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     2
+    ],
+    [
+     13,
+     2
+    ]
+   ],
+   "word": "samaa",
+   "text": "The whole sky, from one edge of the world to the other."
+  },
+  {
+   "name": "roof",
+   "squares": [
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "word": "sath",
+   "text": "The flat roof of the observatory, open to the sky.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "watcher",
+   "cast": "hishamreader",
+   "row": 54,
+   "x": 10,
+   "y": 9,
+   "dir": "up",
+   "name": "Hisham",
+   "wander": null,
+   "talk": [
+    "I have counted the stars every night for a year. I am up to three thousand."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "telescope",
+   "kind": "instrument",
+   "frame": [
+    14,
+    0,
+    24,
+    30
+   ],
+   "x": 112,
+   "y": 82,
+   "depth": 112
+  },
+  {
+   "name": "star chart",
+   "kind": "paper",
+   "frame": [
+    38,
+    0,
+    16,
+    14
+   ],
+   "x": 176,
+   "y": 112,
+   "depth": 126
+  },
+  {
+   "name": "vane",
+   "kind": "instrument",
+   "frame": [
+    0,
+    0,
+    14,
+    34
+   ],
+   "x": 209,
+   "y": 78,
+   "depth": 112
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}
