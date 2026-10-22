@@ -294,6 +294,21 @@
  ],
  "looks": [
   {
+   "name": "lamp",
+   "squares": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "word": "misbah",
+   "text": "The lamp on its bracket. Mum lights it before the sun goes down."
+  },
+  {
    "name": "hearth",
    "squares": [
     [

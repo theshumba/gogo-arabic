@@ -1,0 +1,371 @@
+{
+ "id": "fort-cellar",
+ "label": "The fort cellar",
+ "labelAr": "سِرْدَابُ الْحِصْنِ",
+ "width": 10,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "caravan-road",
+   "at": {
+    "x": 6,
+    "y": 28,
+    "dir": "down"
+   },
+   "kind": "stairs"
+  }
+ ],
+ "looks": [
+  {
+   "name": "table",
+   "squares": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "word": "jiha",
+   "text": "A small compass on the table. Its needle swings round and settles on north."
+  },
+  {
+   "name": "storage jars",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "word": null,
+   "text": "Jars older than the village, long since empty."
+  },
+  {
+   "name": "walls",
+   "squares": [
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "word": "hisn",
+   "text": "The cellar walls of the old fort, cool and thick."
+  }
+ ],
+ "people": [],
+ "water": [],
+ "objects": [
+  {
+   "name": "storage jars",
+   "kind": "jar",
+   "frame": [
+    0,
+    0,
+    35,
+    31
+   ],
+   "x": 6,
+   "y": 39,
+   "depth": 70
+  },
+  {
+   "name": "storage jars",
+   "kind": "jar",
+   "frame": [
+    35,
+    0,
+    35,
+    31
+   ],
+   "x": 128,
+   "y": 39,
+   "depth": 70
+  },
+  {
+   "name": "lantern",
+   "kind": "light",
+   "frame": [
+    70,
+    0,
+    18,
+    30
+   ],
+   "x": 74,
+   "y": 8,
+   "depth": 38,
+   "frames": [
+    [
+     70,
+     0,
+     18,
+     30
+    ],
+    [
+     88,
+     0,
+     18,
+     30
+    ]
+   ],
+   "fps": 3
+  },
+  {
+   "name": "table",
+   "kind": "table",
+   "frame": [
+    106,
+    0,
+    45,
+    29
+   ],
+   "x": 56,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "compass",
+   "kind": "paper",
+   "frame": [
+    181,
+    0,
+    14,
+    14
+   ],
+   "x": 69,
+   "y": 67,
+   "depth": 101
+  },
+  {
+   "name": "stairs up",
+   "kind": "door",
+   "frame": [
+    151,
+    0,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

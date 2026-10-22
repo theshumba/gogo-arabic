@@ -1,0 +1,2020 @@
+{
+ "id": "caravan-road",
+ "label": "The Caravan Road",
+ "labelAr": "طَرِيقُ الْقَوَافِلِ",
+ "width": 48,
+ "height": 32,
+ "squarePx": 16,
+ "start": {
+  "x": 4,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   26
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   2,
+   23
+  ],
+  [
+   2,
+   29
+  ],
+  [
+   3,
+   15
+  ],
+  [
+   3,
+   23
+  ],
+  [
+   3,
+   29
+  ],
+  [
+   4,
+   15
+  ],
+  [
+   4,
+   16
+  ],
+  [
+   4,
+   23
+  ],
+  [
+   4,
+   29
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   5,
+   16
+  ],
+  [
+   5,
+   27
+  ],
+  [
+   5,
+   28
+  ],
+  [
+   7,
+   27
+  ],
+  [
+   7,
+   28
+  ],
+  [
+   8,
+   4
+  ],
+  [
+   9,
+   23
+  ],
+  [
+   10,
+   16
+  ],
+  [
+   10,
+   23
+  ],
+  [
+   11,
+   16
+  ],
+  [
+   11,
+   23
+  ],
+  [
+   11,
+   27
+  ],
+  [
+   12,
+   6
+  ],
+  [
+   12,
+   28
+  ],
+  [
+   13,
+   10
+  ],
+  [
+   14,
+   10
+  ],
+  [
+   14,
+   20
+  ],
+  [
+   16,
+   10
+  ],
+  [
+   16,
+   11
+  ],
+  [
+   16,
+   25
+  ],
+  [
+   17,
+   10
+  ],
+  [
+   17,
+   11
+  ],
+  [
+   17,
+   22
+  ],
+  [
+   18,
+   10
+  ],
+  [
+   19,
+   10
+  ],
+  [
+   19,
+   11
+  ],
+  [
+   19,
+   14
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   19,
+   21
+  ],
+  [
+   20,
+   6
+  ],
+  [
+   20,
+   10
+  ],
+  [
+   20,
+   11
+  ],
+  [
+   20,
+   16
+  ],
+  [
+   20,
+   20
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   21,
+   3
+  ],
+  [
+   22,
+   23
+  ],
+  [
+   26,
+   21
+  ],
+  [
+   28,
+   3
+  ],
+  [
+   28,
+   14
+  ],
+  [
+   29,
+   6
+  ],
+  [
+   29,
+   10
+  ],
+  [
+   29,
+   11
+  ],
+  [
+   29,
+   14
+  ],
+  [
+   29,
+   21
+  ],
+  [
+   30,
+   10
+  ],
+  [
+   30,
+   16
+  ],
+  [
+   30,
+   27
+  ],
+  [
+   31,
+   6
+  ],
+  [
+   31,
+   10
+  ],
+  [
+   31,
+   11
+  ],
+  [
+   31,
+   16
+  ],
+  [
+   32,
+   6
+  ],
+  [
+   32,
+   10
+  ],
+  [
+   32,
+   11
+  ],
+  [
+   32,
+   13
+  ],
+  [
+   32,
+   23
+  ],
+  [
+   32,
+   24
+  ],
+  [
+   32,
+   25
+  ],
+  [
+   32,
+   26
+  ],
+  [
+   32,
+   27
+  ],
+  [
+   32,
+   28
+  ],
+  [
+   32,
+   29
+  ],
+  [
+   32,
+   30
+  ],
+  [
+   33,
+   23
+  ],
+  [
+   34,
+   23
+  ],
+  [
+   34,
+   26
+  ],
+  [
+   35,
+   23
+  ],
+  [
+   35,
+   26
+  ],
+  [
+   35,
+   30
+  ],
+  [
+   36,
+   6
+  ],
+  [
+   36,
+   23
+  ],
+  [
+   36,
+   30
+  ],
+  [
+   38,
+   18
+  ],
+  [
+   38,
+   28
+  ],
+  [
+   39,
+   23
+  ],
+  [
+   39,
+   28
+  ],
+  [
+   39,
+   30
+  ],
+  [
+   40,
+   23
+  ],
+  [
+   40,
+   30
+  ],
+  [
+   41,
+   23
+  ],
+  [
+   42,
+   16
+  ],
+  [
+   42,
+   23
+  ],
+  [
+   42,
+   26
+  ],
+  [
+   43,
+   16
+  ],
+  [
+   43,
+   23
+  ],
+  [
+   43,
+   26
+  ],
+  [
+   43,
+   29
+  ],
+  [
+   44,
+   4
+  ],
+  [
+   44,
+   23
+  ],
+  [
+   44,
+   29
+  ],
+  [
+   45,
+   16
+  ],
+  [
+   45,
+   23
+  ],
+  [
+   46,
+   12
+  ]
+ ],
+ "doors": [
+  {
+   "x": 23,
+   "y": 0,
+   "to": "library-border",
+   "at": {
+    "x": 23,
+    "y": 30,
+    "dir": "up"
+   },
+   "kind": "path",
+   "when": "oasisMasterPassed"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "to": "library-border",
+   "at": {
+    "x": 24,
+    "y": 30,
+    "dir": "up"
+   },
+   "kind": "path",
+   "when": "oasisMasterPassed"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "to": "library-border",
+   "at": {
+    "x": 25,
+    "y": 30,
+    "dir": "up"
+   },
+   "kind": "path",
+   "when": "oasisMasterPassed"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "to": "library-border",
+   "at": {
+    "x": 26,
+    "y": 30,
+    "dir": "up"
+   },
+   "kind": "path",
+   "when": "oasisMasterPassed"
+  },
+  {
+   "x": 3,
+   "y": 16,
+   "to": "traveller-tent",
+   "at": {
+    "x": 4,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  },
+  {
+   "x": 6,
+   "y": 28,
+   "to": "fort-cellar",
+   "at": {
+    "x": 5,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "to": "souk",
+   "at": {
+    "x": 29,
+    "y": 38,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "to": "souk",
+   "at": {
+    "x": 30,
+    "y": 38,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "to": "souk",
+   "at": {
+    "x": 31,
+    "y": 38,
+    "dir": "up"
+   },
+   "kind": "path"
+  }
+ ],
+ "looks": [
+  {
+   "name": "Rashid's tent",
+   "squares": [
+    [
+     16,
+     10
+    ],
+    [
+     16,
+     11
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     17,
+     11
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     19,
+     10
+    ],
+    [
+     19,
+     11
+    ],
+    [
+     20,
+     10
+    ],
+    [
+     20,
+     11
+    ]
+   ],
+   "word": "khayma",
+   "text": "Captain Rashid's tent, its walls woven in red and cream."
+  },
+  {
+   "name": "a caravan tent",
+   "squares": [
+    [
+     29,
+     10
+    ],
+    [
+     29,
+     11
+    ],
+    [
+     30,
+     10
+    ],
+    [
+     31,
+     10
+    ],
+    [
+     31,
+     11
+    ],
+    [
+     32,
+     10
+    ],
+    [
+     32,
+     11
+    ]
+   ],
+   "word": "khayma",
+   "text": "A caravan tent. Someone inside is snoring."
+  },
+  {
+   "name": "route board",
+   "squares": [
+    [
+     28,
+     14
+    ],
+    [
+     29,
+     14
+    ]
+   ],
+   "word": "rihla",
+   "text": "Rashid's route board: the next journey, pinned up with four arrows."
+  },
+  {
+   "name": "compass rose",
+   "squares": [
+    [
+     24,
+     15
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     24,
+     16
+    ],
+    [
+     25,
+     16
+    ]
+   ],
+   "word": "jiha",
+   "text": "A compass rose set into the ground. The red point shows north.",
+   "walkable": true
+  },
+  {
+   "name": "rope",
+   "squares": [
+    [
+     27,
+     17
+    ]
+   ],
+   "word": "habl",
+   "text": "A coil of rope, for loads that will not stay put."
+  },
+  {
+   "name": "the camp well",
+   "squares": [
+    [
+     19,
+     20
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     19,
+     21
+    ],
+    [
+     20,
+     21
+    ]
+   ],
+   "word": "bir",
+   "text": "The last well before the next world. Every caravan fills up here."
+  },
+  {
+   "name": "shade",
+   "squares": [
+    [
+     27,
+     21
+    ],
+    [
+     28,
+     21
+    ]
+   ],
+   "word": "zill",
+   "text": "Shade under the cloth: the only shade for a mile.",
+   "walkable": true
+  },
+  {
+   "name": "camel",
+   "squares": [
+    [
+     13,
+     10
+    ],
+    [
+     14,
+     10
+    ]
+   ],
+   "word": "jamal",
+   "text": "A camel resting in the shade of the tent."
+  },
+  {
+   "name": "standing stone",
+   "squares": [
+    [
+     21,
+     3
+    ]
+   ],
+   "word": "shamal",
+   "text": "The northern stones. Beyond them lies the next world."
+  },
+  {
+   "name": "standing stone",
+   "squares": [
+    [
+     28,
+     3
+    ]
+   ],
+   "word": "shamal",
+   "text": "The northern stones. Beyond them lies the next world."
+  },
+  {
+   "name": "standing stone",
+   "squares": [
+    [
+     20,
+     6
+    ]
+   ],
+   "word": "shamal",
+   "text": "The northern stones. Beyond them lies the next world."
+  },
+  {
+   "name": "standing stone",
+   "squares": [
+    [
+     29,
+     6
+    ]
+   ],
+   "word": "shamal",
+   "text": "The northern stones. Beyond them lies the next world."
+  },
+  {
+   "name": "Nabil's desk",
+   "squares": [
+    [
+     31,
+     6
+    ],
+    [
+     32,
+     6
+    ]
+   ],
+   "word": null,
+   "text": "Nabil's desk: a scholar's travelling table, with ink, pen and a sealed manuscript page."
+  },
+  {
+   "name": "Safiya's tent",
+   "squares": [
+    [
+     2,
+     15
+    ],
+    [
+     2,
+     16
+    ],
+    [
+     3,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     16
+    ],
+    [
+     5,
+     15
+    ],
+    [
+     5,
+     16
+    ]
+   ],
+   "word": "khayma",
+   "text": "Safiya's tent, where travellers shelter from the rain."
+  },
+  {
+   "name": "the fort gate",
+   "squares": [
+    [
+     5,
+     27
+    ],
+    [
+     5,
+     28
+    ],
+    [
+     7,
+     27
+    ],
+    [
+     7,
+     28
+    ]
+   ],
+   "word": "hisn",
+   "text": "All that stands of the old fort: its gate, and a way down into the dark."
+  },
+  {
+   "name": "camel",
+   "squares": [
+    [
+     34,
+     26
+    ],
+    [
+     35,
+     26
+    ]
+   ],
+   "word": "jamal",
+   "text": "A caravan camel, chewing, waiting for the road."
+  },
+  {
+   "name": "camel",
+   "squares": [
+    [
+     38,
+     28
+    ],
+    [
+     39,
+     28
+    ]
+   ],
+   "word": "jamal",
+   "text": "A caravan camel, chewing, waiting for the road."
+  },
+  {
+   "name": "camel",
+   "squares": [
+    [
+     42,
+     26
+    ],
+    [
+     43,
+     26
+    ]
+   ],
+   "word": "jamal",
+   "text": "A caravan camel, chewing, waiting for the road."
+  },
+  {
+   "name": "horse",
+   "squares": [
+    [
+     43,
+     29
+    ],
+    [
+     44,
+     29
+    ]
+   ],
+   "word": "hisan",
+   "text": "Rashid's horse, the only one in the caravan. It is very proud of that."
+  },
+  {
+   "name": "trough",
+   "squares": [
+    [
+     35,
+     30
+    ],
+    [
+     36,
+     30
+    ]
+   ],
+   "word": "maa",
+   "text": "Water for the animals, topped up every morning."
+  },
+  {
+   "name": "straw stack",
+   "squares": [
+    [
+     39,
+     30
+    ],
+    [
+     40,
+     30
+    ]
+   ],
+   "word": "tibn",
+   "text": "Straw for the camels, enough for the whole journey."
+  },
+  {
+   "name": "large rock",
+   "squares": [
+    [
+     10,
+     16
+    ],
+    [
+     11,
+     16
+    ]
+   ],
+   "word": "sakhra",
+   "text": "A rock worn smooth by the wind."
+  },
+  {
+   "name": "sand",
+   "squares": [
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     40,
+     3
+    ]
+   ],
+   "word": "raml",
+   "text": "Sand to the edge of the sky.",
+   "walkable": true
+  },
+  {
+   "name": "the road",
+   "squares": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "word": "tariq",
+   "text": "The road from the Souk, joining the caravan road.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "rashid",
+   "cast": "captainrashid",
+   "row": 20,
+   "x": 26,
+   "y": 13,
+   "dir": "down",
+   "name": "Captain Rashid",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "nabil",
+   "cast": "nabilmaster",
+   "row": 24,
+   "x": 33,
+   "y": 6,
+   "dir": "left",
+   "name": "Nabil",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "safiya",
+   "cast": "safiya",
+   "row": 23,
+   "x": 6,
+   "y": 17,
+   "dir": "right",
+   "name": "Safiya",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "suhayb",
+   "cast": "suhayb",
+   "row": 21,
+   "x": 42,
+   "y": 18,
+   "dir": "left",
+   "name": "Suhayb",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "amina",
+   "cast": "amina",
+   "row": 22,
+   "x": 38,
+   "y": 25,
+   "dir": "down",
+   "name": "Amina",
+   "wander": [
+    34,
+    24,
+    42,
+    28
+   ],
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "Rashid's tent",
+   "kind": "building",
+   "frame": [
+    0,
+    64,
+    80,
+    48
+   ],
+   "x": 256,
+   "y": 144,
+   "depth": 192
+  },
+  {
+   "name": "a caravan tent",
+   "kind": "building",
+   "frame": [
+    80,
+    64,
+    64,
+    48
+   ],
+   "x": 464,
+   "y": 144,
+   "depth": 192
+  },
+  {
+   "name": "route board",
+   "kind": "board",
+   "frame": [
+    186,
+    184,
+    28,
+    26
+   ],
+   "x": 448,
+   "y": 214,
+   "depth": 240
+  },
+  {
+   "name": "coffee on the fire",
+   "kind": "brazier",
+   "frame": [
+    80,
+    240,
+    20,
+    18
+   ],
+   "x": 320,
+   "y": 254,
+   "depth": 272
+  },
+  {
+   "name": "sacks",
+   "kind": "sack",
+   "frame": [
+    164,
+    240,
+    14,
+    15
+   ],
+   "x": 305,
+   "y": 223,
+   "depth": 238
+  },
+  {
+   "name": "sacks",
+   "kind": "sack",
+   "frame": [
+    178,
+    240,
+    14,
+    15
+   ],
+   "x": 481,
+   "y": 255,
+   "depth": 270
+  },
+  {
+   "name": "sacks",
+   "kind": "sack",
+   "frame": [
+    192,
+    240,
+    14,
+    15
+   ],
+   "x": 497,
+   "y": 255,
+   "depth": 270
+  },
+  {
+   "name": "crate",
+   "kind": "crate",
+   "frame": [
+    206,
+    240,
+    15,
+    15
+   ],
+   "x": 513,
+   "y": 207,
+   "depth": 222
+  },
+  {
+   "name": "rope",
+   "kind": "rope",
+   "frame": [
+    167,
+    264,
+    12,
+    8
+   ],
+   "x": 434,
+   "y": 278,
+   "depth": 286
+  },
+  {
+   "name": "the camp well",
+   "kind": "well",
+   "frame": [
+    0,
+    112,
+    32,
+    40
+   ],
+   "x": 304,
+   "y": 312,
+   "depth": 352
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    0,
+    0,
+    32,
+    64
+   ],
+   "x": 256,
+   "y": 304,
+   "depth": 368
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    32,
+    0,
+    32,
+    64
+   ],
+   "x": 336,
+   "y": 320,
+   "depth": 384
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    64,
+    0,
+    32,
+    64
+   ],
+   "x": 240,
+   "y": 352,
+   "depth": 416
+  },
+  {
+   "name": "shade cloth",
+   "kind": "shade",
+   "frame": [
+    176,
+    112,
+    64,
+    32
+   ],
+   "x": 416,
+   "y": 322,
+   "depth": 354
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    84,
+    152,
+    38,
+    30
+   ],
+   "x": 192,
+   "y": 138,
+   "depth": 168,
+   "frames": [
+    [
+     84,
+     152,
+     38,
+     30
+    ],
+    [
+     122,
+     152,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "standing stone",
+   "kind": "stone",
+   "frame": [
+    164,
+    0,
+    20,
+    59
+   ],
+   "x": 334,
+   "y": 5,
+   "depth": 64
+  },
+  {
+   "name": "standing stone",
+   "kind": "stone",
+   "frame": [
+    144,
+    0,
+    20,
+    63
+   ],
+   "x": 446,
+   "y": 1,
+   "depth": 64
+  },
+  {
+   "name": "standing stone",
+   "kind": "stone",
+   "frame": [
+    208,
+    64,
+    20,
+    47
+   ],
+   "x": 318,
+   "y": 65,
+   "depth": 112
+  },
+  {
+   "name": "standing stone",
+   "kind": "stone",
+   "frame": [
+    184,
+    0,
+    20,
+    49
+   ],
+   "x": 462,
+   "y": 63,
+   "depth": 112
+  },
+  {
+   "name": "Nabil's desk",
+   "kind": "table",
+   "frame": [
+    100,
+    240,
+    32,
+    18
+   ],
+   "x": 500,
+   "y": 96,
+   "depth": 114
+  },
+  {
+   "name": "Safiya's tent",
+   "kind": "building",
+   "frame": [
+    144,
+    64,
+    64,
+    48
+   ],
+   "x": 32,
+   "y": 224,
+   "depth": 272
+  },
+  {
+   "name": "ruined wall",
+   "kind": "wall",
+   "frame": [
+    32,
+    112,
+    48,
+    34
+   ],
+   "x": 32,
+   "y": 350,
+   "depth": 384
+  },
+  {
+   "name": "ruined wall",
+   "kind": "wall",
+   "frame": [
+    80,
+    112,
+    48,
+    34
+   ],
+   "x": 144,
+   "y": 350,
+   "depth": 384
+  },
+  {
+   "name": "ruined wall",
+   "kind": "wall",
+   "frame": [
+    128,
+    112,
+    48,
+    34
+   ],
+   "x": 32,
+   "y": 446,
+   "depth": 480
+  },
+  {
+   "name": "the fort gate",
+   "kind": "building",
+   "frame": [
+    96,
+    0,
+    48,
+    64
+   ],
+   "x": 80,
+   "y": 400,
+   "depth": 464
+  },
+  {
+   "name": "fallen stone",
+   "kind": "rock",
+   "frame": [
+    128,
+    264,
+    13,
+    10
+   ],
+   "x": 177,
+   "y": 435,
+   "depth": 445
+  },
+  {
+   "name": "fallen stone",
+   "kind": "rock",
+   "frame": [
+    141,
+    264,
+    13,
+    10
+   ],
+   "x": 193,
+   "y": 451,
+   "depth": 461
+  },
+  {
+   "name": "fallen stone",
+   "kind": "rock",
+   "frame": [
+    154,
+    264,
+    13,
+    10
+   ],
+   "x": 17,
+   "y": 419,
+   "depth": 429
+  },
+  {
+   "name": "crate",
+   "kind": "crate",
+   "frame": [
+    221,
+    240,
+    15,
+    15
+   ],
+   "x": 673,
+   "y": 255,
+   "depth": 270
+  },
+  {
+   "name": "rope",
+   "kind": "rope",
+   "frame": [
+    179,
+    264,
+    12,
+    8
+   ],
+   "x": 658,
+   "y": 324,
+   "depth": 332
+  },
+  {
+   "name": "rope",
+   "kind": "rope",
+   "frame": [
+    191,
+    264,
+    12,
+    8
+   ],
+   "x": 690,
+   "y": 324,
+   "depth": 332
+  },
+  {
+   "name": "shade cloth",
+   "kind": "shade",
+   "frame": [
+    0,
+    152,
+    48,
+    32
+   ],
+   "x": 688,
+   "y": 242,
+   "depth": 274
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    28,
+    214,
+    16,
+    24
+   ],
+   "x": 512,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    44,
+    214,
+    16,
+    24
+   ],
+   "x": 528,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    60,
+    214,
+    16,
+    24
+   ],
+   "x": 544,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    76,
+    214,
+    16,
+    24
+   ],
+   "x": 560,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    92,
+    214,
+    16,
+    24
+   ],
+   "x": 576,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    108,
+    214,
+    16,
+    24
+   ],
+   "x": 624,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    124,
+    214,
+    16,
+    24
+   ],
+   "x": 640,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    140,
+    214,
+    16,
+    24
+   ],
+   "x": 656,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    156,
+    214,
+    16,
+    24
+   ],
+   "x": 672,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    172,
+    214,
+    16,
+    24
+   ],
+   "x": 688,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    188,
+    214,
+    16,
+    24
+   ],
+   "x": 704,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    204,
+    214,
+    16,
+    24
+   ],
+   "x": 720,
+   "y": 362,
+   "depth": 386
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    220,
+    214,
+    16,
+    24
+   ],
+   "x": 512,
+   "y": 378,
+   "depth": 402
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    236,
+    214,
+    16,
+    24
+   ],
+   "x": 512,
+   "y": 394,
+   "depth": 418
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    0,
+    240,
+    16,
+    24
+   ],
+   "x": 512,
+   "y": 410,
+   "depth": 434
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    16,
+    240,
+    16,
+    24
+   ],
+   "x": 512,
+   "y": 426,
+   "depth": 450
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    32,
+    240,
+    16,
+    24
+   ],
+   "x": 512,
+   "y": 442,
+   "depth": 466
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    48,
+    240,
+    16,
+    24
+   ],
+   "x": 512,
+   "y": 458,
+   "depth": 482
+  },
+  {
+   "name": "pen fence",
+   "kind": "fence",
+   "frame": [
+    64,
+    240,
+    16,
+    24
+   ],
+   "x": 512,
+   "y": 474,
+   "depth": 498
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    160,
+    152,
+    38,
+    30
+   ],
+   "x": 528,
+   "y": 394,
+   "depth": 424,
+   "frames": [
+    [
+     160,
+     152,
+     38,
+     30
+    ],
+    [
+     198,
+     152,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    0,
+    184,
+    38,
+    30
+   ],
+   "x": 592,
+   "y": 426,
+   "depth": 456,
+   "frames": [
+    [
+     0,
+     184,
+     38,
+     30
+    ],
+    [
+     38,
+     184,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    76,
+    184,
+    38,
+    30
+   ],
+   "x": 656,
+   "y": 394,
+   "depth": 424,
+   "frames": [
+    [
+     76,
+     184,
+     38,
+     30
+    ],
+    [
+     114,
+     184,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "horse",
+   "kind": "animal",
+   "frame": [
+    214,
+    184,
+    28,
+    26
+   ],
+   "x": 688,
+   "y": 454,
+   "depth": 480,
+   "frames": [
+    [
+     214,
+     184,
+     28,
+     26
+    ],
+    [
+     0,
+     214,
+     28,
+     26
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "trough",
+   "kind": "trough",
+   "frame": [
+    132,
+    240,
+    32,
+    16
+   ],
+   "x": 560,
+   "y": 480,
+   "depth": 496
+  },
+  {
+   "name": "straw stack",
+   "kind": "straw",
+   "frame": [
+    48,
+    152,
+    36,
+    32
+   ],
+   "x": 624,
+   "y": 460,
+   "depth": 492
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    236,
+    240,
+    16,
+    14
+   ],
+   "x": 192,
+   "y": 96,
+   "depth": 110
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    0,
+    264,
+    16,
+    14
+   ],
+   "x": 576,
+   "y": 96,
+   "depth": 110
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    16,
+    264,
+    16,
+    14
+   ],
+   "x": 224,
+   "y": 320,
+   "depth": 334
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    32,
+    264,
+    16,
+    14
+   ],
+   "x": 736,
+   "y": 192,
+   "depth": 206
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    48,
+    264,
+    16,
+    14
+   ],
+   "x": 16,
+   "y": 160,
+   "depth": 174
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    64,
+    264,
+    16,
+    14
+   ],
+   "x": 480,
+   "y": 432,
+   "depth": 446
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    80,
+    264,
+    16,
+    14
+   ],
+   "x": 128,
+   "y": 64,
+   "depth": 78
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    96,
+    264,
+    16,
+    14
+   ],
+   "x": 704,
+   "y": 64,
+   "depth": 78
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    112,
+    264,
+    16,
+    14
+   ],
+   "x": 608,
+   "y": 288,
+   "depth": 302
+  },
+  {
+   "name": "large rock",
+   "kind": "rock",
+   "frame": [
+    152,
+    184,
+    34,
+    30
+   ],
+   "x": 144,
+   "y": 274,
+   "depth": 304
+  }
+ ],
+ "sounds": [
+  {
+   "name": "fire",
+   "x": 20,
+   "y": 16,
+   "radius": 5,
+   "volume": 0.5
+  }
+ ],
+ "ambience": [],
+ "outdoor": true
+}

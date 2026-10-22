@@ -163,6 +163,11 @@ def build():
     # ------------------------------------------------------------------ the way in and out
     for c in (6, 7, 8):
         p.door((c, 0), 'village-corner', (c + 20, 17), 'up', kind='path')
+    # east along the makers' lane to the Scholars' Quarter, south out of the yard to the Caravan Road
+    for r in (15, 16):
+        p.door((59, r), 'scholars', (23, 34), 'right', kind='path', when='soukPassed')
+    for c in (29, 30, 31):
+        p.door((c, 39), 'caravan-road', (4, 1), 'down', kind='path', when='scholarsPassed')
     p.start(7, 1, 'down')
 
     # ------------------------------------------------------------------ people

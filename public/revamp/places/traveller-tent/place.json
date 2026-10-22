@@ -1,0 +1,365 @@
+{
+ "id": "traveller-tent",
+ "label": "Safiya's tent",
+ "labelAr": "خَيْمَةُ صَفِيَّة",
+ "width": 9,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 4,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 4,
+   "y": 7,
+   "to": "caravan-road",
+   "at": {
+    "x": 3,
+    "y": 16,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "water jars",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "word": "maa",
+   "text": "Water for travellers, kept cool in clay."
+  },
+  {
+   "name": "rope",
+   "squares": [
+    [
+     7,
+     3
+    ]
+   ],
+   "word": "habl",
+   "text": "Spare rope, coiled and ready."
+  },
+  {
+   "name": "low table",
+   "squares": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "word": "rihla",
+   "text": "Safiya's travel notes: every journey she has sheltered, and the weather on the way."
+  },
+  {
+   "name": "tent",
+   "squares": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "word": "khayma",
+   "text": "The woven wall of the tent, warm and dry even in rain."
+  }
+ ],
+ "people": [
+  {
+   "id": "traveller",
+   "cast": "hafsatraveller",
+   "row": 173,
+   "x": 6,
+   "y": 5,
+   "dir": "left",
+   "name": "Hafsa",
+   "wander": null,
+   "talk": [
+    "The rain caught us on the western road. Safiya always has a dry corner."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "water jars",
+   "kind": "jar",
+   "frame": [
+    0,
+    0,
+    35,
+    31
+   ],
+   "x": 6,
+   "y": 39,
+   "depth": 70
+  },
+  {
+   "name": "rope",
+   "kind": "rope",
+   "frame": [
+    122,
+    0,
+    12,
+    8
+   ],
+   "x": 120,
+   "y": 47,
+   "depth": 55
+  },
+  {
+   "name": "low table",
+   "kind": "table",
+   "frame": [
+    35,
+    0,
+    45,
+    29
+   ],
+   "x": 52,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "travel notes",
+   "kind": "paper",
+   "frame": [
+    134,
+    0,
+    10,
+    7
+   ],
+   "x": 67,
+   "y": 73,
+   "depth": 101
+  },
+  {
+   "name": "cushion",
+   "kind": "cushion",
+   "frame": [
+    80,
+    0,
+    21,
+    15
+   ],
+   "x": 36,
+   "y": 93,
+   "depth": 108
+  },
+  {
+   "name": "cushion",
+   "kind": "cushion",
+   "frame": [
+    101,
+    0,
+    21,
+    15
+   ],
+   "x": 112,
+   "y": 93,
+   "depth": 108
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

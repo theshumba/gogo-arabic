@@ -74,6 +74,7 @@ def build():
     put(p, 'window', 'window', K.window_kitchen(), 87, 33, note='lattice window, light falls on the floor')
     put(p, 'stairs from the bedroom', 'stairs', K.stairs_down(), 109, 50, solid=None, note='the way up; arrive at (7, 3)')
     put(p, 'lantern', 'lantern', K.lantern(0), 132, 33, note='bracket lantern, glow painted on the floor', frames=[K.lantern(1)[0]], fps=3)
+    p.look('lamp', [(8, 2), (7, 2)], word='misbah', text='The lamp on its bracket. Mum lights it before the sun goes down.')
     put(p, 'flour sack', 'sack', K.flour_sack('stand'), 128, BASE, solid=[(8, 3)])
     put(p, 'wall shelf', 'shelf', K.wall_shelf(), 62, 29, note='jars, plates and bowls')
     put(p, 'water jar and basin', 'water', K.water_station(), 144, BASE, solid=[(9, 3), (10, 3)])

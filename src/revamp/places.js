@@ -1,5 +1,6 @@
 // Places rebuilt to the Look Bible and playable in the revamp. A door to any other place shows
 // a short "not rebuilt yet" line instead of leaving the player stuck.
 export const BUILT_PLACES = ['bedroom', 'downstairs', 'bakery', 'village-corner', 'north-road', 'palm-groves', 'omar-hut', 'date-store', 'spring', 'spring-cave',
-  'souk', 'souk-bakery', 'spice-shop', 'travellers-inn', 'weaver-room', 'smith-workshop'];
+  'souk', 'souk-bakery', 'spice-shop', 'travellers-inn', 'weaver-room', 'smith-workshop',
+  'scholars', 'kuttab', 'library', 'caravan-road', 'traveller-tent', 'fort-cellar'];
 export const FIRST_PLACE = 'bedroom';

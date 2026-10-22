@@ -72,6 +72,14 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     if (payload === 'metHassanSouk' && state.facts.springPassed) state.facts.metHassanSouk = true;
     if (['price_asal', 'price_qumash', 'price_sabun'].includes(payload) && state.facts.metHassanSouk) state.facts[payload] = true;
     if (payload === 'priceCard' && ['price_asal', 'price_qumash', 'price_sabun'].every((f) => state.facts[f])) state.facts.priceCard = true;
+    // The Scholars' Quarter (src/revamp/story/scholars.js)
+    if (payload === 'metIbrahim' && state.facts.soukPassed) state.facts.metIbrahim = true;
+    if (['label_kitab', 'label_qalam', 'label_dhahab'].includes(payload) && state.facts.metIbrahim) state.facts[payload] = true;
+    if (payload === 'catalogueDone' && ['label_kitab', 'label_qalam', 'label_dhahab'].every((f) => state.facts[f])) state.facts.catalogueDone = true;
+    // The Caravan Road (src/revamp/story/caravan.js)
+    if (payload === 'metRashid' && state.facts.scholarsPassed) state.facts.metRashid = true;
+    const stops = { stop_north: 'metRashid', stop_east: 'stop_north', stop_west: 'stop_east', caravanSurveyed: 'stop_west' };
+    if (stops[payload] && state.facts[stops[payload]]) state.facts[payload] = true;
   },
   hearOpeningWord(state, { payload }) {
     const { id, at } = payload || {};

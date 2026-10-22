@@ -67,7 +67,7 @@ def build():
         p.obj(name, 'item on drawers', item, rx + ox, ry + 4 - item.height, solid=None, depth=ry + drw.height + 1)
     chest = LB.piece('indoor-decor.png', 80, 16, 16, 16)
     p.obj('chest', 'chest', chest, 144, 78, solid=[(9, 5)],
-          look={'word': None, 'text': 'Your chest. Your things for the journey will go in here.'})
+          look={'word': 'khizana', 'text': 'Your clothes chest. Your things for the journey will go in here.'})
     tree = B.cut(B.DECOR, 32, 96, 16, 32)
     p.obj('potted tree', 'plant', tree, 144, 126 - tree.height, solid=[(9, 7)],
           look={'word': 'nabta', 'text': 'A plant you water every evening.'})

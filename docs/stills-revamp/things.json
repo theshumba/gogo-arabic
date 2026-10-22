@@ -41384,6 +41384,8286 @@
      "note": "the smith's son, minding the forge"
     }
    ]
+  },
+  "scholars-full.png": {
+   "label": "The Scholars' Quarter · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the mosque",
+     "kind": "building",
+     "x": 20.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Mosque with dome, door (3, 6)."
+    },
+    {
+     "name": "minaret",
+     "kind": "building",
+     "x": 28.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 8.0,
+     "note": "Minaret, 2x8."
+    },
+    {
+     "name": "the kuttab",
+     "kind": "building",
+     "x": 6.0,
+     "y": 8.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "Ibrahim's library",
+     "kind": "building",
+     "x": 34.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "Ibrahim's house",
+     "kind": "building",
+     "x": 42.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 48.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 1.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 8.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 13.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 37.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 43.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 22.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 17.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 30.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 26.12,
+     "y": 12.94,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 16.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 31.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 18.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 28.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "gazelle",
+     "kind": "animal",
+     "x": 15.0,
+     "y": 27.75,
+     "w": 1.38,
+     "h": 1.25,
+     "note": "Gazelle, 2 frames, no face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 32.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 40.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 37.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the librarian, at his door; gives the trial"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 10.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the teacher, outside the kuttab"
+    },
+    {
+     "name": "Salim",
+     "kind": "person",
+     "x": 11.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Wafa",
+     "kind": "person",
+     "x": 8.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 30.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "scholars-phone.png": {
+   "label": "The Scholars' Quarter · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    200,
+    384
+   ],
+   "things": [
+    {
+     "name": "the mosque",
+     "kind": "building",
+     "x": 20.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Mosque with dome, door (3, 6)."
+    },
+    {
+     "name": "minaret",
+     "kind": "building",
+     "x": 28.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 8.0,
+     "note": "Minaret, 2x8."
+    },
+    {
+     "name": "the kuttab",
+     "kind": "building",
+     "x": 6.0,
+     "y": 8.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "Ibrahim's library",
+     "kind": "building",
+     "x": 34.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "Ibrahim's house",
+     "kind": "building",
+     "x": 42.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 48.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 1.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 8.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 13.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 37.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 43.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 22.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 17.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 30.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 26.12,
+     "y": 12.94,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 16.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 31.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 18.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 28.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "gazelle",
+     "kind": "animal",
+     "x": 15.0,
+     "y": 27.75,
+     "w": 1.38,
+     "h": 1.25,
+     "note": "Gazelle, 2 frames, no face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 32.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 40.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 37.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the librarian, at his door; gives the trial"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 10.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the teacher, outside the kuttab"
+    },
+    {
+     "name": "Salim",
+     "kind": "person",
+     "x": 11.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Wafa",
+     "kind": "person",
+     "x": 8.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 30.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "scholars-laptop.png": {
+   "label": "The Scholars' Quarter · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    136,
+    272
+   ],
+   "things": [
+    {
+     "name": "the mosque",
+     "kind": "building",
+     "x": 20.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Mosque with dome, door (3, 6)."
+    },
+    {
+     "name": "minaret",
+     "kind": "building",
+     "x": 28.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 8.0,
+     "note": "Minaret, 2x8."
+    },
+    {
+     "name": "the kuttab",
+     "kind": "building",
+     "x": 6.0,
+     "y": 8.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "Ibrahim's library",
+     "kind": "building",
+     "x": 34.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "Ibrahim's house",
+     "kind": "building",
+     "x": 42.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 48.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 1.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 8.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 13.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 37.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 43.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 22.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 17.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 30.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 26.12,
+     "y": 12.94,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 16.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 31.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 18.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 28.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "gazelle",
+     "kind": "animal",
+     "x": 15.0,
+     "y": 27.75,
+     "w": 1.38,
+     "h": 1.25,
+     "note": "Gazelle, 2 frames, no face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 32.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 40.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 37.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the librarian, at his door; gives the trial"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 10.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the teacher, outside the kuttab"
+    },
+    {
+     "name": "Salim",
+     "kind": "person",
+     "x": 11.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Wafa",
+     "kind": "person",
+     "x": 8.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 30.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "scholars-monitor.png": {
+   "label": "The Scholars' Quarter · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    56,
+    224
+   ],
+   "things": [
+    {
+     "name": "the mosque",
+     "kind": "building",
+     "x": 20.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Mosque with dome, door (3, 6)."
+    },
+    {
+     "name": "minaret",
+     "kind": "building",
+     "x": 28.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 8.0,
+     "note": "Minaret, 2x8."
+    },
+    {
+     "name": "the kuttab",
+     "kind": "building",
+     "x": 6.0,
+     "y": 8.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "Ibrahim's library",
+     "kind": "building",
+     "x": 34.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "Ibrahim's house",
+     "kind": "building",
+     "x": 42.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 48.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 1.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 8.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 13.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 37.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 43.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 22.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 17.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 30.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 26.12,
+     "y": 12.94,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 16.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 31.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 18.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 28.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "gazelle",
+     "kind": "animal",
+     "x": 15.0,
+     "y": 27.75,
+     "w": 1.38,
+     "h": 1.25,
+     "note": "Gazelle, 2 frames, no face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 32.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 40.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 37.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the librarian, at his door; gives the trial"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 10.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the teacher, outside the kuttab"
+    },
+    {
+     "name": "Salim",
+     "kind": "person",
+     "x": 11.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Wafa",
+     "kind": "person",
+     "x": 8.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 30.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "scholars-courtyard.png": {
+   "label": "The Scholars' Quarter · the mosque and courtyard",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    136,
+    96
+   ],
+   "things": [
+    {
+     "name": "the mosque",
+     "kind": "building",
+     "x": 20.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Mosque with dome, door (3, 6)."
+    },
+    {
+     "name": "minaret",
+     "kind": "building",
+     "x": 28.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 8.0,
+     "note": "Minaret, 2x8."
+    },
+    {
+     "name": "the kuttab",
+     "kind": "building",
+     "x": 6.0,
+     "y": 8.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "Ibrahim's library",
+     "kind": "building",
+     "x": 34.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "Ibrahim's house",
+     "kind": "building",
+     "x": 42.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 48.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 1.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 8.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 13.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 37.0,
+     "y": 1.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 43.0,
+     "y": 1.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 22.0,
+     "y": 15.0,
+     "w": 3.0,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 17.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 30.06,
+     "y": 14.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "planter",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 26.12,
+     "y": 12.94,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 16.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 31.06,
+     "y": 18.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 18.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 28.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 5.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 10.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 25.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 30.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 35.0,
+     "y": 29.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "gazelle",
+     "kind": "animal",
+     "x": 15.0,
+     "y": 27.75,
+     "w": 1.38,
+     "h": 1.25,
+     "note": "Gazelle, 2 frames, no face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 32.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 31.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 40.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 4.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 37.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the librarian, at his door; gives the trial"
+    },
+    {
+     "name": "Samira",
+     "kind": "person",
+     "x": 10.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the teacher, outside the kuttab"
+    },
+    {
+     "name": "Salim",
+     "kind": "person",
+     "x": 11.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Wafa",
+     "kind": "person",
+     "x": 8.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 30.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "kuttab-full.png": {
+   "label": "The kuttab · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "slate board",
+     "kind": "board",
+     "x": 3.5,
+     "y": -0.5,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 2.81,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 2.31,
+     "y": 2.31,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 6.5,
+     "y": 2.81,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 7.31,
+     "y": 2.31,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 4.31,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 2.31,
+     "y": 3.81,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 6.5,
+     "y": 4.31,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 7.31,
+     "y": 3.81,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "Yusra",
+     "kind": "person",
+     "x": 2.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "practising at a desk"
+    }
+   ]
+  },
+  "kuttab-phone.png": {
+   "label": "The kuttab · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -96,
+    -32
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "slate board",
+     "kind": "board",
+     "x": 3.5,
+     "y": -0.5,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 2.81,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 2.31,
+     "y": 2.31,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 6.5,
+     "y": 2.81,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 7.31,
+     "y": 2.31,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 4.31,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 2.31,
+     "y": 3.81,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 6.5,
+     "y": 4.31,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 7.31,
+     "y": 3.81,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "Yusra",
+     "kind": "person",
+     "x": 2.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "practising at a desk"
+    }
+   ]
+  },
+  "kuttab-laptop.png": {
+   "label": "The kuttab · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -160,
+    -88
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "slate board",
+     "kind": "board",
+     "x": 3.5,
+     "y": -0.5,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 2.81,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 2.31,
+     "y": 2.31,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 6.5,
+     "y": 2.81,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 7.31,
+     "y": 2.31,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 4.31,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 2.31,
+     "y": 3.81,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 6.5,
+     "y": 4.31,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 7.31,
+     "y": 3.81,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "Yusra",
+     "kind": "person",
+     "x": 2.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "practising at a desk"
+    }
+   ]
+  },
+  "kuttab-monitor.png": {
+   "label": "The kuttab · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -240,
+    -112
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "slate board",
+     "kind": "board",
+     "x": 3.5,
+     "y": -0.5,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 2.81,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 2.31,
+     "y": 2.31,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 6.5,
+     "y": 2.81,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 7.31,
+     "y": 2.31,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 4.31,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 2.31,
+     "y": 3.81,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "low desk",
+     "kind": "table",
+     "x": 6.5,
+     "y": 4.31,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "reading board",
+     "kind": "paper",
+     "x": 7.31,
+     "y": 3.81,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "Yusra",
+     "kind": "person",
+     "x": 2.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "practising at a desk"
+    }
+   ]
+  },
+  "library-full.png": {
+   "label": "Ibrahim's library · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 6.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 5.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.25,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.5,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 10.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 5.75,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 5.0,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 8.5,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "verse table",
+     "kind": "table",
+     "x": 4.5,
+     "y": 2.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "notebook",
+     "kind": "paper",
+     "x": 5.31,
+     "y": 2.44,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "globe",
+     "kind": "globe",
+     "x": 9.5,
+     "y": 3.62,
+     "w": 0.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 7.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the verse table"
+    }
+   ]
+  },
+  "library-phone.png": {
+   "label": "Ibrahim's library · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -80,
+    -24
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 6.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 5.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.25,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.5,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 10.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 5.75,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 5.0,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 8.5,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "verse table",
+     "kind": "table",
+     "x": 4.5,
+     "y": 2.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "notebook",
+     "kind": "paper",
+     "x": 5.31,
+     "y": 2.44,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "globe",
+     "kind": "globe",
+     "x": 9.5,
+     "y": 3.62,
+     "w": 0.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 7.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the verse table"
+    }
+   ]
+  },
+  "library-laptop.png": {
+   "label": "Ibrahim's library · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -144,
+    -80
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 6.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 5.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.25,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.5,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 10.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 5.75,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 5.0,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 8.5,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "verse table",
+     "kind": "table",
+     "x": 4.5,
+     "y": 2.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "notebook",
+     "kind": "paper",
+     "x": 5.31,
+     "y": 2.44,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "globe",
+     "kind": "globe",
+     "x": 9.5,
+     "y": 3.62,
+     "w": 0.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 7.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the verse table"
+    }
+   ]
+  },
+  "library-monitor.png": {
+   "label": "Ibrahim's library · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -224,
+    -104
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 6.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 5.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.25,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.5,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 10.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 5.75,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 1.5,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 5.0,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "catalogue desk",
+     "kind": "table",
+     "x": 8.5,
+     "y": 5.19,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "verse table",
+     "kind": "table",
+     "x": 4.5,
+     "y": 2.94,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "notebook",
+     "kind": "paper",
+     "x": 5.31,
+     "y": 2.44,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "globe",
+     "kind": "globe",
+     "x": 9.5,
+     "y": 3.62,
+     "w": 0.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "Ibrahim",
+     "kind": "person",
+     "x": 7.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the verse table"
+    }
+   ]
+  },
+  "caravan-road-full.png": {
+   "label": "The Caravan Road · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "compass rose",
+     "kind": "ground detail",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "north in red"
+    },
+    {
+     "name": "Rashid's tent",
+     "kind": "building",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (2, 2)."
+    },
+    {
+     "name": "a caravan tent",
+     "kind": "building",
+     "x": 29.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "route board",
+     "kind": "board",
+     "x": 28.0,
+     "y": 13.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Route board."
+    },
+    {
+     "name": "coffee on the fire",
+     "kind": "brazier",
+     "x": 20.0,
+     "y": 15.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 13.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 30.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 31.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 32.06,
+     "y": 12.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 27.12,
+     "y": 17.38,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "the camp well",
+     "kind": "well",
+     "x": 19.0,
+     "y": 19.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 26.0,
+     "y": 20.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 12.0,
+     "y": 8.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 20.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 27.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 19.88,
+     "y": 4.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 28.88,
+     "y": 3.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "Nabil's desk",
+     "kind": "table",
+     "x": 31.25,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "Safiya's tent",
+     "kind": "building",
+     "x": 2.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 27.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "the fort gate",
+     "kind": "building",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 11.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 12.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 26.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 41.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 43.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 43.0,
+     "y": 15.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 35.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 36.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 41.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 42.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 43.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 44.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 45.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 23.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 24.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 25.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 27.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 28.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 29.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 33.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 41.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "horse",
+     "kind": "animal",
+     "x": 43.0,
+     "y": 28.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Horse, 2 frames, no face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 35.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "straw stack",
+     "kind": "straw",
+     "x": 39.0,
+     "y": 28.75,
+     "w": 2.25,
+     "h": 2.0,
+     "note": "Straw stack 2x2. Solid base."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 10.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 30.0,
+     "y": 27.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 44.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 9.0,
+     "y": 17.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "Captain Rashid",
+     "kind": "person",
+     "x": 26.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the route board; gives the Caravan Road trial"
+    },
+    {
+     "name": "Nabil",
+     "kind": "person",
+     "x": 33.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Oasis master scholar, at his desk by the stones"
+    },
+    {
+     "name": "Safiya",
+     "kind": "person",
+     "x": 6.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "outside her tent on the west"
+    },
+    {
+     "name": "Suhayb",
+     "kind": "person",
+     "x": 42.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the eastern stop with the rope"
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 38.0,
+     "y": 24.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the camel pens"
+    }
+   ]
+  },
+  "caravan-road-phone.png": {
+   "label": "The Caravan Road · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "compass rose",
+     "kind": "ground detail",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "north in red"
+    },
+    {
+     "name": "Rashid's tent",
+     "kind": "building",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (2, 2)."
+    },
+    {
+     "name": "a caravan tent",
+     "kind": "building",
+     "x": 29.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "route board",
+     "kind": "board",
+     "x": 28.0,
+     "y": 13.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Route board."
+    },
+    {
+     "name": "coffee on the fire",
+     "kind": "brazier",
+     "x": 20.0,
+     "y": 15.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 13.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 30.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 31.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 32.06,
+     "y": 12.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 27.12,
+     "y": 17.38,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "the camp well",
+     "kind": "well",
+     "x": 19.0,
+     "y": 19.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 26.0,
+     "y": 20.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 12.0,
+     "y": 8.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 20.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 27.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 19.88,
+     "y": 4.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 28.88,
+     "y": 3.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "Nabil's desk",
+     "kind": "table",
+     "x": 31.25,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "Safiya's tent",
+     "kind": "building",
+     "x": 2.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 27.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "the fort gate",
+     "kind": "building",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 11.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 12.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 26.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 41.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 43.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 43.0,
+     "y": 15.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 35.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 36.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 41.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 42.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 43.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 44.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 45.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 23.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 24.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 25.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 27.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 28.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 29.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 33.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 41.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "horse",
+     "kind": "animal",
+     "x": 43.0,
+     "y": 28.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Horse, 2 frames, no face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 35.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "straw stack",
+     "kind": "straw",
+     "x": 39.0,
+     "y": 28.75,
+     "w": 2.25,
+     "h": 2.0,
+     "note": "Straw stack 2x2. Solid base."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 10.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 30.0,
+     "y": 27.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 44.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 9.0,
+     "y": 17.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "Captain Rashid",
+     "kind": "person",
+     "x": 26.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the route board; gives the Caravan Road trial"
+    },
+    {
+     "name": "Nabil",
+     "kind": "person",
+     "x": 33.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Oasis master scholar, at his desk by the stones"
+    },
+    {
+     "name": "Safiya",
+     "kind": "person",
+     "x": 6.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "outside her tent on the west"
+    },
+    {
+     "name": "Suhayb",
+     "kind": "person",
+     "x": 42.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the eastern stop with the rope"
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 38.0,
+     "y": 24.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the camel pens"
+    }
+   ]
+  },
+  "caravan-road-laptop.png": {
+   "label": "The Caravan Road · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "compass rose",
+     "kind": "ground detail",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "north in red"
+    },
+    {
+     "name": "Rashid's tent",
+     "kind": "building",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (2, 2)."
+    },
+    {
+     "name": "a caravan tent",
+     "kind": "building",
+     "x": 29.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "route board",
+     "kind": "board",
+     "x": 28.0,
+     "y": 13.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Route board."
+    },
+    {
+     "name": "coffee on the fire",
+     "kind": "brazier",
+     "x": 20.0,
+     "y": 15.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 13.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 30.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 31.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 32.06,
+     "y": 12.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 27.12,
+     "y": 17.38,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "the camp well",
+     "kind": "well",
+     "x": 19.0,
+     "y": 19.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 26.0,
+     "y": 20.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 12.0,
+     "y": 8.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 20.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 27.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 19.88,
+     "y": 4.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 28.88,
+     "y": 3.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "Nabil's desk",
+     "kind": "table",
+     "x": 31.25,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "Safiya's tent",
+     "kind": "building",
+     "x": 2.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 27.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "the fort gate",
+     "kind": "building",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 11.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 12.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 26.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 41.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 43.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 43.0,
+     "y": 15.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 35.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 36.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 41.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 42.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 43.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 44.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 45.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 23.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 24.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 25.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 27.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 28.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 29.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 33.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 41.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "horse",
+     "kind": "animal",
+     "x": 43.0,
+     "y": 28.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Horse, 2 frames, no face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 35.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "straw stack",
+     "kind": "straw",
+     "x": 39.0,
+     "y": 28.75,
+     "w": 2.25,
+     "h": 2.0,
+     "note": "Straw stack 2x2. Solid base."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 10.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 30.0,
+     "y": 27.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 44.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 9.0,
+     "y": 17.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "Captain Rashid",
+     "kind": "person",
+     "x": 26.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the route board; gives the Caravan Road trial"
+    },
+    {
+     "name": "Nabil",
+     "kind": "person",
+     "x": 33.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Oasis master scholar, at his desk by the stones"
+    },
+    {
+     "name": "Safiya",
+     "kind": "person",
+     "x": 6.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "outside her tent on the west"
+    },
+    {
+     "name": "Suhayb",
+     "kind": "person",
+     "x": 42.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the eastern stop with the rope"
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 38.0,
+     "y": 24.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the camel pens"
+    }
+   ]
+  },
+  "caravan-road-monitor.png": {
+   "label": "The Caravan Road · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "compass rose",
+     "kind": "ground detail",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "north in red"
+    },
+    {
+     "name": "Rashid's tent",
+     "kind": "building",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (2, 2)."
+    },
+    {
+     "name": "a caravan tent",
+     "kind": "building",
+     "x": 29.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "route board",
+     "kind": "board",
+     "x": 28.0,
+     "y": 13.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Route board."
+    },
+    {
+     "name": "coffee on the fire",
+     "kind": "brazier",
+     "x": 20.0,
+     "y": 15.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 13.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 30.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 31.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 32.06,
+     "y": 12.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 27.12,
+     "y": 17.38,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "the camp well",
+     "kind": "well",
+     "x": 19.0,
+     "y": 19.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 26.0,
+     "y": 20.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 12.0,
+     "y": 8.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 20.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 27.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 19.88,
+     "y": 4.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 28.88,
+     "y": 3.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "Nabil's desk",
+     "kind": "table",
+     "x": 31.25,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "Safiya's tent",
+     "kind": "building",
+     "x": 2.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 27.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "the fort gate",
+     "kind": "building",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 11.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 12.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 26.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 41.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 43.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 43.0,
+     "y": 15.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 35.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 36.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 41.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 42.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 43.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 44.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 45.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 23.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 24.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 25.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 27.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 28.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 29.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 33.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 41.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "horse",
+     "kind": "animal",
+     "x": 43.0,
+     "y": 28.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Horse, 2 frames, no face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 35.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "straw stack",
+     "kind": "straw",
+     "x": 39.0,
+     "y": 28.75,
+     "w": 2.25,
+     "h": 2.0,
+     "note": "Straw stack 2x2. Solid base."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 10.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 30.0,
+     "y": 27.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 44.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 9.0,
+     "y": 17.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "Captain Rashid",
+     "kind": "person",
+     "x": 26.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the route board; gives the Caravan Road trial"
+    },
+    {
+     "name": "Nabil",
+     "kind": "person",
+     "x": 33.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Oasis master scholar, at his desk by the stones"
+    },
+    {
+     "name": "Safiya",
+     "kind": "person",
+     "x": 6.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "outside her tent on the west"
+    },
+    {
+     "name": "Suhayb",
+     "kind": "person",
+     "x": 42.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the eastern stop with the rope"
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 38.0,
+     "y": 24.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the camel pens"
+    }
+   ]
+  },
+  "caravan-road-camp.png": {
+   "label": "The Caravan Road · Rashid's camp and the compass",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    152,
+    96
+   ],
+   "things": [
+    {
+     "name": "compass rose",
+     "kind": "ground detail",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "north in red"
+    },
+    {
+     "name": "Rashid's tent",
+     "kind": "building",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (2, 2)."
+    },
+    {
+     "name": "a caravan tent",
+     "kind": "building",
+     "x": 29.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "route board",
+     "kind": "board",
+     "x": 28.0,
+     "y": 13.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Route board."
+    },
+    {
+     "name": "coffee on the fire",
+     "kind": "brazier",
+     "x": 20.0,
+     "y": 15.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 13.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 30.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 31.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 32.06,
+     "y": 12.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 27.12,
+     "y": 17.38,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "the camp well",
+     "kind": "well",
+     "x": 19.0,
+     "y": 19.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 26.0,
+     "y": 20.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 12.0,
+     "y": 8.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 20.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 27.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 19.88,
+     "y": 4.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 28.88,
+     "y": 3.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "Nabil's desk",
+     "kind": "table",
+     "x": 31.25,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "Safiya's tent",
+     "kind": "building",
+     "x": 2.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 27.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "the fort gate",
+     "kind": "building",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 11.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 12.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 26.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 41.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 43.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 43.0,
+     "y": 15.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 35.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 36.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 41.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 42.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 43.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 44.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 45.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 23.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 24.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 25.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 27.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 28.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 29.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 33.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 41.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "horse",
+     "kind": "animal",
+     "x": 43.0,
+     "y": 28.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Horse, 2 frames, no face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 35.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "straw stack",
+     "kind": "straw",
+     "x": 39.0,
+     "y": 28.75,
+     "w": 2.25,
+     "h": 2.0,
+     "note": "Straw stack 2x2. Solid base."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 10.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 30.0,
+     "y": 27.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 44.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 9.0,
+     "y": 17.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "Captain Rashid",
+     "kind": "person",
+     "x": 26.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the route board; gives the Caravan Road trial"
+    },
+    {
+     "name": "Nabil",
+     "kind": "person",
+     "x": 33.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Oasis master scholar, at his desk by the stones"
+    },
+    {
+     "name": "Safiya",
+     "kind": "person",
+     "x": 6.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "outside her tent on the west"
+    },
+    {
+     "name": "Suhayb",
+     "kind": "person",
+     "x": 42.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the eastern stop with the rope"
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 38.0,
+     "y": 24.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the camel pens"
+    }
+   ]
+  },
+  "caravan-road-stones.png": {
+   "label": "The Caravan Road · the northern stones and Nabil",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    168,
+    0
+   ],
+   "things": [
+    {
+     "name": "compass rose",
+     "kind": "ground detail",
+     "x": 23.0,
+     "y": 14.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "north in red"
+    },
+    {
+     "name": "Rashid's tent",
+     "kind": "building",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 5.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (2, 2)."
+    },
+    {
+     "name": "a caravan tent",
+     "kind": "building",
+     "x": 29.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "route board",
+     "kind": "board",
+     "x": 28.0,
+     "y": 13.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Route board."
+    },
+    {
+     "name": "coffee on the fire",
+     "kind": "brazier",
+     "x": 20.0,
+     "y": 15.88,
+     "w": 1.25,
+     "h": 1.12,
+     "note": "Brazier with a brass coffee pot and two cups on a tray."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.06,
+     "y": 13.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 30.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 31.06,
+     "y": 15.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 32.06,
+     "y": 12.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 27.12,
+     "y": 17.38,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "the camp well",
+     "kind": "well",
+     "x": 19.0,
+     "y": 19.5,
+     "w": 2.0,
+     "h": 2.5,
+     "note": "Well 2x2.5 with bucket on a rope and a water jar. Solid squares (0, 2) and (1, 2); stand on the row below to draw water."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 26.0,
+     "y": 20.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 12.0,
+     "y": 8.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 20.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 27.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 19.88,
+     "y": 4.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 28.88,
+     "y": 3.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "Nabil's desk",
+     "kind": "table",
+     "x": 31.25,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "Safiya's tent",
+     "kind": "building",
+     "x": 2.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Goat-hair tent, open at (1, 2)."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 9.0,
+     "y": 21.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 27.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Ruined fort wall."
+    },
+    {
+     "name": "the fort gate",
+     "kind": "building",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 11.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 12.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 26.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 42.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 41.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 43.12,
+     "y": 20.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 43.0,
+     "y": 15.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 35.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 36.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 41.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 42.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 43.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 44.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 45.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 23.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 24.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 25.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 27.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 28.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "pen fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 29.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 33.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 41.0,
+     "y": 24.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "horse",
+     "kind": "animal",
+     "x": 43.0,
+     "y": 28.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Horse, 2 frames, no face."
+    },
+    {
+     "name": "trough",
+     "kind": "trough",
+     "x": 35.0,
+     "y": 30.0,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "straw stack",
+     "kind": "straw",
+     "x": 39.0,
+     "y": 28.75,
+     "w": 2.25,
+     "h": 2.0,
+     "note": "Straw stack 2x2. Solid base."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 10.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 30.0,
+     "y": 27.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 44.0,
+     "y": 4.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 9.0,
+     "y": 17.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "Captain Rashid",
+     "kind": "person",
+     "x": 26.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the route board; gives the Caravan Road trial"
+    },
+    {
+     "name": "Nabil",
+     "kind": "person",
+     "x": 33.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the Oasis master scholar, at his desk by the stones"
+    },
+    {
+     "name": "Safiya",
+     "kind": "person",
+     "x": 6.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "outside her tent on the west"
+    },
+    {
+     "name": "Suhayb",
+     "kind": "person",
+     "x": 42.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the eastern stop with the rope"
+    },
+    {
+     "name": "Amina",
+     "kind": "person",
+     "x": 38.0,
+     "y": 24.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the camel pens"
+    }
+   ]
+  },
+  "traveller-tent-full.png": {
+   "label": "Safiya's tent · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "carpet",
+     "kind": "rug",
+     "x": 1.5,
+     "y": 3.75,
+     "w": 6.0,
+     "h": 3.25,
+     "note": ""
+    },
+    {
+     "name": "water jars",
+     "kind": "jar",
+     "x": 0.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 7.5,
+     "y": 2.94,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 3.25,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "travel notes",
+     "kind": "paper",
+     "x": 4.19,
+     "y": 4.56,
+     "w": 0.62,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 2.25,
+     "y": 5.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 7.0,
+     "y": 5.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "Hafsa",
+     "kind": "person",
+     "x": 6.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller sheltering"
+    }
+   ]
+  },
+  "traveller-tent-phone.png": {
+   "label": "Safiya's tent · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -104,
+    -32
+   ],
+   "things": [
+    {
+     "name": "carpet",
+     "kind": "rug",
+     "x": 1.5,
+     "y": 3.75,
+     "w": 6.0,
+     "h": 3.25,
+     "note": ""
+    },
+    {
+     "name": "water jars",
+     "kind": "jar",
+     "x": 0.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 7.5,
+     "y": 2.94,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 3.25,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "travel notes",
+     "kind": "paper",
+     "x": 4.19,
+     "y": 4.56,
+     "w": 0.62,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 2.25,
+     "y": 5.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 7.0,
+     "y": 5.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "Hafsa",
+     "kind": "person",
+     "x": 6.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller sheltering"
+    }
+   ]
+  },
+  "traveller-tent-laptop.png": {
+   "label": "Safiya's tent · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -168,
+    -88
+   ],
+   "things": [
+    {
+     "name": "carpet",
+     "kind": "rug",
+     "x": 1.5,
+     "y": 3.75,
+     "w": 6.0,
+     "h": 3.25,
+     "note": ""
+    },
+    {
+     "name": "water jars",
+     "kind": "jar",
+     "x": 0.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 7.5,
+     "y": 2.94,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 3.25,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "travel notes",
+     "kind": "paper",
+     "x": 4.19,
+     "y": 4.56,
+     "w": 0.62,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 2.25,
+     "y": 5.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 7.0,
+     "y": 5.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "Hafsa",
+     "kind": "person",
+     "x": 6.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller sheltering"
+    }
+   ]
+  },
+  "traveller-tent-monitor.png": {
+   "label": "Safiya's tent · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -248,
+    -112
+   ],
+   "things": [
+    {
+     "name": "carpet",
+     "kind": "rug",
+     "x": 1.5,
+     "y": 3.75,
+     "w": 6.0,
+     "h": 3.25,
+     "note": ""
+    },
+    {
+     "name": "water jars",
+     "kind": "jar",
+     "x": 0.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 7.5,
+     "y": 2.94,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "low table",
+     "kind": "table",
+     "x": 3.25,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "travel notes",
+     "kind": "paper",
+     "x": 4.19,
+     "y": 4.56,
+     "w": 0.62,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 2.25,
+     "y": 5.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "cushion",
+     "kind": "cushion",
+     "x": 7.0,
+     "y": 5.81,
+     "w": 1.31,
+     "h": 0.94,
+     "note": ""
+    },
+    {
+     "name": "Hafsa",
+     "kind": "person",
+     "x": 6.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller sheltering"
+    }
+   ]
+  },
+  "fort-cellar-full.png": {
+   "label": "The fort cellar · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 0.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 8.0,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 4.62,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 3.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "compass",
+     "kind": "paper",
+     "x": 4.31,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "stairs up",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    }
+   ]
+  },
+  "fort-cellar-phone.png": {
+   "label": "The fort cellar · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -96,
+    -32
+   ],
+   "things": [
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 0.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 8.0,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 4.62,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 3.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "compass",
+     "kind": "paper",
+     "x": 4.31,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "stairs up",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    }
+   ]
+  },
+  "fort-cellar-laptop.png": {
+   "label": "The fort cellar · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -160,
+    -88
+   ],
+   "things": [
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 0.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 8.0,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 4.62,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 3.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "compass",
+     "kind": "paper",
+     "x": 4.31,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "stairs up",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    }
+   ]
+  },
+  "fort-cellar-monitor.png": {
+   "label": "The fort cellar · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -240,
+    -112
+   ],
+   "things": [
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 0.38,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "storage jars",
+     "kind": "jar",
+     "x": 8.0,
+     "y": 2.44,
+     "w": 2.19,
+     "h": 1.94,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 4.62,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "table",
+     "kind": "table",
+     "x": 3.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "compass",
+     "kind": "paper",
+     "x": 4.31,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "stairs up",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    }
+   ]
   }
  }
 }

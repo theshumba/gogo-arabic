@@ -5,6 +5,8 @@ import { PHRASES } from '../../../experiments/five/shared/data.js';
 import { GROVE_STORY } from './groves.js';
 import { SPRING_STORY } from './spring.js';
 import { SOUK_STORY } from './souk.js';
+import { SCHOLARS_STORY } from './scholars.js';
+import { CARAVAN_STORY } from './caravan.js';
 
 // The opening's story, kept from Codex's normal play (src/components/Opening/OpeningNormalMoment.jsx)
 // and the approved September stills: the sign that finds your level quietly, Mum's good
@@ -194,6 +196,8 @@ const STORY = {
   ...GROVE_STORY,
   ...SPRING_STORY,
   ...SOUK_STORY,
+  ...SCHOLARS_STORY,
+  ...CARAVAN_STORY,
 };
 
 export function storyFor(type, placeId, key) {

@@ -47,7 +47,7 @@ async function answer(prefer) {
     }
     const texts = await Promise.all(choices.map((c) => c.innerText()));
     const pic = await page.$eval('.revamp .tb-picture', (img) => img.getAttribute('src')).catch(() => null);
-    const id = pic?.match(/word-([a-zA-Z]+)\.png/)?.[1];
+    const id = pic?.match(/word-([A-Za-z0-9_]+)\.png/)?.[1];
     let pickIdx = -1;
     if (prefer) pickIdx = texts.findIndex((t) => prefer.test(t));
     if (pickIdx < 0 && lastPrice) pickIdx = texts.findIndex((t) => t.includes(`${lastPrice} dirhams`));
