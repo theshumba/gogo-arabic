@@ -47,3 +47,16 @@ describe('the road north', () => {
     expect(storyFor('talk', 'north-road', 'omar')).toHaveLength(1);
   });
 });
+
+describe("Hassan's bag", () => {
+  it('is found by the road and given back once, teaching traveller', () => {
+    expect(storyFor('talk', 'north-road', 'hassan')).toBeNull();
+    storyFor('look', 'north-road', 'dropped bag').filter((s) => s.kind === 'run').forEach((s) => s.run());
+    expect(store.getState().opening.facts.foundBag).toBe(true);
+    expect(storyFor('look', 'north-road', 'dropped bag')).toBeNull();
+    const back = storyFor('talk', 'north-road', 'hassan');
+    expect(back.find((s) => s.kind === 'lesson').word).toBe('musafir');
+    back.filter((s) => s.kind === 'run').forEach((s) => s.run());
+    expect(storyFor('talk', 'north-road', 'hassan')).toBeNull();
+  });
+});

@@ -165,10 +165,18 @@ export default function RevampWorld() {
     game.current.registry.set('places', BUILT_PLACES);
     game.current.registry.set('sound', sound.current);
     game.current.registry.set('facts', () => store.getState().opening?.facts || {});
+    // Saved progress can arrive after the first place is drawn, and story moments change facts:
+    // whenever the facts change, the world follows (the gate opens, Omar leaves).
+    let lastFacts = store.getState().opening?.facts;
+    const unfollow = store.subscribe(() => {
+      const facts = store.getState().opening?.facts;
+      if (facts !== lastFacts) { lastFacts = facts; game.current?.scene.getScene('PlaceScene')?.applyFacts?.(); }
+    });
     // Development only: lets the automated play-through drive the scene. Never in a build.
-    if (import.meta.env.DEV) window.__gogoRevamp = { scene: () => game.current?.scene.getScene('PlaceScene') };
+    if (import.meta.env.DEV) window.__gogoRevamp = { scene: () => game.current?.scene.getScene('PlaceScene'), store };
     game.current.scene.add('PlaceScene', PlaceScene, true, { placeId: saved.id, position: saved.position, bus: events, playerRow: 0, reducedMotion });
     return () => {
+      unfollow();
       Object.entries(listeners).forEach(([type, fn]) => events.removeEventListener(type, fn));
       sound.current.stopAll();
       game.current?.destroy(true);

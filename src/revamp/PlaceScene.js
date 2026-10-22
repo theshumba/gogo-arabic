@@ -96,6 +96,8 @@ export class PlaceScene extends Phaser.Scene {
   // ---------------------------------------------------------------- story state
   /** Show, hide and block whatever depends on the story (called again after every story moment). */
   applyFacts() {
+    // Skip a place that is closing (a door was taken while a story moment was ending).
+    if (!this.place || !this.allPeople || this.sys.settings.status > Phaser.Scenes.RUNNING) return;
     const facts = this.registry.get('facts')?.() || {};
     const place = this.place;
     this.solid = new Set(this.baseSolid);

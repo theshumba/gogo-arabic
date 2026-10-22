@@ -56,7 +56,11 @@ def road_squares(width=1.55):
 
 ROAD = road_squares()
 PALMS = [(15, 22, False), (21, 21, False), (14, 19, True), (22, 24, False), (9, 15, False), (21, 13, True), (2, 22, False),
-         (33, 23, False), (7, 4, False), (4, 9, True)]
+         (33, 23, False), (7, 4, False), (4, 9, True),
+         # thick groves framing the left and right edges, like the approved first-road still
+         (0, 4, False), (1, 7, False), (0, 10, True), (1, 12, False), (0, 15, False), (1, 18, True), (0, 21, False), (2, 24, False),
+         (2, 5, True), (3, 13, False), (34, 2, False), (33, 5, False), (35, 7, True), (34, 18, False), (35, 21, False),
+         (32, 20, True), (35, 24, False), (31, 23, True), (29, 1, False), (26, 2, True)]
 
 
 def build():
@@ -207,6 +211,25 @@ def build():
     for i, (gx, gy) in enumerate(((26, 11), (30, 12), (32, 9))):
         stand('goat', 'animal', K.goat(i % 2), gx * SQ + 1, gy * SQ + 1, solid=[(gx, gy)], frames=[K.goat(1 - i % 2)[0]], fps=2)
 
+    # clusters of rocks lining the road, two or three together
+    for k, (c, r) in enumerate(((9, 11), (14, 10), (7, 6), (11, 16), (19, 18), (14, 22), (20, 22), (15, 13))):
+        for j, (dx, dy) in enumerate(((0, 0), (9, 5), (3, 9))[: 2 + k % 2]):
+            stand('rocks by the road', 'rock', K.rock_small((k + j) % 2), c * SQ + dx, r * SQ + dy - 4,
+                  solid=[(c, r)] if j == 0 else [], shadow=j == 0)
+
+    # a bag someone dropped beside the road, with a balloon over it until it is picked up
+    bag = R.travel_bag()
+    p.obj('dropped bag', 'bag', bag[0], 11 * SQ + 1, 19 * SQ + 2, solid=None, when='!foundBag',
+          look={'squares': [(11, 19)], 'word': None, 'text': ''})
+    bl = R.balloon('!')
+    p.obj('balloon over the bag', 'balloon', bl[0], 11 * SQ + 3, 18 * SQ + 2, solid=None, depth=40 * SQ, when='!foundBag')
+
+    # a small planted field by the lower road: rows of young barley
+    for fr in range(3):
+        for fc in range(5):
+            t, _ = K.grass_tuft(1)
+            p.ground.alpha_composite(t, ((23 + fc) * SQ + 4, (16 + fr) * SQ + 6))
+
     # rocks and bushes framing the left edge and the top
     stand('large rock', 'rock', K.rock_large(), 1 * SQ, 2 * SQ - 14, solid=[(1, 2), (2, 2)])
     stand('large rock', 'rock', K.rock_large(), 22 * SQ, 1 * SQ - 14, solid=[(22, 1), (23, 1)])
@@ -214,7 +237,7 @@ def build():
     rw = K.low_wall_run(4, 2, specials={})
     stand('ruined wall', 'wall', rw, 2 * SQ, 2 * SQ, solid=[(2, 2), (3, 2), (4, 2), (5, 2)],
           look={'word': None, 'text': 'All that is left of an old shelter, where caravans once slept the night.'})
-    for c, r, v in ((0, 11, 1), (1, 14, 2), (0, 7, 0), (20, 18, 0), (24, 2, 2), (27, 3, 1), (33, 3, 0), (8, 1, 2),
+    for c, r, v in ((2, 11, 1), (2, 16, 2), (3, 7, 0), (20, 18, 0), (24, 2, 2), (27, 3, 1), (33, 3, 0), (8, 1, 2),
                     (34, 18, 1), (12, 21, 0), (25, 24, 2), (20, 11, 1), (22, 9, 2), (19, 14, 0), (23, 6, 1), (33, 7, 2),
                     (26, 5, 0), (21, 23, 1), (29, 17, 2)):
         stand('bush', 'plant', K.bush(v), c * SQ, r * SQ, solid=[(c, r)])

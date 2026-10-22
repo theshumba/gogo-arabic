@@ -16,11 +16,15 @@ const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
 page.on('pageerror', (e) => problems.push(`page error: ${e.message}`));
 page.on('console', (m) => { if (m.type() === 'error') problems.push(`console: ${m.text()}`); });
 await page.goto(`${BASE}/play`);
+// The dev server may reload the page once while it prepares modules: let it settle first.
+await page.waitForLoadState('networkidle');
+await wait(page, 4000);
 await page.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 20000 });
 
 // Pass the Oasis trial through the same store the game uses.
 const passed = await page.evaluate(async () => {
-  const { store } = await import('/src/store/store.js');
+  // The game's own store (a module imported here could be a second copy after a live reload).
+  const { store } = window.__gogoRevamp;
   const s = await import('/src/store/slices/openingSlice.js');
   const { DISTRICT } = await import('/src/data/opening/learning.js');
   const now = Date.now(), t0 = now - 3600_000;
@@ -67,14 +71,39 @@ for (let i = 0; i < 30 && await page.$('.revamp .tb, .revamp .choices'); i += 1)
   if (choice) await choice.click(); else await page.keyboard.press('Space');
   await wait(page, 700);
 }
-const metOmar = await page.evaluate(async () => (await import('/src/store/store.js')).store.getState().opening.facts.metOmarOnRoad);
+const metOmar = await page.evaluate(async () => window.__gogoRevamp.store.getState().opening.facts.metOmarOnRoad);
 if (!metOmar) problems.push("Omar's welcome did not finish");
+
+const talkThrough = async () => {
+  for (let i = 0; i < 30 && await page.$('.revamp .tb, .revamp .choices'); i += 1) {
+    const choice = await page.$('.revamp .choice');
+    if (choice) await choice.click(); else await page.keyboard.press('Space');
+    await wait(page, 700);
+  }
+};
+const facts = () => page.evaluate(async () => window.__gogoRevamp.store.getState().opening.facts);
+
+// The dropped bag: look at it, then give it back to Hassan at the rest stop.
+await page.evaluate(() => window.__gogoRevamp.scene().tap(11, 19));
+await page.waitForSelector('.revamp .tb', { timeout: 25000 }).catch(() => problems.push('the dropped bag said nothing'));
+await wait(page, 1000);
+await shot(page, '4a-bag');
+await talkThrough();
+await wait(page, 600);
+if (!(await facts()).foundBag) problems.push('picking up the bag did not count');
+if (await page.evaluate(() => window.__gogoRevamp.scene().looks.some((l) => l.name === 'dropped bag'))) problems.push('the bag is still on the road');
+await page.evaluate(() => window.__gogoRevamp.scene().tap(5, 18));
+await page.waitForSelector('.revamp .tb', { timeout: 25000 }).catch(() => problems.push('Hassan did not answer'));
+await wait(page, 1000);
+await shot(page, '4b-hassan');
+await talkThrough();
+if (!(await facts()).returnedBag) problems.push('giving the bag back did not count');
 
 // Walk on through the stones to where the road leaves.
 await page.evaluate(() => window.__gogoRevamp.scene().tap(12, 0));
 await page.waitForSelector('.revamp .tb', { timeout: 25000 }).catch(() => problems.push('the road beyond the stones gave no message'));
 await wait(page, 1200);
-await shot(page, '4-road-beyond');
+await shot(page, '5-road-beyond');
 const text = await page.$eval('.revamp .tb', (el) => el.textContent).catch(() => '');
 if (!/palm groves/.test(text)) problems.push(`unexpected message beyond the stones: ${text.slice(0, 120)}`);
 
@@ -84,7 +113,7 @@ await phone.goto(`${BASE}/play`);
 await phone.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 20000 });
 await phone.evaluate(() => { const sc = window.__gogoRevamp.scene(); sc.scene.restart({ placeId: 'north-road', position: { x: 13, y: 9, dir: 'up' }, bus: sc.bus }); });
 await phone.waitForTimeout(3000);
-await phone.screenshot({ path: path.join(OUT, 'play-road-5-phone.png') });
+await phone.screenshot({ path: path.join(OUT, 'play-road-6-phone.png') });
 
 await browser.close();
 console.log(problems.length ? `PROBLEMS:\n${problems.join('\n')}` : 'road north plays through: trial, open gate, Omar, the way on');

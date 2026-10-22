@@ -59,6 +59,8 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     if (payload === 'bread' && state.facts.errand) state.facts.bread = true;
     if (payload === 'delivered' && state.facts.bread) state.facts.delivered = true;
     if (payload === 'metOmarOnRoad' && state.facts.roadOpen) state.facts.metOmarOnRoad = true;
+    if (payload === 'foundBag' && state.facts.roadOpen) state.facts.foundBag = true;
+    if (payload === 'returnedBag' && state.facts.foundBag) state.facts.returnedBag = true;
   },
   hearOpeningWord(state, { payload }) {
     const { id, at } = payload || {};

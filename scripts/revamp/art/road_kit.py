@@ -179,3 +179,36 @@ def wall_door_open():
     d.rectangle([5, 1, 26, 3], fill=INK); d.rectangle([6, 2, 25, 3], fill=BEAM); d.line([(6, 2), (25, 2)], fill=BEAM_L)
     d.rectangle([6, 17, 25, 17], fill=PLINTH)
     return im, meta('wall-door-open', im, solid=[], anchor=18, notes='The timber gate standing open; walk through.')
+
+
+def balloon(kind='!'):
+    """An 11x12 speech balloon, the same drawing as the approved stills (docs/stills/scenes.py emote)."""
+    from PIL import Image, ImageDraw
+    g = {'!': ["....k....", "....k....", "....k....", "....k....", ".........", "....k...."],
+         '?': ["...kkk...", "..k...k..", ".....k...", "....k....", ".........", "....k...."]}[kind]
+    paper, ink = (255, 248, 232, 255), (44, 24, 21, 255)
+    im = Image.new('RGBA', (11, 12))
+    d = ImageDraw.Draw(im)
+    d.rectangle([1, 0, 9, 8], fill=paper); d.rectangle([0, 1, 10, 7], fill=paper)
+    d.line([(2, 0), (8, 0)], fill=ink); d.line([(2, 8), (8, 8)], fill=ink)
+    d.line([(0, 2), (0, 6)], fill=ink); d.line([(10, 2), (10, 6)], fill=ink)
+    for p in [(1, 1), (9, 1), (1, 7), (9, 7), (4, 9), (5, 9), (4, 10)]:
+        im.putpixel(p, ink)
+    im.putpixel((5, 8), paper); im.putpixel((4, 8), paper)
+    for y, row in enumerate(g):
+        for x, ch in enumerate(row):
+            if ch != '.':
+                im.putpixel((1 + x, 1 + y), ink)
+    return im, meta('balloon', im, anchor=12, notes='Speech balloon over something worth looking at.')
+
+
+def travel_bag():
+    """A traveller's cloth bag dropped on the road, 14x13: dark wool, a tied neck, a strap. Not solid."""
+    im, d = canvas(14, 13)
+    d.polygon([(2, 12), (1, 7), (3, 3), (6, 2), (9, 2), (12, 5), (13, 9), (12, 12)], fill=(96, 72, 64))
+    d.polygon([(2, 11), (2, 7), (4, 4), (6, 4), (5, 11)], fill=(124, 96, 84))
+    d.polygon([(10, 4), (12, 8), (11, 11), (9, 11)], fill=(74, 54, 50))
+    d.rectangle([5, 1, 9, 2], fill=(150, 112, 80)); d.point([(7, 0)], fill=(150, 112, 80))
+    d.line([(3, 7), (11, 9)], fill=(176, 58, 52))
+    im = outline(pad(im, 1, 1, 1, 1), INK)
+    return im, meta('travel-bag', im, anchor=im.height - 1, notes="Hassan's dropped bag.")

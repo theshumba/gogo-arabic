@@ -160,13 +160,34 @@ function omarOnTheRoad(o) {
   return [{ kind: 'line', ...OMAR, en: 'The caravan is late, as always. The road is waiting for you, though.' }];
 }
 
+// A small errand on the road: a dropped bag, and the traveller it belongs to.
+const HASSAN = { who: 'Hassan', whoAr: 'حَسَن' };
+function droppedBag(o) {
+  if (o.facts?.foundBag) return null;
+  return [
+    { kind: 'line', en: 'A dark wool bag, dropped by the road. A name is stitched on the strap in red thread: Hassan.' },
+    fact('foundBag'),
+    { kind: 'line', en: 'You pick it up. Someone will be missing this.' },
+  ];
+}
+function hassan(o) {
+  const f = o.facts || {};
+  if (!f.foundBag || f.returnedBag) return null;
+  return [
+    { kind: 'line', ...HASSAN, en: 'My bag! I walked all night and never felt it fall. Everything I own for the journey is in there.' },
+    { kind: 'lesson', ...HASSAN, word: 'musafir', context: 'road', intro: 'Hassan taps his chest and smiles: that is what he is, a traveller.' },
+    fact('returnedBag'),
+    { kind: 'line', ...HASSAN, en: 'May your road be kind to you, as you were kind to me.' },
+  ];
+}
+
 // Each place's people and things: return steps, or null to use the place's own line.
 const STORY = {
   bedroom: { look: { 'writing desk': sign } },
   downstairs: { talk: { umm: mum } },
   bakery: { talk: { fatima } },
   'village-corner': { talk: { tariq, noor } },
-  'north-road': { talk: { omar: omarOnTheRoad } },
+  'north-road': { talk: { omar: omarOnTheRoad, hassan }, look: { 'dropped bag': droppedBag } },
 };
 
 export function storyFor(type, placeId, key) {
