@@ -1,0 +1,2433 @@
+{
+  "schemaVersion": 1,
+  "id": "cordoba",
+  "name": "Córdoba",
+  "order": 9,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "cordobacourt",
+      "name": "The shared cloth court",
+      "nameArabic": null,
+      "world": "cordoba",
+      "district": "cordoba:shared-cloth",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cordoba-spin-front:door:8",
+          "to": "cordobaspinroom",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "cordoba-loom-front:door:27",
+          "to": "cordobaloomroom",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "cordoba-court-yard",
+          "to": "cordobadyeyard",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "cordobalayla",
+          "name": "Layla",
+          "role": "cordoba-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "coBefore",
+              "arabic": "مَاذَا نَفْعَلُ قَبْلَ التَّسْلِيمِ؟",
+              "transliteration": null,
+              "english": "What shall we do before delivery?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coBefore.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coBefore",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coBefore",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coRepeat",
+              "arabic": "هَلْ يُمْكِنُ أَنْ تُوَضِّحَ الطَّلَبَ؟",
+              "transliteration": null,
+              "english": "Can you clarify the request?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coRepeat.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coRepeat",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coRepeat",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coRequest",
+              "arabic": "مَاذَا تَحْتَاجُ الْأُسْرَتَانِ؟",
+              "transliteration": null,
+              "english": "What do the two households need?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coRequest.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coRequest",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coRequest",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coShare",
+              "arabic": "كَيْفَ نُقَسِّمُ الْقِطَعَ؟",
+              "transliteration": null,
+              "english": "How shall we divide the pieces?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coShare.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coShare",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coShare",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cordobacourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "cordobahind",
+          "name": "Hind",
+          "role": "cordoba-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.cordobacourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "coCheck",
+              "arabic": "نَفْحَصُ الْقِطَعَ وَنُرَاجِعُ الْقِسْمَةَ.",
+              "transliteration": null,
+              "english": "We inspect the pieces and check the division.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coCheck.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coCheck",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coCheck",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coKeepShare",
+              "arabic": "نَحْتَفِظُ بِالطَّلَبَيْنِ مُنْفَصِلَيْنِ.",
+              "transliteration": null,
+              "english": "We keep the two requests separate.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coKeepShare.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coKeepShare",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coKeepShare",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coMerge",
+              "arabic": "نَجْعَلُ الطَّلَبَيْنِ طَلَبًا وَاحِدًا لِسَلْمَى.",
+              "transliteration": null,
+              "english": "We turn both requests into one for Salma.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coMerge.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coMerge",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coMerge",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coOneTwo",
+              "arabic": "قِطْعَةٌ لِسَلْمَى وَقِطْعَتَانِ لِهِنْدٍ.",
+              "transliteration": null,
+              "english": "One piece for Salma and two for Hind.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coOneTwo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coOneTwo",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coOneTwo",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coThree",
+              "arabic": "تَحْتَاجَانِ إِلَى ثَلَاثِ قِطَعٍ مِنَ الْقُمَاشِ.",
+              "transliteration": null,
+              "english": "They need three cloth pieces.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coThree.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coThree",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coThree",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coTwo",
+              "arabic": "تَحْتَاجَانِ إِلَى قِطْعَتَيْنِ فَقَطْ.",
+              "transliteration": null,
+              "english": "They need only two pieces.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coTwo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coTwo",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coTwo",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coTwoOne",
+              "arabic": "قِطْعَتَانِ لِسَلْمَى وَقِطْعَةٌ لِهِنْدٍ.",
+              "transliteration": null,
+              "english": "Two pieces for Salma and one for Hind.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coTwoOne.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coTwoOne",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coTwoOne",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coUncheck",
+              "arabic": "نُسَلِّمُ الْقِطَعَ دُونَ فَحْصٍ.",
+              "transliteration": null,
+              "english": "We deliver the pieces without inspection.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coUncheck.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coUncheck",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coUncheck",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cordoba-spin-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-loom-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-order-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-order",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-look"
+        },
+        {
+          "id": "cordoba-salma-shelf-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-salma-shelf",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-delivery"
+        },
+        {
+          "id": "cordoba-hind-shelf-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-hind-shelf",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-delivery"
+        },
+        {
+          "id": "cordoba-court-cabinet",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cordoba:request:changed-place:0",
+          "order": 0,
+          "phase": "request",
+          "variant": "changed-place",
+          "person": "cordobalayla",
+          "prompt": "coRequest",
+          "answer": "coThree",
+          "choices": [
+            "coThree",
+            "coTwo"
+          ],
+          "after": "spin",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:request:changed-place:1",
+          "order": 1,
+          "phase": "request",
+          "variant": "changed-place",
+          "person": "cordobalayla",
+          "prompt": "coShare",
+          "answer": "coTwoOne",
+          "choices": [
+            "coTwoOne",
+            "coOneTwo"
+          ],
+          "after": "spin",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:request:changed-place:2",
+          "order": 2,
+          "phase": "request",
+          "variant": "changed-place",
+          "person": "cordobalayla",
+          "prompt": "coRepeat",
+          "answer": "coKeepShare",
+          "choices": [
+            "coKeepShare",
+            "coMerge"
+          ],
+          "after": "spin",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:request:changed-place:3",
+          "order": 3,
+          "phase": "request",
+          "variant": "changed-place",
+          "person": "cordobalayla",
+          "prompt": "coBefore",
+          "answer": "coCheck",
+          "choices": [
+            "coCheck",
+            "coUncheck"
+          ],
+          "after": "spin",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:request:changed-time:0",
+          "order": 0,
+          "phase": "request",
+          "variant": "changed-time",
+          "person": "cordobalayla",
+          "prompt": "coRequest",
+          "answer": "coThree",
+          "choices": [
+            "coThree",
+            "coTwo"
+          ],
+          "after": "spin",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:request:changed-time:1",
+          "order": 1,
+          "phase": "request",
+          "variant": "changed-time",
+          "person": "cordobalayla",
+          "prompt": "coShare",
+          "answer": "coTwoOne",
+          "choices": [
+            "coTwoOne",
+            "coOneTwo"
+          ],
+          "after": "spin",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:request:changed-time:2",
+          "order": 2,
+          "phase": "request",
+          "variant": "changed-time",
+          "person": "cordobalayla",
+          "prompt": "coRepeat",
+          "answer": "coKeepShare",
+          "choices": [
+            "coKeepShare",
+            "coMerge"
+          ],
+          "after": "spin",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:request:changed-time:3",
+          "order": 3,
+          "phase": "request",
+          "variant": "changed-time",
+          "person": "cordobalayla",
+          "prompt": "coBefore",
+          "answer": "coCheck",
+          "choices": [
+            "coCheck",
+            "coUncheck"
+          ],
+          "after": "spin",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cordobacourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "cordobadryingcourt",
+      "name": "The drying and account court",
+      "nameArabic": null,
+      "world": "cordoba",
+      "district": "cordoba:shared-cloth",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cordoba-drying-yard",
+          "to": "cordobadyeyard",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "cordobamuna",
+          "name": "Muna",
+          "role": "cordoba-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "coChanged",
+              "arabic": "مَا التَّفْصِيلُ الَّذِي تَغَيَّرَ؟",
+              "transliteration": null,
+              "english": "Which detail changed?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coChanged.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coChanged",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coChanged",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coClarify",
+              "arabic": "هَلْ يُمْكِنُ أَنْ تُعِيدَ التَّفْصِيلَ؟",
+              "transliteration": null,
+              "english": "Can you repeat the detail?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coClarify",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coClarify",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coOlder",
+              "arabic": "مَاذَا نَفْعَلُ بِالْحِسَابِ الْقَدِيمِ؟",
+              "transliteration": null,
+              "english": "What shall we do with the old account?",
+              "audio": "public/assets/opening/audio/mountain-weather-wwOldRecord.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coOlder",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coOlder",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coTomorrow",
+              "arabic": "هَلْ نَعِدُ بِأَنَّ الْقُمَاشَ سَيَجِفُّ غَدًا؟",
+              "transliteration": null,
+              "english": "Do we promise that the cloth will dry tomorrow?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coTomorrow.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coTomorrow",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coTomorrow",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cordobadryingcourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "coNoon",
+              "arabic": "الْمَوْعِدُ الْمُحَدَّدُ هُوَ الظُّهْرُ، لَا الْمَسَاءُ.",
+              "transliteration": null,
+              "english": "The specified appointment is noon, not evening.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coNoon.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coNoon",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coNoon",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coPromiseCheck",
+              "arabic": "نَعِدُ بِالْفَحْصِ، لَا بِالْجَفَافِ.",
+              "transliteration": null,
+              "english": "We promise to inspect, not to guarantee dryness.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coPromiseCheck.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coPromiseCheck",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coPromiseCheck",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coPromiseDry",
+              "arabic": "نَعِدُ بِالْجَفَافِ دُونَ فَحْصٍ.",
+              "transliteration": null,
+              "english": "We promise dryness without inspection.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coPromiseDry.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coPromiseDry",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coPromiseDry",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coRemove",
+              "arabic": "نَمْحُوهُ حَتَّى لَا يَرَاهُ أَحَدٌ.",
+              "transliteration": null,
+              "english": "We erase it so nobody can see it.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coRemove.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coRemove",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coRemove",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coRetain",
+              "arabic": "نُبْقِيهِ بِجَانِبِ التَّصْحِيحِ.",
+              "transliteration": null,
+              "english": "We retain it beside the correction.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coRetain.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coRetain",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coRetain",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWest",
+              "arabic": "الْمَكَانُ الْمُحَدَّدُ هُوَ الْغَرْبُ، لَا الشَّرْقُ.",
+              "transliteration": null,
+              "english": "The specified place is west, not east.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWest.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWest",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWest",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cordoba-east-sample-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-east-sample",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-inspect"
+        },
+        {
+          "id": "cordoba-west-sample-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-west-sample",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-inspect"
+        },
+        {
+          "id": "cordoba-rack",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-dry"
+        },
+        {
+          "id": "cordoba-correction-reading-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-correction-reading",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-reading"
+        },
+        {
+          "id": "cordoba-drying-storage",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cordoba:correction:changed-place:0",
+          "order": 0,
+          "phase": "correction",
+          "variant": "changed-place",
+          "person": "cordobamuna",
+          "prompt": "coChanged",
+          "answer": "coWest",
+          "choices": [
+            "coWest",
+            "coNoon"
+          ],
+          "after": "dry",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:correction:changed-place:1",
+          "order": 1,
+          "phase": "correction",
+          "variant": "changed-place",
+          "person": "cordobamuna",
+          "prompt": "coOlder",
+          "answer": "coRetain",
+          "choices": [
+            "coRetain",
+            "coRemove"
+          ],
+          "after": "dry",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:correction:changed-place:2",
+          "order": 2,
+          "phase": "correction",
+          "variant": "changed-place",
+          "person": "cordobamuna",
+          "prompt": "coClarify",
+          "answer": "coWest",
+          "choices": [
+            "coWest",
+            "coNoon"
+          ],
+          "after": "dry",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:correction:changed-place:3",
+          "order": 3,
+          "phase": "correction",
+          "variant": "changed-place",
+          "person": "cordobamuna",
+          "prompt": "coTomorrow",
+          "answer": "coPromiseCheck",
+          "choices": [
+            "coPromiseCheck",
+            "coPromiseDry"
+          ],
+          "after": "dry",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:correction:changed-time:0",
+          "order": 0,
+          "phase": "correction",
+          "variant": "changed-time",
+          "person": "cordobamuna",
+          "prompt": "coChanged",
+          "answer": "coNoon",
+          "choices": [
+            "coNoon",
+            "coWest"
+          ],
+          "after": "dry",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:correction:changed-time:1",
+          "order": 1,
+          "phase": "correction",
+          "variant": "changed-time",
+          "person": "cordobamuna",
+          "prompt": "coOlder",
+          "answer": "coRetain",
+          "choices": [
+            "coRetain",
+            "coRemove"
+          ],
+          "after": "dry",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:correction:changed-time:2",
+          "order": 2,
+          "phase": "correction",
+          "variant": "changed-time",
+          "person": "cordobamuna",
+          "prompt": "coClarify",
+          "answer": "coNoon",
+          "choices": [
+            "coNoon",
+            "coWest"
+          ],
+          "after": "dry",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:correction:changed-time:3",
+          "order": 3,
+          "phase": "correction",
+          "variant": "changed-time",
+          "person": "cordobamuna",
+          "prompt": "coTomorrow",
+          "answer": "coPromiseCheck",
+          "choices": [
+            "coPromiseCheck",
+            "coPromiseDry"
+          ],
+          "after": "dry",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cordobadryingcourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "cordobadyeyard",
+      "name": "The supported dye yard",
+      "nameArabic": null,
+      "world": "cordoba",
+      "district": "cordoba:shared-cloth",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cordoba-yard-court",
+          "to": "cordobacourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "cordoba-yard-drying",
+          "to": "cordobadryingcourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "cordobahakim",
+          "name": "Hakim",
+          "role": "cordoba-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "coDryWhere",
+              "arabic": "هَلْ يَكْفِي السِّجِلُّ الْقَدِيمُ؟",
+              "transliteration": null,
+              "english": "Is the old record enough?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coDryWhere.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coDryWhere",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coDryWhere",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coDye",
+              "arabic": "مَاذَا نَفْعَلُ بِالنَّسِيجِ؟",
+              "transliteration": null,
+              "english": "What shall we do with the textile?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coDye.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coDye",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coDye",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coRecipe",
+              "arabic": "هَلْ هَذَا وَصْفٌ لِطَرِيقَةِ صِبَاغَةٍ حَقِيقِيَّةٍ؟",
+              "transliteration": null,
+              "english": "Is this a description of a real dyeing method?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coRecipe.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coRecipe",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coRecipe",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWater",
+              "arabic": "كَمْ وَحْدَةً مِنَ الْمَاءِ نَسْتَعْمِلُ؟",
+              "transliteration": null,
+              "english": "How many water units shall we use?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWater",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWater",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cordobadyeyard"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "coAbstract",
+              "arabic": "لَا، هَذَا تَمْرِينٌ فِي الطَّلَبِ وَالْحِسَابِ.",
+              "transliteration": null,
+              "english": "No, this is an exercise in requests and accounting.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coAbstract.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coAbstract",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coAbstract",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coChemical",
+              "arabic": "نَعَمْ، هَذَا دَلِيلٌ لِصِبَاغَةٍ حَقِيقِيَّةٍ.",
+              "transliteration": null,
+              "english": "Yes, this is a guide to real dyeing.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coChemical.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coChemical",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coChemical",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coColour",
+              "arabic": "نَصْبُغُ الْقِطَعَ وَنَحْفَظُ حِسَابَ الْمَاءِ.",
+              "transliteration": null,
+              "english": "We dye the pieces and keep the water account.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coColour.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coColour",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coColour",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coObserve",
+              "arabic": "لَا، نَفْحَصُ الْعَيِّنَتَيْنِ أَوَّلًا.",
+              "transliteration": null,
+              "english": "No, we inspect both samples first.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coObserve.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coObserve",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coObserve",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coPour",
+              "arabic": "نَسْكُبُ الْمَاءَ فِي الْمَمَرِّ.",
+              "transliteration": null,
+              "english": "We pour the water into the passage.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coPour.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coPour",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coPour",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coTrustOld",
+              "arabic": "نَعَمْ، نَتْرُكُ الْعَيِّنَتَيْنِ دُونَ فَحْصٍ.",
+              "transliteration": null,
+              "english": "Yes, we leave both samples uninspected.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coTrustOld.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coTrustOld",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coTrustOld",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWaterSix",
+              "arabic": "نَسْتَعْمِلُ سِتَّ وَحْدَاتٍ لِثَلَاثِ قِطَعٍ.",
+              "transliteration": null,
+              "english": "We use six units for three pieces.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWaterSix.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWaterSix",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWaterSix",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWaterThree",
+              "arabic": "نَسْتَعْمِلُ ثَلَاثَ وَحْدَاتٍ لِسِتِّ قِطَعٍ.",
+              "transliteration": null,
+              "english": "We use three units for six pieces.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWaterThree.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWaterThree",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWaterThree",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cordoba-vats",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-dye"
+        },
+        {
+          "id": "cordoba-water-reading-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-water-reading",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-reading"
+        },
+        {
+          "id": "cordoba-wet-stock-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-wet-stock",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-look"
+        },
+        {
+          "id": "cordoba-yard-storage",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cordoba:dyecheck:changed-place:0",
+          "order": 0,
+          "phase": "dyecheck",
+          "variant": "changed-place",
+          "person": "cordobahakim",
+          "prompt": "coDye",
+          "answer": "coColour",
+          "choices": [
+            "coColour",
+            "coPour"
+          ],
+          "after": "dye",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#dyecheck",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:dyecheck:changed-place:1",
+          "order": 1,
+          "phase": "dyecheck",
+          "variant": "changed-place",
+          "person": "cordobahakim",
+          "prompt": "coWater",
+          "answer": "coWaterSix",
+          "choices": [
+            "coWaterSix",
+            "coWaterThree"
+          ],
+          "after": "dye",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#dyecheck",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:dyecheck:changed-place:2",
+          "order": 2,
+          "phase": "dyecheck",
+          "variant": "changed-place",
+          "person": "cordobahakim",
+          "prompt": "coRecipe",
+          "answer": "coAbstract",
+          "choices": [
+            "coAbstract",
+            "coChemical"
+          ],
+          "after": "dye",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#dyecheck",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:dyecheck:changed-place:3",
+          "order": 3,
+          "phase": "dyecheck",
+          "variant": "changed-place",
+          "person": "cordobahakim",
+          "prompt": "coDryWhere",
+          "answer": "coObserve",
+          "choices": [
+            "coObserve",
+            "coTrustOld"
+          ],
+          "after": "dye",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#dyecheck",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:dyecheck:changed-time:0",
+          "order": 0,
+          "phase": "dyecheck",
+          "variant": "changed-time",
+          "person": "cordobahakim",
+          "prompt": "coDye",
+          "answer": "coColour",
+          "choices": [
+            "coColour",
+            "coPour"
+          ],
+          "after": "dye",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#dyecheck",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:dyecheck:changed-time:1",
+          "order": 1,
+          "phase": "dyecheck",
+          "variant": "changed-time",
+          "person": "cordobahakim",
+          "prompt": "coWater",
+          "answer": "coWaterSix",
+          "choices": [
+            "coWaterSix",
+            "coWaterThree"
+          ],
+          "after": "dye",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#dyecheck",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:dyecheck:changed-time:2",
+          "order": 2,
+          "phase": "dyecheck",
+          "variant": "changed-time",
+          "person": "cordobahakim",
+          "prompt": "coRecipe",
+          "answer": "coAbstract",
+          "choices": [
+            "coAbstract",
+            "coChemical"
+          ],
+          "after": "dye",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#dyecheck",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:dyecheck:changed-time:3",
+          "order": 3,
+          "phase": "dyecheck",
+          "variant": "changed-time",
+          "person": "cordobahakim",
+          "prompt": "coDryWhere",
+          "answer": "coObserve",
+          "choices": [
+            "coObserve",
+            "coTrustOld"
+          ],
+          "after": "dye",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#dyecheck",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cordobadyeyard"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "cordobaloomroom",
+      "name": "The loom workroom",
+      "nameArabic": null,
+      "world": "cordoba",
+      "district": "cordoba:shared-cloth",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cordoba-loom-out",
+          "to": "cordobacourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "cordobasara",
+          "name": "Sara",
+          "role": "cordoba-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "coReserve",
+              "arabic": "هَلْ نَسْتَعْمِلُ الْخَيْطَ نَفْسَهُ مَرَّتَيْنِ؟",
+              "transliteration": null,
+              "english": "Do we use the same thread twice?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coReserve.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coReserve",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coReserve",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coShuttle",
+              "arabic": "مَا الَّذِي يَحْمِلُ الْخَيْطَ؟",
+              "transliteration": null,
+              "english": "What carries the thread?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coShuttle.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coShuttle",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coShuttle",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWarp",
+              "arabic": "مَا هَذِهِ الْخُيُوطُ عَلَى النَّوْلِ؟",
+              "transliteration": null,
+              "english": "What are these threads on the loom?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWarp.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWarp",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWarp",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWeaveCount",
+              "arabic": "كَمْ قِطْعَةً نَنْسُجُ؟",
+              "transliteration": null,
+              "english": "How many pieces shall we weave?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWeaveCount.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWeaveCount",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWeaveCount",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cordobaloomroom"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "coDouble",
+              "arabic": "نَعَمْ، نَعُدُّ الْوَحْدَةَ مَرَّتَيْنِ.",
+              "transliteration": null,
+              "english": "Yes, we count a unit twice.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coDouble.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coDouble",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coDouble",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coNoDouble",
+              "arabic": "لَا، نَسْتَعْمِلُ كُلَّ وَحْدَةٍ مَرَّةً وَاحِدَةً.",
+              "transliteration": null,
+              "english": "No, we use each unit once.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coNoDouble.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coNoDouble",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coNoDouble",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coShuttleYes",
+              "arabic": "الْمَكُّوكُ يَحْمِلُ الْخَيْطَ.",
+              "transliteration": null,
+              "english": "The shuttle carries the thread.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coShuttleYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coShuttleYes",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coShuttleYes",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coSpindleYes",
+              "arabic": "الْمِغْزَلُ يَحْمِلُ الْقِطَعَ الْجَاهِزَةَ.",
+              "transliteration": null,
+              "english": "The spindle carries the finished pieces.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coSpindleYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coSpindleYes",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coSpindleYes",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWarpDye",
+              "arabic": "هَذَا صِبْغٌ.",
+              "transliteration": null,
+              "english": "This is dye.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWarpDye.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWarpDye",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWarpDye",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWarpYes",
+              "arabic": "هَذِهِ خُيُوطُ السَّدَاةِ.",
+              "transliteration": null,
+              "english": "These are the warp threads.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWarpYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWarpYes",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWarpYes",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWeaveSix",
+              "arabic": "نَنْسُجُ سِتَّ قِطَعٍ.",
+              "transliteration": null,
+              "english": "We weave six pieces.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWeaveSix.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWeaveSix",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWeaveSix",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coWeaveThree",
+              "arabic": "نَنْسُجُ ثَلَاثَ قِطَعٍ.",
+              "transliteration": null,
+              "english": "We weave three pieces.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coWeaveThree.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coWeaveThree",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coWeaveThree",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cordoba-loom",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-weave"
+        },
+        {
+          "id": "cordoba-shuttle-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-shuttle",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-look"
+        },
+        {
+          "id": "cordoba-warp-reading-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-warp-reading",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-reading"
+        },
+        {
+          "id": "cordoba-panel-bench-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-panel-bench",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-look"
+        },
+        {
+          "id": "cordoba-loom-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cordoba:plan:changed-place:0",
+          "order": 0,
+          "phase": "plan",
+          "variant": "changed-place",
+          "person": "cordobasara",
+          "prompt": "coWarp",
+          "answer": "coWarpYes",
+          "choices": [
+            "coWarpYes",
+            "coWarpDye"
+          ],
+          "after": "weave",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#plan",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:plan:changed-place:1",
+          "order": 1,
+          "phase": "plan",
+          "variant": "changed-place",
+          "person": "cordobasara",
+          "prompt": "coShuttle",
+          "answer": "coShuttleYes",
+          "choices": [
+            "coShuttleYes",
+            "coSpindleYes"
+          ],
+          "after": "weave",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#plan",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:plan:changed-place:2",
+          "order": 2,
+          "phase": "plan",
+          "variant": "changed-place",
+          "person": "cordobasara",
+          "prompt": "coWeaveCount",
+          "answer": "coWeaveThree",
+          "choices": [
+            "coWeaveThree",
+            "coWeaveSix"
+          ],
+          "after": "weave",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#plan",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:plan:changed-place:3",
+          "order": 3,
+          "phase": "plan",
+          "variant": "changed-place",
+          "person": "cordobasara",
+          "prompt": "coReserve",
+          "answer": "coNoDouble",
+          "choices": [
+            "coNoDouble",
+            "coDouble"
+          ],
+          "after": "weave",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#plan",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:plan:changed-time:0",
+          "order": 0,
+          "phase": "plan",
+          "variant": "changed-time",
+          "person": "cordobasara",
+          "prompt": "coWarp",
+          "answer": "coWarpYes",
+          "choices": [
+            "coWarpYes",
+            "coWarpDye"
+          ],
+          "after": "weave",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#plan",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:plan:changed-time:1",
+          "order": 1,
+          "phase": "plan",
+          "variant": "changed-time",
+          "person": "cordobasara",
+          "prompt": "coShuttle",
+          "answer": "coShuttleYes",
+          "choices": [
+            "coShuttleYes",
+            "coSpindleYes"
+          ],
+          "after": "weave",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#plan",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:plan:changed-time:2",
+          "order": 2,
+          "phase": "plan",
+          "variant": "changed-time",
+          "person": "cordobasara",
+          "prompt": "coWeaveCount",
+          "answer": "coWeaveThree",
+          "choices": [
+            "coWeaveThree",
+            "coWeaveSix"
+          ],
+          "after": "weave",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#plan",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:plan:changed-time:3",
+          "order": 3,
+          "phase": "plan",
+          "variant": "changed-time",
+          "person": "cordobasara",
+          "prompt": "coReserve",
+          "answer": "coNoDouble",
+          "choices": [
+            "coNoDouble",
+            "coDouble"
+          ],
+          "after": "weave",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#plan",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cordobaloomroom"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "cordobaspinroom",
+      "name": "The winding room",
+      "nameArabic": null,
+      "world": "cordoba",
+      "district": "cordoba:shared-cloth",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cordoba-spin-out",
+          "to": "cordobacourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "cordobazayn",
+          "name": "Zayn",
+          "role": "cordoba-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "coSpindle",
+              "arabic": "أَيْنَ نَضَعُ الْمِغْزَلَ؟",
+              "transliteration": null,
+              "english": "Where do we place the spindle?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coSpindle.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coSpindle",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coSpindle",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coThread",
+              "arabic": "كَمْ وَحْدَةً مِنَ الْخَيْطِ عِنْدَنَا؟",
+              "transliteration": null,
+              "english": "How many thread units do we have?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coThread.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coThread",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coThread",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coThreadUse",
+              "arabic": "مَاذَا نَحْفَظُ فِي السِّجِلِّ؟",
+              "transliteration": null,
+              "english": "What do we keep in the record?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coThreadUse.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coThreadUse",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coThreadUse",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coUnit",
+              "arabic": "هَلْ هَذِهِ مَقَادِيرُ تَارِيخِيَّةٌ؟",
+              "transliteration": null,
+              "english": "Are these historical quantities?",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coUnit.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coUnit",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coUnit",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cordobaspinroom"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "coEndless",
+              "arabic": "عِنْدَنَا خَيْطٌ لَا يَنْفَدُ.",
+              "transliteration": null,
+              "english": "We have thread that never runs out.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coEndless.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coEndless",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coEndless",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coEraseUse",
+              "arabic": "نَمْحُو مِقْدَارَ الْخَيْطِ الْمُسْتَعْمَلِ.",
+              "transliteration": null,
+              "english": "We erase the amount of thread used.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coEraseUse.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coEraseUse",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coEraseUse",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coExercise",
+              "arabic": "لَا، هَذِهِ وَحْدَاتُ تَمْرِينٍ.",
+              "transliteration": null,
+              "english": "No, these are exercise units.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coExercise.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coExercise",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coExercise",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coFloor",
+              "arabic": "نَضَعُهُ فِي الْمَمَرِّ.",
+              "transliteration": null,
+              "english": "We place it in the passage.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coFloor.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coFloor",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coFloor",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coHistory",
+              "arabic": "نَعَمْ، هَذِهِ مَقَادِيرُ وَرْشَةٍ تَارِيخِيَّةٍ.",
+              "transliteration": null,
+              "english": "Yes, these are the quantities of a historical workshop.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coHistory.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coHistory",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coHistory",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coSix",
+              "arabic": "عِنْدَنَا سِتُّ وَحْدَاتٍ فِي هَذَا التَّمْرِينِ.",
+              "transliteration": null,
+              "english": "We have six units in this exercise.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coSix.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coSix",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coSix",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coSupport",
+              "arabic": "نَضَعُهُ عَلَى مِنْضَدَةِ الْعَمَلِ.",
+              "transliteration": null,
+              "english": "We place it on the worktable.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coSupport.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coSupport",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coSupport",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            },
+            {
+              "id": "coUsed",
+              "arabic": "نَحْفَظُ مِقْدَارَ الْخَيْطِ الْمُسْتَعْمَلِ.",
+              "transliteration": null,
+              "english": "We keep the amount of thread used.",
+              "audio": "public/assets/opening/post-story-audio/cordoba/coUsed.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cordoba.js#CORDOBA_LINES.coUsed",
+                "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coUsed",
+                "src/data/oasis/cordoba.js#cordobaConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cordoba-thread-bench-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-thread-bench",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-wind"
+        },
+        {
+          "id": "cordoba-spindle-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-spindle",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-look"
+        },
+        {
+          "id": "cordoba-stock-reading-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-stock-reading",
+          "description": null,
+          "words": [],
+          "activity": "cordoba-reading"
+        },
+        {
+          "id": "cordoba-spinning-cabinet",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cordoba-spin-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cordoba:spin:changed-place:0",
+          "order": 0,
+          "phase": "spin",
+          "variant": "changed-place",
+          "person": "cordobazayn",
+          "prompt": "coSpindle",
+          "answer": "coSupport",
+          "choices": [
+            "coSupport",
+            "coFloor"
+          ],
+          "after": "wind",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#spin",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:spin:changed-place:1",
+          "order": 1,
+          "phase": "spin",
+          "variant": "changed-place",
+          "person": "cordobazayn",
+          "prompt": "coThread",
+          "answer": "coSix",
+          "choices": [
+            "coSix",
+            "coEndless"
+          ],
+          "after": "wind",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#spin",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:spin:changed-place:2",
+          "order": 2,
+          "phase": "spin",
+          "variant": "changed-place",
+          "person": "cordobazayn",
+          "prompt": "coUnit",
+          "answer": "coExercise",
+          "choices": [
+            "coExercise",
+            "coHistory"
+          ],
+          "after": "wind",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#spin",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:spin:changed-place:3",
+          "order": 3,
+          "phase": "spin",
+          "variant": "changed-place",
+          "person": "cordobazayn",
+          "prompt": "coThreadUse",
+          "answer": "coUsed",
+          "choices": [
+            "coUsed",
+            "coEraseUse"
+          ],
+          "after": "wind",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#spin",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:spin:changed-time:0",
+          "order": 0,
+          "phase": "spin",
+          "variant": "changed-time",
+          "person": "cordobazayn",
+          "prompt": "coSpindle",
+          "answer": "coSupport",
+          "choices": [
+            "coSupport",
+            "coFloor"
+          ],
+          "after": "wind",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#spin",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:spin:changed-time:1",
+          "order": 1,
+          "phase": "spin",
+          "variant": "changed-time",
+          "person": "cordobazayn",
+          "prompt": "coThread",
+          "answer": "coSix",
+          "choices": [
+            "coSix",
+            "coEndless"
+          ],
+          "after": "wind",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#spin",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:spin:changed-time:2",
+          "order": 2,
+          "phase": "spin",
+          "variant": "changed-time",
+          "person": "cordobazayn",
+          "prompt": "coUnit",
+          "answer": "coExercise",
+          "choices": [
+            "coExercise",
+            "coHistory"
+          ],
+          "after": "wind",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#spin",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cordoba:spin:changed-time:3",
+          "order": 3,
+          "phase": "spin",
+          "variant": "changed-time",
+          "person": "cordobazayn",
+          "prompt": "coThreadUse",
+          "answer": "coUsed",
+          "choices": [
+            "coUsed",
+            "coEraseUse"
+          ],
+          "after": "wind",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cordoba.js#cordobaConversation",
+          "stateSource": "src/data/oasis/cordobaDemo.js#spin",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cordobaspinroom"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "coReadStock",
+      "arabic": "الْمِغْزَلُ عَلَى الْمِنْضَدَةِ.",
+      "transliteration": null,
+      "english": "The spindle is on the table.",
+      "audio": "public/assets/opening/post-story-audio/cordoba/coReadStock.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cordoba.js#CORDOBA_LINES.coReadStock",
+        "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coReadStock"
+      ],
+      "world": "cordoba",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "coReadFloor",
+      "arabic": "الْمِغْزَلُ فِي الْمَمَرِّ.",
+      "transliteration": null,
+      "english": "The spindle is in the passage.",
+      "audio": "public/assets/opening/post-story-audio/cordoba/coReadFloor.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cordoba.js#CORDOBA_LINES.coReadFloor",
+        "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coReadFloor"
+      ],
+      "world": "cordoba",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "coReadWarp",
+      "arabic": "السَّدَاةُ عَلَى النَّوْلِ.",
+      "transliteration": null,
+      "english": "The warp is on the loom.",
+      "audio": "public/assets/opening/post-story-audio/cordoba/coReadWarp.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cordoba.js#CORDOBA_LINES.coReadWarp",
+        "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coReadWarp"
+      ],
+      "world": "cordoba",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "coReadWrongWarp",
+      "arabic": "السَّدَاةُ فِي الْإِنَاءِ.",
+      "transliteration": null,
+      "english": "The warp is in the vessel.",
+      "audio": "public/assets/opening/post-story-audio/cordoba/coReadWrongWarp.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cordoba.js#CORDOBA_LINES.coReadWrongWarp",
+        "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coReadWrongWarp"
+      ],
+      "world": "cordoba",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "coReadWater",
+      "arabic": "حِسَابُ الْمَاءِ مَحْفُوظٌ.",
+      "transliteration": null,
+      "english": "The water account is retained.",
+      "audio": "public/assets/opening/post-story-audio/cordoba/coReadWater.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cordoba.js#CORDOBA_LINES.coReadWater",
+        "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coReadWater"
+      ],
+      "world": "cordoba",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "coReadNoWater",
+      "arabic": "حِسَابُ الْمَاءِ مَمْحُوٌّ.",
+      "transliteration": null,
+      "english": "The water account is erased.",
+      "audio": "public/assets/opening/post-story-audio/cordoba/coReadNoWater.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cordoba.js#CORDOBA_LINES.coReadNoWater",
+        "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coReadNoWater"
+      ],
+      "world": "cordoba",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "coReadBoth",
+      "arabic": "الْحِسَابُ الْقَدِيمُ بِجَانِبِ التَّصْحِيحِ.",
+      "transliteration": null,
+      "english": "The old account is beside the correction.",
+      "audio": "public/assets/opening/post-story-audio/cordoba/coReadBoth.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cordoba.js#CORDOBA_LINES.coReadBoth",
+        "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coReadBoth"
+      ],
+      "world": "cordoba",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "coReadOnly",
+      "arabic": "الْحِسَابُ الْقَدِيمُ مَفْقُودٌ.",
+      "transliteration": null,
+      "english": "The old account is missing.",
+      "audio": "public/assets/opening/post-story-audio/cordoba/coReadOnly.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cordoba.js#CORDOBA_LINES.coReadOnly",
+        "src/data/oasis/cordobaLines.js#CORDOBA_LINES.coReadOnly"
+      ],
+      "world": "cordoba",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

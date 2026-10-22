@@ -1,0 +1,2716 @@
+{
+  "schemaVersion": 1,
+  "id": "continuing-life",
+  "name": "Your continuing home",
+  "order": 24,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "continuingLifegarden",
+      "name": "A garden for reading and visiting",
+      "nameArabic": null,
+      "world": "continuing-life",
+      "district": "continuing-life:home-visits",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "continuingLife-garden-hall",
+          "to": "continuingLifehall",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "continuingLife-garden-neighbours",
+          "to": "continuingLifevisiting",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "continuingLifesalma",
+          "name": "Salma",
+          "role": "continuingLife-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.continuingLifegarden"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "continuingLifeharun",
+          "name": "Harun",
+          "role": "continuingLife-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.continuingLifegarden"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "continuingLifegardener",
+          "name": "Samir",
+          "role": "continuingLife-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.continuingLifegarden"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "clErase",
+              "arabic": "نَمْحُو الْخُطَّةَ الْأُولَى.",
+              "transliteration": null,
+              "english": "We erase the first plan.",
+              "audio": "public/assets/opening/audio/continuingLife-clErase.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clErase",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clKeep",
+              "arabic": "نُبْقِي الْخُطَّةَ الْأُولَى بِجَانِبِ الْخُطَّةِ الْجَدِيدَةِ.",
+              "transliteration": null,
+              "english": "We keep the first plan beside the new plan.",
+              "audio": "public/assets/opening/audio/continuingLife-clKeep.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clKeep",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clLost",
+              "arabic": "ضَيَّعْنَا الْمَكَانَيْنِ وَنَسِينَا الطَّلَبَيْنِ.",
+              "transliteration": null,
+              "english": "We lost the settings and forgot both requests.",
+              "audio": "public/assets/opening/audio/continuingLife-clLost.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clLost",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clNeeds",
+              "arabic": "تُرِيدُ سَلْمَى الْقِرَاءَةَ، وَيُرِيدُ هَارُونُ الْجُلُوسَ مَعَنَا.",
+              "transliteration": null,
+              "english": "Salma wants to read; Harun wants to sit with us.",
+              "audio": "public/assets/opening/audio/continuingLife-clNeeds.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clNeeds",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clReturnYes",
+              "arabic": "نَعَمْ، نُرَاجِعُهُ دُونَ مَكَافَأَةٍ جَدِيدَةٍ.",
+              "transliteration": null,
+              "english": "Yes, we review it without a new reward.",
+              "audio": "public/assets/opening/audio/continuingLife-clReturnYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnYes",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clReward",
+              "arabic": "نَطْلُبُ مَكَافَأَةً جَدِيدَةً فِي كُلِّ مَرَّةٍ.",
+              "transliteration": null,
+              "english": "We ask for a new reward each time.",
+              "audio": "public/assets/opening/audio/continuingLife-clReward.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReward",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clSame",
+              "arabic": "نَفْرِضُ عَلَيْهِمَا خِيَارًا وَاحِدًا.",
+              "transliteration": null,
+              "english": "We impose the same choice on both.",
+              "audio": "public/assets/opening/audio/continuingLife-clSame.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clSame",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clSplit",
+              "arabic": "نَضَعُ مَكَانًا عِنْدَ الْكِتَابِ، وَآخَرَ عِنْدَ الطَّاوِلَةِ.",
+              "transliteration": null,
+              "english": "We set one place near the book and another at the table.",
+              "audio": "public/assets/opening/audio/continuingLife-clSplit.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clSplit",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clTogether",
+              "arabic": "نَضَعُ الْمَكَانَيْنِ عِنْدَ الطَّاوِلَةِ، ثُمَّ نَسْأَلُ عَنْ حَاجَتِهِمَا.",
+              "transliteration": null,
+              "english": "We first set both places at the table, then ask about their needs.",
+              "audio": "public/assets/opening/audio/continuingLife-clTogether.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clTogether",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clVisitAck",
+              "arabic": "حَفِظْنَا الطَّلَبَيْنِ، وَأَعَدْنَا مَكَانَيِ الْجُلُوسِ بَعْدَ الزِّيَارَةِ.",
+              "transliteration": null,
+              "english": "We retained both requests and returned both reusable settings after the visit.",
+              "audio": "public/assets/opening/audio/continuingLife-clVisitAck.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clVisitAck",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "continuingLife-visit-plan-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-visit-plan",
+          "description": null,
+          "words": [
+            "kitab",
+            "sual",
+            "tawdih"
+          ],
+          "activity": "continuingLife-work",
+          "lines": [
+            {
+              "id": "clVisitQuestion",
+              "arabic": "مَاذَا يَحْتَاجُ الضَّيْفَانِ؟",
+              "transliteration": null,
+              "english": "What do both guests need?",
+              "audio": "public/assets/opening/audio/continuingLife-clVisitQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clVisitQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clVisitPlan",
+              "arabic": "أَيْنَ نَضَعُ مَكَانَيِ الْجُلُوسِ؟",
+              "transliteration": null,
+              "english": "Where do we set both places?",
+              "audio": "public/assets/opening/audio/continuingLife-clVisitPlan.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clVisitPlan",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clClarify",
+              "arabic": "أَعِدِ الْخُطَّةَ وَوَضِّحْ مَا تَغَيَّرَ.",
+              "transliteration": null,
+              "english": "Repeat the plan and clarify what changed.",
+              "audio": "public/assets/opening/audio/continuingLife-clClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clClarify",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clAckQuestion",
+              "arabic": "مَاذَا بَقِيَ بَعْدَ الْعَمَلِ؟",
+              "transliteration": null,
+              "english": "What remains after the work?",
+              "audio": "public/assets/opening/audio/continuingLife-clAckQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clAckQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            },
+            {
+              "id": "clReturnQuestion",
+              "arabic": "هَلْ نَعُودُ إِلَى التَّرْتِيبِ الْمَحْفُوظِ؟",
+              "transliteration": null,
+              "english": "Do we return to the saved arrangement?",
+              "audio": "public/assets/opening/audio/continuingLife-clReturnQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "continuingLife-garden-reading-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-garden-reading",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-garden-table-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-garden-table",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-nature-memory-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-nature-memory",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        }
+      ],
+      "words": [
+        {
+          "id": "kitab",
+          "arabic": "كِتَابٌ",
+          "transliteration": "kitāb",
+          "english": "book",
+          "audio": "public/assets/voices/v4/2089933d5014773beb9b3338.mp3",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.kitab",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.kitab",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.kitab",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.kitab",
+            "src/data/oasis/focusJourneysLearning.js#FOCUS_JOURNEYS_WORDS.kitab",
+            "src/data/oasis/roadCurriculum.js#OASIS_WORDS.kitab"
+          ]
+        },
+        {
+          "id": "sual",
+          "arabic": "سُؤَالٌ",
+          "transliteration": "suʾāl",
+          "english": "question",
+          "audio": "public/assets/opening/audio/sual.wav",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.sual",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.sual",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.sual",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.sual",
+            "src/data/oasis/observatoryCurriculum.js#OBSERVATORY_WORDS.sual"
+          ]
+        },
+        {
+          "id": "tawdih",
+          "arabic": "تَوْضِيحٌ",
+          "transliteration": "tawḍīḥun",
+          "english": "clarification",
+          "audio": "public/assets/opening/audio/mountain-pass-tawdih.wav",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.tawdih",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.tawdih",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.tawdih",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.tawdih",
+            "src/data/oasis/mountainPassCurriculum.js#MOUNTAIN_PASS_WORDS.tawdih"
+          ]
+        }
+      ],
+      "story": [
+        {
+          "id": "continuing-life:visit:requests:0",
+          "order": 0,
+          "phase": "requests",
+          "prompt": "clVisitQuestion",
+          "answer": "clNeeds",
+          "choices": [
+            "clNeeds",
+            "clSame"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "kitab",
+            "sual",
+            "tawdih"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:visit:requests:1",
+          "order": 1,
+          "phase": "requests",
+          "prompt": "clVisitPlan",
+          "answer": "clSplit",
+          "choices": [
+            "clSplit",
+            "clTogether"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "kitab",
+            "sual",
+            "tawdih"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:visit:requests:2",
+          "order": 2,
+          "phase": "requests",
+          "prompt": "clClarify",
+          "answer": "clKeep",
+          "choices": [
+            "clKeep",
+            "clErase"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "kitab",
+            "sual",
+            "tawdih"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:visit:ack:0",
+          "order": 0,
+          "phase": "ack",
+          "prompt": "clAckQuestion",
+          "answer": "clVisitAck",
+          "choices": [
+            "clVisitAck",
+            "clLost"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "kitab",
+            "sual",
+            "tawdih"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:visit:ack:1",
+          "order": 1,
+          "phase": "ack",
+          "prompt": "clReturnQuestion",
+          "answer": "clReturnYes",
+          "choices": [
+            "clReturnYes",
+            "clReward"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "kitab",
+            "sual",
+            "tawdih"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.visit",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.continuingLifegarden"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ],
+      "wordReferences": [
+        "kitab",
+        "sual",
+        "tawdih"
+      ]
+    },
+    {
+      "id": "continuingLifehall",
+      "name": "The shared records and hospitality hall",
+      "nameArabic": null,
+      "world": "continuing-life",
+      "district": "continuing-life:home-visits",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "continuingLife-hall-home",
+          "to": "continuingLifehome",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "continuingLife-hall-garden",
+          "to": "continuingLifegarden",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "continuingLifemaker",
+          "name": "Zayd",
+          "role": "continuingLife-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.continuingLifehall"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "continuingLifekeeper",
+          "name": "Lina",
+          "role": "continuingLife-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.continuingLifehall"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "clErase",
+              "arabic": "نَمْحُو الْخُطَّةَ الْأُولَى.",
+              "transliteration": null,
+              "english": "We erase the first plan.",
+              "audio": "public/assets/opening/audio/continuingLife-clErase.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clErase",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clExpire",
+              "arabic": "نُلْغِي الدَّعْوَةَ وَنَأْخُذُ مَكَافَأَةً مِنَ الضَّيْفِ.",
+              "transliteration": null,
+              "english": "We cancel the invitation and take a reward from the guest.",
+              "audio": "public/assets/opening/audio/continuingLife-clExpire.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clExpire",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clGuessDate",
+              "arabic": "نَخْمِنُ تَارِيخًا دِينِيًّا مِنَ اللُّعْبَةِ.",
+              "transliteration": null,
+              "english": "We guess a religious date from the game.",
+              "audio": "public/assets/opening/audio/continuingLife-clGuessDate.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clGuessDate",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clKeep",
+              "arabic": "نُبْقِي الْخُطَّةَ الْأُولَى بِجَانِبِ الْخُطَّةِ الْجَدِيدَةِ.",
+              "transliteration": null,
+              "english": "We keep the first plan beside the new plan.",
+              "audio": "public/assets/opening/audio/continuingLife-clKeep.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clKeep",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clLocal",
+              "arabic": "نَخْتَارُ يَوْمًا مَحَلِّيًّا لِلْقِصَّةِ، وَلَا نَخْمِنُ تَارِيخًا دِينِيًّا.",
+              "transliteration": null,
+              "english": "We choose a local day for the story and do not guess a religious date.",
+              "audio": "public/assets/opening/audio/continuingLife-clLocal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clLocal",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clLost",
+              "arabic": "ضَيَّعْنَا الْمَكَانَيْنِ وَنَسِينَا الطَّلَبَيْنِ.",
+              "transliteration": null,
+              "english": "We lost the settings and forgot both requests.",
+              "audio": "public/assets/opening/audio/continuingLife-clLost.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clLost",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clNoExpiry",
+              "arabic": "نُبْقِي الدَّعْوَةَ مُتَاحَةً، وَلَا تُفْقَدُ مَكَافَأَةٌ.",
+              "transliteration": null,
+              "english": "We keep the invitation available; no reward is lost.",
+              "audio": "public/assets/opening/audio/continuingLife-clNoExpiry.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clNoExpiry",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clRamadanAck",
+              "arabic": "أَعَدْنَا الْأَدَوَاتِ بَعْدَ الضِّيَافَةِ، وَحَفِظْنَا الْخُطَّةَ.",
+              "transliteration": null,
+              "english": "We returned the reusable settings after hosting and retained the plan.",
+              "audio": "public/assets/opening/audio/continuingLife-clRamadanAck.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clRamadanAck",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clReturnYes",
+              "arabic": "نَعَمْ، نُرَاجِعُهُ دُونَ مَكَافَأَةٍ جَدِيدَةٍ.",
+              "transliteration": null,
+              "english": "Yes, we review it without a new reward.",
+              "audio": "public/assets/opening/audio/continuingLife-clReturnYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnYes",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clReward",
+              "arabic": "نَطْلُبُ مَكَافَأَةً جَدِيدَةً فِي كُلِّ مَرَّةٍ.",
+              "transliteration": null,
+              "english": "We ask for a new reward each time.",
+              "audio": "public/assets/opening/audio/continuingLife-clReward.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReward",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "continuingLife-ramadan-plan-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-ramadan-plan",
+          "description": null,
+          "words": [
+            "bayt",
+            "maa",
+            "tawila"
+          ],
+          "activity": "continuingLife-work",
+          "lines": [
+            {
+              "id": "clRamadanQuestion",
+              "arabic": "كَيْفَ نُخَطِّطُ لِلضِّيَافَةِ فِي رَمَضَانَ؟",
+              "transliteration": null,
+              "english": "How do we plan the optional Ramadan hospitality story?",
+              "audio": "public/assets/opening/audio/continuingLife-clRamadanQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clRamadanQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clScheduleQuestion",
+              "arabic": "مَاذَا نَفْعَلُ إِذَا تَأَخَّرَتِ الزِّيَارَةُ؟",
+              "transliteration": null,
+              "english": "What do we do if the visit is later?",
+              "audio": "public/assets/opening/audio/continuingLife-clScheduleQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clScheduleQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clClarify",
+              "arabic": "أَعِدِ الْخُطَّةَ وَوَضِّحْ مَا تَغَيَّرَ.",
+              "transliteration": null,
+              "english": "Repeat the plan and clarify what changed.",
+              "audio": "public/assets/opening/audio/continuingLife-clClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clClarify",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clAckQuestion",
+              "arabic": "مَاذَا بَقِيَ بَعْدَ الْعَمَلِ؟",
+              "transliteration": null,
+              "english": "What remains after the work?",
+              "audio": "public/assets/opening/audio/continuingLife-clAckQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clAckQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            },
+            {
+              "id": "clReturnQuestion",
+              "arabic": "هَلْ نَعُودُ إِلَى التَّرْتِيبِ الْمَحْفُوظِ؟",
+              "transliteration": null,
+              "english": "Do we return to the saved arrangement?",
+              "audio": "public/assets/opening/audio/continuingLife-clReturnQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "continuingLife-collection-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-collection",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-settings-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-settings",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-install-0-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-install-0",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-install-1-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-install-1",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-install-2-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-install-2",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-install-3-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-install-3",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-install-4-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-install-4",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-install-5-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-install-5",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-hall-home",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "continuingLife-hall-garden",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [
+        {
+          "id": "bayt",
+          "arabic": "بَيْتٌ",
+          "transliteration": "bayt",
+          "english": "house",
+          "audio": "public/assets/voices/v4/0743a07a414450c5a4a76885.mp3",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.bayt",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.bayt",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.bayt",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.bayt",
+            "src/data/oasis/focusJourneysLearning.js#FOCUS_JOURNEYS_WORDS.bayt",
+            "src/data/oasis/roadCurriculum.js#OASIS_WORDS.bayt"
+          ]
+        },
+        {
+          "id": "maa",
+          "arabic": "مَاءٌ",
+          "transliteration": "māʾ",
+          "english": "water",
+          "audio": "public/assets/voices/v4/e296df0c394eb0ca805cb888.mp3",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.maa",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.maa",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.maa",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.maa",
+            "src/data/oasis/focusJourneysLearning.js#FOCUS_JOURNEYS_WORDS.maa",
+            "src/data/oasis/gardenOfHarmonyWords.js#GARDEN_OF_HARMONY_WORDS.maa",
+            "src/data/oasis/professionDepthDefinitions.js#PROFESSION_DEPTH_WORDS.maa",
+            "src/data/oasis/roadCurriculum.js#OASIS_WORDS.maa"
+          ]
+        },
+        {
+          "id": "tawila",
+          "arabic": "طَاوِلَةٌ",
+          "transliteration": "ṭāwila",
+          "english": "table",
+          "audio": "public/assets/voices/v4/569765ef1c65e4c3abf3ff13.mp3",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.tawila",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.tawila",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.tawila",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.tawila",
+            "src/data/oasis/roadCurriculum.js#OASIS_WORDS.tawila"
+          ]
+        }
+      ],
+      "story": [
+        {
+          "id": "continuing-life:ramadan:requests:0",
+          "order": 0,
+          "phase": "requests",
+          "prompt": "clRamadanQuestion",
+          "answer": "clLocal",
+          "choices": [
+            "clLocal",
+            "clGuessDate"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "maa",
+            "tawila"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:ramadan:requests:1",
+          "order": 1,
+          "phase": "requests",
+          "prompt": "clScheduleQuestion",
+          "answer": "clNoExpiry",
+          "choices": [
+            "clNoExpiry",
+            "clExpire"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "maa",
+            "tawila"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:ramadan:requests:2",
+          "order": 2,
+          "phase": "requests",
+          "prompt": "clClarify",
+          "answer": "clKeep",
+          "choices": [
+            "clKeep",
+            "clErase"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "maa",
+            "tawila"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:ramadan:ack:0",
+          "order": 0,
+          "phase": "ack",
+          "prompt": "clAckQuestion",
+          "answer": "clRamadanAck",
+          "choices": [
+            "clRamadanAck",
+            "clLost"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "maa",
+            "tawila"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:ramadan:ack:1",
+          "order": 1,
+          "phase": "ack",
+          "prompt": "clReturnQuestion",
+          "answer": "clReturnYes",
+          "choices": [
+            "clReturnYes",
+            "clReward"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "maa",
+            "tawila"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.ramadan",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.continuingLifehall"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ],
+      "wordReferences": [
+        "bayt",
+        "maa",
+        "tawila"
+      ]
+    },
+    {
+      "id": "continuingLifehome",
+      "name": "Your retained home",
+      "nameArabic": null,
+      "world": "continuing-life",
+      "district": "continuing-life:home-visits",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "continuingLife-home-out",
+          "to": "continuingLifehall",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "continuingLifehost",
+          "name": "Nura",
+          "role": "continuingLife-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.continuingLifehome"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "clBlocked",
+              "arabic": "أَغْلَقْنَا الْمَمَرَّ وَضَاعَتِ الْأَشْيَاءُ.",
+              "transliteration": null,
+              "english": "We closed the passage and lost the things.",
+              "audio": "public/assets/opening/audio/continuingLife-clBlocked.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clBlocked",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clErase",
+              "arabic": "نَمْحُو الْخُطَّةَ الْأُولَى.",
+              "transliteration": null,
+              "english": "We erase the first plan.",
+              "audio": "public/assets/opening/audio/continuingLife-clErase.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clErase",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clHomeAck",
+              "arabic": "بَقِيَ الْمَمَرُّ خَالِيًا، وَبَقِيَتِ الْأَشْيَاءُ الْمَمْلُوكَةُ.",
+              "transliteration": null,
+              "english": "The passage remains clear and owned things remain.",
+              "audio": "public/assets/opening/audio/continuingLife-clHomeAck.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clHomeAck",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clHosting",
+              "arabic": "أَخْتَارُ رُكْنًا لِلْجُلُوسِ مَعَ الضُّيُوفِ.",
+              "transliteration": null,
+              "english": "I choose a corner for sitting with guests.",
+              "audio": "public/assets/opening/audio/continuingLife-clHosting.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clHosting",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clInvent",
+              "arabic": "نَضَعُ أَشْيَاءَ لَا نَمْلِكُهَا فِي الْمَمَرِّ.",
+              "transliteration": null,
+              "english": "We put things we do not own in the passage.",
+              "audio": "public/assets/opening/audio/continuingLife-clInvent.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clInvent",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clKeep",
+              "arabic": "نُبْقِي الْخُطَّةَ الْأُولَى بِجَانِبِ الْخُطَّةِ الْجَدِيدَةِ.",
+              "transliteration": null,
+              "english": "We keep the first plan beside the new plan.",
+              "audio": "public/assets/opening/audio/continuingLife-clKeep.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clKeep",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clOwned",
+              "arabic": "نَسْتَعْمِلُ مَا نَمْلِكُهُ، وَنُبْقِي الْمَمَرَّ خَالِيًا.",
+              "transliteration": null,
+              "english": "We use what we own and keep the passage clear.",
+              "audio": "public/assets/opening/audio/continuingLife-clOwned.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clOwned",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clReading",
+              "arabic": "أَخْتَارُ رُكْنًا لِلْقِرَاءَةِ.",
+              "transliteration": null,
+              "english": "I choose a reading corner.",
+              "audio": "public/assets/opening/audio/continuingLife-clReading.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReading",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clReturnYes",
+              "arabic": "نَعَمْ، نُرَاجِعُهُ دُونَ مَكَافَأَةٍ جَدِيدَةٍ.",
+              "transliteration": null,
+              "english": "Yes, we review it without a new reward.",
+              "audio": "public/assets/opening/audio/continuingLife-clReturnYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnYes",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clReward",
+              "arabic": "نَطْلُبُ مَكَافَأَةً جَدِيدَةً فِي كُلِّ مَرَّةٍ.",
+              "transliteration": null,
+              "english": "We ask for a new reward each time.",
+              "audio": "public/assets/opening/audio/continuingLife-clReward.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReward",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "continuingLife-home-plan-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-home-plan",
+          "description": null,
+          "words": [
+            "bayt",
+            "kursi",
+            "tawila",
+            "tartib"
+          ],
+          "activity": "continuingLife-work",
+          "lines": [
+            {
+              "id": "clHomeQuestion",
+              "arabic": "كَيْفَ نُرَتِّبُ الْبَيْتَ؟",
+              "transliteration": null,
+              "english": "How do we arrange the home?",
+              "audio": "public/assets/opening/audio/continuingLife-clHomeQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clHomeQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clCorner",
+              "arabic": "أَيُّ رُكْنٍ تَخْتَارُ؟",
+              "transliteration": null,
+              "english": "Which corner do you choose?",
+              "audio": "public/assets/opening/audio/continuingLife-clCorner.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clCorner",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clClarify",
+              "arabic": "أَعِدِ الْخُطَّةَ وَوَضِّحْ مَا تَغَيَّرَ.",
+              "transliteration": null,
+              "english": "Repeat the plan and clarify what changed.",
+              "audio": "public/assets/opening/audio/continuingLife-clClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clClarify",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clAckQuestion",
+              "arabic": "مَاذَا بَقِيَ بَعْدَ الْعَمَلِ؟",
+              "transliteration": null,
+              "english": "What remains after the work?",
+              "audio": "public/assets/opening/audio/continuingLife-clAckQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clAckQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            },
+            {
+              "id": "clReturnQuestion",
+              "arabic": "هَلْ نَعُودُ إِلَى التَّرْتِيبِ الْمَحْفُوظِ؟",
+              "transliteration": null,
+              "english": "Do we return to the saved arrangement?",
+              "audio": "public/assets/opening/audio/continuingLife-clReturnQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "continuingLife-reading-place-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-reading-place",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-shared-place-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-shared-place",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-furniture-support-0",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-furniture-support-1",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-furniture-support-2",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-cell-0-0",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-0-1",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-0-2",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-0-3",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-0-4",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-0-5",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-0-6",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-0-7",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-0-8",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-0-9",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-0",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-1",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-2",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-3",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-4",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-5",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-6",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-7",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-8",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-1-9",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-0",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-1",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-2",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-3",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-4",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-5",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-6",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-7",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-8",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-2-9",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-0",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-1",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-2",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-3",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-4",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-5",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-6",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-7",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-8",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-3-9",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-0",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-1",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-2",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-3",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-4",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-5",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-6",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-7",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-8",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-4-9",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-0",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-1",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-2",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-3",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-4",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-5",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-6",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-7",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-8",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-5-9",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-0",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-1",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-2",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-3",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-4",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-5",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-6",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-7",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-8",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-6-9",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-0",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-1",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-2",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-3",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-4",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-5",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-6",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-7",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-8",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-cell-7-9",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-cell"
+        },
+        {
+          "id": "continuingLife-home-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [
+        {
+          "id": "bayt",
+          "arabic": "بَيْتٌ",
+          "transliteration": "bayt",
+          "english": "house",
+          "audio": "public/assets/voices/v4/0743a07a414450c5a4a76885.mp3",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.bayt",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.bayt",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.bayt",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.bayt",
+            "src/data/oasis/focusJourneysLearning.js#FOCUS_JOURNEYS_WORDS.bayt",
+            "src/data/oasis/roadCurriculum.js#OASIS_WORDS.bayt"
+          ]
+        },
+        {
+          "id": "kursi",
+          "arabic": "كُرْسِيٌّ",
+          "transliteration": "kursiyy",
+          "english": "chair",
+          "audio": "public/assets/opening/audio/kursi.wav",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.kursi",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.kursi",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.kursi",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.kursi",
+            "src/data/oasis/libraryEntranceCurriculum.js#LIBRARY_WORDS.kursi"
+          ]
+        },
+        {
+          "id": "tawila",
+          "arabic": "طَاوِلَةٌ",
+          "transliteration": "ṭāwila",
+          "english": "table",
+          "audio": "public/assets/voices/v4/569765ef1c65e4c3abf3ff13.mp3",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.tawila",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.tawila",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.tawila",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.tawila",
+            "src/data/oasis/roadCurriculum.js#OASIS_WORDS.tawila"
+          ]
+        },
+        {
+          "id": "tartib",
+          "arabic": "تَرْتِيبٌ",
+          "transliteration": "tartīb",
+          "english": "order, arrangement",
+          "audio": "public/assets/opening/audio/tartib.wav",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.tartib",
+            "src/data/oasis/bindersCurriculum.js#BINDERS_WORDS.tartib",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.tartib",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.tartib",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.tartib",
+            "src/data/oasis/professionDepthDefinitions.js#PROFESSION_DEPTH_WORDS.tartib"
+          ]
+        }
+      ],
+      "story": [
+        {
+          "id": "continuing-life:home:requests:0",
+          "order": 0,
+          "phase": "requests",
+          "prompt": "clHomeQuestion",
+          "answer": "clOwned",
+          "choices": [
+            "clOwned",
+            "clInvent"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "kursi",
+            "tawila",
+            "tartib"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:home:requests:1",
+          "order": 1,
+          "phase": "requests",
+          "prompt": "clCorner",
+          "answer": "clReading",
+          "choices": [
+            "clReading",
+            "clHosting"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "kursi",
+            "tawila",
+            "tartib"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:home:requests:2",
+          "order": 2,
+          "phase": "requests",
+          "prompt": "clClarify",
+          "answer": "clKeep",
+          "choices": [
+            "clKeep",
+            "clErase"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "kursi",
+            "tawila",
+            "tartib"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:home:ack:0",
+          "order": 0,
+          "phase": "ack",
+          "prompt": "clAckQuestion",
+          "answer": "clHomeAck",
+          "choices": [
+            "clHomeAck",
+            "clBlocked"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "kursi",
+            "tawila",
+            "tartib"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:home:ack:1",
+          "order": 1,
+          "phase": "ack",
+          "prompt": "clReturnQuestion",
+          "answer": "clReturnYes",
+          "choices": [
+            "clReturnYes",
+            "clReward"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "kursi",
+            "tawila",
+            "tartib"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.home",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.continuingLifehome"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ],
+      "wordReferences": [
+        "bayt",
+        "kursi",
+        "tawila",
+        "tartib"
+      ]
+    },
+    {
+      "id": "continuingLifevisiting",
+      "name": "Two remembered neighbour invitations",
+      "nameArabic": null,
+      "world": "continuing-life",
+      "district": "continuing-life:home-visits",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "continuingLife-neighbours-garden",
+          "to": "continuingLifegarden",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "clAbsent",
+              "arabic": "لَمْ نَزُرْ أَحَدًا، وَلَكِنْ نَدَّعِي اكْتِمَالَ الزِّيَارَةِ.",
+              "transliteration": null,
+              "english": "We visited nobody but claim completion.",
+              "audio": "public/assets/opening/audio/continuingLife-clAbsent.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clAbsent",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clEidAck",
+              "arabic": "زُرْنَا الْجَارَيْنِ وَحَفِظْنَا الْمَوْعِدَيْنِ.",
+              "transliteration": null,
+              "english": "We visited both neighbours and retained both local appointments.",
+              "audio": "public/assets/opening/audio/continuingLife-clEidAck.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clEidAck",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clErase",
+              "arabic": "نَمْحُو الْخُطَّةَ الْأُولَى.",
+              "transliteration": null,
+              "english": "We erase the first plan.",
+              "audio": "public/assets/opening/audio/continuingLife-clErase.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clErase",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clHarunFirst",
+              "arabic": "نَزُورُ هَارُونَ أَوَّلًا، ثُمَّ سَلْمَى.",
+              "transliteration": null,
+              "english": "We visit Harun first, then Salma.",
+              "audio": "public/assets/opening/audio/continuingLife-clHarunFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clHarunFirst",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clKeep",
+              "arabic": "نُبْقِي الْخُطَّةَ الْأُولَى بِجَانِبِ الْخُطَّةِ الْجَدِيدَةِ.",
+              "transliteration": null,
+              "english": "We keep the first plan beside the new plan.",
+              "audio": "public/assets/opening/audio/continuingLife-clKeep.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clKeep",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clOneVisit",
+              "arabic": "نَنْسَى الْجَارَ الثَّانِيَ.",
+              "transliteration": null,
+              "english": "We forget the second neighbour.",
+              "audio": "public/assets/opening/audio/continuingLife-clOneVisit.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clOneVisit",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clReturnYes",
+              "arabic": "نَعَمْ، نُرَاجِعُهُ دُونَ مَكَافَأَةٍ جَدِيدَةٍ.",
+              "transliteration": null,
+              "english": "Yes, we review it without a new reward.",
+              "audio": "public/assets/opening/audio/continuingLife-clReturnYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnYes",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clReward",
+              "arabic": "نَطْلُبُ مَكَافَأَةً جَدِيدَةً فِي كُلِّ مَرَّةٍ.",
+              "transliteration": null,
+              "english": "We ask for a new reward each time.",
+              "audio": "public/assets/opening/audio/continuingLife-clReward.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReward",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clSalmaFirst",
+              "arabic": "نَزُورُ سَلْمَى أَوَّلًا، ثُمَّ هَارُونَ.",
+              "transliteration": null,
+              "english": "We visit Salma first, then Harun.",
+              "audio": "public/assets/opening/audio/continuingLife-clSalmaFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clSalmaFirst",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clTwoVisits",
+              "arabic": "نَسْأَلُ الْجَارَيْنِ عَنْ مَوْعِدِهِمَا، وَنَحْفَظُ جَوَابَيْهِمَا.",
+              "transliteration": null,
+              "english": "We ask both neighbours about their local appointment and retain both answers.",
+              "audio": "public/assets/opening/audio/continuingLife-clTwoVisits.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clTwoVisits",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "continuingLife-eid-plan-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-eid-plan",
+          "description": null,
+          "words": [
+            "bayt",
+            "sijill",
+            "sual"
+          ],
+          "activity": "continuingLife-work",
+          "lines": [
+            {
+              "id": "clEidQuestion",
+              "arabic": "كَيْفَ نُرَتِّبُ زِيَارَتَيِ الْعِيدِ؟",
+              "transliteration": null,
+              "english": "How do we arrange the two optional Eid visits?",
+              "audio": "public/assets/opening/audio/continuingLife-clEidQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clEidQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clEidOrder",
+              "arabic": "مَنْ نَزُورُ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "Whom do we visit first?",
+              "audio": "public/assets/opening/audio/continuingLife-clEidOrder.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clEidOrder",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clClarify",
+              "arabic": "أَعِدِ الْخُطَّةَ وَوَضِّحْ مَا تَغَيَّرَ.",
+              "transliteration": null,
+              "english": "Repeat the plan and clarify what changed.",
+              "audio": "public/assets/opening/audio/continuingLife-clClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clClarify",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clAckQuestion",
+              "arabic": "مَاذَا بَقِيَ بَعْدَ الْعَمَلِ؟",
+              "transliteration": null,
+              "english": "What remains after the work?",
+              "audio": "public/assets/opening/audio/continuingLife-clAckQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clAckQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            },
+            {
+              "id": "clReturnQuestion",
+              "arabic": "هَلْ نَعُودُ إِلَى التَّرْتِيبِ الْمَحْفُوظِ؟",
+              "transliteration": null,
+              "english": "Do we return to the saved arrangement?",
+              "audio": "public/assets/opening/audio/continuingLife-clReturnQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnQuestion",
+                "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "continuingLife-salma-invitation-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-salma-invitation",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        },
+        {
+          "id": "continuingLife-harun-invitation-support",
+          "description": "The papers and samples have a supported place.",
+          "words": [],
+          "activity": "continuingLife-support"
+        },
+        {
+          "id": "continuingLife-harun-invitation",
+          "description": null,
+          "words": [],
+          "activity": "continuingLife-work"
+        }
+      ],
+      "words": [
+        {
+          "id": "bayt",
+          "arabic": "بَيْتٌ",
+          "transliteration": "bayt",
+          "english": "house",
+          "audio": "public/assets/voices/v4/0743a07a414450c5a4a76885.mp3",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.bayt",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.bayt",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.bayt",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.bayt",
+            "src/data/oasis/focusJourneysLearning.js#FOCUS_JOURNEYS_WORDS.bayt",
+            "src/data/oasis/roadCurriculum.js#OASIS_WORDS.bayt"
+          ]
+        },
+        {
+          "id": "sijill",
+          "arabic": "سِجِلٌّ",
+          "transliteration": "sijill",
+          "english": "register",
+          "audio": "public/assets/opening/audio/sijill.wav",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.sijill",
+            "src/data/oasis/archivesCurriculum.js#ARCHIVES_WORDS.sijill",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.sijill",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.sijill",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.sijill",
+            "src/data/oasis/focusJourneysLearning.js#FOCUS_JOURNEYS_WORDS.sijill",
+            "src/data/oasis/gardenOfHarmonyWords.js#GARDEN_OF_HARMONY_WORDS.sijill"
+          ]
+        },
+        {
+          "id": "sual",
+          "arabic": "سُؤَالٌ",
+          "transliteration": "suʾāl",
+          "english": "question",
+          "audio": "public/assets/opening/audio/sual.wav",
+          "review": "native-pending",
+          "sources": [
+            "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.sual",
+            "src/data/oasis/coastalDeliveriesCurriculum.js#COASTAL_DELIVERIES_EARLIER_WORDS.sual",
+            "src/data/oasis/coastalIsletsCurriculum.js#COASTAL_ISLETS_EARLIER_WORDS.sual",
+            "src/data/oasis/coastalVoyageCurriculum.js#COASTAL_VOYAGE_EARLIER_WORDS.sual",
+            "src/data/oasis/observatoryCurriculum.js#OBSERVATORY_WORDS.sual"
+          ]
+        }
+      ],
+      "story": [
+        {
+          "id": "continuing-life:eid:requests:0",
+          "order": 0,
+          "phase": "requests",
+          "prompt": "clEidQuestion",
+          "answer": "clTwoVisits",
+          "choices": [
+            "clTwoVisits",
+            "clOneVisit"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "sijill",
+            "sual"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:eid:requests:1",
+          "order": 1,
+          "phase": "requests",
+          "prompt": "clEidOrder",
+          "answer": "clSalmaFirst",
+          "choices": [
+            "clSalmaFirst",
+            "clHarunFirst"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "sijill",
+            "sual"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:eid:requests:2",
+          "order": 2,
+          "phase": "requests",
+          "prompt": "clClarify",
+          "answer": "clKeep",
+          "choices": [
+            "clKeep",
+            "clErase"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "sijill",
+            "sual"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:eid:ack:0",
+          "order": 0,
+          "phase": "ack",
+          "prompt": "clAckQuestion",
+          "answer": "clEidAck",
+          "choices": [
+            "clEidAck",
+            "clAbsent"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "sijill",
+            "sual"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        },
+        {
+          "id": "continuing-life:eid:ack:1",
+          "order": 1,
+          "phase": "ack",
+          "prompt": "clReturnQuestion",
+          "answer": "clReturnYes",
+          "choices": [
+            "clReturnYes",
+            "clReward"
+          ],
+          "requires": [],
+          "sets": [],
+          "words": [
+            "bayt",
+            "sijill",
+            "sual"
+          ],
+          "source": "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_PATHS.eid",
+          "gaps": [
+            "Work actions, acknowledgements and state effects still need mapping."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.continuingLifevisiting"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ],
+      "wordReferences": [
+        "bayt",
+        "sijill",
+        "sual"
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "clRecord",
+      "arabic": "هٰذَا سِجِلٌّ لِعَمَلٍ أُكْمِلَ، وَلَيْسَ إِذْنًا لِاخْتِرَاعِ نَتِيجَةٍ.",
+      "transliteration": null,
+      "english": "This is a record of completed work, not permission to invent a result.",
+      "audio": "public/assets/opening/audio/continuingLife-clRecord.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clRecord"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clRecordWrong",
+      "arabic": "نَسْتَبْدِلُ السِّجِلَّ بِعَلَامَةِ اكْتِمَالٍ مُخْتَرَعَةٍ.",
+      "transliteration": null,
+      "english": "We replace the record with an invented completion flag.",
+      "audio": "public/assets/opening/audio/continuingLife-clRecordWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clRecordWrong"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReadingHome",
+      "arabic": "الْمَمَرُّ خَالٍ، وَالْمِلْكِيَّةُ مَحْفُوظَةٌ.",
+      "transliteration": null,
+      "english": "The passage is clear and ownership is retained.",
+      "audio": "public/assets/opening/audio/continuingLife-clReadingHome.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReadingHome"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReadingVisit",
+      "arabic": "الطَّلَبَانِ مُخْتَلِفَانِ، وَالْخُطَّةُ الْأُولَى بَاقِيَةٌ.",
+      "transliteration": null,
+      "english": "The two requests differ and the original plan remains.",
+      "audio": "public/assets/opening/audio/continuingLife-clReadingVisit.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReadingVisit"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReadingStock",
+      "arabic": "الْأَدَوَاتُ مُعَادَةٌ، وَلَا نُكَرِّرُ الْمَكَافَأَةَ.",
+      "transliteration": null,
+      "english": "The settings are returned and we do not repeat a reward.",
+      "audio": "public/assets/opening/audio/continuingLife-clReadingStock.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReadingStock"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReadingLocal",
+      "arabic": "الْيَوْمُ مَحَلِّيٌّ وَاخْتِيَارِيٌّ، وَلَا تَنْتَهِي الدَّعْوَةُ.",
+      "transliteration": null,
+      "english": "The selected day is local and optional; the invitation does not expire.",
+      "audio": "public/assets/opening/audio/continuingLife-clReadingLocal.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReadingLocal"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReturnHost",
+      "arabic": "أَتَذَكَّرُ التَّرْتِيبَ الْمَحْفُوظَ.",
+      "transliteration": null,
+      "english": "I remember the saved arrangement.",
+      "audio": "public/assets/opening/audio/continuingLife-clReturnHost.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnHost"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReturnSalma",
+      "arabic": "بَقِيَ مَكَانُ الْقِرَاءَةِ مُتَاحًا.",
+      "transliteration": null,
+      "english": "The reading place remained available.",
+      "audio": "public/assets/opening/audio/continuingLife-clReturnSalma.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnSalma"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReturnHarun",
+      "arabic": "حَفِظْنَا مَكَانَ الْجُلُوسِ مَعًا.",
+      "transliteration": null,
+      "english": "We retained the shared sitting place.",
+      "audio": "public/assets/opening/audio/continuingLife-clReturnHarun.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnHarun"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReturnMaker",
+      "arabic": "يَبْقَى مَصْدَرُ الْعَمَلِ بِجَانِبِ مَعْرِضِهِ.",
+      "transliteration": null,
+      "english": "The work source remains beside its exhibit.",
+      "audio": "public/assets/opening/audio/continuingLife-clReturnMaker.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnMaker"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReturnKeeper",
+      "arabic": "نَحْفَظُ الْحِسَابَيْنِ دُونَ خَلْطٍ.",
+      "transliteration": null,
+      "english": "We retain both accounts without merging them.",
+      "audio": "public/assets/opening/audio/continuingLife-clReturnKeeper.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnKeeper"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "clReturnGardener",
+      "arabic": "هٰذَا رُكْنٌ لِلنَّبَاتِ وَالذِّكْرَيَاتِ الْإِنْسَانِيَّةِ.",
+      "transliteration": null,
+      "english": "This corner concerns plants and human memories.",
+      "audio": "public/assets/opening/audio/continuingLife-clReturnGardener.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/continuingLifeLines.js#CONTINUING_LIFE_LINES.clReturnGardener"
+      ],
+      "world": "continuing-life",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

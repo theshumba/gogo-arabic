@@ -36,7 +36,7 @@ try{
  if(process.env.GOGO_COUNCIL_TRIAL_RESUME==='1'){const actual=JSON.parse(await fs.readFile(`${out}/trial-state.json`,'utf8'));assert.equal(actual.opening.facts.councilPassed,true);await restore(actual,'actual-council-perfect-trial-checkpoint.json');}
  if(process.env.GOGO_COUNCIL_RETURN_RESUME==='1'){const actual=JSON.parse(await fs.readFile(`${out}/failure-state.json`,'utf8'));actual.opening.facts.exchangePassed=true;await restore(actual,'actual-reported-council-checkpoint-with-earlier-exchange-pass.json');}
  if(process.env.GOGO_COUNCIL_TEACHING_RESUME==='1')await restore(JSON.parse(await fs.readFile(`${out}/teaching-state.json`,'utf8')),'actual-partial-council-teaching-checkpoint.json');
- if(process.env.GOGO_COUNCIL_RETURN_RESUME==='1'||process.env.GOGO_COUNCIL_TRIAL_RESUME==='1'||process.env.GOGO_MARKET_SCHOLAR_FAILURE_RESUME==='1'||process.env.GOGO_MARKET_SCHOLAR_COUNCIL_RESUME==='1'){}
+ if(process.env.GOGO_COUNCIL_RETURN_RESUME==='1'||process.env.GOGO_COUNCIL_TRIAL_RESUME==='1'||process.env.GOGO_MARKET_SCHOLAR_FAILURE_RESUME==='1'||process.env.GOGO_MARKET_SCHOLAR_COUNCIL_RESUME==='1'){ /* The saved council visit is resumed below. */ }
  else if(process.env.GOGO_COUNCIL_RESUME==='1'){const learned=JSON.parse(await fs.readFile(`${out}/taught-state.json`,'utf8'));learned.oasisJourney.road.introduced=true;await restore(learned,'actual-taught-council-checkpoint.json');}
  else{
  const openingResumeWords=(await state()).opening.words;

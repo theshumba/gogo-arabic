@@ -39,7 +39,7 @@ for (let page of pages) {
       const r = await (await post(`${page.replace(/\/$/, '')}/file/${id}?source=${source}&key=`, csrf(html))).json();
       if (!r.url) { console.log('SKIP', slug, id, JSON.stringify(r).slice(0, 120)); continue; }
       const buf = Buffer.from(await (await fetch(r.url)).arrayBuffer());
-      const name = (names[i] || `upload-${id}`).replace(/[\/]/g, '_');
+      const name = (names[i] || `upload-${id}`).replace(/[/]/g, '_');
       await fs.writeFile(path.join(dir, name), buf);
       console.log('OK', slug, name, Math.round(buf.length / 1024) + 'KB');
     }

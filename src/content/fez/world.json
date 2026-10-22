@@ -1,0 +1,2132 @@
+{
+  "schemaVersion": 1,
+  "id": "fez",
+  "name": "Fez",
+  "order": 13,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "fezcourt",
+      "name": "The shared makers court",
+      "nameArabic": null,
+      "world": "fez",
+      "district": "fez:shared-craft",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fez-store-front:door:14",
+          "to": "fezstore",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "fez-workshop-front:door:30",
+          "to": "fezworkshop",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "fez-school-front:door:14",
+          "to": "fezschool",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "fez-garden-path",
+          "to": "fezgarden",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "feznura",
+          "name": "Nura",
+          "role": "fez-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fzInvitation",
+              "arabic": "مَاذَا نَصْنَعُ مَعًا؟",
+              "transliteration": null,
+              "english": "What do we make together?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzInvitation.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzInvitation",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzInvitation",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzRepeatGoal",
+              "arabic": "أَعِدْ مَا نَصْنَعُهُ.",
+              "transliteration": null,
+              "english": "Repeat what we make.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzRepeatGoal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzRepeatGoal",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzRepeatGoal",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzSharedLesson",
+              "arabic": "هَلْ نَشْرَحُ خُطُوَاتِ الْعَمَلِ؟",
+              "transliteration": null,
+              "english": "Do we explain the work steps?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzSharedLesson.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzSharedLesson",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzSharedLesson",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fezcourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "fzExplainSteps",
+              "arabic": "نَعَمْ، نَشْرَحُهَا بَعْدَ الْعَمَلِ.",
+              "transliteration": null,
+              "english": "Yes, we explain them after the work.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzExplainSteps.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzExplainSteps",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzExplainSteps",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzHideSteps",
+              "arabic": "لَا، نُخْفِي الْخُطُوَاتِ.",
+              "transliteration": null,
+              "english": "No, we hide the steps.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzHideSteps.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzHideSteps",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzHideSteps",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzOneBraid",
+              "arabic": "نَصْنَعُ ضَفِيرَةً وَاحِدَةً فَقَطْ.",
+              "transliteration": null,
+              "english": "We make only one braid.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzOneBraid.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzOneBraid",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzOneBraid",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzTwoBraids",
+              "arabic": "نَصْنَعُ ضَفِيرَتَيْنِ مِنَ الْقُمَاشِ.",
+              "transliteration": null,
+              "english": "We make two cloth braids.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzTwoBraids.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzTwoBraids",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzTwoBraids",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fez-store-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-workshop-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-school-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "fez:invitation:blue-first:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "blue-first",
+          "person": "feznura",
+          "prompt": "fzInvitation",
+          "answer": "fzTwoBraids",
+          "choices": [
+            "fzTwoBraids",
+            "fzOneBraid"
+          ],
+          "after": "conditions",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:invitation:blue-first:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "blue-first",
+          "person": "feznura",
+          "prompt": "fzSharedLesson",
+          "answer": "fzExplainSteps",
+          "choices": [
+            "fzExplainSteps",
+            "fzHideSteps"
+          ],
+          "after": "conditions",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:invitation:blue-first:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "blue-first",
+          "person": "feznura",
+          "prompt": "fzRepeatGoal",
+          "answer": "fzTwoBraids",
+          "choices": [
+            "fzTwoBraids",
+            "fzOneBraid"
+          ],
+          "after": "conditions",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:invitation:yellow-first:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "yellow-first",
+          "person": "feznura",
+          "prompt": "fzInvitation",
+          "answer": "fzTwoBraids",
+          "choices": [
+            "fzTwoBraids",
+            "fzOneBraid"
+          ],
+          "after": "conditions",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:invitation:yellow-first:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "yellow-first",
+          "person": "feznura",
+          "prompt": "fzSharedLesson",
+          "answer": "fzExplainSteps",
+          "choices": [
+            "fzExplainSteps",
+            "fzHideSteps"
+          ],
+          "after": "conditions",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:invitation:yellow-first:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "yellow-first",
+          "person": "feznura",
+          "prompt": "fzRepeatGoal",
+          "answer": "fzTwoBraids",
+          "choices": [
+            "fzTwoBraids",
+            "fzOneBraid"
+          ],
+          "after": "conditions",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fezcourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "fezgarden",
+      "name": "The negotiated-pause garden",
+      "nameArabic": null,
+      "world": "fez",
+      "district": "fez:shared-craft",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fez-court-path",
+          "to": "fezcourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "fezadil",
+          "name": "Adil",
+          "role": "fez-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fzConditions",
+              "arabic": "مَا شَرْطُ الِاسْتِرَاحَةِ؟",
+              "transliteration": null,
+              "english": "What is the pause condition?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzConditions.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzConditions",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzConditions",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzFirstBlue",
+              "arabic": "هَلْ نَبْدَأُ بِالضَّفِيرَةِ الزَّرْقَاءِ؟",
+              "transliteration": null,
+              "english": "Do we begin with the blue braid?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzFirstBlue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzFirstBlue",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzFirstBlue",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzFirstYellow",
+              "arabic": "هَلْ نَبْدَأُ بِالضَّفِيرَةِ الصَّفْرَاءِ؟",
+              "transliteration": null,
+              "english": "Do we begin with the yellow braid?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzFirstYellow.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzFirstYellow",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzFirstYellow",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzRepeatCondition",
+              "arabic": "أَعِدْ شَرْطَ الِاسْتِرَاحَةِ.",
+              "transliteration": null,
+              "english": "Repeat the pause condition.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzRepeatCondition.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzRepeatCondition",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzRepeatCondition",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fezgarden"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "fezrania",
+          "name": "Rania",
+          "role": "fez-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fzOutcome",
+              "arabic": "هَلِ انْتَهَى الْعَمَلُ بِالشَّرْطِ الْمُتَّفَقِ عَلَيْهِ؟",
+              "transliteration": null,
+              "english": "Did the work finish with the agreed condition?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzOutcome",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzOutcome",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzReportCondition",
+              "arabic": "هَلْ نَذْكُرُ الشَّرْطَ فِي التَّقْرِيرِ؟",
+              "transliteration": null,
+              "english": "Do we mention the condition in the report?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzReportCondition.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzReportCondition",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzReportCondition",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzTidyQuestion",
+              "arabic": "مَاذَا نَفْعَلُ بَعْدَ الْعَمَلِ؟",
+              "transliteration": null,
+              "english": "What do we do after working?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzTidyQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzTidyQuestion",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzTidyQuestion",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fezgarden"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "fzBlueThen",
+              "arabic": "نَعَمْ، نَبْدَأُ بِالزَّرْقَاءِ ثُمَّ نَسْتَرِيحُ.",
+              "transliteration": null,
+              "english": "Yes, we begin with blue, then pause.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzBlueThen.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzBlueThen",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzBlueThen",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzFloorAnswer",
+              "arabic": "نَضَعُ الضَفِيرَتَيْنِ عَلَى الْأَرْضِ.",
+              "transliteration": null,
+              "english": "We put both braids on the floor.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzFloorAnswer.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzFloorAnswer",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzFloorAnswer",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzNoPauseBlue",
+              "arabic": "نَبْدَأُ بِالزَّرْقَاءِ بِغَيْرِ اسْتِرَاحَةٍ.",
+              "transliteration": null,
+              "english": "We begin with blue without a pause.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzNoPauseBlue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzNoPauseBlue",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzNoPauseBlue",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzNoPauseYellow",
+              "arabic": "نَبْدَأُ بِالصَّفْرَاءِ بِغَيْرِ اسْتِرَاحَةٍ.",
+              "transliteration": null,
+              "english": "We begin with yellow without a pause.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzNoPauseYellow.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzNoPauseYellow",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzNoPauseYellow",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzOutcomeNo",
+              "arabic": "انْتَهَى الْعَمَلُ بِغَيْرِ الِاسْتِرَاحَةِ الْمُتَّفَقِ عَلَيْهَا.",
+              "transliteration": null,
+              "english": "The work finished without the agreed pause.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzOutcomeNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzOutcomeNo",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzOutcomeNo",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzOutcomeYes",
+              "arabic": "نَعَمْ، انْتَهَى الْعَمَلُ مَعَ الِاسْتِرَاحَةِ الْمُتَّفَقِ عَلَيْهَا.",
+              "transliteration": null,
+              "english": "Yes, the work finished with the agreed pause.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzOutcomeYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzOutcomeYes",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzOutcomeYes",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzPauseAfter",
+              "arabic": "نَسْتَرِيحُ بَعْدَ إِنْهَاءِ الضَفِيرَتَيْنِ.",
+              "transliteration": null,
+              "english": "We pause after finishing both braids.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzPauseAfter.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzPauseAfter",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzPauseAfter",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzPauseBetween",
+              "arabic": "نَسْتَرِيحُ بَيْنَ الضَفِيرَتَيْنِ.",
+              "transliteration": null,
+              "english": "We pause between the two braids.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzPauseBetween.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzPauseBetween",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzPauseBetween",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzReportBoth",
+              "arabic": "نَعَمْ، نَذْكُرُ الْعَمَلَ وَشَرْطَهُ.",
+              "transliteration": null,
+              "english": "Yes, we mention the work and its condition.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzReportBoth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzReportBoth",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzReportBoth",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzReportOnly",
+              "arabic": "نَذْكُرُ الْعَمَلَ وَحْدَهُ.",
+              "transliteration": null,
+              "english": "We mention only the work.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzReportOnly.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzReportOnly",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzReportOnly",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzTidyAnswer",
+              "arabic": "نَتْرُكُ الضَفِيرَتَيْنِ عَلَى حَامِلَيْهِمَا.",
+              "transliteration": null,
+              "english": "We leave both braids on their supports.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzTidyAnswer.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzTidyAnswer",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzTidyAnswer",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzYellowThen",
+              "arabic": "نَعَمْ، نَبْدَأُ بِالصَّفْرَاءِ ثُمَّ نَسْتَرِيحُ.",
+              "transliteration": null,
+              "english": "Yes, we begin with yellow, then pause.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzYellowThen.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzYellowThen",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzYellowThen",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fez-garden-ground",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-agreement-stand-support",
+          "description": "Cloth, braids and retained conditions remain on native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-agreement-stand",
+          "description": null,
+          "words": [],
+          "activity": "fez-agree"
+        },
+        {
+          "id": "fez-agreement-reading-support",
+          "description": "Cloth, braids and retained conditions remain on native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-agreement-reading",
+          "description": null,
+          "words": [],
+          "activity": "fez-reading"
+        },
+        {
+          "id": "fez-rest-bench",
+          "description": null,
+          "words": [],
+          "activity": "fez-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "fez:conditions:blue-first:0",
+          "order": 0,
+          "phase": "conditions",
+          "variant": "blue-first",
+          "person": "fezadil",
+          "prompt": "fzConditions",
+          "answer": "fzPauseBetween",
+          "choices": [
+            "fzPauseBetween",
+            "fzPauseAfter"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#conditions",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:conditions:blue-first:1",
+          "order": 1,
+          "phase": "conditions",
+          "variant": "blue-first",
+          "person": "fezadil",
+          "prompt": "fzFirstBlue",
+          "answer": "fzBlueThen",
+          "choices": [
+            "fzBlueThen",
+            "fzNoPauseBlue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#conditions",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:conditions:blue-first:2",
+          "order": 2,
+          "phase": "conditions",
+          "variant": "blue-first",
+          "person": "fezadil",
+          "prompt": "fzRepeatCondition",
+          "answer": "fzPauseBetween",
+          "choices": [
+            "fzPauseBetween",
+            "fzPauseAfter"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#conditions",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:conditions:yellow-first:0",
+          "order": 0,
+          "phase": "conditions",
+          "variant": "yellow-first",
+          "person": "fezadil",
+          "prompt": "fzConditions",
+          "answer": "fzPauseBetween",
+          "choices": [
+            "fzPauseBetween",
+            "fzPauseAfter"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#conditions",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:conditions:yellow-first:1",
+          "order": 1,
+          "phase": "conditions",
+          "variant": "yellow-first",
+          "person": "fezadil",
+          "prompt": "fzFirstYellow",
+          "answer": "fzYellowThen",
+          "choices": [
+            "fzYellowThen",
+            "fzNoPauseYellow"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#conditions",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:conditions:yellow-first:2",
+          "order": 2,
+          "phase": "conditions",
+          "variant": "yellow-first",
+          "person": "fezadil",
+          "prompt": "fzRepeatCondition",
+          "answer": "fzPauseBetween",
+          "choices": [
+            "fzPauseBetween",
+            "fzPauseAfter"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#conditions",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:outcome:blue-first:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "blue-first",
+          "person": "fezrania",
+          "prompt": "fzOutcome",
+          "answer": "fzOutcomeYes",
+          "choices": [
+            "fzOutcomeYes",
+            "fzOutcomeNo"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:outcome:blue-first:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "blue-first",
+          "person": "fezrania",
+          "prompt": "fzTidyQuestion",
+          "answer": "fzTidyAnswer",
+          "choices": [
+            "fzTidyAnswer",
+            "fzFloorAnswer"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:outcome:blue-first:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "blue-first",
+          "person": "fezrania",
+          "prompt": "fzReportCondition",
+          "answer": "fzReportBoth",
+          "choices": [
+            "fzReportBoth",
+            "fzReportOnly"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:outcome:yellow-first:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "yellow-first",
+          "person": "fezrania",
+          "prompt": "fzOutcome",
+          "answer": "fzOutcomeYes",
+          "choices": [
+            "fzOutcomeYes",
+            "fzOutcomeNo"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:outcome:yellow-first:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "yellow-first",
+          "person": "fezrania",
+          "prompt": "fzTidyQuestion",
+          "answer": "fzTidyAnswer",
+          "choices": [
+            "fzTidyAnswer",
+            "fzFloorAnswer"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:outcome:yellow-first:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "yellow-first",
+          "person": "fezrania",
+          "prompt": "fzReportCondition",
+          "answer": "fzReportBoth",
+          "choices": [
+            "fzReportBoth",
+            "fzReportOnly"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fezgarden"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "fezschool",
+      "name": "The sequence school room",
+      "nameArabic": null,
+      "world": "fez",
+      "district": "fez:shared-craft",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fez-school-out",
+          "to": "fezcourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "fezfaris",
+          "name": "Faris",
+          "role": "fez-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fzExplain",
+              "arabic": "كَيْفَ تَصِفُ تَرْتِيبَ الْعَمَلِ؟",
+              "transliteration": null,
+              "english": "How do you describe the work order?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzExplain.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzExplain",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzExplain",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzObservedCondition",
+              "arabic": "هَلْ وَقَعَتِ الِاسْتِرَاحَةُ بَيْنَ الضَفِيرَتَيْنِ؟",
+              "transliteration": null,
+              "english": "Did the pause happen between the two braids?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzObservedCondition.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzObservedCondition",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzObservedCondition",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzRepeatOrder",
+              "arabic": "أَعِدْ تَرْتِيبَ الْعَمَلِ.",
+              "transliteration": null,
+              "english": "Repeat the work order.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzRepeatOrder.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzRepeatOrder",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzRepeatOrder",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fezschool"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "fzObservedNo",
+              "arabic": "لَا، لَمْ نَسْتَرِحْ بَيْنَهُمَا.",
+              "transliteration": null,
+              "english": "No, we did not pause between them.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzObservedNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzObservedNo",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzObservedNo",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzObservedYes",
+              "arabic": "نَعَمْ، وَقَعَتْ فِي وَقْتِهَا الْمُتَّفَقِ عَلَيْهِ.",
+              "transliteration": null,
+              "english": "Yes, it happened at the agreed point.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzObservedYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzObservedYes",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzObservedYes",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzOrdered",
+              "arabic": "ضَفِيرَةٌ، ثُمَّ اسْتِرَاحَةٌ، ثُمَّ ضَفِيرَةٌ أُخْرَى.",
+              "transliteration": null,
+              "english": "A braid, then a pause, then another braid.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzOrdered.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzOrdered",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzOrdered",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzUnordered",
+              "arabic": "ضَفِيرَتَانِ، ثُمَّ اسْتِرَاحَةٌ فَقَطْ.",
+              "transliteration": null,
+              "english": "Two braids, then only a pause.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzUnordered.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzUnordered",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzUnordered",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fez-sequence-reading-support",
+          "description": "Cloth, braids and retained conditions remain on native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-sequence-reading",
+          "description": null,
+          "words": [],
+          "activity": "fez-reading"
+        },
+        {
+          "id": "fez-discovery-stand-support",
+          "description": "Cloth, braids and retained conditions remain on native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-discovery-stand",
+          "description": null,
+          "words": [],
+          "activity": "fez-discovery"
+        },
+        {
+          "id": "fez-school-board",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-school-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "fez:explain:blue-first:0",
+          "order": 0,
+          "phase": "explain",
+          "variant": "blue-first",
+          "person": "fezfaris",
+          "prompt": "fzExplain",
+          "answer": "fzOrdered",
+          "choices": [
+            "fzOrdered",
+            "fzUnordered"
+          ],
+          "after": "finish",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#explain",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:explain:blue-first:1",
+          "order": 1,
+          "phase": "explain",
+          "variant": "blue-first",
+          "person": "fezfaris",
+          "prompt": "fzObservedCondition",
+          "answer": "fzObservedYes",
+          "choices": [
+            "fzObservedYes",
+            "fzObservedNo"
+          ],
+          "after": "finish",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#explain",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:explain:blue-first:2",
+          "order": 2,
+          "phase": "explain",
+          "variant": "blue-first",
+          "person": "fezfaris",
+          "prompt": "fzRepeatOrder",
+          "answer": "fzOrdered",
+          "choices": [
+            "fzOrdered",
+            "fzUnordered"
+          ],
+          "after": "finish",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#explain",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:explain:yellow-first:0",
+          "order": 0,
+          "phase": "explain",
+          "variant": "yellow-first",
+          "person": "fezfaris",
+          "prompt": "fzExplain",
+          "answer": "fzOrdered",
+          "choices": [
+            "fzOrdered",
+            "fzUnordered"
+          ],
+          "after": "finish",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#explain",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:explain:yellow-first:1",
+          "order": 1,
+          "phase": "explain",
+          "variant": "yellow-first",
+          "person": "fezfaris",
+          "prompt": "fzObservedCondition",
+          "answer": "fzObservedYes",
+          "choices": [
+            "fzObservedYes",
+            "fzObservedNo"
+          ],
+          "after": "finish",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#explain",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:explain:yellow-first:2",
+          "order": 2,
+          "phase": "explain",
+          "variant": "yellow-first",
+          "person": "fezfaris",
+          "prompt": "fzRepeatOrder",
+          "answer": "fzOrdered",
+          "choices": [
+            "fzOrdered",
+            "fzUnordered"
+          ],
+          "after": "finish",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#explain",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fezschool"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "fezstore",
+      "name": "The six-piece materials store",
+      "nameArabic": null,
+      "world": "fez",
+      "district": "fez:shared-craft",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fez-store-out",
+          "to": "fezcourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "fezsalwa",
+          "name": "Salwa",
+          "role": "fez-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.fezstore"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fez-supply-stand-support",
+          "description": "Cloth, braids and retained conditions remain on native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-supply-stand",
+          "description": null,
+          "words": [],
+          "activity": "fez-prepare"
+        },
+        {
+          "id": "fez-stock-reading-support",
+          "description": "Cloth, braids and retained conditions remain on native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-stock-reading",
+          "description": null,
+          "words": [],
+          "activity": "fez-reading"
+        },
+        {
+          "id": "fez-material-rack",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-store-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fezstore"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "fezworkshop",
+      "name": "The two-round craft workshop",
+      "nameArabic": null,
+      "world": "fez",
+      "district": "fez:shared-craft",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fez-workshop-out",
+          "to": "fezcourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "fezmina",
+          "name": "Mina",
+          "role": "fez-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fzKeepProposal",
+              "arabic": "هَلْ نُبْقِي الِاقْتِرَاحَ الْأَوَّلَ؟",
+              "transliteration": null,
+              "english": "Do we keep the earlier proposal?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzKeepProposal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzKeepProposal",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzKeepProposal",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzNextStep",
+              "arabic": "مَاذَا يَأْتِي بَعْدَ الضَّفِيرَةِ الْأُولَى؟",
+              "transliteration": null,
+              "english": "What follows the first braid?",
+              "audio": "public/assets/opening/post-story-audio/fez/fzNextStep.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzNextStep",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzNextStep",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "maFirstHelp",
+              "arabic": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "What do we do first?",
+              "audio": "public/assets/voices/v4/c11d248a73706a40395c5af6.mp3",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/fez.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/fezLines.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/granada.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrival.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrivalLines.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/samarkand.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/samarkandLines.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fezworkshop"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "fzEraseProposal",
+              "arabic": "لَا، نَمْحُوهُ بَعْدَ الِاتِّفَاقِ.",
+              "transliteration": null,
+              "english": "No, we erase it after agreeing.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzEraseProposal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzEraseProposal",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzEraseProposal",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzFinishFirst",
+              "arabic": "نُنْهِي الضَّفِيرَةَ قَبْلَ تَجْهِيزِ الْقُمَاشِ.",
+              "transliteration": null,
+              "english": "We finish the braid before preparing the cloth.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzFinishFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzFinishFirst",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzFinishFirst",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzKeepBoth",
+              "arabic": "نَعَمْ، نُبْقِيهِ مَعَ الِاتِّفَاقِ.",
+              "transliteration": null,
+              "english": "Yes, we keep it with the agreement.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzKeepBoth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzKeepBoth",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzKeepBoth",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzPrepareCloth",
+              "arabic": "نُجَهِّزُ الْقُمَاشَ قَبْلَ صُنْعِ الضَّفِيرَةِ.",
+              "transliteration": null,
+              "english": "We prepare the cloth before making the braid.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzPrepareCloth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzPrepareCloth",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzPrepareCloth",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzRestNext",
+              "arabic": "تَأْتِي الِاسْتِرَاحَةُ قَبْلَ الضَّفِيرَةِ الثَّانِيَةِ.",
+              "transliteration": null,
+              "english": "The pause comes before the second braid.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzRestNext.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzRestNext",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzRestNext",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            },
+            {
+              "id": "fzSecondNoRest",
+              "arabic": "تَأْتِي الضَّفِيرَةُ الثَّانِيَةُ بِغَيْرِ اسْتِرَاحَةٍ.",
+              "transliteration": null,
+              "english": "The second braid follows without a pause.",
+              "audio": "public/assets/opening/post-story-audio/fez/fzSecondNoRest.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fez.js#FEZ_LINES.fzSecondNoRest",
+                "src/data/oasis/fezLines.js#FEZ_LINES.fzSecondNoRest",
+                "src/data/oasis/fez.js#fezConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fez-braid-a-support",
+          "description": "Cloth, braids and retained conditions remain on native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-braid-a",
+          "description": null,
+          "words": [],
+          "activity": "fez-braid"
+        },
+        {
+          "id": "fez-braid-b-support",
+          "description": "Cloth, braids and retained conditions remain on native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-braid-b",
+          "description": null,
+          "words": [],
+          "activity": "fez-braid"
+        },
+        {
+          "id": "fez-finished-reading-support",
+          "description": "Cloth, braids and retained conditions remain on native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-finished-reading",
+          "description": null,
+          "words": [],
+          "activity": "fez-reading"
+        },
+        {
+          "id": "fez-workshop-board",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fez-workshop-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "fez:sequence:blue-first:0",
+          "order": 0,
+          "phase": "sequence",
+          "variant": "blue-first",
+          "person": "fezmina",
+          "prompt": "maFirstHelp",
+          "answer": "fzPrepareCloth",
+          "choices": [
+            "fzPrepareCloth",
+            "fzFinishFirst"
+          ],
+          "after": "first",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#sequence",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:sequence:blue-first:1",
+          "order": 1,
+          "phase": "sequence",
+          "variant": "blue-first",
+          "person": "fezmina",
+          "prompt": "fzNextStep",
+          "answer": "fzRestNext",
+          "choices": [
+            "fzRestNext",
+            "fzSecondNoRest"
+          ],
+          "after": "first",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#sequence",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:sequence:blue-first:2",
+          "order": 2,
+          "phase": "sequence",
+          "variant": "blue-first",
+          "person": "fezmina",
+          "prompt": "fzKeepProposal",
+          "answer": "fzKeepBoth",
+          "choices": [
+            "fzKeepBoth",
+            "fzEraseProposal"
+          ],
+          "after": "first",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#sequence",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:sequence:yellow-first:0",
+          "order": 0,
+          "phase": "sequence",
+          "variant": "yellow-first",
+          "person": "fezmina",
+          "prompt": "maFirstHelp",
+          "answer": "fzPrepareCloth",
+          "choices": [
+            "fzPrepareCloth",
+            "fzFinishFirst"
+          ],
+          "after": "first",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#sequence",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:sequence:yellow-first:1",
+          "order": 1,
+          "phase": "sequence",
+          "variant": "yellow-first",
+          "person": "fezmina",
+          "prompt": "fzNextStep",
+          "answer": "fzRestNext",
+          "choices": [
+            "fzRestNext",
+            "fzSecondNoRest"
+          ],
+          "after": "first",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#sequence",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fez:sequence:yellow-first:2",
+          "order": 2,
+          "phase": "sequence",
+          "variant": "yellow-first",
+          "person": "fezmina",
+          "prompt": "fzKeepProposal",
+          "answer": "fzKeepBoth",
+          "choices": [
+            "fzKeepBoth",
+            "fzEraseProposal"
+          ],
+          "after": "first",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fez.js#fezConversation",
+          "stateSource": "src/data/oasis/fezDemo.js#sequence",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fezworkshop"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "fzAgreementBlue",
+      "arabic": "نَبْدَأُ بِالزَّرْقَاءِ، ثُمَّ نَسْتَرِيحُ، ثُمَّ نَصْنَعُ الصَّفْرَاءَ.",
+      "transliteration": null,
+      "english": "We begin with blue, pause, then make yellow.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzAgreementBlue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzAgreementBlue",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzAgreementBlue"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzAgreementYellow",
+      "arabic": "نَبْدَأُ بِالصَّفْرَاءِ، ثُمَّ نَسْتَرِيحُ، ثُمَّ نَصْنَعُ الزَّرْقَاءَ.",
+      "transliteration": null,
+      "english": "We begin with yellow, pause, then make blue.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzAgreementYellow.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzAgreementYellow",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzAgreementYellow"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzRest",
+      "arabic": "أَسْتَرِيحُ الآنَ قَبْلَ الضَّفِيرَةِ الثَّانِيَةِ.",
+      "transliteration": null,
+      "english": "I pause now before the second braid.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzRest",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzRest"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReadAgreement",
+      "arabic": "الِاقْتِرَاحُ الْأَوَّلُ بَاقٍ مَعَ الِاتِّفَاقِ.",
+      "transliteration": null,
+      "english": "The earlier proposal remains with the agreement.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReadAgreement.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReadAgreement",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReadAgreement"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReadAgreementWrong",
+      "arabic": "الِاقْتِرَاحُ الْأَوَّلُ مَمْحُوٌّ.",
+      "transliteration": null,
+      "english": "The earlier proposal is erased.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReadAgreementWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReadAgreementWrong",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReadAgreementWrong"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReadStock",
+      "arabic": "اِسْتَخْدَمْنَا سِتَّ قِطَعٍ لِضَفِيرَتَيْنِ.",
+      "transliteration": null,
+      "english": "We used six pieces for two braids.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReadStock.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReadStock",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReadStock"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReadStockWrong",
+      "arabic": "اِسْتَخْدَمْنَا قِطْعَةً وَاحِدَةً فَقَطْ.",
+      "transliteration": null,
+      "english": "We used only one piece.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReadStockWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReadStockWrong",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReadStockWrong"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReadSequence",
+      "arabic": "الِاسْتِرَاحَةُ بَيْنَ الْخُطْوَتَيْنِ.",
+      "transliteration": null,
+      "english": "The pause is between the two work steps.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReadSequence.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReadSequence",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReadSequence"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReadSequenceWrong",
+      "arabic": "الِاسْتِرَاحَةُ بَعْدَ كُلِّ الْعَمَلِ.",
+      "transliteration": null,
+      "english": "The pause is after all the work.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReadSequenceWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReadSequenceWrong",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReadSequenceWrong"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReadFinished",
+      "arabic": "الضَفِيرَتَانِ الْمُنْتَهِيَتَانِ عَلَى حَامِلَيْهِمَا.",
+      "transliteration": null,
+      "english": "Both finished braids are on their supports.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReadFinished.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReadFinished",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReadFinished"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReadFinishedWrong",
+      "arabic": "الضَفِيرَتَانِ عَلَى الْأَرْضِ.",
+      "transliteration": null,
+      "english": "Both braids are on the floor.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReadFinishedWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReadFinishedWrong",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReadFinishedWrong"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReturnNura",
+      "arabic": "حَفِظْنَا الِاتِّفَاقَ وَعَمِلْنَا بِهِ.",
+      "transliteration": null,
+      "english": "We kept the agreement and followed it.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReturnNura.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReturnNura",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReturnNura"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReturnSalwa",
+      "arabic": "السِّتُّ قِطَعٍ صَارَتْ ضَفِيرَتَيْنِ.",
+      "transliteration": null,
+      "english": "The six pieces became two braids.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReturnSalwa.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReturnSalwa",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReturnSalwa"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReturnMina",
+      "arabic": "الْخُطْوَةُ الثَّانِيَةُ جَاءَتْ بَعْدَ الِاسْتِرَاحَةِ.",
+      "transliteration": null,
+      "english": "The second step came after the pause.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReturnMina.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReturnMina",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReturnMina"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReturnFaris",
+      "arabic": "شَرَحْتَ التَّرْتِيبَ مَعَ شَرْطِهِ.",
+      "transliteration": null,
+      "english": "You explained the order and its condition.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReturnFaris.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReturnFaris",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReturnFaris"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReturnAdil",
+      "arabic": "بَقِيَ شَرْطُ الِاسْتِرَاحَةِ فِي الِاتِّفَاقِ.",
+      "transliteration": null,
+      "english": "The pause condition stayed in the agreement.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReturnAdil.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReturnAdil",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReturnAdil"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzReturnRania",
+      "arabic": "الْعَمَلُ الْمُنْتَهِي يَحْفَظُ شُرُوطَهُ.",
+      "transliteration": null,
+      "english": "The finished work preserves its conditions.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzReturnRania.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzReturnRania",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzReturnRania"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzDiscovery",
+      "arabic": "فِي التَّرْتِيبِ مَكَانٌ لِسُؤَالٍ جَدِيدٍ.",
+      "transliteration": null,
+      "english": "The sequence leaves room for a new question.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzDiscovery",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzDiscovery"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzDiscoveryWrong",
+      "arabic": "لَا يُمْكِنُ أَنْ نَسْأَلَ عَنِ التَّرْتِيبِ.",
+      "transliteration": null,
+      "english": "We cannot ask about the order.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzDiscoveryWrong",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzDiscoveryWrong"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzFocusPartner",
+      "arabic": "سَأَسْأَلُ شَرِيكِي عَنْ شَرْطِهِ.",
+      "transliteration": null,
+      "english": "I will ask my partner about their condition.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzFocusPartner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzFocusPartner",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzFocusPartner"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fzFocusOrder",
+      "arabic": "سَأَشْرَحُ تَرْتِيبَ الْخُطُوَاتِ أَوَّلًا.",
+      "transliteration": null,
+      "english": "I will explain the step order first.",
+      "audio": "public/assets/opening/post-story-audio/fez/fzFocusOrder.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fez.js#FEZ_LINES.fzFocusOrder",
+        "src/data/oasis/fezLines.js#FEZ_LINES.fzFocusOrder"
+      ],
+      "world": "fez",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

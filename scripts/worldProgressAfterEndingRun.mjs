@@ -19,7 +19,7 @@ export async function runWorldProgressAfterEndingTest(name,script){
   const terminal=await new Promise(resolve=>child.once('close',(actualExitCode,actualSignal)=>resolve({actualExitCode,actualSignal})));
   clearTimeout(timeout);const raw=Buffer.concat(chunks),after=sha(await read(script));
   const log=await writeNew(OUT+'/runs/'+name+'.raw.log',raw);
-  const failures=raw.toString().split('\n').filter(line=>/^not ok |^# (?:fail|tests|pass)|^  error:|^    (?:error|message):/.test(line)).map(line=>line.slice(0,700));
+  const failures=raw.toString().split('\n').filter(line=>/^not ok |^# (?:fail|tests|pass)|^ {2}error:|^ {4}(?:error|message):/.test(line)).map(line=>line.slice(0,700));
   const receipt={schemaVersion:1,sourceOnly:true,sourceFixtureOnly:true,actualChildPID:child.pid,actualCommand:command,cwd:ROOT,
     script,scriptSHA256:before,scriptSHA256After:after,sourceAltered:before!==after,startedAtUTC,finishedAtUTC:new Date().toISOString(),...terminal,launchError,
     rawLog:log.path,rawLogSHA256:log.sha256,outputBytes:bytes,outputRetainedBytes:raw.length,outputTruncated:bytes>8*1024*1024,failures,actualGame:false,actualBrowser:false,actualBuild:false,actualApplied:false,

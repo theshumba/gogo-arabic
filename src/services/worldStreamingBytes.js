@@ -28,9 +28,22 @@ export function createWorldStreamingBytes({
         redirect: 'error',
       });
       if (!response.ok || response.type === 'opaque') throw Error('Place media request failed');
+      // A missing static file can receive the SPA fallback with status 200.
+      // Reject it before treating the HTML document as an oversized image.
+      const contentType = response.headers.get('content-type') || '';
+      if (/\btext\/html\b/i.test(contentType)) {
+        await response.body?.cancel?.().catch(() => {});
+        throw Error('Place media is missing: ' + asset.path);
+      }
       // Read with an explicit length limit, not an unbounded arrayBuffer from an untrusted response.
       const declared = Number(response.headers.get('content-length'));
-      if (declared > asset.bytes) throw Error('Place media exceeds its declared bound');
+      // Fetch decodes compressed bodies. Content-Length describes the encoded
+      // transfer, which can be larger than a small decoded file.
+      const encoding = response.headers.get('content-encoding');
+      if ((!encoding || encoding === 'identity') && declared > asset.bytes) {
+        await response.body?.cancel?.().catch(() => {});
+        throw Error('Place media exceeds its declared bound: ' + asset.path);
+      }
       if (!response.body?.getReader) throw Error('Bounded response reader is unavailable');
       const reader = response.body.getReader(),
         parts = [];
@@ -45,7 +58,7 @@ export function createWorldStreamingBytes({
           const { done, value } = await worldStreamingAbortable(reader.read(), signal);
           if (done) break;
           size += value.byteLength;
-          if (size > asset.bytes) throw Error('Place media exceeds its declared bound');
+          if (size > asset.bytes) throw Error('Place media exceeds its declared bound: ' + asset.path);
           parts.push(value);
         }
       } catch (error) {

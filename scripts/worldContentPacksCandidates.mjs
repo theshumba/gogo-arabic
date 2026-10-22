@@ -38,7 +38,7 @@ assert(
   'Exact original enter body retained'
 );
 scene = scene.replace(
-  /from (['\"])(\.\.?\/[^'\"]+)\1/g,
+  /from (['"])(\.\.?\/[^'"]+)\1/g,
   (_all, q, spec) =>
     'from ' +
     q +

@@ -1,0 +1,2166 @@
+{
+  "schemaVersion": 1,
+  "id": "damascus",
+  "name": "Damascus",
+  "order": 11,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "damascusgarden",
+      "name": "The installed-model meeting garden",
+      "nameArabic": null,
+      "world": "damascus",
+      "district": "damascus:commission",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "damascus-square-path",
+          "to": "damascussquare",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "damascusfarah",
+          "name": "Farah",
+          "role": "damascus-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "daNextWork",
+              "arabic": "مَا الَّذِي نَتَذَكَّرُهُ لِلْعَمَلِ الْقَادِمِ؟",
+              "transliteration": null,
+              "english": "What do we remember for the next piece of work?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daNextWork.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daNextWork",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daNextWork",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daOutcome",
+              "arabic": "هَلْ نُوَافِقُ عَلَى التَّصْمِيمِ الْمُصَحَّحِ؟",
+              "transliteration": null,
+              "english": "Do we approve the corrected design?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daOutcome",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daOutcome",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daResult",
+              "arabic": "هَلْ فُحِصَ النَّمُوذَجَانِ بَعْدَ التَّثْبِيتِ؟",
+              "transliteration": null,
+              "english": "Were both models checked after their placement?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daResult.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daResult",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daResult",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.damascusgarden"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "damascuswalid",
+          "name": "Walid",
+          "role": "damascus-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.damascusgarden"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "daApprove",
+              "arabic": "نُوَافِقُ عَلَيْهِ بَعْدَ الْفَحْصِ.",
+              "transliteration": null,
+              "english": "We approve it after the check.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daApprove.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daApprove",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daApprove",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daAskFirst",
+              "arabic": "نَسْأَلُ عَنِ الْقِيَاسِ قَبْلَ الْعَمَلِ.",
+              "transliteration": null,
+              "english": "We ask about the measurement before the work.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daAskFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daAskFirst",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daAskFirst",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daBeforeCheck",
+              "arabic": "نُوَافِقُ عَلَيْهِ قَبْلَ الْفَحْصِ.",
+              "transliteration": null,
+              "english": "We approve it before the check.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daBeforeCheck.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daBeforeCheck",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daBeforeCheck",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daBothTested",
+              "arabic": "نَعَمْ، فُحِصَ كِلَاهُمَا.",
+              "transliteration": null,
+              "english": "Yes, both were checked.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daBothTested.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daBothTested",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daBothTested",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daGuessFirst",
+              "arabic": "نَخْتَارُ الْقِيَاسَ بِغَيْرِ سُؤَالٍ.",
+              "transliteration": null,
+              "english": "We choose the measurement without asking.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daGuessFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daGuessFirst",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daGuessFirst",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daOneTested",
+              "arabic": "لَا، فُحِصَ وَاحِدٌ فَقَطْ.",
+              "transliteration": null,
+              "english": "No, only one was checked.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daOneTested.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daOneTested",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daOneTested",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "damascus-garden-bed",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-install-stand-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-install-stand",
+          "description": null,
+          "words": [],
+          "activity": "damascus-install"
+        },
+        {
+          "id": "damascus-prototype-a-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-prototype-a",
+          "description": null,
+          "words": [],
+          "activity": "damascus-test"
+        },
+        {
+          "id": "damascus-prototype-b-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-prototype-b",
+          "description": null,
+          "words": [],
+          "activity": "damascus-test"
+        },
+        {
+          "id": "damascus-agreement-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-agreement",
+          "description": null,
+          "words": [],
+          "activity": "damascus-reading"
+        },
+        {
+          "id": "damascus-idea-stand-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-idea-stand",
+          "description": null,
+          "words": [],
+          "activity": "damascus-discovery"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "damascus:outcome:changed-length:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "changed-length",
+          "person": "damascusfarah",
+          "prompt": "daResult",
+          "answer": "daBothTested",
+          "choices": [
+            "daBothTested",
+            "daOneTested"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:outcome:changed-length:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "changed-length",
+          "person": "damascusfarah",
+          "prompt": "daOutcome",
+          "answer": "daApprove",
+          "choices": [
+            "daApprove",
+            "daBeforeCheck"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:outcome:changed-length:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "changed-length",
+          "person": "damascusfarah",
+          "prompt": "daNextWork",
+          "answer": "daAskFirst",
+          "choices": [
+            "daAskFirst",
+            "daGuessFirst"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:outcome:changed-height:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "changed-height",
+          "person": "damascusfarah",
+          "prompt": "daResult",
+          "answer": "daBothTested",
+          "choices": [
+            "daBothTested",
+            "daOneTested"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:outcome:changed-height:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "changed-height",
+          "person": "damascusfarah",
+          "prompt": "daOutcome",
+          "answer": "daApprove",
+          "choices": [
+            "daApprove",
+            "daBeforeCheck"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:outcome:changed-height:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "changed-height",
+          "person": "damascusfarah",
+          "prompt": "daNextWork",
+          "answer": "daAskFirst",
+          "choices": [
+            "daAskFirst",
+            "daGuessFirst"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#outcome",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.damascusgarden"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "damascusledger",
+      "name": "The paired specification house",
+      "nameArabic": null,
+      "world": "damascus",
+      "district": "damascus:commission",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "damascus-ledger-out",
+          "to": "damascussquare",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "damascusnabil",
+          "name": "Nabil",
+          "role": "damascus-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "daCorrection",
+              "arabic": "مَاذَا نُبْقِي بَعْدَ تَوْضِيحِ الْقِيَاسِ؟",
+              "transliteration": null,
+              "english": "What do we keep after clarifying the measurement?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daCorrection.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daCorrection",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daCorrection",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daHeightQuestion",
+              "arabic": "مَا الِارْتِفَاعُ الْمُعْتَمَدُ فِي هَذَا التَّصْمِيمِ؟",
+              "transliteration": null,
+              "english": "What is the approved height in this design?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daHeightQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daHeightQuestion",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daHeightQuestion",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daLengthQuestion",
+              "arabic": "مَا الطُّولُ الْمُعْتَمَدُ فِي هَذَا التَّصْمِيمِ؟",
+              "transliteration": null,
+              "english": "What is the approved length in this design?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daLengthQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daLengthQuestion",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daLengthQuestion",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daRepeatHeight",
+              "arabic": "أَعِدِ الِارْتِفَاعَ الْمُعْتَمَدَ.",
+              "transliteration": null,
+              "english": "Repeat the approved height.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daRepeatHeight.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daRepeatHeight",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daRepeatHeight",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daRepeatLength",
+              "arabic": "أَعِدِ الطُّولَ الْمُعْتَمَدَ.",
+              "transliteration": null,
+              "english": "Repeat the approved length.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daRepeatLength.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daRepeatLength",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daRepeatLength",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.damascusledger"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "daErase",
+              "arabic": "نَمْحُو التَّصْمِيمَ الْأَوَّلَ.",
+              "transliteration": null,
+              "english": "We erase the first design.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daErase.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daErase",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daErase",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daHeightThree",
+              "arabic": "الِارْتِفَاعُ ثَلَاثُ وَحَدَاتٍ تَدْرِيبِيَّةٍ.",
+              "transliteration": null,
+              "english": "The height is three exercise units.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daHeightThree.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daHeightThree",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daHeightThree",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daHeightTwo",
+              "arabic": "الِارْتِفَاعُ وَحْدَتَانِ تَدْرِيبِيَّتَانِ.",
+              "transliteration": null,
+              "english": "The height is two exercise units.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daHeightTwo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daHeightTwo",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daHeightTwo",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daKeepBoth",
+              "arabic": "نُبْقِي التَّصْمِيمَ الْأَوَّلَ مَعَ التَّصْحِيحِ.",
+              "transliteration": null,
+              "english": "We keep the first design with the correction.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daKeepBoth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daKeepBoth",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daKeepBoth",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daLengthThree",
+              "arabic": "الطُّولُ ثَلَاثُ وَحَدَاتٍ تَدْرِيبِيَّةٍ.",
+              "transliteration": null,
+              "english": "The length is three exercise units.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daLengthThree.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daLengthThree",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daLengthThree",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daLengthTwo",
+              "arabic": "الطُّولُ وَحْدَتَانِ تَدْرِيبِيَّتَانِ.",
+              "transliteration": null,
+              "english": "The length is two exercise units.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daLengthTwo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daLengthTwo",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daLengthTwo",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "damascus-pattern-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-pattern",
+          "description": null,
+          "words": [],
+          "activity": "damascus-inspect"
+        },
+        {
+          "id": "damascus-agreement-board",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-ledger-shelf",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-ledger-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "damascus:correction:changed-length:0",
+          "order": 0,
+          "phase": "correction",
+          "variant": "changed-length",
+          "person": "damascusnabil",
+          "prompt": "daLengthQuestion",
+          "answer": "daLengthThree",
+          "choices": [
+            "daLengthThree",
+            "daLengthTwo"
+          ],
+          "after": "assemble",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:correction:changed-length:1",
+          "order": 1,
+          "phase": "correction",
+          "variant": "changed-length",
+          "person": "damascusnabil",
+          "prompt": "daCorrection",
+          "answer": "daKeepBoth",
+          "choices": [
+            "daKeepBoth",
+            "daErase"
+          ],
+          "after": "assemble",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:correction:changed-length:2",
+          "order": 2,
+          "phase": "correction",
+          "variant": "changed-length",
+          "person": "damascusnabil",
+          "prompt": "daRepeatLength",
+          "answer": "daLengthThree",
+          "choices": [
+            "daLengthThree",
+            "daLengthTwo"
+          ],
+          "after": "assemble",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:correction:changed-height:0",
+          "order": 0,
+          "phase": "correction",
+          "variant": "changed-height",
+          "person": "damascusnabil",
+          "prompt": "daHeightQuestion",
+          "answer": "daHeightTwo",
+          "choices": [
+            "daHeightTwo",
+            "daHeightThree"
+          ],
+          "after": "assemble",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:correction:changed-height:1",
+          "order": 1,
+          "phase": "correction",
+          "variant": "changed-height",
+          "person": "damascusnabil",
+          "prompt": "daCorrection",
+          "answer": "daKeepBoth",
+          "choices": [
+            "daKeepBoth",
+            "daErase"
+          ],
+          "after": "assemble",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:correction:changed-height:2",
+          "order": 2,
+          "phase": "correction",
+          "variant": "changed-height",
+          "person": "damascusnabil",
+          "prompt": "daRepeatHeight",
+          "answer": "daHeightTwo",
+          "choices": [
+            "daHeightTwo",
+            "daHeightThree"
+          ],
+          "after": "assemble",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#correction",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.damascusledger"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "damascusmetal",
+      "name": "The two-model frame workshop",
+      "nameArabic": null,
+      "world": "damascus",
+      "district": "damascus:commission",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "damascus-metal-out",
+          "to": "damascussquare",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "damascusrami",
+          "name": "Rami",
+          "role": "damascus-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "daCheck",
+              "arabic": "هَلْ نَفْحَصُ الْعَيِّنَةَ وَالتَّصْمِيمَ كِلَيْهِمَا؟",
+              "transliteration": null,
+              "english": "Do we examine both the sample and the design?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daCheck.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daCheck",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daCheck",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daIron",
+              "arabic": "كَمْ وَحْدَةَ حَدِيدٍ نَسْتَعْمِلُ لِكُلِّ إِطَارٍ؟",
+              "transliteration": null,
+              "english": "How many iron units do we use for each frame?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daIron.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daIron",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daIron",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daMeasure",
+              "arabic": "أَيُّ قِيَاسٍ نَفْحَصُ؟",
+              "transliteration": null,
+              "english": "Which measurement do we examine?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daMeasure.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daMeasure",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daMeasure",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.damascusmetal"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "daBothMeasures",
+              "arabic": "نَفْحَصُ الطُّولَ وَالِارْتِفَاعَ.",
+              "transliteration": null,
+              "english": "We examine the length and height.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daBothMeasures.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daBothMeasures",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daBothMeasures",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daBothSamples",
+              "arabic": "نَفْحَصُ كِلَيْهِمَا قَبْلَ الْمُوَافَقَةِ.",
+              "transliteration": null,
+              "english": "We examine both before approval.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daBothSamples.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daBothSamples",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daBothSamples",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daEightEach",
+              "arabic": "نَسْتَعْمِلُ ثَمَانِيَ وَحَدَاتٍ لِكُلِّ إِطَارٍ.",
+              "transliteration": null,
+              "english": "We use eight units for each frame.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daEightEach.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daEightEach",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daEightEach",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daFourIron",
+              "arabic": "نَسْتَعْمِلُ أَرْبَعَ وَحَدَاتٍ لِكُلِّ إِطَارٍ.",
+              "transliteration": null,
+              "english": "We use four units for each frame.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daFourIron.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daFourIron",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daFourIron",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daOnlyLength",
+              "arabic": "نَفْحَصُ الطُّولَ وَحْدَهُ.",
+              "transliteration": null,
+              "english": "We examine the length alone.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daOnlyLength.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daOnlyLength",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daOnlyLength",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daOnlySample",
+              "arabic": "نَفْحَصُ الْعَيِّنَةَ وَحْدَهَا.",
+              "transliteration": null,
+              "english": "We examine the sample alone.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daOnlySample.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daOnlySample",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daOnlySample",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "damascus-assembly-a-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-assembly-a",
+          "description": null,
+          "words": [],
+          "activity": "damascus-assemble"
+        },
+        {
+          "id": "damascus-assembly-b-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-assembly-b",
+          "description": null,
+          "words": [],
+          "activity": "damascus-assemble"
+        },
+        {
+          "id": "damascus-measure-rack",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-frame-reading-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-frame-reading",
+          "description": null,
+          "words": [],
+          "activity": "damascus-reading"
+        },
+        {
+          "id": "damascus-metal-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "damascus:frame:changed-length:0",
+          "order": 0,
+          "phase": "frame",
+          "variant": "changed-length",
+          "person": "damascusrami",
+          "prompt": "daIron",
+          "answer": "daFourIron",
+          "choices": [
+            "daFourIron",
+            "daEightEach"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#frame",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:frame:changed-length:1",
+          "order": 1,
+          "phase": "frame",
+          "variant": "changed-length",
+          "person": "damascusrami",
+          "prompt": "daMeasure",
+          "answer": "daBothMeasures",
+          "choices": [
+            "daBothMeasures",
+            "daOnlyLength"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#frame",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:frame:changed-length:2",
+          "order": 2,
+          "phase": "frame",
+          "variant": "changed-length",
+          "person": "damascusrami",
+          "prompt": "daCheck",
+          "answer": "daBothSamples",
+          "choices": [
+            "daBothSamples",
+            "daOnlySample"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#frame",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:frame:changed-height:0",
+          "order": 0,
+          "phase": "frame",
+          "variant": "changed-height",
+          "person": "damascusrami",
+          "prompt": "daIron",
+          "answer": "daFourIron",
+          "choices": [
+            "daFourIron",
+            "daEightEach"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#frame",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:frame:changed-height:1",
+          "order": 1,
+          "phase": "frame",
+          "variant": "changed-height",
+          "person": "damascusrami",
+          "prompt": "daMeasure",
+          "answer": "daBothMeasures",
+          "choices": [
+            "daBothMeasures",
+            "daOnlyLength"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#frame",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:frame:changed-height:2",
+          "order": 2,
+          "phase": "frame",
+          "variant": "changed-height",
+          "person": "damascusrami",
+          "prompt": "daCheck",
+          "answer": "daBothSamples",
+          "choices": [
+            "daBothSamples",
+            "daOnlySample"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#frame",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.damascusmetal"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "damascussquare",
+      "name": "The makers’ square",
+      "nameArabic": null,
+      "world": "damascus",
+      "district": "damascus:commission",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "damascus-textile-front:door:14",
+          "to": "damascustextile",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "damascus-metal-front:door:30",
+          "to": "damascusmetal",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "damascus-ledger-front:door:14",
+          "to": "damascusledger",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "damascus-garden-path",
+          "to": "damascusgarden",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "damascusdima",
+          "name": "Dima",
+          "role": "damascus-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "daAgainModels",
+              "arabic": "أَعِدْ عَدَدَ النَّمَاذِجِ مِنْ فَضْلِكَ.",
+              "transliteration": null,
+              "english": "Repeat the number of models, please.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daAgainModels.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daAgainModels",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daAgainModels",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daPurpose",
+              "arabic": "لِمَنْ نُعِدُّ هَذَا التَّصْمِيمَ؟",
+              "transliteration": null,
+              "english": "For whom do we prepare this design?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daPurpose.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daPurpose",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daPurpose",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daRequest",
+              "arabic": "هَلْ نُعِدُّ نَمُوذَجَيْنِ لِلسِّتَارِ؟",
+              "transliteration": null,
+              "english": "Shall we prepare two screen models?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daRequest.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daRequest",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daRequest",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.damascussquare"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "daGarden",
+              "arabic": "نُعِدُّهُ لِأَهْلِ الْحَدِيقَةِ.",
+              "transliteration": null,
+              "english": "We prepare it for the people of the garden.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daGarden.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daGarden",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daGarden",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daOneModel",
+              "arabic": "نُعِدُّ نَمُوذَجًا وَاحِدًا فَقَطْ.",
+              "transliteration": null,
+              "english": "We prepare only one model.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daOneModel.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daOneModel",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daOneModel",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daOurs",
+              "arabic": "نُعِدُّهُ لِأَنْفُسِنَا فَقَطْ.",
+              "transliteration": null,
+              "english": "We prepare it only for ourselves.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daOurs.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daOurs",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daOurs",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daTwoModels",
+              "arabic": "نُعِدُّ نَمُوذَجَيْنِ، ثُمَّ نَفْحَصُهُمَا.",
+              "transliteration": null,
+              "english": "We prepare two models, then examine them.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daTwoModels.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daTwoModels",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daTwoModels",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "damascus-textile-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-metal-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-ledger-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-reservation-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-reservation",
+          "description": null,
+          "words": [],
+          "activity": "damascus-reserve"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "damascus:commission:changed-length:0",
+          "order": 0,
+          "phase": "commission",
+          "variant": "changed-length",
+          "person": "damascusdima",
+          "prompt": "daRequest",
+          "answer": "daTwoModels",
+          "choices": [
+            "daTwoModels",
+            "daOneModel"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#commission",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:commission:changed-length:1",
+          "order": 1,
+          "phase": "commission",
+          "variant": "changed-length",
+          "person": "damascusdima",
+          "prompt": "daPurpose",
+          "answer": "daGarden",
+          "choices": [
+            "daGarden",
+            "daOurs"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#commission",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:commission:changed-length:2",
+          "order": 2,
+          "phase": "commission",
+          "variant": "changed-length",
+          "person": "damascusdima",
+          "prompt": "daAgainModels",
+          "answer": "daTwoModels",
+          "choices": [
+            "daTwoModels",
+            "daOneModel"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#commission",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:commission:changed-height:0",
+          "order": 0,
+          "phase": "commission",
+          "variant": "changed-height",
+          "person": "damascusdima",
+          "prompt": "daRequest",
+          "answer": "daTwoModels",
+          "choices": [
+            "daTwoModels",
+            "daOneModel"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#commission",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:commission:changed-height:1",
+          "order": 1,
+          "phase": "commission",
+          "variant": "changed-height",
+          "person": "damascusdima",
+          "prompt": "daPurpose",
+          "answer": "daGarden",
+          "choices": [
+            "daGarden",
+            "daOurs"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#commission",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:commission:changed-height:2",
+          "order": 2,
+          "phase": "commission",
+          "variant": "changed-height",
+          "person": "damascusdima",
+          "prompt": "daAgainModels",
+          "answer": "daTwoModels",
+          "choices": [
+            "daTwoModels",
+            "daOneModel"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#commission",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.damascussquare"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "damascustextile",
+      "name": "The cloth and early-sample room",
+      "nameArabic": null,
+      "world": "damascus",
+      "district": "damascus:commission",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "damascus-textile-out",
+          "to": "damascussquare",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "damascussamar",
+          "name": "Samar",
+          "role": "damascus-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "daBeforeWork",
+              "arabic": "مَاذَا نُقَارِنُ قَبْلَ الْعَمَلِ؟",
+              "transliteration": null,
+              "english": "What do we compare before the work?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daBeforeWork.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daBeforeWork",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daBeforeWork",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daCover",
+              "arabic": "كَمْ قِطْعَةَ قُمَاشٍ نَسْتَعْمِلُ؟",
+              "transliteration": null,
+              "english": "How many pieces of cloth do we use?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daCover.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daCover",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daCover",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daSupport",
+              "arabic": "هَلْ يَسْتَنِدُ الْقُمَاشُ إِلَى إِطَارٍ؟",
+              "transliteration": null,
+              "english": "Does the cloth rest on a frame?",
+              "audio": "public/assets/opening/post-story-audio/damascus/daSupport.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daSupport",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daSupport",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.damascustextile"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "daFrameSupports",
+              "arabic": "نَعَمْ، يَسْتَنِدُ إِلَى إِطَارٍ.",
+              "transliteration": null,
+              "english": "Yes, it rests on a frame.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daFrameSupports.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daFrameSupports",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daFrameSupports",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daIgnorePlan",
+              "arabic": "نَبْدَأُ بِغَيْرِ مُقَارَنَةٍ.",
+              "transliteration": null,
+              "english": "We begin without a comparison.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daIgnorePlan.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daIgnorePlan",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daIgnorePlan",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daLoose",
+              "arabic": "لَا، نَتْرُكُهُ بِغَيْرِ إِطَارٍ.",
+              "transliteration": null,
+              "english": "No, we leave it without a frame.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daLoose.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daLoose",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daLoose",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daPlan",
+              "arabic": "نُقَارِنُ النَّمُوذَجَ بِالتَّصْمِيمِ الْمُعْتَمَدِ.",
+              "transliteration": null,
+              "english": "We compare the model with the approved design.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daPlan.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daPlan",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daPlan",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daThreeCloth",
+              "arabic": "نَسْتَعْمِلُ ثَلَاثَ قِطَعٍ.",
+              "transliteration": null,
+              "english": "We use three pieces.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daThreeCloth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daThreeCloth",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daThreeCloth",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            },
+            {
+              "id": "daTwoCloth",
+              "arabic": "نَسْتَعْمِلُ قِطْعَتَيْنِ، وَاحِدَةً لِكُلِّ نَمُوذَجٍ.",
+              "transliteration": null,
+              "english": "We use two pieces, one for each model.",
+              "audio": "public/assets/opening/post-story-audio/damascus/daTwoCloth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/damascus.js#DAMASCUS_LINES.daTwoCloth",
+                "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daTwoCloth",
+                "src/data/oasis/damascus.js#damascusConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "damascus-early-sample-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-early-sample",
+          "description": null,
+          "words": [],
+          "activity": "damascus-inspect"
+        },
+        {
+          "id": "damascus-stock-reading-support",
+          "description": "Commission samples and accounts remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-stock-reading",
+          "description": null,
+          "words": [],
+          "activity": "damascus-reading"
+        },
+        {
+          "id": "damascus-cloth-rolls",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-cloth-shelf",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "damascus-textile-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "damascus:textile:changed-length:0",
+          "order": 0,
+          "phase": "textile",
+          "variant": "changed-length",
+          "person": "damascussamar",
+          "prompt": "daCover",
+          "answer": "daTwoCloth",
+          "choices": [
+            "daTwoCloth",
+            "daThreeCloth"
+          ],
+          "after": "frame",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#textile",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:textile:changed-length:1",
+          "order": 1,
+          "phase": "textile",
+          "variant": "changed-length",
+          "person": "damascussamar",
+          "prompt": "daSupport",
+          "answer": "daFrameSupports",
+          "choices": [
+            "daFrameSupports",
+            "daLoose"
+          ],
+          "after": "frame",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#textile",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:textile:changed-length:2",
+          "order": 2,
+          "phase": "textile",
+          "variant": "changed-length",
+          "person": "damascussamar",
+          "prompt": "daBeforeWork",
+          "answer": "daPlan",
+          "choices": [
+            "daPlan",
+            "daIgnorePlan"
+          ],
+          "after": "frame",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#textile",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:textile:changed-height:0",
+          "order": 0,
+          "phase": "textile",
+          "variant": "changed-height",
+          "person": "damascussamar",
+          "prompt": "daCover",
+          "answer": "daTwoCloth",
+          "choices": [
+            "daTwoCloth",
+            "daThreeCloth"
+          ],
+          "after": "frame",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#textile",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:textile:changed-height:1",
+          "order": 1,
+          "phase": "textile",
+          "variant": "changed-height",
+          "person": "damascussamar",
+          "prompt": "daSupport",
+          "answer": "daFrameSupports",
+          "choices": [
+            "daFrameSupports",
+            "daLoose"
+          ],
+          "after": "frame",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#textile",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "damascus:textile:changed-height:2",
+          "order": 2,
+          "phase": "textile",
+          "variant": "changed-height",
+          "person": "damascussamar",
+          "prompt": "daBeforeWork",
+          "answer": "daPlan",
+          "choices": [
+            "daPlan",
+            "daIgnorePlan"
+          ],
+          "after": "frame",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/damascus.js#damascusConversation",
+          "stateSource": "src/data/oasis/damascusDemo.js#textile",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.damascustextile"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "daReadDesign",
+      "arabic": "الطُّولُ ثَلَاثُ وَحَدَاتٍ، وَالِارْتِفَاعُ وَحْدَتَانِ.",
+      "transliteration": null,
+      "english": "The length is three units, and the height is two units.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReadDesign.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReadDesign",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReadDesign"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReadWrongDesign",
+      "arabic": "الطُّولُ وَحْدَتَانِ، وَالِارْتِفَاعُ ثَلَاثُ وَحَدَاتٍ.",
+      "transliteration": null,
+      "english": "The length is two units, and the height is three units.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReadWrongDesign.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReadWrongDesign",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReadWrongDesign"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReadFrame",
+      "arabic": "لِكُلِّ نَمُوذَجٍ إِطَارٌ.",
+      "transliteration": null,
+      "english": "Each model has a frame.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReadFrame.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReadFrame",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReadFrame"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReadWrongFrame",
+      "arabic": "نَمُوذَجٌ وَاحِدٌ بِغَيْرِ إِطَارٍ.",
+      "transliteration": null,
+      "english": "One model has no frame.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReadWrongFrame.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReadWrongFrame",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReadWrongFrame"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReadStock",
+      "arabic": "اسْتُعْمِلَتْ ثَمَانِي وَحَدَاتِ حَدِيدٍ وَقِطْعَتَا قُمَاشٍ.",
+      "transliteration": null,
+      "english": "Eight iron units and two cloth pieces were used.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReadStock.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReadStock",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReadStock"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReadWrongStock",
+      "arabic": "اسْتُعْمِلَتْ أَرْبَعُ وَحَدَاتِ حَدِيدٍ وَقِطْعَةُ قُمَاشٍ.",
+      "transliteration": null,
+      "english": "Four iron units and one cloth piece were used.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReadWrongStock.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReadWrongStock",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReadWrongStock"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReadAgreement",
+      "arabic": "التَّصْحِيحُ مَحْفُوظٌ مَعَ التَّصْمِيمِ الْأَوَّلِ.",
+      "transliteration": null,
+      "english": "The correction is kept with the first design.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReadAgreement.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReadAgreement",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReadAgreement"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReadWrongAgreement",
+      "arabic": "التَّصْمِيمُ الْأَوَّلُ غَيْرُ مَحْفُوظٍ.",
+      "transliteration": null,
+      "english": "The first design is not kept.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReadWrongAgreement.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReadWrongAgreement",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReadWrongAgreement"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReturnClient",
+      "arabic": "اتَّفَقْنَا عَلَى نَمُوذَجَيْنِ بَعْدَ تَوْضِيحِ الْقِيَاسِ.",
+      "transliteration": null,
+      "english": "We agreed on two models after clarifying the measurement.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReturnClient.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReturnClient",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReturnClient"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReturnTextile",
+      "arabic": "بَقِيَ الْقُمَاشُ مَسْنُودًا إِلَى إِطَارَيْنِ.",
+      "transliteration": null,
+      "english": "The cloth remained supported by two frames.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReturnTextile.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReturnTextile",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReturnTextile"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReturnMetal",
+      "arabic": "نَعْرِفُ كَيْفَ اسْتُعْمِلَتِ الْوَحَدَاتُ الثَّمَانِي.",
+      "transliteration": null,
+      "english": "We know how the eight units were used.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReturnMetal.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReturnMetal",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReturnMetal"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReturnLedger",
+      "arabic": "نُبْقِي الْقِيَاسَ الْأَوَّلَ مَعَ الْقِيَاسِ الْمُصَحَّحِ.",
+      "transliteration": null,
+      "english": "We keep the first measurement with the corrected measurement.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReturnLedger.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReturnLedger",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReturnLedger"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReturnGarden",
+      "arabic": "نَفْحَصُ النَّمُوذَجَيْنِ فِي مَكَانِهِمَا.",
+      "transliteration": null,
+      "english": "We examine the two models in their place.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReturnGarden.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReturnGarden",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReturnGarden"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daReturnHost",
+      "arabic": "نَسْأَلُ أَهْلَ الْمَكَانِ عَنْ حَاجَتِهِمْ.",
+      "transliteration": null,
+      "english": "We ask the people of the place about their need.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daReturnHost.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daReturnHost",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daReturnHost"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daDiscovery",
+      "arabic": "فِي الْحَدِيقَةِ مَكَانٌ لِفِكْرَةٍ أُخْرَى.",
+      "transliteration": null,
+      "english": "In the garden there is a place for another idea.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daDiscovery",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daDiscovery"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daDiscoveryWrong",
+      "arabic": "لَيْسَ فِي الْحَدِيقَةِ مَكَانٌ لِأَيِّ فِكْرَةٍ أُخْرَى.",
+      "transliteration": null,
+      "english": "There is no place in the garden for another idea.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daDiscoveryWrong",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daDiscoveryWrong"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daFocusShade",
+      "arabic": "سَأَسْأَلُ عَنِ السِّتَارِ فِي الْعَمَلِ الْقَادِمِ.",
+      "transliteration": null,
+      "english": "I will ask about the screen in the next commission.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daFocusShade.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daFocusShade",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daFocusShade"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "daFocusSeat",
+      "arabic": "سَأَسْأَلُ عَنِ الْمَقْعَدِ فِي الْعَمَلِ الْقَادِمِ.",
+      "transliteration": null,
+      "english": "I will ask about the seat in the next commission.",
+      "audio": "public/assets/opening/post-story-audio/damascus/daFocusSeat.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/damascus.js#DAMASCUS_LINES.daFocusSeat",
+        "src/data/oasis/damascusLines.js#DAMASCUS_LINES.daFocusSeat"
+      ],
+      "world": "damascus",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

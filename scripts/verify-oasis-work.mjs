@@ -205,7 +205,7 @@ try {
   await page.getByRole('button', { name: 'Explore the opening', exact: true }).click();
   await page.getByRole('button', { name: 'Bring over the original courtyard work', exact: true }).click();
   const invalidImportBefore = await life();
-  await page.getByLabel('Courtyard save file', { exact: true }).setInputFiles({ name: 'invalid-court.json', mimeType: 'application/json', buffer: Buffer.from('{\"version\":999}') });
+  await page.getByLabel('Courtyard save file', { exact: true }).setInputFiles({ name: 'invalid-court.json', mimeType: 'application/json', buffer: Buffer.from('{"version":999}') });
   await page.getByText('This courtyard save is invalid or belongs to another version.', { exact: true }).waitFor();
   assert.deepEqual(await life(), invalidImportBefore);
   await page.getByRole('button', { name: 'Show original courtyard record', exact: true }).click();

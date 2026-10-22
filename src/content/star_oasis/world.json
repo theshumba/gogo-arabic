@@ -1,0 +1,2588 @@
+{
+  "schemaVersion": 1,
+  "id": "star_oasis",
+  "name": "Star Oasis",
+  "order": 16,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "starOasischart",
+      "name": "The clarification chart tent",
+      "nameArabic": null,
+      "world": "star_oasis",
+      "district": "star_oasis:clarified-route",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "starOasis-chart-out",
+          "to": "starOasiscourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "starOasishuda",
+          "name": "Huda",
+          "role": "starOasis-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.starOasischart"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "starOasisrami",
+          "name": "Rami",
+          "role": "starOasis-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "soClarify",
+              "arabic": "أَيُّ مَدْخَلٍ تَعْنِي؟",
+              "transliteration": null,
+              "english": "Which entrance do you mean?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soClarify",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soClarify",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soKeptQuestion",
+              "arabic": "هَلْ نُبْقِي الْوَصْفَ الْأَوَّلَ؟",
+              "transliteration": null,
+              "english": "Do we retain the first description?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soKeptQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soKeptQuestion",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soKeptQuestion",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soRepeatQuestion",
+              "arabic": "هَلْ تَطْلُبُ إِعَادَةَ الْوَصْفِ؟",
+              "transliteration": null,
+              "english": "Do you ask for the description again?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soRepeatQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soRepeatQuestion",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soRepeatQuestion",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.starOasischart"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "soAskDetail",
+              "arabic": "أَسْأَلُ عَنْ وَصْفِ الْمَدْخَلِ.",
+              "transliteration": null,
+              "english": "I ask for a description of the entrance.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soAskDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soAskDetail",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soAskDetail",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soEraseClue",
+              "arabic": "لَا، نَمْحُوهُ بَعْدَ السُّؤَالِ.",
+              "transliteration": null,
+              "english": "No, we erase it after asking.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soEraseClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soEraseClue",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soEraseClue",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soGuessDetail",
+              "arabic": "أَخْتَارُ مَدْخَلًا قَبْلَ التَّوْضِيحِ.",
+              "transliteration": null,
+              "english": "I choose an entrance before clarification.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soGuessDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soGuessDetail",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soGuessDetail",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soKeepClue",
+              "arabic": "نَعَمْ، نُبْقِيهِ مَعَ التَّوْضِيحِ.",
+              "transliteration": null,
+              "english": "Yes, we retain it beside the clarification.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soKeepClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soKeepClue",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soKeepClue",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soRepeatNo",
+              "arabic": "لَا، أُخْفِي غُمُوضَ الْوَصْفِ.",
+              "transliteration": null,
+              "english": "No, I hide the ambiguity in the description.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soRepeatNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soRepeatNo",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soRepeatNo",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soRepeatYes",
+              "arabic": "نَعَمْ، أَطْلُبُ إِعَادَتَهُ قَبْلَ الْمَشْيِ.",
+              "transliteration": null,
+              "english": "Yes, I ask for it again before walking.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soRepeatYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soRepeatYes",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soRepeatYes",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "starOasis-agreement-stand-support",
+          "description": "Observed model descriptions and supported direction plaques retain their exact native place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-agreement-stand",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-agree"
+        },
+        {
+          "id": "starOasis-supply-stand-support",
+          "description": "Observed model descriptions and supported direction plaques retain their exact native place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-supply-stand",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-prepare"
+        },
+        {
+          "id": "starOasis-clue-reading-support",
+          "description": "Observed model descriptions and supported direction plaques retain their exact native place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-clue-reading",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-reading"
+        },
+        {
+          "id": "starOasis-chart-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "starOasis:clarify:default:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": null,
+          "person": "starOasisrami",
+          "prompt": "soClarify",
+          "answer": "soAskDetail",
+          "choices": [
+            "soAskDetail",
+            "soGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:clarify:default:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": null,
+          "person": "starOasisrami",
+          "prompt": "soKeptQuestion",
+          "answer": "soKeepClue",
+          "choices": [
+            "soKeepClue",
+            "soEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:clarify:default:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": null,
+          "person": "starOasisrami",
+          "prompt": "soRepeatQuestion",
+          "answer": "soRepeatYes",
+          "choices": [
+            "soRepeatYes",
+            "soRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:clarify:reed-arch:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "reed-arch",
+          "person": "starOasisrami",
+          "prompt": "soClarify",
+          "answer": "soAskDetail",
+          "choices": [
+            "soAskDetail",
+            "soGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:clarify:reed-arch:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "reed-arch",
+          "person": "starOasisrami",
+          "prompt": "soKeptQuestion",
+          "answer": "soKeepClue",
+          "choices": [
+            "soKeepClue",
+            "soEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:clarify:reed-arch:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "reed-arch",
+          "person": "starOasisrami",
+          "prompt": "soRepeatQuestion",
+          "answer": "soRepeatYes",
+          "choices": [
+            "soRepeatYes",
+            "soRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:clarify:rock-arch:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "rock-arch",
+          "person": "starOasisrami",
+          "prompt": "soClarify",
+          "answer": "soAskDetail",
+          "choices": [
+            "soAskDetail",
+            "soGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:clarify:rock-arch:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "rock-arch",
+          "person": "starOasisrami",
+          "prompt": "soKeptQuestion",
+          "answer": "soKeepClue",
+          "choices": [
+            "soKeepClue",
+            "soEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:clarify:rock-arch:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "rock-arch",
+          "person": "starOasisrami",
+          "prompt": "soRepeatQuestion",
+          "answer": "soRepeatYes",
+          "choices": [
+            "soRepeatYes",
+            "soRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.starOasischart"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "starOasiscourt",
+      "name": "The model-star watch court",
+      "nameArabic": null,
+      "world": "star_oasis",
+      "district": "star_oasis:clarified-route",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "starOasis-chart-front:door:12",
+          "to": "starOasischart",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "starOasis-night-path",
+          "to": "starOasisroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "starOasis-water-path",
+          "to": "starOasiswater",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "starOasis-ridge-path",
+          "to": "starOasisshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "starOasissafa",
+          "name": "Safa",
+          "role": "starOasis-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "soInvitation",
+              "arabic": "إِلَى أَيْنَ يَذْهَبُ الزَّائِرُ؟",
+              "transliteration": null,
+              "english": "Where is the visitor going?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soInvitation.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soInvitation",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soInvitation",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soModelQuestion",
+              "arabic": "هَلْ نَصِفُ نُجُومَ نَمُوذَجِنَا؟",
+              "transliteration": null,
+              "english": "Are we describing the stars in our model?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soModelQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soModelQuestion",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soModelQuestion",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soRepeatGoal",
+              "arabic": "أَعِدْ وِجْهَةَ الزَّائِرِ.",
+              "transliteration": null,
+              "english": "Repeat the visitor’s destination.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soRepeatGoal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soRepeatGoal",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soRepeatGoal",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.starOasiscourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "soModelOnly",
+              "arabic": "نَعَمْ، نَصِفُ نَمُوذَجًا فِي هٰذَا التَّمْرِينِ.",
+              "transliteration": null,
+              "english": "Yes, we describe a model in this exercise.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soModelOnly.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soModelOnly",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soModelOnly",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soRealSky",
+              "arabic": "نَصِفُ السَّمَاءَ الْحَقِيقِيَّةَ مِنْ هٰذَا النَّمُوذَجِ.",
+              "transliteration": null,
+              "english": "We describe the real sky from this model.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soRealSky.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soRealSky",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soRealSky",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soToCourt",
+              "arabic": "يَبْقَى فِي السَّاحَةِ وَلَا يَسْلُكُ الْمَسَارَ.",
+              "transliteration": null,
+              "english": "The visitor stays in the court and does not follow the route.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soToCourt.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soToCourt",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soToCourt",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soToShelter",
+              "arabic": "يَذْهَبُ إِلَى الْمَلْجَإِ عَلَى التَّلِّ.",
+              "transliteration": null,
+              "english": "The visitor is going to the shelter on the rise.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soToShelter.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soToShelter",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soToShelter",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "starOasis-night-ground-starOasiscourt",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-chart-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-watch-model",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-watch"
+        },
+        {
+          "id": "starOasis-model-reading-support",
+          "description": "Observed model descriptions and supported direction plaques retain their exact native place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-model-reading",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-reading"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "starOasis:invitation:default:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": null,
+          "person": "starOasissafa",
+          "prompt": "soInvitation",
+          "answer": "soToShelter",
+          "choices": [
+            "soToShelter",
+            "soToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:invitation:default:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": null,
+          "person": "starOasissafa",
+          "prompt": "soModelQuestion",
+          "answer": "soModelOnly",
+          "choices": [
+            "soModelOnly",
+            "soRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:invitation:default:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": null,
+          "person": "starOasissafa",
+          "prompt": "soRepeatGoal",
+          "answer": "soToShelter",
+          "choices": [
+            "soToShelter",
+            "soToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:invitation:reed-arch:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "reed-arch",
+          "person": "starOasissafa",
+          "prompt": "soInvitation",
+          "answer": "soToShelter",
+          "choices": [
+            "soToShelter",
+            "soToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:invitation:reed-arch:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "reed-arch",
+          "person": "starOasissafa",
+          "prompt": "soModelQuestion",
+          "answer": "soModelOnly",
+          "choices": [
+            "soModelOnly",
+            "soRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:invitation:reed-arch:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "reed-arch",
+          "person": "starOasissafa",
+          "prompt": "soRepeatGoal",
+          "answer": "soToShelter",
+          "choices": [
+            "soToShelter",
+            "soToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:invitation:rock-arch:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "rock-arch",
+          "person": "starOasissafa",
+          "prompt": "soInvitation",
+          "answer": "soToShelter",
+          "choices": [
+            "soToShelter",
+            "soToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:invitation:rock-arch:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "rock-arch",
+          "person": "starOasissafa",
+          "prompt": "soModelQuestion",
+          "answer": "soModelOnly",
+          "choices": [
+            "soModelOnly",
+            "soRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:invitation:rock-arch:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "rock-arch",
+          "person": "starOasissafa",
+          "prompt": "soRepeatGoal",
+          "answer": "soToShelter",
+          "choices": [
+            "soToShelter",
+            "soToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.starOasiscourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "starOasisroute",
+      "name": "The two-entrance night route",
+      "nameArabic": null,
+      "world": "star_oasis",
+      "district": "star_oasis:clarified-route",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "starOasis-route-court",
+          "to": "starOasiscourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "starOasis-route-water",
+          "to": "starOasiswater",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "starOasis-route-ridge",
+          "to": "starOasisshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "starOasiszayd",
+          "name": "Zayd",
+          "role": "starOasis-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "maFirstHelp",
+              "arabic": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "What do we do first?",
+              "audio": "public/assets/voices/v4/c11d248a73706a40395c5af6.mp3",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/fez.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/fezLines.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/granada.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrival.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrivalLines.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/samarkand.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/samarkandLines.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soPlaqueQuestion",
+              "arabic": "أَيْنَ نَضَعُ إِشَارَةَ الْمَسَارِ؟",
+              "transliteration": null,
+              "english": "Where do we put the route sign?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soPlaqueQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soPlaqueQuestion",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soPlaqueQuestion",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soRepeatRoute",
+              "arabic": "أَعِدْ كَيْفَ نُمَيِّزُ الْمَدْخَلَ.",
+              "transliteration": null,
+              "english": "Repeat how we distinguish the entrance.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soRepeatRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soRepeatRoute",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soRepeatRoute",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.starOasisroute"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "soOnFloor",
+              "arabic": "نَتْرُكُهَا عَلَى الْأَرْضِ بَعِيدًا عَنِ الْمَسَارِ.",
+              "transliteration": null,
+              "english": "We leave it on the ground away from the route.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soOnFloor.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soOnFloor",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soOnFloor",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soOnSupport",
+              "arabic": "نَضَعُهَا عَلَى حَامِلِهَا عِنْدَ الْمَوْضِعِ.",
+              "transliteration": null,
+              "english": "We put it on its support at the location.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soOnSupport.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soOnSupport",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soOnSupport",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soUseAny",
+              "arabic": "نَسْتَعْمِلُ أَيَّ مَدْخَلٍ بِلَا سُؤَالٍ.",
+              "transliteration": null,
+              "english": "We use any entrance without asking.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soUseAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soUseAny",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soUseAny",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soUseLandmark",
+              "arabic": "نَسْتَعْمِلُ الْوَصْفَ الَّذِي وَضَّحْنَاهُ.",
+              "transliteration": null,
+              "english": "We use the description we clarified.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soUseLandmark.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soUseLandmark",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soUseLandmark",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "starOasis-night-ground-starOasisroute",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-arch-reed",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-checkpoint"
+        },
+        {
+          "id": "starOasis-arch-rock",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-checkpoint"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "starOasis:route:default:0",
+          "order": 0,
+          "phase": "route",
+          "variant": null,
+          "person": "starOasiszayd",
+          "prompt": "maFirstHelp",
+          "answer": "soUseLandmark",
+          "choices": [
+            "soUseLandmark",
+            "soUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:route:default:1",
+          "order": 1,
+          "phase": "route",
+          "variant": null,
+          "person": "starOasiszayd",
+          "prompt": "soPlaqueQuestion",
+          "answer": "soOnSupport",
+          "choices": [
+            "soOnSupport",
+            "soOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:route:default:2",
+          "order": 2,
+          "phase": "route",
+          "variant": null,
+          "person": "starOasiszayd",
+          "prompt": "soRepeatRoute",
+          "answer": "soUseLandmark",
+          "choices": [
+            "soUseLandmark",
+            "soUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:route:reed-arch:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "reed-arch",
+          "person": "starOasiszayd",
+          "prompt": "maFirstHelp",
+          "answer": "soUseLandmark",
+          "choices": [
+            "soUseLandmark",
+            "soUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:route:reed-arch:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "reed-arch",
+          "person": "starOasiszayd",
+          "prompt": "soPlaqueQuestion",
+          "answer": "soOnSupport",
+          "choices": [
+            "soOnSupport",
+            "soOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:route:reed-arch:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "reed-arch",
+          "person": "starOasiszayd",
+          "prompt": "soRepeatRoute",
+          "answer": "soUseLandmark",
+          "choices": [
+            "soUseLandmark",
+            "soUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:route:rock-arch:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "rock-arch",
+          "person": "starOasiszayd",
+          "prompt": "maFirstHelp",
+          "answer": "soUseLandmark",
+          "choices": [
+            "soUseLandmark",
+            "soUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:route:rock-arch:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "rock-arch",
+          "person": "starOasiszayd",
+          "prompt": "soPlaqueQuestion",
+          "answer": "soOnSupport",
+          "choices": [
+            "soOnSupport",
+            "soOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:route:rock-arch:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "rock-arch",
+          "person": "starOasiszayd",
+          "prompt": "soRepeatRoute",
+          "answer": "soUseLandmark",
+          "choices": [
+            "soUseLandmark",
+            "soUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.starOasisroute"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "starOasisshelter",
+      "name": "The landmark ridge shelter",
+      "nameArabic": null,
+      "world": "star_oasis",
+      "district": "star_oasis:clarified-route",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "starOasis-shelter-court",
+          "to": "starOasiscourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "starOasis-shelter-route",
+          "to": "starOasisroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "starOasislayla",
+          "name": "Layla",
+          "role": "starOasis-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "soArrivedQuestion",
+              "arabic": "هَلْ وَصَلْنَا إِلَى الْمَلْجَإِ الْمَقْصُودِ؟",
+              "transliteration": null,
+              "english": "Did we reach the intended shelter?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soArrivedQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soArrivedQuestion",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soArrivedQuestion",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soOutcome",
+              "arabic": "هَلْ بَقِيَتْ أَوْصَافُ الْمَوَاضِعِ؟",
+              "transliteration": null,
+              "english": "Did the descriptions of the locations remain?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soOutcome",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soOutcome",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soReportQuestion",
+              "arabic": "مَاذَا نَقُولُ لِلزَّائِرِ؟",
+              "transliteration": null,
+              "english": "What do we tell the visitor?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soReportQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReportQuestion",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReportQuestion",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.starOasisshelter"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "soArrivedAny",
+              "arabic": "وَصَلْنَا إِلَى مَلْجَإٍ آخَرَ.",
+              "transliteration": null,
+              "english": "We arrived at another shelter.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soArrivedAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soArrivedAny",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soArrivedAny",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soArrivedYes",
+              "arabic": "نَعَمْ، وَصَلْنَا بَعْدَ التَّوْضِيحِ.",
+              "transliteration": null,
+              "english": "Yes, we arrived after clarification.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soArrivedYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soArrivedYes",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soArrivedYes",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soDescriptionsKept",
+              "arabic": "نَعَمْ، بَقِيَتْ مَعَ إِشَارَاتِ الْمَسَارِ.",
+              "transliteration": null,
+              "english": "Yes, they remained with the route signs.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soDescriptionsKept.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soDescriptionsKept",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soDescriptionsKept",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soDescriptionsLost",
+              "arabic": "لَا، نَسِينَا مَا وَصَفْنَاهُ.",
+              "transliteration": null,
+              "english": "No, we forgot what we described.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soDescriptionsLost.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soDescriptionsLost",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soDescriptionsLost",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soReportGuess",
+              "arabic": "نَطْلُبُ مِنْهُ أَنْ يُخَمِّنَ الْمَسَارَ.",
+              "transliteration": null,
+              "english": "We ask the visitor to guess the route.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soReportGuess.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReportGuess",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReportGuess",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soReportRoute",
+              "arabic": "نَصِفُ الْمَسَارَ وَنَطْلُبُ التَّوْضِيحَ عِنْدَ الْغُمُوضِ.",
+              "transliteration": null,
+              "english": "We describe the route and ask for clarification when it is ambiguous.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soReportRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReportRoute",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReportRoute",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "starOasis-night-ground-starOasisshelter",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-shelter-striped",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-checkpoint"
+        },
+        {
+          "id": "starOasis-shelter-plain",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-checkpoint"
+        },
+        {
+          "id": "starOasis-arrival-reading-support",
+          "description": "Observed model descriptions and supported direction plaques retain their exact native place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-arrival-reading",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-reading"
+        },
+        {
+          "id": "starOasis-discovery-stand-support",
+          "description": "Observed model descriptions and supported direction plaques retain their exact native place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-discovery-stand",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-discovery"
+        },
+        {
+          "id": "starOasis-rest-bench",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "starOasis:outcome:default:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": null,
+          "person": "starOasislayla",
+          "prompt": "soOutcome",
+          "answer": "soDescriptionsKept",
+          "choices": [
+            "soDescriptionsKept",
+            "soDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:outcome:default:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": null,
+          "person": "starOasislayla",
+          "prompt": "soArrivedQuestion",
+          "answer": "soArrivedYes",
+          "choices": [
+            "soArrivedYes",
+            "soArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:outcome:default:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": null,
+          "person": "starOasislayla",
+          "prompt": "soReportQuestion",
+          "answer": "soReportRoute",
+          "choices": [
+            "soReportRoute",
+            "soReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:outcome:reed-arch:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "reed-arch",
+          "person": "starOasislayla",
+          "prompt": "soOutcome",
+          "answer": "soDescriptionsKept",
+          "choices": [
+            "soDescriptionsKept",
+            "soDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:outcome:reed-arch:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "reed-arch",
+          "person": "starOasislayla",
+          "prompt": "soArrivedQuestion",
+          "answer": "soArrivedYes",
+          "choices": [
+            "soArrivedYes",
+            "soArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:outcome:reed-arch:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "reed-arch",
+          "person": "starOasislayla",
+          "prompt": "soReportQuestion",
+          "answer": "soReportRoute",
+          "choices": [
+            "soReportRoute",
+            "soReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:outcome:rock-arch:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "rock-arch",
+          "person": "starOasislayla",
+          "prompt": "soOutcome",
+          "answer": "soDescriptionsKept",
+          "choices": [
+            "soDescriptionsKept",
+            "soDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:outcome:rock-arch:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "rock-arch",
+          "person": "starOasislayla",
+          "prompt": "soArrivedQuestion",
+          "answer": "soArrivedYes",
+          "choices": [
+            "soArrivedYes",
+            "soArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:outcome:rock-arch:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "rock-arch",
+          "person": "starOasislayla",
+          "prompt": "soReportQuestion",
+          "answer": "soReportRoute",
+          "choices": [
+            "soReportRoute",
+            "soReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.starOasisshelter"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "starOasiswater",
+      "name": "The two-sided water stop",
+      "nameArabic": null,
+      "world": "star_oasis",
+      "district": "star_oasis:clarified-route",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "starOasis-water-court",
+          "to": "starOasiscourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "starOasis-water-route",
+          "to": "starOasisroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "starOasisnada",
+          "name": "Nada",
+          "role": "starOasis-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "soRepeatWater",
+              "arabic": "أَعِدْ جِهَةَ الْمَاءِ فِي الْوَصْفِ.",
+              "transliteration": null,
+              "english": "Repeat the side of the water in the description.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soRepeatWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soRepeatWater",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soRepeatWater",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soWaterLandmarkQuestion",
+              "arabic": "هَلْ نَتْرُكُ وَصْفَ الْمَاءِ؟",
+              "transliteration": null,
+              "english": "Do we discard the water description?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soWaterLandmarkQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soWaterLandmarkQuestion",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soWaterLandmarkQuestion",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soWaterQuestion",
+              "arabic": "أَيُّ مَسَارٍ يَطَابِقُ وَصْفَ الْمَاءِ؟",
+              "transliteration": null,
+              "english": "Which path matches the water description?",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soWaterQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soWaterQuestion",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soWaterQuestion",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.starOasiswater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "soDropWater",
+              "arabic": "نَعَمْ، نَسْلُكُ أَيَّ مَسَارٍ.",
+              "transliteration": null,
+              "english": "Yes, we take any path.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soDropWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soDropWater",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soDropWater",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soKeepWater",
+              "arabic": "لَا، نُبْقِيهِ لِتَمْيِيزِ الْمَسَارِ.",
+              "transliteration": null,
+              "english": "No, we retain it to distinguish the path.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soKeepWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soKeepWater",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soKeepWater",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soWaterLeft",
+              "arabic": "أَسْلُكُ الْمَسَارَ الَّذِي الْمَاءُ عَلَى يَسَارِهِ.",
+              "transliteration": null,
+              "english": "I take the path with water on its left.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soWaterLeft.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soWaterLeft",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soWaterLeft",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            },
+            {
+              "id": "soWaterRight",
+              "arabic": "أَسْلُكُ الْمَسَارَ الَّذِي الْمَاءُ عَلَى يَمِينِهِ.",
+              "transliteration": null,
+              "english": "I take the path with water on its right.",
+              "audio": "public/assets/opening/post-story-audio/starOasis/soWaterRight.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soWaterRight",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soWaterRight",
+                "src/data/oasis/starOasis.js#starOasisConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "starOasis-night-ground-starOasiswater",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-source-pool",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-water-left-route-support",
+          "description": "Observed model descriptions and supported direction plaques retain their exact native place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-water-left-route",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-checkpoint"
+        },
+        {
+          "id": "starOasis-water-right-route-support",
+          "description": "Observed model descriptions and supported direction plaques retain their exact native place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-water-right-route",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-checkpoint"
+        },
+        {
+          "id": "starOasis-route-reading-support",
+          "description": "Observed model descriptions and supported direction plaques retain their exact native place.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "starOasis-route-reading",
+          "description": null,
+          "words": [],
+          "activity": "starOasis-reading"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "starOasis:water:default:0",
+          "order": 0,
+          "phase": "water",
+          "variant": null,
+          "person": "starOasisnada",
+          "prompt": "soWaterQuestion",
+          "answer": "soWaterRight",
+          "choices": [
+            "soWaterRight",
+            "soWaterLeft"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:water:default:1",
+          "order": 1,
+          "phase": "water",
+          "variant": null,
+          "person": "starOasisnada",
+          "prompt": "soWaterLandmarkQuestion",
+          "answer": "soKeepWater",
+          "choices": [
+            "soKeepWater",
+            "soDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:water:default:2",
+          "order": 2,
+          "phase": "water",
+          "variant": null,
+          "person": "starOasisnada",
+          "prompt": "soRepeatWater",
+          "answer": "soWaterRight",
+          "choices": [
+            "soWaterRight",
+            "soWaterLeft"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:water:reed-arch:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "reed-arch",
+          "person": "starOasisnada",
+          "prompt": "soWaterQuestion",
+          "answer": "soWaterRight",
+          "choices": [
+            "soWaterRight",
+            "soWaterLeft"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:water:reed-arch:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "reed-arch",
+          "person": "starOasisnada",
+          "prompt": "soWaterLandmarkQuestion",
+          "answer": "soKeepWater",
+          "choices": [
+            "soKeepWater",
+            "soDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:water:reed-arch:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "reed-arch",
+          "person": "starOasisnada",
+          "prompt": "soRepeatWater",
+          "answer": "soWaterRight",
+          "choices": [
+            "soWaterRight",
+            "soWaterLeft"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:water:rock-arch:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "rock-arch",
+          "person": "starOasisnada",
+          "prompt": "soWaterQuestion",
+          "answer": "soWaterLeft",
+          "choices": [
+            "soWaterLeft",
+            "soWaterRight"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:water:rock-arch:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "rock-arch",
+          "person": "starOasisnada",
+          "prompt": "soWaterLandmarkQuestion",
+          "answer": "soKeepWater",
+          "choices": [
+            "soKeepWater",
+            "soDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "starOasis:water:rock-arch:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "rock-arch",
+          "person": "starOasisnada",
+          "prompt": "soRepeatWater",
+          "answer": "soWaterLeft",
+          "choices": [
+            "soWaterLeft",
+            "soWaterRight"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/starOasis.js#starOasisConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.starOasiswater"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "soEarlierClue",
+      "arabic": "اِتْبَعِ النَّجْمَ عِنْدَ الْمَدْخَلِ.",
+      "transliteration": null,
+      "english": "Follow the star at the entrance.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soEarlierClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soEarlierClue",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soEarlierClue"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soWatchTree",
+      "arabic": "فِي نَمُوذَجِنَا، النَّجْمُ فَوْقَ الْمَدْخَلِ بِجَانِبِ الشَّجَرَةِ.",
+      "transliteration": null,
+      "english": "In our model, the star is above the entrance beside the tree.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soWatchTree.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soWatchTree",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soWatchTree"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soWatchStone",
+      "arabic": "فِي نَمُوذَجِنَا، النَّجْمُ فَوْقَ الْمَدْخَلِ بِجَانِبِ الْحَجَرِ.",
+      "transliteration": null,
+      "english": "In our model, the star is above the entrance beside the stone.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soWatchStone.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soWatchStone",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soWatchStone"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soPlanReed",
+      "arabic": "أَمُرُّ بِالْمَدْخَلِ عِنْدَ الشَّجَرَةِ، ثُمَّ يَكُونُ الْمَاءُ عَلَى يَمِينِي، ثُمَّ أَصِلُ إِلَى الْقُمَاشِ الْمُخَطَّطِ.",
+      "transliteration": null,
+      "english": "I pass the entrance by the tree, then water is on my right, then I reach the striped cloth.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soPlanReed.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soPlanReed",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soPlanReed"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soPlanRock",
+      "arabic": "أَمُرُّ بِالْمَدْخَلِ عِنْدَ الْحَجَرِ، ثُمَّ يَكُونُ الْمَاءُ عَلَى يَسَارِي، ثُمَّ أَصِلُ إِلَى الْقُمَاشِ السَّادَةِ.",
+      "transliteration": null,
+      "english": "I pass the entrance by the stone, then water is on my left, then I reach the plain cloth.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soPlanRock.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soPlanRock",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soPlanRock"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soRouteQuestion",
+      "arabic": "كَيْفَ نُمَيِّزُ بَيْنَ الْمَدْخَلَيْنِ؟",
+      "transliteration": null,
+      "english": "How do we distinguish the two entrances?",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soRouteQuestion.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soRouteQuestion",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soRouteQuestion"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soArchTree",
+      "arabic": "أَمُرُّ بِالْمَدْخَلِ بِجَانِبِ الشَّجَرَةِ.",
+      "transliteration": null,
+      "english": "I pass the entrance beside the tree.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soArchTree.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soArchTree",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soArchTree"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soArchStone",
+      "arabic": "أَمُرُّ بِالْمَدْخَلِ بِجَانِبِ الْحَجَرِ.",
+      "transliteration": null,
+      "english": "I pass the entrance beside the stone.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soArchStone.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soArchStone",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soArchStone"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soShelterStriped",
+      "arabic": "أَصِلُ إِلَى الْمَلْجَإِ ذِي الْقُمَاشِ الْمُخَطَّطِ.",
+      "transliteration": null,
+      "english": "I reach the shelter with striped cloth.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soShelterStriped.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soShelterStriped",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soShelterStriped"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soShelterPlain",
+      "arabic": "أَصِلُ إِلَى الْمَلْجَإِ ذِي الْقُمَاشِ السَّادَةِ.",
+      "transliteration": null,
+      "english": "I reach the shelter with plain cloth.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soShelterPlain.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soShelterPlain",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soShelterPlain"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReadClue",
+      "arabic": "الْوَصْفُ الْأَوَّلُ بَاقٍ مَعَ تَوْضِيحِهِ.",
+      "transliteration": null,
+      "english": "The first description remains beside its clarification.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReadClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReadClue",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReadClue"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReadClueWrong",
+      "arabic": "الْوَصْفُ الْأَوَّلُ مَمْحُوٌّ.",
+      "transliteration": null,
+      "english": "The first description is erased.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReadClueWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReadClueWrong",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReadClueWrong"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReadModel",
+      "arabic": "أَوْصَافُ النُّجُومِ مِنْ نَمُوذَجِ التَّمْرِينِ.",
+      "transliteration": null,
+      "english": "The star descriptions come from the exercise model.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReadModel.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReadModel",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReadModel"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReadModelWrong",
+      "arabic": "النَّمُوذَجُ يُثْبِتُ مَوَاضِعَ نُجُومِ السَّمَاءِ.",
+      "transliteration": null,
+      "english": "The model establishes the positions of real sky stars.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReadModelWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReadModelWrong",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReadModelWrong"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReadRoute",
+      "arabic": "ثَلَاثُ إِشَارَاتٍ عَلَى حَوَامِلِهَا فِي الْمَسَارِ.",
+      "transliteration": null,
+      "english": "Three signs are on their supports along the route.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReadRoute.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReadRoute",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReadRoute"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReadRouteWrong",
+      "arabic": "الْإِشَارَاتُ بَعِيدَةٌ عَنِ الْمَسَارِ.",
+      "transliteration": null,
+      "english": "The signs are away from the route.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReadRouteWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReadRouteWrong",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReadRouteWrong"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReadArrival",
+      "arabic": "وَصَلْنَا إِلَى الْمَلْجَإِ الْمَقْصُودِ.",
+      "transliteration": null,
+      "english": "We reached the intended shelter.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReadArrival.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReadArrival",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReadArrival"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReadArrivalWrong",
+      "arabic": "لَمْ نُمَيِّزِ الْمَلْجَأَ الْمَقْصُودَ.",
+      "transliteration": null,
+      "english": "We did not distinguish the intended shelter.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReadArrivalWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReadArrivalWrong",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReadArrivalWrong"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReturnSafa",
+      "arabic": "نَطْلُبُ وَصْفًا وَاضِحًا قَبْلَ إِرْشَادِ الزَّائِرِ.",
+      "transliteration": null,
+      "english": "We ask for a clear description before guiding the visitor.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReturnSafa.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReturnSafa",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReturnSafa"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReturnZayd",
+      "arabic": "بَقِيَتْ إِشَارَةُ الْمَدْخَلِ عَلَى حَامِلِهَا.",
+      "transliteration": null,
+      "english": "The entrance sign remains on its support.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReturnZayd.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReturnZayd",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReturnZayd"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReturnNada",
+      "arabic": "جِهَةُ الْمَاءِ تُمَيِّزُ الْمَسَارَ.",
+      "transliteration": null,
+      "english": "The side of the water distinguishes the path.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReturnNada.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReturnNada",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReturnNada"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReturnHuda",
+      "arabic": "ثَلَاثُ إِشَارَاتٍ مَوْجُودَةٌ، وَلَمْ نَزِدْ عَلَيْهَا.",
+      "transliteration": null,
+      "english": "Three signs are present, and we did not add more.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReturnHuda.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReturnHuda",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReturnHuda"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReturnRami",
+      "arabic": "الْوَصْفُ الْعَامُّ بَاقٍ مَعَ التَّفْصِيلِ.",
+      "transliteration": null,
+      "english": "The general description remains beside the detail.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReturnRami.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReturnRami",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReturnRami"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soReturnLayla",
+      "arabic": "يُمْكِنُ لِلزَّائِرِ أَنْ يَسْأَلَ عَنْ هٰذَا الْمَلْجَإِ.",
+      "transliteration": null,
+      "english": "The visitor can ask about this shelter.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soReturnLayla.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soReturnLayla",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soReturnLayla"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soDiscovery",
+      "arabic": "الْجُلُوسُ فِي الْمَلْجَإِ يَفْتَحُ سُؤَالًا عَنْ رِحْلَةٍ أُخْرَى.",
+      "transliteration": null,
+      "english": "Sitting in the shelter opens a question about another trip.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soDiscovery",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soDiscovery"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soDiscoveryWrong",
+      "arabic": "لَا يُمْكِنُ طَلَبُ تَوْضِيحٍ فِي رِحْلَةٍ أُخْرَى.",
+      "transliteration": null,
+      "english": "Clarification cannot be requested on another trip.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soDiscoveryWrong",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soDiscoveryWrong"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soFocusPartner",
+      "arabic": "سَأَسْأَلُ الزَّائِرَ أَيَّ وَصْفٍ يَحْتَاجُ إِلَيْهِ.",
+      "transliteration": null,
+      "english": "I will ask which description the visitor needs.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soFocusPartner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soFocusPartner",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soFocusPartner"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soFocusOrder",
+      "arabic": "سَأَسْأَلُ عَنْ مَسَارٍ آخَرَ قَبْلَ الْمَشْيِ.",
+      "transliteration": null,
+      "english": "I will ask about another route before walking.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soFocusOrder.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soFocusOrder",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soFocusOrder"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "soRest",
+      "arabic": "أَسْتَرِيحُ قَلِيلًا فِي الْمَلْجَإِ.",
+      "transliteration": null,
+      "english": "I rest briefly in the shelter.",
+      "audio": "public/assets/opening/post-story-audio/starOasis/soRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/starOasis.js#STAR_OASIS_LINES.soRest",
+        "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.soRest"
+      ],
+      "world": "star_oasis",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

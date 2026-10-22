@@ -11,6 +11,6 @@ export async function palacePlayerTargetEvidence(){const compiled=palacePlayerCo
    }
   }
  }
- const receipt={privateOnly:true,sourceFixturesOnly:true,states:states.length,targets:targets.length,uniqueTargets:new Set(targets.map(t=>t.map+':'+t.physical)).size,oldMapsPreserved:compiled.oldMaps,oldCastPreserved:compiled.oldCast,targetsActualPlayed:0,targets,actualNormalJourneys:0,actualPublicJourneys:0};await fs.mkdir('.local/palacePlayerIntegration',{recursive:true});await fs.writeFile('.local/palacePlayerIntegration/target-evidence.json',JSON.stringify(receipt,null,2)+'\n');return receipt;
+ const receipt={privateOnly:true,sourceFixturesOnly:true,states:states.length,targetCount:targets.length,uniqueTargets:new Set(targets.map(t=>t.map+':'+t.physical)).size,oldMapsPreserved:compiled.oldMaps,oldCastPreserved:compiled.oldCast,targetsActualPlayed:0,targets,actualNormalJourneys:0,actualPublicJourneys:0};await fs.mkdir('.local/palacePlayerIntegration',{recursive:true});await fs.writeFile('.local/palacePlayerIntegration/target-evidence.json',JSON.stringify(receipt,null,2)+'\n');return receipt;
 }
 if(process.argv[1]?.endsWith('/palacePlayerIntegrationTargets.mjs')){const r=await palacePlayerTargetEvidence();console.log(JSON.stringify({...r,targets:undefined}));}

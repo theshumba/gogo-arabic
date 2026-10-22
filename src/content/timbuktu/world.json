@@ -1,0 +1,2129 @@
+{
+  "schemaVersion": 1,
+  "id": "timbuktu",
+  "name": "Timbuktu",
+  "order": 10,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "timbuktubookstore",
+      "name": "The attributed-account store",
+      "nameArabic": null,
+      "world": "timbuktu",
+      "district": "timbuktu:study-circle",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "timbuktu-store-out",
+          "to": "timbuktucourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "timbuktusalim",
+          "name": "Salim",
+          "role": "timbuktu-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "tiBoth",
+              "arabic": "أَيَّ الْحِسَابَيْنِ نَفْحَصُ؟",
+              "transliteration": null,
+              "english": "Which of the two accounts do we examine?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiBoth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiBoth",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiBoth",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiCompare",
+              "arabic": "هَلْ تَكْفِي رِوَايَةٌ وَاحِدَةٌ لِلْمُقَارَنَةِ؟",
+              "transliteration": null,
+              "english": "Is one narration enough for the comparison?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiCompare.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiCompare",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiCompare",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiSource",
+              "arabic": "هَلْ نَسَبَ الرَّاوِي قَوْلَهُ إِلَى صَاحِبِهِ؟",
+              "transliteration": null,
+              "english": "Did the narrator attribute the statement to its owner?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiSource.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiSource",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiSource",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.timbuktubookstore"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "tiAsk",
+              "arabic": "نَسْأَلُ عَنْ صَاحِبِ الْقَوْلِ أَوَّلًا.",
+              "transliteration": null,
+              "english": "We ask about the owner of the statement first.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiAsk.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiAsk",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiAsk",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiCheckBoth",
+              "arabic": "نَفْحَصُ الْحِسَابَيْنِ كِلَيْهِمَا.",
+              "transliteration": null,
+              "english": "We examine both accounts.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiCheckBoth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiCheckBoth",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiCheckBoth",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiCheckOne",
+              "arabic": "نَفْحَصُ الْحِسَابَ الْأَوَّلَ فَقَطْ.",
+              "transliteration": null,
+              "english": "We examine only the first account.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiCheckOne.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiCheckOne",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiCheckOne",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiGuess",
+              "arabic": "نَخْتَارُ صَاحِبًا بِغَيْرِ سُؤَالٍ.",
+              "transliteration": null,
+              "english": "We choose an owner without asking.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiGuess.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiGuess",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiGuess",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiOne",
+              "arabic": "نَسْتَمِعُ إِلَى رِوَايَةٍ وَاحِدَةٍ فَقَطْ.",
+              "transliteration": null,
+              "english": "We listen to only one narration.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiOne.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiOne",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiOne",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiTwo",
+              "arabic": "نُقَارِنُ رِوَايَتَيْنِ مُسْتَقِلَّتَيْنِ.",
+              "transliteration": null,
+              "english": "We compare two independent narrations.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiTwo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiTwo",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiTwo",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "timbuktu-store-account-support",
+          "description": "The exercise folio and records remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-store-account",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-inspect"
+        },
+        {
+          "id": "timbuktu-earlier-reading-support",
+          "description": "The exercise folio and records remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-earlier-reading",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-look"
+        },
+        {
+          "id": "timbuktu-store-shelves-a",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-store-shelves-b",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-store-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "timbuktu:compare:changed-witness:0",
+          "order": 0,
+          "phase": "compare",
+          "variant": "changed-witness",
+          "person": "timbuktusalim",
+          "prompt": "tiCompare",
+          "answer": "tiTwo",
+          "choices": [
+            "tiTwo",
+            "tiOne"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#compare",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:compare:changed-witness:1",
+          "order": 1,
+          "phase": "compare",
+          "variant": "changed-witness",
+          "person": "timbuktusalim",
+          "prompt": "tiSource",
+          "answer": "tiAsk",
+          "choices": [
+            "tiAsk",
+            "tiGuess"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#compare",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:compare:changed-witness:2",
+          "order": 2,
+          "phase": "compare",
+          "variant": "changed-witness",
+          "person": "timbuktusalim",
+          "prompt": "tiBoth",
+          "answer": "tiCheckBoth",
+          "choices": [
+            "tiCheckBoth",
+            "tiCheckOne"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#compare",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:compare:changed-place:0",
+          "order": 0,
+          "phase": "compare",
+          "variant": "changed-place",
+          "person": "timbuktusalim",
+          "prompt": "tiCompare",
+          "answer": "tiTwo",
+          "choices": [
+            "tiTwo",
+            "tiOne"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#compare",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:compare:changed-place:1",
+          "order": 1,
+          "phase": "compare",
+          "variant": "changed-place",
+          "person": "timbuktusalim",
+          "prompt": "tiSource",
+          "answer": "tiAsk",
+          "choices": [
+            "tiAsk",
+            "tiGuess"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#compare",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:compare:changed-place:2",
+          "order": 2,
+          "phase": "compare",
+          "variant": "changed-place",
+          "person": "timbuktusalim",
+          "prompt": "tiBoth",
+          "answer": "tiCheckBoth",
+          "choices": [
+            "tiCheckBoth",
+            "tiCheckOne"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#compare",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.timbuktubookstore"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "timbuktucopyroom",
+      "name": "The supported study-copy room",
+      "nameArabic": null,
+      "world": "timbuktu",
+      "district": "timbuktu:study-circle",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "timbuktu-copy-out",
+          "to": "timbuktucourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "timbuktuamin",
+          "name": "Amin",
+          "role": "timbuktu-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "tiOwner",
+              "arabic": "مَنْ صَاحِبُ هَذِهِ النُّسْخَةِ التَّدْرِيبِيَّةِ؟",
+              "transliteration": null,
+              "english": "Who owns this exercise copy?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiOwner.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiOwner",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiOwner",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiStop",
+              "arabic": "مَاذَا نَفْعَلُ إِذَا احْتَجْنَا إِلَى وَقْفَةٍ؟",
+              "transliteration": null,
+              "english": "What do we do if we need a stop?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiStop.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiStop",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiStop",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiUse",
+              "arabic": "أَيْنَ نَسْتَعْمِلُ النُّسْخَةَ؟",
+              "transliteration": null,
+              "english": "Where do we use the copy?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiUse.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiUse",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiUse",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.timbuktucopyroom"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "tiClose",
+              "arabic": "نُغْلِقُ النُّسْخَةَ وَنُبْقِيهَا عَلَى الْمِسْنَدِ.",
+              "transliteration": null,
+              "english": "We close the copy and keep it on the support.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiClose.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiClose",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiClose",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiFloor",
+              "arabic": "نَضَعُهَا عَلَى الْأَرْضِ.",
+              "transliteration": null,
+              "english": "We put it on the ground.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiFloor.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiFloor",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiFloor",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiMine",
+              "arabic": "النُّسْخَةُ لِي.",
+              "transliteration": null,
+              "english": "The copy belongs to me.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiMine.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiMine",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiMine",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiShared",
+              "arabic": "النُّسْخَةُ لِبَيْتِ الْقِرَاءَةِ.",
+              "transliteration": null,
+              "english": "The copy belongs to the reading house.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiShared.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiShared",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiShared",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiStand",
+              "arabic": "نَسْتَعْمِلُهَا عَلَى هَذَا الْمِسْنَدِ.",
+              "transliteration": null,
+              "english": "We use it on this support.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiStand.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiStand",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiStand",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiTake",
+              "arabic": "نَأْخُذُ النُّسْخَةَ إِلَى الْخَارِجِ.",
+              "transliteration": null,
+              "english": "We take the copy outside.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiTake.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiTake",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiTake",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "timbuktu-folio-support",
+          "description": "The exercise folio and records remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-folio",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-reading"
+        },
+        {
+          "id": "timbuktu-copy-cabinet",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-copy-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "timbuktu:folio:changed-witness:0",
+          "order": 0,
+          "phase": "folio",
+          "variant": "changed-witness",
+          "person": "timbuktuamin",
+          "prompt": "tiOwner",
+          "answer": "tiShared",
+          "choices": [
+            "tiShared",
+            "tiMine"
+          ],
+          "after": "compare",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#folio",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:folio:changed-witness:1",
+          "order": 1,
+          "phase": "folio",
+          "variant": "changed-witness",
+          "person": "timbuktuamin",
+          "prompt": "tiUse",
+          "answer": "tiStand",
+          "choices": [
+            "tiStand",
+            "tiFloor"
+          ],
+          "after": "compare",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#folio",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:folio:changed-witness:2",
+          "order": 2,
+          "phase": "folio",
+          "variant": "changed-witness",
+          "person": "timbuktuamin",
+          "prompt": "tiStop",
+          "answer": "tiClose",
+          "choices": [
+            "tiClose",
+            "tiTake"
+          ],
+          "after": "compare",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#folio",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:folio:changed-place:0",
+          "order": 0,
+          "phase": "folio",
+          "variant": "changed-place",
+          "person": "timbuktuamin",
+          "prompt": "tiOwner",
+          "answer": "tiShared",
+          "choices": [
+            "tiShared",
+            "tiMine"
+          ],
+          "after": "compare",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#folio",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:folio:changed-place:1",
+          "order": 1,
+          "phase": "folio",
+          "variant": "changed-place",
+          "person": "timbuktuamin",
+          "prompt": "tiUse",
+          "answer": "tiStand",
+          "choices": [
+            "tiStand",
+            "tiFloor"
+          ],
+          "after": "compare",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#folio",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:folio:changed-place:2",
+          "order": 2,
+          "phase": "folio",
+          "variant": "changed-place",
+          "person": "timbuktuamin",
+          "prompt": "tiStop",
+          "answer": "tiClose",
+          "choices": [
+            "tiClose",
+            "tiTake"
+          ],
+          "after": "compare",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#folio",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.timbuktucopyroom"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "timbuktucourt",
+      "name": "The invitation court",
+      "nameArabic": null,
+      "world": "timbuktu",
+      "district": "timbuktu:study-circle",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "timbuktu-copy-front:door:12",
+          "to": "timbuktucopyroom",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "timbuktu-store-front:door:34",
+          "to": "timbuktubookstore",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "timbuktu-lodge-front:door:12",
+          "to": "timbuktulodge",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "timbuktu-reading-front:door:34",
+          "to": "timbuktureadinghouse",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "timbuktunura",
+          "name": "Nura",
+          "role": "timbuktu-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "tiAgainSeats",
+              "arabic": "أَعِدْ خُطَّةَ الْمَقَاعِدِ مِنْ فَضْلِكَ.",
+              "transliteration": null,
+              "english": "Repeat the seating plan, please.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiAgainSeats.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiAgainSeats",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiAgainSeats",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiInvite",
+              "arabic": "هَلْ تُرِيدُ مُنَاقَشَةَ الرِّوَايَةِ مَعَنَا؟",
+              "transliteration": null,
+              "english": "Would you like to discuss the narration with us?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiInvite.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiInvite",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiInvite",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiSeats",
+              "arabic": "كَمْ مَقْعَدًا نَحْجِزُ لِلْمَجْلِسِ؟",
+              "transliteration": null,
+              "english": "How many seats do we reserve for the sitting?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiSeats.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiSeats",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiSeats",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.timbuktucourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "tiFour",
+              "arabic": "نَحْجِزُ أَرْبَعَةَ مَقَاعِدَ.",
+              "transliteration": null,
+              "english": "We reserve four seats.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiFour.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiFour",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiFour",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiLeave",
+              "arabic": "سَأَذْهَبُ قَبْلَ الْمُنَاقَشَةِ.",
+              "transliteration": null,
+              "english": "I will leave before the discussion.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiLeave.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiLeave",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiLeave",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiThree",
+              "arabic": "نَحْجِزُ ثَلَاثَةَ مَقَاعِدَ فَقَطْ.",
+              "transliteration": null,
+              "english": "We reserve only three seats.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiThree.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiThree",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiThree",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiYesDiscuss",
+              "arabic": "أُرِيدُ الْمُنَاقَشَةَ، وَسَأَسْتَمِعُ أَوَّلًا.",
+              "transliteration": null,
+              "english": "I want to discuss it, and I will listen first.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiYesDiscuss.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiYesDiscuss",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiYesDiscuss",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "timbuktu-copy-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-store-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-lodge-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-reading-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-seat-account-support",
+          "description": "The exercise folio and records remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-seat-account",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-reading"
+        },
+        {
+          "id": "timbuktu-reservation",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-reserve"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "timbuktu:invitation:changed-witness:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "changed-witness",
+          "person": "timbuktunura",
+          "prompt": "tiInvite",
+          "answer": "tiYesDiscuss",
+          "choices": [
+            "tiYesDiscuss",
+            "tiLeave"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:invitation:changed-witness:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "changed-witness",
+          "person": "timbuktunura",
+          "prompt": "tiSeats",
+          "answer": "tiThree",
+          "choices": [
+            "tiThree",
+            "tiFour"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:invitation:changed-witness:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "changed-witness",
+          "person": "timbuktunura",
+          "prompt": "tiAgainSeats",
+          "answer": "tiThree",
+          "choices": [
+            "tiThree",
+            "tiFour"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:invitation:changed-place:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "changed-place",
+          "person": "timbuktunura",
+          "prompt": "tiInvite",
+          "answer": "tiYesDiscuss",
+          "choices": [
+            "tiYesDiscuss",
+            "tiLeave"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:invitation:changed-place:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "changed-place",
+          "person": "timbuktunura",
+          "prompt": "tiSeats",
+          "answer": "tiThree",
+          "choices": [
+            "tiThree",
+            "tiFour"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:invitation:changed-place:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "changed-place",
+          "person": "timbuktunura",
+          "prompt": "tiAgainSeats",
+          "answer": "tiThree",
+          "choices": [
+            "tiThree",
+            "tiFour"
+          ],
+          "after": "reserve",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#invitation",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.timbuktucourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "timbuktulodge",
+      "name": "The guest’s quiet account room",
+      "nameArabic": null,
+      "world": "timbuktu",
+      "district": "timbuktu:study-circle",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "timbuktu-lodge-out",
+          "to": "timbuktucourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "timbuktubasira",
+          "name": "Basira",
+          "role": "timbuktu-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.timbuktulodge"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "timbuktu-guest-account-support",
+          "description": "The exercise folio and records remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-guest-account",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-inspect"
+        },
+        {
+          "id": "timbuktu-guest-rest-support",
+          "description": "The exercise folio and records remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-guest-rest",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-look"
+        },
+        {
+          "id": "timbuktu-guest-shelf",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-lodge-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.timbuktulodge"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "timbuktureadinghouse",
+      "name": "The three-turn reading house",
+      "nameArabic": null,
+      "world": "timbuktu",
+      "district": "timbuktu:study-circle",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "timbuktu-reading-out",
+          "to": "timbuktucourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "timbuktusafa",
+          "name": "Safa",
+          "role": "timbuktu-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "tiKeep",
+              "arabic": "مَاذَا نُبْقِي بَعْدَ التَّصْحِيحِ؟",
+              "transliteration": null,
+              "english": "What do we keep after the correction?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiKeep.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiKeep",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiKeep",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiRepeatWhere",
+              "arabic": "أَعِدْ مَكَانَ سَمَاعِ الرِّوَايَةِ.",
+              "transliteration": null,
+              "english": "Repeat the place where the narration was heard.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiRepeatWhere.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiRepeatWhere",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiRepeatWhere",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiRepeatWho",
+              "arabic": "أَعِدْ اسْمَ مَنْ سَمِعَ الرِّوَايَةَ أَوَّلًا.",
+              "transliteration": null,
+              "english": "Repeat the name of the person who heard the narration first.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiRepeatWho.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiRepeatWho",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiRepeatWho",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiWhereChanged",
+              "arabic": "أَيْنَ سَمِعَتْ صَفَا الرِّوَايَةَ؟",
+              "transliteration": null,
+              "english": "Where did Safa hear the narration?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiWhereChanged.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiWhereChanged",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiWhereChanged",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiWhoChanged",
+              "arabic": "مَنْ سَمِعَ الرِّوَايَةَ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "Who heard the narration first?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiWhoChanged.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiWhoChanged",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiWhoChanged",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.timbuktureadinghouse"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "timbuktuidris",
+          "name": "Idris",
+          "role": "timbuktu-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "tiFirst",
+              "arabic": "مَنْ يَسْتَعْمِلُ الْمَقْعَدَ الْأَوَّلَ؟",
+              "transliteration": null,
+              "english": "Who uses the first seat?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiFirst",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiFirst",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiSecond",
+              "arabic": "مَاذَا نَفْعَلُ بَعْدَ الرِّوَايَةِ؟",
+              "transliteration": null,
+              "english": "What do we do after the narration?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiSecond.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiSecond",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiSecond",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiThird",
+              "arabic": "كَيْفَ نُنْهِي الْمَجْلِسَ؟",
+              "transliteration": null,
+              "english": "How do we end the sitting?",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiThird.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiThird",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiThird",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.timbuktureadinghouse"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "tiAccount",
+              "arabic": "نَذْكُرُ صَاحِبَ الْقَوْلِ وَنُبْقِي التَّصْحِيحَ.",
+              "transliteration": null,
+              "english": "We name the owner of the statement and keep the correction.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiAccount.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiAccount",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiAccount",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiErase",
+              "arabic": "نَمْحُو الْقَوْلَ الْقَدِيمَ.",
+              "transliteration": null,
+              "english": "We erase the old statement.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiErase.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiErase",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiErase",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiEveryone",
+              "arabic": "يَتَكَلَّمُ الْجَمِيعُ مَعًا.",
+              "transliteration": null,
+              "english": "Everyone speaks at once.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiEveryone.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiEveryone",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiEveryone",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiHouse",
+              "arabic": "سَمِعَتْهَا فِي بَيْتِ الْقِرَاءَةِ.",
+              "transliteration": null,
+              "english": "She heard it in the reading house.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiHouse.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiHouse",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiHouse",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiIdris",
+              "arabic": "سَمِعَهَا إِدْرِيسُ أَوَّلًا.",
+              "transliteration": null,
+              "english": "Idris heard it first.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiIdris.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiIdris",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiIdris",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiKeepBoth",
+              "arabic": "نُبْقِي الْقَوْلَ الْقَدِيمَ مَعَ التَّصْحِيحِ.",
+              "transliteration": null,
+              "english": "We keep the old statement with the correction.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiKeepBoth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiKeepBoth",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiKeepBoth",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiLodge",
+              "arabic": "سَمِعَتْهَا فِي بَيْتِ الضِّيَافَةِ.",
+              "transliteration": null,
+              "english": "She heard it in the guest house.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiLodge.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiLodge",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiLodge",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiNarrator",
+              "arabic": "يَسْتَعْمِلُهُ الرَّاوِي، وَنَسْتَمِعُ إِلَيْهِ.",
+              "transliteration": null,
+              "english": "The narrator uses it, and we listen to him.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiNarrator.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiNarrator",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiNarrator",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiNoOwner",
+              "arabic": "نَرْوِي الْقَوْلَ بِغَيْرِ اسْمِ صَاحِبِهِ.",
+              "transliteration": null,
+              "english": "We narrate the statement without its owner’s name.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiNoOwner.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiNoOwner",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiNoOwner",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiNoQuestions",
+              "arabic": "لَا نَسْأَلُ أَيَّ سُؤَالٍ.",
+              "transliteration": null,
+              "english": "We ask no question.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiNoQuestions.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiNoQuestions",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiNoQuestions",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiPauseAsk",
+              "arabic": "نَتَوَقَّفُ، ثُمَّ نَسْأَلُ لِلتَّوْضِيحِ.",
+              "transliteration": null,
+              "english": "We stop, then ask for clarification.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiPauseAsk.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiPauseAsk",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiPauseAsk",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            },
+            {
+              "id": "tiSafa",
+              "arabic": "سَمِعَتْهَا صَفَا أَوَّلًا.",
+              "transliteration": null,
+              "english": "Safa heard it first.",
+              "audio": "public/assets/opening/post-story-audio/timbuktu/tiSafa.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiSafa",
+                "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiSafa",
+                "src/data/oasis/timbuktu.js#timbuktuConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "timbuktu-circle-seats",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-paired-account-support",
+          "description": "The exercise folio and records remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-paired-account",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-reading"
+        },
+        {
+          "id": "timbuktu-margin-support",
+          "description": "The exercise folio and records remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-margin",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-discovery"
+        },
+        {
+          "id": "timbuktu-turn-board-support",
+          "description": "The exercise folio and records remain on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "timbuktu-turn-board",
+          "description": null,
+          "words": [],
+          "activity": "timbuktu-look"
+        },
+        {
+          "id": "timbuktu-reading-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "timbuktu:clarification:changed-witness:0",
+          "order": 0,
+          "phase": "clarification",
+          "variant": "changed-witness",
+          "person": "timbuktusafa",
+          "prompt": "tiWhoChanged",
+          "answer": "tiSafa",
+          "choices": [
+            "tiSafa",
+            "tiIdris"
+          ],
+          "after": "circle",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#clarification",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:clarification:changed-witness:1",
+          "order": 1,
+          "phase": "clarification",
+          "variant": "changed-witness",
+          "person": "timbuktusafa",
+          "prompt": "tiKeep",
+          "answer": "tiKeepBoth",
+          "choices": [
+            "tiKeepBoth",
+            "tiErase"
+          ],
+          "after": "circle",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#clarification",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:clarification:changed-witness:2",
+          "order": 2,
+          "phase": "clarification",
+          "variant": "changed-witness",
+          "person": "timbuktusafa",
+          "prompt": "tiRepeatWho",
+          "answer": "tiSafa",
+          "choices": [
+            "tiSafa",
+            "tiIdris"
+          ],
+          "after": "circle",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#clarification",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:clarification:changed-place:0",
+          "order": 0,
+          "phase": "clarification",
+          "variant": "changed-place",
+          "person": "timbuktusafa",
+          "prompt": "tiWhereChanged",
+          "answer": "tiHouse",
+          "choices": [
+            "tiHouse",
+            "tiLodge"
+          ],
+          "after": "circle",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#clarification",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:clarification:changed-place:1",
+          "order": 1,
+          "phase": "clarification",
+          "variant": "changed-place",
+          "person": "timbuktusafa",
+          "prompt": "tiKeep",
+          "answer": "tiKeepBoth",
+          "choices": [
+            "tiKeepBoth",
+            "tiErase"
+          ],
+          "after": "circle",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#clarification",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:clarification:changed-place:2",
+          "order": 2,
+          "phase": "clarification",
+          "variant": "changed-place",
+          "person": "timbuktusafa",
+          "prompt": "tiRepeatWhere",
+          "answer": "tiHouse",
+          "choices": [
+            "tiHouse",
+            "tiLodge"
+          ],
+          "after": "circle",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#clarification",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:circle:changed-witness:0",
+          "order": 0,
+          "phase": "circle",
+          "variant": "changed-witness",
+          "person": "timbuktuidris",
+          "prompt": "tiFirst",
+          "answer": "tiNarrator",
+          "choices": [
+            "tiNarrator",
+            "tiEveryone"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#circle",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:circle:changed-witness:1",
+          "order": 1,
+          "phase": "circle",
+          "variant": "changed-witness",
+          "person": "timbuktuidris",
+          "prompt": "tiSecond",
+          "answer": "tiPauseAsk",
+          "choices": [
+            "tiPauseAsk",
+            "tiNoQuestions"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#circle",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:circle:changed-witness:2",
+          "order": 2,
+          "phase": "circle",
+          "variant": "changed-witness",
+          "person": "timbuktuidris",
+          "prompt": "tiThird",
+          "answer": "tiAccount",
+          "choices": [
+            "tiAccount",
+            "tiNoOwner"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#circle",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:circle:changed-place:0",
+          "order": 0,
+          "phase": "circle",
+          "variant": "changed-place",
+          "person": "timbuktuidris",
+          "prompt": "tiFirst",
+          "answer": "tiNarrator",
+          "choices": [
+            "tiNarrator",
+            "tiEveryone"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#circle",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:circle:changed-place:1",
+          "order": 1,
+          "phase": "circle",
+          "variant": "changed-place",
+          "person": "timbuktuidris",
+          "prompt": "tiSecond",
+          "answer": "tiPauseAsk",
+          "choices": [
+            "tiPauseAsk",
+            "tiNoQuestions"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#circle",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "timbuktu:circle:changed-place:2",
+          "order": 2,
+          "phase": "circle",
+          "variant": "changed-place",
+          "person": "timbuktuidris",
+          "prompt": "tiThird",
+          "answer": "tiAccount",
+          "choices": [
+            "tiAccount",
+            "tiNoOwner"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/timbuktu.js#timbuktuConversation",
+          "stateSource": "src/data/oasis/timbuktuDemo.js#circle",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.timbuktureadinghouse"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "tiReadSeats",
+      "arabic": "اسْتُعْمِلَتِ الْمَقَاعِدُ الثَّلَاثَةُ فِي مَجْلِسٍ وَاحِدٍ.",
+      "transliteration": null,
+      "english": "The three seats were used in one sitting.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReadSeats.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReadSeats",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReadSeats"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReadSeatsWrong",
+      "arabic": "اسْتُعْمِلَ مَقْعَدٌ وَاحِدٌ فَقَطْ.",
+      "transliteration": null,
+      "english": "Only one seat was used.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReadSeatsWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReadSeatsWrong",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReadSeatsWrong"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReadCopy",
+      "arabic": "بَقِيَتِ النُّسْخَةُ عَلَى الْمِسْنَدِ.",
+      "transliteration": null,
+      "english": "The copy remained on the support.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReadCopy.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReadCopy",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReadCopy"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReadCopyWrong",
+      "arabic": "خَرَجَتِ النُّسْخَةُ مِنَ الْبَيْتِ.",
+      "transliteration": null,
+      "english": "The copy left the house.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReadCopyWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReadCopyWrong",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReadCopyWrong"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReadSource",
+      "arabic": "الْمُقَارَنَةُ بَيْنَ رِوَايَتَيْنِ.",
+      "transliteration": null,
+      "english": "The comparison is between two narrations.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReadSource.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReadSource",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReadSource"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReadSourceWrong",
+      "arabic": "الْمُقَارَنَةُ بَيْنَ ثَلَاثِ رِوَايَاتٍ.",
+      "transliteration": null,
+      "english": "The comparison is between three narrations.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReadSourceWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReadSourceWrong",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReadSourceWrong"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReadCorrection",
+      "arabic": "هُنَا الْقَوْلُ الْقَدِيمُ وَالتَّصْحِيحُ مَعًا.",
+      "transliteration": null,
+      "english": "Here are the old statement and correction together.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReadCorrection.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReadCorrection",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReadCorrection"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReadCorrectionWrong",
+      "arabic": "هُنَا التَّصْحِيحُ وَحْدَهُ.",
+      "transliteration": null,
+      "english": "Here is the correction alone.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReadCorrectionWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReadCorrectionWrong",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReadCorrectionWrong"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReturnHost",
+      "arabic": "نَتَذَكَّرُ الْمَجْلِسَ وَمَقَاعِدَهُ الثَّلَاثَةَ.",
+      "transliteration": null,
+      "english": "We remember the sitting and its three seats.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReturnHost.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReturnHost",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReturnHost"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReturnKeeper",
+      "arabic": "نُغْلِقُ النُّسْخَةَ وَنَحْفَظُهَا هُنَا.",
+      "transliteration": null,
+      "english": "We close the copy and keep it here.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReturnKeeper.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReturnKeeper",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReturnKeeper"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReturnIndex",
+      "arabic": "نَعْرِفُ الْآنَ صَاحِبَ كُلِّ قَوْلٍ.",
+      "transliteration": null,
+      "english": "We now know the owner of each statement.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReturnIndex.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReturnIndex",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReturnIndex"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReturnGuest",
+      "arabic": "نَسْأَلُ قَبْلَ أَنْ نَنْقُلَ الرِّوَايَةَ.",
+      "transliteration": null,
+      "english": "We ask before transmitting the narration.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReturnGuest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReturnGuest",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReturnGuest"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReturnReader",
+      "arabic": "نُبْقِي التَّصْحِيحَ مَعَ الْقَوْلِ الْقَدِيمِ.",
+      "transliteration": null,
+      "english": "We keep the correction with the old statement.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReturnReader.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReturnReader",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReturnReader"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiReturnFriend",
+      "arabic": "نَسْتَمِعُ، ثُمَّ نَسْأَلُ، ثُمَّ نَرْوِي.",
+      "transliteration": null,
+      "english": "We listen, then ask, then narrate.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiReturnFriend.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiReturnFriend",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiReturnFriend"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiMargin",
+      "arabic": "فِي الْهَامِشِ سُؤَالٌ لِلْمَجْلِسِ الْقَادِمِ.",
+      "transliteration": null,
+      "english": "In the margin is a question for the next sitting.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiMargin.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiMargin",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiMargin"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiMarginWrong",
+      "arabic": "لَيْسَ فِي الْهَامِشِ أَيُّ سُؤَالٍ.",
+      "transliteration": null,
+      "english": "There is no question in the margin.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiMarginWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiMarginWrong",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiMarginWrong"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiFocusOwner",
+      "arabic": "سَأَسْأَلُ عَنْ صَاحِبِ الرِّوَايَةِ.",
+      "transliteration": null,
+      "english": "I will ask about the owner of the narration.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiFocusOwner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiFocusOwner",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiFocusOwner"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "tiFocusPlace",
+      "arabic": "سَأَسْأَلُ عَنْ مَكَانِ سَمَاعِ الرِّوَايَةِ.",
+      "transliteration": null,
+      "english": "I will ask where the narration was heard.",
+      "audio": "public/assets/opening/post-story-audio/timbuktu/tiFocusPlace.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/timbuktu.js#TIMBUKTU_LINES.tiFocusPlace",
+        "src/data/oasis/timbuktuLines.js#TIMBUKTU_LINES.tiFocusPlace"
+      ],
+      "world": "timbuktu",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

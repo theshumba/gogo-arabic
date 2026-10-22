@@ -1,0 +1,2691 @@
+{
+  "schemaVersion": 1,
+  "id": "fortress_of_secrets",
+  "name": "Fortress of Secrets",
+  "order": 22,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "fortressOfMemorychart",
+      "name": "The retained-versions record room",
+      "nameArabic": null,
+      "world": "fortress_of_secrets",
+      "district": "fortress_of_secrets:evidence-inscription",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fortressOfMemory-workshop-out",
+          "to": "fortressOfMemorycourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "fortressOfMemoryhuda",
+          "name": "Qasim",
+          "role": "fortressOfMemory-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.fortressOfMemorychart"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fortressOfMemory-agreement-stand-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-agreement-stand",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-agree"
+        },
+        {
+          "id": "fortressOfMemory-supply-stand-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-supply-stand",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-prepare"
+        },
+        {
+          "id": "fortressOfMemory-clue-reading-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-clue-reading",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-reading"
+        },
+        {
+          "id": "fortressOfMemory-workshop-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fortressOfMemorychart"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "fortressOfMemorycourt",
+      "name": "The evidence gate court",
+      "nameArabic": null,
+      "world": "fortress_of_secrets",
+      "district": "fortress_of_secrets:evidence-inscription",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fortressOfMemory-gallery-front:door:13",
+          "to": "fortressOfMemorywater",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "fortressOfMemory-workshop-front:door:27",
+          "to": "fortressOfMemorychart",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "fortressOfMemory-climb-path",
+          "to": "fortressOfMemoryroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "fortressOfMemory-summit-path",
+          "to": "fortressOfMemoryshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "fortressOfMemorysafa",
+          "name": "Safiya",
+          "role": "fortressOfMemory-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fmInvitation",
+              "arabic": "مَاذَا نَفْعَلُ بِالْحِسَابِ الْأَصْلِيِّ؟",
+              "transliteration": null,
+              "english": "What do we do with the original account?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmInvitation.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmInvitation",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmInvitation",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmModelQuestion",
+              "arabic": "هَلْ هٰذِهِ نُقُوشٌ تَارِيخِيَّةٌ؟",
+              "transliteration": null,
+              "english": "Are these historical inscriptions?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmModelQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmModelQuestion",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmModelQuestion",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmRepeatGoal",
+              "arabic": "أَعِدْ هَدَفَ الْمُقَارَنَةِ.",
+              "transliteration": null,
+              "english": "Repeat the purpose of comparing.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRepeatGoal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRepeatGoal",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRepeatGoal",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fortressOfMemorycourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "fmModelOnly",
+              "arabic": "لَا، هٰذِهِ نُصُوصٌ مُؤَلَّفَةٌ لِلتَّمْرِينِ.",
+              "transliteration": null,
+              "english": "No, these texts were authored for this exercise.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmModelOnly.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmModelOnly",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmModelOnly",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmRealSky",
+              "arabic": "نَدَّعِي أَنَّهَا نُقُوشٌ تَارِيخِيَّةٌ بِلَا مَصْدَرٍ.",
+              "transliteration": null,
+              "english": "We claim they are historical inscriptions without a source.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRealSky.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRealSky",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRealSky",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmToCourt",
+              "arabic": "نَسْتَبْدِلُ الْأَصْلَ بِتَخْمِينٍ.",
+              "transliteration": null,
+              "english": "We replace the original with a guess.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmToCourt.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmToCourt",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmToCourt",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmToShelter",
+              "arabic": "نَسْتَعِيدُهُ وَنُقَارِنُ نُسْخَتَيْنِ مَنْقُولَتَيْنِ.",
+              "transliteration": null,
+              "english": "We recover it and compare two separately recorded versions.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmToShelter.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmToShelter",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmToShelter",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fortressOfMemory-ground-fortressOfMemorycourt",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fortressOfMemory-gallery-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fortressOfMemory-workshop-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "fortressOfMemory:invitation:default:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": null,
+          "person": "fortressOfMemorysafa",
+          "prompt": "fmInvitation",
+          "answer": "fmToShelter",
+          "choices": [
+            "fmToShelter",
+            "fmToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:invitation:default:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": null,
+          "person": "fortressOfMemorysafa",
+          "prompt": "fmModelQuestion",
+          "answer": "fmModelOnly",
+          "choices": [
+            "fmModelOnly",
+            "fmRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:invitation:default:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": null,
+          "person": "fortressOfMemorysafa",
+          "prompt": "fmRepeatGoal",
+          "answer": "fmToShelter",
+          "choices": [
+            "fmToShelter",
+            "fmToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:invitation:yellow-record:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "yellow-record",
+          "person": "fortressOfMemorysafa",
+          "prompt": "fmInvitation",
+          "answer": "fmToShelter",
+          "choices": [
+            "fmToShelter",
+            "fmToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:invitation:yellow-record:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "yellow-record",
+          "person": "fortressOfMemorysafa",
+          "prompt": "fmModelQuestion",
+          "answer": "fmModelOnly",
+          "choices": [
+            "fmModelOnly",
+            "fmRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:invitation:yellow-record:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "yellow-record",
+          "person": "fortressOfMemorysafa",
+          "prompt": "fmRepeatGoal",
+          "answer": "fmToShelter",
+          "choices": [
+            "fmToShelter",
+            "fmToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:invitation:green-record:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "green-record",
+          "person": "fortressOfMemorysafa",
+          "prompt": "fmInvitation",
+          "answer": "fmToShelter",
+          "choices": [
+            "fmToShelter",
+            "fmToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:invitation:green-record:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "green-record",
+          "person": "fortressOfMemorysafa",
+          "prompt": "fmModelQuestion",
+          "answer": "fmModelOnly",
+          "choices": [
+            "fmModelOnly",
+            "fmRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:invitation:green-record:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "green-record",
+          "person": "fortressOfMemorysafa",
+          "prompt": "fmRepeatGoal",
+          "answer": "fmToShelter",
+          "choices": [
+            "fmToShelter",
+            "fmToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fortressOfMemorycourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "fortressOfMemoryroute",
+      "name": "The original-detail clue gallery",
+      "nameArabic": null,
+      "world": "fortress_of_secrets",
+      "district": "fortress_of_secrets:evidence-inscription",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fortressOfMemory-route-court",
+          "to": "fortressOfMemorycourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "fortressOfMemory-route-summit",
+          "to": "fortressOfMemoryshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "fortressOfMemoryzayd",
+          "name": "Nabil",
+          "role": "fortressOfMemory-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fmPlaqueQuestion",
+              "arabic": "أَيْنَ نَضَعُ النُّسْخَةَ الْمُحَفَّظَةَ؟",
+              "transliteration": null,
+              "english": "Where do we put the retained copy?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmPlaqueQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmPlaqueQuestion",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmPlaqueQuestion",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmRepeatRoute",
+              "arabic": "أَعِدْ كَيْفَ نَحْفَظُ الْأَصْلَ.",
+              "transliteration": null,
+              "english": "Repeat how we retain the original.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRepeatRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRepeatRoute",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRepeatRoute",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "maFirstHelp",
+              "arabic": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "What do we do first?",
+              "audio": "public/assets/voices/v4/c11d248a73706a40395c5af6.mp3",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/fez.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/fezLines.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/granada.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrival.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrivalLines.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/samarkand.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/samarkandLines.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fortressOfMemoryroute"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "fmOnFloor",
+              "arabic": "نَتْرُكُهَا عَلَى الْأَرْضِ بَعِيدًا عَنِ الْحِسَابِ.",
+              "transliteration": null,
+              "english": "We leave it on the floor away from the account.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmOnFloor.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmOnFloor",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmOnFloor",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmOnSupport",
+              "arabic": "نَضَعُهَا دَاخِلَ سَطْحِ الْعَمَلِ الْمَوْجُودِ.",
+              "transliteration": null,
+              "english": "We place it within the existing work surface.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmOnSupport.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmOnSupport",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmOnSupport",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmUseAny",
+              "arabic": "نَنْقُلُهُ إِلَى الْأَرْضِ بِلَا حَامِلٍ.",
+              "transliteration": null,
+              "english": "We move it to the floor without support.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmUseAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmUseAny",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmUseAny",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmUseLandmark",
+              "arabic": "نَفْتَحُ الْحِسَابَ وَنُبْقِيهِ عَلَى حَامِلِهِ.",
+              "transliteration": null,
+              "english": "We open the account and retain it on its support.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmUseLandmark.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmUseLandmark",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmUseLandmark",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fortressOfMemory-ground-fortressOfMemoryroute",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fortressOfMemory-recover-yellow",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-checkpoint"
+        },
+        {
+          "id": "fortressOfMemory-recover-green",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-checkpoint"
+        },
+        {
+          "id": "fortressOfMemory-route-reading-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-route-reading",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-reading"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "fortressOfMemory:route:default:0",
+          "order": 0,
+          "phase": "route",
+          "variant": null,
+          "person": "fortressOfMemoryzayd",
+          "prompt": "maFirstHelp",
+          "answer": "fmUseLandmark",
+          "choices": [
+            "fmUseLandmark",
+            "fmUseAny"
+          ],
+          "after": "recover",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:route:default:1",
+          "order": 1,
+          "phase": "route",
+          "variant": null,
+          "person": "fortressOfMemoryzayd",
+          "prompt": "fmPlaqueQuestion",
+          "answer": "fmOnSupport",
+          "choices": [
+            "fmOnSupport",
+            "fmOnFloor"
+          ],
+          "after": "recover",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:route:default:2",
+          "order": 2,
+          "phase": "route",
+          "variant": null,
+          "person": "fortressOfMemoryzayd",
+          "prompt": "fmRepeatRoute",
+          "answer": "fmUseLandmark",
+          "choices": [
+            "fmUseLandmark",
+            "fmUseAny"
+          ],
+          "after": "recover",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:route:yellow-record:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "yellow-record",
+          "person": "fortressOfMemoryzayd",
+          "prompt": "maFirstHelp",
+          "answer": "fmUseLandmark",
+          "choices": [
+            "fmUseLandmark",
+            "fmUseAny"
+          ],
+          "after": "recover",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:route:yellow-record:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "yellow-record",
+          "person": "fortressOfMemoryzayd",
+          "prompt": "fmPlaqueQuestion",
+          "answer": "fmOnSupport",
+          "choices": [
+            "fmOnSupport",
+            "fmOnFloor"
+          ],
+          "after": "recover",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:route:yellow-record:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "yellow-record",
+          "person": "fortressOfMemoryzayd",
+          "prompt": "fmRepeatRoute",
+          "answer": "fmUseLandmark",
+          "choices": [
+            "fmUseLandmark",
+            "fmUseAny"
+          ],
+          "after": "recover",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:route:green-record:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "green-record",
+          "person": "fortressOfMemoryzayd",
+          "prompt": "maFirstHelp",
+          "answer": "fmUseLandmark",
+          "choices": [
+            "fmUseLandmark",
+            "fmUseAny"
+          ],
+          "after": "recover",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:route:green-record:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "green-record",
+          "person": "fortressOfMemoryzayd",
+          "prompt": "fmPlaqueQuestion",
+          "answer": "fmOnSupport",
+          "choices": [
+            "fmOnSupport",
+            "fmOnFloor"
+          ],
+          "after": "recover",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:route:green-record:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "green-record",
+          "person": "fortressOfMemoryzayd",
+          "prompt": "fmRepeatRoute",
+          "answer": "fmUseLandmark",
+          "choices": [
+            "fmUseLandmark",
+            "fmUseAny"
+          ],
+          "after": "recover",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fortressOfMemoryroute"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "fortressOfMemoryshelter",
+      "name": "The retelling and answer court",
+      "nameArabic": null,
+      "world": "fortress_of_secrets",
+      "district": "fortress_of_secrets:evidence-inscription",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fortressOfMemory-shelter-court",
+          "to": "fortressOfMemorycourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "fortressOfMemory-shelter-route",
+          "to": "fortressOfMemoryroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "fortressOfMemorylayla",
+          "name": "Musa",
+          "role": "fortressOfMemory-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fmArrivedQuestion",
+              "arabic": "هَلْ نَسَبْنَا كُلَّ تَفْصِيلٍ إِلَى نُسْخَتِهِ؟",
+              "transliteration": null,
+              "english": "Did we attribute each detail to its version?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmArrivedQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmArrivedQuestion",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmArrivedQuestion",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmOutcome",
+              "arabic": "مَاذَا بَقِيَ بَعْدَ التَّصْحِيحِ؟",
+              "transliteration": null,
+              "english": "What remains after correction?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmOutcome",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmOutcome",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmReportQuestion",
+              "arabic": "مَا دَلِيلُ إِجَابَتِنَا؟",
+              "transliteration": null,
+              "english": "What evidence supports our answer?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReportQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReportQuestion",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReportQuestion",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fortressOfMemoryshelter"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "fmArrivedAny",
+              "arabic": "لَا، خَلَطْنَا الْأَلْوَانَ.",
+              "transliteration": null,
+              "english": "No, we mixed the colours.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmArrivedAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmArrivedAny",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmArrivedAny",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmArrivedYes",
+              "arabic": "نَعَمْ، وَأَقْرَرْنَا بِالتَّصْحِيحِ.",
+              "transliteration": null,
+              "english": "Yes, and we acknowledged the correction.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmArrivedYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmArrivedYes",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmArrivedYes",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmDescriptionsKept",
+              "arabic": "بَقِيَ الْأَصْلُ وَالرِّوَايَتَانِ وَالتَّصْحِيحُ.",
+              "transliteration": null,
+              "english": "The original, both witnessed versions and correction remain.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmDescriptionsKept.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmDescriptionsKept",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmDescriptionsKept",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmDescriptionsLost",
+              "arabic": "حُذِفَتِ النُّسْخَةُ الْمُخْتَلِفَةُ.",
+              "transliteration": null,
+              "english": "The differing version was deleted.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmDescriptionsLost.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmDescriptionsLost",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmDescriptionsLost",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmReportGuess",
+              "arabic": "نَقُولُ إِنَّ التَّخْمِينَ يَكْفِي.",
+              "transliteration": null,
+              "english": "We say guessing is enough.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReportGuess.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReportGuess",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReportGuess",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmReportRoute",
+              "arabic": "نَشْرَحُ اللَّوْنَ مِنَ الْحِسَابِ الْأَصْلِيِّ، وَنُبْقِي النُّسَخَ الْأُخْرَى.",
+              "transliteration": null,
+              "english": "We explain the colour from the original account and retain the other versions.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReportRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReportRoute",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReportRoute",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fortressOfMemory-ground-fortressOfMemoryshelter",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fortressOfMemory-summit-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "fortressOfMemory-shelter-yellow-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-shelter-yellow",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-checkpoint"
+        },
+        {
+          "id": "fortressOfMemory-shelter-green-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-shelter-green",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-checkpoint"
+        },
+        {
+          "id": "fortressOfMemory-arrival-reading-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-arrival-reading",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-reading"
+        },
+        {
+          "id": "fortressOfMemory-discovery-stand-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-discovery-stand",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-discovery"
+        },
+        {
+          "id": "fortressOfMemory-rest-bench",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "fortressOfMemory:outcome:default:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": null,
+          "person": "fortressOfMemorylayla",
+          "prompt": "fmOutcome",
+          "answer": "fmDescriptionsKept",
+          "choices": [
+            "fmDescriptionsKept",
+            "fmDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:outcome:default:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": null,
+          "person": "fortressOfMemorylayla",
+          "prompt": "fmArrivedQuestion",
+          "answer": "fmArrivedYes",
+          "choices": [
+            "fmArrivedYes",
+            "fmArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:outcome:default:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": null,
+          "person": "fortressOfMemorylayla",
+          "prompt": "fmReportQuestion",
+          "answer": "fmReportRoute",
+          "choices": [
+            "fmReportRoute",
+            "fmReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:outcome:yellow-record:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "yellow-record",
+          "person": "fortressOfMemorylayla",
+          "prompt": "fmOutcome",
+          "answer": "fmDescriptionsKept",
+          "choices": [
+            "fmDescriptionsKept",
+            "fmDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:outcome:yellow-record:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "yellow-record",
+          "person": "fortressOfMemorylayla",
+          "prompt": "fmArrivedQuestion",
+          "answer": "fmArrivedYes",
+          "choices": [
+            "fmArrivedYes",
+            "fmArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:outcome:yellow-record:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "yellow-record",
+          "person": "fortressOfMemorylayla",
+          "prompt": "fmReportQuestion",
+          "answer": "fmReportRoute",
+          "choices": [
+            "fmReportRoute",
+            "fmReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:outcome:green-record:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "green-record",
+          "person": "fortressOfMemorylayla",
+          "prompt": "fmOutcome",
+          "answer": "fmDescriptionsKept",
+          "choices": [
+            "fmDescriptionsKept",
+            "fmDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:outcome:green-record:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "green-record",
+          "person": "fortressOfMemorylayla",
+          "prompt": "fmArrivedQuestion",
+          "answer": "fmArrivedYes",
+          "choices": [
+            "fmArrivedYes",
+            "fmArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:outcome:green-record:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "green-record",
+          "person": "fortressOfMemorylayla",
+          "prompt": "fmReportQuestion",
+          "answer": "fmReportRoute",
+          "choices": [
+            "fmReportRoute",
+            "fmReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fortressOfMemoryshelter"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "fortressOfMemorywater",
+      "name": "The witness comparison workshop",
+      "nameArabic": null,
+      "world": "fortress_of_secrets",
+      "district": "fortress_of_secrets:evidence-inscription",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "fortressOfMemory-gallery-out",
+          "to": "fortressOfMemorycourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "fortressOfMemoryrami",
+          "name": "Ruba",
+          "role": "fortressOfMemory-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fmClarify",
+              "arabic": "أَيُّ تَفْصِيلٍ تَغَيَّرَ؟",
+              "transliteration": null,
+              "english": "Which detail changed?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmClarify",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmClarify",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmKeptQuestion",
+              "arabic": "هَلْ نُبْقِي النُّسَخَ الْأَصْلِيَّةَ؟",
+              "transliteration": null,
+              "english": "Do we retain the original versions?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmKeptQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmKeptQuestion",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmKeptQuestion",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmRepeatQuestion",
+              "arabic": "هَلْ نَطْلُبُ تَوْضِيحًا قَبْلَ التَّصْحِيحِ؟",
+              "transliteration": null,
+              "english": "Do we request clarification before correcting?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRepeatQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRepeatQuestion",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRepeatQuestion",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fortressOfMemorywater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "fortressOfMemorynada",
+          "name": "Amal",
+          "role": "fortressOfMemory-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "fmRepeatWater",
+              "arabic": "أَعِدْ كَيْفَ نُبْقِي الرِّوَايَتَيْنِ.",
+              "transliteration": null,
+              "english": "Repeat how we retain both versions.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRepeatWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRepeatWater",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRepeatWater",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmWaterLandmarkQuestion",
+              "arabic": "هَلْ نُفَسِّرُ التَّغْيِيرَ بِلَا دَلِيلٍ؟",
+              "transliteration": null,
+              "english": "Do we explain the change without evidence?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmWaterLandmarkQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmWaterLandmarkQuestion",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmWaterLandmarkQuestion",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmWaterQuestion",
+              "arabic": "كَيْفَ نُقَارِنُ الرِّوَايَتَيْنِ؟",
+              "transliteration": null,
+              "english": "How do we compare both retellings?",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmWaterQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmWaterQuestion",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmWaterQuestion",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.fortressOfMemorywater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "fmAskDetail",
+              "arabic": "أَسْأَلُ عَنِ اللَّوْنِ فِي كُلِّ نُسْخَةٍ.",
+              "transliteration": null,
+              "english": "I ask about the colour in each version.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmAskDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmAskDetail",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmAskDetail",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmDropWater",
+              "arabic": "نَعَمْ، نَتَّهِمُ الشَّاهِدَ بِلَا دَلِيلٍ.",
+              "transliteration": null,
+              "english": "Yes, we accuse the witness without evidence.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmDropWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmDropWater",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmDropWater",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmEraseClue",
+              "arabic": "لَا، نَمْحُو النُّسْخَةَ الْمُخْتَلِفَةَ.",
+              "transliteration": null,
+              "english": "No, we erase the differing version.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmEraseClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmEraseClue",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmEraseClue",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmGuessDetail",
+              "arabic": "أَخْتَارُ لَوْنًا بِلَا مُقَارَنَةٍ.",
+              "transliteration": null,
+              "english": "I choose a colour without comparison.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmGuessDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmGuessDetail",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmGuessDetail",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmKeepClue",
+              "arabic": "نَعَمْ، نُبْقِيهَا بِجَانِبِ التَّصْحِيحِ.",
+              "transliteration": null,
+              "english": "Yes, we retain them beside the correction.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmKeepClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmKeepClue",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmKeepClue",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmKeepWater",
+              "arabic": "لَا، نَصِفُ التَّفْصِيلَ الْمُتَغَيِّرَ فَقَطْ.",
+              "transliteration": null,
+              "english": "No, we describe only the changed detail.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmKeepWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmKeepWater",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmKeepWater",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmProcessGreen",
+              "arabic": "نَضَعُ رِوَايَةَ الْأَخْضَرِ بِجَانِبِ رِوَايَةِ الْأَحْمَرِ، وَلَا نَمْحُو أَيًّا مِنْهُمَا.",
+              "transliteration": null,
+              "english": "We set the green and red versions beside each other and erase neither.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmProcessGreen.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmProcessGreen",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmProcessGreen",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmProcessYellow",
+              "arabic": "نَضَعُ رِوَايَةَ الْأَصْفَرِ بِجَانِبِ رِوَايَةِ الْأَزْرَقِ، وَلَا نَمْحُو أَيًّا مِنْهُمَا.",
+              "transliteration": null,
+              "english": "We set the yellow and blue versions beside each other and erase neither.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmProcessYellow.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmProcessYellow",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmProcessYellow",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmRepeatNo",
+              "arabic": "لَا، نُضِيفُ تَفْصِيلًا جَدِيدًا.",
+              "transliteration": null,
+              "english": "No, we add a new detail.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRepeatNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRepeatNo",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRepeatNo",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            },
+            {
+              "id": "fmRepeatYes",
+              "arabic": "نَعَمْ، أَعِدِ التَّفْصِيلَ وَمَصْدَرَهُ.",
+              "transliteration": null,
+              "english": "Yes, repeat the detail and its source.",
+              "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRepeatYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRepeatYes",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRepeatYes",
+                "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "fortressOfMemory-watch-model",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-watch"
+        },
+        {
+          "id": "fortressOfMemory-water-yellow-route-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-water-yellow-route",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-checkpoint"
+        },
+        {
+          "id": "fortressOfMemory-water-green-route-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-water-green-route",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-checkpoint"
+        },
+        {
+          "id": "fortressOfMemory-model-reading-support",
+          "description": "The original account, separate witnessed versions and corrected inscription remain on their actual native supports.",
+          "words": [],
+          "activity": "fortressOfMemory-support"
+        },
+        {
+          "id": "fortressOfMemory-model-reading",
+          "description": null,
+          "words": [],
+          "activity": "fortressOfMemory-reading"
+        },
+        {
+          "id": "fortressOfMemory-gallery-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "fortressOfMemory:clarify:default:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": null,
+          "person": "fortressOfMemoryrami",
+          "prompt": "fmClarify",
+          "answer": "fmAskDetail",
+          "choices": [
+            "fmAskDetail",
+            "fmGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:clarify:default:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": null,
+          "person": "fortressOfMemoryrami",
+          "prompt": "fmKeptQuestion",
+          "answer": "fmKeepClue",
+          "choices": [
+            "fmKeepClue",
+            "fmEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:clarify:default:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": null,
+          "person": "fortressOfMemoryrami",
+          "prompt": "fmRepeatQuestion",
+          "answer": "fmRepeatYes",
+          "choices": [
+            "fmRepeatYes",
+            "fmRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:clarify:yellow-record:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "yellow-record",
+          "person": "fortressOfMemoryrami",
+          "prompt": "fmClarify",
+          "answer": "fmAskDetail",
+          "choices": [
+            "fmAskDetail",
+            "fmGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:clarify:yellow-record:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "yellow-record",
+          "person": "fortressOfMemoryrami",
+          "prompt": "fmKeptQuestion",
+          "answer": "fmKeepClue",
+          "choices": [
+            "fmKeepClue",
+            "fmEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:clarify:yellow-record:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "yellow-record",
+          "person": "fortressOfMemoryrami",
+          "prompt": "fmRepeatQuestion",
+          "answer": "fmRepeatYes",
+          "choices": [
+            "fmRepeatYes",
+            "fmRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:clarify:green-record:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "green-record",
+          "person": "fortressOfMemoryrami",
+          "prompt": "fmClarify",
+          "answer": "fmAskDetail",
+          "choices": [
+            "fmAskDetail",
+            "fmGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:clarify:green-record:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "green-record",
+          "person": "fortressOfMemoryrami",
+          "prompt": "fmKeptQuestion",
+          "answer": "fmKeepClue",
+          "choices": [
+            "fmKeepClue",
+            "fmEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:clarify:green-record:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "green-record",
+          "person": "fortressOfMemoryrami",
+          "prompt": "fmRepeatQuestion",
+          "answer": "fmRepeatYes",
+          "choices": [
+            "fmRepeatYes",
+            "fmRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:water:default:0",
+          "order": 0,
+          "phase": "water",
+          "variant": null,
+          "person": "fortressOfMemorynada",
+          "prompt": "fmWaterQuestion",
+          "answer": "fmProcessYellow",
+          "choices": [
+            "fmProcessYellow",
+            "fmProcessGreen"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:water:default:1",
+          "order": 1,
+          "phase": "water",
+          "variant": null,
+          "person": "fortressOfMemorynada",
+          "prompt": "fmWaterLandmarkQuestion",
+          "answer": "fmKeepWater",
+          "choices": [
+            "fmKeepWater",
+            "fmDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:water:default:2",
+          "order": 2,
+          "phase": "water",
+          "variant": null,
+          "person": "fortressOfMemorynada",
+          "prompt": "fmRepeatWater",
+          "answer": "fmProcessYellow",
+          "choices": [
+            "fmProcessYellow",
+            "fmProcessGreen"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:water:yellow-record:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "yellow-record",
+          "person": "fortressOfMemorynada",
+          "prompt": "fmWaterQuestion",
+          "answer": "fmProcessYellow",
+          "choices": [
+            "fmProcessYellow",
+            "fmProcessGreen"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:water:yellow-record:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "yellow-record",
+          "person": "fortressOfMemorynada",
+          "prompt": "fmWaterLandmarkQuestion",
+          "answer": "fmKeepWater",
+          "choices": [
+            "fmKeepWater",
+            "fmDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:water:yellow-record:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "yellow-record",
+          "person": "fortressOfMemorynada",
+          "prompt": "fmRepeatWater",
+          "answer": "fmProcessYellow",
+          "choices": [
+            "fmProcessYellow",
+            "fmProcessGreen"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:water:green-record:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "green-record",
+          "person": "fortressOfMemorynada",
+          "prompt": "fmWaterQuestion",
+          "answer": "fmProcessGreen",
+          "choices": [
+            "fmProcessGreen",
+            "fmProcessYellow"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:water:green-record:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "green-record",
+          "person": "fortressOfMemorynada",
+          "prompt": "fmWaterLandmarkQuestion",
+          "answer": "fmKeepWater",
+          "choices": [
+            "fmKeepWater",
+            "fmDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "fortressOfMemory:water:green-record:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "green-record",
+          "person": "fortressOfMemorynada",
+          "prompt": "fmRepeatWater",
+          "answer": "fmProcessGreen",
+          "choices": [
+            "fmProcessGreen",
+            "fmProcessYellow"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/fortressOfMemory.js#fortressOfMemoryConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.fortressOfMemorywater"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "fmEarlierClue",
+      "arabic": "ظَنَنْتُ أَوَّلًا أَنَّ الْأَلْوَانَ مُتَطَابِقَةٌ فِي النُّسَخِ.",
+      "transliteration": null,
+      "english": "At first I thought the colours matched across the versions.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmEarlierClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmEarlierClue",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmEarlierClue"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmOriginalYellow",
+      "arabic": "فِي الْحِسَابِ الْأَصْلِيِّ: وَضَعَ سَامِي الْقُمَاشَ الْأَصْفَرَ عَلَى الْمَقْعَدِ، ثُمَّ قَرَأَ الْبِطَاقَةَ.",
+      "transliteration": null,
+      "english": "Original account: Sami placed the yellow cloth on the bench, then read the card.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmOriginalYellow.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmOriginalYellow",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmOriginalYellow"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmOriginalGreen",
+      "arabic": "فِي الْحِسَابِ الْأَصْلِيِّ: وَضَعَتْ مَرْيَمُ الْقُمَاشَ الْأَخْضَرَ عَلَى الْمَقْعَدِ، ثُمَّ قَرَأَتِ الْبِطَاقَةَ.",
+      "transliteration": null,
+      "english": "Original account: Mariam placed the green cloth on the bench, then read the card.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmOriginalGreen.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmOriginalGreen",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmOriginalGreen"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmAccountYellowA",
+      "arabic": "شَاهَدْتُ سَامِي وَهُوَ يَضَعُ قُمَاشًا أَصْفَرَ عَلَى الْمَقْعَدِ. ثُمَّ رَأَيْتُهُ يَقْرَأُ الْبِطَاقَةَ.",
+      "transliteration": null,
+      "english": "Witness one: I saw Sami place yellow cloth on the bench, then read the card.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmAccountYellowA.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmAccountYellowA",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmAccountYellowA"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmAccountYellowB",
+      "arabic": "شَاهَدْتُ سَامِي فِي ذٰلِكَ الْمَشْهَدِ أَيْضًا. وَفِي رِوَايَتِي الْمَحْفُوظَةِ قُلْتُ إِنَّ الْقُمَاشَ أَزْرَقُ، ثُمَّ ذَكَرْتُ قِرَاءَةَ الْبِطَاقَةِ.",
+      "transliteration": null,
+      "english": "Witness two: I also watched Sami in that scene. In my retained retelling I called the cloth blue, then mentioned reading the card.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmAccountYellowB.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmAccountYellowB",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmAccountYellowB"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmAccountGreenA",
+      "arabic": "شَاهَدْتُ مَرْيَمَ وَهِيَ تَضَعُ قُمَاشًا أَخْضَرَ عَلَى الْمَقْعَدِ. ثُمَّ رَأَيْتُهَا تَقْرَأُ الْبِطَاقَةَ.",
+      "transliteration": null,
+      "english": "Witness one: I saw Mariam place green cloth on the bench, then read the card.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmAccountGreenA.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmAccountGreenA",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmAccountGreenA"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmAccountGreenB",
+      "arabic": "شَاهَدْتُ مَرْيَمَ فِي ذٰلِكَ الْمَشْهَدِ أَيْضًا. وَفِي رِوَايَتِي الْمَحْفُوظَةِ قُلْتُ إِنَّ الْقُمَاشَ أَحْمَرُ، ثُمَّ ذَكَرْتُ قِرَاءَةَ الْبِطَاقَةِ.",
+      "transliteration": null,
+      "english": "Witness two: I also watched Mariam in that scene. In my retained retelling I called the cloth red, then mentioned reading the card.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmAccountGreenB.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmAccountGreenB",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmAccountGreenB"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmWatchYellow",
+      "arabic": "تَغَيَّرَ اللَّوْنُ مِنَ الْأَصْفَرِ فِي الْأَصْلِ إِلَى الْأَزْرَقِ فِي الرِّوَايَةِ الثَّانِيَةِ.",
+      "transliteration": null,
+      "english": "The colour changed from yellow in the original to blue in the second retelling.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmWatchYellow.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmWatchYellow",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmWatchYellow"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmWatchGreen",
+      "arabic": "تَغَيَّرَ اللَّوْنُ مِنَ الْأَخْضَرِ فِي الْأَصْلِ إِلَى الْأَحْمَرِ فِي الرِّوَايَةِ الثَّانِيَةِ.",
+      "transliteration": null,
+      "english": "The colour changed from green in the original to red in the second retelling.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmWatchGreen.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmWatchGreen",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmWatchGreen"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmPlanYellow",
+      "arabic": "نُثْبِتُ الْأَصْفَرَ حَسَبَ الْأَصْلِ، وَنُبْقِي ذِكْرَ الْأَزْرَقِ فِي الرِّوَايَةِ الثَّانِيَةِ.",
+      "transliteration": null,
+      "english": "We acknowledge yellow from the original and retain the mention of blue in the second retelling.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmPlanYellow.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmPlanYellow",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmPlanYellow"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmPlanGreen",
+      "arabic": "نُثْبِتُ الْأَخْضَرَ حَسَبَ الْأَصْلِ، وَنُبْقِي ذِكْرَ الْأَحْمَرِ فِي الرِّوَايَةِ الثَّانِيَةِ.",
+      "transliteration": null,
+      "english": "We acknowledge green from the original and retain the mention of red in the second retelling.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmPlanGreen.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmPlanGreen",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmPlanGreen"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmRouteQuestion",
+      "arabic": "كَيْفَ نُثَبِّتُ الْأَصْلَ؟",
+      "transliteration": null,
+      "english": "How do we secure the original?",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRouteQuestion.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRouteQuestion",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRouteQuestion"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmStepYellow",
+      "arabic": "نَفْتَحُ حِسَابَ الْقُمَاشِ الْأَصْفَرِ عَلَى حَامِلِهِ.",
+      "transliteration": null,
+      "english": "We unfold the yellow-cloth account on its original support.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmStepYellow.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmStepYellow",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmStepYellow"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmStepGreen",
+      "arabic": "نَفْتَحُ حِسَابَ الْقُمَاشِ الْأَخْضَرِ عَلَى حَامِلِهِ.",
+      "transliteration": null,
+      "english": "We unfold the green-cloth account on its original support.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmStepGreen.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmStepGreen",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmStepGreen"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmPersonYellow",
+      "arabic": "نَحْفَظُ تَصْحِيحَ الْأَصْفَرِ وَالرِّوَايَتَيْنِ بَعْدَ إِعَادَةِ الْحِسَابِ.",
+      "transliteration": null,
+      "english": "We retain the yellow correction and both versions after retelling the account.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmPersonYellow.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmPersonYellow",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmPersonYellow"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmPersonGreen",
+      "arabic": "نَحْفَظُ تَصْحِيحَ الْأَخْضَرِ وَالرِّوَايَتَيْنِ بَعْدَ إِعَادَةِ الْحِسَابِ.",
+      "transliteration": null,
+      "english": "We retain the green correction and both versions after retelling the account.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmPersonGreen.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmPersonGreen",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmPersonGreen"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReadClue",
+      "arabic": "الْحِسَابُ الْأَصْلِيُّ بَاقٍ بِجَانِبِ النُّسْخَتَيْنِ.",
+      "transliteration": null,
+      "english": "The original account remains beside both versions.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReadClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReadClue",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReadClue"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReadClueWrong",
+      "arabic": "الْأَصْلُ مَمْحُوٌّ بَعْدَ التَّصْحِيحِ.",
+      "transliteration": null,
+      "english": "The original is erased after correction.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReadClueWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReadClueWrong",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReadClueWrong"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReadModel",
+      "arabic": "رَوَى شَاهِدَانِ الْمَشْهَدَ، وَتَغَيَّرَ تَفْصِيلٌ وَاحِدٌ.",
+      "transliteration": null,
+      "english": "Two witnesses retold the scene, and one detail changed.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReadModel.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReadModel",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReadModel"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReadModelWrong",
+      "arabic": "نَسْتَنْتِجُ نِيَّةَ الشَّاهِدِ مِنَ اللَّوْنِ وَحْدَهُ.",
+      "transliteration": null,
+      "english": "We infer the witness’s intention from colour alone.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReadModelWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReadModelWrong",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReadModelWrong"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReadRoute",
+      "arabic": "ثَلَاثَةُ سَنَدَاتٍ تَحْفَظُ الْأَصْلَ وَالْمُقَارَنَةَ وَالتَّصْحِيحَ.",
+      "transliteration": null,
+      "english": "Three existing supports retain the original, comparison and correction.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReadRoute.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReadRoute",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReadRoute"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReadRouteWrong",
+      "arabic": "نَسْتَبْدِلُ السَّنَدَاتِ بِتَخْمِينٍ.",
+      "transliteration": null,
+      "english": "We replace the supports with a guess.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReadRouteWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReadRouteWrong",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReadRouteWrong"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReadArrival",
+      "arabic": "نَعُودُ إِلَى التَّصْحِيحِ الْمُقَرِّ بِهِ بَعْدَ الْإِعَادَةِ.",
+      "transliteration": null,
+      "english": "We return to the acknowledged correction after retelling.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReadArrival.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReadArrival",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReadArrival"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReadArrivalWrong",
+      "arabic": "نَعْتَبِرُ الْإِعَادَةَ دَلِيلًا جَدِيدًا بِلَا مَصْدَرٍ.",
+      "transliteration": null,
+      "english": "We treat the retelling as new evidence without a source.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReadArrivalWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReadArrivalWrong",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReadArrivalWrong"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReturnSafa",
+      "arabic": "يَبْقَى دَلِيلُ الْإِجَابَةِ مَعَ الْحِسَابِ.",
+      "transliteration": null,
+      "english": "The answer’s evidence remains with the account.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReturnSafa.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReturnSafa",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReturnSafa"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReturnZayd",
+      "arabic": "الْأَصْلُ مَفْتُوحٌ عَلَى حَامِلِهِ، وَلَا نُكَرِّرُ الْعَمَلَ.",
+      "transliteration": null,
+      "english": "The original is unfolded on its support; we do not repeat the work.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReturnZayd.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReturnZayd",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReturnZayd"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReturnNada",
+      "arabic": "النُّسْخَتَانِ بَاقِيَتَانِ بِجَانِبِ بَعْضِهِمَا.",
+      "transliteration": null,
+      "english": "Both witnessed versions remain side by side.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReturnNada.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReturnNada",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReturnNada"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReturnHuda",
+      "arabic": "التَّصْحِيحُ لَا يُخْفِي النُّسْخَةَ الْمُخْتَلِفَةَ.",
+      "transliteration": null,
+      "english": "The correction does not hide the differing version.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReturnHuda.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReturnHuda",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReturnHuda"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReturnRami",
+      "arabic": "نَحْفَظُ مَا قَالَهُ كُلُّ شَاهِدٍ عَلَى حِدَةٍ.",
+      "transliteration": null,
+      "english": "We retain what each witness said separately.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReturnRami.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReturnRami",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReturnRami"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmReturnLayla",
+      "arabic": "الْإِعَادَةُ الْمُسَاعَدَةُ لَا تُثْبِتُ الْإِتْقَانَ.",
+      "transliteration": null,
+      "english": "Assisted retelling does not establish mastery.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmReturnLayla.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmReturnLayla",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmReturnLayla"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmDiscovery",
+      "arabic": "أَجِدُ سُؤَالًا عَنْ التَّفْصِيلِ الْمُتَغَيِّرِ.",
+      "transliteration": null,
+      "english": "I find a question about the changed detail.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmDiscovery",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmDiscovery"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmDiscoveryWrong",
+      "arabic": "نَمْحُو الْخِلَافَ بَدَلًا مِنْ وَصْفِهِ.",
+      "transliteration": null,
+      "english": "We erase the discrepancy instead of describing it.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmDiscoveryWrong",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmDiscoveryWrong"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmFocusPartner",
+      "arabic": "أَسْأَلُ رَفِيقِي كَيْفَ نَسَبَ اللَّوْنَ إِلَى مَصْدَرِهِ.",
+      "transliteration": null,
+      "english": "I ask how my companion attributed colour to its source.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmFocusPartner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmFocusPartner",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmFocusPartner"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmFocusOrder",
+      "arabic": "أُرَاجِعُ الْأَصْلَ بَعْدَ إِعَادَةِ الْحِسَابِ.",
+      "transliteration": null,
+      "english": "I review the original after retelling the account.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmFocusOrder.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmFocusOrder",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmFocusOrder"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmRest",
+      "arabic": "أَسْتَرِيحُ قَلِيلًا بَعْدَ بَيَانِ الدَّلِيلِ.",
+      "transliteration": null,
+      "english": "I rest briefly after explaining the evidence.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRest",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRest"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmRetellYellow",
+      "arabic": "أَقُولُ إِنَّ الْقُمَاشَ فِي الْأَصْلِ أَصْفَرُ، وَأَنَّ الرِّوَايَةَ الثَّانِيَةَ ذَكَرَتِ الْأَزْرَقَ.",
+      "transliteration": null,
+      "english": "I retell that the original cloth is yellow and the second version mentioned blue.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRetellYellow.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRetellYellow",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRetellYellow"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "fmRetellGreen",
+      "arabic": "أَقُولُ إِنَّ الْقُمَاشَ فِي الْأَصْلِ أَخْضَرُ، وَأَنَّ الرِّوَايَةَ الثَّانِيَةَ ذَكَرَتِ الْأَحْمَرَ.",
+      "transliteration": null,
+      "english": "I retell that the original cloth is green and the second version mentioned red.",
+      "audio": "public/assets/opening/post-story-audio/fortressOfMemory/fmRetellGreen.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.fmRetellGreen",
+        "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.fmRetellGreen"
+      ],
+      "world": "fortress_of_secrets",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

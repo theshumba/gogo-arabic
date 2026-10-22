@@ -1,0 +1,1906 @@
+{
+  "schemaVersion": 1,
+  "id": "sea_of_ink",
+  "name": "Sea of Ink",
+  "order": 18,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "seaOfInkDeparture",
+      "name": "The retained-draft quay",
+      "nameArabic": null,
+      "world": "sea_of_ink",
+      "district": "sea_of_ink:finite-edition",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "seaOfInk-workshop-front:door:14",
+          "to": "seaOfInkWorkshop",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "seaOfInk-chart-front:door:26",
+          "to": "seaOfInkCharts",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "seaOfInk-path-islet",
+          "to": "seaOfInkIslet",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "seaOfInk-path-arrival",
+          "to": "seaOfInkArrival",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "seaOfInk-ending-return",
+          "to": "palaceEndingRoom",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "seaOfInkNadia",
+          "name": "Nadia",
+          "role": "seaOfInk-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "siDraftProofQuestion",
+              "arabic": "هَلِ الْمُسْوَدَّةُ هِيَ النُّسْخَةُ النِّهَائِيَّةُ؟",
+              "transliteration": null,
+              "english": "Is the draft the final copy?",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siDraftProofQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siDraftProofQuestion",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siInvitation",
+              "arabic": "مَاذَا سَنَصْنَعُ لِلْقُرَّاءِ؟",
+              "transliteration": null,
+              "english": "What will we make for the readers?",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siInvitation.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siInvitation",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siOriginalQuestion",
+              "arabic": "مَاذَا نَفْعَلُ بِالْمُسْوَدَّةِ الْأُولَى؟",
+              "transliteration": null,
+              "english": "What do we do with the first draft?",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siOriginalQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siOriginalQuestion",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siProofQuestion",
+              "arabic": "هَلْ تُوَافِقُ عَلَى هَذَا التَّصْحِيحِ؟",
+              "transliteration": null,
+              "english": "Do you agree to this correction?",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siProofQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siProofQuestion",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.seaOfInkDeparture"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "siAcknowledge",
+              "arabic": "أُوَافِقُ، فَهَذَا التَّصْحِيحُ يُوَافِقُ اللَّافِتَةَ.",
+              "transliteration": null,
+              "english": "I agree, because this correction matches the sign.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siAcknowledge.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siAcknowledge",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siEndlessCopies",
+              "arabic": "سَنَصْنَعُ نُسَخًا بِلَا عَدَدٍ.",
+              "transliteration": null,
+              "english": "We will make copies without a fixed number.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siEndlessCopies.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siEndlessCopies",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siEraseDraft",
+              "arabic": "نَمْحُو الْمُسْوَدَّةَ قَبْلَ الْفَحْصِ.",
+              "transliteration": null,
+              "english": "We erase the draft before checking.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siEraseDraft.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siEraseDraft",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siKeepDraft",
+              "arabic": "نَحْفَظُ الْمُسْوَدَّةَ، وَنَفْحَصُ التَّعْلِيمَاتِ.",
+              "transliteration": null,
+              "english": "We keep the draft and check the instructions.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siKeepDraft.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siKeepDraft",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siMergeVersions",
+              "arabic": "نَعَمْ، لَا فَرْقَ بَيْنَ الْمُسْوَدَّةِ وَالطَّبْعَةِ.",
+              "transliteration": null,
+              "english": "Yes, there is no difference between draft and edition.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siMergeVersions.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siMergeVersions",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siSeparateVersions",
+              "arabic": "لَا، الْمُسْوَدَّةُ وَالتَّصْحِيحُ وَالطَّبْعَةُ أَشْيَاءُ مُخْتَلِفَةٌ.",
+              "transliteration": null,
+              "english": "No, the draft, correction and edition are different things.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siSeparateVersions.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siSeparateVersions",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siThreeBooklets",
+              "arabic": "سَنَصْنَعُ ثَلَاثَ كُرَّاسَاتٍ بِتَعْلِيمَاتٍ وَاضِحَةٍ.",
+              "transliteration": null,
+              "english": "We will make three booklets with clear instructions.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siThreeBooklets.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siThreeBooklets",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siUnwitnessedProof",
+              "arabic": "أُوَافِقُ عَلَى تَصْحِيحٍ لَمْ أَفْحَصْهُ.",
+              "transliteration": null,
+              "english": "I agree to a correction that I have not checked.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siUnwitnessedProof.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siUnwitnessedProof",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "seaOfInk-workshop-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "seaOfInk-chart-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "seaOfInk-original-draft-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-draft"
+        },
+        {
+          "id": "seaOfInk-original-draft",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-draft"
+        },
+        {
+          "id": "seaOfInk-draft-reading-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-reading"
+        },
+        {
+          "id": "seaOfInk-draft-reading",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-reading"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "seaOfInk:invitation:default:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": null,
+          "person": "seaOfInkNadia",
+          "prompt": "siInvitation",
+          "answer": "siThreeBooklets",
+          "choices": [
+            "siThreeBooklets",
+            "siEndlessCopies"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:invitation:default:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": null,
+          "person": "seaOfInkNadia",
+          "prompt": "siOriginalQuestion",
+          "answer": "siKeepDraft",
+          "choices": [
+            "siKeepDraft",
+            "siEraseDraft"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:invitation:workshop-first:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "workshop-first",
+          "person": "seaOfInkNadia",
+          "prompt": "siInvitation",
+          "answer": "siThreeBooklets",
+          "choices": [
+            "siThreeBooklets",
+            "siEndlessCopies"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:invitation:workshop-first:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "workshop-first",
+          "person": "seaOfInkNadia",
+          "prompt": "siOriginalQuestion",
+          "answer": "siKeepDraft",
+          "choices": [
+            "siKeepDraft",
+            "siEraseDraft"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:invitation:islet-first:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "islet-first",
+          "person": "seaOfInkNadia",
+          "prompt": "siInvitation",
+          "answer": "siThreeBooklets",
+          "choices": [
+            "siThreeBooklets",
+            "siEndlessCopies"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:invitation:islet-first:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "islet-first",
+          "person": "seaOfInkNadia",
+          "prompt": "siOriginalQuestion",
+          "answer": "siKeepDraft",
+          "choices": [
+            "siKeepDraft",
+            "siEraseDraft"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:acknowledge:default:0",
+          "order": 0,
+          "phase": "acknowledge",
+          "variant": null,
+          "person": "seaOfInkNadia",
+          "prompt": "siProofQuestion",
+          "answer": "siAcknowledge",
+          "choices": [
+            "siAcknowledge",
+            "siUnwitnessedProof"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:acknowledge:default:1",
+          "order": 1,
+          "phase": "acknowledge",
+          "variant": null,
+          "person": "seaOfInkNadia",
+          "prompt": "siDraftProofQuestion",
+          "answer": "siSeparateVersions",
+          "choices": [
+            "siSeparateVersions",
+            "siMergeVersions"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:acknowledge:workshop-first:0",
+          "order": 0,
+          "phase": "acknowledge",
+          "variant": "workshop-first",
+          "person": "seaOfInkNadia",
+          "prompt": "siProofQuestion",
+          "answer": "siAcknowledge",
+          "choices": [
+            "siAcknowledge",
+            "siUnwitnessedProof"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:acknowledge:workshop-first:1",
+          "order": 1,
+          "phase": "acknowledge",
+          "variant": "workshop-first",
+          "person": "seaOfInkNadia",
+          "prompt": "siDraftProofQuestion",
+          "answer": "siSeparateVersions",
+          "choices": [
+            "siSeparateVersions",
+            "siMergeVersions"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:acknowledge:islet-first:0",
+          "order": 0,
+          "phase": "acknowledge",
+          "variant": "islet-first",
+          "person": "seaOfInkNadia",
+          "prompt": "siProofQuestion",
+          "answer": "siAcknowledge",
+          "choices": [
+            "siAcknowledge",
+            "siUnwitnessedProof"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:acknowledge:islet-first:1",
+          "order": 1,
+          "phase": "acknowledge",
+          "variant": "islet-first",
+          "person": "seaOfInkNadia",
+          "prompt": "siDraftProofQuestion",
+          "answer": "siSeparateVersions",
+          "choices": [
+            "siSeparateVersions",
+            "siMergeVersions"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.seaOfInkDeparture"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "seaOfInkWorkshop",
+      "name": "The finite copying workshop",
+      "nameArabic": null,
+      "world": "sea_of_ink",
+      "district": "sea_of_ink:finite-edition",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "seaOfInk-workshop-out",
+          "to": "seaOfInkDeparture",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "seaOfInkMazin",
+          "name": "Mazin",
+          "role": "seaOfInk-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.seaOfInkWorkshop"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "seaOfInk-paper-stock-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-paper-stock",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-copy-bench-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-copy-bench",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-dry-reading-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-reading"
+        },
+        {
+          "id": "seaOfInk-dry-reading",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-reading"
+        },
+        {
+          "id": "seaOfInk-workshop-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.seaOfInkWorkshop"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "seaOfInkCharts",
+      "name": "The proof and drying room",
+      "nameArabic": null,
+      "world": "sea_of_ink",
+      "district": "sea_of_ink:finite-edition",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "seaOfInk-charts-out",
+          "to": "seaOfInkDeparture",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "seaOfInkSalim",
+          "name": "Salim",
+          "role": "seaOfInk-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.seaOfInkCharts"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "seaOfInk-proof-stand-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-proof"
+        },
+        {
+          "id": "seaOfInk-proof-stand",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-proof"
+        },
+        {
+          "id": "seaOfInk-drying-rack-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-drying-rack",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-proof-reading-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-reading"
+        },
+        {
+          "id": "seaOfInk-proof-reading",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-reading"
+        },
+        {
+          "id": "seaOfInk-charts-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.seaOfInkCharts"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "seaOfInkIslet",
+      "name": "The witnessed-reading islet",
+      "nameArabic": null,
+      "world": "sea_of_ink",
+      "district": "sea_of_ink:finite-edition",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "seaOfInk-islet-departure",
+          "to": "seaOfInkDeparture",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "seaOfInk-islet-arrival",
+          "to": "seaOfInkArrival",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "seaOfInkLina",
+          "name": "Lina",
+          "role": "seaOfInk-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "siClarifyQuestion",
+              "arabic": "هَلْ تَقْصِدُ التَّرْتِيبَ عَلَى اللَّافِتَةِ؟",
+              "transliteration": null,
+              "english": "Do you mean the order on the sign?",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siClarifyQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siClarifyQuestion",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siRepeat",
+              "arabic": "أَعِدِ التَّعْلِيمَاتِ بِبُطْءٍ، مِنْ فَضْلِكَ.",
+              "transliteration": null,
+              "english": "Repeat the instructions slowly, please.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siRepeat.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siRepeat",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siRepeatQuestion",
+              "arabic": "هَلْ تَسْتَطِيعُ أَنْ تَطْلُبَ إِعَادَةَ التَّعْلِيمَاتِ؟",
+              "transliteration": null,
+              "english": "Can you ask for the instructions to be repeated?",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siRepeatQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siRepeatQuestion",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siWitnessQuestion",
+              "arabic": "مَاذَا قَرَأْتَ عَلَى اللَّافِتَةِ؟",
+              "transliteration": null,
+              "english": "What did you read on the sign?",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siWitnessQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siWitnessQuestion",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.seaOfInkIslet"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "siClarifyYes",
+              "arabic": "نَعَمْ، أَقْصِدُ التَّرْتِيبَ الَّذِي قَرَأْتُهُ.",
+              "transliteration": null,
+              "english": "Yes, I mean the order that I read.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siClarifyYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siClarifyYes",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siInventOrder",
+              "arabic": "أَقْصِدُ تَرْتِيبًا لَمْ أَقْرَأْهُ.",
+              "transliteration": null,
+              "english": "I mean an order that I did not read.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siInventOrder.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siInventOrder",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siNoRepeat",
+              "arabic": "لَا أُرِيدُ إِعَادَةَ التَّعْلِيمَاتِ.",
+              "transliteration": null,
+              "english": "I do not want the instructions repeated.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siNoRepeat.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siNoRepeat",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siObservedIslet",
+              "arabic": "قَرَأْتُ أَنَّ جَزِيرَةَ الْقِرَاءَةِ قَبْلَ الْوَرْشَةِ.",
+              "transliteration": null,
+              "english": "I read that the reading islet comes before the workshop.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siObservedIslet.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siObservedIslet",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siObservedWorkshop",
+              "arabic": "قَرَأْتُ أَنَّ الْوَرْشَةَ قَبْلَ جَزِيرَةِ الْقِرَاءَةِ.",
+              "transliteration": null,
+              "english": "I read that the workshop comes before the reading islet.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siObservedWorkshop.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siObservedWorkshop",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siRepeat",
+              "arabic": "أَعِدِ التَّعْلِيمَاتِ بِبُطْءٍ، مِنْ فَضْلِكَ.",
+              "transliteration": null,
+              "english": "Repeat the instructions slowly, please.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siRepeat.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siRepeat",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "seaOfInk-reader-canopy",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "seaOfInk-witness-sign-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-witness"
+        },
+        {
+          "id": "seaOfInk-witness-sign",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-witness"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "seaOfInk:clarify:default:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": null,
+          "person": "seaOfInkLina",
+          "prompt": "siWitnessQuestion",
+          "answer": "siObservedIslet",
+          "choices": [
+            "siObservedIslet",
+            "siObservedWorkshop"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:clarify:default:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": null,
+          "person": "seaOfInkLina",
+          "prompt": "siRepeatQuestion",
+          "answer": "siRepeat",
+          "choices": [
+            "siRepeat",
+            "siNoRepeat"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:clarify:default:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": null,
+          "person": "seaOfInkLina",
+          "prompt": "siClarifyQuestion",
+          "answer": "siClarifyYes",
+          "choices": [
+            "siClarifyYes",
+            "siInventOrder"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:clarify:workshop-first:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "workshop-first",
+          "person": "seaOfInkLina",
+          "prompt": "siWitnessQuestion",
+          "answer": "siObservedWorkshop",
+          "choices": [
+            "siObservedWorkshop",
+            "siObservedIslet"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:clarify:workshop-first:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "workshop-first",
+          "person": "seaOfInkLina",
+          "prompt": "siRepeatQuestion",
+          "answer": "siRepeat",
+          "choices": [
+            "siRepeat",
+            "siNoRepeat"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:clarify:workshop-first:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "workshop-first",
+          "person": "seaOfInkLina",
+          "prompt": "siClarifyQuestion",
+          "answer": "siClarifyYes",
+          "choices": [
+            "siClarifyYes",
+            "siInventOrder"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:clarify:islet-first:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "islet-first",
+          "person": "seaOfInkLina",
+          "prompt": "siWitnessQuestion",
+          "answer": "siObservedIslet",
+          "choices": [
+            "siObservedIslet",
+            "siObservedWorkshop"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:clarify:islet-first:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "islet-first",
+          "person": "seaOfInkLina",
+          "prompt": "siRepeatQuestion",
+          "answer": "siRepeat",
+          "choices": [
+            "siRepeat",
+            "siNoRepeat"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:clarify:islet-first:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "islet-first",
+          "person": "seaOfInkLina",
+          "prompt": "siClarifyQuestion",
+          "answer": "siClarifyYes",
+          "choices": [
+            "siClarifyYes",
+            "siInventOrder"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.seaOfInkIslet"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "seaOfInkArrival",
+      "name": "The finished-edition quay",
+      "nameArabic": null,
+      "world": "sea_of_ink",
+      "district": "sea_of_ink:finite-edition",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "seaOfInk-arrival-departure",
+          "to": "seaOfInkDeparture",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "seaOfInk-arrival-islet",
+          "to": "seaOfInkIslet",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "seaOfInkHuda",
+          "name": "Huda",
+          "role": "seaOfInk-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.seaOfInkArrival"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "seaOfInkRana",
+          "name": "Rana",
+          "role": "seaOfInk-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "siNextQuestion",
+              "arabic": "كَيْفَ يَسْتَخْدِمُ الْقَارِئُ هَذِهِ الطَّبْعَةَ؟",
+              "transliteration": null,
+              "english": "How does the reader use this edition?",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siNextQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siNextQuestion",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siOutcomeQuestion",
+              "arabic": "مَاذَا صَنَعْتَ، وَمَا الَّذِي حَفِظْتَهُ؟",
+              "transliteration": null,
+              "english": "What did you make, and what did you keep?",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siOutcomeQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siOutcomeQuestion",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.seaOfInkArrival"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "siCertificate",
+              "arabic": "هَذِهِ الطَّبْعَةُ تُثْبِتُ أَنَّهُ يَتَكَلَّمُ بِطَلَاقَةٍ.",
+              "transliteration": null,
+              "english": "This edition proves that the reader speaks fluently.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siCertificate.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siCertificate",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siFalseOutcome",
+              "arabic": "صَنَعْتُ أَرْبَعَ كُرَّاسَاتٍ، وَمَحَوْتُ الْمُسْوَدَّةَ.",
+              "transliteration": null,
+              "english": "I made four booklets and erased the draft.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siFalseOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siFalseOutcome",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siNext",
+              "arabic": "يَقْرَأُ التَّعْلِيمَاتِ، وَيَسْأَلُ إِذَا لَمْ يَفْهَمْ.",
+              "transliteration": null,
+              "english": "The reader reads the instructions and asks if they do not understand.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siNext.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siNext",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            },
+            {
+              "id": "siOutcome",
+              "arabic": "صَنَعْتُ ثَلَاثَ كُرَّاسَاتٍ، وَحَفِظْتُ الْمُسْوَدَّةَ وَالتَّصْحِيحَ.",
+              "transliteration": null,
+              "english": "I made three booklets and kept the draft and correction.",
+              "audio": "public/assets/opening/post-story-audio/seaOfInk/siOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siOutcome",
+                "src/data/oasis/seaOfInk.js#seaOfInkConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "seaOfInk-binding-bench-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-binding-bench",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-edition-stand-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-edition-stand",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-work"
+        },
+        {
+          "id": "seaOfInk-edition-reading-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-reading"
+        },
+        {
+          "id": "seaOfInk-edition-reading",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-reading"
+        },
+        {
+          "id": "seaOfInk-version-mark-support",
+          "description": "The draft, sheets or booklet rest on this physical support.",
+          "words": [],
+          "activity": "seaOfInk-discovery"
+        },
+        {
+          "id": "seaOfInk-version-mark",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-discovery"
+        },
+        {
+          "id": "seaOfInk-rest-target",
+          "description": null,
+          "words": [],
+          "activity": "seaOfInk-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "seaOfInk:outcome:default:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": null,
+          "person": "seaOfInkRana",
+          "prompt": "siOutcomeQuestion",
+          "answer": "siOutcome",
+          "choices": [
+            "siOutcome",
+            "siFalseOutcome"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:outcome:default:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": null,
+          "person": "seaOfInkRana",
+          "prompt": "siNextQuestion",
+          "answer": "siNext",
+          "choices": [
+            "siNext",
+            "siCertificate"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:outcome:workshop-first:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "workshop-first",
+          "person": "seaOfInkRana",
+          "prompt": "siOutcomeQuestion",
+          "answer": "siOutcome",
+          "choices": [
+            "siOutcome",
+            "siFalseOutcome"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:outcome:workshop-first:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "workshop-first",
+          "person": "seaOfInkRana",
+          "prompt": "siNextQuestion",
+          "answer": "siNext",
+          "choices": [
+            "siNext",
+            "siCertificate"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:outcome:islet-first:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "islet-first",
+          "person": "seaOfInkRana",
+          "prompt": "siOutcomeQuestion",
+          "answer": "siOutcome",
+          "choices": [
+            "siOutcome",
+            "siFalseOutcome"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "seaOfInk:outcome:islet-first:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "islet-first",
+          "person": "seaOfInkRana",
+          "prompt": "siNextQuestion",
+          "answer": "siNext",
+          "choices": [
+            "siNext",
+            "siCertificate"
+          ],
+          "after": null,
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/seaOfInk.js#seaOfInkConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.seaOfInkArrival"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "siTakeSheets",
+      "arabic": "خُذْ وَرَقَتَيْنِ مِنَ الْوَرَقِ الْمَوْجُودِ.",
+      "transliteration": null,
+      "english": "Take two sheets from the existing paper stock.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siTakeSheets.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siTakeSheets"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siLiftWet",
+      "arabic": "اِرْفَعِ الْوَرَقَتَيْنِ، فَالْحِبْرُ لَمْ يَجِفَّ بَعْدُ.",
+      "transliteration": null,
+      "english": "Lift the two sheets, because the ink has not dried yet.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siLiftWet.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siLiftWet"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siDryWait",
+      "arabic": "اِنْتَظِرْ حَتَّى يَجِفَّ الْحِبْرُ عَلَى هَذَا الْحَامِلِ.",
+      "transliteration": null,
+      "english": "Wait until the ink dries on this support.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siDryWait.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siDryWait"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siLiftDry",
+      "arabic": "اِرْفَعِ الْوَرَقَتَيْنِ الْجَافَّتَيْنِ مِنَ الْحَامِلِ.",
+      "transliteration": null,
+      "english": "Lift the two dry sheets from the support.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siLiftDry.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siLiftDry"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siPlaceCopy",
+      "arabic": "ضَعِ الْكُرَّاسَةَ الْمُكْتَمِلَةَ عَلَى حَامِلِ الطَّبْعَةِ.",
+      "transliteration": null,
+      "english": "Put the completed booklet on the edition stand.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siPlaceCopy.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siPlaceCopy"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siWorkshopFirst",
+      "arabic": "اُدْخُلِ الْوَرْشَةَ أَوَّلًا، ثُمَّ زُرْ جَزِيرَةَ الْقِرَاءَةِ.",
+      "transliteration": null,
+      "english": "Enter the workshop first, then visit the reading islet.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siWorkshopFirst.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siWorkshopFirst"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siIsletFirst",
+      "arabic": "زُرْ جَزِيرَةَ الْقِرَاءَةِ أَوَّلًا، ثُمَّ اُدْخُلِ الْوَرْشَةَ.",
+      "transliteration": null,
+      "english": "Visit the reading islet first, then enter the workshop.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siIsletFirst.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siIsletFirst"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siCopyInstruction",
+      "arabic": "اُنْسَخِ التَّعْلِيمَاتِ الْمُصَحَّحَةَ عَلَى الْوَرَقَتَيْنِ.",
+      "transliteration": null,
+      "english": "Copy the corrected instructions onto the two sheets.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siCopyInstruction.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siCopyInstruction"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siDryInstruction",
+      "arabic": "ضَعِ الْوَرَقَتَيْنِ عَلَى حَامِلِ التَّجْفِيفِ.",
+      "transliteration": null,
+      "english": "Put the two sheets on the drying support.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siDryInstruction.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siDryInstruction"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siBindInstruction",
+      "arabic": "اِرْبِطِ الْوَرَقَتَيْنِ الْجَافَّتَيْنِ بِخَيْطٍ وَاحِدٍ.",
+      "transliteration": null,
+      "english": "Bind the two dry sheets with one cord.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siBindInstruction.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siBindInstruction"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siDraftReading",
+      "arabic": "هَذِهِ مُسْوَدَّةٌ أُولَى، وَهِيَ مَحْفُوظَةٌ لِلْمُقَارَنَةِ.",
+      "transliteration": null,
+      "english": "This is a first draft, kept for comparison.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siDraftReading.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siDraftReading"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siProofReading",
+      "arabic": "هَذَا تَصْحِيحٌ أُقِرَّ بَعْدَ قِرَاءَةِ اللَّافِتَةِ.",
+      "transliteration": null,
+      "english": "This is a correction acknowledged after reading the sign.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siProofReading.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siProofReading"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siDryReading",
+      "arabic": "لَا نَرْبِطُ الْوَرَقَ حَتَّى يَجِفَّ.",
+      "transliteration": null,
+      "english": "We do not bind the paper until it dries.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siDryReading.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siDryReading"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siEditionReading",
+      "arabic": "هَذِهِ ثَلَاثُ كُرَّاسَاتٍ مِنْ طَبْعَةٍ وَاحِدَةٍ.",
+      "transliteration": null,
+      "english": "These are three booklets from one edition.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siEditionReading.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siEditionReading"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siReadingWrong",
+      "arabic": "هَذَا وَرَقٌ جَافٌّ لَمْ نَسْتَخْدِمْهُ.",
+      "transliteration": null,
+      "english": "This is dry paper that we have not used.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siReadingWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siReadingWrong"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siReturnNadia",
+      "arabic": "مَا زِلْنَا نَحْفَظُ الْمُسْوَدَّةَ الْأُولَى.",
+      "transliteration": null,
+      "english": "We still keep the first draft.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siReturnNadia.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siReturnNadia"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siReturnMazin",
+      "arabic": "اِسْتَخْدَمْنَا سِتَّ وَرَقَاتٍ لِثَلَاثِ كُرَّاسَاتٍ.",
+      "transliteration": null,
+      "english": "We used six sheets for three booklets.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siReturnMazin.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siReturnMazin"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siReturnLina",
+      "arabic": "اللَّافِتَةُ وَالتَّصْحِيحُ مُتَّفِقَانِ.",
+      "transliteration": null,
+      "english": "The sign and the correction agree.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siReturnLina.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siReturnLina"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siReturnSalim",
+      "arabic": "جَفَّ الْوَرَقُ قَبْلَ الرَّبْطِ.",
+      "transliteration": null,
+      "english": "The paper dried before binding.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siReturnSalim.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siReturnSalim"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siReturnHuda",
+      "arabic": "لِكُلِّ كُرَّاسَةٍ خَيْطٌ وَاحِدٌ.",
+      "transliteration": null,
+      "english": "Each booklet has one cord.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siReturnHuda.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siReturnHuda"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siReturnRana",
+      "arabic": "أَسْتَطِيعُ أَنْ أَقْرَأَ وَأَنْ أَسْأَلَ.",
+      "transliteration": null,
+      "english": "I can read and ask questions.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siReturnRana.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siReturnRana"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siRest",
+      "arabic": "سَأَسْتَرِيحُ قَلِيلًا، ثُمَّ أَعُودُ إِلَى الْقِرَاءَةِ.",
+      "transliteration": null,
+      "english": "I will rest a little, then return to reading.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siRest"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siDiscovery",
+      "arabic": "هَذِهِ الْعَلَامَةُ تُفَرِّقُ بَيْنَ الْمُسْوَدَّةِ وَالطَّبْعَةِ.",
+      "transliteration": null,
+      "english": "This mark distinguishes the draft from the edition.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siDiscovery"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siDiscoveryWrong",
+      "arabic": "هَذِهِ الْعَلَامَةُ تَعُدُّ الْأَوْرَاقَ الْجَافَّةَ.",
+      "transliteration": null,
+      "english": "This mark counts the dry sheets.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siDiscoveryWrong"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siPartner",
+      "arabic": "سَأَقْرَأُ مَعَ قَارِئٍ آخَرَ.",
+      "transliteration": null,
+      "english": "I will read with another reader.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siPartner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siPartner"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "siCompare",
+      "arabic": "سَأُقَارِنُ التَّعْلِيمَاتِ مَرَّةً أُخْرَى.",
+      "transliteration": null,
+      "english": "I will compare the instructions again.",
+      "audio": "public/assets/opening/post-story-audio/seaOfInk/siCompare.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/seaOfInkLines.js#SEA_OF_INK_LINES.siCompare"
+      ],
+      "world": "sea_of_ink",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

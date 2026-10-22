@@ -24,13 +24,13 @@ try{
  const cat=await (await fetch(base+'/api/references/catalog')).json();
  assert.equal(cat.images.length,500);assert.equal(new Set(cat.images.map(e=>e.sha256)).size,500);
  let displayed=0;
- do{
+ for(;;){
   await page.locator('.card img').evaluateAll(imgs=>imgs.forEach(i=>i.loading='eager'));
   await page.waitForFunction(()=>[...document.querySelectorAll('.card img')].every(i=>i.complete&&i.naturalWidth>0));
   displayed+=await page.locator('.card').count();
   if(await page.locator('#more').isDisabled())break;
   await page.locator('#more').click();
- }while(true);
+ }
  assert.equal(displayed,500);
  console.log('PASS: all 500 gallery pictures load.');
  await page.locator('#clear').click();

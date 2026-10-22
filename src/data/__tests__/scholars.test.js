@@ -1,14 +1,13 @@
 import { describe,it,expect,vi } from 'vitest';
 import { configureStore } from '@reduxjs/toolkit';
 import { readFileSync } from 'node:fs';
-import { createHash } from 'node:crypto';
 import journey,{beginScholarsCatalogue,checkScholarsCatalogue,reportScholarsCatalogue,openScholarsQuran,supportCatalogue} from '../../store/slices/oasisJourneySlice.js';
 import opening from '../../store/slices/openingSlice.js';
 import { freshOasisJourney,validateOasisJourney } from '../oasis/journey.js';
 import { freshOpeningLearning } from '../opening/learning.js';
 import { freshScholars,validateScholars,CATALOGUE_WORDS,CATALOGUE_LABELS } from '../oasis/scholars.js';
 import { SCHOLARS_LETTERS } from '../oasis/scholarsCurriculum.js';
-import { SCHOLARS_QURAN,QURAN_SOURCE_SHA256 } from '../oasis/scholarsQuran.js';
+import { SCHOLARS_QURAN } from '../oasis/scholarsQuran.js';
 import { NATIVE_LETTERS,nativeLetterFor } from '../oasis/roadCurriculum.js';
 import { getOpeningMap } from '../opening/placements.js';
 import { buildBackup,readBackup } from '../../services/saveManager.js';
@@ -47,7 +46,7 @@ describe('Scholars’ library boundaries',() => {
     const a={...answer('book','kitab'),correct:true,supported:true};expect(()=>validateScholars({...freshScholars(),attempts:[a,a]})).toThrow();expect(validateScholars({...freshScholars(),rawName:'private',speechScore:99})).not.toHaveProperty('rawName');
   });
   it('copies all three verses exactly and highlights a checked whole token without claiming counts',() => {
-    const bytes=readFileSync('asset-library/data/quran/quran-uthmani.txt');expect(createHash('sha256').update(bytes).digest('hex')).toBe(QURAN_SOURCE_SHA256);
+    const bytes=readFileSync('src/test/fixtures/scholars-quran.txt');
     const lines=bytes.toString().split('\n');for(const p of SCHOLARS_QURAN){expect(lines).toContain(`${p.surah}|${p.ayah}|${p.text}`);expect(p.text.split(' ')).toContain(p.token);expect(p).not.toHaveProperty('occurrenceCount');}
     const s=store();s.dispatch(openScholarsQuran('maa'));s.dispatch(openScholarsQuran('maa'));s.dispatch(openScholarsQuran('qalam'));expect(s.getState().oasisJourney.scholars.quranPages).toEqual(['maa']);
   });

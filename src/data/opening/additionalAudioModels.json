@@ -1,0 +1,2546 @@
+{
+  "qadam": {
+    "file": "qadam.wav",
+    "ar": "قَدَمٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.qadam",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "zahr": {
+    "file": "zahr.wav",
+    "ar": "ظَهْرٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.zahr",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "jasad": {
+    "file": "jasad.wav",
+    "ar": "جَسَدٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.jasad",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "thalj": {
+    "file": "thalj.wav",
+    "ar": "ثَلْجٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.thalj",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "taab": {
+    "file": "taab.wav",
+    "ar": "تَعَبٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.taab",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "rukba": {
+    "file": "rukba.wav",
+    "ar": "رُكْبَةٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.rukba",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "haja": {
+    "file": "haja.wav",
+    "ar": "حَاجَةٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.haja",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dhiraa": {
+    "file": "dhiraa.wav",
+    "ar": "ذِرَاعٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.dhiraa",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "harrHeat": {
+    "file": "harrHeat.wav",
+    "ar": "حَرٌّ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.harrHeat",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dabab": {
+    "file": "dabab.wav",
+    "ar": "ضَبَابٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.dabab",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "bard": {
+    "file": "bard.wav",
+    "ar": "بَرْدٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.bard",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "raha": {
+    "file": "raha.wav",
+    "ar": "رَاحَةٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.raha",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "alamPain": {
+    "file": "alamPain.wav",
+    "ar": "أَلَمٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.alamPain",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "musaada": {
+    "file": "musaada.wav",
+    "ar": "مُسَاعَدَةٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.musaada",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "hala": {
+    "file": "hala.wav",
+    "ar": "حَالَةٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.hala",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "katif": {
+    "file": "katif.wav",
+    "ar": "كَتِفٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.katif",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "daraja": {
+    "file": "daraja.wav",
+    "ar": "دَرَجَةٌ",
+    "source": "docs/complete-game/mountain-arrival-content-draft.json:words.daraja",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhereGuest": {
+    "file": "maWhereGuest.wav",
+    "ar": "أَيْنَ الْمُسَافِرُ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maGuestSquare": {
+    "file": "maGuestSquare.wav",
+    "ar": "الْمُسَافِرُ فِي السَّاحَةِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maGuestLodge": {
+    "file": "maGuestLodge.wav",
+    "ar": "الْمُسَافِرُ فِي الْغُرْفَةِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maFirstHelp": {
+    "file": "maFirstHelp.wav",
+    "ar": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maAskNeed": {
+    "file": "maAskNeed.wav",
+    "ar": "نَسْأَلُ عَنْ حَاجَتِهِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maChooseWithoutAsk": {
+    "file": "maChooseWithoutAsk.wav",
+    "ar": "نَخْتَارُ لَهُ دُونَ سُؤَالٍ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maHowFeel": {
+    "file": "maHowFeel.wav",
+    "ar": "كَيْفَ حَالُكَ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maFatigue": {
+    "file": "maFatigue.wav",
+    "ar": "عِنْدِي تَعَبٌ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maFootPain": {
+    "file": "maFootPain.wav",
+    "ar": "عِنْدِي أَلَمٌ فِي قَدَمِي.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhatNeed": {
+    "file": "maWhatNeed.wav",
+    "ar": "مَا حَاجَتِي الآنَ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maNeedRest": {
+    "file": "maNeedRest.wav",
+    "ar": "أَحْتَاجُ إِلَى الرَّاحَةِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maNeedWalk": {
+    "file": "maNeedWalk.wav",
+    "ar": "أَحْتَاجُ إِلَى الْمَشْيِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhereRest": {
+    "file": "maWhereRest.wav",
+    "ar": "أَيْنَ تُرِيدُ الرَّاحَةَ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWantShade": {
+    "file": "maWantShade.wav",
+    "ar": "أُرِيدُ الرَّاحَةَ فِي الظِّلِّ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWantRoom": {
+    "file": "maWantRoom.wav",
+    "ar": "أُرِيدُ الرَّاحَةَ فِي الْغُرْفَةِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maRepeatMale": {
+    "file": "maRepeatMale.wav",
+    "ar": "هَلْ تُعِيدُ ذَلِكَ مِنْ فَضْلِكَ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maRepeatFemale": {
+    "file": "maRepeatFemale.wav",
+    "ar": "هَلْ تُعِيدِينَ ذَلِكَ مِنْ فَضْلِكِ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maUnderstood": {
+    "file": "maUnderstood.wav",
+    "ar": "فَهِمْتُ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhichPlace": {
+    "file": "maWhichPlace.wav",
+    "ar": "أَيَّ مَكَانٍ نَخْتَارُ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maChooseShade": {
+    "file": "maChooseShade.wav",
+    "ar": "نَخْتَارُ الظِّلَّ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maChooseRoom": {
+    "file": "maChooseRoom.wav",
+    "ar": "نَخْتَارُ الْغُرْفَةَ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhatNext": {
+    "file": "maWhatNext.wav",
+    "ar": "مَاذَا سَنَفْعَلُ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWillGoShade": {
+    "file": "maWillGoShade.wav",
+    "ar": "سَنَذْهَبُ إِلَى الظِّلِّ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWillGoRoom": {
+    "file": "maWillGoRoom.wav",
+    "ar": "سَنَذْهَبُ إِلَى الْغُرْفَةِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWalkTogether": {
+    "file": "maWalkTogether.wav",
+    "ar": "نَمْشِي مَعًا.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWalkAlone": {
+    "file": "maWalkAlone.wav",
+    "ar": "أَمْشِي وَحْدِي.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maRequestedPlace": {
+    "file": "maRequestedPlace.wav",
+    "ar": "هَلْ هَذَا الْمَكَانُ الَّذِي طَلَبْتَهُ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maYesShade": {
+    "file": "maYesShade.wav",
+    "ar": "نَعَمْ، هَذَا هُوَ الظِّلُّ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maYesRoom": {
+    "file": "maYesRoom.wav",
+    "ar": "نَعَمْ، هَذِهِ هِيَ الْغُرْفَةُ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhatWillDo": {
+    "file": "maWhatWillDo.wav",
+    "ar": "مَاذَا سَتَفْعَلُ هُنَا؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWillRestHere": {
+    "file": "maWillRestHere.wav",
+    "ar": "سَأَرْتَاحُ هُنَا.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWillLeaveNow": {
+    "file": "maWillLeaveNow.wav",
+    "ar": "سَأَرْحَلُ الآنَ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhenRest": {
+    "file": "maWhenRest.wav",
+    "ar": "مَتَى تَرْتَاحُ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maRestNow": {
+    "file": "maRestNow.wav",
+    "ar": "أَرْتَاحُ الآنَ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maRestTomorrow": {
+    "file": "maRestTomorrow.wav",
+    "ar": "أَرْتَاحُ غَدًا.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhereRested": {
+    "file": "maWhereRested.wav",
+    "ar": "أَيْنَ اسْتَرَحْتَ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maRestedShade": {
+    "file": "maRestedShade.wav",
+    "ar": "اسْتَرَحْتُ فِي الظِّلِّ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maRestedRoom": {
+    "file": "maRestedRoom.wav",
+    "ar": "اسْتَرَحْتُ فِي الْغُرْفَةِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maAskWater": {
+    "file": "maAskWater.wav",
+    "ar": "أَحْتَاجُ إِلَى مَاءٍ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maAskSnow": {
+    "file": "maAskSnow.wav",
+    "ar": "أَحْتَاجُ إِلَى ثَلْجٍ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhatRequest": {
+    "file": "maWhatRequest.wav",
+    "ar": "مَاذَا تَطْلُبُ الآنَ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWhatSee": {
+    "file": "maWhatSee.wav",
+    "ar": "مَاذَا تَرَى فِي لَوْحَةِ الطَّقْسِ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWeatherWind": {
+    "file": "maWeatherWind.wav",
+    "ar": "أَرَى رِيحًا.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWeatherFog": {
+    "file": "maWeatherFog.wav",
+    "ar": "أَرَى ضَبَابًا.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maIsSnow": {
+    "file": "maIsSnow.wav",
+    "ar": "هَلْ تَرَى ثَلْجًا فِي اللَّوْحَةِ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maNoSnow": {
+    "file": "maNoSnow.wav",
+    "ar": "لَا، لَا أَرَى ثَلْجًا فِيهَا.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maYesSnow": {
+    "file": "maYesSnow.wav",
+    "ar": "نَعَمْ، أَرَى ثَلْجًا فِيهَا.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maCanSeePath": {
+    "file": "maCanSeePath.wav",
+    "ar": "هَلْ تَرَى الطَّرِيقَ بِوُضُوحٍ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maPathClear": {
+    "file": "maPathClear.wav",
+    "ar": "نَعَمْ، أَرَى الطَّرِيقَ بِوُضُوحٍ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maPathUnclear": {
+    "file": "maPathUnclear.wav",
+    "ar": "لَا، لَا أَرَى الطَّرِيقَ بِوُضُوحٍ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maTellGuide": {
+    "file": "maTellGuide.wav",
+    "ar": "مَاذَا نَقُولُ لِلْمُرْشِدِ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maGuideWind": {
+    "file": "maGuideWind.wav",
+    "ar": "هُنَاكَ رِيحٌ، وَلَيْسَ هُنَاكَ ضَبَابٌ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maGuideFog": {
+    "file": "maGuideFog.wav",
+    "ar": "هُنَاكَ ضَبَابٌ، وَلَا أَرَى الطَّرِيقَ بِوُضُوحٍ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maBeforeDeparture": {
+    "file": "maBeforeDeparture.wav",
+    "ar": "مَاذَا نَفْعَلُ قَبْلَ الرَّحِيلِ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maWillAskGuide": {
+    "file": "maWillAskGuide.wav",
+    "ar": "سَوْفَ نَسْأَلُ الْمُرْشِدَ قَبْلَ الرَّحِيلِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maAskAfterDeparture": {
+    "file": "maAskAfterDeparture.wav",
+    "ar": "نَسْأَلُ الْمُرْشِدَ بَعْدَ الرَّحِيلِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maHowHelped": {
+    "file": "maHowHelped.wav",
+    "ar": "كَيْفَ سَاعَدْتَ الْمُسَافِرَ؟",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maHelpedShade": {
+    "file": "maHelpedShade.wav",
+    "ar": "سَأَلْتُ عَنْ حَاجَتِهِ، ثُمَّ ذَهَبْنَا إِلَى الظِّلِّ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maHelpedRoom": {
+    "file": "maHelpedRoom.wav",
+    "ar": "سَأَلْتُ عَنْ حَاجَتِهِ، ثُمَّ ذَهَبْنَا إِلَى الْغُرْفَةِ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maBody": {
+    "file": "maBody.wav",
+    "ar": "هَذَا جَسَدٌ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maBlanket": {
+    "file": "maBlanket.wav",
+    "ar": "هَذَا غِطَاءٌ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maHeat": {
+    "file": "maHeat.wav",
+    "ar": "هَذَا حَرٌّ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maCold": {
+    "file": "maCold.wav",
+    "ar": "هَذَا بَرْدٌ.",
+    "source": "Original fictional Mountain Arrival exchange; qualified review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "majlis": {
+    "file": "majlis.wav",
+    "ar": "مَجْلِسٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "istidad": {
+    "file": "istidad.wav",
+    "ar": "اِسْتِعْدَادٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "qarar": {
+    "file": "qarar.wav",
+    "ar": "قَرَارٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "rafiq": {
+    "file": "rafiq.wav",
+    "ar": "رَفِيقٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "waad": {
+    "file": "waad.wav",
+    "ar": "وَعْدٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "huzma": {
+    "file": "huzma.wav",
+    "ar": "حُزْمَةٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "tahmil": {
+    "file": "tahmil.wav",
+    "ar": "تَحْمِيلٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "takhir": {
+    "file": "takhir.wav",
+    "ar": "تَأْخِيرٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "wijha": {
+    "file": "wijha.wav",
+    "ar": "وِجْهَةٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "rahil": {
+    "file": "rahil.wav",
+    "ar": "رَحِيلٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhatDecision": {
+    "file": "dpWhatDecision.wav",
+    "ar": "مَا قَرَارُ الْمَجْلِسِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpTomorrowMorning": {
+    "file": "dpTomorrowMorning.wav",
+    "ar": "نَرْحَلُ غَدًا صَبَاحًا.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpTomorrowEvening": {
+    "file": "dpTomorrowEvening.wav",
+    "ar": "نَرْحَلُ غَدًا مَسَاءً.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhoCompanion": {
+    "file": "dpWhoCompanion.wav",
+    "ar": "مَنْ رَفِيقُكَ فِي التَّحْمِيلِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpMuradCompanion": {
+    "file": "dpMuradCompanion.wav",
+    "ar": "مُرَادٌ رَفِيقِي فِي التَّحْمِيلِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpAlone": {
+    "file": "dpAlone.wav",
+    "ar": "أَحْمِلُ الْحُزْمَتَيْنِ وَحْدِي.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhatFirst": {
+    "file": "dpWhatFirst.wav",
+    "ar": "مَاذَا تَحْمِلُ أَوَّلًا؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpCarryBlue": {
+    "file": "dpCarryBlue.wav",
+    "ar": "أَحْمِلُ الْحُزْمَةَ الزَّرْقَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpCarryGreen": {
+    "file": "dpCarryGreen.wav",
+    "ar": "أَحْمِلُ الْحُزْمَةَ الْخَضْرَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhatPromise": {
+    "file": "dpWhatPromise.wav",
+    "ar": "مَا وَعْدُكَ لِلْمَجْلِسِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpReportAfter": {
+    "file": "dpReportAfter.wav",
+    "ar": "أُخْبِرُ الْمَجْلِسَ بَعْدَ التَّحْمِيلِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpReportBefore": {
+    "file": "dpReportBefore.wav",
+    "ar": "أُخْبِرُ الْمَجْلِسَ قَبْلَ التَّحْمِيلِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhichForMe": {
+    "file": "dpWhichForMe.wav",
+    "ar": "أَيُّ حُزْمَةٍ أَحْمِلُ أَنَا؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpYouBlue": {
+    "file": "dpYouBlue.wav",
+    "ar": "تَحْمِلُ أَنْتَ الْحُزْمَةَ الزَّرْقَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpYouGreen": {
+    "file": "dpYouGreen.wav",
+    "ar": "تَحْمِلُ أَنْتَ الْحُزْمَةَ الْخَضْرَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpRepeatMale": {
+    "file": "dpRepeatMale.wav",
+    "ar": "هَلْ تُعِيدُ ذَلِكَ مِنْ فَضْلِكَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpRepeatFemale": {
+    "file": "dpRepeatFemale.wav",
+    "ar": "هَلْ تُعِيدِينَ ذَلِكَ مِنْ فَضْلِكِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpUnderstood": {
+    "file": "dpUnderstood.wav",
+    "ar": "فَهِمْتُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhenReport": {
+    "file": "dpWhenReport.wav",
+    "ar": "مَتَى نُخْبِرُ الْمَجْلِسَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpBothLoaded": {
+    "file": "dpBothLoaded.wav",
+    "ar": "حَمَّلْنَا الْحُزْمَتَيْنِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpOneLoaded": {
+    "file": "dpOneLoaded.wav",
+    "ar": "حَمَّلْنَا حُزْمَةً وَاحِدَةً.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhatCompleted": {
+    "file": "dpWhatCompleted.wav",
+    "ar": "مَاذَا أَنْجَزْنَا؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhoBlue": {
+    "file": "dpWhoBlue.wav",
+    "ar": "مَنْ حَمَلَ الْحُزْمَةَ الزَّرْقَاءَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpICarriedBlue": {
+    "file": "dpICarriedBlue.wav",
+    "ar": "أَنَا حَمَلْتُ الْحُزْمَةَ الزَّرْقَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpMuradBlue": {
+    "file": "dpMuradBlue.wav",
+    "ar": "مُرَادٌ حَمَلَ الْحُزْمَةَ الزَّرْقَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpIsReady": {
+    "file": "dpIsReady.wav",
+    "ar": "هَلِ الِاسْتِعْدَادُ كَامِلٌ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpBreadAfterRest": {
+    "file": "dpBreadAfterRest.wav",
+    "ar": "الْحُزْمَتَانِ جَاهِزَتَانِ، وَالْخُبْزُ بَعْدَ الرَّاحَةِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpEverythingReady": {
+    "file": "dpEverythingReady.wav",
+    "ar": "كُلُّ شَيْءٍ جَاهِزٌ الآنَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhyDelay": {
+    "file": "dpWhyDelay.wav",
+    "ar": "لِمَاذَا هَذَا التَّأْخِيرُ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWaitBread": {
+    "file": "dpWaitBread.wav",
+    "ar": "نَنْتَظِرُ الْخُبْزَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWaitBundle": {
+    "file": "dpWaitBundle.wav",
+    "ar": "نَنْتَظِرُ الْحُزْمَةَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpNewTime": {
+    "file": "dpNewTime.wav",
+    "ar": "مَا الْمَوْعِدُ الْجَدِيدُ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhereMessage": {
+    "file": "dpWhereMessage.wav",
+    "ar": "أَيْنَ الرِّسَالَةُ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpMessageNotebook": {
+    "file": "dpMessageNotebook.wav",
+    "ar": "الرِّسَالَةُ فِي الدَّفْتَرِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpMessageBundle": {
+    "file": "dpMessageBundle.wav",
+    "ar": "الرِّسَالَةُ فِي الْحُزْمَةِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhatDestination": {
+    "file": "dpWhatDestination.wav",
+    "ar": "مَا وِجْهَةُ الرِّحْلَةِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpMountainDestination": {
+    "file": "dpMountainDestination.wav",
+    "ar": "الْوِجْهَةُ هِيَ الْقَرْيَةُ الْجَبَلِيَّةُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpRidgeDestination": {
+    "file": "dpRidgeDestination.wav",
+    "ar": "الْوِجْهَةُ هِيَ آخِرُ مَوْقِعٍ عِنْدَ الْمُرْشِدِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpLastPosition": {
+    "file": "dpLastPosition.wav",
+    "ar": "مَا آخِرُ مَوْقِعٍ زُرْنَاهُ مَعَ الْمُرْشِدِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpLastHill": {
+    "file": "dpLastHill.wav",
+    "ar": "كَانَ التَّلُّ آخِرَ مَوْقِعٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpLastValley": {
+    "file": "dpLastValley.wav",
+    "ar": "كَانَ الْوَادِي آخِرَ مَوْقِعٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpIsSame": {
+    "file": "dpIsSame.wav",
+    "ar": "هَلْ هَذَا الْمَوْقِعُ هُوَ وِجْهَتُنَا؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpDifferentDestination": {
+    "file": "dpDifferentDestination.wav",
+    "ar": "لَا، وِجْهَتُنَا هِيَ الْقَرْيَةُ الْجَبَلِيَّةُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpSameDestination": {
+    "file": "dpSameDestination.wav",
+    "ar": "نَعَمْ، هَذَا الْمَوْقِعُ هُوَ وِجْهَتُنَا.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhatChanged": {
+    "file": "dpWhatChanged.wav",
+    "ar": "مَاذَا تَغَيَّرَ فِي الْخُطَّةِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpTimeChanged": {
+    "file": "dpTimeChanged.wav",
+    "ar": "تَغَيَّرَ الْمَوْعِدُ، وَلَمْ تَتَغَيَّرِ الْوِجْهَةُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpDestinationChanged": {
+    "file": "dpDestinationChanged.wav",
+    "ar": "تَغَيَّرَتِ الْوِجْهَةُ، وَلَمْ يَتَغَيَّرِ الْمَوْعِدُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpDidKeepPromise": {
+    "file": "dpDidKeepPromise.wav",
+    "ar": "هَلْ وَفَيْتَ بِوَعْدِكَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpKeepPromise": {
+    "file": "dpKeepPromise.wav",
+    "ar": "نَعَمْ، أُخْبِرُكُمْ بَعْدَ التَّحْمِيلِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpNotLoaded": {
+    "file": "dpNotLoaded.wav",
+    "ar": "لَمْ نُحَمِّلِ الْحُزْمَتَيْنِ بَعْدُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpWhatYesterday": {
+    "file": "dpWhatYesterday.wav",
+    "ar": "مَاذَا فَعَلْتَ أَمْسِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpCheckedThenLoaded": {
+    "file": "dpCheckedThenLoaded.wav",
+    "ar": "رَاجَعْنَا الْمَسَارَ، ثُمَّ حَمَّلْنَا الْحُزْمَتَيْنِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpLoadedThenChecked": {
+    "file": "dpLoadedThenChecked.wav",
+    "ar": "حَمَّلْنَا الْحُزْمَتَيْنِ، ثُمَّ رَاجَعْنَا الْمَسَارَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpNextAction": {
+    "file": "dpNextAction.wav",
+    "ar": "مَاذَا تَفْعَلُ الآنَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpRestThenLeave": {
+    "file": "dpRestThenLeave.wav",
+    "ar": "أَرْتَاحُ، ثُمَّ أَرْحَلُ غَدًا مَسَاءً.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpLeaveNow": {
+    "file": "dpLeaveNow.wav",
+    "ar": "أَرْحَلُ الآنَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpTellCouncil": {
+    "file": "dpTellCouncil.wav",
+    "ar": "مَنْ أَخْبَرْتَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpCouncilTold": {
+    "file": "dpCouncilTold.wav",
+    "ar": "أَخْبَرْتُ الْمَجْلِسَ بِالْمَوْعِدِ الْجَدِيدِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpCouncilNotTold": {
+    "file": "dpCouncilNotTold.wav",
+    "ar": "لَمْ أُخْبِرِ الْمَجْلِسَ بَعْدُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpChooseRight": {
+    "file": "dpChooseRight.wav",
+    "ar": "أَخْتَارُ الْجِهَةَ الْيُمْنَى فِي الصُّورَةِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpChooseLeft": {
+    "file": "dpChooseLeft.wav",
+    "ar": "أَخْتَارُ الْجِهَةَ الْيُسْرَى فِي الصُّورَةِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpPlanPage": {
+    "file": "dpPlanPage.wav",
+    "ar": "هَذِهِ صَفْحَةُ الْخُطَّةِ فِي الْكِتَابِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpPlanBag": {
+    "file": "dpPlanBag.wav",
+    "ar": "هَذِهِ خُطَّةٌ فِي كِيسٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpBagCord": {
+    "file": "dpBagCord.wav",
+    "ar": "هَذَا كِيسٌ مَرْبُوطٌ بِحَبْلٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpLooseBag": {
+    "file": "dpLooseBag.wav",
+    "ar": "هَذَا كِيسٌ بِدُونِ حَبْلٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpDistanceRecorded": {
+    "file": "dpDistanceRecorded.wav",
+    "ar": "الْمَسَافَةُ مُسَجَّلَةٌ فِي الدَّفْتَرِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dpNoDistance": {
+    "file": "dpNoDistance.wav",
+    "ar": "لَا تَوْجَدُ مَسَافَةٌ مُسَجَّلَةٌ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "manzhar": {
+    "file": "manzhar.wav",
+    "ar": "مَنْظَرٌ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "mawqi": {
+    "file": "mawqi.wav",
+    "ar": "مَوْقِعٌ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "ufuq": {
+    "file": "ufuq.wav",
+    "ar": "أُفُقٌ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "tall": {
+    "file": "tall.wav",
+    "ar": "تَلٌّ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "wadi": {
+    "file": "wadi.wav",
+    "ar": "وَادٍ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "qimma": {
+    "file": "qimma.wav",
+    "ar": "قِمَّةٌ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "masar": {
+    "file": "masar.wav",
+    "ar": "مَسَارٌ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "murshid": {
+    "file": "murshid.wav",
+    "ar": "مُرْشِدٌ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "munhadar": {
+    "file": "munhadar.wav",
+    "ar": "مُنْحَدَرٌ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "rasd": {
+    "file": "rasd.wav",
+    "ar": "رَصْدٌ",
+    "source": "Inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stars-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhichFirst": {
+    "file": "stWhichFirst.wav",
+    "ar": "بِمَاذَا نَبْدَأُ؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stHillFirst": {
+    "file": "stHillFirst.wav",
+    "ar": "نَبْدَأُ بِالتَّلِّ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stValleyFirst": {
+    "file": "stValleyFirst.wav",
+    "ar": "نَبْدَأُ بِالْوَادِي.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhoGuides": {
+    "file": "stWhoGuides.wav",
+    "ar": "مَنْ يُرْشِدُنَا؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stGuideHelps": {
+    "file": "stGuideHelps.wav",
+    "ar": "الْمُرْشِدُ يُرْشِدُنَا.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stTravellerGuides": {
+    "file": "stTravellerGuides.wav",
+    "ar": "الْمُسَافِرُ يُرْشِدُنَا.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhereGo": {
+    "file": "stWhereGo.wav",
+    "ar": "إِلَى أَيْنَ نَذْهَبُ؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stToHill": {
+    "file": "stToHill.wav",
+    "ar": "نَذْهَبُ إِلَى التَّلِّ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stToSlope": {
+    "file": "stToSlope.wav",
+    "ar": "نَذْهَبُ إِلَى الْمُنْحَدَرِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stToValley": {
+    "file": "stToValley.wav",
+    "ar": "نَذْهَبُ إِلَى الْوَادِي.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhatSee": {
+    "file": "stWhatSee.wav",
+    "ar": "مَاذَا تَرَى؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stSeeHill": {
+    "file": "stSeeHill.wav",
+    "ar": "أَرَى تَلًّا.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stSeeSlope": {
+    "file": "stSeeSlope.wav",
+    "ar": "أَرَى مُنْحَدَرًا.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stSeeValley": {
+    "file": "stSeeValley.wav",
+    "ar": "أَرَى وَادِيًا.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhereHill": {
+    "file": "stWhereHill.wav",
+    "ar": "أَيْنَ التَّلُّ؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stHillNorth": {
+    "file": "stHillNorth.wav",
+    "ar": "التَّلُّ شَمَالَ هَذَا الْمَوْقِعِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stHillSouth": {
+    "file": "stHillSouth.wav",
+    "ar": "التَّلُّ جَنُوبَ هَذَا الْمَوْقِعِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhereSlope": {
+    "file": "stWhereSlope.wav",
+    "ar": "أَيْنَ الْمُنْحَدَرُ؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stSlopeEast": {
+    "file": "stSlopeEast.wav",
+    "ar": "الْمُنْحَدَرُ شَرْقَ هَذَا الْمَوْقِعِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stSlopeWest": {
+    "file": "stSlopeWest.wav",
+    "ar": "الْمُنْحَدَرُ غَرْبَ هَذَا الْمَوْقِعِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhereValley": {
+    "file": "stWhereValley.wav",
+    "ar": "أَيْنَ الْوَادِي؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stValleyEast": {
+    "file": "stValleyEast.wav",
+    "ar": "الْوَادِي شَرْقَ هَذَا الْمَوْقِعِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stValleyWest": {
+    "file": "stValleyWest.wav",
+    "ar": "الْوَادِي غَرْبَ هَذَا الْمَوْقِعِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhereNext": {
+    "file": "stWhereNext.wav",
+    "ar": "إِلَى أَيْنَ نَذْهَبُ بَعْدَ ذَلِكَ؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stComparePositions": {
+    "file": "stComparePositions.wav",
+    "ar": "نَرْجِعُ لِنُقَارِنَ الْمَوَاقِعَ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stContinueRoute": {
+    "file": "stContinueRoute.wav",
+    "ar": "نُوَاصِلُ الْمَسَارَ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stRepeatMale": {
+    "file": "stRepeatMale.wav",
+    "ar": "أَعِدْ، مِنْ فَضْلِكَ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stRepeatFemale": {
+    "file": "stRepeatFemale.wav",
+    "ar": "أَعِيدِي، مِنْ فَضْلِكِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stUnderstood": {
+    "file": "stUnderstood.wav",
+    "ar": "فَهِمْتُ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stAskDirection": {
+    "file": "stAskDirection.wav",
+    "ar": "مَا الْجِهَةُ؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stDirectionEast": {
+    "file": "stDirectionEast.wav",
+    "ar": "الْجِهَةُ هِيَ الشَّرْقُ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stDirectionWest": {
+    "file": "stDirectionWest.wav",
+    "ar": "الْجِهَةُ هِيَ الْغَرْبُ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhichObservation": {
+    "file": "stWhichObservation.wav",
+    "ar": "مَا هَذَا الرَّصْدُ؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stObservationView": {
+    "file": "stObservationView.wav",
+    "ar": "هَذَا رَصْدٌ لِلْمَنْظَرِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stObservationSky": {
+    "file": "stObservationSky.wav",
+    "ar": "هَذَا رَصْدٌ لِلسَّمَاءِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhatHorizon": {
+    "file": "stWhatHorizon.wav",
+    "ar": "مَا هَذَا الْأُفُقُ؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stHorizonView": {
+    "file": "stHorizonView.wav",
+    "ar": "هَذَا الْأُفُقُ فِي الصُّورَةِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stPeakView": {
+    "file": "stPeakView.wav",
+    "ar": "هَذِهِ قِمَّةٌ فِي الصُّورَةِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stRouteCorrect": {
+    "file": "stRouteCorrect.wav",
+    "ar": "هَذَا الْمَسَارُ صَحِيحٌ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stRouteIncorrect": {
+    "file": "stRouteIncorrect.wav",
+    "ar": "هَذَا الْمَسَارُ غَيْرُ صَحِيحٍ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stAllPositions": {
+    "file": "stAllPositions.wav",
+    "ar": "زُرْنَا الْمَوَاقِعَ الثَّلَاثَةَ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stOnePosition": {
+    "file": "stOnePosition.wav",
+    "ar": "زُرْنَا مَوْقِعًا وَاحِدًا.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stRelayDone": {
+    "file": "stRelayDone.wav",
+    "ar": "وَصَفْتُ الْمَسَارَ لِلْمُسَافِرِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stRelayNotDone": {
+    "file": "stRelayNotDone.wav",
+    "ar": "لَمْ أَصِفِ الْمَسَارَ لِلْمُسَافِرِ.",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "stWhatCompleted": {
+    "file": "stWhatCompleted.wav",
+    "ar": "مَاذَا أَنْجَزْتَ؟",
+    "source": "Original fictional Stars ridge-route models; qualified/native review pending.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "hikaya": {
+    "file": "hikaya.wav",
+    "ar": "حِكَايَةٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "rawi": {
+    "file": "rawi.wav",
+    "ar": "رَاوٍ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "shahid": {
+    "file": "shahid.wav",
+    "ar": "شَاهِدٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "dhikra": {
+    "file": "dhikra.wav",
+    "ar": "ذِكْرَى",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "sahib": {
+    "file": "sahib.wav",
+    "ar": "صَاحِبٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "tafsil": {
+    "file": "tafsil.wav",
+    "ar": "تَفْصِيلٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "tasheeh": {
+    "file": "tasheeh.wav",
+    "ar": "تَصْحِيحٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "qawl": {
+    "file": "qawl.wav",
+    "ar": "قَوْلٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "maana": {
+    "file": "maana.wav",
+    "ar": "مَعْنًى",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "hadath": {
+    "file": "hadath.wav",
+    "ar": "حَدَثٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-stories-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csWhatRemember": {
+    "file": "csWhatRemember.wav",
+    "ar": "مَاذَا تَتَذَكَّرِينَ؟",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csBlueDescription": {
+    "file": "csBlueDescription.wav",
+    "ar": "الْقُمَاشُ أَزْرَقُ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csRedDescription": {
+    "file": "csRedDescription.wav",
+    "ar": "الْقُمَاشُ أَحْمَرُ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csWoolDescription": {
+    "file": "csWoolDescription.wav",
+    "ar": "الْقُمَاشُ مِنَ الصُّوفِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csCottonDescription": {
+    "file": "csCottonDescription.wav",
+    "ar": "الْقُمَاشُ مِنَ الْقُطْنِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csLinesDescription": {
+    "file": "csLinesDescription.wav",
+    "ar": "عَلَى الْقُمَاشِ خُطُوطٌ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csSquaresDescription": {
+    "file": "csSquaresDescription.wav",
+    "ar": "عَلَى الْقُمَاشِ مُرَبَّعَاتٌ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csMyStory": {
+    "file": "csMyStory.wav",
+    "ar": "هَذِهِ حِكَايَتِي.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csYourStoryFemale": {
+    "file": "csYourStoryFemale.wav",
+    "ar": "هَذِهِ حِكَايَتُكِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csHerStory": {
+    "file": "csHerStory.wav",
+    "ar": "هَذِهِ حِكَايَتُهَا.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csHisStory": {
+    "file": "csHisStory.wav",
+    "ar": "هَذِهِ حِكَايَتُهُ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csWhoseStory": {
+    "file": "csWhoseStory.wav",
+    "ar": "لِمَنْ هَذِهِ الْحِكَايَةُ؟",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csMyDescription": {
+    "file": "csMyDescription.wav",
+    "ar": "هَذَا وَصْفِي.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csYourDescriptionFemale": {
+    "file": "csYourDescriptionFemale.wav",
+    "ar": "هَذَا وَصْفُكِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csHerDescription": {
+    "file": "csHerDescription.wav",
+    "ar": "هَذَا وَصْفُهَا.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csHisDescription": {
+    "file": "csHisDescription.wav",
+    "ar": "هَذَا وَصْفُهُ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csWhoseDescription": {
+    "file": "csWhoseDescription.wav",
+    "ar": "لِمَنْ هَذَا الْوَصْفُ؟",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csWeaverCarried": {
+    "file": "csWeaverCarried.wav",
+    "ar": "رَأَيْتُ النَّسَّاجَةَ تَحْمِلُ الْقُمَاشَ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csWeaverPlaced": {
+    "file": "csWeaverPlaced.wav",
+    "ar": "رَأَيْتُ النَّسَّاجَةَ تَضَعُ الْقُمَاشَ عَلَى الْحَامِلِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csRepeatFemale": {
+    "file": "csRepeatFemale.wav",
+    "ar": "أَعِيدِي، مِنْ فَضْلِكِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csRepeatMale": {
+    "file": "csRepeatMale.wav",
+    "ar": "أَعِدْ، مِنْ فَضْلِكَ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csUnderstood": {
+    "file": "csUnderstood.wav",
+    "ar": "فَهِمْتُ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csWhatMeaning": {
+    "file": "csWhatMeaning.wav",
+    "ar": "مَا الْمَعْنَى؟",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csSameMeaning": {
+    "file": "csSameMeaning.wav",
+    "ar": "الْحِكَايَتَانِ عَنِ الْحَدَثِ نَفْسِهِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csOtherMeaning": {
+    "file": "csOtherMeaning.wav",
+    "ar": "الْحِكَايَتَانِ عَنْ حَدَثَيْنِ مُخْتَلِفَيْنِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csHerStatement": {
+    "file": "csHerStatement.wav",
+    "ar": "هَذَا قَوْلُهَا.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csMyStatement": {
+    "file": "csMyStatement.wav",
+    "ar": "هَذَا قَوْلِي.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csAskDetail": {
+    "file": "csAskDetail.wav",
+    "ar": "مَا هَذَا التَّفْصِيلُ؟",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csCorrection": {
+    "file": "csCorrection.wav",
+    "ar": "هَذَا تَصْحِيحٌ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csDetail": {
+    "file": "csDetail.wav",
+    "ar": "هَذَا تَفْصِيلٌ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csCorrectDescription": {
+    "file": "csCorrectDescription.wav",
+    "ar": "الْوَصْفُ صَحِيحٌ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csIncorrectDescription": {
+    "file": "csIncorrectDescription.wav",
+    "ar": "الْوَصْفُ غَيْرُ صَحِيحٍ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csSharedDescription": {
+    "file": "csSharedDescription.wav",
+    "ar": "هَذَا وَصْفُنَا.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csMyMemory": {
+    "file": "csMyMemory.wav",
+    "ar": "هَذِهِ ذِكْرَايَ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csHerMemory": {
+    "file": "csHerMemory.wav",
+    "ar": "هَذِهِ ذِكْرَاهَا.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csRememberColour": {
+    "file": "csRememberColour.wav",
+    "ar": "أَتَذَكَّرُ لَوْنَ الْقُمَاشِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "csRememberMaterial": {
+    "file": "csRememberMaterial.wav",
+    "ar": "أَتَذَكَّرُ مَادَّةَ الْقُمَاشِ.",
+    "source": "original fictional Camp accounts of the completed cloth work",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "suf": {
+    "file": "suf.wav",
+    "ar": "صُوفٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "qutn": {
+    "file": "qutn.wav",
+    "ar": "قُطْنٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "nawl": {
+    "file": "nawl.wav",
+    "ar": "نَوْلٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "tasmeem": {
+    "file": "tasmeem.wav",
+    "ar": "تَصْمِيمٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "sameek": {
+    "file": "sameek.wav",
+    "ar": "سَمِيكٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "raqeeq": {
+    "file": "raqeeq.wav",
+    "ar": "رَقِيقٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "naaim": {
+    "file": "naaim.wav",
+    "ar": "نَاعِمٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "khashin": {
+    "file": "khashin.wav",
+    "ar": "خَشِنٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "arid": {
+    "file": "arid.wav",
+    "ar": "عَرِيضٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "aqall": {
+    "file": "aqall.wav",
+    "ar": "أَقَلُّ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "akthar": {
+    "file": "akthar.wav",
+    "ar": "أَكْثَرُ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "sibgh": {
+    "file": "sibgh.wav",
+    "ar": "صِبْغٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWhichDesign": {
+    "file": "cwWhichDesign.wav",
+    "ar": "أَيَّ تَصْمِيمٍ تُرِيدِينَ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWantLines": {
+    "file": "cwWantLines.wav",
+    "ar": "أُرِيدُ خُطُوطًا.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWantSquares": {
+    "file": "cwWantSquares.wav",
+    "ar": "أُرِيدُ مُرَبَّعَاتٍ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwRequestLines": {
+    "file": "cwRequestLines.wav",
+    "ar": "نَحْتَاجُ إِلَى قُمَاشٍ أَزْرَقَ مِنَ الصُّوفِ بِخُطُوطٍ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwRequestSquares": {
+    "file": "cwRequestSquares.wav",
+    "ar": "نَحْتَاجُ إِلَى قُمَاشٍ أَحْمَرَ مِنَ الْقُطْنِ بِمُرَبَّعَاتٍ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWhichMaterial": {
+    "file": "cwWhichMaterial.wav",
+    "ar": "أَيَّ مَادَّةٍ تُرِيدِينَ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWantWool": {
+    "file": "cwWantWool.wav",
+    "ar": "أُرِيدُ صُوفًا.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWantCotton": {
+    "file": "cwWantCotton.wav",
+    "ar": "أُرِيدُ قُطْنًا.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWhichColour": {
+    "file": "cwWhichColour.wav",
+    "ar": "أَيَّ لَوْنٍ تُرِيدِينَ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWantBlue": {
+    "file": "cwWantBlue.wav",
+    "ar": "أُرِيدُ اللَّوْنَ الْأَزْرَقَ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWantRed": {
+    "file": "cwWantRed.wav",
+    "ar": "أُرِيدُ اللَّوْنَ الْأَحْمَرَ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwBlueDye": {
+    "file": "cwBlueDye.wav",
+    "ar": "هَذَا صِبْغٌ أَزْرَقُ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwRedDye": {
+    "file": "cwRedDye.wav",
+    "ar": "هَذَا صِبْغٌ أَحْمَرُ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwDescribeCloth": {
+    "file": "cwDescribeCloth.wav",
+    "ar": "كَيْفَ الْقُمَاشُ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwThick": {
+    "file": "cwThick.wav",
+    "ar": "الْقُمَاشُ سَمِيكٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwThin": {
+    "file": "cwThin.wav",
+    "ar": "الْقُمَاشُ رَقِيقٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWidth": {
+    "file": "cwWidth.wav",
+    "ar": "كَيْفَ عَرْضُ الْقُمَاشِ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWide": {
+    "file": "cwWide.wav",
+    "ar": "الْقُمَاشُ عَرِيضٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwNarrow": {
+    "file": "cwNarrow.wav",
+    "ar": "الْقُمَاشُ ضَيِّقٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwTexture": {
+    "file": "cwTexture.wav",
+    "ar": "كَيْفَ مَلْمَسُ الْقُمَاشِ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwSmooth": {
+    "file": "cwSmooth.wav",
+    "ar": "الْقُمَاشُ نَاعِمٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwRough": {
+    "file": "cwRough.wav",
+    "ar": "الْقُمَاشُ خَشِنٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwHowMuchThread": {
+    "file": "cwHowMuchThread.wav",
+    "ar": "كَمْ تَحْتَاجِينَ مِنَ الْخَيْطِ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwMoreThread": {
+    "file": "cwMoreThread.wav",
+    "ar": "أَحْتَاجُ إِلَى خَيْطٍ أَكْثَرَ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwLessThread": {
+    "file": "cwLessThread.wav",
+    "ar": "أَحْتَاجُ إِلَى خَيْطٍ أَقَلَّ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "wvWhatNeed": {
+    "file": "wvWhatNeed.wav",
+    "ar": "مَاذَا تَحْتَاجِينَ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwNeedDye": {
+    "file": "cwNeedDye.wav",
+    "ar": "أَحْتَاجُ إِلَى صِبْغٍ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwNeedThread": {
+    "file": "cwNeedThread.wav",
+    "ar": "أَحْتَاجُ إِلَى خَيْطٍ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWhereWork": {
+    "file": "cwWhereWork.wav",
+    "ar": "أَيْنَ نَعْمَلُ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwAtLoom": {
+    "file": "cwAtLoom.wav",
+    "ar": "نَعْمَلُ عِنْدَ النَّوْلِ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwAtTent": {
+    "file": "cwAtTent.wav",
+    "ar": "نَعْمَلُ عِنْدَ الْخَيْمَةِ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "wvReadyQuestion": {
+    "file": "wvReadyQuestion.wav",
+    "ar": "هَلِ الطَّلَبُ جَاهِزٌ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "wvReady": {
+    "file": "wvReady.wav",
+    "ar": "الطَّلَبُ جَاهِزٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwNotReady": {
+    "file": "cwNotReady.wav",
+    "ar": "الطَّلَبُ لَيْسَ جَاهِزًا.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwCanMake": {
+    "file": "cwCanMake.wav",
+    "ar": "أَسْتَطِيعُ أَنْ أَصْنَعَ هَذَا الْقُمَاشَ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "wvRepeatFemale": {
+    "file": "wvRepeatFemale.wav",
+    "ar": "أَعِيدِي، مِنْ فَضْلِكِ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWhatFinished": {
+    "file": "cwWhatFinished.wav",
+    "ar": "مَاذَا صَنَعْنَا؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwBlueCloth": {
+    "file": "cwBlueCloth.wav",
+    "ar": "صَنَعْنَا قُمَاشًا أَزْرَقَ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwRedCloth": {
+    "file": "cwRedCloth.wav",
+    "ar": "صَنَعْنَا قُمَاشًا أَحْمَرَ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwClothDry": {
+    "file": "cwClothDry.wav",
+    "ar": "الْقُمَاشُ جَافٌّ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwClothWet": {
+    "file": "cwClothWet.wav",
+    "ar": "الْقُمَاشُ مُبْتَلٌّ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwWhatState": {
+    "file": "cwWhatState.wav",
+    "ar": "كَيْفَ الْقُمَاشُ الْآنَ؟",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwThisWool": {
+    "file": "cwThisWool.wav",
+    "ar": "هَذَا صُوفٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwThisCotton": {
+    "file": "cwThisCotton.wav",
+    "ar": "هَذَا قُطْنٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwThreadMore": {
+    "file": "cwThreadMore.wav",
+    "ar": "هُنَا خَيْطٌ أَكْثَرُ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwThreadLess": {
+    "file": "cwThreadLess.wav",
+    "ar": "هُنَا خَيْطٌ أَقَلُّ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  },
+  "cwLong": {
+    "file": "cwLong.wav",
+    "ar": "الْقُمَاشُ طَوِيلٌ.",
+    "source": "original fictional Camp cloth agreement",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "native-pending"
+  }
+}

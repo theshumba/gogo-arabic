@@ -1,0 +1,2635 @@
+{
+  "schemaVersion": 1,
+  "id": "desert_of_silence",
+  "name": "Desert of Silence",
+  "order": 20,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "desertOfSilencechart",
+      "name": "The retained-request map room",
+      "nameArabic": null,
+      "world": "desert_of_silence",
+      "district": "desert_of_silence:route-requests",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "desertOfSilence-workshop-out",
+          "to": "desertOfSilencecourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "desertOfSilencehuda",
+          "name": "Basim",
+          "role": "desertOfSilence-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.desertOfSilencechart"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "desertOfSilence-agreement-stand-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-agreement-stand",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-agree"
+        },
+        {
+          "id": "desertOfSilence-supply-stand-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-supply-stand",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-prepare"
+        },
+        {
+          "id": "desertOfSilence-clue-reading-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-clue-reading",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-reading"
+        },
+        {
+          "id": "desertOfSilence-workshop-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.desertOfSilencechart"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "desertOfSilencecourt",
+      "name": "The absent-guide entry stop",
+      "nameArabic": null,
+      "world": "desert_of_silence",
+      "district": "desert_of_silence:route-requests",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "desertOfSilence-gallery-front:door:13",
+          "to": "desertOfSilencewater",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "desertOfSilence-workshop-front:door:27",
+          "to": "desertOfSilencechart",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "desertOfSilence-climb-path",
+          "to": "desertOfSilenceroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "desertOfSilence-summit-path",
+          "to": "desertOfSilenceshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "desertOfSilencesafa",
+          "name": "Halim",
+          "role": "desertOfSilence-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "dsInvitation",
+              "arabic": "مَاذَا نَفْعَلُ عِنْدَ غِيَابِ الدَّلِيلِ؟",
+              "transliteration": null,
+              "english": "What do we do when the usual guide is absent?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsInvitation.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsInvitation",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsInvitation",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsModelQuestion",
+              "arabic": "هَلْ هَذَا مَسَارٌ مِنَ اللُّعْبَةِ؟",
+              "transliteration": null,
+              "english": "Is this a route in the game?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsModelQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsModelQuestion",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsModelQuestion",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsRepeatGoal",
+              "arabic": "أَعِدْ هَدَفَنَا، مِنْ فَضْلِكَ.",
+              "transliteration": null,
+              "english": "Repeat our purpose, please.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsRepeatGoal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsRepeatGoal",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsRepeatGoal",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.desertOfSilencecourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "dsModelOnly",
+              "arabic": "نَعَمْ، هَذَا مَسَارٌ خَيَالِيٌّ مَحْدُودٌ.",
+              "transliteration": null,
+              "english": "Yes, this is a bounded fictional route.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsModelOnly.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsModelOnly",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsModelOnly",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsRealSky",
+              "arabic": "هَذَا دَلِيلُ سَلَامَةٍ لِكُلِّ صَحْرَاءَ.",
+              "transliteration": null,
+              "english": "This is safety guidance for every real desert.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsRealSky.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsRealSky",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsRealSky",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsToCourt",
+              "arabic": "نَخْتَارُ طَرِيقًا بِلَا مُلَاحَظَةٍ.",
+              "transliteration": null,
+              "english": "We choose a way without observing.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsToCourt.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsToCourt",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsToCourt",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsToShelter",
+              "arabic": "نَقْرَأُ الْعَلَامَاتِ وَنُوَضِّحُ الْمَسَارَ.",
+              "transliteration": null,
+              "english": "We read the signs and clarify the route.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsToShelter.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsToShelter",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsToShelter",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "desertOfSilence-ground-desertOfSilencecourt",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "desertOfSilence-gallery-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "desertOfSilence-workshop-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "desertOfSilence:invitation:default:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": null,
+          "person": "desertOfSilencesafa",
+          "prompt": "dsInvitation",
+          "answer": "dsToShelter",
+          "choices": [
+            "dsToShelter",
+            "dsToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:invitation:default:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": null,
+          "person": "desertOfSilencesafa",
+          "prompt": "dsModelQuestion",
+          "answer": "dsModelOnly",
+          "choices": [
+            "dsModelOnly",
+            "dsRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:invitation:default:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": null,
+          "person": "desertOfSilencesafa",
+          "prompt": "dsRepeatGoal",
+          "answer": "dsToShelter",
+          "choices": [
+            "dsToShelter",
+            "dsToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:invitation:arch-route:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "arch-route",
+          "person": "desertOfSilencesafa",
+          "prompt": "dsInvitation",
+          "answer": "dsToShelter",
+          "choices": [
+            "dsToShelter",
+            "dsToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:invitation:arch-route:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "arch-route",
+          "person": "desertOfSilencesafa",
+          "prompt": "dsModelQuestion",
+          "answer": "dsModelOnly",
+          "choices": [
+            "dsModelOnly",
+            "dsRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:invitation:arch-route:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "arch-route",
+          "person": "desertOfSilencesafa",
+          "prompt": "dsRepeatGoal",
+          "answer": "dsToShelter",
+          "choices": [
+            "dsToShelter",
+            "dsToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:invitation:wall-route:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "wall-route",
+          "person": "desertOfSilencesafa",
+          "prompt": "dsInvitation",
+          "answer": "dsToShelter",
+          "choices": [
+            "dsToShelter",
+            "dsToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:invitation:wall-route:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "wall-route",
+          "person": "desertOfSilencesafa",
+          "prompt": "dsModelQuestion",
+          "answer": "dsModelOnly",
+          "choices": [
+            "dsModelOnly",
+            "dsRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:invitation:wall-route:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "wall-route",
+          "person": "desertOfSilencesafa",
+          "prompt": "dsRepeatGoal",
+          "answer": "dsToShelter",
+          "choices": [
+            "dsToShelter",
+            "dsToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.desertOfSilencecourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "desertOfSilenceroute",
+      "name": "The arch and wall sign route",
+      "nameArabic": null,
+      "world": "desert_of_silence",
+      "district": "desert_of_silence:route-requests",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "desertOfSilence-route-court",
+          "to": "desertOfSilencecourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "desertOfSilence-route-summit",
+          "to": "desertOfSilenceshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "desertOfSilencezayd",
+          "name": "Sura",
+          "role": "desertOfSilence-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "dsPlaqueQuestion",
+              "arabic": "أَيْنَ نَضَعُ لَوْحَةَ التَّوْجِيهِ؟",
+              "transliteration": null,
+              "english": "Where do we place the direction panel?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsPlaqueQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsPlaqueQuestion",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsPlaqueQuestion",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsRepeatRoute",
+              "arabic": "أَعِدْ طَرِيقَةَ فَحْصِ الْعَلَامَةِ.",
+              "transliteration": null,
+              "english": "Repeat how we inspect the sign.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsRepeatRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsRepeatRoute",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsRepeatRoute",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "maFirstHelp",
+              "arabic": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "What do we do first?",
+              "audio": "public/assets/voices/v4/c11d248a73706a40395c5af6.mp3",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/fez.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/fezLines.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/granada.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrival.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrivalLines.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/samarkand.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/samarkandLines.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.desertOfSilenceroute"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "dsOnFloor",
+              "arabic": "نَتْرُكُهَا عَلَى الْأَرْضِ بِلَا حَامِلٍ.",
+              "transliteration": null,
+              "english": "We leave it on the ground without a support.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsOnFloor.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsOnFloor",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsOnFloor",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsOnSupport",
+              "arabic": "نَضَعُهَا عَلَى حَامِلِهَا الْمَوْجُودِ.",
+              "transliteration": null,
+              "english": "We place it on its existing support.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsOnSupport.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsOnSupport",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsOnSupport",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsUseAny",
+              "arabic": "نَتْبَعُ أَيَّ سَهْمٍ بِلَا فَحْصٍ.",
+              "transliteration": null,
+              "english": "We follow any arrow without checking.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsUseAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsUseAny",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsUseAny",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsUseLandmark",
+              "arabic": "نَفْحَصُ السَّهْمَ عِنْدَ الْمَعْلَمِ الْمَطْلُوبِ.",
+              "transliteration": null,
+              "english": "We inspect the arrow at the requested landmark.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsUseLandmark.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsUseLandmark",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsUseLandmark",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "desertOfSilence-ground-desertOfSilenceroute",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "desertOfSilence-arch-arch",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-checkpoint"
+        },
+        {
+          "id": "desertOfSilence-arch-wall",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-checkpoint"
+        },
+        {
+          "id": "desertOfSilence-route-reading-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-route-reading",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-reading"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "desertOfSilence:route:default:0",
+          "order": 0,
+          "phase": "route",
+          "variant": null,
+          "person": "desertOfSilencezayd",
+          "prompt": "maFirstHelp",
+          "answer": "dsUseLandmark",
+          "choices": [
+            "dsUseLandmark",
+            "dsUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:route:default:1",
+          "order": 1,
+          "phase": "route",
+          "variant": null,
+          "person": "desertOfSilencezayd",
+          "prompt": "dsPlaqueQuestion",
+          "answer": "dsOnSupport",
+          "choices": [
+            "dsOnSupport",
+            "dsOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:route:default:2",
+          "order": 2,
+          "phase": "route",
+          "variant": null,
+          "person": "desertOfSilencezayd",
+          "prompt": "dsRepeatRoute",
+          "answer": "dsUseLandmark",
+          "choices": [
+            "dsUseLandmark",
+            "dsUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:route:arch-route:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "arch-route",
+          "person": "desertOfSilencezayd",
+          "prompt": "maFirstHelp",
+          "answer": "dsUseLandmark",
+          "choices": [
+            "dsUseLandmark",
+            "dsUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:route:arch-route:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "arch-route",
+          "person": "desertOfSilencezayd",
+          "prompt": "dsPlaqueQuestion",
+          "answer": "dsOnSupport",
+          "choices": [
+            "dsOnSupport",
+            "dsOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:route:arch-route:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "arch-route",
+          "person": "desertOfSilencezayd",
+          "prompt": "dsRepeatRoute",
+          "answer": "dsUseLandmark",
+          "choices": [
+            "dsUseLandmark",
+            "dsUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:route:wall-route:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "wall-route",
+          "person": "desertOfSilencezayd",
+          "prompt": "maFirstHelp",
+          "answer": "dsUseLandmark",
+          "choices": [
+            "dsUseLandmark",
+            "dsUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:route:wall-route:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "wall-route",
+          "person": "desertOfSilencezayd",
+          "prompt": "dsPlaqueQuestion",
+          "answer": "dsOnSupport",
+          "choices": [
+            "dsOnSupport",
+            "dsOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:route:wall-route:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "wall-route",
+          "person": "desertOfSilencezayd",
+          "prompt": "dsRepeatRoute",
+          "answer": "dsUseLandmark",
+          "choices": [
+            "dsUseLandmark",
+            "dsUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.desertOfSilenceroute"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "desertOfSilenceshelter",
+      "name": "The corrected-itinerary return stop",
+      "nameArabic": null,
+      "world": "desert_of_silence",
+      "district": "desert_of_silence:route-requests",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "desertOfSilence-shelter-court",
+          "to": "desertOfSilencecourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "desertOfSilence-shelter-route",
+          "to": "desertOfSilenceroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "desertOfSilencelayla",
+          "name": "Juman",
+          "role": "desertOfSilence-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "dsArrivedQuestion",
+              "arabic": "هَلْ فَحَصْنَا الْعَلَامَاتِ الْمَطْلُوبَةَ؟",
+              "transliteration": null,
+              "english": "Did we inspect the requested signs?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsArrivedQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsArrivedQuestion",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsArrivedQuestion",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsOutcome",
+              "arabic": "مَاذَا تَغَيَّرَ فِي الْمَسَارِ؟",
+              "transliteration": null,
+              "english": "What changed in the itinerary?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsOutcome",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsOutcome",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsReportQuestion",
+              "arabic": "مَاذَا نُقَدِّمُ لِمَنْ يَعُودُ؟",
+              "transliteration": null,
+              "english": "What do we offer the returning person?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReportQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReportQuestion",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReportQuestion",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.desertOfSilenceshelter"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "dsArrivedAny",
+              "arabic": "لَا، اخْتَرْنَا عَشْوَائِيًّا.",
+              "transliteration": null,
+              "english": "No, we chose at random.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsArrivedAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsArrivedAny",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsArrivedAny",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsArrivedYes",
+              "arabic": "نَعَمْ، حَفِظْنَا الْمُلَاحَظَاتِ الثَّلَاثَ بِتَرْتِيبِهَا.",
+              "transliteration": null,
+              "english": "Yes, we retained the three observations in order.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsArrivedYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsArrivedYes",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsArrivedYes",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsDescriptionsKept",
+              "arabic": "تَصَحَّحَ التَّوْجِيهُ وَبَقِيَ الطَّلَبَانِ.",
+              "transliteration": null,
+              "english": "The direction was corrected and both requests remain.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsDescriptionsKept.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsDescriptionsKept",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsDescriptionsKept",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsDescriptionsLost",
+              "arabic": "حُذِفَ طَلَبٌ لِيَصِيرَ الْمَسَارُ أَسْهَلَ.",
+              "transliteration": null,
+              "english": "A request was deleted to make the itinerary easier.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsDescriptionsLost.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsDescriptionsLost",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsDescriptionsLost",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsReportGuess",
+              "arabic": "نُقَدِّمُ ظَنًّا بِلَا مَلَاحَظَاتٍ.",
+              "transliteration": null,
+              "english": "We offer an assumption without observations.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReportGuess.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReportGuess",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReportGuess",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsReportRoute",
+              "arabic": "نُقَدِّمُ مَسَارًا مُصَحَّحًا وَطَلَبَيْنِ مَحْفُوظَيْنِ.",
+              "transliteration": null,
+              "english": "We offer a corrected itinerary and two retained requests.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReportRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReportRoute",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReportRoute",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "desertOfSilence-ground-desertOfSilenceshelter",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "desertOfSilence-summit-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "desertOfSilence-shelter-arch-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-shelter-arch",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-checkpoint"
+        },
+        {
+          "id": "desertOfSilence-shelter-wall-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-shelter-wall",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-checkpoint"
+        },
+        {
+          "id": "desertOfSilence-arrival-reading-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-arrival-reading",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-reading"
+        },
+        {
+          "id": "desertOfSilence-discovery-stand-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-discovery-stand",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-discovery"
+        },
+        {
+          "id": "desertOfSilence-rest-bench",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "desertOfSilence:outcome:default:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": null,
+          "person": "desertOfSilencelayla",
+          "prompt": "dsOutcome",
+          "answer": "dsDescriptionsKept",
+          "choices": [
+            "dsDescriptionsKept",
+            "dsDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:outcome:default:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": null,
+          "person": "desertOfSilencelayla",
+          "prompt": "dsArrivedQuestion",
+          "answer": "dsArrivedYes",
+          "choices": [
+            "dsArrivedYes",
+            "dsArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:outcome:default:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": null,
+          "person": "desertOfSilencelayla",
+          "prompt": "dsReportQuestion",
+          "answer": "dsReportRoute",
+          "choices": [
+            "dsReportRoute",
+            "dsReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:outcome:arch-route:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "arch-route",
+          "person": "desertOfSilencelayla",
+          "prompt": "dsOutcome",
+          "answer": "dsDescriptionsKept",
+          "choices": [
+            "dsDescriptionsKept",
+            "dsDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:outcome:arch-route:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "arch-route",
+          "person": "desertOfSilencelayla",
+          "prompt": "dsArrivedQuestion",
+          "answer": "dsArrivedYes",
+          "choices": [
+            "dsArrivedYes",
+            "dsArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:outcome:arch-route:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "arch-route",
+          "person": "desertOfSilencelayla",
+          "prompt": "dsReportQuestion",
+          "answer": "dsReportRoute",
+          "choices": [
+            "dsReportRoute",
+            "dsReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:outcome:wall-route:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "wall-route",
+          "person": "desertOfSilencelayla",
+          "prompt": "dsOutcome",
+          "answer": "dsDescriptionsKept",
+          "choices": [
+            "dsDescriptionsKept",
+            "dsDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:outcome:wall-route:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "wall-route",
+          "person": "desertOfSilencelayla",
+          "prompt": "dsArrivedQuestion",
+          "answer": "dsArrivedYes",
+          "choices": [
+            "dsArrivedYes",
+            "dsArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:outcome:wall-route:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "wall-route",
+          "person": "desertOfSilencelayla",
+          "prompt": "dsReportQuestion",
+          "answer": "dsReportRoute",
+          "choices": [
+            "dsReportRoute",
+            "dsReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.desertOfSilenceshelter"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "desertOfSilencewater",
+      "name": "The optional-quiet shelter",
+      "nameArabic": null,
+      "world": "desert_of_silence",
+      "district": "desert_of_silence:route-requests",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "desertOfSilence-gallery-out",
+          "to": "desertOfSilencecourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "desertOfSilencerami",
+          "name": "Maysa",
+          "role": "desertOfSilence-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "dsClarify",
+              "arabic": "مَا الْفَرْقُ بَيْنَ الطَّلَبَيْنِ؟",
+              "transliteration": null,
+              "english": "What is the difference between the two requests?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsClarify",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsClarify",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsKeptQuestion",
+              "arabic": "مَاذَا نَحْفَظُ عِنْدَ التَّصْحِيحِ؟",
+              "transliteration": null,
+              "english": "What do we retain when correcting?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsKeptQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsKeptQuestion",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsKeptQuestion",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsRepeatQuestion",
+              "arabic": "هَلْ تَطْلُبُ إِعَادَةَ التَّوْجِيهِ؟",
+              "transliteration": null,
+              "english": "Do you ask for the direction again?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsRepeatQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsRepeatQuestion",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsRepeatQuestion",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.desertOfSilencewater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "desertOfSilencenada",
+          "name": "Ranya",
+          "role": "desertOfSilence-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "dsRepeatWater",
+              "arabic": "أَعِدْ مَا اتَّفَقْنَا عَلَيْهِ عِنْدَ الْمَأْوَى.",
+              "transliteration": null,
+              "english": "Repeat what we agreed at the shelter.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsRepeatWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsRepeatWater",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsRepeatWater",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsWaterLandmarkQuestion",
+              "arabic": "مَا التَّوْجِيهُ التَّالِي فِي الْمَسَارِ؟",
+              "transliteration": null,
+              "english": "What is the next direction on the route?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsWaterLandmarkQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsWaterLandmarkQuestion",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsWaterLandmarkQuestion",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsWaterQuestion",
+              "arabic": "مَاذَا نَفْعَلُ عِنْدَ الْمَأْوَى؟",
+              "transliteration": null,
+              "english": "What do we do at the shelter?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsWaterQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsWaterQuestion",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsWaterQuestion",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.desertOfSilencewater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "dsAskDetail",
+              "arabic": "هَلْ هَذَا طَلَبٌ مَكْتُوبٌ أَمْ مَسْمُوعٌ؟",
+              "transliteration": null,
+              "english": "Is this request written or heard?",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsAskDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsAskDetail",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsAskDetail",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsDropWater",
+              "arabic": "نَنْسَى الْخَرِيطَةَ وَالْعَوْدَةَ.",
+              "transliteration": null,
+              "english": "We forget the map and return.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsDropWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsDropWater",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsDropWater",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsEraseClue",
+              "arabic": "نَمْحُو الطَّلَبَ الْمَسْمُوعَ.",
+              "transliteration": null,
+              "english": "We erase the heard request.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsEraseClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsEraseClue",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsEraseClue",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsGuessDetail",
+              "arabic": "أَعْتَبِرُ الطَّلَبَيْنِ شَيْئًا وَاحِدًا.",
+              "transliteration": null,
+              "english": "I treat both requests as the same thing.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsGuessDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsGuessDetail",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsGuessDetail",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsKeepClue",
+              "arabic": "نَحْفَظُ الطَّلَبَيْنِ وَالظَّنَّ الْأَوَّلَ.",
+              "transliteration": null,
+              "english": "We retain both requests and the first assumption.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsKeepClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsKeepClue",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsKeepClue",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsKeepWater",
+              "arabic": "نَتَابِعُ إِلَى غُرْفَةِ الْخَرِيطَةِ ثُمَّ نَعُودُ.",
+              "transliteration": null,
+              "english": "We continue to the map room and then return.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsKeepWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsKeepWater",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsKeepWater",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsProcessArch",
+              "arabic": "نَحْتَرِمُ تَفْضِيلَ الْهُدُوءِ، وَنُبْقِي التَّوْجِيهَ مُتَاحًا.",
+              "transliteration": null,
+              "english": "We respect the quiet preference and keep the direction available.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsProcessArch.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsProcessArch",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsProcessArch",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsProcessWall",
+              "arabic": "نُبْقِي التَّوْجِيهَ مُتَاحًا وَنُعِدُّ تَقْرِيرَ الْعَوْدَةِ.",
+              "transliteration": null,
+              "english": "We keep the direction available and prepare the return report.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsProcessWall.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsProcessWall",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsProcessWall",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsRepeatNo",
+              "arabic": "لَا نَحْتَاجُ إِلَى تَوْضِيحٍ.",
+              "transliteration": null,
+              "english": "We need no clarification.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsRepeatNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsRepeatNo",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsRepeatNo",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            },
+            {
+              "id": "dsRepeatYes",
+              "arabic": "نَعَمْ، أَعِدْهُ بِبُطْءٍ، مِنْ فَضْلِكَ.",
+              "transliteration": null,
+              "english": "Yes, repeat it slowly, please.",
+              "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsRepeatYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsRepeatYes",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsRepeatYes",
+                "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "desertOfSilence-watch-model",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-watch"
+        },
+        {
+          "id": "desertOfSilence-water-arch-route-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-water-arch-route",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-checkpoint"
+        },
+        {
+          "id": "desertOfSilence-water-wall-route-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-water-wall-route",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-checkpoint"
+        },
+        {
+          "id": "desertOfSilence-model-reading-support",
+          "description": "Each original communication request and route panel remains on an actual native support.",
+          "words": [],
+          "activity": "desertOfSilence-support"
+        },
+        {
+          "id": "desertOfSilence-model-reading",
+          "description": null,
+          "words": [],
+          "activity": "desertOfSilence-reading"
+        },
+        {
+          "id": "desertOfSilence-gallery-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "desertOfSilence:clarify:default:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": null,
+          "person": "desertOfSilencerami",
+          "prompt": "dsClarify",
+          "answer": "dsAskDetail",
+          "choices": [
+            "dsAskDetail",
+            "dsGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:clarify:default:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": null,
+          "person": "desertOfSilencerami",
+          "prompt": "dsKeptQuestion",
+          "answer": "dsKeepClue",
+          "choices": [
+            "dsKeepClue",
+            "dsEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:clarify:default:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": null,
+          "person": "desertOfSilencerami",
+          "prompt": "dsRepeatQuestion",
+          "answer": "dsRepeatYes",
+          "choices": [
+            "dsRepeatYes",
+            "dsRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:clarify:arch-route:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "arch-route",
+          "person": "desertOfSilencerami",
+          "prompt": "dsClarify",
+          "answer": "dsAskDetail",
+          "choices": [
+            "dsAskDetail",
+            "dsGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:clarify:arch-route:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "arch-route",
+          "person": "desertOfSilencerami",
+          "prompt": "dsKeptQuestion",
+          "answer": "dsKeepClue",
+          "choices": [
+            "dsKeepClue",
+            "dsEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:clarify:arch-route:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "arch-route",
+          "person": "desertOfSilencerami",
+          "prompt": "dsRepeatQuestion",
+          "answer": "dsRepeatYes",
+          "choices": [
+            "dsRepeatYes",
+            "dsRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:clarify:wall-route:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "wall-route",
+          "person": "desertOfSilencerami",
+          "prompt": "dsClarify",
+          "answer": "dsAskDetail",
+          "choices": [
+            "dsAskDetail",
+            "dsGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:clarify:wall-route:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "wall-route",
+          "person": "desertOfSilencerami",
+          "prompt": "dsKeptQuestion",
+          "answer": "dsKeepClue",
+          "choices": [
+            "dsKeepClue",
+            "dsEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:clarify:wall-route:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "wall-route",
+          "person": "desertOfSilencerami",
+          "prompt": "dsRepeatQuestion",
+          "answer": "dsRepeatYes",
+          "choices": [
+            "dsRepeatYes",
+            "dsRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:water:default:0",
+          "order": 0,
+          "phase": "water",
+          "variant": null,
+          "person": "desertOfSilencenada",
+          "prompt": "dsWaterQuestion",
+          "answer": "dsProcessArch",
+          "choices": [
+            "dsProcessArch",
+            "dsProcessWall"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:water:default:1",
+          "order": 1,
+          "phase": "water",
+          "variant": null,
+          "person": "desertOfSilencenada",
+          "prompt": "dsWaterLandmarkQuestion",
+          "answer": "dsKeepWater",
+          "choices": [
+            "dsKeepWater",
+            "dsDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:water:default:2",
+          "order": 2,
+          "phase": "water",
+          "variant": null,
+          "person": "desertOfSilencenada",
+          "prompt": "dsRepeatWater",
+          "answer": "dsProcessArch",
+          "choices": [
+            "dsProcessArch",
+            "dsProcessWall"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:water:arch-route:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "arch-route",
+          "person": "desertOfSilencenada",
+          "prompt": "dsWaterQuestion",
+          "answer": "dsProcessArch",
+          "choices": [
+            "dsProcessArch",
+            "dsProcessWall"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:water:arch-route:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "arch-route",
+          "person": "desertOfSilencenada",
+          "prompt": "dsWaterLandmarkQuestion",
+          "answer": "dsKeepWater",
+          "choices": [
+            "dsKeepWater",
+            "dsDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:water:arch-route:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "arch-route",
+          "person": "desertOfSilencenada",
+          "prompt": "dsRepeatWater",
+          "answer": "dsProcessArch",
+          "choices": [
+            "dsProcessArch",
+            "dsProcessWall"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:water:wall-route:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "wall-route",
+          "person": "desertOfSilencenada",
+          "prompt": "dsWaterQuestion",
+          "answer": "dsProcessWall",
+          "choices": [
+            "dsProcessWall",
+            "dsProcessArch"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:water:wall-route:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "wall-route",
+          "person": "desertOfSilencenada",
+          "prompt": "dsWaterLandmarkQuestion",
+          "answer": "dsKeepWater",
+          "choices": [
+            "dsKeepWater",
+            "dsDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "desertOfSilence:water:wall-route:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "wall-route",
+          "person": "desertOfSilencenada",
+          "prompt": "dsRepeatWater",
+          "answer": "dsProcessWall",
+          "choices": [
+            "dsProcessWall",
+            "dsProcessArch"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/desertOfSilence.js#desertOfSilenceConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.desertOfSilencewater"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "dsEarlierClue",
+      "arabic": "ظَنَنْتُ أَوَّلًا أَنَّ السَّهْمَ يَدُلُّ عَلَى الْعَوْدَةِ.",
+      "transliteration": null,
+      "english": "At first I thought the arrow indicated the return.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsEarlierClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsEarlierClue",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsEarlierClue"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsAccountArchA",
+      "arabic": "أَطْلُبُ مَسَارًا مَكْتُوبًا مِنْ مَحَطَّةِ الدُّخُولِ عَبْرَ الْقَوْسِ إِلَى الْمَأْوَى، ثُمَّ إِلَى غُرْفَةِ الْخَرِيطَةِ وَمَحَطَّةِ الْعَوْدَةِ. اِحْفَظْ طَلَبِي الْمَكْتُوبَ.",
+      "transliteration": null,
+      "english": "Written request: I ask for a written route from the entry stop through the arch to the shelter, then the map room and return stop. Keep my written request.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsAccountArchA.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsAccountArchA",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsAccountArchA"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsAccountArchB",
+      "arabic": "أُفَضِّلُ الْهُدُوءَ عِنْدَ الْمَأْوَى، وَأَطْلُبُ سَمَاعَ التَّوْجِيهِ الْأَوَّلِ بِبُطْءٍ قَبْلَ السَّيْرِ. لَا أَطْلُبُ صَمْتَ الْجَمِيعِ.",
+      "transliteration": null,
+      "english": "Heard request: I prefer quiet at the shelter and ask to hear the first direction slowly before walking. I am not asking everyone to stay silent.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsAccountArchB.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsAccountArchB",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsAccountArchB"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsAccountWallA",
+      "arabic": "أَطْلُبُ مَسَارًا مَكْتُوبًا بِجَانِبِ الْجِدَارِ إِلَى الْمَأْوَى، ثُمَّ إِلَى غُرْفَةِ الْخَرِيطَةِ وَمَحَطَّةِ الْعَوْدَةِ. اِحْفَظْ طَلَبِي الْمَكْتُوبَ.",
+      "transliteration": null,
+      "english": "Written request: I ask for a written route beside the wall to the shelter, then the map room and return stop. Keep my written request.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsAccountWallA.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsAccountWallA",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsAccountWallA"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsAccountWallB",
+      "arabic": "أَطْلُبُ سَمَاعَ التَّوْجِيهِ الْأَوَّلِ قَبْلَ السَّيْرِ، وَتَقْرِيرًا قَصِيرًا مَسْمُوعًا عِنْدَ الْعَوْدَةِ. الْهُدُوءُ اخْتِيَارٌ شَخْصِيٌّ.",
+      "transliteration": null,
+      "english": "Heard request: I ask to hear the first direction before walking and a short spoken report on return. Quiet is a personal choice.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsAccountWallB.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsAccountWallB",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsAccountWallB"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsWatchArch",
+      "arabic": "الْمَسَارُ عَبْرَ الْقَوْسِ، وَالْهُدُوءُ تَفْضِيلٌ عِنْدَ الْمَأْوَى.",
+      "transliteration": null,
+      "english": "The route goes through the arch; quiet is a preference at the shelter.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsWatchArch.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsWatchArch",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsWatchArch"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsWatchWall",
+      "arabic": "الْمَسَارُ بِجَانِبِ الْجِدَارِ، وَالتَّقْرِيرُ مَسْمُوعٌ عِنْدَ الْعَوْدَةِ.",
+      "transliteration": null,
+      "english": "The route goes beside the wall; the report is heard on return.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsWatchWall.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsWatchWall",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsWatchWall"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsPlanArch",
+      "arabic": "نَمُرُّ بِالْقَوْسِ، ثُمَّ الْمَأْوَى وَغُرْفَةِ الْخَرِيطَةِ، وَنَعُودُ. نَحْفَظُ الطَّلَبَ الْمَكْتُوبَ وَالتَّوْجِيهَ الْمَسْمُوعَ، وَنَحْتَرِمُ تَفْضِيلَ الْهُدُوءِ.",
+      "transliteration": null,
+      "english": "We pass the arch, then the shelter and map room, and return. We retain the written request and heard direction, and respect the quiet preference.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsPlanArch.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsPlanArch",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsPlanArch"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsPlanWall",
+      "arabic": "نَمُرُّ بِجَانِبِ الْجِدَارِ، ثُمَّ بِالْمَأْوَى وَغُرْفَةِ الْخَرِيطَةِ، وَنَعُودُ بِتَقْرِيرٍ مَسْمُوعٍ. يَبْقَى الطَّلَبُ الْمَكْتُوبُ.",
+      "transliteration": null,
+      "english": "We pass beside the wall, then the shelter and map room, and return with a heard report. The written request remains.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsPlanWall.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsPlanWall",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsPlanWall"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsRouteQuestion",
+      "arabic": "أَيُّ عَلَامَةٍ نَفْحَصُ أَوَّلًا؟",
+      "transliteration": null,
+      "english": "Which sign do we inspect first?",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsRouteQuestion.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsRouteQuestion",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsRouteQuestion"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsStepArch",
+      "arabic": "السَّهْمُ عِنْدَ الْقَوْسِ يَدُلُّ عَلَى الْمَأْوَى.",
+      "transliteration": null,
+      "english": "The arrow at the arch points toward the shelter.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsStepArch.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsStepArch",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsStepArch"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsStepWall",
+      "arabic": "السَّهْمُ بِجَانِبِ الْجِدَارِ يَدُلُّ عَلَى الْمَأْوَى.",
+      "transliteration": null,
+      "english": "The arrow beside the wall points toward the shelter.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsStepWall.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsStepWall",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsStepWall"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsPersonArch",
+      "arabic": "عِنْدَ الْعَوْدَةِ تَبْقَى اللَّوْحَةُ الْمَكْتُوبَةُ وَالطَّلَبَانِ.",
+      "transliteration": null,
+      "english": "On return the written panel and both requests remain.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsPersonArch.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsPersonArch",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsPersonArch"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsPersonWall",
+      "arabic": "عِنْدَ الْعَوْدَةِ نُقَدِّمُ التَّقْرِيرَ الْمَسْمُوعَ وَنَحْفَظُ الطَّلَبَيْنِ.",
+      "transliteration": null,
+      "english": "On return we give the heard report and retain both requests.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsPersonWall.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsPersonWall",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsPersonWall"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReadClue",
+      "arabic": "الظَّنُّ الْأَوَّلُ بَاقٍ بِجَانِبِ التَّصْحِيحِ.",
+      "transliteration": null,
+      "english": "The first assumption remains beside its correction.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReadClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReadClue",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReadClue"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReadClueWrong",
+      "arabic": "نَمْحُو الظَّنَّ الْأَوَّلَ وَنُنْكِرُهُ.",
+      "transliteration": null,
+      "english": "We erase and deny the first assumption.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReadClueWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReadClueWrong",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReadClueWrong"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReadModel",
+      "arabic": "الطَّلَبُ الْمَكْتُوبُ وَالطَّلَبُ الْمَسْمُوعُ مَحْفُوظَانِ.",
+      "transliteration": null,
+      "english": "The written and heard requests are both retained.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReadModel.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReadModel",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReadModel"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReadModelWrong",
+      "arabic": "الطَّلَبُ الْمَسْمُوعُ لَمْ يَكُنْ مَوْجُودًا.",
+      "transliteration": null,
+      "english": "The heard request never existed.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReadModelWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReadModelWrong",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReadModelWrong"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReadRoute",
+      "arabic": "الْعَلَامَةُ تَدُلُّ عَلَى مَكَانٍ مَحْدُودٍ فِي اللُّعْبَةِ.",
+      "transliteration": null,
+      "english": "The sign indicates a bounded place in the game.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReadRoute.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReadRoute",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReadRoute"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReadRouteWrong",
+      "arabic": "هَذِهِ الْعَلَامَةُ ضَمَانٌ لِسَلَامَةٍ حَقِيقِيَّةٍ.",
+      "transliteration": null,
+      "english": "This sign guarantees real-world safety.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReadRouteWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReadRouteWrong",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReadRouteWrong"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReadArrival",
+      "arabic": "الْهُدُوءُ تَفْضِيلٌ، وَالتَّوْجِيهُ مُتَاحٌ عِنْدَ الطَّلَبِ.",
+      "transliteration": null,
+      "english": "Quiet is a preference; directions are available on request.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReadArrival.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReadArrival",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReadArrival"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReadArrivalWrong",
+      "arabic": "الْهُدُوءُ يَفْرِضُ صَمْتَ كُلِّ شَخْصٍ.",
+      "transliteration": null,
+      "english": "Quiet requires every person to stay silent.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReadArrivalWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReadArrivalWrong",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReadArrivalWrong"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReturnSafa",
+      "arabic": "يَسْتَطِيعُ الْعَائِدُ مُرَاجَعَةَ الطَّلَبَيْنِ.",
+      "transliteration": null,
+      "english": "The returning person can review both requests.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReturnSafa.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReturnSafa",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReturnSafa"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReturnZayd",
+      "arabic": "سَهْمُ الْقَوْسِ وَسَهْمُ الْجِدَارِ مُلَاحَظَتَانِ مَحَلِّيَّتَانِ.",
+      "transliteration": null,
+      "english": "The arch arrow and wall arrow are local observations.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReturnZayd.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReturnZayd",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReturnZayd"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReturnNada",
+      "arabic": "تَفْضِيلُ الْهُدُوءِ لَا يُلْغِي طَلَبَ التَّوْضِيحِ.",
+      "transliteration": null,
+      "english": "A preference for quiet does not remove the request for clarification.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReturnNada.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReturnNada",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReturnNada"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReturnHuda",
+      "arabic": "يَبْقَى التَّصْحِيحُ وَالظَّنُّ الْأَوَّلُ فِي الْخَرِيطَةِ.",
+      "transliteration": null,
+      "english": "The correction and first assumption remain in the map.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReturnHuda.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReturnHuda",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReturnHuda"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReturnRami",
+      "arabic": "نَحْفَظُ الْمَكْتُوبَ وَنُعِيدُ الْمَسْمُوعَ عِنْدَ الطَّلَبِ.",
+      "transliteration": null,
+      "english": "We retain the written request and repeat the heard one on request.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReturnRami.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReturnRami",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReturnRami"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsReturnLayla",
+      "arabic": "تَتَغَيَّرُ طَرِيقَةُ التَّقْرِيرِ حَسَبَ الطَّلَبِ.",
+      "transliteration": null,
+      "english": "The report mode changes according to the request.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsReturnLayla.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsReturnLayla",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsReturnLayla"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsDiscovery",
+      "arabic": "أَجِدُ سُؤَالًا عَنْ تَفْضِيلِ رَفِيقٍ فِي التَّوَاصُلِ.",
+      "transliteration": null,
+      "english": "I find a question about a companion’s communication preference.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsDiscovery",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsDiscovery"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsDiscoveryWrong",
+      "arabic": "أَفْرِضُ تَفْضِيلِي عَلَى الرَّفِيقِ.",
+      "transliteration": null,
+      "english": "I impose my preference on my companion.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsDiscoveryWrong",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsDiscoveryWrong"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsFocusPartner",
+      "arabic": "سَأَسْأَلُ رَفِيقِي هَلْ يُفَضِّلُ الْمَكْتُوبَ أَمِ الْمَسْمُوعَ.",
+      "transliteration": null,
+      "english": "I will ask whether my companion prefers written or heard directions.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsFocusPartner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsFocusPartner",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsFocusPartner"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsFocusOrder",
+      "arabic": "سَأُرَاجِعُ تَرْتِيبَ الْعَلَامَاتِ مَعَ رَفِيقِي.",
+      "transliteration": null,
+      "english": "I will review the order of signs with my companion.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsFocusOrder.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsFocusOrder",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsFocusOrder"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "dsRest",
+      "arabic": "أَسْتَرِيحُ قَلِيلًا وَأَطْلُبُ الْهُدُوءَ إِنْ أَرَدْتُ.",
+      "transliteration": null,
+      "english": "I rest briefly and ask for quiet if I wish.",
+      "audio": "public/assets/opening/post-story-audio/desertOfSilence/dsRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.dsRest",
+        "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.dsRest"
+      ],
+      "world": "desert_of_silence",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

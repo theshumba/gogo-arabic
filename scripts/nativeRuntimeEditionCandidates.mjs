@@ -16,7 +16,7 @@ export async function nativeRuntimeEditionCandidates(id) {
     receipts.push({file,beforeSource:await source(file),beforeSHA256:sha(before),beforeArchive:original,candidate:target,afterSHA256:sha(text),edits,applied:false});}
   const sceneFile='src/game/scenes/OpeningScene.js',sceneBefore=(await fs.readFile(await source(sceneFile))).toString();let scene=sceneBefore;
   const rawEntry=scene.slice(scene.indexOf('  enter(id, position) {'),scene.indexOf('  createPeople(map) {'));
-  const lifeMatch=rawEntry.match(/    if \((.+)\) store.dispatch\(startOasisLife\(store.getState\(\).time.totalGameMinutes\)\);/);assert(lifeMatch,'Actual life predicate');
+  const lifeMatch=rawEntry.match(/ {4}if \((.+)\) store.dispatch\(startOasisLife\(store.getState\(\).time.totalGameMinutes\)\);/);assert(lifeMatch,'Actual life predicate');
   const preStart=scene.indexOf('  preload() {'),preEnd=scene.indexOf('  create() {',preStart);assert(preStart>0&&preEnd>preStart);
   scene=scene.slice(0,preStart)+`  init() {
     this.nativeRuntimeEditionHost=this.registry.get('worldStreamingOpeningHost');

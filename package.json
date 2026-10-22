@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/build-opening.mjs && python3 scripts/build-opening-assets.py && python3 scripts/build-living-courtyard.py && vite build && node scripts/generate-precache.mjs",
+    "build": "node scripts/build-opening.mjs && vite build && node scripts/generate-precache.mjs",
     "build:analyze": "ANALYZE=true vite build",
     "preview": "vite preview",
     "server": "node server/src/server.js",
@@ -31,7 +31,10 @@
     "format": "prettier --write \"src/**/*.{js,jsx,json,css}\" \"server/**/*.{js,json}\"",
     "format:check": "prettier --check \"src/**/*.{js,jsx,json,css}\" \"server/**/*.{js,json}\"",
     "build:courtyard:assets": "python3 scripts/build-living-courtyard.py",
-    "courtyard": "python3 scripts/build-living-courtyard.py && vite --port 3141 --strictPort --host 127.0.0.1"
+    "courtyard": "python3 scripts/build-living-courtyard.py && vite --port 3141 --strictPort --host 127.0.0.1",
+    "build:opening:assets": "node scripts/build-opening.mjs --generate-assets && python3 scripts/build-opening-assets.py",
+    "content:build": "node scripts/build-content.mjs",
+    "content:check": "node scripts/check-content.mjs"
   },
   "dependencies": {
     "@posthog/react": "^1.9.1",
