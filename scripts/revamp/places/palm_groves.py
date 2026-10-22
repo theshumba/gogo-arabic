@@ -235,6 +235,10 @@ def build():
     p.start(27, H - 2, 'up')
     p.door(hut_door, 'omar-hut', (5, 7), 'up')
     p.door(store_door, 'date-store', (7, 9), 'up')
+    # once the Groves trial is passed, the path past the farm climbs to the Spring
+    for c in (27, 28):
+        p.door((c, 0), 'spring', (c - 3, 32), 'up', kind='path', when='grovesPassed')
+    P(rect_squares(27, 0, 28, 3), 'path', 15, wobble=1.4, soften=3)
 
     # ------------------------------------------------------------------ people
     p.background(outdoor=True)

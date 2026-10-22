@@ -65,6 +65,9 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     if (['metOmarGroves', 'foundRing', 'askedGate'].includes(payload) && state.facts.roadOpen) state.facts[payload] = true;
     if (payload === 'returnedRing' && state.facts.foundRing) state.facts.returnedRing = true;
     if (payload === 'channelOpen' && state.facts.askedGate) state.facts.channelOpen = true;
+    // The Spring (src/revamp/story/spring.js)
+    if (payload === 'metKhadija' && state.facts.grovesPassed) state.facts.metKhadija = true;
+    if (payload === 'springFlowing' && state.facts.metKhadija) state.facts.springFlowing = true;
   },
   hearOpeningWord(state, { payload }) {
     const { id, at } = payload || {};

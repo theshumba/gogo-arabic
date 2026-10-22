@@ -191,6 +191,45 @@ await talk('omar', /no timer/i);
 if (!(await state()).facts.grovesPassed) problems.push("Omar's Groves trial was not passed");
 await shot('6-groves-trial');
 
+// the two rooms: Omar's house and the storehouse, in and out again
+await go('omar-hut'); await look('low table'); await shot('7-omar-hut'); await go('palm-groves');
+await go('date-store'); await talk('husna'); await shot('8-date-store'); await go('palm-groves');
+
+// ------------------------------------------------------------------ the Spring
+await go('spring'); log('spring');
+await talk('khadija', /help|where|repeat/i);
+if (!(await state()).facts.metKhadija) problems.push('Khadija did not ask for help');
+for (const n of ['red outlet', 'green outlet', 'fish', 'dyed cloths', 'the pool', 'herb beds', 'camel']) await look(n);
+await go('spring-cave'); await look('moon carving'); await look('blue outlet');
+if (!(await state()).facts.springFlowing) problems.push('the outlet behind the falls was not cleared');
+await shot('9-cave'); await go('spring');
+const springIds = ['maa', 'jamal', 'samaka', 'taht', 'jarra', 'tawila', 'sakhra', 'nakhla', 'lawn', 'color_red', 'color_blue', 'color_green', 'color_yellow', 'color_white', 'color_black', 'nabta', 'qamar', 'fawq', 'khalf', 'birka'];
+for (let round = 0; round < 12; round += 1) {
+  const st = await state();
+  const untaught = springIds.filter((id) => !st.words[id]?.taughtAt);
+  log('spring untaught', untaught.join(' ') || 'none');
+  if (!untaught.length) break;
+  await talk('khadija');
+}
+for (let round = 0; round < 6; round += 1) {
+  const ready = await page.evaluate(async () => {
+    const { openingProgress } = await import('/src/data/opening/learning.js');
+    const { SPRING_DISTRICT } = await import('/src/data/oasis/springCurriculum.js');
+    return openingProgress(window.__gogoRevamp.store.getState().opening, Date.now(), SPRING_DISTRICT).ready;
+  });
+  if (ready) break;
+  await page.clock.fastForward('02:00');
+  await page.waitForTimeout(500);
+  await page.keyboard.press('Escape'); await page.waitForTimeout(500);
+  const review = await page.$('.revamp [role="menuitem"]:has-text("Review")');
+  if (!review) { problems.push('no review in the menu at the Spring'); await page.keyboard.press('Escape'); break; }
+  await review.click(); await page.waitForTimeout(500);
+  await answer(); log('spring reviewed round', round + 1);
+}
+await talk('khadija', /no timer/i);
+if (!(await state()).facts.springPassed) problems.push("Khadija's Spring trial was not passed");
+await shot('10-spring-trial');
+
 await browser.close();
 console.log(`taps that needed a second try: ${retries}`);
 const s = problems.length ? `PROBLEMS:\n${problems.join('\n')}` : 'the whole opening plays through with taps and choices only';

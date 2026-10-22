@@ -1231,6 +1231,30 @@
     "dir": "up"
    },
    "kind": "door"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "to": "spring",
+   "at": {
+    "x": 24,
+    "y": 32,
+    "dir": "up"
+   },
+   "kind": "path",
+   "when": "grovesPassed"
+  },
+  {
+   "x": 28,
+   "y": 0,
+   "to": "spring",
+   "at": {
+    "x": 25,
+    "y": 32,
+    "dir": "up"
+   },
+   "kind": "path",
+   "when": "grovesPassed"
   }
  ],
  "looks": [

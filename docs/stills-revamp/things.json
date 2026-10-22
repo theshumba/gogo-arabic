@@ -26964,6 +26964,6850 @@
      "note": ""
     }
    ]
+  },
+  "spring-full.png": {
+   "label": "The Spring · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 20.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 26.0,
+     "y": 0.0,
+     "w": 22.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "double waterfall",
+     "kind": "water",
+     "x": 20.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "cliff above the falls",
+     "kind": "cliff",
+     "x": 20.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "cave mouth",
+     "kind": "cave",
+     "x": 26.5,
+     "y": 4.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "the spring pool",
+     "kind": "water",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 20.0,
+     "h": 10.0,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 31.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 8.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 6.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "foam",
+     "kind": "water",
+     "x": 20.0,
+     "y": 5.62,
+     "w": 6.0,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 27.19,
+     "y": 8.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 29.19,
+     "y": 11.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 28.19,
+     "y": 10.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 8.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 15.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 23.25,
+     "y": 14.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 19.25,
+     "y": 7.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 26.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "duck",
+     "kind": "animal",
+     "x": 21.5,
+     "y": 8.88,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "frog",
+     "kind": "animal",
+     "x": 10.5,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 5.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 13.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 31.12,
+     "y": 6.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 30.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 11.12,
+     "y": 9.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 32.12,
+     "y": 13.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "red outlet",
+     "kind": "outlet",
+     "x": 31.0,
+     "y": 12.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a red cloth."
+    },
+    {
+     "name": "ledge above the pool",
+     "kind": "ledge",
+     "x": 8.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "green outlet",
+     "kind": "outlet",
+     "x": 10.0,
+     "y": 6.12,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a green cloth."
+    },
+    {
+     "name": "Khadija's table",
+     "kind": "table",
+     "x": 36.0,
+     "y": 12.62,
+     "w": 2.0,
+     "h": 1.38,
+     "note": "Planting table with seedling pots."
+    },
+    {
+     "name": "wilting plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "healing plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "little channel",
+     "kind": "water",
+     "x": 39.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 34.12,
+     "y": 12.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "dyed cloths",
+     "kind": "cloth",
+     "x": 40.0,
+     "y": 9.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Six dyed cloths drying."
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 13.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 9.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "reed marsh",
+     "kind": "water",
+     "x": 1.0,
+     "y": 22.0,
+     "w": 8.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 6.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 22.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 25.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 2.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 5.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 0.12,
+     "y": 23.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 14.12,
+     "y": 18.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 23.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 5.25,
+     "y": 24.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 4.25,
+     "y": 25.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 38.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 36.12,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 4.0,
+     "y": 15.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 12.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 31.0,
+     "y": 26.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 35.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 34.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 40.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 28.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 29.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 30.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 24.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 30.06,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 41.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 27.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Khadija",
+     "kind": "person",
+     "x": 38.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the healer, worried about her plant"
+    },
+    {
+     "name": "Yahya",
+     "kind": "person",
+     "x": 33.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a boy watching the fish"
+    }
+   ]
+  },
+  "spring-phone.png": {
+   "label": "The Spring · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    216,
+    352
+   ],
+   "things": [
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 20.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 26.0,
+     "y": 0.0,
+     "w": 22.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "double waterfall",
+     "kind": "water",
+     "x": 20.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "cliff above the falls",
+     "kind": "cliff",
+     "x": 20.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "cave mouth",
+     "kind": "cave",
+     "x": 26.5,
+     "y": 4.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "the spring pool",
+     "kind": "water",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 20.0,
+     "h": 10.0,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 31.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 8.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 6.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "foam",
+     "kind": "water",
+     "x": 20.0,
+     "y": 5.62,
+     "w": 6.0,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 27.19,
+     "y": 8.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 29.19,
+     "y": 11.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 28.19,
+     "y": 10.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 8.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 15.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 23.25,
+     "y": 14.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 19.25,
+     "y": 7.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 26.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "duck",
+     "kind": "animal",
+     "x": 21.5,
+     "y": 8.88,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "frog",
+     "kind": "animal",
+     "x": 10.5,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 5.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 13.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 31.12,
+     "y": 6.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 30.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 11.12,
+     "y": 9.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 32.12,
+     "y": 13.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "red outlet",
+     "kind": "outlet",
+     "x": 31.0,
+     "y": 12.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a red cloth."
+    },
+    {
+     "name": "ledge above the pool",
+     "kind": "ledge",
+     "x": 8.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "green outlet",
+     "kind": "outlet",
+     "x": 10.0,
+     "y": 6.12,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a green cloth."
+    },
+    {
+     "name": "Khadija's table",
+     "kind": "table",
+     "x": 36.0,
+     "y": 12.62,
+     "w": 2.0,
+     "h": 1.38,
+     "note": "Planting table with seedling pots."
+    },
+    {
+     "name": "wilting plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "healing plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "little channel",
+     "kind": "water",
+     "x": 39.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 34.12,
+     "y": 12.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "dyed cloths",
+     "kind": "cloth",
+     "x": 40.0,
+     "y": 9.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Six dyed cloths drying."
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 13.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 9.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "reed marsh",
+     "kind": "water",
+     "x": 1.0,
+     "y": 22.0,
+     "w": 8.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 6.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 22.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 25.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 2.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 5.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 0.12,
+     "y": 23.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 14.12,
+     "y": 18.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 23.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 5.25,
+     "y": 24.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 4.25,
+     "y": 25.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 38.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 36.12,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 4.0,
+     "y": 15.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 12.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 31.0,
+     "y": 26.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 35.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 34.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 40.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 28.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 29.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 30.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 24.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 30.06,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 41.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 27.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Khadija",
+     "kind": "person",
+     "x": 38.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the healer, worried about her plant"
+    },
+    {
+     "name": "Yahya",
+     "kind": "person",
+     "x": 33.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a boy watching the fish"
+    }
+   ]
+  },
+  "spring-laptop.png": {
+   "label": "The Spring · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    152,
+    240
+   ],
+   "things": [
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 20.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 26.0,
+     "y": 0.0,
+     "w": 22.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "double waterfall",
+     "kind": "water",
+     "x": 20.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "cliff above the falls",
+     "kind": "cliff",
+     "x": 20.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "cave mouth",
+     "kind": "cave",
+     "x": 26.5,
+     "y": 4.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "the spring pool",
+     "kind": "water",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 20.0,
+     "h": 10.0,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 31.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 8.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 6.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "foam",
+     "kind": "water",
+     "x": 20.0,
+     "y": 5.62,
+     "w": 6.0,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 27.19,
+     "y": 8.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 29.19,
+     "y": 11.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 28.19,
+     "y": 10.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 8.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 15.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 23.25,
+     "y": 14.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 19.25,
+     "y": 7.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 26.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "duck",
+     "kind": "animal",
+     "x": 21.5,
+     "y": 8.88,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "frog",
+     "kind": "animal",
+     "x": 10.5,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 5.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 13.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 31.12,
+     "y": 6.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 30.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 11.12,
+     "y": 9.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 32.12,
+     "y": 13.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "red outlet",
+     "kind": "outlet",
+     "x": 31.0,
+     "y": 12.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a red cloth."
+    },
+    {
+     "name": "ledge above the pool",
+     "kind": "ledge",
+     "x": 8.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "green outlet",
+     "kind": "outlet",
+     "x": 10.0,
+     "y": 6.12,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a green cloth."
+    },
+    {
+     "name": "Khadija's table",
+     "kind": "table",
+     "x": 36.0,
+     "y": 12.62,
+     "w": 2.0,
+     "h": 1.38,
+     "note": "Planting table with seedling pots."
+    },
+    {
+     "name": "wilting plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "healing plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "little channel",
+     "kind": "water",
+     "x": 39.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 34.12,
+     "y": 12.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "dyed cloths",
+     "kind": "cloth",
+     "x": 40.0,
+     "y": 9.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Six dyed cloths drying."
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 13.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 9.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "reed marsh",
+     "kind": "water",
+     "x": 1.0,
+     "y": 22.0,
+     "w": 8.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 6.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 22.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 25.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 2.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 5.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 0.12,
+     "y": 23.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 14.12,
+     "y": 18.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 23.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 5.25,
+     "y": 24.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 4.25,
+     "y": 25.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 38.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 36.12,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 4.0,
+     "y": 15.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 12.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 31.0,
+     "y": 26.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 35.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 34.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 40.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 28.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 29.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 30.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 24.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 30.06,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 41.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 27.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Khadija",
+     "kind": "person",
+     "x": 38.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the healer, worried about her plant"
+    },
+    {
+     "name": "Yahya",
+     "kind": "person",
+     "x": 33.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a boy watching the fish"
+    }
+   ]
+  },
+  "spring-monitor.png": {
+   "label": "The Spring · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    192
+   ],
+   "things": [
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 20.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 26.0,
+     "y": 0.0,
+     "w": 22.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "double waterfall",
+     "kind": "water",
+     "x": 20.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "cliff above the falls",
+     "kind": "cliff",
+     "x": 20.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "cave mouth",
+     "kind": "cave",
+     "x": 26.5,
+     "y": 4.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "the spring pool",
+     "kind": "water",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 20.0,
+     "h": 10.0,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 31.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 8.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 6.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "foam",
+     "kind": "water",
+     "x": 20.0,
+     "y": 5.62,
+     "w": 6.0,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 27.19,
+     "y": 8.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 29.19,
+     "y": 11.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 28.19,
+     "y": 10.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 8.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 15.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 23.25,
+     "y": 14.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 19.25,
+     "y": 7.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 26.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "duck",
+     "kind": "animal",
+     "x": 21.5,
+     "y": 8.88,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "frog",
+     "kind": "animal",
+     "x": 10.5,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 5.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 13.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 31.12,
+     "y": 6.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 30.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 11.12,
+     "y": 9.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 32.12,
+     "y": 13.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "red outlet",
+     "kind": "outlet",
+     "x": 31.0,
+     "y": 12.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a red cloth."
+    },
+    {
+     "name": "ledge above the pool",
+     "kind": "ledge",
+     "x": 8.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "green outlet",
+     "kind": "outlet",
+     "x": 10.0,
+     "y": 6.12,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a green cloth."
+    },
+    {
+     "name": "Khadija's table",
+     "kind": "table",
+     "x": 36.0,
+     "y": 12.62,
+     "w": 2.0,
+     "h": 1.38,
+     "note": "Planting table with seedling pots."
+    },
+    {
+     "name": "wilting plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "healing plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "little channel",
+     "kind": "water",
+     "x": 39.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 34.12,
+     "y": 12.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "dyed cloths",
+     "kind": "cloth",
+     "x": 40.0,
+     "y": 9.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Six dyed cloths drying."
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 13.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 9.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "reed marsh",
+     "kind": "water",
+     "x": 1.0,
+     "y": 22.0,
+     "w": 8.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 6.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 22.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 25.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 2.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 5.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 0.12,
+     "y": 23.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 14.12,
+     "y": 18.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 23.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 5.25,
+     "y": 24.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 4.25,
+     "y": 25.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 38.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 36.12,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 4.0,
+     "y": 15.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 12.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 31.0,
+     "y": 26.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 35.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 34.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 40.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 28.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 29.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 30.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 24.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 30.06,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 41.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 27.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Khadija",
+     "kind": "person",
+     "x": 38.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the healer, worried about her plant"
+    },
+    {
+     "name": "Yahya",
+     "kind": "person",
+     "x": 33.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a boy watching the fish"
+    }
+   ]
+  },
+  "spring-falls.png": {
+   "label": "The Spring · the double waterfall and the stepping stones",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    152,
+    0
+   ],
+   "things": [
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 20.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 26.0,
+     "y": 0.0,
+     "w": 22.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "double waterfall",
+     "kind": "water",
+     "x": 20.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "cliff above the falls",
+     "kind": "cliff",
+     "x": 20.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "cave mouth",
+     "kind": "cave",
+     "x": 26.5,
+     "y": 4.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "the spring pool",
+     "kind": "water",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 20.0,
+     "h": 10.0,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 31.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 8.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 6.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "foam",
+     "kind": "water",
+     "x": 20.0,
+     "y": 5.62,
+     "w": 6.0,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 27.19,
+     "y": 8.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 29.19,
+     "y": 11.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 28.19,
+     "y": 10.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 8.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 15.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 23.25,
+     "y": 14.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 19.25,
+     "y": 7.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 26.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "duck",
+     "kind": "animal",
+     "x": 21.5,
+     "y": 8.88,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "frog",
+     "kind": "animal",
+     "x": 10.5,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 5.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 13.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 31.12,
+     "y": 6.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 30.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 11.12,
+     "y": 9.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 32.12,
+     "y": 13.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "red outlet",
+     "kind": "outlet",
+     "x": 31.0,
+     "y": 12.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a red cloth."
+    },
+    {
+     "name": "ledge above the pool",
+     "kind": "ledge",
+     "x": 8.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "green outlet",
+     "kind": "outlet",
+     "x": 10.0,
+     "y": 6.12,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a green cloth."
+    },
+    {
+     "name": "Khadija's table",
+     "kind": "table",
+     "x": 36.0,
+     "y": 12.62,
+     "w": 2.0,
+     "h": 1.38,
+     "note": "Planting table with seedling pots."
+    },
+    {
+     "name": "wilting plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "healing plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "little channel",
+     "kind": "water",
+     "x": 39.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 34.12,
+     "y": 12.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "dyed cloths",
+     "kind": "cloth",
+     "x": 40.0,
+     "y": 9.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Six dyed cloths drying."
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 13.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 9.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "reed marsh",
+     "kind": "water",
+     "x": 1.0,
+     "y": 22.0,
+     "w": 8.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 6.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 22.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 25.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 2.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 5.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 0.12,
+     "y": 23.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 14.12,
+     "y": 18.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 23.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 5.25,
+     "y": 24.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 4.25,
+     "y": 25.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 38.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 36.12,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 4.0,
+     "y": 15.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 12.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 31.0,
+     "y": 26.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 35.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 34.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 40.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 28.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 29.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 30.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 24.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 30.06,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 41.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 27.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Khadija",
+     "kind": "person",
+     "x": 38.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the healer, worried about her plant"
+    },
+    {
+     "name": "Yahya",
+     "kind": "person",
+     "x": 33.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a boy watching the fish"
+    }
+   ]
+  },
+  "spring-khadija.png": {
+   "label": "The Spring · Khadija's bank",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    288,
+    64
+   ],
+   "things": [
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 20.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "cliff",
+     "kind": "cliff",
+     "x": 26.0,
+     "y": 0.0,
+     "w": 22.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "double waterfall",
+     "kind": "water",
+     "x": 20.0,
+     "y": 1.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "cliff above the falls",
+     "kind": "cliff",
+     "x": 20.0,
+     "y": 0.0,
+     "w": 6.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "cave mouth",
+     "kind": "cave",
+     "x": 26.5,
+     "y": 4.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "the spring pool",
+     "kind": "water",
+     "x": 12.0,
+     "y": 6.0,
+     "w": 20.0,
+     "h": 10.0,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 31.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 11.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 30.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 10.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 29.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 9.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 8.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 28.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 7.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "stepping stone",
+     "kind": "stone",
+     "x": 27.06,
+     "y": 6.25,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "foam",
+     "kind": "water",
+     "x": 20.0,
+     "y": 5.62,
+     "w": 6.0,
+     "h": 0.75,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 27.19,
+     "y": 8.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 29.19,
+     "y": 11.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "fish",
+     "kind": "fish",
+     "x": 28.19,
+     "y": 10.38,
+     "w": 0.62,
+     "h": 0.31,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 8.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 15.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 23.25,
+     "y": 14.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 19.25,
+     "y": 7.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 26.25,
+     "y": 13.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "duck",
+     "kind": "animal",
+     "x": 21.5,
+     "y": 8.88,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "frog",
+     "kind": "animal",
+     "x": 10.5,
+     "y": 13.0,
+     "w": 2.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 5.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 13.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 31.12,
+     "y": 6.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 30.12,
+     "y": 14.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 11.12,
+     "y": 9.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 32.12,
+     "y": 13.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "red outlet",
+     "kind": "outlet",
+     "x": 31.0,
+     "y": 12.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a red cloth."
+    },
+    {
+     "name": "ledge above the pool",
+     "kind": "ledge",
+     "x": 8.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "green outlet",
+     "kind": "outlet",
+     "x": 10.0,
+     "y": 6.12,
+     "w": 1.12,
+     "h": 1.62,
+     "note": "Water outlet marked with a green cloth."
+    },
+    {
+     "name": "Khadija's table",
+     "kind": "table",
+     "x": 36.0,
+     "y": 12.62,
+     "w": 2.0,
+     "h": 1.38,
+     "note": "Planting table with seedling pots."
+    },
+    {
+     "name": "wilting plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "healing plant",
+     "kind": "plant",
+     "x": 39.0,
+     "y": 12.12,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "little channel",
+     "kind": "water",
+     "x": 39.0,
+     "y": 13.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 34.12,
+     "y": 12.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "dyed cloths",
+     "kind": "cloth",
+     "x": 40.0,
+     "y": 9.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Six dyed cloths drying."
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 13.0,
+     "y": 16.0,
+     "w": 1.0,
+     "h": 6.0,
+     "note": ""
+    },
+    {
+     "name": "stream",
+     "kind": "water",
+     "x": 9.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "reed marsh",
+     "kind": "water",
+     "x": 1.0,
+     "y": 22.0,
+     "w": 8.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 1.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 6.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 22.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 25.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 2.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 5.12,
+     "y": 26.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 0.12,
+     "y": 23.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 12.12,
+     "y": 20.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "reeds",
+     "kind": "plant",
+     "x": 14.12,
+     "y": 18.88,
+     "w": 0.88,
+     "h": 1.25,
+     "note": "Reeds for the pond rim."
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 23.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 5.25,
+     "y": 24.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "lily pad",
+     "kind": "plant",
+     "x": 4.25,
+     "y": 25.31,
+     "w": 0.56,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 33.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "herb bed",
+     "kind": "garden",
+     "x": 37.0,
+     "y": 24.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 32.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 33.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 34.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 37.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 38.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 39.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "fence",
+     "kind": "fence",
+     "x": 40.0,
+     "y": 26.62,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "Palm-frond fence column."
+    },
+    {
+     "name": "basket",
+     "kind": "basket",
+     "x": 36.12,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.69,
+     "note": "Basket, sits on a table or the ground."
+    },
+    {
+     "name": "camel",
+     "kind": "animal",
+     "x": 4.0,
+     "y": 15.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 12.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 19.0,
+     "y": 27.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 28.0,
+     "y": 29.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 31.0,
+     "y": 26.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 35.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 28.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 44.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 45.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 43.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 34.0,
+     "y": 5.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 40.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 28.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 29.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 43.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 46.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 30.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 24.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 30.06,
+     "y": 23.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 41.06,
+     "y": 27.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 27.06,
+     "y": 28.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Khadija",
+     "kind": "person",
+     "x": 38.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the healer, worried about her plant"
+    },
+    {
+     "name": "Yahya",
+     "kind": "person",
+     "x": 33.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a boy watching the fish"
+    }
+   ]
+  },
+  "spring-cave-full.png": {
+   "label": "Behind the waterfall · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 5.06,
+     "y": 3.75,
+     "w": 0.88,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 7.06,
+     "y": 6.0,
+     "w": 0.88,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.62,
+     "w": 0.88,
+     "h": 1.38,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 2.06,
+     "y": 3.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "loose stones",
+     "kind": "rock",
+     "x": 3.25,
+     "y": 7.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "cave pool",
+     "kind": "water",
+     "x": 1.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "moon carving",
+     "kind": "carving",
+     "x": 5.06,
+     "y": 1.25,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 3.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 8.75,
+     "y": 4.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.38,
+     "y": 4.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.06,
+     "y": 4.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "the falls from behind",
+     "kind": "water",
+     "x": 0.0,
+     "y": 8.0,
+     "w": 12.0,
+     "h": 1.0,
+     "note": ""
+    }
+   ]
+  },
+  "spring-cave-phone.png": {
+   "label": "Behind the waterfall · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -80,
+    -24
+   ],
+   "things": [
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 5.06,
+     "y": 3.75,
+     "w": 0.88,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 7.06,
+     "y": 6.0,
+     "w": 0.88,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.62,
+     "w": 0.88,
+     "h": 1.38,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 2.06,
+     "y": 3.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "loose stones",
+     "kind": "rock",
+     "x": 3.25,
+     "y": 7.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "cave pool",
+     "kind": "water",
+     "x": 1.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "moon carving",
+     "kind": "carving",
+     "x": 5.06,
+     "y": 1.25,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 3.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 8.75,
+     "y": 4.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.38,
+     "y": 4.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.06,
+     "y": 4.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "the falls from behind",
+     "kind": "water",
+     "x": 0.0,
+     "y": 8.0,
+     "w": 12.0,
+     "h": 1.0,
+     "note": ""
+    }
+   ]
+  },
+  "spring-cave-laptop.png": {
+   "label": "Behind the waterfall · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -144,
+    -80
+   ],
+   "things": [
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 5.06,
+     "y": 3.75,
+     "w": 0.88,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 7.06,
+     "y": 6.0,
+     "w": 0.88,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.62,
+     "w": 0.88,
+     "h": 1.38,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 2.06,
+     "y": 3.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "loose stones",
+     "kind": "rock",
+     "x": 3.25,
+     "y": 7.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "cave pool",
+     "kind": "water",
+     "x": 1.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "moon carving",
+     "kind": "carving",
+     "x": 5.06,
+     "y": 1.25,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 3.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 8.75,
+     "y": 4.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.38,
+     "y": 4.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.06,
+     "y": 4.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "the falls from behind",
+     "kind": "water",
+     "x": 0.0,
+     "y": 8.0,
+     "w": 12.0,
+     "h": 1.0,
+     "note": ""
+    }
+   ]
+  },
+  "spring-cave-monitor.png": {
+   "label": "Behind the waterfall · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -224,
+    -104
+   ],
+   "things": [
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 5.06,
+     "y": 3.75,
+     "w": 0.88,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 7.06,
+     "y": 6.0,
+     "w": 0.88,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.62,
+     "w": 0.88,
+     "h": 1.38,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 2.06,
+     "y": 3.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "loose stones",
+     "kind": "rock",
+     "x": 3.25,
+     "y": 7.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "cave pool",
+     "kind": "water",
+     "x": 1.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "moon carving",
+     "kind": "carving",
+     "x": 5.06,
+     "y": 1.25,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 3.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 8.75,
+     "y": 4.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.38,
+     "y": 4.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.06,
+     "y": 4.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "the falls from behind",
+     "kind": "water",
+     "x": 0.0,
+     "y": 8.0,
+     "w": 12.0,
+     "h": 1.0,
+     "note": ""
+    }
+   ]
+  },
+  "spring-cave-outlet.png": {
+   "label": "Behind the waterfall · the blocked outlet behind the falls",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -144,
+    -80
+   ],
+   "things": [
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 5.06,
+     "y": 3.75,
+     "w": 0.88,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 7.06,
+     "y": 6.0,
+     "w": 0.88,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.62,
+     "w": 0.88,
+     "h": 1.38,
+     "note": ""
+    },
+    {
+     "name": "rock spike",
+     "kind": "rock",
+     "x": 2.06,
+     "y": 3.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "loose stones",
+     "kind": "rock",
+     "x": 3.25,
+     "y": 7.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "cave pool",
+     "kind": "water",
+     "x": 1.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "moon carving",
+     "kind": "carving",
+     "x": 5.06,
+     "y": 1.25,
+     "w": 0.88,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 3.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 9.25,
+     "y": 1.62,
+     "w": 0.56,
+     "h": 0.88,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 8.75,
+     "y": 4.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.38,
+     "y": 4.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "fallen stones",
+     "kind": "rock",
+     "x": 9.06,
+     "y": 4.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "blue outlet",
+     "kind": "outlet",
+     "x": 9.0,
+     "y": 3.38,
+     "w": 1.12,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "the falls from behind",
+     "kind": "water",
+     "x": 0.0,
+     "y": 8.0,
+     "w": 12.0,
+     "h": 1.0,
+     "note": ""
+    }
+   ]
   }
  }
 }

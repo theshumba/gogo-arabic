@@ -3,6 +3,7 @@ import { setOpeningProfile, setOpeningFact, startOpeningTrial, leaveOpeningTrial
 import { LETTERS, WORDS, DISTRICT, openingProgress } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
 import { GROVE_STORY } from './groves.js';
+import { SPRING_STORY } from './spring.js';
 
 // The opening's story, kept from Codex's normal play (src/components/Opening/OpeningNormalMoment.jsx)
 // and the approved September stills: the sign that finds your level quietly, Mum's good
@@ -190,6 +191,7 @@ const STORY = {
   'village-corner': { talk: { tariq, noor } },
   'north-road': { talk: { omar: omarOnTheRoad, hassan }, look: { 'dropped bag': droppedBag } },
   ...GROVE_STORY,
+  ...SPRING_STORY,
 };
 
 export function storyFor(type, placeId, key) {
