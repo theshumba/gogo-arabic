@@ -6,6 +6,8 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     globals: true,
+    // Each worker imports a large campaign. Keep shared machines responsive.
+    maxWorkers: 2,
     setupFiles: ['./src/test/setup.js'],
     css: { modules: { classNameStrategy: 'non-scoped' } },
     include: ['src/**/*.{test,spec}.{js,jsx}', 'tests/**/*.{test,spec}.{js,jsx}', 'public/__tests__/**/*.{test,spec}.{js,jsx}'],

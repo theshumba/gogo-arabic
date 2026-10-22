@@ -1,17 +1,32 @@
 import {afterEach,describe,it,expect,vi} from 'vitest';
-import fs from 'node:fs/promises';
+import additionalModels from '../../data/opening/additionalAudioModels.json';
+import fs from 'node:fs';
 import models from '../../data/opening/audioModels.json';
 import healerModels from '../../data/opening/mountainHealerAudioModels.json';
-import {openingModelSources} from '../../../scripts/opening-audio-manifest.mjs';
 import {createOpeningAudio} from '../openingAudio.js';
 import {generatedReplacement} from '../elevenV4Audio.js';
 
 afterEach(()=>vi.unstubAllGlobals());
 describe('native source voice models',()=>{
- it('retains every canonical model and the previous override order',async()=>{
-  const expected={};
-  for(const path of openingModelSources)Object.assign(expected,JSON.parse(await fs.readFile(path,'utf8')));
-  expect(models).toEqual(expected);
+ it('ships the recovered placeholder clips and retains their pending review status',()=>{
+  for(const model of Object.values(additionalModels)) {
+   expect(model.review).toBe('native-pending');
+   expect(model.nativeHumanRecording).toBe(false);
+   const bytes=fs.readFileSync('public/assets/opening/audio/'+model.file);
+   expect(bytes.subarray(0,4).toString()).toBe('RIFF');
+   expect(bytes.subarray(8,12).toString()).toBe('WAVE');
+   expect(bytes.length).toBeGreaterThan(44);
+  }
+ });
+ it('restores missing canonical voices without overriding the existing registry',()=>{
+  const registered=createOpeningAudio().registeredModels();
+  for(const [id,model] of Object.entries({...additionalModels,...models})) {
+   expect(registered[id],id).toBeDefined();
+   expect(registered[id].ar,id).toBe(model.ar);
+   expect(registered[id].file,id).toBe(model.file);
+  }
+  expect(registered.suf).toEqual(additionalModels.suf);
+  expect(registered.wvReady).toEqual(additionalModels.wvReady);
  });
  it('can select every registered clip and only resolves after its end event',async()=>{
   let current;

@@ -1,4 +1,5 @@
-import audioModels from '../opening/audioModels.json';
+import { createOpeningAudio } from '../../services/openingAudio.js';
+const audioModels = createOpeningAudio().registeredModels();
 import {describe,it,expect} from 'vitest';
 import {exerciseWeaversStory,weaversStoryFixture} from '../../../scripts/exercise-bedouin-weavers-story.mjs';
 import {freshBedouinWeavers,validateBedouinWeavers,applyBedouinWeaversEvent,bedouinWeaversConversation,bedouinWeaversTurn,BEDOUIN_WEAVERS_LINES} from '../oasis/bedouinWeavers.js';

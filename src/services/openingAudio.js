@@ -1,3 +1,4 @@
+import additionalManifest from '../data/opening/additionalAudioModels.json' with { type: 'json' };
 import {generatedReplacement} from './elevenV4Audio.js';
 import postStoryAudio from '../data/opening/postStoryCompletePreviewAudio.json' with {type:'json'};
 import coastalPlayerIntegrationManifest from '../data/opening/coastalPlayerIntegrationAudioModels.json' with {type:'json'};
@@ -10,7 +11,7 @@ import healerManifest from '../data/opening/mountainHealerAudioModels.json' with
 import hearthManifest from '../data/opening/mountainHearthAudioModels.json' with { type: 'json' };
 import weatherManifest from '../data/opening/mountainWeatherAudioModels.json' with { type: 'json' };
 import shelterManifest from '../data/opening/mountainShelterAudioModels.json' with { type: 'json' };
-const manifest={...earlierManifest,...healerManifest,...hearthManifest,...weatherManifest,...shelterManifest,...passManifest,...coastalArrivalManifest,...coastalBoatyardManifest,...coastalPlayerIntegrationManifest};
+const manifest={...additionalManifest,...earlierManifest,...healerManifest,...hearthManifest,...weatherManifest,...shelterManifest,...passManifest,...coastalArrivalManifest,...coastalBoatyardManifest,...coastalPlayerIntegrationManifest};
 // Canonical source clips are retained; completed v4 recordings override playback. Native pronunciation review remains pending.
 export function createOpeningAudio() {
   let destination=null;
