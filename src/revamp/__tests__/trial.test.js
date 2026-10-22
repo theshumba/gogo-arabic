@@ -8,7 +8,12 @@ describe('the Oasis trial with Shaykh Tariq', () => {
   it('waits for the bread, counts words, then opens the road on a perfect trial', () => {
     expect(storyFor('talk', 'village-corner', 'tariq')[0].en).toMatch(/bread/);
     for (const f of ['errand', 'bread', 'delivered']) store.dispatch(setOpeningFact(f));
-    expect(storyFor('talk', 'village-corner', 'tariq')[1].en).toMatch(/0 of the village's 16 words/);
+    // Nothing found yet: Tariq hints where to look.
+    expect(storyFor('talk', 'village-corner', 'tariq')[0].en).toMatch(/16 words in the village you have not found yet/);
+    // Words found by looking are taught by Tariq, three at a time.
+    for (const id of ['bir', 'nakhla', 'zahra', 'jamal']) store.dispatch(hearOpeningWord({ id, at: Date.now() }));
+    const lessons = storyFor('talk', 'village-corner', 'tariq').filter((s) => s.kind === 'lesson');
+    expect(lessons.map((s) => s.word)).toEqual(['bir', 'nakhla', 'zahra']);
 
     const t0 = Date.now() - 3600_000;
     for (const id of DISTRICT.words) {
