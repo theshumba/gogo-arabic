@@ -263,7 +263,7 @@ def build():
 
     # beyond the stones the road goes on north to the next part of the journey
     for c in (11, 12, 13, 14):
-        p.door((c, 0), 'groves-road', (c, 30), 'up', kind='path')
+        p.door((c, 0), 'palm-groves', (min(c + 15, 28), 38), 'up', kind='path')
 
     # more things to look at
     p.look('the road north', [(16, 21), (17, 21), (18, 21), (19, 21)], word='tariq',

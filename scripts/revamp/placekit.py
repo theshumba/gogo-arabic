@@ -198,6 +198,14 @@ class Place:
         for p in people:
             if not any((p['x'] + dx, p['y'] + dy) in reach for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
                 problems.append(f"nobody can walk up to {p['id']}")
+        # every thing to look at can be faced from a square the player can reach (not a door square)
+        stand_on = reach - {(d['x'], d['y']) for d in doors}
+        for lk in [l for l in self.looks if self.active(l, facts)]:
+            sq = [tuple(q) for q in lk['squares']]
+            ok = any(q in stand_on for q in sq) if lk.get('walkable') else False
+            ok = ok or any((x + dx, y + dy) in stand_on for x, y in sq for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))
+            if not ok:
+                problems.append(f"nobody can look at {lk['name']} {sq[:3]}")
         if problems:
             state = f" (with {', '.join(sorted(facts))})" if facts else ''
             raise SystemExit(f'{self.id}{state}: ' + '; '.join(problems))

@@ -1,5 +1,5 @@
 @font-face { font-family: 'Pixeloid'; src: url('/assets/fonts/PixeloidSans.ttf') format('truetype'); font-display: block; }
-@font-face { font-family: 'Noto Naskh Arabic'; src: url('/assets/living-world/NotoNaskhArabic.ttf') format('truetype'); font-display: block; }
+@font-face { font-family: 'Noto Naskh Arabic'; src: url('/assets/revamp/fonts/NotoNaskhArabic.ttf') format('truetype'); font-display: block; }
 
 /* Approved tokens from docs/stills/index.html (29 Sep 2026). A theme change is a token flip. */
 .revamp {

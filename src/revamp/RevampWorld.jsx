@@ -31,8 +31,7 @@ function writePlace(id, position) {
 
 // Where the opening ends: the ways on into the rest of the Oasis, which are rebuilt next.
 const AHEAD = {
-  'groves-road': 'The road runs on north to the palm groves. Your journey continues there in the next part of the game, which is still being built.',
-  groves: 'The path leads down to the palm groves. That part of the Oasis is still being built. Come back soon.',
+  groves: 'The path leads round to the back lanes of the village. That part is still being built. Come back soon.',
 };
 
 // Show the thing, then say the word: the look text first, then the word moment.

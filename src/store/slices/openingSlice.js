@@ -61,6 +61,10 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     if (payload === 'metOmarOnRoad' && state.facts.roadOpen) state.facts.metOmarOnRoad = true;
     if (payload === 'foundBag' && state.facts.roadOpen) state.facts.foundBag = true;
     if (payload === 'returnedBag' && state.facts.foundBag) state.facts.returnedBag = true;
+    // The Palm Groves (src/revamp/story/groves.js)
+    if (['metOmarGroves', 'foundRing', 'askedGate'].includes(payload) && state.facts.roadOpen) state.facts[payload] = true;
+    if (payload === 'returnedRing' && state.facts.foundRing) state.facts.returnedRing = true;
+    if (payload === 'channelOpen' && state.facts.askedGate) state.facts.channelOpen = true;
   },
   hearOpeningWord(state, { payload }) {
     const { id, at } = payload || {};

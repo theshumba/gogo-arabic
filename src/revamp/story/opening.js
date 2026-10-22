@@ -2,6 +2,7 @@ import { store } from '../../store/store.js';
 import { setOpeningProfile, setOpeningFact, startOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
 import { LETTERS, WORDS, DISTRICT, openingProgress } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
+import { GROVE_STORY } from './groves.js';
 
 // The opening's story, kept from Codex's normal play (src/components/Opening/OpeningNormalMoment.jsx)
 // and the approved September stills: the sign that finds your level quietly, Mum's good
@@ -154,7 +155,7 @@ function omarOnTheRoad(o) {
       { kind: 'line', ...OMAR, en: 'Beyond the stones the road runs north to the palm groves. Every traveller from our village has walked through this gate.' },
       { kind: 'lesson', ...OMAR, word: 'tariq', context: 'road', intro: 'Omar sweeps his arm along the road that runs between the stones.' },
       fact('metOmarOnRoad'),
-      { kind: 'line', ...OMAR, en: 'Go and say goodbye to your mother if you like. When you are ready, the road is waiting.' },
+      { kind: 'line', ...OMAR, en: 'My farm is in the groves, up the road past the stones. I will take the short way with the cart and meet you there.' },
     ];
   }
   return [{ kind: 'line', ...OMAR, en: 'The caravan is late, as always. The road is waiting for you, though.' }];
@@ -188,6 +189,7 @@ const STORY = {
   bakery: { talk: { fatima } },
   'village-corner': { talk: { tariq, noor } },
   'north-road': { talk: { omar: omarOnTheRoad, hassan }, look: { 'dropped bag': droppedBag } },
+  ...GROVE_STORY,
 };
 
 export function storyFor(type, placeId, key) {

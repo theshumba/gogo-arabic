@@ -235,6 +235,9 @@ export class PlaceScene extends Phaser.Scene {
   // Tap: walk there along open squares. Tapping a person or a thing walks next to it, then faces it and acts.
   tap(x, y) {
     if (this.frozen || this.leaving) return;
+    // Mid-step, a route would be planned from the square being left: wait for the step to land.
+    if (this.walker.motion) { this.queuedTap = { x, y }; return; }
+    this.queuedTap = null;
     this.pendingStand = null;
     const target = this.occupiedBy(x, y, 'player');
     const thing = this.looks.find((l) => l.squares.some(([sx, sy]) => sx === x && sy === y));
@@ -360,6 +363,7 @@ export class PlaceScene extends Phaser.Scene {
         if (act) this.interact();
       } else this.pendingFace = null;
     }
+    if (this.queuedTap && !this.walker.motion && !busy) { const { x, y } = this.queuedTap; this.tap(x, y); }
     if (this.pendingStand && !this.walker.motion && !this.walker.path.length && !busy) {
       const { x, y } = this.pendingStand;
       this.pendingStand = null;

@@ -686,10 +686,10 @@
   {
    "x": 11,
    "y": 0,
-   "to": "groves-road",
+   "to": "palm-groves",
    "at": {
-    "x": 11,
-    "y": 30,
+    "x": 26,
+    "y": 38,
     "dir": "up"
    },
    "kind": "path"
@@ -697,10 +697,10 @@
   {
    "x": 12,
    "y": 0,
-   "to": "groves-road",
+   "to": "palm-groves",
    "at": {
-    "x": 12,
-    "y": 30,
+    "x": 27,
+    "y": 38,
     "dir": "up"
    },
    "kind": "path"
@@ -708,10 +708,10 @@
   {
    "x": 13,
    "y": 0,
-   "to": "groves-road",
+   "to": "palm-groves",
    "at": {
-    "x": 13,
-    "y": 30,
+    "x": 28,
+    "y": 38,
     "dir": "up"
    },
    "kind": "path"
@@ -719,10 +719,10 @@
   {
    "x": 14,
    "y": 0,
-   "to": "groves-road",
+   "to": "palm-groves",
    "at": {
-    "x": 14,
-    "y": 30,
+    "x": 28,
+    "y": 38,
     "dir": "up"
    },
    "kind": "path"

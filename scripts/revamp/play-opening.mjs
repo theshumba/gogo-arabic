@@ -153,6 +153,44 @@ await talk('omar');
 if (!(await state()).facts.metOmarOnRoad) problems.push('Omar did not welcome the player');
 await shot('4-standing-stones');
 
+// ------------------------------------------------------------------ the Palm Groves
+await go('palm-groves'); log('groves');
+await talk('omar');
+if (!(await state()).facts.metOmarGroves) problems.push('Omar did not welcome the player to the groves');
+for (const n of ['straw stack', 'sand', 'dates drying', 'grove well', "Omar's hut", 'counting bench', 'water jar']) await look(n);
+await talk('jaddah'); await look('something shining'); await talk('jaddah');
+if (!(await state()).facts.returnedRing) problems.push("Jaddah's ring was not returned");
+await talk('shafi'); await look('water gate');
+if (!(await state()).facts.channelOpen) problems.push('the water gate did not open');
+await talk('hanan');
+await shot('5-groves-watered');
+const groveIds = ['tibn', 'nabta', 'nakhla', 'khatam', 'tamr', 'raml', 'maa', 'bayt', 'tawila', 'jarra', ...Array.from({ length: 10 }, (_, i) => `num_${i + 1}`)];
+for (let round = 0; round < 12; round += 1) {
+  const st = await state();
+  const untaught = groveIds.filter((id) => !st.words[id]?.taughtAt);
+  log('groves untaught', untaught.join(' ') || 'none');
+  if (!untaught.length) break;
+  await talk('omar');
+}
+for (let round = 0; round < 6; round += 1) {
+  const ready = await page.evaluate(async () => {
+    const { openingProgress } = await import('/src/data/opening/learning.js');
+    const { GROVE_DISTRICT } = await import('/src/data/oasis/groveCurriculum.js');
+    return openingProgress(window.__gogoRevamp.store.getState().opening, Date.now(), GROVE_DISTRICT).ready;
+  });
+  if (ready) break;
+  await page.clock.fastForward('02:00');
+  await page.waitForTimeout(500);
+  await page.keyboard.press('Escape'); await page.waitForTimeout(500);
+  const review = await page.$('.revamp [role="menuitem"]:has-text("Review")');
+  if (!review) { problems.push('no review in the menu in the groves'); await page.keyboard.press('Escape'); break; }
+  await review.click(); await page.waitForTimeout(500);
+  await answer(); log('groves reviewed round', round + 1);
+}
+await talk('omar', /no timer/i);
+if (!(await state()).facts.grovesPassed) problems.push("Omar's Groves trial was not passed");
+await shot('6-groves-trial');
+
 await browser.close();
 console.log(`taps that needed a second try: ${retries}`);
 const s = problems.length ? `PROBLEMS:\n${problems.join('\n')}` : 'the whole opening plays through with taps and choices only';
