@@ -1,0 +1,2566 @@
+{
+  "schemaVersion": 1,
+  "id": "granada",
+  "name": "Granada",
+  "order": 15,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "granadacourt",
+      "name": "The source water court",
+      "nameArabic": null,
+      "world": "granada",
+      "district": "granada:garden-mediation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "granada-plan-front:door:14",
+          "to": "granadaplan",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "granada-workshop-front:door:31",
+          "to": "granadaworkshop",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "granada-pavilion-front:door:12",
+          "to": "granadapavilion",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "granada-garden-path",
+          "to": "granadagarden",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "granadanura",
+          "name": "Nawal",
+          "role": "granada-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "grInvitation",
+              "arabic": "مِنْ أَيْنَ يَأْتِي الْمَاءُ؟",
+              "transliteration": null,
+              "english": "Where does the water come from?",
+              "audio": "public/assets/opening/post-story-audio/granada/grInvitation.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grInvitation",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grInvitation",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grPlansQuestion",
+              "arabic": "هَلْ نَسْمَعُ الْخُطَّتَيْنِ؟",
+              "transliteration": null,
+              "english": "Do we hear both plans?",
+              "audio": "public/assets/opening/post-story-audio/granada/grPlansQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grPlansQuestion",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grPlansQuestion",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grRepeatGoal",
+              "arabic": "أَعِدْ وَصْفَ مَجْرَى الْمَاءِ.",
+              "transliteration": null,
+              "english": "Repeat the water route description.",
+              "audio": "public/assets/opening/post-story-audio/granada/grRepeatGoal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grRepeatGoal",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grRepeatGoal",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.granadacourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "grBothPlans",
+              "arabic": "نَعَمْ، نَسْمَعُ الْخُطَّتَيْنِ وَنُبْقِيهِمَا.",
+              "transliteration": null,
+              "english": "Yes, we hear and retain both plans.",
+              "audio": "public/assets/opening/post-story-audio/granada/grBothPlans.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grBothPlans",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grBothPlans",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grFromGarden",
+              "arabic": "يَأْتِي مِنَ الْحَدِيقَةِ إِلَى الْمَصْدَرِ.",
+              "transliteration": null,
+              "english": "It comes from the garden into the source.",
+              "audio": "public/assets/opening/post-story-audio/granada/grFromGarden.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grFromGarden",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grFromGarden",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grFromSource",
+              "arabic": "يَأْتِي مِنَ الْمَصْدَرِ إِلَى الْمَجْرَى.",
+              "transliteration": null,
+              "english": "It comes from the source into the channel.",
+              "audio": "public/assets/opening/post-story-audio/granada/grFromSource.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grFromSource",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grFromSource",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grOnePlan",
+              "arabic": "لَا، نَسْمَعُ خُطَّةً وَاحِدَةً فَقَطْ.",
+              "transliteration": null,
+              "english": "No, we hear only one plan.",
+              "audio": "public/assets/opening/post-story-audio/granada/grOnePlan.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grOnePlan",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grOnePlan",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "granada-plan-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-workshop-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-pavilion-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-source-pool",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "granada:invitation:default:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": null,
+          "person": "granadanura",
+          "prompt": "grInvitation",
+          "answer": "grFromSource",
+          "choices": [
+            "grFromSource",
+            "grFromGarden"
+          ],
+          "after": "west",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:invitation:default:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": null,
+          "person": "granadanura",
+          "prompt": "grPlansQuestion",
+          "answer": "grBothPlans",
+          "choices": [
+            "grBothPlans",
+            "grOnePlan"
+          ],
+          "after": "west",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:invitation:default:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": null,
+          "person": "granadanura",
+          "prompt": "grRepeatGoal",
+          "answer": "grFromSource",
+          "choices": [
+            "grFromSource",
+            "grFromGarden"
+          ],
+          "after": "west",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:invitation:west-first:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "west-first",
+          "person": "granadanura",
+          "prompt": "grInvitation",
+          "answer": "grFromSource",
+          "choices": [
+            "grFromSource",
+            "grFromGarden"
+          ],
+          "after": "west",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:invitation:west-first:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "west-first",
+          "person": "granadanura",
+          "prompt": "grPlansQuestion",
+          "answer": "grBothPlans",
+          "choices": [
+            "grBothPlans",
+            "grOnePlan"
+          ],
+          "after": "west",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:invitation:west-first:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "west-first",
+          "person": "granadanura",
+          "prompt": "grRepeatGoal",
+          "answer": "grFromSource",
+          "choices": [
+            "grFromSource",
+            "grFromGarden"
+          ],
+          "after": "west",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:invitation:east-first:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "east-first",
+          "person": "granadanura",
+          "prompt": "grInvitation",
+          "answer": "grFromSource",
+          "choices": [
+            "grFromSource",
+            "grFromGarden"
+          ],
+          "after": "west",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:invitation:east-first:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "east-first",
+          "person": "granadanura",
+          "prompt": "grPlansQuestion",
+          "answer": "grBothPlans",
+          "choices": [
+            "grBothPlans",
+            "grOnePlan"
+          ],
+          "after": "west",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:invitation:east-first:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "east-first",
+          "person": "granadanura",
+          "prompt": "grRepeatGoal",
+          "answer": "grFromSource",
+          "choices": [
+            "grFromSource",
+            "grFromGarden"
+          ],
+          "after": "west",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.granadacourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "granadagarden",
+      "name": "The two-branch garden path",
+      "nameArabic": null,
+      "world": "granada",
+      "district": "granada:garden-mediation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "granada-court-path",
+          "to": "granadacourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "granadasalwa",
+          "name": "Hamid",
+          "role": "granada-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "grRepeatWest",
+              "arabic": "أَعِدْ مَا تُرِيدُهُ لِحَدِيقَتِكَ.",
+              "transliteration": null,
+              "english": "Repeat what you want for your garden.",
+              "audio": "public/assets/opening/post-story-audio/granada/grRepeatWest.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grRepeatWest",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grRepeatWest",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grWest",
+              "arabic": "مَاذَا تُرِيدُ لِحَدِيقَةِ الْيَسَارِ؟",
+              "transliteration": null,
+              "english": "What do you want for the left garden?",
+              "audio": "public/assets/opening/post-story-audio/granada/grWest.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grWest",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grWest",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grWestReason",
+              "arabic": "لِمَاذَا تُرِيدُ هٰذِهِ الْحِصَّةَ؟",
+              "transliteration": null,
+              "english": "Why do you want this portion?",
+              "audio": "public/assets/opening/post-story-audio/granada/grWestReason.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grWestReason",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grWestReason",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.granadagarden"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "granadamina",
+          "name": "Dina",
+          "role": "granada-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "grEast",
+              "arabic": "مَاذَا تُرِيدِينَ لِحَدِيقَةِ الْيَمِينِ؟",
+              "transliteration": null,
+              "english": "What do you want for the right garden?",
+              "audio": "public/assets/opening/post-story-audio/granada/grEast.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grEast",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grEast",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grEastReason",
+              "arabic": "لِمَاذَا تَحْتَاجُ حَدِيقَتُكِ إِلَى الْمَاءِ؟",
+              "transliteration": null,
+              "english": "Why does your garden need water?",
+              "audio": "public/assets/opening/post-story-audio/granada/grEastReason.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grEastReason",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grEastReason",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grRepeatEast",
+              "arabic": "أَعِيدِي مَا تُرِيدِينَهُ لِحَدِيقَتِكِ.",
+              "transliteration": null,
+              "english": "Repeat what you want for your garden.",
+              "audio": "public/assets/opening/post-story-audio/granada/grRepeatEast.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grRepeatEast",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grRepeatEast",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.granadagarden"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "grEastWish",
+              "arabic": "أُرِيدُ كُلَّ الدَّوْرِ لِحَدِيقَةِ الْيَمِينِ.",
+              "transliteration": null,
+              "english": "I want the whole turn for the right garden.",
+              "audio": "public/assets/opening/post-story-audio/granada/grEastWish.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grEastWish",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grEastWish",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grHideOther",
+              "arabic": "أُرِيدُ أَنْ أُخْفِيَ الْخُطَّةَ الْأُخْرَى.",
+              "transliteration": null,
+              "english": "I want to hide the other plan.",
+              "audio": "public/assets/opening/post-story-audio/granada/grHideOther.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grHideOther",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grHideOther",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grNewPlants",
+              "arabic": "فِيهَا نَبَاتَاتٌ جَدِيدَةٌ.",
+              "transliteration": null,
+              "english": "It contains new plants.",
+              "audio": "public/assets/opening/post-story-audio/granada/grNewPlants.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grNewPlants",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grNewPlants",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grNoPlants",
+              "arabic": "لَيْسَ فِيهَا نَبَاتٌ.",
+              "transliteration": null,
+              "english": "It contains no plant.",
+              "audio": "public/assets/opening/post-story-audio/granada/grNoPlants.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grNoPlants",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grNoPlants",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grQuietGarden",
+              "arabic": "أُرِيدُ حَدِيقَةً هَادِئَةً لِلْجُلُوسِ.",
+              "transliteration": null,
+              "english": "I want a quiet garden for sitting.",
+              "audio": "public/assets/opening/post-story-audio/granada/grQuietGarden.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grQuietGarden",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grQuietGarden",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grWestWish",
+              "arabic": "أُرِيدُ كُلَّ الدَّوْرِ لِحَدِيقَةِ الْيَسَارِ.",
+              "transliteration": null,
+              "english": "I want the whole turn for the left garden.",
+              "audio": "public/assets/opening/post-story-audio/granada/grWestWish.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grWestWish",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grWestWish",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "granada-west-channel",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-east-channel",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-gate-west",
+          "description": null,
+          "words": [],
+          "activity": "granada-gate"
+        },
+        {
+          "id": "granada-gate-east",
+          "description": null,
+          "words": [],
+          "activity": "granada-gate"
+        },
+        {
+          "id": "granada-bed-west",
+          "description": null,
+          "words": [],
+          "activity": "granada-check"
+        },
+        {
+          "id": "granada-bed-east",
+          "description": null,
+          "words": [],
+          "activity": "granada-check"
+        },
+        {
+          "id": "granada-rest-bench",
+          "description": null,
+          "words": [],
+          "activity": "granada-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "granada:west:default:0",
+          "order": 0,
+          "phase": "west",
+          "variant": null,
+          "person": "granadasalwa",
+          "prompt": "grWest",
+          "answer": "grWestWish",
+          "choices": [
+            "grWestWish",
+            "grEastWish"
+          ],
+          "after": "east",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:west:default:1",
+          "order": 1,
+          "phase": "west",
+          "variant": null,
+          "person": "granadasalwa",
+          "prompt": "grWestReason",
+          "answer": "grQuietGarden",
+          "choices": [
+            "grQuietGarden",
+            "grHideOther"
+          ],
+          "after": "east",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:west:default:2",
+          "order": 2,
+          "phase": "west",
+          "variant": null,
+          "person": "granadasalwa",
+          "prompt": "grRepeatWest",
+          "answer": "grWestWish",
+          "choices": [
+            "grWestWish",
+            "grEastWish"
+          ],
+          "after": "east",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:west:west-first:0",
+          "order": 0,
+          "phase": "west",
+          "variant": "west-first",
+          "person": "granadasalwa",
+          "prompt": "grWest",
+          "answer": "grWestWish",
+          "choices": [
+            "grWestWish",
+            "grEastWish"
+          ],
+          "after": "east",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:west:west-first:1",
+          "order": 1,
+          "phase": "west",
+          "variant": "west-first",
+          "person": "granadasalwa",
+          "prompt": "grWestReason",
+          "answer": "grQuietGarden",
+          "choices": [
+            "grQuietGarden",
+            "grHideOther"
+          ],
+          "after": "east",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:west:west-first:2",
+          "order": 2,
+          "phase": "west",
+          "variant": "west-first",
+          "person": "granadasalwa",
+          "prompt": "grRepeatWest",
+          "answer": "grWestWish",
+          "choices": [
+            "grWestWish",
+            "grEastWish"
+          ],
+          "after": "east",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:west:east-first:0",
+          "order": 0,
+          "phase": "west",
+          "variant": "east-first",
+          "person": "granadasalwa",
+          "prompt": "grWest",
+          "answer": "grWestWish",
+          "choices": [
+            "grWestWish",
+            "grEastWish"
+          ],
+          "after": "east",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:west:east-first:1",
+          "order": 1,
+          "phase": "west",
+          "variant": "east-first",
+          "person": "granadasalwa",
+          "prompt": "grWestReason",
+          "answer": "grQuietGarden",
+          "choices": [
+            "grQuietGarden",
+            "grHideOther"
+          ],
+          "after": "east",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:west:east-first:2",
+          "order": 2,
+          "phase": "west",
+          "variant": "east-first",
+          "person": "granadasalwa",
+          "prompt": "grRepeatWest",
+          "answer": "grWestWish",
+          "choices": [
+            "grWestWish",
+            "grEastWish"
+          ],
+          "after": "east",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:east:default:0",
+          "order": 0,
+          "phase": "east",
+          "variant": null,
+          "person": "granadamina",
+          "prompt": "grEast",
+          "answer": "grEastWish",
+          "choices": [
+            "grEastWish",
+            "grWestWish"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:east:default:1",
+          "order": 1,
+          "phase": "east",
+          "variant": null,
+          "person": "granadamina",
+          "prompt": "grEastReason",
+          "answer": "grNewPlants",
+          "choices": [
+            "grNewPlants",
+            "grNoPlants"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:east:default:2",
+          "order": 2,
+          "phase": "east",
+          "variant": null,
+          "person": "granadamina",
+          "prompt": "grRepeatEast",
+          "answer": "grEastWish",
+          "choices": [
+            "grEastWish",
+            "grWestWish"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:east:west-first:0",
+          "order": 0,
+          "phase": "east",
+          "variant": "west-first",
+          "person": "granadamina",
+          "prompt": "grEast",
+          "answer": "grEastWish",
+          "choices": [
+            "grEastWish",
+            "grWestWish"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:east:west-first:1",
+          "order": 1,
+          "phase": "east",
+          "variant": "west-first",
+          "person": "granadamina",
+          "prompt": "grEastReason",
+          "answer": "grNewPlants",
+          "choices": [
+            "grNewPlants",
+            "grNoPlants"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:east:west-first:2",
+          "order": 2,
+          "phase": "east",
+          "variant": "west-first",
+          "person": "granadamina",
+          "prompt": "grRepeatEast",
+          "answer": "grEastWish",
+          "choices": [
+            "grEastWish",
+            "grWestWish"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:east:east-first:0",
+          "order": 0,
+          "phase": "east",
+          "variant": "east-first",
+          "person": "granadamina",
+          "prompt": "grEast",
+          "answer": "grEastWish",
+          "choices": [
+            "grEastWish",
+            "grWestWish"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:east:east-first:1",
+          "order": 1,
+          "phase": "east",
+          "variant": "east-first",
+          "person": "granadamina",
+          "prompt": "grEastReason",
+          "answer": "grNewPlants",
+          "choices": [
+            "grNewPlants",
+            "grNoPlants"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:east:east-first:2",
+          "order": 2,
+          "phase": "east",
+          "variant": "east-first",
+          "person": "granadamina",
+          "prompt": "grRepeatEast",
+          "answer": "grEastWish",
+          "choices": [
+            "grEastWish",
+            "grWestWish"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.granadagarden"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "granadapavilion",
+      "name": "The shared meeting pavilion",
+      "nameArabic": null,
+      "world": "granada",
+      "district": "granada:garden-mediation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "granada-pavilion-out",
+          "to": "granadacourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "granadarania",
+          "name": "Hana",
+          "role": "granada-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "grKeptQuestion",
+              "arabic": "هَلْ بَقِيَتِ الْخُطَّتَانِ الْأُولَيَانِ؟",
+              "transliteration": null,
+              "english": "Did both earlier plans remain?",
+              "audio": "public/assets/opening/post-story-audio/granada/grKeptQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grKeptQuestion",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grKeptQuestion",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grOutcome",
+              "arabic": "هَلْ وَصَلَ الْمَاءُ إِلَى الْجِهَتَيْنِ؟",
+              "transliteration": null,
+              "english": "Did water reach both sides?",
+              "audio": "public/assets/opening/post-story-audio/granada/grOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grOutcome",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grOutcome",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grReportQuestion",
+              "arabic": "هَلْ نَذْكُرُ حِصَّةَ كُلِّ جِهَةٍ؟",
+              "transliteration": null,
+              "english": "Do we mention each side’s portion?",
+              "audio": "public/assets/opening/post-story-audio/granada/grReportQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grReportQuestion",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grReportQuestion",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.granadapavilion"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "grKeptNo",
+              "arabic": "لَا، مَحَوْنَاهُمَا بَعْدَ الْعَمَلِ.",
+              "transliteration": null,
+              "english": "No, we erased them after working.",
+              "audio": "public/assets/opening/post-story-audio/granada/grKeptNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grKeptNo",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grKeptNo",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grKeptYes",
+              "arabic": "نَعَمْ، بَقِيَتَا مَعَ الْخُطَّةِ الْمُشْتَرَكَةِ.",
+              "transliteration": null,
+              "english": "Yes, they remained with the shared plan.",
+              "audio": "public/assets/opening/post-story-audio/granada/grKeptYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grKeptYes",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grKeptYes",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grOutcomeNo",
+              "arabic": "لَا، وَصَلَ إِلَى جِهَةٍ وَاحِدَةٍ.",
+              "transliteration": null,
+              "english": "No, it reached only one side.",
+              "audio": "public/assets/opening/post-story-audio/granada/grOutcomeNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grOutcomeNo",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grOutcomeNo",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grOutcomeYes",
+              "arabic": "نَعَمْ، وَصَلَ إِلَى الْجِهَتَيْنِ فِي دَوْرَيْنِ.",
+              "transliteration": null,
+              "english": "Yes, it reached both sides in two turns.",
+              "audio": "public/assets/opening/post-story-audio/granada/grOutcomeYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grOutcomeYes",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grOutcomeYes",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grReportBoth",
+              "arabic": "نَعَمْ، نَذْكُرُ الْحِصَّتَيْنِ وَتَرْتِيبَهُمَا.",
+              "transliteration": null,
+              "english": "Yes, we mention both portions and their order.",
+              "audio": "public/assets/opening/post-story-audio/granada/grReportBoth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grReportBoth",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grReportBoth",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grReportOnly",
+              "arabic": "نَذْكُرُ الْمَجْرَى الْأَوَّلَ وَحْدَهُ.",
+              "transliteration": null,
+              "english": "We mention only the first channel.",
+              "audio": "public/assets/opening/post-story-audio/granada/grReportOnly.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grReportOnly",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grReportOnly",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "granada-agreement-stand-support",
+          "description": "Competing plans and allocation markers stay on actual native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-agreement-stand",
+          "description": null,
+          "words": [],
+          "activity": "granada-agree"
+        },
+        {
+          "id": "granada-shared-reading-support",
+          "description": "Competing plans and allocation markers stay on actual native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-shared-reading",
+          "description": null,
+          "words": [],
+          "activity": "granada-reading"
+        },
+        {
+          "id": "granada-discovery-stand-support",
+          "description": "Competing plans and allocation markers stay on actual native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-discovery-stand",
+          "description": null,
+          "words": [],
+          "activity": "granada-discovery"
+        },
+        {
+          "id": "granada-pavilion-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "granada:outcome:default:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": null,
+          "person": "granadarania",
+          "prompt": "grOutcome",
+          "answer": "grOutcomeYes",
+          "choices": [
+            "grOutcomeYes",
+            "grOutcomeNo"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:outcome:default:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": null,
+          "person": "granadarania",
+          "prompt": "grKeptQuestion",
+          "answer": "grKeptYes",
+          "choices": [
+            "grKeptYes",
+            "grKeptNo"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:outcome:default:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": null,
+          "person": "granadarania",
+          "prompt": "grReportQuestion",
+          "answer": "grReportBoth",
+          "choices": [
+            "grReportBoth",
+            "grReportOnly"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:outcome:west-first:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "west-first",
+          "person": "granadarania",
+          "prompt": "grOutcome",
+          "answer": "grOutcomeYes",
+          "choices": [
+            "grOutcomeYes",
+            "grOutcomeNo"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:outcome:west-first:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "west-first",
+          "person": "granadarania",
+          "prompt": "grKeptQuestion",
+          "answer": "grKeptYes",
+          "choices": [
+            "grKeptYes",
+            "grKeptNo"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:outcome:west-first:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "west-first",
+          "person": "granadarania",
+          "prompt": "grReportQuestion",
+          "answer": "grReportBoth",
+          "choices": [
+            "grReportBoth",
+            "grReportOnly"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:outcome:east-first:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "east-first",
+          "person": "granadarania",
+          "prompt": "grOutcome",
+          "answer": "grOutcomeYes",
+          "choices": [
+            "grOutcomeYes",
+            "grOutcomeNo"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:outcome:east-first:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "east-first",
+          "person": "granadarania",
+          "prompt": "grKeptQuestion",
+          "answer": "grKeptYes",
+          "choices": [
+            "grKeptYes",
+            "grKeptNo"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:outcome:east-first:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "east-first",
+          "person": "granadarania",
+          "prompt": "grReportQuestion",
+          "answer": "grReportBoth",
+          "choices": [
+            "grReportBoth",
+            "grReportOnly"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.granadapavilion"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "granadaplan",
+      "name": "The retained garden plan room",
+      "nameArabic": null,
+      "world": "granada",
+      "district": "granada:garden-mediation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "granada-plan-out",
+          "to": "granadacourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "granadaadil",
+          "name": "Amal",
+          "role": "granada-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "grEastFirstQuestion",
+              "arabic": "هَلْ نَبْدَأُ بِالْيَمِينِ؟",
+              "transliteration": null,
+              "english": "Do we begin on the right?",
+              "audio": "public/assets/opening/post-story-audio/granada/grEastFirstQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grEastFirstQuestion",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grEastFirstQuestion",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grPortionQuestion",
+              "arabic": "كَيْفَ نُوَزِّعُ عَلَامَاتِ هٰذَا التَّمْرِينِ؟",
+              "transliteration": null,
+              "english": "How do we distribute the exercise markers?",
+              "audio": "public/assets/opening/post-story-audio/granada/grPortionQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grPortionQuestion",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grPortionQuestion",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grWestFirstQuestion",
+              "arabic": "هَلْ نَبْدَأُ بِالْيَسَارِ؟",
+              "transliteration": null,
+              "english": "Do we begin on the left?",
+              "audio": "public/assets/opening/post-story-audio/granada/grWestFirstQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grWestFirstQuestion",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grWestFirstQuestion",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "maFirstHelp",
+              "arabic": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "What do we do first?",
+              "audio": "public/assets/voices/v4/c11d248a73706a40395c5af6.mp3",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/fez.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/fezLines.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/granada.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrival.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrivalLines.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/samarkand.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/samarkandLines.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.granadaplan"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "grBalance",
+              "arabic": "نُوَازِنُ بَيْنَ الْخُطَّتَيْنِ وَنَحْفَظُهُمَا.",
+              "transliteration": null,
+              "english": "We balance the two plans and keep them.",
+              "audio": "public/assets/opening/post-story-audio/granada/grBalance.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grBalance",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grBalance",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grBothOpen",
+              "arabic": "نَفْتَحُ الْبَابَيْنِ مَعًا.",
+              "transliteration": null,
+              "english": "We open both gates together.",
+              "audio": "public/assets/opening/post-story-audio/granada/grBothOpen.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grBothOpen",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grBothOpen",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grDiscard",
+              "arabic": "نُسْقِطُ إِحْدَى الْخُطَّتَيْنِ.",
+              "transliteration": null,
+              "english": "We discard one of the plans.",
+              "audio": "public/assets/opening/post-story-audio/granada/grDiscard.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grDiscard",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grDiscard",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grSixOne",
+              "arabic": "سِتُّ عَلَامَاتٍ لِجِهَةٍ وَاحِدَةٍ.",
+              "transliteration": null,
+              "english": "Six markers for one side.",
+              "audio": "public/assets/opening/post-story-audio/granada/grSixOne.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grSixOne",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grSixOne",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grThreeEach",
+              "arabic": "ثَلَاثُ عَلَامَاتٍ لِكُلِّ جِهَةٍ.",
+              "transliteration": null,
+              "english": "Three markers for each side.",
+              "audio": "public/assets/opening/post-story-audio/granada/grThreeEach.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grThreeEach",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grThreeEach",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            },
+            {
+              "id": "grWestFirst",
+              "arabic": "نَعَمْ، ثُمَّ نُغْلِقُ الْبَابَ قَبْلَ فَتْحِ الْآخَرِ.",
+              "transliteration": null,
+              "english": "Yes, then we close the gate before opening the other.",
+              "audio": "public/assets/opening/post-story-audio/granada/grWestFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/granada.js#GRANADA_LINES.grWestFirst",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.grWestFirst",
+                "src/data/oasis/granada.js#granadaConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "granada-plan-west-support",
+          "description": "Competing plans and allocation markers stay on actual native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-plan-west",
+          "description": null,
+          "words": [],
+          "activity": "granada-inspect"
+        },
+        {
+          "id": "granada-plan-east-support",
+          "description": "Competing plans and allocation markers stay on actual native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-plan-east",
+          "description": null,
+          "words": [],
+          "activity": "granada-inspect"
+        },
+        {
+          "id": "granada-west-reading-support",
+          "description": "Competing plans and allocation markers stay on actual native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-west-reading",
+          "description": null,
+          "words": [],
+          "activity": "granada-reading"
+        },
+        {
+          "id": "granada-east-reading-support",
+          "description": "Competing plans and allocation markers stay on actual native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-east-reading",
+          "description": null,
+          "words": [],
+          "activity": "granada-reading"
+        },
+        {
+          "id": "granada-plan-board",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-plan-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "granada:mediate:default:0",
+          "order": 0,
+          "phase": "mediate",
+          "variant": null,
+          "person": "granadaadil",
+          "prompt": "maFirstHelp",
+          "answer": "grBalance",
+          "choices": [
+            "grBalance",
+            "grDiscard"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:mediate:default:1",
+          "order": 1,
+          "phase": "mediate",
+          "variant": null,
+          "person": "granadaadil",
+          "prompt": "grPortionQuestion",
+          "answer": "grThreeEach",
+          "choices": [
+            "grThreeEach",
+            "grSixOne"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:mediate:default:2",
+          "order": 2,
+          "phase": "mediate",
+          "variant": null,
+          "person": "granadaadil",
+          "prompt": "grWestFirstQuestion",
+          "answer": "grWestFirst",
+          "choices": [
+            "grWestFirst",
+            "grBothOpen"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:mediate:west-first:0",
+          "order": 0,
+          "phase": "mediate",
+          "variant": "west-first",
+          "person": "granadaadil",
+          "prompt": "maFirstHelp",
+          "answer": "grBalance",
+          "choices": [
+            "grBalance",
+            "grDiscard"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:mediate:west-first:1",
+          "order": 1,
+          "phase": "mediate",
+          "variant": "west-first",
+          "person": "granadaadil",
+          "prompt": "grPortionQuestion",
+          "answer": "grThreeEach",
+          "choices": [
+            "grThreeEach",
+            "grSixOne"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:mediate:west-first:2",
+          "order": 2,
+          "phase": "mediate",
+          "variant": "west-first",
+          "person": "granadaadil",
+          "prompt": "grWestFirstQuestion",
+          "answer": "grWestFirst",
+          "choices": [
+            "grWestFirst",
+            "grBothOpen"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:mediate:east-first:0",
+          "order": 0,
+          "phase": "mediate",
+          "variant": "east-first",
+          "person": "granadaadil",
+          "prompt": "maFirstHelp",
+          "answer": "grBalance",
+          "choices": [
+            "grBalance",
+            "grDiscard"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:mediate:east-first:1",
+          "order": 1,
+          "phase": "mediate",
+          "variant": "east-first",
+          "person": "granadaadil",
+          "prompt": "grPortionQuestion",
+          "answer": "grThreeEach",
+          "choices": [
+            "grThreeEach",
+            "grSixOne"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "granada:mediate:east-first:2",
+          "order": 2,
+          "phase": "mediate",
+          "variant": "east-first",
+          "person": "granadaadil",
+          "prompt": "grEastFirstQuestion",
+          "answer": "grWestFirst",
+          "choices": [
+            "grWestFirst",
+            "grBothOpen"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/granada.js#granadaConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.granadaplan"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "granadaworkshop",
+      "name": "The stop-board makers workshop",
+      "nameArabic": null,
+      "world": "granada",
+      "district": "granada:garden-mediation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "granada-workshop-out",
+          "to": "granadacourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "granadafaris",
+          "name": "Mazin",
+          "role": "granada-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.granadaworkshop"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "granada-supply-stand-support",
+          "description": "Competing plans and allocation markers stay on actual native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-supply-stand",
+          "description": null,
+          "words": [],
+          "activity": "granada-prepare"
+        },
+        {
+          "id": "granada-gate-reading-support",
+          "description": "Competing plans and allocation markers stay on actual native raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-gate-reading",
+          "description": null,
+          "words": [],
+          "activity": "granada-reading"
+        },
+        {
+          "id": "granada-board-rack",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "granada-workshop-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.granadaworkshop"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "grAgreementWest",
+      "arabic": "ثَلَاثٌ لِلْيَسَارِ أَوَّلًا، ثُمَّ ثَلَاثٌ لِلْيَمِينِ.",
+      "transliteration": null,
+      "english": "Three for the left first, then three for the right.",
+      "audio": "public/assets/opening/post-story-audio/granada/grAgreementWest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grAgreementWest",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grAgreementWest"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grAgreementEast",
+      "arabic": "ثَلَاثٌ لِلْيَمِينِ أَوَّلًا، ثُمَّ ثَلَاثٌ لِلْيَسَارِ.",
+      "transliteration": null,
+      "english": "Three for the right first, then three for the left.",
+      "audio": "public/assets/opening/post-story-audio/granada/grAgreementEast.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grAgreementEast",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grAgreementEast"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grOpenWest",
+      "arabic": "أَفْتَحُ مَجْرَى الْيَسَارِ وَأُبْقِي الْآخَرَ مُغْلَقًا.",
+      "transliteration": null,
+      "english": "I open the left channel and keep the other closed.",
+      "audio": "public/assets/opening/post-story-audio/granada/grOpenWest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grOpenWest",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grOpenWest"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grOpenEast",
+      "arabic": "أَفْتَحُ مَجْرَى الْيَمِينِ وَأُبْقِي الْآخَرَ مُغْلَقًا.",
+      "transliteration": null,
+      "english": "I open the right channel and keep the other closed.",
+      "audio": "public/assets/opening/post-story-audio/granada/grOpenEast.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grOpenEast",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grOpenEast"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReleaseWest",
+      "arabic": "أُسَجِّلُ ثَلَاثَ عَلَامَاتٍ لِلْيَسَارِ.",
+      "transliteration": null,
+      "english": "I record three markers for the left.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReleaseWest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReleaseWest",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReleaseWest"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReleaseEast",
+      "arabic": "أُسَجِّلُ ثَلَاثَ عَلَامَاتٍ لِلْيَمِينِ.",
+      "transliteration": null,
+      "english": "I record three markers for the right.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReleaseEast.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReleaseEast",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReleaseEast"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grCloseWest",
+      "arabic": "أُغْلِقُ مَجْرَى الْيَسَارِ بَعْدَ دَوْرِهِ.",
+      "transliteration": null,
+      "english": "I close the left channel after its turn.",
+      "audio": "public/assets/opening/post-story-audio/granada/grCloseWest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grCloseWest",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grCloseWest"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grCloseEast",
+      "arabic": "أُغْلِقُ مَجْرَى الْيَمِينِ بَعْدَ دَوْرِهِ.",
+      "transliteration": null,
+      "english": "I close the right channel after its turn.",
+      "audio": "public/assets/opening/post-story-audio/granada/grCloseEast.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grCloseEast",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grCloseEast"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grWrongRoute",
+      "arabic": "أَفْتَحُ الْمَجْرَيَيْنِ فِي دَوْرٍ وَاحِدٍ.",
+      "transliteration": null,
+      "english": "I open both channels in one turn.",
+      "audio": "public/assets/opening/post-story-audio/granada/grWrongRoute.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grWrongRoute",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grWrongRoute"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grCheckWest",
+      "arabic": "حَدِيقَةُ الْيَسَارِ أَخَذَتْ حِصَّتَهَا.",
+      "transliteration": null,
+      "english": "The left garden received its portion.",
+      "audio": "public/assets/opening/post-story-audio/granada/grCheckWest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grCheckWest",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grCheckWest"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grCheckEast",
+      "arabic": "حَدِيقَةُ الْيَمِينِ أَخَذَتْ حِصَّتَهَا.",
+      "transliteration": null,
+      "english": "The right garden received its portion.",
+      "audio": "public/assets/opening/post-story-audio/granada/grCheckEast.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grCheckEast",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grCheckEast"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReadWest",
+      "arabic": "خُطَّةُ الْيَسَارِ الْأُولَى بَاقِيَةٌ.",
+      "transliteration": null,
+      "english": "The earlier left plan remains.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReadWest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReadWest",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReadWest"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReadWestWrong",
+      "arabic": "خُطَّةُ الْيَسَارِ الْأُولَى مَمْحُوَّةٌ.",
+      "transliteration": null,
+      "english": "The earlier left plan is erased.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReadWestWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReadWestWrong",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReadWestWrong"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReadEast",
+      "arabic": "خُطَّةُ الْيَمِينِ الْأُولَى بَاقِيَةٌ.",
+      "transliteration": null,
+      "english": "The earlier right plan remains.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReadEast.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReadEast",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReadEast"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReadEastWrong",
+      "arabic": "خُطَّةُ الْيَمِينِ الْأُولَى مَمْحُوَّةٌ.",
+      "transliteration": null,
+      "english": "The earlier right plan is erased.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReadEastWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReadEastWrong",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReadEastWrong"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReadShared",
+      "arabic": "ثَلَاثُ عَلَامَاتٍ لِكُلِّ جِهَةٍ فِي الْخُطَّةِ الْمُشْتَرَكَةِ.",
+      "transliteration": null,
+      "english": "Three markers per side in the shared plan.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReadShared.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReadShared",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReadShared"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReadSharedWrong",
+      "arabic": "كُلُّ الْعَلَامَاتِ لِجِهَةٍ وَاحِدَةٍ.",
+      "transliteration": null,
+      "english": "All markers are for one side.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReadSharedWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReadSharedWrong",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReadSharedWrong"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReadGate",
+      "arabic": "الْمَجْرَيَانِ مُغْلَقَانِ بَعْدَ الدَّوْرَيْنِ.",
+      "transliteration": null,
+      "english": "Both channels are closed after the two turns.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReadGate.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReadGate",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReadGate"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReadGateWrong",
+      "arabic": "الْمَجْرَيَانِ مَفْتُوحَانِ مَعًا.",
+      "transliteration": null,
+      "english": "Both channels are open together.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReadGateWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReadGateWrong",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReadGateWrong"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReturnNura",
+      "arabic": "وَصَفْتَ طَرِيقَ الْمَاءِ وَحِصَّةَ كُلِّ جِهَةٍ.",
+      "transliteration": null,
+      "english": "You described the water route and each side’s portion.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReturnNura.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReturnNura",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReturnNura"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReturnSalwa",
+      "arabic": "بَقِيَتْ حَدِيقَتِي جُزْءًا مِنَ الْخُطَّةِ.",
+      "transliteration": null,
+      "english": "My garden stayed part of the plan.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReturnSalwa.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReturnSalwa",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReturnSalwa"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReturnMina",
+      "arabic": "بَقِيَتْ حَاجَةُ النَّبَاتِ فِي الْخُطَّةِ.",
+      "transliteration": null,
+      "english": "The plants’ need stayed in the plan.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReturnMina.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReturnMina",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReturnMina"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReturnFaris",
+      "arabic": "لَمْ يُفْتَحِ الْمَجْرَيَانِ مَعًا.",
+      "transliteration": null,
+      "english": "The two channels were not opened together.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReturnFaris.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReturnFaris",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReturnFaris"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReturnAdil",
+      "arabic": "الْخُطَّتَانِ الْأُولَيَانِ مَحْفُوظَتَانِ.",
+      "transliteration": null,
+      "english": "Both earlier plans are retained.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReturnAdil.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReturnAdil",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReturnAdil"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grReturnRania",
+      "arabic": "وَصَلَتِ الْحِصَّتَانِ بِالتَّرْتِيبِ الْمُتَّفَقِ عَلَيْهِ.",
+      "transliteration": null,
+      "english": "Both portions arrived in the agreed order.",
+      "audio": "public/assets/opening/post-story-audio/granada/grReturnRania.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grReturnRania",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grReturnRania"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grDiscovery",
+      "arabic": "مَكَانُ الْجُلُوسِ يَدْعُو إِلَى سُؤَالٍ جَدِيدٍ.",
+      "transliteration": null,
+      "english": "The sitting place invites a new question.",
+      "audio": "public/assets/opening/post-story-audio/granada/grDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grDiscovery",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grDiscovery"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grDiscoveryWrong",
+      "arabic": "لَا يُمْكِنُ سُؤَالُ أَحَدٍ عَنِ الْحَدِيقَةِ.",
+      "transliteration": null,
+      "english": "Nobody can be asked about the garden.",
+      "audio": "public/assets/opening/post-story-audio/granada/grDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grDiscoveryWrong",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grDiscoveryWrong"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grFocusPartner",
+      "arabic": "سَأَسْأَلُ عَنْ حَاجَةِ النَّبَاتِ فِي دَوْرٍ آخَرَ.",
+      "transliteration": null,
+      "english": "I will ask about the plants’ need in another turn.",
+      "audio": "public/assets/opening/post-story-audio/granada/grFocusPartner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grFocusPartner",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grFocusPartner"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grFocusOrder",
+      "arabic": "سَأَسْأَلُ عَنْ مَكَانٍ هَادِئٍ لِلْجُلُوسِ.",
+      "transliteration": null,
+      "english": "I will ask about a quiet sitting place.",
+      "audio": "public/assets/opening/post-story-audio/granada/grFocusOrder.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grFocusOrder",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grFocusOrder"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "grRest",
+      "arabic": "أَسْتَرِيحُ قَلِيلًا بِجَانِبِ الْحَدِيقَةِ.",
+      "transliteration": null,
+      "english": "I rest briefly beside the garden.",
+      "audio": "public/assets/opening/post-story-audio/granada/grRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/granada.js#GRANADA_LINES.grRest",
+        "src/data/oasis/granadaLines.js#GRANADA_LINES.grRest"
+      ],
+      "world": "granada",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

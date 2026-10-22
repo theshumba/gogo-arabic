@@ -1,0 +1,2789 @@
+{
+  "schemaVersion": 1,
+  "id": "merchants_island",
+  "name": "Merchants' Island",
+  "order": 21,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "merchantsIslandchart",
+      "name": "The retained-terms contract room",
+      "nameArabic": null,
+      "world": "merchants_island",
+      "district": "merchants_island:finite-trade",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "merchantsIsland-workshop-out",
+          "to": "merchantsIslandcourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "merchantsIslandhuda",
+          "name": "Adnan",
+          "role": "merchantsIsland-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.merchantsIslandchart"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "merchantsIsland-agreement-stand-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-agreement-stand",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-agree"
+        },
+        {
+          "id": "merchantsIsland-supply-stand-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-supply-stand",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-prepare"
+        },
+        {
+          "id": "merchantsIsland-clue-reading-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-clue-reading",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-reading"
+        },
+        {
+          "id": "merchantsIsland-workshop-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.merchantsIslandchart"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "merchantsIslandcourt",
+      "name": "The two-offer arrival quay",
+      "nameArabic": null,
+      "world": "merchants_island",
+      "district": "merchants_island:finite-trade",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "merchantsIsland-gallery-front:door:13",
+          "to": "merchantsIslandwater",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "merchantsIsland-workshop-front:door:27",
+          "to": "merchantsIslandchart",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "merchantsIsland-climb-path",
+          "to": "merchantsIslandroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "merchantsIsland-summit-path",
+          "to": "merchantsIslandshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "merchantsIslandsafa",
+          "name": "Nura",
+          "role": "merchantsIsland-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "miInvitation",
+              "arabic": "مَاذَا نُقَارِنُ قَبْلَ الْمُوَافَقَةِ؟",
+              "transliteration": null,
+              "english": "What do we compare before agreement?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miInvitation.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miInvitation",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miInvitation",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miModelQuestion",
+              "arabic": "هَلْ هَذِهِ أَسْعَارٌ مِنَ اللُّعْبَةِ؟",
+              "transliteration": null,
+              "english": "Are these prices from the game?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miModelQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miModelQuestion",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miModelQuestion",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miRepeatGoal",
+              "arabic": "أَعِدْ هَدَفَ الْمُقَارَنَةِ، مِنْ فَضْلِكَ.",
+              "transliteration": null,
+              "english": "Repeat the purpose of comparing, please.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRepeatGoal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRepeatGoal",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRepeatGoal",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.merchantsIslandcourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "miModelOnly",
+              "arabic": "نَعَمْ، هَذِهِ شُرُوطٌ خَيَالِيَّةٌ مَحْدُودَةٌ.",
+              "transliteration": null,
+              "english": "Yes, these are bounded fictional terms.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miModelOnly.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miModelOnly",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miModelOnly",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miRealSky",
+              "arabic": "هَذِهِ أَسْعَارُ السُّوقِ الْحَقِيقِيَّةُ.",
+              "transliteration": null,
+              "english": "These are actual market prices.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRealSky.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRealSky",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRealSky",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miToCourt",
+              "arabic": "نُوَافِقُ بِلَا سُؤَالٍ عَنِ الشُّرُوطِ.",
+              "transliteration": null,
+              "english": "We agree without asking about terms.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miToCourt.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miToCourt",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miToCourt",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miToShelter",
+              "arabic": "نُقَارِنُ الْعَرْضَيْنِ وَنَفْهَمُ الشُّرُوطَ.",
+              "transliteration": null,
+              "english": "We compare both offers and understand the terms.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miToShelter.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miToShelter",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miToShelter",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "merchantsIsland-ground-merchantsIslandcourt",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "merchantsIsland-gallery-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "merchantsIsland-workshop-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "merchantsIsland:invitation:default:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": null,
+          "person": "merchantsIslandsafa",
+          "prompt": "miInvitation",
+          "answer": "miToShelter",
+          "choices": [
+            "miToShelter",
+            "miToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:invitation:default:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": null,
+          "person": "merchantsIslandsafa",
+          "prompt": "miModelQuestion",
+          "answer": "miModelOnly",
+          "choices": [
+            "miModelOnly",
+            "miRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:invitation:default:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": null,
+          "person": "merchantsIslandsafa",
+          "prompt": "miRepeatGoal",
+          "answer": "miToShelter",
+          "choices": [
+            "miToShelter",
+            "miToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:invitation:dates-offer:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "dates-offer",
+          "person": "merchantsIslandsafa",
+          "prompt": "miInvitation",
+          "answer": "miToShelter",
+          "choices": [
+            "miToShelter",
+            "miToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:invitation:dates-offer:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "dates-offer",
+          "person": "merchantsIslandsafa",
+          "prompt": "miModelQuestion",
+          "answer": "miModelOnly",
+          "choices": [
+            "miModelOnly",
+            "miRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:invitation:dates-offer:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "dates-offer",
+          "person": "merchantsIslandsafa",
+          "prompt": "miRepeatGoal",
+          "answer": "miToShelter",
+          "choices": [
+            "miToShelter",
+            "miToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:invitation:cloth-offer:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandsafa",
+          "prompt": "miInvitation",
+          "answer": "miToShelter",
+          "choices": [
+            "miToShelter",
+            "miToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:invitation:cloth-offer:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandsafa",
+          "prompt": "miModelQuestion",
+          "answer": "miModelOnly",
+          "choices": [
+            "miModelOnly",
+            "miRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:invitation:cloth-offer:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandsafa",
+          "prompt": "miRepeatGoal",
+          "answer": "miToShelter",
+          "choices": [
+            "miToShelter",
+            "miToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.merchantsIslandcourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "merchantsIslandroute",
+      "name": "The weighed market square",
+      "nameArabic": null,
+      "world": "merchants_island",
+      "district": "merchants_island:finite-trade",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "merchantsIsland-route-court",
+          "to": "merchantsIslandcourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "merchantsIsland-route-summit",
+          "to": "merchantsIslandshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "merchantsIslandzayd",
+          "name": "Mazin",
+          "role": "merchantsIsland-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "maFirstHelp",
+              "arabic": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "What do we do first?",
+              "audio": "public/assets/voices/v4/c11d248a73706a40395c5af6.mp3",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/fez.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/fezLines.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/granada.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrival.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrivalLines.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/samarkand.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/samarkandLines.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miPlaqueQuestion",
+              "arabic": "أَيْنَ نَضَعُ الْبِضَاعَةَ عِنْدَ الْفَحْصِ؟",
+              "transliteration": null,
+              "english": "Where do we put the goods when checking?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miPlaqueQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miPlaqueQuestion",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miPlaqueQuestion",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miRepeatRoute",
+              "arabic": "أَعِدْ طَرِيقَةَ فَحْصِ الْمِقْدَارِ.",
+              "transliteration": null,
+              "english": "Repeat how we inspect the quantity.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRepeatRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRepeatRoute",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRepeatRoute",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.merchantsIslandroute"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "miOnFloor",
+              "arabic": "نَتْرُكُهَا عَلَى الْأَرْضِ بِلَا سَنَدٍ.",
+              "transliteration": null,
+              "english": "We leave them on the ground unsupported.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miOnFloor.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miOnFloor",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miOnFloor",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miOnSupport",
+              "arabic": "نَضَعُهَا عَلَى سَطْحِ الْعَمَلِ الْمَوْجُودِ.",
+              "transliteration": null,
+              "english": "We put them on the existing work surface.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miOnSupport.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miOnSupport",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miOnSupport",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miUseAny",
+              "arabic": "نَخْتَارُ مِقْدَارًا بِلَا فَحْصٍ.",
+              "transliteration": null,
+              "english": "We choose a quantity without checking.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miUseAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miUseAny",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miUseAny",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miUseLandmark",
+              "arabic": "نَفْحَصُ الْوَزْنَ وَالْمِقْدَارَ عَلَى الْمِيزَانِ.",
+              "transliteration": null,
+              "english": "We inspect weight and quantity on the native scale.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miUseLandmark.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miUseLandmark",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miUseLandmark",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "merchantsIsland-ground-merchantsIslandroute",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "merchantsIsland-weigh-dates",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-checkpoint"
+        },
+        {
+          "id": "merchantsIsland-weigh-cloth",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-checkpoint"
+        },
+        {
+          "id": "merchantsIsland-route-reading-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-route-reading",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-reading"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "merchantsIsland:route:default:0",
+          "order": 0,
+          "phase": "route",
+          "variant": null,
+          "person": "merchantsIslandzayd",
+          "prompt": "maFirstHelp",
+          "answer": "miUseLandmark",
+          "choices": [
+            "miUseLandmark",
+            "miUseAny"
+          ],
+          "after": "weigh",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:route:default:1",
+          "order": 1,
+          "phase": "route",
+          "variant": null,
+          "person": "merchantsIslandzayd",
+          "prompt": "miPlaqueQuestion",
+          "answer": "miOnSupport",
+          "choices": [
+            "miOnSupport",
+            "miOnFloor"
+          ],
+          "after": "weigh",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:route:default:2",
+          "order": 2,
+          "phase": "route",
+          "variant": null,
+          "person": "merchantsIslandzayd",
+          "prompt": "miRepeatRoute",
+          "answer": "miUseLandmark",
+          "choices": [
+            "miUseLandmark",
+            "miUseAny"
+          ],
+          "after": "weigh",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:route:dates-offer:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "dates-offer",
+          "person": "merchantsIslandzayd",
+          "prompt": "maFirstHelp",
+          "answer": "miUseLandmark",
+          "choices": [
+            "miUseLandmark",
+            "miUseAny"
+          ],
+          "after": "weigh",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:route:dates-offer:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "dates-offer",
+          "person": "merchantsIslandzayd",
+          "prompt": "miPlaqueQuestion",
+          "answer": "miOnSupport",
+          "choices": [
+            "miOnSupport",
+            "miOnFloor"
+          ],
+          "after": "weigh",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:route:dates-offer:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "dates-offer",
+          "person": "merchantsIslandzayd",
+          "prompt": "miRepeatRoute",
+          "answer": "miUseLandmark",
+          "choices": [
+            "miUseLandmark",
+            "miUseAny"
+          ],
+          "after": "weigh",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:route:cloth-offer:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandzayd",
+          "prompt": "maFirstHelp",
+          "answer": "miUseLandmark",
+          "choices": [
+            "miUseLandmark",
+            "miUseAny"
+          ],
+          "after": "weigh",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:route:cloth-offer:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandzayd",
+          "prompt": "miPlaqueQuestion",
+          "answer": "miOnSupport",
+          "choices": [
+            "miOnSupport",
+            "miOnFloor"
+          ],
+          "after": "weigh",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:route:cloth-offer:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandzayd",
+          "prompt": "miRepeatRoute",
+          "answer": "miUseLandmark",
+          "choices": [
+            "miUseLandmark",
+            "miUseAny"
+          ],
+          "after": "weigh",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.merchantsIslandroute"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "merchantsIslandshelter",
+      "name": "The finite departure account office",
+      "nameArabic": null,
+      "world": "merchants_island",
+      "district": "merchants_island:finite-trade",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "merchantsIsland-shelter-court",
+          "to": "merchantsIslandcourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "merchantsIsland-shelter-route",
+          "to": "merchantsIslandroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "merchantsIslandlayla",
+          "name": "Samira",
+          "role": "merchantsIsland-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "miArrivedQuestion",
+              "arabic": "هَلْ حَفِظْنَا مَجْمُوعَ الْبِضَاعَةِ وَالنُّقُودِ؟",
+              "transliteration": null,
+              "english": "Did we preserve total goods and currency?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miArrivedQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miArrivedQuestion",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miArrivedQuestion",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miOutcome",
+              "arabic": "مَاذَا بَقِيَ بَعْدَ الْقَرَارِ؟",
+              "transliteration": null,
+              "english": "What remains after the decision?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miOutcome",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miOutcome",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miReportQuestion",
+              "arabic": "مَاذَا نُبَيِّنُ لِلشَّرِيكِ؟",
+              "transliteration": null,
+              "english": "What do we explain to the partner?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReportQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReportQuestion",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReportQuestion",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.merchantsIslandshelter"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "miArrivedAny",
+              "arabic": "لَا، زَادَتِ النُّقُودُ بِلَا مَصْدَرٍ.",
+              "transliteration": null,
+              "english": "No, currency increased without a source.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miArrivedAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miArrivedAny",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miArrivedAny",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miArrivedYes",
+              "arabic": "نَعَمْ، تَغَيَّرَ التَّوْزِيعُ فَقَطْ عِنْدَ الْمُبَادَلَةِ.",
+              "transliteration": null,
+              "english": "Yes, only the distribution changes on exchange.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miArrivedYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miArrivedYes",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miArrivedYes",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miDescriptionsKept",
+              "arabic": "بَقِيَ الْعَرْضُ الْأَصْلِيُّ وَالْقَرَارُ وَالْحِسَابُ.",
+              "transliteration": null,
+              "english": "The original offer, decision and account remain.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miDescriptionsKept.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miDescriptionsKept",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miDescriptionsKept",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miDescriptionsLost",
+              "arabic": "حُذِفَتِ الشُّرُوطُ الْقَدِيمَةُ.",
+              "transliteration": null,
+              "english": "The old terms were deleted.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miDescriptionsLost.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miDescriptionsLost",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miDescriptionsLost",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miReportGuess",
+              "arabic": "نُخْفِي الْمِقْدَارَ وَالْقَرَارَ.",
+              "transliteration": null,
+              "english": "We conceal quantity and decision.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReportGuess.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReportGuess",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReportGuess",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miReportRoute",
+              "arabic": "نُبَيِّنُ الْمِقْدَارَ وَالْمَوْعِدَ وَالْقَرَارَ.",
+              "transliteration": null,
+              "english": "We explain quantity, local day and decision.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReportRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReportRoute",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReportRoute",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "merchantsIsland-ground-merchantsIslandshelter",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "merchantsIsland-summit-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "merchantsIsland-shelter-dates-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-shelter-dates",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-checkpoint"
+        },
+        {
+          "id": "merchantsIsland-shelter-cloth-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-shelter-cloth",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-checkpoint"
+        },
+        {
+          "id": "merchantsIsland-arrival-reading-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-arrival-reading",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-reading"
+        },
+        {
+          "id": "merchantsIsland-discovery-stand-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-discovery-stand",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-discovery"
+        },
+        {
+          "id": "merchantsIsland-rest-bench",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "merchantsIsland:outcome:default:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": null,
+          "person": "merchantsIslandlayla",
+          "prompt": "miOutcome",
+          "answer": "miDescriptionsKept",
+          "choices": [
+            "miDescriptionsKept",
+            "miDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:outcome:default:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": null,
+          "person": "merchantsIslandlayla",
+          "prompt": "miArrivedQuestion",
+          "answer": "miArrivedYes",
+          "choices": [
+            "miArrivedYes",
+            "miArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:outcome:default:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": null,
+          "person": "merchantsIslandlayla",
+          "prompt": "miReportQuestion",
+          "answer": "miReportRoute",
+          "choices": [
+            "miReportRoute",
+            "miReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:outcome:dates-offer:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "dates-offer",
+          "person": "merchantsIslandlayla",
+          "prompt": "miOutcome",
+          "answer": "miDescriptionsKept",
+          "choices": [
+            "miDescriptionsKept",
+            "miDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:outcome:dates-offer:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "dates-offer",
+          "person": "merchantsIslandlayla",
+          "prompt": "miArrivedQuestion",
+          "answer": "miArrivedYes",
+          "choices": [
+            "miArrivedYes",
+            "miArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:outcome:dates-offer:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "dates-offer",
+          "person": "merchantsIslandlayla",
+          "prompt": "miReportQuestion",
+          "answer": "miReportRoute",
+          "choices": [
+            "miReportRoute",
+            "miReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:outcome:cloth-offer:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandlayla",
+          "prompt": "miOutcome",
+          "answer": "miDescriptionsKept",
+          "choices": [
+            "miDescriptionsKept",
+            "miDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:outcome:cloth-offer:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandlayla",
+          "prompt": "miArrivedQuestion",
+          "answer": "miArrivedYes",
+          "choices": [
+            "miArrivedYes",
+            "miArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:outcome:cloth-offer:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandlayla",
+          "prompt": "miReportQuestion",
+          "answer": "miReportRoute",
+          "choices": [
+            "miReportRoute",
+            "miReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.merchantsIslandshelter"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "merchantsIslandwater",
+      "name": "The reserved-stock supply store",
+      "nameArabic": null,
+      "world": "merchants_island",
+      "district": "merchants_island:finite-trade",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "merchantsIsland-gallery-out",
+          "to": "merchantsIslandcourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "merchantsIslandrami",
+          "name": "Lina",
+          "role": "merchantsIsland-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "miClarify",
+              "arabic": "مَا الْفَرْقُ بَيْنَ الْعَرْضَيْنِ؟",
+              "transliteration": null,
+              "english": "What differs between the offers?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miClarify",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miClarify",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miKeptQuestion",
+              "arabic": "مَاذَا نَحْفَظُ عِنْدَ الْمُرَاجَعَةِ؟",
+              "transliteration": null,
+              "english": "What do we retain when revising?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miKeptQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miKeptQuestion",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miKeptQuestion",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miRepeatQuestion",
+              "arabic": "هَلْ تَطْلُبُ تَوْضِيحًا قَبْلَ الْقَرَارِ؟",
+              "transliteration": null,
+              "english": "Do you ask for clarification before deciding?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRepeatQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRepeatQuestion",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRepeatQuestion",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.merchantsIslandwater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "merchantsIslandnada",
+          "name": "Hiba",
+          "role": "merchantsIsland-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "miRepeatWater",
+              "arabic": "أَعِدْ شَرْطَ بَقَاءِ الْمِلْكِيَّةِ.",
+              "transliteration": null,
+              "english": "Repeat the condition for retaining ownership.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRepeatWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRepeatWater",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRepeatWater",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miWaterLandmarkQuestion",
+              "arabic": "مَاذَا يَحْدُثُ إِذَا رَفَضْنَا؟",
+              "transliteration": null,
+              "english": "What happens if we decline?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miWaterLandmarkQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miWaterLandmarkQuestion",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miWaterLandmarkQuestion",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miWaterQuestion",
+              "arabic": "مَا الَّذِي نَحْجِزُهُ قَبْلَ الْمُبَادَلَةِ؟",
+              "transliteration": null,
+              "english": "What do we reserve before exchange?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miWaterQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miWaterQuestion",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miWaterQuestion",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.merchantsIslandwater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "miAskDetail",
+              "arabic": "مَا الْمِقْدَارُ وَالثَّمَنُ وَالْمَوْعِدُ؟",
+              "transliteration": null,
+              "english": "What are the quantity, price and day?",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miAskDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miAskDetail",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miAskDetail",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miDropWater",
+              "arabic": "تَضِيعُ الْبِضَاعَةُ بِسَبَبِ الرَّفْضِ.",
+              "transliteration": null,
+              "english": "The goods are lost because we decline.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miDropWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miDropWater",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miDropWater",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miEraseClue",
+              "arabic": "نَمْحُو الْعَرْضَ الْأَصْلِيَّ.",
+              "transliteration": null,
+              "english": "We erase the original offer.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miEraseClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miEraseClue",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miEraseClue",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miGuessDetail",
+              "arabic": "أَفْتَرِضُ أَنَّ الشُّرُوطَ مُتَسَاوِيَةٌ.",
+              "transliteration": null,
+              "english": "I assume the terms are the same.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miGuessDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miGuessDetail",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miGuessDetail",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miKeepClue",
+              "arabic": "نَحْفَظُ الْعَرْضَ الْأَصْلِيَّ وَالْمُرَاجَعَةَ.",
+              "transliteration": null,
+              "english": "We retain the original offer and revision.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miKeepClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miKeepClue",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miKeepClue",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miKeepWater",
+              "arabic": "يُرْفَعُ الْحَجْزُ وَتَبْقَى الْبِضَاعَةُ وَالنُّقُودُ.",
+              "transliteration": null,
+              "english": "The reservation is released; goods and currency remain.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miKeepWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miKeepWater",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miKeepWater",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miProcessCloth",
+              "arabic": "إِذَا قَبِلْنَا، نَحْجِزُ الْقُمَاشَ الْمُتَّفَقَ عَلَيْهِ، وَيَبْقَى مِلْكُنَا حَتَّى الْمُبَادَلَةِ. إِذَا رَفَضْنَا، لَا نَحْجِزُ شَيْئًا.",
+              "transliteration": null,
+              "english": "On acceptance we reserve the agreed cloth, which remains ours until exchange. On decline we reserve nothing.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miProcessCloth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miProcessCloth",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miProcessCloth",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miProcessDates",
+              "arabic": "إِذَا قَبِلْنَا، نَحْجِزُ التَّمْرَ الْمُتَّفَقَ عَلَيْهِ، وَيَبْقَى مِلْكُنَا حَتَّى الْمُبَادَلَةِ. إِذَا رَفَضْنَا، لَا نَحْجِزُ شَيْئًا.",
+              "transliteration": null,
+              "english": "On acceptance we reserve the agreed dates, which remain ours until exchange. On decline we reserve nothing.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miProcessDates.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miProcessDates",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miProcessDates",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miRepeatNo",
+              "arabic": "لَا، أُسْرِعُ إِلَى الْمُوَافَقَةِ.",
+              "transliteration": null,
+              "english": "No, I rush into agreement.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRepeatNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRepeatNo",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRepeatNo",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            },
+            {
+              "id": "miRepeatYes",
+              "arabic": "نَعَمْ، أَعِدِ الشُّرُوطَ بِهُدُوءٍ.",
+              "transliteration": null,
+              "english": "Yes, repeat the terms calmly.",
+              "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRepeatYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRepeatYes",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRepeatYes",
+                "src/data/oasis/merchantsIsland.js#merchantsIslandConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "merchantsIsland-watch-model",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-watch"
+        },
+        {
+          "id": "merchantsIsland-water-dates-route-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-water-dates-route",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-checkpoint"
+        },
+        {
+          "id": "merchantsIsland-water-cloth-route-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-water-cloth-route",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-checkpoint"
+        },
+        {
+          "id": "merchantsIsland-model-reading-support",
+          "description": "Every offer, native quantity, reserved stock and ledger has its actual native support.",
+          "words": [],
+          "activity": "merchantsIsland-support"
+        },
+        {
+          "id": "merchantsIsland-model-reading",
+          "description": null,
+          "words": [],
+          "activity": "merchantsIsland-reading"
+        },
+        {
+          "id": "merchantsIsland-gallery-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "merchantsIsland:clarify:default:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": null,
+          "person": "merchantsIslandrami",
+          "prompt": "miClarify",
+          "answer": "miAskDetail",
+          "choices": [
+            "miAskDetail",
+            "miGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:clarify:default:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": null,
+          "person": "merchantsIslandrami",
+          "prompt": "miKeptQuestion",
+          "answer": "miKeepClue",
+          "choices": [
+            "miKeepClue",
+            "miEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:clarify:default:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": null,
+          "person": "merchantsIslandrami",
+          "prompt": "miRepeatQuestion",
+          "answer": "miRepeatYes",
+          "choices": [
+            "miRepeatYes",
+            "miRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:clarify:dates-offer:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "dates-offer",
+          "person": "merchantsIslandrami",
+          "prompt": "miClarify",
+          "answer": "miAskDetail",
+          "choices": [
+            "miAskDetail",
+            "miGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:clarify:dates-offer:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "dates-offer",
+          "person": "merchantsIslandrami",
+          "prompt": "miKeptQuestion",
+          "answer": "miKeepClue",
+          "choices": [
+            "miKeepClue",
+            "miEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:clarify:dates-offer:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "dates-offer",
+          "person": "merchantsIslandrami",
+          "prompt": "miRepeatQuestion",
+          "answer": "miRepeatYes",
+          "choices": [
+            "miRepeatYes",
+            "miRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:clarify:cloth-offer:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandrami",
+          "prompt": "miClarify",
+          "answer": "miAskDetail",
+          "choices": [
+            "miAskDetail",
+            "miGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:clarify:cloth-offer:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandrami",
+          "prompt": "miKeptQuestion",
+          "answer": "miKeepClue",
+          "choices": [
+            "miKeepClue",
+            "miEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:clarify:cloth-offer:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandrami",
+          "prompt": "miRepeatQuestion",
+          "answer": "miRepeatYes",
+          "choices": [
+            "miRepeatYes",
+            "miRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:water:default:0",
+          "order": 0,
+          "phase": "water",
+          "variant": null,
+          "person": "merchantsIslandnada",
+          "prompt": "miWaterQuestion",
+          "answer": "miProcessDates",
+          "choices": [
+            "miProcessDates",
+            "miProcessCloth"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:water:default:1",
+          "order": 1,
+          "phase": "water",
+          "variant": null,
+          "person": "merchantsIslandnada",
+          "prompt": "miWaterLandmarkQuestion",
+          "answer": "miKeepWater",
+          "choices": [
+            "miKeepWater",
+            "miDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:water:default:2",
+          "order": 2,
+          "phase": "water",
+          "variant": null,
+          "person": "merchantsIslandnada",
+          "prompt": "miRepeatWater",
+          "answer": "miProcessDates",
+          "choices": [
+            "miProcessDates",
+            "miProcessCloth"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:water:dates-offer:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "dates-offer",
+          "person": "merchantsIslandnada",
+          "prompt": "miWaterQuestion",
+          "answer": "miProcessDates",
+          "choices": [
+            "miProcessDates",
+            "miProcessCloth"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:water:dates-offer:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "dates-offer",
+          "person": "merchantsIslandnada",
+          "prompt": "miWaterLandmarkQuestion",
+          "answer": "miKeepWater",
+          "choices": [
+            "miKeepWater",
+            "miDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:water:dates-offer:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "dates-offer",
+          "person": "merchantsIslandnada",
+          "prompt": "miRepeatWater",
+          "answer": "miProcessDates",
+          "choices": [
+            "miProcessDates",
+            "miProcessCloth"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:water:cloth-offer:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandnada",
+          "prompt": "miWaterQuestion",
+          "answer": "miProcessCloth",
+          "choices": [
+            "miProcessCloth",
+            "miProcessDates"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:water:cloth-offer:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandnada",
+          "prompt": "miWaterLandmarkQuestion",
+          "answer": "miKeepWater",
+          "choices": [
+            "miKeepWater",
+            "miDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "merchantsIsland:water:cloth-offer:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "cloth-offer",
+          "person": "merchantsIslandnada",
+          "prompt": "miRepeatWater",
+          "answer": "miProcessCloth",
+          "choices": [
+            "miProcessCloth",
+            "miProcessDates"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/merchantsIsland.js#merchantsIslandConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.merchantsIslandwater"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "miEarlierClue",
+      "arabic": "ظَنَنْتُ أَوَّلًا أَنَّ الْعَرْضَيْنِ مُتَسَاوِيَانِ.",
+      "transliteration": null,
+      "english": "At first I thought both offers were the same.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miEarlierClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miEarlierClue",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miEarlierClue"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miOfferDates",
+      "arabic": "الْعَرْضُ الْأَوَّلُ أَرْبَعَةُ كِيلُوغْرَامَاتٍ مِنَ التَّمْرِ بِثَمَانِيَةِ دَرَاهِمَ فِي الْيَوْمِ الثَّانِي مِنْ أَيَّامِ اللُّعْبَةِ. يَبْقَى الْعَرْضُ الْأَصْلِيُّ مَحْفُوظًا.",
+      "transliteration": null,
+      "english": "Offer one: four game kilograms of dates for eight game dirhams on local game day two. The original offer remains.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miOfferDates.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miOfferDates",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miOfferDates"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miOfferCloth",
+      "arabic": "الْعَرْضُ الثَّانِي ثَلَاثُ وَحَدَاتٍ مُعَلَّمَةٍ مِنَ الْقُمَاشِ بِتِسْعَةِ دَرَاهِمَ فِي الْيَوْمِ الثَّالِثِ مِنْ أَيَّامِ اللُّعْبَةِ. لَا تَحْدُثُ مُبَادَلَةٌ بِلَا مُوَافَقَةٍ.",
+      "transliteration": null,
+      "english": "Offer two: three marked game cloth units for nine game dirhams on local game day three. No exchange occurs without agreement.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miOfferCloth.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miOfferCloth",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miOfferCloth"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miWatchDates",
+      "arabic": "عَرْضُ التَّمْرِ أَرْبَعَةُ كِيلُوغْرَامَاتٍ وَثَمَانِيَةُ دَرَاهِمَ.",
+      "transliteration": null,
+      "english": "The dates offer is four game kilograms and eight game dirhams.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miWatchDates.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miWatchDates",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miWatchDates"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miWatchCloth",
+      "arabic": "عَرْضُ الْقُمَاشِ ثَلَاثُ وَحَدَاتٍ وَتِسْعَةُ دَرَاهِمَ.",
+      "transliteration": null,
+      "english": "The cloth offer is three marked units and nine game dirhams.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miWatchCloth.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miWatchCloth",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miWatchCloth"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miPlanDates",
+      "arabic": "نَحْفَظُ شُرُوطَ أَرْبَعَةِ كِيلُوغْرَامَاتٍ مِنَ التَّمْرِ بِثَمَانِيَةِ دَرَاهِمَ فِي الْيَوْمِ الثَّانِي. الْحِفْظُ لَا يَعْنِي إِجْبَارًا عَلَى الْمُبَادَلَةِ.",
+      "transliteration": null,
+      "english": "We retain the original four-kilogram dates terms: eight dirhams on game day two. Saving terms does not compel exchange.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miPlanDates.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miPlanDates",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miPlanDates"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miPlanCloth",
+      "arabic": "نَحْفَظُ شُرُوطَ ثَلَاثِ وَحَدَاتٍ مِنَ الْقُمَاشِ بِتِسْعَةِ دَرَاهِمَ فِي الْيَوْمِ الثَّالِثِ. نَسْتَطِيعُ الرَّفْضَ أَوِ الْمُرَاجَعَةَ.",
+      "transliteration": null,
+      "english": "We retain the original three-unit cloth terms: nine dirhams on game day three. We can decline or revise.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miPlanCloth.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miPlanCloth",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miPlanCloth"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miRouteQuestion",
+      "arabic": "مَا الَّذِي نَفْحَصُهُ أَوَّلًا؟",
+      "transliteration": null,
+      "english": "What do we inspect first?",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRouteQuestion.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRouteQuestion",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRouteQuestion"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miStepDates",
+      "arabic": "نَفْحَصُ مِقْدَارَ التَّمْرِ حَسَبَ الشُّرُوطِ الْمُعْتَمَدَةِ.",
+      "transliteration": null,
+      "english": "We inspect the date quantity according to the acknowledged terms.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miStepDates.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miStepDates",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miStepDates"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miStepCloth",
+      "arabic": "نَفْحَصُ وَحَدَاتِ الْقُمَاشِ حَسَبَ الشُّرُوطِ الْمُعْتَمَدَةِ.",
+      "transliteration": null,
+      "english": "We inspect marked cloth units according to the acknowledged terms.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miStepCloth.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miStepCloth",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miStepCloth"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miPersonDates",
+      "arabic": "نُسَجِّلُ نَتِيجَةَ عَرْضِ التَّمْرِ مَعَ بَقَاءِ الشُّرُوطِ الْأَصْلِيَّةِ.",
+      "transliteration": null,
+      "english": "We record the dates-offer outcome while retaining original terms.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miPersonDates.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miPersonDates",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miPersonDates"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miPersonCloth",
+      "arabic": "نُسَجِّلُ نَتِيجَةَ عَرْضِ الْقُمَاشِ مَعَ بَقَاءِ الشُّرُوطِ الْأَصْلِيَّةِ.",
+      "transliteration": null,
+      "english": "We record the cloth-offer outcome while retaining original terms.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miPersonCloth.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miPersonCloth",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miPersonCloth"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReadClue",
+      "arabic": "الْعَرْضُ الْأَصْلِيُّ بَاقٍ بِجَانِبِ الْمُرَاجَعَةِ.",
+      "transliteration": null,
+      "english": "The original offer remains beside the revision.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReadClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReadClue",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReadClue"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReadClueWrong",
+      "arabic": "نَمْحُو الْعَرْضَ الْأَصْلِيَّ عِنْدَ الْمُرَاجَعَةِ.",
+      "transliteration": null,
+      "english": "We erase the original offer when revising.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReadClueWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReadClueWrong",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReadClueWrong"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReadModel",
+      "arabic": "الْعَرْضَانِ مُخْتَلِفَانِ فِي الْبِضَاعَةِ وَالْمِقْدَارِ وَالْمَوْعِدِ.",
+      "transliteration": null,
+      "english": "The offers differ in goods, quantity and local day.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReadModel.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReadModel",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReadModel"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReadModelWrong",
+      "arabic": "الْعَرْضَانِ مُتَسَاوِيَانِ فِي كُلِّ شَيْءٍ.",
+      "transliteration": null,
+      "english": "The offers are the same in every respect.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReadModelWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReadModelWrong",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReadModelWrong"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReadRoute",
+      "arabic": "الْمِقْدَارُ الْمَحْجُوزُ جُزْءٌ مِنَ الْمِلْكِ، لَا بِضَاعَةٌ جَدِيدَةٌ.",
+      "transliteration": null,
+      "english": "Reserved quantity is part of owned stock, not new goods.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReadRoute.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReadRoute",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReadRoute"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReadRouteWrong",
+      "arabic": "الْحَجْزُ يُضَاعِفُ الْبِضَاعَةَ.",
+      "transliteration": null,
+      "english": "Reservation doubles the goods.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReadRouteWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReadRouteWrong",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReadRouteWrong"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReadArrival",
+      "arabic": "الرَّفْضُ لَا يُفْقِدُنَا الْبِضَاعَةَ أَوِ النُّقُودَ.",
+      "transliteration": null,
+      "english": "Declining does not lose our goods or currency.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReadArrival.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReadArrival",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReadArrival"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReadArrivalWrong",
+      "arabic": "الرَّفْضُ يَفْرِضُ غَرَامَةً.",
+      "transliteration": null,
+      "english": "Declining imposes a penalty.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReadArrivalWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReadArrivalWrong",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReadArrivalWrong"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReturnSafa",
+      "arabic": "نَسْتَطِيعُ مُرَاجَعَةَ الْعَرْضَيْنِ بِلَا مُبَادَلَةٍ جَدِيدَةٍ.",
+      "transliteration": null,
+      "english": "We can review both offers without a new exchange.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReturnSafa.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReturnSafa",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReturnSafa"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReturnZayd",
+      "arabic": "يَبْقَى فَحْصُ الْمِقْدَارِ بِجَانِبِ الْحِسَابِ.",
+      "transliteration": null,
+      "english": "The quantity check remains beside the account.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReturnZayd.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReturnZayd",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReturnZayd"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReturnNada",
+      "arabic": "الْحَجْزُ مُؤَقَّتٌ، وَالرَّفْضُ يَرْفَعُهُ.",
+      "transliteration": null,
+      "english": "Reservation is temporary; declining releases it.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReturnNada.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReturnNada",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReturnNada"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReturnHuda",
+      "arabic": "نَحْفَظُ الْمَوْعِدَ الْأَصْلِيَّ، وَنُوَضِّحُ الْمَوْعِدَ الْمُرَاجَعَ إِذَا تَغَيَّرَ.",
+      "transliteration": null,
+      "english": "We retain the original local day and clarify a revised day if it changes.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReturnHuda.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReturnHuda",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReturnHuda"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReturnRami",
+      "arabic": "الْمُوَافَقَةُ تَأْتِي بَعْدَ تَوْضِيحِ الشُّرُوطِ.",
+      "transliteration": null,
+      "english": "Agreement follows clarification of terms.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReturnRami.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReturnRami",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReturnRami"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miReturnLayla",
+      "arabic": "لَا تَتَكَرَّرُ الْمُبَادَلَةُ بِلَا اتِّفَاقٍ جَدِيدٍ.",
+      "transliteration": null,
+      "english": "Exchange does not repeat without a new agreement.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miReturnLayla.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miReturnLayla",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miReturnLayla"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miDiscovery",
+      "arabic": "أَجِدُ سُؤَالًا عَنْ تَغْيِيرِ الْمِقْدَارِ بِهُدُوءٍ.",
+      "transliteration": null,
+      "english": "I find a question about calmly changing quantity.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miDiscovery",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miDiscovery"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miDiscoveryWrong",
+      "arabic": "أَضْغَطُ عَلَى الشَّرِيكِ لِيُوَافِقَ.",
+      "transliteration": null,
+      "english": "I pressure the partner into agreeing.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miDiscoveryWrong",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miDiscoveryWrong"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miFocusPartner",
+      "arabic": "سَأَسْأَلُ رَفِيقِي عَنِ الْمِقْدَارِ الَّذِي يُنَاسِبُهُ.",
+      "transliteration": null,
+      "english": "I will ask which quantity suits my companion.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miFocusPartner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miFocusPartner",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miFocusPartner"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miFocusOrder",
+      "arabic": "سَأُقَارِنُ الْمَوْعِدَ الْأَصْلِيَّ بِالْمَوْعِدِ الْمُرَاجَعِ.",
+      "transliteration": null,
+      "english": "I will compare the original local day with its revision.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miFocusOrder.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miFocusOrder",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miFocusOrder"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miQuantityFollowup",
+      "arabic": "هَلْ يَكْفِي طَلَبُ مِقْدَارٍ أَقَلَّ؟",
+      "transliteration": null,
+      "english": "Is asking for a smaller quantity enough?",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miQuantityFollowup.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miQuantityFollowup",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miQuantityFollowup"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miQuantityFollowupAnswer",
+      "arabic": "لَا، نُوَضِّحُ الشُّرُوطَ وَنَطْلُبُ مُوَافَقَةً جَدِيدَةً.",
+      "transliteration": null,
+      "english": "No, we clarify the terms and request fresh agreement.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miQuantityFollowupAnswer.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miQuantityFollowupAnswer",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miQuantityFollowupAnswer"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miQuantityFollowupWrong",
+      "arabic": "نَعَمْ، نُغَيِّرُ الْمِقْدَارَ بِلَا مُوَافَقَةٍ.",
+      "transliteration": null,
+      "english": "Yes, we change quantity without agreement.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miQuantityFollowupWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miQuantityFollowupWrong",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miQuantityFollowupWrong"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miDayFollowup",
+      "arabic": "هَلْ نَمْحُو الْمَوْعِدَ الْأَصْلِيَّ عِنْدَ التَّغْيِيرِ؟",
+      "transliteration": null,
+      "english": "Do we erase the original local day when changing it?",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miDayFollowup.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miDayFollowup",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miDayFollowup"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miDayFollowupAnswer",
+      "arabic": "لَا، نَحْفَظُ الْمَوْعِدَ الْأَصْلِيَّ وَنُوَضِّحُ أَيَّ تَغْيِيرٍ.",
+      "transliteration": null,
+      "english": "No, we retain the original local day and clarify any change.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miDayFollowupAnswer.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miDayFollowupAnswer",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miDayFollowupAnswer"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miDayFollowupWrong",
+      "arabic": "نَعَمْ، نَمْحُو الْمَوْعِدَ الْأَصْلِيَّ.",
+      "transliteration": null,
+      "english": "Yes, we erase the original local day.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miDayFollowupWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miDayFollowupWrong",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miDayFollowupWrong"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miRest",
+      "arabic": "أَسْتَرِيحُ قَلِيلًا بَعْدَ الْحِسَابِ.",
+      "transliteration": null,
+      "english": "I rest briefly after the account.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRest",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRest"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miConsentAccept",
+      "arabic": "أُوَافِقُ عَلَى الشُّرُوطِ الْمَحْفُوظَةِ بِلَا ضَغْطٍ.",
+      "transliteration": null,
+      "english": "I accept the retained terms without pressure.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miConsentAccept.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miConsentAccept",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miConsentAccept"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miConsentDecline",
+      "arabic": "أَرْفُضُ الْمُبَادَلَةَ، وَأُبْقِي الْعَرْضَ الْأَصْلِيَّ.",
+      "transliteration": null,
+      "english": "I decline exchange and retain the original offer.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miConsentDecline.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miConsentDecline",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miConsentDecline"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miConsentRevise",
+      "arabic": "أَطْلُبُ مِقْدَارًا أَقَلَّ وَمَوْعِدًا لَاحِقًا.",
+      "transliteration": null,
+      "english": "I ask for a smaller quantity and later local day.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miConsentRevise.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miConsentRevise",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miConsentRevise"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miRevisedDates",
+      "arabic": "الْمُرَاجَعَةُ كِيلُوغْرَامَانِ مِنَ التَّمْرِ بِأَرْبَعَةِ دَرَاهِمَ فِي الْيَوْمِ الثَّالِثِ. يَبْقَى الْعَرْضُ الْأَصْلِيُّ.",
+      "transliteration": null,
+      "english": "Revision: two game kilograms of dates for four dirhams on game day three. The original remains.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRevisedDates.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRevisedDates",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRevisedDates"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miRevisedCloth",
+      "arabic": "الْمُرَاجَعَةُ وَحْدَتَانِ مِنَ الْقُمَاشِ بِسِتَّةِ دَرَاهِمَ فِي الْيَوْمِ الرَّابِعِ. يَبْقَى الْعَرْضُ الْأَصْلِيُّ.",
+      "transliteration": null,
+      "english": "Revision: two marked cloth units for six dirhams on game day four. The original remains.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRevisedCloth.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRevisedCloth",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRevisedCloth"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miRevisionAccept",
+      "arabic": "فَهِمْتُ الْمِقْدَارَ وَالثَّمَنَ وَالْمَوْعِدَ الْجَدِيدَ، وَأُوَافِقُ.",
+      "transliteration": null,
+      "english": "I understand the revised quantity, price and local day, and agree.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRevisionAccept.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRevisionAccept",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRevisionAccept"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "miRevisionDecline",
+      "arabic": "فَهِمْتُ الْمُرَاجَعَةَ وَأَرْفُضُهَا بِلَا غَرَامَةٍ.",
+      "transliteration": null,
+      "english": "I understand and decline the revision without penalty.",
+      "audio": "public/assets/opening/post-story-audio/merchantsIsland/miRevisionDecline.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.miRevisionDecline",
+        "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.miRevisionDecline"
+      ],
+      "world": "merchants_island",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

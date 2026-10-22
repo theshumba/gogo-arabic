@@ -1,0 +1,2579 @@
+{
+  "schemaVersion": 1,
+  "id": "mountain_of_words",
+  "name": "Mountain of Words",
+  "order": 17,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "mountainOfWordschart",
+      "name": "The explanation word workshop",
+      "nameArabic": null,
+      "world": "mountain_of_words",
+      "district": "mountain_of_words:ascent-explanation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "mountainOfWords-workshop-out",
+          "to": "mountainOfWordscourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "mountainOfWordshuda",
+          "name": "Huda",
+          "role": "mountainOfWords-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.mountainOfWordschart"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "mountainOfWords-agreement-stand-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-agreement-stand",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-agree"
+        },
+        {
+          "id": "mountainOfWords-supply-stand-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-supply-stand",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-prepare"
+        },
+        {
+          "id": "mountainOfWords-clue-reading-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-clue-reading",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-reading"
+        },
+        {
+          "id": "mountainOfWords-workshop-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.mountainOfWordschart"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "mountainOfWordscourt",
+      "name": "The ascent trail court",
+      "nameArabic": null,
+      "world": "mountain_of_words",
+      "district": "mountain_of_words:ascent-explanation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "mountainOfWords-gallery-front:door:13",
+          "to": "mountainOfWordswater",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "mountainOfWords-workshop-front:door:27",
+          "to": "mountainOfWordschart",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "mountainOfWords-climb-path",
+          "to": "mountainOfWordsroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "mountainOfWords-summit-path",
+          "to": "mountainOfWordsshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "mountainOfWordssafa",
+          "name": "Safa",
+          "role": "mountainOfWords-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "mwInvitation",
+              "arabic": "مَاذَا نُرِيدُ أَنْ نَشْرَحَ؟",
+              "transliteration": null,
+              "english": "What do we want to explain?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwInvitation.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwInvitation",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwInvitation",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwModelQuestion",
+              "arabic": "هَلْ هٰذَا صُعُودٌ فِي تَمْرِينِنَا؟",
+              "transliteration": null,
+              "english": "Is this an ascent in our exercise?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwModelQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwModelQuestion",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwModelQuestion",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwRepeatGoal",
+              "arabic": "أَعِدْ مَا نُرِيدُ أَنْ نَشْرَحَهُ.",
+              "transliteration": null,
+              "english": "Repeat what we want to explain.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwRepeatGoal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatGoal",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatGoal",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.mountainOfWordscourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "mwModelOnly",
+              "arabic": "نَعَمْ، نَصِفُ مَا نَفْعَلُهُ فِي التَّمْرِينِ.",
+              "transliteration": null,
+              "english": "Yes, we describe what we do in the exercise.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwModelOnly.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwModelOnly",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwModelOnly",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwRealSky",
+              "arabic": "نَصِفُ مَا لَمْ نَفْعَلْهُ.",
+              "transliteration": null,
+              "english": "We describe what we did not do.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwRealSky.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwRealSky",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwRealSky",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwToCourt",
+              "arabic": "نُرِيدُ أَنْ نَمْحُوَ الْكَلِمَاتِ.",
+              "transliteration": null,
+              "english": "We want to erase the words.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwToCourt.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwToCourt",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwToCourt",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwToShelter",
+              "arabic": "نُرِيدُ أَنْ نَشْرَحَ الصُّعُودَ.",
+              "transliteration": null,
+              "english": "We want to explain the ascent.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwToShelter.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwToShelter",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwToShelter",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "mountainOfWords-ground-mountainOfWordscourt",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "mountainOfWords-gallery-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "mountainOfWords-workshop-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "mountainOf:invitation:default:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": null,
+          "person": "mountainOfWordssafa",
+          "prompt": "mwInvitation",
+          "answer": "mwToShelter",
+          "choices": [
+            "mwToShelter",
+            "mwToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:invitation:default:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": null,
+          "person": "mountainOfWordssafa",
+          "prompt": "mwModelQuestion",
+          "answer": "mwModelOnly",
+          "choices": [
+            "mwModelOnly",
+            "mwRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:invitation:default:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": null,
+          "person": "mountainOfWordssafa",
+          "prompt": "mwRepeatGoal",
+          "answer": "mwToShelter",
+          "choices": [
+            "mwToShelter",
+            "mwToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:invitation:single-ascent:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "single-ascent",
+          "person": "mountainOfWordssafa",
+          "prompt": "mwInvitation",
+          "answer": "mwToShelter",
+          "choices": [
+            "mwToShelter",
+            "mwToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:invitation:single-ascent:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "single-ascent",
+          "person": "mountainOfWordssafa",
+          "prompt": "mwModelQuestion",
+          "answer": "mwModelOnly",
+          "choices": [
+            "mwModelOnly",
+            "mwRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:invitation:single-ascent:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "single-ascent",
+          "person": "mountainOfWordssafa",
+          "prompt": "mwRepeatGoal",
+          "answer": "mwToShelter",
+          "choices": [
+            "mwToShelter",
+            "mwToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:invitation:shared-ascent:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordssafa",
+          "prompt": "mwInvitation",
+          "answer": "mwToShelter",
+          "choices": [
+            "mwToShelter",
+            "mwToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:invitation:shared-ascent:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordssafa",
+          "prompt": "mwModelQuestion",
+          "answer": "mwModelOnly",
+          "choices": [
+            "mwModelOnly",
+            "mwRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:invitation:shared-ascent:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordssafa",
+          "prompt": "mwRepeatGoal",
+          "answer": "mwToShelter",
+          "choices": [
+            "mwToShelter",
+            "mwToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.mountainOfWordscourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "mountainOfWordsroute",
+      "name": "The action and event climb route",
+      "nameArabic": null,
+      "world": "mountain_of_words",
+      "district": "mountain_of_words:ascent-explanation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "mountainOfWords-route-court",
+          "to": "mountainOfWordscourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "mountainOfWords-route-summit",
+          "to": "mountainOfWordsshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "mountainOfWordszayd",
+          "name": "Zayd",
+          "role": "mountainOfWords-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "maFirstHelp",
+              "arabic": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "What do we do first?",
+              "audio": "public/assets/voices/v4/c11d248a73706a40395c5af6.mp3",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/fez.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/fezLines.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/granada.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrival.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrivalLines.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/samarkand.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/samarkandLines.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwPlaqueQuestion",
+              "arabic": "أَيْنَ نَضَعُ لَوْحَةَ الشَّرْحِ؟",
+              "transliteration": null,
+              "english": "Where do we put the explanation panel?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwPlaqueQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwPlaqueQuestion",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwPlaqueQuestion",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwRepeatRoute",
+              "arabic": "أَعِدْ كَيْفَ نَصِفُ الْفِعْلَ.",
+              "transliteration": null,
+              "english": "Repeat how we describe the action.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwRepeatRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatRoute",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatRoute",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.mountainOfWordsroute"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "mountainOfWordsnada",
+          "name": "Nada",
+          "role": "mountainOfWords-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "mwRepeatWater",
+              "arabic": "أَعِدْ وَصْفَ الصُّعُودِ.",
+              "transliteration": null,
+              "english": "Repeat the description of the ascent.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwRepeatWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatWater",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatWater",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwWaterLandmarkQuestion",
+              "arabic": "هَلْ نُبْقِي وَصْفَ الْحَدَثِ؟",
+              "transliteration": null,
+              "english": "Do we retain the event description?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwWaterLandmarkQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwWaterLandmarkQuestion",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwWaterLandmarkQuestion",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwWaterQuestion",
+              "arabic": "هَلْ نَصِفُ الْحَدَثَ أَمِ الشَّخْصَ؟",
+              "transliteration": null,
+              "english": "Are we describing the event or the person?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwWaterQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwWaterQuestion",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwWaterQuestion",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.mountainOfWordsroute"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "mwDropWater",
+              "arabic": "لَا، نَقُولُ إِنَّهُ اسْمُ شَخْصٍ.",
+              "transliteration": null,
+              "english": "No, we say it is the name of a person.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwDropWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwDropWater",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwDropWater",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwKeepWater",
+              "arabic": "نَعَمْ، نُبْقِيهِ مَعَ مِثَالِ الْفِعْلِ.",
+              "transliteration": null,
+              "english": "Yes, we retain it beside the action example.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwKeepWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwKeepWater",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwKeepWater",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwOnFloor",
+              "arabic": "نَتْرُكُهَا عَلَى الْأَرْضِ بَعِيدًا عَنِ الْمِثَالِ.",
+              "transliteration": null,
+              "english": "We leave it on the ground away from the example.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwOnFloor.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwOnFloor",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwOnFloor",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwOnSupport",
+              "arabic": "نَضَعُهَا عَلَى حَامِلِهَا عِنْدَ الْمِثَالِ.",
+              "transliteration": null,
+              "english": "We put it on its support beside the example.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwOnSupport.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwOnSupport",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwOnSupport",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwProcessShared",
+              "arabic": "هٰذَا صُعُودُنَا فِي التَّمْرِينِ.",
+              "transliteration": null,
+              "english": "This is our ascent in the exercise.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwProcessShared.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwProcessShared",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwProcessShared",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwProcessSingle",
+              "arabic": "هٰذَا صُعُودِي فِي التَّمْرِينِ.",
+              "transliteration": null,
+              "english": "This is my ascent in the exercise.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwProcessSingle.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwProcessSingle",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwProcessSingle",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwUseAny",
+              "arabic": "نَسْتَعْمِلُ مِثَالًا لَا يَطَابِقُ الْفِعْلَ.",
+              "transliteration": null,
+              "english": "We use an example that does not match the action.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwUseAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwUseAny",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwUseAny",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwUseLandmark",
+              "arabic": "نَسْتَعْمِلُ مِثَالًا يَطَابِقُ مَا فَعَلْنَاهُ.",
+              "transliteration": null,
+              "english": "We use an example matching what we did.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwUseLandmark.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwUseLandmark",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwUseLandmark",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "mountainOfWords-ground-mountainOfWordsroute",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "mountainOfWords-arch-single",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-checkpoint"
+        },
+        {
+          "id": "mountainOfWords-arch-shared",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-checkpoint"
+        },
+        {
+          "id": "mountainOfWords-water-single-route-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-water-single-route",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-checkpoint"
+        },
+        {
+          "id": "mountainOfWords-water-shared-route-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-water-shared-route",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-checkpoint"
+        },
+        {
+          "id": "mountainOfWords-route-reading-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-route-reading",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-reading"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "mountainOf:route:default:0",
+          "order": 0,
+          "phase": "route",
+          "variant": null,
+          "person": "mountainOfWordszayd",
+          "prompt": "maFirstHelp",
+          "answer": "mwUseLandmark",
+          "choices": [
+            "mwUseLandmark",
+            "mwUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:route:default:1",
+          "order": 1,
+          "phase": "route",
+          "variant": null,
+          "person": "mountainOfWordszayd",
+          "prompt": "mwPlaqueQuestion",
+          "answer": "mwOnSupport",
+          "choices": [
+            "mwOnSupport",
+            "mwOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:route:default:2",
+          "order": 2,
+          "phase": "route",
+          "variant": null,
+          "person": "mountainOfWordszayd",
+          "prompt": "mwRepeatRoute",
+          "answer": "mwUseLandmark",
+          "choices": [
+            "mwUseLandmark",
+            "mwUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:route:single-ascent:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "single-ascent",
+          "person": "mountainOfWordszayd",
+          "prompt": "maFirstHelp",
+          "answer": "mwUseLandmark",
+          "choices": [
+            "mwUseLandmark",
+            "mwUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:route:single-ascent:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "single-ascent",
+          "person": "mountainOfWordszayd",
+          "prompt": "mwPlaqueQuestion",
+          "answer": "mwOnSupport",
+          "choices": [
+            "mwOnSupport",
+            "mwOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:route:single-ascent:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "single-ascent",
+          "person": "mountainOfWordszayd",
+          "prompt": "mwRepeatRoute",
+          "answer": "mwUseLandmark",
+          "choices": [
+            "mwUseLandmark",
+            "mwUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:route:shared-ascent:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordszayd",
+          "prompt": "maFirstHelp",
+          "answer": "mwUseLandmark",
+          "choices": [
+            "mwUseLandmark",
+            "mwUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:route:shared-ascent:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordszayd",
+          "prompt": "mwPlaqueQuestion",
+          "answer": "mwOnSupport",
+          "choices": [
+            "mwOnSupport",
+            "mwOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:route:shared-ascent:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordszayd",
+          "prompt": "mwRepeatRoute",
+          "answer": "mwUseLandmark",
+          "choices": [
+            "mwUseLandmark",
+            "mwUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:water:default:0",
+          "order": 0,
+          "phase": "water",
+          "variant": null,
+          "person": "mountainOfWordsnada",
+          "prompt": "mwWaterQuestion",
+          "answer": "mwProcessSingle",
+          "choices": [
+            "mwProcessSingle",
+            "mwProcessShared"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:water:default:1",
+          "order": 1,
+          "phase": "water",
+          "variant": null,
+          "person": "mountainOfWordsnada",
+          "prompt": "mwWaterLandmarkQuestion",
+          "answer": "mwKeepWater",
+          "choices": [
+            "mwKeepWater",
+            "mwDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:water:default:2",
+          "order": 2,
+          "phase": "water",
+          "variant": null,
+          "person": "mountainOfWordsnada",
+          "prompt": "mwRepeatWater",
+          "answer": "mwProcessSingle",
+          "choices": [
+            "mwProcessSingle",
+            "mwProcessShared"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:water:single-ascent:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "single-ascent",
+          "person": "mountainOfWordsnada",
+          "prompt": "mwWaterQuestion",
+          "answer": "mwProcessSingle",
+          "choices": [
+            "mwProcessSingle",
+            "mwProcessShared"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:water:single-ascent:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "single-ascent",
+          "person": "mountainOfWordsnada",
+          "prompt": "mwWaterLandmarkQuestion",
+          "answer": "mwKeepWater",
+          "choices": [
+            "mwKeepWater",
+            "mwDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:water:single-ascent:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "single-ascent",
+          "person": "mountainOfWordsnada",
+          "prompt": "mwRepeatWater",
+          "answer": "mwProcessSingle",
+          "choices": [
+            "mwProcessSingle",
+            "mwProcessShared"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:water:shared-ascent:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordsnada",
+          "prompt": "mwWaterQuestion",
+          "answer": "mwProcessShared",
+          "choices": [
+            "mwProcessShared",
+            "mwProcessSingle"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:water:shared-ascent:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordsnada",
+          "prompt": "mwWaterLandmarkQuestion",
+          "answer": "mwKeepWater",
+          "choices": [
+            "mwKeepWater",
+            "mwDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:water:shared-ascent:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordsnada",
+          "prompt": "mwRepeatWater",
+          "answer": "mwProcessShared",
+          "choices": [
+            "mwProcessShared",
+            "mwProcessSingle"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.mountainOfWordsroute"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "mountainOfWordsshelter",
+      "name": "The person-description summit shelter",
+      "nameArabic": null,
+      "world": "mountain_of_words",
+      "district": "mountain_of_words:ascent-explanation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "mountainOfWords-shelter-court",
+          "to": "mountainOfWordscourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "mountainOfWords-shelter-route",
+          "to": "mountainOfWordsroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "mountainOfWordslayla",
+          "name": "Layla",
+          "role": "mountainOfWords-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "mwArrivedQuestion",
+              "arabic": "هَلْ تَطَابَقُ الْأَمْثِلَةُ مَعَ صُعُودِنَا؟",
+              "transliteration": null,
+              "english": "Do the examples match our ascent?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwArrivedQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwArrivedQuestion",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwArrivedQuestion",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwOutcome",
+              "arabic": "هَلْ بَقِيَتْ أَمْثِلَةُ الْمَعَانِي؟",
+              "transliteration": null,
+              "english": "Did the examples of the meanings remain?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwOutcome",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwOutcome",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwReportQuestion",
+              "arabic": "مَاذَا نَقُولُ عِنْدَ شَرْحِ الصُّعُودِ؟",
+              "transliteration": null,
+              "english": "What do we say when explaining the ascent?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReportQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReportQuestion",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReportQuestion",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.mountainOfWordsshelter"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "mwArrivedAny",
+              "arabic": "نَقُولُ إِنَّ جَمِيعَ الْكَلِمَاتِ لَهَا مَعْنًى وَاحِدٌ.",
+              "transliteration": null,
+              "english": "We say all words have one meaning.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwArrivedAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwArrivedAny",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwArrivedAny",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwArrivedYes",
+              "arabic": "نَعَمْ، وَالْمَعَانِي مُتَّصِلَةٌ وَلَيْسَتْ وَاحِدَةً.",
+              "transliteration": null,
+              "english": "Yes, and the meanings are related rather than identical.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwArrivedYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwArrivedYes",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwArrivedYes",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwDescriptionsKept",
+              "arabic": "نَعَمْ، بَقِيَتْ مَعَ لَوْحَاتِ الشَّرْحِ.",
+              "transliteration": null,
+              "english": "Yes, they remained beside the explanation panels.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwDescriptionsKept.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwDescriptionsKept",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwDescriptionsKept",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwDescriptionsLost",
+              "arabic": "لَا، نَسِينَا مَا شَرَحْنَاهُ.",
+              "transliteration": null,
+              "english": "No, we forgot what we explained.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwDescriptionsLost.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwDescriptionsLost",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwDescriptionsLost",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwReportGuess",
+              "arabic": "نُكَرِّرُ كَلِمَةً وَاحِدَةً بِلَا مِثَالٍ.",
+              "transliteration": null,
+              "english": "We repeat one word without an example.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReportGuess.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReportGuess",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReportGuess",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwReportRoute",
+              "arabic": "نَذْكُرُ الْفِعْلَ وَالْحَدَثَ وَالشَّخْصَ مَعَ أَمْثِلَتِهَا.",
+              "transliteration": null,
+              "english": "We mention the action, event and person with their examples.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReportRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReportRoute",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReportRoute",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "mountainOfWords-ground-mountainOfWordsshelter",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "mountainOfWords-summit-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "mountainOfWords-shelter-single-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-shelter-single",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-checkpoint"
+        },
+        {
+          "id": "mountainOfWords-shelter-shared-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-shelter-shared",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-checkpoint"
+        },
+        {
+          "id": "mountainOfWords-arrival-reading-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-arrival-reading",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-reading"
+        },
+        {
+          "id": "mountainOfWords-discovery-stand-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-discovery-stand",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-discovery"
+        },
+        {
+          "id": "mountainOfWords-rest-bench",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "mountainOf:outcome:default:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": null,
+          "person": "mountainOfWordslayla",
+          "prompt": "mwOutcome",
+          "answer": "mwDescriptionsKept",
+          "choices": [
+            "mwDescriptionsKept",
+            "mwDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:outcome:default:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": null,
+          "person": "mountainOfWordslayla",
+          "prompt": "mwArrivedQuestion",
+          "answer": "mwArrivedYes",
+          "choices": [
+            "mwArrivedYes",
+            "mwArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:outcome:default:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": null,
+          "person": "mountainOfWordslayla",
+          "prompt": "mwReportQuestion",
+          "answer": "mwReportRoute",
+          "choices": [
+            "mwReportRoute",
+            "mwReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:outcome:single-ascent:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "single-ascent",
+          "person": "mountainOfWordslayla",
+          "prompt": "mwOutcome",
+          "answer": "mwDescriptionsKept",
+          "choices": [
+            "mwDescriptionsKept",
+            "mwDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:outcome:single-ascent:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "single-ascent",
+          "person": "mountainOfWordslayla",
+          "prompt": "mwArrivedQuestion",
+          "answer": "mwArrivedYes",
+          "choices": [
+            "mwArrivedYes",
+            "mwArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:outcome:single-ascent:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "single-ascent",
+          "person": "mountainOfWordslayla",
+          "prompt": "mwReportQuestion",
+          "answer": "mwReportRoute",
+          "choices": [
+            "mwReportRoute",
+            "mwReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:outcome:shared-ascent:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordslayla",
+          "prompt": "mwOutcome",
+          "answer": "mwDescriptionsKept",
+          "choices": [
+            "mwDescriptionsKept",
+            "mwDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:outcome:shared-ascent:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordslayla",
+          "prompt": "mwArrivedQuestion",
+          "answer": "mwArrivedYes",
+          "choices": [
+            "mwArrivedYes",
+            "mwArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:outcome:shared-ascent:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordslayla",
+          "prompt": "mwReportQuestion",
+          "answer": "mwReportRoute",
+          "choices": [
+            "mwReportRoute",
+            "mwReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.mountainOfWordsshelter"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "mountainOfWordswater",
+      "name": "The related-form root gallery",
+      "nameArabic": null,
+      "world": "mountain_of_words",
+      "district": "mountain_of_words:ascent-explanation",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "mountainOfWords-gallery-out",
+          "to": "mountainOfWordscourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "mountainOfWordsrami",
+          "name": "Rami",
+          "role": "mountainOfWords-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "mwClarify",
+              "arabic": "مَا الَّذِي تَدُلُّ عَلَيْهِ كُلُّ كَلِمَةٍ؟",
+              "transliteration": null,
+              "english": "What does each word indicate?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwClarify",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwClarify",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwKeptQuestion",
+              "arabic": "هَلْ نُبْقِي الْمُلَاحَظَةَ الْأُولَى؟",
+              "transliteration": null,
+              "english": "Do we retain the first observation?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwKeptQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwKeptQuestion",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwKeptQuestion",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwRepeatQuestion",
+              "arabic": "هَلْ تَطْلُبُ إِعَادَةَ الْأَمْثِلَةِ؟",
+              "transliteration": null,
+              "english": "Do you ask for the examples again?",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwRepeatQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatQuestion",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatQuestion",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.mountainOfWordswater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "mwAskDetail",
+              "arabic": "أَسْأَلُ عَنِ الْفِعْلِ وَالصُّعُودِ وَالشَّخْصِ.",
+              "transliteration": null,
+              "english": "I ask about the action, the ascent and the person.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwAskDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwAskDetail",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwAskDetail",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwEraseClue",
+              "arabic": "لَا، نَمْحُوهَا بَعْدَ السُّؤَالِ.",
+              "transliteration": null,
+              "english": "No, we erase it after asking.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwEraseClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwEraseClue",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwEraseClue",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwGuessDetail",
+              "arabic": "أَقُولُ إِنَّ الْكَلِمَاتِ تَعْنِي الشَّيْءَ نَفْسَهُ دَائِمًا.",
+              "transliteration": null,
+              "english": "I say the words always mean the same thing.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwGuessDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwGuessDetail",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwGuessDetail",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwKeepClue",
+              "arabic": "نَعَمْ، نُبْقِيهَا مَعَ تَوْضِيحِ الْمَعَانِي.",
+              "transliteration": null,
+              "english": "Yes, we retain it beside the clarification of the meanings.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwKeepClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwKeepClue",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwKeepClue",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwRepeatNo",
+              "arabic": "لَا، أَقُولُ إِنَّ الْمَعَانِي وَاحِدَةٌ.",
+              "transliteration": null,
+              "english": "No, I say the meanings are one.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwRepeatNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatNo",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatNo",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            },
+            {
+              "id": "mwRepeatYes",
+              "arabic": "نَعَمْ، أَطْلُبُ إِعَادَتَهَا قَبْلَ الشَّرْحِ.",
+              "transliteration": null,
+              "english": "Yes, I ask for them again before explaining.",
+              "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwRepeatYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatYes",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwRepeatYes",
+                "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "mountainOfWords-watch-model",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-watch"
+        },
+        {
+          "id": "mountainOfWords-model-reading-support",
+          "description": "A related-form example has a supported native place.",
+          "words": [],
+          "activity": "mountainOfWords-support"
+        },
+        {
+          "id": "mountainOfWords-model-reading",
+          "description": null,
+          "words": [],
+          "activity": "mountainOfWords-reading"
+        },
+        {
+          "id": "mountainOfWords-gallery-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "mountainOf:clarify:default:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": null,
+          "person": "mountainOfWordsrami",
+          "prompt": "mwClarify",
+          "answer": "mwAskDetail",
+          "choices": [
+            "mwAskDetail",
+            "mwGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:clarify:default:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": null,
+          "person": "mountainOfWordsrami",
+          "prompt": "mwKeptQuestion",
+          "answer": "mwKeepClue",
+          "choices": [
+            "mwKeepClue",
+            "mwEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:clarify:default:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": null,
+          "person": "mountainOfWordsrami",
+          "prompt": "mwRepeatQuestion",
+          "answer": "mwRepeatYes",
+          "choices": [
+            "mwRepeatYes",
+            "mwRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:clarify:single-ascent:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "single-ascent",
+          "person": "mountainOfWordsrami",
+          "prompt": "mwClarify",
+          "answer": "mwAskDetail",
+          "choices": [
+            "mwAskDetail",
+            "mwGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:clarify:single-ascent:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "single-ascent",
+          "person": "mountainOfWordsrami",
+          "prompt": "mwKeptQuestion",
+          "answer": "mwKeepClue",
+          "choices": [
+            "mwKeepClue",
+            "mwEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:clarify:single-ascent:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "single-ascent",
+          "person": "mountainOfWordsrami",
+          "prompt": "mwRepeatQuestion",
+          "answer": "mwRepeatYes",
+          "choices": [
+            "mwRepeatYes",
+            "mwRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:clarify:shared-ascent:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordsrami",
+          "prompt": "mwClarify",
+          "answer": "mwAskDetail",
+          "choices": [
+            "mwAskDetail",
+            "mwGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:clarify:shared-ascent:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordsrami",
+          "prompt": "mwKeptQuestion",
+          "answer": "mwKeepClue",
+          "choices": [
+            "mwKeepClue",
+            "mwEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "mountainOf:clarify:shared-ascent:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "shared-ascent",
+          "person": "mountainOfWordsrami",
+          "prompt": "mwRepeatQuestion",
+          "answer": "mwRepeatYes",
+          "choices": [
+            "mwRepeatYes",
+            "mwRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/mountainOfWords.js#mountainOfWordsConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.mountainOfWordswater"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "mwEarlierClue",
+      "arabic": "هٰذِهِ الْكَلِمَاتُ مُتَشَابِهَةٌ.",
+      "transliteration": null,
+      "english": "These words look similar.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwEarlierClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwEarlierClue",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwEarlierClue"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwWatchSingle",
+      "arabic": "صَعِدْتُ، وَهٰذَا صُعُودٌ، وَأَنَا صَاعِدٌ.",
+      "transliteration": null,
+      "english": "I went up, this is an ascent, and I am ascending.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwWatchSingle.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwWatchSingle",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwWatchSingle"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwWatchShared",
+      "arabic": "صَعِدْنَا، وَهٰذَا صُعُودٌ، وَنَحْنُ صَاعِدُونَ.",
+      "transliteration": null,
+      "english": "We went up, this is an ascent, and we are ascending.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwWatchShared.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwWatchShared",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwWatchShared"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwPlanSingle",
+      "arabic": "أَصْعَدُ، ثُمَّ أَصِفُ الصُّعُودَ، ثُمَّ أَقُولُ إِنَّنِي صَاعِدٌ.",
+      "transliteration": null,
+      "english": "I ascend, then describe the ascent, then say that I am ascending.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwPlanSingle.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwPlanSingle",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwPlanSingle"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwPlanShared",
+      "arabic": "نَصْعَدُ، ثُمَّ نَصِفُ الصُّعُودَ، ثُمَّ نَقُولُ إِنَّنَا صَاعِدُونَ.",
+      "transliteration": null,
+      "english": "We ascend, then describe the ascent, then say that we are ascending.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwPlanShared.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwPlanShared",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwPlanShared"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwRouteQuestion",
+      "arabic": "كَيْفَ نَصِفُ الْفِعْلَ؟",
+      "transliteration": null,
+      "english": "How do we describe the action?",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwRouteQuestion.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwRouteQuestion",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwRouteQuestion"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwStepSingle",
+      "arabic": "صَعِدْتُ هٰذِهِ الدَّرَجَاتِ.",
+      "transliteration": null,
+      "english": "I went up these steps.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwStepSingle.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwStepSingle",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwStepSingle"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwStepShared",
+      "arabic": "صَعِدْنَا هٰذِهِ الدَّرَجَاتِ.",
+      "transliteration": null,
+      "english": "We went up these steps.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwStepShared.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwStepShared",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwStepShared"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwPersonSingle",
+      "arabic": "أَنَا صَاعِدٌ فِي هٰذَا التَّمْرِينِ.",
+      "transliteration": null,
+      "english": "I am ascending in this exercise.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwPersonSingle.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwPersonSingle",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwPersonSingle"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwPersonShared",
+      "arabic": "نَحْنُ صَاعِدُونَ فِي هٰذَا التَّمْرِينِ.",
+      "transliteration": null,
+      "english": "We are ascending in this exercise.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwPersonShared.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwPersonShared",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwPersonShared"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReadClue",
+      "arabic": "الْمُلَاحَظَةُ الْأُولَى بَاقِيَةٌ مَعَ الشَّرْحِ.",
+      "transliteration": null,
+      "english": "The first observation remains beside the explanation.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReadClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReadClue",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReadClue"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReadClueWrong",
+      "arabic": "الْمُلَاحَظَةُ الْأُولَى مَمْحُوَّةٌ.",
+      "transliteration": null,
+      "english": "The first observation is erased.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReadClueWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReadClueWrong",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReadClueWrong"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReadModel",
+      "arabic": "صَعِدَ وَصُعُودٌ وَصَاعِدٌ مِنْ هٰذِهِ الْأُسْرَةِ.",
+      "transliteration": null,
+      "english": "Went up, ascent and ascending belong to this family.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReadModel.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReadModel",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReadModel"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReadModelWrong",
+      "arabic": "كُلُّ كَلِمَةٍ عَرَبِيَّةٍ مِنْ هٰذِهِ الْأُسْرَةِ.",
+      "transliteration": null,
+      "english": "Every Arabic word belongs to this family.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReadModelWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReadModelWrong",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReadModelWrong"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReadRoute",
+      "arabic": "ثَلَاثُ لَوْحَاتٍ عَلَى حَوَامِلِهَا عِنْدَ الْأَمْثِلَةِ.",
+      "transliteration": null,
+      "english": "Three panels are on supports beside the examples.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReadRoute.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReadRoute",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReadRoute"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReadRouteWrong",
+      "arabic": "اللَّوْحَاتُ بَعِيدَةٌ عَنِ الْأَمْثِلَةِ.",
+      "transliteration": null,
+      "english": "The panels are away from the examples.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReadRouteWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReadRouteWrong",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReadRouteWrong"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReadArrival",
+      "arabic": "نَصِفُ الشَّخْصَ بِكَلِمَةِ صَاعِدٍ.",
+      "transliteration": null,
+      "english": "We describe the person with the word ascending.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReadArrival.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReadArrival",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReadArrival"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReadArrivalWrong",
+      "arabic": "كَلِمَةُ صَاعِدٍ تَعْنِي الْمَكَانَ فَقَطْ.",
+      "transliteration": null,
+      "english": "The word ascending means only the place.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReadArrivalWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReadArrivalWrong",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReadArrivalWrong"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReturnSafa",
+      "arabic": "نَشْرَحُ الصُّعُودَ بِأَمْثِلَةٍ مُتَّصِلَةٍ.",
+      "transliteration": null,
+      "english": "We explain the ascent with related examples.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReturnSafa.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReturnSafa",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReturnSafa"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReturnZayd",
+      "arabic": "بَقِيَ مِثَالُ الْفِعْلِ عِنْدَ الدَّرَجَاتِ.",
+      "transliteration": null,
+      "english": "The action example remains beside the steps.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReturnZayd.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReturnZayd",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReturnZayd"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReturnNada",
+      "arabic": "الصُّعُودُ يَدُلُّ عَلَى الْحَدَثِ فِي هٰذَا الْمِثَالِ.",
+      "transliteration": null,
+      "english": "Ascent indicates the event in this example.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReturnNada.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReturnNada",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReturnNada"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReturnHuda",
+      "arabic": "ثَلَاثُ لَوْحَاتٍ مَوْجُودَةٌ، وَلَمْ نَزِدْ عَلَيْهَا.",
+      "transliteration": null,
+      "english": "Three panels are present, and we did not add more.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReturnHuda.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReturnHuda",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReturnHuda"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReturnRami",
+      "arabic": "الْجَذْرُ مُشْتَرَكٌ، وَالْمَعَانِي نَشْرَحُهَا فِي السِّيَاقِ.",
+      "transliteration": null,
+      "english": "The root is shared, and we explain the meanings in context.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReturnRami.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReturnRami",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReturnRami"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwReturnLayla",
+      "arabic": "يُمْكِنُ وَصْفُ الشَّخْصِ الَّذِي يَصْعَدُ.",
+      "transliteration": null,
+      "english": "We can describe the person who ascends.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwReturnLayla.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwReturnLayla",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwReturnLayla"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwDiscovery",
+      "arabic": "أَجِدُ سُؤَالًا عَنْ أُسْرَةِ كَلِمَاتٍ أُخْرَى.",
+      "transliteration": null,
+      "english": "I find a question about another word family.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwDiscovery",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwDiscovery"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwDiscoveryWrong",
+      "arabic": "لَا نَحْتَاجُ إِلَى أَمْثِلَةٍ لِأَيِّ كَلِمَةٍ.",
+      "transliteration": null,
+      "english": "We never need examples for any word.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwDiscoveryWrong",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwDiscoveryWrong"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwFocusPartner",
+      "arabic": "سَأَسْأَلُ رَفِيقِي عَنْ مِثَالٍ مِنْ أُسْرَةٍ أُخْرَى.",
+      "transliteration": null,
+      "english": "I will ask my companion for an example from another family.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwFocusPartner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwFocusPartner",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwFocusPartner"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwFocusOrder",
+      "arabic": "سَأُقَارِنُ مِثَالَ الْفِعْلِ بِوَصْفِ الشَّخْصِ.",
+      "transliteration": null,
+      "english": "I will compare the action example with the person description.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwFocusOrder.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwFocusOrder",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwFocusOrder"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "mwRest",
+      "arabic": "أَسْتَرِيحُ قَلِيلًا فِي مَلْجَإِ الْقِمَّةِ.",
+      "transliteration": null,
+      "english": "I rest briefly in the summit shelter.",
+      "audio": "public/assets/opening/post-story-audio/mountainOfWords/mwRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.mwRest",
+        "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.mwRest"
+      ],
+      "world": "mountain_of_words",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

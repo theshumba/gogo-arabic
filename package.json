@@ -32,7 +32,9 @@
     "format:check": "prettier --check \"src/**/*.{js,jsx,json,css}\" \"server/**/*.{js,json}\"",
     "build:courtyard:assets": "python3 scripts/build-living-courtyard.py",
     "courtyard": "python3 scripts/build-living-courtyard.py && vite --port 3141 --strictPort --host 127.0.0.1",
-    "build:opening:assets": "node scripts/build-opening.mjs --generate-assets && python3 scripts/build-opening-assets.py"
+    "build:opening:assets": "node scripts/build-opening.mjs --generate-assets && python3 scripts/build-opening-assets.py",
+    "content:build": "node scripts/build-content.mjs",
+    "content:check": "node scripts/check-content.mjs"
   },
   "dependencies": {
     "@posthog/react": "^1.9.1",

@@ -1,0 +1,2124 @@
+{
+  "schemaVersion": 1,
+  "id": "cairo",
+  "name": "Cairo",
+  "order": 12,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "cairocatalogue",
+      "name": "The two-request catalogue room",
+      "nameArabic": null,
+      "world": "cairo",
+      "district": "cairo:record-search",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cairo-catalogue-out",
+          "to": "cairocourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "cairohaytham",
+          "name": "Haytham",
+          "role": "cairo-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciCatalogue",
+              "arabic": "هَلِ الْوَصْفُ وَحْدَهُ كَافٍ؟",
+              "transliteration": null,
+              "english": "Is the description alone enough?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciCatalogue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciCatalogue",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciCatalogue",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciCheckRequests",
+              "arabic": "هَلْ نَقْرَأُ الطَّلَبَيْنِ؟",
+              "transliteration": null,
+              "english": "Do we read both requests?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciCheckRequests.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciCheckRequests",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciCheckRequests",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciFollowQuestion",
+              "arabic": "مَاذَا نَسْأَلُ بَعْدَ ذَلِكَ؟",
+              "transliteration": null,
+              "english": "What do we ask next?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciFollowQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciFollowQuestion",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciFollowQuestion",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cairocatalogue"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciDescriptionEnough",
+              "arabic": "نَعَمْ، لَا نَحْتَاجُ إِلَى تَفَاصِيلَ أُخْرَى.",
+              "transliteration": null,
+              "english": "Yes, we need no other details.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciDescriptionEnough.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciDescriptionEnough",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciDescriptionEnough",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciNeedBoth",
+              "arabic": "لَا، نَحْتَاجُ إِلَى الِاسْمِ وَالتَّارِيخِ.",
+              "transliteration": null,
+              "english": "No, we need the name and date.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciNeedBoth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciNeedBoth",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciNeedBoth",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciNoQuestions",
+              "arabic": "لَا نَسْأَلُ عَنْ شَيْءٍ آخَرَ.",
+              "transliteration": null,
+              "english": "We ask about nothing else.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciNoQuestions.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciNoQuestions",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciNoQuestions",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciPersonFirst",
+              "arabic": "نَسْأَلُ عَنِ الشَّخْصِ، ثُمَّ عَنِ الْيَوْمِ.",
+              "transliteration": null,
+              "english": "We ask about the person, then the day.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciPersonFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciPersonFirst",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciPersonFirst",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciReadBoth",
+              "arabic": "نَعَمْ، نَقْرَأُ كُلَّ طَلَبٍ عَلَى حِدَةٍ.",
+              "transliteration": null,
+              "english": "Yes, we read each request separately.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciReadBoth.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciReadBoth",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadBoth",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciReadOne",
+              "arabic": "نَقْرَأُ طَلَبًا وَاحِدًا فَقَطْ.",
+              "transliteration": null,
+              "english": "We read only one request.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciReadOne.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciReadOne",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadOne",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cairo-request-a-support",
+          "description": "Both original requests and every matching copy stay on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-request-a",
+          "description": null,
+          "words": [],
+          "activity": "cairo-inspect"
+        },
+        {
+          "id": "cairo-request-b-support",
+          "description": "Both original requests and every matching copy stay on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-request-b",
+          "description": null,
+          "words": [],
+          "activity": "cairo-inspect"
+        },
+        {
+          "id": "cairo-selection-stand-support",
+          "description": "Both original requests and every matching copy stay on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-selection-stand",
+          "description": null,
+          "words": [],
+          "activity": "cairo-select"
+        },
+        {
+          "id": "cairo-requests-reading-support",
+          "description": "Both original requests and every matching copy stay on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-requests-reading",
+          "description": null,
+          "words": [],
+          "activity": "cairo-reading"
+        },
+        {
+          "id": "cairo-record-rack",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-catalogue-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cairo:catalogue:changed-person:0",
+          "order": 0,
+          "phase": "catalogue",
+          "variant": "changed-person",
+          "person": "cairohaytham",
+          "prompt": "ciCatalogue",
+          "answer": "ciNeedBoth",
+          "choices": [
+            "ciNeedBoth",
+            "ciDescriptionEnough"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#catalogue",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:catalogue:changed-person:1",
+          "order": 1,
+          "phase": "catalogue",
+          "variant": "changed-person",
+          "person": "cairohaytham",
+          "prompt": "ciFollowQuestion",
+          "answer": "ciPersonFirst",
+          "choices": [
+            "ciPersonFirst",
+            "ciNoQuestions"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#catalogue",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:catalogue:changed-person:2",
+          "order": 2,
+          "phase": "catalogue",
+          "variant": "changed-person",
+          "person": "cairohaytham",
+          "prompt": "ciCheckRequests",
+          "answer": "ciReadBoth",
+          "choices": [
+            "ciReadBoth",
+            "ciReadOne"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#catalogue",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:catalogue:changed-date:0",
+          "order": 0,
+          "phase": "catalogue",
+          "variant": "changed-date",
+          "person": "cairohaytham",
+          "prompt": "ciCatalogue",
+          "answer": "ciNeedBoth",
+          "choices": [
+            "ciNeedBoth",
+            "ciDescriptionEnough"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#catalogue",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:catalogue:changed-date:1",
+          "order": 1,
+          "phase": "catalogue",
+          "variant": "changed-date",
+          "person": "cairohaytham",
+          "prompt": "ciFollowQuestion",
+          "answer": "ciPersonFirst",
+          "choices": [
+            "ciPersonFirst",
+            "ciNoQuestions"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#catalogue",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:catalogue:changed-date:2",
+          "order": 2,
+          "phase": "catalogue",
+          "variant": "changed-date",
+          "person": "cairohaytham",
+          "prompt": "ciCheckRequests",
+          "answer": "ciReadBoth",
+          "choices": [
+            "ciReadBoth",
+            "ciReadOne"
+          ],
+          "after": "inspect",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#catalogue",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cairocatalogue"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "cairocopy",
+      "name": "The matching-copy workshop",
+      "nameArabic": null,
+      "world": "cairo",
+      "district": "cairo:record-search",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cairo-copy-out",
+          "to": "cairocourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "cairomaha",
+          "name": "Maha",
+          "role": "cairo-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciCopy",
+              "arabic": "أَيَّ سِجِلٍّ تُطَابِقُ هَذِهِ النُّسْخَةُ؟",
+              "transliteration": null,
+              "english": "Which record does this copy match?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciCopy.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciCopy",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciCopy",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciCopyNext",
+              "arabic": "مَاذَا نَفْعَلُ قَبْلَ التَّقْرِيرِ؟",
+              "transliteration": null,
+              "english": "What do we do before reporting?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciCopyNext.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciCopyNext",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciCopyNext",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciCopySource",
+              "arabic": "هَلْ نُبْقِي السِّجِلَّ مَعَ النُّسْخَةِ؟",
+              "transliteration": null,
+              "english": "Do we keep the record beside the copy?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciCopySource.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciCopySource",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciCopySource",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cairocopy"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciCopyBothFields",
+              "arabic": "تُطَابِقُ الِاسْمَ وَالْيَوْمَ الْمَطْلُوبَيْنِ.",
+              "transliteration": null,
+              "english": "It matches the requested name and day.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciCopyBothFields.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciCopyBothFields",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciCopyBothFields",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciCopyOnlyName",
+              "arabic": "تُطَابِقُ الِاسْمَ فَقَطْ.",
+              "transliteration": null,
+              "english": "It matches only the name.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciCopyOnlyName.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciCopyOnlyName",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciCopyOnlyName",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciHideSource",
+              "arabic": "لَا، نُخْفِي السِّجِلَّ قَبْلَ الْفَحْصِ.",
+              "transliteration": null,
+              "english": "No, we hide the record before checking.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciHideSource.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciHideSource",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciHideSource",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciKeepSource",
+              "arabic": "نَعَمْ، لِنَفْحَصَ الْمُطَابَقَةَ.",
+              "transliteration": null,
+              "english": "Yes, to check the match.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciKeepSource.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciKeepSource",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciKeepSource",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciReportFirst",
+              "arabic": "نُقَدِّمُ التَّقْرِيرَ بِغَيْرِ فَحْصٍ.",
+              "transliteration": null,
+              "english": "We give the report without checking.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciReportFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciReportFirst",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReportFirst",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciVerifyFirst",
+              "arabic": "نَفْحَصُ النُّسْخَةَ مَعَ السِّجِلِّ.",
+              "transliteration": null,
+              "english": "We check the copy against the record.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciVerifyFirst.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciVerifyFirst",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciVerifyFirst",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cairo-copy-reading-support",
+          "description": "Both original requests and every matching copy stay on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-copy-reading",
+          "description": null,
+          "words": [],
+          "activity": "cairo-verify"
+        },
+        {
+          "id": "cairo-copy-rack",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-copy-source-board",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-copy-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cairo:copy:changed-person:0",
+          "order": 0,
+          "phase": "copy",
+          "variant": "changed-person",
+          "person": "cairomaha",
+          "prompt": "ciCopy",
+          "answer": "ciCopyBothFields",
+          "choices": [
+            "ciCopyBothFields",
+            "ciCopyOnlyName"
+          ],
+          "after": "verify",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#copy",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:copy:changed-person:1",
+          "order": 1,
+          "phase": "copy",
+          "variant": "changed-person",
+          "person": "cairomaha",
+          "prompt": "ciCopySource",
+          "answer": "ciKeepSource",
+          "choices": [
+            "ciKeepSource",
+            "ciHideSource"
+          ],
+          "after": "verify",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#copy",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:copy:changed-person:2",
+          "order": 2,
+          "phase": "copy",
+          "variant": "changed-person",
+          "person": "cairomaha",
+          "prompt": "ciCopyNext",
+          "answer": "ciVerifyFirst",
+          "choices": [
+            "ciVerifyFirst",
+            "ciReportFirst"
+          ],
+          "after": "verify",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#copy",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:copy:changed-date:0",
+          "order": 0,
+          "phase": "copy",
+          "variant": "changed-date",
+          "person": "cairomaha",
+          "prompt": "ciCopy",
+          "answer": "ciCopyBothFields",
+          "choices": [
+            "ciCopyBothFields",
+            "ciCopyOnlyName"
+          ],
+          "after": "verify",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#copy",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:copy:changed-date:1",
+          "order": 1,
+          "phase": "copy",
+          "variant": "changed-date",
+          "person": "cairomaha",
+          "prompt": "ciCopySource",
+          "answer": "ciKeepSource",
+          "choices": [
+            "ciKeepSource",
+            "ciHideSource"
+          ],
+          "after": "verify",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#copy",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:copy:changed-date:2",
+          "order": 2,
+          "phase": "copy",
+          "variant": "changed-date",
+          "person": "cairomaha",
+          "prompt": "ciCopyNext",
+          "answer": "ciVerifyFirst",
+          "choices": [
+            "ciVerifyFirst",
+            "ciReportFirst"
+          ],
+          "after": "verify",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#copy",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cairocopy"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "cairocourt",
+      "name": "The record court",
+      "nameArabic": null,
+      "world": "cairo",
+      "district": "cairo:record-search",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cairo-catalogue-front:door:14",
+          "to": "cairocatalogue",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "cairo-copy-front:door:30",
+          "to": "cairocopy",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "cairo-reading-front:door:14",
+          "to": "cairoreading",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "cairo-river-path",
+          "to": "cairoriver",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "cairolina",
+          "name": "Lina",
+          "role": "cairo-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciRepeatNeed",
+              "arabic": "أَعِدْ مَا نَسْأَلُ عَنْهُ.",
+              "transliteration": null,
+              "english": "Repeat what we ask about.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciRepeatNeed.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciRepeatNeed",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciRepeatNeed",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciRequest",
+              "arabic": "أَيَّ سِجِلٍّ نَطْلُبُ؟",
+              "transliteration": null,
+              "english": "Which record do we request?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciRequest.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciRequest",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciRequest",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciTwoRequests",
+              "arabic": "هَلْ نُبْقِي الطَّلَبَيْنِ؟",
+              "transliteration": null,
+              "english": "Do we keep both requests?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciTwoRequests.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciTwoRequests",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciTwoRequests",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cairocourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciAskDetails",
+              "arabic": "نَسْأَلُ عَنِ الِاسْمِ وَالتَّارِيخِ.",
+              "transliteration": null,
+              "english": "We ask about the name and the date.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciAskDetails.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciAskDetails",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciAskDetails",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciDiscard",
+              "arabic": "لَا، نُزِيلُ الطَّلَبَ الْأَوَّلَ.",
+              "transliteration": null,
+              "english": "No, we remove the first request.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciDiscard.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciDiscard",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciDiscard",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciGuess",
+              "arabic": "نَخْتَارُ أَوَّلَ سِجِلٍّ فَقَطْ.",
+              "transliteration": null,
+              "english": "We choose only the first record.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciGuess.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciGuess",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciGuess",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciKeepRequests",
+              "arabic": "نَعَمْ، نُبْقِيهِمَا لِلْمُقَارَنَةِ.",
+              "transliteration": null,
+              "english": "Yes, we keep both for comparison.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciKeepRequests.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciKeepRequests",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciKeepRequests",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cairo-catalogue-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-copy-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-reading-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cairo:request:changed-person:0",
+          "order": 0,
+          "phase": "request",
+          "variant": "changed-person",
+          "person": "cairolina",
+          "prompt": "ciRequest",
+          "answer": "ciAskDetails",
+          "choices": [
+            "ciAskDetails",
+            "ciGuess"
+          ],
+          "after": "catalogue",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:request:changed-person:1",
+          "order": 1,
+          "phase": "request",
+          "variant": "changed-person",
+          "person": "cairolina",
+          "prompt": "ciTwoRequests",
+          "answer": "ciKeepRequests",
+          "choices": [
+            "ciKeepRequests",
+            "ciDiscard"
+          ],
+          "after": "catalogue",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:request:changed-person:2",
+          "order": 2,
+          "phase": "request",
+          "variant": "changed-person",
+          "person": "cairolina",
+          "prompt": "ciRepeatNeed",
+          "answer": "ciAskDetails",
+          "choices": [
+            "ciAskDetails",
+            "ciGuess"
+          ],
+          "after": "catalogue",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:request:changed-date:0",
+          "order": 0,
+          "phase": "request",
+          "variant": "changed-date",
+          "person": "cairolina",
+          "prompt": "ciRequest",
+          "answer": "ciAskDetails",
+          "choices": [
+            "ciAskDetails",
+            "ciGuess"
+          ],
+          "after": "catalogue",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:request:changed-date:1",
+          "order": 1,
+          "phase": "request",
+          "variant": "changed-date",
+          "person": "cairolina",
+          "prompt": "ciTwoRequests",
+          "answer": "ciKeepRequests",
+          "choices": [
+            "ciKeepRequests",
+            "ciDiscard"
+          ],
+          "after": "catalogue",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:request:changed-date:2",
+          "order": 2,
+          "phase": "request",
+          "variant": "changed-date",
+          "person": "cairolina",
+          "prompt": "ciRepeatNeed",
+          "answer": "ciAskDetails",
+          "choices": [
+            "ciAskDetails",
+            "ciGuess"
+          ],
+          "after": "catalogue",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#request",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cairocourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "cairoreading",
+      "name": "The date reading room",
+      "nameArabic": null,
+      "world": "cairo",
+      "district": "cairo:record-search",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cairo-reading-out",
+          "to": "cairocourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "caironadia",
+          "name": "Nadia",
+          "role": "cairo-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciDate",
+              "arabic": "هَلِ الطَّلَبُ لِلْيَوْمِ الثَّانِي أَمِ الثَّالِثِ؟",
+              "transliteration": null,
+              "english": "Is the request for the second or third day?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciDate.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciDate",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciDate",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciDateQuestion",
+              "arabic": "هَلْ نُبْقِي التَّارِيخَ الْأَوَّلَ؟",
+              "transliteration": null,
+              "english": "Do we keep the earlier date?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciDateQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciDateQuestion",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciDateQuestion",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciRepeatDate",
+              "arabic": "أَعِدِ الْيَوْمَ الْمَطْلُوبَ.",
+              "transliteration": null,
+              "english": "Repeat the requested day.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciRepeatDate.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciRepeatDate",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciRepeatDate",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cairoreading"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciEraseDate",
+              "arabic": "لَا، نَمْحُوهُ بَعْدَ السُّؤَالِ.",
+              "transliteration": null,
+              "english": "No, we erase it after the question.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciEraseDate.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciEraseDate",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciEraseDate",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciKeepDate",
+              "arabic": "نَعَمْ، نُبْقِيهِ مَعَ التَّوْضِيحِ.",
+              "transliteration": null,
+              "english": "Yes, we keep it with the clarification.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciKeepDate.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciKeepDate",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciKeepDate",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciSecondDay",
+              "arabic": "الطَّلَبُ لِلْيَوْمِ الثَّانِي.",
+              "transliteration": null,
+              "english": "The request is for the second day.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciSecondDay.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciSecondDay",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciSecondDay",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciThirdDay",
+              "arabic": "الطَّلَبُ لِلْيَوْمِ الثَّالِثِ.",
+              "transliteration": null,
+              "english": "The request is for the third day.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciThirdDay.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciThirdDay",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciThirdDay",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cairo-date-reading-support",
+          "description": "Both original requests and every matching copy stay on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-date-reading",
+          "description": null,
+          "words": [],
+          "activity": "cairo-reading"
+        },
+        {
+          "id": "cairo-question-stand-support",
+          "description": "Both original requests and every matching copy stay on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-question-stand",
+          "description": null,
+          "words": [],
+          "activity": "cairo-discovery"
+        },
+        {
+          "id": "cairo-date-board",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-reading-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cairo:date:changed-person:0",
+          "order": 0,
+          "phase": "date",
+          "variant": "changed-person",
+          "person": "caironadia",
+          "prompt": "ciDate",
+          "answer": "ciThirdDay",
+          "choices": [
+            "ciThirdDay",
+            "ciSecondDay"
+          ],
+          "after": "select",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#date",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:date:changed-person:1",
+          "order": 1,
+          "phase": "date",
+          "variant": "changed-person",
+          "person": "caironadia",
+          "prompt": "ciDateQuestion",
+          "answer": "ciKeepDate",
+          "choices": [
+            "ciKeepDate",
+            "ciEraseDate"
+          ],
+          "after": "select",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#date",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:date:changed-person:2",
+          "order": 2,
+          "phase": "date",
+          "variant": "changed-person",
+          "person": "caironadia",
+          "prompt": "ciRepeatDate",
+          "answer": "ciThirdDay",
+          "choices": [
+            "ciThirdDay",
+            "ciSecondDay"
+          ],
+          "after": "select",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#date",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:date:changed-date:0",
+          "order": 0,
+          "phase": "date",
+          "variant": "changed-date",
+          "person": "caironadia",
+          "prompt": "ciDate",
+          "answer": "ciThirdDay",
+          "choices": [
+            "ciThirdDay",
+            "ciSecondDay"
+          ],
+          "after": "select",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#date",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:date:changed-date:1",
+          "order": 1,
+          "phase": "date",
+          "variant": "changed-date",
+          "person": "caironadia",
+          "prompt": "ciDateQuestion",
+          "answer": "ciKeepDate",
+          "choices": [
+            "ciKeepDate",
+            "ciEraseDate"
+          ],
+          "after": "select",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#date",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:date:changed-date:2",
+          "order": 2,
+          "phase": "date",
+          "variant": "changed-date",
+          "person": "caironadia",
+          "prompt": "ciRepeatDate",
+          "answer": "ciThirdDay",
+          "choices": [
+            "ciThirdDay",
+            "ciSecondDay"
+          ],
+          "after": "select",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#date",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cairoreading"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "cairoriver",
+      "name": "The river question stop",
+      "nameArabic": null,
+      "world": "cairo",
+      "district": "cairo:record-search",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "cairo-court-path",
+          "to": "cairocourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "cairoyusuf",
+          "name": "Yusuf",
+          "role": "cairo-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciPerson",
+              "arabic": "هَلِ الِاسْمُ سَلِيمٌ أَمْ سَلِيمَةُ؟",
+              "transliteration": null,
+              "english": "Is the name Salim or Salima?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciPerson.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciPerson",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciPerson",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciPersonQuestion",
+              "arabic": "لِمَاذَا نَسْأَلُ عَنِ الِاسْمِ؟",
+              "transliteration": null,
+              "english": "Why do we ask about the name?",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciPersonQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciPersonQuestion",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciPersonQuestion",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciRepeatPerson",
+              "arabic": "أَعِدِ الِاسْمَ بَعْدَ التَّوْضِيحِ.",
+              "transliteration": null,
+              "english": "Repeat the name after clarification.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciRepeatPerson.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciRepeatPerson",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciRepeatPerson",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.cairoriver"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "cairohuda",
+          "name": "Huda",
+          "role": "cairo-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.cairoriver"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "ciNameDistinguishes",
+              "arabic": "لِأَنَّ الْوَصْفَ لَا يُحَدِّدُ الشَّخْصَ.",
+              "transliteration": null,
+              "english": "Because the description does not identify the person.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciNameDistinguishes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciNameDistinguishes",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciNameDistinguishes",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciNameUnneeded",
+              "arabic": "لِأَنَّ الِاسْمَ غَيْرُ مُهِمٍّ.",
+              "transliteration": null,
+              "english": "Because the name is unimportant.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciNameUnneeded.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciNameUnneeded",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciNameUnneeded",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciSalim",
+              "arabic": "الِاسْمُ سَلِيمٌ، لَيْسَ سَلِيمَةَ.",
+              "transliteration": null,
+              "english": "The name is Salim, not Salima.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciSalim.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciSalim",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciSalim",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            },
+            {
+              "id": "ciSalima",
+              "arabic": "الِاسْمُ سَلِيمَةُ، لَيْسَ سَلِيمًا.",
+              "transliteration": null,
+              "english": "The name is Salima, not Salim.",
+              "audio": "public/assets/opening/post-story-audio/cairo/ciSalima.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/cairo.js#CAIRO_LINES.ciSalima",
+                "src/data/oasis/cairoLines.js#CAIRO_LINES.ciSalima",
+                "src/data/oasis/cairo.js#cairoConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "cairo-river-edge",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-name-reading-support",
+          "description": "Both original requests and every matching copy stay on raised supports.",
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "cairo-name-reading",
+          "description": null,
+          "words": [],
+          "activity": "cairo-reading"
+        },
+        {
+          "id": "cairo-rest-bench",
+          "description": null,
+          "words": [],
+          "activity": "cairo-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "cairo:person:changed-person:0",
+          "order": 0,
+          "phase": "person",
+          "variant": "changed-person",
+          "person": "cairoyusuf",
+          "prompt": "ciPerson",
+          "answer": "ciSalima",
+          "choices": [
+            "ciSalima",
+            "ciSalim"
+          ],
+          "after": "date",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#person",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:person:changed-person:1",
+          "order": 1,
+          "phase": "person",
+          "variant": "changed-person",
+          "person": "cairoyusuf",
+          "prompt": "ciPersonQuestion",
+          "answer": "ciNameDistinguishes",
+          "choices": [
+            "ciNameDistinguishes",
+            "ciNameUnneeded"
+          ],
+          "after": "date",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#person",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:person:changed-person:2",
+          "order": 2,
+          "phase": "person",
+          "variant": "changed-person",
+          "person": "cairoyusuf",
+          "prompt": "ciRepeatPerson",
+          "answer": "ciSalima",
+          "choices": [
+            "ciSalima",
+            "ciSalim"
+          ],
+          "after": "date",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#person",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:person:changed-date:0",
+          "order": 0,
+          "phase": "person",
+          "variant": "changed-date",
+          "person": "cairoyusuf",
+          "prompt": "ciPerson",
+          "answer": "ciSalima",
+          "choices": [
+            "ciSalima",
+            "ciSalim"
+          ],
+          "after": "date",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#person",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:person:changed-date:1",
+          "order": 1,
+          "phase": "person",
+          "variant": "changed-date",
+          "person": "cairoyusuf",
+          "prompt": "ciPersonQuestion",
+          "answer": "ciNameDistinguishes",
+          "choices": [
+            "ciNameDistinguishes",
+            "ciNameUnneeded"
+          ],
+          "after": "date",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#person",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "cairo:person:changed-date:2",
+          "order": 2,
+          "phase": "person",
+          "variant": "changed-date",
+          "person": "cairoyusuf",
+          "prompt": "ciRepeatPerson",
+          "answer": "ciSalima",
+          "choices": [
+            "ciSalima",
+            "ciSalim"
+          ],
+          "after": "date",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/cairo.js#cairoConversation",
+          "stateSource": "src/data/oasis/cairoDemo.js#person",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.cairoriver"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "ciRecordSalim3",
+      "arabic": "هَذَا سِجِلُّ سَلِيمٍ لِلْيَوْمِ الثَّالِثِ.",
+      "transliteration": null,
+      "english": "This is Salim’s record for the third day.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciRecordSalim3.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciRecordSalim3",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciRecordSalim3"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciRecordSalima2",
+      "arabic": "هَذَا سِجِلُّ سَلِيمَةَ لِلْيَوْمِ الثَّانِي.",
+      "transliteration": null,
+      "english": "This is Salima’s record for the second day.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciRecordSalima2.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciRecordSalima2",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciRecordSalima2"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciRecordSalima3",
+      "arabic": "هَذَا سِجِلُّ سَلِيمَةَ لِلْيَوْمِ الثَّالِثِ.",
+      "transliteration": null,
+      "english": "This is Salima’s record for the third day.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciRecordSalima3.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciRecordSalima3",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciRecordSalima3"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciCopyMatched",
+      "arabic": "النُّسْخَةُ لِسَلِيمَةَ فِي الْيَوْمِ الثَّالِثِ.",
+      "transliteration": null,
+      "english": "The copy is for Salima on the third day.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciCopyMatched.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciCopyMatched",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciCopyMatched"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciCopyWrong",
+      "arabic": "النُّسْخَةُ لِسَلِيمَةَ فِي الْيَوْمِ الثَّانِي.",
+      "transliteration": null,
+      "english": "The copy is for Salima on the second day.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciCopyWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciCopyWrong",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciCopyWrong"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReadRequests",
+      "arabic": "الطَّلَبَانِ بَاقِيَانِ بَعْدَ التَّوْضِيحِ.",
+      "transliteration": null,
+      "english": "Both requests remain after clarification.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReadRequests.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReadRequests",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadRequests"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReadRequestsWrong",
+      "arabic": "بَقِيَ طَلَبٌ وَاحِدٌ فَقَطْ.",
+      "transliteration": null,
+      "english": "Only one request remains.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReadRequestsWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReadRequestsWrong",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadRequestsWrong"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReadName",
+      "arabic": "الِاسْمُ الْمَطْلُوبُ سَلِيمَةُ.",
+      "transliteration": null,
+      "english": "The requested name is Salima.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReadName.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReadName",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadName"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReadNameWrong",
+      "arabic": "الِاسْمُ الْمَطْلُوبُ سَلِيمٌ.",
+      "transliteration": null,
+      "english": "The requested name is Salim.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReadNameWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReadNameWrong",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadNameWrong"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReadDate",
+      "arabic": "الْيَوْمُ الْمَطْلُوبُ هُوَ الثَّالِثُ.",
+      "transliteration": null,
+      "english": "The requested day is the third.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReadDate.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReadDate",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadDate"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReadDateWrong",
+      "arabic": "الْيَوْمُ الْمَطْلُوبُ هُوَ الثَّانِي.",
+      "transliteration": null,
+      "english": "The requested day is the second.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReadDateWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReadDateWrong",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadDateWrong"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReadCopy",
+      "arabic": "النُّسْخَةُ الْمَفْحُوصَةُ مَعَ السِّجِلِّ الْمُطَابِقِ.",
+      "transliteration": null,
+      "english": "The checked copy is beside the matching record.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReadCopy.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReadCopy",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadCopy"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReadCopyWrong",
+      "arabic": "النُّسْخَةُ بِغَيْرِ سِجِلٍّ لِلْمُقَارَنَةِ.",
+      "transliteration": null,
+      "english": "The copy has no record for comparison.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReadCopyWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReadCopyWrong",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReadCopyWrong"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReturnClient",
+      "arabic": "وَجَدْنَا السِّجِلَّ بِسُؤَالَيْنِ دَقِيقَيْنِ.",
+      "transliteration": null,
+      "english": "We found the record through two precise questions.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReturnClient.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReturnClient",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReturnClient"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReturnCatalogue",
+      "arabic": "الْوَصْفُ بِدَايَةٌ، وَلَيْسَ الْجَوَابَ كُلَّهُ.",
+      "transliteration": null,
+      "english": "The description is a start, not the whole answer.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReturnCatalogue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReturnCatalogue",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReturnCatalogue"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReturnCopy",
+      "arabic": "النُّسْخَةُ تُطَابِقُ الِاسْمَ وَالْيَوْمَ مَعًا.",
+      "transliteration": null,
+      "english": "The copy matches both name and day.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReturnCopy.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReturnCopy",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReturnCopy"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReturnPerson",
+      "arabic": "فَرَّقْنَا بَيْنَ سَلِيمٍ وَسَلِيمَةَ بِالسُّؤَالِ.",
+      "transliteration": null,
+      "english": "We distinguished Salim from Salima by asking.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReturnPerson.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReturnPerson",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReturnPerson"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReturnDate",
+      "arabic": "حَفِظْنَا الْيَوْمَ الْمَطْلُوبَ مَعَ الطَّلَبَيْنِ.",
+      "transliteration": null,
+      "english": "We kept the requested day with both requests.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReturnDate.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReturnDate",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReturnDate"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciReturnHost",
+      "arabic": "يُمْكِنُكَ الِاسْتِرَاحَةُ، ثُمَّ تَرْتِيبُ سُؤَالِكَ.",
+      "transliteration": null,
+      "english": "You can rest, then organise your question.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciReturnHost.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciReturnHost",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciReturnHost"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciDiscovery",
+      "arabic": "فِي الْوَصْفِ تَفْصِيلٌ لِسُؤَالٍ آخَرَ.",
+      "transliteration": null,
+      "english": "The description contains a detail for another question.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciDiscovery",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciDiscovery"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciDiscoveryWrong",
+      "arabic": "الْوَصْفُ لَا يَحْتَوِي أَيَّ تَفْصِيلٍ.",
+      "transliteration": null,
+      "english": "The description contains no detail.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciDiscoveryWrong",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciDiscoveryWrong"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciFocusPerson",
+      "arabic": "سَأَسْأَلُ عَنِ صَاحِبِ السِّجِلِّ الْقَادِمِ.",
+      "transliteration": null,
+      "english": "I will ask about the owner of the next record.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciFocusPerson.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciFocusPerson",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciFocusPerson"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciFocusDate",
+      "arabic": "سَأَسْأَلُ عَنْ تَارِيخِ السِّجِلِّ الْقَادِمِ.",
+      "transliteration": null,
+      "english": "I will ask about the date of the next record.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciFocusDate.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciFocusDate",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciFocusDate"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ciRest",
+      "arabic": "أَرْتَاحُ قَلِيلًا، ثُمَّ أُرَتِّبُ سُؤَالِي.",
+      "transliteration": null,
+      "english": "I rest briefly, then organise my question.",
+      "audio": "public/assets/opening/post-story-audio/cairo/ciRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/cairo.js#CAIRO_LINES.ciRest",
+        "src/data/oasis/cairoLines.js#CAIRO_LINES.ciRest"
+      ],
+      "world": "cairo",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}

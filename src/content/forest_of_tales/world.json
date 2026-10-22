@@ -1,0 +1,2635 @@
+{
+  "schemaVersion": 1,
+  "id": "forest_of_tales",
+  "name": "Forest of Tales",
+  "order": 19,
+  "status": "partial",
+  "review": "native-pending",
+  "source": "src/data/oasis/postStoryCompletePreviewPlaces.js#POST_STORY_DESTINATIONS",
+  "initialFlags": [],
+  "unplacedStoryEffects": [],
+  "travel": [
+    {
+      "to": "baghdadarrival",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cordobacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "timbuktucourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "damascussquare",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "cairocourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fezcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "samarkandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "granadacourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "starOasiscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "mountainOfWordscourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "seaOfInkDeparture",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "forestOfTalescourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "desertOfSilencecourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "merchantsIslandcourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "fortressOfMemorycourt",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "gardenOfHarmonyEntry",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    },
+    {
+      "to": "continuingLifehome",
+      "kind": "travel-menu",
+      "conditions": "postStoryAllowed(root, destination, demo)",
+      "source": "src/data/oasis/postStoryCompletePreviewRuntime.js#postStoryTravelEntries"
+    }
+  ],
+  "places": [
+    {
+      "id": "forestOfTaleschart",
+      "name": "The retained accounts record house",
+      "nameArabic": null,
+      "world": "forest_of_tales",
+      "district": "forest_of_tales:remembered-tales",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "forestOfTales-workshop-out",
+          "to": "forestOfTalescourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "forestOfTaleshuda",
+          "name": "Tariq",
+          "role": "forestOfTales-person",
+          "wants": null,
+          "lines": [],
+          "sources": [
+            "src/data/opening/placements.js#maps.forestOfTaleschart"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "forestOfTales-agreement-stand-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-agreement-stand",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-agree"
+        },
+        {
+          "id": "forestOfTales-supply-stand-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-supply-stand",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-prepare"
+        },
+        {
+          "id": "forestOfTales-clue-reading-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-clue-reading",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-reading"
+        },
+        {
+          "id": "forestOfTales-workshop-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.forestOfTaleschart"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "forestOfTalescourt",
+      "name": "The two-account story clearing",
+      "nameArabic": null,
+      "world": "forest_of_tales",
+      "district": "forest_of_tales:remembered-tales",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "forestOfTales-gallery-front:door:13",
+          "to": "forestOfTaleswater",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "forestOfTales-workshop-front:door:27",
+          "to": "forestOfTaleschart",
+          "kind": "door",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "forestOfTales-climb-path",
+          "to": "forestOfTalesroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "forestOfTales-summit-path",
+          "to": "forestOfTalesshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "forestOfTalessafa",
+          "name": "Dina",
+          "role": "forestOfTales-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ftInvitation",
+              "arabic": "مَاذَا نُرِيدُ أَنْ نَرْوِيَ؟",
+              "transliteration": null,
+              "english": "What do we want to retell?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftInvitation.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftInvitation",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftInvitation",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftModelQuestion",
+              "arabic": "هَلْ هٰذِهِ حِكَايَةٌ مُؤَلَّفَةٌ لِلتَّمْرِينِ؟",
+              "transliteration": null,
+              "english": "Is this a story authored for the exercise?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftModelQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftModelQuestion",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftModelQuestion",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftRepeatGoal",
+              "arabic": "أَعِدْ مَا نُرِيدُ أَنْ نَرْوِيَهُ.",
+              "transliteration": null,
+              "english": "Repeat what we want to retell.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftRepeatGoal.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftRepeatGoal",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftRepeatGoal",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.forestOfTalescourt"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "ftModelOnly",
+              "arabic": "نَعَمْ، هِيَ حِكَايَةٌ مُؤَلَّفَةٌ لِهٰذَا التَّمْرِينِ.",
+              "transliteration": null,
+              "english": "Yes, it is a story authored for this exercise.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftModelOnly.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftModelOnly",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftModelOnly",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftRealSky",
+              "arabic": "نَقُولُ إِنَّهَا خَبَرٌ تَارِيخِيٌّ بِلَا مَصْدَرٍ.",
+              "transliteration": null,
+              "english": "We call it a historical report without a source.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftRealSky.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftRealSky",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftRealSky",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftToCourt",
+              "arabic": "نُرِيدُ أَنْ نُضِيفَ أَحْدَاثًا لَمْ نَسْمَعْهَا.",
+              "transliteration": null,
+              "english": "We want to add events we did not hear.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftToCourt.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftToCourt",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftToCourt",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftToShelter",
+              "arabic": "نُرِيدُ أَنْ نَرْوِيَ الْأَحْدَاثَ الْمُشْتَرَكَةَ.",
+              "transliteration": null,
+              "english": "We want to retell the shared events.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftToShelter.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftToShelter",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftToShelter",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "forestOfTales-ground-forestOfTalescourt",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "forestOfTales-gallery-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "forestOfTales-workshop-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "forestOfTales:invitation:default:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": null,
+          "person": "forestOfTalessafa",
+          "prompt": "ftInvitation",
+          "answer": "ftToShelter",
+          "choices": [
+            "ftToShelter",
+            "ftToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:invitation:default:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": null,
+          "person": "forestOfTalessafa",
+          "prompt": "ftModelQuestion",
+          "answer": "ftModelOnly",
+          "choices": [
+            "ftModelOnly",
+            "ftRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:invitation:default:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": null,
+          "person": "forestOfTalessafa",
+          "prompt": "ftRepeatGoal",
+          "answer": "ftToShelter",
+          "choices": [
+            "ftToShelter",
+            "ftToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:invitation:bench-tale:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "bench-tale",
+          "person": "forestOfTalessafa",
+          "prompt": "ftInvitation",
+          "answer": "ftToShelter",
+          "choices": [
+            "ftToShelter",
+            "ftToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:invitation:bench-tale:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "bench-tale",
+          "person": "forestOfTalessafa",
+          "prompt": "ftModelQuestion",
+          "answer": "ftModelOnly",
+          "choices": [
+            "ftModelOnly",
+            "ftRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:invitation:bench-tale:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "bench-tale",
+          "person": "forestOfTalessafa",
+          "prompt": "ftRepeatGoal",
+          "answer": "ftToShelter",
+          "choices": [
+            "ftToShelter",
+            "ftToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:invitation:tree-tale:0",
+          "order": 0,
+          "phase": "invitation",
+          "variant": "tree-tale",
+          "person": "forestOfTalessafa",
+          "prompt": "ftInvitation",
+          "answer": "ftToShelter",
+          "choices": [
+            "ftToShelter",
+            "ftToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:invitation:tree-tale:1",
+          "order": 1,
+          "phase": "invitation",
+          "variant": "tree-tale",
+          "person": "forestOfTalessafa",
+          "prompt": "ftModelQuestion",
+          "answer": "ftModelOnly",
+          "choices": [
+            "ftModelOnly",
+            "ftRealSky"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:invitation:tree-tale:2",
+          "order": 2,
+          "phase": "invitation",
+          "variant": "tree-tale",
+          "person": "forestOfTalessafa",
+          "prompt": "ftRepeatGoal",
+          "answer": "ftToShelter",
+          "choices": [
+            "ftToShelter",
+            "ftToCourt"
+          ],
+          "after": "watch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.forestOfTalescourt"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "forestOfTalesroute",
+      "name": "The ordered meeting forest route",
+      "nameArabic": null,
+      "world": "forest_of_tales",
+      "district": "forest_of_tales:remembered-tales",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "forestOfTales-route-court",
+          "to": "forestOfTalescourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "forestOfTales-route-summit",
+          "to": "forestOfTalesshelter",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "forestOfTaleszayd",
+          "name": "Salim",
+          "role": "forestOfTales-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ftPlaqueQuestion",
+              "arabic": "أَيْنَ نَضَعُ لَوْحَةَ الْحَدَثِ؟",
+              "transliteration": null,
+              "english": "Where do we put the event panel?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftPlaqueQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftPlaqueQuestion",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftPlaqueQuestion",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftRepeatRoute",
+              "arabic": "أَعِدْ كَيْفَ نَبْدَأُ إِعَادَةَ الْحِكَايَةِ.",
+              "transliteration": null,
+              "english": "Repeat how we begin the retelling.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftRepeatRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftRepeatRoute",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftRepeatRoute",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "maFirstHelp",
+              "arabic": "مَاذَا نَفْعَلُ أَوَّلًا؟",
+              "transliteration": null,
+              "english": "What do we do first?",
+              "audio": "public/assets/voices/v4/c11d248a73706a40395c5af6.mp3",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/desertOfSilence.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/desertOfSilenceLines.js#DESERT_OF_SILENCE_LINES.maFirstHelp",
+                "src/data/oasis/fez.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/fezLines.js#FEZ_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemory.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/fortressOfMemoryLines.js#FORTRESS_OF_MEMORY_LINES.maFirstHelp",
+                "src/data/oasis/granada.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/granadaLines.js#GRANADA_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIsland.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/merchantsIslandLines.js#MERCHANTS_ISLAND_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrival.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainArrivalLines.js#MOUNTAIN_ARRIVAL_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWords.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/mountainOfWordsLines.js#MOUNTAIN_OF_WORDS_LINES.maFirstHelp",
+                "src/data/oasis/samarkand.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/samarkandLines.js#SAMARKAND_LINES.maFirstHelp",
+                "src/data/oasis/starOasis.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/starOasisLines.js#STAR_OASIS_LINES.maFirstHelp",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.forestOfTalesroute"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "ftOnFloor",
+              "arabic": "نَتْرُكُهَا عَلَى الْأَرْضِ بَعِيدًا عَنِ الْمَشْهَدِ.",
+              "transliteration": null,
+              "english": "We leave it on the ground away from the scene.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftOnFloor.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftOnFloor",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftOnFloor",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftOnSupport",
+              "arabic": "نَضَعُهَا عَلَى حَامِلِهَا فِي مَوْضِعِ الْحَدَثِ.",
+              "transliteration": null,
+              "english": "We put it on its support at the event scene.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftOnSupport.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftOnSupport",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftOnSupport",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftUseAny",
+              "arabic": "نَبْدَأُ بِحَدَثٍ لَمْ يَذْكُرْهُ أَيُّ رَاوٍ.",
+              "transliteration": null,
+              "english": "We begin with an event neither narrator mentioned.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftUseAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftUseAny",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftUseAny",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftUseLandmark",
+              "arabic": "نَبْدَأُ بِالْحَدَثِ الَّذِي ذَكَرَهُ الرَّاوِيَانِ أَوَّلًا.",
+              "transliteration": null,
+              "english": "We begin with the event both narrators mentioned first.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftUseLandmark.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftUseLandmark",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftUseLandmark",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "forestOfTales-ground-forestOfTalesroute",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "forestOfTales-arch-bench",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-checkpoint"
+        },
+        {
+          "id": "forestOfTales-arch-tree",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-checkpoint"
+        },
+        {
+          "id": "forestOfTales-route-reading-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-route-reading",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-reading"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "forestOfTales:route:default:0",
+          "order": 0,
+          "phase": "route",
+          "variant": null,
+          "person": "forestOfTaleszayd",
+          "prompt": "maFirstHelp",
+          "answer": "ftUseLandmark",
+          "choices": [
+            "ftUseLandmark",
+            "ftUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:route:default:1",
+          "order": 1,
+          "phase": "route",
+          "variant": null,
+          "person": "forestOfTaleszayd",
+          "prompt": "ftPlaqueQuestion",
+          "answer": "ftOnSupport",
+          "choices": [
+            "ftOnSupport",
+            "ftOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:route:default:2",
+          "order": 2,
+          "phase": "route",
+          "variant": null,
+          "person": "forestOfTaleszayd",
+          "prompt": "ftRepeatRoute",
+          "answer": "ftUseLandmark",
+          "choices": [
+            "ftUseLandmark",
+            "ftUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:route:bench-tale:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "bench-tale",
+          "person": "forestOfTaleszayd",
+          "prompt": "maFirstHelp",
+          "answer": "ftUseLandmark",
+          "choices": [
+            "ftUseLandmark",
+            "ftUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:route:bench-tale:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "bench-tale",
+          "person": "forestOfTaleszayd",
+          "prompt": "ftPlaqueQuestion",
+          "answer": "ftOnSupport",
+          "choices": [
+            "ftOnSupport",
+            "ftOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:route:bench-tale:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "bench-tale",
+          "person": "forestOfTaleszayd",
+          "prompt": "ftRepeatRoute",
+          "answer": "ftUseLandmark",
+          "choices": [
+            "ftUseLandmark",
+            "ftUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:route:tree-tale:0",
+          "order": 0,
+          "phase": "route",
+          "variant": "tree-tale",
+          "person": "forestOfTaleszayd",
+          "prompt": "maFirstHelp",
+          "answer": "ftUseLandmark",
+          "choices": [
+            "ftUseLandmark",
+            "ftUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:route:tree-tale:1",
+          "order": 1,
+          "phase": "route",
+          "variant": "tree-tale",
+          "person": "forestOfTaleszayd",
+          "prompt": "ftPlaqueQuestion",
+          "answer": "ftOnSupport",
+          "choices": [
+            "ftOnSupport",
+            "ftOnFloor"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:route:tree-tale:2",
+          "order": 2,
+          "phase": "route",
+          "variant": "tree-tale",
+          "person": "forestOfTaleszayd",
+          "prompt": "ftRepeatRoute",
+          "answer": "ftUseLandmark",
+          "choices": [
+            "ftUseLandmark",
+            "ftUseAny"
+          ],
+          "after": "arch",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.forestOfTalesroute"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "forestOfTalesshelter",
+      "name": "The remembered return garden",
+      "nameArabic": null,
+      "world": "forest_of_tales",
+      "district": "forest_of_tales:remembered-tales",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "forestOfTales-shelter-court",
+          "to": "forestOfTalescourt",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        },
+        {
+          "id": "forestOfTales-shelter-route",
+          "to": "forestOfTalesroute",
+          "kind": "exit",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "forestOfTaleslayla",
+          "name": "Yusra",
+          "role": "forestOfTales-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ftArrivedQuestion",
+              "arabic": "هَلْ رَتَّبْنَا الْأَحْدَاثَ الْمُشْتَرَكَةَ؟",
+              "transliteration": null,
+              "english": "Did we order the shared events?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftArrivedQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftArrivedQuestion",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftArrivedQuestion",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftOutcome",
+              "arabic": "هَلْ بَقِيَتِ الْحِكَايَتَانِ مَعَ التَّلْخِيصِ؟",
+              "transliteration": null,
+              "english": "Did both stories remain beside the summary?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftOutcome.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftOutcome",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftOutcome",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftReportQuestion",
+              "arabic": "مَاذَا نَقُولُ عِنْدَ إِعَادَةِ الْحِكَايَةِ؟",
+              "transliteration": null,
+              "english": "What do we say when retelling?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReportQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReportQuestion",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReportQuestion",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.forestOfTalesshelter"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "ftArrivedAny",
+              "arabic": "نَسِينَا تَرْتِيبَ الْأَحْدَاثِ.",
+              "transliteration": null,
+              "english": "We forgot the event order.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftArrivedAny.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftArrivedAny",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftArrivedAny",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftArrivedYes",
+              "arabic": "نَعَمْ، وَأَبْقَيْنَا تَفَاصِيلَ كُلِّ رَاوٍ.",
+              "transliteration": null,
+              "english": "Yes, and we retained each narrator’s details.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftArrivedYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftArrivedYes",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftArrivedYes",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftDescriptionsKept",
+              "arabic": "نَعَمْ، بَقِيَتَا مَعَ لَوْحَاتِ الْأَحْدَاثِ.",
+              "transliteration": null,
+              "english": "Yes, both remained beside the event panels.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftDescriptionsKept.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftDescriptionsKept",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftDescriptionsKept",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftDescriptionsLost",
+              "arabic": "لَا، أَخْفَيْنَا إِحْدَاهُمَا.",
+              "transliteration": null,
+              "english": "No, we hid one of them.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftDescriptionsLost.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftDescriptionsLost",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftDescriptionsLost",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftReportGuess",
+              "arabic": "نَرْوِي مَا لَمْ نَسْمَعْهُ.",
+              "transliteration": null,
+              "english": "We retell what we did not hear.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReportGuess.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReportGuess",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReportGuess",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftReportRoute",
+              "arabic": "نَرْوِي الْمُشْتَرَكَ بِتَرْتِيبِهِ، وَلَا نَخْلِطُ التَّفَاصِيلَ.",
+              "transliteration": null,
+              "english": "We retell the shared events in order without mixing the details.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReportRoute.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReportRoute",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReportRoute",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "forestOfTales-ground-forestOfTalesshelter",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "forestOfTales-summit-front",
+          "description": null,
+          "words": [],
+          "activity": null
+        },
+        {
+          "id": "forestOfTales-shelter-bench-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-shelter-bench",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-checkpoint"
+        },
+        {
+          "id": "forestOfTales-shelter-tree-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-shelter-tree",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-checkpoint"
+        },
+        {
+          "id": "forestOfTales-arrival-reading-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-arrival-reading",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-reading"
+        },
+        {
+          "id": "forestOfTales-discovery-stand-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-discovery-stand",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-discovery"
+        },
+        {
+          "id": "forestOfTales-rest-bench",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-rest"
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "forestOfTales:outcome:default:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": null,
+          "person": "forestOfTaleslayla",
+          "prompt": "ftOutcome",
+          "answer": "ftDescriptionsKept",
+          "choices": [
+            "ftDescriptionsKept",
+            "ftDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:outcome:default:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": null,
+          "person": "forestOfTaleslayla",
+          "prompt": "ftArrivedQuestion",
+          "answer": "ftArrivedYes",
+          "choices": [
+            "ftArrivedYes",
+            "ftArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:outcome:default:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": null,
+          "person": "forestOfTaleslayla",
+          "prompt": "ftReportQuestion",
+          "answer": "ftReportRoute",
+          "choices": [
+            "ftReportRoute",
+            "ftReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:outcome:bench-tale:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "bench-tale",
+          "person": "forestOfTaleslayla",
+          "prompt": "ftOutcome",
+          "answer": "ftDescriptionsKept",
+          "choices": [
+            "ftDescriptionsKept",
+            "ftDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:outcome:bench-tale:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "bench-tale",
+          "person": "forestOfTaleslayla",
+          "prompt": "ftArrivedQuestion",
+          "answer": "ftArrivedYes",
+          "choices": [
+            "ftArrivedYes",
+            "ftArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:outcome:bench-tale:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "bench-tale",
+          "person": "forestOfTaleslayla",
+          "prompt": "ftReportQuestion",
+          "answer": "ftReportRoute",
+          "choices": [
+            "ftReportRoute",
+            "ftReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:outcome:tree-tale:0",
+          "order": 0,
+          "phase": "outcome",
+          "variant": "tree-tale",
+          "person": "forestOfTaleslayla",
+          "prompt": "ftOutcome",
+          "answer": "ftDescriptionsKept",
+          "choices": [
+            "ftDescriptionsKept",
+            "ftDescriptionsLost"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:outcome:tree-tale:1",
+          "order": 1,
+          "phase": "outcome",
+          "variant": "tree-tale",
+          "person": "forestOfTaleslayla",
+          "prompt": "ftArrivedQuestion",
+          "answer": "ftArrivedYes",
+          "choices": [
+            "ftArrivedYes",
+            "ftArrivedAny"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:outcome:tree-tale:2",
+          "order": 2,
+          "phase": "outcome",
+          "variant": "tree-tale",
+          "person": "forestOfTaleslayla",
+          "prompt": "ftReportQuestion",
+          "answer": "ftReportRoute",
+          "choices": [
+            "ftReportRoute",
+            "ftReportGuess"
+          ],
+          "after": "report",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.forestOfTalesshelter"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    },
+    {
+      "id": "forestOfTaleswater",
+      "name": "The two-narrator listening shelter",
+      "nameArabic": null,
+      "world": "forest_of_tales",
+      "district": "forest_of_tales:remembered-tales",
+      "purpose": null,
+      "connections": [
+        {
+          "id": "forestOfTales-gallery-out",
+          "to": "forestOfTalescourt",
+          "kind": "doormat",
+          "requires": [],
+          "conditions": {}
+        }
+      ],
+      "people": [
+        {
+          "id": "forestOfTalesrami",
+          "name": "Amal",
+          "role": "forestOfTales-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ftClarify",
+              "arabic": "أَيُّ تَفْصِيلٍ ذَكَرَهُ كُلُّ رَاوٍ؟",
+              "transliteration": null,
+              "english": "Which detail did each narrator mention?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftClarify.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftClarify",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftClarify",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftKeptQuestion",
+              "arabic": "هَلْ نُبْقِي الْحِكَايَتَيْنِ؟",
+              "transliteration": null,
+              "english": "Do we retain both stories?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftKeptQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftKeptQuestion",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftKeptQuestion",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftRepeatQuestion",
+              "arabic": "هَلْ تَطْلُبُ إِعَادَةَ الْحِكَايَتَيْنِ؟",
+              "transliteration": null,
+              "english": "Do you ask for both stories again?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftRepeatQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftRepeatQuestion",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftRepeatQuestion",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.forestOfTaleswater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "forestOfTalesnada",
+          "name": "Nawal",
+          "role": "forestOfTales-person",
+          "wants": null,
+          "lines": [
+            {
+              "id": "ftRepeatWater",
+              "arabic": "أَعِدْ الْحَدَثَ الَّذِي جَاءَ بَعْدَ اللِّقَاءِ.",
+              "transliteration": null,
+              "english": "Repeat the event after the meeting.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftRepeatWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftRepeatWater",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftRepeatWater",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftWaterLandmarkQuestion",
+              "arabic": "هَلْ نَجْعَلُ التَّفْصِيلَ حَدَثًا مُشْتَرَكًا؟",
+              "transliteration": null,
+              "english": "Do we make a detail into a shared event?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftWaterLandmarkQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftWaterLandmarkQuestion",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftWaterLandmarkQuestion",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftWaterQuestion",
+              "arabic": "مَاذَا حَدَثَ بَعْدَ اللِّقَاءِ؟",
+              "transliteration": null,
+              "english": "What happened after the meeting?",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftWaterQuestion.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftWaterQuestion",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftWaterQuestion",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            }
+          ],
+          "sources": [
+            "src/data/opening/placements.js#maps.forestOfTaleswater"
+          ],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        },
+        {
+          "id": "player",
+          "name": "The player",
+          "role": null,
+          "wants": null,
+          "lines": [
+            {
+              "id": "ftAskDetail",
+              "arabic": "أَسْأَلُ عَنِ التَّفَاصِيلِ وَالْأَحْدَاثِ الْمُشْتَرَكَةِ.",
+              "transliteration": null,
+              "english": "I ask about the details and shared events.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftAskDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftAskDetail",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftAskDetail",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftDropWater",
+              "arabic": "نَعَمْ، نَجْعَلُ كُلَّ تَفْصِيلٍ مُشْتَرَكًا.",
+              "transliteration": null,
+              "english": "Yes, we make every detail shared.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftDropWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftDropWater",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftDropWater",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftEraseClue",
+              "arabic": "لَا، نَمْحُو إِحْدَاهُمَا بَعْدَ السُّؤَالِ.",
+              "transliteration": null,
+              "english": "No, we erase one after asking.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftEraseClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftEraseClue",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftEraseClue",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftGuessDetail",
+              "arabic": "أَقُولُ إِنَّ كُلَّ تَفْصِيلٍ ذَكَرَهُ الرَّاوِيَانِ.",
+              "transliteration": null,
+              "english": "I say both narrators mentioned every detail.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftGuessDetail.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftGuessDetail",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftGuessDetail",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftKeepClue",
+              "arabic": "نَعَمْ، نُبْقِيهِمَا مَعَ تَلْخِيصِ الْمُشْتَرَكِ.",
+              "transliteration": null,
+              "english": "Yes, we retain both beside a summary of what is shared.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftKeepClue.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftKeepClue",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftKeepClue",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftKeepWater",
+              "arabic": "لَا، نُمَيِّزُ التَّفْصِيلَ عَنِ الْحَدَثِ الْمُشْتَرَكِ.",
+              "transliteration": null,
+              "english": "No, we distinguish the detail from the shared event.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftKeepWater.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftKeepWater",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftKeepWater",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftProcessBench",
+              "arabic": "قَرَأَ الزَّائِرُ مَعَ صَدِيقِهِ عِنْدَ الْمَقْعَدِ.",
+              "transliteration": null,
+              "english": "The visitor read with the friend beside the bench.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftProcessBench.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftProcessBench",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftProcessBench",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftProcessTree",
+              "arabic": "قَرَأَ الصَّدِيقَانِ مَعًا عِنْدَ الشَّجَرَةِ.",
+              "transliteration": null,
+              "english": "The two friends read together beside the tree.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftProcessTree.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftProcessTree",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftProcessTree",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftRepeatNo",
+              "arabic": "لَا، أُضِيفُ تَفْصِيلًا مِنْ عِنْدِي.",
+              "transliteration": null,
+              "english": "No, I add a detail of my own.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftRepeatNo.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftRepeatNo",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftRepeatNo",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            },
+            {
+              "id": "ftRepeatYes",
+              "arabic": "نَعَمْ، أَطْلُبُ إِعَادَتَهُمَا قَبْلَ التَّلْخِيصِ.",
+              "transliteration": null,
+              "english": "Yes, I ask for both again before summarising.",
+              "audio": "public/assets/opening/post-story-audio/forestOfTales/ftRepeatYes.wav",
+              "review": "native-pending",
+              "sources": [
+                "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftRepeatYes",
+                "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftRepeatYes",
+                "src/data/oasis/forestOfTales.js#forestOfTalesConversation"
+              ]
+            }
+          ],
+          "sources": [],
+          "gaps": [
+            "Role or request is not supplied by the compiled place."
+          ]
+        }
+      ],
+      "things": [
+        {
+          "id": "forestOfTales-watch-model",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-watch"
+        },
+        {
+          "id": "forestOfTales-water-bench-route-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-water-bench-route",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-checkpoint"
+        },
+        {
+          "id": "forestOfTales-water-tree-route-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-water-tree-route",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-checkpoint"
+        },
+        {
+          "id": "forestOfTales-model-reading-support",
+          "description": "Each complete tale and shared-event scene retains a supported native place.",
+          "words": [],
+          "activity": "forestOfTales-support"
+        },
+        {
+          "id": "forestOfTales-model-reading",
+          "description": null,
+          "words": [],
+          "activity": "forestOfTales-reading"
+        },
+        {
+          "id": "forestOfTales-gallery-out",
+          "description": null,
+          "words": [],
+          "activity": null
+        }
+      ],
+      "words": [],
+      "story": [
+        {
+          "id": "forestOfTales:clarify:default:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": null,
+          "person": "forestOfTalesrami",
+          "prompt": "ftClarify",
+          "answer": "ftAskDetail",
+          "choices": [
+            "ftAskDetail",
+            "ftGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:clarify:default:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": null,
+          "person": "forestOfTalesrami",
+          "prompt": "ftKeptQuestion",
+          "answer": "ftKeepClue",
+          "choices": [
+            "ftKeepClue",
+            "ftEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:clarify:default:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": null,
+          "person": "forestOfTalesrami",
+          "prompt": "ftRepeatQuestion",
+          "answer": "ftRepeatYes",
+          "choices": [
+            "ftRepeatYes",
+            "ftRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:clarify:bench-tale:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "bench-tale",
+          "person": "forestOfTalesrami",
+          "prompt": "ftClarify",
+          "answer": "ftAskDetail",
+          "choices": [
+            "ftAskDetail",
+            "ftGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:clarify:bench-tale:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "bench-tale",
+          "person": "forestOfTalesrami",
+          "prompt": "ftKeptQuestion",
+          "answer": "ftKeepClue",
+          "choices": [
+            "ftKeepClue",
+            "ftEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:clarify:bench-tale:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "bench-tale",
+          "person": "forestOfTalesrami",
+          "prompt": "ftRepeatQuestion",
+          "answer": "ftRepeatYes",
+          "choices": [
+            "ftRepeatYes",
+            "ftRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:clarify:tree-tale:0",
+          "order": 0,
+          "phase": "clarify",
+          "variant": "tree-tale",
+          "person": "forestOfTalesrami",
+          "prompt": "ftClarify",
+          "answer": "ftAskDetail",
+          "choices": [
+            "ftAskDetail",
+            "ftGuessDetail"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:clarify:tree-tale:1",
+          "order": 1,
+          "phase": "clarify",
+          "variant": "tree-tale",
+          "person": "forestOfTalesrami",
+          "prompt": "ftKeptQuestion",
+          "answer": "ftKeepClue",
+          "choices": [
+            "ftKeepClue",
+            "ftEraseClue"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:clarify:tree-tale:2",
+          "order": 2,
+          "phase": "clarify",
+          "variant": "tree-tale",
+          "person": "forestOfTalesrami",
+          "prompt": "ftRepeatQuestion",
+          "answer": "ftRepeatYes",
+          "choices": [
+            "ftRepeatYes",
+            "ftRepeatNo"
+          ],
+          "after": "agreement",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:water:default:0",
+          "order": 0,
+          "phase": "water",
+          "variant": null,
+          "person": "forestOfTalesnada",
+          "prompt": "ftWaterQuestion",
+          "answer": "ftProcessBench",
+          "choices": [
+            "ftProcessBench",
+            "ftProcessTree"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:water:default:1",
+          "order": 1,
+          "phase": "water",
+          "variant": null,
+          "person": "forestOfTalesnada",
+          "prompt": "ftWaterLandmarkQuestion",
+          "answer": "ftKeepWater",
+          "choices": [
+            "ftKeepWater",
+            "ftDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:water:default:2",
+          "order": 2,
+          "phase": "water",
+          "variant": null,
+          "person": "forestOfTalesnada",
+          "prompt": "ftRepeatWater",
+          "answer": "ftProcessBench",
+          "choices": [
+            "ftProcessBench",
+            "ftProcessTree"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:water:bench-tale:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "bench-tale",
+          "person": "forestOfTalesnada",
+          "prompt": "ftWaterQuestion",
+          "answer": "ftProcessBench",
+          "choices": [
+            "ftProcessBench",
+            "ftProcessTree"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:water:bench-tale:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "bench-tale",
+          "person": "forestOfTalesnada",
+          "prompt": "ftWaterLandmarkQuestion",
+          "answer": "ftKeepWater",
+          "choices": [
+            "ftKeepWater",
+            "ftDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:water:bench-tale:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "bench-tale",
+          "person": "forestOfTalesnada",
+          "prompt": "ftRepeatWater",
+          "answer": "ftProcessBench",
+          "choices": [
+            "ftProcessBench",
+            "ftProcessTree"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:water:tree-tale:0",
+          "order": 0,
+          "phase": "water",
+          "variant": "tree-tale",
+          "person": "forestOfTalesnada",
+          "prompt": "ftWaterQuestion",
+          "answer": "ftProcessTree",
+          "choices": [
+            "ftProcessTree",
+            "ftProcessBench"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:water:tree-tale:1",
+          "order": 1,
+          "phase": "water",
+          "variant": "tree-tale",
+          "person": "forestOfTalesnada",
+          "prompt": "ftWaterLandmarkQuestion",
+          "answer": "ftKeepWater",
+          "choices": [
+            "ftKeepWater",
+            "ftDropWater"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        },
+        {
+          "id": "forestOfTales:water:tree-tale:2",
+          "order": 2,
+          "phase": "water",
+          "variant": "tree-tale",
+          "person": "forestOfTalesnada",
+          "prompt": "ftRepeatWater",
+          "answer": "ftProcessTree",
+          "choices": [
+            "ftProcessTree",
+            "ftProcessBench"
+          ],
+          "after": "crossing",
+          "requires": [],
+          "sets": [],
+          "words": [],
+          "source": "src/data/oasis/forestOfTales.js#forestOfTalesConversation",
+          "stateSource": "declared-phase-sample",
+          "gaps": [
+            "State effects need extraction from the event reducer."
+          ]
+        }
+      ],
+      "trial": null,
+      "review": "native-pending",
+      "sources": [
+        "src/data/opening/placements.js#maps.forestOfTaleswater"
+      ],
+      "gaps": [
+        "Arabic place name is not supplied by the compiled place.",
+        "The purpose has not been extracted."
+      ]
+    }
+  ],
+  "unassignedWords": [],
+  "unassignedLines": [
+    {
+      "id": "ftEarlierClue",
+      "arabic": "الْحِكَايَتَانِ مُتَشَابِهَتَانِ.",
+      "transliteration": null,
+      "english": "The two stories are similar.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftEarlierClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftEarlierClue",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftEarlierClue"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftAccountBenchA",
+      "arabic": "اِلْتَقَى زَائِرٌ بِصَدِيقِهِ عِنْدَ الْمَقْعَدِ. لَاحَظَ الزَّائِرُ قُمَاشًا أَصْفَرَ. قَرَأَ مَعَ صَدِيقِهِ حِكَايَةً. ثُمَّ جَلَسَ الزَّائِرُ وَحْدَهُ فِي الْحَدِيقَةِ.",
+      "transliteration": null,
+      "english": "A visitor met a friend beside the bench. The visitor noticed yellow cloth. They read a story together. Then the visitor sat alone in the garden.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftAccountBenchA.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftAccountBenchA",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftAccountBenchA"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftAccountBenchB",
+      "arabic": "اِنْتَظَرَ صَدِيقٌ عِنْدَ الْمَقْعَدِ حَتَّى جَاءَ الزَّائِرُ. قَرَآ حِكَايَةً مَعًا. أَحَبَّ الصَّدِيقُ هُدُوءَ الْمَكَانِ. وَبَعْدَ الْقِرَاءَةِ ذَهَبَ الزَّائِرُ إِلَى الْحَدِيقَةِ وَجَلَسَ وَحْدَهُ.",
+      "transliteration": null,
+      "english": "A friend waited at the bench until the visitor arrived. They read a story together. The friend liked the quiet place. After reading, the visitor went to the garden and sat alone.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftAccountBenchB.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftAccountBenchB",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftAccountBenchB"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftAccountTreeA",
+      "arabic": "اِلْتَقَى صَدِيقَانِ عِنْدَ الشَّجَرَةِ. لَاحَظَ الْأَوَّلُ ظِلَّهَا. قَرَآ مَعًا حِكَايَةً. ثُمَّ جَلَسَا مَعًا فِي الْحَدِيقَةِ.",
+      "transliteration": null,
+      "english": "Two friends met beside the tree. The first noticed its shade. They read a story together. Then they sat together in the garden.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftAccountTreeA.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftAccountTreeA",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftAccountTreeA"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftAccountTreeB",
+      "arabic": "جَاءَ صَدِيقٌ إِلَى الشَّجَرَةِ وَوَجَدَ صَدِيقَهُ. قَرَآ حِكَايَةً مَعًا. لَاحَظَ الثَّانِي قُمَاشًا أَخْضَرَ. ثُمَّ عَادَ الصَّدِيقَانِ إِلَى الْحَدِيقَةِ وَجَلَسَا مَعًا.",
+      "transliteration": null,
+      "english": "A friend came to the tree and found the other friend. They read a story together. The second noticed green cloth. Then both friends returned to the garden and sat together.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftAccountTreeB.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftAccountTreeB",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftAccountTreeB"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftWatchBench",
+      "arabic": "اِلْتَقَيَا عِنْدَ الْمَقْعَدِ، وَقَرَآ مَعًا، ثُمَّ جَلَسَ الزَّائِرُ وَحْدَهُ فِي الْحَدِيقَةِ.",
+      "transliteration": null,
+      "english": "They met at the bench, read together, then the visitor sat alone in the garden.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftWatchBench.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftWatchBench",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftWatchBench"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftWatchTree",
+      "arabic": "اِلْتَقَيَا عِنْدَ الشَّجَرَةِ، وَقَرَآ مَعًا، ثُمَّ جَلَسَا مَعًا فِي الْحَدِيقَةِ.",
+      "transliteration": null,
+      "english": "They met at the tree, read together, then both sat together in the garden.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftWatchTree.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftWatchTree",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftWatchTree"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftPlanBench",
+      "arabic": "نُرَتِّبُ اللِّقَاءَ عِنْدَ الْمَقْعَدِ، ثُمَّ الْقِرَاءَةَ مَعًا، ثُمَّ جُلُوسَ الزَّائِرِ وَحْدَهُ.",
+      "transliteration": null,
+      "english": "We order the meeting at the bench, then reading together, then the visitor sitting alone.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftPlanBench.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftPlanBench",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftPlanBench"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftPlanTree",
+      "arabic": "نُرَتِّبُ اللِّقَاءَ عِنْدَ الشَّجَرَةِ، ثُمَّ الْقِرَاءَةَ مَعًا، ثُمَّ جُلُوسَ الصَّدِيقَيْنِ مَعًا.",
+      "transliteration": null,
+      "english": "We order the meeting at the tree, then reading together, then both friends sitting together.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftPlanTree.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftPlanTree",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftPlanTree"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftRouteQuestion",
+      "arabic": "كَيْفَ نَبْدَأُ إِعَادَةَ الْحِكَايَةِ؟",
+      "transliteration": null,
+      "english": "How do we begin the retelling?",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftRouteQuestion.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftRouteQuestion",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftRouteQuestion"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftStepBench",
+      "arabic": "اِلْتَقَى الزَّائِرُ بِصَدِيقِهِ عِنْدَ الْمَقْعَدِ.",
+      "transliteration": null,
+      "english": "The visitor met the friend beside the bench.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftStepBench.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftStepBench",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftStepBench"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftStepTree",
+      "arabic": "اِلْتَقَى الصَّدِيقَانِ عِنْدَ الشَّجَرَةِ.",
+      "transliteration": null,
+      "english": "The two friends met beside the tree.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftStepTree.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftStepTree",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftStepTree"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftPersonBench",
+      "arabic": "جَلَسَ الزَّائِرُ وَحْدَهُ فِي الْحَدِيقَةِ.",
+      "transliteration": null,
+      "english": "The visitor sat alone in the garden.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftPersonBench.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftPersonBench",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftPersonBench"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftPersonTree",
+      "arabic": "جَلَسَ الصَّدِيقَانِ مَعًا فِي الْحَدِيقَةِ.",
+      "transliteration": null,
+      "english": "The two friends sat together in the garden.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftPersonTree.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftPersonTree",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftPersonTree"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReadClue",
+      "arabic": "الْحِكَايَتَانِ بَاقِيَتَانِ مَعَ التَّلْخِيصِ.",
+      "transliteration": null,
+      "english": "Both stories remain beside the summary.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReadClue.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReadClue",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReadClue"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReadClueWrong",
+      "arabic": "إِحْدَى الْحِكَايَتَيْنِ مَمْحُوَّةٌ.",
+      "transliteration": null,
+      "english": "One of the stories is erased.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReadClueWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReadClueWrong",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReadClueWrong"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReadModel",
+      "arabic": "نَقَارِنُ حِكَايَتَيْنِ مُؤَلَّفَتَيْنِ لِلتَّمْرِينِ.",
+      "transliteration": null,
+      "english": "We compare two stories authored for the exercise.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReadModel.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReadModel",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReadModel"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReadModelWrong",
+      "arabic": "نَدَّعِي أَنَّ الْحِكَايَتَيْنِ مِنْ مَصْدَرٍ تَارِيخِيٍّ.",
+      "transliteration": null,
+      "english": "We claim the two stories come from a historical source.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReadModelWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReadModelWrong",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReadModelWrong"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReadRoute",
+      "arabic": "ثَلَاثُ لَوْحَاتٍ عَلَى حَوَامِلِهَا بِتَرْتِيبِ الْأَحْدَاثِ.",
+      "transliteration": null,
+      "english": "Three supported panels preserve the event order.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReadRoute.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReadRoute",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReadRoute"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReadRouteWrong",
+      "arabic": "لَا تَرْتِيبَ لِلْأَحْدَاثِ عَلَى اللَّوْحَاتِ.",
+      "transliteration": null,
+      "english": "The panels have no event order.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReadRouteWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReadRouteWrong",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReadRouteWrong"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReadArrival",
+      "arabic": "نُبْقِي تَفَاصِيلَ الرَّاوِيَيْنِ مَعَ الْمُشْتَرَكِ.",
+      "transliteration": null,
+      "english": "We retain both narrators’ details beside what is shared.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReadArrival.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReadArrival",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReadArrival"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReadArrivalWrong",
+      "arabic": "نَجْعَلُ كُلَّ التَّفَاصِيلِ مُشْتَرَكَةً.",
+      "transliteration": null,
+      "english": "We make every detail shared.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReadArrivalWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReadArrivalWrong",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReadArrivalWrong"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReturnSafa",
+      "arabic": "نَرْوِي الْمُشْتَرَكَ وَلَا نُضِيفُ حَدَثًا.",
+      "transliteration": null,
+      "english": "We retell what is shared without adding an event.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReturnSafa.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReturnSafa",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReturnSafa"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReturnZayd",
+      "arabic": "بَقِيَ مَشْهَدُ اللِّقَاءِ أَوَّلًا.",
+      "transliteration": null,
+      "english": "The meeting scene remains first.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReturnZayd.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReturnZayd",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReturnZayd"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReturnNada",
+      "arabic": "الْقِرَاءَةُ مَعًا جَاءَتْ بَعْدَ اللِّقَاءِ.",
+      "transliteration": null,
+      "english": "Reading together came after the meeting.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReturnNada.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReturnNada",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReturnNada"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReturnHuda",
+      "arabic": "ثَلَاثُ لَوْحَاتٍ مَوْجُودَةٌ، وَالْحِكَايَتَانِ بَاقِيَتَانِ.",
+      "transliteration": null,
+      "english": "Three panels are present, and both stories remain.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReturnHuda.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReturnHuda",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReturnHuda"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReturnRami",
+      "arabic": "لِكُلِّ رَاوٍ تَفْصِيلٌ نَحْفَظُهُ فِي حِكَايَتِهِ.",
+      "transliteration": null,
+      "english": "Each narrator has a detail retained in that account.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReturnRami.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReturnRami",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReturnRami"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftReturnLayla",
+      "arabic": "نُمَيِّزُ مَا سَمِعْنَاهُ عَمَّا نُؤَلِّفُهُ.",
+      "transliteration": null,
+      "english": "We distinguish what we heard from what we author.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftReturnLayla.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftReturnLayla",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftReturnLayla"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftDiscovery",
+      "arabic": "أَجِدُ سُؤَالًا عَنْ وَجْهَةِ نَظَرِ رَاوٍ آخَرَ.",
+      "transliteration": null,
+      "english": "I find a question about another narrator’s viewpoint.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftDiscovery.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftDiscovery",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftDiscovery"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftDiscoveryWrong",
+      "arabic": "لَا نَحْتَاجُ إِلَى سَمَاعِ أَيِّ رَاوٍ.",
+      "transliteration": null,
+      "english": "We never need to hear a narrator.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftDiscoveryWrong.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftDiscoveryWrong",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftDiscoveryWrong"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftFocusPartner",
+      "arabic": "سَأَسْأَلُ رَفِيقِي أَيَّ تَفْصِيلٍ يَتَذَكَّرُهُ.",
+      "transliteration": null,
+      "english": "I will ask which detail my companion remembers.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftFocusPartner.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftFocusPartner",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftFocusPartner"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftFocusOrder",
+      "arabic": "سَأُعِيدُ الْمُشْتَرَكَ مَعَ بَيَانِ التَّفَاصِيلِ.",
+      "transliteration": null,
+      "english": "I will retell the shared events while identifying the details.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftFocusOrder.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftFocusOrder",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftFocusOrder"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    },
+    {
+      "id": "ftRest",
+      "arabic": "أَسْتَرِيحُ قَلِيلًا فِي حَدِيقَةِ الْعَوْدَةِ.",
+      "transliteration": null,
+      "english": "I rest briefly in the return garden.",
+      "audio": "public/assets/opening/post-story-audio/forestOfTales/ftRest.wav",
+      "review": "native-pending",
+      "sources": [
+        "src/data/oasis/forestOfTales.js#FOREST_OF_TALES_LINES.ftRest",
+        "src/data/oasis/forestOfTalesLines.js#FOREST_OF_TALES_LINES.ftRest"
+      ],
+      "world": "forest_of_tales",
+      "gap": "The exact place and speaker have not been extracted."
+    }
+  ],
+  "gaps": [
+    "Dynamic dialogue branches and story effects are not exhaustively extracted.",
+    "Legacy RPG dialogue and vocabulary outside the native campaign are not yet catalogued."
+  ]
+}
