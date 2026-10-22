@@ -1,0 +1,160 @@
+// Play the whole opening the way a player does, with taps and choices only, in a muted
+// throwaway Firefox: wake in the bedroom, answer the sign, Mum's errand, Fatima's bread, find
+// and learn every village word from Shaykh Tariq, review them, pass the Oasis trial, walk
+// through the north gate and meet Omar at the standing stones.
+// The store is only read, never written, so this tests the promise: that a player can finish.
+// Run with the dev server up:  npx vite --port 3131  then  node scripts/revamp/play-opening.mjs
+import { firefox } from 'playwright';
+import path from 'node:path';
+
+const BASE = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
+const OUT = path.resolve('docs/stills-revamp/png');
+const problems = [];
+let retries = 0;
+const log = (...a) => console.log(...a);
+
+const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale': '0.0', 'media.webspeech.synth.enabled': false, 'media.autoplay.default': 5 } });
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+page.on('pageerror', (e) => problems.push(`page error: ${e.message}`));
+await page.clock.install();
+await page.goto(`${BASE}/play`);
+await page.waitForLoadState('networkidle');
+await page.waitForTimeout(4000);
+await page.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 30000 });
+
+const WORDS = await page.evaluate(async () => {
+  const { WORDS: W } = await import('/src/data/opening/learning.js');
+  return Object.fromEntries(Object.entries(W).map(([k, v]) => [k, { ar: v.ar, en: v.en }]));
+});
+const scene = (fn, arg) => page.evaluate(([f, a]) => new Function('sc', 'a', `return (${f})(sc, a)`)(window.__gogoRevamp.scene(), a), [fn.toString(), arg]);
+const state = () => page.evaluate(() => window.__gogoRevamp.store.getState().opening);
+const placeId = () => scene((sc) => sc.placeId);
+const open = () => page.$('.revamp .tb, .revamp .welcome');
+
+// Answer whatever the text box asks: the right word for a picture, the right reply, or a named choice.
+async function answer(prefer) {
+  for (let i = 0; i < 80; i += 1) {
+    const welcome = await page.$('.revamp .welcome .btn');
+    if (welcome) { await welcome.click(); await page.waitForTimeout(300); continue; }
+    if (!(await page.$('.revamp .tb'))) return;
+    const choices = await page.$$('.revamp .choice');
+    if (!choices.length) { await page.keyboard.press('Space'); await page.waitForTimeout(260); continue; }
+    const texts = await Promise.all(choices.map((c) => c.innerText()));
+    const pic = await page.$eval('.revamp .tb-picture', (img) => img.getAttribute('src')).catch(() => null);
+    const id = pic?.match(/word-([a-zA-Z]+)\.png/)?.[1];
+    let pickIdx = -1;
+    if (prefer) pickIdx = texts.findIndex((t) => prefer.test(t));
+    if (pickIdx < 0 && id && WORDS[id]) pickIdx = texts.findIndex((t) => t.includes(WORDS[id].ar) || t.trim() === WORDS[id].en);
+    if (pickIdx < 0) {
+      // A reply or a listening question: try each option until the box moves on (a wrong reply only asks again).
+      const before = await page.$eval('.revamp .tb', (el) => el.innerText);
+      for (const c of choices) {
+        await c.click(); await page.waitForTimeout(350);
+        const now = await page.$eval('.revamp .tb', (el) => el.innerText).catch(() => '');
+        if (now !== before && !(await page.$('.revamp .tb-note'))) break;
+      }
+      continue;
+    }
+    await choices[pickIdx].click();
+    await page.waitForTimeout(350);
+  }
+  problems.push('a conversation never ended');
+}
+
+async function tapAndAnswer(x, y, prefer, what) {
+  await scene((sc, a) => sc.tap(a[0], a[1]), [x, y]);
+  // A player whose way was blocked by someone walking past simply taps again.
+  const opened = await page.waitForSelector('.revamp .tb', { timeout: 12000 }).then(() => true, () => false);
+  if (!opened) { retries += 1; await scene((sc, a) => sc.tap(a[0], a[1]), [x, y]); }
+  try { await page.waitForSelector('.revamp .tb', { timeout: 30000 }); } catch {
+    const st = await scene((sc) => JSON.stringify({ pos: sc.walker.position, frozen: sc.frozen, leaving: sc.leaving, path: sc.walker.path.length, place: sc.placeId }));
+    problems.push(`nothing happened at ${what} (${x},${y}) ${st}`); return;
+  }
+  await page.waitForTimeout(300);
+  await answer(prefer);
+  await page.waitForTimeout(400);
+}
+async function talk(id, prefer) {
+  const at = await scene((sc, pid) => { const p = sc.people.find((q) => q.id === pid); return p && [p.walker.position.x, p.walker.position.y]; }, id);
+  if (!at) { problems.push(`${id} is not here`); return; }
+  await tapAndAnswer(at[0], at[1], prefer, id);
+}
+async function look(name) {
+  // a square only this thing covers, that the player can stand beside or on
+  const sq = await scene((sc, n) => {
+    const l = sc.looks.find((q) => q.name === n);
+    if (!l) return null;
+    const own = l.squares.filter(([x, y]) => sc.looks.find((q) => q.squares.some(([a, b]) => a === x && b === y)) === l);
+    const near = ([x, y]) => l.walkable || [[1, 0], [-1, 0], [0, 1], [0, -1]].some(([dx, dy]) => !sc.blocked(x + dx, y + dy, 'player') && !sc.doors.has(`${x + dx},${y + dy}`));
+    return own.find(near) || own[0] || l.squares[0];
+  }, name);
+  if (!sq) { problems.push(`nothing called ${name} to look at`); return; }
+  await tapAndAnswer(sq[0], sq[1], null, name);
+}
+async function go(to) {
+  const d = await scene((sc, t) => { const door = [...sc.doors.values()].find((q) => q.to === t); return door && [door.x, door.y]; }, to);
+  if (!d) { problems.push(`no way to ${to} from ${await placeId()}`); return; }
+  await scene((sc, a) => sc.tap(a[0], a[1]), d);
+  try {
+    await page.waitForFunction((t) => window.__gogoRevamp.scene()?.placeId === t && window.__gogoRevamp.scene()?.walker && !window.__gogoRevamp.scene()?.leaving, to, { timeout: 30000 });
+  } catch { problems.push(`could not walk to ${to}`); }
+  await page.waitForTimeout(900);
+}
+const shot = (name) => page.screenshot({ path: path.join(OUT, `play-opening-${name}.png`) });
+
+// ------------------------------------------------------------------ the opening
+log('bedroom'); await look('writing desk');                     // the sign: answer as a reader
+if ((await state()).profile !== 'beginner' && !(await state()).profile) problems.push('the sign did not set a level');
+await go('downstairs'); log('downstairs'); await talk('umm');
+if (!(await state()).facts.errand) problems.push("Mum's errand did not start");
+for (const n of ['table', 'water', 'flour']) await look(n);
+await go('village-corner'); await go('bakery'); log('bakery'); await talk('fatima');
+if (!(await state()).facts.bread) problems.push('no bread from Fatima');
+await go('village-corner'); await go('downstairs'); await talk('umm');
+if (!(await state()).facts.delivered) problems.push('the bread did not reach Mum');
+await shot('1-errand-done');
+
+await go('village-corner'); log('village');
+for (const n of ['timber gate', 'your house', 'water jar', 'dates', 'well', 'date palm', 'pond', 'large rock', 'bakery oven', "Omar's camel", 'desert flowers']) await look(n);
+await talk('noor');
+// Tariq teaches what was found, three at a time
+for (let round = 0; round < 8; round += 1) {
+  const s = await state();
+  const district = ['khubz', 'bab', 'zabib', 'bayt', 'maa', 'tamr', 'tawila', 'jarra', 'bir', 'nakhla', 'birka', 'zahra', 'jamal', 'sakhra', 'furn', 'daqiq'];
+  const untaught = district.filter((id) => !s.words[id]?.taughtAt);
+  log('untaught', untaught.join(' ') || 'none');
+  if (!untaught.length) break;
+  await talk('tariq');
+}
+await shot('2-tariq-taught');
+
+// Reviews: wait until the words are due, then review from the menu until Tariq says ready
+for (let round = 0; round < 6; round += 1) {
+  const ready = await page.evaluate(async () => {
+    const { openingProgress } = await import('/src/data/opening/learning.js');
+    return openingProgress(window.__gogoRevamp.store.getState().opening).ready;
+  });
+  if (ready) break;
+  await page.clock.fastForward('02:00');
+  await page.waitForTimeout(500);
+  await page.keyboard.press('Escape'); await page.waitForTimeout(500);
+  const review = await page.$('.revamp [role="menuitem"]:has-text("Review")');
+  if (!review) { problems.push('no review in the menu'); await page.keyboard.press('Escape'); break; }
+  await review.click(); await page.waitForTimeout(500);
+  await answer(); log('reviewed round', round + 1);
+}
+await talk('tariq', /no timer/i);
+const facts = (await state()).facts;
+if (!facts.roadOpen) problems.push('the Oasis trial did not open the road');
+await shot('3-trial-passed');
+
+await go('north-road'); log('north road');
+await talk('omar');
+if (!(await state()).facts.metOmarOnRoad) problems.push('Omar did not welcome the player');
+await shot('4-standing-stones');
+
+await browser.close();
+console.log(`taps that needed a second try: ${retries}`);
+const s = problems.length ? `PROBLEMS:\n${problems.join('\n')}` : 'the whole opening plays through with taps and choices only';
+console.log(s);
+process.exit(problems.length ? 1 : 0);

@@ -227,20 +227,34 @@ export class PlaceScene extends Phaser.Scene {
     this.emit('talk', { id: person.id, name: person.name, lines: person.talk, release: () => { person.talking = false; } });
   }
 
+  // A tapped route never walks through a door on the way; only a tapped door is entered.
+  passingDoor(target) {
+    return (x, y) => this.doors.has(key(x, y)) && !(x === target.x && y === target.y);
+  }
+
   // Tap: walk there along open squares. Tapping a person or a thing walks next to it, then faces it and acts.
   tap(x, y) {
     if (this.frozen || this.leaving) return;
+    this.pendingStand = null;
     const target = this.occupiedBy(x, y, 'player');
     const thing = this.looks.find((l) => l.squares.some(([sx, sy]) => sx === x && sy === y));
     if ((target && target !== 'player') || (thing && !thing.walkable) || this.solid.has(key(x, y))) {
       const sides = Object.entries(GRID_DIRECTIONS).map(([dir, [dx, dy]]) => ({ x: x - dx, y: y - dy, dir }));
-      const best = sides.find((s) => s.x === this.walker.position.x && s.y === this.walker.position.y)
-        || sides.find((s) => !this.blocked(s.x, s.y, 'player') && this.walker.walkTo(s, this.place.width, this.place.height));
+      // Someone behind a counter or stall: stand at the counter's far side and talk across it.
+      const across = target && target !== 'player'
+        ? Object.entries(GRID_DIRECTIONS).map(([dir, [dx, dy]]) => ({ x: x - 2 * dx, y: y - 2 * dy, dir, mid: { x: x - dx, y: y - dy } }))
+          .filter((s) => this.solid.has(key(s.mid.x, s.mid.y)) && /counter|stall/i.test(this.thingAt(s.mid)?.kind || ''))
+        : [];
+      const here = (s) => s.x === this.walker.position.x && s.y === this.walker.position.y;
+      const reach = (s) => !this.doors.has(key(s.x, s.y)) && !this.blocked(s.x, s.y, 'player') && this.walker.walkTo(s, this.place.width, this.place.height, this.passingDoor(s));
+      const best = sides.find(here) || sides.find(reach) || across.find(here) || across.find(reach);
       if (best) { this.pendingFace = { ...best, act: Boolean((target && target !== 'player') || thing) }; this.tapTarget = { x, y }; }
       return;
     }
     this.pendingFace = null;
-    this.tapTarget = this.walker.walkTo({ x, y }, this.place.width, this.place.height) ? { x, y } : null;
+    this.tapTarget = this.walker.walkTo({ x, y }, this.place.width, this.place.height, this.passingDoor({ x, y })) ? { x, y } : null;
+    // Something you stand on (flowers, shade, the road): walk onto it, then look at it.
+    if (this.tapTarget && thing?.walkable) this.pendingStand = { x, y };
   }
 
   // Light: the whole place is tinted by the hour; lamps, ovens and fires glow when it is dark.
@@ -345,6 +359,11 @@ export class PlaceScene extends Phaser.Scene {
         this.pendingFace = null;
         if (act) this.interact();
       } else this.pendingFace = null;
+    }
+    if (this.pendingStand && !this.walker.motion && !this.walker.path.length && !busy) {
+      const { x, y } = this.pendingStand;
+      this.pendingStand = null;
+      if (this.walker.position.x === x && this.walker.position.y === y) this.interact();
     }
     for (const person of this.people) {
       if (this.frozen) person.walker.tick(delta); else this.wander(person, delta);
