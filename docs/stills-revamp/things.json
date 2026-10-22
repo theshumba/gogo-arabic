@@ -49664,6 +49664,4305 @@
      "note": ""
     }
    ]
+  },
+  "library-court-full.png": {
+   "label": "The Ancient Library · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the Ancient Library",
+     "kind": "building",
+     "x": 16.0,
+     "y": 2.0,
+     "w": 11.0,
+     "h": 8.0,
+     "note": "The Ancient Library, door (5, 7)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 8.0,
+     "y": 3.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 28.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (2, 6)."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 5.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 35.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 40.0,
+     "y": 6.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "Basim's bookstall",
+     "kind": "building",
+     "x": 2.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Adil's courier desk",
+     "kind": "building",
+     "x": 37.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Rima's tea room",
+     "kind": "building",
+     "x": 26.0,
+     "y": 20.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (2, 4)."
+    },
+    {
+     "name": "reading tree",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 13.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 12.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 15.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 30.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 11.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 32.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "welcome desk",
+     "kind": "table",
+     "x": 24.0,
+     "y": 12.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "arrivals book",
+     "kind": "paper",
+     "x": 24.56,
+     "y": 12.75,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 13.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 30.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "cart of books",
+     "kind": "cart",
+     "x": 6.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 6.38,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.12,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.88,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 36.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 3.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 8.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 15.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 10.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Huda",
+     "kind": "person",
+     "x": 25.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the registrar at the welcome desk; gives the trial"
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 18.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who wants a quiet place to read"
+    },
+    {
+     "name": "Ruba",
+     "kind": "person",
+     "x": 25.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who is thirsty after the road"
+    },
+    {
+     "name": "Mazin",
+     "kind": "person",
+     "x": 14.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor with a letter to send"
+    },
+    {
+     "name": "Sahar",
+     "kind": "person",
+     "x": 13.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amir",
+     "kind": "person",
+     "x": 31.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Hana",
+     "kind": "person",
+     "x": 33.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "library-court-phone.png": {
+   "label": "The Ancient Library · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    168,
+    288
+   ],
+   "things": [
+    {
+     "name": "the Ancient Library",
+     "kind": "building",
+     "x": 16.0,
+     "y": 2.0,
+     "w": 11.0,
+     "h": 8.0,
+     "note": "The Ancient Library, door (5, 7)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 8.0,
+     "y": 3.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 28.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (2, 6)."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 5.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 35.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 40.0,
+     "y": 6.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "Basim's bookstall",
+     "kind": "building",
+     "x": 2.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Adil's courier desk",
+     "kind": "building",
+     "x": 37.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Rima's tea room",
+     "kind": "building",
+     "x": 26.0,
+     "y": 20.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (2, 4)."
+    },
+    {
+     "name": "reading tree",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 13.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 12.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 15.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 30.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 11.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 32.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "welcome desk",
+     "kind": "table",
+     "x": 24.0,
+     "y": 12.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "arrivals book",
+     "kind": "paper",
+     "x": 24.56,
+     "y": 12.75,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 13.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 30.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "cart of books",
+     "kind": "cart",
+     "x": 6.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 6.38,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.12,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.88,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 36.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 3.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 8.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 15.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 10.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Huda",
+     "kind": "person",
+     "x": 25.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the registrar at the welcome desk; gives the trial"
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 18.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who wants a quiet place to read"
+    },
+    {
+     "name": "Ruba",
+     "kind": "person",
+     "x": 25.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who is thirsty after the road"
+    },
+    {
+     "name": "Mazin",
+     "kind": "person",
+     "x": 14.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor with a letter to send"
+    },
+    {
+     "name": "Sahar",
+     "kind": "person",
+     "x": 13.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amir",
+     "kind": "person",
+     "x": 31.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Hana",
+     "kind": "person",
+     "x": 33.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "library-court-laptop.png": {
+   "label": "The Ancient Library · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    104,
+    176
+   ],
+   "things": [
+    {
+     "name": "the Ancient Library",
+     "kind": "building",
+     "x": 16.0,
+     "y": 2.0,
+     "w": 11.0,
+     "h": 8.0,
+     "note": "The Ancient Library, door (5, 7)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 8.0,
+     "y": 3.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 28.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (2, 6)."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 5.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 35.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 40.0,
+     "y": 6.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "Basim's bookstall",
+     "kind": "building",
+     "x": 2.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Adil's courier desk",
+     "kind": "building",
+     "x": 37.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Rima's tea room",
+     "kind": "building",
+     "x": 26.0,
+     "y": 20.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (2, 4)."
+    },
+    {
+     "name": "reading tree",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 13.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 12.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 15.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 30.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 11.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 32.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "welcome desk",
+     "kind": "table",
+     "x": 24.0,
+     "y": 12.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "arrivals book",
+     "kind": "paper",
+     "x": 24.56,
+     "y": 12.75,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 13.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 30.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "cart of books",
+     "kind": "cart",
+     "x": 6.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 6.38,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.12,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.88,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 36.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 3.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 8.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 15.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 10.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Huda",
+     "kind": "person",
+     "x": 25.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the registrar at the welcome desk; gives the trial"
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 18.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who wants a quiet place to read"
+    },
+    {
+     "name": "Ruba",
+     "kind": "person",
+     "x": 25.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who is thirsty after the road"
+    },
+    {
+     "name": "Mazin",
+     "kind": "person",
+     "x": 14.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor with a letter to send"
+    },
+    {
+     "name": "Sahar",
+     "kind": "person",
+     "x": 13.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amir",
+     "kind": "person",
+     "x": 31.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Hana",
+     "kind": "person",
+     "x": 33.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "library-court-monitor.png": {
+   "label": "The Ancient Library · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    24,
+    128
+   ],
+   "things": [
+    {
+     "name": "the Ancient Library",
+     "kind": "building",
+     "x": 16.0,
+     "y": 2.0,
+     "w": 11.0,
+     "h": 8.0,
+     "note": "The Ancient Library, door (5, 7)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 8.0,
+     "y": 3.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 28.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (2, 6)."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 5.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 35.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 40.0,
+     "y": 6.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "Basim's bookstall",
+     "kind": "building",
+     "x": 2.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Adil's courier desk",
+     "kind": "building",
+     "x": 37.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Rima's tea room",
+     "kind": "building",
+     "x": 26.0,
+     "y": 20.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (2, 4)."
+    },
+    {
+     "name": "reading tree",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 13.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 12.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 15.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 30.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 11.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 32.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "welcome desk",
+     "kind": "table",
+     "x": 24.0,
+     "y": 12.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "arrivals book",
+     "kind": "paper",
+     "x": 24.56,
+     "y": 12.75,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 13.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 30.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "cart of books",
+     "kind": "cart",
+     "x": 6.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 6.38,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.12,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.88,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 36.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 3.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 8.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 15.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 10.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Huda",
+     "kind": "person",
+     "x": 25.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the registrar at the welcome desk; gives the trial"
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 18.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who wants a quiet place to read"
+    },
+    {
+     "name": "Ruba",
+     "kind": "person",
+     "x": 25.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who is thirsty after the road"
+    },
+    {
+     "name": "Mazin",
+     "kind": "person",
+     "x": 14.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor with a letter to send"
+    },
+    {
+     "name": "Sahar",
+     "kind": "person",
+     "x": 13.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amir",
+     "kind": "person",
+     "x": 31.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Hana",
+     "kind": "person",
+     "x": 33.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "library-court-court.png": {
+   "label": "The Ancient Library · the library front and the court",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    104,
+    64
+   ],
+   "things": [
+    {
+     "name": "the Ancient Library",
+     "kind": "building",
+     "x": 16.0,
+     "y": 2.0,
+     "w": 11.0,
+     "h": 8.0,
+     "note": "The Ancient Library, door (5, 7)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 8.0,
+     "y": 3.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "reading hall",
+     "kind": "building",
+     "x": 28.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (2, 6)."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 5.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 35.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "house",
+     "kind": "building",
+     "x": 40.0,
+     "y": 6.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "Basim's bookstall",
+     "kind": "building",
+     "x": 2.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Adil's courier desk",
+     "kind": "building",
+     "x": 37.0,
+     "y": 10.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "Rima's tea room",
+     "kind": "building",
+     "x": 26.0,
+     "y": 20.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (2, 4)."
+    },
+    {
+     "name": "reading tree",
+     "kind": "tree",
+     "x": 18.0,
+     "y": 13.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Acacia 4x3: forked trunk, two tiers of flat foliage clumps with lit tops and dark undersides. Canopy draws over people behind it."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 12.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 15.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 27.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 30.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 11.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 32.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "welcome desk",
+     "kind": "table",
+     "x": 24.0,
+     "y": 12.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "arrivals book",
+     "kind": "paper",
+     "x": 24.56,
+     "y": 12.75,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 13.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 30.06,
+     "y": 12.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "cart of books",
+     "kind": "cart",
+     "x": 6.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 6.38,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.12,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "books",
+     "kind": "goods",
+     "x": 7.88,
+     "y": 16.38,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 36.06,
+     "y": 16.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate of books",
+     "kind": "crate",
+     "x": 35.06,
+     "y": 15.94,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 3.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "garden bed",
+     "kind": "garden",
+     "x": 8.0,
+     "y": 22.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 15.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 16.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 41.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 5.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 37.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 22.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 35.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 10.0,
+     "y": 26.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Huda",
+     "kind": "person",
+     "x": 25.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the registrar at the welcome desk; gives the trial"
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 18.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who wants a quiet place to read"
+    },
+    {
+     "name": "Ruba",
+     "kind": "person",
+     "x": 25.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor who is thirsty after the road"
+    },
+    {
+     "name": "Mazin",
+     "kind": "person",
+     "x": 14.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor with a letter to send"
+    },
+    {
+     "name": "Sahar",
+     "kind": "person",
+     "x": 13.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Amir",
+     "kind": "person",
+     "x": 31.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Hana",
+     "kind": "person",
+     "x": 33.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    }
+   ]
+  },
+  "library-welcome-full.png": {
+   "label": "The welcome reading room · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 6.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 5.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.75,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 10.75,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "joined-word board",
+     "kind": "board",
+     "x": 4.62,
+     "y": -0.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 7.5,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "reading table",
+     "kind": "table",
+     "x": 1.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "book",
+     "kind": "paper",
+     "x": 2.25,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "chair",
+     "kind": "chair",
+     "x": 2.25,
+     "y": 5.31,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "reading table",
+     "kind": "table",
+     "x": 7.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "book",
+     "kind": "paper",
+     "x": 8.25,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "chair",
+     "kind": "chair",
+     "x": 8.25,
+     "y": 5.31,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "reading, once shown here"
+    }
+   ]
+  },
+  "library-welcome-phone.png": {
+   "label": "The welcome reading room · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -80,
+    -24
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 6.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 5.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.75,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 10.75,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "joined-word board",
+     "kind": "board",
+     "x": 4.62,
+     "y": -0.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 7.5,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "reading table",
+     "kind": "table",
+     "x": 1.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "book",
+     "kind": "paper",
+     "x": 2.25,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "chair",
+     "kind": "chair",
+     "x": 2.25,
+     "y": 5.31,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "reading table",
+     "kind": "table",
+     "x": 7.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "book",
+     "kind": "paper",
+     "x": 8.25,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "chair",
+     "kind": "chair",
+     "x": 8.25,
+     "y": 5.31,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "reading, once shown here"
+    }
+   ]
+  },
+  "library-welcome-laptop.png": {
+   "label": "The welcome reading room · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -144,
+    -80
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 6.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 5.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.75,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 10.75,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "joined-word board",
+     "kind": "board",
+     "x": 4.62,
+     "y": -0.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 7.5,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "reading table",
+     "kind": "table",
+     "x": 1.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "book",
+     "kind": "paper",
+     "x": 2.25,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "chair",
+     "kind": "chair",
+     "x": 2.25,
+     "y": 5.31,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "reading table",
+     "kind": "table",
+     "x": 7.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "book",
+     "kind": "paper",
+     "x": 8.25,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "chair",
+     "kind": "chair",
+     "x": 8.25,
+     "y": 5.31,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "reading, once shown here"
+    }
+   ]
+  },
+  "library-welcome-monitor.png": {
+   "label": "The welcome reading room · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -224,
+    -104
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 6.0,
+     "y": 8.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 5.56,
+     "y": 7.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.75,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 10.75,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "joined-word board",
+     "kind": "board",
+     "x": 4.62,
+     "y": -0.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 7.5,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "reading table",
+     "kind": "table",
+     "x": 1.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "book",
+     "kind": "paper",
+     "x": 2.25,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "chair",
+     "kind": "chair",
+     "x": 2.25,
+     "y": 5.31,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "reading table",
+     "kind": "table",
+     "x": 7.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "book",
+     "kind": "paper",
+     "x": 8.25,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "chair",
+     "kind": "chair",
+     "x": 8.25,
+     "y": 5.31,
+     "w": 0.62,
+     "h": 0.81,
+     "note": ""
+    },
+    {
+     "name": "Leen",
+     "kind": "person",
+     "x": 3.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "reading, once shown here"
+    }
+   ]
+  },
+  "bookstall-full.png": {
+   "label": "Basim's bookstall · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 6.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 3.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "big book",
+     "kind": "book",
+     "x": 3.25,
+     "y": 4.19,
+     "w": 1.0,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "small book",
+     "kind": "book",
+     "x": 4.5,
+     "y": 4.44,
+     "w": 0.5,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "old copy",
+     "kind": "book",
+     "x": 5.25,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "new copy",
+     "kind": "book",
+     "x": 6.25,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "Basim",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind his counter"
+    }
+   ]
+  },
+  "bookstall-phone.png": {
+   "label": "Basim's bookstall · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -96,
+    -32
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 6.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 3.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "big book",
+     "kind": "book",
+     "x": 3.25,
+     "y": 4.19,
+     "w": 1.0,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "small book",
+     "kind": "book",
+     "x": 4.5,
+     "y": 4.44,
+     "w": 0.5,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "old copy",
+     "kind": "book",
+     "x": 5.25,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "new copy",
+     "kind": "book",
+     "x": 6.25,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "Basim",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind his counter"
+    }
+   ]
+  },
+  "bookstall-laptop.png": {
+   "label": "Basim's bookstall · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -160,
+    -88
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 6.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 3.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "big book",
+     "kind": "book",
+     "x": 3.25,
+     "y": 4.19,
+     "w": 1.0,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "small book",
+     "kind": "book",
+     "x": 4.5,
+     "y": 4.44,
+     "w": 0.5,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "old copy",
+     "kind": "book",
+     "x": 5.25,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "new copy",
+     "kind": "book",
+     "x": 6.25,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "Basim",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind his counter"
+    }
+   ]
+  },
+  "bookstall-monitor.png": {
+   "label": "Basim's bookstall · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -240,
+    -112
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 2.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 6.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 8.62,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "counter",
+     "kind": "counter",
+     "x": 3.0,
+     "y": 4.62,
+     "w": 4.31,
+     "h": 1.69,
+     "note": ""
+    },
+    {
+     "name": "big book",
+     "kind": "book",
+     "x": 3.25,
+     "y": 4.19,
+     "w": 1.0,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "small book",
+     "kind": "book",
+     "x": 4.5,
+     "y": 4.44,
+     "w": 0.5,
+     "h": 0.38,
+     "note": ""
+    },
+    {
+     "name": "old copy",
+     "kind": "book",
+     "x": 5.25,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "new copy",
+     "kind": "book",
+     "x": 6.25,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "Basim",
+     "kind": "person",
+     "x": 5.0,
+     "y": 3.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "behind his counter"
+    }
+   ]
+  },
+  "tea-room-full.png": {
+   "label": "Rima's tea room · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "water station",
+     "kind": "water",
+     "x": 2.5,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 7.5,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "tea table",
+     "kind": "table",
+     "x": 1.25,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 2.06,
+     "y": 4.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "tea table",
+     "kind": "table",
+     "x": 6.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 7.31,
+     "y": 4.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 6.0,
+     "y": 2.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Ruba",
+     "kind": "person",
+     "x": 4.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "drinking tea, once shown here"
+    }
+   ]
+  },
+  "tea-room-phone.png": {
+   "label": "Rima's tea room · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -96,
+    -32
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "water station",
+     "kind": "water",
+     "x": 2.5,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 7.5,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "tea table",
+     "kind": "table",
+     "x": 1.25,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 2.06,
+     "y": 4.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "tea table",
+     "kind": "table",
+     "x": 6.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 7.31,
+     "y": 4.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 6.0,
+     "y": 2.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Ruba",
+     "kind": "person",
+     "x": 4.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "drinking tea, once shown here"
+    }
+   ]
+  },
+  "tea-room-laptop.png": {
+   "label": "Rima's tea room · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -160,
+    -88
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "water station",
+     "kind": "water",
+     "x": 2.5,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 7.5,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "tea table",
+     "kind": "table",
+     "x": 1.25,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 2.06,
+     "y": 4.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "tea table",
+     "kind": "table",
+     "x": 6.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 7.31,
+     "y": 4.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 6.0,
+     "y": 2.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Ruba",
+     "kind": "person",
+     "x": 4.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "drinking tea, once shown here"
+    }
+   ]
+  },
+  "tea-room-monitor.png": {
+   "label": "Rima's tea room · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -240,
+    -112
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 0.5,
+     "y": 0.06,
+     "w": 2.25,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "water station",
+     "kind": "water",
+     "x": 2.5,
+     "y": 1.69,
+     "w": 2.12,
+     "h": 2.12,
+     "note": ""
+    },
+    {
+     "name": "lantern",
+     "kind": "light",
+     "x": 7.5,
+     "y": 0.5,
+     "w": 1.12,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "tea table",
+     "kind": "table",
+     "x": 1.25,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 2.06,
+     "y": 4.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "tea table",
+     "kind": "table",
+     "x": 6.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "tea",
+     "kind": "food",
+     "x": 7.31,
+     "y": 4.25,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 6.0,
+     "y": 2.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Ruba",
+     "kind": "person",
+     "x": 4.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "drinking tea, once shown here"
+    }
+   ]
+  },
+  "courier-desk-full.png": {
+   "label": "Adil's courier desk · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 6.62,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "writing desk",
+     "kind": "table",
+     "x": 3.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "letters",
+     "kind": "paper",
+     "x": 3.75,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "pen",
+     "kind": "paper",
+     "x": 4.88,
+     "y": 4.5,
+     "w": 0.62,
+     "h": 0.19,
+     "note": ""
+    },
+    {
+     "name": "paper",
+     "kind": "paper",
+     "x": 5.38,
+     "y": 4.5,
+     "w": 0.56,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 7.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Mazin",
+     "kind": "person",
+     "x": 2.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "writing his letter, once shown here"
+    }
+   ]
+  },
+  "courier-desk-phone.png": {
+   "label": "Adil's courier desk · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -96,
+    -32
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 6.62,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "writing desk",
+     "kind": "table",
+     "x": 3.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "letters",
+     "kind": "paper",
+     "x": 3.75,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "pen",
+     "kind": "paper",
+     "x": 4.88,
+     "y": 4.5,
+     "w": 0.62,
+     "h": 0.19,
+     "note": ""
+    },
+    {
+     "name": "paper",
+     "kind": "paper",
+     "x": 5.38,
+     "y": 4.5,
+     "w": 0.56,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 7.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Mazin",
+     "kind": "person",
+     "x": 2.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "writing his letter, once shown here"
+    }
+   ]
+  },
+  "courier-desk-laptop.png": {
+   "label": "Adil's courier desk · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -160,
+    -88
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 6.62,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "writing desk",
+     "kind": "table",
+     "x": 3.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "letters",
+     "kind": "paper",
+     "x": 3.75,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "pen",
+     "kind": "paper",
+     "x": 4.88,
+     "y": 4.5,
+     "w": 0.62,
+     "h": 0.19,
+     "note": ""
+    },
+    {
+     "name": "paper",
+     "kind": "paper",
+     "x": 5.38,
+     "y": 4.5,
+     "w": 0.56,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 7.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Mazin",
+     "kind": "person",
+     "x": 2.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "writing his letter, once shown here"
+    }
+   ]
+  },
+  "courier-desk-monitor.png": {
+   "label": "Adil's courier desk · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -240,
+    -112
+   ],
+   "things": [
+    {
+     "name": "door mat",
+     "kind": "mat",
+     "x": 5.0,
+     "y": 7.12,
+     "w": 1.0,
+     "h": 0.69,
+     "note": ""
+    },
+    {
+     "name": "door",
+     "kind": "door",
+     "x": 4.56,
+     "y": 6.94,
+     "w": 1.88,
+     "h": 1.12,
+     "note": ""
+    },
+    {
+     "name": "bookshelf",
+     "kind": "shelf",
+     "x": 0.12,
+     "y": 1.88,
+     "w": 1.88,
+     "h": 1.88,
+     "note": ""
+    },
+    {
+     "name": "shelf",
+     "kind": "shelf",
+     "x": 6.62,
+     "y": 1.19,
+     "w": 2.0,
+     "h": 1.75,
+     "note": ""
+    },
+    {
+     "name": "writing desk",
+     "kind": "table",
+     "x": 3.5,
+     "y": 4.44,
+     "w": 2.81,
+     "h": 1.81,
+     "note": ""
+    },
+    {
+     "name": "letters",
+     "kind": "paper",
+     "x": 3.75,
+     "y": 4.31,
+     "w": 0.75,
+     "h": 0.5,
+     "note": ""
+    },
+    {
+     "name": "pen",
+     "kind": "paper",
+     "x": 4.88,
+     "y": 4.5,
+     "w": 0.62,
+     "h": 0.19,
+     "note": ""
+    },
+    {
+     "name": "paper",
+     "kind": "paper",
+     "x": 5.38,
+     "y": 4.5,
+     "w": 0.56,
+     "h": 0.44,
+     "note": ""
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 7.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "Mazin",
+     "kind": "person",
+     "x": 2.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "writing his letter, once shown here"
+    }
+   ]
   }
  }
 }

@@ -80,6 +80,12 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     if (payload === 'metRashid' && state.facts.scholarsPassed) state.facts.metRashid = true;
     const stops = { stop_north: 'metRashid', stop_east: 'stop_north', stop_west: 'stop_east', caravanSurveyed: 'stop_west' };
     if (stops[payload] && state.facts[stops[payload]]) state.facts[payload] = true;
+    // The Ancient Library entrance (src/revamp/story/library.js)
+    if (payload === 'metHuda' && state.facts.oasisMasterPassed) state.facts.metHuda = true;
+    for (const v of ['leen', 'ruba', 'mazin']) {
+      if (payload === `sent_${v}` && state.facts.metHuda) state.facts[payload] = true;
+      if (payload === `met_${v}` && state.facts[`sent_${v}`]) state.facts[payload] = true;
+    }
   },
   hearOpeningWord(state, { payload }) {
     const { id, at } = payload || {};

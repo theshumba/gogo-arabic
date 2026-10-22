@@ -207,7 +207,9 @@ export class PlaceScene extends Phaser.Scene {
       const keeper = this.occupiedBy(beyond.x, beyond.y, 'player');
       if (keeper && keeper !== 'player' && /counter|stall/i.test(this.thingAt(ahead)?.kind || '')) { this.talkTo(keeper); return; }
     }
-    const look = this.looks.find((l) => l.squares.some(([x, y]) => (x === ahead.x && y === ahead.y) || (l.walkable && x === here.x && y === here.y)));
+    // What you face comes first; what you stand on (flowers, shade, stepping stones) only if you face nothing.
+    const look = this.looks.find((l) => l.squares.some(([x, y]) => x === ahead.x && y === ahead.y))
+      || this.looks.find((l) => l.walkable && l.squares.some(([x, y]) => x === here.x && y === here.y));
     if (look) this.emit('look', look);
   }
 

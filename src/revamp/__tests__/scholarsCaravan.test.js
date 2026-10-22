@@ -62,5 +62,21 @@ describe("the Scholars' Quarter and the Caravan Road", () => {
     passDistrict('oasisMaster');
     expect(s().facts.oasisMasterPassed).toBe(true);
     expect(storyFor('talk', 'caravan-road', 'nabil')[0].en).toMatch(/page is yours/);
+
+    // the Ancient Library entrance: Huda, three visitors, their rooms
+    play(storyFor('talk', 'library-court', 'huda'));
+    expect(s().facts.metHuda).toBe(true);
+    const rooms = { leen: 'welcome', ruba: 'tea', mazin: 'courier' };
+    for (const v of ['leen', 'ruba', 'mazin']) {
+      play(storyFor('talk', 'library-court', v), () => rooms[v]);
+      expect(s().facts[`sent_${v}`]).toBe(true);
+    }
+    play(storyFor('talk', 'library-welcome', 'leen-in'));
+    play(storyFor('talk', 'tea-room', 'ruba-in'));
+    play(storyFor('talk', 'courier-desk', 'mazin-in'));
+    play(storyFor('talk', 'library-court', 'huda'));
+    expect(s().facts.libraryEntranceReady).toBe(true);
+    passDistrict('libraryEntrance');
+    expect(s().facts.libraryEntrancePassed).toBe(true);
   });
 });

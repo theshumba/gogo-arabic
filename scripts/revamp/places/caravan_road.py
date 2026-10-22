@@ -109,7 +109,7 @@ def build():
         stand('standing stone', 'stone', st, c * SQ - 2, (r + 1) * SQ - st[0].height, solid=[(c, r)], reach=0.34,
               look={'word': 'shamal', 'text': 'The northern stones. Beyond them lies the next world.'})
     for c in (23, 24, 25, 26):
-        p.door((c, 0), 'library-border', (c, 30), 'up', kind='path', when='oasisMasterPassed')
+        p.door((c, 0), 'library-court', (c - 3, 28), 'up', kind='path', when='oasisMasterPassed')
     stand("Nabil's desk", 'table', K.bench(), 31 * SQ + 4, 6 * SQ, solid=[(31, 6), (32, 6)],
           look={'word': None, 'text': "Nabil's desk: a scholar's travelling table, with ink, pen and a sealed manuscript page."})
 

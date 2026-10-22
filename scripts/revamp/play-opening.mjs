@@ -50,6 +50,10 @@ async function answer(prefer) {
     const id = pic?.match(/word-([A-Za-z0-9_]+)\.png/)?.[1];
     let pickIdx = -1;
     if (prefer) pickIdx = texts.findIndex((t) => prefer.test(t));
+    // the library catalogue: the object named in the question decides the label
+    const asked = await page.$eval('.revamp .tb', (el) => el.innerText).catch(() => '');
+    const label = /reading book/.test(asked) ? 'kitab' : /pen and ink/.test(asked) ? 'qalam' : /gold/.test(asked) ? 'dhahab' : null;
+    if (pickIdx < 0 && label) pickIdx = texts.findIndex((t) => t.includes(WORDS[label].ar));
     if (pickIdx < 0 && lastPrice) pickIdx = texts.findIndex((t) => t.includes(`${lastPrice} dirhams`));
     if (pickIdx < 0 && id && WORDS[id]) pickIdx = texts.findIndex((t) => t.includes(WORDS[id].ar) || t.trim() === WORDS[id].en);
     if (pickIdx < 0) {
@@ -101,16 +105,23 @@ async function look(name) {
 async function go(to) {
   const d = await scene((sc, t) => { const door = [...sc.doors.values()].find((q) => q.to === t); return door && [door.x, door.y]; }, to);
   if (!d) { problems.push(`no way to ${to} from ${await placeId()}`); return; }
+  const arrived = (ms) => page.waitForFunction((t) => window.__gogoRevamp.scene()?.placeId === t && window.__gogoRevamp.scene()?.walker && !window.__gogoRevamp.scene()?.leaving, to, { timeout: ms }).then(() => true, () => false);
   await scene((sc, a) => sc.tap(a[0], a[1]), d);
-  try {
-    await page.waitForFunction((t) => window.__gogoRevamp.scene()?.placeId === t && window.__gogoRevamp.scene()?.walker && !window.__gogoRevamp.scene()?.leaving, to, { timeout: 30000 });
-  } catch { problems.push(`could not walk to ${to}`); }
+  if (!(await arrived(20000))) {
+    retries += 1;
+    while (await page.$('.revamp .tb')) { await page.keyboard.press('Space'); await page.waitForTimeout(250); }
+    await scene((sc, a) => sc.tap(a[0], a[1]), d);
+    if (!(await arrived(30000))) {
+      const st = await scene((sc) => JSON.stringify({ pos: sc.walker.position, frozen: sc.frozen, place: sc.placeId }));
+      problems.push(`could not walk to ${to} ${st}`);
+    }
+  }
   await page.waitForTimeout(900);
 }
 async function progress(label, mod, name) {
   const r = await page.evaluate(async ([m, n]) => {
     const L = await import('/src/data/opening/learning.js');
-    const d = m ? (await import(m))[n] : L.DISTRICT;
+    const d = m ? n.split('.').reduce((acc, k) => acc[k], await import(m)) : L.DISTRICT;
     const o = window.__gogoRevamp.store.getState().opening, at = Date.now();
     const p = L.openingProgress(o, at, d);
     const weak = d.words.filter((id) => L.modalityStrength(o.words[id]?.modalities?.[L.wordModality(o, id)], at) < d.strong);
@@ -119,14 +130,39 @@ async function progress(label, mod, name) {
   log(`${label}: taught ${r.taught}/${r.total}, strong ${r.strong}, ready ${r.ready}${r.weak.length ? `, weak: ${r.weak.join(' ')}` : ''}`);
   return r;
 }
+async function finishDistrict(label, ids, teacher, mod, name, maxReviews = 8) {
+  for (let round = 0; round < 40; round += 1) {
+    const st = await state();
+    const untaught = ids.filter((id) => !st.words[id]?.taughtAt);
+    log(`${label} untaught`, untaught.join(' ') || 'none');
+    if (!untaught.length) break;
+    const before = untaught.length;
+    await talk(teacher);
+    const now = await state();
+    if (ids.filter((id) => !now.words[id]?.taughtAt).length === before && round > 2) break;
+  }
+  for (let round = 0; round < maxReviews; round += 1) {
+    if ((await progress(label, mod, name)).ready) break;
+    await page.clock.fastForward('02:00');
+    await page.waitForTimeout(500);
+    await page.keyboard.press('Escape'); await page.waitForTimeout(500);
+    const review = await page.$('.revamp [role="menuitem"]:has-text("Review")');
+    if (!review) { problems.push(`no review in the menu (${label})`); await page.keyboard.press('Escape'); break; }
+    await review.click(); await page.waitForTimeout(500);
+    await answer(); log(`${label} reviewed round`, round + 1);
+  }
+  await progress(label, mod, name);
+  await talk(teacher, /no timer/i);
+}
 const shot = (name) => page.screenshot({ path: path.join(OUT, `play-opening-${name}.png`) });
 
 // ------------------------------------------------------------------ the opening
-log('bedroom'); await look('writing desk');                     // the sign: answer as a reader
+log('bedroom'); await look('writing desk');
+for (const n of ['bed', 'window', 'bookshelf', 'potted tree', 'chest']) await look(n);                     // the sign: answer as a reader
 if ((await state()).profile !== 'beginner' && !(await state()).profile) problems.push('the sign did not set a level');
 await go('downstairs'); log('downstairs'); await talk('umm');
 if (!(await state()).facts.errand) problems.push("Mum's errand did not start");
-for (const n of ['table', 'water', 'flour']) await look(n);
+for (const n of ['table', 'water', 'flour', 'lamp']) await look(n);
 await go('village-corner'); await go('bakery'); log('bakery'); await talk('fatima');
 if (!(await state()).facts.bread) problems.push('no bread from Fatima');
 await go('village-corner'); await go('downstairs'); await talk('umm');
@@ -281,6 +317,56 @@ for (let round = 0; round < 6; round += 1) {
 await talk('hassan', /no timer/i);
 if (!(await state()).facts.soukPassed) problems.push("Hassan's Souk trial was not passed");
 await shot('12-souk-trial');
+
+// ------------------------------------------------------------------ the Scholars' Quarter
+await go('scholars'); log('scholars');
+await talk('ibrahim'); await talk('samira');
+for (const n of ['the mosque', 'minaret', 'gazelle', 'shade', 'the road', 'reading stand']) await look(n);
+await go('kuttab'); for (const n of ['low desk', 'name pad']) await look(n); await go('scholars');
+await go('library');
+for (let i = 0; i < 3; i += 1) await look('catalogue desk');
+await look('globe');
+await talk('ibrahim-in');
+if (!(await state()).facts.catalogueDone) problems.push("Ibrahim's catalogue was not repaired");
+await shot('13-library');
+await go('scholars');
+await finishDistrict('scholars', ['tariq', 'zill', 'maa', 'masjid', 'suq', 'num_3', 'kitab', 'qalam', 'madrasa', 'ism', 'dhahab', 'ard', 'maktaba', 'bir', 'khubz', 'nakhla', 'ghazal', 'bayt', 'waraqa', 'taht'],
+  'ibrahim', '/src/data/oasis/districtTrials.js', 'NATIVE_TRIALS.scholars');
+if (!(await state()).facts.scholarsPassed) problems.push("Ibrahim's trial was not passed");
+
+// ------------------------------------------------------------------ the Caravan Road
+await go('souk'); await go('caravan-road'); log('caravan');
+await talk('rashid', /help/i);
+await look('standing stone'); await talk('suhayb'); await talk('safiya'); await talk('rashid');
+if (!(await state()).facts.caravanSurveyed) problems.push('the caravan stops were not planned');
+for (const n of ["Rashid's tent", 'route board', 'compass rose', 'rope', 'shade', 'horse', 'the fort gate', 'straw stack', 'camel', 'sand', 'the road', 'large rock', 'trough']) await look(n);
+await go('traveller-tent'); await talk('traveller'); await go('caravan-road');
+await shot('14-caravan');
+await finishDistrict('caravan', ['tariq', 'raml', 'khayma', 'rihla', 'musafir', 'shams', 'rih', 'matar', 'sahab', 'harr', 'jamal', 'hisan', 'tibn', 'maa', 'habl', 'hisn', 'bab', 'sakhra', 'zill', 'shamal', 'janub', 'sharq', 'gharb', 'jiha'],
+  'rashid', '/src/data/oasis/districtTrials.js', 'NATIVE_TRIALS.caravan');
+if (!(await state()).facts.caravanPassed) problems.push("Rashid's trial was not passed");
+
+// ------------------------------------------------------------------ Nabil's Oasis challenge
+const masterIds = await page.evaluate(async () => (await import('/src/data/oasis/districtTrials.js')).NATIVE_TRIALS.oasisMaster.words);
+await finishDistrict('master', masterIds, 'nabil', '/src/data/oasis/districtTrials.js', 'NATIVE_TRIALS.oasisMaster', 30);
+if (!(await state()).facts.oasisMasterPassed) problems.push("Nabil's Oasis challenge was not passed");
+await shot('15-master');
+
+// ------------------------------------------------------------------ the Ancient Library entrance
+await go('library-court'); log('library');
+await talk('huda');
+for (const [v, room] of [['leen', /reading room/], ['ruba', /tea room/], ['mazin', /courier/]]) await talk(v, room);
+await go('library-welcome'); await talk('leen-in'); await look('joined-word board'); for (const n of ['bookshelf', 'chair', 'room', 'reading table']) await look(n); await go('library-court');
+await go('tea-room'); await talk('ruba-in'); for (const n of ['water station', 'tea table']) await look(n); await go('library-court');
+await go('courier-desk'); await talk('mazin-in'); for (const n of ['letters', 'pen', 'paper', 'writing']) await look(n); await go('library-court');
+await go('bookstall'); for (const n of ['big book', 'small book', 'old copy', 'new copy', 'bookshelf']) await look(n); await go('library-court');
+for (const n of ['the Ancient Library', 'reading hall', 'bench', 'reading stand', 'the door', 'welcome desk']) await look(n);
+await talk('huda');
+if (!(await state()).facts.libraryEntranceReady) problems.push('the three visitors were not settled');
+await shot('16-library');
+const libIds = await page.evaluate(async () => (await import('/src/data/oasis/districtTrials.js')).NATIVE_TRIALS.libraryEntrance.words);
+await finishDistrict('library', libIds, 'huda', '/src/data/oasis/districtTrials.js', 'NATIVE_TRIALS.libraryEntrance');
+if (!(await state()).facts.libraryEntrancePassed) problems.push("Huda's entrance trial was not passed");
 
 await browser.close();
 console.log(`taps that needed a second try: ${retries}`);

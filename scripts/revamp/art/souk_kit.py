@@ -33,6 +33,13 @@ def _sign(d, sx, sy, kind):
     elif kind == 'spice':
         for i, col in enumerate(((214, 110, 40), (196, 58, 50), (232, 190, 60))):
             d.ellipse([c - 6 + i * 4, sy + 5, c - 3 + i * 4, sy + 9], fill=col)
+    elif kind == 'book':
+        d.rectangle([c - 5, sy + 4, c + 5, sy + 9], fill=(150, 54, 46)); d.line([(c, sy + 4), (c, sy + 9)], fill=(240, 230, 200))
+    elif kind == 'tea':
+        d.rectangle([c - 2, sy + 4, c + 2, sy + 9], fill=(196, 96, 50)); d.line([(c - 3, sy + 9), (c + 3, sy + 9)], fill=(150, 120, 60))
+    elif kind == 'letter':
+        d.rectangle([c - 5, sy + 4, c + 5, sy + 9], fill=(244, 236, 214)); d.line([(c - 5, sy + 4), (c, sy + 7), (c + 5, sy + 4)], fill=(150, 120, 100))
+        d.point([(c, sy + 8)], fill=(196, 58, 50))
     d.line([(sx + 4, sy - 6), (sx + 4, sy)], fill=INK); d.line([(sx + 15, sy - 6), (sx + 15, sy)], fill=INK)
 
 

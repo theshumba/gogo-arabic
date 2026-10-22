@@ -3001,4 +3001,20 @@ The most useful work of the day was a new kind of check: one play-through of eve
 
 Codex finished its day too. It made the build work again, got every test passing and saved a first catalogue of all the worlds: twenty-five of them, 384 places and 864 words, still partial. Its branch was merged into the rebuild. It also found that the Arabic font of the rebuilt game had never been saved with the project, so any fresh copy showed Arabic in a plain fallback font. The font is now saved with its licence.
 
-Where the story stands: the rebuilt game plays from the bedroom through the village and the road north into the Palm Groves, with the Spring and its cave behind the waterfall built next. The Souk is drawn but not yet in the game. The full tap-only run through the groves and the Spring still has to be confirmed after the last fixes. Everything is saved locally; putting it on GitHub needs one extra permission on his GitHub login.
+Where the story stood that evening: the village, the road north and the Palm Groves were playable, with the Spring built next. Everything is saved locally; putting it on GitHub needs one extra permission on his GitHub login.
+
+### 310. The whole Oasis, rebuilt
+
+The rest of the Oasis followed the same way: every district drawn at the right size, checked by eye, and its story kept from Codex's work.
+
+The Spring is the approved Opus still brought to life. Kenmi's double waterfall pours from a rock cliff into a wide pool, recoloured so its water matches the rest of the Oasis, with foam where it lands. Stepping stones cross to a cave behind the falls, where a crescent moon is carved in the wall and the outlet marked with a blue cloth is choked with fallen stones. Khadija's plant is wilting because of it. Her Arabic lines are Codex's: the player offers help, asks where to look, asks her to say it again, and learns above, below and behind by finding the red, green and blue outlets. A stream runs on to a reed marsh, and her herb beds fill the south.
+
+The Souk is Sonnet's approved square, made denser after the first drawing came out too spread out: shops with striped awnings and picture signs, a two-storey travellers' inn, a round fountain, stalls each selling their own goods, a walled caravanserai yard full of camels. Hassan, the traveller whose bag was found on the road north, turned out to be the Souk's trader, and asks for a price card. The player hears the price of honey, cloth and soap in Arabic from three sellers and picks each one back.
+
+The Scholars' Quarter is the approved Opus still: a white-domed mosque and minaret over a courtyard with a washing fountain, the kuttab where children recite the alphabet, Ibrahim's library and a garden where a gazelle grazes. Ibrahim's catalogue has lost three labels. Once they are restored he opens his verse notebook: three Quran verses for water, palm and house. Each one was checked word for word against the Quran text kept with the project, and they are shown without any translation or count, as the rules require.
+
+The Caravan Road ends the Oasis. Captain Rashid's camp sits round a compass rose; three travel notes send the player north to the standing stones in the heat, east to Suhayb in the wind and west to Safiya's tent in the rain, and then Rashid teaches the four directions. The old fort's gate leads down into its cellar. By the northern stones, at the border of the next world, Nabil the Oasis master scholar waits with a challenge covering all eighty-five words of the Oasis. Two of those words, lamp and wardrobe, could not be found anywhere until the family lamp downstairs and the clothes chest in the bedroom were made to teach them, the same kind of trap the village trial had been.
+
+The tap-only play-through grew with every district, and kept finding problems no one would otherwise have seen: rooms whose doors set the player down outside the walls, a ring nobody could pick up, and a test that guessed at number and colour words because it misread their picture names.
+
+Where the story stands: every district of the Oasis is built and playable at /play, from waking up in the bedroom to Nabil's challenge at the border, waiting for Melusi to play it. Everything is saved locally; putting it on GitHub needs one extra permission on his GitHub login.

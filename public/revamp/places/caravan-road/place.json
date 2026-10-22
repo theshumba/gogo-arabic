@@ -448,10 +448,10 @@
   {
    "x": 23,
    "y": 0,
-   "to": "library-border",
+   "to": "library-court",
    "at": {
-    "x": 23,
-    "y": 30,
+    "x": 20,
+    "y": 28,
     "dir": "up"
    },
    "kind": "path",
@@ -460,10 +460,10 @@
   {
    "x": 24,
    "y": 0,
-   "to": "library-border",
+   "to": "library-court",
    "at": {
-    "x": 24,
-    "y": 30,
+    "x": 21,
+    "y": 28,
     "dir": "up"
    },
    "kind": "path",
@@ -472,10 +472,10 @@
   {
    "x": 25,
    "y": 0,
-   "to": "library-border",
+   "to": "library-court",
    "at": {
-    "x": 25,
-    "y": 30,
+    "x": 22,
+    "y": 28,
     "dir": "up"
    },
    "kind": "path",
@@ -484,10 +484,10 @@
   {
    "x": 26,
    "y": 0,
-   "to": "library-border",
+   "to": "library-court",
    "at": {
-    "x": 26,
-    "y": 30,
+    "x": 23,
+    "y": 28,
     "dir": "up"
    },
    "kind": "path",
