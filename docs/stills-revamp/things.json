@@ -7750,6 +7750,4068 @@
      "note": "sitting in the shade, talking"
     }
    ]
+  },
+  "north-road-full.png": {
+   "label": "The road north · whole place",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 16.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "village gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "the open gate back to the village"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 18.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 5.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 4.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "stone",
+     "x": 6.0,
+     "y": 7.88,
+     "w": 2.56,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 1.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 0.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.0,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.5,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.25,
+     "y": 4.75,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Omar's cart",
+     "kind": "cart",
+     "x": 16.0,
+     "y": 4.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "Omar's camel",
+     "kind": "animal",
+     "x": 18.0,
+     "y": 5.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.12,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 20.06,
+     "y": 4.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Open sack of grain."
+    },
+    {
+     "name": "milestone",
+     "kind": "stone",
+     "x": 10.06,
+     "y": 12.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 3.0,
+     "y": 15.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 4.0,
+     "y": 16.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "water trough",
+     "kind": "trough",
+     "x": 4.0,
+     "y": 19.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 6.25,
+     "y": 19.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "bundle",
+     "kind": "sack",
+     "x": 7.12,
+     "y": 16.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "the traveller's bundle"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 7.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "a lone acacia by the road"
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 24.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 28.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 32.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 25.06,
+     "y": 9.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 31.06,
+     "y": 10.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 34.06,
+     "y": 13.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 28.0,
+     "y": 7.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 30.06,
+     "y": 12.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 32.06,
+     "y": 9.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 1.0,
+     "y": 1.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 22.0,
+     "y": 0.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 2.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 1.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 34.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 22.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 21.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 17.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting for the caravan by his cart"
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 5.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller resting in the shade"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 27.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "herding goats on the raised ground"
+    },
+    {
+     "name": "Layla",
+     "kind": "person",
+     "x": 7.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "filling a jar at the trough for her family"
+    }
+   ]
+  },
+  "north-road-phone.png": {
+   "label": "The road north · phone",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    88,
+    224
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 16.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "village gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "the open gate back to the village"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 18.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 5.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 4.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "stone",
+     "x": 6.0,
+     "y": 7.88,
+     "w": 2.56,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 1.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 0.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.0,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.5,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.25,
+     "y": 4.75,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Omar's cart",
+     "kind": "cart",
+     "x": 16.0,
+     "y": 4.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "Omar's camel",
+     "kind": "animal",
+     "x": 18.0,
+     "y": 5.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.12,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 20.06,
+     "y": 4.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Open sack of grain."
+    },
+    {
+     "name": "milestone",
+     "kind": "stone",
+     "x": 10.06,
+     "y": 12.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 3.0,
+     "y": 15.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 4.0,
+     "y": 16.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "water trough",
+     "kind": "trough",
+     "x": 4.0,
+     "y": 19.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 6.25,
+     "y": 19.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "bundle",
+     "kind": "sack",
+     "x": 7.12,
+     "y": 16.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "the traveller's bundle"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 7.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "a lone acacia by the road"
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 24.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 28.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 32.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 25.06,
+     "y": 9.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 31.06,
+     "y": 10.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 34.06,
+     "y": 13.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 28.0,
+     "y": 7.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 30.06,
+     "y": 12.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 32.06,
+     "y": 9.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 1.0,
+     "y": 1.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 22.0,
+     "y": 0.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 2.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 1.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 34.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 22.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 21.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 17.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting for the caravan by his cart"
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 5.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller resting in the shade"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 27.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "herding goats on the raised ground"
+    },
+    {
+     "name": "Layla",
+     "kind": "person",
+     "x": 7.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "filling a jar at the trough for her family"
+    }
+   ]
+  },
+  "north-road-laptop.png": {
+   "label": "The road north · laptop",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    24,
+    112
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 16.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "village gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "the open gate back to the village"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 18.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 5.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 4.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "stone",
+     "x": 6.0,
+     "y": 7.88,
+     "w": 2.56,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 1.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 0.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.0,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.5,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.25,
+     "y": 4.75,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Omar's cart",
+     "kind": "cart",
+     "x": 16.0,
+     "y": 4.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "Omar's camel",
+     "kind": "animal",
+     "x": 18.0,
+     "y": 5.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.12,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 20.06,
+     "y": 4.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Open sack of grain."
+    },
+    {
+     "name": "milestone",
+     "kind": "stone",
+     "x": 10.06,
+     "y": 12.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 3.0,
+     "y": 15.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 4.0,
+     "y": 16.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "water trough",
+     "kind": "trough",
+     "x": 4.0,
+     "y": 19.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 6.25,
+     "y": 19.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "bundle",
+     "kind": "sack",
+     "x": 7.12,
+     "y": 16.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "the traveller's bundle"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 7.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "a lone acacia by the road"
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 24.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 28.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 32.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 25.06,
+     "y": 9.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 31.06,
+     "y": 10.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 34.06,
+     "y": 13.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 28.0,
+     "y": 7.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 30.06,
+     "y": 12.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 32.06,
+     "y": 9.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 1.0,
+     "y": 1.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 22.0,
+     "y": 0.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 2.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 1.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 34.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 22.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 21.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 17.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting for the caravan by his cart"
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 5.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller resting in the shade"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 27.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "herding goats on the raised ground"
+    },
+    {
+     "name": "Layla",
+     "kind": "person",
+     "x": 7.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "filling a jar at the trough for her family"
+    }
+   ]
+  },
+  "north-road-monitor.png": {
+   "label": "The road north · monitor",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    -32,
+    64
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 16.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "village gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "the open gate back to the village"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 18.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 5.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 4.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "stone",
+     "x": 6.0,
+     "y": 7.88,
+     "w": 2.56,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 1.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 0.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.0,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.5,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.25,
+     "y": 4.75,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Omar's cart",
+     "kind": "cart",
+     "x": 16.0,
+     "y": 4.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "Omar's camel",
+     "kind": "animal",
+     "x": 18.0,
+     "y": 5.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.12,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 20.06,
+     "y": 4.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Open sack of grain."
+    },
+    {
+     "name": "milestone",
+     "kind": "stone",
+     "x": 10.06,
+     "y": 12.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 3.0,
+     "y": 15.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 4.0,
+     "y": 16.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "water trough",
+     "kind": "trough",
+     "x": 4.0,
+     "y": 19.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 6.25,
+     "y": 19.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "bundle",
+     "kind": "sack",
+     "x": 7.12,
+     "y": 16.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "the traveller's bundle"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 7.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "a lone acacia by the road"
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 24.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 28.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 32.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 25.06,
+     "y": 9.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 31.06,
+     "y": 10.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 34.06,
+     "y": 13.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 28.0,
+     "y": 7.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 30.06,
+     "y": 12.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 32.06,
+     "y": 9.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 1.0,
+     "y": 1.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 22.0,
+     "y": 0.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 2.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 1.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 34.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 22.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 21.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 17.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting for the caravan by his cart"
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 5.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller resting in the shade"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 27.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "herding goats on the raised ground"
+    },
+    {
+     "name": "Layla",
+     "kind": "person",
+     "x": 7.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "filling a jar at the trough for her family"
+    }
+   ]
+  },
+  "north-road-gateway.png": {
+   "label": "The road north · Omar waiting at the standing stones",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 16.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "village gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "the open gate back to the village"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 18.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 5.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 4.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "stone",
+     "x": 6.0,
+     "y": 7.88,
+     "w": 2.56,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 1.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 0.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.0,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.5,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.25,
+     "y": 4.75,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Omar's cart",
+     "kind": "cart",
+     "x": 16.0,
+     "y": 4.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "Omar's camel",
+     "kind": "animal",
+     "x": 18.0,
+     "y": 5.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.12,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 20.06,
+     "y": 4.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Open sack of grain."
+    },
+    {
+     "name": "milestone",
+     "kind": "stone",
+     "x": 10.06,
+     "y": 12.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 3.0,
+     "y": 15.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 4.0,
+     "y": 16.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "water trough",
+     "kind": "trough",
+     "x": 4.0,
+     "y": 19.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 6.25,
+     "y": 19.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "bundle",
+     "kind": "sack",
+     "x": 7.12,
+     "y": 16.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "the traveller's bundle"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 7.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "a lone acacia by the road"
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 24.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 28.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 32.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 25.06,
+     "y": 9.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 31.06,
+     "y": 10.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 34.06,
+     "y": 13.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 28.0,
+     "y": 7.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 30.06,
+     "y": 12.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 32.06,
+     "y": 9.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 1.0,
+     "y": 1.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 22.0,
+     "y": 0.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 2.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 1.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 34.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 22.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 21.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 17.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting for the caravan by his cart"
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 5.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller resting in the shade"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 27.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "herding goats on the raised ground"
+    },
+    {
+     "name": "Layla",
+     "kind": "person",
+     "x": 7.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "filling a jar at the trough for her family"
+    }
+   ]
+  },
+  "north-road-rest-stop.png": {
+   "label": "The road north · the rest stop and the trough",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    112
+   ],
+   "things": [
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 0.0,
+     "y": 25.0,
+     "w": 16.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "village gate",
+     "kind": "gate",
+     "x": 16.0,
+     "y": 25.0,
+     "w": 2.0,
+     "h": 1.25,
+     "note": "the open gate back to the village"
+    },
+    {
+     "name": "village wall",
+     "kind": "wall",
+     "x": 18.0,
+     "y": 25.0,
+     "w": 18.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 0.31,
+     "w": 1.25,
+     "h": 3.69,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 0.06,
+     "w": 1.25,
+     "h": 3.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 9.88,
+     "y": 5.06,
+     "w": 1.25,
+     "h": 2.94,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "standing stone",
+     "kind": "stone",
+     "x": 14.88,
+     "y": 4.94,
+     "w": 1.25,
+     "h": 3.06,
+     "note": "Tall gateway stone, solid 1x1."
+    },
+    {
+     "name": "fallen stone",
+     "kind": "stone",
+     "x": 6.0,
+     "y": 7.88,
+     "w": 2.56,
+     "h": 1.25,
+     "note": ""
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 1.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 0.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 10.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "stone",
+     "kind": "rock",
+     "x": 15.06,
+     "y": 9.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.0,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.5,
+     "y": 5.12,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "cairn",
+     "kind": "rock",
+     "x": 30.25,
+     "y": 4.75,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Omar's cart",
+     "kind": "cart",
+     "x": 16.0,
+     "y": 4.0,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Cart 3x2, loaded with sacks. Whole piece solid."
+    },
+    {
+     "name": "Omar's camel",
+     "kind": "animal",
+     "x": 18.0,
+     "y": 5.62,
+     "w": 2.38,
+     "h": 1.88,
+     "note": "Camel lying down with folded legs, saddle blanket; 2 frames, head lifts. No face."
+    },
+    {
+     "name": "sacks",
+     "kind": "sack",
+     "x": 19.12,
+     "y": 4.19,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 20.06,
+     "y": 4.94,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Open sack of grain."
+    },
+    {
+     "name": "milestone",
+     "kind": "stone",
+     "x": 10.06,
+     "y": 12.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "shade cloth",
+     "kind": "shade",
+     "x": 3.0,
+     "y": 15.12,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "shade over the bench"
+    },
+    {
+     "name": "bench in the shade",
+     "kind": "seat",
+     "x": 4.0,
+     "y": 16.25,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "water trough",
+     "kind": "trough",
+     "x": 4.0,
+     "y": 19.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Trough 2x1."
+    },
+    {
+     "name": "water jar",
+     "kind": "jar",
+     "x": 6.25,
+     "y": 19.06,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "bundle",
+     "kind": "sack",
+     "x": 7.12,
+     "y": 16.88,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "the traveller's bundle"
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 17.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 21.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 12.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "young palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 7.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "acacia",
+     "kind": "tree",
+     "x": 27.0,
+     "y": 18.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "a lone acacia by the road"
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 24.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 28.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "raised ground",
+     "kind": "ledge",
+     "x": 32.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 25.06,
+     "y": 9.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 31.06,
+     "y": 10.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 34.06,
+     "y": 13.19,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 28.0,
+     "y": 7.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 26.06,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 30.06,
+     "y": 12.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "goat",
+     "kind": "animal",
+     "x": 32.06,
+     "y": 9.06,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Goat, 2 frames. No face."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 1.0,
+     "y": 1.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "large rock",
+     "kind": "rock",
+     "x": 22.0,
+     "y": 0.12,
+     "w": 2.12,
+     "h": 1.88,
+     "note": "Large rock, solid."
+    },
+    {
+     "name": "ruined wall",
+     "kind": "wall",
+     "x": 2.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 0.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 2.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 27.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 3.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 1.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 34.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 24.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 20.0,
+     "y": 11.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 22.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 19.0,
+     "y": 14.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 6.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 7.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 5.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 21.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "bush",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 17.0,
+     "w": 1.0,
+     "h": 0.88,
+     "note": "Bush 1x1, three variants."
+    },
+    {
+     "name": "Omar",
+     "kind": "person",
+     "x": 17.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "waiting for the caravan by his cart"
+    },
+    {
+     "name": "Hassan",
+     "kind": "person",
+     "x": 5.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller resting in the shade"
+    },
+    {
+     "name": "Zahra",
+     "kind": "person",
+     "x": 27.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "herding goats on the raised ground"
+    },
+    {
+     "name": "Layla",
+     "kind": "person",
+     "x": 7.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "filling a jar at the trough for her family"
+    }
+   ]
   }
  }
 }

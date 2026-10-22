@@ -36,3 +36,14 @@ describe('the Oasis trial with Shaykh Tariq', () => {
     vi.useRealTimers();
   });
 });
+
+describe('the road north', () => {
+  it('Omar teaches the road once, then remembers you', () => {
+    expect(store.getState().opening.facts.roadOpen).toBe(true);
+    const first = storyFor('talk', 'north-road', 'omar');
+    expect(first.find((s) => s.kind === 'lesson').word).toBe('tariq');
+    first.filter((s) => s.kind === 'run').forEach((s) => s.run());
+    expect(store.getState().opening.facts.metOmarOnRoad).toBe(true);
+    expect(storyFor('talk', 'north-road', 'omar')).toHaveLength(1);
+  });
+});

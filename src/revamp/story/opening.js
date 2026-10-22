@@ -145,12 +145,28 @@ function fatima(o) {
   return null;
 }
 
+const OMAR = { who: 'Omar', whoAr: 'عُمَر' };
+function omarOnTheRoad(o) {
+  const f = o.facts || {};
+  if (!f.metOmarOnRoad) {
+    return [
+      { kind: 'line', ...OMAR, en: 'So Shaykh Tariq opened the road for you! I brought the cart up at dawn, to meet the caravan here at the stones.' },
+      { kind: 'line', ...OMAR, en: 'Beyond the stones the road runs north to the palm groves. Every traveller from our village has walked through this gate.' },
+      { kind: 'lesson', ...OMAR, word: 'tariq', context: 'road', intro: 'Omar sweeps his arm along the road that runs between the stones.' },
+      fact('metOmarOnRoad'),
+      { kind: 'line', ...OMAR, en: 'Go and say goodbye to your mother if you like. When you are ready, the road is waiting.' },
+    ];
+  }
+  return [{ kind: 'line', ...OMAR, en: 'The caravan is late, as always. The road is waiting for you, though.' }];
+}
+
 // Each place's people and things: return steps, or null to use the place's own line.
 const STORY = {
   bedroom: { look: { 'writing desk': sign } },
   downstairs: { talk: { umm: mum } },
   bakery: { talk: { fatima } },
   'village-corner': { talk: { tariq, noor } },
+  'north-road': { talk: { omar: omarOnTheRoad } },
 };
 
 export function storyFor(type, placeId, key) {

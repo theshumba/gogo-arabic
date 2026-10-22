@@ -29,6 +29,12 @@ function writePlace(id, position) {
   try { localStorage.setItem(SAVE_KEY, JSON.stringify({ id, position })); } catch { /* not saved this time */ }
 }
 
+// Where the opening ends: the ways on into the rest of the Oasis, which are rebuilt next.
+const AHEAD = {
+  'groves-road': 'The road runs on north to the palm groves. Your journey continues there in the next part of the game, which is still being built.',
+  groves: 'The path leads down to the palm groves. That part of the Oasis is still being built. Come back soon.',
+};
+
 // Show the thing, then say the word: the look text first, then the word moment.
 function pagesFor(type, detail) {
   if (type === 'look') {
@@ -38,7 +44,7 @@ function pagesFor(type, detail) {
     return pages;
   }
   if (type === 'talk') return (detail.lines.length ? detail.lines : ['...']).map((line) => ({ who: detail.name, ...(typeof line === 'string' ? { en: line } : line) }));
-  if (type === 'door-missing') return [{ en: 'This way is still being rebuilt. Come back soon.' }];
+  if (type === 'door-missing') return [{ en: AHEAD[detail.to] || 'This way is still being rebuilt. Come back soon.' }];
   return [];
 }
 
