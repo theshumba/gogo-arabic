@@ -100,7 +100,8 @@ function AppRoot() {
           */}
           <PostHogErrorBoundary fallback={<ErrorFallback />}>
             <ErrorBoundaryClass>
-              <AudioUnlockOverlay />
+              {/* The rebuilt game (/play) needs no audio gate: Howler unlocks sound on the first tap. */}
+              {!/\/play\/?$/.test(window.location.pathname) && <AudioUnlockOverlay />}
               <RouterProvider router={router} />
               {updateReady && (
                 <UpdatePrompt onDismiss={() => setUpdateReady(false)} />
