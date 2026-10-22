@@ -15,7 +15,7 @@ export async function coastalPlayerIntegrationStages(){
     if(r.file==='src/data/opening/placements.js'){text=subset(text,'COASTAL_PLAYER_INTEGRATION_WORD_ART',`Object.fromEntries(Object.entries(COASTAL_PLAYER_INTEGRATION_WORD_ART_ALL).filter(([id])=>${prefixes}.some(p=>id.startsWith(p))))`);text=text.replace('coastalPlayerIntegrationSpaces(),','coastalPlayerIntegrationSpaces({}, {registered:'+keys+'}),').replace('{demo:IS_DEMO});','{demo:IS_DEMO,registered:'+keys+'});');}
     if(r.file==='src/data/oasis/roadCurriculum.js')text=text.replace('coastalPlayerIntegrationDefinitions()','coastalPlayerIntegrationDefinitions({},'+keys+')');
     if(r.file==='src/data/oasis/districtTrials.js')for(const future of order.slice(order.indexOf(through)+1)){const trial=future==='Scholar'?'coastalMaster':'coastal'+future;const p=new RegExp(trial+":\\{id:'[^']+',activity:'[^']+',map:'[^']+',trial:true\\},?");assert(p.test(text));text=text.replace(p,'');}
-    if(r.file==='src/data/oasis/journey.js'&&through!=='Scholar'){text=text.replace(/  const coastalLeaf=[\s\S]*?\n  return \{ version: 1,/,'  return { version: 1,');assert(!text.includes('const coastalLeaf='));}
+    if(r.file==='src/data/oasis/journey.js'&&through!=='Scholar'){text=text.replace(/ {2}const coastalLeaf=[\s\S]*?\n {2}return \{ version: 1,/,'  return { version: 1,');assert(!text.includes('const coastalLeaf='));}
     if(r.file==='src/data/oasis/campaignJourney.js'&&through!=='Scholar')text=text.replace("[...PAGE_WORLDS,'coastal_port']",'PAGE_WORLDS');
     await transform(text,{loader:r.file.endsWith('.jsx')?'jsx':'js',target:'esnext',format:'esm'});
    }

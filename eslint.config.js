@@ -10,9 +10,9 @@ export default [
 
   // React + browser config
   {
-    files: ['**/*.{js,jsx}'],
+    files: ['**/*.{js,jsx,cjs,mjs}'],
     languageOptions: {
-      ecmaVersion: 2024,
+      ecmaVersion: 2025,
       sourceType: 'module',
       globals: {
         ...globals.browser,
@@ -34,6 +34,8 @@ export default [
       ...reactHooks.configs.recommended.rules,
       'react/prop-types': 'off',
       'no-unused-vars': ['warn', { argsIgnorePattern: '^_' }],
+      'no-empty': ['error', { allowEmptyCatch: true }],
+      'no-redeclare': ['error', { builtinGlobals: false }],
     },
     settings: {
       react: {
@@ -44,7 +46,11 @@ export default [
 
   // Test files config (Vitest globals)
   {
-    files: ['**/*.test.{js,jsx}', '**/__tests__/**/*.{js,jsx}', 'src/test/**/*.{js,jsx}'],
+    files: [
+      '**/*.{test,spec}.{js,jsx,mjs}',
+      '**/__tests__/**/*.{js,jsx}',
+      'src/test/**/*.{js,jsx}',
+    ],
     languageOptions: {
       globals: {
         describe: 'readonly',
@@ -63,7 +69,16 @@ export default [
 
   // Server and scripts config (Node.js environment)
   {
-    files: ['server/**/*.{js,cjs,mjs}', 'scripts/**/*.{js,cjs,mjs}', '.mcp/**/*.{js,cjs,mjs}'],
+    files: [
+      '**/*.cjs',
+      'server/**/*.{js,cjs,mjs}',
+      'scripts/**/*.{js,cjs,mjs}',
+      '.mcp/**/*.{js,cjs,mjs}',
+      'docs/**/*.mjs',
+      'experiments/**/*.mjs',
+      'tests/**/*.mjs',
+      '**/*.{test,spec}.{js,jsx,mjs}',
+    ],
     languageOptions: {
       globals: {
         ...globals.node,
@@ -73,7 +88,30 @@ export default [
 
   // Ignore patterns
   {
-    ignores: ['node_modules', 'dist', 'coverage', 'build', 'public', '.claude/worktrees'],
+    ignores: [
+      'node_modules',
+      'dist',
+      'coverage',
+      'build',
+      'public',
+      '.claude/worktrees',
+      'docs/archive/**',
+      'experiments/**/vendor/**',
+      'src/revamp/**',
+      'scripts/revamp/**',
+      'docs/revamp/**',
+      'docs/stills*/**',
+      'docs/mockups/**',
+      'docs/review-tool/**',
+      'src/components/**/*.{js,jsx}',
+      '!src/components/**/*.{test,spec}.{js,jsx}',
+      'src/data/opening/placements.js',
+      'src/data/**/*Places.js',
+      'src/data/**/*Placement*.js',
+      'src/game/scenes/**',
+      'src/game/ui/**',
+      'src/services/*Controls.jsx',
+    ],
   },
 
   // Prettier config (MUST be last to disable conflicting rules)

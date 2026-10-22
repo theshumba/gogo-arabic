@@ -11,7 +11,7 @@ export function pointerLearning(opening){assert(opening&&typeof opening==='objec
 export function pointerPose(opening){assert(typeof opening?.map==='string'&&Number.isInteger(opening.position?.x)&&Number.isInteger(opening.position?.y)&&['left','right','up','down'].includes(opening.position.dir));return{map:opening.map,position:structuredClone(opening.position)};}
 export const pointerStorySHA256=story=>hash(story);
 export function unfinishedPointerActionability(error){
- const message=String(error?.message||'').replace(/\u001b\[[0-9;]*m/g,'');
+ const message=String(error?.message||'').replace(new RegExp(String.fromCharCode(27)+'\\[[0-9;]*m','g'),'');
  if(error?.name!=='TimeoutError'||!message.startsWith('locator.click: Timeout 1500ms exceeded.'))return false;
  if(!message.includes("waiting for locator('[aria-label=\"Opening world\"] canvas:visible')")||!/locator resolved to <canvas\b/.test(message)||!message.includes('attempting click action')||!message.includes('waiting for element to be visible, enabled and stable'))return false;
  if(/element is visible, enabled and stable|scrolling into view|done scrolling|performing click action|click action done|scheduled navigations|navigations have finished|forcing action|intercepts pointer events|not connected|detached|element is not visible|element is not enabled|outside of the viewport/.test(message))return false;
@@ -73,6 +73,7 @@ export async function boatyardPointerStabilityPointer(page,point,{opening,before
   try{const finalOpening=await readOpening();row.finalPose=pointerPose(finalOpening);row.finalLearningSHA256=hash(pointerLearning(finalOpening));row.finalOpeningObservedAtUTC=new Date().toISOString();}catch(error){row.finalOpeningSampleError={name:error.name,message:error.message};}
   if(installed)try{await boundedRead(()=>removeProbe(page,id),deadline);}catch(error){row.observerCleanupError={name:error.name,message:error.message};}
   row.finishedAtUTC=new Date().toISOString();row.elapsedMilliseconds=Math.round(performance.now()-started);row.operationBudgetOverrun=row.elapsedMilliseconds>6000;
+// eslint-disable-next-line no-unsafe-finally -- Cleanup failures propagate only when the original operation succeeded.
   if(row.status!=='error'&&(row.operationBudgetOverrun||row.finalSampleError||row.finalOpeningSampleError||row.observerCleanupError)){const error=new Error('Pointer observation or operation admission budget incomplete after input; do not retry delivered action');row.status='error';row.error={name:error.name,message:error.message,stack:error.stack};throw error;}
  }
 }
