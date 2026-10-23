@@ -3017,4 +3017,10 @@ The Caravan Road ends the Oasis. Captain Rashid's camp sits round a compass rose
 
 The tap-only play-through grew with every district, and kept finding problems no one would otherwise have seen: rooms whose doors set the player down outside the walls, a ring nobody could pick up, and a test that guessed at number and colour words because it misread their picture names.
 
-Where the story stands: every district of the Oasis is built and playable at /play, from waking up in the bedroom to Nabil's challenge at the border, waiting for Melusi to play it. Everything is saved locally; putting it on GitHub needs one extra permission on his GitHub login.
+Then came three more worlds in a single push. The Desert Marketplace and the Farmland, whose districts Codex had already written, were given their maps, rooms and errands, each ending with a master scholar (Tahir, then Akram). The Bedouin Camp followed: Tent Lane where a tired traveller is welcomed, the herd gate with its painted marks, the weavers' court, the story circle round the fire, the watch ground on the ridge and the departure circle, with Sufyan waiting in the council tent. A first version of the Camp looked empty next to the Oasis, so every tent got a rug, jars and footprints at its door, and the lanes filled with laundry lines, goats and grass.
+
+The play-through caught one more trap: Ibrahim the librarian stood on the only square in front of his own door, so nobody could ever enter the library. The map checker now treats people as obstacles, and he stands beside the door instead.
+
+The Mountain Village (stone houses with snowy slate roofs, pines, a weather station under a granite cliff, and a stream crossing at the pass gate) is drawn and its story written, but not yet joined to the game. Melusi asked to pause there.
+
+Where the story stands: the Oasis, the Ancient Library, the Desert Marketplace, the Farmland and the Bedouin Camp are playable at /play. The Mountain Village is drawn and written but not yet in the game; the Coastal Port and the Royal Palace remain. Everything is saved locally; putting it on GitHub needs one extra permission on his GitHub login.
