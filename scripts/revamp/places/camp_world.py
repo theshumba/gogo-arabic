@@ -56,7 +56,7 @@ def seed_of(*a):
     return sum((i + 3) * v for i, v in enumerate(a))
 
 
-def dress(o, seed, avoid=()):
+def dress(o, seed, avoid=(), drifts=True):
     """Life on open sand: grass tufts, pebbles and low drifts, kept off the road and anything solid."""
     import random
     rnd = random.Random(seed)
@@ -70,7 +70,7 @@ def dress(o, seed, avoid=()):
         img, m = piece
         o.p.obj('grass', 'plant', img, c * SQ + rnd.randrange(0, 5), (r + 1) * SQ - img.height - rnd.randrange(0, 4), solid=[], flat=False)
     K.pebbles(o.g, [(x, y) for x in range(W) for y in range(H) if (x, y) not in taken], seed=seed, n=60)
-    for k in range(3):
+    for k in range(3 if drifts else 0):
         x, y = rnd.randrange(16, W * SQ - 80), rnd.randrange(40, H * SQ - 8)
         if not (17 * SQ - 70 < x < 23 * SQ):
             K.sand_drift(o.g, x, y, rnd.randrange(40, 70), seed=seed + k)
