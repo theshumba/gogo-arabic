@@ -21,7 +21,8 @@ const storyWords = new Set([...storyText.matchAll(/'([A-Za-z_0-9]+)'/g)].map((m)
 const known = new Set([...lookWords, ...storyWords, ...GROVE_NUMBERS, ...(SPRING_COLOURS || [])]);
 const BUILT_TRIALS = ['village', 'groves', 'spring', 'souk', 'scholars', 'caravan', 'oasisMaster', 'libraryEntrance', 'binders', 'catalogue', 'script', 'observatory', 'archives', 'libraryMaster',
   'marketArrival', 'provisions', 'makers', 'exchange', 'evening', 'council', 'marketMaster',
-  'farmVillage', 'canal', 'orchard', 'animalCare', 'farmWorkshops', 'harvest', 'farmlandMaster'];
+  'farmVillage', 'canal', 'orchard', 'animalCare', 'farmWorkshops', 'harvest', 'farmlandMaster',
+  'campWelcome', 'campHerds', 'campWeavers', 'campStories', 'campStars', 'campDeparture', 'campMaster'];
 
 describe('every trial word can be reached', () => {
   for (const key of BUILT_TRIALS) {

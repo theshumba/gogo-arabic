@@ -393,6 +393,18 @@
    "kind": "path"
   },
   {
+   "x": 18,
+   "y": 27,
+   "to": "camp-arrival",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "farmlandMasterPassed"
+  },
+  {
    "x": 19,
    "y": 0,
    "to": "workshop-court",
@@ -402,6 +414,18 @@
     "dir": "up"
    },
    "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "camp-arrival",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "farmlandMasterPassed"
   },
   {
    "x": 20,
@@ -415,6 +439,18 @@
    "kind": "path"
   },
   {
+   "x": 20,
+   "y": 27,
+   "to": "camp-arrival",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "farmlandMasterPassed"
+  },
+  {
    "x": 21,
    "y": 0,
    "to": "workshop-court",
@@ -424,6 +460,18 @@
     "dir": "up"
    },
    "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "camp-arrival",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "farmlandMasterPassed"
   },
   {
    "x": 4,

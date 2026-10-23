@@ -216,7 +216,7 @@ def workshop_court():
 
 def harvest_green():
     o = Outdoor('harvest-green', 'The Harvest green', 'سَاحَةُ الْحَصَادِ', W, H, seed=241)
-    road(o, 'workshop-court', 26)
+    road(o, 'workshop-court', 26, 'camp-arrival', 1, 'farmlandMasterPassed')
     F.paint_wheat(o.g, 2, 2, 14, 10, ripe=True, seed=6)
     F.paint_wheat(o.g, 24, 2, 14, 7, ripe=True, seed=7)
     o.p.look('the fields', [(8, 12), (30, 9)], word='ajma', text='Golden wheat, waiting to be gathered.', walkable=True)

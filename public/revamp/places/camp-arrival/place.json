@@ -1,0 +1,1856 @@
+{
+ "id": "camp-arrival",
+ "label": "Tent Lane",
+ "labelAr": "دَرْبُ الْخِيَامِ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   3,
+   21
+  ],
+  [
+   3,
+   22
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   4,
+   17
+  ],
+  [
+   4,
+   21
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   21
+  ],
+  [
+   5,
+   22
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   17
+  ],
+  [
+   6,
+   21
+  ],
+  [
+   6,
+   22
+  ],
+  [
+   6,
+   23
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   8,
+   25
+  ],
+  [
+   9,
+   20
+  ],
+  [
+   9,
+   21
+  ],
+  [
+   10,
+   3
+  ],
+  [
+   10,
+   4
+  ],
+  [
+   10,
+   5
+  ],
+  [
+   10,
+   20
+  ],
+  [
+   11,
+   3
+  ],
+  [
+   11,
+   4
+  ],
+  [
+   11,
+   15
+  ],
+  [
+   11,
+   18
+  ],
+  [
+   11,
+   20
+  ],
+  [
+   11,
+   21
+  ],
+  [
+   12,
+   3
+  ],
+  [
+   12,
+   11
+  ],
+  [
+   12,
+   12
+  ],
+  [
+   12,
+   15
+  ],
+  [
+   12,
+   20
+  ],
+  [
+   12,
+   21
+  ],
+  [
+   12,
+   22
+  ],
+  [
+   12,
+   23
+  ],
+  [
+   13,
+   3
+  ],
+  [
+   13,
+   4
+  ],
+  [
+   13,
+   11
+  ],
+  [
+   13,
+   12
+  ],
+  [
+   14,
+   3
+  ],
+  [
+   14,
+   4
+  ],
+  [
+   14,
+   21
+  ],
+  [
+   15,
+   3
+  ],
+  [
+   15,
+   4
+  ],
+  [
+   15,
+   5
+  ],
+  [
+   15,
+   6
+  ],
+  [
+   15,
+   24
+  ],
+  [
+   16,
+   6
+  ],
+  [
+   23,
+   9
+  ],
+  [
+   25,
+   4
+  ],
+  [
+   25,
+   5
+  ],
+  [
+   25,
+   6
+  ],
+  [
+   25,
+   20
+  ],
+  [
+   25,
+   21
+  ],
+  [
+   25,
+   22
+  ],
+  [
+   26,
+   4
+  ],
+  [
+   26,
+   5
+  ],
+  [
+   26,
+   10
+  ],
+  [
+   26,
+   20
+  ],
+  [
+   26,
+   21
+  ],
+  [
+   27,
+   4
+  ],
+  [
+   27,
+   20
+  ],
+  [
+   27,
+   21
+  ],
+  [
+   28,
+   4
+  ],
+  [
+   28,
+   5
+  ],
+  [
+   28,
+   7
+  ],
+  [
+   28,
+   10
+  ],
+  [
+   28,
+   20
+  ],
+  [
+   29,
+   4
+  ],
+  [
+   29,
+   5
+  ],
+  [
+   29,
+   6
+  ],
+  [
+   29,
+   7
+  ],
+  [
+   29,
+   20
+  ],
+  [
+   29,
+   21
+  ],
+  [
+   30,
+   12
+  ],
+  [
+   30,
+   14
+  ],
+  [
+   31,
+   14
+  ],
+  [
+   32,
+   4
+  ],
+  [
+   32,
+   5
+  ],
+  [
+   33,
+   4
+  ],
+  [
+   33,
+   12
+  ],
+  [
+   33,
+   25
+  ],
+  [
+   34,
+   4
+  ],
+  [
+   34,
+   5
+  ],
+  [
+   34,
+   15
+  ],
+  [
+   35,
+   4
+  ],
+  [
+   35,
+   5
+  ],
+  [
+   35,
+   15
+  ],
+  [
+   36,
+   4
+  ],
+  [
+   36,
+   5
+  ],
+  [
+   36,
+   6
+  ],
+  [
+   36,
+   9
+  ],
+  [
+   38,
+   2
+  ],
+  [
+   38,
+   22
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "harvest-green",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "herd-gate",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campWelcomePassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "harvest-green",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "herd-gate",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campWelcomePassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "harvest-green",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "herd-gate",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campWelcomePassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "harvest-green",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "herd-gate",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campWelcomePassed"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "to": "host-tent",
+   "at": {
+    "x": 4,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  },
+  {
+   "x": 27,
+   "y": 5,
+   "to": "maker-tent",
+   "at": {
+    "x": 4,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "the guest tent",
+   "squares": [
+    [
+     3,
+     8
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     9
+    ]
+   ],
+   "word": "khayma",
+   "text": "The guest tent, swept and ready, with fresh water inside."
+  },
+  {
+   "name": "Sahm's tent",
+   "squares": [
+    [
+     10,
+     3
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     15,
+     4
+    ]
+   ],
+   "word": "mudif",
+   "text": "The host's tent, the biggest on the lane. Its flap is always open."
+  },
+  {
+   "name": "the maker's tent",
+   "squares": [
+    [
+     25,
+     4
+    ],
+    [
+     25,
+     5
+    ],
+    [
+     26,
+     4
+    ],
+    [
+     26,
+     5
+    ],
+    [
+     27,
+     4
+    ],
+    [
+     28,
+     4
+    ],
+    [
+     28,
+     5
+    ],
+    [
+     29,
+     4
+    ],
+    [
+     29,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "Qudama's tent. Poles and rope spill out of the door."
+  },
+  {
+   "name": "a family tent",
+   "squares": [
+    [
+     32,
+     4
+    ],
+    [
+     32,
+     5
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     34,
+     4
+    ],
+    [
+     34,
+     5
+    ],
+    [
+     35,
+     4
+    ],
+    [
+     35,
+     5
+    ],
+    [
+     36,
+     4
+    ],
+    [
+     36,
+     5
+    ]
+   ],
+   "word": "color_red",
+   "text": "A tent wall woven with red stripes."
+  },
+  {
+   "name": "well",
+   "squares": [
+    [
+     12,
+     11
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     13,
+     12
+    ]
+   ],
+   "word": null,
+   "text": "The camp well. Travellers always stop here first."
+  },
+  {
+   "name": "welcome post",
+   "squares": [
+    [
+     15,
+     6
+    ],
+    [
+     16,
+     6
+    ]
+   ],
+   "word": "ism",
+   "text": "The welcome post: the name of every family in the camp, painted in a column."
+  },
+  {
+   "name": "coffee",
+   "squares": [
+    [
+     23,
+     9
+    ]
+   ],
+   "word": null,
+   "text": "Coffee for the guest, keeping warm on the coals."
+  },
+  {
+   "name": "acacia",
+   "squares": [
+    [
+     36,
+     9
+    ]
+   ],
+   "word": "color_green",
+   "text": "An acacia, small green leaves and long thorns."
+  }
+ ],
+ "people": [
+  {
+   "id": "sahm",
+   "cast": "sahmhost",
+   "row": 138,
+   "x": 22,
+   "y": 8,
+   "dir": "left",
+   "name": "Sahm",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "rania",
+   "cast": "raniaguest",
+   "row": 139,
+   "x": 14,
+   "y": 12,
+   "dir": "left",
+   "name": "Rania",
+   "wander": null,
+   "talk": [],
+   "when": "!step:campWelcome:2"
+  },
+  {
+   "id": "rania2",
+   "cast": "raniaguest",
+   "row": 139,
+   "x": 9,
+   "y": 12,
+   "dir": "down",
+   "name": "Rania",
+   "wander": null,
+   "talk": [],
+   "when": "step:campWelcome:2"
+  },
+  {
+   "id": "suhayr",
+   "cast": "suhayrwelcome",
+   "row": 137,
+   "x": 24,
+   "y": 12,
+   "dir": "left",
+   "name": "Suhayr",
+   "wander": null,
+   "talk": [
+    "Sahm greets every guest himself. Even the camels get a welcome."
+   ]
+  },
+  {
+   "id": "firyal",
+   "cast": "firyalscribe",
+   "row": 143,
+   "x": 16,
+   "y": 8,
+   "dir": "up",
+   "name": "Firyal",
+   "wander": null,
+   "talk": [
+    "I paint the names on the welcome post. Every family, newest at the bottom."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "the guest tent",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    80,
+    48
+   ],
+   "x": 48,
+   "y": 112,
+   "depth": 160
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    40,
+    206,
+    44,
+    18
+   ],
+   "x": 66,
+   "y": 159,
+   "depth": -99841
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    216,
+    230,
+    11,
+    16
+   ],
+   "x": 50,
+   "y": 160,
+   "depth": 176
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    44,
+    248,
+    14,
+    15
+   ],
+   "x": 113,
+   "y": 161,
+   "depth": 176
+  },
+  {
+   "name": "Sahm's tent",
+   "kind": "building",
+   "frame": [
+    80,
+    0,
+    96,
+    48
+   ],
+   "x": 160,
+   "y": 32,
+   "depth": 80
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    84,
+    206,
+    44,
+    18
+   ],
+   "x": 178,
+   "y": 79,
+   "depth": -99921
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    227,
+    230,
+    11,
+    16
+   ],
+   "x": 162,
+   "y": 80,
+   "depth": 96
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    58,
+    248,
+    14,
+    15
+   ],
+   "x": 241,
+   "y": 81,
+   "depth": 96
+  },
+  {
+   "name": "the maker's tent",
+   "kind": "building",
+   "frame": [
+    176,
+    0,
+    80,
+    48
+   ],
+   "x": 400,
+   "y": 48,
+   "depth": 96
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    128,
+    206,
+    44,
+    18
+   ],
+   "x": 418,
+   "y": 95,
+   "depth": -99905
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    238,
+    230,
+    11,
+    16
+   ],
+   "x": 402,
+   "y": 96,
+   "depth": 112
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    72,
+    248,
+    14,
+    15
+   ],
+   "x": 465,
+   "y": 97,
+   "depth": 112
+  },
+  {
+   "name": "a family tent",
+   "kind": "building",
+   "frame": [
+    0,
+    48,
+    80,
+    48
+   ],
+   "x": 512,
+   "y": 48,
+   "depth": 96
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    172,
+    206,
+    44,
+    18
+   ],
+   "x": 514,
+   "y": 95,
+   "depth": -99905
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    0,
+    248,
+    11,
+    16
+   ],
+   "x": 578,
+   "y": 96,
+   "depth": 112
+  },
+  {
+   "name": "a family tent",
+   "kind": "building",
+   "frame": [
+    80,
+    48,
+    80,
+    48
+   ],
+   "x": 400,
+   "y": 304,
+   "depth": 352
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    0,
+    230,
+    44,
+    18
+   ],
+   "x": 434,
+   "y": 351,
+   "depth": -99649
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    11,
+    248,
+    11,
+    16
+   ],
+   "x": 402,
+   "y": 352,
+   "depth": 368
+  },
+  {
+   "name": "a family tent",
+   "kind": "building",
+   "frame": [
+    160,
+    48,
+    64,
+    48
+   ],
+   "x": 48,
+   "y": 320,
+   "depth": 368
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    44,
+    230,
+    44,
+    18
+   ],
+   "x": 50,
+   "y": 367,
+   "depth": -99633
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    22,
+    248,
+    11,
+    16
+   ],
+   "x": 98,
+   "y": 368,
+   "depth": 384
+  },
+  {
+   "name": "well",
+   "kind": "well",
+   "frame": [
+    192,
+    96,
+    32,
+    40
+   ],
+   "x": 192,
+   "y": 168,
+   "depth": 208
+  },
+  {
+   "name": "new shade",
+   "kind": "shade",
+   "frame": [
+    0,
+    144,
+    48,
+    32
+   ],
+   "x": 128,
+   "y": 162,
+   "depth": 194,
+   "when": "step:campWelcome:2",
+   "solid": [
+    [
+     8,
+     11
+    ],
+    [
+     10,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "welcome post",
+   "kind": "board",
+   "frame": [
+    0,
+    206,
+    40,
+    24
+   ],
+   "x": 240,
+   "y": 102,
+   "depth": 126
+  },
+  {
+   "name": "coffee",
+   "kind": "brazier",
+   "frame": [
+    88,
+    230,
+    20,
+    18
+   ],
+   "x": 366,
+   "y": 142,
+   "depth": 160
+  },
+  {
+   "name": "rail",
+   "kind": "rail",
+   "frame": [
+    108,
+    230,
+    64,
+    18
+   ],
+   "x": 480,
+   "y": 206,
+   "depth": 224
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    0,
+    176,
+    38,
+    30
+   ],
+   "x": 478,
+   "y": 216,
+   "depth": 246,
+   "frames": [
+    [
+     0,
+     176,
+     38,
+     30
+    ],
+    [
+     38,
+     176,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    76,
+    176,
+    38,
+    30
+   ],
+   "x": 542,
+   "y": 232,
+   "depth": 262,
+   "frames": [
+    [
+     76,
+     176,
+     38,
+     30
+    ],
+    [
+     114,
+     176,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    0,
+    96,
+    64,
+    48
+   ],
+   "x": 544,
+   "y": 112,
+   "depth": 160
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    64,
+    96,
+    64,
+    48
+   ],
+   "x": 96,
+   "y": 368,
+   "depth": 416
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    116,
+    248,
+    16,
+    14
+   ],
+   "x": 225,
+   "y": 337,
+   "depth": 351,
+   "frames": [
+    [
+     116,
+     248,
+     16,
+     14
+    ],
+    [
+     132,
+     248,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    148,
+    248,
+    16,
+    14
+   ],
+   "x": 193,
+   "y": 369,
+   "depth": 383,
+   "frames": [
+    [
+     148,
+     248,
+     16,
+     14
+    ],
+    [
+     164,
+     248,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    180,
+    248,
+    16,
+    14
+   ],
+   "x": 241,
+   "y": 385,
+   "depth": 399,
+   "frames": [
+    [
+     180,
+     248,
+     16,
+     14
+    ],
+    [
+     196,
+     248,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "laundry",
+   "kind": "laundry",
+   "frame": [
+    48,
+    144,
+    48,
+    32
+   ],
+   "x": 64,
+   "y": 256,
+   "depth": 288,
+   "frames": [
+    [
+     48,
+     144,
+     48,
+     32
+    ],
+    [
+     96,
+     144,
+     48,
+     32
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "laundry",
+   "kind": "laundry",
+   "frame": [
+    144,
+    144,
+    48,
+    32
+   ],
+   "x": 416,
+   "y": 144,
+   "depth": 176,
+   "frames": [
+    [
+     144,
+     144,
+     48,
+     32
+    ],
+    [
+     192,
+     144,
+     48,
+     32
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "crate",
+   "kind": "crate",
+   "frame": [
+    86,
+    248,
+    15,
+    15
+   ],
+   "x": 448,
+   "y": 113,
+   "depth": 128
+  },
+  {
+   "name": "crate",
+   "kind": "crate",
+   "frame": [
+    101,
+    248,
+    15,
+    15
+   ],
+   "x": 464,
+   "y": 113,
+   "depth": 128
+  },
+  {
+   "name": "a family tent",
+   "kind": "building",
+   "frame": [
+    128,
+    96,
+    64,
+    48
+   ],
+   "x": 144,
+   "y": 304,
+   "depth": 352
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    172,
+    230,
+    44,
+    18
+   ],
+   "x": 146,
+   "y": 351,
+   "depth": -99649
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    33,
+    248,
+    11,
+    16
+   ],
+   "x": 194,
+   "y": 352,
+   "depth": 368
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    152,
+    176,
+    38,
+    30
+   ],
+   "x": 174,
+   "y": 232,
+   "depth": 262,
+   "frames": [
+    [
+     152,
+     176,
+     38,
+     30
+    ],
+    [
+     190,
+     176,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    212,
+    248,
+    13,
+    10
+   ],
+   "x": 17,
+   "y": 38,
+   "depth": 48
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    225,
+    248,
+    13,
+    10
+   ],
+   "x": 609,
+   "y": 38,
+   "depth": 48
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    238,
+    248,
+    13,
+    10
+   ],
+   "x": 17,
+   "y": 230,
+   "depth": 240
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    0,
+    264,
+    13,
+    10
+   ],
+   "x": 609,
+   "y": 358,
+   "depth": 368
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    13,
+    264,
+    13,
+    10
+   ],
+   "x": 177,
+   "y": 294,
+   "depth": 304
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    26,
+    264,
+    13,
+    10
+   ],
+   "x": 529,
+   "y": 406,
+   "depth": 416
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    39,
+    264,
+    11,
+    9
+   ],
+   "x": 65,
+   "y": 294,
+   "depth": 303
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    50,
+    264,
+    11,
+    9
+   ],
+   "x": 225,
+   "y": 278,
+   "depth": 287
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    61,
+    264,
+    11,
+    9
+   ],
+   "x": 129,
+   "y": 151,
+   "depth": 160
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    72,
+    264,
+    11,
+    9
+   ],
+   "x": 227,
+   "y": 262,
+   "depth": 271
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    83,
+    264,
+    9,
+    9
+   ],
+   "x": 612,
+   "y": 247,
+   "depth": 256
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    92,
+    264,
+    11,
+    9
+   ],
+   "x": 401,
+   "y": 292,
+   "depth": 301
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    103,
+    264,
+    11,
+    9
+   ],
+   "x": 68,
+   "y": 54,
+   "depth": 63
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    114,
+    264,
+    9,
+    9
+   ],
+   "x": 466,
+   "y": 422,
+   "depth": 431
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    123,
+    264,
+    11,
+    9
+   ],
+   "x": 609,
+   "y": 196,
+   "depth": 205
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    134,
+    264,
+    11,
+    9
+   ],
+   "x": 403,
+   "y": 261,
+   "depth": 270
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    145,
+    264,
+    11,
+    9
+   ],
+   "x": 609,
+   "y": 406,
+   "depth": 415
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    156,
+    264,
+    11,
+    9
+   ],
+   "x": 16,
+   "y": 340,
+   "depth": 349
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    167,
+    264,
+    11,
+    9
+   ],
+   "x": 528,
+   "y": 391,
+   "depth": 400
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    178,
+    264,
+    11,
+    9
+   ],
+   "x": 544,
+   "y": 148,
+   "depth": 157
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    189,
+    264,
+    9,
+    9
+   ],
+   "x": 387,
+   "y": 309,
+   "depth": 318
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    198,
+    264,
+    11,
+    9
+   ],
+   "x": 161,
+   "y": 151,
+   "depth": 160
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    209,
+    264,
+    11,
+    9
+   ],
+   "x": 544,
+   "y": 103,
+   "depth": 112
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    220,
+    264,
+    11,
+    9
+   ],
+   "x": 130,
+   "y": 310,
+   "depth": 319
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    231,
+    264,
+    9,
+    9
+   ],
+   "x": 114,
+   "y": 183,
+   "depth": 192
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    240,
+    264,
+    11,
+    9
+   ],
+   "x": 546,
+   "y": 54,
+   "depth": 63
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}
