@@ -19,7 +19,9 @@ const storyDir = path.resolve(__dirname, '..', 'story');
 const storyText = fs.readdirSync(storyDir).map((f) => fs.readFileSync(path.join(storyDir, f), 'utf8')).join('\n');
 const storyWords = new Set([...storyText.matchAll(/'([A-Za-z_0-9]+)'/g)].map((m) => m[1]).filter((w) => WORDS[w]));
 const known = new Set([...lookWords, ...storyWords, ...GROVE_NUMBERS, ...(SPRING_COLOURS || [])]);
-const BUILT_TRIALS = ['village', 'groves', 'spring', 'souk', 'scholars', 'caravan', 'oasisMaster', 'libraryEntrance', 'binders', 'catalogue', 'script', 'observatory', 'archives', 'libraryMaster'];
+const BUILT_TRIALS = ['village', 'groves', 'spring', 'souk', 'scholars', 'caravan', 'oasisMaster', 'libraryEntrance', 'binders', 'catalogue', 'script', 'observatory', 'archives', 'libraryMaster',
+  'marketArrival', 'provisions', 'makers', 'exchange', 'evening', 'council', 'marketMaster',
+  'farmVillage', 'canal', 'orchard', 'animalCare', 'farmWorkshops', 'harvest', 'farmlandMaster'];
 
 describe('every trial word can be reached', () => {
   for (const key of BUILT_TRIALS) {

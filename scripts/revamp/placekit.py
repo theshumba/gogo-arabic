@@ -186,12 +186,13 @@ class Place:
         for d in doors:
             if (d['x'], d['y']) in solid:
                 problems.append(f"door to {d['to']} is on a solid square")
-        # every door and person must be reachable from the start
+        # every door and person must be reachable from the start; people block the way like walls do
+        blocked = solid | {(p['x'], p['y']) for p in people}
         reach, todo = {s}, [s]
         while todo:
             cx, cy = todo.pop()
             for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
-                if 0 <= nx < self.w and 0 <= ny < self.h and (nx, ny) not in solid and (nx, ny) not in reach:
+                if 0 <= nx < self.w and 0 <= ny < self.h and (nx, ny) not in blocked and (nx, ny) not in reach:
                     reach.add((nx, ny)); todo.append((nx, ny))
         for d in doors:
             if (d['x'], d['y']) not in reach:

@@ -2389,9 +2389,9 @@
    "id": "ibrahim",
    "cast": "ibrahim",
    "row": 17,
-   "x": 37,
+   "x": 39,
    "y": 13,
-   "dir": "down",
+   "dir": "left",
    "name": "Ibrahim",
    "wander": null,
    "talk": []

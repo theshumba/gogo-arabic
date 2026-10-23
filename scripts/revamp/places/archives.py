@@ -99,6 +99,9 @@ def build():
     for c in (18, 19, 20, 21):
         p.door((c, H - 1), 'observatory-court', (c, 26), 'down', kind='path')
     p.start(19, H - 2, 'up')
+    # north through the archive court to the Desert Marketplace, once Ilyas's challenge is passed
+    for c in (18, 19, 20, 21):
+        p.door((c, 0), 'market-arrival', (c, 1), 'down', kind='path', when='libraryMasterPassed')
     p.background(outdoor=True)
     p.person('latif', 'latifkeeper', 21, 14, 'down', 'Latif', note='the archive keeper; gives the trial')
     p.person('ilyas', 'ilyasscholar', 17, 13, 'down', 'Ilyas', note='the Library master scholar, on the archive steps')

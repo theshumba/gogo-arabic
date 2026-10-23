@@ -46,7 +46,8 @@ def blit(dst, img, x, y):
 
 
 def kenmi(path, box):
-    return Image.open(S.KENMI / path).convert('RGBA').crop(box)
+    from farm_kit import faceless
+    return faceless(Image.open(S.KENMI / path).convert('RGBA').crop(box))
 
 
 def build():

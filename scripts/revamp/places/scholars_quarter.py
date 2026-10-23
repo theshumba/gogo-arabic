@@ -112,7 +112,7 @@ def build():
         p.door((c, H - 1), 'souk', (58, 15), 'left', kind='path')
     p.start(23, H - 2, 'up')
     p.background(outdoor=True)
-    p.person('ibrahim', 'ibrahim', 37, 13, 'down', 'Ibrahim', note='the librarian, at his door; gives the trial')
+    p.person('ibrahim', 'ibrahim', 39, 13, 'left', 'Ibrahim', note='the librarian, beside his door; gives the trial')
     p.person('samira', 'samira', 10, 13, 'down', 'Samira', note='the teacher, outside the kuttab')
     p.person('pupil1', 'salimlearner', 11, 15, 'up', 'Salim', wander=[9, 14, 13, 16], talk=['Alif, ba, ta, tha... I always forget what comes after tha.'])
     p.person('pupil2', 'wafalearner', 8, 15, 'up', 'Wafa', talk=['Teacher Samira says my letters are the neatest in the class.'])

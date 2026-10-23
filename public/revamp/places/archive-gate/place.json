@@ -695,6 +695,54 @@
     "dir": "down"
    },
    "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "to": "market-arrival",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "libraryMasterPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "market-arrival",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "libraryMasterPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "market-arrival",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "libraryMasterPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "market-arrival",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "libraryMasterPassed"
   }
  ],
  "looks": [

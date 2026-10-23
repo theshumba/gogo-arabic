@@ -1,0 +1,1266 @@
+{
+ "id": "canal-junction",
+ "label": "The Canal Junction",
+ "labelAr": "مُلْتَقَى الْقَنَوَاتِ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   25
+  ],
+  [
+   4,
+   13
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   4
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   6
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   6,
+   17
+  ],
+  [
+   6,
+   18
+  ],
+  [
+   6,
+   19
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   7,
+   18
+  ],
+  [
+   7,
+   19
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   4
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   6
+  ],
+  [
+   8,
+   13
+  ],
+  [
+   8,
+   17
+  ],
+  [
+   8,
+   18
+  ],
+  [
+   8,
+   19
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   4
+  ],
+  [
+   9,
+   5
+  ],
+  [
+   9,
+   6
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   9,
+   17
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   9,
+   19
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   10,
+   17
+  ],
+  [
+   10,
+   18
+  ],
+  [
+   10,
+   19
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   13,
+   13
+  ],
+  [
+   14,
+   13
+  ],
+  [
+   14,
+   24
+  ],
+  [
+   15,
+   13
+  ],
+  [
+   16,
+   13
+  ],
+  [
+   17,
+   13
+  ],
+  [
+   22,
+   13
+  ],
+  [
+   22,
+   14
+  ],
+  [
+   23,
+   13
+  ],
+  [
+   24,
+   3
+  ],
+  [
+   24,
+   4
+  ],
+  [
+   24,
+   5
+  ],
+  [
+   24,
+   6
+  ],
+  [
+   24,
+   7
+  ],
+  [
+   24,
+   13
+  ],
+  [
+   25,
+   3
+  ],
+  [
+   25,
+   4
+  ],
+  [
+   25,
+   5
+  ],
+  [
+   25,
+   6
+  ],
+  [
+   25,
+   13
+  ],
+  [
+   25,
+   24
+  ],
+  [
+   26,
+   3
+  ],
+  [
+   26,
+   4
+  ],
+  [
+   26,
+   5
+  ],
+  [
+   26,
+   6
+  ],
+  [
+   26,
+   7
+  ],
+  [
+   26,
+   13
+  ],
+  [
+   26,
+   18
+  ],
+  [
+   27,
+   3
+  ],
+  [
+   27,
+   4
+  ],
+  [
+   27,
+   5
+  ],
+  [
+   27,
+   6
+  ],
+  [
+   27,
+   7
+  ],
+  [
+   27,
+   13
+  ],
+  [
+   28,
+   3
+  ],
+  [
+   28,
+   4
+  ],
+  [
+   28,
+   5
+  ],
+  [
+   28,
+   6
+  ],
+  [
+   28,
+   7
+  ],
+  [
+   28,
+   13
+  ],
+  [
+   29,
+   13
+  ],
+  [
+   30,
+   13
+  ],
+  [
+   30,
+   18
+  ],
+  [
+   31,
+   13
+  ],
+  [
+   32,
+   13
+  ],
+  [
+   33,
+   13
+  ],
+  [
+   33,
+   20
+  ],
+  [
+   34,
+   13
+  ],
+  [
+   35,
+   13
+  ],
+  [
+   38,
+   2
+  ],
+  [
+   38,
+   25
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "farm-square",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "sorting-yard",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "canalPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "farm-square",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "sorting-yard",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "canalPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "farm-square",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "sorting-yard",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "canalPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "farm-square",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "sorting-yard",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "canalPassed"
+  },
+  {
+   "x": 25,
+   "y": 7,
+   "to": "sluice-house",
+   "at": {
+    "x": 5,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "canal",
+   "squares": [
+    [
+     23,
+     12
+    ],
+    [
+     27,
+     12
+    ],
+    [
+     31,
+     12
+    ]
+   ],
+   "word": "qanaa",
+   "text": "The canal, carrying water from the spring to every field."
+  },
+  {
+   "name": "the source",
+   "squares": [
+    [
+     36,
+     12
+    ],
+    [
+     35,
+     12
+    ]
+   ],
+   "word": "masdar",
+   "text": "Where the canal begins: a spring bubbling up through stones."
+  },
+  {
+   "name": "sluice",
+   "squares": [
+    [
+     22,
+     14
+    ]
+   ],
+   "word": null,
+   "text": "The junction gate, worked from the sluice house."
+  },
+  {
+   "name": "the sluice house",
+   "squares": [
+    [
+     24,
+     3
+    ],
+    [
+     24,
+     4
+    ],
+    [
+     24,
+     5
+    ],
+    [
+     24,
+     6
+    ],
+    [
+     24,
+     7
+    ],
+    [
+     25,
+     3
+    ],
+    [
+     25,
+     4
+    ],
+    [
+     25,
+     5
+    ],
+    [
+     25,
+     6
+    ],
+    [
+     26,
+     3
+    ],
+    [
+     26,
+     4
+    ],
+    [
+     26,
+     5
+    ],
+    [
+     26,
+     6
+    ],
+    [
+     26,
+     7
+    ],
+    [
+     27,
+     3
+    ],
+    [
+     27,
+     4
+    ],
+    [
+     27,
+     5
+    ],
+    [
+     27,
+     6
+    ],
+    [
+     27,
+     7
+    ],
+    [
+     28,
+     3
+    ],
+    [
+     28,
+     4
+    ],
+    [
+     28,
+     5
+    ],
+    [
+     28,
+     6
+    ],
+    [
+     28,
+     7
+    ]
+   ],
+   "word": null,
+   "text": "Lubna's sluice house, where the gates are worked."
+  },
+  {
+   "name": "the caretaker's house",
+   "squares": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "word": "bayt",
+   "text": "The canal caretaker's house."
+  },
+  {
+   "name": "basin",
+   "squares": [
+    [
+     6,
+     20
+    ],
+    [
+     7,
+     20
+    ],
+    [
+     8,
+     20
+    ]
+   ],
+   "word": "hawd",
+   "text": "The garden basin, filling from the right-hand channel."
+  },
+  {
+   "name": "notice",
+   "squares": [
+    [
+     17,
+     10
+    ]
+   ],
+   "word": "tartib",
+   "text": "A notice on a post: the order of the gates, first and then, before and after."
+  },
+  {
+   "name": "notice board",
+   "squares": [
+    [
+     17,
+     11
+    ]
+   ],
+   "word": "qabl",
+   "text": "Before you open one gate, close the other.",
+   "walkable": true
+  },
+  {
+   "name": "notice line",
+   "squares": [
+    [
+     16,
+     11
+    ]
+   ],
+   "word": "baad",
+   "text": "After the garden, the fields.",
+   "walkable": true
+  },
+  {
+   "name": "seedlings",
+   "squares": [
+    [
+     26,
+     18
+    ]
+   ],
+   "word": "nabta",
+   "text": "Plants in the water garden, green and thriving."
+  }
+ ],
+ "people": [
+  {
+   "id": "hamid",
+   "cast": "hamzagrower",
+   "row": 131,
+   "x": 20,
+   "y": 10,
+   "dir": "down",
+   "name": "Hamid",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "hanan",
+   "cast": "hanangardener",
+   "row": 109,
+   "x": 28,
+   "y": 16,
+   "dir": "left",
+   "name": "Hanan",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "shafi",
+   "cast": "shafichannelkeeper",
+   "row": 110,
+   "x": 12,
+   "y": 15,
+   "dir": "up",
+   "name": "Shafi",
+   "wander": null,
+   "talk": [
+    "The water does what the gates tell it. Nothing more, nothing less."
+   ]
+  }
+ ],
+ "water": [
+  [
+   22,
+   13
+  ],
+  [
+   23,
+   13
+  ],
+  [
+   24,
+   13
+  ],
+  [
+   25,
+   13
+  ],
+  [
+   26,
+   13
+  ],
+  [
+   27,
+   13
+  ],
+  [
+   28,
+   13
+  ],
+  [
+   29,
+   13
+  ],
+  [
+   30,
+   13
+  ],
+  [
+   31,
+   13
+  ],
+  [
+   32,
+   13
+  ],
+  [
+   33,
+   13
+  ],
+  [
+   34,
+   13
+  ],
+  [
+   35,
+   13
+  ],
+  [
+   4,
+   13
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   8,
+   13
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   13,
+   13
+  ],
+  [
+   14,
+   13
+  ],
+  [
+   15,
+   13
+  ],
+  [
+   16,
+   13
+  ],
+  [
+   17,
+   13
+  ],
+  [
+   7,
+   18
+  ],
+  [
+   8,
+   18
+  ],
+  [
+   9,
+   18
+  ]
+ ],
+ "objects": [
+  {
+   "name": "canal",
+   "kind": "water",
+   "frame": [
+    0,
+    192,
+    224,
+    16
+   ],
+   "x": 352,
+   "y": 208,
+   "depth": -99792,
+   "frames": [
+    [
+     0,
+     192,
+     224,
+     16
+    ],
+    [
+     0,
+     208,
+     224,
+     16
+    ],
+    [
+     0,
+     224,
+     224,
+     16
+    ],
+    [
+     0,
+     240,
+     224,
+     16
+    ]
+   ],
+   "fps": 4
+  },
+  {
+   "name": "left channel",
+   "kind": "water",
+   "frame": [
+    0,
+    256,
+    224,
+    16
+   ],
+   "x": 64,
+   "y": 208,
+   "depth": -99792,
+   "frames": [
+    [
+     0,
+     256,
+     224,
+     16
+    ],
+    [
+     0,
+     272,
+     224,
+     16
+    ],
+    [
+     0,
+     288,
+     224,
+     16
+    ],
+    [
+     0,
+     304,
+     224,
+     16
+    ]
+   ],
+   "fps": 4
+  },
+  {
+   "name": "bridge",
+   "kind": "bridge",
+   "frame": [
+    224,
+    304,
+    16,
+    16
+   ],
+   "x": 288,
+   "y": 208,
+   "depth": -99792
+  },
+  {
+   "name": "bridge",
+   "kind": "bridge",
+   "frame": [
+    240,
+    304,
+    16,
+    16
+   ],
+   "x": 304,
+   "y": 208,
+   "depth": -99792
+  },
+  {
+   "name": "bridge",
+   "kind": "bridge",
+   "frame": [
+    0,
+    320,
+    16,
+    16
+   ],
+   "x": 320,
+   "y": 208,
+   "depth": -99792
+  },
+  {
+   "name": "bridge",
+   "kind": "bridge",
+   "frame": [
+    16,
+    320,
+    16,
+    16
+   ],
+   "x": 336,
+   "y": 208,
+   "depth": -99792
+  },
+  {
+   "name": "sluice",
+   "kind": "gate",
+   "frame": [
+    224,
+    144,
+    20,
+    24
+   ],
+   "x": 334,
+   "y": 216,
+   "depth": 240
+  },
+  {
+   "name": "the sluice house",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    80,
+    80
+   ],
+   "x": 384,
+   "y": 48,
+   "depth": 128
+  },
+  {
+   "name": "the caretaker's house",
+   "kind": "building",
+   "frame": [
+    80,
+    0,
+    64,
+    64
+   ],
+   "x": 96,
+   "y": 48,
+   "depth": 112
+  },
+  {
+   "name": "basin",
+   "kind": "water",
+   "frame": [
+    32,
+    80,
+    80,
+    48
+   ],
+   "x": 96,
+   "y": 272,
+   "depth": -99728,
+   "frames": [
+    [
+     32,
+     80,
+     80,
+     48
+    ],
+    [
+     112,
+     80,
+     80,
+     48
+    ],
+    [
+     0,
+     144,
+     80,
+     48
+    ],
+    [
+     80,
+     144,
+     80,
+     48
+    ]
+   ],
+   "fps": 4
+  },
+  {
+   "name": "seedlings",
+   "kind": "plant",
+   "frame": [
+    32,
+    320,
+    16,
+    14
+   ],
+   "x": 416,
+   "y": 288,
+   "depth": 302
+  },
+  {
+   "name": "seedlings",
+   "kind": "plant",
+   "frame": [
+    48,
+    320,
+    16,
+    14
+   ],
+   "x": 480,
+   "y": 288,
+   "depth": 302
+  },
+  {
+   "name": "seedlings",
+   "kind": "plant",
+   "frame": [
+    64,
+    320,
+    16,
+    14
+   ],
+   "x": 528,
+   "y": 320,
+   "depth": 334
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    160,
+    144,
+    32,
+    48
+   ],
+   "x": 0,
+   "y": 0,
+   "depth": 48
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    144,
+    0,
+    32,
+    64
+   ],
+   "x": 592,
+   "y": -16,
+   "depth": 48
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    176,
+    0,
+    32,
+    64
+   ],
+   "x": 0,
+   "y": 352,
+   "depth": 416
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    192,
+    144,
+    32,
+    48
+   ],
+   "x": 592,
+   "y": 368,
+   "depth": 416
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    208,
+    0,
+    32,
+    64
+   ],
+   "x": 208,
+   "y": 336,
+   "depth": 400
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    0,
+    80,
+    32,
+    64
+   ],
+   "x": 384,
+   "y": 336,
+   "depth": 400
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

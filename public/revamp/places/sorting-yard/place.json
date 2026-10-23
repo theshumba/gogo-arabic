@@ -1,0 +1,917 @@
+{
+ "id": "sorting-yard",
+ "label": "The orchard",
+ "labelAr": "الْبُسْتَانُ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   2,
+   22
+  ],
+  [
+   2,
+   23
+  ],
+  [
+   2,
+   24
+  ],
+  [
+   2,
+   25
+  ],
+  [
+   2,
+   26
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   22
+  ],
+  [
+   3,
+   23
+  ],
+  [
+   3,
+   24
+  ],
+  [
+   3,
+   25
+  ],
+  [
+   4,
+   22
+  ],
+  [
+   4,
+   23
+  ],
+  [
+   4,
+   24
+  ],
+  [
+   4,
+   25
+  ],
+  [
+   4,
+   26
+  ],
+  [
+   5,
+   22
+  ],
+  [
+   5,
+   23
+  ],
+  [
+   5,
+   24
+  ],
+  [
+   5,
+   25
+  ],
+  [
+   5,
+   26
+  ],
+  [
+   6,
+   4
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   22
+  ],
+  [
+   6,
+   23
+  ],
+  [
+   6,
+   24
+  ],
+  [
+   6,
+   25
+  ],
+  [
+   6,
+   26
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   10,
+   4
+  ],
+  [
+   10,
+   9
+  ],
+  [
+   10,
+   20
+  ],
+  [
+   11,
+   4
+  ],
+  [
+   11,
+   9
+  ],
+  [
+   11,
+   20
+  ],
+  [
+   25,
+   4
+  ],
+  [
+   25,
+   9
+  ],
+  [
+   26,
+   4
+  ],
+  [
+   26,
+   9
+  ],
+  [
+   26,
+   20
+  ],
+  [
+   27,
+   9
+  ],
+  [
+   27,
+   20
+  ],
+  [
+   29,
+   4
+  ],
+  [
+   30,
+   4
+  ],
+  [
+   30,
+   9
+  ],
+  [
+   31,
+   9
+  ],
+  [
+   32,
+   9
+  ],
+  [
+   33,
+   4
+  ],
+  [
+   34,
+   4
+  ],
+  [
+   34,
+   20
+  ],
+  [
+   34,
+   21
+  ],
+  [
+   35,
+   20
+  ],
+  [
+   35,
+   21
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "canal-junction",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "keepers-yard",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "orchardPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "canal-junction",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "keepers-yard",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "orchardPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "canal-junction",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "keepers-yard",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "orchardPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "canal-junction",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "keepers-yard",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "orchardPassed"
+  },
+  {
+   "x": 3,
+   "y": 26,
+   "to": "preserving-kitchen",
+   "at": {
+    "x": 5,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "apple tree",
+   "squares": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "word": "tuffah",
+   "text": "An apple tree, heavy with red and green apples."
+  },
+  {
+   "name": "pomegranate tree",
+   "squares": [
+    [
+     25,
+     4
+    ],
+    [
+     26,
+     4
+    ]
+   ],
+   "word": "rumman",
+   "text": "Pomegranates, split open on the branch."
+  },
+  {
+   "name": "vines",
+   "squares": [
+    [
+     25,
+     9
+    ],
+    [
+     26,
+     9
+    ],
+    [
+     27,
+     9
+    ]
+   ],
+   "word": "inab",
+   "text": "Grapes, dusty purple, hanging in bunches."
+  },
+  {
+   "name": "red fruit",
+   "squares": [
+    [
+     27,
+     6
+    ],
+    [
+     31,
+     6
+    ]
+   ],
+   "word": "color_red",
+   "text": "Red pomegranates against the leaves.",
+   "walkable": true
+  },
+  {
+   "name": "green fruit",
+   "squares": [
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "word": "color_green",
+   "text": "Green apples, not quite ripe.",
+   "walkable": true
+  },
+  {
+   "name": "sorting bench",
+   "squares": [
+    [
+     10,
+     20
+    ],
+    [
+     11,
+     20
+    ]
+   ],
+   "word": "munasib",
+   "text": "A sorting bench: the suitable fruit goes left, the rest right."
+  },
+  {
+   "name": "big and small",
+   "squares": [
+    [
+     12,
+     20
+    ]
+   ],
+   "word": "kabir",
+   "text": "A big apple next to a small one.",
+   "walkable": true
+  },
+  {
+   "name": "small fruit",
+   "squares": [
+    [
+     13,
+     20
+    ]
+   ],
+   "word": "saghir",
+   "text": "The small ones go to the preserving kitchen.",
+   "walkable": true
+  },
+  {
+   "name": "baskets",
+   "squares": [
+    [
+     28,
+     20
+    ]
+   ],
+   "word": "salla",
+   "text": "Baskets of sorted fruit.",
+   "walkable": true
+  },
+  {
+   "name": "order",
+   "squares": [
+    [
+     25,
+     21
+    ]
+   ],
+   "word": "tartib",
+   "text": "Fruit laid out in order, from ripest to firmest.",
+   "walkable": true
+  },
+  {
+   "name": "well",
+   "squares": [
+    [
+     34,
+     20
+    ],
+    [
+     35,
+     20
+    ],
+    [
+     34,
+     21
+    ],
+    [
+     35,
+     21
+    ]
+   ],
+   "word": "maa",
+   "text": "The orchard well."
+  },
+  {
+   "name": "the preserving kitchen",
+   "squares": [
+    [
+     2,
+     22
+    ],
+    [
+     2,
+     23
+    ],
+    [
+     2,
+     24
+    ],
+    [
+     2,
+     25
+    ],
+    [
+     2,
+     26
+    ],
+    [
+     3,
+     22
+    ],
+    [
+     3,
+     23
+    ],
+    [
+     3,
+     24
+    ],
+    [
+     3,
+     25
+    ],
+    [
+     4,
+     22
+    ],
+    [
+     4,
+     23
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     4,
+     25
+    ],
+    [
+     4,
+     26
+    ],
+    [
+     5,
+     22
+    ],
+    [
+     5,
+     23
+    ],
+    [
+     5,
+     24
+    ],
+    [
+     5,
+     25
+    ],
+    [
+     5,
+     26
+    ],
+    [
+     6,
+     22
+    ],
+    [
+     6,
+     23
+    ],
+    [
+     6,
+     24
+    ],
+    [
+     6,
+     25
+    ],
+    [
+     6,
+     26
+    ]
+   ],
+   "word": null,
+   "text": "The preserving kitchen: jam, dried fruit, syrup."
+  }
+ ],
+ "people": [
+  {
+   "id": "salih",
+   "cast": "salihsorter",
+   "row": 112,
+   "x": 20,
+   "y": 17,
+   "dir": "down",
+   "name": "Salih",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "dalia",
+   "cast": "dalialabelkeeper",
+   "row": 113,
+   "x": 14,
+   "y": 19,
+   "dir": "right",
+   "name": "Dalia",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "fouad",
+   "cast": "fouadstorekeeper",
+   "row": 114,
+   "x": 28,
+   "y": 19,
+   "dir": "left",
+   "name": "Fouad",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "husam",
+   "cast": "husamorchardwalker",
+   "row": 116,
+   "x": 7,
+   "y": 14,
+   "dir": "up",
+   "name": "Husam",
+   "wander": null,
+   "talk": [
+    "I walk the rows every morning. I know every tree by its fruit."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "apple tree",
+   "kind": "tree",
+   "frame": [
+    80,
+    0,
+    32,
+    44
+   ],
+   "x": 32,
+   "y": 36,
+   "depth": 80
+  },
+  {
+   "name": "apple tree",
+   "kind": "tree",
+   "frame": [
+    112,
+    0,
+    32,
+    44
+   ],
+   "x": 96,
+   "y": 36,
+   "depth": 80
+  },
+  {
+   "name": "apple tree",
+   "kind": "tree",
+   "frame": [
+    144,
+    0,
+    32,
+    44
+   ],
+   "x": 160,
+   "y": 36,
+   "depth": 80
+  },
+  {
+   "name": "apple tree",
+   "kind": "tree",
+   "frame": [
+    176,
+    0,
+    32,
+    44
+   ],
+   "x": 32,
+   "y": 116,
+   "depth": 160
+  },
+  {
+   "name": "apple tree",
+   "kind": "tree",
+   "frame": [
+    208,
+    0,
+    32,
+    44
+   ],
+   "x": 96,
+   "y": 116,
+   "depth": 160
+  },
+  {
+   "name": "apple tree",
+   "kind": "tree",
+   "frame": [
+    0,
+    80,
+    32,
+    44
+   ],
+   "x": 160,
+   "y": 116,
+   "depth": 160
+  },
+  {
+   "name": "pomegranate tree",
+   "kind": "tree",
+   "frame": [
+    32,
+    80,
+    32,
+    44
+   ],
+   "x": 400,
+   "y": 36,
+   "depth": 80
+  },
+  {
+   "name": "pomegranate tree",
+   "kind": "tree",
+   "frame": [
+    64,
+    80,
+    32,
+    44
+   ],
+   "x": 464,
+   "y": 36,
+   "depth": 80
+  },
+  {
+   "name": "pomegranate tree",
+   "kind": "tree",
+   "frame": [
+    96,
+    80,
+    32,
+    44
+   ],
+   "x": 528,
+   "y": 36,
+   "depth": 80
+  },
+  {
+   "name": "vines",
+   "kind": "vines",
+   "frame": [
+    160,
+    80,
+    48,
+    30
+   ],
+   "x": 400,
+   "y": 146,
+   "depth": 176
+  },
+  {
+   "name": "vines",
+   "kind": "vines",
+   "frame": [
+    208,
+    80,
+    48,
+    30
+   ],
+   "x": 480,
+   "y": 146,
+   "depth": 176
+  },
+  {
+   "name": "sorting bench",
+   "kind": "table",
+   "frame": [
+    0,
+    124,
+    32,
+    18
+   ],
+   "x": 160,
+   "y": 318,
+   "depth": 336
+  },
+  {
+   "name": "basket",
+   "kind": "basket",
+   "frame": [
+    64,
+    124,
+    13,
+    11
+   ],
+   "x": 162,
+   "y": 311,
+   "depth": 336
+  },
+  {
+   "name": "basket",
+   "kind": "basket",
+   "frame": [
+    77,
+    124,
+    13,
+    11
+   ],
+   "x": 177,
+   "y": 311,
+   "depth": 336
+  },
+  {
+   "name": "sorting bench",
+   "kind": "table",
+   "frame": [
+    32,
+    124,
+    32,
+    18
+   ],
+   "x": 416,
+   "y": 318,
+   "depth": 336
+  },
+  {
+   "name": "basket",
+   "kind": "basket",
+   "frame": [
+    90,
+    124,
+    13,
+    11
+   ],
+   "x": 418,
+   "y": 311,
+   "depth": 336
+  },
+  {
+   "name": "basket",
+   "kind": "basket",
+   "frame": [
+    103,
+    124,
+    13,
+    11
+   ],
+   "x": 433,
+   "y": 311,
+   "depth": 336
+  },
+  {
+   "name": "well",
+   "kind": "well",
+   "frame": [
+    128,
+    80,
+    32,
+    40
+   ],
+   "x": 544,
+   "y": 312,
+   "depth": 352
+  },
+  {
+   "name": "the preserving kitchen",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    80,
+    80
+   ],
+   "x": 32,
+   "y": 352,
+   "depth": 432
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

@@ -1,0 +1,272 @@
+{
+ "id": "tool-shed",
+ "label": "The tool shed",
+ "labelAr": "سَقِيفَةُ الْأَدَوَاتِ",
+ "width": 8,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 2,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 2,
+   "y": 7,
+   "to": "farm-square",
+   "at": {
+    "x": 26,
+    "y": 23,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     2,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Souk.",
+   "walkable": true
+  },
+  {
+   "name": "tools",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "word": "adah",
+   "text": "Forks and hoes, cleaned and hung up.",
+   "walkable": false
+  },
+  {
+   "name": "order",
+   "squares": [
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "word": "tartib",
+   "text": "Every tool in its place: Zubayr insists.",
+   "walkable": false
+  }
+ ],
+ "people": [
+  {
+   "id": "zubayr",
+   "cast": "zubayrtoolkeeper",
+   "row": 104,
+   "x": 4,
+   "y": 5,
+   "dir": "down",
+   "name": "Zubayr",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    64,
+    0,
+    30,
+    18
+   ],
+   "x": 25,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "tool rack",
+   "kind": "wall piece",
+   "frame": [
+    0,
+    0,
+    32,
+    30
+   ],
+   "x": 8,
+   "y": 28,
+   "depth": 58
+  },
+  {
+   "name": "tool rack",
+   "kind": "wall piece",
+   "frame": [
+    32,
+    0,
+    32,
+    30
+   ],
+   "x": 88,
+   "y": 28,
+   "depth": 58
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

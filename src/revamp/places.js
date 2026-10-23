@@ -6,5 +6,10 @@ export const BUILT_PLACES = ['bedroom', 'downstairs', 'bakery', 'village-corner'
   'library-court', 'library-welcome', 'bookstall', 'tea-room', 'courier-desk',
   'binders-yard', 'paper-store', 'binding-workshop', 'drying-room', 'catalogue-hall',
   'script-court', 'script-class', 'letter-workshop', 'vowel-room',
-  'observatory-court', 'observatory-roof', 'observation-records', 'instrument-workshop', 'archive-gate', 'archive-hall'];
+  'observatory-court', 'observatory-roof', 'observation-records', 'instrument-workshop', 'archive-gate', 'archive-hall',
+  'market-arrival', 'weigh-house', 'order-desk', 'provision-square', 'grocer', 'grain-store', 'shared-kitchen',
+  'makers-court', 'pottery', 'metalwork', 'textile-room', 'exchange-plaza', 'shared-counter', 'account-room', 'exchange-house',
+  'evening-square', 'coffee-room', 'story-room', 'council-court', 'council-room', 'contract-room', 'warehouse',
+  'farm-square', 'farm-kitchen', 'tool-shed', 'canal-junction', 'sluice-house', 'sorting-yard', 'preserving-kitchen',
+  'keepers-yard', 'workshop-court', 'joinery', 'harvest-green', 'harvest-kitchen', 'seed-library'];
 export const FIRST_PLACE = 'bedroom';
