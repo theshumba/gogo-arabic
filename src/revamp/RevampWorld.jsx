@@ -4,7 +4,11 @@ import { PlaceScene } from './PlaceScene.js';
 import { BUILT_PLACES, FIRST_PLACE } from './places.js';
 import { TextBox } from './shell/TextBox.jsx';
 import { Toast, PlacePlate, TouchControls } from './shell/Overlays.jsx';
-import { WordBook, Menu } from './shell/WordBook.jsx';
+import { WordBook } from './shell/WordBook.jsx';
+import { PauseMenu } from './shell/PauseMenu.jsx';
+import { Title } from './shell/Title.jsx';
+import { CreateCharacter } from './shell/CreateCharacter.jsx';
+import { SettingsScreen } from './shell/Settings.jsx';
 import { Moment } from './shell/Moment.jsx';
 import { PANELS, panelFor } from './shell/panels/index.js';
 import { storyFor } from './story/opening.js';
@@ -12,23 +16,14 @@ import { store } from '../store/store.js';
 import { hearOpeningWord } from '../store/slices/openingSlice.js';
 import { WORDS, openingDueWords } from '../data/opening/learning.js';
 import { SoundScape } from './sound/SoundScape.js';
+import { readPlace as readSavedPlace, writePlace, wipeSave, SEEN_KEY } from './shell/save.js';
+import { readLook, writeLook, lookById } from './shell/looks.js';
+import { useSettings, getSettings } from './shell/settings.js';
+import { stopWord } from './shell/sound.js';
 import './shell/revamp.css';
 
-const SAVE_KEY = 'gogo-revamp:place';
-const SEEN_KEY = 'gogo-revamp:last-seen';
 const AWAY_MS = 6 * 60 * 60 * 1000;
-
-function readPlace() {
-  try {
-    const saved = JSON.parse(localStorage.getItem(SAVE_KEY) || 'null');
-    if (saved && BUILT_PLACES.includes(saved.id)) return saved;
-  } catch { /* private window or blocked storage: start fresh */ }
-  return { id: FIRST_PLACE, position: null };
-}
-
-function writePlace(id, position) {
-  try { localStorage.setItem(SAVE_KEY, JSON.stringify({ id, position })); } catch { /* not saved this time */ }
-}
+const readPlace = () => readSavedPlace(BUILT_PLACES, FIRST_PLACE);
 
 // Where the opening ends: the ways on into the rest of the Oasis, which are rebuilt next.
 const AHEAD = {
@@ -52,13 +47,15 @@ const subscribe = (fn) => store.subscribe(fn);
 const openingWords = () => store.getState().opening?.words || {};
 const openingState = () => store.getState().opening;
 
-export default function RevampWorld() {
+// The world itself: the Phaser place, the text box, moments and the menu. It only exists once
+// the player has gone in from the title screen (or straight away with /play?skip-title).
+function World({ soundScape, playerRow, onQuit }) {
   const mount = useRef(null);
   const game = useRef(null);
   const bus = useRef(new EventTarget());
   const release = useRef(null);
-  const sound = useRef(null);
-  if (!sound.current) sound.current = new SoundScape();
+  const sound = useRef(soundScape);
+  const settings = useSettings();
   const [pages, setPages] = useState(null);
   const [moment, setMoment] = useState(null);
   const placeId = useRef(null);
@@ -130,6 +127,21 @@ export default function RevampWorld() {
   const openPanel = useCallback((name) => { scene()?.freeze(); sound.current.shot('book-open'); setPanel(name); }, []);
   const closePanel = useCallback(() => { setPanel(null); requestAnimationFrame(() => scene()?.release()); }, []);
 
+  // Save and quit to title: the place and square are written now (they are also written on every step).
+  const quit = useCallback(() => {
+    const position = scene()?.walker?.position;
+    if (placeId.current && position) writePlace(placeId.current, { ...position });
+    stopWord();
+    onQuit();
+  }, [onQuit]);
+
+  // Reduce motion (Settings) reaches the place that is open now and every place after it.
+  useEffect(() => {
+    game.current?.registry.set('reducedMotion', settings.reducedMotion);
+    const sc = scene();
+    if (sc) sc.reducedMotion = settings.reducedMotion;
+  }, [settings.reducedMotion]);
+
   useEffect(() => {
     const onKey = (e) => {
       if (e.code === 'Escape' && !pages && !moment && !panel) openPanel('menu');
@@ -156,7 +168,7 @@ export default function RevampWorld() {
       if (last && Date.now() - last > AWAY_MS && waiting) setWelcome({ waiting });
       localStorage.setItem(SEEN_KEY, String(Date.now()));
     } catch { /* first visit or storage blocked */ }
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const { reducedMotion } = getSettings();
     game.current = new Phaser.Game({
       type: Phaser.AUTO, parent: mount.current, backgroundColor: '#0e0a12', pixelArt: true, roundPixels: true,
       width: window.innerWidth, height: window.innerHeight,
@@ -176,26 +188,37 @@ export default function RevampWorld() {
     });
     // Development only: lets the automated play-through drive the scene. Never in a build.
     if (import.meta.env.DEV) window.__gogoRevamp = { scene: () => game.current?.scene.getScene('PlaceScene'), store };
-    game.current.scene.add('PlaceScene', PlaceScene, true, { placeId: saved.id, position: saved.position, bus: events, playerRow: 0, reducedMotion });
+    game.current.scene.add('PlaceScene', PlaceScene, true, { placeId: saved.id, position: saved.position, bus: events, playerRow, reducedMotion });
     return () => {
       unfollow();
       Object.entries(listeners).forEach(([type, fn]) => events.removeEventListener(type, fn));
       sound.current.stopAll();
       game.current?.destroy(true);
       game.current = null;
+      if (import.meta.env.DEV) delete window.__gogoRevamp;
     };
-  }, [open]);
+  }, [open, playerRow]);
 
+  // Only what is unlocked: the word book once a word is heard, review when words are due, the
+  // panels from src/revamp/shell/panels/ once they say so, then Settings and the way back to the title.
   const menuItems = [
     anyHeard && { id: 'words', label: 'Word book', ar: 'دَفْتَرُ الْكَلِمَاتِ' },
     due.length > 0 && { id: 'review', label: `Review (${due.length})`, ar: 'مُرَاجَعَة' },
     ...PANELS.filter((p) => opening && p.unlocked(opening)).map((p) => ({ id: p.id, label: p.label, ar: p.ar })),
-    { id: 'sound', label: sound.current.muted ? 'Sound: off' : 'Sound: on', ar: '' },
+    { id: 'settings', label: 'Settings', ar: 'الْإِعْدَادَاتُ' },
+    { id: 'quit', label: 'Save and quit to title' },
   ].filter(Boolean);
   const OpenPanel = panelFor(panel)?.Panel;
+  const heard = Object.keys(words).filter((id) => WORDS[id] && words[id]?.heardAt).length;
+  const pick = (id) => {
+    if (id === 'review') { startReview(); return; }
+    if (id === 'quit') { quit(); return; }
+    sound.current.shot('page');
+    setPanel(id);
+  };
 
   return (
-    <div className="revamp">
+    <>
       <div className="revamp-stage" ref={mount} />
       <PlacePlate place={place} />
       <Toast toast={toast} />
@@ -208,9 +231,42 @@ export default function RevampWorld() {
         </div>
       )}
       {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} />}
-      {panel === 'menu' && <Menu items={menuItems} onPick={(id) => { if (id === 'review') { startReview(); return; } if (id === 'sound') { sound.current.setMuted(!sound.current.muted); setPanel(null); requestAnimationFrame(() => scene()?.release()); return; } sound.current.shot('page'); setPanel(id); }} onClose={closePanel} />}
+      {panel === 'menu' && <PauseMenu items={menuItems} onPick={pick} onClose={closePanel}
+        status={place && { label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
+      {panel === 'settings' && <SettingsScreen sound={sound.current} over onClose={() => setPanel('menu')} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
       {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} onClose={closePanel} sound={sound.current} />}
+    </>
+  );
+}
+
+// Which screen is up: the title, Settings from the title, Create your character, or the world.
+const skipTitle = () => typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('skip-title');
+
+export default function RevampWorld() {
+  const sound = useRef(null);
+  if (!sound.current) sound.current = new SoundScape();
+  const settings = useSettings();
+  const opening = useSyncExternalStore(subscribe, openingState);
+  const [screen, setScreen] = useState(() => (skipTitle() ? 'world' : 'title'));
+  const [look, setLook] = useState(() => readLook().id);
+
+  // New game: the old journey is cleared only when the player presses Begin, so Back keeps it.
+  const begin = useCallback((id) => {
+    wipeSave(store.dispatch);
+    writeLook(id);
+    setLook(id);
+    setScreen('world');
+  }, []);
+  const toTitle = useCallback(() => setScreen('title'), []);
+
+  return (
+    <div className={`revamp${settings.largeText ? ' is-large' : ''}${settings.reducedMotion ? ' is-still' : ''}`}>
+      {screen === 'title' && <Title opening={opening} still={settings.reducedMotion} onContinue={() => { setLook(readLook().id); setScreen('world'); }}
+        onNewGame={() => setScreen('create')} onSettings={() => setScreen('settings')} />}
+      {screen === 'settings' && <SettingsScreen sound={sound.current} onClose={toTitle} />}
+      {screen === 'create' && <CreateCharacter initial={look} still={settings.reducedMotion} onDone={begin} onBack={toTitle} />}
+      {screen === 'world' && <World soundScape={sound.current} playerRow={lookById(look).row} onQuit={toTitle} />}
     </div>
   );
 }

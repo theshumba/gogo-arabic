@@ -7,6 +7,8 @@ import { retainOpeningTrialHistory } from '../../data/opening/trialHistory.js';
 
 const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(), reducers: {
   startOpening(state) { state.started = true; },
+  // New game in the rebuilt game (/play): back to a fresh opening, nothing kept.
+  resetOpening() { return freshOpeningLearning(); },
   importOriginalOpening(state, { payload }) {
     const next = importOpeningExperiment(payload.text, payload.variant, payload.at);
     const { importBackup, ...previous } = JSON.parse(JSON.stringify(state));
@@ -175,6 +177,7 @@ export const { startOpening, setOpeningPosition, setOpeningProfile, setOpeningSu
   recognizeOpeningLetter, recordOpeningExchange, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } = slice.actions;
 export const {rememberCoastalPlayerIntegration,rememberCoastalBoatyard}=slice.actions;
 export const { recordOpeningVoice } = slice.actions;
+export const { resetOpening } = slice.actions;
 export const { recordOpeningRequest } = slice.actions;
 export const { importOriginalOpening, restoreBeforeOpeningImport } = slice.actions;
 export default (state, action) => slice.reducer(reuseOpeningToolWord(state), action);

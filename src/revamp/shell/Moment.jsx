@@ -7,6 +7,7 @@ import { hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningL
 import { taughtOpeningDistractors } from '../../data/opening/questionChoices.js';
 import { TextBox } from './TextBox.jsx';
 import { playWord, stopWord } from './sound.js';
+import { getSettings, trialOptions } from './settings.js';
 
 const ICONS = `${import.meta.env.BASE_URL}assets/opening/`;
 const shuffled = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i -= 1) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -34,7 +35,7 @@ function Choice({ step, onDone }) {
   const [options] = useState(() => (step.keepOrder ? step.options : shuffled(step.options)));
   const [note, setNote] = useState(null);
   // No option is lit until the player moves between them, so nothing looks like a hint.
-  const [focus, setFocus] = useState(-1);
+  const [focus, setFocus] = useState(step.firstLit ?? -1);
   useEffect(() => { if (step.sound) playWord(step.sound, step.ar || '', step.who); return () => stopWord(); }, [step.sound, step.ar]);
   const pick = (option) => {
     if (option.correct === false) { setNote(option.gentle || step.gentle || 'Not quite. Try again.'); return; }
@@ -131,7 +132,11 @@ function expand(step) {
   }
   if (step.kind === 'say') return [{ kind: 'page', page: phrasePage(step.who, step.whoAr, step.phrase), sound: step.phrase }];
   if (step.kind === 'line') return [{ kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.en, ar: step.ar } }];
-  if (step.kind === 'ask') return [{ kind: 'choice', step: { ...step, keepOrder: true } }];
+  if (step.kind === 'ask') {
+    // A trial question: with calm trials on (Settings, the default), the way without a timer comes first and is lit.
+    const calmFirst = getSettings().calmTrials && step.options?.some((o) => o.key === 'calm');
+    return [{ kind: 'choice', step: { ...step, keepOrder: true, options: trialOptions(step.options, calmFirst), firstLit: calmFirst ? 0 : undefined } }];
+  }
   return [step];
 }
 
