@@ -321,7 +321,7 @@ await shot('12-souk-trial');
 // ------------------------------------------------------------------ the Scholars' Quarter
 await go('scholars'); log('scholars');
 await talk('ibrahim'); await talk('samira');
-for (const n of ['the mosque', 'minaret', 'gazelle', 'shade', 'the road', 'reading stand']) await look(n);
+for (const n of ['the mosque', "Ibrahim's library", 'minaret', 'gazelle', 'shade', 'the road', 'reading stand']) await look(n);
 await go('kuttab'); for (const n of ['low desk', 'name pad']) await look(n); await go('scholars');
 await go('library');
 for (let i = 0; i < 3; i += 1) await look('catalogue desk');

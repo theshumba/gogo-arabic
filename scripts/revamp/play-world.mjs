@@ -108,9 +108,22 @@ async function tapAndAnswer(x, y, what) {
   return first;
 }
 async function talk(id) {
-  const at = await scene((sc, pid) => { const p = sc.people.find((q) => q.id === pid); return p && [p.walker.position.x, p.walker.position.y]; }, id);
-  if (!at) { problems.push(`${id} is not in ${await placeId()}`); return ''; }
-  return tapAndAnswer(at[0], at[1], id);
+  // People who wander may have moved by the time the player arrives: a player just taps them again.
+  for (let attempt = 0; attempt < 5; attempt += 1) {
+    const at = await scene((sc, pid) => { const p = sc.people.find((q) => q.id === pid); return p && [p.walker.position.x, p.walker.position.y]; }, id);
+    if (!at) { problems.push(`${id} is not in ${await placeId()}`); return ''; }
+    if (attempt === 4) return tapAndAnswer(at[0], at[1], id);
+    await scene((sc, a) => sc.tap(a[0], a[1]), at);
+    if (await page.waitForSelector('.revamp .tb', { timeout: 9000 }).then(() => true, () => false)) {
+      await page.waitForTimeout(1800);
+      const first = await page.$eval('.revamp .tb', (el) => el.innerText).catch(() => '');
+      await answer();
+      await page.waitForTimeout(350);
+      return first;
+    }
+    retries += 1;
+  }
+  return '';
 }
 async function look(thing) {
   const sq = await scene((sc, n) => {
