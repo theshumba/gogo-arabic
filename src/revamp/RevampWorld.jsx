@@ -6,6 +6,7 @@ import { TextBox } from './shell/TextBox.jsx';
 import { Toast, PlacePlate, TouchControls } from './shell/Overlays.jsx';
 import { WordBook, Menu } from './shell/WordBook.jsx';
 import { Moment } from './shell/Moment.jsx';
+import { PANELS, panelFor } from './shell/panels/index.js';
 import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
 import { hearOpeningWord } from '../store/slices/openingSlice.js';
@@ -49,6 +50,7 @@ function pagesFor(type, detail) {
 
 const subscribe = (fn) => store.subscribe(fn);
 const openingWords = () => store.getState().opening?.words || {};
+const openingState = () => store.getState().opening;
 
 export default function RevampWorld() {
   const mount = useRef(null);
@@ -66,6 +68,7 @@ export default function RevampWorld() {
   const [welcome, setWelcome] = useState(null);
   const due = openingDueWords(store.getState().opening || { words: {} });
   const words = useSyncExternalStore(subscribe, openingWords);
+  const opening = useSyncExternalStore(subscribe, openingState);
   const anyHeard = Object.keys(words).some((id) => WORDS[id] && words[id]?.heardAt);
 
   const scene = () => game.current?.scene.getScene('PlaceScene');
@@ -186,8 +189,10 @@ export default function RevampWorld() {
   const menuItems = [
     anyHeard && { id: 'words', label: 'Word book', ar: 'دَفْتَرُ الْكَلِمَاتِ' },
     due.length > 0 && { id: 'review', label: `Review (${due.length})`, ar: 'مُرَاجَعَة' },
+    ...PANELS.filter((p) => opening && p.unlocked(opening)).map((p) => ({ id: p.id, label: p.label, ar: p.ar })),
     { id: 'sound', label: sound.current.muted ? 'Sound: off' : 'Sound: on', ar: '' },
   ].filter(Boolean);
+  const OpenPanel = panelFor(panel)?.Panel;
 
   return (
     <div className="revamp">
@@ -205,6 +210,7 @@ export default function RevampWorld() {
       {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} />}
       {panel === 'menu' && <Menu items={menuItems} onPick={(id) => { if (id === 'review') { startReview(); return; } if (id === 'sound') { sound.current.setMuted(!sound.current.muted); setPanel(null); requestAnimationFrame(() => scene()?.release()); return; } sound.current.shot('page'); setPanel(id); }} onClose={closePanel} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
+      {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} onClose={closePanel} sound={sound.current} />}
     </div>
   );
 }
