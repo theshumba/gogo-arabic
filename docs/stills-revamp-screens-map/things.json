@@ -1,0 +1,244 @@
+{
+ "screens": {
+  "bag-01-one-thing-laptop.png": {
+   "label": "Bag with one thing: the bread for Mum (laptop)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Bag with one thing: the bread for Mum (laptop)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "opens from the menu once the story first hands over something to carry"
+    }
+   ]
+  },
+  "bag-01-one-thing-phone.png": {
+   "label": "Bag with one thing: the bread for Mum (phone)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Bag with one thing: the bread for Mum (phone)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "opens from the menu once the story first hands over something to carry"
+    }
+   ]
+  },
+  "map-01-library-reached-laptop.png": {
+   "label": "Map, early: the Ancient Library just reached (laptop)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Map, early: the Ancient Library just reached (laptop)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the Oasis drawn and all six districts ticked; the Library carries the pin; the six later worlds are quiet shapes"
+    }
+   ]
+  },
+  "map-01-library-reached-phone.png": {
+   "label": "Map, early: the Ancient Library just reached (phone)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Map, early: the Ancient Library just reached (phone)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the Oasis drawn and all six districts ticked; the Library carries the pin; the six later worlds are quiet shapes"
+    }
+   ]
+  },
+  "bag-02-three-things-laptop.png": {
+   "label": "Bag with three things: the catalogue copies for three readers (laptop)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Bag with three things: the catalogue copies for three readers (laptop)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "each with its Arabic word and who it is for"
+    }
+   ]
+  },
+  "bag-02-three-things-phone.png": {
+   "label": "Bag with three things: the catalogue copies for three readers (phone)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Bag with three things: the catalogue copies for three readers (phone)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "each with its Arabic word and who it is for"
+    }
+   ]
+  },
+  "map-02-farmland-laptop.png": {
+   "label": "Map, midway: standing in the Farmland orchard (laptop)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Map, midway: standing in the Farmland orchard (laptop)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "four worlds drawn, the Farm Square and Canal Junction ticked, the orchard marked here"
+    }
+   ]
+  },
+  "map-02-farmland-phone.png": {
+   "label": "Map, midway: standing in the Farmland orchard (phone)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Map, midway: standing in the Farmland orchard (phone)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "four worlds drawn, the Farm Square and Canal Junction ticked, the orchard marked here"
+    }
+   ]
+  },
+  "map-03-district-list-laptop.png": {
+   "label": "Map: the Ancient Library's districts, all finished (laptop)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Map: the Ancient Library's districts, all finished (laptop)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "choosing a reached world shows its six districts and its master scholar"
+    }
+   ]
+  },
+  "map-03-district-list-phone.png": {
+   "label": "Map: the Ancient Library's districts, all finished (phone)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Map: the Ancient Library's districts, all finished (phone)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "choosing a reached world shows its six districts and its master scholar"
+    }
+   ]
+  },
+  "map-04-palace-laptop.png": {
+   "label": "Map, late: standing in the Royal Palace (laptop)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Map, late: standing in the Royal Palace (laptop)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "all eight worlds drawn and named; the road from the Oasis to the Palace complete"
+    }
+   ]
+  },
+  "map-04-palace-phone.png": {
+   "label": "Map, late: standing in the Royal Palace (phone)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Map, late: standing in the Royal Palace (phone)",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "all eight worlds drawn and named; the road from the Oasis to the Palace complete"
+    }
+   ]
+  }
+ }
+}

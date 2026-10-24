@@ -1,0 +1,54 @@
+/* Bag screen (src/revamp/shell/panels/bag.jsx). Tokens only: new colours are named here once. */
+.revamp {
+  --bag-backdrop: rgba(20, 10, 8, .62);
+  --bag-selected: #fbe3a6;
+  --bag-slot-scale: 3;
+  --bag-big-scale: 6;
+}
+
+.bag { position: absolute; inset: 0; background: var(--bag-backdrop); display: grid; place-items: center; padding: 16px; overflow: auto; }
+.bag-frame { width: min(940px, 100%); background: var(--surface-frame); border: 4px solid var(--surface-frame-deep); box-shadow: var(--shadow-panel); padding: 14px; }
+.bag-head { display: flex; align-items: center; gap: 14px; height: 40px; margin-bottom: 12px; color: var(--ink-on-dark); }
+.bag-title { font: 18px var(--font-ui); }
+.bag-title [lang=ar] { font: 600 22px/1 var(--font-ar); margin-left: 10px; }
+.bag-count { margin-left: auto; font: 13px var(--font-ui); opacity: .85; }
+.bag-x { width: 36px; height: 36px; font: 16px var(--font-ui); color: var(--ink); background: var(--surface-panel-light);
+  border: 3px solid var(--surface-frame-deep); box-shadow: 0 3px 0 var(--surface-frame-deep); cursor: pointer; }
+
+.bag-body { display: grid; grid-template-columns: 1fr 290px; gap: 16px; }
+.bag-page { background: var(--surface-panel); border: 4px solid var(--surface-frame-deep); padding: 18px; color: var(--ink); min-width: 0; }
+.bag-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 12px; }
+.bag-slot { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px; padding: 12px 6px 10px; min-height: 138px;
+  background: var(--surface-panel-light); border: 3px solid var(--surface-frame); box-shadow: 0 3px 0 var(--surface-frame-deep); cursor: pointer; color: var(--ink); }
+.bag-slot.on { background: var(--bag-selected); border-color: var(--accent-dark); box-shadow: 0 0 0 3px var(--p-gold), 0 3px 0 var(--surface-frame-deep); }
+.bag-slot.empty { background: transparent; border: 3px dashed var(--p-parch-shade); box-shadow: none; cursor: default; }
+.bag-slot:focus-visible { outline: 3px solid var(--p-gold); outline-offset: 2px; }
+.bag-icon { image-rendering: pixelated; display: block; flex: none; }
+.bag-icon-slot { width: calc(16px * var(--bag-slot-scale)); height: calc(16px * var(--bag-slot-scale)); }
+.bag-icon-big { width: calc(16px * var(--bag-big-scale)); height: calc(16px * var(--bag-big-scale)); margin: 6px auto 0; }
+.bag-slot-ar { font: 600 22px/1.5 var(--font-ar); }
+.bag-slot-en { font: 12px/1.35 var(--font-ui); color: var(--ink-muted); text-align: center; }
+.bag-empty { font: 14px/1.7 var(--font-ui); color: var(--ink-muted); }
+
+.bag-detail { display: flex; flex-direction: column; align-items: center; text-align: center; background: var(--surface-panel-light); }
+.bag-big-ar { font: 700 54px/1.45 var(--font-ar); }
+.bag-say { font: 13px var(--font-ui); color: var(--ink-muted); }
+.bag-name { font: 16px/1.4 var(--font-ui); margin: 10px 0 6px; }
+.bag-line { font: 13px/1.6 var(--font-ui); color: var(--ink-muted); margin: 0; }
+.bag-actions { display: flex; gap: 12px; margin-top: auto; padding-top: 18px; justify-content: center; }
+
+/* Phone: the carried things as a short grid, the chosen one underneath. */
+@media (max-width: 720px) {
+  .revamp { --bag-slot-scale: 2; --bag-big-scale: 4; }
+  .bag { padding: 8px; place-items: start center; }
+  .bag-frame { padding: 10px; }
+  .bag-body { grid-template-columns: 1fr; gap: 10px; }
+  .bag-list { min-height: 0; padding: 12px; }
+  .bag-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .bag-slot { min-height: 104px; padding: 8px 4px; }
+  .bag-slot.empty:nth-child(n+7) { display: none; }
+  .bag-slot-ar { font-size: 18px; }
+  .bag-slot-en { font-size: 11px; }
+  .bag-big-ar { font-size: 44px; }
+  .bag-page { padding: 12px; }
+}
