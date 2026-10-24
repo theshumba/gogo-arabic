@@ -61,7 +61,9 @@ describe("the Scholars' Quarter and the Caravan Road", () => {
     expect(s().facts.caravanPassed).toBe(true);
     passDistrict('oasisMaster');
     expect(s().facts.oasisMasterPassed).toBe(true);
-    expect(storyFor('talk', 'caravan-road', 'nabil')[0].en).toMatch(/page is yours/);
+    // Passed outside his challenge, so the page arrives first, then Nabil speaks.
+    expect(storyFor('talk', 'caravan-road', 'nabil').map((x) => x.kind)).toEqual(['pageEarned', 'line']);
+    expect(storyFor('talk', 'caravan-road', 'nabil').find((x) => x.kind === 'line').en).toMatch(/page is yours/);
 
     // the Ancient Library entrance: Huda, three visitors, their rooms
     play(storyFor('talk', 'library-court', 'huda'));

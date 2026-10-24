@@ -6,6 +6,8 @@ import { litWord } from '../../../experiments/five/shared/learning.js';
 import { hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningLetter, recordOpeningExchange, answerOpeningTrial } from '../../store/slices/openingSlice.js';
 import { taughtOpeningDistractors } from '../../data/opening/questionChoices.js';
 import { TextBox } from './TextBox.jsx';
+import { PageEarned } from './PageEarned.jsx';
+import { earnedPageStep } from '../story/manuscript.js';
 import { playWord, stopWord } from './sound.js';
 
 const ICONS = `${import.meta.env.BASE_URL}assets/opening/`;
@@ -127,7 +129,9 @@ function expand(step) {
       en: limited ? `Learn another word before practising ${word.en} from memory. Hear it once more.` : step.prompt || (read ? 'Which word is this?' : 'Listen. Which is it?'), counter: step.counter,
       options: [option(id, true), ...decoys.map((d) => option(d, false))],
       onPick: (o) => record(o.isRight),
-      then: (o) => (o.isRight ? [] : [{ kind: 'line', who: step.who, en: `That one was ${word.en}: ${word.ar}. It will come back in your reviews.` }]) } }];
+      // The last right answer of a master's challenge: every master's page arrives here, before their closing line.
+      then: (o) => [...(o.isRight ? [] : [{ kind: 'line', who: step.who, en: `That one was ${word.en}: ${word.ar}. It will come back in your reviews.` }]),
+        ...(step.trial ? earnedPageStep(store.getState().opening) : [])] } }];
   }
   if (step.kind === 'say') return [{ kind: 'page', page: phrasePage(step.who, step.whoAr, step.phrase), sound: step.phrase }];
   if (step.kind === 'line') return [{ kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.en, ar: step.ar } }];
@@ -153,6 +157,7 @@ export function Moment({ steps, onDone }) {
   const pages = useMemo(() => (current?.kind === 'page' ? [current.page] : null), [current]);
   if (!current || current.kind === 'run' || current.kind === 'do') return null;
   if (current.kind === 'page') return <TextBox key={index} pages={pages} onDone={next} />;
+  if (current.kind === 'pageEarned') return <PageEarned key={index} id={current.page} onDone={next} />;
   return <Choice key={index} step={current.step} onDone={(option) => {
     current.step.onPick?.(option);
     // An option or the step may continue the story with more steps (the trial, a gentle retry).
