@@ -1,0 +1,244 @@
+{
+ "screens": {
+  "page-earned-laptop.png": {
+   "label": "Manuscript page earned: the page arrives before the master's closing line (laptop 1440x900)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Manuscript page earned: the page arrives before the master's closing line",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "Nabil's Oasis page, earned by answering his whole challenge with taps; page-turn sound only"
+    }
+   ]
+  },
+  "page-earned-phone.png": {
+   "label": "Manuscript page earned: the page arrives before the master's closing line (phone 390x844)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Manuscript page earned: the page arrives before the master's closing line",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "Nabil's Oasis page, earned by answering his whole challenge with taps; page-turn sound only"
+    }
+   ]
+  },
+  "book-1-page-laptop.png": {
+   "label": "Manuscript book with one page (laptop 1440x900)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Manuscript book with one page",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the Oasis page earned; the Library slot shows its world because its road is open; the rest say not yet"
+    }
+   ]
+  },
+  "book-1-page-phone.png": {
+   "label": "Manuscript book with one page (phone 390x844)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Manuscript book with one page",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the Oasis page earned; the Library slot shows its world because its road is open; the rest say not yet"
+    }
+   ]
+  },
+  "book-4-pages-laptop.png": {
+   "label": "Manuscript book with four pages (laptop 1440x900)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Manuscript book with four pages",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "Oasis, Library, Marketplace and Farmland earned; the Camp is open; four quiet slots"
+    }
+   ]
+  },
+  "book-4-pages-phone.png": {
+   "label": "Manuscript book with four pages (phone 390x844)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Manuscript book with four pages",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "Oasis, Library, Marketplace and Farmland earned; the Camp is open; four quiet slots"
+    }
+   ]
+  },
+  "book-reread-laptop.png": {
+   "label": "An earned page read again from the book (laptop 1440x900)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "An earned page read again from the book",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the same sheet the player saw arrive, with the road it opens"
+    }
+   ]
+  },
+  "book-reread-phone.png": {
+   "label": "An earned page read again from the book (phone 390x844)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "An earned page read again from the book",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the same sheet the player saw arrive, with the road it opens"
+    }
+   ]
+  },
+  "journey-laptop.png": {
+   "label": "Your journey: profile and progress from the save (laptop 1440x900)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Your journey: profile and progress from the save",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "reader profile; words heard and learned, trials, pages and the next step are all counted from the save"
+    }
+   ]
+  },
+  "journey-phone.png": {
+   "label": "Your journey: profile and progress from the save (phone 390x844)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Your journey: profile and progress from the save",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "reader profile; words heard and learned, trials, pages and the next step are all counted from the save"
+    }
+   ]
+  },
+  "book-8-pages-laptop.png": {
+   "label": "Manuscript book with all eight pages (laptop 1440x900)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Manuscript book with all eight pages",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the whole manuscript; Sakina's words at the foot"
+    }
+   ]
+  },
+  "book-8-pages-phone.png": {
+   "label": "Manuscript book with all eight pages (phone 390x844)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Manuscript book with all eight pages",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the whole manuscript; Sakina's words at the foot"
+    }
+   ]
+  }
+ }
+}
