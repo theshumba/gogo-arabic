@@ -22,6 +22,14 @@ BASE = 57
 INK = (44, 24, 21)
 
 
+def outside(place_id):
+    """The name of the place a room's door leads back to, as it reads mid-sentence ('the Souk')."""
+    import json
+    f = Path(__file__).resolve().parents[3] / 'public/revamp/places' / place_id / 'place.json'
+    label = json.loads(f.read_text())['label'] if f.exists() else 'the street'
+    return 'the' + label[3:] if label.startswith('The ') else label
+
+
 def room(pid, label, label_ar, w, h, door, back_to, at, shell='bakery'):
     p = Place(pid, label, w, h, label_ar=label_ar)
     img, _ = (K.bakery_shell(w, h, door_col=door) if shell == 'bakery' else K.kitchen_shell(w, h, door_col=door, soot=(w * 16 - 30, 40)))
@@ -39,7 +47,7 @@ def room(pid, label, label_ar, w, h, door, back_to, at, shell='bakery'):
             p.block((x, h - 1))
     p.door((door, h - 1), back_to, at, 'down')
     p.start(door, h - 2, 'up')
-    p.look('door', [(door, h - 1)], word='bab', text='The door back out to the Souk.', walkable=True)
+    p.look('door', [(door, h - 1)], word='bab', text=f'The door back out to {outside(back_to)}.', walkable=True)
     return p
 
 

@@ -97,7 +97,7 @@ class Outdoor:
 
 def shop_room(pid, label, label_ar, back_to, at, shell='bakery', w=10, h=8, door=5, wall=(), tables=(), looks=(), people=()):
     """A small room. wall: [(name, piece, left_px, floor_px, solid_squares)]; tables: [(name, x_px, y_px, goods_images)];
-    looks: [(name, squares, word, text, walkable)]; people: [(id, cast, x, y, facing, name, talk)]."""
+    looks: [(name, squares, word, text, walkable)]; people: [(id, cast, x, y, facing, name, talk, when?)]."""
     import interior_kit as IK
     from downstairs import put, glow
     from souk_rooms import room, kit
@@ -112,6 +112,6 @@ def shop_room(pid, label, label_ar, back_to, at, shell='bakery', w=10, h=8, door
             p.obj(name + ' goods', 'goods', gimg, tx + 4 + k * 12, ty + 1 - max(0, gimg.height - 8), solid=None, depth=ty + timg.height + 1)
     for name, squares, word, text, walk in looks:
         p.look(name, squares, word=word, text=text, walkable=walk)
-    for pid_, cast, x, y, facing, name, talk in people:
-        p.person(pid_, cast, x, y, facing, name, talk=talk or [])
+    for pid_, cast, x, y, facing, name, talk, *when in people:
+        p.person(pid_, cast, x, y, facing, name, talk=talk or [], when=when[0] if when else None)
     return p

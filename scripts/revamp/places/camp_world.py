@@ -279,7 +279,7 @@ def watch_ground():
 
 def departure_circle():
     o = Outdoor('departure-circle', 'The Departure circle', 'حَلْقَةُ الرَّحِيلِ', W, H, seed=301)
-    road(o, 'watch-ground', 26)
+    road(o, 'watch-ground', 26, 'mountain-arrival', 1, 'campMasterPassed')
     o.patch(o.ellipse(28, 16, 9, 6), 'sand_light', 7, wobble=2.0, soften=6)
     o.building('the council tent', C.tent(7, 3), 4, 3, 'council-tent', (6, 6), look={'word': 'majlis', 'text': 'The council tent, the largest in the camp.'})
     tent(o, 'the store tent', 5, 2, 28, 3, 'store-tent', (4, 6), look={'word': None, 'text': "Tamim's store tent, nearly empty now: everything is packed."})

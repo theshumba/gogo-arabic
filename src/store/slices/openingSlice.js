@@ -96,7 +96,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     };
     if (chain[payload] && state.facts[chain[payload]]) state.facts[payload] = true;
     // District errands built with src/revamp/story/district.js: step n needs step n-1; step 0 needs the trial's gate.
-    const step = /^step:([A-Za-z]+):(\d+)$/.exec(payload);
+    const step = /^step:([A-Za-z_]+):(\d+)$/.exec(payload);
     if (step) {
       const n = Number(step[2]), prev = n === 0 ? NATIVE_TRIALS[step[1]]?.gate : `step:${step[1]}:${n - 1}`;
       if (prev && state.facts[prev]) state.facts[payload] = true;

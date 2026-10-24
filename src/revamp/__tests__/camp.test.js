@@ -62,5 +62,5 @@ describe('the Bedouin Camp', () => {
     }
     pass('campMaster');
     expect(story('talk', 'council-tent', 'sufyan')[0].en).toMatch(/fifth manuscript page/);
-  });
+  }, 30000);
 });

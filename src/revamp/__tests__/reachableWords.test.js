@@ -22,7 +22,10 @@ const known = new Set([...lookWords, ...storyWords, ...GROVE_NUMBERS, ...(SPRING
 const BUILT_TRIALS = ['village', 'groves', 'spring', 'souk', 'scholars', 'caravan', 'oasisMaster', 'libraryEntrance', 'binders', 'catalogue', 'script', 'observatory', 'archives', 'libraryMaster',
   'marketArrival', 'provisions', 'makers', 'exchange', 'evening', 'council', 'marketMaster',
   'farmVillage', 'canal', 'orchard', 'animalCare', 'farmWorkshops', 'harvest', 'farmlandMaster',
-  'campWelcome', 'campHerds', 'campWeavers', 'campStories', 'campStars', 'campDeparture', 'campMaster'];
+  'campWelcome', 'campHerds', 'campWeavers', 'campStories', 'campStars', 'campDeparture', 'campMaster',
+  'mountainArrival', 'mountainHealer', 'mountainHearth', 'mountainWeather', 'mountainShelter', 'mountainPass', 'mountainMaster',
+  'coastalArrival', 'coastalBoatyard', 'coastalTravel', 'coastalIslets', 'coastalDeliveries', 'coastalVoyage', 'coastalMaster',
+  'palace_arrival', 'palace_chancery', 'palace_gallery', 'palace_gardens', 'palace_council', 'palace_audience', 'palaceMaster'];
 
 describe('every trial word can be reached', () => {
   for (const key of BUILT_TRIALS) {

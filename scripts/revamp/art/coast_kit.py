@@ -21,7 +21,7 @@ RED = (190, 60, 50)
 
 def sea(w_sq, h_sq, frame=0, shore='top', seed=3):
     """A stretch of sea w_sq x h_sq squares. Wave glints drift with frame (0 to 3); foam laps along the
-    shore side ('top' means the beach is above the water)."""
+    shore side ('top' means the beach is above the water, 'left' that it is to the west)."""
     W, H = w_sq * 16, h_sq * 16
     im, d = canvas(W, H)
     px = im.load()
@@ -29,7 +29,7 @@ def sea(w_sq, h_sq, frame=0, shore='top', seed=3):
         for x in range(W):
             n = hnoise((x + frame * 2) // 5, y // 3, seed)
             c = SEA if n < 0.7 else SEA_D
-            depth = y if shore == 'top' else (H - y if shore == 'bottom' else 99)
+            depth = y if shore == 'top' else (H - y if shore == 'bottom' else (x if shore == 'left' else 99))
             if depth < 10:
                 c = _mix(SEA_L, c, depth / 10)
             px[x, y] = (*c, 255)
@@ -39,6 +39,11 @@ def sea(w_sq, h_sq, frame=0, shore='top', seed=3):
         if (y + frame) % 4 == 0 or hnoise(i, 3, seed) < 0.5:
             d.line([(x, y), (min(W - 1, x + 3), y)], fill=SEA_L)
             d.point([(min(W - 1, x + 1), y)], fill=FOAM)
+    if shore == 'left':
+        for y in range(H):
+            k = 2 + int(1.5 + 1.5 * math.sin((y + frame * 4) / 6.0))
+            for j in range(k):
+                px[j, y] = (*FOAM, 255) if j < k - 1 else (*SEA_L, 255)
     if shore in ('top', 'bottom'):
         for x in range(W):
             k = 2 + int(1.5 + 1.5 * math.sin((x + frame * 4) / 6.0))
@@ -185,3 +190,51 @@ def nets():
     for x in (12, 24, 36):
         d.ellipse([x, 20, x + 3, 23], fill=(230, 160, 60))
     return im, meta('nets', im, solid=[(0, 1), (2, 1)], anchor=29, notes='Nets drying.')
+
+
+def arch_rock():
+    """A tall sea rock with a hole worn right through it and a ledge sticking out, 2x3 squares (32x48).
+    Solid on its two base squares; the hole shows the sea behind it."""
+    im, d = canvas(32, 48)
+    ROCK, ROCK_L, ROCK_D = (150, 140, 128), (184, 176, 162), (104, 96, 90)
+    d.polygon([(4, 47), (2, 30), (6, 12), (12, 2), (22, 3), (28, 14), (30, 32), (28, 47)], fill=INK)
+    d.polygon([(5, 46), (4, 30), (8, 13), (13, 4), (21, 5), (26, 15), (28, 32), (27, 46)], fill=ROCK)
+    d.polygon([(8, 13), (13, 4), (17, 4), (12, 16), (7, 30)], fill=ROCK_L)
+    d.polygon([(24, 16), (27, 32), (26, 46), (21, 46), (24, 30)], fill=ROCK_D)
+    d.ellipse([11, 18, 22, 34], fill=INK); d.ellipse([12, 19, 21, 33], fill=SEA_L)
+    d.line([(13, 27), (20, 27)], fill=FOAM)
+    d.polygon([(26, 20), (31, 22), (31, 24), (26, 25)], fill=INK); d.polygon([(26, 21), (30, 23), (26, 24)], fill=ROCK_L)
+    for x, y in ((6, 44), (10, 46), (22, 45)):
+        d.point([(x, y)], fill=ROCK_L)
+    return im, meta('arch rock', im, solid=[(0, 2), (1, 2)], anchor=47, notes='Rock with a hole through it.')
+
+
+def marker_pole():
+    """A tall wooden sighting pole with a red rag at the top, 16x40, solid 1x1."""
+    im, d = canvas(16, 40)
+    d.rectangle([6, 3, 9, 39], fill=INK); d.rectangle([7, 4, 8, 38], fill=BEAM); d.line([(7, 4), (7, 38)], fill=BEAM_L)
+    d.polygon([(9, 3), (15, 5), (9, 8)], fill=INK); d.polygon([(9, 4), (14, 5), (9, 7)], fill=RED)
+    d.rectangle([4, 36, 11, 39], fill=INK)
+    return im, meta('pole', im, solid=[(0, 0)], anchor=39, notes='Sighting pole.')
+
+
+def mooring_post():
+    """A short mooring bollard with a rope wound round it, 12x14."""
+    im, d = canvas(12, 14)
+    d.rectangle([2, 2, 9, 13], fill=INK); d.rectangle([3, 3, 8, 12], fill=(96, 92, 90)); d.line([(3, 3), (8, 3)], fill=(150, 146, 140))
+    for y in (6, 8):
+        d.line([(2, y), (9, y + 1)], fill=(206, 176, 120))
+    return im, meta('mooring post', im, solid=[(0, 0)], anchor=13, notes='Mooring post.')
+
+
+def gull(frame=0):
+    """A gull standing on the sand, 12x10: white body, grey back, yellow beak; it dips its head on frame 1."""
+    im, d = canvas(12, 10)
+    GREY, WH = (150, 158, 170), (244, 246, 248)
+    d.ellipse([2, 3, 10, 8], fill=INK); d.ellipse([3, 4, 9, 7], fill=WH)
+    d.polygon([(4, 4), (10, 4), (11, 6), (6, 6)], fill=GREY)
+    hy = 2 if frame % 2 == 0 else 4
+    d.rectangle([1, hy, 4, hy + 2], fill=INK); d.rectangle([2, hy + 1, 3, hy + 1], fill=WH)
+    d.point([(0, hy + 1)], fill=(236, 186, 60))
+    d.line([(5, 8), (5, 9)], fill=(220, 150, 60)); d.line([(8, 8), (8, 9)], fill=(220, 150, 60))
+    return im, meta('gull', im, solid=[(0, 0)], anchor=9, notes='Gull.')

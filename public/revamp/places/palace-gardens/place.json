@@ -1,0 +1,1521 @@
+{
+ "id": "palace-gardens",
+ "label": "The Palace gardens",
+ "labelAr": "حَدَائِقُ الْقَصْرِ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   23
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   3,
+   14
+  ],
+  [
+   3,
+   17
+  ],
+  [
+   3,
+   18
+  ],
+  [
+   3,
+   23
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   4,
+   14
+  ],
+  [
+   4,
+   17
+  ],
+  [
+   4,
+   18
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   5,
+   14
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   5,
+   18
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   4
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   14
+  ],
+  [
+   6,
+   17
+  ],
+  [
+   6,
+   18
+  ],
+  [
+   6,
+   23
+  ],
+  [
+   7,
+   14
+  ],
+  [
+   7,
+   23
+  ],
+  [
+   8,
+   14
+  ],
+  [
+   8,
+   17
+  ],
+  [
+   8,
+   18
+  ],
+  [
+   9,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   9,
+   17
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   10,
+   9
+  ],
+  [
+   10,
+   10
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   10,
+   17
+  ],
+  [
+   10,
+   18
+  ],
+  [
+   10,
+   21
+  ],
+  [
+   11,
+   9
+  ],
+  [
+   11,
+   10
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   11,
+   17
+  ],
+  [
+   11,
+   18
+  ],
+  [
+   11,
+   21
+  ],
+  [
+   12,
+   9
+  ],
+  [
+   12,
+   10
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   13,
+   8
+  ],
+  [
+   13,
+   23
+  ],
+  [
+   14,
+   8
+  ],
+  [
+   14,
+   12
+  ],
+  [
+   14,
+   23
+  ],
+  [
+   15,
+   12
+  ],
+  [
+   16,
+   12
+  ],
+  [
+   23,
+   21
+  ],
+  [
+   24,
+   11
+  ],
+  [
+   24,
+   21
+  ],
+  [
+   25,
+   8
+  ],
+  [
+   25,
+   11
+  ],
+  [
+   25,
+   21
+  ],
+  [
+   26,
+   8
+  ],
+  [
+   26,
+   14
+  ],
+  [
+   26,
+   17
+  ],
+  [
+   26,
+   18
+  ],
+  [
+   26,
+   24
+  ],
+  [
+   27,
+   8
+  ],
+  [
+   27,
+   14
+  ],
+  [
+   27,
+   17
+  ],
+  [
+   27,
+   18
+  ],
+  [
+   27,
+   24
+  ],
+  [
+   28,
+   14
+  ],
+  [
+   28,
+   17
+  ],
+  [
+   28,
+   18
+  ],
+  [
+   29,
+   14
+  ],
+  [
+   29,
+   17
+  ],
+  [
+   29,
+   18
+  ],
+  [
+   29,
+   24
+  ],
+  [
+   30,
+   14
+  ],
+  [
+   30,
+   24
+  ],
+  [
+   31,
+   2
+  ],
+  [
+   31,
+   3
+  ],
+  [
+   31,
+   4
+  ],
+  [
+   31,
+   5
+  ],
+  [
+   31,
+   14
+  ],
+  [
+   31,
+   17
+  ],
+  [
+   31,
+   18
+  ],
+  [
+   31,
+   22
+  ],
+  [
+   32,
+   2
+  ],
+  [
+   32,
+   3
+  ],
+  [
+   32,
+   4
+  ],
+  [
+   32,
+   14
+  ],
+  [
+   32,
+   17
+  ],
+  [
+   32,
+   18
+  ],
+  [
+   33,
+   2
+  ],
+  [
+   33,
+   3
+  ],
+  [
+   33,
+   4
+  ],
+  [
+   33,
+   5
+  ],
+  [
+   33,
+   14
+  ],
+  [
+   33,
+   17
+  ],
+  [
+   33,
+   18
+  ],
+  [
+   33,
+   22
+  ],
+  [
+   34,
+   2
+  ],
+  [
+   34,
+   3
+  ],
+  [
+   34,
+   4
+  ],
+  [
+   34,
+   5
+  ],
+  [
+   34,
+   9
+  ],
+  [
+   34,
+   14
+  ],
+  [
+   34,
+   17
+  ],
+  [
+   34,
+   18
+  ],
+  [
+   35,
+   9
+  ],
+  [
+   35,
+   14
+  ],
+  [
+   36,
+   13
+  ],
+  [
+   37,
+   13
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "gallery-court",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "consultation-court",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "palaceGardensPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "gallery-court",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "consultation-court",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "palaceGardensPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "gallery-court",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "consultation-court",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "palaceGardensPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "gallery-court",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "consultation-court",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "palaceGardensPassed"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "to": "keeper-room",
+   "at": {
+    "x": 5,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  },
+  {
+   "x": 32,
+   "y": 5,
+   "to": "seed-room",
+   "at": {
+    "x": 5,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "the keeper's room",
+   "squares": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "word": "palaceGardensGardener",
+   "text": "Hazim's room, with tools hung by the door."
+  },
+  {
+   "name": "the seed room",
+   "squares": [
+    [
+     31,
+     2
+    ],
+    [
+     31,
+     3
+    ],
+    [
+     31,
+     4
+    ],
+    [
+     31,
+     5
+    ],
+    [
+     32,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     32,
+     4
+    ],
+    [
+     33,
+     2
+    ],
+    [
+     33,
+     3
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     33,
+     5
+    ],
+    [
+     34,
+     2
+    ],
+    [
+     34,
+     3
+    ],
+    [
+     34,
+     4
+    ],
+    [
+     34,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "The seed room. Trays of seedlings stand in the window."
+  },
+  {
+   "name": "the water channels",
+   "squares": [
+    [
+     13,
+     14
+    ]
+   ],
+   "word": null,
+   "text": "Two water channels run through the garden, east and west."
+  },
+  {
+   "name": "the east channel",
+   "squares": [
+    [
+     30,
+     15
+    ]
+   ],
+   "word": "sharq",
+   "text": "The east channel, running clear.",
+   "walkable": true
+  },
+  {
+   "name": "the west channel",
+   "squares": [
+    [
+     6,
+     15
+    ]
+   ],
+   "word": "gharb",
+   "text": "The west channel, shut with a notice on its gate.",
+   "walkable": true
+  },
+  {
+   "name": "fountain",
+   "squares": [
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     10
+    ],
+    [
+     12,
+     9
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "word": "palaceGardensFountain",
+   "text": "The garden fountain, quiet today to save water."
+  },
+  {
+   "name": "the young beds",
+   "squares": [
+    [
+     4,
+     19
+    ],
+    [
+     5,
+     19
+    ]
+   ],
+   "word": "palaceGardensSeedling",
+   "text": "Two beds of seedlings, planted last week.",
+   "walkable": true
+  },
+  {
+   "name": "the pavilion",
+   "squares": [
+    [
+     31,
+     22
+    ],
+    [
+     33,
+     22
+    ]
+   ],
+   "word": "zill",
+   "text": "The pavilion: shade, cushions and a view of the fountain."
+  }
+ ],
+ "people": [
+  {
+   "id": "naima",
+   "cast": "palacenaima",
+   "row": 278,
+   "x": 22,
+   "y": 11,
+   "dir": "left",
+   "name": "Naima",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "zuhair",
+   "cast": "palacezuhair",
+   "row": 281,
+   "x": 30,
+   "y": 21,
+   "dir": "up",
+   "name": "Zuhair",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "wajdi",
+   "cast": "palacewajdi",
+   "row": 282,
+   "x": 8,
+   "y": 20,
+   "dir": "up",
+   "name": "Wajdi",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "yasmin",
+   "cast": "palaceyasmin",
+   "row": 283,
+   "x": 15,
+   "y": 10,
+   "dir": "left",
+   "name": "Yasmin",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [
+  [
+   26,
+   14
+  ],
+  [
+   27,
+   14
+  ],
+  [
+   28,
+   14
+  ],
+  [
+   29,
+   14
+  ],
+  [
+   30,
+   14
+  ],
+  [
+   31,
+   14
+  ],
+  [
+   32,
+   14
+  ],
+  [
+   33,
+   14
+  ],
+  [
+   34,
+   14
+  ],
+  [
+   35,
+   14
+  ]
+ ],
+ "objects": [
+  {
+   "name": "the keeper's room",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "x": 48,
+   "y": 32,
+   "depth": 96
+  },
+  {
+   "name": "the seed room",
+   "kind": "building",
+   "frame": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "x": 496,
+   "y": 32,
+   "depth": 96
+  },
+  {
+   "name": "east channel",
+   "kind": "water",
+   "frame": [
+    32,
+    172,
+    160,
+    16
+   ],
+   "x": 416,
+   "y": 224,
+   "depth": -99776,
+   "frames": [
+    [
+     32,
+     172,
+     160,
+     16
+    ],
+    [
+     0,
+     190,
+     160,
+     16
+    ],
+    [
+     0,
+     206,
+     160,
+     16
+    ],
+    [
+     0,
+     222,
+     160,
+     16
+    ]
+   ],
+   "fps": 4
+  },
+  {
+   "name": "west channel",
+   "kind": "water",
+   "frame": [
+    0,
+    238,
+    160,
+    16
+   ],
+   "x": 32,
+   "y": 224,
+   "depth": -99776
+  },
+  {
+   "name": "sluice",
+   "kind": "gate",
+   "frame": [
+    96,
+    140,
+    20,
+    24
+   ],
+   "x": 190,
+   "y": 216,
+   "depth": 240
+  },
+  {
+   "name": "fountain",
+   "kind": "fountain",
+   "frame": [
+    128,
+    0,
+    64,
+    48
+   ],
+   "x": 144,
+   "y": 128,
+   "depth": 176
+  },
+  {
+   "name": "seedling bed",
+   "kind": "garden",
+   "frame": [
+    0,
+    108,
+    64,
+    32
+   ],
+   "x": 48,
+   "y": 272,
+   "depth": -99728
+  },
+  {
+   "name": "seedling bed",
+   "kind": "garden",
+   "frame": [
+    64,
+    108,
+    64,
+    32
+   ],
+   "x": 128,
+   "y": 272,
+   "depth": -99728
+  },
+  {
+   "name": "seedling bed",
+   "kind": "garden",
+   "frame": [
+    128,
+    108,
+    64,
+    32
+   ],
+   "x": 416,
+   "y": 272,
+   "depth": -99728
+  },
+  {
+   "name": "seedling bed",
+   "kind": "garden",
+   "frame": [
+    192,
+    108,
+    64,
+    32
+   ],
+   "x": 496,
+   "y": 272,
+   "depth": -99728
+  },
+  {
+   "name": "the pavilion",
+   "kind": "shade",
+   "frame": [
+    0,
+    140,
+    48,
+    32
+   ],
+   "x": 496,
+   "y": 338,
+   "depth": 370
+  },
+  {
+   "name": "pergola",
+   "kind": "plant",
+   "frame": [
+    48,
+    140,
+    48,
+    30
+   ],
+   "x": 400,
+   "y": 114,
+   "depth": 144
+  },
+  {
+   "name": "fruit tree",
+   "kind": "tree",
+   "frame": [
+    192,
+    0,
+    32,
+    44
+   ],
+   "x": 48,
+   "y": 100,
+   "depth": 144
+  },
+  {
+   "name": "fruit tree",
+   "kind": "tree",
+   "frame": [
+    224,
+    0,
+    32,
+    44
+   ],
+   "x": 208,
+   "y": 100,
+   "depth": 144
+  },
+  {
+   "name": "fruit tree",
+   "kind": "tree",
+   "frame": [
+    0,
+    64,
+    32,
+    44
+   ],
+   "x": 384,
+   "y": 148,
+   "depth": 192
+  },
+  {
+   "name": "fruit tree",
+   "kind": "tree",
+   "frame": [
+    32,
+    64,
+    32,
+    44
+   ],
+   "x": 544,
+   "y": 116,
+   "depth": 160
+  },
+  {
+   "name": "fruit tree",
+   "kind": "tree",
+   "frame": [
+    64,
+    64,
+    32,
+    44
+   ],
+   "x": 32,
+   "y": 340,
+   "depth": 384
+  },
+  {
+   "name": "fruit tree",
+   "kind": "tree",
+   "frame": [
+    96,
+    64,
+    32,
+    44
+   ],
+   "x": 208,
+   "y": 340,
+   "depth": 384
+  },
+  {
+   "name": "fruit tree",
+   "kind": "tree",
+   "frame": [
+    128,
+    64,
+    32,
+    44
+   ],
+   "x": 416,
+   "y": 356,
+   "depth": 400
+  },
+  {
+   "name": "fruit tree",
+   "kind": "tree",
+   "frame": [
+    160,
+    64,
+    32,
+    44
+   ],
+   "x": 96,
+   "y": 340,
+   "depth": 384
+  },
+  {
+   "name": "fruit tree",
+   "kind": "tree",
+   "frame": [
+    192,
+    64,
+    32,
+    44
+   ],
+   "x": 576,
+   "y": 180,
+   "depth": 224
+  },
+  {
+   "name": "hedge",
+   "kind": "plant",
+   "frame": [
+    116,
+    140,
+    48,
+    22
+   ],
+   "x": 368,
+   "y": 330,
+   "depth": 352
+  },
+  {
+   "name": "hedge",
+   "kind": "plant",
+   "frame": [
+    164,
+    140,
+    48,
+    22
+   ],
+   "x": 224,
+   "y": 186,
+   "depth": 208
+  },
+  {
+   "name": "bench",
+   "kind": "seat",
+   "frame": [
+    212,
+    140,
+    32,
+    18
+   ],
+   "x": 464,
+   "y": 382,
+   "depth": 400
+  },
+  {
+   "name": "bench",
+   "kind": "seat",
+   "frame": [
+    0,
+    172,
+    32,
+    18
+   ],
+   "x": 160,
+   "y": 334,
+   "depth": 352
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    160,
+    238,
+    11,
+    9
+   ],
+   "x": 147,
+   "y": 407,
+   "depth": 416
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    171,
+    238,
+    11,
+    9
+   ],
+   "x": 65,
+   "y": 262,
+   "depth": 271
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    182,
+    238,
+    11,
+    9
+   ],
+   "x": 67,
+   "y": 149,
+   "depth": 158
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    193,
+    238,
+    11,
+    9
+   ],
+   "x": 146,
+   "y": 324,
+   "depth": 333
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    204,
+    238,
+    9,
+    9
+   ],
+   "x": 372,
+   "y": 55,
+   "depth": 64
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    213,
+    238,
+    11,
+    9
+   ],
+   "x": 256,
+   "y": 324,
+   "depth": 333
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    224,
+    238,
+    11,
+    9
+   ],
+   "x": 608,
+   "y": 341,
+   "depth": 350
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    235,
+    238,
+    11,
+    9
+   ],
+   "x": 52,
+   "y": 359,
+   "depth": 368
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    246,
+    238,
+    9,
+    9
+   ],
+   "x": 32,
+   "y": 119,
+   "depth": 128
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    0,
+    254,
+    9,
+    9
+   ],
+   "x": 595,
+   "y": 228,
+   "depth": 237
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    9,
+    254,
+    11,
+    9
+   ],
+   "x": 387,
+   "y": 86,
+   "depth": 95
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    20,
+    254,
+    11,
+    9
+   ],
+   "x": 435,
+   "y": 359,
+   "depth": 368
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    31,
+    254,
+    11,
+    9
+   ],
+   "x": 530,
+   "y": 164,
+   "depth": 173
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    42,
+    254,
+    11,
+    9
+   ],
+   "x": 435,
+   "y": 148,
+   "depth": 157
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    53,
+    254,
+    11,
+    9
+   ],
+   "x": 80,
+   "y": 164,
+   "depth": 173
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    64,
+    254,
+    9,
+    9
+   ],
+   "x": 452,
+   "y": 246,
+   "depth": 255
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

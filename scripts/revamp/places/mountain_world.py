@@ -22,15 +22,47 @@ import market_kit as M                                     # noqa: E402
 import caravan_kit as C                                    # noqa: E402
 import camp_kit as A                                       # noqa: E402
 import interior_kit as IK                                  # noqa: E402
-from camp_world import dress                               # noqa: E402
+from camp_world import dress as sand_dress                 # noqa: E402
 
 W, H = 40, 28
 
 
+def ragged(squares, seed):
+    """Snow never lies in rectangles: drop some edge squares and let it spill onto a few neighbours."""
+    import random
+    rnd = random.Random(seed)
+    s = set(squares)
+    near = lambda x, y: [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)]
+    edge = [q for q in s if any(n not in s for n in near(*q))]
+    out = set(s) - {q for q in edge if rnd.random() < 0.35}
+    for q in edge:
+        for n in near(*q):
+            if n not in s and 0 <= n[0] < W and 0 <= n[1] < H and not 17 <= n[0] <= 22 and rnd.random() < 0.25:
+                out.add(n)
+    return sorted(out)
+
+
+def soft_snow(g, squares, seed):
+    """Snow with a soft, wandering edge (no square corners) and a cool blue rim where it thins out."""
+    import numpy as np
+    from PIL import Image
+    mask = K.organic_mask(squares, g.width, g.height, seed=seed, wobble=4.0, soften=6)
+    depth = K.depth_inside(mask, 3)
+    a = np.array(g)
+    noise = K.value_noise(g.width, g.height, 9, seed + 5)
+    body = mask & (depth >= 2)
+    a[body, :3] = np.where((noise[body] < 0.72)[:, None], N.SNOW, N.SNOW_S)
+    rim = mask & (depth < 2)
+    a[rim, :3] = (np.array(N.SNOW_S) * 0.6 + a[rim, :3] * 0.4).astype(np.uint8)
+    g.paste(Image.fromarray(a))
+
+
 def ground(o, seed, snow=()):
     N.paint_meadow(o.g, seed=seed)
+    o.snow = set()
     if snow:
-        N.paint_snow(o.g, snow, seed=seed)
+        o.snow = set(ragged(snow, seed))
+        soft_snow(o.g, sorted(o.snow), seed)
 
 
 def road(o, top_to, top_at, bottom_to=None, bottom_at=None, when=None):
@@ -67,12 +99,14 @@ def flock(o, kind, spots):
 
 def boulders(o, spots):
     for c, r in spots:
-        o.stand('boulder', 'rock', K.rock_large(), c * SQ, r * SQ - 14, solid=[(c, r), (c + 1, r)])
+        img, m = K.rock_large()
+        o.stand('boulder', 'rock', (grey(img), m), c * SQ, r * SQ - 14, solid=[(c, r), (c + 1, r)])
 
 
 def rocks(o, spots):
     for i, (c, r) in enumerate(spots):
-        o.small('rock', 'rock', K.rock_small(i % 3), c, r)
+        img, m = K.rock_small(i % 3)
+        o.small('rock', 'rock', (grey(img), m), c, r)
 
 
 def grey(im):
@@ -85,6 +119,33 @@ def grey(im):
             l = (r * 3 + g * 6 + b) // 10
             px[x, y] = (int(l * 0.92), int(l * 0.92), min(255, int(l * 1.0 + 6)), a)
     return out
+
+
+def dress(o, seed, drifts=False):
+    """Life on a mountain meadow: grass tufts, flowers in four colours, a few bushes and pale stones,
+    kept off the road, the snow line and anything solid."""
+    import random
+    rnd = random.Random(seed)
+    snow = getattr(o, 'snow', set())
+    sand_dress(o, seed, avoid=snow, drifts=False)
+    taken = set(o.p.solid) | snow | {(x, y) for x in range(17, 23) for y in range(H)} | {(pe['x'], pe['y']) for pe in o.p.people}
+    taken |= {(d['x'], d['y']) for d in o.p.doors} | {(d['x'], d['y'] + 1) for d in o.p.doors}
+    kinds = ['violet', 'white', 'red', 'gold']
+    for _ in range(36):
+        c, r = rnd.randrange(1, W - 1), rnd.randrange(4, H - 1)
+        if (c, r) in taken:
+            continue
+        img, _ = K.flowers(rnd.choice(kinds)) if rnd.random() < 0.6 else K.grass_tuft(rnd.randrange(3))
+        o.p.obj('flowers', 'plant', img, c * SQ + rnd.randrange(0, 6), (r + 1) * SQ - img.height - rnd.randrange(0, 5), solid=[], flat=False)
+    placed = 0
+    for _ in range(40):
+        c, r = rnd.randrange(1, W - 1), rnd.randrange(5, H - 1)
+        block = {(c, r), (c, r - 1), (c, r + 1), (c - 1, r), (c + 1, r)}
+        if placed >= 5 or block & taken:
+            continue
+        o.stand('bush', 'plant', K.bush(rnd.randrange(3)), c * SQ, r * SQ, solid=[(c, r)])
+        taken |= block
+        placed += 1
 
 
 TOP_SNOW = [(x, y) for x in range(W) for y in range(0, 3) if not 17 <= x <= 22]
@@ -113,7 +174,7 @@ def mountain_arrival():
     rocks(o, [(16, 8), (23, 9), (12, 17), (28, 12)])
     o.person('mahir', 'ridgemahirteacher', 22, 9, 'left', 'Mahir', note='the teacher who meets travellers; gives the trial')
     o.person('kamal', 'ridgekamaltraveller', 23, 15, 'left', 'Kamal', note='the tired traveller on the bend', when='!step:mountainArrival:2')
-    o.person('latif', 'ridgelatifawatcher', 15, 13, 'left', 'Latif', talk=['I watch the path. You came up it faster than most.'])
+    o.person('latifa', 'ridgelatifawatcher', 15, 13, 'left', 'Latifa', talk=['I watch the path. You came up it faster than most.'])
     dress(o, 311, drifts=False)
     return o.finish()
 
@@ -242,7 +303,7 @@ def shelter_yard():
 def pass_gate():
     o = Outdoor('pass-gate', 'The Pass gate', 'بَوَّابَةُ الْمَمَرِّ', W, H, seed=361)
     ground(o, 361, TOP_SNOW + [(x, y) for x in range(28, 40) for y in range(3, 9)])
-    road(o, 'shelter-yard', 26)
+    road(o, 'shelter-yard', 26, 'harbour-quay', 1, 'mountainMasterPassed')
     # the stream across the map, with the crossing stones where the road meets it
     fr = [K.channel(16, f, end_cap=False)[0] for f in range(4)]
     for x0 in (2, 22):
@@ -255,7 +316,8 @@ def pass_gate():
         o.p.obj('crossing stone', 'stone', st, c * SQ + 1, 19 * SQ + 4, solid=None, flat=True)
     o.p.look('the crossing', [(19, 18), (20, 18)], word=None, text='Stones across the stream.', walkable=True)
     # the gate: a stone arch over the road at the far side
-    arch = C.fort_arch()
+    img, m = C.fort_arch()
+    arch = (grey(img), m)
     o.stand('the pass gate', 'gate', arch, 18 * SQ + 8, 27 * SQ - 64, solid=[])
     o.p.look('gate', [(17, 26)], word=None, text='The pass gate. Beyond it the road climbs to the high pass.')
     house(o, 'the first station', 4, 1, 30, 9, look={'word': None, 'text': 'A stone hut: the first station on the pass road.'}, smoke=False)
@@ -263,7 +325,8 @@ def pass_gate():
     house(o, "the scholar's house", 6, 2, 4, 4, 'scholar-house', (5, 6), look={'word': None, 'text': "Adila's house. Books are stacked in the window."})
     o.stand('register board', 'board', B.join_board(), 24 * SQ, 8 * SQ - 10, solid=[(24, 7), (25, 7)], look={'word': None, 'text': 'The register board: every name that went over, and every name that came back.'})
     for c in (14, 25):
-        o.small('cairn', 'cairn', A.cairn(), c, 23)
+        img, m = A.cairn()
+        o.small('cairn', 'cairn', (grey(img), m), c, 23)
     pines(o, [(1, 12), (12, 11), (36, 15), (2, 22), (34, 22), (27, 24)], snow=True)
     boulders(o, [(9, 14), (26, 13)])
     o.person('nabil', 'passnabilcoordinator', 22, 9, 'left', 'Nabil', note='the pass coordinator; gives the trial')
@@ -285,7 +348,7 @@ def rooms():
                   tables=[('table', 72, 96, [IK.bread_basket()[0] if isinstance(IK.bread_basket(), tuple) else IK.bread_basket()])],
                   looks=[('fire', [(1, 3), (2, 3), (3, 3)], None, 'A big fire, crackling.', False)],
                   people=[('zayna', 'ridgezaynacoordinator', 8, 4, 'down', 'Zayna', None), ('hana', 'ridgehanahost', 6, 4, 'down', 'Hana', None),
-                          ('kamal-rest', 'ridgekamaltraveller', 2, 5, 'up', 'Kamal', ['Much better. The fire, and the company.'])]),
+                          ('kamal-rest', 'ridgekamaltraveller', 2, 5, 'up', 'Kamal', ['Much better. The fire, and the company.'], 'step:mountainArrival:2')]),
         shop_room('clinic', 'The clinic', 'الْعِيَادَةُ', 'healer-court', (7, 8), w=11,
                   wall=[('shelf', shelf, 3, 44, None), ('water', IK.water_station(), 136, 57, [(8, 3), (9, 3)])],
                   tables=[('treatment table', 56, 96, [])],

@@ -1,0 +1,1852 @@
+{
+ "id": "shelter-yard",
+ "label": "The Shelter yard",
+ "labelAr": "سَاحَةُ الْمَلَاجِئِ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   24
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   2,
+   20
+  ],
+  [
+   2,
+   22
+  ],
+  [
+   2,
+   24
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   3,
+   20
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   4,
+   15
+  ],
+  [
+   4,
+   20
+  ],
+  [
+   4,
+   23
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   16
+  ],
+  [
+   5,
+   20
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   4
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   6,
+   20
+  ],
+  [
+   6,
+   26
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   12
+  ],
+  [
+   7,
+   20
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   4
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   6
+  ],
+  [
+   8,
+   16
+  ],
+  [
+   8,
+   20
+  ],
+  [
+   8,
+   24
+  ],
+  [
+   9,
+   20
+  ],
+  [
+   10,
+   9
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   10,
+   20
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   16
+  ],
+  [
+   11,
+   20
+  ],
+  [
+   11,
+   22
+  ],
+  [
+   14,
+   23
+  ],
+  [
+   15,
+   23
+  ],
+  [
+   23,
+   23
+  ],
+  [
+   24,
+   23
+  ],
+  [
+   26,
+   3
+  ],
+  [
+   26,
+   4
+  ],
+  [
+   26,
+   5
+  ],
+  [
+   26,
+   6
+  ],
+  [
+   27,
+   3
+  ],
+  [
+   27,
+   4
+  ],
+  [
+   27,
+   5
+  ],
+  [
+   27,
+   6
+  ],
+  [
+   27,
+   13
+  ],
+  [
+   27,
+   18
+  ],
+  [
+   27,
+   19
+  ],
+  [
+   27,
+   20
+  ],
+  [
+   27,
+   21
+  ],
+  [
+   28,
+   3
+  ],
+  [
+   28,
+   4
+  ],
+  [
+   28,
+   5
+  ],
+  [
+   28,
+   13
+  ],
+  [
+   28,
+   18
+  ],
+  [
+   28,
+   19
+  ],
+  [
+   28,
+   20
+  ],
+  [
+   28,
+   21
+  ],
+  [
+   29,
+   3
+  ],
+  [
+   29,
+   4
+  ],
+  [
+   29,
+   5
+  ],
+  [
+   29,
+   6
+  ],
+  [
+   29,
+   13
+  ],
+  [
+   29,
+   18
+  ],
+  [
+   29,
+   19
+  ],
+  [
+   29,
+   20
+  ],
+  [
+   30,
+   3
+  ],
+  [
+   30,
+   4
+  ],
+  [
+   30,
+   5
+  ],
+  [
+   30,
+   6
+  ],
+  [
+   30,
+   13
+  ],
+  [
+   30,
+   18
+  ],
+  [
+   30,
+   19
+  ],
+  [
+   30,
+   20
+  ],
+  [
+   30,
+   21
+  ],
+  [
+   31,
+   3
+  ],
+  [
+   31,
+   4
+  ],
+  [
+   31,
+   5
+  ],
+  [
+   31,
+   6
+  ],
+  [
+   31,
+   13
+  ],
+  [
+   31,
+   18
+  ],
+  [
+   31,
+   19
+  ],
+  [
+   31,
+   20
+  ],
+  [
+   31,
+   21
+  ],
+  [
+   32,
+   13
+  ],
+  [
+   33,
+   13
+  ],
+  [
+   33,
+   18
+  ],
+  [
+   34,
+   13
+  ],
+  [
+   35,
+   13
+  ],
+  [
+   36,
+   8
+  ],
+  [
+   37,
+   8
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "weather-station",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "pass-gate",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "mountainShelterPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "weather-station",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "pass-gate",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "mountainShelterPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "weather-station",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "pass-gate",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "mountainShelterPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "weather-station",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "pass-gate",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "mountainShelterPassed"
+  },
+  {
+   "x": 28,
+   "y": 6,
+   "to": "shelter-workshop",
+   "at": {
+    "x": 5,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "the upper shelter",
+   "squares": [
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ]
+   ],
+   "word": "malja",
+   "text": "The upper shelter. Part of its roof is missing."
+  },
+  {
+   "name": "the lower shelter",
+   "squares": [
+    [
+     27,
+     18
+    ],
+    [
+     27,
+     19
+    ],
+    [
+     27,
+     20
+    ],
+    [
+     27,
+     21
+    ],
+    [
+     28,
+     18
+    ],
+    [
+     28,
+     19
+    ],
+    [
+     28,
+     20
+    ],
+    [
+     28,
+     21
+    ],
+    [
+     29,
+     18
+    ],
+    [
+     29,
+     19
+    ],
+    [
+     29,
+     20
+    ],
+    [
+     30,
+     18
+    ],
+    [
+     30,
+     19
+    ],
+    [
+     30,
+     20
+    ],
+    [
+     30,
+     21
+    ],
+    [
+     31,
+     18
+    ],
+    [
+     31,
+     19
+    ],
+    [
+     31,
+     20
+    ],
+    [
+     31,
+     21
+    ]
+   ],
+   "word": null,
+   "text": "The lower shelter. Snow has blown in under the door."
+  },
+  {
+   "name": "the workshop",
+   "squares": [
+    [
+     26,
+     3
+    ],
+    [
+     26,
+     4
+    ],
+    [
+     26,
+     5
+    ],
+    [
+     26,
+     6
+    ],
+    [
+     27,
+     3
+    ],
+    [
+     27,
+     4
+    ],
+    [
+     27,
+     5
+    ],
+    [
+     27,
+     6
+    ],
+    [
+     28,
+     3
+    ],
+    [
+     28,
+     4
+    ],
+    [
+     28,
+     5
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     29,
+     4
+    ],
+    [
+     29,
+     5
+    ],
+    [
+     29,
+     6
+    ],
+    [
+     30,
+     3
+    ],
+    [
+     30,
+     4
+    ],
+    [
+     30,
+     5
+    ],
+    [
+     30,
+     6
+    ],
+    [
+     31,
+     3
+    ],
+    [
+     31,
+     4
+    ],
+    [
+     31,
+     5
+    ],
+    [
+     31,
+     6
+    ]
+   ],
+   "word": null,
+   "text": "Imad's workshop. Sawdust on the step."
+  },
+  {
+   "name": "timber",
+   "squares": [
+    [
+     6,
+     12
+    ],
+    [
+     7,
+     12
+    ]
+   ],
+   "word": null,
+   "text": "Four planks. That is all there is."
+  }
+ ],
+ "people": [
+  {
+   "id": "basim",
+   "cast": "shelterbasimcoordinator",
+   "row": 198,
+   "x": 22,
+   "y": 9,
+   "dir": "left",
+   "name": "Basim",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "samir",
+   "cast": "sheltersamirestvisitor",
+   "row": 202,
+   "x": 6,
+   "y": 8,
+   "dir": "down",
+   "name": "Samir",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "rana",
+   "cast": "shelterranastopvisitor",
+   "row": 203,
+   "x": 29,
+   "y": 23,
+   "dir": "up",
+   "name": "Rana",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "rahat",
+   "cast": "shelterrahatclothmaker",
+   "row": 199,
+   "x": 10,
+   "y": 17,
+   "dir": "up",
+   "name": "Rahat",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "nuha",
+   "cast": "shelternuhastorekeeper",
+   "row": 201,
+   "x": 3,
+   "y": 14,
+   "dir": "right",
+   "name": "Nuha",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "the upper shelter",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    80,
+    64
+   ],
+   "x": 64,
+   "y": 48,
+   "depth": 112
+  },
+  {
+   "name": "the lower shelter",
+   "kind": "building",
+   "frame": [
+    80,
+    0,
+    80,
+    64
+   ],
+   "x": 432,
+   "y": 288,
+   "depth": 352
+  },
+  {
+   "name": "the workshop",
+   "kind": "building",
+   "frame": [
+    160,
+    0,
+    96,
+    64
+   ],
+   "x": 416,
+   "y": 48,
+   "depth": 112
+  },
+  {
+   "name": "chimney smoke",
+   "kind": "animation",
+   "frame": [
+    224,
+    64,
+    14,
+    26
+   ],
+   "x": 489,
+   "y": 24,
+   "depth": 248,
+   "frames": [
+    [
+     224,
+     64,
+     14,
+     26
+    ],
+    [
+     238,
+     64,
+     14,
+     26
+    ],
+    [
+     0,
+     112,
+     14,
+     26
+    ]
+   ],
+   "fps": 5
+  },
+  {
+   "name": "timber",
+   "kind": "timber",
+   "frame": [
+    46,
+    112,
+    32,
+    18
+   ],
+   "x": 96,
+   "y": 206,
+   "depth": 224
+  },
+  {
+   "name": "woodpile",
+   "kind": "wood",
+   "frame": [
+    14,
+    112,
+    32,
+    20
+   ],
+   "x": 160,
+   "y": 188,
+   "depth": 208
+  },
+  {
+   "name": "sewing frame",
+   "kind": "frame",
+   "frame": [
+    160,
+    64,
+    64,
+    44
+   ],
+   "x": 128,
+   "y": 228,
+   "depth": 272
+  },
+  {
+   "name": "blankets",
+   "kind": "wool",
+   "frame": [
+    19,
+    154,
+    16,
+    14
+   ],
+   "x": 64,
+   "y": 242,
+   "depth": 256
+  },
+  {
+   "name": "blankets",
+   "kind": "wool",
+   "frame": [
+    35,
+    154,
+    16,
+    14
+   ],
+   "x": 80,
+   "y": 258,
+   "depth": 272
+  },
+  {
+   "name": "stone wall",
+   "kind": "wall",
+   "frame": [
+    78,
+    112,
+    160,
+    16
+   ],
+   "x": 32,
+   "y": 320,
+   "depth": 336
+  },
+  {
+   "name": "stone wall",
+   "kind": "wall",
+   "frame": [
+    0,
+    138,
+    144,
+    16
+   ],
+   "x": 432,
+   "y": 208,
+   "depth": 224
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    0,
+    64,
+    32,
+    48
+   ],
+   "x": 16,
+   "y": 80,
+   "depth": 128
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    32,
+    64,
+    32,
+    48
+   ],
+   "x": 576,
+   "y": 96,
+   "depth": 144
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    64,
+    64,
+    32,
+    48
+   ],
+   "x": 224,
+   "y": 336,
+   "depth": 384
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    96,
+    64,
+    32,
+    48
+   ],
+   "x": 16,
+   "y": 352,
+   "depth": 400
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    128,
+    64,
+    32,
+    48
+   ],
+   "x": 368,
+   "y": 336,
+   "depth": 384
+  },
+  {
+   "name": "sheep",
+   "kind": "animal",
+   "frame": [
+    144,
+    138,
+    19,
+    16
+   ],
+   "x": 62,
+   "y": 368,
+   "depth": 384,
+   "frames": [
+    [
+     144,
+     138,
+     19,
+     16
+    ],
+    [
+     201,
+     138,
+     19,
+     15
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "sheep",
+   "kind": "animal",
+   "frame": [
+    163,
+    138,
+    19,
+    16
+   ],
+   "x": 126,
+   "y": 384,
+   "depth": 400,
+   "frames": [
+    [
+     163,
+     138,
+     19,
+     16
+    ],
+    [
+     220,
+     138,
+     19,
+     15
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "sheep",
+   "kind": "animal",
+   "frame": [
+    182,
+    138,
+    19,
+    16
+   ],
+   "x": 174,
+   "y": 352,
+   "depth": 368,
+   "frames": [
+    [
+     182,
+     138,
+     19,
+     16
+    ],
+    [
+     0,
+     154,
+     19,
+     15
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    131,
+    154,
+    11,
+    9
+   ],
+   "x": 594,
+   "y": 213,
+   "depth": 222
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    142,
+    154,
+    11,
+    9
+   ],
+   "x": 481,
+   "y": 229,
+   "depth": 238
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    153,
+    154,
+    11,
+    9
+   ],
+   "x": 372,
+   "y": 311,
+   "depth": 320
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    164,
+    154,
+    11,
+    9
+   ],
+   "x": 225,
+   "y": 86,
+   "depth": 95
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    175,
+    154,
+    11,
+    9
+   ],
+   "x": 131,
+   "y": 373,
+   "depth": 382
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    186,
+    154,
+    9,
+    9
+   ],
+   "x": 385,
+   "y": 295,
+   "depth": 304
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    195,
+    154,
+    9,
+    9
+   ],
+   "x": 209,
+   "y": 310,
+   "depth": 319
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    204,
+    154,
+    11,
+    9
+   ],
+   "x": 578,
+   "y": 308,
+   "depth": 317
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    215,
+    154,
+    11,
+    9
+   ],
+   "x": 66,
+   "y": 117,
+   "depth": 126
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    226,
+    154,
+    11,
+    9
+   ],
+   "x": 546,
+   "y": 150,
+   "depth": 159
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    237,
+    154,
+    9,
+    9
+   ],
+   "x": 84,
+   "y": 150,
+   "depth": 159
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    0,
+    169,
+    11,
+    9
+   ],
+   "x": 130,
+   "y": 197,
+   "depth": 206
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    11,
+    169,
+    11,
+    9
+   ],
+   "x": 17,
+   "y": 87,
+   "depth": 96
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    22,
+    169,
+    9,
+    9
+   ],
+   "x": 212,
+   "y": 374,
+   "depth": 383
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    31,
+    169,
+    11,
+    9
+   ],
+   "x": 369,
+   "y": 151,
+   "depth": 160
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    42,
+    169,
+    11,
+    9
+   ],
+   "x": 580,
+   "y": 309,
+   "depth": 318
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    53,
+    169,
+    11,
+    9
+   ],
+   "x": 403,
+   "y": 356,
+   "depth": 365
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    64,
+    169,
+    11,
+    9
+   ],
+   "x": 449,
+   "y": 117,
+   "depth": 126
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    75,
+    169,
+    9,
+    9
+   ],
+   "x": 594,
+   "y": 245,
+   "depth": 254
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    84,
+    169,
+    9,
+    9
+   ],
+   "x": 481,
+   "y": 261,
+   "depth": 270
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    93,
+    169,
+    11,
+    9
+   ],
+   "x": 576,
+   "y": 309,
+   "depth": 318
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    104,
+    169,
+    9,
+    9
+   ],
+   "x": 452,
+   "y": 405,
+   "depth": 414
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    113,
+    169,
+    9,
+    9
+   ],
+   "x": 165,
+   "y": 150,
+   "depth": 159
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    122,
+    169,
+    11,
+    9
+   ],
+   "x": 596,
+   "y": 166,
+   "depth": 175
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    133,
+    169,
+    9,
+    9
+   ],
+   "x": 21,
+   "y": 166,
+   "depth": 175
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    142,
+    169,
+    9,
+    9
+   ],
+   "x": 578,
+   "y": 340,
+   "depth": 349
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    151,
+    169,
+    9,
+    9
+   ],
+   "x": 66,
+   "y": 147,
+   "depth": 156
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    160,
+    169,
+    9,
+    9
+   ],
+   "x": 257,
+   "y": 423,
+   "depth": 432
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    169,
+    169,
+    9,
+    9
+   ],
+   "x": 245,
+   "y": 343,
+   "depth": 352
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    178,
+    169,
+    11,
+    9
+   ],
+   "x": 226,
+   "y": 263,
+   "depth": 272
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    189,
+    169,
+    9,
+    9
+   ],
+   "x": 112,
+   "y": 341,
+   "depth": 350
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    198,
+    169,
+    11,
+    9
+   ],
+   "x": 52,
+   "y": 163,
+   "depth": 172
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    209,
+    169,
+    9,
+    9
+   ],
+   "x": 245,
+   "y": 246,
+   "depth": 255
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    218,
+    169,
+    11,
+    9
+   ],
+   "x": 549,
+   "y": 84,
+   "depth": 93
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    229,
+    169,
+    11,
+    9
+   ],
+   "x": 577,
+   "y": 214,
+   "depth": 223
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    240,
+    169,
+    9,
+    9
+   ],
+   "x": 145,
+   "y": 259,
+   "depth": 268
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    0,
+    178,
+    9,
+    9
+   ],
+   "x": 373,
+   "y": 100,
+   "depth": 109
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    9,
+    178,
+    9,
+    9
+   ],
+   "x": 245,
+   "y": 167,
+   "depth": 176
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    18,
+    178,
+    9,
+    9
+   ],
+   "x": 178,
+   "y": 213,
+   "depth": 222
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    27,
+    178,
+    9,
+    9
+   ],
+   "x": 192,
+   "y": 148,
+   "depth": 157
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    36,
+    178,
+    9,
+    9
+   ],
+   "x": 401,
+   "y": 215,
+   "depth": 224
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    45,
+    178,
+    9,
+    9
+   ],
+   "x": 165,
+   "y": 181,
+   "depth": 190
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    54,
+    178,
+    9,
+    9
+   ],
+   "x": 179,
+   "y": 310,
+   "depth": 319
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    63,
+    178,
+    9,
+    9
+   ],
+   "x": 373,
+   "y": 85,
+   "depth": 94
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    72,
+    178,
+    9,
+    9
+   ],
+   "x": 132,
+   "y": 183,
+   "depth": 192
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    51,
+    154,
+    16,
+    14
+   ],
+   "x": 32,
+   "y": 352,
+   "depth": 366
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    67,
+    154,
+    16,
+    14
+   ],
+   "x": 48,
+   "y": 160,
+   "depth": 174
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    83,
+    154,
+    16,
+    14
+   ],
+   "x": 160,
+   "y": 144,
+   "depth": 158
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    99,
+    154,
+    16,
+    14
+   ],
+   "x": 96,
+   "y": 416,
+   "depth": 430
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    115,
+    154,
+    16,
+    14
+   ],
+   "x": 528,
+   "y": 288,
+   "depth": 302
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

@@ -13,5 +13,12 @@ export const BUILT_PLACES = ['bedroom', 'downstairs', 'bakery', 'village-corner'
   'farm-square', 'farm-kitchen', 'tool-shed', 'canal-junction', 'sluice-house', 'sorting-yard', 'preserving-kitchen',
   'keepers-yard', 'workshop-court', 'joinery', 'harvest-green', 'harvest-kitchen', 'seed-library',
   'camp-arrival', 'host-tent', 'maker-tent', 'herd-gate', 'supply-tent', 'weavers-court', 'loom-tent', 'dye-tent',
-  'story-circle', 'record-tent', 'watch-ground', 'chart-tent', 'departure-circle', 'council-tent', 'store-tent'];
+  'story-circle', 'record-tent', 'watch-ground', 'chart-tent', 'departure-circle', 'council-tent', 'store-tent',
+  'mountain-arrival', 'rest-house', 'healer-court', 'clinic', 'hearth-lane', 'hearth-kitchen', 'weather-station', 'weather-hut',
+  'shelter-yard', 'shelter-workshop', 'pass-gate', 'scholar-house',
+  'harbour-quay', 'quay-store', 'record-room', 'boatyard', 'timber-shop', 'sail-loft', 'travel-lane', 'travel-office', 'logbook-room', 'hind-home',
+  'islets', 'fisher-house', 'delivery-quay', 'cargo-store', 'repair-shed', 'dispatch-office', 'hani-home', 'departure-quay', 'departure-office', 'coastal-scholar-room',
+  'palace-gate', 'petition-register', 'library-office', 'garden-office', 'chancery-court', 'address-desk', 'writing-room', 'collation-room',
+  'gallery-court', 'endings-room', 'comparison-room', 'amendment-room', 'palace-gardens', 'keeper-room', 'seed-room',
+  'consultation-court', 'small-council', 'waiting-room', 'audience-court', 'audience-hall', 'manuscript-room', 'teachers-room', 'palace-scholar-room', 'manuscript-hall'];
 export const FIRST_PLACE = 'bedroom';

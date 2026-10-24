@@ -34,6 +34,7 @@ function trialSteps(trialKey, who, passedLine) {
 /**
  * spec = {
  *   trial: 'marketArrival', teacher: { who, whoAr, place, id }, readyAction: 'rememberMarketArrival',
+ *   readyPayload?: passed to the ready action, readyFact?: when the ready fact is not '<trial>Ready',
  *   intro: ['line', ...], introLessons: [[word, intro]], passedLine, doneLine,
  *   steps: [{ place, talk?: personId, look?: thingName, who?, before?: line shown if earlier steps are not done,
  *            lines: [...], lessons: [[word, intro]], ask?: { en, options: [{ label, ar?, tr?, right: bool }] }, hint }],
@@ -48,7 +49,7 @@ export function district(spec) {
   const lesson = lessonOf(who, trial);
   const done = (o, i) => Boolean(o.facts?.[stepFact(trial, i)]);
   const allDone = (o) => spec.steps.every((_, i) => done(o, i + 1));
-  const readyFact = `${trial}Ready`;
+  const readyFact = spec.readyFact || `${trial}Ready`;
 
   function teach(o) {
     const f = o.facts || {};
@@ -61,7 +62,7 @@ export function district(spec) {
     if (f[T.fact]) return [{ kind: 'line', ...who, en: spec.doneLine || 'Go well.' }];
     const next = spec.steps.findIndex((_, i) => !done(o, i + 1));
     if (next >= 0) return [{ kind: 'line', ...who, en: spec.steps[next].hint || 'There is still work to do.' }];
-    if (!f[readyFact]) return [{ kind: 'line', ...who, en: spec.readyLine || 'All done, and done well. Thank you.' }, { kind: 'run', run: () => store.dispatch(slice[spec.readyAction]()) }];
+    if (!f[readyFact]) return [{ kind: 'line', ...who, en: spec.readyLine || 'All done, and done well. Thank you.' }, { kind: 'run', run: () => store.dispatch(slice[spec.readyAction](spec.readyPayload)) }];
     const w = o.words || {};
     const lookWords = T.words.filter((id) => spec.find?.[id]);
     const teachNow = T.words.filter((id) => w[id]?.heardAt && !w[id]?.taughtAt).slice(0, 3);
@@ -104,4 +105,48 @@ export function district(spec) {
   return story;
 }
 
-export const STEP_FACT = /^step:([A-Za-z]+):(\d+)$/;
+// A villager who teaches words a world challenge asks for that the errands do not, three at a time.
+export function villager(who, whoAr, context, words, idle) {
+  const W = { who, whoAr };
+  return (o) => {
+    const w = o.words || {};
+    const left = words.filter(([id]) => !w[id]?.taughtAt);
+    if (!left.length) return [{ kind: 'line', ...W, en: idle }];
+    return [...left.slice(0, 3).map(([word, intro]) => ({ kind: 'lesson', ...W, word, context, intro })),
+      ...(left.length > 3 ? [{ kind: 'line', ...W, en: 'Come back, there is more.' }] : [])];
+  };
+}
+
+// A world's master scholar: teaches met-but-unlearned words, then gives the challenge for a manuscript page.
+export function worldMaster({ who, whoAr, trial, world, page, notYet, after, helpers = '' }) {
+  const W = { who, whoAr };
+  const T = NATIVE_TRIALS[trial];
+  return (o) => {
+    const f = o.facts || {};
+    if (!f[T.gate]) return [{ kind: 'line', ...W, en: notYet }];
+    if (f[T.fact]) return [{ kind: 'line', ...W, en: after }];
+    const w = o.words || {};
+    const teach = T.words.filter((id) => w[id]?.heardAt && !w[id]?.taughtAt).slice(0, 3);
+    if (teach.length) return [{ kind: 'line', ...W, en: `Words of the ${world} you have met but not learned. Let me teach them.` }, ...teach.map((id) => ({ kind: 'lesson', ...W, word: id, context: trial, intro: `${who} writes the word for ${WORDS[id]?.en}.` }))];
+    const p = openingProgress(o, Date.now(), T);
+    if (!p.ready) return [{ kind: 'line', ...W, en: `You know ${p.taught} of the ${world}'s ${p.total} words, and ${p.strong} are strong.${helpers} When every one is strong, take my challenge.` }];
+    const run = (calm) => [{ kind: 'do', run: () => {
+      store.dispatch(leaveOpeningTrial());
+      store.dispatch(startOpeningTrial({ at: Date.now(), token: crypto.randomUUID(), calm, words: [...T.words].sort(() => Math.random() - 0.5), district: trial }));
+      const t = store.getState().opening.trial;
+      if (t?.status !== 'active') return [{ kind: 'line', ...W, en: 'Not today.' }];
+      return [...t.words.map((id, i) => ({ kind: 'quiz', ...W, word: id, trial: true, counter: `${i + 1} / ${t.words.length}` })),
+        { kind: 'do', run: () => [{ kind: 'line', ...W, en: store.getState().opening.trial?.status === 'passed' ? `Every word of the ${world}. This ${page} manuscript page is yours.` : 'Not yet, and nothing is lost. Your reviews will bring the words back.' }] }];
+    } }];
+    return [{ kind: 'ask', ...W, en: `Every word of the ${world}. Are you ready?`, options: [
+      { key: 'go', label: 'Yes', then: () => run(false) }, { key: 'calm', label: 'Yes, with no timer', then: () => run(true) }, { key: 'later', label: 'Not yet' }] }];
+  };
+}
+
+export function mergeStories(...parts) {
+  const out = {};
+  for (const part of parts) for (const [place, kinds] of Object.entries(part)) for (const [type, fns] of Object.entries(kinds)) Object.assign(((out[place] ??= {})[type] ??= {}), fns);
+  return out;
+}
+
+export const STEP_FACT = /^step:([A-Za-z_]+):(\d+)$/;

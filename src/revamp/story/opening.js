@@ -16,6 +16,9 @@ import { ARCHIVES_STORY } from './archives.js';
 import { MARKETPLACE_STORY } from './marketplace.js';
 import { FARMLAND_STORY } from './farmland.js';
 import { CAMP_STORY } from './camp.js';
+import { MOUNTAIN_STORY } from './mountain.js';
+import { COAST_STORY } from './coast.js';
+import { PALACE_STORY } from './palace.js';
 
 // The opening's story, kept from Codex's normal play (src/components/Opening/OpeningNormalMoment.jsx)
 // and the approved September stills: the sign that finds your level quietly, Mum's good
@@ -216,6 +219,9 @@ const STORY = {
   ...MARKETPLACE_STORY,
   ...FARMLAND_STORY,
   ...CAMP_STORY,
+  ...MOUNTAIN_STORY,
+  ...COAST_STORY,
+  ...PALACE_STORY,
 };
 
 export function storyFor(type, placeId, key) {
