@@ -1331,7 +1331,7 @@
    "to": "pass-gate",
    "at": {
     "x": 18,
-    "y": 26,
+    "y": 44,
     "dir": "up"
    },
    "kind": "path"
@@ -1354,7 +1354,7 @@
    "to": "pass-gate",
    "at": {
     "x": 19,
-    "y": 26,
+    "y": 44,
     "dir": "up"
    },
    "kind": "path"
@@ -1377,7 +1377,7 @@
    "to": "pass-gate",
    "at": {
     "x": 20,
-    "y": 26,
+    "y": 44,
     "dir": "up"
    },
    "kind": "path"
@@ -1400,7 +1400,7 @@
    "to": "pass-gate",
    "at": {
     "x": 21,
-    "y": 26,
+    "y": 44,
     "dir": "up"
    },
    "kind": "path"

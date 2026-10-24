@@ -206,8 +206,8 @@
    "y": 7,
    "to": "hearth-lane",
    "at": {
-    "x": 11,
-    "y": 7,
+    "x": 34,
+    "y": 12,
     "dir": "down"
    },
    "kind": "door"

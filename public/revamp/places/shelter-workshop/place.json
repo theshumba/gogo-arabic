@@ -202,8 +202,8 @@
    "y": 7,
    "to": "shelter-yard",
    "at": {
-    "x": 28,
-    "y": 7,
+    "x": 38,
+    "y": 15,
     "dir": "down"
    },
    "kind": "door"

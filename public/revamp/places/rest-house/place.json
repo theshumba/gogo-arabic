@@ -214,7 +214,7 @@
    "y": 7,
    "to": "mountain-arrival",
    "at": {
-    "x": 7,
+    "x": 28,
     "y": 12,
     "dir": "down"
    },

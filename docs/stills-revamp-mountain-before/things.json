@@ -1,0 +1,124 @@
+{
+ "screens": {
+  "healer-court-full.png": {
+   "label": "The Healer's court · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "healer-court-laptop.png": {
+   "label": "The Healer's court · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "hearth-lane-full.png": {
+   "label": "Hearth Lane · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "hearth-lane-laptop.png": {
+   "label": "Hearth Lane · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "mountain-arrival-full.png": {
+   "label": "The Arrival bend · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "mountain-arrival-laptop.png": {
+   "label": "The Arrival bend · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "pass-gate-full.png": {
+   "label": "The Pass gate · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "pass-gate-laptop.png": {
+   "label": "The Pass gate · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "shelter-yard-full.png": {
+   "label": "The Shelter yard · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "shelter-yard-laptop.png": {
+   "label": "The Shelter yard · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "weather-station-full.png": {
+   "label": "The Weather station · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  },
+  "weather-station-laptop.png": {
+   "label": "The Weather station · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": []
+  }
+ }
+}

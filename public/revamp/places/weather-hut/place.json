@@ -170,8 +170,8 @@
    "y": 7,
    "to": "weather-station",
    "at": {
-    "x": 5,
-    "y": 12,
+    "x": 50,
+    "y": 16,
     "dir": "down"
    },
    "kind": "door"

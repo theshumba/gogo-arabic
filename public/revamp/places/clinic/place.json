@@ -210,8 +210,8 @@
    "y": 7,
    "to": "healer-court",
    "at": {
-    "x": 7,
-    "y": 8,
+    "x": 39,
+    "y": 11,
     "dir": "down"
    },
    "kind": "door"

@@ -150,7 +150,7 @@ def gulls(o, spots):
 # ------------------------------------------------------------------ the six districts
 def harbour_quay():
     o = Outdoor('harbour-quay', 'The Arrival quay', 'رَصِيفُ الْوُصُولِ', W, H, seed=401)
-    road(o, 'pass-gate', 26, 'boatyard', 1, 'coastalArrivalPassed')
+    road(o, 'pass-gate', 44, 'boatyard', 1, 'coastalArrivalPassed')
     water = east_sea(32, 4, straight=(5, 23))
     sea(o, water, 401)
     deck(o, 25, 6, 31, 22, 'the quay', look=('rasif', 'The quay: wide planks, wet with spray.'))
