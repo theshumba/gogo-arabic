@@ -1,0 +1,404 @@
+{
+ "screens": {
+  "screens-01-title-fresh-laptop.png": {
+   "label": "Title on a fresh save",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Title on a fresh save",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "koi pond, the name, a first word to listen to, New game and Settings; no Continue yet"
+    }
+   ]
+  },
+  "screens-02-settings-title-laptop.png": {
+   "label": "Settings from the title",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Settings from the title",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "only settings that really change the game: sound, text speed, calm trials, larger text, reduce motion"
+    }
+   ]
+  },
+  "screens-03-create-laptop.png": {
+   "label": "Create your character",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Create your character",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "six faceless looks from the cast atlas, a big preview that walks in place and turns"
+    }
+   ]
+  },
+  "screens-04-pause-laptop.png": {
+   "label": "Pause menu",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Pause menu",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "only what is unlocked, then Settings and Save and quit to title; where you are on the right"
+    }
+   ]
+  },
+  "screens-05-settings-large-laptop.png": {
+   "label": "Settings over the world, Larger text on",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Settings over the world, Larger text on",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the same screen from the pause menu; Back returns to the menu"
+    }
+   ]
+  },
+  "screens-06-title-saved-laptop.png": {
+   "label": "Title with a save",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Title with a save",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "Continue on top shows where you are and how many words you have met; the word of the day is one you have met"
+    }
+   ]
+  },
+  "screens-07-new-game-confirm-laptop.png": {
+   "label": "New game over a save",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "New game over a save",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "asked once, plainly; Keep my journey is lit first"
+    }
+   ]
+  },
+  "screens-01-title-fresh-phone.png": {
+   "label": "Title on a phone held upright",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Title on a phone held upright",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the same column, narrower; the koi fill the screen"
+    }
+   ]
+  },
+  "screens-03-create-phone.png": {
+   "label": "Create your character on a phone",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Create your character on a phone",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "preview on top, the six looks below, Begin at the bottom"
+    }
+   ]
+  },
+  "screens-04-pause-phone.png": {
+   "label": "Pause menu on a phone",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Pause menu on a phone",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "one column: the menu, then where you are"
+    }
+   ]
+  },
+  "screens-05-settings-phone.png": {
+   "label": "Settings on a phone",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Settings on a phone",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "every row and its note fit; tap a row to switch it"
+    }
+   ]
+  },
+  "screens-06-title-saved-phone.png": {
+   "label": "Title with a save on a phone",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Title with a save on a phone",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "Continue on top with where you are"
+    }
+   ]
+  },
+  "screens-07-new-game-confirm-phone.png": {
+   "label": "New game over a save on a phone",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "New game over a save on a phone",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "both answers reachable with a thumb"
+    }
+   ]
+  },
+  "screens-01-title-fresh-monitor.png": {
+   "label": "Title on a fresh save",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Title on a fresh save",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "koi pond, the name, a first word to listen to, New game and Settings; no Continue yet"
+    }
+   ]
+  },
+  "screens-02-settings-title-monitor.png": {
+   "label": "Settings from the title",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Settings from the title",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "only settings that really change the game: sound, text speed, calm trials, larger text, reduce motion"
+    }
+   ]
+  },
+  "screens-03-create-monitor.png": {
+   "label": "Create your character",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Create your character",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "six faceless looks from the cast atlas, a big preview that walks in place and turns"
+    }
+   ]
+  },
+  "screens-04-pause-monitor.png": {
+   "label": "Pause menu",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Pause menu",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "only what is unlocked, then Settings and Save and quit to title; where you are on the right"
+    }
+   ]
+  },
+  "screens-05-settings-large-monitor.png": {
+   "label": "Settings over the world, Larger text on",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Settings over the world, Larger text on",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "the same screen from the pause menu; Back returns to the menu"
+    }
+   ]
+  },
+  "screens-06-title-saved-monitor.png": {
+   "label": "Title with a save",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "Title with a save",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "Continue on top shows where you are and how many words you have met; the word of the day is one you have met"
+    }
+   ]
+  },
+  "screens-07-new-game-confirm-monitor.png": {
+   "label": "New game over a save",
+   "squarePx": 16,
+   "zoom": 1,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "New game over a save",
+     "kind": "screen",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "note": "asked once, plainly; Keep my journey is lit first"
+    }
+   ]
+  }
+ }
+}

@@ -23,7 +23,7 @@ const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale':
 const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
 page.on('pageerror', (e) => problems.push(`page error: ${e.message}`));
 await page.clock.install();
-await page.goto(`${BASE}/play`);
+await page.goto(`${BASE}/play?skip-title`);
 await page.waitForLoadState('networkidle');
 await page.waitForTimeout(4000);
 await page.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 30000 });
