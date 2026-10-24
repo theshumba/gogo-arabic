@@ -15,7 +15,7 @@ const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale':
 const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
 page.on('pageerror', (e) => problems.push(`page error: ${e.message}`));
 page.on('console', (m) => { if (m.type() === 'error') problems.push(`console: ${m.text()}`); });
-await page.goto(`${BASE}/play`);
+await page.goto(`${BASE}/play?skip-title`);
 // The dev server may reload the page once while it prepares modules: let it settle first.
 await page.waitForLoadState('networkidle');
 await wait(page, 4000);
@@ -109,7 +109,7 @@ if (!/palm groves/.test(text)) problems.push(`unexpected message beyond the ston
 
 // The same spot on a phone held upright.
 const phone = await browser.newPage({ viewport: { width: 390, height: 844 }, hasTouch: true });
-await phone.goto(`${BASE}/play`);
+await phone.goto(`${BASE}/play?skip-title`);
 await phone.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 20000 });
 await phone.evaluate(() => { const sc = window.__gogoRevamp.scene(); sc.scene.restart({ placeId: 'north-road', position: { x: 13, y: 9, dir: 'up' }, bus: sc.bus }); });
 await phone.waitForTimeout(3000);

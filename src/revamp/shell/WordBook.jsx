@@ -57,21 +57,3 @@ export function WordBook({ words, onClose }) {
     </div>
   );
 }
-
-export function Menu({ items, onPick, onClose }) {
-  useEffect(() => {
-    const onKey = (e) => { if (['Escape', 'KeyX'].includes(e.code)) onClose(); };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [onClose]);
-  return (
-    <div className="menu" role="menu">
-      {items.map((item) => (
-        <button type="button" role="menuitem" key={item.id} className="menu-item" onClick={() => onPick(item.id)}>
-          {item.label}<span className="ar" lang="ar">{item.ar}</span>
-        </button>
-      ))}
-      <button type="button" role="menuitem" className="menu-item quiet" onClick={onClose}>Back to the game</button>
-    </div>
-  );
-}

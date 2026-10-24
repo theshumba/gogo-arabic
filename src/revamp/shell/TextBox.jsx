@@ -1,11 +1,11 @@
 import { useEffect, useState, useCallback } from 'react';
 import { splitFirstLetter } from './letters.js';
 import { playWord, playPage, stopWord } from './sound.js';
+import { useSettings, textTiming } from './settings.js';
 
-// Text speed from docs/FEEL-GAPS.md: Platinum offers 8, 4 or 1 frames per letter; the game
-// uses the fast setting. Arabic appears word by word (never letter by letter), 8 frames per word.
-const LETTER_MS = 1000 * 1 / 60;
-const ARABIC_WORD_MS = 1000 * 8 / 60;
+// Text speed from docs/FEEL-GAPS.md: Platinum offers 8, 4 or 1 frames per letter, chosen in
+// Settings (fast by default). Arabic appears word by word (never letter by letter), 8 frames per
+// word at the fast speed. Reduce motion shows the whole page at once.
 
 // A word moment: the word large in the middle, its first letter lit, sound first.
 function WordPage({ page }) {
@@ -29,7 +29,9 @@ export function TextBox({ pages, onDone }) {
   const page = pages[index];
   const arWords = page.ar ? page.ar.split(/\s+/) : [];
   const en = page.en || '';
-  const reduced = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const settings = useSettings();
+  const reduced = settings.reducedMotion;
+  const { letterMs, wordMs } = textTiming(settings);
   const total = page.word ? 0 : arWords.length + en.length;
   const finished = reduced || shown >= total;
 
@@ -37,10 +39,10 @@ export function TextBox({ pages, onDone }) {
   useEffect(() => { playPage(page); return () => stopWord(); }, [page]);
   useEffect(() => {
     if (finished) return undefined;
-    const delay = shown < arWords.length ? ARABIC_WORD_MS : LETTER_MS;
+    const delay = shown < arWords.length ? wordMs : letterMs;
     const timer = setTimeout(() => setShown((n) => n + 1), delay);
     return () => clearTimeout(timer);
-  }, [shown, finished, arWords.length]);
+  }, [shown, finished, arWords.length, wordMs, letterMs]);
 
   const advance = useCallback(() => {
     if (!finished) { setShown(total); return; }
