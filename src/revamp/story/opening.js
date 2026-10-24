@@ -19,6 +19,7 @@ import { CAMP_STORY } from './camp.js';
 import { MOUNTAIN_STORY } from './mountain.js';
 import { COAST_STORY } from './coast.js';
 import { PALACE_STORY } from './palace.js';
+import { pageForTalk, pageSeen } from './manuscript.js';
 
 // The opening's story, kept from Codex's normal play (src/components/Opening/OpeningNormalMoment.jsx)
 // and the approved September stills: the sign that finds your level quietly, Mum's good
@@ -227,5 +228,10 @@ const STORY = {
 export function storyFor(type, placeId, key) {
   const o = store.getState().opening || {};
   const fn = STORY[placeId]?.[type]?.[key];
-  return fn ? fn(o) : null;
+  const steps = fn ? fn(o) : null;
+  // A page usually arrives inside the master's challenge (src/revamp/shell/Moment.jsx). One earned
+  // any other way, such as an older save, arrives the next time the player speaks to that master.
+  const page = type === 'talk' && steps?.length ? pageForTalk(placeId, key) : null;
+  if (page && o.facts?.[page.fact] && !pageSeen(page.id)) return [{ kind: 'pageEarned', page: page.id }, ...steps];
+  return steps;
 }
