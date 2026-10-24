@@ -17,7 +17,10 @@ for (const id of BUILT_PLACES) {
 }
 const storyDir = path.resolve(__dirname, '..', 'story');
 const storyText = fs.readdirSync(storyDir).map((f) => fs.readFileSync(path.join(storyDir, f), 'utf8')).join('\n');
-const storyWords = new Set([...storyText.matchAll(/'([A-Za-z_0-9]+)'/g)].map((m) => m[1]).filter((w) => WORDS[w]));
+// A hint map such as find: { musafir: 'in the tents' } teaches nothing (it once hid a word no one could
+// find), so hint maps are left out before collecting the words the stories name.
+const taughtText = storyText.replace(/find:\s*\{[^}]*\}/g, '');
+const storyWords = new Set([...taughtText.matchAll(/'([A-Za-z_0-9]+)'/g)].map((m) => m[1]).filter((w) => WORDS[w]));
 const known = new Set([...lookWords, ...storyWords, ...GROVE_NUMBERS, ...(SPRING_COLOURS || [])]);
 const BUILT_TRIALS = ['village', 'groves', 'spring', 'souk', 'scholars', 'caravan', 'oasisMaster', 'libraryEntrance', 'binders', 'catalogue', 'script', 'observatory', 'archives', 'libraryMaster',
   'marketArrival', 'provisions', 'makers', 'exchange', 'evening', 'council', 'marketMaster',

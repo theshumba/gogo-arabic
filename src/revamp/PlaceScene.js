@@ -253,7 +253,9 @@ export class PlaceScene extends Phaser.Scene {
       const here = (s) => s.x === this.walker.position.x && s.y === this.walker.position.y;
       const reach = (s) => !this.doors.has(key(s.x, s.y)) && !this.blocked(s.x, s.y, 'player') && this.walker.walkTo(s, this.place.width, this.place.height, this.passingDoor(s));
       const best = sides.find(here) || sides.find(reach) || across.find(here) || across.find(reach);
-      if (best) { this.pendingFace = { ...best, act: Boolean((target && target !== 'player') || thing) }; this.tapTarget = { x, y }; }
+      // A tapped thing is looked at even when someone stands behind it (a book on a counter).
+      const look = !(target && target !== 'player') && thing && !thing.walkable ? thing : null;
+      if (best) { this.pendingFace = { ...best, act: Boolean((target && target !== 'player') || thing), look }; this.tapTarget = { x, y }; }
       return;
     }
     this.pendingFace = null;
@@ -358,11 +360,12 @@ export class PlaceScene extends Phaser.Scene {
     const direction = busy ? null : this.heldDirection();
     this.walker.tick(delta, direction, Boolean(this.keys.SHIFT.isDown), () => !this.frozen && !this.leaving);
     if (this.pendingFace && !this.walker.motion && !this.walker.path.length && !busy) {
-      const { dir, act, x, y } = this.pendingFace;
+      const { dir, act, x, y, look } = this.pendingFace;
       if (this.walker.position.x === x && this.walker.position.y === y) {
         this.walker.position.dir = dir;
         this.pendingFace = null;
-        if (act) this.interact();
+        if (look && !this.frozen && !this.leaving) this.emit('look', look);
+        else if (act) this.interact();
       } else this.pendingFace = null;
     }
     if (this.queuedTap && !this.walker.motion && !busy) { const { x, y } = this.queuedTap; this.tap(x, y); }

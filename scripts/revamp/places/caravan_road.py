@@ -82,7 +82,7 @@ def build():
 
     # ------------------------------------------------------------------ the camp: tents, fire, well, route board, compass
     structure("Rashid's tent", C.tent(5, 2), 16, 9, look={'word': 'khayma', 'text': "Captain Rashid's tent, its walls woven in red and cream."})
-    structure('a caravan tent', C.tent(4, 1), 29, 9, look={'word': 'khayma', 'text': 'A caravan tent. Someone inside is snoring.'})
+    structure('a caravan tent', C.tent(4, 1), 29, 9, look={'word': 'musafir', 'text': 'A caravan tent. A traveller inside is snoring.'})
     stand('route board', 'board', C.route_board(), 28 * SQ, 14 * SQ - 10, solid=[(28, 14), (29, 14)],
           look={'word': 'rihla', 'squares': [(28, 14), (29, 14)], 'text': "Rashid's route board: the next journey, pinned up with four arrows."})
     p.look('compass rose', [(24, 15), (25, 15), (24, 16), (25, 16)], word='jiha', text='A compass rose set into the ground. The red point shows north.', walkable=True)

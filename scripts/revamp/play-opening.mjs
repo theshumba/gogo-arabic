@@ -34,7 +34,7 @@ const open = () => page.$('.revamp .tb, .revamp .welcome');
 
 // Answer whatever the text box asks: the right word for a picture, the right reply, or a named choice.
 async function answer(prefer) {
-  for (let i = 0; i < 80; i += 1) {
+  for (let i = 0; i < 700; i += 1) {
     const welcome = await page.$('.revamp .welcome .btn');
     if (welcome) { await welcome.click(); await page.waitForTimeout(300); continue; }
     if (!(await page.$('.revamp .tb'))) return;
@@ -339,7 +339,7 @@ await go('souk'); await go('caravan-road'); log('caravan');
 await talk('rashid', /help/i);
 await look('standing stone'); await talk('suhayb'); await talk('safiya'); await talk('rashid');
 if (!(await state()).facts.caravanSurveyed) problems.push('the caravan stops were not planned');
-for (const n of ["Rashid's tent", 'route board', 'compass rose', 'rope', 'shade', 'horse', 'the fort gate', 'straw stack', 'camel', 'sand', 'the road', 'large rock', 'trough']) await look(n);
+for (const n of ["Rashid's tent", 'a caravan tent', 'route board', 'compass rose', 'rope', 'shade', 'horse', 'the fort gate', 'straw stack', 'camel', 'sand', 'the road', 'large rock', 'trough']) await look(n);
 await go('traveller-tent'); await talk('traveller'); await go('caravan-road');
 await shot('14-caravan');
 await finishDistrict('caravan', ['tariq', 'raml', 'khayma', 'rihla', 'musafir', 'shams', 'rih', 'matar', 'sahab', 'harr', 'jamal', 'hisan', 'tibn', 'maa', 'habl', 'hisn', 'bab', 'sakhra', 'zill', 'shamal', 'janub', 'sharq', 'gharb', 'jiha'],
@@ -347,6 +347,9 @@ await finishDistrict('caravan', ['tariq', 'raml', 'khayma', 'rihla', 'musafir', 
 if (!(await state()).facts.caravanPassed) problems.push("Rashid's trial was not passed");
 
 // ------------------------------------------------------------------ Nabil's Oasis challenge
+// The lamp and the window downstairs were only seen during the errand: go home and look at them.
+await go('souk'); await go('village-corner'); await go('downstairs'); await look('lamp'); await look('window');
+await go('village-corner'); await go('souk'); await go('caravan-road');
 const masterIds = await page.evaluate(async () => (await import('/src/data/oasis/districtTrials.js')).NATIVE_TRIALS.oasisMaster.words);
 await finishDistrict('master', masterIds, 'nabil', '/src/data/oasis/districtTrials.js', 'NATIVE_TRIALS.oasisMaster', 30);
 if (!(await state()).facts.oasisMasterPassed) problems.push("Nabil's Oasis challenge was not passed");
