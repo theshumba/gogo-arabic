@@ -186,8 +186,8 @@
    "y": 7,
    "to": "audience-court",
    "at": {
-    "x": 19,
-    "y": 11,
+    "x": 31,
+    "y": 14,
     "dir": "down"
    },
    "kind": "door"

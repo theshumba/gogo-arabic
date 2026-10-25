@@ -190,8 +190,8 @@
    "y": 7,
    "to": "palace-gate",
    "at": {
-    "x": 33,
-    "y": 13,
+    "x": 51,
+    "y": 18,
     "dir": "down"
    },
    "kind": "door"

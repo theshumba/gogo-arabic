@@ -1,0 +1,4474 @@
+{
+ "screens": {
+  "audience-court-full.png": {
+   "label": "The Royal court · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the palace",
+     "kind": "building",
+     "x": 13.0,
+     "y": 3.0,
+     "w": 13.0,
+     "h": 8.0,
+     "note": "The Ancient Library, door (6, 7)."
+    },
+    {
+     "name": "minaret",
+     "kind": "tower",
+     "x": 10.0,
+     "y": 3.0,
+     "w": 2.0,
+     "h": 8.0,
+     "note": "Minaret, 2x8."
+    },
+    {
+     "name": "minaret",
+     "kind": "tower",
+     "x": 27.0,
+     "y": 3.0,
+     "w": 2.0,
+     "h": 8.0,
+     "note": "Minaret, 2x8."
+    },
+    {
+     "name": "flag",
+     "kind": "flag",
+     "x": 11.94,
+     "y": 8.5,
+     "w": 1.12,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "flag",
+     "kind": "flag",
+     "x": 25.94,
+     "y": 8.5,
+     "w": 1.12,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "the manuscript room",
+     "kind": "building",
+     "x": 3.0,
+     "y": 12.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the teachers' room",
+     "kind": "building",
+     "x": 3.0,
+     "y": 19.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the palace scholar's hall",
+     "kind": "building",
+     "x": 29.0,
+     "y": 12.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "the manuscript hall",
+     "kind": "building",
+     "x": 29.0,
+     "y": 21.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 10.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 24.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 21.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 21.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 13.0,
+     "y": 11.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 11.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 10.0,
+     "y": 18.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 25.0,
+     "y": 18.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 31.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "Rafid",
+     "kind": "person",
+     "x": 22.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "receives the journey; gives the trial"
+    },
+    {
+     "name": "Hilal",
+     "kind": "person",
+     "x": 16.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the royal court"
+    },
+    {
+     "name": "Hamid",
+     "kind": "person",
+     "x": 26.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "an elder of the court"
+    },
+    {
+     "name": "Sumayya",
+     "kind": "person",
+     "x": 13.0,
+     "y": 24.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a teacher with a booklet"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.19,
+     "y": 2.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 34.12,
+     "y": 2.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.12,
+     "y": 4.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 2.12,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 32.12,
+     "y": 9.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.06,
+     "y": 4.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 2.0,
+     "y": 10.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 25.25,
+     "y": 4.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "audience-court-laptop.png": {
+   "label": "The Royal court · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    144
+   ],
+   "things": [
+    {
+     "name": "the palace",
+     "kind": "building",
+     "x": 13.0,
+     "y": 3.0,
+     "w": 13.0,
+     "h": 8.0,
+     "note": "The Ancient Library, door (6, 7)."
+    },
+    {
+     "name": "minaret",
+     "kind": "tower",
+     "x": 10.0,
+     "y": 3.0,
+     "w": 2.0,
+     "h": 8.0,
+     "note": "Minaret, 2x8."
+    },
+    {
+     "name": "minaret",
+     "kind": "tower",
+     "x": 27.0,
+     "y": 3.0,
+     "w": 2.0,
+     "h": 8.0,
+     "note": "Minaret, 2x8."
+    },
+    {
+     "name": "flag",
+     "kind": "flag",
+     "x": 11.94,
+     "y": 8.5,
+     "w": 1.12,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "flag",
+     "kind": "flag",
+     "x": 25.94,
+     "y": 8.5,
+     "w": 1.12,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "the manuscript room",
+     "kind": "building",
+     "x": 3.0,
+     "y": 12.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the teachers' room",
+     "kind": "building",
+     "x": 3.0,
+     "y": 19.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the palace scholar's hall",
+     "kind": "building",
+     "x": 29.0,
+     "y": 12.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "the manuscript hall",
+     "kind": "building",
+     "x": 29.0,
+     "y": 21.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 10.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 24.0,
+     "y": 14.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 21.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 21.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 13.0,
+     "y": 11.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 11.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 12.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 23.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 10.0,
+     "y": 18.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 25.0,
+     "y": 18.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 31.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "Rafid",
+     "kind": "person",
+     "x": 22.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "receives the journey; gives the trial"
+    },
+    {
+     "name": "Hilal",
+     "kind": "person",
+     "x": 16.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the royal court"
+    },
+    {
+     "name": "Hamid",
+     "kind": "person",
+     "x": 26.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "an elder of the court"
+    },
+    {
+     "name": "Sumayya",
+     "kind": "person",
+     "x": 13.0,
+     "y": 24.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a teacher with a booklet"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.19,
+     "y": 2.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 34.12,
+     "y": 2.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 17.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.12,
+     "y": 4.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 2.12,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 32.12,
+     "y": 9.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.06,
+     "y": 4.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 2.0,
+     "y": 10.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 25.25,
+     "y": 4.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "chancery-court-full.png": {
+   "label": "The Chancery court · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the address desk",
+     "kind": "building",
+     "x": 4.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the writing room",
+     "kind": "building",
+     "x": 9.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "the collation room",
+     "kind": "building",
+     "x": 27.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "rail",
+     "kind": "rail",
+     "x": 31.0,
+     "y": 14.88,
+     "w": 3.0,
+     "h": 1.12,
+     "note": "Hitching rail."
+    },
+    {
+     "name": "the runner's horse",
+     "kind": "animal",
+     "x": 31.0,
+     "y": 15.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "mail bag",
+     "kind": "bag",
+     "x": 28.0,
+     "y": 16.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "mail bag",
+     "kind": "bag",
+     "x": 29.0,
+     "y": 16.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "wash fountain",
+     "kind": "fountain",
+     "x": 8.0,
+     "y": 14.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Washing fountain, 3 frames."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 3.0,
+     "y": 18.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 13.0,
+     "y": 18.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 19.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 19.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 5.0,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 12.0,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "Maha",
+     "kind": "person",
+     "x": 22.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the chancery coordinator; gives the trial"
+    },
+    {
+     "name": "Marwa",
+     "kind": "person",
+     "x": 27.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sends the letters"
+    },
+    {
+     "name": "Wafiq",
+     "kind": "person",
+     "x": 14.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a scribe"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 8.06,
+     "y": 6.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 6.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 5.19,
+     "y": 23.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.06,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 4.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 36.06,
+     "y": 23.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.19,
+     "y": 2.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 7.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 35.25,
+     "y": 2.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.06,
+     "y": 2.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 33.25,
+     "y": 3.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.12,
+     "y": 2.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "chancery-court-laptop.png": {
+   "label": "The Chancery court · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "the address desk",
+     "kind": "building",
+     "x": 4.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the writing room",
+     "kind": "building",
+     "x": 9.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "the collation room",
+     "kind": "building",
+     "x": 27.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "rail",
+     "kind": "rail",
+     "x": 31.0,
+     "y": 14.88,
+     "w": 3.0,
+     "h": 1.12,
+     "note": "Hitching rail."
+    },
+    {
+     "name": "the runner's horse",
+     "kind": "animal",
+     "x": 31.0,
+     "y": 15.38,
+     "w": 1.75,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "mail bag",
+     "kind": "bag",
+     "x": 28.0,
+     "y": 16.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "mail bag",
+     "kind": "bag",
+     "x": 29.0,
+     "y": 16.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "wash fountain",
+     "kind": "fountain",
+     "x": 8.0,
+     "y": 14.88,
+     "w": 3.0,
+     "h": 2.12,
+     "note": "Washing fountain, 3 frames."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 3.0,
+     "y": 18.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 13.0,
+     "y": 18.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 19.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 33.0,
+     "y": 19.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 20.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 5.0,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 12.0,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "Maha",
+     "kind": "person",
+     "x": 22.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the chancery coordinator; gives the trial"
+    },
+    {
+     "name": "Marwa",
+     "kind": "person",
+     "x": 27.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "sends the letters"
+    },
+    {
+     "name": "Wafiq",
+     "kind": "person",
+     "x": 14.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a scribe"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 8.06,
+     "y": 6.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 6.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 5.19,
+     "y": 23.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.06,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 4.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 36.06,
+     "y": 23.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.19,
+     "y": 2.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 7.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 35.25,
+     "y": 2.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.06,
+     "y": 2.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 33.25,
+     "y": 3.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.12,
+     "y": 2.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "consultation-court-full.png": {
+   "label": "The Consultation court · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the small council room",
+     "kind": "building",
+     "x": 4.0,
+     "y": 3.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the waiting room",
+     "kind": "building",
+     "x": 27.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the council hall",
+     "kind": "building",
+     "x": 30.0,
+     "y": 13.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "notice board",
+     "kind": "board",
+     "x": 13.0,
+     "y": 15.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 5.0,
+     "y": 19.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "cushions",
+     "kind": "seat",
+     "x": 5.0,
+     "y": 21.0,
+     "w": 3.31,
+     "h": 1.31,
+     "note": ""
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 8.0,
+     "y": 10.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 10.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 21.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 11.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 26.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "Nizar",
+     "kind": "person",
+     "x": 22.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "head of the council; gives the trial"
+    },
+    {
+     "name": "Afaf",
+     "kind": "person",
+     "x": 11.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "with her objection"
+    },
+    {
+     "name": "Lama",
+     "kind": "person",
+     "x": 25.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "keeper of the sessions"
+    },
+    {
+     "name": "Ghaydaa",
+     "kind": "person",
+     "x": 9.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the discussion circle"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.06,
+     "y": 2.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 25.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.12,
+     "y": 20.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 30.06,
+     "y": 8.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 2.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 25.12,
+     "y": 5.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 6.19,
+     "y": 26.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 2.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.06,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "consultation-court-laptop.png": {
+   "label": "The Consultation court · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "the small council room",
+     "kind": "building",
+     "x": 4.0,
+     "y": 3.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the waiting room",
+     "kind": "building",
+     "x": 27.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the council hall",
+     "kind": "building",
+     "x": 30.0,
+     "y": 13.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "notice board",
+     "kind": "board",
+     "x": 13.0,
+     "y": 15.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 5.0,
+     "y": 19.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "cushions",
+     "kind": "seat",
+     "x": 5.0,
+     "y": 21.0,
+     "w": 3.31,
+     "h": 1.31,
+     "note": ""
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 8.0,
+     "y": 10.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 10.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 21.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 11.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 26.0,
+     "y": 17.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "Nizar",
+     "kind": "person",
+     "x": 22.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "head of the council; gives the trial"
+    },
+    {
+     "name": "Afaf",
+     "kind": "person",
+     "x": 11.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "with her objection"
+    },
+    {
+     "name": "Lama",
+     "kind": "person",
+     "x": 25.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "keeper of the sessions"
+    },
+    {
+     "name": "Ghaydaa",
+     "kind": "person",
+     "x": 9.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the discussion circle"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.06,
+     "y": 2.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 25.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.12,
+     "y": 20.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 30.06,
+     "y": 8.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 2.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 25.12,
+     "y": 5.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 6.19,
+     "y": 26.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 2.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.06,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "gallery-court-full.png": {
+   "label": "The Reading gallery · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the endings room",
+     "kind": "building",
+     "x": 3.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the comparison room",
+     "kind": "building",
+     "x": 9.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the amendment room",
+     "kind": "building",
+     "x": 26.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 5.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 6.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 9.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 10.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 13.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 14.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 24.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 25.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 28.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 29.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 32.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 33.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "passage board",
+     "kind": "board",
+     "x": 12.0,
+     "y": 20.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 3.0,
+     "y": 17.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 30.0,
+     "y": 17.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 6.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 26.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 32.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "Husayn",
+     "kind": "person",
+     "x": 22.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "keeper of the gallery; gives the trial"
+    },
+    {
+     "name": "Rawan",
+     "kind": "person",
+     "x": 14.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "with the third passage"
+    },
+    {
+     "name": "Kinda",
+     "kind": "person",
+     "x": 28.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "reading at the stands"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 2.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.12,
+     "y": 5.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.12,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 31.12,
+     "y": 2.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.19,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 35.19,
+     "y": 4.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 10.06,
+     "y": 3.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.12,
+     "y": 13.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.06,
+     "y": 19.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.06,
+     "y": 11.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "gallery-court-laptop.png": {
+   "label": "The Reading gallery · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "the endings room",
+     "kind": "building",
+     "x": 3.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the comparison room",
+     "kind": "building",
+     "x": 9.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the amendment room",
+     "kind": "building",
+     "x": 26.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 5.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 6.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 9.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 10.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 13.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 14.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 24.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 25.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 28.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 29.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "shade",
+     "kind": "shade",
+     "x": 32.0,
+     "y": 12.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "reading stand",
+     "kind": "stand",
+     "x": 33.06,
+     "y": 14.12,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Reading stand with a book."
+    },
+    {
+     "name": "passage board",
+     "kind": "board",
+     "x": 12.0,
+     "y": 20.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 3.0,
+     "y": 17.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 30.0,
+     "y": 17.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 9.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 21.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 6.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 26.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 32.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 6.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "Husayn",
+     "kind": "person",
+     "x": 22.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "keeper of the gallery; gives the trial"
+    },
+    {
+     "name": "Rawan",
+     "kind": "person",
+     "x": 14.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "with the third passage"
+    },
+    {
+     "name": "Kinda",
+     "kind": "person",
+     "x": 28.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "reading at the stands"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 2.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.12,
+     "y": 5.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.12,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 31.12,
+     "y": 2.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.19,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 35.19,
+     "y": 4.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 10.06,
+     "y": 3.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.12,
+     "y": 13.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.06,
+     "y": 19.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.06,
+     "y": 11.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "palace-gardens-full.png": {
+   "label": "The Palace gardens · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "the keeper's room",
+     "kind": "building",
+     "x": 3.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the seed room",
+     "kind": "building",
+     "x": 31.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "east channel",
+     "kind": "water",
+     "x": 26.0,
+     "y": 14.0,
+     "w": 10.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "west channel",
+     "kind": "water",
+     "x": 2.0,
+     "y": 14.0,
+     "w": 10.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "sluice",
+     "kind": "gate",
+     "x": 11.88,
+     "y": 13.5,
+     "w": 1.25,
+     "h": 1.5,
+     "note": "Wooden water gate; open lets water through."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 9.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "seedling bed",
+     "kind": "garden",
+     "x": 3.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "seedling bed",
+     "kind": "garden",
+     "x": 8.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "seedling bed",
+     "kind": "garden",
+     "x": 26.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "seedling bed",
+     "kind": "garden",
+     "x": 31.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "the pavilion",
+     "kind": "shade",
+     "x": 31.0,
+     "y": 21.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "pergola",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 7.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Grape vines."
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 6.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 6.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 24.0,
+     "y": 9.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 34.0,
+     "y": 7.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 21.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 21.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 22.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 21.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "pomegranate tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 11.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "pomegranate tree"
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 20.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 11.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 29.0,
+     "y": 23.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 10.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "Naima",
+     "kind": "person",
+     "x": 22.0,
+     "y": 10.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "custodian of the gardens; gives the trial"
+    },
+    {
+     "name": "Zuhair",
+     "kind": "person",
+     "x": 30.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor at the pavilion"
+    },
+    {
+     "name": "Wajdi",
+     "kind": "person",
+     "x": 8.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "custodian of the east beds"
+    },
+    {
+     "name": "Yasmin",
+     "kind": "person",
+     "x": 15.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "among the blossoms"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.19,
+     "y": 25.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.06,
+     "y": 16.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.19,
+     "y": 9.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.12,
+     "y": 20.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.25,
+     "y": 3.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 20.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 21.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 22.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 2.0,
+     "y": 7.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.19,
+     "y": 14.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.19,
+     "y": 5.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.19,
+     "y": 22.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 33.12,
+     "y": 10.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.19,
+     "y": 9.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 10.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 28.25,
+     "y": 15.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "palace-gardens-laptop.png": {
+   "label": "The Palace gardens · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "the keeper's room",
+     "kind": "building",
+     "x": 3.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the seed room",
+     "kind": "building",
+     "x": 31.0,
+     "y": 2.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "east channel",
+     "kind": "water",
+     "x": 26.0,
+     "y": 14.0,
+     "w": 10.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "west channel",
+     "kind": "water",
+     "x": 2.0,
+     "y": 14.0,
+     "w": 10.0,
+     "h": 1.0,
+     "note": ""
+    },
+    {
+     "name": "sluice",
+     "kind": "gate",
+     "x": 11.88,
+     "y": 13.5,
+     "w": 1.25,
+     "h": 1.5,
+     "note": "Wooden water gate; open lets water through."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 9.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "seedling bed",
+     "kind": "garden",
+     "x": 3.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "seedling bed",
+     "kind": "garden",
+     "x": 8.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "seedling bed",
+     "kind": "garden",
+     "x": 26.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "seedling bed",
+     "kind": "garden",
+     "x": 31.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 2.0,
+     "note": ""
+    },
+    {
+     "name": "the pavilion",
+     "kind": "shade",
+     "x": 31.0,
+     "y": 21.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "pergola",
+     "kind": "plant",
+     "x": 25.0,
+     "y": 7.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Grape vines."
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 6.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 6.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 24.0,
+     "y": 9.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 34.0,
+     "y": 7.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 21.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 13.0,
+     "y": 21.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 26.0,
+     "y": 22.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 6.0,
+     "y": 21.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "pomegranate tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 11.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "pomegranate tree"
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 20.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 14.0,
+     "y": 11.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 29.0,
+     "y": 23.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 10.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "Naima",
+     "kind": "person",
+     "x": 22.0,
+     "y": 10.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "custodian of the gardens; gives the trial"
+    },
+    {
+     "name": "Zuhair",
+     "kind": "person",
+     "x": 30.0,
+     "y": 20.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a visitor at the pavilion"
+    },
+    {
+     "name": "Wajdi",
+     "kind": "person",
+     "x": 8.0,
+     "y": 19.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "custodian of the east beds"
+    },
+    {
+     "name": "Yasmin",
+     "kind": "person",
+     "x": 15.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "among the blossoms"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.19,
+     "y": 25.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.06,
+     "y": 16.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.19,
+     "y": 9.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.12,
+     "y": 20.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.25,
+     "y": 3.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 20.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.0,
+     "y": 21.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 22.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 2.0,
+     "y": 7.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.19,
+     "y": 14.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.19,
+     "y": 5.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.19,
+     "y": 22.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 33.12,
+     "y": 10.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.19,
+     "y": 9.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 5.0,
+     "y": 10.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 28.25,
+     "y": 15.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "palace-gate-full.png": {
+   "label": "The Petition court · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 1.0,
+     "y": 6.0,
+     "w": 17.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 22.0,
+     "y": 6.0,
+     "w": 17.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "the palace gate",
+     "kind": "gate",
+     "x": 18.5,
+     "y": 3.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "flag",
+     "kind": "flag",
+     "x": 15.94,
+     "y": 3.5,
+     "w": 1.12,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "flag",
+     "kind": "flag",
+     "x": 22.94,
+     "y": 3.5,
+     "w": 1.12,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 7.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": -2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": -2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "milestone",
+     "kind": "stone",
+     "x": 22.0,
+     "y": 1.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "the petition register",
+     "kind": "building",
+     "x": 4.0,
+     "y": 16.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "the library office",
+     "kind": "building",
+     "x": 26.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the garden office",
+     "kind": "building",
+     "x": 32.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 8.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 3.0,
+     "y": 13.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 13.0,
+     "y": 13.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 14.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 14.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 11.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 25.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 32.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 11.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 21.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "petition board",
+     "kind": "board",
+     "x": 12.0,
+     "y": 17.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "Shakir",
+     "kind": "person",
+     "x": 22.0,
+     "y": 10.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the petition assessor; gives the trial"
+    },
+    {
+     "name": "Mundhir",
+     "kind": "person",
+     "x": 17.0,
+     "y": 7.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the gatekeeper"
+    },
+    {
+     "name": "Lina",
+     "kind": "person",
+     "x": 10.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "with two petitions"
+    },
+    {
+     "name": "Faris",
+     "kind": "person",
+     "x": 22.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a guard at the gate"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 29.19,
+     "y": 25.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.19,
+     "y": 16.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.12,
+     "y": 26.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.12,
+     "y": 25.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 25.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.25,
+     "y": 4.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "palace-gate-laptop.png": {
+   "label": "The Petition court · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 1.0,
+     "y": 6.0,
+     "w": 17.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 22.0,
+     "y": 6.0,
+     "w": 17.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "the palace gate",
+     "kind": "gate",
+     "x": 18.5,
+     "y": 3.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "flag",
+     "kind": "flag",
+     "x": 15.94,
+     "y": 3.5,
+     "w": 1.12,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "flag",
+     "kind": "flag",
+     "x": 22.94,
+     "y": 3.5,
+     "w": 1.12,
+     "h": 2.5,
+     "note": ""
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 7.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": -2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 26.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 36.0,
+     "y": -2.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "milestone",
+     "kind": "stone",
+     "x": 22.0,
+     "y": 1.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "the petition register",
+     "kind": "building",
+     "x": 4.0,
+     "y": 16.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "the library office",
+     "kind": "building",
+     "x": 26.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the garden office",
+     "kind": "building",
+     "x": 32.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 8.0,
+     "y": 9.0,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 3.0,
+     "y": 13.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 13.0,
+     "y": 13.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 14.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "hedge",
+     "kind": "plant",
+     "x": 32.0,
+     "y": 14.62,
+     "w": 3.0,
+     "h": 1.38,
+     "note": "Garden bed."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 8.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 16.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "lamp",
+     "kind": "light",
+     "x": 23.0,
+     "y": 19.0,
+     "w": 1.0,
+     "h": 2.0,
+     "note": "Lantern on a post, 1x2. Add lantern_glow() over it at night."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 11.0,
+     "y": 19.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 25.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 32.0,
+     "y": 20.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 36.0,
+     "y": 11.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "fruit tree",
+     "kind": "tree",
+     "x": 2.0,
+     "y": 21.25,
+     "w": 2.0,
+     "h": 2.75,
+     "note": "orange tree"
+    },
+    {
+     "name": "petition board",
+     "kind": "board",
+     "x": 12.0,
+     "y": 17.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "Shakir",
+     "kind": "person",
+     "x": 22.0,
+     "y": 10.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the petition assessor; gives the trial"
+    },
+    {
+     "name": "Mundhir",
+     "kind": "person",
+     "x": 17.0,
+     "y": 7.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the gatekeeper"
+    },
+    {
+     "name": "Lina",
+     "kind": "person",
+     "x": 10.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "with two petitions"
+    },
+    {
+     "name": "Faris",
+     "kind": "person",
+     "x": 22.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a guard at the gate"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 29.19,
+     "y": 25.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.19,
+     "y": 16.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 37.12,
+     "y": 26.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.12,
+     "y": 25.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 25.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.25,
+     "y": 4.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  }
+ }
+}

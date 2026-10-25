@@ -186,8 +186,8 @@
    "y": 7,
    "to": "consultation-court",
    "at": {
-    "x": 28,
-    "y": 8,
+    "x": 46,
+    "y": 13,
     "dir": "down"
    },
    "kind": "door"

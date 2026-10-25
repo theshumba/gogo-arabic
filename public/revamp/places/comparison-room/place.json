@@ -186,8 +186,8 @@
    "y": 7,
    "to": "gallery-court",
    "at": {
-    "x": 10,
-    "y": 8,
+    "x": 20,
+    "y": 10,
     "dir": "down"
    },
    "kind": "door"

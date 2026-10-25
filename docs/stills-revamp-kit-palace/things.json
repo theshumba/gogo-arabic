@@ -1,0 +1,375 @@
+{
+ "screens": {
+  "palace-kit.png": {
+   "label": "Royal Palace kit, every new piece at native size",
+   "squarePx": 16,
+   "zoom": 3,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "wall",
+     "kind": "kit piece",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 6.0,
+     "h": 2.75,
+     "note": "White crenellated wall, solid along its foot."
+    },
+    {
+     "name": "side",
+     "kind": "kit piece",
+     "x": 7.25,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 5.75,
+     "note": "North-south white wall; top at first row minus 28 px."
+    },
+    {
+     "name": "tower",
+     "kind": "kit piece",
+     "x": 9.0,
+     "y": 0.5,
+     "w": 2.0,
+     "h": 4.75,
+     "note": "Corner tower, solid 2x2 at its foot."
+    },
+    {
+     "name": "gatehouse",
+     "kind": "kit piece",
+     "x": 11.75,
+     "y": 0.5,
+     "w": 10.0,
+     "h": 7.0,
+     "note": "Great gatehouse; towers solid, the middle four squares are the open passage."
+    },
+    {
+     "name": "arch gate",
+     "kind": "kit piece",
+     "x": 22.5,
+     "y": 0.5,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "Inner gate; piers solid, the passage between them open."
+    },
+    {
+     "name": "jet",
+     "kind": "kit piece",
+     "x": 29.25,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.62,
+     "note": "Pool jet, 3 frames."
+    },
+    {
+     "name": "water table",
+     "kind": "kit piece",
+     "x": 31.0,
+     "y": 0.5,
+     "w": 2.0,
+     "h": 1.38,
+     "note": "Water table."
+    },
+    {
+     "name": "board",
+     "kind": "kit piece",
+     "x": 33.75,
+     "y": 0.5,
+     "w": 2.75,
+     "h": 2.25,
+     "note": "Notice board."
+    },
+    {
+     "name": "carpet",
+     "kind": "kit piece",
+     "x": 37.25,
+     "y": 0.5,
+     "w": 4.0,
+     "h": 2.0,
+     "note": "Carpet, flat."
+    },
+    {
+     "name": "rug",
+     "kind": "kit piece",
+     "x": 42.0,
+     "y": 0.5,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Round rug, flat."
+    },
+    {
+     "name": "arcade",
+     "kind": "kit piece",
+     "x": 45.75,
+     "y": 0.5,
+     "w": 12.0,
+     "h": 4.0,
+     "note": "Arcade; doors at [(4, 3)]."
+    },
+    {
+     "name": "column",
+     "kind": "kit piece",
+     "x": 58.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 2.75,
+     "note": "Marble column."
+    },
+    {
+     "name": "hall",
+     "kind": "kit piece",
+     "x": 60.25,
+     "y": 0.5,
+     "w": 6.0,
+     "h": 6.0,
+     "note": "White hall, doors [(2, 5)]."
+    },
+    {
+     "name": "hall2",
+     "kind": "kit piece",
+     "x": 0.5,
+     "y": 8.38,
+     "w": 10.0,
+     "h": 7.0,
+     "note": "White hall, doors [(4, 6), (5, 6)]."
+    },
+    {
+     "name": "hall plain",
+     "kind": "kit piece",
+     "x": 11.25,
+     "y": 8.38,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "White hall, doors [(1, 4)]."
+    },
+    {
+     "name": "front",
+     "kind": "kit piece",
+     "x": 17.0,
+     "y": 8.38,
+     "w": 16.0,
+     "h": 10.0,
+     "note": "Audience hall, doors (7, 9) and (8, 9)."
+    },
+    {
+     "name": "pavilion",
+     "kind": "kit piece",
+     "x": 33.75,
+     "y": 8.38,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Garden pavilion."
+    },
+    {
+     "name": "pool",
+     "kind": "kit piece",
+     "x": 37.5,
+     "y": 8.38,
+     "w": 8.0,
+     "h": 3.0,
+     "note": "Reflecting pool, 4 frames, flat."
+    },
+    {
+     "name": "rill",
+     "kind": "kit piece",
+     "x": 46.25,
+     "y": 8.38,
+     "w": 4.0,
+     "h": 1.0,
+     "note": "Marble rill, 4 frames."
+    },
+    {
+     "name": "rill dry",
+     "kind": "kit piece",
+     "x": 51.0,
+     "y": 8.38,
+     "w": 4.0,
+     "h": 1.0,
+     "note": "Marble rill, 1 frames."
+    },
+    {
+     "name": "rill v",
+     "kind": "kit piece",
+     "x": 55.75,
+     "y": 8.38,
+     "w": 1.0,
+     "h": 3.0,
+     "note": "Marble rill, 4 frames."
+    },
+    {
+     "name": "fountain",
+     "kind": "kit piece",
+     "x": 57.5,
+     "y": 8.38,
+     "w": 4.0,
+     "h": 3.0,
+     "note": "Octagonal fountain."
+    },
+    {
+     "name": "fountain 6 still",
+     "kind": "kit piece",
+     "x": 62.25,
+     "y": 8.38,
+     "w": 6.0,
+     "h": 4.0,
+     "note": "Octagonal fountain."
+    },
+    {
+     "name": "cypress",
+     "kind": "kit piece",
+     "x": 0.5,
+     "y": 19.25,
+     "w": 1.0,
+     "h": 3.0,
+     "note": "Cypress."
+    },
+    {
+     "name": "urn",
+     "kind": "kit piece",
+     "x": 2.25,
+     "y": 19.25,
+     "w": 1.0,
+     "h": 1.38,
+     "note": "Marble urn."
+    },
+    {
+     "name": "urn flowers",
+     "kind": "kit piece",
+     "x": 4.0,
+     "y": 19.25,
+     "w": 1.0,
+     "h": 1.38,
+     "note": "Marble urn."
+    },
+    {
+     "name": "bench",
+     "kind": "kit piece",
+     "x": 5.75,
+     "y": 19.25,
+     "w": 2.0,
+     "h": 1.0,
+     "note": "Marble bench."
+    },
+    {
+     "name": "lamp",
+     "kind": "kit piece",
+     "x": 8.5,
+     "y": 19.25,
+     "w": 1.0,
+     "h": 2.25,
+     "note": "Marble lamp post."
+    },
+    {
+     "name": "banner",
+     "kind": "kit piece",
+     "x": 10.25,
+     "y": 19.25,
+     "w": 1.0,
+     "h": 3.0,
+     "note": "Tall banner, 4 frames."
+    },
+    {
+     "name": "banner blue",
+     "kind": "kit piece",
+     "x": 12.0,
+     "y": 19.25,
+     "w": 1.0,
+     "h": 3.0,
+     "note": "Tall banner, 4 frames."
+    },
+    {
+     "name": "desk",
+     "kind": "kit piece",
+     "x": 13.75,
+     "y": 19.25,
+     "w": 2.0,
+     "h": 1.38,
+     "note": "Scribe desk."
+    },
+    {
+     "name": "cushion",
+     "kind": "kit piece",
+     "x": 16.5,
+     "y": 19.25,
+     "w": 0.88,
+     "h": 0.56,
+     "note": "Floor cushion."
+    },
+    {
+     "name": "rack",
+     "kind": "kit piece",
+     "x": 18.12,
+     "y": 19.25,
+     "w": 2.0,
+     "h": 2.25,
+     "note": "Scroll rack."
+    },
+    {
+     "name": "basket",
+     "kind": "kit piece",
+     "x": 20.88,
+     "y": 19.25,
+     "w": 0.88,
+     "h": 0.88,
+     "note": "Basket of scrolls."
+    },
+    {
+     "name": "barrow",
+     "kind": "kit piece",
+     "x": 22.5,
+     "y": 19.25,
+     "w": 1.62,
+     "h": 1.12,
+     "note": "Wheelbarrow."
+    },
+    {
+     "name": "can",
+     "kind": "kit piece",
+     "x": 24.88,
+     "y": 19.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": "Watering can."
+    },
+    {
+     "name": "notice",
+     "kind": "kit piece",
+     "x": 26.31,
+     "y": 19.25,
+     "w": 0.75,
+     "h": 1.25,
+     "note": "Notice on a stake."
+    },
+    {
+     "name": "dove",
+     "kind": "kit piece",
+     "x": 27.81,
+     "y": 19.25,
+     "w": 0.62,
+     "h": 0.5,
+     "note": "Dove, 2 frames."
+    },
+    {
+     "name": "dove peck",
+     "kind": "kit piece",
+     "x": 29.19,
+     "y": 19.25,
+     "w": 0.62,
+     "h": 0.5,
+     "note": "Dove, 2 frames."
+    },
+    {
+     "name": "cat",
+     "kind": "kit piece",
+     "x": 30.56,
+     "y": 19.25,
+     "w": 1.12,
+     "h": 0.69,
+     "note": "Sleeping cat, 2 frames."
+    }
+   ]
+  }
+ }
+}

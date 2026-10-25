@@ -186,8 +186,8 @@
    "y": 7,
    "to": "chancery-court",
    "at": {
-    "x": 11,
-    "y": 8,
+    "x": 20,
+    "y": 9,
     "dir": "down"
    },
    "kind": "door"

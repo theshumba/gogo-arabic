@@ -202,8 +202,8 @@
    "y": 7,
    "to": "palace-gardens",
    "at": {
-    "x": 4,
-    "y": 6,
+    "x": 6,
+    "y": 10,
     "dir": "down"
    },
    "kind": "door"
