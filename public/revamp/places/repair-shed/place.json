@@ -178,8 +178,8 @@
    "y": 7,
    "to": "delivery-quay",
    "at": {
-    "x": 12,
-    "y": 8,
+    "x": 39,
+    "y": 27,
     "dir": "down"
    },
    "kind": "door"

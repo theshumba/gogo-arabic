@@ -1,0 +1,5068 @@
+{
+ "screens": {
+  "harbour-quay-full.png": {
+   "label": "The Arrival quay · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the quay",
+     "kind": "deck",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 17.0,
+     "note": ""
+    },
+    {
+     "name": "ship",
+     "kind": "ship",
+     "x": 32.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 33.0,
+     "y": 15.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 35.0,
+     "y": 20.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 8.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 13.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 18.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 21.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "crane",
+     "kind": "crane",
+     "x": 25.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 28.0,
+     "y": 12.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 29.0,
+     "y": 12.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "bags",
+     "kind": "sack",
+     "x": 29.06,
+     "y": 20.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 2.0,
+     "y": 9.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "jar",
+     "kind": "jar",
+     "x": 16.12,
+     "y": 9.0,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "jar",
+     "kind": "jar",
+     "x": 16.12,
+     "y": 10.0,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "jar",
+     "kind": "jar",
+     "x": 3.06,
+     "y": 12.19,
+     "w": 0.88,
+     "h": 0.81,
+     "note": "Squat storage jar with lid."
+    },
+    {
+     "name": "anchor",
+     "kind": "anchor",
+     "x": 25.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.38,
+     "note": "Anchor."
+    },
+    {
+     "name": "lighthouse",
+     "kind": "light",
+     "x": 28.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "the harbour gate",
+     "kind": "gate",
+     "x": 18.5,
+     "y": 2.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 12.0,
+     "y": 5.0,
+     "w": 5.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 23.0,
+     "y": 5.0,
+     "w": 5.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "the storehouse",
+     "kind": "building",
+     "x": 4.0,
+     "y": 7.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the record room",
+     "kind": "building",
+     "x": 11.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 7.0,
+     "y": 18.88,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 4.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 12.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "nets",
+     "kind": "nets",
+     "x": 2.0,
+     "y": 14.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Nets drying."
+    },
+    {
+     "name": "thread stall",
+     "kind": "stall",
+     "x": 12.0,
+     "y": 13.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling thread."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 22.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 24.12,
+     "y": 10.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 23.12,
+     "y": 20.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 9.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 16.06,
+     "y": 12.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 24.06,
+     "y": 26.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 16.06,
+     "y": 16.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Amin",
+     "kind": "person",
+     "x": 23.0,
+     "y": 8.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the harbour mentor; gives the trial"
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 27.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the sailor on the quay"
+    },
+    {
+     "name": "Huda",
+     "kind": "person",
+     "x": 16.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the harbour gate"
+    },
+    {
+     "name": "Salwa",
+     "kind": "person",
+     "x": 6.0,
+     "y": 21.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the travellers' court"
+    },
+    {
+     "name": "Jamil",
+     "kind": "person",
+     "x": 28.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a porter by the crates"
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 13.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a girl watching the sea"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.19,
+     "y": 11.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 24.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 23.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.25,
+     "y": 23.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 11.12,
+     "y": 16.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.06,
+     "y": 7.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 24.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.06,
+     "y": 2.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.12,
+     "y": 20.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 13.06,
+     "y": 21.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.12,
+     "y": 20.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 2.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "harbour-quay-laptop.png": {
+   "label": "The Arrival quay · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the quay",
+     "kind": "deck",
+     "x": 25.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 17.0,
+     "note": ""
+    },
+    {
+     "name": "ship",
+     "kind": "ship",
+     "x": 32.0,
+     "y": 6.0,
+     "w": 7.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 33.0,
+     "y": 15.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 35.0,
+     "y": 20.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 8.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 13.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 18.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 21.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "crane",
+     "kind": "crane",
+     "x": 25.0,
+     "y": 16.0,
+     "w": 3.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 28.0,
+     "y": 12.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 29.0,
+     "y": 12.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "bags",
+     "kind": "sack",
+     "x": 29.06,
+     "y": 20.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 2.0,
+     "y": 9.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "jar",
+     "kind": "jar",
+     "x": 16.12,
+     "y": 9.0,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "jar",
+     "kind": "jar",
+     "x": 16.12,
+     "y": 10.0,
+     "w": 0.69,
+     "h": 1.0,
+     "note": "Tall water jar."
+    },
+    {
+     "name": "jar",
+     "kind": "jar",
+     "x": 3.06,
+     "y": 12.19,
+     "w": 0.88,
+     "h": 0.81,
+     "note": "Squat storage jar with lid."
+    },
+    {
+     "name": "anchor",
+     "kind": "anchor",
+     "x": 25.0,
+     "y": 22.62,
+     "w": 1.0,
+     "h": 1.38,
+     "note": "Anchor."
+    },
+    {
+     "name": "lighthouse",
+     "kind": "light",
+     "x": 28.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "the harbour gate",
+     "kind": "gate",
+     "x": 18.5,
+     "y": 2.0,
+     "w": 3.0,
+     "h": 4.0,
+     "note": "Fort arch, way down at (1, 3)."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 12.0,
+     "y": 5.0,
+     "w": 5.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "wall",
+     "kind": "wall",
+     "x": 23.0,
+     "y": 5.0,
+     "w": 5.0,
+     "h": 1.25,
+     "note": "Low wall n squares wide."
+    },
+    {
+     "name": "the storehouse",
+     "kind": "building",
+     "x": 4.0,
+     "y": 7.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the record room",
+     "kind": "building",
+     "x": 11.0,
+     "y": 8.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "fountain",
+     "kind": "fountain",
+     "x": 7.0,
+     "y": 18.88,
+     "w": 4.0,
+     "h": 3.0,
+     "note": ""
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 4.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 12.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "nets",
+     "kind": "nets",
+     "x": 2.0,
+     "y": 14.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Nets drying."
+    },
+    {
+     "name": "thread stall",
+     "kind": "stall",
+     "x": 12.0,
+     "y": 13.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling thread."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 8.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 14.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 22.0,
+     "y": -1.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 24.12,
+     "y": 10.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 23.12,
+     "y": 20.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 9.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 16.06,
+     "y": 12.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 24.06,
+     "y": 26.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 16.06,
+     "y": 16.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Amin",
+     "kind": "person",
+     "x": 23.0,
+     "y": 8.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the harbour mentor; gives the trial"
+    },
+    {
+     "name": "Adil",
+     "kind": "person",
+     "x": 27.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the sailor on the quay"
+    },
+    {
+     "name": "Huda",
+     "kind": "person",
+     "x": 16.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the harbour gate"
+    },
+    {
+     "name": "Salwa",
+     "kind": "person",
+     "x": 6.0,
+     "y": 21.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the travellers' court"
+    },
+    {
+     "name": "Jamil",
+     "kind": "person",
+     "x": 28.0,
+     "y": 12.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a porter by the crates"
+    },
+    {
+     "name": "Rima",
+     "kind": "person",
+     "x": 13.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a girl watching the sea"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.19,
+     "y": 11.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 8.12,
+     "y": 24.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 23.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.25,
+     "y": 23.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 11.12,
+     "y": 16.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.06,
+     "y": 7.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 24.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.06,
+     "y": 2.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.12,
+     "y": 20.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 13.06,
+     "y": 21.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.12,
+     "y": 20.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 26.0,
+     "y": 2.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "boatyard-full.png": {
+   "label": "The Boatyard · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the hull",
+     "kind": "hull",
+     "x": 24.0,
+     "y": 10.25,
+     "w": 5.0,
+     "h": 2.75,
+     "note": "Hull on stocks"
+    },
+    {
+     "name": "the hull",
+     "kind": "hull",
+     "x": 24.0,
+     "y": 10.25,
+     "w": 5.0,
+     "h": 2.75,
+     "note": "Hull on stocks repaired"
+    },
+    {
+     "name": "the slipway",
+     "kind": "deck",
+     "x": 28.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 8.0,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 34.0,
+     "y": 11.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 35.0,
+     "y": 19.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 24.0,
+     "y": 17.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "crane",
+     "kind": "crane",
+     "x": 30.0,
+     "y": 5.0,
+     "w": 3.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "timber",
+     "kind": "timber",
+     "x": 5.0,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Timber."
+    },
+    {
+     "name": "timber",
+     "kind": "timber",
+     "x": 8.0,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Timber."
+    },
+    {
+     "name": "tar pot",
+     "kind": "jar",
+     "x": 22.06,
+     "y": 14.19,
+     "w": 0.88,
+     "h": 0.81,
+     "note": "Squat storage jar with lid."
+    },
+    {
+     "name": "work board",
+     "kind": "board",
+     "x": 12.0,
+     "y": 11.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "the timber shop",
+     "kind": "building",
+     "x": 4.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the sail loft",
+     "kind": "building",
+     "x": 9.0,
+     "y": 16.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "nets",
+     "kind": "nets",
+     "x": 2.0,
+     "y": 21.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Nets drying."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 23.12,
+     "y": 9.5,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 15.0,
+     "y": 6.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 15.0,
+     "y": 7.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 14.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 26.12,
+     "y": 22.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 22.12,
+     "y": 5.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 12.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 16.06,
+     "y": 14.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 24.06,
+     "y": 26.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Marwan",
+     "kind": "person",
+     "x": 22.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the boatyard master; gives the trial"
+    },
+    {
+     "name": "Ruqayya",
+     "kind": "person",
+     "x": 26.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "checking the hull"
+    },
+    {
+     "name": "Yasir",
+     "kind": "person",
+     "x": 14.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the work account"
+    },
+    {
+     "name": "Nasir",
+     "kind": "person",
+     "x": 23.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "tarring"
+    },
+    {
+     "name": "Yunus",
+     "kind": "person",
+     "x": 8.0,
+     "y": 22.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a boy with a compass"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.06,
+     "y": 2.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 31.0,
+     "y": 14.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 4.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.19,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.25,
+     "y": 4.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.12,
+     "y": 10.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.12,
+     "y": 12.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 15.25,
+     "y": 4.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 26.06,
+     "y": 5.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 28.0,
+     "y": 14.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 4.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.19,
+     "y": 19.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 5.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.19,
+     "y": 26.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 5.12,
+     "y": 22.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.12,
+     "y": 11.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "boatyard-laptop.png": {
+   "label": "The Boatyard · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the hull",
+     "kind": "hull",
+     "x": 24.0,
+     "y": 10.25,
+     "w": 5.0,
+     "h": 2.75,
+     "note": "Hull on stocks"
+    },
+    {
+     "name": "the hull",
+     "kind": "hull",
+     "x": 24.0,
+     "y": 10.25,
+     "w": 5.0,
+     "h": 2.75,
+     "note": "Hull on stocks repaired"
+    },
+    {
+     "name": "the slipway",
+     "kind": "deck",
+     "x": 28.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 8.0,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 34.0,
+     "y": 11.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 35.0,
+     "y": 19.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 24.0,
+     "y": 17.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "crane",
+     "kind": "crane",
+     "x": 30.0,
+     "y": 5.0,
+     "w": 3.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "timber",
+     "kind": "timber",
+     "x": 5.0,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Timber."
+    },
+    {
+     "name": "timber",
+     "kind": "timber",
+     "x": 8.0,
+     "y": 11.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Timber."
+    },
+    {
+     "name": "tar pot",
+     "kind": "jar",
+     "x": 22.06,
+     "y": 14.19,
+     "w": 0.88,
+     "h": 0.81,
+     "note": "Squat storage jar with lid."
+    },
+    {
+     "name": "work board",
+     "kind": "board",
+     "x": 12.0,
+     "y": 11.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "the timber shop",
+     "kind": "building",
+     "x": 4.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the sail loft",
+     "kind": "building",
+     "x": 9.0,
+     "y": 16.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "nets",
+     "kind": "nets",
+     "x": 2.0,
+     "y": 21.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Nets drying."
+    },
+    {
+     "name": "rope",
+     "kind": "rope",
+     "x": 23.12,
+     "y": 9.5,
+     "w": 0.75,
+     "h": 0.5,
+     "note": "Coil of rope."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 15.0,
+     "y": 6.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 15.0,
+     "y": 7.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 10.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 14.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 21.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 26.12,
+     "y": 22.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 22.12,
+     "y": 5.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 1.06,
+     "y": 12.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 16.06,
+     "y": 14.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 24.06,
+     "y": 26.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Marwan",
+     "kind": "person",
+     "x": 22.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the boatyard master; gives the trial"
+    },
+    {
+     "name": "Ruqayya",
+     "kind": "person",
+     "x": 26.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "checking the hull"
+    },
+    {
+     "name": "Yasir",
+     "kind": "person",
+     "x": 14.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the work account"
+    },
+    {
+     "name": "Nasir",
+     "kind": "person",
+     "x": 23.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "tarring"
+    },
+    {
+     "name": "Yunus",
+     "kind": "person",
+     "x": 8.0,
+     "y": 22.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a boy with a compass"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.06,
+     "y": 2.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 31.0,
+     "y": 14.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 4.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.19,
+     "y": 3.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.25,
+     "y": 4.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.12,
+     "y": 10.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.12,
+     "y": 12.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 15.25,
+     "y": 4.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 26.06,
+     "y": 5.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 28.0,
+     "y": 14.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 4.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.19,
+     "y": 19.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 11.0,
+     "y": 5.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.19,
+     "y": 26.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 5.12,
+     "y": 22.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 27.12,
+     "y": 11.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "travel-lane-full.png": {
+   "label": "The Travel office lane · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "first stop",
+     "kind": "stone",
+     "x": 36.0,
+     "y": 22.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "the travel office",
+     "kind": "building",
+     "x": 3.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "the logbook room",
+     "kind": "building",
+     "x": 11.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "Hind's house",
+     "kind": "building",
+     "x": 25.0,
+     "y": 3.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "a shop",
+     "kind": "building",
+     "x": 31.0,
+     "y": 3.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "announcement board",
+     "kind": "board",
+     "x": 13.0,
+     "y": 17.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "route board",
+     "kind": "board",
+     "x": 24.0,
+     "y": 16.12,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Route board."
+    },
+    {
+     "name": "a house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 19.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "a house",
+     "kind": "building",
+     "x": 25.0,
+     "y": 19.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 9.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 14.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "soap stall",
+     "kind": "stall",
+     "x": 9.0,
+     "y": 8.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling soap."
+    },
+    {
+     "name": "travel bag",
+     "kind": "bag",
+     "x": 16.0,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 24.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 37.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 37.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 37.06,
+     "y": 8.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 16.06,
+     "y": 24.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Bashir",
+     "kind": "person",
+     "x": 22.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the travel mentor; gives the trial"
+    },
+    {
+     "name": "Samir",
+     "kind": "person",
+     "x": 23.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the junction"
+    },
+    {
+     "name": "Ghada",
+     "kind": "person",
+     "x": 15.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller with her papers"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 32.19,
+     "y": 10.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 11.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 32.25,
+     "y": 22.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 12.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 28.06,
+     "y": 18.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.19,
+     "y": 11.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 13.12,
+     "y": 16.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.12,
+     "y": 19.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 20.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 34.12,
+     "y": 24.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 33.06,
+     "y": 15.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 24.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.25,
+     "y": 22.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 13.06,
+     "y": 10.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 35.25,
+     "y": 8.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 6.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 35.19,
+     "y": 26.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "travel-lane-laptop.png": {
+   "label": "The Travel office lane · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "first stop",
+     "kind": "stone",
+     "x": 36.0,
+     "y": 22.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "the travel office",
+     "kind": "building",
+     "x": 3.0,
+     "y": 3.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "the logbook room",
+     "kind": "building",
+     "x": 11.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "Hind's house",
+     "kind": "building",
+     "x": 25.0,
+     "y": 3.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "a shop",
+     "kind": "building",
+     "x": 31.0,
+     "y": 3.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "Souk shop, door square (1, 4)."
+    },
+    {
+     "name": "announcement board",
+     "kind": "board",
+     "x": 13.0,
+     "y": 17.38,
+     "w": 2.5,
+     "h": 1.5,
+     "note": "Joined-letter board."
+    },
+    {
+     "name": "route board",
+     "kind": "board",
+     "x": 24.0,
+     "y": 16.12,
+     "w": 1.75,
+     "h": 1.62,
+     "note": "Route board."
+    },
+    {
+     "name": "a house",
+     "kind": "building",
+     "x": 3.0,
+     "y": 19.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "a house",
+     "kind": "building",
+     "x": 25.0,
+     "y": 19.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 9.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "bench",
+     "kind": "seat",
+     "x": 14.0,
+     "y": 21.88,
+     "w": 2.0,
+     "h": 1.12,
+     "note": "Bench 2x1."
+    },
+    {
+     "name": "soap stall",
+     "kind": "stall",
+     "x": 9.0,
+     "y": 8.0,
+     "w": 3.0,
+     "h": 3.0,
+     "note": "Market stall selling soap."
+    },
+    {
+     "name": "travel bag",
+     "kind": "bag",
+     "x": 16.0,
+     "y": 11.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 24.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 37.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 16.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 37.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 0.0,
+     "y": 24.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 37.06,
+     "y": 8.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "rock",
+     "kind": "rock",
+     "x": 16.06,
+     "y": 24.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "Bashir",
+     "kind": "person",
+     "x": 22.0,
+     "y": 9.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the travel mentor; gives the trial"
+    },
+    {
+     "name": "Samir",
+     "kind": "person",
+     "x": 23.0,
+     "y": 15.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the junction"
+    },
+    {
+     "name": "Ghada",
+     "kind": "person",
+     "x": 15.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a traveller with her papers"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 32.19,
+     "y": 10.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 8.0,
+     "y": 11.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 32.25,
+     "y": 22.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 29.0,
+     "y": 12.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 28.06,
+     "y": 18.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.19,
+     "y": 11.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 13.12,
+     "y": 16.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 38.12,
+     "y": 19.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.0,
+     "y": 20.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 34.12,
+     "y": 24.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 33.06,
+     "y": 15.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.0,
+     "y": 24.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.25,
+     "y": 22.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 13.06,
+     "y": 10.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 35.25,
+     "y": 8.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 6.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 35.19,
+     "y": 26.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "islets-full.png": {
+   "label": "The Islets · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the ferry pier",
+     "kind": "deck",
+     "x": 12.0,
+     "y": 1.0,
+     "w": 3.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "ship",
+     "kind": "ship",
+     "x": 2.0,
+     "y": -1.0,
+     "w": 7.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "ferry post",
+     "kind": "post",
+     "x": 15.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 2.5,
+     "note": "Sighting pole."
+    },
+    {
+     "name": "the low hill",
+     "kind": "rock",
+     "x": 28.0,
+     "y": 11.0,
+     "w": 5.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "the pole",
+     "kind": "post",
+     "x": 26.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 2.5,
+     "note": "Sighting pole."
+    },
+    {
+     "name": "the landmark",
+     "kind": "rock",
+     "x": 36.0,
+     "y": 15.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Rock with a hole through it."
+    },
+    {
+     "name": "pebbles",
+     "kind": "rock",
+     "x": 35.06,
+     "y": 19.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "pebbles",
+     "kind": "rock",
+     "x": 37.06,
+     "y": 19.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "pebbles",
+     "kind": "rock",
+     "x": 34.06,
+     "y": 18.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "watch shelter",
+     "kind": "shade",
+     "x": 5.0,
+     "y": 11.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "the fisher's house",
+     "kind": "building",
+     "x": 4.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "nets",
+     "kind": "nets",
+     "x": 9.0,
+     "y": 4.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Nets drying."
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 11.0,
+     "y": 11.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 27.0,
+     "y": 23.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 7.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 24.0,
+     "y": 10.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 29.12,
+     "y": 19.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 10.12,
+     "y": 7.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 7.12,
+     "y": 24.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "Qasim",
+     "kind": "person",
+     "x": 22.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the ferry master; gives the trial"
+    },
+    {
+     "name": "Mays",
+     "kind": "person",
+     "x": 14.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the ferry stop"
+    },
+    {
+     "name": "Rafiq",
+     "kind": "person",
+     "x": 28.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "on the islet path"
+    },
+    {
+     "name": "Nadia",
+     "kind": "person",
+     "x": 6.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the watch shelter"
+    },
+    {
+     "name": "Usama",
+     "kind": "person",
+     "x": 6.0,
+     "y": 21.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 2.0,
+     "y": 24.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 11.19,
+     "y": 8.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.19,
+     "y": 4.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 5.06,
+     "y": 22.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 33.12,
+     "y": 22.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 36.12,
+     "y": 21.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 11.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 34.0,
+     "y": 21.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 32.19,
+     "y": 22.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 36.19,
+     "y": 11.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 26.06,
+     "y": 18.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.19,
+     "y": 16.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "islets-laptop.png": {
+   "label": "The Islets · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the ferry pier",
+     "kind": "deck",
+     "x": 12.0,
+     "y": 1.0,
+     "w": 3.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "ship",
+     "kind": "ship",
+     "x": 2.0,
+     "y": -1.0,
+     "w": 7.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "ferry post",
+     "kind": "post",
+     "x": 15.0,
+     "y": 4.5,
+     "w": 1.0,
+     "h": 2.5,
+     "note": "Sighting pole."
+    },
+    {
+     "name": "the low hill",
+     "kind": "rock",
+     "x": 28.0,
+     "y": 11.0,
+     "w": 5.0,
+     "h": 2.0,
+     "note": "Raised ledge with a lit top face and a clear front face. Solid."
+    },
+    {
+     "name": "the pole",
+     "kind": "post",
+     "x": 26.0,
+     "y": 14.5,
+     "w": 1.0,
+     "h": 2.5,
+     "note": "Sighting pole."
+    },
+    {
+     "name": "the landmark",
+     "kind": "rock",
+     "x": 36.0,
+     "y": 15.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Rock with a hole through it."
+    },
+    {
+     "name": "pebbles",
+     "kind": "rock",
+     "x": 35.06,
+     "y": 19.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "pebbles",
+     "kind": "rock",
+     "x": 37.06,
+     "y": 19.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "pebbles",
+     "kind": "rock",
+     "x": 34.06,
+     "y": 18.38,
+     "w": 0.81,
+     "h": 0.62,
+     "note": "Small rock, solid."
+    },
+    {
+     "name": "watch shelter",
+     "kind": "shade",
+     "x": 5.0,
+     "y": 11.12,
+     "w": 3.0,
+     "h": 2.0,
+     "note": "Shade cloth between two poles; poles solid, walk under."
+    },
+    {
+     "name": "the fisher's house",
+     "kind": "building",
+     "x": 4.0,
+     "y": 7.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "nets",
+     "kind": "nets",
+     "x": 9.0,
+     "y": 4.12,
+     "w": 3.0,
+     "h": 1.88,
+     "note": "Nets drying."
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 11.0,
+     "y": 11.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 27.0,
+     "y": 23.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 3.0,
+     "y": 7.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 29.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 32.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 24.0,
+     "y": 10.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 4.0,
+     "y": 20.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 29.12,
+     "y": 19.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 10.12,
+     "y": 7.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 7.12,
+     "y": 24.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "Qasim",
+     "kind": "person",
+     "x": 22.0,
+     "y": 5.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the ferry master; gives the trial"
+    },
+    {
+     "name": "Mays",
+     "kind": "person",
+     "x": 14.0,
+     "y": 6.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "at the ferry stop"
+    },
+    {
+     "name": "Rafiq",
+     "kind": "person",
+     "x": 28.0,
+     "y": 16.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "on the islet path"
+    },
+    {
+     "name": "Nadia",
+     "kind": "person",
+     "x": 6.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the watch shelter"
+    },
+    {
+     "name": "Usama",
+     "kind": "person",
+     "x": 6.0,
+     "y": 21.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 2.0,
+     "y": 24.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 11.19,
+     "y": 8.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.19,
+     "y": 4.44,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 5.06,
+     "y": 22.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 33.12,
+     "y": 22.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 36.12,
+     "y": 21.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.0,
+     "y": 11.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 34.0,
+     "y": 21.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 32.19,
+     "y": 22.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 36.19,
+     "y": 11.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 26.06,
+     "y": 18.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.19,
+     "y": 16.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "delivery-quay-full.png": {
+   "label": "The Delivery quay · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the delivery quay",
+     "kind": "deck",
+     "x": 26.0,
+     "y": 4.0,
+     "w": 6.0,
+     "h": 21.0,
+     "note": ""
+    },
+    {
+     "name": "railing",
+     "kind": "fence",
+     "x": 26.0,
+     "y": 11.62,
+     "w": 3.0,
+     "h": 1.12,
+     "note": "Fence."
+    },
+    {
+     "name": "crates",
+     "kind": "crate",
+     "x": 24.0,
+     "y": 15.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crates",
+     "kind": "crate",
+     "x": 25.0,
+     "y": 15.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "plank bridge",
+     "kind": "bridge",
+     "x": 23.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": "Flat footbridge, walkable."
+    },
+    {
+     "name": "ship",
+     "kind": "ship",
+     "x": 33.0,
+     "y": 14.0,
+     "w": 7.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 34.0,
+     "y": 5.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "crane",
+     "kind": "crane",
+     "x": 30.0,
+     "y": 4.0,
+     "w": 3.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 6.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 20.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "the cargo store",
+     "kind": "building",
+     "x": 4.0,
+     "y": 3.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the repair shed",
+     "kind": "building",
+     "x": 11.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the dispatch office",
+     "kind": "building",
+     "x": 3.0,
+     "y": 15.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "Hani's house",
+     "kind": "building",
+     "x": 12.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 10.06,
+     "y": 11.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 11.06,
+     "y": 11.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 12.06,
+     "y": 11.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 6.06,
+     "y": 12.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 28.0,
+     "y": 18.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 29.0,
+     "y": 18.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 28.0,
+     "y": 19.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 22.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 27.12,
+     "y": 22.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 24.12,
+     "y": 7.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "Hani",
+     "kind": "person",
+     "x": 22.0,
+     "y": 8.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the delivery mentor; gives the trial"
+    },
+    {
+     "name": "Alya",
+     "kind": "person",
+     "x": 28.0,
+     "y": 7.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "with the packet"
+    },
+    {
+     "name": "Taha",
+     "kind": "person",
+     "x": 26.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the warehouse lane"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.06,
+     "y": 14.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 16.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.19,
+     "y": 20.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 13.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 26.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 28.12,
+     "y": 25.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.25,
+     "y": 13.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 6.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "delivery-quay-laptop.png": {
+   "label": "The Delivery quay · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the delivery quay",
+     "kind": "deck",
+     "x": 26.0,
+     "y": 4.0,
+     "w": 6.0,
+     "h": 21.0,
+     "note": ""
+    },
+    {
+     "name": "railing",
+     "kind": "fence",
+     "x": 26.0,
+     "y": 11.62,
+     "w": 3.0,
+     "h": 1.12,
+     "note": "Fence."
+    },
+    {
+     "name": "crates",
+     "kind": "crate",
+     "x": 24.0,
+     "y": 15.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crates",
+     "kind": "crate",
+     "x": 25.0,
+     "y": 15.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "plank bridge",
+     "kind": "bridge",
+     "x": 23.0,
+     "y": 18.0,
+     "w": 1.0,
+     "h": 1.0,
+     "note": "Flat footbridge, walkable."
+    },
+    {
+     "name": "ship",
+     "kind": "ship",
+     "x": 33.0,
+     "y": 14.0,
+     "w": 7.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 34.0,
+     "y": 5.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "crane",
+     "kind": "crane",
+     "x": 30.0,
+     "y": 4.0,
+     "w": 3.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 6.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 20.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "the cargo store",
+     "kind": "building",
+     "x": 4.0,
+     "y": 3.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the repair shed",
+     "kind": "building",
+     "x": 11.0,
+     "y": 4.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "the dispatch office",
+     "kind": "building",
+     "x": 3.0,
+     "y": 15.0,
+     "w": 6.0,
+     "h": 5.0,
+     "note": "The kuttab, door (2, 4)."
+    },
+    {
+     "name": "Hani's house",
+     "kind": "building",
+     "x": 12.0,
+     "y": 17.0,
+     "w": 4.0,
+     "h": 4.0,
+     "note": "4x4 mud-brick home. Whole footprint solid except the door square (1, 3); the roof row is solid too so nobody is hidden behind the roof."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 10.06,
+     "y": 11.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 11.06,
+     "y": 11.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 12.06,
+     "y": 11.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "sack",
+     "kind": "sack",
+     "x": 6.06,
+     "y": 12.06,
+     "w": 0.88,
+     "h": 0.94,
+     "note": "Sack, tied neck."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 28.0,
+     "y": 18.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 29.0,
+     "y": 18.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 28.0,
+     "y": 19.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 8.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 22.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 22.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 27.12,
+     "y": 22.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 24.12,
+     "y": 7.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "Hani",
+     "kind": "person",
+     "x": 22.0,
+     "y": 8.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the delivery mentor; gives the trial"
+    },
+    {
+     "name": "Alya",
+     "kind": "person",
+     "x": 28.0,
+     "y": 7.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "with the packet"
+    },
+    {
+     "name": "Taha",
+     "kind": "person",
+     "x": 26.0,
+     "y": 13.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "in the warehouse lane"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.06,
+     "y": 14.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 14.25,
+     "y": 16.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.19,
+     "y": 20.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 16.0,
+     "y": 13.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 9.0,
+     "y": 26.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 28.12,
+     "y": 25.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.25,
+     "y": 13.25,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 15.0,
+     "y": 6.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "departure-quay-full.png": {
+   "label": "The Departure quay · whole place (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    0,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the departure quay",
+     "kind": "deck",
+     "x": 25.0,
+     "y": 5.0,
+     "w": 7.0,
+     "h": 16.0,
+     "note": ""
+    },
+    {
+     "name": "ship",
+     "kind": "ship",
+     "x": 32.0,
+     "y": 7.0,
+     "w": 7.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 7.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 15.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 19.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 34.0,
+     "y": 17.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 33.0,
+     "y": 22.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "anchor",
+     "kind": "anchor",
+     "x": 26.0,
+     "y": 20.62,
+     "w": 1.0,
+     "h": 1.38,
+     "note": "Anchor."
+    },
+    {
+     "name": "lighthouse",
+     "kind": "light",
+     "x": 28.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "the departure office",
+     "kind": "building",
+     "x": 4.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the scholar's room",
+     "kind": "building",
+     "x": 7.0,
+     "y": 15.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "marker stone",
+     "kind": "stone",
+     "x": 17.0,
+     "y": 24.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "bags",
+     "kind": "bag",
+     "x": 12.0,
+     "y": 10.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "bags",
+     "kind": "bag",
+     "x": 13.0,
+     "y": 10.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 26.0,
+     "y": 9.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 27.0,
+     "y": 9.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 11.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 22.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 24.12,
+     "y": 14.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 15.12,
+     "y": 22.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "Safiya",
+     "kind": "person",
+     "x": 22.0,
+     "y": 8.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the captain; gives the trial"
+    },
+    {
+     "name": "Zaki",
+     "kind": "person",
+     "x": 27.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a passenger with nowhere to go"
+    },
+    {
+     "name": "Bassam",
+     "kind": "person",
+     "x": 24.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "on the boarding walk"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 20.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 26.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.19,
+     "y": 15.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 15.06,
+     "y": 18.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 31.06,
+     "y": 21.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.06,
+     "y": 12.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.19,
+     "y": 12.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.12,
+     "y": 22.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 19.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 5.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 15.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 8.19,
+     "y": 12.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 11.25,
+     "y": 9.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 7.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 13.25,
+     "y": 22.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  },
+  "departure-quay-laptop.png": {
+   "label": "The Departure quay · laptop (before the redesign)",
+   "squarePx": 16,
+   "zoom": 4,
+   "camera": [
+    72,
+    0
+   ],
+   "things": [
+    {
+     "name": "sea",
+     "kind": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 40.0,
+     "h": 28.0,
+     "note": ""
+    },
+    {
+     "name": "the departure quay",
+     "kind": "deck",
+     "x": 25.0,
+     "y": 5.0,
+     "w": 7.0,
+     "h": 16.0,
+     "note": ""
+    },
+    {
+     "name": "ship",
+     "kind": "ship",
+     "x": 32.0,
+     "y": 7.0,
+     "w": 7.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 7.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 15.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "mooring post",
+     "kind": "post",
+     "x": 31.12,
+     "y": 19.12,
+     "w": 0.75,
+     "h": 0.88,
+     "note": "Mooring post."
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 34.0,
+     "y": 17.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "boat",
+     "kind": "boat",
+     "x": 33.0,
+     "y": 22.75,
+     "w": 3.0,
+     "h": 1.62,
+     "note": ""
+    },
+    {
+     "name": "anchor",
+     "kind": "anchor",
+     "x": 26.0,
+     "y": 20.62,
+     "w": 1.0,
+     "h": 1.38,
+     "note": "Anchor."
+    },
+    {
+     "name": "lighthouse",
+     "kind": "light",
+     "x": 28.0,
+     "y": 19.0,
+     "w": 2.0,
+     "h": 5.0,
+     "note": ""
+    },
+    {
+     "name": "the departure office",
+     "kind": "building",
+     "x": 4.0,
+     "y": 4.0,
+     "w": 5.0,
+     "h": 5.0,
+     "note": "5x5 mud-brick home with an upstairs room on the roof terrace. Door square (1, 4). Whole footprint solid except the door square."
+    },
+    {
+     "name": "the scholar's room",
+     "kind": "building",
+     "x": 7.0,
+     "y": 15.0,
+     "w": 7.0,
+     "h": 7.0,
+     "note": "Ibrahim's library, door (3, 6)."
+    },
+    {
+     "name": "marker stone",
+     "kind": "stone",
+     "x": 17.0,
+     "y": 24.75,
+     "w": 1.0,
+     "h": 1.25,
+     "note": "Milestone with a carved arrow. Solid."
+    },
+    {
+     "name": "bags",
+     "kind": "bag",
+     "x": 12.0,
+     "y": 10.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "bags",
+     "kind": "bag",
+     "x": 13.0,
+     "y": 10.06,
+     "w": 1.0,
+     "h": 0.94,
+     "note": "Hassan's dropped bag."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 26.0,
+     "y": 9.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "crate",
+     "kind": "crate",
+     "x": 27.0,
+     "y": 9.06,
+     "w": 0.94,
+     "h": 0.94,
+     "note": "Crate."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 11.0,
+     "y": 1.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 11.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 15.0,
+     "y": 9.0,
+     "w": 2.0,
+     "h": 4.0,
+     "note": "Tall date palm 2x4, about 2.5 people tall. Fronds draw over a person walking behind."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 1.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "date palm",
+     "kind": "tree",
+     "x": 22.0,
+     "y": 23.0,
+     "w": 2.0,
+     "h": 3.0,
+     "note": "Young palm 2x3."
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 24.12,
+     "y": 14.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "gull",
+     "kind": "animal",
+     "x": 15.12,
+     "y": 22.38,
+     "w": 0.75,
+     "h": 0.62,
+     "note": ""
+    },
+    {
+     "name": "Safiya",
+     "kind": "person",
+     "x": 22.0,
+     "y": 8.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "the captain; gives the trial"
+    },
+    {
+     "name": "Zaki",
+     "kind": "person",
+     "x": 27.0,
+     "y": 11.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "a passenger with nowhere to go"
+    },
+    {
+     "name": "Bassam",
+     "kind": "person",
+     "x": 24.0,
+     "y": 17.5,
+     "w": 1.0,
+     "h": 1.5,
+     "note": "on the boarding walk"
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 20.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.12,
+     "y": 26.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 4.19,
+     "y": 15.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 15.06,
+     "y": 18.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 31.06,
+     "y": 21.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 12.06,
+     "y": 12.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 7.19,
+     "y": 12.31,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 24.12,
+     "y": 22.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.25,
+     "y": 19.38,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 1.0,
+     "y": 5.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 3.12,
+     "y": 15.25,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 8.19,
+     "y": 12.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 11.25,
+     "y": 9.31,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 23.0,
+     "y": 7.44,
+     "w": 0.69,
+     "h": 0.56,
+     "note": ""
+    },
+    {
+     "name": "grass",
+     "kind": "plant",
+     "x": 13.25,
+     "y": 22.38,
+     "w": 0.56,
+     "h": 0.56,
+     "note": ""
+    }
+   ]
+  }
+ }
+}

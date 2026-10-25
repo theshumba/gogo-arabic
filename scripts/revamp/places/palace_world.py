@@ -111,7 +111,7 @@ def outer_wall(o, row, gate_look=None):
 def petition_court():
     o = Outdoor('palace-gate', 'The Petition court', 'سَاحَةُ الْعَرَائِضِ', W, H, seed=501)
     court(o, 2, 8, 37, 24, 51)
-    road(o, 'departure-quay', 26, 'chancery-court', 1, 'palaceArrivalPassed')
+    road(o, 'departure-quay', 40, 'chancery-court', 1, 'palaceArrivalPassed')
     outer_wall(o, 6, gate_look={'word': 'palaceArrivalJustice', 'text': 'The outer gate. A single word is carved over the arch: justice.'})
     flags(o, [(16, 5), (23, 5)])
     o.palms([(2, 2), (8, 3), (12, 1), (27, 2), (33, 3), (37, 1)])

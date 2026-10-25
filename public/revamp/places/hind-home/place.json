@@ -182,8 +182,8 @@
    "y": 7,
    "to": "travel-lane",
    "at": {
-    "x": 26,
-    "y": 7,
+    "x": 5,
+    "y": 15,
     "dir": "down"
    },
    "kind": "door"

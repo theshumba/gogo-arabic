@@ -210,8 +210,8 @@
    "y": 7,
    "to": "boatyard",
    "at": {
-    "x": 11,
-    "y": 21,
+    "x": 5,
+    "y": 32,
     "dir": "down"
    },
    "kind": "door"

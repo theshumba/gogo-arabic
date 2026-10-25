@@ -218,8 +218,8 @@
    "y": 7,
    "to": "harbour-quay",
    "at": {
-    "x": 5,
-    "y": 12,
+    "x": 23,
+    "y": 21,
     "dir": "down"
    },
    "kind": "door"

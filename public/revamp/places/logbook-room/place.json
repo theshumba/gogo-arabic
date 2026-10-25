@@ -170,8 +170,8 @@
    "y": 7,
    "to": "travel-lane",
    "at": {
-    "x": 12,
-    "y": 8,
+    "x": 25,
+    "y": 15,
     "dir": "down"
    },
    "kind": "door"

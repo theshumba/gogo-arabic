@@ -202,8 +202,8 @@
    "y": 7,
    "to": "delivery-quay",
    "at": {
-    "x": 5,
-    "y": 20,
+    "x": 15,
+    "y": 28,
     "dir": "down"
    },
    "kind": "door"
