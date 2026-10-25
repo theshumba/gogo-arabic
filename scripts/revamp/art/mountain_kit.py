@@ -120,9 +120,11 @@ def snow_cover_mask(density, seed=1):
     dens = np.asarray(density, dtype=float)
     hs, ws = dens.shape
     w, h = ws * 16, hs * 16
-    d8 = Image.fromarray((np.clip(dens, 0, 1) * 255).astype(np.uint8), 'L').resize((w, h), Image.BILINEAR)
+    pad = 2                                                          # carry the edge on, so snow reaches the border
+    dp = np.pad(np.clip(dens, 0, 1), pad, mode='edge')
+    d8 = Image.fromarray((dp * 255).astype(np.uint8), 'L').resize((w + pad * 32, h + pad * 32), Image.BILINEAR)
     d8 = d8.filter(ImageFilter.GaussianBlur(10))
-    dd = np.array(d8).astype(float) / 255.0
+    dd = np.array(d8).astype(float)[pad * 16:pad * 16 + h, pad * 16:pad * 16 + w] / 255.0
     n = value_noise(w, h, 72, seed) * 0.6 + value_noise(w, h, 24, seed + 1) * 0.3 + value_noise(w, h, 7, seed + 2) * 0.1
     n = (n - n.min()) / max(1e-6, n.max() - n.min())
     return n > (1.0 - dd)
@@ -133,7 +135,7 @@ def paint_snow_mask(ground, mask, seed=1, drifts=6):
     w, h = ground.size
     if not mask.any():
         return mask
-    d = depth_inside(mask, 6)
+    d = depth_inside(np.pad(mask, 6, mode='edge'), 6)[6:-6, 6:-6]   # the map border is not an edge of the snow
     paint = _edge_paint(mask, d, seed, w, h)
     n = value_noise(w, h, 48, seed + 3) * 0.75 + value_noise(w, h, 14, seed + 4) * 0.25
     tt = n + (_bayer(w, h) - 0.5) * 0.05
@@ -239,15 +241,15 @@ def paint_trail(ground, squares, seed=1, snowy=False, wobble=2.6, soften=4, pebb
     return mask
 
 
-def paint_scree(ground, squares, seed=1):
-    """Loose grey stones and gravel at the foot of rocks and cliffs."""
+def paint_scree(ground, squares, seed=1, density=14):
+    """Loose grey stones and gravel at the foot of rocks and cliffs (one stone per `density` pixels)."""
     w, h = ground.size
     mask = organic_mask(squares, w, h, seed=seed, wobble=3.0, soften=4)
     d = depth_inside(mask, 3)
     a = np.array(ground)
     rng = random.Random(seed)
     ys, xs = np.nonzero(mask)
-    for i in rng.sample(range(len(xs)), min(len(xs), int(len(xs) / 14))):
+    for i in rng.sample(range(len(xs)), min(len(xs), int(len(xs) / density))):
         x, y = xs[i], ys[i]
         if 1 <= x < w - 3 and 1 <= y < h - 2:
             ww = rng.choice((1, 2, 2, 3)) if d[y, x] >= 2 else 1
@@ -395,6 +397,7 @@ _FRINGE = {'meadow': [(84, 126, 66), (64, 98, 58), (74, 112, 60)], 'snow': [(196
 def _recolour(a, top):
     """Kenmi's grass fringe to the meadow or snow, its blue cobbles to a cooler, quieter granite."""
     masks = [(np.all(a[:, :, :3] == src, axis=2) & (a[:, :, 3] > 0), _FRINGE[top][k]) for src, k in _KFRINGE.items()]
+    masks += [(np.all(a[:, :, :3] == src, axis=2) & (a[:, :, 3] > 0), _FRINGE[top][k]) for src, k in ((_KGRASS, 0), ((53, 116, 61), 2))]
     masks += [(np.all(a[:, :, :3] == src, axis=2) & (a[:, :, 3] > 0), dst) for src, dst in _KSTONE.items()]
     for m, c in masks:
         a[m, :3] = c
@@ -459,13 +462,13 @@ _DECOR_BOX = {
 _FLOWERS = [(c * 16, r * 16, c * 16 + 16, r * 16 + 16) for r in (0, 1) for c in range(6)] + [(c * 16, 32, c * 16 + 16, 48) for c in (3, 4, 5)]
 
 
-def decor(name):
+def decor(name, snow=False):
     """A Kenmi outdoor piece by name (rocks, logs, firewood, bushes, ferns, flowers, bunting). Rocks take
-    the same quieter granite as the ledges."""
+    the same quieter granite as the ledges, and a snow fringe instead of grass when they lie in snow."""
     im, m = kenmi_piece(_DECOR, _DECOR_BOX[name])
     if name.startswith('rock') or name == 'boulder':
         a = np.array(im)
-        _recolour(a, 'meadow')
+        _recolour(a, 'snow' if snow else 'meadow')
         im = Image.fromarray(a, 'RGBA')
     return im, m
 

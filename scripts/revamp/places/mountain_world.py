@@ -71,8 +71,18 @@ class Map:
         self.keep = set()
         self.snowy = set()
         self.backdrop = []
+        self.wet = set()
+        self.placed = []
+        self.woods = set()
         N.paint_meadow(self.g, seed)
         self.edges()
+        raw = self.p.obj
+
+        def obj(name, kind, img, x, y, solid='base', **kw):
+            sq = raw(name, kind, img, x, y, solid=solid, **kw)
+            self.placed.append((name, kind, sq))
+            return sq
+        self.p.obj = obj
 
     # ---------------------------------------------------------------- doors to the neighbours
     def edges(self):
@@ -192,6 +202,7 @@ class Map:
         self.p.obj('stream', 'water', frames[0], x0 * SQ, y0 * SQ, solid=None, flat=True, frames=frames[1:], fps=4)
         self.p.block(*[q for q in sq if q not in crossing])
         self.p.flowing(*[q for q in water if q not in crossing])
+        self.wet |= set(water) - set(crossing)
         return sq
 
     def cascade(self, col, lip, top='meadow'):
@@ -201,6 +212,7 @@ class Map:
         self.p.obj('waterfall', 'water', fr[0], col * SQ, (lip - 1) * SQ, solid=None, depth=-50000 + lip, frames=fr[1:], fps=6)
         sq = self.rect(col, lip - 1, col + 2, lip + 3)
         self.p.block(*sq)
+        self.wet |= {(col + 1, y) for y in range(lip - 1, lip + 4)}
         self.p.flowing(*[(col + 1, y) for y in range(lip - 1, lip + 4)])
         self.p.sound('water', (col + 1, lip + 2), radius=7, volume=0.6)
 
@@ -228,8 +240,10 @@ class Map:
     def forest(self, squares, snow=False, seed=1, density=0.9, sizes=('big', 'big', 'big', 'medium'), snow_mix=0.0):
         """A wood that frames an edge: every square solid, spruces packed in staggered rows. Trees whose
         crown could hang over an open square stand in the place; the rest are painted into the ground."""
-        region = {q for q in squares if 0 <= q[0] < self.w and 0 <= q[1] < self.h}
+        bank = {(x + dx, y + dy) for x, y in self.wet for dx in (-1, 0, 1) for dy in (-1, 0, 1)}
+        region = {q for q in squares if 0 <= q[0] < self.w and 0 <= q[1] < self.h and q not in bank}
         self.p.block(*region)
+        self.woods |= region
         rng = random.Random(seed)
         ys = sorted({q[1] for q in region})
         for r in ys:
@@ -248,7 +262,7 @@ class Map:
                     self.backdrop.append((y + img.height, img, x, y))
 
     def rock(self, c, r, kind='rock_m1', look=None):
-        img, m = N.decor(kind)
+        img, m = N.decor(kind, snow=(c, r) in self.snowy)
         w = 2 if img.width > 18 else 1
         self.put('rock', 'rock', (img, m), c, r, solid=[(c + i, r) for i in range(w)], look=look)
 
@@ -304,7 +318,7 @@ class Map:
                 self.rock(q[0], q[1], rng.choice(('rock_m1', 'rock_m2', 'boulder', 'rock_m1', 'rock_s1')))
                 k += 1
         if scree and (cx, cy) not in self.snowy:
-            N.paint_scree(self.g, [q for q in self.rect(cx - 2, cy - 1, cx + 3, cy + 2) if q not in self.snowy], seed=cx + cy)
+            N.paint_scree(self.g, [q for q in self.ellipse(cx + 1, cy + 0.6, 2.6, 1.6) if q not in self.snowy], seed=cx + cy, density=34)
 
     def fence(self, x0, y, n, gate=False):
         img, m = F.rail_fence(n, gate=gate)
@@ -321,23 +335,21 @@ class Map:
         sheet = _I.open(N.KENMI / 'base/outdoor-decoration/fences.png').convert('RGBA')
         tile = lambda c, r: sheet.crop((c * 16, r * 16, c * 16 + 16, r * 16 + 16))
         for y in range(y0, y1 + 1):
+            if y not in (y0, y1):
+                for x in (x0, x1):
+                    self.o.stand('fence', 'fence', (tile(0, 1), {'anchor': 16, 'foot': (5, 11)}), x * SQ, y * SQ, solid=[(x, y)])
+                continue
             row = _I.new('RGBA', ((x1 - x0 + 1) * SQ, SQ), (0, 0, 0, 0))
             solid = []
             for x in range(x0, x1 + 1):
                 if gate and (x, y) == tuple(gate):
                     continue
-                edge_y = 1 if y == y0 else 3 if y == y1 else 2
-                edge_x = 1 if x == x0 else 3 if x == x1 else 2
-                if edge_y == 2 and edge_x == 2:
-                    continue
-                if gate and y == y1 and abs(x - gate[0]) == 1:
-                    t = tile(0, 3)
-                else:
-                    t = tile(edge_x, edge_y)
+                left_end = x == x0 or (gate and y == y1 and x == gate[0] + 1)
+                right_end = x == x1 or (gate and y == y1 and x == gate[0] - 1)
+                t = tile(1, 0) if left_end and not right_end else tile(3, 0) if right_end and not left_end else tile(0, 3) if left_end else tile(2, 0)
                 row.alpha_composite(t, ((x - x0) * SQ, 0))
                 solid.append((x, y))
-            if solid:
-                self.o.stand('fence', 'fence', (row, {'anchor': 16}), x0 * SQ, y * SQ, solid=solid)
+            self.o.stand('fence', 'fence', (row, {'anchor': 16}), x0 * SQ, y * SQ, solid=solid)
 
     def person(self, pid, cast, x, y, facing, name, **kw):
         self.o.person(pid, cast, x, y, facing, name, **kw)
@@ -379,6 +391,43 @@ class Map:
         bad = [q for q in fronts if q in self.p.solid]
         if bad:
             raise SystemExit(f'{self.id}: something solid in front of a door at {sorted(bad)[:4]}')
+        # a thing to look at never borders an open square nobody can reach: a tap there would do nothing
+        for facts in self.p.states():
+            solid = self.p.solid_in(facts)
+            people = {(q['x'], q['y']) for q in self.p.people if self.p.active(q, facts)}
+            doors = {(d['x'], d['y']) for d in self.p.doors if self.p.active(d, facts)}
+            start = (self.p.start_at['x'], self.p.start_at['y'])
+            reach, todo = {start}, [start]
+            while todo:
+                cx, cy = todo.pop()
+                for q in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
+                    if 0 <= q[0] < self.w and 0 <= q[1] < self.h and q not in solid and q not in people and q not in reach:
+                        reach.add(q); todo.append(q)
+            for lk in self.p.looks:
+                if not self.p.active(lk, facts):
+                    continue
+                for x, y in lk['squares']:
+                    for q in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+                        if 0 <= q[0] < self.w and 0 <= q[1] < self.h and q not in solid and q not in people and q not in doors and q not in reach:
+                            raise SystemExit(f"{self.id}: {lk['name']} borders {q}, which nobody can reach")
+        # nothing stands in water, and no wood grows in it
+        for name, kind, sq in self.placed:
+            if kind not in ('water', 'stone') and set(sq) & self.wet:
+                raise SystemExit(f'{self.id}: {name} stands in the water at {sorted(set(sq) & self.wet)[:3]}')
+        if self.woods & self.wet:
+            raise SystemExit(f'{self.id}: a wood grows in the water at {sorted(self.woods & self.wet)[:3]}')
+        # nobody is hidden behind a standing thing drawn in front of them
+        for pe in self.p.people:
+            px, py = pe['x'] * SQ, pe['y'] * SQ - 8
+            for o in self.p.objects:
+                if o['depth'] <= pe['y'] * SQ + SQ or o['kind'] in ('water', 'stone', 'animation'):
+                    continue
+                w_, h_ = o['img'].size
+                ox0, oy0, ox1, oy1 = max(px, o['x']), max(py, o['y']), min(px + 16, o['x'] + w_), min(py + 24, o['y'] + h_)
+                if ox1 > ox0 and oy1 > oy0:
+                    a = __import__('numpy').array(o['img'].crop((ox0 - o['x'], oy0 - o['y'], ox1 - o['x'], oy1 - o['y'])))[:, :, 3] > 0
+                    if a.sum() > 16 * 24 * 0.3:
+                        raise SystemExit(f"{self.id}: {pe['id']} is hidden behind {o['name']}")
 
     def finish(self):
         self.check()
@@ -440,7 +489,7 @@ def mountain_arrival():
             look={'word': None, 'text': 'The rest house. Smoke from the chimney, warm light in the windows.'})
     m.put('woodpile', 'wood', N.woodpile(), 23, 10, look={'word': None, 'text': 'Firewood for the rest house.'})
     m.put('chopping block', 'block', N.chopping_block(), 23, 11, solid=[])
-    m.put('log stack', 'wood', N.log_stack(3), 22, 8)
+    m.put('split logs', 'wood', N.decor('firewood_tall'), 24, 9, solid=[(24, 9)])
     m.put('bench', 'seat', K.bench(), 29, 12, solid=[(29, 12), (30, 12)])
     m.put('planter', 'plant', N.planter(1), 27, 12)
     rag = [N.rag_post(f)[0] for f in range(3)]
@@ -550,15 +599,15 @@ def healer_court():
     for c, r in ((46, 15), (49, 19), (45, 19)):
         m.put('bench', 'seat', K.bench(), c, r, solid=[(c, r), (c + 1, r)])
     m.p.look('waiting garden', [(50, 15)], word=None, text='The waiting garden: benches in the sun, out of the wet hall.', walkable=True)
-    for c, r in ((53, 20), (50, 22)):
+    for c, r in ((51, 21), (49, 22)):
         m.put('flowers', 'plant', N.decor('redflower'), c, r, solid=[(c, r), (c + 1, r)], shadow=False)
-    m.wall(45, 24, 10); m.wall_v(55, 11, 13)
+    m.wall(45, 24, 10); m.wall_v(54, 11, 13)
     # ---- the cottage and its hens, the woodshed, the lavender and the hives
     m.house('a cottage', 44, 27, w=5, h=4, door=1, seed=12)
     m.animals('hen', [(43, 32), (46, 33), (41, 31), (48, 32)], fps=2)
     m.put('woodpile', 'wood', N.woodpile(), 49, 30, solid=[(49, 30), (50, 30)])
     m.put('chopping block', 'block', N.chopping_block(), 51, 31, solid=[])
-    m.put('firewood', 'wood', N.decor('firewood_tall'), 50, 33, solid=[(50, 33)])
+    m.put('split logs', 'wood', N.decor('firewood_tall'), 50, 33, solid=[(50, 33)])
     for r in range(30, 38):
         for c in range(27, 40):
             if (c, r) in m.keep or (c + r) % 2:
@@ -613,9 +662,12 @@ def hearth_lane():
                              (47.5, 17.4, 41, 18), (48.5, 25.4, 40.6, 22), (24.5, 31.4, 26.5, 24.4), (32.5, 32.4, 32.5, 24.4)):
         m.trail([(x0, y0), (x1, y1)], 1.2)
     m.put('well', 'well', K.well(), 19, 21, solid=[(19, 20), (20, 20), (19, 21), (20, 21)], look={'word': None, 'text': 'The village well. Every pot on the long table was filled here.'})
-    # ---- the heights: a cliff with the lane coming down through the gap
+    # ---- the heights: a cliff with the lane coming down through the gap, the stream falling over it
     m.ledge(0, 17, 4, 2, top='snow', right=True)
     m.ledge(26, W - 1, 4, 2, top='snow', left=True)
+    m.stream([(62.5, -2), (62.5, 3.5)], 2.4, flow=(0, 1))
+    m.cascade(61, 4, top='snow')
+    m.stream([(62.5, 7.5), (62.5, 9), (61.4, 16), (62.6, 26), (61.6, 34), (62.4, 45)], 2.6, flow=(0, 1))
     m.forest(m.rect(0, 0, 15, 3), snow=True, seed=21, density=0.85)
     m.forest(m.rect(28, 0, W - 1, 3), snow=True, seed=22, density=0.85)
     # ---- the houses round the green
@@ -648,7 +700,7 @@ def hearth_lane():
     # ---- the baker's oven by the lane
     ov = [N.bread_oven(f)[0] for f in range(3)]
     m.put('bread oven', 'oven', (ov[0], {'anchor': 29}), 17, 9, solid=[(17, 9), (18, 9)], frames=ov[1:], fps=4)
-    m.put('firewood', 'wood', N.decor('firewood_wide'), 15, 9, solid=[(15, 9), (16, 9)])
+    m.put('split logs', 'wood', N.decor('firewood_wide'), 15, 9, solid=[(15, 9), (16, 9)])
     m.put('flour sacks', 'sack', K.sack(0), 19, 8, solid=[(19, 8)])
     m.put('bread basket', 'basket', K.basket(2), 16, 10, solid=[(16, 10)])
     # ---- Fawzi's store and the kitchen yard
@@ -667,9 +719,9 @@ def hearth_lane():
     lf = [K.laundry_line(f)[0] for f in range(2)]
     m.put('laundry', 'laundry', (lf[0], {'anchor': 32}), 51, 19, solid=[(51, 19), (53, 19)], frames=lf[1:], fps=1)
     m.animals('hen', [(29, 25), (35, 26), (27, 26), (37, 25)], fps=2)
-    m.fence(54, 11, 7); m.fence_v(54, 12, 5); m.fence(54, 17, 7); m.fence_v(60, 12, 5)
-    m.animals('goat', [(56, 13), (58, 15), (57, 16)])
-    m.put('hay', 'hay', G.straw_stack(), 59, 13, solid=[(59, 13)])
+    m.pen(53, 11, 59, 17)
+    m.animals('goat', [(55, 13), (57, 15), (56, 16)])
+    m.put('hay', 'hay', G.straw_stack(), 58, 12, solid=[(58, 12)])
     for i, (bx, by) in enumerate(((4, 27), (9, 27), (4, 30), (9, 30), (14, 32))):
         bed, _ = G.seedling_bed(4, 2, 0.8 + 0.05 * i, seed=60 + i)
         m.paint(bed, bx * SQ, by * SQ)
@@ -682,7 +734,6 @@ def hearth_lane():
     m.wall(49, 27, 11); m.wall_v(49, 28, 9)
     m.put('cart', 'cart', K.cart(False), 40, 30, solid=[(x, y) for x in range(40, 43) for y in (29, 30)])
     # ---- the stream and the woods
-    m.stream([(62.5, -2), (62.5, 8), (61.4, 16), (62.6, 26), (61.6, 34), (62.4, 45)], 2.6, flow=(0, 1))
     m.forest(m.rect(0, 5, 3, 24) + m.rect(4, 5, 8, 9) + m.rect(0, 36, 14, H - 1) + m.rect(15, 38, 26, H - 1), seed=23, snow_mix=0.2)
     m.forest(m.rect(64, 0, W - 1, H - 1) + m.rect(50, 39, 60, H - 1), seed=24, snow_mix=0.2)
     m.forest(m.rect(27, 37, 43, H - 1) + m.rect(36, 34, 41, 36), seed=25)
@@ -763,7 +814,7 @@ def weather_station():
     # ---- rock fields, boulders, scree, wind-bent spruces
     for cx, cy, big in ((6, 18, 'rock_cluster'), (19, 17, 'rock_big'), (11, 27, 'rock_heap'), (32, 31, 'rock_cluster'), (48, 25, 'rock_cluster'),
                         (55, 33, 'rock_big'), (5, 34, 'rock_heap'), (43, 32, 'rock_cluster'), (14, 22, 'rock_big'), (46, 20, 'rock_heap'),
-                        (54, 21, 'rock_slab'), (27, 35, 'rock_big'), (57, 27, 'rock_heap'), (23, 22, 'rock_cluster')):
+                        (54, 21, 'rock_heap'), (27, 35, 'rock_big'), (57, 27, 'rock_heap'), (23, 22, 'rock_cluster')):
         m.rocks(cx, cy, big, n=4)
     for c, r in ((17, 15), (8, 22), (37, 33), (51, 29), (58, 30), (14, 31), (45, 28), (22, 15), (20, 26), (41, 25), (9, 14), (26, 30)):
         m.spruce(c, r, 'big', snow=(c + r) % 2 == 0)
@@ -804,6 +855,9 @@ def shelter_yard():
     N.snow_prints(m.g, [(8 * SQ, 30 * SQ), (11 * SQ, 33 * SQ), (16 * SQ, 35 * SQ)], spacing=6)
     m.ledge(0, 15, 4, 2, top='snow', right=True)
     m.ledge(24, W - 1, 4, 2, top='snow', left=True)
+    m.stream([(53.5, -2), (53.5, 3.5)], 2.4, flow=(0, 1))
+    m.cascade(52, 4, top='snow')
+    m.stream([(53.5, 7.5), (53.5, 9), (52.4, 16), (53.6, 24), (52.6, 32), (53.4, 45)], 2.4, flow=(0, 1))
     m.forest(m.rect(0, 0, 13, 3), snow=True, seed=41, density=0.85)
     m.forest(m.rect(26, 0, W - 1, 3), snow=True, seed=42, density=0.85)
     # ---- the yard wall, with gates north and south
@@ -850,9 +904,8 @@ def shelter_yard():
     # ---- outside: sheep in the lee of the wall, the woods, the stream
     m.pen(3, 17, 11, 27)
     m.animals('sheep', [(5, 19), (8, 20), (6, 23), (9, 24), (4, 25)])
-    m.put('hay', 'hay', G.straw_stack(), 7, 18, solid=[(7, 18)])
+    m.put('hay', 'hay', G.straw_stack(), 7, 19, solid=[(7, 19)])
     m.put('trough', 'trough', K.trough(), 9, 26, solid=[(9, 26), (10, 26)])
-    m.stream([(53.5, -2), (53.5, 8), (52.4, 16), (53.6, 24), (52.6, 32), (53.4, 45)], 2.4, flow=(0, 1))
     m.forest(m.rect(0, 7, 1, 15) + m.rect(0, 29, 11, H - 1), snow=True, seed=43, density=0.85)
     m.forest(m.rect(56, 7, W - 1, H - 1) + m.rect(46, 34, 50, H - 1), snow=True, seed=44, density=0.85)
     m.forest(m.rect(12, 35, 35, H - 1), snow=True, seed=45, density=0.85)
@@ -938,12 +991,12 @@ def pass_gate():
     m.p.look('first station', [(55, 14), (56, 14)], word=None, text='The first station.', walkable=True)
     m.put('cairn', 'cairn', N.cairn_big(9), 51, 13, solid=[(51, 13)])
     # ---- rocks and woods
-    for cx, cy, big in ((6, 19, 'rock_cluster'), (44, 17, 'rock_big'), (49, 32, 'rock_heap'), (34, 33, 'rock_big'), (7, 33, 'rock_slab'),
-                        (51, 21, 'rock_cluster'), (15, 22, 'rock_heap'), (54, 27, 'rock_big'), (41, 34, 'rock_slab'), (25, 8, 'rock_heap'), (48, 7, 'rock_big')):
+    for cx, cy, big in ((6, 19, 'rock_cluster'), (44, 17, 'rock_big'), (49, 32, 'rock_heap'), (34, 33, 'rock_big'), (7, 33, 'rock_heap'),
+                        (30, 22, 'rock_cluster'), (15, 22, 'rock_heap'), (54, 27, 'rock_big'), (41, 34, 'rock_heap'), (25, 8, 'rock_heap'), (48, 7, 'rock_big')):
         m.rocks(cx, cy, big, n=3)
     for c, r in ((18, 20), (44, 30), (10, 25), (50, 15), (37, 21), (29, 34), (41, 15), (20, 9), (13, 17), (31, 7), (47, 11), (56, 33), (37, 6)):
         m.spruce(c, r, 'big', snow=True)
-    m.spruce(23, 13, 'medium', snow=True); m.spruce(45, 26, 'medium', snow=True); m.spruce(9, 30, 'medium', snow=True)
+    m.spruce(23, 13, 'medium', snow=True); m.spruce(9, 30, 'medium', snow=True)
     for c, r in ((16, 9), (34, 22), (46, 8), (55, 29), (12, 32), (52, 35), (30, 9), (6, 24)):
         m.spruce(c, r, 'big', snow=True)
     N.snow_prints(m.g, [(56 * SQ, 15 * SQ), (54 * SQ, 20 * SQ), (48 * SQ, 24 * SQ)], spacing=6)
