@@ -4,6 +4,8 @@ This is the story of how Melusi built Gogo Arabic, told from the beginning so it
 
 ## The threads that run through the story
 
+- **One place, three ways.** In December Melusi came back to the question of how it feels to walk through the world. He asked to see the existing game beside a refinement and a completely free interpretation of one section.
+
 - **The look that never felt right.** From March onwards the game's systems grew fast, but the world never looked or felt the way Melusi pictured it. It was declared fixed in March, rebuilt in April, closed out in July, rebuilt again in July and August, and questioned again in September. It only turned when the method changed: measure the games he loves, draw stills first, build the game last. On 1 October he approved the original pixel animations and asked for a much larger library in that same look. On 13 October the Look Bible brought exact object proportions, room shells and Romestead depth rules together, and Gemini 4 Argon drew a full 44-still Oasis comparison set (`docs/stills-v2-argon/`) built to those rules.
 - **Pokémon, and better.** The feeling he is chasing is the DS Pokémon games he grew up with, Platinum's opening above all. Not a copy: that feeling, and then better. On 3 October he explored what access to a complete Pokémon production project would let GoGo adapt, including world composition and behaviour as well as code. On 5 October he asked for the whole thing: a complete DS-style Pokémon game with Romestead's richness, a story whose end leaves the player speaking Arabic, and a world that never ends, made for everyone thirteen and over and above all for people his own age.
 - **Rules that never moved.** From the very first document: no faces on any living thing, for Islamic art reasons; no music; Arabic large, beautiful and correct. Later: Classical Arabic and fusha only, never dialect, and never a Quran reference that has not been checked.
@@ -3039,4 +3041,16 @@ Every word every trial asks for can be found or is taught by someone, which the 
 
 Running the old play-through of the opening again, from waking up to the Library's entrance, turned up two traps that had been there all along. The word for traveller had a hint ("in the tents") but nothing on the Caravan Road actually taught it, so Captain Rashid's trial, and Nabil's challenge after it, could never open; the snoring caravan tent now teaches it. And in the Library's bookstall, tapping the old copy on Basim's counter talked to Basim instead, so the word for old was out of reach and Huda's trial stayed shut. Now a tapped thing is looked at even when someone stands behind it.
 
-Where the story stands: all eight worlds, from the bedroom to the assembled manuscript, are playable at /play. The opening and the Oasis play through by tapping alone to the Library's entrance, and each of the six later worlds by its own tap-only play-through of every errand, trial and master and every person and thing in it; the Library's five inner districts are checked by the story tests only. Everything is saved locally; putting it on GitHub needs one extra permission on his GitHub login, and nothing in the new worlds has been seen by Melusi yet.
+### 312. The screens around the journey
+
+After the eighth page came a manuscript book, a way to see the journey on a world map, a bag and a new title screen. The player could choose a character before setting out and change settings from the pause menu.
+
+### 313. A return to the towers
+
+Melusi had stepped away from GoGo Arabic. Coming back, he wanted to see what could be done about placement, especially the towers, and how much the world could change if the artist had free rein. He wanted to see all three versions together. The Royal Court offered a fair comparison. Its two towers stood apart on the sand, and the middle of the road missed the middle of the palace door by half a square.
+
+The first view took the palace, ground, fountains and people straight from the Royal Court. All three started Amal in the same square, with a short walk to the door. In the Sun Court the two towers became the corners of one building. The road became a line of tiles, the fountains fed two long garden beds and the blue of the water ran up the walls into the domes.
+
+The Moon Crossing gave the towers a job. From one bank Amal can see a door full of light across a gap in the path. One tower carries the moon, the other a star. Visiting one lights it up and gives the Arabic word a sound and a place. When both are lit, seven stones rise out of the water and Amal can cross. Lanterns lift off as she reaches the door. The three walks share the game's movement and cast, and sit side by side in a separate file.
+
+Where the story stands: the eight worlds remain playable at /play. The three versions of the Royal Court are a local comparison with short interactions of their own. Melusi has yet to choose a direction.
