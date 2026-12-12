@@ -4,7 +4,7 @@ This is the story of how Melusi built Gogo Arabic, told from the beginning so it
 
 ## The threads that run through the story
 
-- **One place, three ways.** In December Melusi came back to the question of how it feels to walk through the world. He asked to see the existing game beside a refinement and a completely free interpretation of one section.
+- **One place, three ways.** In December Melusi came back to the question of how it feels to walk through the world. He asked to see the existing game beside a refinement and a completely free interpretation of one section. He liked both new courts and wanted to know how the art was made.
 
 - **The look that never felt right.** From March onwards the game's systems grew fast, but the world never looked or felt the way Melusi pictured it. It was declared fixed in March, rebuilt in April, closed out in July, rebuilt again in July and August, and questioned again in September. It only turned when the method changed: measure the games he loves, draw stills first, build the game last. On 1 October he approved the original pixel animations and asked for a much larger library in that same look. On 13 October the Look Bible brought exact object proportions, room shells and Romestead depth rules together, and Gemini 4 Argon drew a full 44-still Oasis comparison set (`docs/stills-v2-argon/`) built to those rules.
 - **Pokémon, and better.** The feeling he is chasing is the DS Pokémon games he grew up with, Platinum's opening above all. Not a copy: that feeling, and then better. On 3 October he explored what access to a complete Pokémon production project would let GoGo adapt, including world composition and behaviour as well as code. On 5 October he asked for the whole thing: a complete DS-style Pokémon game with Romestead's richness, a story whose end leaves the player speaking Arabic, and a world that never ends, made for everyone thirteen and over and above all for people his own age.
@@ -3053,4 +3053,6 @@ The first view took the palace, ground, fountains and people straight from the R
 
 The Moon Crossing gave the towers a job. From one bank Amal can see a door full of light across a gap in the path. One tower carries the moon, the other a star. Visiting one lights it up and gives the Arabic word a sound and a place. When both are lit, seven stones rise out of the water and Amal can cross. Lanterns lift off as she reaches the door. The three walks share the game's movement and cast, and sit side by side in a separate file.
 
-Where the story stands: the eight worlds remain playable at /play. The three versions of the Royal Court are a local comparison with short interactions of their own. Melusi has yet to choose a direction.
+When he saw all three together, Melusi said, “I love the refined version” and called the Moon Crossing “really, really good.” What surprised him was how different the same place could look. He wanted to know which parts came from his texture packs and which had been drawn for the occasion.
+
+Where the story stands: the eight worlds remain playable at /play. Melusi likes both new courts. They remain separate, playable studies, and he has not chosen one to carry across the game.
