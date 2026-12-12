@@ -3055,4 +3055,12 @@ The Moon Crossing gave the towers a job. From one bank Amal can see a door full 
 
 When he saw all three together, Melusi said, “I love the refined version” and called the Moon Crossing “really, really good.” What surprised him was how different the same place could look. He wanted to know which parts came from his texture packs and which had been drawn for the occasion.
 
-Where the story stands: the eight worlds remain playable at /play. Melusi likes both new courts. They remain separate, playable studies, and he has not chosen one to carry across the game.
+### 314. What survives the move into three dimensions?
+
+After nearly a year buying art, Melusi wanted a frank answer about what he would lose by changing direction. Before choosing a visual identity he asked to walk through a small example. The Moon Crossing could answer part of that question. It already had a silhouette he liked, two words and a reason to cross the water. Those could stay the same while the player gained the freedom to move the camera.
+
+The walk took the same route with different feet. A small traveller in teal and orange crosses a tiled court, with two towers reflected in water. The seven stones rise in order. When the doors swing out, the two signs come together over the threshold. The player can switch back to the pixel version in the same file.
+
+The recordings, Arabic type, footsteps and water sounds carried over, as did the renderer from the Spring Souk experiment. The towers, palace, gardens, character and walk were built again. That was the clearest answer to the cost question. A flat drawing of a building cannot show its far side when the camera moves around it.
+
+Where the story stands: the eight worlds remain playable at /play. The Sun Court and both versions of the Moon Crossing are separate studies. The choice of a visual identity for the whole game is still open.
