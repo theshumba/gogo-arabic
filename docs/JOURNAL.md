@@ -4,7 +4,7 @@ This is the story of how Melusi built Gogo Arabic, told from the beginning so it
 
 ## The threads that run through the story
 
-- **One place, three ways.** In December Melusi came back to the question of how it feels to walk through the world. He asked to see the existing game beside a refinement and a completely free interpretation of one section. He liked both new courts and wanted to know how the art was made.
+- **One place, three ways.** In December Melusi came back to the question of how it feels to walk through the world. He asked to see the existing game beside a refinement and a completely free interpretation of one section. He liked both new pixel courts. The first 3D walk showed him the potential of the place, but the blocky models fell short.
 
 - **The look that never felt right.** From March onwards the game's systems grew fast, but the world never looked or felt the way Melusi pictured it. It was declared fixed in March, rebuilt in April, closed out in July, rebuilt again in July and August, and questioned again in September. It only turned when the method changed: measure the games he loves, draw stills first, build the game last. On 1 October he approved the original pixel animations and asked for a much larger library in that same look. On 13 October the Look Bible brought exact object proportions, room shells and Romestead depth rules together, and Gemini 4 Argon drew a full 44-still Oasis comparison set (`docs/stills-v2-argon/`) built to those rules.
 - **Pokémon, and better.** The feeling he is chasing is the DS Pokémon games he grew up with, Platinum's opening above all. Not a copy: that feeling, and then better. On 3 October he explored what access to a complete Pokémon production project would let GoGo adapt, including world composition and behaviour as well as code. On 5 October he asked for the whole thing: a complete DS-style Pokémon game with Romestead's richness, a story whose end leaves the player speaking Arabic, and a world that never ends, made for everyone thirteen and over and above all for people his own age.
@@ -3063,4 +3063,6 @@ The walk took the same route with different feet. A small traveller in teal and 
 
 The recordings, Arabic type, footsteps and water sounds carried over, as did the renderer from the Spring Souk experiment. The towers, palace, gardens, character and walk were built again. That was the clearest answer to the cost question. A flat drawing of a building cannot show its far side when the camera moves around it.
 
-Where the story stands: the eight worlds remain playable at /play. The Sun Court and both versions of the Moon Crossing are separate studies. The choice of a visual identity for the whole game is still open.
+After walking through the 3D court, Melusi could see the promise of the place but found the shapes too blocky. He wanted the detail to hold up when the traveller stood beside a tower, with the characters still completely faceless. He asked whether Blender could help reach that standard.
+
+Where the story stands: the eight worlds remain playable at /play. The two new pixel courts are liked. The 3D study has yet to reach the quality Melusi wants. The choice of direction for the whole game remains open.
