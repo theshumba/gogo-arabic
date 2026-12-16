@@ -6,7 +6,7 @@ import {
   pantryPrices,
   roomNames,
   findPiece,
-  designs,
+  designFor,
   roomLabels,
 } from './catalog.js';
 import { sequence } from './cuisine.js';
@@ -108,7 +108,7 @@ export function servingPlaces(farm, preferred) {
     for (const [i, cell] of Object.entries(farm[place])) {
       const piece = findPiece(cell.item);
       if (!piece) continue;
-      const spec = designs[piece.s];
+      const spec = designFor(piece.s);
       if (!spec.slots || !['tea', 'serve'].includes(spec.use)) continue;
       const target = {
         place,

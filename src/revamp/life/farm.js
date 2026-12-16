@@ -16,8 +16,9 @@ import {
   wallPieces,
   ornaments,
   findPiece,
-  designs,
+  designFor,
 } from './catalog.js';
+import { guestAction, restoreVisitors, visiting } from './requests.js';
 import { layout, newGrounds, plant, advance, tend, wildNodes } from './gardens.js';
 import { newRooms, roomAction, makePiece, makeSupplies } from './rooms.js';
 import { gain, starterMaterials, entries } from './workshop.js';
@@ -43,6 +44,8 @@ export function newFarm() {
     ...newRooms(),
     materials: { ...starterMaterials },
     projects: {},
+    guestBook: {},
+    savedSets: {},
     packed: [],
     picked: {},
     gathered: {},
@@ -115,7 +118,7 @@ function cleanFurniture(value) {
     if (!Array.isArray(piece.decor)) delete piece.decor;
     else
       piece.decor = piece.decor
-        .slice(0, designs[spec.s].slots)
+        .slice(0, designFor(spec.s).slots)
         .map((n) => (ornaments.includes(n) ? n : ''));
   }
   return piece;
@@ -211,6 +214,12 @@ export function normalizeFarm(raw) {
     !integer(f.lastMeal.day, 1)
   )
     delete f.lastMeal;
+  restoreVisitors(f);
+  f.savedSets = Object.fromEntries(
+    entries(f.savedSets).filter(
+      ([name, yes]) => yes === true && designFor(findPiece(name)?.s)?.main
+    )
+  );
   if (!targetInfo(f.project)) delete f.project;
   if (f.light && !['Dawn', 'Noon', 'Dusk', 'Night'].includes(f.light)) delete f.light;
   if (typeof f.outfit !== 'string') delete f.outfit;
@@ -253,6 +262,7 @@ export function step(f, act) {
   };
   const refuse = (msg) => [f, msg];
   const wrap = ([ok, msg]) => (ok ? say(msg) : refuse(msg));
+  if (['invite', 'delayVisit', 'host'].includes(type)) return wrap(guestAction(next, act));
   if (type === 'plan') {
     if (!act.pin) {
       delete next.project;
@@ -282,13 +292,29 @@ export function step(f, act) {
   if (type === 'pairs') return wrap(recordPairs(next, act.table));
   if (type === 'challenge') return wrap(finishChallenge(next, act.tray));
   if (type === 'cook') return wrap(cook(next, act));
-  if (type === 'serve') return wrap(offer(next, name, act.table));
+  if (type === 'serve') {
+    const served = offer(next, name, act.table);
+    if (!served[0]) return wrap(served);
+    const visitor = visiting(next, next.lastMeal.place);
+    if (visitor) {
+      next.lastMeal.sharedWith = visitor.id;
+      visitor.memory.dish = name;
+      return say('Set the table for ' + visitor.guest.name + '.');
+    }
+    return wrap(served);
+  }
   if (type === 'clearTable') {
     if (!next.lastMeal || next.lastMeal.place !== place || next.lastMeal.i !== i)
       return refuse('No meal here.');
     delete next.lastMeal.place;
     delete next.lastMeal.i;
     return say('Table cleared.');
+  }
+  if (type === 'saveSet') {
+    if (!designFor(findPiece(name)?.s)?.main) return refuse('Choose a room set.');
+    if (next.savedSets[name]) delete next.savedSets[name];
+    else next.savedSets[name] = true;
+    return say(next.savedSets[name] ? 'Saved in My sets.' : 'Removed from My sets.');
   }
   if (type === 'bookmark') {
     if (!Object.hasOwn(byRecipe, name)) return refuse('Choose a dish.');
@@ -319,9 +345,10 @@ export function step(f, act) {
     return say('Bought ' + quantity + ' ' + name + ' for ' + total + ' coins.');
   }
   if (type === 'refine') return wrap(makeSupplies(next, name, act.perks));
-  if (type === 'craft') return wrap(makePiece(next, name));
+  if (type === 'craft') return wrap(makePiece(next, name, act.turn));
   if (type === 'outfit') {
-    next.outfit = name;
+    if (!name) delete next.outfit;
+    else next.outfit = name;
     return say('Outfit changed for the homestead.');
   }
   if (type === 'pause') {

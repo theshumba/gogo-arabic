@@ -1,7 +1,8 @@
 import { inks, tools, ornament, swatch } from './pixels.js';
 import { byRecipe } from './catalog.js';
 import { drawPiece } from './fittings.js';
-import { wallPieces, styling, wallHeight, designs, findPiece } from './furnishings.js';
+import { supports } from './suites.js';
+import { wallPieces, styling, wallHeight, designFor, findPiece } from './furnishings.js';
 
 const {
   ink,
@@ -210,44 +211,57 @@ function floor(g, t, w, h, style) {
   r(w - 3, 48, 3, h, shade);
   g.restore();
 }
-export function drawInterior(g, farm, place, lightMode) {
+export function drawInterior(g, farm, place, lightMode, { walking = false, layer, onPiece } = {}) {
+  const dx = walking ? 64 : 48,
+    dy = walking ? 64 : 56;
+  const anchorX = walking ? 8 : 0,
+    anchorY = walking ? 6 : 0;
   const t = tools(g);
   const { r, box, tile, aureole } = t;
   const { width: w, height: h } = g.canvas;
   const style = styling(farm, place);
   const accent = swatch(style.wallpaper);
-  floor(g, t, w, h, style);
-  r(0, 0, w, 48, cream);
-  tile(0, 8, w, 32, style.wall, accent, light);
-  r(0, 8, w, 32, wallGlaze);
-  r(0, 0, w, 8, edge);
-  r(0, 1, w, 6, accent);
-  r(0, 7, w, 1, gold);
-  r(0, 38, w, 10, edge);
-  for (let x = 0; x < w; x += 16) {
-    box(x, 39, 16, 8, oak, edge);
-    r(x + 3, 41, 10, 3, shade);
-    r(x + 7, 3, 3, 2, gold);
+  if (layer !== 'light') {
+    floor(g, t, w, h, style);
+    r(0, 0, w, 48, cream);
+    tile(0, 8, w, 32, style.wall, accent, light);
+    r(0, 8, w, 32, wallGlaze);
+    r(0, 0, w, 8, edge);
+    r(0, 1, w, 6, accent);
+    r(0, 7, w, 1, gold);
+    r(0, 38, w, 10, edge);
+    for (let x = 0; x < w; x += 16) {
+      box(x, 39, 16, 8, oak, edge);
+      r(x + 3, 41, 10, 3, shade);
+      r(x + 7, 3, 3, 2, gold);
+    }
+    for (let k = 0; k < 6; k++)
+      wallArt(t, k * dx + dx / 2, wallPieces[style.hang[k]], style, lightMode, farm.ribbons);
+    const meal = farm.lastMeal;
+    const recipe = meal?.day === farm.day && meal.place === place && byRecipe[meal.name];
+    const setting =
+      recipe &&
+      ({
+        Drinks: ['Teacup', recipe.method === 'Coffee' ? 'Coffee pot' : 'Teapot', 'Teacup'],
+        Bakery: ['Teacup', 'Loaf', 'Date plate'],
+        Dessert: ['Coffee pot', 'Date plate', 'Teacup'],
+        Breakfast: ['Loaf', 'Honey jar', 'Teacup'],
+        Preserves: ['Loaf', 'Honey jar', 'Fruit bowl'],
+      }[recipe.category] || ['Water jug', 'Fruit bowl', 'Loaf']);
+    for (const [position, cell] of Object.entries(farm[place])) {
+      const x = (position % 6) * dx + anchorX,
+        y = 48 + Math.floor(position / 6) * dy + anchorY;
+      const furnished = setting && +position === meal.i ? { ...cell, decor: setting } : cell;
+      if (onPiece) onPiece(furnished, x, y, +position);
+      else {
+        g.save();
+        g.translate(x, y);
+        drawPiece(g, furnished);
+        g.restore();
+      }
+    }
   }
-  for (let k = 0; k < 6; k++)
-    wallArt(t, k * 48 + 24, wallPieces[style.hang[k]], style, lightMode, farm.ribbons);
-  const meal = farm.lastMeal;
-  const recipe = meal?.day === farm.day && meal.place === place && byRecipe[meal.name];
-  const setting =
-    recipe &&
-    ({
-      Drinks: ['Teacup', recipe.method === 'Coffee' ? 'Coffee pot' : 'Teapot', 'Teacup'],
-      Bakery: ['Teacup', 'Loaf', 'Date plate'],
-      Dessert: ['Coffee pot', 'Date plate', 'Teacup'],
-      Breakfast: ['Loaf', 'Honey jar', 'Teacup'],
-      Preserves: ['Loaf', 'Honey jar', 'Fruit bowl'],
-    }[recipe.category] || ['Water jug', 'Fruit bowl', 'Loaf']);
-  for (const [position, cell] of Object.entries(farm[place])) {
-    g.save();
-    g.translate((position % 6) * 48, 48 + Math.floor(position / 6) * 56);
-    drawPiece(g, setting && +position === meal.i ? { ...cell, decor: setting } : cell);
-    g.restore();
-  }
+  if (layer === 'room') return;
   const sky = lightLevels[lightMode];
   if (sky.haze) {
     r(0, 0, w, h, sky.haze);
@@ -255,24 +269,24 @@ export function drawInterior(g, farm, place, lightMode) {
       if (!cell.off && cell.decor?.some((it) => it === 'Lantern' || it === 'Candle')) {
         const slot = cell.decor.findIndex((it) => it === 'Lantern' || it === 'Candle');
         const offset = cell.decor.length === 1 ? 0 : -10 + (slot / (cell.decor.length - 1)) * 20;
-        aureole((pos % 6) * 48 + 24 + offset, 48 + Math.floor(pos / 6) * 56 + 18, 11);
+        aureole((pos % 6) * dx + dx / 2 + offset, 48 + anchorY + Math.floor(pos / 6) * dy + 18, 11);
       }
     }
     for (let k = 0; k < 6; k++)
-      if (wallPieces[style.hang[k]] === 'Lantern') aureole(k * 48 + 24, 26, 24);
+      if (wallPieces[style.hang[k]] === 'Lantern') aureole(k * dx + dx / 2, 26, 24);
     for (const [pos, cell] of Object.entries(farm[place])) {
       const piece = findPiece(cell.item);
       if (!piece || cell.off) continue;
-      const model = designs[piece.s];
+      const model = designFor(piece.s);
       if (
-        model.use === 'light' ||
+        supports(model, 'light') ||
         cell.decor?.includes('Lantern') ||
         cell.decor?.includes('Candle') ||
         ['oven', 'breadoven', 'kiln', 'stove', 'hob', 'kettle', 'furnace', 'simmer'].includes(
           model.model
         )
       ) {
-        aureole((pos % 6) * 48 + 24, 48 + Math.floor(pos / 6) * 56 + 24, 34);
+        aureole((pos % 6) * dx + dx / 2, 48 + anchorY + Math.floor(pos / 6) * dy + 24, 34);
       }
     }
   }

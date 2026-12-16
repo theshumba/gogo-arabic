@@ -1,3 +1,5 @@
+import { suiteAt, suiteIndex } from './suites.js';
+
 // The first 26 titles and the two finish axes are part of the original save
 // format. The workshop stores a complete piece by name, including its finish.
 export const finishes = [
@@ -298,14 +300,18 @@ export const floorings = [
   'Flagstones',
   'Parquet',
 ];
-export const pieceName = (s, p, f) => [shapes[s], patterns[p], finishes[f]].join(' · ');
+// New three-piece arrangements are decoded only when selected. A household
+// never constructs the million possible recolours just to show one shelf.
+export const designFor = (s) => (Number.isInteger(s) ? designs[s] || suiteAt(s) : undefined);
+export const pieceName = (s, p, f) => [designFor(s)?.shape, patterns[p], finishes[f]].join(' · ');
 export function pieceAt(s, p, f) {
-  if (!designs[s] || !patterns[p] || !finishes[f]) return undefined;
+  const design = designFor(s);
+  if (!design || !patterns[p] || !finishes[f]) return undefined;
   return {
     s,
     p,
     f,
-    shape: shapes[s],
+    shape: design.shape,
     pattern: patterns[p],
     finish: finishes[f],
     name: pieceName(s, p, f),
@@ -314,7 +320,7 @@ export function pieceAt(s, p, f) {
 export function findPiece(name) {
   if (typeof name !== 'string') return undefined;
   const [shape, pattern, finish, extra] = name.split(' · ');
-  const s = designByShape[shape]?.s,
+  const s = designByShape[shape]?.s ?? suiteIndex(shape),
     p = patterns.indexOf(pattern),
     f = finishes.indexOf(finish);
   if (s == null || p < 0 || f < 0 || extra !== undefined) return undefined;

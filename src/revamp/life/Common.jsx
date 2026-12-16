@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { playWord, quiet } from '../shell/sound.js';
-import { arabic, designs, findPiece } from './catalog.js';
+import { arabic, designFor, findPiece } from './catalog.js';
 import { drawPiece } from './fittings.js';
 import { entries } from './workshop.js';
 
@@ -155,7 +155,7 @@ export function PieceTile({ cell, children }) {
         <p>
           {spec.pattern} · {spec.finish}
         </p>
-        <small>{designs[spec.s].group}</small>
+        <small>{designFor(spec.s).group}</small>
       </div>
       <div className="hs-row">{children}</div>
     </div>

@@ -1,6 +1,8 @@
+import { SuiteBuilder, SideActions, Refit, RememberSet } from './SuiteBuilder.jsx';
 import { useState } from 'react';
 import {
   designs,
+  designFor,
   designGroups,
   patterns,
   finishes,
@@ -182,12 +184,12 @@ export function Stored({ farm, act, unpack = false, navigate, focusName }) {
     </Pages>
   );
 }
-function Occupied({ farm, place, index, cell, act, startMove, interact, action, relax }) {
+function Occupied({ farm, place, index, cell, act, startMove, interact, action, relax, preview }) {
   const item = findPiece(cell.item);
   const [p, setP] = useState(item?.p || 0),
     [f, setF] = useState(item?.f || 0);
   if (!item) return <button onClick={() => act({ type: 'pack' })}>Pack this piece</button>;
-  const spec = designs[item.s];
+  const spec = designFor(item.s);
   const rotate = spec.rotates;
   const meal = farm.lastMeal;
   const dish =
@@ -203,7 +205,7 @@ function Occupied({ farm, place, index, cell, act, startMove, interact, action, 
       <div className="hs-feature hs-row">
         <Thumbnail cell={cell} size={72} />
         <div>
-          <h3>{item.shape}</h3>
+          <h3>{spec.main?.title || item.shape}</h3>
           <p>
             {item.pattern} · {item.finish}
           </p>
@@ -221,6 +223,13 @@ function Occupied({ farm, place, index, cell, act, startMove, interact, action, 
         <button onClick={startMove}>Move</button>
         <button onClick={() => act({ type: 'pack' })}>Pack</button>
       </div>
+      {spec.main && (
+        <>
+          <SideActions {...{ farm, place, index, interact }} />
+          <Refit design={spec} {...{ cell, place, index, farm, act, preview }} />
+          <RememberSet {...{ farm, act }} name={cell.item} />
+        </>
+      )}
       {dish && (
         <div className="hs-feature hs-row">
           <MealArt recipe={dish} />
@@ -248,7 +257,7 @@ function Occupied({ farm, place, index, cell, act, startMove, interact, action, 
           ))}
         </details>
       )}
-      <details>
+      <details data-finish>
         <summary>Change the finish</summary>
         <Fabrics {...{ p, setP, f, setF }} />
         <div className="hs-row">
@@ -368,11 +377,17 @@ export function RoomEditor(props) {
         <>
           <Tabs
             label="Furnish this space"
-            options={['Designs', 'Stored']}
+            options={['Designs', 'Room sets', 'Stored']}
             chosen={page}
             pick={set}
           />
-          {page === 'Stored' ? <Stored {...props} unpack /> : <FurnitureShelf {...props} />}
+          {page === 'Stored' ? (
+            <Stored {...props} unpack />
+          ) : page === 'Room sets' ? (
+            <SuiteBuilder {...props} />
+          ) : (
+            <FurnitureShelf {...props} />
+          )}
         </>
       )}
       <Styles {...props} />

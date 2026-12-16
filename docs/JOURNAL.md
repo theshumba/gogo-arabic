@@ -3316,4 +3316,10 @@ Four of the returned case outlines have become playable investigations. The fift
 
 The game remembers if a translation or word tray helped, keeps the task through Continue and leaves private drafts out of the save. The local samples separate the first reading and writing attempts. These written scenes await Arabic review and have no assigned recordings. The counts tell us what can be done. A real person’s time is still unknown.
 
-Where the story stands, The reading room opens with Mum’s errand. GoGo-Arabic-Messages.html on the desktop shows the notes and the reply.
+### 350. A stool for the visitor
+
+A desk without a seat was a small obstacle to hospitality. A visitor can now sit with Amal at a tea table, share a dish from the kitchen and leave a page in the family album. The guest remembers the furniture. The page will take Amal straight back to the recipe.
+
+There are five rooms to walk through and 28 possible visitors. The workshop has 156 separate designs. A further 80 centres and 80 shared fittings make 5,120 different sets with two usable sides each. Comparing only the outlines, without finishes or rotations, caught similar standalone designs. All 5,276 front silhouettes are now distinct. A set still shares its parts with other sets.
+
+Where the story stands, the player can arrange a room, move between rooms, use what is there and have somebody over. GoGo-Arabic-Your-Home.html shows the spaces and the people using them.

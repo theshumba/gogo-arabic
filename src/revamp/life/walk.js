@@ -1,7 +1,17 @@
-import { spaces, seedBank, findPiece, designs, interior, outdoors, wallHeight } from './catalog.js';
+import {
+  spaces,
+  seedBank,
+  findPiece,
+  designFor,
+  interior,
+  outdoors,
+  wallHeight,
+} from './catalog.js';
 import { flowers, livestock, forageAt, growth } from './gardens.js';
+import { inks } from './pixels.js';
 import { describe } from './workshop.js';
 import { ready, yieldOf } from './farm.js';
+import { draw as tailor } from '../character/tailor.js';
 import { frameRect } from '../shell/looks.js';
 
 export const directions = {
@@ -71,7 +81,7 @@ export function walkFrame(legs, elapsed) {
   return null;
 }
 
-export function drawWalker(canvas, art, row, { x, y, dir = 'down', step = 0 }) {
+export function drawWalker(canvas, art, row, { x, y, dir = 'down', step = 0 }, fit = null) {
   if (!art.people) return;
   const g = canvas.getContext('2d');
   const f = frameRect(row, dir, step);
@@ -80,7 +90,8 @@ export function drawWalker(canvas, art, row, { x, y, dir = 'down', step = 0 }) {
   g.fillStyle = 'black';
   g.fillRect(x - 6, y - 2, 12, 2);
   g.restore();
-  g.drawImage(art.people, f.x, f.y, f.w, f.h, x - 8, y - 24, 16, 24);
+  if (fit) tailor(g, fit, x - 8, y - 24, dir, step, step ? 'walk' : 'idle');
+  else g.drawImage(art.people, f.x, f.y, f.w, f.h, x - 8, y - 24, 16, 24);
 }
 
 const stops = {
@@ -120,11 +131,11 @@ const routes = {
   ranch: { label: 'Visit the ranch', tab: 'Pasture' },
   bees: { label: 'Visit the bee garden', tab: 'Apiary' },
   store: { label: 'Check materials', tab: 'Workshop', section: 'Materials' },
-  palette: { label: 'Choose a finish', edit: true },
+  palette: { label: 'Choose a finish', finish: true },
   decorate: { label: 'Decorate the top', edit: true },
   ornament: { label: 'Play word pairs', tab: 'Games', section: 'Word pairs' },
 };
-export function visit(farm, place, index, perks) {
+export function visit(farm, place, index, perks, slot) {
   const c = farm[place][index];
   const edit = { label: 'Edit this plot', edit: true };
   if (place === 'Wilds') {
@@ -179,34 +190,48 @@ export function visit(farm, place, index, perks) {
     return routes.sleep;
   const piece = findPiece(id);
   if (!piece) return edit;
-  const { use } = designs[piece.s];
+  const design = designFor(piece.s);
+  const part = design.main && ['main', 'left', 'right'].includes(slot) ? design[slot] : design;
+  const { use } = part;
   if (use === 'light')
     return { label: c.off ? 'Light up' : 'Put out light', action: { type: 'switch' } };
   if (['herb', 'fruit', 'petals'].includes(use))
-    return { label: 'Gather ' + use, action: { type: 'trim' } };
+    return { label: 'Gather ' + use, action: { type: 'trim', slot } };
   if (routes[use]) return routes[use];
   return { label: 'Work at the ' + use.toLowerCase(), tab: 'Workshop', section: use };
 }
 
 // Front-facing resting pose. The pillow covers the lower part of the
 // sprite under a quilt. Seat cushions take the same 16 px figure as a walk.
-export function restPose(canvas, art, row, place, index, cell) {
+export function restPose(canvas, art, row, place, index, cell, fit = null) {
   const piece = findPiece(cell?.item);
   if (!piece || !art.people) return false;
-  const { group, use, model } = designs[piece.s];
-  if (!['sleep', 'rest'].includes(use)) return false;
+  const { group, use, model } = designFor(piece.s);
+  if (!['sleep', 'rest', 'tea', 'serve'].includes(use)) return false;
   const g = canvas.getContext('2d');
   const frame = frameRect(row, 'down', 0);
   const { x, y } = doorstep(place, index);
   g.save();
+  if (use === 'serve' || use === 'tea') {
+    // Sit facing the tray, with the upper back in front of the table edge.
+    const turned = frameRect(row, 'up', 0);
+    g.fillStyle = inks.shade;
+    g.fillRect(x - 7, y - 3, 14, 3);
+    if (fit) tailor(g, fit, x - 8, y - 22, 'up', 0, 'idle');
+    else g.drawImage(art.people, turned.x, turned.y, 16, 21, x - 8, y - 22, 16, 21);
+    g.restore();
+    return true;
+  }
   g.translate(x, y - 30);
   if (group === 'Beds' || group === 'Textiles') g.rotate(((cell.turn || 0) * Math.PI) / 2);
-  if (use === 'sleep') {
-    g.drawImage(art.people, frame.x, frame.y, 16, 12, -8, -15, 16, 12);
-  } else {
-    const top = model === 'hammock' ? -14 : group === 'Textiles' ? -10 : -9;
-    g.drawImage(art.people, frame.x, frame.y, 16, 21, -8, top, 16, 21);
-  }
+  const top = use === 'sleep' ? -15 : model === 'hammock' ? -14 : group === 'Textiles' ? -10 : -9;
+  const height = use === 'sleep' ? 12 : 21;
+  if (fit) {
+    g.beginPath();
+    g.rect(-10, top, 20, height);
+    g.clip();
+    tailor(g, fit, -8, top);
+  } else g.drawImage(art.people, frame.x, frame.y, 16, height, -8, top, 16, height);
   g.restore();
   return true;
 }

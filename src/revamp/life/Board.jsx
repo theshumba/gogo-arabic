@@ -1,10 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { PLAYER_LOOKS } from '../shell/looks.js';
 import { labels } from './farm.js';
-import { spaces, interior, arabic, findPiece } from './catalog.js';
+import { visiting } from './requests.js';
+import { MealArt } from './MealArt.jsx';
+import { spaces, interior, arabic, findPiece, byRecipe, designFor } from './catalog.js';
 import { drawWalker, doorstep, pathTo, walkFrame, restPose, neighbour } from './walk.js';
 import { ambience, headerHeight, paintBoard, loadArt } from './paint.js';
-import { Arabic } from './Common.jsx';
+import { RoomControls } from './RoomWalk.jsx';
+import { SideActions } from './SuiteBuilder.jsx';
+import { Arabic, Pick } from './Common.jsx';
 
 export function Board({
   farm,
@@ -16,8 +20,10 @@ export function Board({
   walking,
   destination,
   row,
+  fit,
   arrive,
   peace,
+  preview,
   sky,
 }) {
   const [assets, showArt] = useState(null);
@@ -40,7 +46,8 @@ export function Board({
     if (!scene || !assets) return;
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)').matches === false;
     const legs = walking && destination !== null ? pathTo(place, index, destination) : [];
-    paintBoard(scene, farm, place, destination ?? index, assets, photo, walking);
+    const displayed = preview ? { ...farm, [place]: { ...farm[place], [index]: preview } } : farm;
+    paintBoard(scene, displayed, place, destination ?? index, assets, photo, walking);
     const background = document.createElement('canvas');
     background.width = scene.width;
     background.height = scene.height;
@@ -60,16 +67,31 @@ export function Board({
       if (pose || time - lastTime >= 100) {
         lastTime = time;
         g.drawImage(background, 0, 0);
-        const settled = peace && restPose(scene, assets, row, place, index, farm[place][index]);
+        const settled =
+          peace && restPose(scene, assets, row, place, index, farm[place][index], fit);
         if (!settled && (walking || peace))
-          drawWalker(scene, assets, row, pose || { ...initial, dir: facing.current });
+          drawWalker(scene, assets, row, pose || { ...initial, dir: facing.current }, fit);
         ambience(scene, farm, place, motion ? time : 0, sky);
       }
       if (motion && (pose || peace || !interior(place))) frame = requestAnimationFrame(advance);
     }
     advance(start);
     return () => cancelAnimationFrame(frame);
-  }, [farm, place, index, photo, canvas, walking, destination, row, peace, assets, sky]);
+  }, [
+    farm,
+    place,
+    index,
+    photo,
+    canvas,
+    walking,
+    destination,
+    row,
+    fit,
+    peace,
+    assets,
+    sky,
+    preview,
+  ]);
 
   return (
     <div className="hs-scene">
@@ -114,6 +136,44 @@ export function Board({
   );
 }
 
+function TableService({ farm, place, index, busy, act, relax }) {
+  const [selection, choose] = useState('');
+  const meal = farm.lastMeal;
+  const visitor = visiting(farm, place);
+  if (meal?.day === farm.day && meal.place === place && meal.i === index && byRecipe[meal.name]) {
+    return (
+      <div className="hs-row hs-feature">
+        <MealArt recipe={byRecipe[meal.name]} />
+        <div>
+          <strong>{meal.name}</strong>
+          <div className="hs-row">
+            <button disabled={busy} onClick={relax}>
+              {visitor?.table === index ? 'Eat with ' + visitor.guest.name : 'Sit down to eat'}
+            </button>
+            <button disabled={busy} onClick={() => act({ type: 'clearTable' })}>
+              Clear meal
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+  const stock = Object.keys(farm.dishes).filter((name) => byRecipe[name] && farm.dishes[name]);
+  if (!stock.length) return null;
+  const name = stock.includes(selection) ? selection : stock[0];
+  return (
+    <div className="hs-ticket hs-form">
+      <Pick label="From the pantry" options={stock} selected={name} onChange={choose} />
+      <button
+        disabled={busy}
+        onClick={() => act({ type: 'serve', name, table: { place, i: index } })}
+      >
+        {visitor ? 'Share with ' + visitor.guest.name : 'Serve here'} · {name} × {farm.dishes[name]}
+      </button>
+    </div>
+  );
+}
+
 export function WalkPanel({
   farm,
   place,
@@ -126,31 +186,38 @@ export function WalkPanel({
   act,
   dresser,
   readIndex,
+  roving,
+  controls,
+  canReset,
+  relax,
 }) {
   const busy = destination !== null;
   const c = farm[place][index];
   const name = labels(c);
   const piece = findPiece(c?.item);
+  const design = piece && designFor(piece.s);
   return (
     <>
-      <h3>{piece?.shape || name}</h3>
+      <h3>{design?.main?.title || piece?.shape || name}</h3>
       <Arabic name={name} />
       {action.note && <p>{action.note}</p>}
-      <div className="hs-step">
-        {['up', 'left', 'down', 'right'].map((dir, i) => {
-          const to = neighbour(place, index, dir);
-          return (
-            <button
-              key={dir}
-              disabled={busy || to === index}
-              aria-label={'Walk ' + dir}
-              onClick={() => go(to)}
-            >
-              {['↑', '←', '↓', '→'][i]}
-            </button>
-          );
-        })}
-      </div>
+      {!roving && (
+        <div className="hs-step">
+          {['up', 'left', 'down', 'right'].map((dir, i) => {
+            const to = neighbour(place, index, dir);
+            return (
+              <button
+                key={dir}
+                disabled={busy || to === index}
+                aria-label={'Walk ' + dir}
+                onClick={() => go(to)}
+              >
+                {['↑', '←', '↓', '→'][i]}
+              </button>
+            );
+          })}
+        </div>
+      )}
       <button
         className="hs-primary hs-action"
         disabled={busy || action.disabled}
@@ -162,18 +229,37 @@ export function WalkPanel({
             ? 'Next garden word'
             : action.label}
       </button>
+      <SideActions {...{ farm, place, index, interact }} disabled={busy} />
+      {roving && design?.slots > 0 && ['tea', 'serve'].includes(design.use) && (
+        <TableService {...{ farm, place, index, busy, act, relax }} />
+      )}
       {action.read && readIndex != null && (
         <div className="hs-row">
           <strong>{Object.keys(arabic)[readIndex]}</strong>
           <Arabic name={Object.keys(arabic)[readIndex]} />
         </div>
       )}
-      <p>
-        Tap a plot to walk there. Tap again to interact. Use arrows or WASD to walk and E to
-        interact.
-      </p>
+      {roving ? (
+        <>
+          <RoomControls {...{ place, controls, busy }} />
+          <p>
+            Tap a plot to walk there. Hold arrows or WASD to move freely. E uses furniture or opens
+            a nearby door.{design?.main && ' Q and R use the left and right fittings.'}
+          </p>
+        </>
+      ) : (
+        <p>
+          Tap a plot to walk there. Tap again to interact. Use arrows or WASD to walk and E to
+          interact.
+        </p>
+      )}
       <details ref={dresser}>
         <summary>Outfit · {look.label}</summary>
+        {canReset && (
+          <button disabled={busy} onClick={() => act({ type: 'outfit', name: '' })}>
+            Use story outfit
+          </button>
+        )}
         <div className="hs-looks">
           {PLAYER_LOOKS.map((l) => (
             <button

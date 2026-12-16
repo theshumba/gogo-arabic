@@ -1,3 +1,5 @@
+import { suiteCount } from './suites.js';
+import { SuiteBuilder } from './SuiteBuilder.jsx';
 import { useState } from 'react';
 import { FurnitureShelf, Stored } from './RoomEditor.jsx';
 import { Tabs, Search, Pick, Pages, matches, Quantities, Arabic } from './Common.jsx';
@@ -7,7 +9,7 @@ import { wildNodes } from './gardens.js';
 import { roomLabels, designs, recipes } from './catalog.js';
 
 const stations = [...new Set(tasks.map((t) => t.station))];
-const sections = ['Make supplies', 'Materials', 'Furniture', 'Stored', 'Collections'];
+const sections = ['Make supplies', 'Materials', 'Furniture', 'Room sets', 'Stored', 'Collections'];
 const getJob = (key) => tasks.find((t) => t.name === key);
 function MakeSupplies({ farm, act, task, setTask, navigate }) {
   const [station, setStation] = useState(getJob(task)?.station || 'All stations');
@@ -128,7 +130,7 @@ function Collections({ farm, focusName }) {
   const totals = {
     Meals: recipes.length,
     Foraging: Object.keys(wildNodes).length,
-    Workshop: designs.length + tasks.length,
+    Workshop: designs.length + tasks.length + suiteCount,
   };
   const count = totals[section] ? ' of ' + totals[section] : '';
   return (
@@ -182,7 +184,9 @@ export default function Workshop(props) {
   return (
     <>
       <Tabs options={sections} chosen={page} pick={pick} label="Workshop" />
-      {page === 'Make supplies' ? (
+      {page === 'Room sets' ? (
+        <SuiteBuilder {...props} craft />
+      ) : page === 'Make supplies' ? (
         <MakeSupplies {...props} {...{ task, setTask }} />
       ) : page === 'Materials' ? (
         <Materials {...props} make={make} />

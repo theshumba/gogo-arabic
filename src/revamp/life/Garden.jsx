@@ -1,4 +1,5 @@
 import { useRef, useState, useEffect } from 'react';
+import { readCharacter } from '../character/profile.js';
 import { readPerks } from '../careers/links.js';
 import { useHousehold } from '../household/useHousehold.js';
 import { PLAYER_LOOKS, readLook, lookById } from '../shell/looks.js';
@@ -15,22 +16,24 @@ import {
   seasons,
   arabic,
   findPiece,
-  designs,
+  designFor,
 } from './catalog.js';
 import { goods } from './gardens.js';
 import { step, labels, validPlot, ready, season, weather } from './farm.js';
 import { visit, directions, neighbour } from './walk.js';
+import RoomWalk, { StepPad } from './RoomWalk.jsx';
 import { Board, WalkPanel } from './Board.jsx';
 import { RoomEditor } from './RoomEditor.jsx';
 import { FarmEditor } from './FarmEditor.jsx';
 import { Kitchen, Market } from './Kitchen.jsx';
 import { Project } from './Project.jsx';
+import Visitors, { GuestNote } from './Visitors.jsx';
 import Games from './Games.jsx';
 import Workshop from './Workshop.jsx';
 import { Arabic, Pick, Tabs } from './Common.jsx';
 import './garden.css';
 
-const tabs = [...fields, 'Workshop', 'Kitchen', 'Market', 'Games'];
+const tabs = [...fields, 'Workshop', 'Kitchen', 'Market', 'Games', 'Visitors'];
 const title = (place) => roomLabels[place] || plotLabels[place] || place;
 const parent = (place) => (outdoors(place) ? 'Garden' : interior(place) ? 'Home' : place);
 const firstOpen = (farm, place) =>
@@ -46,7 +49,7 @@ function entryPlot(farm, place) {
     return Number(
       Object.keys(farm.Home).find((i) => {
         const piece = findPiece(farm.Home[i].item);
-        return piece && designs[piece.s].use === 'sleep';
+        return piece && designFor(piece.s).use === 'sleep';
       }) ?? 0
     );
   if (place === 'Wilds')
@@ -69,6 +72,7 @@ function instructions(place, walking = false) {
       Kitchen: 'Bring the main ingredient. The shop can provide missing sides.',
       Games: 'Play at your own pace. Your best results stay in this household.',
       Market: 'Sell what you grow or stock up on supplies.',
+      Visitors: 'Select a visit to prepare a room. Past visits open your album.',
     }[place] || 'Pick a piece to use it or choose an empty space.'
   );
 }
@@ -127,10 +131,14 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const [move, startMove] = useState(null);
   const [destination, travel] = useState(null);
   const [walking, setWalking] = useState(false);
+  const [zoom, magnify] = useState(false);
+  const controls = useRef(null),
+    roomEntry = useRef(null);
   const [mode, setMode] = useState('play');
   const [sky, setSky] = useState('Local');
   const [notice, notify] = useState(() => instructions(place));
   const [readIndex, read] = useState(null);
+  const [preview, setPreview] = useState(null);
   const [backup, undo] = useState(null);
   const [revision, refresh] = useState(0);
   const [harvest, noteHarvest] = useState(null);
@@ -141,12 +149,19 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
       return PLAYER_LOOKS[0];
     }
   });
-  const look = farm.outfit ? lookById(farm.outfit) : mainLook;
+  const [hero] = useState(() => readCharacter());
+  const fit = hero.enabled && !farm.outfit ? hero.fit : null;
+  const look = farm.outfit
+    ? lookById(farm.outfit)
+    : fit
+      ? { ...mainLook, id: 'story', label: 'Story outfit' }
+      : mainLook;
   const canvas = useRef(null),
     dresser = useRef(null),
     positions = useRef({}),
     scroller = useRef(null);
   const board = Boolean(spaces[place]);
+  const roving = walking && interior(place);
   const photo = mode !== 'play',
     peace = mode === 'quiet';
   const action = board ? visit(farm, place, index, perks) : null;
@@ -183,10 +198,11 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     let next = validPlot(tab, specific)
       ? specific
       : (positions.current[tab] ?? (walking && tab === 'Home' ? 0 : entryPlot(farm, tab)));
-    if (sub === 'Stored' || sub === 'Plant' || sub === 'Furnish')
+    if (!validPlot(tab, specific) && (sub === 'Stored' || sub === 'Plant' || sub === 'Furnish'))
       next = firstOpen(farm, tab) ?? next;
     const editing = ['Stored', 'Plant', 'Meal', 'Furnish', 'Ribbons', 'Collect'].includes(sub);
     if (editing) setWalking(false);
+    if (sub === 'Welcome') setWalking(true);
     setMode('play');
     setSection(sub);
     setFocus(focus);
@@ -195,13 +211,15 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     select(next);
     read(null);
     notify(
-      sub === 'Ribbons'
-        ? 'Choose a wall section for the ribbons.'
-        : sub === 'Meal'
-          ? 'Served ' + focus + '.'
-          : editing && !validPlot(tab, specific) && firstOpen(farm, tab) === undefined
-            ? 'No free plots. Move something first.'
-            : instructions(tab, walking && !editing)
+      sub === 'Welcome'
+        ? 'Welcome your visitor with something from the pantry.'
+        : sub === 'Ribbons'
+          ? 'Choose a wall section for the ribbons.'
+          : sub === 'Meal'
+            ? 'Served ' + focus + '.'
+            : editing && !validPlot(tab, specific) && firstOpen(farm, tab) === undefined
+              ? 'No free plots. Move something first.'
+              : instructions(tab, walking && !editing)
     );
     if (scroller.current) scroller.current.scrollTop = 0;
   }
@@ -210,6 +228,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     travel(null);
     startMove(null);
     read(null);
+    if (scroller.current) scroller.current.scrollTop = 0;
     setWalking(!walking);
     notify(instructions(place, !walking));
   }
@@ -217,8 +236,11 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     if (cell) act({ type: 'moment' });
     setMode('quiet');
   }
-  function interact() {
-    if (!action || busy || action.disabled) return;
+  function interact(part, arrived = false) {
+    const action = board
+      ? visit(farm, place, index, perks, typeof part === 'string' ? part : undefined)
+      : null;
+    if (!action || (busy && !arrived) || action.disabled) return;
     if (action.read) {
       const size = Object.keys(arabic).length;
       const k = readIndex == null ? (farm.day - 1) % size : (readIndex + 1) % size;
@@ -240,12 +262,24 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
       }
       dresser.current.open = true;
       dresser.current.querySelector('button')?.focus();
+    } else if (action.finish) {
+      if (walking) switchMode();
+      requestAnimationFrame(() => {
+        const panel = scroller.current?.querySelector('[data-finish]');
+        if (!panel) return;
+        panel.open = true;
+        panel.querySelector('select')?.focus();
+      });
     } else if (walking) switchMode();
   }
   function go(i) {
     if (busy) return;
     if (i === index) interact();
     else travel(i);
+  }
+  function focusPlot(i) {
+    read(null);
+    select(i);
   }
   function arrive(i) {
     read(null);
@@ -263,7 +297,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     } else select(i);
   }
   useEffect(() => {
-    if (!walking || !board || photo) return;
+    if (!walking || !board || photo || roving) return;
     const walk = (e) => {
       if (e.altKey || e.metaKey || e.ctrlKey || e.target?.matches?.('select,textarea,input'))
         return;
@@ -287,8 +321,10 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
       if (e.key !== 'Escape' || e.repeat) return;
       if (photo) setMode('play');
       else if (move) startMove(null);
-      else if (busy) travel(null);
-      else onClose();
+      else if (busy) {
+        controls.current?.stop();
+        travel(null);
+      } else onClose();
     };
     window.addEventListener('keydown', key);
     return () => window.removeEventListener('keydown', key);
@@ -302,6 +338,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   }
   const props = {
     farm,
+    preview: setPreview,
     perks,
     place,
     index,
@@ -320,7 +357,10 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const viewKey = place + '-' + revision;
   return (
     <div className="hs-layer" role="dialog" aria-label="Homestead">
-      <div className={'hs-page ppanel' + (photo ? ' hs-photo' : '')} ref={scroller}>
+      <div
+        className={'hs-page ppanel' + (photo ? ' hs-photo' : roving ? ' hs-walk' : '')}
+        ref={scroller}
+      >
         <header>
           <h2>{peace ? 'A quiet moment' : photo ? title(place) : 'Homestead'}</h2>
           <span>
@@ -369,20 +409,72 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
         )}
         {board ? (
           <div className="hs-content">
-            <Board
-              {...{ farm, place, index, photo, canvas, walking, destination, arrive, peace }}
-              sky={peace && sky !== 'Local' ? sky : null}
-              row={look.row}
-              choose={walking ? go : choose}
-            />
+            {roving ? (
+              <div className="hs-stage">
+                <RoomWalk
+                  key={viewKey}
+                  {...{
+                    farm,
+                    place,
+                    photo,
+                    canvas,
+                    index,
+                    zoom,
+                    destination,
+                    controls,
+                    arrive,
+                    navigate,
+                    travel,
+                    focusPlot,
+                    interact,
+                    peace,
+                  }}
+                  row={look.row}
+                  fit={fit}
+                  entry={roomEntry}
+                />
+                {!photo && (
+                  <div className="hs-stage-tools">
+                    <StepPad controls={controls} />
+                    <button disabled={busy} aria-pressed={zoom} onClick={() => magnify(!zoom)}>
+                      {zoom ? 'Whole room' : 'Follow me'}
+                    </button>
+                  </div>
+                )}
+              </div>
+            ) : (
+              <Board
+                {...{ farm, place, index, photo, canvas, walking, destination, arrive, peace }}
+                sky={peace && sky !== 'Local' ? sky : null}
+                row={look.row}
+                fit={fit}
+                preview={
+                  !photo && !walking && preview?.place === place && preview.index === index
+                    ? preview.cell
+                    : null
+                }
+                choose={walking ? go : choose}
+              />
+            )}
             {!photo && (
               <aside key={viewKey}>
                 <div className="hs-row hs-sides">
                   <span className="hs-meta">
                     {title(place)} · Plot {index + 1}
+                    {!walking && preview?.place === place && preview.index === index
+                      ? ' · Preview'
+                      : ''}
                   </span>
-                  <button onClick={switchMode}>{walking ? 'Edit layout' : 'Walk'}</button>
+                  <button
+                    className={!walking && interior(place) ? 'hs-primary' : ''}
+                    onClick={switchMode}
+                  >
+                    {walking ? 'Edit layout' : 'Walk'}
+                  </button>
                 </div>
+                {interior(place) && !move && (
+                  <GuestNote {...props} {...{ controls, walking, busy }} />
+                )}
                 {move ? (
                   <>
                     <h3>Moving {labels(farm[move.place][move.index])}</h3>
@@ -394,7 +486,24 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
                     <button onClick={() => startMove(null)}>Cancel move</button>
                   </>
                 ) : walking ? (
-                  <WalkPanel {...props} {...{ look, go, destination, dresser, readIndex }} />
+                  <WalkPanel
+                    {...props}
+                    canReset={!!farm.outfit}
+                    {...{
+                      look,
+                      go,
+                      destination,
+                      dresser,
+                      readIndex,
+                      roving,
+                      controls,
+                    }}
+                    interact={
+                      roving
+                        ? (part) => controls.current?.use(typeof part === 'string' ? part : 'main')
+                        : interact
+                    }
+                  />
                 ) : interior(place) ? (
                   <RoomEditor {...props} />
                 ) : (
@@ -409,6 +518,8 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
               </aside>
             )}
           </div>
+        ) : place === 'Visitors' ? (
+          <Visitors key={viewKey} {...props} />
         ) : place === 'Games' ? (
           <Games key={viewKey} {...props} />
         ) : place === 'Kitchen' ? (

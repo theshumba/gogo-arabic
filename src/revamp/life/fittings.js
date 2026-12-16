@@ -1,4 +1,5 @@
-import { designs, findPiece } from './furnishings.js';
+import { drawSuite } from './suiteArt.js';
+import { designFor, findPiece } from './furnishings.js';
 import { inks, tools, ornament, swatch } from './pixels.js';
 
 const {
@@ -14,6 +15,7 @@ const {
   rust,
   red,
   violet,
+  plum,
   night,
   grey,
   stone,
@@ -52,7 +54,8 @@ const rugs = ['rug', 'roundrug', 'runner', 'kilim', 'halfmat', 'quilt'];
 export function drawPiece(g, cell) {
   const piece = findPiece(cell.item);
   if (!piece) return;
-  const design = designs[piece.s];
+  const design = designFor(piece.s);
+  if (design.main) return drawSuite(g, design, piece.p, piece.f, cell);
   const m = design.model,
     c = swatch(piece.f),
     p = piece.p,
@@ -172,6 +175,13 @@ export function drawPiece(g, cell) {
       line(11, 39, 8, 44, ink);
       line(35, 39, 39, 44, ink);
     }
+    if (m === 'campbed') {
+      // Collapsible canvas rails and a pair of carrying loops.
+      for (const u of [x - 3, x + w]) {
+        box(u, 4, 3, 40, stone);
+        for (const y of [11, 25, 37]) box(u - 1, y, 5, 3, sand);
+      }
+    }
     box(x, 5, w, 39, m === 'cot' ? sand : oak);
     if (m !== 'lowbed') {
       box(x - 1, 3, w + 2, 7, oak);
@@ -229,11 +239,18 @@ export function drawPiece(g, cell) {
       }
       return;
     }
-    const w = m === 'runner' ? 20 : 44,
-      h = m === 'runner' ? 42 : 30,
+    const w = m === 'runner' ? 20 : m === 'kilim' ? 36 : 44,
+      h = m === 'runner' ? 42 : m === 'kilim' ? 36 : 30,
       x = 24 - w / 2,
       y = 24 - h / 2;
-    for (let u = x + 1; u < x + w; u += 3) r(u, y - 2, 1, h + 4, cream);
+    if (m === 'quilt') {
+      for (let u = 6; u < 44; u += 7) {
+        for (const v of [y, y + h - 1]) {
+          oval(u, v, 3, 3, ink);
+          oval(u, v, 2, 2, c);
+        }
+      }
+    } else for (let u = x + 1; u < x + w; u += 3) r(u, y - 2, 1, h + 4, cream);
     fabric(x, y, w, h);
     if (m === 'kilim') for (let j = 3; j < h - 3; j += 5) r(x + 1, y + j, w - 2, 2, rust);
     else if (m === 'quilt')
@@ -404,6 +421,17 @@ export function drawPiece(g, cell) {
       plate(x - 1, 35, w + 2, 6);
       plate(x, 12, w, 6);
     }
+    if (m === 'wash') {
+      box(x + 2, 7, 3, 14, oak);
+      box(x + 17, 7, 3, 14, oak);
+      box(x + 1, 6, 20, 3, sand);
+      cloth(x + 6, 7, 9, 10);
+    }
+    if (m === 'checkers') {
+      box(x + 3, 9, 24, 9, oak);
+      r(x + 5, 11, 20, 5, night);
+      for (let n = 0; n < 6; n++) r(x + 6 + n * 3, 12, 2, 3, n < 3 ? gold : blush);
+    }
     if (m === 'roundtable' || m === 'octagon') {
       const d = m === 'roundtable' ? 11 : 9;
       oval(24, 24, w / 2, d, edge);
@@ -422,6 +450,9 @@ export function drawPiece(g, cell) {
       if (m === 'knead') {
         r(x + 1, 19, w - 2, 9, linen);
         r(x + 2, 25, w - 6, 2, stone);
+        box(10, 15, 28, 3, edge);
+        box(15, 13, 18, 6, sand);
+        r(17, 14, 14, 1, cream);
       }
     }
     if (m === 'roundtable' || m === 'octagon') binding(x + 6, 20, w - 12, 6);
@@ -590,6 +621,70 @@ export function drawPiece(g, cell) {
           : 36;
     const x = 24 - Math.floor(w / 2),
       y = low ? 17 : ['china', 'robe', 'mirror'].includes(m) ? 5 : 8;
+    // Contents and working tops identify storage pieces even in a single finish.
+    if (m === 'china') {
+      for (const u of [x + 2, x + w - 3]) {
+        box(u - 1, 2, 3, 6, sand);
+        gem(u, 2, gold);
+      }
+    } else if (m === 'shelf') {
+      for (const u of [x, x + w - 3]) box(u, 11, 3, 10, oak);
+      box(x, 10, w, 3, ochre);
+    } else if (m === 'sideboard') {
+      box(x + 1, 11, w - 2, 9, sand);
+      for (let u = x + 3; u < x + w - 3; u += 5) box(u, 12, 4, 5, cream, oak);
+    } else if (m === 'drawer') {
+      for (let u = x + 3; u < x + w - 6; u += 9) {
+        box(u, 10 + (u % 3), 8, 8, cream);
+        r(u + 1, 12, 5, 1, oak);
+        r(u + 1, 14, 4, 1, edge);
+      }
+    } else if (m === 'cupboard') {
+      box(x - 2, 4, w + 4, 5, sand);
+      r(x, 5, w, 1, glint);
+    } else if (m === 'cabinet') {
+      line(x, 8, 24, 1, ink);
+      line(24, 1, x + w - 1, 8, ink);
+      for (let u = 0; u < 6; u++) r(23 - u * 2, 2 + u, 3 + u * 4, 1, oak);
+      gem(24, 5, gold);
+    } else if (m === 'linen') {
+      box(x + 2, 4, w - 4, 5, linen);
+      box(x + 4, 1, w - 8, 4, c);
+      r(x + 6, 2, w - 12, 1, cream);
+    } else if (m === 'seeds') {
+      for (const u of [x + 4, 24, x + w - 5]) {
+        box(u - 3, 3, 7, 6, linen);
+        r(u - 1, 5, 3, 2, leaf);
+        dot(u, 2, gold);
+      }
+    } else if (m === 'scrolls') {
+      for (let u = x + 3; u < x + w - 3; u += 5) {
+        oval(u, 6, 3, 3, edge);
+        oval(u, 6, 2, 2, cream);
+        dot(u, 6, oak);
+      }
+    } else if (m === 'icebox') {
+      box(x + 2, 3, w - 4, 6, stone);
+      for (let u = x + 5; u < x + w - 4; u += 4) r(u, 4, 2, 3, night);
+    } else if (m === 'plates') {
+      for (const u of [x + 5, 24, x + w - 6]) {
+        oval(u, 7, 5, 6, edge);
+        oval(u, 7, 4, 5, cream);
+        oval(u, 7, 3, 4, sea);
+        oval(u, 7, 2, 3, cream);
+      }
+    } else if (m === 'jam') {
+      for (let u = x + 2; u < x + w - 5; u += 7) {
+        box(u, 3, 6, 6, u % 2 ? rust : plum);
+        r(u, 2, 6, 2, gold);
+        r(u + 1, 5, 4, 2, cream);
+      }
+    } else if (m === 'pantry') {
+      for (const u of [x + 3, 24, x + w - 5]) {
+        box(u - 1, 4, 6, 5, ochre);
+        r(u, 3, 3, 2, gold);
+      }
+    }
     shadow(x, 41, w);
     legs(x + 1, 33, w - 2, 9);
     box(x, y, w, 39 - y, oak);
@@ -740,8 +835,18 @@ export function drawPiece(g, cell) {
       high = m === 'breadoven' || m === 'kiln' || m === 'furnace';
     shadow(x, 41, w);
     if (high) {
-      box(19, 3, 10, 13, stone);
-      box(17, 3, 14, 4, limestone);
+      if (m === 'furnace') {
+        for (const u of [14, 27]) {
+          box(u, 4, 7, 15, grey);
+          box(u - 1, 2, 9, 4, stone);
+        }
+      } else {
+        box(19, 3, 10, 13, stone);
+        box(17, 3, 14, 4, limestone);
+      }
+      if (m === 'kiln') {
+        for (const u of [x + 1, x + w - 8]) box(u, 11, 7, 17, rust);
+      }
       oval(24, 23, w / 2, 15, ink);
       oval(24, 23, w / 2 - 1, 14, m === 'kiln' ? rust : ochre);
       for (let y = 12; y < 28; y += 4) r(x + 6, y, w - 12, 1, shade);
@@ -751,6 +856,11 @@ export function drawPiece(g, cell) {
       box(12, 8, 24, 18, stone);
       box(17, 4, 14, 7, ochre);
       box(10, 13, 28, 4, sand);
+      if (m === 'fire') {
+        box(4, 15, 40, 6, edge);
+        box(6, 14, 36, 4, sand);
+        for (const u of [8, 36]) box(u, 17, 4, 12, oak);
+      }
     }
     box(x, 23, w, 19, m === 'fire' ? stone : ochre);
     for (let j = 0; j < 4; j++) {
@@ -1101,6 +1211,11 @@ export function drawPiece(g, cell) {
         gem(24, 10, air);
         for (let u of [17, 30]) r(u, 21, 1, 10, air);
       } else if (m === 'lily') {
+        for (const u of [13, 16, 19]) {
+          line(16, 31, u, 19 + (u % 4), pine);
+          box(u - 1, 17 + (u % 4), 3, 5, ochre);
+          dot(u, 17 + (u % 4), cream);
+        }
         for (let u of [17, 29]) {
           oval(u, 31, 4, 2, pine);
           gem(u, 29, blush);
@@ -1140,10 +1255,12 @@ export function drawPiece(g, cell) {
             }
         } else
           for (let j = -1; j <= 1; j++) {
-            const a = 24 + 8 * j,
-              y = 12 + Math.abs(j) * 6;
-            oval(a, y, 8, 9, pine);
-            oval(a, y - 2, 7, 7, m === 'olive' ? leaf : green);
+            const olive = m === 'olive',
+              a = 24 + (olive ? 10 : 8) * j,
+              y = 12 + Math.abs(j) * (olive ? 4 : 6);
+            if (olive) line(24, 28, a, y, edge);
+            oval(a, y, 8, olive ? 7 : 9, pine);
+            oval(a, y - 2, 7, olive ? 5 : 7, olive ? leaf : green);
             oval(a - 2, y - 4, 4, 3, lime);
             for (let k = 0; k < 2; k++) gem(a - 3 + 5 * k, y + 1 + k, m === 'olive' ? dark : gold);
           }

@@ -1,5 +1,6 @@
+import { supports, refit } from './suites.js';
 import {
-  designs,
+  designFor,
   designByShape,
   findPiece,
   pieceName,
@@ -119,7 +120,7 @@ export function stationIn(farm, use) {
   for (const place of roomNames)
     for (const [key, cell] of entries(farm[place])) {
       const piece = findPiece(cell.item);
-      if (piece && designs[piece.s].use === use) return { place, i: +key, label: piece.shape };
+      if (piece && supports(designFor(piece.s), use)) return { place, i: +key, label: piece.shape };
     }
   return null;
 }
@@ -154,18 +155,24 @@ export function makeSupplies(next, taskName, perks) {
   ];
 }
 
-export function makePiece(next, name) {
+export function makePiece(next, name, turn = 0) {
   const variant = findPiece(name);
   if (!variant) return [null, 'Choose a furniture design.'];
-  const { cost, shape } = designs[variant.s];
+  const { cost, shape } = designFor(variant.s);
   if (!covers(next.materials, cost))
     return [null, 'Missing ' + describe(difference(next.materials, cost)) + '.'];
   transfer(next.materials, cost, -1);
-  next.packed.push({ item: name, crafted: true });
+  next.packed.push({
+    item: name,
+    crafted: true,
+    ...(Number.isInteger(turn) && turn > 0 && turn < 4 && designFor(variant.s).rotates
+      ? { turn }
+      : {}),
+  });
   gain(next.projects, shape);
   return [next, shape + ' made. Select an empty indoor plot to unpack it.'];
 }
-export function roomAction(next, { place, i, type, name, value, slot, packed }) {
+export function roomAction(next, { place, i, type, name, value, slot, packed, turn }) {
   const room = next[place],
     cell = room[i];
   const done = (msg) => [next, msg],
@@ -204,12 +211,14 @@ export function roomAction(next, { place, i, type, name, value, slot, packed }) 
     if (!piece) return stop('Choose a piece from the catalogue.');
     const stored = next.packed.findIndex((p) => p.item === name);
     if (stored !== -1) room[i] = next.packed.splice(stored, 1)[0];
-    else if (designs[piece.s].free) room[i] = { item: name };
+    else if (designFor(piece.s).free) room[i] = { item: name };
     else {
       const [ok, msg] = makePiece(next, name);
       if (!ok) return stop(msg);
       room[i] = next.packed.pop();
     }
+    if (Number.isInteger(turn) && turn >= 0 && turn < 4 && designFor(piece.s).rotates)
+      room[i].turn = turn;
     return done(piece.shape + ' placed.');
   }
   if (!cell) return stop('Choose a piece.');
@@ -224,7 +233,20 @@ export function roomAction(next, { place, i, type, name, value, slot, packed }) 
   }
   const variant = findPiece(cell.item);
   if (!variant) return stop('Pack this item first.');
-  const design = designs[variant.s];
+  const design = designFor(variant.s);
+  if (type === 'refit') {
+    const match = refit(design, slot, value);
+    if (!match) return stop('Choose another fitting for this set.');
+    const { newDesign, take, returning } = match;
+    if (take && !(next.materials[take] > 0)) return stop('Bring 1 ' + take + '.');
+    if ((cell.decor || []).slice(newDesign.slots).some(Boolean))
+      return stop('Clear the extra surface decorations first.');
+    if (take) gain(next.materials, take, -1);
+    if (returning) gain(next.materials, returning);
+    cell.item = pieceName(newDesign.s, variant.p, variant.f);
+    if (cell.decor) cell.decor = cell.decor.slice(0, newDesign.slots);
+    return done('Fitted ' + newDesign[slot].title + '.');
+  }
   if (type === 'rotate') {
     if (!design.rotates) return stop('This piece has no side view.');
     cell.turn = ((cell.turn || 0) + 1) % 4;
@@ -249,16 +271,22 @@ export function roomAction(next, { place, i, type, name, value, slot, packed }) 
     );
     return done(name ? name + ' placed on top.' : 'Surface cleared.');
   }
-  if (type === 'switch' && design.use === 'light') {
+  if (type === 'switch' && supports(design, 'light')) {
     cell.off = !cell.off;
     return done(cell.off ? 'Light out.' : 'Light on.');
   }
-  if (type === 'trim' && ['fruit', 'petals', 'herb'].includes(design.use)) {
+  const use =
+    slot === undefined || slot === 'main'
+      ? design.use
+      : design.main && ['main', 'left', 'right'].includes(slot)
+        ? design[slot].use
+        : null;
+  if (type === 'trim' && ['fruit', 'petals', 'herb'].includes(use)) {
     const product = {
       fruit: design.model === 'dates' ? 'Date' : design.model === 'olive' ? 'Olives' : 'Orange',
       petals: 'Petals',
       herb: 'Mint',
-    }[design.use];
+    }[use];
     if (next.picked[product] === next.day) return stop('Already gathered today.');
     gain(Object.hasOwn(materialPrices, product) ? next.materials : next.crops, product);
     next.picked[product] = next.day;

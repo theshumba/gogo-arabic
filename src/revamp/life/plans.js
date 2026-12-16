@@ -1,7 +1,7 @@
 import {
   byRecipe,
   seedBank,
-  designs,
+  designFor,
   findPiece,
   plots,
   plotLabels,
@@ -22,8 +22,8 @@ export function targetInfo(pin) {
     if (piece)
       return {
         name: piece.shape,
-        need: designs[piece.s].cost,
-        to: ['Workshop', 'Furniture', null, name],
+        need: designFor(piece.s).cost,
+        to: ['Workshop', designFor(piece.s).main ? 'Room sets' : 'Furniture', null, name],
       };
   }
   return null;
