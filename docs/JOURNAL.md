@@ -4020,4 +4020,10 @@ A letter in the writing room has forty-eight memories to choose from. Look for o
 
 Twelve projects have twenty steps apiece, with two short performances and questions for a reader.
 
-Where the story stands, 185 of the 192 works are in the writing room. Seven plays remain.
+### 475. One well and twenty-four nights on the road
+
+Jaddah’s first long story travelled with the final two sets of short evenings. Her longer opening has its own bookmark. The smallest books lead on to the copyist’s eight chapters and a guide that is very good at getting people lost.
+
+The public copy at b7854f2f has the twelve commissions, 24 personal books and all 120 of Tasnim’s school puzzles. It travels in sixteen offline packs with 543 registered recordings. The draft writing still needs language review.
+
+Where the story stands, 1,431 subjects in the nine lists have a playable adaptation on the public journey. The harbour counts 35 of the 64 milestones. The long routes still lack evidence of 2,200 active hours.
