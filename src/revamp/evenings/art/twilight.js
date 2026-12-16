@@ -634,6 +634,8 @@ export function paint(canvas, background, art, seats) {
 }
 // Shared native brushes for the sitting places beyond the Oasis.
 export const sitting = {
+  pottery,
+  basket,
   sky,
   houses,
   roll,

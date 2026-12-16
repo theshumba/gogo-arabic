@@ -19,7 +19,9 @@ import {
 import { castArt, paint } from './art/twilight.js';
 import * as oasis from './art/twilight.js';
 import * as gallery from './art/gallery.js';
-const backdrop = { OAS: oasis, LIB: gallery };
+import * as yard from './art/yard.js';
+const backdrop = { OAS: oasis, LIB: gallery, MKT: yard };
+const inSentence = (name) => name.replace(/^The /, 'the ');
 const privateNotes = (book) => book.id === 'EVE-LIB-15';
 import './dusk.css';
 
@@ -95,7 +97,12 @@ function Invitation({ log, visit, world, chooseWorld, earned }) {
         <p>
           {privateNotes(book)
             ? 'Latif tells the story. Keep the morning for your own notes.'
-            : book.teller + ' tells the story. In the morning, tell it to ' + book.listener + '.'}
+            : book.teller === book.listener
+              ? book.teller + ' tells the story. Come back with an answer in the morning.'
+              : book.teller +
+                ' tells the story. In the morning, tell it to ' +
+                inSentence(book.listener) +
+                '.'}
         </p>
         <p>{book.aim}</p>
         {trail && <p>Another story is waiting. {eveningPlaces[trail.id].clue}</p>}
@@ -105,7 +112,7 @@ function Invitation({ log, visit, world, chooseWorld, earned }) {
               ? isDone(file)
                 ? 'Read again'
                 : 'Continue · ' + progress(file, book)
-              : 'Sit with ' + book.teller}
+              : 'Sit with ' + inSentence(book.teller)}
           </Key>
           <Key aria-expanded={shelf} onClick={() => showShelf(!shelf)}>
             {shelf ? 'Close the shelf' : 'Choose a story'}
@@ -219,7 +226,9 @@ function Reading({ file, book, send }) {
           {n === 7
             ? privateNotes(book)
               ? 'Open your notebook'
-              : 'Retell to ' + book.listener
+              : book.teller === book.listener
+                ? 'Answer ' + inSentence(book.listener)
+                : 'Retell to ' + inSentence(book.listener)
             : 'Next line'}
         </Key>
         <Key disabled={n === 0} onClick={() => turn(-1)}>
@@ -410,7 +419,11 @@ function Slate({ book, file, send, practice }) {
       )}
       <div className="ev-actions">
         <Key first={slate.length === 3} className="ev-primary" disabled={!ready} onClick={tell}>
-          {privateNotes(book) ? 'Keep this line' : 'Tell ' + book.listener}
+          {privateNotes(book)
+            ? 'Keep this line'
+            : book.teller === book.listener
+              ? 'Answer ' + inSentence(book.listener)
+              : 'Tell ' + inSentence(book.listener)}
         </Key>
         {!typed && (
           <Key
@@ -478,12 +491,15 @@ function Slate({ book, file, send, practice }) {
     </>
   );
 }
-function Evidence({ book, send }) {
+function Evidence({ book, send, practice = false }) {
   const [meaning, show] = useState(false);
   const [keyWords, point] = useState(false);
   const [miss, mark] = useState(null);
   const [at, step] = useState(null);
-  const { goal, page, quote, options, note } = book.proof;
+  const { goal, page, quote, options, note, right, heading } = book.proof;
+  const { claims } = note;
+  const lines = claims || book.pages;
+  const [source, showSource] = useState(false);
   const words = note.question.split(' ');
   const reminder = useRef(null),
     tools = useRef(null);
@@ -491,8 +507,12 @@ function Evidence({ book, send }) {
     if (!active) send('help');
     change(!active);
   };
+  useEffect(() => {
+    if (practice)
+      reminder.current?.closest('.ev-paper')?.querySelector('[data-nav-first]')?.focus();
+  }, [practice]);
   function choose(i) {
-    if (i === page) {
+    if (i === right) {
       send('prove', i);
       return;
     }
@@ -504,9 +524,13 @@ function Evidence({ book, send }) {
   return (
     <>
       <div ref={reminder} className="ev-kicker">
-        Find the line · {book.teller}’s story
+        {heading} · {book.teller}’s story
       </div>
-      <p>Choose the line that answers the question.</p>
+      <p>
+        {claims
+          ? 'Choose what you can fairly say. ' + book.aim
+          : 'Choose the line that answers the question.'}
+      </p>
       <Arabic aria-live="polite" className="ev-request">
         {words.map((word, i) => (
           <span key={i}>
@@ -523,6 +547,11 @@ function Evidence({ book, send }) {
         <Key aria-pressed={keyWords} onClick={() => help(keyWords, point)}>
           Key words
         </Key>
+        {claims && (
+          <Key aria-expanded={source} onClick={() => help(source, showSource)}>
+            Read the source
+          </Key>
+        )}
         <Key onClick={() => step(at === null ? 0 : at === words.length - 1 ? null : at + 1)}>
           {at === null ? 'Word by word' : at === words.length - 1 ? 'Whole question' : 'Next word'}
         </Key>
@@ -533,17 +562,32 @@ function Evidence({ book, send }) {
           <Arabic>{quote}</Arabic>
         </div>
       )}
+      {source && (
+        <section className="ev-before">
+          <small>
+            Line {page + 1} · {book.teller}
+          </small>
+          <Arabic>{book.pages[page].ar}</Arabic>
+          {meaning && <p className="ev-gloss">{book.pages[page].en}</p>}
+        </section>
+      )}
       {miss !== null && (
         <p role="status" className="ev-message">
-          Line {miss + 1} gives another detail.{' '}
-          {keyWords ? 'Try the line with these words.' : 'Try again or look for the key words.'}
+          {claims ? (
+            'Reconsider report ' + (options.indexOf(miss) + 1) + '. ' + note.repairs[miss - 1]
+          ) : (
+            <>
+              Line {miss + 1} gives another detail.{' '}
+              {keyWords ? 'Try the line with these words.' : 'Try again or look for the key words.'}
+            </>
+          )}
         </p>
       )}
       {options.map((i, k) => (
         <Key first={!k} className="ev-end" key={i} onClick={() => choose(i)}>
-          <small>Line {i + 1}</small>
-          <Arabic>{book.pages[i].ar}</Arabic>
-          {meaning && <small>{book.pages[i].en}</small>}
+          <small>{claims ? 'Report ' + (k + 1) : 'Line ' + (i + 1)}</small>
+          <Arabic>{lines[i].ar}</Arabic>
+          {meaning && <small>{lines[i].en}</small>}
         </Key>
       ))}
     </>
@@ -553,6 +597,13 @@ function Citation({ book, meaning }) {
   const { page, quote, note } = book.proof;
   return (
     <div className="ev-before">
+      {note.claims && (
+        <>
+          <small>Your account</small>
+          <Arabic>{note.claims[0].ar}</Arabic>
+          {meaning && <p className="ev-gloss">{note.claims[0].en}</p>}
+        </>
+      )}
       <small>Marked in your notebook · Line {page + 1}</small>
       <Arabic>{quote}</Arabic>
       {meaning && <p className="ev-gloss">{book.pages[page].en}</p>}
@@ -665,9 +716,10 @@ function Rehearsal({ book, finish }) {
   const file = { ...copy.files[book.id], page: 8 };
   const send = (type, value) => {
     const next = action({ ...copy, files: { [book.id]: file } }, { type, value });
-    if (next.files[book.id].turn === 6) finish();
+    if (next.files[book.id].turn === 6 && (!book.proof || next.files[book.id].proven)) finish();
     else set(next);
   };
+  if (file.turn === 6) return <Evidence book={book} send={send} practice />;
   return (
     <>
       <Slate key={file.turn} book={book} file={file} send={send} practice />

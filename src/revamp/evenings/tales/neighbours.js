@@ -1,3 +1,4 @@
+import { rounds } from './market/rounds.js';
 import { links } from './library/links.js';
 // Pairs can be completed in either order. The first two rows remember the
 // first person's ending in the second story. The other two travel back.
@@ -90,4 +91,8 @@ function paired(meetings, world) {
     })
   );
 }
-export const neighbours = { ...paired(meetings, 'OAS'), ...paired(links, 'LIB') };
+export const neighbours = {
+  ...paired(meetings, 'OAS'),
+  ...paired(links, 'LIB'),
+  ...paired(rounds, 'MKT'),
+};

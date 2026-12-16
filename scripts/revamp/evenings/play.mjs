@@ -2,7 +2,7 @@
 // real street navigation, focus, touches and typing throughout the story.
 import { firefox } from '../silent-firefox.mjs';
 import { passTrials } from '../trial-fixture.mjs';
-import { OASIS_AND_LIBRARY } from '../worlds.mjs';
+import { OASIS_AND_LIBRARY, WORLDS } from '../worlds.mjs';
 import { books, library } from '../../../src/revamp/evenings/catalogue.js';
 import { isEvenings, logKey } from '../../../src/revamp/evenings/log.js';
 import { eveningPlaces } from '../../../src/revamp/story/rooftops.js';
@@ -15,6 +15,7 @@ const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLibrary = mode.includes('library') || mode.includes('all');
+const inMarket = mode.includes('market') || mode.includes('all');
 const errors = [];
 const browser = await firefox.launch();
 let page;
@@ -43,7 +44,14 @@ try {
   });
   await page.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 45000 });
   assert.deepEqual(
-    await passTrials(page, inLibrary ? OASIS_AND_LIBRARY : OASIS_AND_LIBRARY.slice(0, 7)),
+    await passTrials(
+      page,
+      inMarket
+        ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
+        : inLibrary
+          ? OASIS_AND_LIBRARY
+          : OASIS_AND_LIBRARY.slice(0, 7)
+    ),
     []
   );
   const room = page.locator('.ev-room');
@@ -306,6 +314,80 @@ try {
     await snap('library-readers');
     await tap('Close');
     console.log('Library stops, two camel accounts, proof, return and focus loop passed.');
+  }
+  if (inMarket) {
+    if (await room.count()) await tap('Close');
+    for (const [i, id] of Object.keys(eveningPlaces)
+      .filter((k) => k.startsWith('EVE-MKT-'))
+      .entries()) {
+      await page.setViewportSize([small, phone, wide][i % 3]);
+      await street(id);
+    }
+    await page.setViewportSize(wide);
+    await open();
+    await tap('Choose a story');
+    await tap('In the streets');
+    assert.equal(await room.locator('.ev-grid button').count(), 8);
+    await tap('All');
+    await snap('market-shelf');
+    async function marketRead(id, name) {
+      const book = library[id],
+        { proof } = book;
+      await button('Next line').focus();
+      await snap('market-' + name + '-dusk');
+      for (let i = 0; i < 7; i++) await press('Enter');
+      await tap(/^(Answer |Retell to )/);
+      for (const [i, t] of book.turns.entries()) {
+        if (i % 2 === 0) {
+          await tap('Type instead');
+          await room.getByRole('textbox').fill(canonical(t.ar, false));
+          await press('Enter');
+        } else {
+          for (const letter of '012') await tap(t.choices[letter]);
+          if (i === 1) await snap('market-' + name + '-dawn');
+          await room.locator('.ev-primary').first().tap();
+        }
+        assert.equal((await log()).files[id].turn, i + 1);
+      }
+      await page.setViewportSize(small);
+      const options = room.locator('.ev-end');
+      await options.nth(proof.options.indexOf(1)).tap();
+      await room.getByRole('status').waitFor();
+      assert((await room.getByRole('status').innerText()).includes(proof.note.repairs[0]));
+      await snap('market-' + name + '-phone');
+      await tap('Meaning');
+      await tap('Read the source');
+      await page.setViewportSize(wide);
+      await snap('market-' + name + '-source');
+      await options.nth(proof.options.indexOf(0)).tap();
+      assert((await log()).files[id].proven);
+      await tap('Close');
+      await open();
+      await tap(/^Continue · Last question/);
+      await tap('Meaning');
+      await snap('market-' + name + '-choice');
+      await options.first().tap();
+      assert.equal((await log()).files[id].ending, 0);
+      await tap('Meaning');
+      await snap('market-' + name + '-ending');
+    }
+    await tap(/^A lamp for the driver/);
+    await marketRead('EVE-MKT-19', 'lamp');
+    await tap(/^Next door/);
+    await marketRead('EVE-MKT-08', 'footsteps');
+    await tap('Another evening');
+    await tap('Choose a story');
+    await tap(/^The question about the scales/);
+    await marketRead('EVE-MKT-16', 'scales');
+    await tap('Another evening');
+    await tap('Choose a story');
+    await tap(/^Library ·/);
+    await tap(/^How to hold a pen/);
+    assert.equal((await log()).current, 'EVE-LIB-04');
+    await tap('Close');
+    console.log(
+      'Eight Market stops, paired footsteps and lamp accounts, private weighing, repairs and returns passed.'
+    );
   }
   assert(isEvenings(await log()));
   assert.deepEqual(errors, []);

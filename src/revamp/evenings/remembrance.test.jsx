@@ -5,6 +5,7 @@ import { neighbours } from './tales/neighbours.js';
 import { blank, fresh, loadLog, logKey } from './log.js';
 import Evenings from './Evenings.jsx';
 
+vi.mock('./art/yard.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/gallery.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/twilight.js', () => ({
   composition: () => ({ seats: [] }),
@@ -114,5 +115,35 @@ describe('the Library at dawn', () => {
     hit(/^Oasis · 0\/24/);
     expect(screen.getByRole('button', { name: 'Sit with Jaddah' })).toBeTruthy();
     v.unmount();
+  });
+});
+describe('a Marketplace witness', () => {
+  it('allows a report to be reconsidered, holds onto the right one and reopens the old shelf', () => {
+    fixture([]);
+    const id = 'EVE-MKT-19',
+      book = books.find((b) => b.id === id);
+    const old = loadLog();
+    old.files[id] = { ...fresh(), page: 8, turn: 6 };
+    localStorage.setItem(logKey, JSON.stringify(old));
+    const hit = (name) => fireEvent.click(screen.getByRole('button', { name }));
+    render(<Evenings entry={id} placeId="evening-square" onClose={() => {}} />);
+    expect(document.querySelector('.ev-request').textContent).toBe(book.proof.note.question);
+    hit(new RegExp('Report ' + (book.proof.options.indexOf(1) + 1)));
+    const correct = book.proof.options.indexOf(book.proof.right) + 1;
+    {
+      expect(screen.getByRole('status')).toBeTruthy();
+      hit('Read the source');
+      expect(screen.getByText(book.pages[book.proof.page].ar)).toBeTruthy();
+      hit(new RegExp('Report ' + correct));
+    }
+    expect(loadLog().files[id].proven).toBe(true);
+    hit(book.endings[0].ar);
+    hit('Your retelling');
+    expect(screen.getByText(book.proof.note.claims[0].ar)).toBeTruthy();
+    expect(loadLog().files[id].ending).toBe(0);
+    hit('Another evening');
+    hit('Choose a story');
+    hit(/^Oasis ·/);
+    expect(screen.getByRole('button', { name: 'Sit with Jaddah' })).toBeTruthy();
   });
 });

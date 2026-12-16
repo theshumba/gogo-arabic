@@ -21,6 +21,13 @@ import { witnesses } from './tales/library/witnesses.js';
 import { behind } from './tales/library/behind.js';
 import { late } from './tales/library/late.js';
 
+import { witness } from './tales/market/witness.js';
+import { marks } from './tales/market/marks.js';
+import { debts } from './tales/market/debts.js';
+import { weights } from './tales/market/weights.js';
+import { whispers } from './tales/market/whispers.js';
+import { closing } from './tales/market/closing.js';
+import { testimony } from './tales/market/reports.js';
 const asides = Object.fromEntries(
   [pauses, later].flatMap((part) =>
     part.split('\n\n').map((group) => {
@@ -104,5 +111,6 @@ const oasis = [roof, cloth, bread, wall, windows, leaving].flatMap((group) =>
 export const books = [
   ...oasis,
   ...readVolume('LIB', [desk, ink, paper, witnesses, behind, late], notes),
+  ...readVolume('MKT', [witness, marks, debts, weights, whispers, closing], testimony),
 ];
 export const library = Object.fromEntries(books.map((book) => [book.id, book]));

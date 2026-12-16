@@ -8,6 +8,10 @@ const route = process.env.GOGO_STUDY || 'oasis';
 const out = '/tmp/gogo-evenings' + (route === 'oasis' ? '' : '/' + route);
 fs.mkdirSync(out, { recursive: true });
 const studies = {
+  market: [
+    ['story-room', 'weigh-house', 'market-arrival', 'pottery', 'shared-kitchen', 'textile-room'],
+    [1, 16, 4, 18, 5, 21],
+  ],
   library: [
     [
       'catalogue-hall',
@@ -37,7 +41,11 @@ try {
       const base = await import('/src/revamp/evenings/art/twilight.js');
       const { castArt, paint } = base;
       const { composition, scene } =
-        route === 'library' ? await import('/src/revamp/evenings/art/gallery.js') : base;
+        route === 'market'
+          ? await import('/src/revamp/evenings/art/yard.js')
+          : route === 'library'
+            ? await import('/src/revamp/evenings/art/gallery.js')
+            : base;
       const people = await castArt(),
         screens = {},
         images = {};

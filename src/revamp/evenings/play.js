@@ -22,6 +22,7 @@ export const isDone = (file) => file?.ending != null;
 export const regions = {
   OAS: { id: 'oasis', name: 'Oasis' },
   LIB: { id: 'library', name: 'Library' },
+  MKT: { id: 'market', name: 'Marketplace' },
 };
 export function shelves(opening, placeId, files) {
   const earned = Object.keys(regions).filter((code) => {
@@ -50,7 +51,7 @@ export function progress(file, book) {
   if (isDone(file)) return 'Retold';
   if (file.page < 8) return 'Read ' + (file.page + 1) + ' of 8';
   if (file.turn < 6) return 'Retell ' + (file.turn + 1) + ' of 6';
-  return book?.proof && !file.proven ? 'Find the line' : 'Last question';
+  return book?.proof && !file.proven ? book.proof.heading : 'Last question';
 }
 export function spoken(turn, slate) {
   return [...slate].map((i) => turn.choices[i]).join(' ');
@@ -93,7 +94,7 @@ export function action(log, event) {
   }
   if (page < 8) return type === 'next' ? amend({ page: page + 1 }) : log;
   if (turn === 6 && library[id].proof && !file.proven)
-    return type === 'prove' && value === library[id].proof.page ? amend({ proven: true }) : log;
+    return type === 'prove' && value === library[id].proof.right ? amend({ proven: true }) : log;
   if (turn === 6)
     return type === 'end' && (value === 0 || value === 1) ? amend({ ending: value }) : log;
   if (type === 'undo' && slate) return amend({ slate: slate.slice(0, -1) });

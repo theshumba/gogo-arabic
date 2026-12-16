@@ -36,12 +36,16 @@ export function readVolume(world, groups, notes) {
         const pool = pages
           .map((_, i) => i)
           .filter((i) => i !== page && !pages[i].ar.includes(quote));
+        const note = notes[number - 1];
+        const claims = note.claims;
         const proof = {
           page,
           quote,
           goal,
-          note: notes[number - 1],
-          options: mix([page, ...mix(pool, id).slice(0, 2)], id + ':evidence'),
+          note,
+          right: claims ? 0 : page,
+          heading: claims ? 'Witness account' : 'Find the line',
+          options: mix(claims ? [0, 1, 2] : [page, ...mix(pool, id).slice(0, 2)], id + ':evidence'),
         };
         const endings = rows.slice(17).map(([ar, en, reply, meaning, consequence]) => ({
           ar,

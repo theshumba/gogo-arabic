@@ -1,3 +1,4 @@
+import { composition as yard } from './art/yard.js';
 import { describe, it, expect } from 'vitest';
 import {
   harakatOf,
@@ -74,7 +75,11 @@ describe('Evening stories', () => {
         expect(attempt(t, wrong)).toEqual({ ok: false, message: t.repair });
       }
       for (const day of [false, true]) {
-        const c = (b.world === 'OAS' ? composition : gallery)(b.number, day, 106);
+        const c = (b.world === 'OAS' ? composition : b.world === 'MKT' ? yard : gallery)(
+          b.number,
+          day,
+          106
+        );
         expect(c.k).toBeGreaterThanOrEqual(0);
         expect(c.seats[0].row).toEqual(106);
         if (b.id === 'EVE-LIB-15' && day) expect(c.seats.length).toBe(1);
@@ -87,6 +92,7 @@ describe('Evening stories', () => {
     for (const b of books) {
       for (const line of [
         ...neighbours[b.id].news,
+        ...(b.proof?.note.claims || []),
         ...(b.proof ? [b.proof.note, { ar: b.proof.note.question, en: b.proof.goal }] : []),
         ...b.pages,
         ...b.words,
@@ -165,15 +171,23 @@ describe('Evening stories', () => {
         expect(file(log).turn).toBe(t + 1);
       }
       if (b.proof) {
-        expect(progress(file(log), b)).toBe('Find the line');
+        expect(progress(file(log), b)).toBe(
+          b.world === 'MKT' ? 'Witness account' : 'Find the line'
+        );
+        if (b.world === 'MKT') {
+          expect(b.proof.note.claims).toHaveLength(3);
+          expect(new Set(b.proof.note.claims.map((c) => canonical(c.ar, false))).size).toBe(3);
+          expect(b.proof.note.repairs).toHaveLength(2);
+          expect(b.proof.note.repairs.every(Boolean)).toBe(true);
+        }
         expect(new Set(b.proof.options).size).toBe(3);
-        expect(b.proof.options).toContain(b.proof.page);
+        expect(b.proof.options).toContain(b.proof.right);
         expect(b.pages[b.proof.page].ar).toContain(b.proof.quote);
         const prev = log;
-        for (const i of b.proof.options.filter((n) => n !== b.proof.page)) step('prove', i);
+        for (const i of b.proof.options.filter((n) => n !== b.proof.right)) step('prove', i);
         step('end', 0);
         expect(log).toBe(prev);
-        step('prove', b.proof.page);
+        step('prove', b.proof.right);
       }
       expect(progress(file(log), b)).toBe('Last question');
       step('end', b.number % 2);
@@ -223,6 +237,12 @@ it('uses the actual district, prior master, earned facts or a found story on res
   expect(shelves({}, 'bedroom', {})).toEqual({ local: 'OAS', earned: ['OAS'] });
   expect(shelves({}, 'library', {}).local).toBe('OAS');
   expect(shelves({}, 'script-class', {}).local).toBe('LIB');
+  expect(shelves({}, 'evening-square', {}).local).toBe('MKT');
+  expect(shelves({ facts: { libraryMasterPassed: true } }, null, {}).earned).toEqual([
+    'OAS',
+    'LIB',
+    'MKT',
+  ]);
   for (const fact of [
     'oasisMasterPassed',
     'libraryEntranceReady',

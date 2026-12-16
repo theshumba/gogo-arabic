@@ -2,21 +2,22 @@
 
 After the errand, pause and open **Evening stories**. Sit with Jaddah to read about two neighbours who blame the same cloud. In the morning Omar asks what really happened. Follow his six questions, choose a final question of your own, then look for **Two brothers and one door**. Once you have told both stories, each remembers your choice in the other.
 
-Each reached world with a shelf has 16 invitations and eight street discoveries. Its clues come from the same location table the streets use. A visit opens that story, including any saved work, without requiring completion of an earlier tale. When you reach the Ancient Library, choose a story to switch between the two worlds. Returning to the game brings back the shelf for your location. Earlier work stays on its own shelf.
+Each reached world with a shelf has 16 invitations and eight street discoveries. Its clues come from the same location table the streets use. A visit opens that story, including any saved work, without requiring completion of an earlier tale. When you reach the Ancient Library, choose a story to move between the worlds you have reached. Returning to the game brings back the shelf for your location. Earlier work stays on its own shelf.
 
 Try **Latif on the subject of camels**. He closes the archive door and asks you to keep his account private. At dawn you have three notes to make. Find the line in the register that limits the count to one gate. Next door, Ilyas is holding something in his hand. What evidence can you take to Leen?
 
 - Eight pages per story, plus one six-turn morning conversation. The time of day belongs to the story. There is no waiting for a clock.
 - Step through the words, show the English, or open the three-word reference. Each morning answer can be assembled from pieces or typed with optional vowel marks. The notebook supplies a model. Other natural answers may differ from it.
 - The Library asks you to point to a passage before finishing. Step through the new question, show its meaning, or ask for key words. Your place is saved after you find the passage. The explanation and quotation are kept with your retelling.
+- In the Marketplace, decide which of three accounts you could fairly pass on. Some statements would break a promise. Others add details that nobody witnessed. Return to the teller’s words or use the specific hint for either mistake. In **The question about the scales**, Iman has asked you to keep the account between you.
 - The first chosen ending stays on the shelf. Practice leaves it alone. A discovery survives leaving before the first answer.
-- The local journey copy includes the story file through `gogo-revamp:evenings-v1`. It stores small indices for progress, placed pieces, help, retries, typed completions, the Library quotation and the ending. It never stores typed text. An unreadable or changed copy prevents overwriting and shows an alert.
+- The local journey copy includes the story file through `gogo-revamp:evenings-v1`. It stores small indices for progress, placed pieces, help, retries, typed completions, the completed source or witness question and the ending. It never stores typed text. An unreadable or changed copy prevents overwriting and shows an alert.
 
 ## Scope
 
-These are compact, original reading drafts for EVE-OAS-01 through EVE-OAS-24 and EVE-LIB-01 through EVE-LIB-24 in List 3. The other worlds and the serial nights remain outside this batch. A qualified Arabic teacher should review the vowel marks, language level, meanings and accepted responses. No new recordings, live conversations, elapsed study time or estimated hours are credited.
+These are compact, original reading drafts for EVE-OAS-01 through EVE-OAS-24, EVE-LIB-01 through EVE-LIB-24 and EVE-MKT-01 through EVE-MKT-24 in List 3. The other worlds and the serial nights remain outside this batch. A qualified Arabic teacher should review the vowel marks, language level, meanings and accepted responses. No new recordings, live conversations, elapsed study time or estimated hours are credited.
 
-In the Oasis, six story files supply the core scenes, glossary, listener tasks, misplaced pieces and closing choices. The two pauses files expand the scenes while preserving page numbers. Questions supplies each listener’s side. Neighbours links the twelve pairs in each world. Each Library manuscript contains the eight scenes, six exchanges, a quotation and two final choices. Notes adds the Arabic question and interpretation. Links carries news between the paired stories. Native paintings use the shared cast sheet and the traveller’s chosen look.
+In the Oasis, six story files supply the core scenes, glossary, listener tasks, misplaced pieces and closing choices. The two pauses files expand the scenes while preserving page numbers. Questions supplies each listener’s side. Neighbours links the twelve pairs in each world. Each Library manuscript contains the eight scenes, six exchanges, a quotation and two final choices. Notes adds the Arabic question and interpretation. The paired stories exchange news in Links and Rounds. The Marketplace reports include both the correction and an explanation of each false account. Native paintings use the shared cast sheet and the traveller’s chosen look.
 
 ## Local proofs
 
@@ -32,7 +33,10 @@ With the local server running, run one muted Firefox script at a time.
 ```sh
 nice -n 15 node scripts/revamp/evenings/pictures.mjs
 GOGO_STUDY=library nice -n 15 node scripts/revamp/evenings/pictures.mjs
+GOGO_STUDY=market nice -n 15 node scripts/revamp/evenings/pictures.mjs
 nice -n 15 node scripts/revamp/evenings/play.mjs all
 ```
 
-Pictures and object coordinates land in `/tmp/gogo-evenings`. The play script uses a disposable profile with simulated prior Oasis and Library trials and room entry. It walks to the actual objects, opens each invitation, and uses the real controls for a complete roof story and both accounts of the camels. Tests cover the full set of 48, both directions of each pair and journal recovery.
+Pictures and object coordinates land in `/tmp/gogo-evenings`. The play script uses a disposable profile with simulated prior trials and room entry. It walks to the actual objects, opens each invitation, and uses the real controls for a complete roof story, both accounts of the camels, the night driver and the private weighing. Tests cover the full set of 72, both directions of each pair and journal recovery.
+
+To compare story IDs, titles, invitations and main reading lengths with List 3, give `scripts/revamp/evenings/list.mjs` the path to the local TSV. Reading lengths count whitespace-separated tokens on the eight pages. They exclude prompts, choices, notebook material, practice and menus. The proposed 900-word and 18-turn evening is much longer than these drafts.

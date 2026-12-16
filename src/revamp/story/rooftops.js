@@ -113,6 +113,62 @@ const places = [
     'Stop for water in the tea room by the Library entrance.',
     'Count the cups for Thursday',
   ],
+  [
+    'EVE-MKT-17',
+    'story-room',
+    'cushions',
+    'Find the cushions in Razan’s story room off Evening Square.',
+    'Listen by the wall',
+  ],
+  [
+    'EVE-MKT-18',
+    'coffee-room',
+    'coffee',
+    'Look for coffee at Maysun’s in Evening Square.',
+    'Find the matching cup',
+  ],
+  [
+    'EVE-MKT-19',
+    'evening-square',
+    'lantern',
+    'Visit the lantern in Evening Square.',
+    'Walk the short way with Mazhar',
+  ],
+  [
+    'EVE-MKT-20',
+    'council-court',
+    'council board',
+    'Find the board in the Trade Council court.',
+    'Read both halves of the programme',
+  ],
+  [
+    'EVE-MKT-21',
+    'textile-room',
+    'thread',
+    'Look for thread inside Huda’s textile room in the makers’ court.',
+    'Keep one pocket open',
+  ],
+  [
+    'EVE-MKT-22',
+    'makers-court',
+    'pieces',
+    'Find the cut pieces of wood in the makers’ court.',
+    'Lay out the road home',
+  ],
+  [
+    'EVE-MKT-23',
+    'warehouse',
+    'cargo',
+    'Look at the cargo inside the council warehouse.',
+    'Trace a cart missing its letter',
+  ],
+  [
+    'EVE-MKT-24',
+    'shared-kitchen',
+    'basket',
+    'Find the empty basket in the shared kitchen beside the provision stalls.',
+    'Leave with Maysun after closing',
+  ],
 ];
 export const eveningPlaces = Object.fromEntries(
   places.map(([entry, place, object, clue, label]) => [entry, { place, object, clue, label }])

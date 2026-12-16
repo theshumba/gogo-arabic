@@ -1,7 +1,7 @@
 // The save and its validator are deliberately separate from the story text.
 // Files hold small indices, never typed replies, personal names or audio.
 export const logKey = 'gogo-revamp:evenings-v1';
-export const counts = Object.freeze({ OAS: 24, LIB: 24 });
+export const counts = Object.freeze({ OAS: 24, LIB: 24, MKT: 24 });
 export const storyId = (n, world = 'OAS') => 'EVE-' + world + '-' + String(n).padStart(2, '0');
 const natural = (x, n) => Number.isSafeInteger(x) && x >= 0 && x <= n;
 export function validId(id) {
@@ -23,7 +23,7 @@ const plain = (x) => x && typeof x === 'object' && !Array.isArray(x);
 const fields = (x, y) =>
   Object.keys(x).length === Object.keys(y).length &&
   Object.keys(y).every((k) => Object.hasOwn(x, k));
-export const asksForLine = (id) => id?.startsWith('EVE-LIB-');
+export const asksForLine = (id) => !id?.startsWith('EVE-OAS-');
 function validStory(file, id) {
   if (!plain(file)) return false;
   const proven = asksForLine(id) && file.turn === 6 && file.proven === true;
