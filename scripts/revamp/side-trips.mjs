@@ -44,7 +44,16 @@ try {
       );
       await wait(550);
       assert.deepEqual(await p.evaluate(() => window.__gogoRevamp.scene().walker.position), square);
-      assert(await p.evaluate(()=>[[5,15],[6,15],[5,16],[6,16]].every(([x,y])=>window.__gogoRevamp.scene().blocked(x,y,'player'))));
+      assert(
+        await p.evaluate(() =>
+          [
+            [5, 15],
+            [6, 15],
+            [5, 16],
+            [6, 16],
+          ].every(([x, y]) => window.__gogoRevamp.scene().blocked(x, y, 'player'))
+        )
+      );
       if (phone) {
         const [x, y] = await p.evaluate(() => {
           const c = window.__gogoRevamp.scene().cameras.main;
@@ -64,7 +73,7 @@ try {
       if (phone) await select(button(/Go fishing/));
       else await press('e');
       await p.locator('.fg').waitFor();
-      assert.equal(await mark(), 'nature');
+      assert.equal(await mark(), 'nature~fish');
       await p.goto(root);
       await select(button(/Skip/));
       await p.getByText(/Return to Field guide/).waitFor();

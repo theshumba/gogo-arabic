@@ -61,14 +61,22 @@ export const invitations = [
   ],
 ];
 export function supperProgress(f, storage) {
+  let book;
+  try {
+    book = JSON.parse((storage || globalThis.localStorage).getItem('gogo-revamp:household-v1'));
+  } catch {
+    /* older saves don't have a household yet */
+  }
   const list = invitations.map(([key, task, word, question, answer, ready], i) => {
     const done = !!f['supper' + i];
     let unlocked = done;
     try {
+      const household = key === 'homestead' ? book?.farm : key === 'town' ? book?.town : null;
       unlocked ||= ready(
-        JSON.parse(
-          (storage || globalThis.localStorage).getItem('gogo-revamp:' + key + '-v1') || '{}'
-        )
+        household ??
+          JSON.parse(
+            (storage || globalThis.localStorage).getItem('gogo-revamp:' + key + '-v1') || '{}'
+          )
       );
     } catch {
       /* unavailable */

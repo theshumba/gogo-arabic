@@ -3198,4 +3198,12 @@ There was already a word for the village pond and there was already a place to f
 
 At the pond, a saved position had put the player inside the wheel. Its spokes now take up space on the bank too. On a phone a tap to turn the page could land on the new button underneath and send the player away. A finger now has to lift before the word appears. The pond worked on a keyboard and a touch screen, including closing the game at the fishing spot and coming back to the same patch of grass.
 
-Where the story stands, journeys can survive changing devices and side trips have a way back. The player still has two purses and two different mornings.
+### 333. The two palms
+
+The house and the square now wake up together. The first time an old journey comes through the door, both purses go into one and the later morning wins. Nobody makes a crop suffer for the days that used to pass on a different clock. From then on, sleeping in town grows the watered beds at home. A gift given today reaches Mum’s table the same evening.
+
+In a little shop called The two palms, a player brought two carrots from home and took one back. They chose the neighbour price, got the label wrong, corrected it and sold the carrot to Rana. They joined the mill, packed wheat and woke up with flour in the pantry. They closed the game in town, reopened it and visited the house. The sign still hung above the shop when they came back. That day played through on both a keyboard and a phone.
+
+The village exchange has six working co-ops. Their prices follow orders, seasons and output. Each share makes room for a batch of real goods. You have to bring the ingredients. A day without work pays nothing.
+
+Where the story stands, home, crops, friends and the market share a day. The next visitor at the kitchen door may know how to read a whole page and still struggle to hear one word.

@@ -104,6 +104,20 @@ function checkField(key, value) {
             ['up', 'down', 'left', 'right'].includes(p.dir)))
     );
   }
+  if (key === 'household-v1') {
+    valid(
+      data.v === 1 &&
+        Number.isSafeInteger(data.rev) &&
+        data.rev >= 0 &&
+        Number.isSafeInteger(data.day) &&
+        data.day >= 1 &&
+        Number.isSafeInteger(data.coins) &&
+        data.coins >= 0
+    );
+    valid(record(data.farm) && record(data.town) && record(data.market) && list(data.market.trays));
+    checkField('homestead-v1', JSON.stringify(data.farm));
+    checkField('town-v1', JSON.stringify(data.town));
+  }
   if (key === 'homestead-v1')
     valid(
       record(data.crops) &&

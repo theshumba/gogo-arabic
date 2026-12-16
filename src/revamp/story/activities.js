@@ -53,6 +53,8 @@ export function stopAt(place, object) {
   if (id === 'homestead')
     entry = object === 'bed' ? 'home' : object === 'hearth' ? 'kitchen' : 'garden';
   if (id === 'nature') entry = ['pond', 'fish', 'the ferry'].includes(object) ? 'fish' : 'paddocks';
+  if (id === 'town' && object === 'coin table') entry = 'Exchange';
+  if (id === 'town' && object === 'the square') entry = 'Market';
   return { id, label, entry };
 }
 export function tripAvailable(id, opening, panelFor) {
@@ -61,11 +63,18 @@ export function tripAvailable(id, opening, panelFor) {
 
 // Keep the place save on the player's square. Side trips keep their own independent progress.
 const marker = 'gogo-revamp:current-activity';
-export function rememberTrip(id, storage) {
+function section(name) {
+  return typeof name === 'string' && /^[a-zA-Z0-9 -]{1,26}$/.test(name) ? name : undefined;
+}
+export function rememberTrip(id, storage, entry, stack = []) {
   try {
     const db = storage ?? globalThis.localStorage;
-    if (destinations.has(id)) db.setItem(marker, id);
-    else db.removeItem(marker);
+    if (destinations.has(id)) {
+      const path = [...stack.slice(-3), { id, entry }].map(
+        (t) => t.id + (section(t.entry) ? '~' + t.entry : '')
+      );
+      db.setItem(marker, path.join('|'));
+    } else db.removeItem(marker);
   } catch {
     /* Storage is optional. */
   }
@@ -73,8 +82,18 @@ export function rememberTrip(id, storage) {
 export function lastTrip(opening, panelFor, storage) {
   if (opening?.trial?.status === 'active') return null;
   try {
-    const id = (storage ?? globalThis.localStorage).getItem(marker);
-    if (tripAvailable(id, opening, panelFor)) return panelFor(id);
+    const raw = (storage ?? globalThis.localStorage).getItem(marker);
+    if (!raw) return null;
+    const stack = raw
+      .split('|')
+      .slice(-4)
+      .map((part) => {
+        const [id, entry] = part.split('~');
+        return { id, entry: section(entry) };
+      });
+    if (!stack.every((t) => tripAvailable(t.id, opening, panelFor))) return null;
+    const { id, entry } = stack.pop();
+    return { ...panelFor(id), entry, stack };
   } catch {
     /* Continue from the square. */
   }

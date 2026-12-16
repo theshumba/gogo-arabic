@@ -1,0 +1,67 @@
+import { recipes, seedBank, byRecipe, pantryPrices } from './catalog.js';
+import { sequence } from './cuisine.js';
+import { bill, difference, entries, gain, transfer } from './workshop.js';
+
+// The farm counter pays less than the grocery cart charges. A cook brings
+// the main ingredient and can ask the shop for just the missing side items.
+export const groceryPrices={...pantryPrices,...Object.fromEntries(Object.values(seedBank).map(c=>[c.name,c.price+3]))};
+export function recipeCost(crops,recipe) {
+  const missing=difference(crops,recipe.ingredients);
+  const short=missing[recipe.ingredient]||0;
+  const charge=bill(missing,groceryPrices);
+  return {missing,short,charge};
+}
+
+export const houseMenu=recipes.filter(r=>r.source==='House');
+export const cookbookList=[...houseMenu,...recipes.filter(r=>r.source==='Seasonal'),...recipes.filter(r=>r.source==='Simple')];
+export const recipeTitle=recipe=>typeof recipe==='string'?recipe:recipe?.name;
+export const counterPrice=recipe=>recipe.value+3;
+export const isAvailable=(farm,r)=> (farm.crops[r.ingredient]||0)>=r.ingredients[r.ingredient];
+
+// Each cook gets the real sequence, presented as unordered cards. A missed
+// step can be corrected without taking food from the cupboard. Nothing is
+// consumed until the finished dish is served.
+export function kitchenRound(recipe) {
+  const order=sequence(recipe.method);
+  const seed=Array.from(recipe.name).reduce((sum,s)=>sum+s.charCodeAt(0),0);
+  const options=[[2,0,3,1],[1,3,2,0],[3,1,0,2],[1,2,3,0],[3,2,1,0],[2,3,0,1]][seed%6].map(k=>order[k]);
+  return {meal:recipe.name,order,options,done:[],hint:'',corrected:0};
+}
+export function tryCard(round,card){
+  if(!round.options.includes(card)||round.done.includes(card))return round;
+  const expected=round.order[round.done.length];
+  if(card!==expected)return {...round,hint:'Before that, '+expected.toLowerCase()+'.',corrected:round.corrected+1};
+  return {...round,done:[...round.done,card],hint:''};
+}
+export function completeRound(recipe,round) {
+  const order=sequence(recipe.method);
+  return round?.meal===recipe.name&&round.done?.length===order.length&&order.every((name,k)=>name===round.done[k]);
+}
+export function cook(next,act) {
+  const recipe=byRecipe[recipeTitle(act.recipe)];
+  if(!recipe?.ingredients)return [null,'Choose a recipe.'];
+  const {missing,short,charge}=recipeCost(next.crops,recipe);
+  if(short)return [null,'Bring '+short+' more '+recipe.ingredient+' first.'];
+  if(charge&&(act.groceries===false||(!act.groceries&&recipe.source!=='Simple')))return [null,'Some side ingredients are missing.'];
+  if(charge>next.coins)return [null,'Sell a harvest for pantry supplies.'];
+  if(act.round&&!completeRound(recipe,act.round))return [null,'Complete all four kitchen steps.'];
+  transfer(next.crops,missing);
+  transfer(next.crops,recipe.ingredients,-1);
+  next.coins-=charge;
+  gain(next.dishes,recipe.name);
+  next.found[recipe.name]=true;
+  gain(next.prepared,recipe.name);
+  if(act.round){
+    gain(next.mastered,recipe.name);
+    next.compost++;
+    return [next,'Finished '+recipe.name+'. The scraps made one compost.'];
+  }
+  return [next,recipe.name+' is ready to serve or sell.'];
+}
+export function offer(next,name){
+  if(!next.dishes[name]||!byRecipe[name])return [null,'Choose a dish from your pantry.'];
+  gain(next.dishes,name,-1);
+  gain(next.served,name);
+  next.lastMeal={name,day:next.day};
+  return [next,'Set the table for '+name+'.'];
+}

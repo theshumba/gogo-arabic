@@ -1,3 +1,5 @@
+import {cookbook} from './cuisine.js';
+import {roomNames} from './furnishings.js';
 // Garden names include named cultivars and culinary types. Growth and prices are game rules.
 const groups = [
   [
@@ -19,14 +21,14 @@ const groups = [
     1,
     4,
     'Grill|Flatbread|Stew',
-    'Tomato|Cherry tomato|Plum tomato|Beefsteak tomato|Yellow tomato|Roma tomato|San Marzano tomato|Grape tomato|Heirloom tomato|Green zebra tomato|Yellow pear tomato|Aubergine|White aubergine|Japanese aubergine|Thai aubergine|Graffiti aubergine|Sweet pepper|Green pepper|Red pepper|Yellow pepper|Orange pepper|Poblano pepper|Shishito pepper|Padrón pepper|Banana pepper|Jalapeño|Okra|Red okra|Courgette|Yellow courgette|Round courgette|Pumpkin|Butternut squash|Delicata squash|Kabocha squash|Spaghetti squash|Acorn squash|Pattypan squash|Hubbard squash|Red kuri squash|Marrow|Sweetcorn|Baby corn|Tomatillo|Purple tomatillo|Romanesco courgette|Buttercup squash|Crookneck squash|Gem squash|Sweet dumpling squash',
+    'Tomato|Cherry tomato|Plum tomato|Beefsteak tomato|Yellow tomato|Roma tomato|San Marzano tomato|Grape tomato|Heirloom tomato|Green zebra tomato|Yellow pear tomato|Aubergine|White aubergine|Japanese aubergine|Thai aubergine|Graffiti aubergine|Sweet pepper|Green pepper|Red pepper|Yellow pepper|Orange pepper|Poblano pepper|Shishito pepper|Padrón pepper|Banana pepper|Jalapeño|Okra|Red okra|Courgette|Yellow courgette|Round courgette|Pumpkin|Butternut squash|Delicata squash|Kabocha squash|Spaghetti squash|Acorn squash|Pattypan squash|Hubbard squash|Red kuri squash|Marrow|Sweetcorn|Baby corn|Tomatillo|Purple tomatillo|Romanesco courgette|Buttercup squash|Crookneck squash|Gem squash|Sweet dumpling squash|Cucumber|Persian cucumber|Lemon cucumber|Armenian cucumber',
   ],
   [
     'Leaves',
     5,
     2,
     'Broth|Fritters|Rice bowl',
-    'Spinach|Chard|Red chard|Rainbow chard|Silverbeet|Kale|Curly kale|Black kale|Red Russian kale|Collard greens|Cabbage|Savoy cabbage|Red cabbage|White cabbage|Napa cabbage|Pointed cabbage|Bok choy|Choy sum|Mustard greens|Turnip greens|Beet greens|Mizuna|Tatsoi|Rocket|Sorrel|Purslane|Watercress|Endive|Escarole|Chicory|Radicchio|Broccoli|Purple sprouting broccoli|Broccolini|Cauliflower|Purple cauliflower|Orange cauliflower|Romanesco|Brussels sprouts|Chinese broccoli|Artichoke|Cardoon|Asparagus|White asparagus|Celery|Dandelion greens|New Zealand spinach|Malabar spinach|Water spinach|Amaranth greens',
+    'Spinach|Chard|Red chard|Rainbow chard|Silverbeet|Kale|Curly kale|Black kale|Red Russian kale|Collard greens|Cabbage|Savoy cabbage|Red cabbage|White cabbage|Napa cabbage|Pointed cabbage|Bok choy|Choy sum|Mustard greens|Turnip greens|Beet greens|Mizuna|Tatsoi|Rocket|Sorrel|Purslane|Watercress|Endive|Escarole|Chicory|Radicchio|Broccoli|Purple sprouting broccoli|Broccolini|Cauliflower|Purple cauliflower|Orange cauliflower|Romanesco|Brussels sprouts|Chinese broccoli|Artichoke|Cardoon|Asparagus|White asparagus|Celery|Dandelion greens|New Zealand spinach|Malabar spinach|Water spinach|Amaranth greens|Lettuce|Romaine lettuce|Butterhead lettuce|Iceberg lettuce',
   ],
   [
     'Fruit',
@@ -85,99 +87,17 @@ export const crops = groups.flatMap(([family, row, days, methods, names], k) =>
 );
 export const seedBank = Object.fromEntries(crops.map((c) => [c.name, c]));
 export const seasons = ['Spring', 'Summer', 'Autumn', 'Winter'];
-export const recipes = crops.flatMap((c) =>
-  c.methods.map((method, i) => ({
-    name: c.name + ' ' + method.toLowerCase(),
-    ingredient: c.name,
-    method,
-    staple: ['Cooler', 'Compote', 'Preserve', 'Marmalade', 'Sorbet'].includes(method)
-      ? 'sugar and water'
-      : ['Biscuits', 'Loaf', 'Crackers', 'Flatbread', 'Cake', 'Crumble', 'Tart'].includes(method)
-        ? 'flour and oil'
-        : 'salt and oil',
-    value: c.price + 3 + i,
-    fee: 1 + i,
-  }))
-);
-export const finishes = [
-  'Rose',
-  'Coral',
-  'Amber',
-  'Honey',
-  'Lemon',
-  'Pear',
-  'Olive',
-  'Sage',
-  'Mint',
-  'Jade',
-  'Lagoon',
-  'Azure',
-  'Cobalt',
-  'Indigo',
-  'Iris',
-  'Plum',
-  'Fig',
-  'Clay',
-  'Walnut',
-  'Slate',
-];
-export const patterns = [
-  'Diamonds',
-  'Crosshatch',
-  'Peaks',
-  'Stripes',
-  'Trellis',
-  'Star',
-  'Check',
-  'Chevron',
-  'Rain',
-  'Ripple',
-];
-export const shapes = [
-  'Bed',
-  'Daybed',
-  'Couch',
-  'Bench',
-  'Stool',
-  'Chair',
-  'Armchair',
-  'Cushion',
-  'Hammock',
-  'Rug',
-  'Desk',
-  'Dining table',
-  'Tea table',
-  'Dresser',
-  'Wardrobe',
-  'Bookcase',
-  'Cupboard',
-  'Chest',
-  'Cabinet',
-  'Screen',
-  'Shelves',
-  'Sideboard',
-  'Plant stand',
-  'Ottoman',
-  'Low bed',
-  'Window seat',
-];
-export const furniture = shapes.flatMap((shape, s) =>
-  patterns.flatMap((pattern, p) =>
-    finishes.map((finish, f) => ({
-      name: [shape, pattern, finish].join(' · '),
-      s,
-      p,
-      f,
-      shape,
-      pattern,
-      finish,
-    }))
-  )
-);
+export const recipes = cookbook(crops);
+export const byRecipe = Object.fromEntries(recipes.map(r=>[r.name,r]));
+export * from './furnishings.js';
+export {materialPrices, pantryPrices} from './workshop.js';
 export const fields = ['Garden', 'Home', 'Village', 'Town'];
+export const plots=['Garden','Orchards','Apiary','Pasture','Wilds'];
+export const plotLabels={Garden:'Kitchen beds',Orchards:'Fruit grove',Apiary:'Bee garden',Pasture:'Ranch',Wilds:'Foraging path'};
+export const outdoors=place=>plots.includes(place);
 export const spaces = {
-  Garden: [5, 4, 48, 52],
-  Home: [6, 4, 40, 48],
+  ...Object.fromEntries(plots.map(place=>[place,[5,4,48,52]])),
+  ...Object.fromEntries(roomNames.map(place=>[place,[6,4,48,56]])),
   Village: [4, 3, 96, 96],
   Town: [5, 4, 96, 96],
 };
@@ -215,7 +135,8 @@ export const facilities = [
   'Irrigation',
   'Greenhouse',
   'Compost bin',
-  'Garden flowers',
+  'Garden flowers','Rose bed','Sunflowers','Lavender border','Clover patch',
+  'Water trough','Shelter','Pasture grass','Worm bed','Rain barrel','Shade net','Herb border',
 ];
 export const arabic = {
   Carrot: 'jazar',

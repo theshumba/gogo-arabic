@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
+import { useHousehold } from '../household/useHousehold.js';
+import { Counter, Exchange } from '../household/Counter.jsx';
 import {
-  key,
-  read,
   neighbours,
   lanes,
   times,
@@ -385,24 +385,19 @@ function Fair({ s, update }) {
   );
 }
 
-const tabs = { Visit, Neighbours: Directory, Market, Fair };
-export default function Town({ onClose, sound }) {
-  const [s, set] = useState(read),
-    [tab, change] = useState('Visit'),
-    [lost, warn] = useState(false);
+const tabs = { Visit, Neighbours: Directory, Market, Fair, 'My shop': Counter, Exchange };
+export default function Town({ onClose, sound, onActivity, entry, onSection }) {
+  const house = useHousehold(),
+    s = house.book.town;
+  const [tab, change] = useState(() => (Object.hasOwn(tabs, entry) ? entry : 'Visit'));
   const book = useRef(null);
   const Current = tabs[tab];
   function update(next) {
-    set(next);
-    try {
-      localStorage.setItem(key, JSON.stringify(next));
-      warn(false);
-    } catch {
-      warn(true);
-    }
+    house.change('town', next);
   }
   function go(next) {
     change(next);
+    onSection?.(next);
     book.current.scrollTop = 0;
     sound?.shot('page');
   }
@@ -420,7 +415,7 @@ export default function Town({ onClose, sound }) {
           <h2>Town square</h2>
           <button onClick={onClose}>Back to game</button>
         </header>
-        {lost && <p role="alert">Storage unavailable. This visit cannot be saved.</p>}
+        {house.warning && <p role="alert">{house.warning}</p>}
         {tab === 'Photo' ? (
           <>
             <Street s={s} photo />
@@ -459,7 +454,14 @@ export default function Town({ onClose, sound }) {
                 </button>
               ))}
             </nav>
-            <Current key={s.day + '-' + tab} s={s} update={update} go={go} />
+            <Current
+              key={s.day + '-' + tab}
+              s={s}
+              update={update}
+              go={go}
+              house={house}
+              onActivity={onActivity}
+            />
           </>
         )}
       </div>

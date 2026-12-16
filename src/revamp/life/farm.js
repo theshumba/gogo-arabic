@@ -1,295 +1,176 @@
-import { seedBank, seasons, sites, facilities, furniture, arabic, spaces } from './catalog.js';
+import {
+  seedBank,sites,facilities,arabic,spaces,outdoors,interior,roomNames,byRecipe,pantryPrices,materialPrices
+} from './catalog.js';
+import { layout,newGrounds,weather,plant,advance,tend,wildNodes } from './gardens.js';
+import {newRooms,roomAction,makePiece,makeSupplies} from './rooms.js';
+import {gain,starterMaterials,entries} from './workshop.js';
+import {counterPrice,cook,groceryPrices,offer} from './cooking.js';
 
-export const key = 'gogo-revamp:homestead-v1';
-export const season = (d) => Math.floor((d - 1) / 7) % 4;
-export const weather = (d) =>
-  ['Clear', 'Rain', 'Clear', 'Breeze', 'Heat', 'Mist', 'Rain', 'Breeze', 'Clear', 'Rain', 'Heat'][
-    (d - 1) % 11
-  ];
-export const ready = (c) => c?.crop && c.age >= seedBank[c.crop].days;
-export const yieldOf = (c, day) => 2 + c.soil + (season(day) === seedBank[c.crop].season ? 1 : 0);
-export const labels = (c) => (c?.crop ? c.crop : c?.item || 'Empty');
-const plant = (name, age = 0, soil = 1) => ({ crop: name, age, soil, wet: true, pest: false });
-const layout = (items) => Object.fromEntries(items.map(([i, item]) => [i, { item }]));
-const room = (index, pattern, color) => furniture[index * 200 + pattern * 20 + color].name;
-export function newFarm() {
+export {season,weather,ready,yieldOf,growth} from './gardens.js';
+export const key='gogo-revamp:homestead-v1';
+export const labels=c=>c?.crop||c?.tree||c?.item||'Empty';
+
+export function newFarm(){
   return {
-    day: 1,
-    coins: 24,
-    compost: 2,
-    crops: { Wheat: 3, Date: 2, Carrot: 2, Tomato: 2, Onion: 2 },
-    dishes: {},
-    found: {},
-    sold: 0,
-    orders: 0,
-    Garden: {
-      0: { item: 'Orchard' },
-      1: plant('Carrot', 2),
-      2: plant('Wheat', 2),
-      3: { item: 'Hive' },
-      4: { item: 'Garden flowers' },
-      5: plant('Tomato'),
-      6: { item: 'Irrigation' },
-      7: plant('Potato', 1),
-      9: { item: 'Hen' },
-      14: { item: 'Compost bin' },
-      15: { item: 'Garden flowers' },
-      18: { item: 'Greenhouse' },
-      19: { item: 'Orchard' },
-    },
-    Home: layout([
-      [0, room(15, 1, 17)],
-      [1, room(22, 2, 9)],
-      [3, room(10, 5, 12)],
-      [5, room(14, 5, 13)],
-      [6, room(0, 2, 10)],
-      [9, room(4, 0, 4)],
-      [14, room(9, 0, 0)],
-      [15, room(12, 6, 8)],
-      [16, room(7, 8, 4)],
-      [18, room(8, 6, 3)],
-      [23, room(17, 0, 17)],
-    ]),
-    Village: layout([
-      [0, 'House'],
-      [1, 'Bakery'],
-      [2, 'Date palm'],
-      [3, 'Date store'],
-      [4, 'Fruit tree'],
-      [5, 'Well'],
-      [6, 'Fruit stall'],
-      [7, 'Laundry'],
-      [10, 'Garden hut'],
-    ]),
-    Town: layout([
-      [0, 'Market'],
-      [1, 'Spice shop'],
-      [2, 'Weaving room'],
-      [3, 'Farmhouse'],
-      [4, 'Stable'],
-      [5, 'Fruit tree'],
-      [6, 'Cloth stall'],
-      [7, 'Fountain'],
-      [8, 'Honey stall'],
-      [9, 'Date palm'],
-      [13, 'Tool shop'],
-    ]),
-    wallpaper: 10,
-    floor: 17,
-    wall: 0,
-    ground: 0,
-    exterior: 0,
+    day:1,coins:24,compost:2,
+    crops:{Wheat:3,Date:2,Carrot:2,Tomato:2,Onion:2},
+    dishes:{},found:{},sold:0,orders:0,
+    ...newGrounds(), ...newRooms(),
+    materials:{...starterMaterials},projects:{},packed:[],picked:{},gathered:{},harvested:{},blossoms:{},
+    prepared:{},mastered:{},served:{},bookmarks:{},stationDay:{},moments:{},
+    Village:layout([[0,'House'],[1,'Bakery'],[2,'Date palm'],[3,'Date store'],[4,'Fruit tree'],[5,'Well'],[6,'Fruit stall'],[7,'Laundry'],[10,'Garden hut']]),
+    Town:layout([[0,'Market'],[1,'Spice shop'],[2,'Weaving room'],[3,'Farmhouse'],[4,'Stable'],[5,'Fruit tree'],[6,'Cloth stall'],[7,'Fountain'],[8,'Honey stall'],[9,'Date palm'],[13,'Tool shop']]),
   };
 }
-export function loadFarm() {
-  try {
-    const f = JSON.parse(localStorage.getItem(key));
-    if (
-      f &&
-      Number.isInteger(f.day) &&
-      f.day > 0 &&
-      Object.keys(spaces).every((place) => f[place]) &&
-      f.dishes &&
-      f.crops
-    )
-      return f;
-  } catch {
-    /* private browsing */
+
+const record=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
+const integer=(v,min=0)=>Number.isSafeInteger(v)&&v>=min;
+export function validPlot(place,i){
+  return Object.hasOwn(spaces,place)&&integer(i)&&i<spaces[place][0]*spaces[place][1];
+}
+// Old slots remain authoritative, including intentionally empty rooms. Fill
+// only absent household fields. Never write back merely because a save loaded.
+export function normalizeFarm(raw){
+  const defaults=newFarm();
+  if(!record(raw))return defaults;
+  const f={...defaults,...raw};
+  for(const [k,initial] of entries(defaults)){
+    if(record(initial)&&!record(f[k]))f[k]=initial;
+    if(typeof initial==='number'&&!integer(f[k],k==='day'?1:0))f[k]=initial;
   }
-  return newFarm();
-}
-export function saveFarm(f) {
-  try {
-    localStorage.setItem(key, JSON.stringify(f));
-    return true;
-  } catch {
-    return false;
+  for(const place of Object.keys(spaces)){
+    f[place]=Object.fromEntries(entries(f[place]).filter(([i,c])=>
+      validPlot(place,+i)&&record(c)&&(typeof c.item==='string'||(typeof c.crop==='string'&&Object.hasOwn(seedBank,c.crop)))
+    ));
   }
+  f.packed=Array.isArray(f.packed)?f.packed.filter(c=>typeof c?.item==='string'):[];
+  if(!Array.isArray(f.hang)||f.hang.length!==6)f.hang=defaults.hang;
+  f.styles=Object.fromEntries(roomNames.slice(1).map(place=>{
+    const style={...defaults.styles[place],...f.styles[place]};
+    if(!Array.isArray(style.hang)||style.hang.length!==6)style.hang=defaults.styles[place].hang;
+    return [place,style];
+  }));
+  return f;
 }
-const add = (dict, k, n = 1) => {
-  dict[k] = (dict[k] || 0) + n;
-  if (!dict[k]) delete dict[k];
-};
-const product = { Hen: 'Egg', Cow: 'Milk', Sheep: 'Wool', Hive: 'Honey', Orchard: 'Date' };
-export function price(f, name) {
-  return (seedBank[name]?.price || 4) + ((f.day + name.length) % 3);
+export function loadFarm(){
+  try{return normalizeFarm(JSON.parse(localStorage.getItem(key)));}
+  catch{return newFarm();}
 }
-export function growth(f, i) {
-  const grid = f.Garden,
-    c = grid[i];
-  const near = (item, fn) =>
-    Object.entries(grid).some(([j, b]) => b.item === item && fn(Number(j)));
-  const protectedBed = near('Greenhouse', (j) => j % 5 === i % 5);
-  const watered =
-    c?.wet ||
-    weather(f.day) === 'Rain' ||
-    near('Irrigation', (j) => Math.floor(i / 5) === Math.floor(j / 5));
-  return { protectedBed, watered };
+export function saveFarm(f){
+  try{localStorage.setItem(key,JSON.stringify(f));return true;}
+  catch{return false;}
 }
-export function step(f, act) {
-  const { i, place = 'Garden', name, type } = act;
-  const next = structuredClone(f),
-    grid = next[place],
-    c = grid?.[i];
-  const say = (msg) => [next, msg],
-    refuse = (msg) => [f, msg];
-  if (type === 'day') {
-    let grew = 0,
-      bugs = 0,
-      dry = 0;
-    const flowers = Object.values(f.Garden).some((p) => p.item === 'Garden flowers' || p.crop);
-    for (const [k, bed] of Object.entries(next.Garden)) {
-      if (bed.crop && !ready(bed)) {
-        const { protectedBed, watered } = growth(f, +k);
-        if (!watered) dry++;
-        else if (!bed.pest) {
-          bed.age += protectedBed ? 2 : 1;
-          grew++;
-          if (!ready(bed) && !protectedBed && (f.day + Number(k)) % 9 === 0) bed.pest = true;
-        }
-        if (bed.pest) bugs++;
-        bed.wet = false;
-      } else if (
-        product[bed.item] &&
-        (bed.item === 'Orchard' || (bed.item === 'Hive' && flowers) || bed.fed)
-      ) {
-        bed.output = Math.min(3, (bed.output || 0) + 1);
-        bed.fed = false;
-      } else if (bed.item === 'Compost bin') next.compost++;
+
+export function price(f,name){
+  if(!seedBank[name]&&pantryPrices[name])return Math.max(1,pantryPrices[name]-1);
+  return (seedBank[name]?.price||4)+((f.day+name.length)%3);
+}
+export function step(f,act){
+  const {i,place='Garden',name,type}=act;
+  const next=structuredClone(f),grid=next[place],c=grid?.[i];
+  const say=msg=>[next,msg],refuse=msg=>[f,msg];
+  const wrap=([ok,msg])=>ok?say(msg):refuse(msg);
+  if(type==='day')return say(advance(f,next));
+  if(type==='water'){
+    for(const area of ['Garden','Orchards','Pasture','Apiary']){
+      for(const bed of Object.values(next[area]))if(bed.crop)bed.wet=true;
     }
-    next.day++;
-    return say(
-      grew +
-        ' plots grew. ' +
-        (bugs ? bugs + ' need pest care. ' : '') +
-        (dry ? dry + ' were dry. ' : '') +
-        seasons[season(next.day)] +
-        ' · ' +
-        weather(next.day)
-    );
+    return say('All beds watered. Rest to grow.');
   }
-  if (type === 'water') {
-    for (const bed of Object.values(next.Garden)) if (bed.crop) bed.wet = true;
-    return say('Every bed is watered. Rest to grow.');
-  }
-  if (type === 'order') {
-    const target = Object.keys(arabic)[f.orders % Object.keys(arabic).length];
-    if (name !== target) return refuse('Try the Arabic label again.');
-    if (!f.crops[name]) return refuse('Grow or collect this first.');
-    add(next.crops, name, -1);
-    next.orders++;
-    next.coins += 12;
+  if(type==='order'){
+    const target=Object.keys(arabic)[f.orders%Object.keys(arabic).length];
+    if(name!==target)return refuse('Try the Arabic label again.');
+    if(!f.crops[name])return refuse('Grow or collect this first.');
+    gain(next.crops,name,-1);next.orders++;next.coins+=12;
     return say('Order delivered. You earned 12 coins.');
   }
-  if (type === 'cook') {
-    const { recipe } = act;
-    if (!f.crops[recipe.ingredient]) return refuse('Grow ' + recipe.ingredient + ' first.');
-    if (f.coins < recipe.fee) return refuse('Sell a harvest for pantry supplies.');
-    add(next.crops, recipe.ingredient, -1);
-    next.coins -= recipe.fee;
-    add(next.dishes, recipe.name);
-    next.found[recipe.name] = true;
-    return say(recipe.name + ' is ready to sell.');
+  if(type==='cook')return wrap(cook(next,act));
+  if(type==='serve')return wrap(offer(next,name));
+  if(type==='bookmark'){
+    if(!Object.hasOwn(byRecipe,name))return refuse('Choose a dish.');
+    if(next.bookmarks[name])delete next.bookmarks[name];else next.bookmarks[name]=true;
+    return say(next.bookmarks[name]?'Saved to favourites.':'Removed from favourites.');
   }
-  if (type === 'sell') {
-    const store = act.recipe ? next.dishes : next.crops;
-    if (!store[name]) return refuse('The shelf is empty.');
-    const earned = act.recipe ? act.recipe.value + 3 : price(f, name);
-    next.coins += earned;
-    next.sold++;
-    add(store, name, -1);
-    return say(name + ' sold for ' + earned + ' coins.');
+  if(type==='sell'){
+    const recipe=act.recipe&&byRecipe[name];
+    const store=recipe?next.dishes:next.crops;
+    if(!integer(store[name],1))return refuse('The shelf is empty.');
+    const earned=recipe?counterPrice(recipe):price(f,name);
+    next.coins+=earned;next.sold++;gain(store,name,-1);
+    return say(name+' sold for '+earned+' coins.');
   }
-  if (type === 'style') {
-    if (!['floor', 'wallpaper', 'ground', 'wall', 'exterior'].includes(name))
-      return refuse('Choose a finish.');
-    next[name] = act.value;
-    return say('Finish applied.');
+  if(type==='buy'){
+    const quantity=act.quantity??1;
+    const goods=Object.hasOwn(materialPrices,name);
+    const prices=goods?materialPrices:groceryPrices;
+    if(!Object.hasOwn(prices,name)||!integer(quantity,1)||quantity>99)return refuse('Choose a supply.');
+    const total=quantity*prices[name];
+    if(next.coins<total)return refuse('Sell a harvest to buy supplies.');
+    next.coins-=total;
+    gain(goods?next.materials:next.crops,name,quantity);
+    return say('Bought '+quantity+' '+name+' for '+total+' coins.');
   }
-  if (
-    !Object.hasOwn(spaces, place) ||
-    !Number.isInteger(i) ||
-    i < 0 ||
-    i >= spaces[place][0] * spaces[place][1]
-  )
-    return refuse('Choose a plot.');
-  if (type === 'pick') {
-    const fruit = c?.item === 'Date palm' ? 'Date' : c?.item === 'Fruit tree' ? 'Apple' : null;
-    if (!fruit || f.picked?.[fruit] === f.day) return refuse('Try again tomorrow.');
-    next.picked = { ...f.picked, [fruit]: f.day };
-    add(next.crops, fruit);
-    return say('Picked one ' + fruit.toLowerCase() + ' for the kitchen.');
-  }
-  if (type === 'outfit') {
-    next.outfit = name;
+  if(type==='refine')return wrap(makeSupplies(next,name));
+  if(type==='craft')return wrap(makePiece(next,name));
+  if(type==='outfit'){
+    next.outfit=name;
     return say('Outfit changed for the homestead.');
   }
-  if (type === 'move') {
-    if (c) return refuse('Pick an empty space.');
-    if (!grid[act.from]) return refuse('Pick a piece to move.');
-    grid[i] = grid[act.from];
-    delete grid[act.from];
+  if(type==='pause'){
+    if(!['Dawn','Noon','Dusk','Night'].includes(name))return refuse('Choose a time of day.');
+    next.light=name;
+    return say('The light has changed. The day stays the same.');
+  }
+  if(type==='discardPack'){
+    const k=act.packed;
+    if(!integer(k)||!next.packed[k])return refuse('Select a stored piece.');
+    const [piece]=next.packed.splice(k,1);
+    if(piece.crafted)gain(next.materials,'Timber');
+    return say(piece.crafted?'Salvaged a piece of timber.':'Returned the free piece.');
+  }
+  if(type==='style'&&name==='exterior'){
+    if(!integer(act.value)||act.value>=4)return refuse('Choose a surface.');
+    next.exterior=act.value;
+    return say('Outside surface changed.');
+  }
+  if(!validPlot(place,i))return refuse('Choose a plot.');
+  if(type==='move'){
+    const old=act.fromPlace||place;
+    if(!validPlot(old,act.from)||!next[old][act.from])return refuse('Pick a piece to move.');
+    if(old!==place&&!(interior(old)&&interior(place)))return refuse('Choose a room.');
+    if(c)return refuse('Pick an empty space.');
+    grid[i]=next[old][act.from];delete next[old][act.from];
     return say('Moved.');
   }
-  if (type === 'clear') {
-    delete grid[i];
-    return say('Space cleared.');
+  if(type==='moment'){
+    if(!c)return refuse('Pick a quiet spot.');
+    next.moments[c.item||c.crop]=f.day;
+    return say('A quiet moment. The day stays the same.');
   }
-  if (c && type === 'put') return refuse('Pick an empty space.');
-  if (type === 'put') {
-    if (place === 'Garden') {
-      if (seedBank[name]) grid[i] = plant(name);
-      else if (facilities.includes(name)) grid[i] = { item: name };
+  if(interior(place))return wrap(roomAction(next,{...act,place}));
+  if(type==='pick'){
+    const fruit=c?.item==='Date palm'?'Date':c?.item==='Fruit tree'?'Apple':null;
+    if(!fruit||f.picked[fruit]===f.day)return refuse('Try again tomorrow.');
+    next.picked[fruit]=f.day;gain(next.crops,fruit);
+    return say('Picked one '+fruit.toLowerCase()+' for the kitchen.');
+  }
+  if(type==='clear'){
+    if(place==='Wilds'||wildNodes[c?.item])return refuse('Keep the path intact.');
+    delete grid[i];return say('Space cleared.');
+  }
+  if(type==='put'){
+    if(c)return refuse('Pick an empty space.');
+    if(place==='Wilds')return refuse('Leave the wild edges free.');
+    if(outdoors(place)){
+      if(Object.hasOwn(seedBank,name))grid[i]=plant(name);
+      else if(facilities.includes(name))grid[i]={item:name};
       else return refuse('Choose a seed or farm building.');
-    } else {
-      if (
-        place === 'Home' ? !furniture.some((it) => it.name === name) : !Object.hasOwn(sites, name)
-      )
-        return refuse('Choose another piece.');
-      grid[i] = { item: name };
+    }else {
+      if(!Object.hasOwn(sites,name))return refuse('Choose another site.');
+      grid[i]={item:name};
     }
-    return say(name + (seedBank[name] ? ' planted.' : ' placed.'));
+    return say(name+(seedBank[name]?' planted.':' placed.'));
   }
-  if (!c || place !== 'Garden') return refuse('Select a garden plot.');
-  if (type === 'compost' && c.crop) {
-    if (c.soil >= 3 || !next.compost)
-      return refuse('Add a compost bin or use a less fertile plot.');
-    next.compost--;
-    c.soil++;
-    return say('Richer soil increases your harvest.');
-  }
-  if (type === 'care') {
-    if (c.crop) {
-      if (c.pest) {
-        c.pest = false;
-        c.wet = true;
-        return say('Pests removed and soil watered.');
-      }
-      if (!ready(c)) {
-        c.wet = true;
-        return say(c.crop + ' watered.');
-      }
-      const amount = yieldOf(c, f.day);
-      add(next.crops, c.crop, amount);
-      if (seedBank[c.crop].orchard) {
-        c.age = 1;
-        c.wet = false;
-      } else delete grid[i];
-      return say('Harvested ' + amount + ' × ' + c.crop + '.');
-    }
-    if (c.output) {
-      add(next.crops, product[c.item], c.output);
-      const n = c.output;
-      c.output = 0;
-      return say('Collected ' + n + ' × ' + product[c.item] + '.');
-    }
-    if (['Cow', 'Hen', 'Sheep'].includes(c.item)) {
-      if (c.fed) return refuse('Already fed for today.');
-      if (!next.crops.Wheat) return refuse('Grow some wheat first.');
-      add(next.crops, 'Wheat', -1);
-      c.fed = true;
-      return say('Fed for today.');
-    }
-  }
+  if(outdoors(place))return wrap(tend(next,{...act,place},c));
   return refuse('Choose a plot or rest for the day.');
 }

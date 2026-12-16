@@ -1,3 +1,4 @@
+import { useHousehold } from '../household/useHousehold.js';
 import { useState, useRef, useEffect } from 'react';
 import { PLAYER_LOOKS, lookById, readLook } from '../shell/looks.js';
 import { doorstep, drawWalker, directions, neighbour, pathTo, walkFrame, visit } from './walk.js';
@@ -8,8 +9,6 @@ import {
   season,
   weather,
   step,
-  loadFarm,
-  saveFarm,
   growth,
   ready,
   labels,
@@ -479,7 +478,7 @@ function Kitchen({ farm, act }) {
     </>
   );
 }
-function Market({ farm, act }) {
+function Market({ farm, act, onActivity }) {
   const [hint, setHint] = useState(false);
   const ids = Object.keys(arabic),
     target = ids[farm.orders % ids.length];
@@ -500,6 +499,7 @@ function Market({ farm, act }) {
               : 'Plant it in the garden.'}
         </p>
       )}
+      {onActivity&&<button onClick={()=>onActivity('town')}>Visit Town square</button>}
       <p>Choose what to deliver. You can sell other goods at today’s prices.</p>
       <div className="hs-stock">
         {Object.entries({ ...farm.dishes, ...farm.crops }).map(([name, count]) => {
@@ -532,10 +532,10 @@ function Market({ farm, act }) {
   );
 }
 
-export default function Garden({ onClose, sound }) {
-  const [farm, setFarm] = useState(loadFarm),
-    [place, setPlace] = useState('Garden'),
-    [index, select] = useState(1),
+export default function Garden({ onClose, sound, entry, onActivity }) {
+  const household=useHousehold(), farm=household.book.farm;
+  const [place, setPlace] = useState(entry==='home'?'Home':entry==='kitchen'?'Kitchen':'Garden'),
+    [index, select] = useState(()=>entry==='home'?6:1),
     [move, startMove] = useState(null),
     [photo, toggle] = useState(false);
   const [notice, notify] = useState(
@@ -614,8 +614,8 @@ export default function Garden({ onClose, sound }) {
     return () => window.removeEventListener('keydown', walkKeys);
   });
   function apply(f, msg) {
-    setFarm(f);
-    notify(saveFarm(f) ? msg : 'Storage unavailable. This visit cannot be saved.');
+    household.change('farm', f);
+    notify(msg);
   }
   function act(a) {
     const [next, msg] = step(farm, { place, i: index, ...a });
@@ -623,7 +623,7 @@ export default function Garden({ onClose, sound }) {
       notify(msg);
       return;
     }
-    undo(farm);
+    undo(household.book);
     apply(next, msg);
     sound?.shot?.('page');
   }
@@ -688,6 +688,7 @@ export default function Garden({ onClose, sound }) {
           <strong>{farm.coins} coins</strong>
           <button onClick={onClose}>Close</button>
         </header>
+        {household.warning&&<p role="alert">{household.warning}</p>}
         {!photo && (
           <nav>
             {[...fields, 'Kitchen', 'Market'].map((tab) => (
@@ -740,7 +741,7 @@ export default function Garden({ onClose, sound }) {
         ) : place === 'Kitchen' ? (
           <Kitchen {...{ farm, act }} />
         ) : (
-          <Market {...{ farm, act }} />
+          <Market {...{ farm, act, onActivity }} />
         )}
         {photo ? (
           <div className="hs-row">
@@ -756,7 +757,8 @@ export default function Garden({ onClose, sound }) {
               {destination == null && backup && (
                 <button
                   onClick={() => {
-                    apply(backup, 'Last change undone.');
+                    household.commit(backup);
+                    notify('Last change undone.');
                     undo(null);
                     startMove(null);
                   }}

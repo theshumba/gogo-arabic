@@ -1,0 +1,89 @@
+.ts .counter-sign {
+  --stripe: var(--lane-sky);
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px 12px;
+  align-items: center;
+  justify-content: space-between;
+  border: 3px solid var(--ink);
+  background: var(--surface-frame);
+  color: var(--ink-on-dark);
+  box-shadow: inset 0 4px var(--stripe);
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+.ts .counter-sign.shade-0 {
+  --stripe: var(--lane-blossom);
+}
+.ts .counter-sign.shade-2 {
+  --stripe: var(--lane-harvest);
+}
+.ts .counter-sign.shade-3 {
+  --stripe: var(--lane-water);
+}
+.ts .counter-street canvas {
+  max-height: min(215px, 28dvh);
+  object-fit: cover;
+  object-position: 50% 68%;
+}
+.ts .counter-tags .ts-actions {
+  margin-block: 10px;
+  align-items: start;
+}
+.ts .counter-tags .ts-actions > div {
+  flex: 1 1 70px;
+  min-width: 0;
+}
+.ts .counter-tags button.counter-word {
+  width: 100%;
+  min-height: 56px;
+}
+.ts .counter-tags button.counter-voice {
+  width: 100%;
+  background: var(--surface-panel);
+  color: var(--ink);
+}
+.ts .counter-tags button.counter-word small,
+.ts .counter-firms small {
+  color: inherit;
+}
+.ts .counter-tags bdi {
+  font-size: clamp(20px, 5vw, 30px);
+}
+.ts .counter-firms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
+  gap: 8px;
+}
+.ts .counter-history {
+  height: 65px;
+  border-bottom: 3px solid var(--ink);
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  padding-inline: 6px;
+  background: var(--surface-panel-light);
+  margin-bottom: 8px;
+}
+.ts .counter-history div {
+  width: 12%;
+  max-width: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--surface-frame);
+  color: var(--ink-on-dark);
+  box-shadow: inset 0 4px var(--accent);
+}
+.ts .counter-history div:last-child {
+  background: var(--accent-light);
+  color: var(--ink);
+}
+.ts select {
+  text-overflow: ellipsis;
+}
+.ts .ts-actions,
+.ts .ts-row {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}

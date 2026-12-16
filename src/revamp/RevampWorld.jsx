@@ -145,29 +145,36 @@ function World({ soundScape, playerRow, onQuit }) {
   });
 
   const openPanel = useCallback((name) => { scene()?.freeze(); sound.current.shot('book-open'); setPanel(name); }, []);
-  const visit = useCallback((id) => {
+  const visit = useCallback((id, destination) => {
     if (!tripAvailable(id, openingState(), panelFor) || id === panel) return;
     stopWord();
-    setEntry(pages?.at(-1)?.trip?.entry);
+    let target = destination || pages?.at(-1)?.trip?.entry;
     if (pages) {
       setPages(null);
       release.current?.();
       release.current = null;
     }
     if (panel && panel !== 'menu') {
-      const previous = panelStack.current.indexOf(id);
-      if (previous >= 0) panelStack.current.splice(previous);
-      else panelStack.current.push(panel);
+      const previous = panelStack.current.findIndex(t=>t.id===id);
+      if (previous >= 0) {
+        const [prior] = panelStack.current.splice(previous);
+        target ||= prior.entry;
+      } else panelStack.current.push({id:panel,entry});
     }
-    rememberTrip(id);
+    setEntry(target);
+    rememberTrip(id,undefined,target,panelStack.current);
     setWelcome(null);
     openPanel(id);
-  }, [pages, panel, openPanel]);
+  }, [pages, panel, openPanel, entry]);
+  const onSection = useCallback((name) => {
+    setEntry(name);
+    rememberTrip(panel,undefined,name,panelStack.current);
+  },[panel]);
   const closePanel = useCallback(() => {
     const previous = panelStack.current.pop() || null;
-    setEntry(undefined);
-    rememberTrip(previous);
-    setPanel(previous);
+    setEntry(previous?.entry);
+    rememberTrip(previous?.id,undefined,previous?.entry,panelStack.current);
+    setPanel(previous?.id || null);
     if (!previous) requestAnimationFrame(() => scene()?.release());
   }, []);
   const travel = useCallback((door) => {
@@ -225,6 +232,8 @@ function World({ soundScape, playerRow, onQuit }) {
         if (previous) {
           scene()?.freeze();
           setWelcome(null);
+          panelStack.current = previous.stack;
+          setEntry(previous.entry);
           setPanel(previous.id);
         }
       },
@@ -307,7 +316,7 @@ function World({ soundScape, playerRow, onQuit }) {
         status={place && { supper:opening.facts?.delivered?supperProgress(opening.facts):null, next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
       {panel === 'settings' && <SettingsScreen opening={opening} sound={sound.current} over onClose={() => setPanel('menu')} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
-      {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} entry={entry} trail={loadTrailBonuses()} onActivity={visit} onTravel={travel} onClose={closePanel} sound={sound.current} />}
+      {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} entry={entry} onSection={onSection} trail={loadTrailBonuses()} onActivity={visit} onTravel={travel} onClose={closePanel} sound={sound.current} />}
     </>
   );
 }
