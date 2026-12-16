@@ -1,3 +1,4 @@
+import { campFiles } from './cases/campFiles.js';
 import { farmFiles } from './cases/farmFiles.js';
 import { marketFiles } from './cases/marketFiles.js';
 import { libraryFiles } from './cases/libraryFiles.js';
@@ -25,6 +26,7 @@ export const records = [
   ...libraryFiles,
   ...marketFiles,
   ...farmFiles,
+  ...campFiles,
 ];
 export const books = [...first, ...records.map(docket)];
 export const index = new Map(books.map((b) => [b.id, b]));

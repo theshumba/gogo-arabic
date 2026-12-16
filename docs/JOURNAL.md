@@ -3610,4 +3610,10 @@ The public game at https://theshumba.github.io/gogo-arabic/play/?v=1f09ec78&quie
 
 A missing lesson file in the isolated workspace was restored to the build inputs. All 605 tests in the release then passed. The first public trip received a temporary 503 on the Field guide. A fresh trip reached all fourteen panels. After the download, a new tab with the network disabled reached Continue, the long table and the palace gate with simulated progress. Removing the game copy left the save intact.
 
-Where the story stands, the public offline set has 1,729 assets and 543 registered V4 clips. The case count is eighty from RETURN. Only the built game went to Pages. The current quiet link, pictures and tables are in GoGo-Arabic-December.html.
+### 397. One more thing to do
+
+The guest at Sahm’s has swept the tent and rolled the rug. He starts to take down the tent as well. When he finally sits down, you find out why it was so hard for him to stop.
+
+A dog is asleep by the well, Qudama is looking at nine knots, Sundus has two shades of red and Rafi’s camel knows exactly who brings breakfast. They have five places to meet you and ten possible changes to leave behind.
+
+Where the story stands, all five can be reached from Camp. The next fifteen have their illustrations. Eighty-five of the returned cases have full written drafts in the local game.
