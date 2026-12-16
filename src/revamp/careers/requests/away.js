@@ -94,7 +94,7 @@ export const away = [
     path(
       4,
       'share',
-      line('أَيُّ بَابٍ نَقْصِدُ؟', 'Ayyu bābin naqṣid?', 'Which door are we looking for?'),
+      line('أَيَّ بَابٍ نَقْصِدُ؟', 'Ayya bābin naqṣid?', 'Which door are we looking for?'),
       line(
         'الْبَابُ الَّذِي عَلَيْهِ نَخْلَةٌ صَغِيرَةٌ.',
         'Al-bābu lladhī ʿalayhi nakhlatun ṣaghīra.',

@@ -1,8 +1,68 @@
+import { weavingStops } from './weaving.js';
+import { growerStops } from './grower.js';
+import { coastStops } from './coast.js';
+import { joinersStops } from './joiners.js';
+import { bindersStops } from './binders.js';
+import { guidesStops } from './guides.js';
 import { line } from './form.js';
 
 // Secondary documents encountered on the way to the writing desk. Sign
 // strings use only the established word book. Newly written text is a draft.
 export const checks = {
+  ...guidesStops,
+  ...bindersStops,
+  ...joinersStops,
+  ...coastStops,
+  ...growerStops,
+  ...weavingStops,
+  'WRK-POT-2': {
+    station: 1,
+    title: 'From Samir’s seat',
+    prompt: 'Face the garden, then choose the side where his hand will be.',
+    speech: line(
+      'أَرَى الْحَدِيقَةَ أَمَامِي. أَيْنَ أَضَعُ يَدِي الْيُسْرَى؟',
+      'Arā l-ḥadīqata amāmī. Ayna aḍaʿu yadī l-yusrā?',
+      'I can see the garden in front of me. Where do I put my left hand?'
+    ),
+    options: ['yamin', 'yasar'],
+    sequence: [1],
+    outcome: 'The handle goes to the left of the garden facing Samir.',
+  },
+  'WRK-POT-6': {
+    station: 4,
+    title: 'Two recipients',
+    prompt: 'Read the recipients in order, Huda’s card first.',
+    speech: line(
+      'كَتَبْتُ أَنَا لِمُعَلِّمِي، وَكَتَبَ أَخِي لِخَالَتِي.',
+      'Katabtu anā li-muʿallimī, wa-kataba akhī li-khālatī.',
+      'I wrote to my teacher and my brother wrote to my maternal aunt.'
+    ),
+    options: [
+      line('إِلَى خَالَتِي.', 'Ilā khālatī.', 'To my maternal aunt.'),
+      line('إِلَى عَمَّتِي.', 'Ilā ʿammatī.', 'To my paternal aunt.'),
+      line('إِلَى مُعَلِّمِي.', 'Ilā muʿallimī.', 'To my teacher.'),
+    ],
+    sequence: [2, 0],
+    outcome: 'Huda wrote to her teacher. Her brother wrote to their mother’s sister.',
+  },
+  'WRK-POT-7': {
+    station: 2,
+    title: 'Letter by letter',
+    prompt:
+      'Place the three letters of her name in reading order. Begin with the one that has a dot.',
+    speech: line(
+      'اسْمُهَا نُورٌ. أَيَّ حَرْفٍ نَضَعُ أَوَّلًا؟',
+      'Ismuhā Nūr. Ayya ḥarfin naḍaʿu awwalan?',
+      'Her name is Nur. Which letter do we put first?'
+    ),
+    options: [
+      line('رَاءٌ', 'Rāʾ', 'rāʾ'),
+      line('نُونٌ', 'Nūn', 'nūn'),
+      line('وَاوٌ', 'Wāw', 'wāw'),
+    ],
+    sequence: [1, 2, 0],
+    outcome: 'Nūn comes first. The dot is above it, then wāw and rāʾ follow.',
+  },
   'WRK-BAK-3': {
     station: 1,
     title: 'One order or two?',
@@ -59,6 +119,7 @@ export const checks = {
     outcome: 'Nine, then ten. Both bags have a time on them.',
   },
   'JOU-OAS-1': {
+    route: [1, 6, 7],
     station: 1,
     title: 'The way back',
     prompt: 'Mark each place in the order Hassan names it.',
@@ -72,6 +133,7 @@ export const checks = {
     outcome: 'The hill comes first. The well is the last stop before home.',
   },
   'JOU-LIB-5': {
+    route: [3, 6, 1],
     station: 3,
     title: 'Retrace the path',
     prompt: 'Follow the directions in the margin in reverse.',

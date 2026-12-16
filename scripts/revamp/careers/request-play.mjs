@@ -134,6 +134,8 @@ try {
     await tap('Fold reply');
     await travel();
     await tap('Send to Salim');
+    await p.locator('[data-shelf="WRK-BAK-1"]').waitFor();
+    await shot('soup', '.ws-picture');
     await tap('Visit the cook');
     await travel();
     await press('recall', 0);
@@ -180,10 +182,13 @@ try {
     await press('stop', 2);
     assert.equal((await model()).entry.progress, 0);
     await press('stop', 1);
+    await shot('between-phone', '.ws-picture');
+    await travel();
     await shot('path-phone', '.ws-paper');
     await enter();
     assert.equal((await model()).entry.progress, 1);
     await press('stop', 0);
+    await travel();
     await press('stop', 2);
     await travel();
     await sendByHand();
@@ -196,7 +201,7 @@ try {
     await shot('visit-phone', '.ws-paper');
     assert.equal((await model()).committed, 3);
     await tap('All requests');
-    await p.getByLabel('Find a request').fill('Hind');
+    await p.getByLabel('Find a request').fill('Same doorstep');
     await press('brief', 'WRK-BAK-3');
     await travel();
     await press('question', 1);
@@ -220,9 +225,51 @@ try {
     await tap('Send to Hind');
     assert.equal((await model()).committed, 4);
     await shot('receipt-phone', '.ws-paper');
+    await p.setViewportSize(phone);
+    for (const [id, term, choice, name] of [
+      ['WRK-POT-7', 'Before the kiln', 0, 'nur'],
+      ['WRK-BIN-5', 'Bookbinder', 1, 'index'],
+      ['WRK-GUI-8', 'Guide', 1, 'spring'],
+      ['WRK-JOI-4', 'Carpenter', 0, 'cradle'],
+      ['WRK-GRO-2', 'Where the keys go', 0, 'keys'],
+      ['WRK-FIS-4', 'Grocer', 1, 'net'],
+      ['WRK-WEA-1', 'A road on the loom', 1, 'weave'],
+    ]) {
+      await tap('All requests');
+      await p.getByLabel('Find a request').fill(term);
+      if (!(await p.locator('[data-brief="' + id + '"]').count())) await tap('Next');
+      await press('brief', id);
+      await travel();
+      if ((await model()).step === 0) await tap('Unfold the note');
+      await press('question', choice);
+      await tap(/Prepare at/);
+      await travel();
+      const check = (await model()).request.check;
+      for (const i of check.sequence) {
+        await press('stop', i);
+        if (id === 'WRK-POT-7' && i === 2) await shot('spelling-phone', '.ws-paper');
+      }
+      await travel();
+      await sendByHand();
+      await p.locator('[data-shelf="' + id + '"]').waitFor();
+      await shot(name + '-phone', '.ws-paper');
+    }
+    assert.equal((await model()).committed, 11);
+    await p.setViewportSize(desktop);
+    await tap('All requests');
+    await p.getByLabel('Request group').selectOption('Answered');
+    await shot('shelves', '.ws-picture');
+    await p.getByLabel('Find a request').fill(phrase.ar.replace(/[\u064b-\u0652\u0670]/gu, ''));
+    assert.equal(await p.locator('[data-brief]').count(), 1);
+    await shot('word-search', '.ws-picture');
+    await press('brief', 'WRK-BAK-1');
+    await travel();
+    assert.equal((await model()).step, 7);
+    await tap('Back to workshop');
+    assert.equal((await state()).career, 0);
     assert.deepEqual(errors, []);
     console.log(
-      '4 sent, 2 recalled, quiet, typing, tiles, keyboard, controller, touch, two reloads, 320/390/1366, no page errors'
+      '11 sent, 2 recalled, quiet, typing, tiles, keyboard, controller, touch, two reloads, 320/390/1366, no page errors'
     );
   } catch (err) {
     await p.screenshot({ path: join(out, 'issue.png') });

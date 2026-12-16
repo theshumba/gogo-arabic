@@ -6,7 +6,7 @@ Both replies are useful. They change the answer, what you write, where you work,
 
 Use word tiles, or type the short model from memory. The check accepts the same words in order, with or without the vowel marks. A mark you supply must match. It does not grade free composition or alternative phrasings. Word hint identifies the first position to revisit. An unfinished tile reply saves between sessions. Typed text stays on the local screen and clears when you leave it.
 
-Posting fixes the route. The second visitor needs one of the two questions in a different trade. You can leave that conversation for later. The workstation holds a note from the first visitor and, after the follow-up, the second visitor’s station also holds a practice prompt. Practice pays no further reward. In the directory, Answered opens your chosen conversation. After the follow-up you can read the other path too.
+Posting fixes the route. The second visitor needs one of the two questions in a different trade. You can leave that conversation for later. The illustrated shelf changes with your choice. The workstation holds a note from the first visitor and, after the follow-up, the second visitor’s station also holds a practice prompt. Practice pays no further reward. Use Answered in the directory to see your shelves together. Search in Arabic with or without vowels, in the English translation or by the Latin reading. The search includes lines you have encountered, and it keeps folded notes hidden until you open them. After the follow-up you can read the other path too.
 
 ## Content and review
 
@@ -16,7 +16,7 @@ The new Arabic, English and Latin readings are drafts awaiting language review. 
 
 The local audit reads an original TSV path supplied by the reviewer. Run `node scripts/revamp/careers/request-audit.mjs /path/to/11-List-6-work.tsv` from the project root. It checks IDs, world, hidden status, source units, distinct lines and marks. The game needs no access to the source table.
 
-The scoped test is `node node_modules/vitest/vitest.mjs run src/revamp/careers --maxWorkers=1`. The native study uses `GOGO_ESTATE_PROOF` in a separate review folder. The muted Firefox exercise in `scripts/revamp/careers/request-play.mjs` needs a local Vite play server at `GOGO_BASE_URL`. Its disposable profile starts with the errand fact. Everything in the trade book is earned in the exercise.
+The scoped test is `node node_modules/vitest/vitest.mjs run src/revamp/careers --maxWorkers=1`. The native studies in `scripts/revamp/careers/request-study.mjs` and `scripts/revamp/careers/request-samples.mjs` each use `GOGO_ESTATE_PROOF` in a separate review folder. The muted Firefox exercise in `scripts/revamp/careers/request-play.mjs` needs a local Vite play server at `GOGO_BASE_URL`. Its disposable profile starts with the errand fact. Everything in the trade book is earned in the exercise.
 
 ## Saves and rewards
 

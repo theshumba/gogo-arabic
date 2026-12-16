@@ -47,6 +47,7 @@
   line-height: 1.45;
 }
 .rq .rq-visit [lang='ar'],
+.rq .rq-library [lang='ar'],
 .rq .rq-key [lang='ar'] {
   display: inline-block;
   font: 600 clamp(22px, 2.05vw, 27px)/1.68 var(--font-ar);
@@ -124,6 +125,15 @@
   outline-offset: 2px;
   padding: 5px 8px;
   font: inherit;
+}
+.rq .rq-library input[dir='auto'] {
+  font-family: var(--font-ar), sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+}
+.rq .rq-library .rq-slip {
+  width: min(100%, 280px);
+  margin-block: 5px;
 }
 .rq input:focus-visible {
   outline: 3px solid var(--accent-dark);

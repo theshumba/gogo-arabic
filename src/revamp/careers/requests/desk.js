@@ -69,14 +69,17 @@ export function checkMessage(line, input) {
 export const between = (r, e) =>
   e?.step === WRITE && r.check && (e.progress || 0) < r.check.sequence.length;
 export const stationFor = (r, e) => {
-  if (between(r, e)) return r.check.station;
+  if (between(r, e)) return r.check.route?.[e.progress] ?? r.check.station;
   if (e.step >= RECALL) return r.echo.station;
   if (e.step >= SEND) return 5;
   return e.step === WRITE ? r.paths[e.choice].station : r.source;
 };
 const jobFor = (r, e) => (e.step >= RECALL ? r.echo.job : r.job);
 export const statusOf = (r, entry) => {
-  if (between(r, entry)) return r.check.title;
+  if (between(r, entry))
+    return r.check.route
+      ? 'Stop ' + (entry.progress + 1) + ' of ' + r.check.sequence.length
+      : r.check.title;
   if (!entry) return r.source ? 'Find the note' : 'New request';
   return [
     'Find the note',
@@ -112,6 +115,7 @@ export function requestView(state) {
     station,
     step,
     symbol: {
+      id: request.id,
       kind: request.kind,
       branch: entry.choice,
       stage,
@@ -300,4 +304,37 @@ export function requestAction(state, command) {
       break;
   }
   return state;
+}
+
+// Search the lines that the player has actually unlocked. A hidden
+// commission can be found by its room or place, never by its secret.
+function indexKey(s) {
+  return s
+    .normalize('NFC')
+    .toLowerCase()
+    .replace(/[\u064b-\u0652\u0670ـ]/gu, '')
+    .replace(/[.،؟?!]/gu, ' ')
+    .replace(/\s+/gu, ' ')
+    .trim();
+}
+export function matchingRequest(r, entry, query) {
+  const key = indexKey(query);
+  if (!key) return { matches: true };
+  const revealed = !r.source || entry?.step >= ASK;
+  if (revealed && [r.title, r.client].some((label) => indexKey(label).includes(key)))
+    return { matches: true };
+  if (entry && entry.step > FIND) {
+    const p = r.paths[entry.choice];
+    const lines = [r.speech, ...r.paths.map((v) => v.ask)];
+    if (p) {
+      lines.push(p.answer);
+      if (entry.step >= WRITE) lines.push(p.write);
+      if (entry.step >= DONE) lines.push(p.reply);
+      if (entry.step >= RECALL) lines.push(r.echo.speech);
+      if (entry.step === CLOSED) for (const v of r.paths) lines.push(v.answer, v.write, v.reply);
+    }
+    const found = lines.find((l) => [l.ar, l.tr, l.en].some((v) => indexKey(v).includes(key)));
+    if (found) return { matches: true, found };
+  }
+  return { matches: [jobs[r.job].title, r.world, r.family].some((v) => indexKey(v).includes(key)) };
 }

@@ -53,6 +53,7 @@ it('keeps a written tile through re-entry and sends the chosen reply to a later 
   go();
   tap('Send to Salim');
   expect(view().committed).toBe(1);
+  expect(document.querySelector('[data-shelf]')?.dataset.shelf).toBe(view().request.id);
   tap('Visit the cook');
   go();
   const before = saved();
@@ -102,5 +103,6 @@ it('requires the bookbinder to find the note and lets a typed reply omit vowels'
   go();
   tap('Send to Yusuf');
   expect(view().committed).toBe(1);
+  expect(document.querySelector('[data-shelf]')?.dataset.shelf).toBe(view().request.id);
   expect(saved().books[r.job].earned).toBe(2);
 });

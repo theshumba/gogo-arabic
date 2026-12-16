@@ -2,6 +2,7 @@ import { expect, it } from 'vitest';
 import { checkHarakat, checkMechanical } from '../../../../scripts/revamp/check-arabic.mjs';
 import { WORDS } from '../../../data/opening/learning.js';
 import { requests } from './list.js';
+import { displayFor, paintDisplay } from './samples.js';
 import { dialogue } from './form.js';
 import { initial, update, restore, book } from '../work.js';
 import { roomPlan, px, route } from '../shops.js';
@@ -9,6 +10,7 @@ import { requestMarker } from '../requestArt.js';
 import { jobs } from '../occupations.js';
 import {
   requestView,
+  matchingRequest,
   nextRequest,
   checkMessage,
   blocks,
@@ -144,8 +146,15 @@ it('uses each original desk, preserves word order on reload and pays each route 
       expect(requestView(s).step).toBe(HEAR);
       s = move(s, 'plan');
       if (r.check) {
-        for (const v of r.check.sequence) {
-          expect(requestView(s).station).toBe(r.check.station);
+        if (r.check.route) {
+          expect(r.check.route[0]).toBe(r.check.station);
+          expect(r.check.route).toHaveLength(r.check.sequence.length);
+          expect(r.check.route.every((k) => Number.isInteger(k) && k >= 0 && k < 8)).toBe(true);
+        }
+        for (const [j, v] of r.check.sequence.entries()) {
+          const k = r.check.route?.[j] ?? r.check.station;
+          expect(requestView(s).station).toBe(k);
+          expect(move(s, 'mark', v, r.id, (k + 1) % 8)).toBe(s);
           expect(move(s, 'mark', (v + 1) % 3)).toBe(s);
           expect(move(s, 'write', p.write.ar)).toBe(s);
           expect(move(s, 'tile', 1)).toBe(s);
@@ -235,5 +244,29 @@ it('preserves a whole directory of distinct choices across multiple active jobs'
     const at = move(state, 'start', undefined, r.id);
     expect(requestView(at).step).toBe(CLOSED);
     expect(move(at, 'post').books).toEqual(before);
+  }
+});
+it('indexes only unlocked Arabic and accepts unvowelled searches without changing the answer key', () => {
+  const hidden = requests.find((q) => q.source);
+  const find = (key, step) =>
+    matchingRequest(hidden, step === undefined ? undefined : { step, choice: 0 }, key);
+  expect(find(hidden.client).matches).toBe(false);
+  expect(find(hidden.title, FIND).matches).toBe(false);
+  expect(find(stripped(hidden.speech.ar), FIND).matches).toBe(false);
+  expect(find(stripped(hidden.speech.ar), ASK).found).toEqual(hidden.speech);
+  expect(find(stripped(hidden.paths[0].reply.ar), HEAR).matches).toBe(false);
+  expect(find(stripped(hidden.paths[0].reply.ar), DONE).matches).toBe(true);
+  expect(find(hidden.paths[1].reply.en, DONE).matches).toBe(false);
+  expect(find(hidden.paths[1].reply.en, CLOSED).matches).toBe(true);
+});
+it('gives every posted route a shelf of three objects connected to that choice', () => {
+  const g = { fillRect() {} };
+  for (const r of requests) {
+    const [a, b] = [0, 1].map((i) => displayFor(r.id, i));
+    expect(a, r.id).toHaveLength(3);
+    expect(b, r.id).toHaveLength(3);
+    expect(b).not.toEqual(a);
+    expect(paintDisplay(g, a).map((q) => q.name)).toEqual(a);
+    expect(paintDisplay(g, b).map((q) => q.name)).toEqual(b);
   }
 });

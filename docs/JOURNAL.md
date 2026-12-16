@@ -3732,4 +3732,10 @@ The line on the duty list is a map. The pine marks the end of one person’s tur
 
 A shutter in Imad’s workshop, five herb labels, a visitor in a straw hat and two men called Nabil finish the Mountain shelf. A sign with a sail points ahead to the coast. Each invitation opened from the place itself. I changed the workshop drawing so that the felt sits beside the left window and leaves the planter alone.
 
-Where the story stands, 120 of 160 proposals are on the shelf. All 20 Mountain investigations change their locations. There are now 80 such pairs of changes from the market onwards. No hour claim follows from that number.
+### 420. The name on the clay
+
+Nur wants a name on a cup. The order asks which letter belongs in the middle. A different request has the player reading the road from the order of coloured threads. At the other end, a guide sees the cloth. Look back at the worktop and there is a small picture of the order that went through it.
+
+All 64 trade requests, two journeys, a petition and a letter are available from Careers. Of these, 33 start as notes tucked at actual workstations. Twenty-three include a document to read. The shelves show the result of the chosen path. Counting both pictures would double the number of orders.
+
+Where the story stands, 68 out of 256 work requests have been adapted. The bakery, clay, thread, farm, market, carpenter, binder and guide paths ran in silent Firefox. The new writing and readings need language review.

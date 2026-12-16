@@ -15,6 +15,7 @@ import {
   RECALL,
   CLOSED,
   requestView,
+  matchingRequest,
   statusOf,
   nextRequest,
   freshAtStation,
@@ -24,20 +25,27 @@ import {
   wordsOf,
 } from './requests/desk.js';
 import { noteSize, paintSlip } from './requestArt.js';
+import { displayFor, paintDisplay, shelfSize } from './requests/samples.js';
 import './requests.css';
 
 function Slip({ symbol }) {
   const canvas = useRef(null);
+  const goods = symbol.stage === 3 && symbol.id ? displayFor(symbol.id, symbol.branch) : null;
+  const size = goods ? shelfSize : noteSize;
   useEffect(() => {
     const g = canvas.current?.getContext('2d');
-    if (g) paintSlip(g, symbol);
-  }, [symbol]);
+    if (g) {
+      if (goods) paintDisplay(g, goods);
+      else paintSlip(g, symbol);
+    }
+  }, [symbol, goods]);
   return (
     <canvas
       ref={canvas}
-      width={noteSize[0]}
-      height={noteSize[1]}
+      width={size[0]}
+      height={size[1]}
       className="rq-slip"
+      data-shelf={goods ? symbol.id : undefined}
       aria-hidden="true"
     />
   );
@@ -92,7 +100,7 @@ function PinnedNote({ r, e, again }) {
         {again ? 'At the second workshop' : r.client} · {r.title}
       </summary>
       <div className="rq-visit cr-stack">
-        <Slip symbol={{ kind: r.kind, stage: 3, branch: e.choice }} />
+        <Slip symbol={{ id: r.id, kind: r.kind, stage: 3, branch: e.choice }} />
         <small>Draft Arabic · Practice</small>
         <p>{again ? r.echo.situation : branch.kept}</p>
         <Speech line={cue} who={again ? 'At the counter' : r.client} help={false} />
@@ -165,9 +173,9 @@ function Directory({ state, send, room }) {
     ...new Set(requests.map((r) => r.family)),
   ];
   const places = ['Every place', ...new Set(requests.map((r) => r.world))];
+  const hits = new Map();
   const list = requests.filter((q) => {
     const entry = entries[q.id];
-    const title = nameOf(q, entry);
     const group =
       {
         'All requests': true,
@@ -176,14 +184,10 @@ function Directory({ state, send, room }) {
         'Folded notes': q.source && (!entry || entry.step === FIND),
         Answered: entry?.step >= DONE,
       }[section] || section === q.family;
-    return (
-      group &&
-      (area === places[0] || q.world === area) &&
-      [title, jobs[q.job].title, q.world, q.family, title === q.title ? q.client : '']
-        .join(' ')
-        .toLowerCase()
-        .includes(text.trim().toLowerCase())
-    );
+    if (!group || (area !== places[0] && area !== q.world)) return false;
+    const { matches, found } = matchingRequest(q, entry, text);
+    if (found) hits.set(q.id, found);
+    return matches || nameOf(q, entry).toLowerCase().includes(text.trim().toLowerCase());
   });
   const max = Math.max(1, Math.ceil(list.length / 6));
   const here = freshAtStation(state, room.present?.id);
@@ -233,7 +237,9 @@ function Directory({ state, send, room }) {
       <input
         type="search"
         aria-label="Find a request"
-        placeholder="Person, place or job"
+        placeholder="Arabic, person, place or job"
+        dir="auto"
+        autoComplete="off"
         value={text}
         onKeyDown={contain}
         onChange={(e) => {
@@ -241,9 +247,17 @@ function Directory({ state, send, room }) {
           open(0);
         }}
       />
+      <small role="status">
+        {list.length} {list.length === 1 ? 'match' : 'matches'} · Search includes phrases you’ve
+        met, with or without vowels.
+      </small>
       {list.slice(page * 6, page * 6 + 6).map((r) => (
         <button key={r.id} data-brief={r.id} onClick={() => start(r)}>
           <strong>{nameOf(r, entries[r.id])}</strong>
+          {section === 'Answered' && (
+            <Slip symbol={{ id: r.id, kind: r.kind, stage: 3, branch: entries[r.id].choice }} />
+          )}
+          {hits.has(r.id) && <Speech line={hits.get(r.id)} help={file.help} />}
           <small>
             {r.world} · {jobs[r.job].title} · {statusOf(r, entries[r.id])}
           </small>
@@ -370,6 +384,12 @@ function Answer({ r, branch, help, send }) {
       <Speech line={branch.answer} who={r.client} help={help} />
       <p>Write back · {branch.write.en}</p>
       <RouteNote {...{ branch, r }} />
+      {r.check?.route && (
+        <small>
+          Trace the journey in this room. Follow the white marker for each of the{' '}
+          {r.check.route.length} stops. Your place saves after each one.
+        </small>
+      )}
       <button className="cr-primary" data-first onClick={() => send('plan')}>
         Prepare at {stationNames[r.check?.station ?? branch.station]}
       </button>
@@ -404,6 +424,16 @@ function Document({ r, entry, send, help }) {
   return (
     <>
       <strong>{title}</strong>
+      {r.check.route && (
+        <small>
+          {r.check.route.map((k, i) => (
+            <span key={i}>
+              {i > 0 ? ' · ' : ''}
+              {i === index ? <strong>{stationNames[k]}</strong> : stationNames[k]}
+            </span>
+          ))}
+        </small>
+      )}
       <Speech line={speech} help={help} who={r.client} />
       <p>{prompt}</p>
       {sequence.length > 1 && (
