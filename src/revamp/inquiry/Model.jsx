@@ -21,6 +21,7 @@ function SmallScene({ id, part, position }) {
   return <canvas width={size[0]} height={size[1]} aria-hidden="true" ref={ref} />;
 }
 export function Model({ id, part, item, finish }) {
+  const field = id === 'INQ-01';
   const [pos, move] = useState(item.start);
   const [meaning, meaningShown] = useState(false);
   const [last, asked] = useState(-1);
@@ -36,7 +37,7 @@ export function Model({ id, part, item, finish }) {
   return (
     <div className="iq-bench" data-workbench={id}>
       <div className="iq-setting">
-        <span className="rr-by">On Sadiqa’s mat</span>
+        <span className="rr-by">{field ? 'At the fifth palm' : 'On Sadiqa’s mat'}</span>
         <h3>{item.title}</h3>
         <button
           type="button"
@@ -68,12 +69,12 @@ export function Model({ id, part, item, finish }) {
         {solved ? (
           <>
             <div className="rr-quote">
-              <span className="rr-by">Sadiqa’s note</span>
+              <span className="rr-by">{field ? 'Omar’s note' : 'Sadiqa’s note'}</span>
               <Line ar={item.found.ar} />
               <p>{item.found.en}</p>
             </div>
             <button type="button" data-nav className="pbtn primary" ref={message} onClick={finish}>
-              Take this to the sitting
+              {field ? 'Take this to the map' : 'Take this to the sitting'}
             </button>
             <Button flat onClick={() => go(item.start)}>
               Try another position
@@ -96,7 +97,7 @@ export function Model({ id, part, item, finish }) {
             )}
             <div className="rr-row">
               <Button main onClick={() => asked(pos)}>
-                Show Sadiqa
+                {field ? 'Show Omar' : 'Show Sadiqa'}
               </Button>
               <Button flat onClick={finish}>
                 Use the written accounts

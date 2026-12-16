@@ -303,3 +303,36 @@ it('takes the clerks’ part, changes characters and writes one cue from memory 
   at('actor', 0);
   expect(read().state).toEqual(s);
 });
+
+it('carries a chosen evening into the kitchen and offers to save private work before the switch', () => {
+  const id = 'PRO-12',
+    entry = 'MUM-OAS-1',
+    onActivity = vi.fn();
+  const s = {
+    v: 1,
+    work: id,
+    mode: 'read',
+    cursor: 19,
+    files: { [id]: { bound: Array.from({ length: 20 }, () => [0, 1]) } },
+  };
+  localStorage.setItem(key, JSON.stringify(s));
+  render(
+    <Writers
+      opening={{ facts: { errand: true, boundManuscript: true, heardMumRoad: true } }}
+      onActivity={onActivity}
+      onClose={() => {}}
+    />
+  );
+  tap('Read the finished copy');
+  fireEvent.click(screen.getByText('Mum’s 48 evenings'));
+  at('visit-mum', entry);
+  expect(onActivity).toHaveBeenCalledWith('mumsRoad', entry);
+  onActivity.mockClear();
+  at('memory', entry);
+  at('visit-mum', entry);
+  expect(onActivity).not.toHaveBeenCalled();
+  expect(screen.getByText(/Keep your personal writing/)).toBeTruthy();
+  tap('Visit Mum without keeping private text in the game');
+  expect(onActivity).toHaveBeenCalledWith('mumsRoad', entry);
+  expect(read().state).toEqual(s);
+});

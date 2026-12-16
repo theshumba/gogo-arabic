@@ -6,6 +6,7 @@ export default {
   order: 12.9,
   unlocked: (o) =>
     !!(
+      o?.facts?.errand ||
       o?.facts?.palaceArrivalPassed ||
       o?.facts?.royalMasterPassed ||
       o?.facts?.metTasnim ||

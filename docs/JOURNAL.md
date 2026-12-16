@@ -4076,4 +4076,10 @@ At Tariq’s stall a fact costs one date. Keep the price you worked out, find wh
 
 Amal and Fadil have each written their half of a school week. For a third account you have the tracks and sounds of an ox. Follow them before you plan the harvest supper. How we learned to plough has eight full sittings and 4,902 words of draft Arabic. The last three Farmland stories reached their final notes and bindings in a small Firefox window.
 
-Where the story stands, 68 books and a circle locally. There are 209 sittings, 63,587 Arabic words and 53 passages to restore.
+### 485. The first six evenings at Mum’s table and the crooked row of palms
+
+At the end of the book, look at the downstairs table. Mum can tell six evenings of her journey across the Oasis. Choose or write a question, place things on the table from two points of view, look for a name, a place and a feeling or draw your own page. A private notebook leaves the browser only on the reader’s own download. The questions, places and completed copy lines fit into a journey copy. The six shared readings have 3,957 words in draft Arabic, plus 293 words in the notebook tasks.
+
+After Mum’s first errand, tap a date palm. Omar has a map to finish. Six visits follow one stone through the washing steps, the old rope, Khalaf’s beans and Maryam’s sketch. The 90 questions and 54 written lines lead to six decisions. The last leaves a memory on the tree. A small model in each visit has three positions and a written alternative. Played from an errand fixture through the six visits to the pebble trail, including help, a mistake and a return to the harder pages.
+
+Where the story stands, two ordinary objects in the Oasis open twelve new visits. The hearing desk in the Palace still needs an introduction. Arabic is draft and there is no new audio.

@@ -1,0 +1,130 @@
+// The route floor uses only Mum's shared narrative on one uninterrupted pass.
+// Ignore replies, choices, activities, translated text and writing exercises.
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { stories } from '../../../src/revamp/mumsRoad/stories.js';
+import { ids } from '../../../src/revamp/mumsRoad/archive.js';
+import { destinations, where } from '../../../src/revamp/mumsRoad/road.js';
+import { plainWords } from '../../../src/revamp/mumsRoad/script.js';
+import { checkHarakat, checkMechanical, checkVerses, readQuran } from '../check-arabic.mjs';
+import { eveningSlips } from '../../../src/revamp/writers/memorySlips.js';
+
+import { trail } from '../../../src/revamp/mumsRoad/trail.js';
+import { games } from '../../../src/revamp/mumsRoad/games.js';
+for (const id of Object.keys(games)) assert(ids.includes(id), id);
+const input = process.argv[2];
+assert(input, 'Pass the private 11-List-1-story.tsv path');
+const rows = readFileSync(input, 'utf8')
+  .split(/\r?\n/u)
+  .filter((line) => line.startsWith('MUM-'))
+  .map((line) => line.split('\t'));
+const source = new Map(rows.map(([id, world]) => [id, world]));
+assert.equal(source.size, 48);
+assert.deepEqual(
+  stories.map((x) => x.id),
+  ids
+);
+const texts = [],
+  dialogues = new Set(),
+  paragraphs = new Set();
+let narrative = 0,
+  writing = 0,
+  minRead = Infinity,
+  minWrite = Infinity;
+function count(text) {
+  return plainWords(text).filter((w) => /\p{Script=Arabic}/u.test(w)).length;
+}
+function add(id, ar, en) {
+  assert(count(ar) > 0 && en?.trim() && !/\p{Script=Arabic}/u.test(en), id);
+  texts.push({ id, text: ar });
+}
+for (const s of stories) {
+  const { id } = s;
+  assert.equal(source.get(id), destinations[where(id)], id);
+  assert(
+    eveningSlips.find((slip) => slip.id === id),
+    id
+  );
+  assert(s.title && s.lead && s.words.length >= 4, id);
+  for (const [ar, say, en] of s.words) {
+    assert(say, id);
+    add(id, ar, en);
+  }
+  const find = trail[id];
+  if (find) {
+    assert.equal(find.length, 3);
+    assert.equal(new Set(find.map(([n]) => n)).size, 3);
+    for (const [n, ar, say, en, cue] of find) {
+      assert(say && cue && plainWords(s.body[n - 1][1]).includes(plainWords(ar)[0]), id + ' ' + ar);
+      add(id, ar, en);
+    }
+  }
+  const game = games[id];
+  if (game) {
+    add(id, ...game.ending);
+    for (const p of game.pieces ?? []) {
+      if (game.kind === 'arrange') for (const r of p) add(id, ...r);
+      else add(id, ...p);
+    }
+    for (const [cue, sequence] of game.rounds ?? []) {
+      add(id, ...cue);
+      for (const index of sequence) assert(game.pieces[index]);
+    }
+  }
+  assert.equal(s.body.length, 12, id);
+  let read = 0,
+    copy = 0;
+  for (const [i, [title, ar, en, a, b, slip]] of s.body.entries()) {
+    assert(title, id);
+    const ref = id + '/' + (i + 1);
+    add(ref, ar, en);
+    // A repeated full sentence is excluded even if punctuation differs.
+    for (const sentence of ar.split(/[.؟!]+/u).filter((t) => t.trim())) {
+      const line = plainWords(sentence).join(' ');
+      if (!paragraphs.has(line)) read += count(sentence);
+      paragraphs.add(line);
+    }
+    assert.notEqual(a[0], b[0], ref);
+    assert.notEqual(a[2], b[2], ref);
+    for (const [question, gloss, answer, meaning] of [a, b]) {
+      add(ref, question, gloss);
+      add(ref, answer, meaning);
+      const turn = question + ' ' + answer;
+      assert(!dialogues.has(turn), 'Duplicate conversation ' + ref);
+      dialogues.add(turn);
+    }
+    if (i % 2) {
+      add(ref, ...slip);
+      copy += count(slip[0]);
+    } else assert(!slip, ref);
+  }
+  add(id, ...s.aim.slice(2));
+  assert(s.board.length >= 3, id);
+  assert.equal(new Set(s.board.map((b) => b[2])).size, s.board.length);
+  for (const [clue, meaning, choice, help, hint] of s.board) {
+    add(id, clue, meaning);
+    add(id, choice, help);
+    assert(hint, id);
+  }
+  console.log(id, 'read', read, 'copy', copy);
+  assert(read >= 630 && copy >= 42, id);
+  minRead = Math.min(minRead, read);
+  minWrite = Math.min(minWrite, copy);
+  narrative += read;
+  writing += copy;
+}
+assert.deepEqual(checkMechanical(texts), []);
+for (const [field, findings] of Object.entries(checkHarakat(texts)))
+  assert.deepEqual(findings, [], field);
+const soft = checkVerses(texts, readQuran());
+if (soft.unreferenced.length) console.log('Review individually', soft.unreferenced);
+console.log({
+  evenings: ids.length,
+  narrative,
+  writing,
+  minRead,
+  minWrite,
+  repliesPerSitting: 12,
+  draftRows: texts.length,
+  soft: soft.unreferenced.length,
+});

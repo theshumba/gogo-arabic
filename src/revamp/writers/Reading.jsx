@@ -424,7 +424,16 @@ function PrintedWork({ v, help, notes, reverse, reorder, ...props }) {
       {w.finalPages && <Drafts v={v} help={help} />}
       {w.form === 'project' && <ReaderReply v={v} help={help} act={props.act} />}
       {w.id === 'PRO-08' && <ReadingWords v={v} />}
-      {w.id === 'PRO-12' && <MemoryMargin v={v} notes={notes} help={help} edit={props.edit} full />}
+      {w.id === 'PRO-12' && (
+        <MemoryMargin
+          v={v}
+          notes={notes}
+          help={help}
+          edit={props.edit}
+          visitMum={props.visitMum}
+          full
+        />
+      )}
       {order.map((j) => {
         const p = w.pages[j],
           row = linesOn(p, f.bound[j]),

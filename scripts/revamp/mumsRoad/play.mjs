@@ -1,0 +1,344 @@
+// Only runs in fresh muted Firefox contexts against a local server. The
+// trial journey, end-of-story facts and writing room's final commission
+// are fixtures. Mum's kitchen starts with no record.
+import assert from 'node:assert/strict';
+import { mkdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { passTrials } from '../trial-fixture.mjs';
+import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
+import { firefox } from '../silent-firefox.mjs';
+import { key, isMumsRoad } from '../../../src/revamp/mumsRoad/archive.js';
+import { key as writer, isWriters } from '../../../src/revamp/writers/archive.js';
+import { sitting, copyText } from '../../../src/revamp/mumsRoad/road.js';
+import { stories, catalogue } from '../../../src/revamp/mumsRoad/stories.js';
+import { script, plainWords } from '../../../src/revamp/mumsRoad/script.js';
+import { games } from '../../../src/revamp/mumsRoad/games.js';
+const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153';
+assert(['localhost', '127.0.0.1'].includes(new URL(base).hostname));
+const out = process.env.GOGO_MUM_PLAY || '/tmp/houseproof/mumsRoad/play';
+mkdirSync(out, { recursive: true });
+const work = {
+  v: 1,
+  work: 'PRO-12',
+  mode: 'read',
+  cursor: 19,
+  files: { 'PRO-12': { bound: Array.from({ length: 20 }, () => [0, 1]) } },
+};
+assert(isWriters(work));
+const browser = await firefox.launch();
+const story = stories[0];
+const plain = (ar) => ar.replace(/[\u064b-\u0652\u0670]/gu, '');
+const desktop = { width: 1366, height: 940 },
+  phone = { width: 390, height: 844 },
+  small = { width: 320, height: 690 };
+let p;
+try {
+  p = await browser.newPage({ viewport: desktop, hasTouch: true, acceptDownloads: true });
+  p.setDefaultTimeout(6500);
+  const errors = [];
+  p.on('pageerror', (e) => errors.push(e.message));
+  const tick = () =>
+    p.evaluate(
+      () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(true))))
+    );
+  const button = (name) => p.getByRole('button', { name, exact: typeof name === 'string' }).first();
+  const tap = (name) => button(name).tap();
+  const d = (name, k) =>
+    p.locator('[data-' + name + (k === undefined ? '' : '="' + k + '"') + ']').first();
+  const choose = (name, k) => d(name, k).tap();
+  const get = (k) => p.evaluate((k) => JSON.parse(localStorage.getItem(k)), k);
+  async function record() {
+    const raw = await get(key);
+    assert(isMumsRoad(raw));
+    return sitting(raw);
+  }
+  async function pad(i) {
+    await p.evaluate((j) => (window.fakePad.buttons[j].pressed = true), i);
+    await tick();
+    await p.evaluate((j) => (window.fakePad.buttons[j].pressed = false), i);
+    await tick();
+  }
+  async function shot(name) {
+    const width = await p.evaluate(() => {
+      const panel = document.querySelector('.mr-panel'),
+        sheet = panel.querySelector('main');
+      panel.scrollTop = sheet.scrollTop = 0;
+      return Math.max(panel.scrollWidth - panel.clientWidth, sheet.scrollWidth - sheet.clientWidth);
+    });
+    assert(width <= 1, name + ' overflow ' + width);
+    await tick();
+    await p.screenshot({ path: join(out, name + '.png'), timeout: 5500 });
+    console.log('Saved', name);
+  }
+  async function file(name) {
+    assert(await button(name).isEnabled(), name);
+    const [item] = await Promise.all([p.waitForEvent('download', { timeout: 9000 }), tap(name)]);
+    console.log('Copy', item.suggestedFilename());
+    return readFileSync(await item.path());
+  }
+  await p.addInitScript(
+    ({ writer, work }) => {
+      window.fakePad = {
+        buttons: Array.from({ length: 16 }, () => ({ pressed: false })),
+        axes: [0, 0],
+      };
+      Object.defineProperty(navigator, 'getGamepads', { value: () => [window.fakePad] });
+      localStorage.setItem('gogo-revamp:sound-off', '1');
+      if (!localStorage.getItem(writer)) localStorage.setItem(writer, JSON.stringify(work));
+    },
+    { writer, work }
+  );
+  async function enter(first) {
+    if (first) await p.clock.install();
+    await p.goto(base + '/play?skip-title', { waitUntil: 'domcontentloaded', timeout: 110000 });
+    await p.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 60000 });
+    if (first)
+      assert.deepEqual(
+        await passTrials(p, [
+          ...OASIS_AND_LIBRARY,
+          ...['market', 'farm', 'camp', 'mountain', 'coast', 'palace'].flatMap(
+            (k) => WORLDS[k].trials
+          ),
+        ]),
+        []
+      );
+    await p.evaluate(async () => {
+      const { setOpeningFact } = await import('/src/store/slices/openingSlice.js');
+      for (const name of ['errand', 'boundManuscript', 'heardMumRoad'])
+        window.__gogoRevamp.store.dispatch(setOpeningFact(name));
+    });
+    await p
+      .locator('.menu-btn:visible,.wl-panel:visible,.mr-panel:visible')
+      .first()
+      .waitFor({ timeout: 45000 });
+    if (!(await p.locator('.mr-panel:visible,.wl-panel:visible').count())) {
+      await p.locator('.menu-btn').first().tap();
+      await p
+        .getByRole('menuitem', { name: first ? 'Writing room' : 'Mum’s road', exact: true })
+        .tap();
+    }
+    if (first || (await p.locator('.wl-panel:visible').count())) {
+      await p.locator('.wl-panel').waitFor({ timeout: 45000 });
+      await tap('Read the finished copy');
+      await p.locator('[data-evenings] summary').tap();
+      await choose('visit-mum', story.id);
+    }
+    await p.locator('.mr-panel').waitFor({ timeout: 45000 });
+    await p.waitForFunction(
+      () =>
+        document.querySelector('.mr-art canvas')?.getContext('2d').getImageData(0, 0, 1, 1).data[3]
+    );
+    await p.evaluate(() => document.fonts.ready);
+  }
+  async function play(w) {
+    await choose('play-again');
+    await choose('match', 1);
+    await p.getByText(w.board[0][4], { exact: true }).waitFor();
+    for (let k = 0; k < w.board.length; k++) await choose('match', k);
+    const game = games[w.id];
+    if (game) {
+      await choose('stage');
+      if (game.kind === 'echo') {
+        for (const [, row] of game.rounds) {
+          for (const i of row) await choose('echo', i);
+          await choose('echo-test');
+        }
+      } else if (game.kind === 'letter') {
+        for (const source of w.board) {
+          await tap('Type instead');
+          await p.getByLabel('Line for Mum').fill(plain(source[2]));
+          await p.getByLabel('Line for Mum').press('Enter');
+        }
+      } else {
+        await choose('test-layout');
+        for (const [j, i] of game.target.entries()) await choose('set-piece', j + '-' + i);
+        await choose('test-layout');
+      }
+      await d('replay').waitFor();
+      if (game.draw) {
+        await tap('Draw my mark');
+        await p.locator('.mr-sketch').waitFor();
+      }
+    }
+    await tap('Back to Mum');
+  }
+  await enter(true);
+  assert.equal(await get(key), null);
+  await tap('Show all now');
+  await p.waitForFunction(
+    () =>
+      Array.from(document.querySelectorAll('.mr-panel .reply-word')).every(
+        (el) => getComputedStyle(el).opacity === '1'
+      ),
+    null,
+    { timeout: 3100 }
+  );
+  await shot('first');
+  await p.locator('.mr-term').first().tap();
+  await p.locator('.mr-strip').waitFor();
+  await tap('Word help');
+  await tap('Next word');
+  await p.locator('.mr-ar mark').waitFor();
+  await tap('Word help');
+  if (await button('Show meaning').isVisible()) await tap('Show meaning');
+  await p.evaluate(async () => {
+    const { writeSettings } = await import('/src/revamp/shell/settings.js');
+    writeSettings({ reducedMotion: true });
+  });
+  await p.setViewportSize(small);
+  await shot('narrow');
+  await tap('Build replies in Arabic');
+  await choose('say', 0);
+  for (let i = 0; i < plainWords(story.body[0][3][0]).length; i++) await choose('ask-word', i);
+  await tap('Give Mum the question');
+  await d('reply', 0).waitFor();
+  await tap('Ask another way');
+  await choose('say', 1);
+  await tap('Type instead');
+  await p.getByLabel('Question for Mum').fill(plain(story.body[0][4][0]));
+  await p.getByLabel('Question for Mum').press('Enter');
+  await choose('turn', 0);
+  assert.deepEqual((await record()).answers, [1]);
+  await enter(false);
+  await d('say', 0).waitFor();
+  assert.equal((await record()).at, 1);
+  await p.setViewportSize(phone);
+  await tap('Find three words');
+  await p.locator('.mr-term').filter({ hasText: 'خَدِيجَةَ' }).first().tap();
+  await p.getByText('Found · Khadija', { exact: true }).waitFor();
+  await shot('phone');
+  await tap('Fold word hunt');
+  await d('say', 0).focus();
+  await p.keyboard.press('Enter');
+  await d('reply', 0).waitFor();
+  await choose('turn', 1);
+  await choose('spot', 2);
+  await pad(1);
+  await d('say', 0).waitFor();
+  for (let i = 2; i < 12; i++) {
+    await choose('say', i % 3);
+    await choose('turn', i);
+  }
+  assert.equal((await record()).at, 12);
+  await p.setViewportSize(desktop);
+  await shot('kept');
+  await play(story);
+  await choose('seat', 2);
+  await shot('shelf');
+  await tap('Back to Mum');
+  await choose('seat', 3);
+  await choose('line', 0);
+  await shot('notebook');
+  for (let i = 0; i < plainWords(script(story, 0)[0]).length; i++) await choose('tile', i);
+  await tap('Keep this line');
+  for (let j = 1; j < 6; j++) {
+    await tap('Write another line');
+    await tap('Type in Arabic');
+    await p.getByLabel('Notebook line').fill(plain(script(story, j)[0]));
+    await p.getByLabel('Notebook line').press('Enter');
+  }
+  assert.equal((await record()).written, 63);
+  await tap('Back to my notebook');
+  const rest =
+    process.env.GOGO_MUM_IDS?.split(',').map((id) => catalogue.get(id)) ?? stories.slice(1, 6);
+  for (const w of rest) {
+    assert(w);
+    await choose('spot', 0);
+    const group = w.id.split('-')[1],
+      world = {
+        OAS: 'Oasis',
+        LIB: 'Library',
+        MKT: 'Marketplace',
+        FRM: 'Farmland',
+        CMP: 'Camp',
+        MTN: 'Mountain',
+        CST: 'Coast',
+        PAL: 'Palace',
+      }[group];
+    await tap(world);
+    await choose('memory', w.id);
+    for (let i = 0; i < 12; i++) {
+      await choose('say', (i + 1) % 2);
+      await choose('turn', i);
+    }
+    assert.equal((await record()).at, 12);
+    await play(w);
+    console.log(w.id, 'complete');
+  }
+  await choose('spot', 2);
+  await tap('Oasis');
+  await choose('memory', story.id);
+  await choose('spot', 3);
+  await tap('Sketch');
+  const canvas = p.locator('.mr-sketch');
+  await canvas.scrollIntoViewIfNeeded();
+  await canvas.tap({ position: { x: 95, y: 50 } });
+  assert(await button('Undo stroke').isEnabled(), 'Tap stroke');
+  await canvas.tap({ position: { x: 76, y: 55 } });
+  await tick();
+  await tap('Undo stroke');
+  assert(await button('Undo stroke').isEnabled(), 'First dot survives undoing second');
+  const png = await file('Download sketch (.png)');
+  assert.equal(png.readUInt32BE(16), 384);
+  assert.equal(png.readUInt32BE(20), 240);
+  await tap('My own words');
+  const note = 'A line that stays on this sheet.';
+  await p.locator('.mr-panel textarea').fill(note);
+  const text = await file('Download evening (.txt)');
+  assert.equal(text.toString('utf8'), copyText(story, await record(), note));
+  assert.deepEqual(await get(writer), work);
+  assert(!JSON.stringify(await get(key)).includes(note));
+  await tap('Close');
+  await tap('Stay in the kitchen');
+  await tap('Close');
+  await tap('Leave without keeping private work here');
+  await p.locator('.mr-panel').waitFor({ state: 'detached' });
+  // Give mouse its own desktop context so Firefox can dispatch pointer
+  // events immediately without a preceding simulated touch session.
+  const snapshot = await p.context().storageState();
+  await p.close();
+  p = await browser.newPage({ viewport: desktop, hasTouch: false, storageState: snapshot });
+  p.on('pageerror', (e) => errors.push(e.message));
+  p.setDefaultTimeout(7000);
+  await p.goto(base + '/play?skip-title', { waitUntil: 'domcontentloaded', timeout: 65000 });
+  await p.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 45000 });
+  await p
+    .locator('.menu-btn:visible,.wl-panel:visible,.mr-panel:visible')
+    .first()
+    .waitFor({ timeout: 45000 });
+  if (await p.locator('.wl-panel:visible').count()) await button('Close').click();
+  if (!(await p.locator('.mr-panel:visible').count())) {
+    await p.locator('.menu-btn').first().click();
+    await p.getByRole('menuitem', { name: 'Mum’s road', exact: true }).click();
+  }
+  await d('spot', 3).click();
+  await button('Sketch').click();
+  const desktopCanvas = p.locator('.mr-sketch');
+  await desktopCanvas.scrollIntoViewIfNeeded();
+  await tick();
+  const box = await desktopCanvas.boundingBox();
+  await p.mouse.move(box.x + 38, box.y + 35);
+  await p.mouse.down();
+  await p.mouse.move(box.x + 75, box.y + 94, { steps: 7 });
+  await p.mouse.up();
+  await tick();
+  assert(await button('Undo stroke').isEnabled(), 'Mouse stroke');
+  await button('Undo stroke').click();
+  assert(await button('Undo stroke').isDisabled());
+  assert.deepEqual(errors, []);
+  console.log('Kitchen complete');
+} catch (e) {
+  if (p) {
+    console.error(
+      await p
+        .locator('body')
+        .innerText({ timeout: 1500 })
+        .then((t) => t.slice(-440))
+        .catch(() => '')
+    );
+    await p.screenshot({ path: join(out, 'failure.png'), timeout: 1900 }).catch(() => {});
+  }
+  throw e;
+} finally {
+  await browser.close();
+}

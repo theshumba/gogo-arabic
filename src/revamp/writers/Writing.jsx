@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { ids as told } from '../mumsRoad/archive.js';
 import { roleName } from './proofs.js';
 import { clipping } from './clippings.js';
 import { Line } from '../thread/Reading.jsx';
@@ -472,7 +473,7 @@ export function Printed({ v, help, note }) {
     </div>
   );
 }
-export function MemoryMargin({ v, notes, edit, help, full = false }) {
+export function MemoryMargin({ v, notes, edit, help, full = false, visitMum }) {
   const w = v.book;
   const [bundle, pick] = useState(0);
   const [at, turn] = useState(0);
@@ -514,6 +515,11 @@ export function MemoryMargin({ v, notes, edit, help, full = false }) {
         From Mum · {world} · {at + 1} of 6
       </small>
       <Language text={slip} help={help} />
+      {visitMum && told.includes(slip.id) && (
+        <Button data-visit-mum={slip.id} onClick={() => visitMum(slip.id)}>
+          Sit with Mum for this evening
+        </Button>
+      )}
       <div className="wl-row">
         <Button onClick={() => turn((at + 5) % 6)}>Earlier</Button>
         <Button onClick={() => turn((at + 1) % 6)}>Another evening</Button>
@@ -548,13 +554,13 @@ export function MemoryMargin({ v, notes, edit, help, full = false }) {
     </details>
   );
 }
-export function Personal({ v, notes, edit, copy, help }) {
+export function Personal({ v, notes, edit, copy, help, visitMum }) {
   const key = noteKey(v.book, v.i);
   const shown = notes[key] || '';
   const [open, set] = useState(!!shown);
   return (
     <section className="wl-personal">
-      {v.page.cut?.memory && <MemoryMargin {...{ v, notes, edit, help }} />}
+      {v.page.cut?.memory && <MemoryMargin {...{ v, notes, edit, help, visitMum }} />}
       <Button aria-expanded={open} onClick={() => set(!open)}>
         {open ? 'Fold my writing' : shown ? 'Edit my writing' : 'Add my own words'}
       </Button>

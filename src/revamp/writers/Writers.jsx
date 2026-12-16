@@ -324,7 +324,7 @@ function fallback(s, allowed) {
   if (allowed(works.find((w) => w.id === s.work))) return s;
   return change(s, 'open', works.find(allowed)?.id);
 }
-export default function Writers({ opening, placeId, onClose }) {
+export default function Writers({ opening, placeId, onClose, onActivity }) {
   const allowed = (w) => openTo(w, opening, placeId);
   const [file] = useState(() => read());
   const [s, update] = useState(() => fallback(file.state, allowed));
@@ -379,6 +379,10 @@ export default function Writers({ opening, placeId, onClose }) {
     } catch {
       setCopied('The download did not open. Keep the room open and copy your writing by hand.');
     }
+  }
+  function visitMum(id) {
+    if (unsaved.length) confirm(id);
+    else onActivity('mumsRoad', id);
   }
   function leave() {
     if (unsaved.length) confirm(true);
@@ -474,6 +478,7 @@ export default function Writers({ opening, placeId, onClose }) {
     gather: (kind) => copy(book, true, { kind }),
     journal: () => copy(book, true, true),
     visitors: () => copy(book, true, 'visits'),
+    visitMum: onActivity ? visitMum : undefined,
     notes,
     point,
     edit,
@@ -557,7 +562,13 @@ export default function Writers({ opening, placeId, onClose }) {
                 <Button main first onClick={() => confirm(false)}>
                   Stay in the room
                 </Button>
-                <Button onClick={onClose}>Close without keeping private text in the game</Button>
+                {typeof away === 'string' ? (
+                  <Button onClick={() => onActivity('mumsRoad', away)}>
+                    Visit Mum without keeping private text in the game
+                  </Button>
+                ) : (
+                  <Button onClick={onClose}>Close without keeping private text in the game</Button>
+                )}
               </div>
             ) : station !== null ? (
               <div className="wl-paper">

@@ -1,0 +1,174 @@
+import { it, expect, vi, afterEach, beforeEach } from 'vitest';
+import { render, screen, fireEvent, cleanup } from '@testing-library/react';
+import { writeSettings, reloadSettings } from '../shell/settings.js';
+import { key, ids } from './archive.js';
+import { read, sitting } from './road.js';
+import { stories } from './stories.js';
+import { script, plainWords } from './script.js';
+import { games } from './games.js';
+import MumsRoad from './MumsRoad.jsx';
+
+vi.mock('./Table.jsx', () => ({ Table: () => null }));
+vi.mock('../../store/store.js', () => ({ store: { dispatch: vi.fn() } }));
+const tap = (name) => fireEvent.click(screen.getByRole('button', { name }));
+const at = (field, n) =>
+  fireEvent.click(document.querySelector('[data-' + field + '="' + n + '"]'));
+const now = () => sitting(read().state);
+const book = stories[0];
+const press = (element, value) => fireEvent.change(element, { target: { value } });
+const plain = (ar) => ar.replace(/[\u064b-\u0652\u0670]/gu, '');
+const opening = { facts: { boundManuscript: true, heardMumRoad: true } };
+function open(props = {}) {
+  return render(<MumsRoad opening={opening} onClose={() => {}} {...props} />);
+}
+beforeEach(() => {
+  const data = new Map([['gogo-revamp:sound-off', '1']]);
+  vi.stubGlobal('localStorage', {
+    getItem: (k) => data.get(k) ?? null,
+    setItem: (k, v) => data.set(k, v),
+  });
+  vi.stubGlobal('matchMedia', () => ({ matches: true }));
+  writeSettings({ reducedMotion: true });
+});
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+  reloadSettings();
+});
+it('keeps the kitchen closed until Mum has begun her story', () => {
+  const onClose = vi.fn();
+  open({ opening: { facts: { boundManuscript: true } }, onClose });
+  expect(screen.queryByText(book.title)).toBeNull();
+  tap('Back to game');
+  expect(onClose).toHaveBeenCalledOnce();
+});
+it('uses the requested ID, offers both ways of asking and returns through her shelf after reload', () => {
+  const onSection = vi.fn();
+  open({ entry: ids[0], onSection });
+  expect(onSection).toHaveBeenCalledWith(ids[0]);
+  tap('Show meaning');
+  expect(screen.getByText(book.body[0][2])).toBeTruthy();
+  tap('Word help');
+  tap('Next word');
+  expect(document.querySelector('mark').textContent).toBe(book.body[0][1].split(' ')[0]);
+  tap('Word help');
+  tap('Build replies in Arabic');
+  at('say', 0);
+  const list = plainWords(book.body[0][3][0]);
+  for (let i = 0; i < list.length; i++) at('ask-word', i);
+  tap('Give Mum the question');
+  expect(now().answers).toEqual([0]);
+  tap('Ask another way');
+  at('say', 1);
+  tap('Type instead');
+  const input = screen.getByLabelText('Question for Mum');
+  press(input, 'a private question');
+  tap('Give Mum the question');
+  expect(localStorage.getItem(key)).not.toContain('private');
+  expect(now().answers).toEqual([0]);
+  press(input, plain(book.body[0][4][0]));
+  tap('Give Mum the question');
+  at('turn', 0);
+  expect(now().answers).toEqual([1]);
+  cleanup();
+  open();
+  expect(now().at).toBe(1);
+  at('spot', 2);
+  at('memory', ids[0]);
+  tap('Find three words');
+  tap('A clue');
+  const name = [...document.querySelectorAll('.mr-term')].find((el) =>
+    el.textContent.includes('خَدِيجَةَ')
+  );
+  fireEvent.click(name);
+  expect(screen.getByText(/Found · Khadija/)).toBeTruthy();
+  at('say', 2);
+  tap('A new line for my notebook');
+  at('line', 0);
+  const row = plainWords(script(book, 0)[0]);
+  for (let i = 0; i < row.length; i++) at('tile', i);
+  tap('Keep this line');
+  expect(now().written).toBe(1);
+  tap('Back to my notebook');
+  tap('Back to Mum');
+  tap('One back');
+  expect(document.querySelector('[data-reply="1"]')).toBeTruthy();
+  tap('Return to where I was');
+  expect(now().at).toBe(2);
+});
+it('keeps one evening, lets you play its hand game and offers a private copy on exit', () => {
+  const onClose = vi.fn();
+  open({ onClose });
+  for (let i = 0; i < 12; i++) {
+    at('say', i % 3);
+    at('turn', i);
+  }
+  expect(now().at).toBe(12);
+  tap(book.aim[0]);
+  at('match', 1);
+  expect(screen.getByText(book.board[0][4])).toBeTruthy();
+  for (let j = 0; j < book.board.length; j++) at('match', j);
+  tap('My notebook');
+  at('line', 2);
+  tap('Type in Arabic');
+  const input = screen.getByLabelText('Notebook line');
+  press(input, plain(script(book, 2)[0]));
+  tap('Keep this line');
+  expect(now().written).toBe(4);
+  tap('Back to my notebook');
+  tap('My own words');
+  press(screen.getByRole('textbox'), 'these words stay only here');
+  tap('Close');
+  expect(onClose).not.toHaveBeenCalled();
+  expect(localStorage.getItem(key)).not.toContain('only here');
+  tap('Stay in the kitchen');
+  tap('Close');
+  tap('Leave without keeping private work here');
+  expect(onClose).toHaveBeenCalledOnce();
+});
+it.each(Object.keys(games))(
+  'replays %s at the table with a second activity and no save changes',
+  (id) => {
+    const game = games[id];
+    const w = stories.find((story) => story.id === id);
+    const state = {
+      v: 1,
+      active: id,
+      records: { [id]: { at: 12, answers: Array(12).fill(1), written: 1 } },
+    };
+    localStorage.setItem(key, JSON.stringify(state));
+    open({ entry: id });
+    tap(game.title);
+    if (game.kind === 'echo') {
+      for (const [, row] of game.rounds) {
+        for (const i of row) at('echo', (i + 1) % game.pieces.length);
+        tap('Give my turn');
+        tap('Keep the start');
+        for (const i of row) at('echo', i);
+        tap('Give my turn');
+      }
+    } else if (game.kind === 'letter') {
+      for (const source of w.board) {
+        tap('Type instead');
+        press(screen.getByLabelText('Line for Mum'), plain(source[2]));
+        tap('Place these words');
+      }
+    } else {
+      tap(game.challenge);
+      expect(screen.getByRole('status')).toBeTruthy();
+      for (const [k, v] of game.target.entries()) at('set-piece', k + '-' + v);
+      tap(game.challenge);
+    }
+    expect(screen.getByText('Play again')).toBeTruthy();
+    tap('Back to Mum');
+    expect(read().state).toEqual(state);
+  }
+);
+it('keeps a newer or malformed save intact and shows a warning', () => {
+  localStorage.setItem(key, '{"v":2}');
+  open();
+  expect(screen.getByRole('alert')).toBeTruthy();
+  at('say', 0);
+  at('turn', 0);
+  expect(localStorage.getItem(key)).toBe('{"v":2}');
+});

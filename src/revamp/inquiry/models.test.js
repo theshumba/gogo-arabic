@@ -5,8 +5,8 @@ import { readFileSync } from 'node:fs';
 import { exhibit } from './models.js';
 it('lets the player distinguish the evidence by its description and its painted state', () => {
   const prints = new Set();
-  for (const id of ['HRG-01', 'HRG-02', 'HRG-03']) {
-    for (const part of [0, 1]) {
+  for (const id of ['HRG-01', 'HRG-02', 'HRG-03', 'INQ-01']) {
+    for (const part of id === 'INQ-01' ? [0, 1, 2, 3, 4, 5] : [0, 1]) {
       const task = exhibit(id, part);
       expect(task.start).not.toBe(task.answer);
       expect(task.moves).toHaveLength(3);
@@ -27,7 +27,7 @@ it('lets the player distinguish the evidence by its description and its painted 
       }
     }
   }
-  expect(prints.size).toBe(18);
+  expect(prints.size).toBe(36);
   expect([0, 1, 2].map(matching)).toEqual([2, 3, 1]);
   expect(matching(exhibit('HRG-02', 1).answer)).toBe(3);
 });

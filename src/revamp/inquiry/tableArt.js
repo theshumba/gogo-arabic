@@ -1,4 +1,5 @@
 // Close-up work on Sadiqa's mat. Coordinates are source pixels on the 240 by 88 stage.
+import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
 import { chisels } from '../art/folio/tools.js';
 export { size };
@@ -262,6 +263,7 @@ function wall(g, part, pos) {
   blossom(g, 226, 56);
 }
 export function stillEvidence(plot, id, part, position, take) {
+  if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));
   if (id === 'HRG-02') wall(g, part, position);
   if (id === 'HRG-01') (part ? booklet : alley)(g, position);

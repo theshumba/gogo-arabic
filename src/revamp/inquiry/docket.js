@@ -24,6 +24,13 @@ export const docket = [
     'She invented the recipe. He made the instructions work. Only one name made it onto the card.',
     () => import('./matters/HRG-03.js'),
   ],
+  [
+    'INQ-01',
+    'Oasis',
+    'The crooked row of palms',
+    'Omar needs a map. Who planted the row, and what were they looking at when they put the fifth tree out of line?',
+    () => import('./matters/INQ-01.js'),
+  ],
 ].map(([id, world, title, brief, load]) => ({
   id,
   world,

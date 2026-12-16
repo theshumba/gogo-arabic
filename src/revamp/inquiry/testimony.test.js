@@ -14,6 +14,7 @@ import {
   saveDesk,
 } from './progress.js';
 import { courtOpen, knownPlace, metTeacher, petitions } from './entrance.js';
+import { fieldNote } from './table.js';
 import { stopAt } from '../story/activities.js';
 
 it('makes every extracted answer come from first-hand material and preserves either finding on the next visit', async () => {
@@ -125,4 +126,24 @@ it('rejects an extra sentence, an impossible choice or a late save from another 
   expect(saveDesk(snap, log({ choices: '0' }), storage).locked).toBe(true);
   expect(readDesk(storage).log).toEqual(log());
   expect(() => bindMatter(id, '@only|the beginning')).toThrow();
+});
+it('turns each last decision into its own memory at the palm, after six visits only', () => {
+  const palm = ['palm-groves', 'date palm'];
+  expect(stopAt(...palm)).toMatchObject({ id: 'inquiry', entry: 'INQ-01' });
+  const db = (choices, marks = choices.length * 25) => ({
+    getItem: () =>
+      JSON.stringify({ v: 1, files: { 'INQ-01': { choices, marks: '0'.repeat(marks), now: 0 } } }),
+  });
+  expect(fieldNote(...palm, db('11111', 149))).toBeUndefined();
+  expect(fieldNote(...palm, db('111110'))).toContain('your map');
+  expect(fieldNote(...palm, db('000001'))).toContain('white pebbles');
+  expect(fieldNote(...palm, db('100000', 149))).toBeUndefined();
+  expect(fieldNote('palm-groves', 'grove well', db('100000'))).toBeUndefined();
+  expect(
+    fieldNote(...palm, {
+      getItem() {
+        throw Error('private');
+      },
+    })
+  ).toBeUndefined();
 });

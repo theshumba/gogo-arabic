@@ -319,3 +319,27 @@ it('keeps the school slip and first attempts but refuses private notes or imposs
     expect(() => snapshot(o, storage)).toThrow();
   }
 });
+it('carries the two places at Mum’s table and leaves unpublished writing out', async () => {
+  const { o, storage, f } = fixture();
+  const k = key('mums-road-v1');
+  const before = snapshot(o, storage);
+  const id = 'MUM-OAS-1';
+  const record = { at: 2, answers: [1, 0], written: 1 };
+  const data = { v: 1, active: id, records: { [id]: record } };
+  storage.setItem(k, JSON.stringify(data));
+  const saved = await decode(await encode(snapshot(o, storage)));
+  restore(before, saved, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(saved, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(data);
+  for (const bad of [
+    { ...data, active: 'MUM-OAS-7' },
+    { ...data, hand: 1 },
+    ...[{ at: 3 }, { written: 2 }, { answers: [0, 3] }, { note: 'private words' }].map(
+      (patch) => ({ ...data, records: { [id]: { ...record, ...patch } } })
+    ),
+  ]) {
+    storage.setItem(k, JSON.stringify(bad));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});

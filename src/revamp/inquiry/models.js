@@ -3,6 +3,136 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'INQ-01': [
+    {
+      title: 'Buthayna’s little brush',
+      clue: both(
+        'تَحْتَ التُّرَابِ خَطٌّ أَبْيَضُ يَدُورُ حَوْلَ زَاوِيَةٍ.',
+        'Under the dust a white line turns a corner.'
+      ),
+      action: 'Use Salim’s stone to find what Buthayna saw.',
+      moves: ['By the trunk', 'Roll the stone', 'Sweep the dust'],
+      captions: [
+        'Salim’s marked stone rests at the foot of the fifth tree.',
+        'It rolls into a hollow between two red stones. The brush is just above it.',
+        'A corner of blue tile shows above the pebble. A white line turns along both edges.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Follow the stone, then try the brush in the little hollow.',
+      found: both(
+        'بَانَتْ زَاوِيَةُ بَلَاطَةٍ زَرْقَاءَ بَيْنَ حَجَرَيْنِ أَحْمَرَيْنِ.',
+        'The corner of a blue tile appeared between two red stones.'
+      ),
+    },
+    {
+      title: 'Two loops and a row of pegs',
+      clue: both(
+        'عِنْدَ كُلِّ وَتِدٍ عُقْدَةٌ إِلَّا الْأَوَّلَ وَالْأَخِيرَ.',
+        'There is a knot at every peg except the first and last.'
+      ),
+      action: 'Keep the end loops where they are. Set the knots to match Safiyya’s account.',
+      moves: ['Six knots', 'Seven knots', 'Eight knots'],
+      captions: [
+        'Two loops and six red threads. The nearest knots fall just short of the middle peg.',
+        'The seven red threads sit against seven blue pegs. The end pegs each have a loop.',
+        'Eight red threads. The middle peg stands in a gap between the two central knots.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Count the two loops as well as the knots. Nine pegs in all.',
+      found: both(
+        'بَيْنَ الْعُرْوَتَيْنِ سَبْعُ عُقَدٍ وَثَمَانِي مَسَافَاتٍ.',
+        'Between the loops are seven knots and eight gaps.'
+      ),
+    },
+    {
+      title: 'Khalaf’s nine beans',
+      clue: both(
+        'كَانَ الْخَامِسُ أَبْعَدَ الثَّلَاثَةِ عَنِ الدَّرَجِ.',
+        'The fifth was the farthest of the three from the steps.'
+      ),
+      action: 'Move three beans as Khalaf saw his father move the pegs.',
+      moves: ['In a row', 'Middle farther', 'Sides farther'],
+      captions: [
+        'All nine beans lie along the straight dotted line.',
+        'Four and six move a little towards you. Five moves twice as far.',
+        'Four and six move towards you twice as far as five.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'The wooden steps are at the top. Look for one bean closer to you than all the others.',
+      found: both(
+        'بَقِيَتْ سِتَّةُ أَوْتَادٍ فِي مَوَاضِعِهَا الْأُولَى.',
+        'Six pegs stayed where Maryam had put them.'
+      ),
+    },
+    {
+      title: 'Under the brass weights',
+      clue: both(
+        'خَلْفَ الْوَرَقَةِ نِصْفُ دَائِرَةٍ وَثَلَاثَةُ خُطُوطٍ.',
+        'On the back of the sheet there is a half circle and three lines.'
+      ),
+      action: 'Hold the farm record flat so that Huda can see Maryam’s whole sketch.',
+      moves: ['Front', 'Turn it over', 'Open the fold'],
+      captions: [
+        'The sealed receipt. Nine offshoots and the marks from counting them.',
+        'Two ends of an ink line. The turned-up edge covers the rest.',
+        'Three small strokes inside a half circle. Below them two pairs of tracks pass each other.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Look underneath. Huda needs to see the whole curved line, including the lowest part.',
+      found: both(
+        'طَلَبَتْ مَرْيَمُ مَمَرًّا يَسَعُ شَخْصَيْنِ.',
+        'Maryam asked for a passage wide enough for two people.'
+      ),
+    },
+    {
+      title: 'The place that takes two',
+      clue: both(
+        'مَرَرْنَا دُونَ أَنْ يَنْزِلَ أَحَدُنَا فِي الْحَوْضِ.',
+        'We passed without either of us stepping down into the basin.'
+      ),
+      action: 'Find the way through that Mazin described.',
+      moves: ['Two walkers', 'Husna’s cart', 'Stretch a rope'],
+      captions: [
+        'Two sets of tracks pass between the steps and the fifth trunk, going opposite ways.',
+        'The top wheel has gone over the edge. The other is pressed against the tree.',
+        'With the straight rope across the path, the second walker has stopped to let the first pass.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'Two wheels need more width. The rope cuts off part of the walking space.',
+      found: both(
+        'الْمَمَرُّ يَسَعُنَا مُشَاةً وَلَا يَسَعُ الْعَرَبَةَ.',
+        'We can pass each other here on foot. The cart will not fit.'
+      ),
+    },
+    {
+      title: 'A name under the bend',
+      clue: both(
+        'لَمْ يَرَ أَحَدٌ مِنَ الشُّهُودِ غَرْسَ النَّخْلِ.',
+        'None of the witnesses saw the palms being planted.'
+      ),
+      action: 'Omar has one space for the person who planted the row. What can you put there?',
+      moves: ['Maryam’s rope', 'The receipt', 'Leave it empty'],
+      captions: [
+        'Maryam’s rope identifies the person who laid out the first straight row.',
+        'Sulayman’s receipt shows that he took delivery of nine young palms.',
+        'The space for the planter stays empty. There is room for a name if a witness comes forward.',
+      ],
+      start: 1,
+      answer: 2,
+      retry:
+        'Marking a place and taking delivery both happen before planting. Look again at what the witnesses saw.',
+      found: both(
+        'نَعْرِفُ مَنْ وَضَعَ الْأَوْتَادَ وَنَجْهَلُ مَنْ غَرَسَ النَّخْلَ.',
+        'We know who set out the pegs. We still do not know who planted the palms.'
+      ),
+    },
+  ],
   'HRG-01': [
     {
       title: 'Sahar’s view from the well',
