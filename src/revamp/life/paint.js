@@ -1,5 +1,6 @@
 // Draw at the same 16 px square used by the native objects. Site plans have
 // larger plots, so an entire house fits before the board scales to its frame.
+import { CAST_URL } from '../shell/looks.js';
 import { furniture, spaces, sites, seedBank } from './catalog.js';
 import { ready, growth, weather } from './farm.js';
 const palettes = [
@@ -46,6 +47,7 @@ const sources = Object.fromEntries(
     root + 'revamp/places/' + id + '/objects.png',
   ])
 );
+sources.people = CAST_URL;
 sources.crops = root + 'assets/kenmi/base/crops/crops.png';
 let loaded;
 export function loadArt() {

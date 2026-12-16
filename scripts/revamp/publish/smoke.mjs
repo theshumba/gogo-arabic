@@ -53,7 +53,7 @@ try {
         requests: [],
         exchanges: {},
       };
-      o.facts = { metMum: true, errand: true, basketKnot: true };
+      o.facts = { metMum: true, errand: true, basketKnot: true, roadOpen:true, delivered:true, bread:true };
       localStorage.setItem(key, JSON.stringify(o));
     });
     await page.reload();
@@ -61,7 +61,7 @@ try {
     await btn(/continue/i);
     await page.locator('canvas').first().waitFor();
     await page.waitForTimeout(900);
-    for (const label of ['Homestead', 'Expeditions', 'Field guide', ...process.argv.slice(3)]) {
+    for (const label of ['Homestead', 'Expeditions', 'Field guide', 'Town square','Careers','Letters','Beacon trials']) {
       await page.keyboard.press('Escape');
       const item = page.getByRole('menuitem', { name: label, exact: true });
       await item.waitFor();
@@ -70,6 +70,26 @@ try {
       await page.getByRole('dialog').first().waitFor();
       await page.waitForTimeout(650);
       await shot(label.replaceAll(' ', '-'));
+      if(label==='Homestead'){
+        await btn(/^Walk$/);await page.keyboard.press('ArrowRight');await page.waitForTimeout(350);await shot('walking');
+      }
+      if(label==='Expeditions'){
+        await btn('Explore on foot');await page.keyboard.press('ArrowUp');await page.waitForTimeout(350);await shot('paths');
+      }
+      if(label==='Field guide'){
+        await btn('Paddock');await page.waitForTimeout(450);await shot('paddock');
+      }
+      if(label==='Beacon trials'){
+        await btn('Type chart');assert.equal(await page.locator('.relay-table tr').count(),25);
+        await btn(/^Back$/);await btn('Start relay');await page.keyboard.press('2');
+        await page.getByText(/Round 2\/18/).waitFor();
+        await page.waitForTimeout(450);await shot('relay');
+        await page.setViewportSize({width:390,height:844});await shot('relay-phone');
+        await page.setViewportSize({width:1280,height:780});
+        await btn('Leave match');
+        await page.locator('.relay-pick select').nth(4).selectOption('2');
+        await btn('Start relay');await page.getByRole('button',{name:'Play again'}).waitFor({timeout:22500});
+      }
       console.log(label, errors.slice(0, 4));
       await page.keyboard.press('Escape');
       await page.getByRole('dialog').first().waitFor({ state: 'hidden' });

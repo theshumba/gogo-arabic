@@ -3167,4 +3167,8 @@ The larger question was what all those new places had to do with Mum. When Amal 
 
 The forty-eight districts also sent letters. A word earned a stamp. Two possible replies led to different news, and eighteen later letters could bring that news back. On the travel chart each of the 1,280 little maps now let the player walk to its five landmarks.
 
-Where the story stands, the family table, the letters, the trades, the paddock, the footpaths and the beacon races are in the local game. The public preview still has the first three activities.
+### 328. A walk between the beds
+
+It was one thing to lay out a garden from above. Melusi wanted a place to live. Amal stepped down into the rows. She could pick dates, visit a house and choose her clothes. In the garden, the house, the village and the town, a tap could now take her to a plot and another tap could use it.
+
+Where the story stands, the second release has gone to Pages. The walks are inside the four layouts. They do not replace the village streets or their story.

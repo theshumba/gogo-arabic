@@ -1,4 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
+import { PLAYER_LOOKS, lookById, readLook } from '../shell/looks.js';
+import { doorstep, drawWalker, directions, neighbour, pathTo, walkFrame, visit } from './walk.js';
 import { WORDS } from '../../data/opening/learning.js';
 import { playWord, quiet, stopWord } from '../shell/sound.js';
 import { paintBoard, loadArt } from './paint.js';
@@ -85,7 +87,10 @@ function Pick({ label, options, selected, onChange }) {
   );
 }
 
-function Board({ farm, place, index, setIndex, photo, canvas }) {
+function Board({ farm, place, index, setIndex, photo, canvas, walking, destination, row, arrive }) {
+  const onArrive = useRef(arrive);
+  onArrive.current = arrive;
+  const facing = useRef('down');
   const [assets, setAssets] = useState(null);
   const [cols, rows, w, h] = spaces[place];
   useEffect(() => {
@@ -98,8 +103,37 @@ function Board({ farm, place, index, setIndex, photo, canvas }) {
     };
   }, []);
   useEffect(() => {
-    if (canvas.current && assets) paintBoard(canvas.current, farm, place, index, assets, photo);
-  }, [farm, place, index, assets, photo, canvas]);
+    const scene = canvas.current;
+    if (!scene || !assets) return;
+    paintBoard(scene, farm, place, destination ?? index, assets, photo);
+    if (!walking) return;
+    if (destination == null) {
+      drawWalker(scene, assets, row, { ...doorstep(place, index), dir: facing.current });
+      return;
+    }
+    const legs = pathTo(place, index, destination);
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const background = document.createElement('canvas');
+    background.width = scene.width;
+    background.height = scene.height;
+    background.getContext('2d').drawImage(scene, 0, 0);
+    const g = scene.getContext('2d');
+    const start = performance.now();
+    let frame;
+    function advance(time) {
+      const pose = walkFrame(legs, reduced ? Infinity : Math.max(0, time - start));
+      if (!pose) {
+        facing.current = legs.at(-1)?.dir || 'down';
+        onArrive.current(destination);
+        return;
+      }
+      g.drawImage(background, 0, 0);
+      drawWalker(scene, assets, row, pose);
+      frame = requestAnimationFrame(advance);
+    }
+    advance(start);
+    return () => cancelAnimationFrame(frame);
+  }, [farm, place, index, assets, photo, canvas, walking, row, destination]);
   return (
     <div className="hs-scene">
       <canvas
@@ -126,6 +160,7 @@ function Board({ farm, place, index, setIndex, photo, canvas }) {
                 aria-label={'Plot ' + (i + 1) + ' · ' + labels(c)}
                 title={labels(c)}
                 onKeyDown={(e) => {
+                  if (walking) return;
                   const dx = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: cols, ArrowUp: -cols }[
                     e.key
                   ];
@@ -143,6 +178,77 @@ function Board({ farm, place, index, setIndex, photo, canvas }) {
     </div>
   );
 }
+function WalkPanel({
+  readIndex,
+  farm,
+  place,
+  index,
+  look,
+  go,
+  interact,
+  destination,
+  action,
+  act,
+  dresser,
+}) {
+  const busy = destination != null;
+  const name = labels(farm[place][index]);
+  return (
+    <>
+      <h3>{name}</h3>
+      <Arabic name={name} />
+      {(action.note || help[name]) && <p>{action.note || help[name]}</p>}
+      <div className="hs-step">
+        {['up', 'left', 'down', 'right'].map((dir, i) => {
+          const to = neighbour(place, index, dir);
+          return (
+            <button
+              key={dir}
+              disabled={busy || to === index}
+              aria-label={'Walk ' + dir}
+              onClick={() => go(to)}
+            >
+              {['↑', '←', '↓', '→'][i]}
+            </button>
+          );
+        })}
+      </div>
+      <button className="hs-primary hs-action" disabled={busy} onClick={interact}>
+        {busy
+          ? 'Walking to plot ' + (destination + 1)
+          : action.read && readIndex != null
+            ? 'Next garden word'
+            : action.label}
+      </button>
+      {action.read && readIndex != null && (
+        <div className="hs-row">
+          <strong>{Object.keys(arabic)[readIndex]}</strong>
+          <Arabic name={Object.keys(arabic)[readIndex]} />
+        </div>
+      )}
+      <p>
+        Tap a plot to walk there. Tap again to interact. Use arrows or WASD to walk and E to
+        interact.
+      </p>
+      <details ref={dresser}>
+        <summary>Outfit · {look.label}</summary>
+        <div className="hs-looks">
+          {PLAYER_LOOKS.map((l) => (
+            <button
+              key={l.id}
+              disabled={busy}
+              aria-pressed={look.id === l.id}
+              onClick={() => act({ type: 'outfit', name: l.id })}
+            >
+              {l.label}
+            </button>
+          ))}
+        </div>
+      </details>
+    </>
+  );
+}
+
 function Catalogue({ place, put }) {
   const [query, search] = useState(''),
     [shape, S] = useState(0),
@@ -440,6 +546,73 @@ export default function Garden({ onClose, sound }) {
   const [backup, undo] = useState(null),
     canvas = useRef(null);
   const board = fields.includes(place);
+  const [walking, setWalking] = useState(false);
+  const [destination, travel] = useState(null);
+  const dresser = useRef(null);
+  const positions = useRef({});
+  const [readIndex, read] = useState(null);
+  const [mainLook] = useState(() => {
+    try {
+      return readLook();
+    } catch {
+      return PLAYER_LOOKS[0];
+    }
+  });
+  const look = farm.outfit ? lookById(farm.outfit) : mainLook;
+  const action = walking && board ? visit(farm, place, index) : null;
+  function switchMode() {
+    travel(null);
+    startMove(null);
+    read(null);
+    setWalking(!walking);
+    notify(walking ? 'Choose a plot to edit.' : 'Visit a plot and use its action.');
+  }
+  function go(i) {
+    if (destination !== null) return;
+    if (i === index) interact();
+    else travel(i);
+  }
+  function arrive(i) {
+    read(null);
+    select(i);
+    travel(null);
+    notify('Plot ' + (i + 1) + ' · ' + labels(farm[place][i]));
+  }
+  function interact() {
+    if (!action || destination !== null) return;
+    if (action.read) {
+      const names = Object.keys(arabic);
+      const wordIndex =
+        readIndex == null ? (farm.day - 1) % names.length : (readIndex + 1) % names.length;
+      read(wordIndex);
+      notify('Garden notebook · ' + (wordIndex + 1) + ' / ' + names.length);
+    } else if (action.action) act(action.action);
+    else if (action.tab) change(action.tab);
+    else if (action.dress) {
+      dresser.current.open = true;
+      dresser.current.querySelector('button')?.focus();
+    } else switchMode();
+  }
+  useEffect(() => {
+    if (!walking || !board || photo) return;
+    function walkKeys(e) {
+      if (e.altKey || e.metaKey || e.ctrlKey || e.target?.matches?.('input,select,textarea'))
+        return;
+      const dir = directions[e.code];
+      if (dir) {
+        e.preventDefault();
+        if (destination === null) {
+          const to = neighbour(place, index, dir);
+          if (to !== index) travel(to);
+        }
+      } else if ((e.code === 'KeyE' || e.code === 'KeyZ') && !e.repeat) {
+        e.preventDefault();
+        interact();
+      }
+    }
+    window.addEventListener('keydown', walkKeys);
+    return () => window.removeEventListener('keydown', walkKeys);
+  });
   function apply(f, msg) {
     setFarm(f);
     notify(saveFarm(f) ? msg : 'Storage unavailable. This visit cannot be saved.');
@@ -467,18 +640,23 @@ export default function Garden({ onClose, sound }) {
   }
   function change(tab) {
     stopWord();
+    travel(null);
+    read(null);
+    if (board) positions.current[place] = index;
     setPlace(tab);
-    select(tab === 'Garden' ? 1 : 0);
+    select(positions.current[tab] ?? (tab === 'Garden' ? 1 : 0));
     startMove(null);
     notify(
-      {
-        Garden: 'The green marks show what you can collect.',
-        Home: 'Choose an empty space to furnish it.',
-        Village: 'Choose an empty plot to build.',
-        Town: 'Choose a site in town.',
-        Kitchen: 'Make a dish and take it to market.',
-        Market: 'Match the order or sell your goods.',
-      }[tab]
+      walking && fields.includes(tab)
+        ? 'Tap a plot to walk there.'
+        : {
+            Garden: 'The green marks show what you can collect.',
+            Home: 'Choose an empty space to furnish it.',
+            Village: 'Choose an empty plot to build.',
+            Town: 'Choose a site in town.',
+            Kitchen: 'Make a dish and take it to market.',
+            Market: 'Match the order or sell your goods.',
+          }[tab]
     );
   }
   useEffect(() => {
@@ -521,14 +699,41 @@ export default function Garden({ onClose, sound }) {
         )}
         {board ? (
           <div className="hs-content">
-            <Board {...{ place, index, farm, photo, canvas }} setIndex={choose} />
+            <Board
+              {...{ place, index, farm, photo, canvas, walking, destination, arrive }}
+              row={look.row}
+              setIndex={walking ? go : choose}
+            />
             {!photo && (
               <aside>
-                <span className="hs-meta">
-                  {place} · Plot {index + 1}
-                </span>
-                <Details key={place} {...{ farm, place, index, move, startMove, act }} />
-                <Styles {...{ place, farm, act }} />
+                <div className="hs-row hs-mode">
+                  <span className="hs-meta">
+                    {place} · Plot {index + 1}
+                  </span>
+                  <button onClick={switchMode}>{walking ? 'Edit layout' : 'Walk'}</button>
+                </div>
+                {walking ? (
+                  <WalkPanel
+                    {...{
+                      readIndex,
+                      farm,
+                      place,
+                      index,
+                      look,
+                      go,
+                      interact,
+                      destination,
+                      action,
+                      act,
+                      dresser,
+                    }}
+                  />
+                ) : (
+                  <>
+                    <Details key={place} {...{ farm, place, index, move, startMove, act }} />
+                    <Styles {...{ place, farm, act }} />
+                  </>
+                )}
               </aside>
             )}
           </div>
@@ -540,13 +745,15 @@ export default function Garden({ onClose, sound }) {
         {photo ? (
           <div className="hs-row">
             <button onClick={capture}>Save picture</button>
-            <button onClick={() => toggle(false)}>Back to editing</button>
+            <button onClick={() => toggle(false)}>
+              {walking ? 'Back to walk' : 'Back to editing'}
+            </button>
           </div>
         ) : (
           <footer>
             <span role="status">{notice}</span>
             <div className="hs-row">
-              {backup && (
+              {destination == null && backup && (
                 <button
                   onClick={() => {
                     apply(backup, 'Last change undone.');
@@ -557,11 +764,19 @@ export default function Garden({ onClose, sound }) {
                   Undo
                 </button>
               )}
-              {board && <button onClick={() => toggle(true)}>Photo</button>}
-              {place === 'Garden' && (
+              {board && (
+                <button disabled={destination != null} onClick={() => toggle(true)}>
+                  Photo
+                </button>
+              )}
+              {place === 'Garden' && destination == null && (
                 <button onClick={() => act({ type: 'water' })}>Water all</button>
               )}
-              <button className="hs-primary" onClick={() => act({ type: 'day' })}>
+              <button
+                className="hs-primary"
+                disabled={destination != null}
+                onClick={() => act({ type: 'day' })}
+              >
                 Rest a day
               </button>
             </div>

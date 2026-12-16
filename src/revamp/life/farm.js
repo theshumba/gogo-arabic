@@ -213,6 +213,17 @@ export function step(f, act) {
     i >= spaces[place][0] * spaces[place][1]
   )
     return refuse('Choose a plot.');
+  if (type === 'pick') {
+    const fruit = c?.item === 'Date palm' ? 'Date' : c?.item === 'Fruit tree' ? 'Apple' : null;
+    if (!fruit || f.picked?.[fruit] === f.day) return refuse('Try again tomorrow.');
+    next.picked = { ...f.picked, [fruit]: f.day };
+    add(next.crops, fruit);
+    return say('Picked one ' + fruit.toLowerCase() + ' for the kitchen.');
+  }
+  if (type === 'outfit') {
+    next.outfit = name;
+    return say('Outfit changed for the homestead.');
+  }
   if (type === 'move') {
     if (c) return refuse('Pick an empty space.');
     if (!grid[act.from]) return refuse('Pick a piece to move.');
