@@ -25,7 +25,7 @@ Give Maryam her due.|خِطْتِ|ثَوْبًا|وَاحِدًا|You sewed one 
 سَمِعَتْ خَطْوَتَيْنِ، ثُمَّ سَكَتَ كُلُّ شَيْءٍ.|She heard two steps, then everything went quiet.
 تَحَرَّكَ طَرَفُ السِّتَارَةِ. وَبَدَأَ يَقْصُرُ شَيْئًا فَشَيْئًا.|The end of the curtain moved. Little by little it grew shorter.
 خَرَجَتْ جَدَّتِي فَلَمْ تَجِدْ إِلَّا آثَارًا صَغِيرَةً فِي الدَّقِيقِ.|Grandmother came out and found only tiny tracks in the flour.
-تَبِعَتِ الْآثَارَ حَتَّى رَأَتْ طَرَفَ السِّتَارَةِ بَيْنَ شَفَتَيْنِ.|She followed them until she saw the hem between two lips.
+تَبِعَتِ الْآثَارَ حَتَّى رَأَتْ طَرَفَ السِّتَارَةِ يَخْتَفِي خَلْفَ الْبَابِ.|She followed them until she saw the hem disappearing behind the door.
 كَانَتْ مَاعِزَتُهَا تَمْضَغُ الْقُمَاشَ وَتَنْظُرُ إِلَى الرَّغِيفِ الثَّانِي.|Her own goat was chewing the cloth and looking at the second loaf.
 Begin with the place, not a suspect.|كَانَ|الرَّغِيفَانِ|عِنْدَ النَّافِذَةِ|The two loaves were by the window.|1|الْمَاعِزُ|Naming the goats gives the ending away.
 What went missing first?|اِخْتَفَى|رَغِيفٌ|وَاحِدٌ|One loaf vanished.|1|سِتَارٌ|The curtain came later.

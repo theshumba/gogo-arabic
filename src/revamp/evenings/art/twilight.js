@@ -632,3 +632,18 @@ export function paint(canvas, background, art, seats) {
     if (art) g.drawImage(art, f.x, f.y, 16, 24, a.x - 8, a.y - 24, 16, 24);
   }
 }
+// Shared native brushes for the sitting places beyond the Oasis.
+export const sitting = {
+  sky,
+  houses,
+  roll,
+  light,
+  glow,
+  stool,
+  wall,
+  windowBox,
+  parapet,
+  pier,
+  sunlight,
+  twilight,
+};

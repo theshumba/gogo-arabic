@@ -7,11 +7,11 @@ export const later = `13
 14
 1|قَالَ إِبْرَاهِيمُ: «أَنَا أَكْتُبُ، وَأَنْتُمْ تَعُدُّونَ. وَلَا حَاجَةَ بِنَا إِلَى تَقْلِيدِ الْأَصْوَاتِ.»|Ibrahim said, “I’ll write and you count. There’s no need for any of us to copy the sounds.”
 3|رَفَعَ إِبْرَاهِيمُ قَلَمَهُ عَنِ الدَّفْتَرِ وَسَأَلَ لَيْلَى: «هَلْ كَانَ هَذَا أَنْتِ؟» فَأَشَارَتْ إِلَى الْمَاءِ.|Ibrahim raised his pencil from his notebook. “Was that you?” he asked Layla. She pointed at the water.
-5|كُنْتُ أَعْرِفُ أَنَّهُ لَيْسَ صَوْتَ لَيْلَى، لِأَنَّ لَيْلَى كَانَتْ تَضْحَكُ وَيَدُهَا عَلَى فَمِهَا.|I knew it couldn’t be Layla. She was laughing with her hand over her mouth.
+5|كُنْتُ أَعْرِفُ أَنَّهُ لَيْسَ صَوْتَ لَيْلَى، لِأَنَّ لَيْلَى كَانَتْ تَضْحَكُ وَتَضْرِبُ الْأَرْضَ بِيَدِهَا.|I knew it couldn’t be Layla. She was laughing and slapping the ground.
 7|قَالَتْ: «مَتَى نَبْدَأُ الْعَدَّ؟ لَقَدْ تَعِبْتُ مِنَ الْجُلُوسِ هُنَا وَأَنَا أُجِيبُكُمْ.»|“When do we start counting?” she asked. “I’m tired of sitting here answering you all.”
 
 15
-1|سَأَلْتُهَا: «وَكَيْفَ عَرَفْتِ أَنَّهُ الْبَحْرُ؟» قَالَتْ: «لِأَنَّنِي وَقَفْتُ عَلَى الرَّمْلِ وَتَعِبْتُ مِنَ النَّظَرِ.»|“How did you know it was the sea?” I asked. “Because I stood on the sand until my eyes grew tired.”
+1|سَأَلْتُهَا: «وَكَيْفَ عَرَفْتِ أَنَّهُ الْبَحْرُ؟» قَالَتْ: «لِأَنَّنِي وَقَفْتُ عَلَى الرَّمْلِ وَتَعِبْتُ مِنَ النَّظَرِ.»|“How did you know it was the sea?” I asked. “Because I stood on the sand until I tired of looking.”
 3|خَطَوْتُ خُطْوَةً إِلَى الْأَمَامِ. فَرَجَعَتْ هِيَ أَيْضًا، وَلَكِنَّهَا وَصَلَتْ هَذِهِ الْمَرَّةَ إِلَى رُكْبَتَيَّ.|I took one step forward. The wave came back too, but this time it reached my knees.
 5|ثُمَّ قُلْتُ لِنَفْسِي: كَمْ بَائِعًا لِلْمِلْحِ يَحْتَاجُ إِلَيْهِ هَذَا الْمَاءُ كُلُّهُ؟|Then I thought, how many salt merchants does all this water need?
 7|فَجَلَسْتُ أَنْتَظِرُ أَنْ يَضَعَ الْمِفْتَاحَ تَحْتَ حَجَرٍ. وَلَكِنَّهُ وَضَعَهُ فِي جَيْبِهِ وَمَضَى.|I sat waiting for him to put the key under a stone. Instead he slipped it into his pocket and walked away.
@@ -41,16 +41,16 @@ export const later = `13
 7|وَلِأَوَّلِ مَرَّةٍ سَمِعْتُ صَوْتَ تَقَلُّبِ الْوَرَقِ فِي يَدِ الْأَبِ. ثُمَّ وَضَعَ الْوَرَقَ عَلَى الْمِنْضَدَةِ.|For the first time I could hear the rustle of paper in the father’s hand. Then he put it down on the table.
 
 20
-1|فَتَحَ عَيْنًا وَاحِدَةً. فَقَالَتْ رِيمَا: «هَكَذَا أَعْرِفُ أَنَّهُ يَعْرِفُ اسْمَهُ.»|He opened one eye. “That’s how I know he recognises his name,” Rima said.
-3|وَفَتَحَ عَيْنًا وَاحِدَةً هُنَاكَ أَيْضًا. قُلْتُ لِفَاطِمَةَ: «أَلَهُ اسْمٌ آخَرُ؟» قَالَتْ: «مُسْتَحِيلٌ.»|He opened one eye there too. “Does he have another name?” I asked Fatima. “Impossible,” she said.
-5|كُلُّ وَاحِدٍ مِنْهُمْ وَصَفَ لِي عَادَةً عَجِيبَةً فِي قِطِّهِ. قَبْلَ أَنْ يَبْدَأَ الْوَصْفَ كُنْتُ أُغْمِضُ عَيْنًا.|Each told me about a curious habit their cat had. Before they could begin describing it, I would close one eye.
+1|حَرَّكَ طَرَفَ ذَيْلِهِ مَرَّةً وَاحِدَةً. فَقَالَتْ رِيمَا: «هَكَذَا أَعْرِفُ أَنَّهُ يَعْرِفُ اسْمَهُ.»|He flicked the tip of his tail once. “That’s how I know he recognises his name,” Rima said.
+3|وَحَرَّكَ طَرَفَ ذَيْلِهِ مَرَّةً وَاحِدَةً هُنَاكَ أَيْضًا. قُلْتُ لِفَاطِمَةَ: «أَلَهُ اسْمٌ آخَرُ؟» قَالَتْ: «مُسْتَحِيلٌ.»|He flicked the tip of his tail once there too. “Does he have another name?” I asked Fatima. “Impossible,” she said.
+5|كُلُّ وَاحِدٍ مِنْهُمْ وَصَفَ لِي عَادَةً عَجِيبَةً فِي قِطِّهِ. قَبْلَ أَنْ يَبْدَأَ الْوَصْفَ كُنْتُ أُحَرِّكُ إِصْبَعِي مَرَّةً وَاحِدَةً.|Each told me about a curious habit their cat had. Before they could begin describing it, I would flick my finger once.
 7|كَانَ يَلْعَقُ الطَّبَقَ، ثُمَّ يَجْلِسُ كَأَنَّهُ يَنْتَظِرُ مِنِّي أَنْ أَقُولَ شَيْئًا.|He would lick the dish and sit down as if he expected me to say something.
 
 21
 1|وَضَعَتْ لَيْلَى وَرَقَةً مِنْ دَفْتَرِهَا عَلَى حَجَرٍ. قَالَتْ: «إِذَا طَارَتْ هَذِهِ الْوَرَقَةُ عُدْنَا إِلَى الْبَيْتِ.»|Layla set a sheet from her notebook on a stone. “When this sheet blows away, we’ll go home.”
 3|سَمِعْتُ عُمَرَ يَعُدُّ شَيْئًا فِي سِرِّهِ. وَرَأَيْتُ لَيْلَى تُقَلِّبُ صَفَحَاتِ الدَّفْتَرِ مِنْ آخِرِهِ إِلَى أَوَّلِهِ.|I could hear Omar counting something under his breath. Layla was turning the pages of her notebook from back to front.
 5|فَسَأَلَتْهُ لَيْلَى: «حَتَّى وَأَنْتَ تَبِيعُ التَّمْرَ؟» قَالَ: «خُصُوصًا وَأَنَا أَبِيعُ التَّمْرَ.»|“Even when you’re selling dates?” Layla asked. “Especially when I’m selling dates,” he said.
-7|وَكَتَبَتْ لَيْلَى فِي أَوَّلِ صَفْحَةٍ مِنْ دَفْتَرِهَا كَلِمَةً وَاحِدَةً. ثُمَّ قَرَأَتْهَا لَنَا: «أَبْدَأُ.»|Layla wrote one word on the first page of her notebook and read it aloud to us. “I begin.”
+7|وَرَسَمَتْ لَيْلَى فِي أَوَّلِ صَفْحَةٍ مِنْ دَفْتَرِهَا نَخْلَةً. ثُمَّ قَالَتْ لَنَا: «أَبْدَأُ.»|Layla drew a palm tree on the first page of her notebook. Then she spoke. “I begin.”
 
 22
 1|وَفِي الطَّرِيقِ إِلَى الْبَيْتِ عَادَتْ خُطْوَتَيْنِ وَشَدَّتِ الْبَابَ بِيَدِهَا لِتَتَأَكَّدَ مِنَ الْقُفْلِ.|On her way home she doubled back two steps and pulled the door by hand to check the lock.

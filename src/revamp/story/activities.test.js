@@ -1,3 +1,4 @@
+import { books as reading } from '../reading/bindings.js';
 import { eveningPlaces } from './rooftops.js';
 import { expect, test } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -35,7 +36,7 @@ test('only resume unlocked trips, behind an active trial and until the player re
   expect(lastTrip(opening, panelFor, storage)).toBe(null);
 });
 
-test('each discovery in the Oasis opens and resumes its own evening', () => {
+test('each discovery in the streets opens and resumes its own evening', () => {
   const slots = new Map();
   const storage = {
     setItem: (k, v) => slots.set(k, v),
@@ -45,9 +46,13 @@ test('each discovery in the Oasis opens and resumes its own evening', () => {
   const opening = { facts: { errand: true } };
   expect(tripAvailable('evenings', { facts: {} }, panelFor)).toBe(false);
   expect(tripAvailable('evenings', opening, panelFor)).toBe(true);
-  expect(Object.keys(eveningPlaces)).toHaveLength(8);
+  expect(Object.keys(eveningPlaces)).toHaveLength(16);
   for (const [entry, { place, object, label }] of Object.entries(eveningPlaces)) {
     expect(stopAt(place, object)).toEqual({ id: 'evenings', label, entry });
+    expect(
+      reading.some((b) => b.place === place && [b.object, b.invitation].includes(object)),
+      entry
+    ).toBe(false);
     rememberTrip('evenings', storage, entry);
     expect(lastTrip(opening, panelFor, storage)?.entry).toBe(entry);
   }

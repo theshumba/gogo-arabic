@@ -13,6 +13,8 @@ import { books, library } from './catalogue.js';
 import { blank, counts, fresh, isEvenings, loadLog, logKey, saveLog, storyId } from './log.js';
 import { action, attempt, invitation, openTo, progress, spoken, nextDoor } from './play.js';
 import { composition } from './art/twilight.js';
+import { composition as gallery } from './art/gallery.js';
+import { shelves } from './play.js';
 
 const record = () => {
   let data = null;
@@ -25,12 +27,13 @@ const record = () => {
 };
 const act = (log, type, value) => action(log, { type, value });
 const file = (log) => log.files[log.current];
-describe('Oasis evenings', () => {
+describe('Evening stories', () => {
   it('follows the list of 16 invitations and 8 street finds with no early locks on other stories', () => {
     expect(books.map((b) => b.id)).toEqual(
-      Array.from({ length: counts.OAS }, (_, i) => storyId(i + 1))
+      Object.entries(counts).flatMap(([code, count]) =>
+        Array.from({ length: count }, (_, i) => storyId(i + 1, code))
+      )
     );
-    expect(books).toHaveLength(24);
     expect(new Set(books.map((b) => b.title)).size).toBe(books.length);
     expect(invitation({}, null)).toEqual(books[0]);
     for (const b of books) {
@@ -59,9 +62,10 @@ describe('Oasis evenings', () => {
       for (const t of b.turns) {
         expect(t.question.ar).toMatch(/؟$/);
         expect(Object.values(t.question).every(Boolean)).toBe(true);
-        expect(t.task && t.repair && t.en).toBeTruthy();
+        if (b.world === 'OAS') expect(t.task).toBeTruthy();
+        expect(t.repair && t.en).toBeTruthy();
         expect([...t.order].sort().join('')).toBe('0123');
-        expect(new Set(t.choices).size).toBe(4);
+        expect(new Set(t.choices.map((s) => canonical(s, false))).size).toBe(4);
         expect([0, 1, 2]).toContain(t.swap);
         expect(spoken(t, '012')).toBe(t.ar);
         expect(attempt(t, '012')).toEqual({ ok: true, result: 'exact' });
@@ -70,10 +74,11 @@ describe('Oasis evenings', () => {
         expect(attempt(t, wrong)).toEqual({ ok: false, message: t.repair });
       }
       for (const day of [false, true]) {
-        const c = composition(b.number, day, 106);
+        const c = (b.world === 'OAS' ? composition : gallery)(b.number, day, 106);
         expect(c.k).toBeGreaterThanOrEqual(0);
         expect(c.seats[0].row).toEqual(106);
-        expect(c.seats[1].row).toBeGreaterThan(0);
+        if (b.id === 'EVE-LIB-15' && day) expect(c.seats.length).toBe(1);
+        else expect(c.seats[1].row).toBeGreaterThan(0);
       }
     }
   });
@@ -82,6 +87,7 @@ describe('Oasis evenings', () => {
     for (const b of books) {
       for (const line of [
         ...neighbours[b.id].news,
+        ...(b.proof ? [b.proof.note, { ar: b.proof.note.question, en: b.proof.goal }] : []),
         ...b.pages,
         ...b.words,
         ...b.endings,
@@ -158,7 +164,18 @@ describe('Oasis evenings', () => {
         }
         expect(file(log).turn).toBe(t + 1);
       }
-      expect(progress(file(log))).toBe('Last question');
+      if (b.proof) {
+        expect(progress(file(log), b)).toBe('Find the line');
+        expect(new Set(b.proof.options).size).toBe(3);
+        expect(b.proof.options).toContain(b.proof.page);
+        expect(b.pages[b.proof.page].ar).toContain(b.proof.quote);
+        const prev = log;
+        for (const i of b.proof.options.filter((n) => n !== b.proof.page)) step('prove', i);
+        step('end', 0);
+        expect(log).toBe(prev);
+        step('prove', b.proof.page);
+      }
+      expect(progress(file(log), b)).toBe('Last question');
       step('end', b.number % 2);
       step('end', (b.number + 1) % 2);
       expect(file(log)).toEqual({
@@ -169,10 +186,11 @@ describe('Oasis evenings', () => {
         typed: 42,
         repair: 63,
         help: 16383,
+        ...(b.proof ? { proven: true } : {}),
       });
       expect(progress(file(log))).toBe('Retold');
     }
-    expect(Object.keys(log.files)).toHaveLength(24);
+    expect(Object.keys(log.files)).toHaveLength(books.length);
     expect(isEvenings(log)).toBe(true);
     expect(JSON.stringify(log)).not.toMatch(/[ء-ي]/u);
   });
@@ -199,4 +217,25 @@ describe('Oasis evenings', () => {
     expect(saveLog(next, log, store)).toBe(false);
     expect(store.getItem(logKey)).toBe('damaged');
   });
+});
+
+it('uses the actual district, prior master, earned facts or a found story on restore', () => {
+  expect(shelves({}, 'bedroom', {})).toEqual({ local: 'OAS', earned: ['OAS'] });
+  expect(shelves({}, 'library', {}).local).toBe('OAS');
+  expect(shelves({}, 'script-class', {}).local).toBe('LIB');
+  for (const fact of [
+    'oasisMasterPassed',
+    'libraryEntranceReady',
+    'libraryMasterPassed',
+    'boundManuscript',
+  ])
+    expect(shelves({ facts: { [fact]: true } }, null, {}).earned).toContain('LIB');
+  expect(shelves(null, 'bedroom', { 'EVE-LIB-19': fresh() }).earned).toContain('LIB');
+  const file = { ...fresh(), page: 8, turn: 6, ending: 0 };
+  const valid = (id, file) => isEvenings({ ...blank(), current: id, files: { [id]: file } });
+  expect(valid(storyId(1), file)).toBe(true);
+  expect(valid(storyId(1), { ...file, proven: true })).toBe(false);
+  expect(valid(storyId(1, 'LIB'), file)).toBe(false);
+  expect(valid(storyId(1, 'LIB'), { ...file, proven: true })).toBe(true);
+  expect(valid(storyId(1, 'LIB'), { ...file, turn: 5, ending: null, proven: true })).toBe(false);
 });

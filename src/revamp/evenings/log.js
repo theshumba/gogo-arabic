@@ -1,7 +1,7 @@
 // The save and its validator are deliberately separate from the story text.
 // Files hold small indices, never typed replies, personal names or audio.
 export const logKey = 'gogo-revamp:evenings-v1';
-export const counts = Object.freeze({ OAS: 24 });
+export const counts = Object.freeze({ OAS: 24, LIB: 24 });
 export const storyId = (n, world = 'OAS') => 'EVE-' + world + '-' + String(n).padStart(2, '0');
 const natural = (x, n) => Number.isSafeInteger(x) && x >= 0 && x <= n;
 export function validId(id) {
@@ -23,8 +23,12 @@ const plain = (x) => x && typeof x === 'object' && !Array.isArray(x);
 const fields = (x, y) =>
   Object.keys(x).length === Object.keys(y).length &&
   Object.keys(y).every((k) => Object.hasOwn(x, k));
-function validStory(file) {
-  if (!plain(file) || !fields(file, fresh())) return false;
+export const asksForLine = (id) => id?.startsWith('EVE-LIB-');
+function validStory(file, id) {
+  if (!plain(file)) return false;
+  const proven = asksForLine(id) && file.turn === 6 && file.proven === true;
+  if (!fields(file, proven ? { ...fresh(), proven: true } : fresh())) return false;
+  if (asksForLine(id) && !proven && file.ending !== null) return false;
   const { page, turn, slate, help, repair, typed, ending } = file;
   if (
     !natural(page, 8) ||
@@ -55,7 +59,7 @@ export function isEvenings(data) {
     return false;
   if (data.current !== null && (!validId(data.current) || !Object.hasOwn(data.files, data.current)))
     return false;
-  return Object.entries(data.files).every(([k, v]) => validId(k) && validStory(v));
+  return Object.entries(data.files).every(([k, v]) => validId(k) && validStory(v, k));
 }
 export function loadLog(storage) {
   try {

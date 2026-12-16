@@ -3,7 +3,7 @@ export const leaving = `21|The night with no wind|Noor|Layla|Layla thinks she wa
 لَمْ تَتَحَرَّكْ وَرَقَةٌ وَاحِدَةٌ فِي النَّخْلَةِ الْعَتِيقَةِ تِلْكَ اللَّيْلَةَ.|Not a single leaf moved on the old palm that night.
 كَانَ الْحَرُّ شَدِيدًا فَخَرَجْنَا إِلَى الْبُسْتَانِ نَنْتَظِرُ الرِّيحَ.|It was very hot. We went out to the grove to wait for the wind.
 سَأَلَ سَامِي: «مِمَّ تَخَافُونَ؟» فَلَمْ يُجِبْ أَحَدٌ.|“What frightens you?” asked Sami. Nobody answered.
-قَالَتْ لَيْلَى بِصَوْتٍ خَافِتٍ: «أَخَافُ أَنْ أَقْرَأَ أَمَامَ النَّاسِ فَأَنْسَى الْكَلِمَاتِ.»|Layla spoke quietly. “I am afraid I will forget the words when I read to people.”
+قَالَتْ لَيْلَى بِصَوْتٍ خَافِتٍ: «أَخَافُ أَنْ أَحْكِيَ أَمَامَ النَّاسِ فَأَنْسَى الْكَلِمَاتِ.»|Layla spoke quietly. “I am afraid I will forget the words when I tell a story in front of people.”
 قَالَ عُمَرُ: «وَأَنَا أَخَافُ أَنْ أَنْسَى الْأَعْدَادَ.»|“And I am afraid I will forget the numbers,” said Omar.
 وَقُلْتُ أَنَا: «أَخَافُ أَنْ أَكُونَ أَوَّلَ مَنْ يَتَكَلَّمُ.»|I said, “I am afraid to be the first to speak.”
 عِنْدَئِذٍ تَكَلَّمَ كُلُّ مَنْ فِي الْبُسْتَانِ، حَتَّى سَامِي.|Then everyone in the grove spoke, even Sami.
@@ -14,8 +14,8 @@ Who answered first?|كُنْتِ|أَوَّلَ|مَنْ أَجَابَ|You were
 Remember Omar’s worry.|خَافَ|عُمَرُ|أَنْ يَنْسَى الْأَعْدَادَ|Omar feared forgetting the numbers.|2|أَنْ يَنْسَى الْكَلِمَاتِ|Words were Layla’s worry.
 Whose silence did she break?|تَكَلَّمَ|الْجَمِيعُ|بَعْدَكِ|Everyone spoke after you.|2|قَبْلَكِ|Layla made it easier to speak.
 Explain why that mattered.|كَانَ|فِي جَوَابِكِ|شَجَاعَةٌ|There was courage in your answer.|2|خَطَأٌ|There was no wrong feeling to admit.
-هَلْ نَقْرَأُ مَعًا؟|Shall we read together?|سَأَقْرَأُ السَّطْرَ الْأَوَّلَ.|I will read the first line.|Layla opens the book the right way up and clears her throat.
-أَنَبْدَأُ بِكَلِمَةٍ؟|Shall we begin with a word?|نَعَمْ، وَكَلِمَتِي هِيَ الرِّيحُ.|Yes. My word is wind.|Layla writes the word so large that it takes a whole leaf.
+هَلْ نَحْكِي مَعًا؟|Shall we tell a story together?|سَأَقُولُ الْجُمْلَةَ الْأُولَى.|I will say the first sentence.|Layla turns the book over and starts with the ending.
+أَنَبْدَأُ بِكَلِمَةٍ؟|Shall we begin with a word?|نَعَمْ، وَكَلِمَتِي هِيَ الرِّيحُ.|Yes. My word is wind.|Layla waves a palm leaf until the breeze reaches you.
 
 22|Somebody in the date store|Jaddah|Husna|The door stayed locked. Tell Husna how the traveller got inside and who left the floor clean.
 مَخْزَنٌ|makhzan|a storehouse|صُنْدُوقٌ|ṣundūq|a crate|مِكْنَسَةٌ|miknasa|a broom

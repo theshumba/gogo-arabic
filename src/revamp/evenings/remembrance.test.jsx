@@ -5,6 +5,7 @@ import { neighbours } from './tales/neighbours.js';
 import { blank, fresh, loadLog, logKey } from './log.js';
 import Evenings from './Evenings.jsx';
 
+vi.mock('./art/gallery.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/twilight.js', () => ({
   composition: () => ({ seats: [] }),
   scene: () => null,
@@ -36,6 +37,13 @@ describe('a return to a story', () => {
     ]);
     const id = books[0].id;
     render(<Evenings entry={id} onClose={() => {}} />);
+    const first = screen.getByRole('button', { name: 'Stories' }),
+      last = screen.getByRole('button', { name: /Revisit/ });
+    last.focus();
+    fireEvent.keyDown(last, { key: 'Tab', code: 'Tab' });
+    expect(document.activeElement).toBe(first);
+    fireEvent.keyDown(first, { key: 'Tab', code: 'Tab', shiftKey: true });
+    expect(document.activeElement).toBe(last);
     const a = neighbours[id],
       b = neighbours[a.sibling];
     expect(screen.getByText(a.news[0].ar)).toBeTruthy();
@@ -60,5 +68,51 @@ describe('a return to a story', () => {
     render(<Evenings entry={entry} onClose={() => {}} />);
     expect(loadLog().files[entry].page).toBe(1);
     expect(screen.getByText('Hassan · 2 of 8')).toBeTruthy();
+  });
+});
+describe('the Library at dawn', () => {
+  it('earns the Library, remembers the last citation and keeps the Oasis invitation available', () => {
+    fixture([]);
+    const id = 'EVE-LIB-15',
+      book = books.find((b) => b.id === id);
+    const renderAt = (placeId) =>
+      render(
+        <Evenings
+          placeId={placeId}
+          opening={{ facts: { errand: true } }}
+          entry={id}
+          onClose={() => {}}
+        />
+      );
+    const locked = renderAt('bedroom');
+    expect(screen.queryByText(book.title)).toBeNull();
+    locked.unmount();
+    let v = renderAt('library-welcome');
+    const hit = (name) => fireEvent.click(screen.getByRole('button', { name }));
+    for (let i = 0; i < 7; i++) hit('Next line');
+    hit('Open your notebook');
+    for (const turn of book.turns) {
+      hit('Type instead');
+      const input = screen.getByRole('textbox');
+      fireEvent.change(input, { target: { value: turn.ar } });
+      hit('Keep this line');
+    }
+    const wrong = book.proof.options.find((i) => i !== book.proof.page);
+    hit(new RegExp('Line ' + (wrong + 1)));
+    expect(screen.getByRole('status')).toBeTruthy();
+    expect(loadLog().files[id].proven).toBeUndefined();
+    hit('Key words');
+    hit(new RegExp('Line ' + (book.proof.page + 1)));
+    expect(loadLog().files[id].proven).toBe(true);
+    v.unmount();
+    v = renderAt('bedroom');
+    expect(screen.getByText(/One last entry/)).toBeTruthy();
+    hit(book.endings[1].ar);
+    expect(loadLog().files[id].ending).toBe(1);
+    hit('Another evening');
+    hit('Choose a story');
+    hit(/^Oasis · 0\/24/);
+    expect(screen.getByRole('button', { name: 'Sit with Jaddah' })).toBeTruthy();
+    v.unmount();
   });
 });

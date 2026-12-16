@@ -3756,4 +3756,10 @@ Public build 094b48a5073f704f42633c9c093bc8ac8720c5db comes from the isolated 92
 
 All 673 checks in 132 files passed on the frozen source. The language check covered 14,012 strings and the registry still contains 543 V4 files. I changed the browser check to recognise the rooftop region, then opened all fifteen activities on both the local build and the Pages release. The opening recovered after a dropped file. A fresh live tab with the network disabled continued a saved game, reopened the desk and reached the Palace map. The download contains 1,729 files in thirteen packs, 31,691,166 bytes. Removing the copy left the journey alone.
 
-Where the story stands, the picture guide on the Desktop and the quiet link now point to this version. The simulated campaign flags and the learner’s own study time remain separate. All 7,920,000 seconds still need evidence on each route. The Coast volume is under construction locally.
+### 424. Who saw the camel
+
+Read the Library storyteller at night and answer six questions in the morning. One asks for the line that proves a point. A wrong quotation can be read again, with a separate explanation of what it does establish. At Latif’s table the seat opposite is empty, because the account is still a confidence.
+
+The new stories have six settings with a night and a morning for each. Eight start at objects in the Library, sixteen at the shelf. When both stories in a pair have been retold the other person’s last decision leaves a mark. The earlier Oasis pages still work. The two sets of eight street invitations, the two accounts of the camel and an interrupted reading opened in muted Firefox.
+
+Where the story stands, this makes 48 of 264 evening proposals. All are draft written readings. Afternoon journeys are optional and no clock forces the player to wait until night.

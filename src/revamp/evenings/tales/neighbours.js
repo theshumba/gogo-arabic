@@ -1,3 +1,4 @@
+import { links } from './library/links.js';
 // Pairs can be completed in either order. The first two rows remember the
 // first person's ending in the second story. The other two travel back.
 import { storyId } from '../log.js';
@@ -38,10 +39,10 @@ const meetings = `1|13
 فَتَحَتْ صَفِيَّةُ دَفْتَرَ لَيْلَى عِنْدَ نَوَاةِ التَّمْرِ. كَتَبَتْ: «خُطْوَةٌ وَاحِدَةٌ.»|Safiya opened Layla’s notebook at the date stone and wrote “One step”.
 
 8|21
-قَرَأَتْ لَيْلَى مَا كَتَبَتْهُ نُورٌ عَنْ لَيْلَةِ وِلَادَتِهَا. قَرَأَتِ الْحِكَايَتَيْنِ مَعًا.|Layla read what Noor had written about the night she was born. She read both stories.
+قَرَأَتْ نُورٌ لِلَيْلَى مَا كَتَبَتْهُ عَنْ لَيْلَةِ وِلَادَتِهَا. قَرَأَتِ الْحِكَايَتَيْنِ مَعًا.|Noor read Layla what she had written about the night she was born. She read both stories.
 رَسَمَتْ لَيْلَى رِيشَةً بَيْنَ مِصْبَاحِ نُورٍ وَشَمْسِهَا. قَالَتْ: «هَذِهِ لِلرِّيحِ.»|Layla drew a feather between Noor’s lamp and her sun. “That’s for the wind.”
-قَرَأَتْ لَيْلَى السَّطْرَ الْأَوَّلَ. تَابَعَتْ نُورٌ الْقِرَاءَةَ مِنْ حَيْثُ وَقَفَتْ.|Layla read the first line. Noor picked up where she left off.
-كَتَبَتْ نُورٌ اسْمَهَا تَحْتَ كَلِمَةِ «الرِّيحِ» بِخَطٍّ كَبِيرٍ مِثْلِهَا.|Noor wrote her name under the word “wind”, just as large.
+قَالَتْ لَيْلَى الْجُمْلَةَ الْأُولَى. تَابَعَتْ نُورٌ الْقِرَاءَةَ مِنْ حَيْثُ وَقَفَتْ.|Layla spoke the first sentence. Noor picked up where she left off.
+كَتَبَتْ نُورٌ كَلِمَةَ «الرِّيحِ» عَلَى وَرَقَةِ النَّخْلِ.|Noor wrote the word “wind” on the palm leaf.
 
 9|17
 سَأَلَ حَسَنٌ: «مَا أُجْرَةُ حَمْلِ ثَمَانِي قُدُورٍ مِنَ الْحَسَاءِ؟» فَضَحِكَتْ حُسْنَى.|“What’s the charge for carrying eight pots of soup?” Hassan asked. Husna laughed.
@@ -73,17 +74,20 @@ const meetings = `1|13
 وَفِي الصَّبَاحِ وَجَدَتْ حُسْنَى شَرِيطًا مِثْلَ شَرِيطِ الْإِبْرِيقِ عَلَى مِقْبَضِ الْمِكْنَسَةِ.|In the morning Husna found a ribbon just like the jug’s on the handle of the broom.
 وَضَعَتْ حُسْنَى قِطْعَةَ قُمَاشٍ تَحْتَ الْمِكْنَسَةِ أَيْضًا. سَكَتَ الْمَخْزَنُ كُلُّهُ.|Husna slipped a piece of cloth under the broom as well. The whole store fell quiet.`;
 
-export const neighbours = Object.fromEntries(
-  meetings.split('\n\n').flatMap((group) => {
-    const [header, ...lines] = group.split('\n');
-    const [a, b] = header.split('|').map((n) => storyId(Number(n)));
-    const cards = lines.map((text) => {
-      const [ar, en] = text.split('|');
-      return { ar, en };
-    });
-    return [
-      [a, { sibling: b, news: cards.slice(2) }],
-      [b, { sibling: a, news: cards.slice(0, 2) }],
-    ];
-  })
-);
+function paired(meetings, world) {
+  return Object.fromEntries(
+    meetings.split('\n\n').flatMap((group) => {
+      const [header, ...lines] = group.split('\n');
+      const [a, b] = header.split('|').map((n) => storyId(Number(n), world));
+      const cards = lines.map((text) => {
+        const [ar, en] = text.split('|');
+        return { ar, en };
+      });
+      return [
+        [a, { sibling: b, news: cards.slice(2) }],
+        [b, { sibling: a, news: cards.slice(0, 2) }],
+      ];
+    })
+  );
+}
+export const neighbours = { ...paired(meetings, 'OAS'), ...paired(links, 'LIB') };

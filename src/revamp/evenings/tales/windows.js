@@ -52,7 +52,7 @@ What did the father need?|كُنْتَ|تَبْحَثُ عَنْ|قَلَمٍ|Yo
 Where did the neighbours go?|ذَهَبُوا|لِيَبْحَثُوا عَنْ|أَقْلَامٍ|They went looking for pencils.|2|نُجُومٍ|They left the windows to help.
 What did you notice then?|سَادَ|الْهُدُوءُ|فِي الْحَيِّ|The neighbourhood went quiet.|1|الضَّجِيجُ|All six voices stopped at once.
 When did the baby sleep?|نَامَ|الطِّفْلُ|قَبْلَ عَوْدَتِهِمْ|The baby fell asleep before they returned.|2|بَعْدَ عَوْدَتِهِمْ|The baby was already asleep when the pencils arrived.
-أَيْنَ الْقَلَمُ الْأَوَّلُ؟|Where was the first pencil?|خَلْفَ أُذُنِي.|Behind my ear.|The father touches his ear and grins without making a sound.
+أَيْنَ الْقَلَمُ الْأَوَّلُ؟|Where was the first pencil?|خَلْفَ أُذُنِي.|Behind my ear.|The father raises the pencil. His shoulders shake in silence.
 هَلْ كَتَبْتَ شَيْئًا؟|Did you write anything?|نَعَمْ. كَتَبْتُ كَلِمَةً وَاحِدَةً.|Yes. I wrote a single word.|Inside the drawer is a small note asking for quiet.
 
 20|One cat, six names|Sami|Rima|Rima thinks the cat is hers. Show how you recognised it without pretending to know who owns it.
@@ -72,4 +72,4 @@ Describe the tail.|ذَيْلُهُ|أَسْوَدُ|وَطَرَفُهُ أَب
 Give the evidence for meals.|تَحْتَ|كُلِّ نَافِذَةٍ|طَبَقٌ|Under every window there is a dish.|2|قِطٌّ|The same cat visited the different dishes.
 Keep ownership open.|لَا أَعْرِفُ|مَنْ|صَاحِبُهُ|I do not know who its owner is.|0|أَعْرِفُ|A white tail tip identifies the cat, not its owner.
 مَا اسْمُهُ عِنْدَكِ؟|What do you call it?|عِنْدِي اسْمٌ سَابِعٌ. ضَيْفٌ.|I have a seventh name. Guest.|Rima sets a separate water dish below the window.
-هَلْ سَتَسْأَلِينَهُ؟|Will you ask it?|سَأَنْتَظِرُ حَتَّى يَفْرُغَ مِنَ الْغَدَاءِ.|I will wait until it finishes lunch.|Rima leaves the guest register open and keeps a close eye on the inkwell.`;
+هَلْ سَتَسْأَلِينَهُ؟|Will you ask it?|سَأَنْتَظِرُ حَتَّى يَفْرُغَ مِنَ الْغَدَاءِ.|I will wait until it finishes lunch.|Rima leaves the guest register open and watches the inkwell.`;

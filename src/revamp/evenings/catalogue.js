@@ -12,6 +12,15 @@ import { questions } from './tales/questions.js';
 import { storyId } from './log.js';
 import { mix } from '../study/text.js';
 
+import { readVolume } from './manuscript.js';
+import { notes } from './tales/library/notes.js';
+import { desk } from './tales/library/desk.js';
+import { ink } from './tales/library/ink.js';
+import { paper } from './tales/library/paper.js';
+import { witnesses } from './tales/library/witnesses.js';
+import { behind } from './tales/library/behind.js';
+import { late } from './tales/library/late.js';
+
 const asides = Object.fromEntries(
   [pauses, later].flatMap((part) =>
     part.split('\n\n').map((group) => {
@@ -74,10 +83,26 @@ function manuscript(source) {
     const [ar, en, reply, meaning, consequence] = line.split('|');
     return { ar, en, reply, meaning, consequence };
   });
-  return { id, number: Number(number), title, teller, listener, aim, words, pages, turns, endings };
+  return {
+    world: 'OAS',
+    id,
+    number: Number(number),
+    title,
+    teller,
+    listener,
+    aim,
+    words,
+    pages,
+    turns,
+    endings,
+  };
 }
 
-export const books = [roof, cloth, bread, wall, windows, leaving].flatMap((group) =>
+const oasis = [roof, cloth, bread, wall, windows, leaving].flatMap((group) =>
   group.trim().split('\n\n').map(manuscript)
 );
+export const books = [
+  ...oasis,
+  ...readVolume('LIB', [desk, ink, paper, witnesses, behind, late], notes),
+];
 export const library = Object.fromEntries(books.map((book) => [book.id, book]));

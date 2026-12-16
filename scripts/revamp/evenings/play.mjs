@@ -13,6 +13,8 @@ const host = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3187';
 assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
 const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
+const mode = process.argv.slice(2);
+const inLibrary = mode.includes('library') || mode.includes('all');
 const errors = [];
 const browser = await firefox.launch();
 let page;
@@ -40,7 +42,10 @@ try {
     timeout: 45000,
   });
   await page.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 45000 });
-  assert.deepEqual(await passTrials(page, OASIS_AND_LIBRARY.slice(0, 7)), []);
+  assert.deepEqual(
+    await passTrials(page, inLibrary ? OASIS_AND_LIBRARY : OASIS_AND_LIBRARY.slice(0, 7)),
+    []
+  );
   const room = page.locator('.ev-room');
   const button = (name) =>
     room.getByRole('button', { name, exact: typeof name === 'string' }).first();
@@ -125,8 +130,7 @@ try {
     await snap(id);
     await tap('Close');
   };
-  const mode = process.argv.slice(2);
-  if (!mode.length || mode.includes('story')) {
+  if (!mode.length || mode.includes('story') || mode.includes('all')) {
     await open();
     await button('Sit with Jaddah').waitFor();
     await snap('invitation');
@@ -203,8 +207,10 @@ try {
     await tap('Close');
     console.log('Two sittings, word stepping, repair, tiles, typed, ending and practice reached');
   }
-  if (!mode.length || mode.includes('streets')) {
-    for (const [i, id] of Object.keys(eveningPlaces).entries()) {
+  if (!mode.length || mode.includes('streets') || mode.includes('all')) {
+    for (const [i, id] of Object.keys(eveningPlaces)
+      .filter((k) => k.startsWith('EVE-OAS-'))
+      .entries()) {
       await page.setViewportSize([small, phone, wide][i % 3]);
       await street(id);
     }
@@ -215,6 +221,91 @@ try {
     await tap(/^One cat, six names/);
     assert.equal((await log()).current, books[19].id);
     console.log('All eight street entries reopened from the shelf.');
+  }
+  if (inLibrary) {
+    if (await room.count()) await tap('Close');
+    for (const [i, id] of Object.keys(eveningPlaces)
+      .filter((k) => k.startsWith('EVE-LIB-'))
+      .entries()) {
+      await page.setViewportSize([small, phone, wide][i % 3]);
+      await street(id);
+    }
+    await page.setViewportSize(wide);
+    await open();
+    await tap('Choose a story');
+    await tap('In the streets');
+    assert.equal(await room.locator('.ev-grid button').count(), 8);
+    await tap('All');
+    await snap('library-shelf');
+    await tap(/^Latif on the subject/);
+    await snap('library-dusk');
+    const read = async (book) => {
+      const notes = book.number === 15;
+      await button('Next line').focus();
+      for (let i = 0; i < 7; i++) await press('Enter');
+      await tap(notes ? 'Open your notebook' : 'Retell to ' + book.listener);
+      for (const [i, t] of book.turns.entries()) {
+        if (i % 2 === 1) {
+          await tap('Type instead');
+          await room.getByRole('textbox').fill(canonical(t.ar, false));
+          await press('Enter');
+        } else {
+          for (const letter of '012') await tap(t.choices[letter]);
+          if (!i) await snap(notes ? 'library-private' : 'library-leen');
+          await tap(notes ? 'Keep this line' : 'Tell ' + book.listener);
+        }
+        assert.equal((await log()).files[book.id].turn, i + 1);
+      }
+      await page.setViewportSize(small);
+      const options = room.locator('.ev-end');
+      const prior = book.proof.options.findIndex((i) => i !== book.proof.page);
+      await options.nth(prior).tap();
+      await room.getByRole('status').waitFor();
+      await tap('Word by word');
+      await tap('Key words');
+      assert(!(await log()).files[book.id].proven);
+      await snap(notes ? 'library-quote-phone' : 'library-leen-phone');
+      await page.setViewportSize(wide);
+      await tap('Meaning');
+      await snap(notes ? 'library-quote' : 'library-quote-leen');
+      await options.nth(book.proof.options.indexOf(book.proof.page)).tap();
+      assert((await log()).files[book.id].proven);
+      await tap('Close');
+      await open();
+      await tap(/^Continue · Last question/);
+      assert((await log()).files[book.id].proven);
+      await tap('Meaning');
+      await snap(notes ? 'library-points' : 'library-choice');
+      await room.locator('.ev-end').last().tap();
+      assert.equal((await log()).files[book.id].ending, 1);
+    };
+    const first = library['EVE-LIB-15'],
+      second = library['EVE-LIB-16'];
+    await read(first);
+    await tap(/^Next door/);
+    await page.setViewportSize(phone);
+    await read(second);
+    await tap('Meaning');
+    await snap('library-both');
+    await tap(/^Revisit/);
+    await tap('Meaning');
+    await snap('library-notes');
+    await button('Stories').focus();
+    await press('Shift+Tab');
+    assert(await room.locator(':focus').count());
+    await press('Tab');
+    assert.equal(await room.locator(':focus').innerText(), 'Stories');
+    await tap('Stories');
+    await tap('Choose a story');
+    await tap(/^Oasis ·/);
+    if (!mode.includes('all')) await button('Sit with Jaddah').waitFor();
+    await tap(/^Library ·/);
+    await tap(/^Two words for one thing/);
+    for (let i = 0; i < 7; i++) await press('Enter');
+    await tap('Retell to both readers');
+    await snap('library-readers');
+    await tap('Close');
+    console.log('Library stops, two camel accounts, proof, return and focus loop passed.');
   }
   assert(isEvenings(await log()));
   assert.deepEqual(errors, []);

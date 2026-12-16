@@ -3,6 +3,7 @@ import { eveningPlaces } from '../story/rooftops.js';
 import { fresh, validId } from './log.js';
 import { library, books } from './catalogue.js';
 
+import { worldOf, worldById, isReached } from '../atlas.js';
 import { neighbours } from './tales/neighbours.js';
 
 export function nextDoor(id, files) {
@@ -18,22 +19,38 @@ export function nextDoor(id, files) {
 
 export const openTo = (files, id) => validId(id) && (!eveningPlaces[id] || !!files[id]);
 export const isDone = (file) => file?.ending != null;
-export function invitation(files, current) {
-  const free = books.filter((b) => openTo(files, b.id));
+export const regions = {
+  OAS: { id: 'oasis', name: 'Oasis' },
+  LIB: { id: 'library', name: 'Library' },
+};
+export function shelves(opening, placeId, files) {
+  const earned = Object.keys(regions).filter((code) => {
+    const world = worldById(regions[code].id);
+    return (
+      isReached(world, opening, placeId) ||
+      opening?.facts?.[world.master.fact] ||
+      opening?.facts?.boundManuscript ||
+      Object.keys(files).some((id) => library[id]?.world === code)
+    );
+  });
+  return { earned, local: earned.find((code) => regions[code].id === worldOf(placeId)?.id) };
+}
+export function invitation(files, current, world = library[current]?.world || 'OAS') {
+  const free = books.filter((b) => b.world === world && openTo(files, b.id));
   return (
     free.find((b) => b.id === current && !isDone(files[b.id])) ||
     free.find((b) => files[b.id] && !isDone(files[b.id])) ||
     free.find((b) => !isDone(files[b.id])) ||
-    library[current] ||
+    free.find((b) => b.id === current) ||
     free[0]
   );
 }
-export function progress(file) {
+export function progress(file, book) {
   if (!file) return 'New';
   if (isDone(file)) return 'Retold';
   if (file.page < 8) return 'Read ' + (file.page + 1) + ' of 8';
   if (file.turn < 6) return 'Retell ' + (file.turn + 1) + ' of 6';
-  return 'Last question';
+  return book?.proof && !file.proven ? 'Find the line' : 'Last question';
 }
 export function spoken(turn, slate) {
   return [...slate].map((i) => turn.choices[i]).join(' ');
@@ -71,10 +88,12 @@ export function action(log, event) {
   if (arriving) return log.current === id ? log : amend({});
   if (isDone(file)) return log;
   if (type === 'help') {
-    const help = file.help | (1 << (page + turn));
+    const help = file.help | (1 << (page + turn + (file.proven ? 1 : 0)));
     return help === file.help ? log : amend({ help });
   }
   if (page < 8) return type === 'next' ? amend({ page: page + 1 }) : log;
+  if (turn === 6 && library[id].proof && !file.proven)
+    return type === 'prove' && value === library[id].proof.page ? amend({ proven: true }) : log;
   if (turn === 6)
     return type === 'end' && (value === 0 || value === 1) ? amend({ ending: value }) : log;
   if (type === 'undo' && slate) return amend({ slate: slate.slice(0, -1) });

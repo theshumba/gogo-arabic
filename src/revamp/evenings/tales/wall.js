@@ -42,7 +42,7 @@ What is safe to write?|لَا نَعْرِفُ|عَدَدَ|الضَّفَادِ
 رَأَيْتُ مَاءً لَا أَرَى لَهُ شَاطِئًا آخَرَ.|I saw water with no other shore in sight.
 تَقَدَّمَتْ مَوْجَةٌ نَحْوَ قَدَمَيَّ ثُمَّ رَجَعَتْ بِسُرْعَةٍ.|A wave came towards my feet and slipped back quickly.
 تَرَكَتْ عَلَى الرَّمْلِ خَطًّا مِنَ الزَّبَدِ الْأَبْيَضِ.|It left a line of white foam on the sand.
-وَجَدْتُ فِي فَمِي طَعْمَ الْمِلْحِ، فَتَذَكَّرْتُ خُبْزَ فَاطِمَةَ.|I tasted salt in my mouth and remembered Fatima’s bread.
+ذُقْتُ طَعْمَ الْمِلْحِ، فَتَذَكَّرْتُ خُبْزَ فَاطِمَةَ.|I tasted salt and remembered Fatima’s bread.
 وَعِنْدَ الْغُرُوبِ جَاءَ رَجُلٌ يَحْمِلُ مِفْتَاحًا طَوِيلًا.|At sunset a man came carrying a long key.
 أَغْلَقَ بَابَ الْبَحْرِ، فَتَوَقَّفَتِ الْأَمْوَاجُ.|He locked the sea gate and the waves stopped.
 فِي الصَّبَاحِ سَأَلَتْنِي: «مَنْ يَفْتَحُ الْبَابَ لِلصَّيَّادِينَ؟»|In the morning she asked me, “Who opens the gate for the fishermen?”

@@ -28,13 +28,13 @@ export const pauses = `1
 1|كَانَتْ مَرْيَمُ قَدْ طَلَبَتْ مِنْهُنَّ أَنْ يَنْظُرْنَ جَيِّدًا، لِأَنَّهَا تَعِبَتْ فِي خِيَاطَةِ الثَّوْبِ.|Maryam had asked them to look closely. She had worked hard sewing the dress.
 3|مَدَّتْ لَيْلَى عُنُقَهَا لِتَرَى. كَانَتِ الْعَرُوسُ قَدْ خَرَجَتْ مِنْ تَحْتِ النَّافِذَةِ وَبَلَغَتْ آخِرَ الزُّقَاقِ.|Layla craned her neck to see. The bride had passed out from under the window and reached the end of the lane.
 5|«هَاتُوا لِي لَوْنًا رَابِعًا،» قَالَتْ، «وَسَأُرِيكُمْ أَرْبَعَةَ أَثْوَابٍ مِنْ هَذِهِ الْقِطْعَةِ.»|“Bring me a fourth colour,” she said, “and I’ll show you four dresses in this cutting.”
-7|قَرَّبَتْ زَهْرَاءُ الْقِطْعَةَ مِنْ عَيْنَيْهَا. قَالَتْ: «لَوْ زِدْتِ زَهْرَةً هُنَا لَصَارَتْ حَدِيقَةً.»|Zahra held the scrap up to her eyes. “One more flower here and it would be a garden.”
+7|قَرَّبَتْ زَهْرَاءُ الْقِطْعَةَ مِنَ الْمِصْبَاحِ. قَالَتْ: «لَوْ زِدْتِ زَهْرَةً هُنَا لَصَارَتْ حَدِيقَةً.»|Zahra held the scrap up to the lamp. “One more flower here and it would be a garden.”
 
 6
 1|كَانَ أَحَدُهُمَا لِلْعَشَاءِ وَالْآخَرُ لِلصَّبَاحِ. وَقَدْ صَنَعَتْ فِي رَغِيفِ الصَّبَاحِ حُفْرَةً صَغِيرَةً لِلْعَسَلِ.|One was for supper, the other for the morning. She had made a little hollow in the morning loaf for honey.
 3|قَالَتْ فِي نَفْسِهَا: «مَنْ أَخَذَ الْعَشَاءَ سَيَرْجِعُ قَبْلَ الصَّبَاحِ لِيَأْخُذَ الْفَطُورَ.»|She thought, “Whoever took supper will come back before morning for breakfast.”
 5|وَكُلَّمَا رَفَعَتْ جَدَّتِي طَرَفَ السِّتَارَةِ سَمِعَتْ حَفِيفًا خَفِيفًا، كَحَفِيفِ الْوَرَقِ الْيَابِسِ.|Each time Grandmother lifted the hem she heard a faint rustle, like dry leaves.
-7|بَقِيَتْ عَلَى إِحْدَى الشَّفَتَيْنِ حَبَّةُ سِمْسِمٍ. وَكَانَ فِي يَدِ جَدَّتِي بَقِيَّةُ السِّتَارَةِ.|A sesame seed clung to one lip. Grandmother still held what was left of the curtain.
+7|بَقِيَتْ عَلَى الْقُمَاشِ حَبَّةُ سِمْسِمٍ. وَكَانَ فِي يَدِ جَدَّتِي بَقِيَّةُ السِّتَارَةِ.|A sesame seed clung to the cloth. Grandmother still held what was left of the curtain.
 
 7
 1|يَقُولُ إِنَّهَا تَسْبِقُ الرِّيحَ، وَإِنَّ رَاكِبَهَا يَصِلُ إِلَى الْقَرْيَةِ قَبْلَ أَنْ يَجِفَّ حِبْرُ رِسَالَتِهِ.|He says she outruns the wind. Her rider reaches the village before the ink on his letter dries.
