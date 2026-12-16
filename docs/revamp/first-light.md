@@ -41,4 +41,6 @@ The remake runs on the local revamp/look-and-feel branch. Only code, notes and t
 - Run `node scripts/revamp/crossings.mjs` for the roads, Sakina, home and Suha’s first order. It simulates learning through the store and places a traveller at each gate. It cannot establish unassisted completion.
 - Run `node_modules/.bin/vitest run src/revamp --maxWorkers=1` for the remake tests. The district tests follow the old errands and check the three words in each new decision. The six trades share one simulated save.
 
-The 155 remake tests and a temporary Vite production build passed. The build warns about large bundles. The full legacy suite and offline packaging were outside this run. The new look covers six opening places. Elsewhere the old art remains. None of the automated runs represents a whole unassisted learner journey.
+The 157 remake tests and a temporary Vite production build passed. The build warns about large bundles. The full legacy suite and offline packaging were outside this run. The new look covers six opening places. Elsewhere the old art remains. None of the automated runs represents a whole unassisted learner journey.
+
+Use `node scripts/revamp/resume.mjs` to exercise reloading a partly answered trial. The timer stays in force. Shelving ends that attempt without awarding a page. Each of the first twelve districts now has a person who can offer a due word on a visit after the district trial.

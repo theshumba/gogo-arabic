@@ -2,6 +2,7 @@ import { store } from '../../store/store.js';
 import { setOpeningProfile, hearOpeningWord, setOpeningFact, startOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
 import { LETTERS, WORDS, DISTRICT, openingProgress } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
+import { returnVisit } from './returnVisits.js';
 import { workVisit, workDone } from './work.js';
 import { washingLine, reserveLoaf, guide } from './morning.js';
 import { GROVE_STORY } from './groves.js';
@@ -248,5 +249,6 @@ export function storyFor(type, placeId, key) {
   // any other way, such as an older save, arrives the next time the player speaks to that master.
   const page = type === 'talk' && steps?.length ? pageForTalk(placeId, key) : null;
   if (page && o.facts?.[page.fact] && !pageSeen(page.id)) return [{ kind: 'pageEarned', page: page.id }, ...steps];
-  return type==='talk' ? workVisit(o,placeId,key,steps) : steps;
+  if (type !== 'talk') return steps;
+  return returnVisit(o, placeId, key, workVisit(o, placeId, key, steps));
 }

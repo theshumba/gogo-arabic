@@ -1,4 +1,5 @@
 // Replaceable connective scenes. No new Arabic recordings or accreditation implied.
+import { challengeLabel } from './resume.js';
 import { store } from '../../store/store.js';
 import { setOpeningFact } from '../../store/slices/openingSlice.js';
 import { WORDS, openingDueWords } from '../../data/opening/learning.js';
@@ -16,6 +17,7 @@ const promise = 'Ask Fatima to set a loaf aside for Khadija.';
 
 export function nextMorning(o, place) {
   const f = o?.facts || {};
+  if (o?.trial?.status === 'active') return challengeLabel(o.trial);
   if (f.boundManuscript) {
     const host = trades.find((t) => t.to === place && progress(o, t) < 9);
     if (host)
@@ -59,6 +61,23 @@ export function nextMorning(o, place) {
     const world = WORLDS[next.n - 1];
     const district = world.districts.find((d) => !f[d.fact]);
     if (district) {
+      if (district.id === 'binders' && f.metRafiq) {
+        if (!f.gotPages) return 'Collect the marked pages from Nasma in the paper store.';
+        if (!f.driedPages) return 'Take the damp pages to Muna in the drying room.';
+        if (!f.boundBook) return 'Bring the dry pages to Farid in the binding workshop.';
+        if (!f.bindersReady) return 'Show Rafiq the bound book in the yard.';
+        return 'Go back to Farid for the binders’ trial.';
+      }
+      if (district.id === 'script' && f.metTasnim) {
+        if (!f.notesWritten) return 'Find Najwa at the letter workshop.';
+        if (!f.studiedAgreement) return 'See Yusra in the vowel room.';
+      }
+      if (district.id === 'archives' && f.metLatif) {
+        if (!f.dateRestored) return 'Mend the torn document in the archive hall.';
+        if (!f.accountsFiled) return 'File the two accounts in the archive hall.';
+        if (!f.sealsMatched) return 'Match the seals in the archive hall.';
+        if (!f.recordsStudied) return 'Read the short records in the archive hall.';
+      }
       const teachers = {
         souk: 'Hassan',
         scholars: 'Ibrahim',

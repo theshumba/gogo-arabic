@@ -3127,4 +3127,10 @@ At the dry channel a traveller learning by ear was asked nothing. The game had b
 
 At the farm Lubna shows you the two gates. When you get back to Hamid the garden is full. Which way does the water go now? Each of the 36 districts from the Marketplace to the Palace now ends its errand with a question drawn from the Arabic taught along the way. The pond can point you to the person you left halfway through an errand.
 
-Where the story stands, the local opening reaches Sami, and the later districts have a reason to use their words. The length of a whole journey still needs evidence from learners.
+### 322. Question four
+
+There are twelve quieter ways back into a lesson in the Oasis and Library. When a word is due, Muna can ask you for something to repair a book. Answer her and the teacher's list changes too. When nothing is due, Muna gets on with her day.
+
+A save could remember the first three answers of a challenge but forget to show the fourth question. After a reload in Firefox, the traveller now picked up at four, gave thirteen more answers and opened the north road. The player can leave an unfinished attempt and keep the practice. A timed attempt keeps its original deadline.
+
+Where the story stands, the first morning, return visits and the road through the Palace share one save. The next stretch of the visual remake is the north road into Omar's palm groves. The full length and independent language outcomes remain open.

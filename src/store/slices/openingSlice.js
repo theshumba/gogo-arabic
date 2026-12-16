@@ -192,9 +192,12 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
       state.trialHistory = retainOpeningTrialHistory(state.trialHistory, { id: trial.id, district: trial.district || 'village', status: trial.status, missed: trial.missed, completedAt: payload.at });
     }
   },
+  shelveOpeningTrial(state, {payload}) {
+    if(state.trial?.status === 'active' && state.trial.id === payload) state.trial = null;
+  },
   leaveOpeningTrial(state) { if (state.trial?.status !== 'active') state.trial = null; },
 } });
-export const { useWrittenPrompt, completeWorkTurn, startOpening, setOpeningPosition, setOpeningProfile, setOpeningSupport, setOpeningFact, hearOpeningWord, teachOpeningWord, answerOpeningWord,
+export const { shelveOpeningTrial, useWrittenPrompt, completeWorkTurn, startOpening, setOpeningPosition, setOpeningProfile, setOpeningSupport, setOpeningFact, hearOpeningWord, teachOpeningWord, answerOpeningWord,
   recognizeOpeningLetter, recordOpeningExchange, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } = slice.actions;
 export const {rememberCoastalPlayerIntegration,rememberCoastalBoatyard}=slice.actions;
 export const { recordOpeningVoice } = slice.actions;

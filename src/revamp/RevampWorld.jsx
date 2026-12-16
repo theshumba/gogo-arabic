@@ -12,6 +12,7 @@ import { CreateCharacter } from './shell/CreateCharacter.jsx';
 import { SettingsScreen } from './shell/Settings.jsx';
 import { Moment } from './shell/Moment.jsx';
 import { PANELS, panelFor } from './shell/panels/index.js';
+import { resumeTrial } from './story/resume.js';
 import { nextMorning } from './story/morning.js';
 import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
@@ -163,11 +164,24 @@ function World({ soundScape, playerRow, onQuit }) {
 
   useEffect(() => {
     const events = bus.current;
+    let firstArrival = true;
     const listeners = {
       look: (e) => open('look', e.detail),
       talk: (e) => open('talk', e.detail),
       'door-missing': (e) => open('door-missing', e.detail),
-      place: (e) => { placeId.current = e.detail.id; writePlace(e.detail.id, e.detail.position); setPlace({ label: e.detail.label, labelAr: e.detail.labelAr, at: Date.now() }); },
+      place: (e) => {
+        placeId.current = e.detail.id;
+        writePlace(e.detail.id, e.detail.position);
+        setPlace({ label:e.detail.label, labelAr:e.detail.labelAr, at:Date.now() });
+        if(!firstArrival)return;
+        firstArrival=false;
+        const steps=resumeTrial(store.getState().opening?.trial);
+        if(steps.length){
+          scene()?.freeze();
+          setWelcome(null);
+          setMoment({steps,at:Date.now()});
+        }
+      },
       moved: (e) => writePlace(e.detail.id, e.detail.position),
     };
     Object.entries(listeners).forEach(([type, fn]) => events.addEventListener(type, fn));
