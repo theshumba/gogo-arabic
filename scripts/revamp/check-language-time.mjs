@@ -12,7 +12,7 @@ function calculate(tsv, evidence) {
   assert.equal(first, header, 'Expected the columns in Brief/04-Assignments.md')
   const totals = Object.fromEntries(routes.map(route => [route, {active: 0, play: 0}]))
   const activities = new Set(), cited = new Set()
-  const headings = evidence.split(/\r?\n/).filter(s => /^#+\s+/.test(s)).map(s => s.replace(/^#+\s+/, ''))
+  const headings = evidence.split(/\r?\n/).filter(s => /^#+\s+/.test(s)).flatMap(s => s.replace(/^#+\s+/, '').split(/,\s*/))
   for (const [i,line] of rows.entries()) {
     if (!line.trim()) continue
     const check = (ok, message) => assert(ok, 'Row ' + (i+2) + ' | ' + message)
@@ -50,6 +50,8 @@ if (process.argv[2] === '--test') {
   assert.throws(() => calc(data.replace('7920000','1')), /does not match/)
   assert.throws(() => calc(data.replace('\t90\t','\t59\t')), /More active/)
   assert.throws(() => calculate(data,''), /Missing evidence/)
+  assert.deepEqual(calculate(data,'### OTHER, E1, F1'), t)
+  assert.throws(() => calculate(data,'### OTHER, E10'), /Missing evidence/)
   console.log('Passed boundary, separate routes, duplicate, arithmetic, duration and evidence checks.')
 } else {
   const dir = process.argv[2]

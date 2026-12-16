@@ -3139,4 +3139,12 @@ The old road was a long sandy bend. The new tracks turn between two pairs of til
 
 In the orchard, the first palms hid Jaddah. The fronds now lean away from the people standing beside them. Water at the sluice changes the beds below the trees. A traveller in Firefox passed through the village gate, walked between the stones and across the channel, then turned into Omar’s hut.
 
-Where the story stands, eight places have the new look. The next rooms are Omar’s hut and the date store. The whole route still needs independent play and timing with learners.
+### 324. The basket comes back
+
+The writing came home in 39 files. Mum had told the truth. The basket really was empty, but the loaf was under a cloth. The friend who would recognise her knot was Sakina.
+
+The first count stopped at the first row. Several forms of practice shared one heading in the writer’s notes. Reading each name in that heading separately made the arithmetic work. The quiet road just cleared the target on paper. Nobody had timed it with a learner. Hundreds of lines still needed Arabic.
+
+Melusi wanted a life outside the manuscript too. A place to build a house, raise crops, learn the habits of real animals and travel far beyond the orchard. He asked for a small team and a playable release, with the existing limits on faces, music and gambling intact.
+
+Where the story stands, the writing has arrived. The next step is to put the decisions into the player's hands.
