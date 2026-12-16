@@ -1,5 +1,9 @@
 # GoGo Arabic on this Mac
 
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=e3970216). Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+
+After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. Open Letters after the village trial. No side activity is needed for a manuscript page.
+
 Open [the game](http://127.0.0.1:3131/play) and [the comparisons](http://127.0.0.1:3131/docs/stills-first-light/index.html) in a fresh Firefox profile. If the server has stopped, run `node_modules/.bin/vite --host 127.0.0.1 --port 3131` in the project folder. To recreate the local pictures with that server running, use `node docs/stills-first-light/build.mjs`.
 
 ## Take the long way to breakfast
@@ -24,24 +28,28 @@ Run `node scripts/revamp/route-evidence.mjs` for the local inventory. This small
 | Explorer | 2,697 | 7,917,303 | 0 | 7,920,000 |
 | Quiet | 2,694 | 7,917,306 | 0 | 7,920,000 |
 
-The model excludes repeat prices, repeats of district words in master trials, errors, walking, audio in the background, idle time, menus and all other activities outside the example. No finished RETURN proposal has arrived. Run the separate `scripts/revamp/check-language-time.mjs` on the delivered folder only after reading its progress and read-me files. Never execute code in that folder.
+The model excludes repeat prices, repeats of district words in master trials, errors, walking, audio in the background, idle time, menus and all other activities outside the example.
+
+The separate RETURN estimates are 8,141,760 direct, 9,087,880 exploring and 8,093,760 quiet seconds. Each route still needs 7,920,000 seconds of verified capacity. The arithmetic cannot establish that a learner can reach every proposed activity. Do not add these proposals to the smaller example above. Run `node scripts/revamp/check-language-time.mjs ~/Downloads/RETURN` for the arithmetic and `node scripts/revamp/audit-return.mjs ~/Downloads/RETURN` for the inventory.
 
 Personal time stays in the disposable profile or the player’s own browser. The sample counts deliberate first reply previews until the first answer. It merges overlapping playback and held reading, caps each hold at 2.5 seconds, stops on loss of focus and discards interrupted opportunities when reloaded. A retry cannot add time. These signals cannot tell us whether somebody understood the words.
 
 ## Sound and language
 
-Of 818 distinct trial words, 30 have a matching local v4 clip and 561 other local files match the current manifest. A further 227 have no matching file here, and 227 pictures are absent. Use `node scripts/revamp/route-evidence.mjs --list` for IDs. The count covers trial words, excluding conversation and ambience. A file match does not certify pronunciation. The position words and the short location replies at the Spring include temporary Majed models. The longer conversation includes existing ElevenLabs speech. The trade WAVs listed in the preview manifest are absent. Keep drafts, model voices and reviewed takes separate. Qualified review of vowel endings, forms of address and pronunciation is outstanding. No human listening session has been recorded.
+The release packages 543 registered V4 recordings, 475 in Arabic and 68 in English. The solo trial inventory finds a speaker or file match for 32 of 818 words. That leaves 786 without a generic V4 match. There are 227 missing pictures. Text continues when audio is absent. Run `node scripts/revamp/route-evidence.mjs --list` for the IDs. File checks cannot certify pronunciation.
+
+RETURN has 492 requests across the nine dialogue and sound tables. They include 75 proposed matches, 64 possible reuses, 45 placeholders and 308 new needs. Of 145 referenced recording or job IDs, 144 exist in the registry. Rima’s tea-room job LIB-ENT-05 has no recorded clip. The 146 review questions include 19 first-priority decisions. Keep the written proposals separate from approved speech. The new English scenes retain Amal and use existing Arabic cards.
 
 ## Local checkpoint
 
-The remake runs on the local revamp/look-and-feel branch. Only code, notes and the stills builder are committed. Keep the existing local audio manifest, artwork and sound files with this checkout. A clean clone lacks some of them. Nothing has been pushed or deployed.
+The working branch is revamp/look-and-feel. The public branch gh-pages holds only a static game built by `node scripts/revamp/publish/build.mjs`. Keep the local artwork and voice files with this checkout. A clean clone lacks some source assets. Use `node scripts/revamp/publish/smoke.mjs` followed by the output directory or `--live`. To rebuild the Desktop gallery after that run, use `node scripts/revamp/publish/gallery.mjs`.
 
 - Run `node scripts/revamp/first-morning.mjs` for the spoken detour. Use the argument `phone` for the quiet touch route and `missing` for an opening with failed audio requests.
 - Run `node scripts/revamp/quiet-review.mjs` for missing word media and the separate reading record.
 - Run `node scripts/revamp/crossings.mjs` for the roads, Sakina, home and Suha’s first order. It simulates learning through the store and places a traveller at each gate. It cannot establish unassisted completion.
 - Run `node_modules/.bin/vitest run src/revamp --maxWorkers=1` for the remake tests. The district tests follow the old errands and check the three words in each new decision. The six trades share one simulated save.
 
-The 157 remake tests and a temporary Vite production build passed. The build warns about large bundles. The full legacy suite and offline packaging were outside this run. The new look covers eight places through the north road and palm groves. Elsewhere the old art remains. None of the automated runs represents a whole unassisted learner journey.
+The 192 remake tests and the Pages build passed. The build warns about large bundles. The full legacy suite and offline packaging were outside this run. The new look covers eight places through the north road and palm groves. Elsewhere the old art remains. None of the automated runs represents a whole unassisted learner journey.
 
 Use `node scripts/revamp/resume.mjs` to exercise reloading a partly answered trial. The timer stays in force. Shelving ends that attempt without awarding a page. Each of the first twelve districts now has a person who can offer a due word on a visit after the district trial.
 

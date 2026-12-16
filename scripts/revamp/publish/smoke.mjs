@@ -1,4 +1,5 @@
 // A fresh Firefox context, never a player's save. Pass the release directory or --live.
+import { enter, initial, tick, warning } from '../../../src/revamp/vault/engine.js';
 import { firefox } from 'playwright';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -53,7 +54,14 @@ try {
         requests: [],
         exchanges: {},
       };
-      o.facts = { metMum: true, errand: true, basketKnot: true, roadOpen:true, delivered:true, bread:true };
+      o.facts = {
+        metMum: true,
+        errand: true,
+        basketKnot: true,
+        roadOpen: true,
+        delivered: true,
+        bread: true,
+      };
       localStorage.setItem(key, JSON.stringify(o));
     });
     await page.reload();
@@ -61,7 +69,16 @@ try {
     await btn(/continue/i);
     await page.locator('canvas').first().waitFor();
     await page.waitForTimeout(900);
-    for (const label of ['Homestead', 'Expeditions', 'Field guide', 'Town square','Careers','Letters','Beacon trials']) {
+    for (const label of [
+      'Cisterns',
+      'Homestead',
+      'Expeditions',
+      'Field guide',
+      'Town square',
+      'Careers',
+      'Letters',
+      'Beacon trials',
+    ]) {
       await page.keyboard.press('Escape');
       const item = page.getByRole('menuitem', { name: label, exact: true });
       await item.waitFor();
@@ -70,25 +87,82 @@ try {
       await page.getByRole('dialog').first().waitFor();
       await page.waitForTimeout(650);
       await shot(label.replaceAll(' ', '-'));
-      if(label==='Homestead'){
-        await btn(/^Walk$/);await page.keyboard.press('ArrowRight');await page.waitForTimeout(350);await shot('walking');
+      if (label === 'Cisterns') {
+        await btn('Enter the cistern');
+        let state = enter(initial());
+        const send = async (a) => {
+          await page.keyboard.press(
+            {
+              guard: 'c',
+              tap: 'z',
+              press: 'x',
+              wait: 'r',
+              left: 'ArrowLeft',
+              right: 'ArrowRight',
+              up: 'ArrowUp',
+              down: 'ArrowDown',
+            }[a]
+          );
+          state = tick(state, a);
+          await page.waitForTimeout(52);
+        };
+        const safe = async (a) => {
+          if (warning(state).left === 1) await send('guard');
+          await send(a);
+        };
+        const run = () =>
+          page.evaluate(() => JSON.parse(localStorage.getItem('gogo-revamp:vault-v1')).run);
+        for (let j = 0; j < 3; j++) {
+          const r = state.run,
+            gate = r.signs.indexOf(r.word);
+          assert.equal((await run()).stage, j);
+          await shot('chamber-' + j);
+          for (let y = 0; y < 7; y++) await safe('up');
+          if (gate !== 1) for (let x = 0; x < 4; x++) await safe(gate ? 'right' : 'left');
+          await safe('up');
+          if (j === 2) {
+            await safe('down');
+            if (gate !== 1) for (let x = 0; x < 4; x++) await safe(gate ? 'left' : 'right');
+          }
+        }
+        for (let j = 0; j < 60 && !state.run.ended; j++)
+          await safe(state.run.energy < 4 ? 'wait' : state.run.combo === 2 ? 'press' : 'tap');
+        assert.equal((await run()).ended, 'Restored');
+        await shot('flow');
       }
-      if(label==='Expeditions'){
-        await btn('Explore on foot');await page.keyboard.press('ArrowUp');await page.waitForTimeout(350);await shot('paths');
+      if (label === 'Homestead') {
+        await btn(/^Walk$/);
+        await page.keyboard.press('ArrowRight');
+        await page.waitForTimeout(350);
+        await shot('walking');
       }
-      if(label==='Field guide'){
-        await btn('Paddock');await page.waitForTimeout(450);await shot('paddock');
+      if (label === 'Expeditions') {
+        await btn('Explore on foot');
+        await page.keyboard.press('ArrowUp');
+        await page.waitForTimeout(350);
+        await shot('paths');
       }
-      if(label==='Beacon trials'){
-        await btn('Type chart');assert.equal(await page.locator('.relay-table tr').count(),25);
-        await btn(/^Back$/);await btn('Start relay');await page.keyboard.press('2');
+      if (label === 'Field guide') {
+        await btn('Paddock');
+        await page.waitForTimeout(450);
+        await shot('paddock');
+      }
+      if (label === 'Beacon trials') {
+        await btn('Type chart');
+        assert.equal(await page.locator('.relay-table tr').count(), 25);
+        await btn(/^Back$/);
+        await btn('Start relay');
+        await page.keyboard.press('2');
         await page.getByText(/Round 2\/18/).waitFor();
-        await page.waitForTimeout(450);await shot('relay');
-        await page.setViewportSize({width:390,height:844});await shot('relay-phone');
-        await page.setViewportSize({width:1280,height:780});
+        await page.waitForTimeout(450);
+        await shot('relay');
+        await page.setViewportSize({ width: 390, height: 844 });
+        await shot('relay-phone');
+        await page.setViewportSize({ width: 1280, height: 780 });
         await btn('Leave match');
         await page.locator('.relay-pick select').nth(4).selectOption('2');
-        await btn('Start relay');await page.getByRole('button',{name:'Play again'}).waitFor({timeout:22500});
+        await btn('Start relay');
+        await page.getByRole('button', { name: 'Play again' }).waitFor({ timeout: 22500 });
       }
       console.log(label, errors.slice(0, 4));
       await page.keyboard.press('Escape');

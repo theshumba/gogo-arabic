@@ -1,0 +1,51 @@
+// Build a private, portable comparison from local stills and the disposable Pages run.
+import {readFileSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {homedir} from 'node:os';
+import {csv} from '../../../src/revamp/expedition/routes.js';
+import {chart} from '../../../src/revamp/beacons/match.js';
+const dest=join(homedir(),'Desktop','GoGo-Arabic-December.html');
+const img=path=>'data:image/png;base64,'+readFileSync(path+'.png').toString('base64');
+const compare=[
+ ['bedroom','Amal’s room'],['downstairs','Mum’s kitchen'],['village-corner','The washing line'],
+ ['bakery','Fatima’s oven'],['spring','The upper pool'],['spring-cave','Behind the falls'],
+ ['north-road','The road north'],['palm-groves','The palm groves']
+];
+const places=[
+ ['room','Wake up','Take the stairs and speak to Mum. Leave the knot for Sakina or inspect it at home.'],
+ ['walking','Tend the garden','After Mum gives you the errand, open Homestead and choose Walk. Tap twice on a plot to use it.'],
+ ['Town-square','An evening in town','Meet a neighbour, bring a gift or take a photograph.'],
+ ['Field-guide','By the water','Pick a fishing spot. Change the bait and keep a record of your finds.'],
+ ['paddock','The reed house','Under Field guide, choose Paddock. Refresh the pool and feed the ducks.'],
+ ['paths','Cross the islands','Open Expeditions and choose Explore on foot. Follow a path to a marker.'],
+ ['chamber-2','The great wheel','Open Cisterns. Step on the Arabic sign matching the word and guard just as the water rises.'],
+ ['relay','The beacon run','Take a lane, recover stamina and reach two towers first.'],
+ ['Careers','A shift in town','Choose a background and use the words you know to fill an order.'],
+ ['Letters','A stamp for the first letter','Pass the village trial. Your reply can change a later letter.']
+];
+const link=(name,values)=>'<a download="'+name+'.csv" href="data:text/csv;charset=utf-8;base64,'+Buffer.from('\ufeff'+values).toString('base64')+'">'+name.replaceAll('-',' ')+'</a>';
+const html=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GoGo Arabic · December</title>
+<style>
+:root{--night:#181520;--linen:#ffedcf;--sun:#f7c058;--ink:#382436;--soft:#d1bba3}
+*{box-sizing:border-box}body{margin:auto;padding:0 4vw 4rem;max-width:1400px;background:var(--night);color:var(--linen);font:16px/1.5 system-ui}
+nav,footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-block:20px}nav{position:sticky;top:0;background:var(--night);z-index:2;border-bottom:1px solid var(--ink)}
+a{color:var(--sun);text-underline-offset:4px}nav a:first-of-type{margin-left:auto}
+button,a.play{background:var(--sun);color:var(--ink);border:0;border-radius:3px;padding:9px 18px;font-size:16px;text-decoration:none;font-weight:bold;cursor:pointer}
+h1,h2,h3{font:normal clamp(25px,4vw,52px)/1.15 Georgia,serif;margin:.6em 0 .3em}h3{font-size:26px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(460px,100%),1fr));gap:36px 22px}
+figure{margin:0}img{cursor:zoom-in;display:block;width:100%;image-rendering:pixelated;background:var(--ink)}
+p{color:var(--soft);margin:.25em 0 1em}section{scroll-margin-top:115px}
+dialog{background:var(--night);border:0;max-width:98vw;max-height:98vh;padding:6px}dialog img{max-height:86vh;object-fit:contain;cursor:zoom-out}dialog::backdrop{background:var(--night)}dialog button{float:right;margin-bottom:8px}
+@media(max-width:640px){nav{gap:10px}nav strong{display:none}nav a:first-of-type{margin:0}main{gap:20px}}
+</style>
+<nav><strong>GoGo Arabic · December</strong><a href="#places">Places</a><a href="#light">Old and new</a><a class="play" href="https://theshumba.github.io/gogo-arabic/play/?v=e3970216">Play</a></nav>
+<section id="places"><h1>The empty basket</h1><p>Choose a picture to see it at full size. These are Firefox captures from a disposable save. Later screens use simulated progress.</p>
+<main>${places.map(([file,title,text])=>'<figure><img loading="lazy" tabindex="0" alt="'+title+'" src="'+img('/tmp/gogo-release-'+file)+'"><figcaption><h3>'+title+'</h3><p>'+text+'</p></figcaption></figure>').join('')}</main></section>
+<footer>Download the game tables ${link('300-worlds',csv('worlds'))} ${link('1280-biomes',csv('biomes'))} ${link('24-types',chart.map(r=>r.join(',')).join('\n'))}</footer>
+<section id="light"><h2>Old and new</h2>
+${compare.map(([file,title])=>'<h3>'+title+'</h3><main>'+['before','after'].map((k,i)=>'<figure><p>'+(i?'New':'Old')+'</p><img loading="lazy" tabindex="0" alt="'+title+' '+k+'" src="'+img('docs/stills-first-light/png/'+file+'-'+k)+'"></figure>').join('')+'</main>').join('')}</section>
+<dialog><button>Close</button><img alt=""></dialog>
+<script>const dlg=document.querySelector('dialog'),full=dlg.querySelector('img');for(const el of document.querySelectorAll('figure img')){el.onclick=()=>{full.src=el.src;full.alt=el.alt;dlg.showModal()};el.onkeydown=e=>{if(e.key==='Enter')el.click()}}dlg.onclick=()=>dlg.close()</script></html>`;
+writeFileSync(dest,html);
+console.log(dest);
