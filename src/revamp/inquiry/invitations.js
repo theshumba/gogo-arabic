@@ -153,6 +153,16 @@ const topics = [
     'chWhichGroup chTriangleGroup chSquareGroup wwNotesArrived wwBothArrived wwOneArrived wpVisitorsHere wpInventArrival springRouteReport mhReceivedHelp',
     'Look for a first letter that can disappear.',
   ],
+  [67, 'ilm dars scEasyLesson', 'Can one doubled sound introduce a teacher?'],
+  [70, 'madrasa dars recordsSchool', 'Who is teaching and who is practising?'],
+  [71, 'springRouteHelp dpOffer', 'Are the two of them helping each other?'],
+  [75, 'libToRead libToWrite wwAfterReading', 'Could this action have its own sign?'],
+  [
+    78,
+    'dpOffer cwCanMake mhWhoJoin mhWantMuna mhWantDoctor mhMunaMessage mhDoctorMessage wantWater wantBread',
+    'Try naming a wish that needs two actions.',
+  ],
+  [80, 'cwCanMake', 'Is this about a skill, a rule or a choice?'],
 ];
 export const links = new Map();
 for (const [n, keys, prompt] of topics) {

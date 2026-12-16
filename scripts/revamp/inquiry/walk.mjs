@@ -37,6 +37,16 @@ try {
     Object.defineProperty(navigator, 'getGamepads', { value: () => [window.pad] });
   });
   const press = async (id) => {
+    // A newly opened menu deliberately ignores buttons held on entry.
+    // Allow at least one full neutral frame before, during and after input.
+    const frames = () =>
+      p.evaluate(
+        () =>
+          new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(() => resolve(true)))
+          )
+      );
+    await frames();
     for (const state of [true, false]) {
       await p.evaluate(
         ([i, on]) => {
@@ -44,7 +54,7 @@ try {
         },
         [id, state]
       );
-      await p.waitForTimeout(110);
+      await frames();
     }
   };
   const shot = async (name) => p.screenshot({ path: dir + '/' + name + '.png' });
@@ -124,6 +134,20 @@ try {
         );
         assert(good, l.id + ' ' + t.kind + ' ' + i);
       }
+      const board =
+        l.id === 'PAT-080'
+          ? 'Read the harbour board'
+          : l.id === 'PAT-089'
+            ? 'Read the six questions'
+            : 'See your sorted slips';
+      await btn(board).tap();
+      const count = l.id === 'PAT-080' ? 5 : l.id === 'PAT-089' ? 6 : l.sort.length;
+      assert.equal(await p.locator('[data-filed]').count(), count);
+      if (count < l.sort.length) {
+        await p.locator('.iq-sorted').scrollIntoViewIfNeeded();
+        await shot(l.id + '-sorted');
+      }
+      assert(await panel.evaluate((el) => el.scrollWidth <= el.clientWidth + 1));
       await btn('All patterns').tap();
       console.log(l.id, l.tasks.length);
     }

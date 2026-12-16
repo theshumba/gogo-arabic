@@ -1,5 +1,14 @@
 import { it, expect } from 'vitest';
-import { lessons, index, pieces, optionsFor, compareWords, response } from './catalogue.js';
+import {
+  lessons,
+  index,
+  pieces,
+  optionsFor,
+  compareWords,
+  response,
+  sortedRack,
+  rackCount,
+} from './catalogue.js';
 import { observe } from './sample.js';
 import { sampleKey } from '../shell/active.js';
 import { voiceFor } from '../shell/sound.js';
@@ -124,4 +133,25 @@ it('measures a single explicit listen and reveal even after interruptions and at
   expect(saved().ms).toBe(1100);
   observe('empty', storage, now).finish();
   expect(JSON.parse(storage.getItem(sampleKey)).empty).toBeUndefined();
+});
+
+it('shows only sorted slips on the board and fills each space before any further practice', () => {
+  for (const l of lessons) {
+    const special = rackCount(l.id);
+    const n = special || l.sort.length;
+    const complete = sortedRack(l, n);
+    const all = complete.flatMap((g) => g.rows);
+    expect(all.length, l.id).toBe(n);
+    expect(
+      complete.every((g) => (special ? g.rows.length === 1 : g.rows.length > 0)),
+      l.id
+    ).toBe(true);
+    expect(sortedRack(l, 0).every((g) => g.rows.length === 0)).toBe(true);
+    expect(
+      sortedRack(l, n - 1)
+        .flatMap((g) => g.rows)
+        .every((t) => t.n < n)
+    ).toBe(true);
+    expect(sortedRack(l, l.sort.length)).toEqual(complete);
+  }
 });

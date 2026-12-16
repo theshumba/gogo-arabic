@@ -131,3 +131,16 @@
 .iq-work .rr-answers:has(.iq-picture) .pbtn {
   overflow-wrap: anywhere;
 }
+
+.iq-desk .iq-file {
+  margin-top: 8px;
+}
+.iq-sorted [data-filed] {
+  padding-top: 4px;
+  overflow-wrap: anywhere;
+}
+.iq-sorted [data-filed] + [data-filed] {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--p-parch-shade);
+}

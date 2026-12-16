@@ -9,11 +9,14 @@ import set_calendar from './patterns/calendar.js';
 import set_cloth from './patterns/cloth.js';
 import set_confession from './patterns/confession.js';
 import set_counting from './patterns/counting.js';
+import set_courtyard from './patterns/courtyard.js';
+import set_crossing from './patterns/crossing.js';
 import set_doorway from './patterns/doorway.js';
 import set_empty from './patterns/empty.js';
 import set_envelopes from './patterns/envelopes.js';
 import set_ferry from './patterns/ferry.js';
 import set_gates from './patterns/gates.js';
+import set_gather from './patterns/gather.js';
 import set_handles from './patterns/handles.js';
 import set_helpers from './patterns/helpers.js';
 import set_homeports from './patterns/homeports.js';
@@ -34,11 +37,15 @@ import set_pairs from './patterns/pairs.js';
 import set_parcel from './patterns/parcel.js';
 import set_pause from './patterns/pause.js';
 import set_places from './patterns/places.js';
+import set_plaques from './patterns/plaques.js';
 import set_pointing from './patterns/pointing.js';
 import set_promise from './patterns/promise.js';
 import set_register from './patterns/register.js';
+import set_reservations from './patterns/reservations.js';
 import set_ribbon from './patterns/ribbon.js';
+import set_rumours from './patterns/rumours.js';
 import set_sacks from './patterns/sacks.js';
+import set_schoolroom from './patterns/schoolroom.js';
 import set_seats from './patterns/seats.js';
 import set_signposts from './patterns/signposts.js';
 import set_stack from './patterns/stack.js';
@@ -66,11 +73,14 @@ export const source = [
   ...set_cloth,
   ...set_confession,
   ...set_counting,
+  ...set_courtyard,
+  ...set_crossing,
   ...set_doorway,
   ...set_empty,
   ...set_envelopes,
   ...set_ferry,
   ...set_gates,
+  ...set_gather,
   ...set_handles,
   ...set_helpers,
   ...set_homeports,
@@ -91,11 +101,15 @@ export const source = [
   ...set_parcel,
   ...set_pause,
   ...set_places,
+  ...set_plaques,
   ...set_pointing,
   ...set_promise,
   ...set_register,
+  ...set_reservations,
   ...set_ribbon,
+  ...set_rumours,
   ...set_sacks,
+  ...set_schoolroom,
   ...set_seats,
   ...set_signposts,
   ...set_stack,

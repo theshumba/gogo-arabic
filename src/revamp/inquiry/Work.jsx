@@ -5,7 +5,7 @@ import { Line } from '../thread/Reading.jsx';
 import { Button } from '../reading/Message.jsx';
 import { quiet, playWord, stopWord, voiceFor } from '../shell/sound.js';
 import { observe } from './sample.js';
-import { pieces, compareWords, optionsFor, response } from './catalogue.js';
+import { pieces, compareWords, optionsFor, response, rackCount, sortedRack } from './catalogue.js';
 
 const messages = {
   try: 'Have another look at the two examples.',
@@ -75,6 +75,44 @@ function Fold({ children, label = 'See the meaning', onOpen }) {
       </Button>
       {open && children}
     </>
+  );
+}
+export function SortedSlips({ lesson, through, aid }) {
+  const n = rackCount(lesson.id);
+  const panels = sortedRack(lesson, through);
+  const label =
+    lesson.id === 'PAT-080'
+      ? 'Read the harbour board'
+      : lesson.id === 'PAT-089'
+        ? 'Read the six questions'
+        : 'See your sorted slips';
+  return (
+    <div className="iq-file">
+      <Fold label={label} onOpen={aid}>
+        {n > 0 && (
+          <p>
+            {Math.min(n, through)} of {n} in place. The later slips give you extra practice.
+          </p>
+        )}
+        <div className="iq-sorted">
+          {panels.map(({ label, rows }) => (
+            <section key={label} className="rr-quote">
+              <span className="rr-by">{label}</span>
+              {rows.length ? (
+                rows.map((t) => (
+                  <div key={t.ar} data-filed={t.n}>
+                    <Line ar={t.ar} />
+                    <span className="rr-english">{t.en}</span>
+                  </div>
+                ))
+              ) : (
+                <p>Waiting for a slip</p>
+              )}
+            </section>
+          ))}
+        </div>
+      </Fold>
+    </div>
   );
 }
 function Examples({ example, bins, preview }) {
@@ -441,6 +479,9 @@ export function Work({ lesson, at, mark, style, swap, byEar, setEar, send, revie
               <p className="rr-mistake" role="status">
                 {notice ? 'Try another set of examples.' : t.clue}
               </p>
+            )}
+            {t.kind === 'sort' && t.n > 1 && !!rackCount(lesson.id) && (
+              <SortedSlips lesson={lesson} through={t.n - 1} aid={aid} />
             )}
             <Fold label="Ask for a clue" onOpen={aid}>
               <p>{t.clue}</p>

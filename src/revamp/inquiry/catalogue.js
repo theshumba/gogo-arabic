@@ -2,6 +2,22 @@ import { canonical, mix } from '../study/text.js';
 import { match } from '../reading/compose.js';
 
 import { source } from './folders.js';
+// The harbour and the jug each begin with one job for every space.
+// Keep their supplementary slips separate so that no heading gets skipped.
+function dealt(id, sort, count) {
+  const seed = id + 'slips';
+  return count
+    ? [...mix(sort.slice(0, count), seed), ...mix(sort.slice(count), seed + 'more')]
+    : mix(sort, seed);
+}
+export function rackCount(id) {
+  return id === 'PAT-080' ? 5 : id === 'PAT-089' ? 6 : 0;
+}
+export function sortedRack({ id, tasks, bins }, through) {
+  const count = rackCount(id) || tasks.length;
+  const done = tasks.filter((t) => t.kind === 'sort' && t.n <= count && t.n <= through);
+  return bins.map((label, i) => ({ label, rows: done.filter((t) => t.answer === i) }));
+}
 const plan = (row) => {
   const { id, options, question, sort, bins, ink } = row;
   const [letter, meaning, prompt, yes, second, third, clue] = row.note;
@@ -14,7 +30,7 @@ const plan = (row) => {
       clue: row.tip,
       explain: row.why,
     },
-    ...mix(sort, id + 'slips').map(([answer, ar, en, clue], j) => ({
+    ...dealt(id, sort, rackCount(id)).map(([answer, ar, en, clue], j) => ({
       kind: 'sort',
       n: j + 1,
       length: sort.length,

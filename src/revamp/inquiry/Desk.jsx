@@ -8,7 +8,7 @@ import { readDesk, saveDesk, resultOf, step } from './progress.js';
 import { lessons } from './catalogue.js';
 import { invite } from './invitations.js';
 import { Scene } from './Scene.jsx';
-import { Work } from './Work.jsx';
+import { Work, SortedSlips } from './Work.jsx';
 import '../reading/reading.css';
 import './desk.css';
 
@@ -156,6 +156,7 @@ function Kept({ lesson, marks, practise, next, open }) {
           {view ? 'Fold the pages' : 'Read the class book'}
         </Button>
       </div>
+      <SortedSlips lesson={lesson} through={lesson.sort.length} />
       {view &&
         lesson.ink.map(([en, ar]) => (
           <div className="rr-quote" key={ar}>
