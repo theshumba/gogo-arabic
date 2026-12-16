@@ -109,6 +109,50 @@ const topics = [
     'Try putting a boat and a journey in order.',
   ],
   [47, 'juz htFour htFourRemain htFourServed', 'Try sharing out a loaf.'],
+  [
+    49,
+    'ams arToday ghadan arYesterdayRecord arTodayRecord dpTomorrowMorning dpTomorrowEvening wsYesterdayNoon',
+    'Try moving a note to another day.',
+  ],
+  [51, 'dpWhatYesterday tariqTrial', 'Who carried out the action yesterday?'],
+  [
+    54,
+    'dpWater dpRope dpTent maFirstHelp caNeedDictionary scNeedCard fwMillFirst cwOpenLeft',
+    'Try changing the person who asks.',
+  ],
+  [
+    55,
+    'acKeeperWork maWhatWillDo wsTomorrowNoon',
+    'Look for a small sign of something still to come.',
+  ],
+  [
+    56,
+    'springRouteProblem maNoSnow maPathUnclear wwNotCertain',
+    'Which word changes the whole description?',
+  ],
+  [
+    57,
+    'stRelayNotDone dpNotLoaded dpCouncilNotTold mhNothingReady mhMunaNotCome',
+    'What has still not happened?',
+  ],
+  [58, 'wwIgnoreNew', 'Try a promise about tomorrow.'],
+  [
+    59,
+    'prNoRice prNoOnions cwShadeNotReady chWaterNotReady cwNotReady mhNotNow',
+    'What is missing from the list?',
+  ],
+  [60, 'wwVisitorRoute', 'Imagine the same event long ago.'],
+  [
+    61,
+    'iftahi aghliqi marketRepeat springRouteRepeat cwGardenInstruction cwStoreInstruction cwLeftInstruction',
+    'Who is this instruction for?',
+  ],
+  [62, 'mhNoRelay', 'Compare a warning with an ordinary habit.'],
+  [
+    65,
+    'chWhichGroup chTriangleGroup chSquareGroup wwNotesArrived wwBothArrived wwOneArrived wpVisitorsHere wpInventArrival springRouteReport mhReceivedHelp',
+    'Look for a first letter that can disappear.',
+  ],
 ];
 export const links = new Map();
 for (const [n, keys, prompt] of topics) {

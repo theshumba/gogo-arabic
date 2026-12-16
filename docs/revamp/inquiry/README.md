@@ -20,6 +20,8 @@ Patterns 21 to 40 follow the labels from a river landing to a library shelf. A b
 
 The next eight patterns follow a parcel, a count at the grain store, a paper loaf and four appointments. There are 392 slips and 288 lines to assemble across all 48 patterns. The draughtsman’s sundials use evenly spaced teaching marks to show four morning times. They have text equivalents.
 
+Patterns 49 to 66 follow changes in time and the speaker. Grandfather knows where the scales stood in the mill. An old coat holds a sleeping cat. The number of people at a rug shop changes while a job is being read. A tailor keeps a ribbon that is too short to measure anything accurately. Together there are 536 slips, 396 written replies, 8,391 words in distinct reading lines and 2,859 in the replies.
+
 A folded corner can appear when you visit the table after a difficult word on the road or at the long table. An exact slip comes first for the same word or phrase. A nearby topic can be suggested instead. The invitation uses a learner’s saved attempts without grading them again. No claim is made about the reason for a missed answer. It clears on starting that exercise or revisiting the earlier word successfully.
 
 Each first attempt stores a single digit for any wrong answer and any explicit help, and a small number for the open turn. The school log never keeps typed prose. A journey file checks the shape and limits of the log. A second tab with an older copy must first read the current one. The existing private activity sample observes only explicit first reveals and the first uninterrupted playback. Retrying a passage cannot increase it. The activity samples are partial. They do not establish the length of a course.

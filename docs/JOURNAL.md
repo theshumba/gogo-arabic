@@ -3960,4 +3960,8 @@ Five more books carry the reader through the Camp and up to the Coast. Dima’s 
 
 In Home the empty shelf has space for 24 books. Finish a page, save a scrap and put it beside one from a different book. An event can become the opening of your own edition. Take a text copy when you leave.
 
-Where the story stands, the writing room has 174 of the 192 subjects in short form. Its 432 stages include 192 book pages. Longer commissions and plays are next.
+### 465. Three red stitches
+
+Grandfather moves a chair in the library, the porter turns the page of his night log and Salma recognises the first stitches she made when she was six. The next eighteen sets of language slips change the day, the speaker and the letters that can be seen in a verb.
+
+A line from the road or the long table can suggest one of these new puzzles. There are 536 slips and 396 replies across the first 66 patterns.
