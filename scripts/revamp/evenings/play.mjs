@@ -17,6 +17,7 @@ const mode = process.argv.slice(2);
 const inLibrary = mode.includes('library') || mode.includes('all');
 const inMarket = mode.includes('market') || mode.includes('all');
 const inFarm = mode.includes('farm') || mode.includes('all');
+const inCamp = mode.includes('camp') || mode.includes('all');
 const errors = [];
 const browser = await firefox.launch();
 let page;
@@ -47,13 +48,20 @@ try {
   assert.deepEqual(
     await passTrials(
       page,
-      inFarm
-        ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
-        : inMarket
-          ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
-          : inLibrary
-            ? OASIS_AND_LIBRARY
-            : OASIS_AND_LIBRARY.slice(0, 7)
+      inCamp
+        ? [
+            ...OASIS_AND_LIBRARY,
+            ...WORLDS.market.trials,
+            ...WORLDS.farm.trials,
+            ...WORLDS.camp.trials,
+          ]
+        : inFarm
+          ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
+          : inMarket
+            ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
+            : inLibrary
+              ? OASIS_AND_LIBRARY
+              : OASIS_AND_LIBRARY.slice(0, 7)
     ),
     []
   );
@@ -406,6 +414,27 @@ try {
       'Eight Market stops, paired footsteps and lamp accounts, private weighing, repairs and returns passed.'
     );
   }
+  async function morning(prefix, name, id) {
+    const book = library[id];
+    await tap(new RegExp('^' + book.title));
+    await button('Next line').focus();
+    await snap(prefix + '-' + name + '-dusk');
+    for (let i = 0; i < 7; i++) await press('Enter');
+    await tap(/^(Answer |Retell to |Write to )/);
+    for (const [i, t] of book.turns.entries()) {
+      if (i % 2 === 0) {
+        await tap('Type instead');
+        await room.getByRole('textbox').fill(canonical(t.ar, false));
+        await press('Enter');
+      } else {
+        for (const letter of '012') await tap(t.choices[letter]);
+        if (i === 1) await snap(prefix + '-' + name + '-dawn');
+        await room.locator('.ev-primary').first().tap();
+      }
+      assert.equal((await log()).files[id].turn, i + 1);
+    }
+    await page.setViewportSize(small);
+  }
   if (inFarm) {
     if (await room.count()) await tap('Close');
     for (const [i, id] of Object.keys(eveningPlaces)
@@ -428,24 +457,7 @@ try {
     ]) {
       const book = library[id],
         { proof } = book;
-      await tap(new RegExp('^' + book.title));
-      await button('Next line').focus();
-      await snap('farm-' + name + '-dusk');
-      for (let i = 0; i < 7; i++) await press('Enter');
-      await tap(/^(Answer |Retell to |Write to )/);
-      for (const [i, t] of book.turns.entries()) {
-        if (i % 2 === 0) {
-          await tap('Type instead');
-          await room.getByRole('textbox').fill(canonical(t.ar, false));
-          await press('Enter');
-        } else {
-          for (const letter of '012') await tap(t.choices[letter]);
-          if (i === 1) await snap('farm-' + name + '-dawn');
-          await room.locator('.ev-primary').first().tap();
-        }
-        assert.equal((await log()).files[id].turn, i + 1);
-      }
-      await page.setViewportSize(small);
+      await morning('farm', name, id);
       if (proof.note.lead) {
         await tap(book.words[0].ar);
         await room.getByRole('status').waitFor();
@@ -494,6 +506,80 @@ try {
     await tap('Close');
     console.log(
       'Eight Farm street entries, Dalia’s ten words, two family accounts, letter to Sami, repairs and saved field notes passed.'
+    );
+  }
+  if (inCamp) {
+    if (await room.count()) await tap('Close');
+    for (const [i, id] of Object.keys(eveningPlaces)
+      .filter((k) => k.startsWith('EVE-CMP-'))
+      .entries()) {
+      await page.setViewportSize([small, phone, wide][i % 3]);
+      await street(id);
+    }
+    await page.setViewportSize(wide);
+    await open();
+    await tap('Choose a story');
+    await tap('In the streets');
+    assert.equal(await room.locator('.ev-grid button').count(), 8);
+    await tap('All');
+    await snap('camp-shelf');
+    for (const [id, name] of [
+      ['EVE-CMP-01', 'courier'],
+      ['EVE-CMP-20', 'quiet'],
+      ['EVE-CMP-22', 'thirst'],
+      ['EVE-CMP-24', 'ashes'],
+    ]) {
+      const { proof } = library[id];
+      await morning('camp', name, id);
+      const choose = (i) => room.locator('.ev-cards button').nth(proof.options.indexOf(i)).tap();
+      await choose(proof.right[1]);
+      await room.getByRole('status').waitFor();
+      assert(
+        (await room.getByRole('status').innerText()).includes(
+          proof.note.voices[proof.right[0]].hint
+        )
+      );
+      await snap('camp-' + name + '-hint');
+      await tap('Word by word');
+      await tap('Next word');
+      await tap('Read the source');
+      await tap('Meaning');
+      await snap('camp-' + name + '-phone');
+      await page.setViewportSize(wide);
+      await snap('camp-' + name + '-source');
+      await choose(proof.right[0]);
+      await tap('Close');
+      await open();
+      await tap(/^Continue · At the fire/);
+      assert.equal((await log()).files[id].slate, '0');
+      await choose(proof.right[1]);
+      await page.setViewportSize(small);
+      await snap('camp-' + name + '-return');
+      await choose(proof.right[2]);
+      assert((await log()).files[id].proven);
+      await tap('Meaning');
+      await page.setViewportSize(wide);
+      await snap('camp-' + name + '-choice');
+      await page.setViewportSize(small);
+      await snap('camp-' + name + '-choice-phone');
+      await page.setViewportSize(wide);
+      await room.locator('.ev-end').last().tap();
+      assert.equal((await log()).files[id].ending, 1);
+      await tap('Meaning');
+      await snap('camp-' + name + '-ending');
+      await tap('Your retelling');
+      for (const v of proof.note.voices)
+        assert((await room.locator('.ev-before').last().innerText()).includes(v.ar));
+      await tap('Another evening');
+      await tap('Choose a story');
+      await tap('All');
+    }
+    await tap(/^Library ·/);
+    await tap(/^How to hold a pen/);
+    assert.equal((await log()).current, 'EVE-LIB-04');
+    await tap('Close');
+    console.log(
+      'Eight Camp street entries, Adil’s delivery, private account, both sides at the well, ashes and speaker recognition passed.'
     );
   }
   assert(isEvenings(await log()));

@@ -1,3 +1,4 @@
+import { echoes } from './camp/echoes.js';
 import { visits } from './farm/visits.js';
 import { rounds } from './market/rounds.js';
 import { links } from './library/links.js';
@@ -97,4 +98,5 @@ export const neighbours = {
   ...paired(links, 'LIB'),
   ...paired(rounds, 'MKT'),
   ...paired(visits, 'FRM'),
+  ...paired(echoes, 'CMP'),
 };

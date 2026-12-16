@@ -225,6 +225,62 @@ const places = [
     'Read the plan board on the harvest green.',
     'Take the last cart home',
   ],
+  [
+    'EVE-CMP-17',
+    'watch-ground',
+    'third stop',
+    'Climb to the third stop on the watch ground.',
+    'Ask the stone a question',
+  ],
+  [
+    'EVE-CMP-18',
+    'departure-circle',
+    'bundles',
+    'Inspect the bundles in the departure circle.',
+    'Follow a red thread to the shelter',
+  ],
+  [
+    'EVE-CMP-19',
+    'weavers-court',
+    'wool',
+    'Look for wool in the weavers’ court.',
+    'Add your row to the blanket',
+  ],
+  [
+    'EVE-CMP-20',
+    'camp-arrival',
+    'acacia',
+    'Find the acacia at the camp entrance.',
+    'Take a seat in the shade',
+  ],
+  [
+    'EVE-CMP-21',
+    'herd-gate',
+    'far grazing',
+    'Look across the far grazing at the herd gate.',
+    'Catch up with Lamis’s drawing',
+  ],
+  [
+    'EVE-CMP-22',
+    'supply-tent',
+    'feed sacks',
+    'Find the feed sacks inside the supply tent at the herd gate.',
+    'Share the shade with Suad',
+  ],
+  [
+    'EVE-CMP-23',
+    'departure-circle',
+    'rope',
+    'Find the rope in the departure circle.',
+    'Find the missing wall',
+  ],
+  [
+    'EVE-CMP-24',
+    'council-tent',
+    'folio table',
+    'Open the folio on the table in the council tent.',
+    'Read what the sand remembers',
+  ],
 ];
 export const eveningPlaces = Object.fromEntries(
   places.map(([entry, place, object, clue, label]) => [entry, { place, object, clue, label }])

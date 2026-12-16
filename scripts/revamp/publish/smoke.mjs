@@ -67,6 +67,7 @@ try {
         campWelcomeReady: true,
         mountainArrivalReady: true,
         coastalArrivalReady: true,
+        palaceArrivalReady: true,
         delivered: true,
         bread: true,
       };
@@ -256,6 +257,26 @@ try {
         await btn('Deliver message');
         await page.getByText(/Delivered to Yunus/).waitFor();
         await btn('All papers');
+        await find.fill('');
+        await page.getByLabel('Choose a district').selectOption('palace');
+        await find.fill('Too high for the council');
+        await page.locator('[data-file="tallSeat"]').click();
+        await btn(/Open first/);
+        await btn(/Next note/);
+        await btn('Show meanings');
+        await page.getByText('We offered the guest our best seat.').waitFor();
+        await page.waitForTimeout(1020);
+        await shot('council-seat');
+        await page.locator('[data-pick="0"]').click();
+        await box.fill('اختارت الضيفة الدرجة بعد أن جربت المقعد');
+        await btn('Deliver message');
+        await page.getByText(/Delivered to Sadiqa/).waitFor();
+        await btn('All papers');
+        await find.fill('A week and a cake');
+        await page.locator('[data-file="lateInvite"]').click();
+        await page.getByText('The garden is empty').first().waitFor();
+        await page.waitForTimeout(350);
+        await shot('late-invite');
       }
       if (label === 'Evening stories') {
         await btn('Sit with Jaddah');
@@ -269,6 +290,19 @@ try {
         await page.waitForTimeout(360);
         await shot('jaddah-phone');
         await page.setViewportSize({ width: 1280, height: 780 });
+        for (const [area, title, capture] of [
+          [/^Farmland ·/, 'The weather, according to ants', 'ants'],
+          [/^Camp ·/, 'Two girls and one camel', 'girls-camel'],
+        ]) {
+          await btn(/^Stories$/);
+          await btn('Choose a story');
+          await btn(area);
+          await page.locator('.ev-grid button').filter({ hasText: title }).first().click();
+          await page.locator('.ev-read').waitFor();
+          await btn(/^Meaning$/);
+          await page.waitForTimeout(1160);
+          await shot(capture);
+        }
       }
       if (label === 'Conversations') {
         await btn('Two speakers');

@@ -5,6 +5,7 @@ import { neighbours } from './tales/neighbours.js';
 import { blank, fresh, loadLog, logKey } from './log.js';
 import Evenings from './Evenings.jsx';
 
+vi.mock('./art/canvas.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/green.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/yard.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/gallery.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
@@ -183,6 +184,45 @@ describe('A field notebook', () => {
     hit(book.endings[1].ar);
     hit('Your retelling');
     expect(screen.getByText(book.proof.note.sequence.map((x) => x.ar).join(' '))).toBeTruthy();
+    expect(loadLog().files[id].ending).toBe(1);
+  });
+});
+
+describe('By the fire', () => {
+  it('reopens at the second account and remembers all three as well as the private answer', () => {
+    fixture([]);
+    const id = 'EVE-CMP-20',
+      book = books.find((b) => b.id === id),
+      { note, right } = book.proof;
+    const old = loadLog();
+    old.files[id] = { ...fresh(), page: 8, turn: 6 };
+    localStorage.setItem(logKey, JSON.stringify(old));
+    const show = () => render(<Evenings entry={id} placeId="camp-arrival" onClose={() => {}} />);
+    const hit = (name) => fireEvent.click(screen.getByRole('button', { name }));
+    const pick = (i) => hit(note.voices[i].role);
+    const view = show();
+    expect(document.querySelector('.ev-room').textContent).not.toContain('Rania');
+    expect(document.querySelector('.ev-before [lang=ar]').textContent).toBe(
+      note.voices[right[0]].ar
+    );
+    pick(right[1]);
+    expect(screen.getByRole('status').textContent).toContain(note.voices[right[0]].hint);
+    hit('Read the source');
+    expect(screen.getByText(book.pages[note.voices[right[0]].page].ar)).toBeTruthy();
+    pick(right[0]);
+    view.unmount();
+    show();
+    expect(loadLog().files[id].slate).toBe('0');
+    expect(document.querySelector('.ev-before [lang=ar]').textContent).toBe(
+      note.voices[right[1]].ar
+    );
+    pick(right[1]);
+    pick(right[2]);
+    expect(loadLog().files[id].proven).toBe(true);
+    hit(book.endings[1].ar);
+    hit('Your retelling');
+    for (const v of note.voices)
+      expect(document.querySelector('.ev-before').textContent).toContain(v.ar);
     expect(loadLog().files[id].ending).toBe(1);
   });
 });

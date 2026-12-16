@@ -21,8 +21,10 @@ import * as oasis from './art/twilight.js';
 import * as gallery from './art/gallery.js';
 import * as yard from './art/yard.js';
 import * as green from './art/green.js';
-const backdrop = { OAS: oasis, LIB: gallery, MKT: yard, FRM: green };
-const inWriting = (book) => book.id === 'EVE-FRM-07';
+import * as canvas from './art/canvas.js';
+const backdrop = { OAS: oasis, LIB: gallery, MKT: yard, FRM: green, CMP: canvas };
+const inWriting = (book) =>
+  ['EVE-FRM-07', 'EVE-CMP-01', 'EVE-CMP-14', 'EVE-CMP-21'].includes(book.id);
 const inSentence = (name) => name.replace(/^The /, 'the ');
 const privateNotes = (book) => book.id === 'EVE-LIB-15';
 import './dusk.css';
@@ -361,6 +363,9 @@ function Slate({ book, file, send, practice }) {
         ))}
       </Arabic>
       {meaning && <p className="ev-gloss">{prompt.question.en}</p>}
+      {book.id === 'EVE-CMP-22' && (
+        <p>{turn < 3 ? 'Answer as the thirsty traveller.' : 'Now answer as Suad.'}</p>
+      )}
       {prompt.task && <p>{prompt.task}</p>}
       {meaning && <p className="ev-gloss">Your reply · {prompt.en}</p>}
       {model && (
@@ -634,6 +639,113 @@ function Heading({ book, send, onWord }) {
     </>
   );
 }
+function FireCircle({ book, slate, send }) {
+  const at = slate.length,
+    { right, options, note } = book.proof,
+    answer = right[at],
+    voice = note.voices[answer];
+  const [meaning, show] = useState(false),
+    [source, open] = useState(false),
+    [miss, mark] = useState(null),
+    [word, step] = useState(null);
+  const prompt = useRef(null),
+    areas = useRef(null),
+    words = voice.ar.split(' ');
+  useEffect(() => {
+    areas.current?.querySelector('[data-nav-first]')?.focus({ preventScroll: true });
+    if (at > 0) prompt.current?.scrollIntoView?.({ block: 'start' });
+  }, [at]);
+  function choose(i) {
+    if (i === answer) {
+      step(null);
+      mark(null);
+      open(false);
+      send('speaker', i);
+    } else {
+      mark(i);
+      areas.current?.querySelector('button:not([disabled])')?.focus({ preventScroll: true });
+      prompt.current?.scrollIntoView?.({ block: 'start' });
+    }
+  }
+  function toggle(set, active) {
+    if (!active) send('help');
+    set(!active);
+  }
+  return (
+    <>
+      <div ref={prompt} className="ev-kicker">
+        At the fire · Account {at + 1} of 3
+      </div>
+      <p>Who is telling this part? You may be the traveller or the letter writer.</p>
+      {book.id === 'EVE-CMP-20' && (
+        <small>These three memories stay in your notebook. You choose what to tell Sahm.</small>
+      )}
+      <Arabic className="ev-request">{note.question}</Arabic>
+      {meaning && <p className="ev-gloss">{note.meaning}</p>}
+      <div className="ev-before" aria-live="polite">
+        <Arabic>
+          {words.map((w, i) => (
+            <span key={i}>
+              {i ? ' ' : ''}
+              {i === word ? <mark>{w}</mark> : w}
+            </span>
+          ))}
+        </Arabic>
+        {meaning && <p className="ev-gloss">{voice.en}</p>}
+      </div>
+      {miss !== null && (
+        <p role="status" className="ev-message">
+          {voice.hint}
+        </p>
+      )}
+      <div className="ev-cards" ref={areas}>
+        {options.map((i, k) => {
+          const part = note.voices[i];
+          return (
+            <Key key={i} first={k === 0} className="ev-end" onClick={() => choose(i)}>
+              <Arabic>{part.role}</Arabic>
+              {meaning && <small>{part.name}</small>}
+            </Key>
+          );
+        })}
+      </div>
+      <div className="ev-actions">
+        <Key aria-pressed={meaning} onClick={() => toggle(show, meaning)}>
+          Meaning
+        </Key>
+        <Key aria-expanded={source} onClick={() => toggle(open, source)}>
+          Read the source
+        </Key>
+        <Key onClick={() => step(word === null ? 0 : word === words.length - 1 ? null : word + 1)}>
+          {word === null ? 'Word by word' : word === words.length - 1 ? 'Whole line' : 'Next word'}
+        </Key>
+      </div>
+      {source && (
+        <div className="ev-before">
+          <small>
+            Line {voice.page + 1} · {book.teller}
+          </small>
+          <Arabic>{book.pages[voice.page].ar}</Arabic>
+          {meaning && <p className="ev-gloss">{book.pages[voice.page].en}</p>}
+        </div>
+      )}
+      {at > 0 && (
+        <div className="ev-before">
+          <small>Already placed</small>
+          {right.slice(0, at).map((i) => (
+            <Arabic key={i}>
+              {note.voices[i].role} · {note.voices[i].ar}
+            </Arabic>
+          ))}
+        </div>
+      )}
+    </>
+  );
+}
+
+function Challenge(props) {
+  return props.book.proof.note.voices ? <FireCircle {...props} /> : <Evidence {...props} />;
+}
 function Evidence({ book, send, slate, practice = false }) {
   const [meaning, show] = useState(false);
   const [keyWords, point] = useState(false);
@@ -763,10 +875,27 @@ function Evidence({ book, send, slate, practice = false }) {
     </>
   );
 }
-function Citation({ book, meaning }) {
+function Citation({ book, meaning, brief = false }) {
   const { page, quote, note } = book.proof;
   return (
     <div className="ev-before">
+      {note.voices && !brief && (
+        <>
+          <small>Three accounts</small>
+          {note.voices.map((v, i) => (
+            <div key={i}>
+              <Arabic>
+                {v.role} · {v.ar}
+              </Arabic>
+              {meaning && (
+                <p className="ev-gloss">
+                  {v.name} · {v.en}
+                </p>
+              )}
+            </div>
+          ))}
+        </>
+      )}
       {note.sequence && (
         <>
           <small>{book.id === 'EVE-FRM-13' ? 'Your ten words' : 'Your field notes'}</small>
@@ -794,12 +923,14 @@ function Goodbye({ book, send }) {
   const [retold, showRetold] = useState(false);
   return (
     <>
-      {book.proof && <Citation book={book} meaning={meaning} />}
+      {book.proof && <Citation book={book} meaning={meaning} brief />}
       {privateNotes(book) ? (
         <div className="ev-kicker">One last entry. Choose how to leave the page.</div>
       ) : inWriting(book) ? (
         <div className="ev-kicker">
-          Choose a last line and send the letter to {inSentence(book.listener)}.
+          {book.id === 'EVE-CMP-01'
+            ? 'Choose a last line and fold the story for Adil. An ear of wheat is all he needs.'
+            : 'Choose a last line and send the letter to ' + inSentence(book.listener) + '.'}
         </div>
       ) : (
         <>
@@ -908,7 +1039,7 @@ function Rehearsal({ book, finish }) {
     if (next.files[book.id].turn === 6 && (!book.proof || next.files[book.id].proven)) finish();
     else set(next);
   };
-  if (file.turn === 6) return <Evidence book={book} slate={file.slate} send={send} practice />;
+  if (file.turn === 6) return <Challenge book={book} slate={file.slate} send={send} practice />;
   return (
     <>
       <Slate key={file.turn} book={book} file={file} send={send} practice />
@@ -1034,7 +1165,7 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
                 ) : file.turn < 6 ? (
                   <Slate key={file.turn} book={book} file={file} send={send} />
                 ) : book.proof && !file.proven ? (
-                  <Evidence book={book} slate={file.slate} send={send} />
+                  <Challenge book={book} slate={file.slate} send={send} />
                 ) : (
                   <Goodbye book={book} send={send} />
                 )}

@@ -35,6 +35,13 @@ import { harvest } from './tales/farm/harvest.js';
 import { kin } from './tales/farm/kin.js';
 import { cart } from './tales/farm/cart.js';
 import { cards } from './tales/farm/cards.js';
+import { gate } from './tales/camp/gate.js';
+import { guest } from './tales/camp/guest.js';
+import { shade } from './tales/camp/shade.js';
+import { ridge } from './tales/camp/ridge.js';
+import { beyond } from './tales/camp/beyond.js';
+import { road } from './tales/camp/road.js';
+import { fire } from './tales/camp/fire.js';
 const asides = Object.fromEntries(
   [pauses, later].flatMap((part) =>
     part.split('\n\n').map((group) => {
@@ -120,5 +127,6 @@ export const books = [
   ...readVolume('LIB', [desk, ink, paper, witnesses, behind, late], notes),
   ...readVolume('MKT', [witness, marks, debts, weights, whispers, closing], testimony),
   ...readVolume('FRM', [field, canal, orchard, harvest, kin, cart], cards),
+  ...readVolume('CMP', [gate, guest, shade, ridge, beyond, road], fire),
 ];
 export const library = Object.fromEntries(books.map((book) => [book.id, book]));

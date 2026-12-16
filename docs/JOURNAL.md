@@ -3852,4 +3852,8 @@ The first two walks to the address desk ran out of time. The traveller made it a
 
 Maryam can sign the slip on the bag handle or the new column in the register at the port. By the time she writes to you at the Palace, each clue has its own answer. A blue cord has left a line on an envelope. In the other telling, the date beside the second name proves that the party was already over. Nineteen other visitors carry an earlier choice into court. The check now counts only the numbered cases, leaving Mum’s letters in their own place.
 
-Where the story stands, forty later papers can receive notes. Eighty versions have been written and at most forty of those can occur on one save. The notes never hold up the first reading.
+### 446. The last fire
+
+By the well you hear one account as the traveller and one as Suad. A Camp morning asks you to put three remarks back with the people who made them. There are eight places to find a story in the streets. Adil keeps the name on a folded delivery private. Layla hears the tale at the fire. When everyone has packed, its ashes are still there.
+
+Where the story stands, there are now 120 single evening stories across five worlds. Six Camp scenes and twelve pairs of linked outcomes come with the latest twenty-four. The release walk opens stories in the farm and the Camp as well as the two ends of the Palace collection.
