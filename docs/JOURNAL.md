@@ -4038,4 +4038,10 @@ Two friends take turns in a shop. The tea boy brings a different account of thei
 
 The partnership has eight shorter sittings. Thirty customers has eight full ones with all thirty visits in a day.
 
-Where the story stands, Dima has 64 books and a circle. Together they carry 50,831 words of draft Arabic over 177 sittings.
+### 478. A hand’s width of sky
+
+A painter has stopped exactly where the shadow of the gate told her to stop. A girl who came back for a forgotten key can explain how it went wrong. Take her account to the carpenter.
+
+There is one name on the school recipe card. A meal that turned out badly helps the class show why there ought to be two.
+
+Where the story stands, Sadiqa has three matters to hear. Each has a different question to take into the second sitting and two ways for the neighbours to settle it.

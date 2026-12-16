@@ -10,6 +10,20 @@ export const docket = [
     'He visits one family by day and another by night. Is he getting two breakfasts?',
     () => import('./matters/HRG-01.js'),
   ],
+  [
+    'HRG-02',
+    'Palace',
+    'A hand’s width of blue paint',
+    'A strip of sky is creeping into a yellow yard. Did the gate, the line or the painter move?',
+    () => import('./matters/HRG-02.js'),
+  ],
+  [
+    'HRG-03',
+    'Palace',
+    'Whose recipe?',
+    'She invented the recipe. He made the instructions work. Only one name made it onto the card.',
+    () => import('./matters/HRG-03.js'),
+  ],
 ].map(([id, world, title, brief, load]) => ({
   id,
   world,
