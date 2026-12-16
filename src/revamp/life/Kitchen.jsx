@@ -1,4 +1,11 @@
-import { useState, useMemo } from 'react';
+import { PrepBench } from './PrepBench.jsx';
+import { PrepJump } from './PrepJump.jsx';
+import { CarryDish } from './Tasting.jsx';
+import { batchKey } from './dayMarket.js';
+import { fromCrop } from './pickings.js';
+import { pantryLots, pickLot } from './dishLabels.js';
+import './prep.css';
+import { useState, useMemo, useRef, useEffect } from 'react';
 import { cuisines, sequence } from './cuisine.js';
 import {
   cookbookList,
@@ -79,12 +86,14 @@ function Round({ recipe, finish, cancel, allowed, charge }) {
   );
 }
 
-function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, round, play }) {
+function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, lotHint, round, play }) {
   const station = stationFor(recipe);
-  const [auto, setAuto] = useState(true);
+  const record = farm.prepDrafts?.[recipe.name];
+  const [auto, setAuto] = useState(record?.groceries !== false);
+  const [chosenLot, pickLabel] = useState(lotHint || record?.label || '');
   const stocked = equivalents(farm.crops);
   const options = Object.keys(recipe.ingredients).flatMap((name) => stocked.get(name) || []);
-  const [wanted, prefer] = useState(preferredSeed || 'Use stock');
+  const [wanted, prefer] = useState(preferredSeed || record?.preferred || 'Use stock');
   const preferred = options.includes(wanted) || wanted === 'Exact stock' ? wanted : 'Use stock';
   const { short, charge, missing, need, swaps } = recipeCost(
     farm.crops,
@@ -92,16 +101,32 @@ function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, round,
     preferred,
     stocked
   );
+  const labels = pantryLots(farm, need);
+  const lot = pickLot(farm, recipe, need, chosenLot, preferred);
+  const label = lot ? batchKey(lot) : '';
+  const origin = lot ? fromCrop(lot) + ' · ' + lot.label + ' · Day ' + lot.day : '';
   const payable = charge === 0 || (auto && charge <= farm.coins);
   const allowed = !short && payable;
   const favourite = Boolean(farm.bookmarks[recipe.name]);
-  const finish = (game, stove = null) => {
+  const finish = (game, stove = null, prep = null) => {
     if (!allowed) return;
-    if (act({ type: 'cook', recipe, groceries: auto, round: game, stove, preferred })) {
+    if (
+      act({ type: 'cook', recipe, groceries: auto, round: game, stove, preferred, label, prep })
+    ) {
       play(false);
       served(recipe);
     }
   };
+  if (round === 'prep')
+    return (
+      <PrepBench
+        {...{ recipe, act, record, allowed, charge, preferred, label, auto, origin, need, missing }}
+        stock={farm.crops}
+        best={farm.prepBests?.[recipe.name]}
+        finish={(log) => finish(null, null, log)}
+        cancel={() => play(false)}
+      />
+    );
   if (round === 'stove')
     return (
       <HearthGame
@@ -143,7 +168,11 @@ function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, round,
         </div>
       </div>
       <Arabic
-        name={Object.keys(recipe.ingredients).find((name) => kitchenWords[foodGroup(name)])}
+        name={
+          lot && kitchenWords[foodGroup(lot.name)]
+            ? lot.name
+            : Object.keys(recipe.ingredients).find((name) => kitchenWords[foodGroup(name)])
+        }
       />
       {options.length > 0 && (
         <Pick
@@ -159,6 +188,32 @@ function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, round,
             .map((s) => s + ' replaces ' + foodGroup(s).toLowerCase())
             .join(' · ')}
         </small>
+      )}
+      {lot && (
+        <div className="hs-plate-note">
+          {labels.length > 1 ? (
+            <Pick
+              numeric
+              label="Label the dish"
+              options={labels.map(
+                (p) =>
+                  fromCrop(p) +
+                  ' · ' +
+                  p.place +
+                  ' ' +
+                  (p.i + 1) +
+                  ' · ' +
+                  p.label +
+                  ' · Day ' +
+                  p.day
+              )}
+              selected={labels.indexOf(lot)}
+              onChange={(i) => pickLabel(batchKey(labels[i]))}
+            />
+          ) : (
+            <small>From your harvest · {origin}</small>
+          )}
+        </div>
       )}
       <Quantities need={need} stock={farm.crops} />
       {charge > 0 && <Pin {...{ farm, act }} kind="dish" name={recipe.name} />}
@@ -184,10 +239,15 @@ function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, round,
         {allowed ? (
           <>
             {station && (
-              <button className="hs-primary" onClick={() => play('stove')}>
-                {station.title}
+              <button className="hs-primary" onClick={() => play('prep')}>
+                {record
+                  ? 'Resume board'
+                  : recipe.category === 'Bakery'
+                    ? 'Fit a tray'
+                    : 'Measure a drink'}
               </button>
             )}
+            {station && <button onClick={() => play('stove')}>{station.title}</button>}
             <button className={station ? undefined : 'hs-primary'} onClick={() => play(true)}>
               Play kitchen round
             </button>
@@ -212,7 +272,7 @@ function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, round,
   );
 }
 
-function Cookbook({ farm, act, section, navigate, serve, focusName, stand }) {
+function Cookbook({ farm, act, section, navigate, serve, focusName, stand, enterDoor, lotHint }) {
   const ticket = stand && dailyTicket(farm.day, stand);
   const [query, search] = useState(focusName || '');
   const [filter, setFilter] = useState(
@@ -223,35 +283,45 @@ function Cookbook({ farm, act, section, navigate, serve, focusName, stand }) {
   const [chosen, pick] = useState(byRecipe[focusName] || null);
   const [finished, finish] = useState(null);
   const [round, play] = useState(false);
+  const result = useRef(null);
+  useEffect(() => {
+    if (finished) result.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }, [finished]);
   const pantry = useMemo(() => {
     const choices = equivalents(farm.crops);
+    // During a paused board only its own receipt can change. Avoid pricing
+    // the entire shelf on every pour, while keeping a live basket total.
+    const source = round && chosen ? [chosen] : cookbookList;
     return new Map(
-      cookbookList.map((r) => {
+      source.map((r) => {
         const { short, charge } = recipeCost(farm.crops, r, '', choices);
         return [r, { short, charge }];
       })
     );
-  }, [farm.crops]);
+  }, [farm.crops, round, chosen]);
   const typed = Object.keys(farm.crops).find(
     (name) =>
       farm.crops[name] &&
       foodGroup(name) !== name &&
       name.toLowerCase() === query.trim().toLowerCase()
   );
-  const filtered = cookbookList.filter((r) => {
-    if (category !== 'All stations' && r.category !== category) return false;
-    if (source !== 'Whole book' && source !== r.source) return false;
-    const stock = pantry.get(r);
-    if (filter === filters[0] && stock.short) return false;
-    if (filter === filters[1] && stock.charge > 0) return false;
-    if (filter === filters[2] && !farm.bookmarks[r.name]) return false;
-    if (filter === filters[3] && farm.found[r.name]) return false;
-    return (
-      !query ||
-      (typed && r.ingredients[foodGroup(typed)]) ||
-      matches([r.name, ...Object.keys(r.ingredients)].join(' '), query)
-    );
-  });
+  const filtered =
+    round && chosen
+      ? [chosen]
+      : cookbookList.filter((r) => {
+          if (category !== 'All stations' && r.category !== category) return false;
+          if (source !== 'Whole book' && source !== r.source) return false;
+          const stock = pantry.get(r);
+          if (filter === filters[0] && stock.short) return false;
+          if (filter === filters[1] && stock.charge > 0) return false;
+          if (filter === filters[2] && !farm.bookmarks[r.name]) return false;
+          if (filter === filters[3] && farm.found[r.name]) return false;
+          return (
+            !query ||
+            (typed && r.ingredients[foodGroup(typed)]) ||
+            matches([r.name, ...Object.keys(r.ingredients)].join(' '), query)
+          );
+        });
   const rank = (r) => {
     const { charge } = pantry.get(r);
     if (pantry.get(r).short) return 4;
@@ -271,9 +341,25 @@ function Cookbook({ farm, act, section, navigate, serve, focusName, stand }) {
   const list =
     index < 1 ? ranked : [ranked[index], ...ranked.slice(0, index), ...ranked.slice(index + 1)];
   const selected = chosen && list.includes(chosen) ? chosen : list[0];
+  const jump = (recipe, resume) => {
+    if (resume) {
+      setFilter('All recipes');
+      setSource('Whole book');
+      setCategory('All stations');
+      search(recipe.name);
+    }
+    pick(recipe);
+    finish(null);
+    play('prep');
+  };
   return (
-    <div className={'hs-split hs-book' + (round ? ' hs-active-round' : '')}>
+    <div
+      className={
+        'hs-split hs-book' + (finished ? ' hs-complete' : '') + (round ? ' hs-active-round' : '')
+      }
+    >
       <section className="hs-form">
+        {!round && !ticket && <PrepJump {...{ farm, pantry, list }} start={jump} />}
         <Search
           value={query}
           set={(q) => {
@@ -348,15 +434,17 @@ function Cookbook({ farm, act, section, navigate, serve, focusName, stand }) {
         <p>
           {Object.keys(farm.found).length} / {recipes.length} discoveries ·{' '}
           {Object.keys(farm.mastered).length} kitchen rounds ·{' '}
-          {Object.keys(farm.stoveBests || {}).length} station records
+          {Object.keys(farm.stoveBests || {}).length} station records ·{' '}
+          {Object.keys(farm.prepBests || {}).length} boards
         </p>
       </section>
-      <section className="hs-ticket hs-form">
+      <section ref={result} className="hs-ticket hs-form">
         {finished && farm.dishes[finished.name] ? (
           <>
             <MealArt recipe={finished} />
             <h3>{finished.name}</h3>
             <p>On the shelf · {farm.dishes[finished.name]}</p>
+            <CarryDish farm={farm} name={finished.name} enterDoor={enterDoor} />
             <div className="hs-row">
               <button className="hs-primary" onClick={() => serve(finished.name)}>
                 Serve or sell
@@ -385,6 +473,7 @@ function Cookbook({ farm, act, section, navigate, serve, focusName, stand }) {
             key={selected.name + '-' + (typed || '')}
             {...{ round, play }}
             preferredSeed={typed}
+            lotHint={lotHint}
             {...{ farm, act, navigate }}
             recipe={selected}
             served={finish}
@@ -442,7 +531,7 @@ function Pantry({ farm, act, navigate, cook }) {
     </>
   );
 }
-function Serve({ farm, act, chosen, cook, navigate, table }) {
+function Serve({ farm, act, chosen, cook, navigate, table, enterDoor }) {
   const [target, pick] = useState(0);
   const tables = servingPlaces(farm, table),
     spot = tables[target] || tables[0];
@@ -486,6 +575,10 @@ function Serve({ farm, act, chosen, cook, navigate, table }) {
                 <strong>
                   {name} × {farm.dishes[name]}
                 </strong>
+                <details>
+                  <summary>Take to a neighbour</summary>
+                  <CarryDish {...{ farm, name, enterDoor }} />
+                </details>
                 <div className="hs-row">
                   <button disabled={!spot} onClick={() => setTable(name)}>
                     Serve
@@ -505,8 +598,9 @@ function Serve({ farm, act, chosen, cook, navigate, table }) {
 export function Kitchen(props) {
   const { section, focusName } = props;
   const [page, open] = useState(shelves.includes(section) ? section : 'Cookbook');
-  const [, stand, dish] = (focusName || '').split('|');
-  const [item, choose] = useState(dish || focusName || '');
+  const [target, lotHint] = (focusName || '').split('@');
+  const [, stand, dish] = target.split('|');
+  const [item, choose] = useState(dish || target || '');
   const to = (page, name) => {
     open(page);
     choose(name);
@@ -526,7 +620,13 @@ export function Kitchen(props) {
         }
       />
       {page === 'Cookbook' ? (
-        <Cookbook {...props} stand={stand} focusName={item} serve={(n) => to('Serve', n)} />
+        <Cookbook
+          {...props}
+          lotHint={lotHint}
+          stand={stand}
+          focusName={item}
+          serve={(n) => to('Serve', n)}
+        />
       ) : page === 'Pantry' ? (
         <Pantry {...props} cook={(n) => to('Cookbook', n)} />
       ) : (

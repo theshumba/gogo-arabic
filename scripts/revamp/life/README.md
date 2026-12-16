@@ -87,3 +87,26 @@ nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/life/seasons.test.
 ```
 
 With the muted Firefox slot and dedicated preview on 3153, run `nice -n 15 node scripts/revamp/life/season-play.mjs`.
+
+# A plate for a neighbour
+
+Open Kitchen and choose Fit a tray or Measure a drink. The existing recipe steps and stove games remain available in the recipe card. These new games use 619 bakery and 294 drinks recipes from the same book. They share 12 pastry layouts and eight sets of vessel sizes. Turning, mirroring and shuffling the shapes or changing a target volume do not add more recipes.
+
+On a floured tray the dark square on the right marks the first part of the stamp. Turn the stamp and tap a spot on the paper. Fill every clear square. The oven uses the real recipe quantities once for one serving, irrespective of the number of spaces in the puzzle.
+
+For a drink, match the three dotted marks. The left number below each vessel is the amount inside and the right number is its capacity. Tap a source, then a destination. The pour ends when one empties or the other fills. Both boards support arrows and Enter. Press R on the tray to turn a stamp. Show hints finds a route from your current arrangement. Undo a move if there is no room left.
+
+There is no timer. Each played move is stored under its recipe in the household. Resume a board from Kitchen, even after leaving the game. Start again clears just that board. No ingredients are reserved. Costs are checked on the final step. A recipe keeps its own station record and its own board record.
+
+From Harvest basket, choose a lot and Cook with it. If the recipe uses several labelled ingredients you can choose the one to feature. A serving can carry the crop, variety or nectar, its grade, plot and day to a table. The shelf keeps the latest 100 serving notes still in stock. Losing an old label never removes a dish. Serving takes the latest matching portion first.
+
+A prepared dish can go to the table at home or a neighbour's own room. Pick a neighbour and visit the room. The pantry retains the food until you actually share it. Read the place cards to reveal their existing Arabic, transliteration and English. The host remembers the last dish. A handmade dish or labelled harvest matching the day's menu or a favourite food earns a pantry gift once per host per day. A premium picking earns two units. There is no change to language scores.
+
+Use these commands for offline studies and play rules.
+
+```sh
+GOGO_ESTATE_PROOF=/tmp/houseproof/trays nice -n 15 node scripts/revamp/life/tray-study.mjs
+nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/life/prep.test.js --maxWorkers=1
+```
+
+With the muted Firefox slot and dedicated preview on 3153, run `nice -n 15 node scripts/revamp/life/tray-play.mjs`.

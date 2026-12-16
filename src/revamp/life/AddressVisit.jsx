@@ -6,7 +6,8 @@ import { visit } from './walk.js';
 import { arabic, findPiece } from './catalog.js';
 import { labels } from './farm.js';
 import RoomWalk, { StepPad } from './RoomWalk.jsx';
-import { Board, WalkPanel } from './Board.jsx';
+import { MealMemory } from './Tasting.jsx';
+import { Board, WalkPanel, TableService } from './Board.jsx';
 import { RoomEditor } from './RoomEditor.jsx';
 import { Vocabulary } from './StreetPanel.jsx';
 import { Arabic } from './Common.jsx';
@@ -157,6 +158,10 @@ export default function AddressVisit(props) {
     entry = useRef(null);
   const action = visit(view, place, index, perks);
   const busy = destination !== null;
+  const carrying =
+    props.supper?.at === index &&
+    !!view.Loft[index] &&
+    (!!farm.dishes[props.supper.name] || view.lastMeal?.i === index);
   function focus(i) {
     cursor.current = i;
     remember(i);
@@ -309,6 +314,14 @@ export default function AddressVisit(props) {
           </div>
           {walking ? (
             <>
+              {carrying && (
+                <TableService
+                  farm={view}
+                  {...{ place, index, busy, act, relax, navigate }}
+                  selected={props.supper.name}
+                />
+              )}
+              <MealMemory farm={farm} host={data.host} />
               <RoomBuyer
                 farm={farm}
                 plan={plan}
@@ -326,6 +339,7 @@ export default function AddressVisit(props) {
                 {...base}
                 {...{ look, destination, dresser, readIndex, controls }}
                 canReset={!!farm.outfit}
+                carrying={carrying}
                 roving
                 interact={(part) => controls.current?.use(typeof part === 'string' ? part : 'main')}
               />

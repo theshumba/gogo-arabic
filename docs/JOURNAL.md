@@ -3592,4 +3592,10 @@ Dalia said to take an apple from a branch. By the time the message arrived someo
 
 A ferry brought six sheep, Tuesday replaced Wednesday, a forecast was passed on as a promise and Hajar’s cheese went astray. The owner of the basket gets to the bottom of the story before a neighbour can spread it any further.
 
-Where the story stands, the local game has 80 cases from RETURN across the first four regions. Direct and quiet each have 567 reports including Mum’s seven. With every extra page there are 647. The forty cases in the Market and Farmland have two different possible changes each. None of this counts as measured learner time.
+### 394. Tea and a tray at the window
+
+Turn each piece until the flatbreads fit. One square of the tray has seen too many hot afternoons. At the next counter you can divide a jug of date and milk coffee among cups of different sizes. A cook can leave the last pour or the last piece for another day.
+
+The room at the end of a visit now holds a place at the table. One of the neighbours can share a tomato flatbread and remember what was on the plate. Three place cards use words already in the lessons.
+
+Where the story stands, the 619 bakery and 294 drink recipes share twelve tray layouts and eight sets of vessel sizes. The last hundred portions in stock can carry a label. Nothing leaves the pantry until the kitchen finishes the dish. A prepared dish stays there until it is served.

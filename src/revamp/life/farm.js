@@ -37,6 +37,9 @@ import { streets } from './streetMap.js';
 import { tradeMeal, restoreCounter, settleHarvest } from './counter.js';
 import { seasonAction, seasonActions, restoreSeason } from './seasonWork.js';
 import { sellToHost, restoreFieldSales } from './dayMarket.js';
+import { rememberPrep, restorePrep } from './prepBook.js';
+import { restoreSuppers } from './tableCall.js';
+import { settlePlates, attachedPlate } from './dishLabels.js';
 import { settlePickings } from './pickings.js';
 import { nextSoil, restoreFields } from './fieldwork.js';
 import { foodGroup } from './nursery.js';
@@ -247,6 +250,14 @@ export function normalizeFarm(raw) {
     !integer(f.lastMeal.day, 1)
   )
     delete f.lastMeal;
+  if (f.lastMeal?.plate !== undefined) {
+    const meal = { ...f.lastMeal };
+    delete meal.plate;
+    f.lastMeal = { ...meal, ...attachedPlate(f.lastMeal) };
+  }
+  restorePrep(f);
+  restoreSuppers(f);
+  settlePlates(f, true);
   restorePlans(f);
   restoreStreets(f, cleanFurniture);
   restoreRooms(f, cleanFurniture, cleanStyle);
@@ -294,6 +305,7 @@ export function step(f, act) {
   const say = (msg) => {
     settleHarvest(next);
     settlePickings(next);
+    settlePlates(next);
     if (next.parcel && !parcelAt(next)) delete next.parcel;
     const pin = next.project;
     if (
@@ -349,6 +361,7 @@ export function step(f, act) {
   }
   if (type === 'pairs') return wrap(recordPairs(next, act.table));
   if (type === 'challenge') return wrap(finishChallenge(next, act.tray));
+  if (type === 'prep') return wrap(rememberPrep(next, act));
   if (type === 'cook') return wrap(cook(next, act));
   if (type === 'serve') {
     const served = offer(next, name, act.table);

@@ -3,6 +3,7 @@ import { PLAYER_LOOKS } from '../shell/looks.js';
 import { inspectBed } from './gardens.js';
 import { labels } from './farm.js';
 import { visiting } from './requests.js';
+import { MealNote, SharedOffer } from './Tasting.jsx';
 import { MealArt } from './MealArt.jsx';
 import { spaces, interior, arabic, findPiece, byRecipe, designFor } from './catalog.js';
 import { drawWalker, doorstep, pathTo, walkFrame, restPose, neighbour } from './walk.js';
@@ -142,16 +143,17 @@ export function Board({
   );
 }
 
-function TableService({ farm, place, index, busy, act, relax, navigate }) {
-  const [selection, choose] = useState('');
+export function TableService({ farm, place, index, busy, act, relax, navigate, selected = '' }) {
+  const [selection, choose] = useState(selected);
   const meal = farm.lastMeal;
   const visitor = farm.privateGuest || visiting(farm, place);
   if (meal?.day === farm.day && meal.place === place && meal.i === index && byRecipe[meal.name]) {
     return (
-      <div className="hs-row hs-feature">
+      <div className="hs-feature hs-supper">
         <MealArt recipe={byRecipe[meal.name]} />
         <div>
           <strong>{meal.name}</strong>
+          <MealNote {...{ farm, meal, navigate }} />
           <div className="hs-row">
             <button disabled={busy} onClick={relax}>
               {visitor?.table === index ? 'Eat with ' + visitor.guest.name : 'Sit down to eat'}
@@ -175,6 +177,7 @@ function TableService({ farm, place, index, busy, act, relax, navigate }) {
   return (
     <div className="hs-ticket hs-form">
       <Pick label="From the pantry" options={stock} selected={name} onChange={choose} />
+      <SharedOffer {...{ farm, name }} />
       <button
         disabled={busy}
         onClick={() => act({ type: 'serve', name, table: { place, i: index } })}
@@ -200,6 +203,7 @@ export function WalkPanel({
   roving,
   controls,
   canReset,
+  carrying,
   navigate,
   relax,
 }) {
@@ -250,7 +254,7 @@ export function WalkPanel({
           walking
         />
       )}
-      {roving && design?.slots > 0 && ['tea', 'serve'].includes(design.use) && (
+      {roving && !carrying && design?.slots > 0 && ['tea', 'serve'].includes(design.use) && (
         <TableService {...{ farm, place, index, busy, act, relax, navigate }} />
       )}
       {action.read && readIndex != null && (

@@ -1,3 +1,7 @@
+import { solvedPrep } from './trayWork.js';
+import { finishPrep } from './prepBook.js';
+import { plateDish, servePlate, pickLot } from './dishLabels.js';
+import { batchKey } from './dayMarket.js';
 import { solvedKnobs } from './hearth.js';
 import { equivalents, portion } from './nursery.js';
 import { bonus } from '../progress/trades.js';
@@ -89,14 +93,22 @@ export function cook(next, act) {
     return [null, 'Complete all four kitchen steps.'];
   if (act.stove && (act.round || !solvedKnobs(recipe, act.stove)))
     return [null, 'Finish the three station steps.'];
+  if (act.prep && (act.stove || act.round || !solvedPrep(recipe, act.prep)))
+    return [null, 'Finish the whole board first.'];
+  if (act.label) {
+    const p = pickLot(next, recipe, need, act.label, act.preferred);
+    if (!p || batchKey(p) !== act.label) return [null, 'Choose a harvest still on the shelf.'];
+  }
+  plateDish(next, recipe, need, act);
   transfer(next.crops, missing);
   transfer(next.crops, need, -1);
   next.coins -= charge;
   gain(next.dishes, recipe.name);
   next.found[recipe.name] = true;
   gain(next.prepared, recipe.name);
-  if (act.stove || act.round) {
-    if (act.stove) {
+  if (act.stove || act.round || act.prep) {
+    if (act.prep) finishPrep(next, recipe, act.prep.moves);
+    else if (act.stove) {
       next.stoveBests ||= {};
       next.stoveBests[recipe.name] = Math.min(
         next.stoveBests[recipe.name] || Infinity,
@@ -141,5 +153,6 @@ export function offer(next, name, preferred) {
   gain(next.served, name);
   const spot = servingPlaces(next, preferred)[0];
   next.lastMeal = { name, day: next.day, ...(spot ? { place: spot.place, i: spot.i } : {}) };
+  servePlate(next, name);
   return [next, 'Set the table for ' + name + '.'];
 }

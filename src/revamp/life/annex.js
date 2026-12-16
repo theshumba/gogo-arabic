@@ -6,6 +6,8 @@ import { doors } from './roomMotion.js';
 import { byRecipe } from './catalog.js';
 import { roomAction } from './rooms.js';
 import { studioAction, studioActions, fixedToFloor } from './joineryStore.js';
+import { houseCall, sharedMeal } from './tableCall.js';
+import { attachedPlate } from './dishLabels.js';
 import { offer } from './cooking.js';
 import { materialPrices, gain } from './workshop.js';
 
@@ -76,6 +78,7 @@ export function restoreRooms(farm, clean, style) {
           name: raw.lastMeal.name,
           day: raw.lastMeal.day,
           i: raw.lastMeal.i,
+          ...attachedPlate(raw.lastMeal),
           place: 'Loft',
         };
       cell.inside = room;
@@ -298,9 +301,12 @@ export function insideAction(next, { place: area, i: site, op }) {
     const d = designFor(findPiece(c?.item)?.s);
     if (!d?.slots || !['serve', 'tea'].includes(d.use) || !Object.hasOwn(byRecipe, name))
       return refuse('Choose a dining table and a dish.');
+    const door = stopsFor(next, area)[site];
+    const call = houseCall(next, door, name);
     const [ok, msg] = offer(view, name, { place: 'Loft', i });
     if (!ok) return refuse(msg);
-    return save('Set out ' + name + ' for your neighbour.');
+    const response = sharedMeal(next, door, view.lastMeal, call);
+    return save('Set out ' + name + ' for your neighbour.' + response);
   }
   if (type === 'clearTable') {
     if (view.lastMeal?.i !== i) return refuse('This table is clear.');

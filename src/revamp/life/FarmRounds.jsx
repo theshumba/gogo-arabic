@@ -128,7 +128,7 @@ export function HarvestBox({ farm, navigate, enterDoor }) {
             Spin wool
           </button>
         ) : (
-          <button onClick={() => navigate('Kitchen', 'Cookbook', null, v.name)}>
+          <button onClick={() => navigate('Kitchen', 'Cookbook', null, v.name + '@' + batchKey(v))}>
             Cook with {v.name}
           </button>
         )}

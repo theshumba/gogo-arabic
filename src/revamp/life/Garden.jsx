@@ -202,7 +202,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     } else if (['move', 'clear', 'put', 'day'].includes(a.type)) noteHarvest(null);
     undo(household.book);
     household.change('farm', next);
-    if (a.type !== 'moment') sound?.shot?.('page');
+    if (a.type !== 'moment' && a.type !== 'prep') sound?.shot?.('page');
     return true;
   }
   function talk(person) {
@@ -212,7 +212,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     household.change('town', speak({ ...town, id: person.id }));
     notify('Spoke to ' + person.name + '. The visit also counts in Town square.');
   }
-  function enterDoor(area, site, batch = null) {
+  function enterDoor(area, site, batch = null, supper = null) {
     const d = planFor(farm, area, site);
     if (!d) return;
     stopWord();
@@ -220,7 +220,15 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     setPlace(area);
     select(site);
     const address = area + ':' + site + ':' + d.item;
-    setDoor({ area, site, batch, item: d.item, address, startAt: positions.current[address] ?? 8 });
+    setDoor({
+      area,
+      site,
+      batch,
+      supper,
+      item: d.item,
+      address,
+      startAt: supper?.at ?? positions.current[address] ?? 8,
+    });
     rememberDoor(null);
     setWalking(true);
     setMode('play');
@@ -229,7 +237,11 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     refresh((n) => n + 1);
     startMove(null);
     setPreview(null);
-    notify('Choose a piece to use it. The middle door leads back outside.');
+    notify(
+      supper
+        ? 'At the table with ' + supper.name + '. Share it when you’re ready.'
+        : 'Choose a piece to use it. The middle door leads back outside.'
+    );
     if (scroller.current) scroller.current.scrollTop = 0;
   }
   function goTo(i) {
@@ -519,6 +531,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
           <AddressVisit
             key={viewKey}
             batch={door.batch}
+            supper={door.supper}
             startAt={door.startAt}
             remember={(i) => {
               positions.current[door.address] = i;
@@ -715,7 +728,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
         ) : place === 'Games' ? (
           <Games key={viewKey} {...props} />
         ) : place === 'Kitchen' ? (
-          <Kitchen key={viewKey} {...props} />
+          <Kitchen key={viewKey} {...props} enterDoor={enterDoor} />
         ) : place === 'Workshop' ? (
           <Workshop key={viewKey} {...props} />
         ) : (
