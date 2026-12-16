@@ -12,7 +12,11 @@ import rid from './mail/rid.js';
 
 import akr from './mail/akr.js';
 
-const mail = { akr, rid, san, maz, hud, kha, sam };
+import sih from './mail/sih.js';
+
+import lat from './mail/lat.js';
+
+const mail = { lat, sih, akr, rid, san, maz, hud, kha, sam };
 const addresses = [
   ['kha', 'Khadija', 'Oasis', 0],
   ['sam', 'Sami', 'Oasis', 0],

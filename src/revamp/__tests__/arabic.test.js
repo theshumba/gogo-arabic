@@ -85,3 +85,11 @@ it('checks Arabic separately from the English in each note, preserving errors wi
   expect(mechanicalFaults(fields[1].value).length).toBeGreaterThan(0);
   expect(mechanicalFaults(fields[2].value).length).toBeGreaterThan(0);
 });
+
+it('checks each reply to a letter and each line in an evening story separately', () => {
+  const src = "`A note|أَيْنَ؟|Where?\nهُنَا.~هُنَاكَ.|Here.~There.`";
+  for (const path of ['letters/mail/a.js', 'evenings/tales/b.js']) {
+    const fields = displayedLiterals(src, 'src/revamp/' + path);
+    expect(fields.map(r => [r.line, r.value])).toEqual([[1,'أَيْنَ؟'],[2,'هُنَا.'],[2,'هُنَاكَ.']]);
+  }
+});

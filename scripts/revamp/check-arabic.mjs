@@ -146,7 +146,7 @@ const isSingleLetter = (s) => { const t = s.replace(/[\s\u0640]/g, '').replace(n
 // preserving accidental spaces or Latin letters inside the Arabic itself.
 export function displayedLiterals(src, file) {
   const out = [];
-  const paired = /(?:^|[/\\])(?:reading[/\\]cases|thread)(?:[/\\])/.test(file);
+  const paired = /(?:^|[/\\])(?:reading[/\\]cases|evenings[/\\]tales|letters[/\\]mail|thread)(?:[/\\])/.test(file);
   for (const lit of jsLiterals(src)) {
     if (!hasArabic(lit.value)) continue;
     if (!paired || !lit.value.includes('|')) {
@@ -154,7 +154,7 @@ export function displayedLiterals(src, file) {
       continue;
     }
     lit.value.split('\n').forEach((row, index) => {
-      for (const value of row.split('|'))
+      for (const value of row.split(/[|~]/u))
         if (hasArabic(value)) out.push({ ...lit, value, line: lit.line + index });
     });
   }

@@ -3708,4 +3708,10 @@ Two neighbours see the light in Salwa’s window and arrive with supper and a sp
 
 The woodpile, the noon bell and the terrace wall complete this section. I moved the lantern clear of the window and the rack off the flower box. Each choice now leaves a different object by its door.
 
-Where the story stands, 110 proposals have a place on the shelf. A further starter file takes the direct path to 777 exchanges. These are opportunities to respond, never elapsed time.
+### 416. Letters back from the ridge
+
+A blank part of a drawing makes the reader ask Siham who has been there. Latifa asks about wood, the last letter in a word and how many people a verb includes. Every letter has four replies, with a different line coming back depending on what the player chose.
+
+The written language check now treats each field of a story and each separate possible reply to a letter as its own line. This catches a missing vowel or stray character even where the surrounding English is longer. It cannot certify grammar or natural speech.
+
+Where the story stands, 135 long letters are available from nine writers. There are 21 longer enclosures. This counts one exchange per problem, however many paths can be followed.
