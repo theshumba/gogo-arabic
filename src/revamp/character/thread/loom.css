@@ -1,0 +1,185 @@
+.wc .wc-loom-main {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);
+  gap: clamp(12px, 1.8vw, 24px);
+  align-items: start;
+}
+.wc .wc-loom-main > * {
+  min-width: 0;
+}
+.wc .wc-loom-art {
+  width: 100%;
+  max-width: 648px;
+  margin: 9px auto;
+  outline: 3px solid var(--surface-frame);
+}
+.wc .wc-shuttle {
+  touch-action: pan-y;
+  cursor: grab;
+}
+.wc .wc-shuttle:focus-visible {
+  outline: 4px solid var(--accent-dark);
+}
+.wc .wc-shuttle:active {
+  cursor: grabbing;
+}
+.wc .wc-thread-switch,
+.wc .wc-thread-dyes,
+.wc .wc-thread-rows,
+.wc .wc-thread-pulls,
+.wc .wc-thread-index,
+.wc .wc-loom .wc-thread-labels,
+.wc .wc-loom .wc-thread-jobs {
+  display: grid;
+  gap: 6px;
+  margin: 7px 0;
+}
+.wc .wc-thread-switch {
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+}
+.wc .wc-thread-switch select {
+  margin-top: 0;
+}
+.wc .wc-thread-switch button {
+  font-size: 1.6em;
+  padding: 0;
+}
+.wc .wc-thread-dyes {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+.wc .wc-thread-dyes button {
+  padding: 5px;
+}
+.wc .wc-thread-dyes i {
+  display: block;
+  height: 26px;
+  background: var(--base-thread);
+  border-top: 6px solid var(--lit-thread);
+  border-bottom: 9px solid var(--mid-thread);
+}
+.wc .wc-thread-rows {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.wc .wc-thread-rows button {
+  padding: 4px;
+}
+.wc .wc-thread-pulls,
+.wc .wc-loom .wc-thread-labels {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.wc .wc-thread-count,
+.wc .wc-cloth-win {
+  text-align: center;
+  margin: 10px auto;
+}
+.wc .wc-thread-read {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.wc .wc-thread-request,
+.wc .wc-thread-next,
+.wc .wc-thread-wearing {
+  border: 2px solid var(--surface-frame-soft);
+  background: var(--p-parch-light);
+  padding: clamp(8px, 1vw, 14px);
+}
+.wc .wc-thread-request h2 {
+  margin-top: 0;
+}
+.wc .wc-thread-next,
+.wc .wc-thread-wearing {
+  margin: 10px 0;
+  background: var(--surface-panel);
+}
+.wc .wc-thread-next small,
+.wc .wc-thread-replies small {
+  margin: 6px 0;
+}
+.wc .wc-thread-index {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.wc .wc-thread-notes {
+  margin-top: 12px;
+  border-top: 2px solid var(--surface-frame-soft);
+  padding-top: 6px;
+}
+.wc .wc-thread-picked {
+  margin: 8px 0;
+}
+.wc .wc-thread-picked .wc-word {
+  border-top: 1px solid var(--surface-frame-soft);
+}
+.wc .wc-thread-labels bdi {
+  display: block;
+  font: 1.8em/1.65 var(--font-ar);
+}
+.wc .wc-loom .wc-thread-jobs button {
+  width: 100%;
+  text-align: start;
+  padding: 10px;
+  font-weight: bold;
+}
+.wc .wc-loom .wc-options button {
+  min-width: 0;
+  background: var(--surface-panel);
+}
+.wc .wc-loom .wc-options button:hover {
+  background: var(--accent-light);
+}
+.wc .wc-thread-jobs small {
+  font-weight: normal;
+  margin-top: 6px;
+}
+.wc .wc-thread-replies .wc-line > button {
+  flex: auto;
+}
+@media (max-width: 880px) {
+  .wc .wc-loom-main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .wc .wc-thread-index {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 880px) {
+  .wc .wc-page nav button {
+    grid-column: span 4;
+  }
+  .wc .wc-page nav {
+    gap: 4px;
+    padding-bottom: 5px;
+  }
+  .wc .wc-thread-index {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .wc .wc-thread-dyes,
+  .wc .wc-thread-rows {
+    gap: 3px;
+  }
+  .wc .wc-thread-dyes button {
+    padding: 3px;
+  }
+  .wc .wc-thread-rows button {
+    font-size: 0.93em;
+  }
+  .wc .wc-loom-main h2 {
+    font-size: 1.12em;
+  }
+}
+
+.wc .wc-mini-hem {
+  width: 45px;
+  height: 25px;
+  margin: 2px auto 6px;
+  outline: 2px solid var(--surface-frame-soft);
+}
+@media (max-width: 880px) {
+  .wc aside .wc-thread-wearing {
+    grid-column: 1/3;
+    margin: 0;
+  }
+}

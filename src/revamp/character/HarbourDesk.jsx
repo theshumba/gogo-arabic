@@ -1,5 +1,8 @@
 import { useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
+import { threadChoice } from './thread/book.js';
+import { makers } from './thread/makers.js';
+import { cards } from './thread/patterns.js';
 import { origins, loadout } from './profile.js';
 import { CardWord } from './delivery.jsx';
 import { Inventory, listStock } from './Cabinet.jsx';
@@ -84,6 +87,7 @@ export function HarbourDesk({ p, first, start, saveWork, tools }) {
     job = commissionFor(id),
     canStart = !a || usable(a);
   const cap = limits(p);
+  const sewn = threadChoice(p);
   function leave() {
     if (saveWork(journey(p, w, { kind: 'leave' }))) ask(false);
   }
@@ -109,6 +113,17 @@ export function HarbourDesk({ p, first, start, saveWork, tools }) {
             ))}
           </select>
         </label>
+      )}
+      {sewn && (
+        <div className="wc-thread-wearing">
+          <b>
+            {cards[sewn.id].name} · {makers[sewn.id].name}
+          </b>
+          <p>Greet the {home(sewn.id)} and read the label to earn two free steps and an offcut.</p>
+          {!a && id !== sewn.id && (
+            <button onClick={() => choose(sewn.id)}>Start at their stall</button>
+          )}
+        </div>
       )}
       <div className="wc-detail">
         <small>

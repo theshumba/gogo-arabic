@@ -9,8 +9,19 @@ import { journey } from './journey.js';
 import Harbour from './Harbour.jsx';
 import './wardrobe.css';
 import './harbour.css';
+import Loom, { Wearing } from './thread/Loom.jsx';
 
-const tabs = ['Outfit', 'Colours', 'Fit', 'Origins', 'Aids', 'Rail', 'Deliveries', 'Harbour'];
+const tabs = [
+  'Outfit',
+  'Colours',
+  'Fit',
+  'Origins',
+  'Aids',
+  'Rail',
+  'Deliveries',
+  'Harbour',
+  'Loom',
+];
 const storageIssue = 'This browser could not save changes. Your previous outfit is still in place.';
 export default function Character({ onClose, sound }) {
   const [saved, setSaved] = useState(() => readCharacter());
@@ -23,6 +34,12 @@ export default function Character({ onClose, sound }) {
     [round, begin] = useState(null);
   const [sailing, sail] = useState(false),
     [first, chooseFirst] = useState(null);
+  const [pattern, choosePattern] = useState(null);
+  function visit(id = null) {
+    choosePattern(id);
+    turn('Loom');
+    report('');
+  }
   const ref = useRef(null);
   useWardrobePad(ref);
   const dirty = JSON.stringify(p) !== JSON.stringify(saved);
@@ -60,12 +77,17 @@ export default function Character({ onClose, sound }) {
   function saveScore(result) {
     const next = keepScore(p, result);
     const ok = commit({ ...saved, scores: next.scores });
-    set(next);
+    if (ok) set(next);
     return ok;
   }
   function saveWork(work) {
     if (!commit({ ...saved, work })) return false;
     change({ ...p, work });
+    return true;
+  }
+  function sew(sewing) {
+    if (!commit({ ...saved, sewing })) return false;
+    change({ ...p, sewing });
     return true;
   }
   function board(id = null) {
@@ -137,7 +159,10 @@ export default function Character({ onClose, sound }) {
           <>
             <header className="wc-header">
               <h1>Wardrobe</h1>
-              {!confirm && (
+              {!confirm && page === 'Loom' && (
+                <button onClick={() => turn('Outfit')}>Mirror</button>
+              )}
+              {!confirm && page !== 'Loom' && (
                 <button className="wc-main" disabled={!ready} onClick={() => wear()}>
                   Wear outfit
                 </button>
@@ -160,8 +185,8 @@ export default function Character({ onClose, sound }) {
               <div className="wc-confirm">
                 <h2>Leave the fitting room?</h2>
                 <p>
-                  Your outfit has unsaved changes. Saved sets, tools, commissions and delivery
-                  records will stay on this device.
+                  Your outfit has unsaved changes. Saved sets, loom work, tools, commissions and
+                  delivery records will stay on this device.
                 </p>
                 <div className="wc-line">
                   <button onClick={onClose}>Discard changes</button>
@@ -179,6 +204,7 @@ export default function Character({ onClose, sound }) {
                       aria-pressed={page === label}
                       onClick={() => {
                         turn(label);
+                        if (label === 'Loom') choosePattern(null);
                         report('');
                       }}
                     >
@@ -186,61 +212,93 @@ export default function Character({ onClose, sound }) {
                     </button>
                   ))}
                 </nav>
-                <div className="wc-layout">
-                  <aside>
-                    <Mirror w={{ ...p.fit, tools: p.kit }} action={action} change={show} />
-                    <p className="wc-origin">{origins[p.origin].name}</p>
-                    <div className="wc-line">
-                      <button className="wc-main" disabled={!ready} onClick={() => wear(true)}>
-                        Wear and greet
-                      </button>
-                      <button
-                        disabled={!dirty}
-                        onClick={() => {
-                          change(saved);
-                          show('idle');
-                        }}
-                      >
-                        Undo edits
-                      </button>
-                    </div>
-                    {saved.enabled && (
-                      <button
-                        className="wc-original"
-                        onClick={() => {
-                          if (commit({ ...saved, enabled: false })) onClose();
-                        }}
-                      >
-                        Return to starter look
-                      </button>
-                    )}
-                  </aside>
-                  <section>
-                    {page === 'Outfit' && <Outfit w={p.fit} edit={edit} origin={p.origin} />}
-                    {page === 'Colours' && <Colours w={p.fit} edit={edit} />}
-                    {page === 'Fit' && <Fit w={p.fit} edit={edit} show={show} />}
-                    {page === 'Origins' && <Origins p={p} change={change} go={board} />}
-                    {page === 'Aids' && (
-                      <Gear p={p} change={change} saveWork={saveWork} go={() => board()} />
-                    )}
-                    {page === 'Harbour' && (
-                      <HarbourDesk
-                        p={p}
-                        first={first}
-                        start={start}
-                        tools={tools}
-                        saveWork={saveWork}
-                      />
-                    )}
-                    {page === 'Rail' && <Rail p={p} change={change} hang={hang} />}
-                    {page === 'Deliveries' && (
-                      <>
-                        <Rounds p={p} circuit={circuit} choose={choose} begin={begin} />
-                        <button onClick={() => board()}>Longer orders at the harbour</button>
-                      </>
-                    )}
-                  </section>
-                </div>
+                {page === 'Loom' ? (
+                  <Loom
+                    p={p}
+                    first={pattern}
+                    save={sew}
+                    edit={edit}
+                    harbour={board}
+                    delivery={(id) => {
+                      choose(id);
+                      turn('Deliveries');
+                    }}
+                    fit={(full) => {
+                      turn('Outfit');
+                      show(full ? 'emote' : 'walk');
+                    }}
+                  />
+                ) : (
+                  <div className="wc-layout">
+                    <aside>
+                      <Mirror w={{ ...p.fit, tools: p.kit }} action={action} change={show} />
+                      <p className="wc-origin">{origins[p.origin].name}</p>
+                      <div className="wc-line">
+                        <button className="wc-main" disabled={!ready} onClick={() => wear(true)}>
+                          Wear and greet
+                        </button>
+                        <button
+                          disabled={!dirty}
+                          onClick={() => {
+                            change(saved);
+                            show('idle');
+                          }}
+                        >
+                          Undo edits
+                        </button>
+                      </div>
+                      <Wearing p={p} open={visit} />
+                      {saved.enabled && (
+                        <button
+                          className="wc-original"
+                          onClick={() => {
+                            if (commit({ ...saved, enabled: false })) onClose();
+                          }}
+                        >
+                          Return to starter look
+                        </button>
+                      )}
+                    </aside>
+                    <section>
+                      {page === 'Outfit' && (
+                        <Outfit
+                          w={p.fit}
+                          edit={edit}
+                          origin={p.origin}
+                          visit={() => visit()}
+                          sewing={p.sewing}
+                        />
+                      )}
+                      {page === 'Colours' && <Colours w={p.fit} edit={edit} />}
+                      {page === 'Fit' && <Fit w={p.fit} edit={edit} show={show} />}
+                      {page === 'Origins' && (
+                        <Origins p={p} change={change} go={board} visit={visit} />
+                      )}
+                      {page === 'Aids' && (
+                        <Gear p={p} change={change} saveWork={saveWork} go={() => board()} />
+                      )}
+                      {page === 'Harbour' && (
+                        <HarbourDesk
+                          p={p}
+                          first={first}
+                          start={start}
+                          tools={tools}
+                          saveWork={saveWork}
+                        />
+                      )}
+                      {page === 'Rail' && <Rail p={p} change={change} hang={hang} />}
+                      {page === 'Deliveries' && (
+                        <>
+                          {!!p.sewing.records[circuit] && (
+                            <button onClick={() => visit(circuit)}>Back to the loom</button>
+                          )}
+                          <Rounds p={p} circuit={circuit} choose={choose} begin={begin} />
+                          <button onClick={() => board()}>Longer orders at the harbour</button>
+                        </>
+                      )}
+                    </section>
+                  </div>
+                )}
               </>
             )}
           </>

@@ -40,6 +40,25 @@ export function wardrobeControls(root) {
       else advance(false);
       return;
     }
+    const loom = root.querySelector('.wc-shuttle');
+    if (loom) {
+      if (intent === 'work' || (intent === 'accept' && here === loom)) {
+        aim(loom);
+        return;
+      }
+      if (intent.startsWith('Arrow') && (here === loom || i < 0)) {
+        aim(loom);
+        loom.dispatchEvent(
+          new KeyboardEvent('keydown', {
+            code: intent,
+            key: intent,
+            bubbles: true,
+            cancelable: true,
+          })
+        );
+        return;
+      }
+    }
     if (intent === 'work') {
       const primary = root.querySelector('[data-task]:not(:disabled)');
       if (primary) {

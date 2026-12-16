@@ -1,3 +1,5 @@
+import { headdresses, mantles, carries } from './thread/needle.js';
+import { cards, silks } from './thread/patterns.js';
 import { useEffect, useRef, useState } from 'react';
 import { useSettings } from '../shell/settings.js';
 import {
@@ -128,8 +130,12 @@ const basics = [
   ['outer', 'Work layer', hems],
   ['edge', 'Head trim', edges],
   ['badge', 'Personal stitch', badges],
+  ['wrap', 'Overwrap', headdresses],
+  ['mantle', 'Shoulder drape', mantles],
+  ['spool', 'Silk dye', silks.map(([name]) => name)],
+  ['carry', 'At your side', carries],
 ];
-export function Outfit({ w, edit, origin = 0 }) {
+export function Outfit({ w, edit, origin = 0, visit, sewing }) {
   return (
     <>
       <div className="wc-line">
@@ -148,7 +154,21 @@ export function Outfit({ w, edit, origin = 0 }) {
         <button onClick={() => edit(familyFit(w, origin))}>
           Try {origins[origin].name} workwear
         </button>
-        <button onClick={() => edit({ outer: 0, edge: 0, badge: 0 })}>Clear work layers</button>
+        <button onClick={() => edit({ outer: 0, edge: 0, badge: 0, wrap: 0, mantle: 0, carry: 0 })}>
+          Clear work layers
+        </button>
+      </div>
+      <div className="wc-line">
+        <button onClick={visit} className="wc-main">
+          {sewing?.active
+            ? 'Resume weaving'
+            : w.signature
+              ? cards[w.signature - 1].name + ' · Loom'
+              : 'Sew a signature hem'}
+        </button>
+        {!!w.signature && (
+          <button onClick={() => edit({ signature: 0, reverse: 0 })}>Remove hem</button>
+        )}
       </div>
       <p>
         Starting looks change clothes, fit and poses. Community workwear keeps your size, skin tone
@@ -304,7 +324,7 @@ export function Stats({ p }) {
     </div>
   );
 }
-export function Origins({ p, change, go }) {
+export function Origins({ p, change, go, visit }) {
   const home = origins[p.origin];
   return (
     <>
@@ -341,6 +361,9 @@ export function Origins({ p, change, go }) {
           Try family workwear
         </button>
         <button onClick={() => go(p.origin)}>Visit their harbour stall</button>
+        <button onClick={() => visit(p.origin)}>
+          {p.sewing.active ? 'Resume weaving' : 'Sew ' + cards[p.origin].name}
+        </button>
       </div>
       <h3>Skills with your aids</h3>
       <Stats p={p} />

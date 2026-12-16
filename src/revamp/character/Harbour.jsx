@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useSettings } from '../shell/settings.js';
 import { gestures } from './tailor.js';
+import Friend from './thread/Friend.jsx';
 import { greetings } from './greetings.js';
 import { commissionFor } from './commissions.js';
 import {
@@ -273,6 +274,11 @@ function Route({ p, back, tools, saveWork, complete }) {
                 <div className="wc-message" aria-live="polite">
                   <b>{label(place)}</b>
                   <p>{greetings[place.id]}</p>
+                  <Friend
+                    p={p}
+                    id={place.id}
+                    answer={(word) => save(journey(p, w, { kind: 'sign', word }))}
+                  />
                 </div>
               )}
               <div className="wc-detail wc-next">

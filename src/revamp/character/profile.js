@@ -1,3 +1,5 @@
+import { newCuts } from './thread/needle.js';
+import { blankBook, readBook, threadChoice, validCut } from './thread/book.js';
 import {
   outfit,
   covers,
@@ -120,6 +122,7 @@ export const slots = [
 }));
 export const cutLimits = {
   ...fittingLimits,
+  ...newCuts,
   cover: covers.length,
   head: dyes.length,
   robe: robes.length,
@@ -158,6 +161,7 @@ export const defaultCharacter = (index = 0) => ({
   scores: {},
   wave: 0,
   work: blankWork(),
+  sewing: blankBook(),
 });
 const number = (n, max, otherwise = 0) =>
   Number.isInteger(n) && n >= 0 && n < max ? n : otherwise;
@@ -199,6 +203,8 @@ export function bonuses(profile = readCharacter()) {
   const home = origins[profile.origin];
   stats[skills[home.primary]] += 2;
   stats[skills[home.secondary]]++;
+  const extra = threadChoice(profile);
+  if (extra) stats[skills[origins[extra.id][extra.field]]]++;
   if (loadout(profile).ok)
     for (let i = 0; i < slots.length; i++) {
       const worn = item(profile, i);
@@ -255,12 +261,15 @@ export function decode(raw, index = 0) {
     wave: number(raw.wave, 1e9),
     enabled: raw.enabled === true,
     work: readWork(raw.work),
+    sewing: readBook(raw.sewing),
   };
   for (let i = 0; i < 24; i++)
     if (Number.isSafeInteger(raw.scores?.[i]) && raw.scores[i] > 0) p.scores[i] = raw.scores[i];
   p.outfits = base.outfits.map((_, i) =>
     raw.outfits?.[i]?.fit ? parseLook(raw.outfits[i]) : null
   );
+  validCut(p.fit, p.sewing);
+  for (const set of p.outfits) if (set) validCut(set.fit, p.sewing);
   if (!loadout(p).ok) {
     p.kit = base.kit;
     p.level = base.level;

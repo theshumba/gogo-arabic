@@ -1,3 +1,4 @@
+import { plain, actions, manners, flourishes, adorn, threadColours } from './thread/needle.js';
 // Named dyes keep the native 16 by 24 silhouette and the cast's dark outlines.
 // Each fabric has a mid tone, a fold and a lit edge.
 import { dress, supports, signals, postures, habits } from './finishes.js';
@@ -89,9 +90,17 @@ export const gestures = [
   'Parcel',
   'Hands together',
   ...signals,
+  ...actions,
 ];
-export const idles = ['Still', 'Breathe', 'Rock gently', 'Look around', ...habits];
-export const stances = ['At ease', 'Ready', 'Hands folded', 'Carrying a map', ...postures];
+export const idles = ['Still', 'Breathe', 'Rock gently', 'Look around', ...habits, ...flourishes];
+export const stances = [
+  'At ease',
+  'Ready',
+  'Hands folded',
+  'Carrying a map',
+  ...postures,
+  ...manners,
+];
 export const directions = ['down', 'left', 'right', 'up'];
 export const presets = [
   // Head, dye, garment, dye, edging, skin, hair and pattern.
@@ -141,6 +150,7 @@ export function outfit(index = 0) {
     outer: 0,
     edge: 0,
     badge: 0,
+    ...plain,
   };
 }
 
@@ -417,7 +427,7 @@ export function grid(w, dir = 'down', step = 0, action = 'idle', phase = 0) {
     }
   }
   const facing = right ? pixels.map((a) => a.reverse()) : pixels;
-  return dress(facing, w, dir, step, action, phase);
+  return adorn(dress(facing, w, dir, step, action, phase), w, dir, step, action, phase);
 }
 export function palette(w) {
   const [, H, h] = dyes[w.head],
@@ -427,6 +437,7 @@ export function palette(w) {
     [, S, s] = skinTones[w.skin],
     [, F, f] = hairTones[w.hair];
   return {
+    ...threadColours(w),
     '#': ink,
     H,
     h,

@@ -1,4 +1,6 @@
-import { origins, slots, item, loadout, bonuses } from './profile.js';
+import { threadChoice } from './thread/book.js';
+import { sign } from './thread/friends.js';
+import { origins, skills, slots, item, loadout, bonuses } from './profile.js';
 import {
   harbour,
   ports,
@@ -21,6 +23,14 @@ import { equipment, repair, recordUse } from './equipment.js';
 export function limits(profile) {
   const stats = bonuses({ ...profile, enabled: true }),
     wear = loadout(profile);
+  // A full three-slot bag cannot grow further. A carrying hem then
+  // saves a step, just as it does on the short delivery route.
+  const worn = threadChoice(profile);
+  const woven = worn ? skills[origins[worn.id][worn.field]] : null;
+  const overflow =
+    (woven === 'carry' && stats.carry > 2) ||
+    (woven === 'focus' && stats.focus > 4) ||
+    (woven === 'craft' && stats.craft > 2);
   return {
     energy: 48 + 3 * stats.stamina,
     charge: wear.cap.power + 4,
@@ -29,7 +39,7 @@ export function limits(profile) {
     guard: stats.safety,
     padding: stats.care,
     focus: stats.focus,
-    pace: stats.pace * 2,
+    pace: stats.pace * 2 + Number(overflow),
     craft: stats.craft,
   };
 }
@@ -59,6 +69,7 @@ export function beginTrip(p, work, id) {
       tools: 0,
       checks: 0,
       greetings: 0,
+      seals: 0,
       choice: -1,
       bag: [],
       shelf: [],
@@ -285,6 +296,7 @@ export function journey(p, work, command) {
     if (!route?.length) return work;
     return { ...work, active: walking(p, t, route) };
   }
+  if (kind === 'sign' && place?.kind === 'stall') return sign(p, work, place.id, command.word);
   if (kind === 'greet' && place?.kind === 'stall') {
     const bit = 1 << place.id;
     if (t.greetings & bit) return work;

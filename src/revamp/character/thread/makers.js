@@ -1,0 +1,395 @@
+// Original draft stories for the game's fictional harbour families. The
+// numbered materials are the word cards already used at those counters.
+// In each pair the upper commission practises the family's primary skill.
+export const makers = [
+  [
+    'Samir',
+    'A porter has started the early shift. He can carry a full load, but he has to set it down at every turn. What shall we make before his next run?',
+    [
+      'A sling for two baskets',
+      15,
+      'He threaded both handles through the sling. The empty basket came back full of oranges.',
+    ],
+    [
+      'A cloth map of the resting steps',
+      19,
+      'By noon someone had sewn in a third resting place. I took my lunch there.',
+    ],
+    0,
+    2,
+  ],
+  [
+    'Rima',
+    'The smallest apples are going to the station. Last time they arrived with a pattern of basket marks.',
+    [
+      'A blanket between layers',
+      8,
+      'The driver brought the blanket back full of apple stalks. No bruises this time.',
+    ],
+    [
+      'A double pocket for the basket',
+      15,
+      'There was room in the second pocket for the driver’s favourite sharp apples.',
+    ],
+    3,
+    4,
+  ],
+  [
+    'Nabil',
+    'At the bottom of the canal the measuring marks vanish in the shade. We need something easier to read from the path.',
+    [
+      'A hanging scale for the lamp',
+      21,
+      'The keeper followed its shadow with a finger. The last mark fell just above the water.',
+    ],
+    [
+      'A bright sleeve around the rail',
+      5,
+      'At dusk the whole rail caught the light. People started queuing on the dry side.',
+    ],
+    5,
+    5,
+  ],
+  [
+    'Muna',
+    'My left-handed brother reaches right across his bag for each address. On the hill road that costs him a stop.',
+    [
+      'A letter pocket on the left',
+      13,
+      'He posted the entire row without once setting down his bag. He kept the old pocket for lunch.',
+    ],
+    [
+      'A wide strap for the long climb',
+      0,
+      'When we reached the top he went straight on to the houses beyond the pines.',
+    ],
+    2,
+    2,
+  ],
+  [
+    'Idris',
+    'Each new market apron carries a little of the last one. Here is the final piece of my first blue coat.',
+    [
+      'Turn it into a wool binding',
+      8,
+      'Three generations of blue run round the edge. The oldest thread looks almost silver.',
+    ],
+    [
+      'Copy the original join on paper',
+      23,
+      'The next apprentice found a neat way to hide the knot. She drew it beside yours.',
+    ],
+    1,
+    3,
+  ],
+  [
+    'Asma',
+    'A strip of pale wood marks the newest plank. People looking at its rings often stop in the middle of the bridge.',
+    [
+      'A rope guide to a wider spot',
+      0,
+      'Two prams met at the passing place. There was room to turn both round.',
+    ],
+    [
+      'A rubbing for the reading room',
+      23,
+      'One child counted twenty rings and another found a tiny extra one tucked between them.',
+    ],
+    4,
+    5,
+  ],
+  [
+    'Jamal',
+    'My mother still climbs to the top terrace with a sack of wheat. Every visit she brings back one small thing from each field.',
+    [
+      'A jar sling for the steep path',
+      10,
+      'She poured a cup at the last turn and carried on up to the old bench.',
+    ],
+    [
+      'A sample bag with separate folds',
+      3,
+      'At supper we opened five pockets. The last held a note from the miller.',
+    ],
+    6,
+    1,
+  ],
+  [
+    'Lina',
+    'We have three folded sails and room to open only one. The old chalk signs washed away in the rain.',
+    [
+      'Sew a drawing into each corner',
+      2,
+      'The smallest corner showed a narrow blue boat. We picked the right sail at once.',
+    ],
+    [
+      'Add a quick pull to each rope',
+      0,
+      'The first sail was out before I finished tying back the cabin doors.',
+    ],
+    5,
+    5,
+  ],
+  [
+    'Faris',
+    'I saved one twist of undyed hill wool. It matches the border of a shawl that has come back for repairs.',
+    [
+      'Rebuild the missing patch',
+      4,
+      'The owner found the patch by touch. She asked us to leave the tiny ridge in.',
+    ],
+    [
+      'Line the pocket that holds the letter',
+      13,
+      'There is still a square of faded writing inside. The new pocket keeps it flat.',
+    ],
+    2,
+    3,
+  ],
+  [
+    'Salma',
+    'The last loaves go on the coach. The driver comes to collect them while I am still filling the morning trays.',
+    [
+      'Give the first tray a striped cloth',
+      18,
+      'She went straight to the stripes. We had time to share a warm heel of bread.',
+    ],
+    [
+      'Stitch a second basket handle',
+      15,
+      'The children at the far stop got their bread on the same coach as everyone else.',
+    ],
+    4,
+    4,
+  ],
+  [
+    'Yasir',
+    'One jar from the old well has a row of tiny dents. My daughter wants to take it to the far spring and draw it there.',
+    [
+      'Make a padded shoulder bag',
+      3,
+      'She brought back the jar and six drawings, one from every bend in the path.',
+    ],
+    [
+      'Mark each wet step on a cloth map',
+      19,
+      'Before dusk a second walker had stitched a dry route round the bottom steps.',
+    ],
+    7,
+    6,
+  ],
+  [
+    'Dania',
+    'The salt sellers rest by a narrow wall at noon. In summer the line of shade barely covers the first sack.',
+    [
+      'Stretch a spare sail over the queue',
+      7,
+      'The shade reached right across the road. Someone rolled the waiting bench back outside.',
+    ],
+    [
+      'Sew the short route onto a map',
+      19,
+      'We took the turn by the mill. The next sellers reached the wall while it still had shade.',
+    ],
+    6,
+    5,
+  ],
+  [
+    'Kamal',
+    'A map in the oldest book has a fold running through the name of a village. Our readers keep opening that page.',
+    [
+      'A soft patch under the fold',
+      4,
+      'The children opened the page together. They could follow every letter of the village name.',
+    ],
+    [
+      'A wide paper hinge',
+      23,
+      'When the hinge opened, a pencil line appeared. It led to a tiny square by the ferry.',
+    ],
+    1,
+    2,
+  ],
+  [
+    'Amal',
+    'A letter has come back twice. There are two streets with the same name and only one has a lamp shop.',
+    [
+      'A tag for the lamp shop bag',
+      21,
+      'The shopkeeper brought us a reply before the afternoon train. The tag stayed on the bag.',
+    ],
+    [
+      'A place for a drawing on the sleeve',
+      2,
+      'The sender drew the two doors side by side. The address book now has a picture too.',
+    ],
+    5,
+    2,
+  ],
+  [
+    'Adil',
+    'The first dates are soft enough to leave a mark on the tray. The baker wants them whole for an evening display.',
+    [
+      'A loose woven tray lining',
+      18,
+      'We lifted the lining and every date came with it. The baker arranged them in a single spiral.',
+    ],
+    [
+      'A drinking jar loop for the walk',
+      10,
+      'We paused under the last palm to pour a cup. Then we carried the tray all the way to the ovens.',
+    ],
+    3,
+    1,
+  ],
+  [
+    'Bushra',
+    'There is a covered basket by the door for late boats. In the dark it looks much like the one for empty sacks.',
+    [
+      'A parcel sling inside the lid',
+      20,
+      'The crew found room for three more boxes without piling anything on the lid.',
+    ],
+    [
+      'A loop to hang a lamp above it',
+      21,
+      'Even from the water the crew could see which basket was still open.',
+    ],
+    0,
+    6,
+  ],
+  [
+    'Omar',
+    'A crooked tile holds open my workshop door. The new clay border has to turn the same awkward corner.',
+    [
+      'Copy the corner onto a drawing',
+      2,
+      'The corner tiles meet exactly. My very first tile still has its job by the door.',
+    ],
+    [
+      'Wrap a board for the walk to the kiln',
+      5,
+      'On the third trip we took the long road to show the border to the well keeper.',
+    ],
+    5,
+    3,
+  ],
+  [
+    'Hiba',
+    'We share a notebook of questions. The last reader wrote in the margin because there was no room left.',
+    [
+      'A narrow sleeve for a fresh sheet',
+      23,
+      'Someone slipped an answer into the sleeve. The next reader added a question on the back.',
+    ],
+    [
+      'A soft resting pad for the book',
+      12,
+      'The book stays open at the margin now. Its tiniest question became the first one read aloud.',
+    ],
+    2,
+    2,
+  ],
+  [
+    'Badr',
+    'My carrying tray fits the gate when it is half open. The seedlings on it have grown wider than the wood.',
+    [
+      'Loops for a second row of plants',
+      22,
+      'The tall stems passed over the latch. For once I had no loose leaves to sweep up.',
+    ],
+    [
+      'A folding rim on the wooden frame',
+      5,
+      'The rim opened flat on the potting bench. We worked right there on the tray.',
+    ],
+    4,
+    1,
+  ],
+  [
+    'Nada',
+    'This map shows where the winter sun reaches the pass. There is a new bend beyond the last mark.',
+    [
+      'A bright rope band at the turn',
+      0,
+      'A walker spotted the band from the road below and sent a wave up to the pass.',
+    ],
+    [
+      'A pocket for the survey notebook',
+      17,
+      'The surveyor pencilled in the hour of first light. In a month we can compare the two lines.',
+    ],
+    7,
+    5,
+  ],
+  [
+    'Hasan',
+    'A small parcel once slipped under a ferry seat. The new pilot wants a place for it within sight on every crossing.',
+    [
+      'A deep bag beside the tiller',
+      3,
+      'I counted eleven crossings. On each one I could see the parcel label from my seat.',
+    ],
+    [
+      'A letter strap for the landing clerk',
+      13,
+      'The clerk handed over the last note before the passengers had even reached the gate.',
+    ],
+    0,
+    2,
+  ],
+  [
+    'Maryam',
+    'One little lamp casts a shadow over the left side of the desk. Two people want to use the space tonight.',
+    [
+      'Trace the shadow on a sheet of paper',
+      23,
+      'We slid the lamp along the line until both notebooks were clear.',
+    ],
+    [
+      'Piece together a patched shade',
+      4,
+      'Light came through the seams in thin stripes. The readers named each patch after its old cloth.',
+    ],
+    4,
+    6,
+  ],
+  [
+    'Imran',
+    'A cutting from the courtyard is ready to go back to the school. Its first new leaf hangs over the rim.',
+    [
+      'Stitch a soft ring round the clay pot',
+      16,
+      'The children took turns holding the pot. The new leaf stayed just clear of their sleeves.',
+    ],
+    [
+      'Fix the tray to a woven strap',
+      18,
+      'The tray stayed level over the cobbles. Two more pots came back with us.',
+    ],
+    3,
+    1,
+  ],
+  [
+    'Lubna',
+    'We found a pressed leaf in a missing page. The librarian wants the sheet returned before the next catalogue goes out.',
+    [
+      'Give the map drawer a fabric tab',
+      19,
+      'The runner returned the page and caught up with the catalogue at the gate.',
+    ],
+    [
+      'Bind a little book for pressed leaves',
+      12,
+      'The librarian wrote the old page number below the leaf. The opposite page is waiting for spring.',
+    ],
+    1,
+    3,
+  ],
+].map(([name, story, a, b, spool, carry]) => ({
+  name,
+  story,
+  jobs: [a, b].map(([task, object, reply]) => ({ task, object, reply })),
+  spool,
+  carry,
+}));

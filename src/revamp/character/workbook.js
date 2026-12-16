@@ -8,6 +8,7 @@ export const blankWork = () => ({
   parts: {},
   records: {},
   contacts: 0,
+  seals: 0,
   next: null,
   light: 0,
   careful: true,
@@ -47,6 +48,7 @@ function cleanTrip(raw) {
     tools: 9999,
     checks: 9999,
     greetings: 0xffffff,
+    seals: 0xffffff,
   }))
     t[key] = count(raw[key], max);
   return t;
@@ -56,6 +58,7 @@ export function readWork(raw) {
   if (!raw || typeof raw !== 'object') return w;
   w.light = count(raw.light, 2);
   w.contacts = count(raw.contacts, 0xffffff);
+  w.seals = count(raw.seals, 0xffffff) & w.contacts;
   w.careful = raw.careful !== false;
   if (validId(raw.next)) w.next = raw.next;
   if (Array.isArray(raw.stock) && raw.stock.length === 4)
@@ -79,5 +82,6 @@ export function readWork(raw) {
     w.records[i] = { visits: r.visits, best: count(r.best), choice, mask };
   }
   w.active = cleanTrip(raw.active);
+  if (w.active) w.active.seals &= w.active.greetings & w.seals;
   return w;
 }
