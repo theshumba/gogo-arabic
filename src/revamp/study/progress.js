@@ -189,7 +189,7 @@ export function accounting(s) {
 }
 export function dueList(s, now = Date.now()) {
   return Object.entries(s.seen)
-    .filter(([, v]) => v[2] <= now)
+    .filter(([k, v]) => v[2] <= now && (modeId(k) !== 'listen' || cards.get(k.slice(1))?.voice))
     .sort((a, b) => a[1][2] - b[1][2])
     .map(([k]) => ({ mode: modeId(k), card: cards.get(k.slice(1)) }));
 }

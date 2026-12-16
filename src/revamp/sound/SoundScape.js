@@ -1,3 +1,5 @@
+import { preferenceHere, underSpeech } from './mix.js';
+import { stopWord } from '../shell/sound.js';
 import { Howl, Howler } from 'howler';
 
 // Sound effects and ambience only, never music (project rule). Files are built by
@@ -6,7 +8,7 @@ const ROOT = `${import.meta.env.BASE_URL}revamp/sfx/`;
 const VARIANTS = { step: 5 };
 const LEVELS = { step: 0.35, bump: 0.6, 'door-open': 0.6, 'door-close': 0.5, stairs: 0.6, 'book-open': 0.5, page: 0.45, 'word-added': 0.5, goat: 0.4 };
 const LOOP_LEVELS = { fire: 0.55, water: 0.45, hens: 0.35, 'birds-day': 0.3, 'birds-dusk': 0.3, night: 0.3 };
-const MUTE_KEY = 'gogo-revamp:sound-off';
+
 
 // Outdoor background by time of day: birds by day, evening birds at dusk, insects at night.
 export function outdoorAmbience(hour) {
@@ -25,8 +27,7 @@ export class SoundScape {
   constructor() {
     this.shots = new Map();
     this.loops = new Map();
-    this.muted = false;
-    try { this.muted = localStorage.getItem(MUTE_KEY) === '1'; } catch { /* default on */ }
+    this.muted = preferenceHere.quiet();
     this.background = false;
     Howler.mute(this.muted);
   }
@@ -34,7 +35,8 @@ export class SoundScape {
   setMuted(muted) {
     this.muted = muted;
     Howler.mute(muted || this.background);
-    try { localStorage.setItem(MUTE_KEY, muted ? '1' : '0'); } catch { /* not remembered */ }
+    preferenceHere.set(muted);
+    if (muted) stopWord();
   }
 
   setBackground(value) {
@@ -43,10 +45,13 @@ export class SoundScape {
   }
 
   shot(name) {
+    if (this.muted || this.background) return;
     const count = VARIANTS[name] || 0;
     const file = count ? `${name}-${Math.floor(Math.random() * count)}` : name;
     if (!this.shots.has(file)) this.shots.set(file, new Howl({ src: [`${ROOT}${file}.m4a`], volume: LEVELS[name] ?? 0.5, preload: true }));
-    this.shots.get(file).play();
+    const sound = this.shots.get(file);
+    sound.volume((LEVELS[name] ?? 0.5) * underSpeech());
+    sound.play();
   }
 
   loop(name) {
@@ -68,9 +73,10 @@ export class SoundScape {
       if (place.outdoor) want(outdoorAmbience(hour), 1);
     }
     for (const name of targets.keys()) this.loop(name);
-    const ease = Math.min(1, delta / 400);
+    const gain = underSpeech();
+    const ease = Math.min(1, delta / (gain < 1 ? 42 : 400));
     for (const [name, entry] of this.loops) {
-      entry.target = (targets.get(name) || 0) * (LOOP_LEVELS[name] ?? 0.4);
+      entry.target = (targets.get(name) || 0) * (LOOP_LEVELS[name] ?? 0.4) * gain;
       entry.level += (entry.target - entry.level) * ease;
       if (entry.level > 0.003 && entry.id === null) entry.id = entry.howl.play();
       if (entry.id !== null) entry.howl.volume(entry.level, entry.id);

@@ -98,3 +98,9 @@ test('the dry channel can compare against bread taught with sound, but ignores m
   words.water = { heardAt: 13 };
   expect(writtenContrasts({ words }, 'below', all)).toEqual(['bread']);
 });
+test('the distance card keeps its bookmark but the old voice is held', () => {
+  const c = rows.find((c) => c.source === 'dpNoDistance');
+  expect(c.ar).toContain('تُوجَدُ');
+  expect(c.voice).toBeFalsy();
+  expect(voiceFor(c.source, 'لَا تَوْجَدُ مَسَافَةٌ مُسَجَّلَةٌ.')).toBeFalsy();
+});

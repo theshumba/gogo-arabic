@@ -348,8 +348,9 @@ export default function RevampWorld() {
   useEffect(() => {
     const scape = sound.current;
     const active = () => {
-      scape.setBackground(document.hidden);
-      speechInBackground(document.hidden);
+      const inactive = document.hidden || !document.hasFocus();
+      scape.setBackground(inactive);
+      speechInBackground(inactive);
     };
     const away = () => {
       scape.setBackground(true);

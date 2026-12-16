@@ -66,7 +66,9 @@ function add(group, title, id, language, kind = 'passage') {
   const local = new Set();
   for (const [source, o] of Object.entries(language)) {
     if (!o.ar?.trim() || !o.en?.trim()) continue;
-    const ar = o.ar.trim();
+    // The old distance take is held for review (RETURN 14, REV-011).
+    // Keep the bookmark and the learner's history on the same card.
+    const ar = source === 'dpNoDistance' ? 'لَا تُوجَدُ مَسَافَةٌ مُسَجَّلَةٌ.' : o.ar.trim();
     const key = canonical(ar);
     if (!key || local.has(key)) continue;
     local.add(key);
@@ -77,7 +79,7 @@ function add(group, title, id, language, kind = 'passage') {
     );
     let c = byText.get(key);
     if (!c) {
-      const uid = hash(key).toString(36);
+      const uid = hash(canonical(o.ar)).toString(36);
       if (cards.has(uid)) throw Error('Duplicate paper key for ' + source);
       c = {
         uid,

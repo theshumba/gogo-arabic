@@ -24,4 +24,4 @@ Only release the output of the isolated build. Keep raw drafts, teaching review,
 
 ## Working record
 
-The public December build is f5bf748d. The offline copy includes all the released maps and the registered recording set. A new offline tab reached Continue, the long table and the palace map with the network disconnected. The farm and town now share a budget and calendar. The journey copy travels between browsers with a local file. The local trade desk and additional cistern routes follow in the next build. World crossing tests use simulated earlier learning. No measured 2,200-hour route has been established.
+The public December build is 55cdbd3f. The offline copy includes all the released maps and the registered recording set. A new offline tab reached Continue, the long table and the palace map with the network disconnected. The farm and town now share a budget and calendar. The journey copy travels between browsers with a local file. The trade desk, stories, wardrobe, streets and additional cistern routes are live. World crossing tests use simulated earlier learning. No measured 2,200-hour route has been established.

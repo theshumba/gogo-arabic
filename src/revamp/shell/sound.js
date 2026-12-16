@@ -1,3 +1,5 @@
+import { quiet, speaking, resting } from '../sound/mix.js';
+export { quiet };
 import { generatedLine, generatedReplacement } from '../../services/elevenV4Audio.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -10,51 +12,53 @@ export function speechInBackground(value) {
 
 let current = null;
 let generation = 0;
-export function quiet() {
-  try {
-    return localStorage.getItem('gogo-revamp:sound-off') === '1';
-  } catch {
-    return false;
-  }
-}
-
 async function playFiles(files, token, track) {
   for (const file of files) {
     if (background || token !== generation) return false;
     const audio = new Audio(file);
     current = audio;
-    if (track) {
-      audio.onplaying = () => {
-        if (generation === token) track(true);
-      };
-      audio.onpause =
-        audio.onwaiting =
-        audio.onended =
-        audio.onerror =
-          (event) => {
-            if (generation === token && current === audio) track(false,event?.type);
-          };
-    }
+    speaking(audio);
+    audio.onplaying = () => {
+      if (token === generation && current === audio) {
+        speaking(audio);
+        track?.(true);
+      } else audio.pause();
+    };
+    audio.onpause =
+      audio.onwaiting =
+      audio.onended =
+      audio.onerror =
+        (event) => {
+          resting(audio);
+          if (token === generation && current === audio) track?.(false, event?.type);
+        };
     try {
       await audio.play();
-      if (token !== generation) audio.pause();
+      if (token !== generation) {
+        resting(audio);
+        audio.pause();
+        return false;
+      }
       return true;
     } catch {
+      resting(audio);
       if (current === audio) current = null;
     }
   }
   return false;
 }
 
+// Hold this text and its old audio together until a language review.
+const held = (clip) => clip?.file === 'assets/voices/v4/0301d305338420231d8a7b55.mp3';
 export function voiceFor(id, ar, speaker) {
-  return (
+  const take =
     generatedLine(speaker, 'ar', ar) ||
     ['m4a', 'wav']
       .map((ext) => generatedReplacement('public/assets/opening/audio/' + id + '.' + ext))
       .find((clip) => clip && (!ar || clip.text === ar)) ||
     generatedLine('Arabic teacher', 'ar', ar) ||
-    generatedLine('Arabic narrator', 'ar', ar)
-  );
+    generatedLine('Arabic narrator', 'ar', ar);
+  return held(take) ? null : take;
 }
 
 export async function playWord(id, ar, speaker, track) {
@@ -69,22 +73,30 @@ export async function playWord(id, ar, speaker, track) {
   return ok;
 }
 
+export function pageVoice(page) {
+  if (page.word) return voiceFor(page.wordId, page.word.ar);
+  const who = page.voiceSpeaker || page.who;
+  const take =
+    generatedLine(who, page.ar ? 'ar' : 'en', page.ar || page.en) ||
+    (page.sound ? voiceFor(page.sound, page.ar || '', who) : null);
+  return held(take) ? null : take;
+}
+
 export async function playPage(page) {
   if (page.word || background || quiet()) return;
-  const language = page.ar ? 'ar' : 'en';
-  const text = page.ar || page.en;
-  const clip = generatedLine(page.voiceSpeaker || page.who, language, text);
+  const clip = pageVoice(page);
   if (clip) {
     stopWord();
     const token = generation;
-    if (!(await playFiles([BASE + clip.file], token)) && token === generation && page.sound) {
-      await playWord(page.sound, page.ar || '');
+    if (!(await playFiles([BASE + clip.file], token)) && token === generation) {
+      window.dispatchEvent(new Event('gogo:missing-voice'));
     }
-  } else if (page.sound) await playWord(page.sound, page.ar || '', page.who);
+  }
 }
 
 export function stopWord() {
   generation += 1;
+  resting(current);
   current?.pause();
   current = null;
 }

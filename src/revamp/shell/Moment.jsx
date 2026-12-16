@@ -58,10 +58,12 @@ function Choice({ step, onDone }) {
       pause();
     };
   },[pause]);
+  const canHear = (option) => !!option.voice && !quiet() && !!voiceFor(option.voice, option.ar, 'Player');
   const preview = (option) => {
     if(!option?.voice) return;
     const fresh = attempt?.preview(option.key);
-    playWord(option.voice,option.ar,undefined,fresh ? attempt.sound : undefined);
+    if (canHear(option)) playWord(option.voice,option.ar,'Player',fresh ? attempt.sound : undefined);
+    else stopWord();
   };
   const [missing,setMissing] = useState(false);
   useEffect(()=>{
@@ -108,11 +110,11 @@ function Choice({ step, onDone }) {
             {o.ar ? <span lang="ar" dir="rtl">{o.ar.split(/\s+/).map((word,j)=><span key={j} className="reply-word" style={{animationDelay:(j*135)+'ms'}}>{j?' ':''}{word}</span>)}</span> : o.label}
             {o.tr && <small>{o.tr}</small>}
           </button>
-          {o.voice && <button type="button" className="preview-reply" aria-label={(quiet()?'Study ':'Hear ')+o.ar}
+          {o.voice && <button type="button" className="preview-reply" aria-label={(canHear(o)?'Hear ':'Study ')+o.ar}
             onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);preview(o);}}
             onPointerUp={()=>attempt?.release()} onPointerCancel={pause}
             onClick={e=>{if(e.detail===0)preview(o);}}>
-            {quiet()?'Hold to read':'Hear'}
+            {canHear(o)?'Hear':'Hold to read'}
           </button>}
           </div>
         ))}

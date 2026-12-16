@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=e3970216). Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=55cdbd3f). Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -42,17 +42,13 @@ RETURN has 492 requests across the nine dialogue and sound tables. They include 
 
 ## Local checkpoint
 
-The working branch is revamp/look-and-feel. The public branch gh-pages holds only a static game built by `node scripts/revamp/publish/build.mjs`. Keep the local artwork and voice files with this checkout. A clean clone lacks some source assets. Use `node scripts/revamp/publish/smoke.mjs` followed by the output directory or `--live`. To rebuild the Desktop gallery after that run, use `node scripts/revamp/publish/gallery.mjs`.
+The working branch is revamp/look-and-feel. The public branch gh-pages holds only a static game built by `node scripts/revamp/publish/build.mjs`. Keep the local artwork and voice files with this checkout. A clean clone lacks some source assets. Use `node scripts/revamp/publish/smoke.mjs` followed by the output directory or `--live`. To rebuild the Desktop gallery after that run, pass the release commit as GOGO_BUILD to `node scripts/revamp/publish/gallery.mjs`.
 
 - Run `node scripts/revamp/first-morning.mjs` for the spoken detour. Use the argument `phone` for the quiet touch route and `missing` for an opening with failed audio requests.
 - Run `node scripts/revamp/quiet-review.mjs` for missing word media and the separate reading record.
 - Run `node scripts/revamp/crossings.mjs` for the roads, Sakina, home and Suha’s first order. It simulates learning through the store and places a traveller at each gate. It cannot establish unassisted completion.
 - Run `node_modules/.bin/vitest run src/revamp --maxWorkers=1` for the remake tests. The district tests follow the old errands and check the three words in each new decision. The six trades share one simulated save.
 
-The 192 remake tests and the Pages build passed. The build warns about large bundles. The full legacy suite and offline packaging were outside this run. The new look covers eight places through the north road and palm groves. Elsewhere the old art remains. None of the automated runs represents a whole unassisted learner journey.
+The build warns about large bundles. A fresh offline tab can reopen the journey, long table and Palace map. Interrupted downloads preserve the existing copy. The eight morning scenes retain their own treatment. The remaining spaces have workroom and street details. None of the automated runs represents a whole unassisted learner journey.
 
 Use `node scripts/revamp/resume.mjs` to exercise reloading a partly answered trial. The timer stays in force. Shelving ends that attempt without awarding a page. Each of the first twelve districts now has a person who can offer a due word on a visit after the district trial.
-
-## Next rooms
-
-Start with Omar’s hut and the date store. Both doors on the orchard square still lead to older interiors. Make before and after pictures with the Stillroom builder. Check the scale and positions of the furniture against the 16 by 24 traveller, then carry the chosen layers into play. Extend the Firefox walk in `scripts/revamp/resume.mjs` through both doors, the ring errand and the water gate. The current run finishes inside Omar’s hut after crossing the bridge. Keep Claude’s writing separate until the finished RETURN arrives.

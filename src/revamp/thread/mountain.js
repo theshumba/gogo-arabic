@@ -55,7 +55,7 @@ export const mountain = [
     [
       'islets/mays',
       'Mays says your friend has already passed here. The tide is out. A very familiar voice carries across the sand.',
-      'مَا زِلْتُ أَذْكُرُ كَلِمَاتِكَ|I still remember your words.|I still remember your name.|I have forgotten your words.',
+      'مَا زِلْتُ أَذْكُرُ كَلِمَاتِكِ|I still remember your words.|I still remember your name.|I have forgotten your words.',
     ]
   ),
   knot(

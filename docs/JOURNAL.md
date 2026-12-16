@@ -3286,4 +3286,12 @@ Under the two small awnings a woven sail points out the way down to the harbour.
 
 On paper, a camel and several sentences once brought up the same hint. The book now prefers the actual vowelled word and withholds an uncertain match. Any sound example belongs to the separate dictionary entry. A new offline test follows the stamp on the bundle when it changes.
 
-Where the story stands, the streets, promises, changing chest, careers, crews and the offline copy can travel together. The story of whoever last had the ladder is waiting to be written.
+### 346. Who is reading the clue?
+
+The new edition at 55cdbd3f opens the wardrobe, promises, streets, trade exhibitions and cistern crews. All twelve side trips opened from the public address. With the network disconnected, a fresh tab still opened Continue, the long table and the Palace. The local edition has a quiet entrance at /play?quiet. Quiet visits preserve the setting on the ordinary door.
+
+Fatima can give you bread in her own recorded voice. The instruction at the falls is a narrator reading Khadija’s words. A player can now tell the difference, and the waterfall recedes during a line. Amal’s requests for bread and water use the player’s recordings first. If an option has no recording it offers a reading hold.
+
+The local desk on the desktop brings together the 146 questions, the 492 proposals and the 543 takes. The nineteen most pressing decisions are in reading-and-listening.md. The distance card keeps its bookmark, with a changed vowel and no sound until it can be heard and reviewed. That leaves 451 recorded entries on the long table. The files were compared without audible playback. There is no claim of a listening review.
+
+Where the story stands, a neighbour has lent out a ladder and three doors are closed. This is the first piece of the longer Arabic work.

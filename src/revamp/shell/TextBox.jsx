@@ -1,6 +1,6 @@
 import { useEffect, useState, useCallback } from 'react';
 import { splitFirstLetter } from './letters.js';
-import { voiceFor, quiet, playWord, playPage, stopWord } from './sound.js';
+import { voiceFor, pageVoice, quiet, playWord, playPage, stopWord } from './sound.js';
 import { useSettings, textTiming } from './settings.js';
 
 // Text speed from docs/FEEL-GAPS.md: Platinum offers 8, 4 or 1 frames per letter, chosen in
@@ -27,6 +27,9 @@ export function TextBox({ pages, onDone, onTrip }) {
   const [index, setIndex] = useState(0);
   const [shown, setShown] = useState(0);
   const page = pages[index];
+  const reader = page.sound && !quiet() ? pageVoice(page)?.speaker : null;
+  const replay = reader === 'Arabic narrator' ? 'Hear narrator' :
+    reader === 'Arabic teacher' ? 'Hear teacher' : 'Hear again';
   const arWords = page.ar ? page.ar.split(/\s+/) : [];
   const en = page.en || '';
   const settings = useSettings();
@@ -75,11 +78,11 @@ export function TextBox({ pages, onDone, onTrip }) {
         <>
           {page.demo && <div className="behind-demo" aria-label="A pot passes behind a basket"><i /><b /></div>}
           {arWords.length > 0 && (
-            <div className="ar-line" lang="ar">
+            <div className="ar-line" dir="rtl" lang="ar">
               {arWords.map((w, i) => <span key={i} className={`w${reduced || i < shown ? ' on' : ''}`}>{w}</span>)}
             </div>
           )}
-          {page.sound && !quiet() && <button className="repeat-voice" aria-label="Hear again" onClick={() => playPage(page)}>Hear again</button>}
+          {reader && <button className="repeat-voice" aria-label={replay} onClick={() => playPage(page)}>{replay}</button>}
           {page.tr && (reduced || shown >= arWords.length) && <div className="tr">{page.tr}</div>}
           {en && <div className="en-line">{enShown}</div>}
         </>

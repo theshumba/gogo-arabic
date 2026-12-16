@@ -7,7 +7,7 @@ export const home = [
     [
       'downstairs/umm/Mum',
       'Mum tucks the cloth under the handle. As you reach the door she asks for something else. The basket has no room for it.',
-      'مَنْ قَابَلْتَ فِي الطَّرِيقِ؟|Who did you meet on the road?|Where did you leave the basket?|Who will take the road tomorrow?',
+      'مَنْ قَابَلْتِ فِي الطَّرِيقِ؟|Who did you meet on the road?|Where did you leave the basket?|Who will take the road tomorrow?',
     ],
     [
       'Bring her the names',
