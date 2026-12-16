@@ -112,7 +112,13 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const [perks] = useState(() => readPerks());
   const farm = household.book.farm;
   const [place, setPlace] = useState(
-    entry === 'home' ? 'Home' : entry === 'kitchen' ? 'Kitchen' : 'Garden'
+    entry === 'home'
+      ? 'Home'
+      : entry === 'kitchen'
+        ? 'Kitchen'
+        : entry === 'workshop'
+          ? 'Workshop'
+          : 'Garden'
   );
   const [index, select] = useState(() => entryPlot(farm, place));
   const [section, setSection] = useState(null);

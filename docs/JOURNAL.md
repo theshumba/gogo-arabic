@@ -3274,4 +3274,10 @@ All fifty entries on the returned list have a playable adaptation. There are 122
 
 The chest in the bedroom has the wardrobe. Appearance stays as it was until Wear outfit. Twenty-four backgrounds are human communities. Worn aids have a power and heat budget. Their uses include parcel routes. The character has a private sheet of walk frames, so the wardrobe never changes a neighbour’s clothes. The narrow labels originally overran the edge by 17 pixels. With the controls in two rows the outfit, colour, fit, gear, background and delivery screens fit a 390 pixel phone. A complete delivery, restoring the starting appearance and discarding a change all worked.
 
-Where the story stands, these are local changes. The coast run finished. With the Mac busy, three long simultaneous attempts at the opening, camp and palace were interrupted. Use one silent game session at a time.
+### 344. A place for the stamp
+
+A baker can pin a stamp after the exhibition and a pilot can steer by the arrow keys. The trade desk has 42 careers, 126 ordinary commissions and 126 exhibition assignments. The three specialisms in each trade have 40 training positions apiece. The paths share a structure. The work itself and the effects of training depend on the trade. Six improvements give the district a reason to remember who helped.
+
+The workshop link on the practice page now goes straight to the workshop at home. A harvest of three took the first step towards Farmer. The other nine activities all let the player return to the desk. The narrowest layout looked at was 320 pixels across.
+
+Where the story stands, the new desk is ready for the next public edition. The larger home and neighbourhood drawings are still being explored.

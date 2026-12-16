@@ -1,98 +1,354 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
-import { careers, guilds } from './guilds.js';
-import {
-  key,
-  passport,
-  restore,
-  book,
-  stats,
-  order,
-  update,
-  branches,
-  backgrounds,
-  gear,
-  price,
-} from './work.js';
+import { playWord, quiet, stopWord } from '../shell/sound.js';
+import { guilds } from './guilds.js';
+import { ExhibitLink } from './Exhibition.jsx';
+import { districtReport } from './district.js';
+import { jobs } from './occupations.js';
+import { key, restore, book, stats, order, update, backgrounds } from './work.js';
+import { station } from './fieldwork.js';
+import { readPractice, practiceEvent } from './links.js';
+import { domains, entitlement, endorsement } from './practice.js';
+import { Practice, Record, Skills, Gear } from './Training.jsx';
+import { Fieldwork, Powers } from './Puzzle.jsx';
+import { Atelier, Meter, count } from './Atelier.jsx';
 import './careers.css';
 
-// Tiny district signs cut into an eight-sided brass seal.
-const signs = [
-  'M5 13h2v-2h10v2h2v4H5zM8 7h2v3H8zm4-2h2v5h-2z',
-  'M11 18V8h2v10zm2-9V6h5v5h-5zm-7 1h5v5H6z',
-  'M6 7h12v2H6zm0 8h12v2H6zm1-6h3v6H7zm5 0h2v6h-2zm4 0h1v6h-1z',
-  'M5 7h5v1h1v9h-1v-1H5zm14 0h-5v1h-1v9h1v-1h5z',
-  'M5 14h14v1h-2v2H7v-2H5zm6-9h2v8h-2zm-1 3v5H6v-2h2V8zm4 0h2v3h2v2h-4z',
-  'M5 16h14v2H5zm1-6h2v5H6zm5 0h2v5h-2zm5 0h2v5h-2zM5 9V7h4V5h6v2h4v2z',
-];
-function Badge({ district }) {
-  return (
-    <svg viewBox="0 0 24 24" width="82" height="82" aria-hidden="true" shapeRendering="crispEdges">
-      <path fill="var(--accent-dark)" d="M5 2h14v3h3v14h-3v3H5v-3H2V5h3z" />
-      <path fill="var(--accent)" d="M6 3h12v3h3v12h-3v2H6v-2H3V6h3z" />
-      <path fill="var(--surface-frame-deep)" d={signs[district]} />
-    </svg>
-  );
-}
-const count = (n, noun) => n + ' ' + noun + (n === 1 ? '' : 's');
-function read() {
+const pages = ['Orders', 'Commissions', 'Skills', 'Gear', 'Practice', 'Profile'];
+const sections = [...pages, 'Projects', 'Exhibitions'];
+const unsaved = 'Storage unavailable. You can play, but these changes will not be saved.';
+function openBook() {
   try {
-    return restore(localStorage.getItem(key));
+    const raw = localStorage.getItem(key);
+    return { raw, state: restore(raw), warning: '' };
   } catch {
-    return restore(null);
+    return { raw: null, state: restore(null), warning: unsaved };
   }
 }
-export default function Careers({ onClose }) {
-  const [state, set] = useState(read),
-    [tab, show] = useState('Orders'),
-    [spec, choose] = useState(0);
+
+function TradePicker({ state, select }) {
+  return (
+    <select
+      aria-label="Choose a trade"
+      value={state.career}
+      onChange={(e) => select(+e.target.value)}
+    >
+      {guilds.map((g, i) => (
+        <optgroup key={g} label={g}>
+          {jobs
+            .filter((job) => job.district === i)
+            .map((j) => {
+              const learned = state.books[j.index];
+              return (
+                <option value={j.index} key={j.title}>
+                  {j.title}
+                  {learned ? ' · Rank ' + Math.min(40, 1 + Math.floor(learned.earned / 3)) : ''}
+                </option>
+              );
+            })}
+        </optgroup>
+      ))}
+    </select>
+  );
+}
+
+function Introduction({ state, job, b, act, select }) {
+  return (
+    <section className="cr-columns cr-opening">
+      <div className="cr-stack">
+        <Atelier {...{ job, b, state }} />
+        <TradePicker {...{ state, select }} />
+        <strong>{job.role}</strong>
+        <p>{job.specs.join(' · ')}</p>
+      </div>
+      <div className="cr-stack">
+        <h3>Where did you learn your trade?</h3>
+        <p>
+          Choose one background for all {jobs.length} trades. You can move between jobs and keep
+          your skills, tools and work in progress.
+        </p>
+        <div className="cr-two cr-backgrounds">
+          {backgrounds.map(([name, perk], i) => (
+            <button key={name} onClick={() => act('start', i)}>
+              <strong>{name}</strong>
+              <span>{perk}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+function Orders({ state, b, s, job, act, notice, go }) {
+  const req = order(state);
   const [hint, reveal] = useState(false),
-    [note, say] = useState(''),
-    [failed, warn] = useState(false);
-  const panel = useRef(null);
+    [missing, report] = useState(null);
+  const target = WORDS[req.right];
+  return (
+    <div className="cr-stack">
+      <small>
+        {job.specs[b.sequence % 3]} · {req.large ? 'Large order' : 'Order'} {b.orders + 1} ·{' '}
+        {s.pay * (req.large ? 2 : 1)} tokens
+      </small>
+      <h3>{job.task}</h3>
+      <div className="cr-row cr-ends">
+        <p>
+          Find the label for <strong>{target.en}</strong>.
+        </p>
+        {!quiet() &&
+          (missing === req.right ? (
+            <small>Text only</small>
+          ) : (
+            <button
+              onClick={async () => {
+                if (!(await playWord(req.right, target.ar))) report(req.right);
+              }}
+            >
+              Hear word
+            </button>
+          ))}
+      </div>
+      {s.energy === 0 ? (
+        <button className="cr-primary" onClick={() => act('rest')}>
+          Rest and begin another shift
+        </button>
+      ) : (
+        <div className="cr-two cr-words">
+          {req.options.map((id) => (
+            <button
+              key={id}
+              className="cr-word"
+              onClick={() => {
+                stopWord();
+                act('answer', id);
+              }}
+            >
+              <span lang="ar" dir="rtl">
+                {WORDS[id].ar}
+              </span>
+              {WORDS[id].tr}
+              {hint && <strong>{WORDS[id].en}</strong>}
+            </button>
+          ))}
+        </div>
+      )}
+      <p role="status">
+        {notice ||
+          'Every try costs 1 energy. Correct labels earn trade tokens, career XP and ' +
+            job.resource.toLowerCase() +
+            '.'}
+      </p>
+      <div className="cr-row cr-ends">
+        <button aria-pressed={hint} onClick={() => reveal(!hint)}>
+          {hint ? 'Hide meanings' : 'Show meanings'}
+        </button>
+        <button className="cr-primary" onClick={() => go('Commissions')}>
+          Take a commission
+        </button>
+      </div>
+    </div>
+  );
+}
+
+function Side({ state, b, s, job, station, tab, act, units, go, select, receipt }) {
+  const { info } = station;
+  const zone = info.studied;
+  const [activity, , effect] = domains[zone];
+  const available = entitlement(state, zone, units[zone]);
+  const active = endorsement(b, b.focus);
+  const project = districtReport(state, job.district);
+  return (
+    <aside className="cr-stack">
+      <Atelier {...{ job, b, state }} />
+      <div className="cr-stack cr-side">
+        <strong>{job.role}</strong>
+        <div className="cr-two cr-desktop">
+          <Meter name="Energy" max={s.cap} value={s.energy} />
+          <Meter name={job.resource} max={info.cap} value={info.power} />
+        </div>
+        {tab === 'Commissions' && !receipt ? (
+          <div className="cr-desktop">
+            <Powers {...{ station, act, s }} />
+          </div>
+        ) : (
+          <>
+            {tab === 'Orders' && (
+              <>
+                <Meter name={'Study · +' + s.practice} value={b.study} max={100} />
+                <Meter name={'Rest · +' + s.recovery} value={b.rest} max={100} />
+                <small>At 100 marks, study gives 1 career XP and rest restores 2 energy.</small>
+              </>
+            )}
+            {tab !== 'Orders' && (
+              <>
+                <strong>{backgrounds[state.background][0]}</strong>
+                <small>{backgrounds[state.background][1]}.</small>
+              </>
+            )}
+            <div className="cr-row cr-ends">
+              <span>
+                {activity} · +{active} {effect}
+              </span>
+              {tab !== 'Practice' && available > 0 && (
+                <button onClick={() => go('Practice')}>{available} XP available</button>
+              )}
+            </div>
+          </>
+        )}
+        <details>
+          <summary>Partner · {job.partner}</summary>
+          <p>
+            {info.joined
+              ? 'Working together adds one token and an extra move for gold.'
+              : 'Earn 3 career XP as a ' +
+                job.partner.toLowerCase() +
+                ' to add 1 token and an extra move for gold.'}
+          </p>
+          <button onClick={() => select(job.partnerId)}>Visit {job.partner}</button>
+        </details>
+        {tab !== 'Projects' && (
+          <button onClick={() => go('Projects')}>
+            {project.title} · {project.total}/7
+          </button>
+        )}
+        {tab !== 'Exhibitions' && <ExhibitLink {...{ state, job, b, go }} />}
+      </div>
+    </aside>
+  );
+}
+
+export default function Careers({ onClose, entry, onSection, onActivity }) {
+  const [loaded] = useState(openBook);
+  const [state, set] = useState(loaded.state),
+    [warning, warn] = useState(loaded.warning);
+  const practiceSection =
+    typeof entry === 'string' && entry.startsWith('Practice ') ? entry.slice(9) : undefined;
+  const openDomain = Object.hasOwn(domains, practiceSection) ? practiceSection : null;
+  const [tab, show] = useState(
+      openDomain ? 'Practice' : sections.includes(entry) ? entry : 'Orders'
+    ),
+    [notice, say] = useState(''),
+    [receipt, sign] = useState(null);
+  const [units, countUses] = useState(() => readPractice());
+  const panel = useRef(null),
+    current = useRef(loaded.state),
+    saved = useRef(loaded.raw);
+  const b = book(state),
+    s = stats(state),
+    job = jobs[state.career];
+  const work = station(state, b);
   useEffect(() => {
     panel.current?.focus();
-    function close(e) {
-      if (e.code === 'Escape') onClose();
+    function back(e) {
+      if (e.code === 'Escape' && !e.repeat) onClose();
     }
-    window.addEventListener('keydown', close);
-    return () => window.removeEventListener('keydown', close);
+    function refresh() {
+      countUses(readPractice());
+    }
+    window.addEventListener('keydown', back);
+    window.addEventListener(practiceEvent, refresh);
+    window.addEventListener('storage', refresh);
+    return () => {
+      stopWord();
+      window.removeEventListener('keydown', back);
+      window.removeEventListener(practiceEvent, refresh);
+      window.removeEventListener('storage', refresh);
+    };
   }, [onClose]);
-  function change(type, arg) {
-    const next = update(state, type, arg);
-    if (next === state) return;
+  function go(page) {
+    stopWord();
+    show(page);
+    say('');
+    sign(null);
+    onSection?.(page);
+    if (panel.current) panel.current.scrollTop = 0;
+  }
+  function act(type, arg) {
+    const before = current.current;
+    const next = update(before, type, arg);
+    if (next === before) return;
+    current.current = next;
     set(next);
-    try {
-      localStorage.setItem(key, JSON.stringify(next));
-      warn(false);
-    } catch {
-      warn(true);
+    if (!warning) {
+      try {
+        if (localStorage.getItem(key) !== saved.current)
+          warn('Another visit changed this passport. Reopen it to continue saving.');
+        else {
+          const text = JSON.stringify(next);
+          localStorage.setItem(key, text);
+          saved.current = text;
+        }
+      } catch {
+        warn(unsaved);
+      }
     }
+    const was = book(before),
+      after = book(next);
     if (type === 'answer') {
-      const after = book(next);
-      const gain = Math.min(after.earned, 120) - Math.min(b.earned, 120);
+      const gain = after.earned - was.earned;
       say(
-        after.orders > b.orders
+        after.orders > was.orders
           ? WORDS[arg].tr +
               ' · ' +
               WORDS[arg].en +
-              '  /  +' +
-              (after.tokens - b.tokens) +
+              ' / +' +
+              (after.tokens - was.tokens) +
               ' tokens' +
-              (gain ? ' · +' + gain + (gain === 1 ? ' point' : ' points') : ' · Master')
+              (gain ? ' · +' + gain + ' career XP' : ' · Master')
           : WORDS[arg].tr + ' means ' + WORDS[arg].en + '. Try again.'
       );
-    } else say(type === 'rest' ? 'A fresh shift. Your order is still here.' : '');
+    } else if (type === 'take' || type === 'focus' || type === 'select' || type === 'exhibit') {
+      say('');
+      sign(null);
+    } else if (after.completed[after.focus] > was.completed[after.focus]) {
+      sign(after.last);
+      say('');
+    } else
+      say(
+        {
+          rest: 'A fresh shift. Your work stays where you left it.',
+          equip: 'Tool selection saved.',
+          buy: 'Upgrade fitted.',
+          train: 'One point spent.',
+          respec: 'Points refunded.',
+          pin: arg === null ? 'Stamp unpinned.' : 'Stamp pinned for all trades.',
+          prestige: 'A new apprenticeship has begun.',
+          claim: 'Added ' + (after.earned - was.earned) + ' career XP.',
+          ultimate: job.ultimate + ' is ready for this commission.',
+          signature: job.signature + ' applied.',
+        }[type] || ''
+      );
   }
-  const b = book(state),
-    s = stats(state),
-    job = careers[state.career],
-    request = order(state);
-  const available = state.background !== null;
-  function switchTab(name) {
-    say('');
-    show(name);
+  function select(i) {
+    act('select', i);
+    go('Orders');
   }
+  function switchSpecialism(career, focus, exhibit = false) {
+    act('take', { career, focus, exhibit });
+  }
+  const props = {
+    tab,
+    state,
+    b,
+    s,
+    job,
+    openDomain,
+    onSection,
+    act,
+    onActivity,
+    select,
+    units,
+    notice,
+    go,
+    receipt,
+    station: work,
+    switchSpecialism,
+  };
+  const started = state.background !== null;
+  const activePage = pages.includes(tab) ? tab : 'Profile';
+  const Screen = { Orders, Commissions: Fieldwork, Skills, Gear, Profile: Record, Practice }[
+    activePage
+  ];
   return (
     <div
       ref={panel}
@@ -104,227 +360,53 @@ export default function Careers({ onClose }) {
     >
       <div className="cr-ledger">
         <header>
-          <div className="cr-id">
-            <Badge district={job.district} />
-            <div>
-              <small>
-                {job.guild} · Rank {s.level} / 40
-              </small>
-              <h2>{job.title}</h2>
-            </div>
+          <div>
+            <small>
+              {job.guild} · Rank {s.level} / 40
+            </small>
+            <h2>{job.title}</h2>
           </div>
+          {started && (
+            <div className="cr-bank">
+              <strong>{count(b.tokens, 'token')}</strong>
+              <small>
+                {count(b.orders, 'order')} · {Math.min(120, b.earned)} / 120 XP
+              </small>
+            </div>
+          )}
           <button onClick={onClose}>Back to story</button>
         </header>
-        {failed && <p role="alert">This browser could not save your last action.</p>}
-        <div className="cr-controls">
-          <select
-            aria-label="Choose a trade"
-            value={state.career}
-            onChange={(e) => {
-              change('select', Number(e.target.value));
-              switchTab('Orders');
-              choose(0);
-            }}
-          >
-            {guilds.map((g, i) => (
-              <optgroup key={g} label={g}>
-                {careers.map(
-                  (c, index) =>
-                    c.district === i && (
-                      <option value={index} key={c.title}>
-                        {c.title}
-                        {state.books[index] ? ' · ' + state.books[index].orders : ''}
-                      </option>
-                    )
-                )}
-              </optgroup>
-            ))}
-          </select>
-          {available &&
-            ['Orders', 'Skills', 'Gear', 'Profile'].map((t) => (
-              <button key={t} aria-pressed={t === tab} onClick={() => switchTab(t)}>
-                {t}
-                {t === 'Skills' ? ' (' + s.spare + ')' : ''}
-              </button>
-            ))}
-        </div>
-        {!available ? (
-          <section className="cr-start">
-            <h3>Where did you learn your trade?</h3>
-            <p>
-              Choose one background for all {careers.length} trades. You can change jobs whenever
-              you like. Your skills and gear stay with each trade.
-            </p>
-            <div className="cr-cards">
-              {backgrounds.map(([name, perk], i) => (
-                <button key={name} onClick={() => change('start', i)}>
-                  <strong>{name}</strong>
-                  <span>{perk}</span>
+        {warning && <p role="alert">{warning}</p>}
+        {!started ? (
+          <Introduction {...props} />
+        ) : (
+          <>
+            <nav className="cr-controls">
+              <TradePicker {...{ state, select }} />
+              {pages.map((n) => (
+                <button key={n} aria-pressed={activePage === n} onClick={() => go(n)}>
+                  {n}
+                  {n === 'Skills' ? ' (' + s.spare + ')' : ''}
                 </button>
               ))}
+            </nav>
+            <div className="cr-mobile">
+              <Atelier {...{ job, b, state }} />
+              <Meter name="Energy" value={s.energy} max={s.cap} />
+              <Meter name={job.resource} value={work.info.power} max={work.info.cap} />
             </div>
-          </section>
-        ) : (
-          <div className="cr-columns">
-            <section>
-              {tab === 'Orders' && (
-                <>
-                  <small>
-                    {job.specs[b.sequence % 3]} · {request.large ? 'Large order' : 'Order'}{' '}
-                    {b.orders + 1} · {s.pay * (request.large ? 2 : 1)} tokens
-                  </small>
-                  <h3>{job.task}</h3>
-                  <p>
-                    Find the label for <strong>{WORDS[request.right].en}</strong>.
-                  </p>
-                  {s.energy === 0 ? (
-                    <button onClick={() => change('rest')}>Rest and begin another shift</button>
-                  ) : (
-                    <div className="cr-words">
-                      {request.options.map((id) => (
-                        <button className="cr-word" key={id} onClick={() => change('answer', id)}>
-                          <span lang="ar" dir="rtl">
-                            {WORDS[id].ar}
-                          </span>
-                          {WORDS[id].tr}
-                          {hint && <strong>{WORDS[id].en}</strong>}
-                        </button>
-                      ))}
-                    </div>
-                  )}
-                  <p aria-live="polite">
-                    {note || 'Each try costs 1 energy. Fill an order to gain a skill point.'}
-                  </p>
-                  <button aria-pressed={hint} onClick={() => reveal(!hint)}>
-                    {hint ? 'Hide meanings' : 'Show meanings'}
-                  </button>
-                </>
-              )}
-              {tab === 'Skills' && (
-                <>
-                  <small>Choose a specialism · {count(s.spare, 'point')} available</small>
-                  <div className="cr-specs">
-                    {job.specs.map((sp, i) => (
-                      <button key={sp} aria-pressed={i === spec} onClick={() => choose(i)}>
-                        {sp}
-                      </button>
-                    ))}
-                  </div>
-                  {branches.map(([name, description], i) => {
-                    const index = 4 * spec + i,
-                      rank = b.ranks[index];
-                    return (
-                      <div key={name} className="cr-branch">
-                        <div>
-                          <strong>{name}</strong> · {description}
-                          <div className="cr-nodes">
-                            {Array.from({ length: 10 }, (_, i) => (
-                              <i key={i} className={rank > i ? 'filled' : ''} />
-                            ))}
-                          </div>
-                        </div>
-                        <button
-                          disabled={rank >= 10 || !s.spare}
-                          aria-label={'Train ' + name}
-                          onClick={() => change('train', index)}
-                        >
-                          {rank}/10 +
-                        </button>
-                      </div>
-                    );
-                  })}
-                  <p>
-                    All skills help this trade. Every four steps in {job.specs[spec]} add 1 token to
-                    matching orders.
-                  </p>
-                  <button disabled={!b.ranks.some(Boolean)} onClick={() => change('respec')}>
-                    Refund all {job.title.toLowerCase()} skills
-                  </button>
-                </>
-              )}
-              {tab === 'Profile' && (
-                <>
-                  <small>
-                    Trade passport ·{' '}
-                    {count(
-                      Object.values(state.books).reduce((sum, x) => sum + x.orders, 0),
-                      'order'
-                    )}
-                  </small>
-                  <h3>District seals</h3>
-                  <p>
-                    Earn a rank every 3 skill points. At rank 10, your trade adds 1 energy to every
-                    job in its district.
-                  </p>
-                  <div className="cr-stamps">
-                    {passport(state).map(({ district, orders, trained, bonus }, i) => (
-                      <div className={orders ? 'cr-stamp active' : 'cr-stamp'} key={district}>
-                        <Badge district={i} />
-                        <div>
-                          <strong>{district}</strong>
-                          <br />
-                          {count(trained, 'trade')} · {count(orders, 'order')}
-                          <br />+{bonus} energy
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <p>
-                    {job.title} · {Math.min(b.earned, 120)} / 120 skill points · +{s.district}{' '}
-                    district energy
-                  </p>
-                  <progress value={Math.min(b.earned, 120)} max="120" />
-                </>
-              )}
-              {tab === 'Gear' && (
-                <>
-                  <small>Trade tools · Permanent upgrades</small>
-                  <h3>{job.guild} supplies</h3>
-                  {gear.map(([name, perk], i) => {
-                    const max = i === 2 ? 1 : 5;
-                    return (
-                      <div key={name} className="cr-branch">
-                        <div>
-                          <strong>
-                            {name} · {b.gear[i]} / {max}
-                          </strong>
-                          <br />
-                          {perk}
-                        </div>
-                        <button
-                          onClick={() => change('buy', i)}
-                          disabled={b.gear[i] === max || b.tokens < price(b, i)}
-                        >
-                          {b.gear[i] === max ? 'Fitted' : price(b, i) + ' tokens'}
-                        </button>
-                      </div>
-                    );
-                  })}
-                  <p>Use the tokens you earn here. Story coins stay in your pocket.</p>
-                </>
-              )}
-            </section>
-            <aside>
-              <small>Your background</small>
-              <h3>{backgrounds[state.background][0]}</h3>
-              <p>{backgrounds[state.background][1]}.</p>
-              <hr />
-              <strong>
-                {count(b.tokens, 'token')} · {count(b.orders, 'order')}
-              </strong>
-              <p>
-                Energy · {s.energy} / {s.cap}
-                <progress value={s.energy} max={s.cap} />
-              </p>
-              <p>
-                Study · {b.study} / 100 (+{s.practice})<progress value={b.study} max="100" />
-              </p>
-              <p>
-                Rest · {b.rest} / 100 (+{s.recovery})<progress value={b.rest} max="100" />
-              </p>
-              <small>At 100 marks, study gives 1 skill point and rest restores 2 energy.</small>
-            </aside>
-          </div>
+            <div className="cr-columns">
+              <section className="cr-stack">
+                <Screen
+                  {...props}
+                  key={tab === 'Practice' ? tab : tab + state.career}
+                  advance={() => sign(null)}
+                />
+                {tab !== 'Orders' && notice && <small role="status">{notice}</small>}
+              </section>
+              <Side {...props} />
+            </div>
+          </>
         )}
       </div>
     </div>
