@@ -26,14 +26,14 @@ try {
   for (const id of ids.length ? ids : BUILT_PLACES) {
     assert(BUILT_PLACES.includes(id), id);
     const { images, stats: cost } = await page.evaluate(
-      async ({ id, full, native }) => {
+      async ({ id, full, native, alternate }) => {
         const { craft } = await import('/src/revamp/art/craft/index.js');
         const { dress, firstPlaces } = await import('/src/revamp/art/firstLight.js');
         const { paint } = await import('/src/revamp/art/craft/pixel.js');
         const { viewCentre, zoomFor } = await import('/src/revamp/camera.js');
         const root = '/revamp/places/' + id + '/';
         const original = await (await fetch(root + 'place.json')).json();
-        const before = dress(original);
+        let before = dress(original);
         const load = async (url) => {
           const im = new Image();
           im.src = url;
@@ -45,7 +45,7 @@ try {
           cast = await load('/assets/opening/people.png');
         const clone = JSON.stringify(before);
         const start = performance.now();
-        const after = craft(before);
+        let after = craft(before);
         const elapsed = performance.now() - start;
         if (
           clone !== JSON.stringify(before) ||
@@ -70,6 +70,17 @@ try {
             item.solid
           )
             throw Error('Unstable layer ' + id + ' ' + item.name);
+        }
+        // Compare two actual layouts with the same finish, before changing a live place.
+        if (alternate) {
+          if (
+            alternate.id !== id ||
+            alternate.width !== original.width ||
+            alternate.height !== original.height
+          )
+            throw Error('Mismatched layout for ' + id);
+          before = after;
+          after = craft(dress(alternate));
         }
         const compareZoom = native ? 1 : original.outdoor && original.width > 20 ? 1 : 4;
         const pair = document.createElement('canvas');
@@ -208,7 +219,14 @@ try {
           },
         };
       },
-      { id, full, native }
+      {
+        id,
+        full,
+        native,
+        alternate: process.env.GOGO_PLACEMENT
+          ? JSON.parse(fs.readFileSync(path.join(process.env.GOGO_PLACEMENT, id + '.json'), 'utf8'))
+          : null,
+      }
     );
     for (const [file, { data, ...info }] of Object.entries(images)) {
       screens[file] = info;

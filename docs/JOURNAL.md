@@ -3432,4 +3432,10 @@ Amal found two half loaves. The job seemed to be to count the bread. One small s
 
 All twenty Oasis cases can now be read at the desk. Together with Mum’s later story there are 147 messages on a straight journey, or 167 with the hidden papers. A reader can finish with the sound off. One walk to the jars stopped with the onions in the way. The two shops need more room before the same claim can be made about finding all the stories on foot.
 
-Where the story stands, the writing is still a draft. The extra messages count towards the work a traveller can find. They have added no measured hours.
+### 367. What the porter left behind
+
+The ladder was missing, but Amal could not get near enough to the jars to ask about it. A crate of onions sat precisely in the only way through. At the bakery it was Zahra’s place in the queue. Moving her to the short end gave the shop a path to the sacks. Fatima stepped sideways and left just enough space to inspect the water jar. The baker’s table could keep its generous top without taking up the whole aisle behind it.
+
+A harder thing to find was the timber gate. After the trial it stood wide open and a tap in the middle took Amal up the road. The two posts now keep the story of the latch. A tap on the far corner of a wide stall can also lead to its open side.
+
+Where the story stands, on disposable walks from each entrance all twenty Oasis cases opened in the street. At school two teachers compared notes before breakfast. When Amal returned to the name pad she saw their initials, one still wet. The earlier lessons were simulated.

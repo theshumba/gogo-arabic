@@ -146,6 +146,8 @@ def build():
           when='!roadOpen', look={'word': 'bab', 'text': 'The gate in the village wall. It opens onto the road north, when Shaykh Tariq says you are ready.'})
     stand('open gate', 'gate', R.wall_door_open(), 16 * SQ, 0, solid=[], shadow=False, note='the gate standing open after the trial',
           when='roadOpen')
+    # Leave the centre clear for travel. The timber posts still carry the smith's story.
+    p.look('timber gate', [(15, 0), (18, 0)], word='bab', text='The outer posts still carry the old latch marks. There is room for two carts on the road now.', when='roadOpen')
     wb = K.low_wall_run(12, 1, specials={6: 'spout'})
     stand('village wall', 'wall', wb, 18 * SQ, 0, solid=[(18 + i, 0) for i in range(12)], shadow=False)
     shade, _ = K.wall_shade(5)

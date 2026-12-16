@@ -78,3 +78,31 @@ it('a disappearing object cannot still be read after the last step', () => {
   advance();
   expect(scene.emit).not.toHaveBeenCalled();
 });
+
+it('finds the reachable face of a deep stall, never the other side of a door', () => {
+  const { scene, advance } = courtyard();
+  const dates = { name: 'dates', squares: [[2, 0], [3, 0], [4, 0]] };
+  scene.looks = [dates];
+  scene.solid = new Set(['1,0', '2,0', '3,0', '4,0', '4,1', '5,0']);
+  scene.doors.set('3,1', { to: 'library' });
+  scene.tap(4, 0);
+  advance(45);
+  expect(scene.walker.position).toMatchObject({ x: 2, y: 1, dir: 'up' });
+  expect(scene.emit.mock.calls).toEqual([['look', dates]]);
+});
+
+it('never borrows a square from a distant stall, nor reads a departed object', () => {
+  const { scene, advance } = courtyard();
+  const dates = { name: 'dates', squares: [[2, 0], [4, 0]] };
+  scene.looks = [dates];
+  scene.solid = new Set(['1,0', '2,0', '3,0', '4,0', '4,1', '5,0']);
+  scene.tap(4, 0);
+  advance(45);
+  expect(scene.walker.position).toMatchObject({ x: 1, y: 2 });
+  expect(scene.emit).not.toHaveBeenCalled();
+  scene.tap(2, 0);
+  advance(2);
+  scene.looks = [];
+  advance(45);
+  expect(scene.emit).not.toHaveBeenCalled();
+});

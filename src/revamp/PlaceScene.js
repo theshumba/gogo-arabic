@@ -299,7 +299,7 @@ export class PlaceScene extends Phaser.Scene {
     this.pendingFace = null;
     const thing = this.looks.find((l) => l.squares.some(([sx, sy]) => sx === x && sy === y));
     if ((target && target !== 'player') || (thing && !thing.walkable) || this.solid.has(key(x, y))) {
-      const sides = Object.entries(GRID_DIRECTIONS).map(([dir, [dx, dy]]) => ({ x: x - dx, y: y - dy, dir }));
+      const sidesOf = (u, v) => Object.entries(GRID_DIRECTIONS).map(([dir, [dx, dy]]) => ({ x: u - dx, y: v - dy, dir }));
       // Someone behind a counter or stall: stand at the counter's far side and talk across it.
       const across = target && target !== 'player'
         ? Object.entries(GRID_DIRECTIONS).map(([dir, [dx, dy]]) => ({ x: x - 2 * dx, y: y - 2 * dy, dir, mid: { x: x - dx, y: y - dy } }))
@@ -308,9 +308,27 @@ export class PlaceScene extends Phaser.Scene {
       const here = (s) => s.x === this.walker.position.x && s.y === this.walker.position.y;
       const reach = (s) => !this.doors.has(key(s.x, s.y)) && !this.blocked(s.x, s.y, 'player') && this.walker.walkTo(s, this.place.width, this.place.height, this.passingDoor(s));
       const distance = s => Math.abs(s.x-this.walker.position.x)+Math.abs(s.y-this.walker.position.y);
-      const best = [...sides, ...across].sort((a,b)=>distance(a)-distance(b)).find(s=>here(s)||reach(s));
-      // A tapped thing is looked at even when someone stands behind it (a book on a counter).
+      const approach = (where) => where.sort((a,b)=>distance(a)-distance(b)).find(s=>here(s)||reach(s));
+      let best = approach([...sidesOf(x, y), ...across]);
+      // Prefer the part actually tapped. An inner shelf or the far corner of a
+      // broad stall may be sealed in, while its visible front is within reach.
+      // Never change a person, cross a door or redirect to another field.
       const look = !(target && target !== 'player') && thing && !thing.walkable ? thing : null;
+      if (!best && look && look.squares.length > 1) {
+        const front = new Set(look.squares.map(([u,v]) => key(u,v)));
+        const seen = new Set([key(x,y)]), parts = [[x,y]];
+        for (const [u,v] of parts) {
+          for (const [dx,dy] of Object.values(GRID_DIRECTIONS)) {
+            const a = u + dx, b = v + dy, cell = key(a,b);
+            if (seen.has(cell) || !front.has(cell)) continue;
+            seen.add(cell);
+            if (this.doors.has(cell) || this.occupiedBy(a,b,'player')) continue;
+            if (this.looks.find(l => l.squares.some(([i,j]) => i === a && j === b)) !== look) continue;
+            parts.push([a,b]);
+          }
+        }
+        best = approach(parts.slice(1).flatMap(([u,v]) => sidesOf(u,v)));
+      }
       if (best) { this.pendingFace = { ...best, person: target, act: Boolean((target && target !== 'player') || thing), look }; this.tapTarget = { x:best.x, y:best.y }; }
       return;
     }
@@ -430,8 +448,9 @@ export class PlaceScene extends Phaser.Scene {
       if (this.walker.position.x === x && this.walker.position.y === y) {
         this.walker.position.dir = dir;
         this.pendingFace = null;
-        if (look && !this.frozen && !this.leaving) this.emit('look', look);
-        else if (act) this.interact();
+        if (look) {
+          if (this.looks.includes(look) && !this.frozen && !this.leaving) this.emit('look', look);
+        } else if (act) this.interact();
       } else this.pendingFace = null;
     }
     if (this.queuedTap && !this.walker.motion && !busy) { const { x, y } = this.queuedTap; this.tap(x, y); }

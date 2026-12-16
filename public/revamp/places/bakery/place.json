@@ -209,10 +209,6 @@
   ],
   [
    8,
-   4
-  ],
-  [
-   8,
    5
   ],
   [
@@ -234,10 +230,6 @@
   [
    9,
    3
-  ],
-  [
-   9,
-   4
   ],
   [
    9,
@@ -401,7 +393,7 @@
    "id": "fatima",
    "cast": "fatima",
    "row": 2,
-   "x": 5,
+   "x": 4,
    "y": 4,
    "dir": "down",
    "name": "Fatima",
@@ -414,9 +406,9 @@
    "id": "customer",
    "cast": "zahra",
    "row": 11,
-   "x": 3,
-   "y": 6,
-   "dir": "up",
+   "x": 1,
+   "y": 5,
+   "dir": "right",
    "name": "Zahra",
    "wander": null,
    "talk": [

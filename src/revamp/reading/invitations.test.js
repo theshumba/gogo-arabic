@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
+import { activeIn } from '../PlaceScene.js';
 import { caseAt } from './kept.js';
 import { books } from './catalogue.js';
 import { stopAt } from '../story/activities.js';
@@ -22,6 +23,16 @@ test('a paper can be found at the object in the street, after the opening and be
       id
     ).toBe(true);
     const thing = record.looks.find((q) => q.name === object);
+    for (const roadOpen of [false, true]) {
+      const facts = { ...live.facts, roadOpen };
+      const after = record.looks.find((q) => q.name === object && activeIn(q, facts));
+      expect(
+        after?.squares.some(
+          ([x, y]) => !record.doors.some((d) => d.x === x && d.y === y && activeIn(d, facts))
+        ),
+        id + ' ready to travel ' + roadOpen
+      ).toBe(true);
+    }
     expect(!!(thing?.text || thing?.word), id).toBe(true);
     const offer = (opening, state) =>
       caseAt(place, object, opening, {

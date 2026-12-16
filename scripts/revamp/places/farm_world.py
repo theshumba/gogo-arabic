@@ -51,7 +51,7 @@ def farm_square():
     road(o, 'council-court', 26, 'canal-junction', 1, 'farmVillagePassed')
     F.paint_wheat(o.g, 2, 3, 12, 6, ripe=False, seed=2)
     F.paint_wheat(o.g, 25, 3, 13, 6, ripe=True, seed=3)
-    o.p.look('fields', [(8, 9), (30, 9)], word='haql', text='Fields as far as you can see, green on one side, gold on the other.', walkable=True)
+    o.p.look('fields', [(8, 8), (30, 8)], word='haql', text='Fields as far as you can see, green on one side, gold on the other.', walkable=True)
     for i, (bx, by, grown) in enumerate(((3, 12, 0.15), (8, 12, 0.15), (24, 12, 1.0), (29, 12, 1.0))):
         bed, _ = G.seedling_bed(4, 2, grown, seed=i + 7)
         o.p.obj('bed', 'garden', bed, bx * SQ, by * SQ, solid=None, flat=True)

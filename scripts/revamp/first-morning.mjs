@@ -174,7 +174,7 @@ async function run() {
   }
   await tap(11, 5);
   await arrive('bakery');
-  await act(5, 4);
+  await act(4, 4);
   await lines(
     [
       /وَعَلَيْكُم|ʿalaykumu|alaykum/i,

@@ -49,7 +49,7 @@ def build():
     cx, cy, cimg, _ = put(p, 'order counter', 'counter', K.bakery_counter(4), 96, 96, solid=[(6, 5), (7, 5), (8, 5), (9, 5)])
     for dx in (2, 50):                     # the middle stays clear so Husna is seen behind it
         p.obj('counted order', 'food', K.crate('dates')[0], cx + dx, cy - 6, solid=None, depth=300)
-    put(p, 'crate', 'crate', K.crate('onions'), 168, 108, solid=[(10, 6)])
+    put(p, 'crate', 'crate', K.crate('onions'), 39, BASE, solid=[(2, 3), (3, 3)])
 
     # ---- the way out, bottom left
     dimg, _ = K.door_south()

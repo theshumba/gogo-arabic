@@ -52,7 +52,7 @@ def build():
     p.obj('bread tray', 'food', tray, cx + 4, cy - 2, solid=None, depth=300, note='on the counter, never the floor')
     p.obj('bread tray', 'food', tray, cx + 36, cy - 2, solid=None, depth=300, note='on the counter, never the floor')
     p.obj('bread basket', 'food', K.bread_basket(), cx + 66, cy - 3, solid=None, depth=300, note='rolls in a cane basket')
-    put(p, "baker's table", 'table', K.baker_table(), 128, 94, solid=[(8, 4), (9, 4), (8, 5), (9, 5)],
+    put(p, "baker's table", 'table', K.baker_table(), 128, 94, solid=[(8, 5), (9, 5)],
         note='dough, rolling pin and flour')
 
     # ---- the way out
@@ -79,8 +79,8 @@ def build():
 
     # ---- people
     p.sound('fire', (8, 2), radius=8)
-    p.person('fatima', 'fatima', 5, 4, 'down', 'Fatima', talk=['Bread is ready. Take what you need.'], note='behind the counter')
-    p.person('customer', 'zahra', 3, 6, 'up', 'Zahra', talk=['I come every morning. Nothing else tastes like this.'],
+    p.person('fatima', 'fatima', 4, 4, 'down', 'Fatima', talk=['Bread is ready. Take what you need.'], note='behind the counter')
+    p.person('customer', 'zahra', 1, 5, 'right', 'Zahra', talk=['I come every morning. Nothing else tastes like this.'],
              note='waiting at the counter')
     return p
 
