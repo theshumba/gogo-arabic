@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=c574949e). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=c574949e&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=9ce08193). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=9ce08193&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -29,6 +29,14 @@ Under Homestead, open Home and choose an empty square. Use Joinery to compare tw
 At the tomato stall in the provision square, ask about Rami’s stall. Work through seven questions. Mark the feet with tiles or leave a coil of cord on the post. Come back to the same street after a visit to the coffee room. The eighth paper is optional. The same story opens from The reading room under Marketplace.
 
 After Mum’s errand, open Homestead and choose Village. Step into the house and walk to the letter desk. Back outside, open Work diary, look for flour and walk to the bakery. Under Field guide, choose League and Walk with Moss. For a quiet puzzle, choose Gallery and Try the practice glass. Under Expeditions choose Quarter to see the picture at Pear Steps. Logbook has the three tables.
+
+## The loose pages
+
+Once you accept the errand, open The long shelf in Pause. Choose a book close to home or find one in a drawer. After a book, go to Dima’s desk. Put three loose pages together by following the sentences that run over the page breaks.
+
+Open Writing room. Help a late guest get a seat at supper and write a line about it. Turn towards the press to see what you have written. At the Coast try the harbour paper, then go to the second edition to find what a reader made of your words.
+
+After meeting Tasnim in the Script court, inspect the lesson board. Sit with Tasnim and look for a pattern. Try the first fourteen slips by ear or read them. On the last page of the lesson, look for your class book or go back to the tricky parts. The other lessons are under All patterns.
 
 ## A day in Farmland
 

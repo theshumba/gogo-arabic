@@ -244,7 +244,8 @@
     }
     const [lo, hi] = current.next.map(Date.parse);
     const min = (x) => Math.ceil((x - d) / 60000);
-    const range = time(lo, false) + ' to ' + time(hi);
+    const oneDay = time(lo, false).slice(0, 6) === time(hi, false).slice(0, 6);
+    const range = time(lo, false) + ' to ' + time(hi, oneDay);
     if (d > hi) {
       insert('when', 'Estimate passed');
       insert('window', 'Last target was ' + range + '. Waiting for a new checkpoint.');

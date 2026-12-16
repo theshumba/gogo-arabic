@@ -3932,4 +3932,10 @@ There are 96 visitors to the writing room. Each can answer in one of two ways. W
 
 A reader who goes away for supper can also open the harbour log and see what reached the game in the meantime. It keeps the latest eight entries and shows how many drafts have changed. The main walk only moves when a whole milestone has been reached.
 
-Where the story stands, 151 of the proposed 192 writing projects have a local adaptation. This includes 248 stages from the plan. There are still many more pages to write.
+### 460. The press opens to visitors
+
+The new public game adds three doors. The shelf offers books at three reading levels and a short circle. The writing room opens with the late arrival at supper. Tasnim’s board starts with the sound that goes missing when Hamid reads the sign aloud. The Mountain and the Coast add 48 evenings between them.
+
+The December edition at 9ce08193 includes 1,254 playable draft subjects from the nine lists. The time needed to read, write and listen to them is still a separate question. The offline copy has 1,738 files. Removing that copy leaves the saved journey intact.
+
+Where the story stands, the public build has 35 of the 64 whole game milestones in the harbour log. They vary in size. The log counts them once each. A teacher has yet to review the new work, and the full length remains unproven.
