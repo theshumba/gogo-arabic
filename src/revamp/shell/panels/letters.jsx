@@ -4,6 +4,7 @@ import { useNavKeys } from '../keys.js';
 import { playWord, stopWord, quiet } from '../sound.js';
 import { delivered, letters, memory, readPost, savePost } from '../../letters/post.js';
 import '../../letters/post.css';
+import { LongLetters, Correspondence } from '../../letters/Correspondence.jsx';
 
 function Letter({ letter, echo, choice, send, next, finished }) {
   const [stamp, setStamp] = useState(choice !== undefined ? letter.target : null);
@@ -148,7 +149,8 @@ function Letter({ letter, echo, choice, send, next, finished }) {
 
 function Post({ opening, onClose }) {
   const ref = useRef(null);
-  useNavKeys(ref, { onBack: onClose });
+  const [long, setLong] = useState(false);
+  useNavKeys(ref, { onBack: onClose, active: !long });
   const mail = delivered(opening);
   const [sent, setSent] = useState(readPost);
   const pending = mail.filter((c) => sent[c.id] === undefined);
@@ -169,71 +171,90 @@ function Post({ opening, onClose }) {
     setStored(savePost(updated));
   }
   return (
-    <div className="post-desk" role="dialog" aria-modal="true" aria-label="Letters" ref={ref}>
-      <div className="post-frame">
-        <header className="post-row">
-          <h2>Letters</h2>
-          <span>
-            {count} / {letters.length} sent
-          </span>
-          <button data-nav onClick={onClose}>
-            Close
-          </button>
-        </header>
-        {!stored && (
-          <p role="alert">Storage unavailable. Your replies will last until you close the desk.</p>
-        )}
-        <div className="post-body">
-          <nav aria-label="Inbox">
-            <div className="post-row">
-              <button
-                data-nav
-                aria-label="Previous letter"
-                disabled={mail.length === 1}
-                onClick={() => move(here - 1)}
-              >
-                ‹
-              </button>
-              <span>{pending.length} to send</span>
-              <button
-                data-nav
-                aria-label="Next letter"
-                disabled={mail.length === 1}
-                onClick={() => move(here + 1)}
-              >
-                ›
-              </button>
-            </div>
-            <div className="post-list">
-              {mail.map((letter) => (
+    <>
+      {long && <Correspondence mail={mail} leave={() => setLong(false)} onClose={onClose} />}
+      <div
+        style={long ? { display: 'none' } : undefined}
+        className="post-desk"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Letters"
+        ref={ref}
+      >
+        <div className="post-frame">
+          <header className="post-row">
+            <h2>Letters</h2>
+            <span>
+              {count} / {letters.length} sent
+            </span>
+            <button data-nav onClick={onClose}>
+              Close
+            </button>
+          </header>
+          {!stored && (
+            <p role="alert">
+              Storage unavailable. Your replies will last until you close the desk.
+            </p>
+          )}
+          <div className="post-body">
+            <nav aria-label="Inbox">
+              <LongLetters
+                mail={mail}
+                open={() => {
+                  stopWord();
+                  setLong(true);
+                }}
+              />
+              <div className="post-row">
                 <button
-                  key={letter.id}
-                  aria-current={letter === current ? 'true' : undefined}
-                  onClick={() => setCurrent(letter)}
+                  data-nav
+                  aria-label="Previous letter"
+                  disabled={mail.length === 1}
+                  onClick={() => move(here - 1)}
                 >
-                  <span className="post-envelope" aria-hidden="true" />
-                  <span>
-                    <small>
-                      {letter.world} · {sent[letter.id] !== undefined ? 'Sent' : 'New'}
-                    </small>
-                    {letter.title}
-                  </span>
+                  ‹
                 </button>
-              ))}
-            </div>
-          </nav>
-          <Letter
-            key={current.id}
-            letter={current}
-            echo={memory(current, mail, sent)}
-            choice={sent[current.id]}
-            send={send}
-            next={goNext ? () => setCurrent(goNext) : null}
-            finished={count === letters.length}
-          />
+                <span>{pending.length} to send</span>
+                <button
+                  data-nav
+                  aria-label="Next letter"
+                  disabled={mail.length === 1}
+                  onClick={() => move(here + 1)}
+                >
+                  ›
+                </button>
+              </div>
+              <div className="post-list">
+                {mail.map((letter) => (
+                  <button
+                    key={letter.id}
+                    aria-current={letter === current ? 'true' : undefined}
+                    onClick={() => setCurrent(letter)}
+                  >
+                    <span className="post-envelope" aria-hidden="true" />
+                    <span>
+                      <small>
+                        {letter.world} · {sent[letter.id] !== undefined ? 'Sent' : 'New'}
+                      </small>
+                      {letter.title}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </nav>
+            <Letter
+              key={current.id}
+              letter={current}
+              echo={memory(current, mail, sent)}
+              choice={sent[current.id]}
+              send={send}
+              next={goNext ? () => setCurrent(goNext) : null}
+              finished={count === letters.length}
+            />
+          </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }
 

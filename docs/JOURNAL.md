@@ -3632,4 +3632,8 @@ A small boy thinks he has been asked to count the sky. Siham has to tell him whe
 
 Suhayr chooses a spot for her tent, Suad finds out who has the waterskin and a baker and a weaver make something together. The tea is still full when it comes back to the tray. One missing word explains the salt.
 
-Where the story stands, ninety of the returned cases open from the world. There are ten in Camp, each with a choice you can see on the way back. The reports are written drafts.
+### 401. A plant by the falls
+
+Khadija has written about the path again. If you offer to prune the plant, she mentions the flowers on every branch. Offer to move it and she writes back about roots growing through the bottom of its pot. Four replies later you might find yourself following Sami home.
+
+Where the story stands, Khadija has fifteen exchanges in the sorting room. The original short letters and their recordings still have their own place. These longer letters are for reading and writing, with two longer notes tucked into the envelopes.
