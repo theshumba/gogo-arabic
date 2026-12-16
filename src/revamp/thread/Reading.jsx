@@ -1,5 +1,5 @@
 import { useEffect, useState, useRef } from 'react';
-import { WORDS } from '../../data/opening/learning.js';
+import { assists } from './glossary.js';
 import { useSettings, textTiming } from '../shell/settings.js';
 import { quiet, playWord, stopWord, voiceFor } from '../shell/sound.js';
 import { firstAttempt } from '../shell/active.js';
@@ -7,25 +7,6 @@ import { orderFor } from './journal.js';
 
 // Show the actual word from the letter with its marks. A companion word may
 // have its own exact V4 recording, kept distinct from the new unvoiced line.
-const unmark = (s) =>
-  s
-    .normalize('NFD')
-    .replace(/[\u064b-\u0652\u0670،.؟]/gu, '')
-    .normalize('NFC');
-const cards = new Map();
-for (const [id, w] of Object.entries(WORDS))
-  if (w.ar && w.en) {
-    const k = unmark(w.ar);
-    if (!cards.has(k)) cards.set(k, { id, ...w });
-  }
-function assists(ar) {
-  const all = ar
-    .split(' ')
-    .map((t) => unmark(t))
-    .flatMap((k) => [cards.get(k) || cards.get(k.replace(/^ال/, ''))])
-    .filter(Boolean);
-  return [...new Set(all)].slice(0, 3);
-}
 export function Line({ ar }) {
   const settings = useSettings();
   const { wordMs } = textTiming(settings);

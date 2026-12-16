@@ -3280,4 +3280,10 @@ A baker can pin a stamp after the exhibition and a pilot can steer by the arrow 
 
 The workshop link on the practice page now goes straight to the workshop at home. A harvest of three took the first step towards Farmer. The other nine activities all let the player return to the desk. The narrowest layout looked at was 320 pixels across.
 
-Where the story stands, the new desk is ready for the next public edition. The larger home and neighbourhood drawings are still being explored.
+### 345. A sail over the door
+
+Under the two small awnings a woven sail points out the way down to the harbour. By the time you meet the real ship you have seen its colours twice. Forty-five outdoor maps now have street drawings of their own. The original road and exactly the same door are still there. The eight morning scenes keep their separate treatment. GoGo-Arabic-Streets.html on the desktop has the pairs.
+
+On paper, a camel and several sentences once brought up the same hint. The book now prefers the actual vowelled word and withholds an uncertain match. Any sound example belongs to the separate dictionary entry. A new offline test follows the stamp on the bundle when it changes.
+
+Where the story stands, the streets, promises, changing chest, careers, crews and the offline copy can travel together. The story of whoever last had the ladder is waiting to be written.

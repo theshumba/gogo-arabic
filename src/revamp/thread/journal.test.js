@@ -1,3 +1,4 @@
+import { assists } from './glossary.js';
 import { expect, it } from 'vitest';
 import { readFileSync, existsSync } from 'node:fs';
 import { WORLDS, worldOf, districtOf } from '../atlas.js';
@@ -156,4 +157,12 @@ it('records real effects without filling in a different history or erasing unrec
   expect(writeJournal(broken, db)).toBe(false);
   expect(db.getItem(journalKey)).toBe('bad');
   expect(() => restore({ version: 1, records: { [id]: { step: 9, pick: 0 } } })).toThrow();
+});
+
+it('never helps a reader with the other side of the library vowel puzzle', () => {
+  expect(assists('جَمَلٌ')[0].en).toBe('camel');
+  expect(assists('جُمَلٌ')[0].en).toBe('sentences');
+  expect(assists('جُمَلًا').some((v) => v.en === 'camel')).toBe(false);
+  expect(assists('جمل')).toEqual([]);
+  expect(assists('الْجَمَلِ')[0].en).toBe('camel');
 });

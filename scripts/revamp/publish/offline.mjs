@@ -85,7 +85,7 @@ const btn = (name) =>
 const ready = () => page.getByText(/Ready\. You can open/).waitFor({ timeout: 150000 });
 try {
   watch(await context.newPage());
-  await page.goto(base + 'play/?v=' + catalogue.version);
+  await page.goto(base + 'play/?v=' + catalogue.stamp);
   await btn('Skip');
   await btn('Settings');
   await btn(/^Offline play/);

@@ -1,4 +1,5 @@
 import { firstPlaces } from '../firstLight.js';
+import { district } from './districts.js';
 import { street } from './streets.js';
 import { worldOf } from '../../atlas.js';
 import { workbench } from './pixel.js';
@@ -13,8 +14,10 @@ export function craft(place) {
   let layers = painted.get(place);
   if (!layers) {
     const w = workbench(place, world.id);
-    if (place.outdoor) street(w);
-    else room(w);
+    if (place.outdoor) {
+      street(w);
+      district(w);
+    } else room(w);
     layers = w.extras;
     painted.set(place, layers);
   }
