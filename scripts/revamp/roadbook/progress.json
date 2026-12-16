@@ -1,29 +1,29 @@
 {
-  "stamp": "2026-12-16T23:46:21Z",
+  "stamp": "2026-12-16T23:51:04Z",
   "release": "b7854f2f",
   "next": ["2026-12-17T00:30:00Z", "2026-12-17T02:00:00Z"],
-  "note": "The third serial opens at Tariq’s stall. Keep the price you heard, then see what made it change. There are 24 nightly visitors and a question to write for each.",
+  "note": "In How we learned to plough, Amal and Fadil each write half the book. Follow the ox’s tracks through their eight sittings to find the path they overlooked.",
   "recent": "Look for Jaddah’s 24 nights in Evening stories. Visit The long shelf for The night copyist. At the end of the journey find The door she came home to in Writing room.",
-  "headline": "The price of a question",
+  "headline": "Four feet on hard ground",
   "writing": [
     ["Story scenes", 2, 2, 182, "Sentences and Faris’s account. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 217, 219, 264, "One evening or one complete serial counts as a title."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 63, 68, 176, "Sixty-seven books, including four short editions, and a short circle. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 63, 69, 176, "68 books, including four short editions, and one short circle. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 185, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 120, 123, 192, "Language patterns, hearings and six-part investigations."]
   ],
   "trail": [
+    ["2026-12-16T23:46:21Z", "b7854f2f", "The price of a question", "The third serial opens at Tariq’s stall. Keep the price you heard, then see what made it change. There are 24 nightly visitors and a question to write for each.", 36, 1448, 1431],
     ["2026-12-16T23:34:10Z", "b7854f2f", "A blue thread on the canal", "Two new Farmland books. Follow one thread across a year with Hana, or help Basma work out how somebody stole the shade from a tree. Both have eight sittings.", 36, 1447, 1431],
     ["2026-12-16T23:23:31Z", "b7854f2f", "Try it on Sadiqa’s mat", "The Palace now has six working models. Move the cart, turn the light or slide a page through the press. Sadiqa keeps her invitations on the table inside the small council room.", 36, 1445, 1431],
     ["2026-12-16T23:18:21Z", "b7854f2f", "The last curtain", "The writing room now has all 192 works. Write both parts of eight plays, change seats and give the Mountain audience a choice of endings. The public build still has the first play until the next update.", 36, 1445, 1431],
     ["2026-12-16T23:16:14Z", "b7854f2f", "The caravan that went home", "The second serial has all 24 nights and four letters from home. Match the travellers with their belongings. At Dima’s desk you can pin three clues while reading The case of the light loaf.", 35, 1438, 1431],
     ["2026-12-16T23:14:01Z", "b7854f2f", "The name missing from the recipe", "At the small court, try the painted wall or the missing name on a recipe. Three cases now offer six sittings. The school’s 120 pattern puzzles are already live.", 35, 1436, 1431],
-    ["2026-12-16T23:07:24Z", "b7854f2f", "Thirty customers in one book", "A left-handed knot and a split ruler are clues at the stall. Dima has two more titles, The partnership and Thirty customers. The library now holds 177 sittings.", 35, 1434, 1431],
-    ["2026-12-16T23:03:26Z", "b7854f2f", "A dog with two families", "Visit Sadiqa in the Palace. Pick the words that settle each question, write back what the witnesses meant and see if they nod. The second sitting depends on what you send back.", 35, 1432, 1431]
+    ["2026-12-16T23:07:24Z", "b7854f2f", "Thirty customers in one book", "A left-handed knot and a split ruler are clues at the stall. Dima has two more titles, The partnership and Thirty customers. The library now holds 177 sittings.", 35, 1434, 1431]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "steps": [

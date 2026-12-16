@@ -4072,4 +4072,8 @@ Hana brings a roll of blue thread into the fields. Follow it down the canal acro
 
 At Tariq’s stall a fact costs one date. Keep the price you worked out, find what the visitor actually needed, then put the question to them in Arabic. Nothing leaves your purse. The desk remembers which question you chose and offers three parts to put together for each of the twenty-four visitors. A new letter comes after six complete questions.
 
-Where the story stands, three serials and 216 individual evenings locally. The three serials played through as one run with 648 replies and twelve summaries. These are compact original editions, not evidence of the proposed hours.
+### 484. Four feet on hard ground
+
+Amal and Fadil have each written their half of a school week. For a third account you have the tracks and sounds of an ox. Follow them before you plan the harvest supper. How we learned to plough has eight full sittings and 4,902 words of draft Arabic. The last three Farmland stories reached their final notes and bindings in a small Firefox window.
+
+Where the story stands, 68 books and a circle locally. There are 209 sittings, 63,587 Arabic words and 53 passages to restore.

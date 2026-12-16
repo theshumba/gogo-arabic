@@ -44,4 +44,10 @@ export const editions = [
     true,
     () => import('./stories/shade.js'),
   ],
+  [
+    'SHE-4-08|Farmland|How we learned to plough|كَيْفَ تَعَلَّمْنَا الْحَرْثَ|Amal|Hay|My brother and I have each written half the book. The third voice is easy to pick out. Turn the page whenever you hear four feet on hard ground.',
+    4902,
+    false,
+    () => import('./stories/ox.js'),
+  ],
 ];
