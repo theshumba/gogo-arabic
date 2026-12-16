@@ -1,5 +1,14 @@
 import { it, expect } from 'vitest';
-import { writers, available, nextStory, incoming, meanings, tiles, spell } from './threads.js';
+import {
+  writers,
+  available,
+  enclosureVisible,
+  nextStory,
+  incoming,
+  meanings,
+  tiles,
+  spell,
+} from './threads.js';
 import {
   correspondenceKey,
   isCorrespondence,
@@ -27,7 +36,7 @@ it('gates each writer by the corresponding short-letter district and keeps a sav
 });
 it('has 15 letters per released writer with vowelled text, captions and distinct replies', () => {
   expect(writers).toHaveLength(12);
-  expect(active.length).toBeGreaterThan(0);
+  expect(active).toHaveLength(12);
   expect(new Set(stories.map((t) => t.id)).size).toBe(stories.length);
   for (const w of active) {
     expect(w.stories, w.code).toHaveLength(15);
@@ -128,4 +137,30 @@ it('supports every source ID within the archive limit', () => {
   const full = { last: 'LET-SAK-15', threads };
   expect(isCorrespondence(full)).toBe(true);
   expect(JSON.stringify(full).length).toBeLessThan(8192);
+});
+
+it('includes every distinct story, turn, branch, reply, grammar clue and extra sheet', () => {
+  const turns = stories.flatMap((t) => t.turns);
+  const letters = turns.flatMap((t) => t.lines).concat(stories.flatMap((t) => t.ending));
+  const replies = turns.flatMap((t) => t.options);
+  const extras = stories.flatMap((t) => t.bonus);
+  expect(stories).toHaveLength(180);
+  expect(new Set(stories.map((t) => t.question)).size).toBe(180);
+  expect(turns).toHaveLength(720);
+  expect(letters).toHaveLength(1620);
+  expect(replies).toHaveLength(1440);
+  expect(extras).toHaveLength(46);
+  const all = [...letters, ...replies, ...extras];
+  expect(new Set(all.map((l) => l.ar)).size).toBe(all.length);
+});
+it('keeps only the last postscript for after the Palace return', () => {
+  const last = stories.at(-1);
+  expect(last.id).toBe('LET-SAK-15');
+  expect(last.bonus).toHaveLength(2);
+  expect(
+    stories.flatMap((t) => t.bonus.filter((_, i) => enclosureVisible(t, i, false)))
+  ).toHaveLength(45);
+  expect(enclosureVisible(last, 0, false)).toBe(true);
+  expect(enclosureVisible(last, 1, false)).toBe(false);
+  expect(enclosureVisible(last, 1, true)).toBe(true);
 });

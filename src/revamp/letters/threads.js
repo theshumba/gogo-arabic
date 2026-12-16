@@ -1,22 +1,17 @@
 import kha from './mail/kha.js';
-
 import sam from './mail/sam.js';
-
 import hud from './mail/hud.js';
-
 import maz from './mail/maz.js';
-
 import san from './mail/san.js';
-
 import rid from './mail/rid.js';
-
 import akr from './mail/akr.js';
-
 import sih from './mail/sih.js';
-
 import lat from './mail/lat.js';
+import lub from './mail/lub.js';
+import zak from './mail/zak.js';
+import sak from './mail/sak.js';
 
-const mail = { lat, sih, akr, rid, san, maz, hud, kha, sam };
+const mail = { kha, sam, hud, maz, san, rid, akr, sih, lat, lub, zak, sak };
 const addresses = [
   ['kha', 'Khadija', 'Oasis', 0],
   ['sam', 'Sami', 'Oasis', 0],
@@ -124,3 +119,7 @@ export function tiles(options, pick) {
     bank.unshift(bank.pop());
   return bank;
 }
+
+// Sakina's postscript looks back at the return to the Palace.
+export const enclosureVisible = (story, i, bound) =>
+  story.id !== 'LET-SAK-15' || i === 0 || !!bound;

@@ -3738,4 +3738,10 @@ Nur wants a name on a cup. The order asks which letter belongs in the middle. A 
 
 All 64 trade requests, two journeys, a petition and a letter are available from Careers. Of these, 33 start as notes tucked at actual workstations. Twenty-three include a document to read. The shelves show the result of the chosen path. Counting both pictures would double the number of orders.
 
-Where the story stands, 68 out of 256 work requests have been adapted. The bakery, clay, thread, farm, market, carpenter, binder and guide paths ran in silent Firefox. The new writing and readings need language review.
+### 421. What was in the basket
+
+The twelfth correspondent is Sakina. Her last postscript speaks of the return to the Palace, so the reader can only unfold it after binding the book. Two people on the Coast describe a storm quite differently. Zaki’s account ends in a spot of ink.
+
+All 180 source letters are now adapted. There are 720 turns on a single journey, 180 places to stop over a word, and 46 extra sheets. The 17,852 written Arabic words in the source include incompatible paths. They are never all counted together. The two local proof journeys through the correspondence desk were Khadija and Sanaa.
+
+Where the story stands, the first complete letter set is a draft. Dialect, grammar, style and readings still need review. The release walk now visits the Mountain rest house, Jaddah’s rooftop and the softer loaf in the bakery.

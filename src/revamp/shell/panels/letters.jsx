@@ -172,7 +172,14 @@ function Post({ opening, onClose }) {
   }
   return (
     <>
-      {long && <Correspondence mail={mail} leave={() => setLong(false)} onClose={onClose} />}
+      {long && (
+        <Correspondence
+          mail={mail}
+          bound={!!opening?.facts?.boundManuscript}
+          leave={() => setLong(false)}
+          onClose={onClose}
+        />
+      )}
       <div
         style={long ? { display: 'none' } : undefined}
         className="post-desk"

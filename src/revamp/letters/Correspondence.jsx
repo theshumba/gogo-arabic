@@ -3,7 +3,16 @@ import { useSettings } from '../shell/settings.js';
 import { useNavKeys } from '../shell/keys.js';
 import { buttonEdges } from '../expedition/fieldPad.js';
 import { readCorrespondence, sendChoice } from './correspondence.js';
-import { available, incoming, meanings, nextStory, spell, tiles, writers } from './threads.js';
+import {
+  available,
+  enclosureVisible,
+  incoming,
+  meanings,
+  nextStory,
+  spell,
+  tiles,
+  writers,
+} from './threads.js';
 import { desk, width, height, places } from './sortingRoom.js';
 import './correspondence.css';
 
@@ -483,7 +492,7 @@ function usePostPad(ref) {
   }, [ref]);
 }
 
-export function Correspondence({ mail, leave, onClose }) {
+export function Correspondence({ mail, bound, leave, onClose }) {
   const [book, update] = useState(readCorrespondence);
   const who = available(mail, book);
   const [writer, visit] = useState(() => choose(who, book));
@@ -642,12 +651,18 @@ export function Correspondence({ mail, leave, onClose }) {
               <>
                 <Sheet key={story.id + trail.join('')} line={incoming(story, trail)} />
                 <Margin key={story.id} story={story} />
-                {story.bonus.map((line, k) => (
-                  <section className="ink-extra" key={k}>
-                    <h3>Inside the envelope</h3>
-                    <Sheet line={line} />
-                  </section>
-                ))}
+                {story.bonus.map((line, k) =>
+                  !enclosureVisible(story, k, bound) ? (
+                    <p key={k}>
+                      One last page waits for you after you bind the manuscript at the Palace.
+                    </p>
+                  ) : (
+                    <section className="ink-extra" key={k}>
+                      <h3>{k ? 'A postscript' : 'Inside the envelope'}</h3>
+                      <Sheet line={line} />
+                    </section>
+                  )
+                )}
                 <div className="ink-controls">
                   {rehearsal ? (
                     <button className="post-strong" data-nav data-nav-first onClick={back}>

@@ -65,6 +65,7 @@ try {
         marketMasterPassed: true,
         farmVillageReady: true,
         campWelcomeReady: true,
+        mountainArrivalReady: true,
         delivered: true,
         bread: true,
       };
@@ -80,6 +81,7 @@ try {
       'The way home',
       'The long table',
       'The reading room',
+      'Evening stories',
       'Promises',
       'Wardrobe',
       'Cisterns',
@@ -220,6 +222,34 @@ try {
         await btn('Deliver message');
         await page.getByText(/Delivered to The host/).waitFor();
         await btn('All papers');
+        await find.fill('');
+        await page.getByLabel('Choose a district').selectOption('mountain');
+        await find.fill('بطانية');
+        await page.locator('[data-file="quilt"]').click();
+        await btn(/Open first/);
+        await btn(/Next note/);
+        await btn('Show meanings');
+        await page.getByText('None of us feels cold just now.').waitFor();
+        await page.waitForTimeout(1100);
+        await shot('blanket');
+        await page.locator('[data-pick="0"]').click();
+        await box.fill('الغرفة دافئة الآن وتنقصنا بطانية لليل');
+        await btn('Deliver message');
+        await page.getByText(/Delivered to Hana/).waitFor();
+        await btn('All papers');
+      }
+      if (label === 'Evening stories') {
+        await btn('Sit with Jaddah');
+        await page.locator('.ev-read').waitFor();
+        await btn(/^Meaning$/);
+        await page.waitForTimeout(1460);
+        await shot('jaddah');
+        await page.setViewportSize({ width: 390, height: 830 });
+        await btn('Word by word');
+        await btn('Next word');
+        await page.waitForTimeout(360);
+        await shot('jaddah-phone');
+        await page.setViewportSize({ width: 1280, height: 780 });
       }
       if (label === 'Letters') {
         await btn('Long letters');
@@ -278,6 +308,16 @@ try {
         await page.locator('.ws-picture canvas').first().waitFor();
         await page.waitForTimeout(470);
         await shot('workshop');
+        await btn(/Arabic at work/);
+        await page.locator('[data-question="1"]').waitFor();
+        await page.waitForTimeout(1000);
+        await shot('softer');
+        await page.locator('[data-question="1"]').click();
+        await btn(/Prepare at/);
+        await page.locator('[data-walk="goal"]').waitFor();
+        await page.waitForTimeout(500);
+        await shot('shop-ribbon');
+        await btn('Back to workshop');
         await btn(/Start chapter 1/);
         await page.keyboard.press('e');
         await page.waitForTimeout(630);
