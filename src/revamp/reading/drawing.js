@@ -1,3 +1,4 @@
+import { plates as marketPlates, drawMarket } from '../art/files/market.js';
 import { plates as libraryPlates, drawLibrary } from '../art/files/library.js';
 import { plates, drawEvidence } from '../art/files/oasis.js';
 // Original 192 x 64 linocut for the top of a file. Everything sits on one
@@ -36,6 +37,7 @@ const palette = {
   paper: '#fff3d5',
 };
 export function drawFile(paint, scene = 'ladder', turn = 0, chosen = null) {
+  if (Object.prototype.hasOwnProperty.call(marketPlates,scene)) return drawMarket(paint, scene, null, turn, chosen);
   if (Object.prototype.hasOwnProperty.call(libraryPlates,scene)) return drawLibrary(paint, scene, null, turn, chosen);
   if (Object.prototype.hasOwnProperty.call(plates,scene)) return drawEvidence(paint, scene, null, turn, chosen);
   const R = (x, y, w, h, c) => paint(x | 0, y | 0, w | 0, h | 0, palette[c]);

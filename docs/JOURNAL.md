@@ -3502,4 +3502,10 @@ The bakery was two doors away until I moved it. A neighbour at my house asked fo
 
 There are twelve plots in the village and twenty in town. A hammock goes with its plot. At night the shop lights come on, and from the hammock you can watch the rain without spending a day on the farm.
 
-Where the story stands, all 32 doorsteps are reachable on foot in the local game. Some doors still lead to the same room. The parcels and their labels are drafts.
+### 379. Rami leaves the cord on the stall
+
+Rami keeps moving his stall because the edge of the shade moves too. Mark its feet on the paving and you will find his blue tiles on the way back from the coffee room. Give him a cord and you can see it tied to his post instead.
+
+The grain store, the coffee room, the metalworker and the shared kitchen remember their own decisions as well. The letters only tell you about them once. The evidence stays in the room.
+
+Where the story stands, five market cases have two visible endings apiece. Forty-five of the 160 cases from the return can be opened through the streets in the local game. The new lines are reading drafts.

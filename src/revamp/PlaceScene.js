@@ -1,3 +1,4 @@
+import { dressedWithMemories, updateMemories } from './art/memories/index.js';
 import { refreshWardrobe, wardrobeFrame } from './character/world.js';
 import { craft } from './art/craft/index.js';
 import { dress, firstPlaces } from './art/firstLight.js';
@@ -54,7 +55,7 @@ export class PlaceScene extends Phaser.Scene {
   }
 
   create() {
-    const place = craft(dress(this.cache.json.get(`place:${this.placeId}`)));
+    const place = dressedWithMemories(craft(dress(this.cache.json.get(`place:${this.placeId}`))));
     this.pendingFace = this.pendingStand = this.queuedTap = this.tapTarget = null;
     this.place = place;
     this.baseSolid = place.solid.map(([x, y]) => key(x, y));
@@ -138,6 +139,7 @@ export class PlaceScene extends Phaser.Scene {
       o.image?.setVisible(on);
       if (on && o.solid) o.solid.forEach(([x, y]) => this.solid.add(key(x, y)));
     }
+    updateMemories(place, facts, activeIn);
     this.doors = new Map(place.doors.filter((d) => activeIn(d, facts)).map((d) => [key(d.x, d.y), d]));
     // The walking visit returns to its own lane. It never unlocks the road through the Groves.
     if (place.id === 'spring' && !facts.grovesPassed) {
@@ -351,13 +353,14 @@ export class PlaceScene extends Phaser.Scene {
       ctx.fillStyle = grad; ctx.fillRect(0, 0, 64, 64); tex.refresh();
     }
     const warm = /lantern|lamp|light|oven|hearth|fire|brazier/i;
-    this.glows = place.objects.filter((o) => !o.canvas && warm.test(`${o.kind} ${o.name}`)).map((o) => {
-      const [, , fw, fh] = o.frame;
+    this.glows = place.objects.filter((o) => o.lightAt || (!o.canvas && warm.test(`${o.kind} ${o.name}`))).map((o) => {
+      const [, , fw, fh] = o.frame || o.frames[0];
       const fire = /oven|hearth|fire|brazier/i.test(`${o.kind} ${o.name}`);
       const r = fire ? 34 : 26;
-      const g = this.add.image(o.x + fw / 2, o.y + fh * (fire ? 0.7 : 0.35), 'glow').setDisplaySize(r * 2, r * 2)
+      const [dx,dy] = o.lightAt || [fw / 2, fh * (fire ? 0.7 : 0.35)];
+      const g = this.add.image(o.x + dx, o.y + dy, 'glow').setDisplaySize(r * 2, r * 2)
         .setDepth(2e6 + 1).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0);
-      return { g, fire, seed: o.x * 31 + o.y };
+      return { g, fire, source: o.image, seed: o.x * 31 + o.y };
     });
     this.lightClock = 0;
     this.applyLight(0);
@@ -368,6 +371,7 @@ export class PlaceScene extends Phaser.Scene {
     this.shade.setFillStyle(colour, 1);
     this.shade.setVisible(colour !== 0xffffff);
     for (const l of this.glows) {
+      l.g.setVisible(l.source.visible);
       const flicker = l.fire && !this.reducedMotion ? 0.85 + 0.15 * Math.sin(time / 90 + l.seed) : 1;
       l.g.setAlpha(glow * (l.fire ? 0.75 : 0.6) * flicker);
     }
@@ -494,6 +498,8 @@ export class PlaceScene extends Phaser.Scene {
   }
   release() {
     refreshWardrobe(this);
+    // A decision made on paper can be visible before the next step.
+    updateMemories(this.place, this.registry.get('facts')?.() || {}, activeIn);
     this.input.keyboard.enableGlobalCapture();
     this.frozen = false;
   }

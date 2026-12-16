@@ -126,12 +126,12 @@ try {
             : { width: 1280, height: 820 }
       );
       await visit(b);
-      if (b.id === 'attendance') {
+      if (['attendance', 'wandering'].includes(b.id)) {
         for (const [j, l] of b.letters.slice(0, b.find).entries()) {
           for (let k = 0; k < l.lines.length; k++) await one(k ? /Next note/ : /Open first/).tap();
           if (!j) {
             await one('Show meanings').tap();
-            await snap('two-rooms');
+            await snap(b.id === 'attendance' ? 'two-rooms' : 'the-post');
           }
           await page.locator('[data-pick="0"]').tap();
           const text = canonical(l.forms[0] || l.report.ar, false);
@@ -141,9 +141,31 @@ try {
         }
         await one(b.options[1][0]).tap();
         await one('Unfold it').waitFor();
-        await snap('teachers');
+        await snap(b.id === 'attendance' ? 'teachers' : 'measure');
         await one('Close').tap();
-        await visit(b, true);
+        if (b.id === 'wandering') {
+          const changes = () =>
+            page.evaluate(
+              (id) =>
+                window.__gogoRevamp
+                  .scene()
+                  .place.objects.filter((o) => o.caseId === id && o.image?.visible)
+                  .map((o) => o.chosen),
+              b.id
+            );
+          await page.waitForFunction(() => !window.__gogoRevamp.scene()?.frozen);
+          await page.waitForTimeout(350);
+          assert.deepEqual(await changes(), [1]);
+          await snap('cord-in-square');
+          await page.evaluate(
+            () => window.__gogoRevamp.scene().scene.restart({ placeId: 'coffee-room' }) && null
+          );
+          await page.waitForFunction(
+            () => window.__gogoRevamp.scene()?.place?.id === 'coffee-room'
+          );
+          await visit(b, true);
+          assert.deepEqual(await changes(), [1]);
+        } else await visit(b, true);
       } else if (b.id === 'doorWord') {
         await one(/Open first/).tap();
         await one(/^Next note/).tap();
