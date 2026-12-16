@@ -19,6 +19,9 @@ import {
   nextDay,
 } from './town.js';
 import Street from './Street.jsx';
+import Conversation from './table/Conversation.jsx';
+import { draft } from './table/shared.js';
+import { desk, openPages, page } from './table/table.js';
 import { Orders } from './Orders.jsx';
 import Workroom from './Workroom.jsx';
 import { RoomLink, Schedule } from './RoomNotes.jsx';
@@ -48,6 +51,7 @@ function Directory({ s, update, go }) {
   const [filter, setFilter] = useState('This lane');
   const p = neighbours[s.id];
   const pins = new Set(savedPins(s));
+  const ready = new Set(openPages(s).due);
   const visible = neighbours.filter((n) => {
     if (
       q &&
@@ -62,6 +66,10 @@ function Directory({ s, update, go }) {
         return n.birthday === s.day % 28;
       case 'Met':
         return Number.isInteger(s.friends[n.id]?.talk);
+      case 'Conversations':
+        return page(s, n.id).asked != null;
+      case 'Waiting at a table':
+        return ready.has(n.id);
       case 'Pinned':
         return pins.has(n.id);
       case 'Open requests':
@@ -101,6 +109,8 @@ function Directory({ s, update, go }) {
             'Birthdays',
             'Met',
             'Pinned',
+            'Conversations',
+            'Waiting at a table',
             'Open requests',
             'New replies',
             'Friends',
@@ -136,8 +146,13 @@ function Directory({ s, update, go }) {
             </div>
             <button
               onClick={() => {
-                update({ ...s, id: n.id });
-                go('Visit');
+                if (['Conversations', 'Waiting at a table'].includes(filter)) {
+                  update(visit({ ...s, id: n.id }));
+                  go('Conversation');
+                } else {
+                  update({ ...s, id: n.id });
+                  go('Visit');
+                }
               }}
             >
               Visit
@@ -155,6 +170,8 @@ function Visit({ s, update, go }) {
     info = s.friends[p.id] || {};
   const today = p.birthday === s.day % 28;
   const here = spots[place(p.id, s.day, s.period)];
+  const due = openPages(s).due;
+  const writing = draft(s);
   const [note, say] = useState('');
   const met = info.talk === s.day,
     given = info.gift === s.day;
@@ -240,6 +257,38 @@ function Visit({ s, update, go }) {
           {bond(s, p.id)} · {points}/20
         </span>
         <Pin s={s} id={p.id} update={update} />
+      </div>
+      <div className="ts-row">
+        <button
+          onClick={() => {
+            update(visit(s));
+            go('Conversation');
+          }}
+        >
+          Sit and talk
+        </button>
+        <span>{desk(s).prompt}</span>
+        {writing && (
+          <button
+            onClick={() => {
+              const id = writing.stage === 'call' ? writing.partner : writing.editor;
+              update(visit({ ...s, id }));
+              go('Conversation', writing.stage === 'call' ? null : 3);
+            }}
+          >
+            Continue the shared page
+          </button>
+        )}
+        {due.length > 0 && (
+          <button
+            onClick={() => {
+              update(visit({ ...s, id: due[0] }));
+              go('Conversation');
+            }}
+          >
+            Waiting at a table · {due.length}
+          </button>
+        )}
       </div>
       <RoomLink s={s} go={go} />
       <Project s={s} id={p.id} update={update} go={go} />
@@ -453,7 +502,9 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
     s = house.book.town;
   const [tab, change] = useState(() => (Object.hasOwn(tabs, entry) ? entry : 'Visit'));
   const book = useRef(null);
-  const inside = tab === 'Workroom' || tab === 'Trail';
+  const speaking = tab === 'Conversation';
+  const [tray, seat] = useState(null);
+  const inside = speaking || tab === 'Workroom' || tab === 'Trail';
   const Current = tab === 'Calendar' ? Calendar : tab === 'Orders' ? Orders : tabs[tab];
   const post = links(s);
   const count =
@@ -477,14 +528,15 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
   function update(next) {
     house.change('town', next);
   }
-  function go(next) {
+  function go(next, initial = null) {
+    if (next === 'Conversation') seat(initial);
     change(next);
     onSection?.(
       next === 'Calendar'
         ? 'Fair'
         : next === 'Orders'
           ? 'Market'
-          : next === 'Workroom' || next === 'Trail'
+          : next === 'Workroom' || next === 'Trail' || next === 'Conversation'
             ? 'Visit'
             : next
     );
@@ -508,7 +560,9 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
           </header>
         )}
         {house.warning && <p role="alert">{house.warning}</p>}
-        {inside ? (
+        {speaking ? (
+          <Conversation key={pageKey} initial={tray} {...{ s, update, go }} />
+        ) : inside ? (
           <Workroom key={pageKey} {...{ s, update, go }} secret={tab === 'Trail'} />
         ) : tab === 'Photo' ? (
           <>

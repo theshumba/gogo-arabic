@@ -17,6 +17,8 @@ import {
   mailDue,
   readMail,
   thankYou,
+  cardWord,
+  sendLine,
   savedPins,
   pin,
   occasion,
@@ -73,6 +75,20 @@ export function Pin({ s, id, update }) {
     </button>
   );
 }
+export function BirthdayLine({ s, id, update }) {
+  const word = cardWord(s, id),
+    info = record(s, id);
+  if (!word || !occasion(s, id)) return null;
+  return info.cardMemory === s.day ? (
+    <p>
+      Birthday word sent · <Word id={word} /> · Look in Post tomorrow.
+    </p>
+  ) : (
+    <button onClick={() => update(sendLine(s, id, word))}>
+      {info.wish === s.day ? 'Add your word' : 'Send a birthday card'} · <Word id={word} />
+    </button>
+  );
+}
 export function Birthday({ s, id, update }) {
   const info = record(s, id);
   if (!occasion(s, id) && !mailDue(s, id)) return null;
@@ -94,6 +110,7 @@ export function Birthday({ s, id, update }) {
               ))}
             </div>
           )}
+          <BirthdayLine {...{ s, id, update }} />
           <small>Greeting someone is free. A favourite gift adds four points today.</small>
         </>
       )}

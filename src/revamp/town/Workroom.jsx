@@ -4,7 +4,7 @@ import { readCharacter } from '../character/profile.js';
 import { readLook } from '../shell/looks.js';
 import { useSettings } from '../shell/settings.js';
 import { playWord, quiet, stopWord } from '../shell/sound.js';
-import { neighbours, wares, times, lanes, toDate } from './town.js';
+import { neighbours, wares, times, lanes, toDate, visit } from './town.js';
 import { greeting, seasonalLine, planFor } from './conversation.js';
 import { record, met, homeWords, bond } from './society.js';
 import { direction, stride } from './lane.js';
@@ -326,6 +326,16 @@ function AtSpot({ s, room, spot, walk, go, update, act }) {
                 : extra[tag]}
           </p>
         )
+      )}
+      {['seat', 'host', 'guest'].includes(tag) && (
+        <button
+          onClick={() => {
+            update(visit({ ...s, id: tag === 'guest' ? caller : id }));
+            go('Conversation');
+          }}
+        >
+          Sit and talk
+        </button>
       )}
       {tag === 'book' && <button onClick={() => go('Post')}>Open post</button>}
       {tag === 'window' && <button onClick={() => go('Calendar')}>Festival calendar</button>}

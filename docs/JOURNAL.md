@@ -3580,4 +3580,10 @@ A teacher and an apprentice both remember a nod. To one it meant that Nuh had un
 
 A lunch for twelve, a bee tree, a newly quiet mill and two carts with different wheel widths have their own people and places. The kitchen keeps a map or a row of counters, clear of the water jar.
 
-Where the story stands, the five street invitations lead to forty draft problems. Seventy-five returned cases are open in the local game. In the direct route through these and the family papers, 532 requests for reports are available. None of that is a claim about time spent.
+### 392. A thumbprint in the loaf
+
+Rana’s brother left a thumbprint in the first loaf she baked. A word from the story follows you across town. A second resident remembers something different. Put their words back in the right places and the new spread belongs to your family book.
+
+There are 25 subjects and two endings for each. The way writers are paired keeps a partner free for every one of the 500 neighbours. A saved page can be left with one label in place. A birthday reply can bring back the word you shared.
+
+Where the story stands, 173 words come from the game’s lessons and the English conversations are drafts. One route crossed town, returned after a reload and reached the next day in a disposable Firefox household. The 3,888 partnerships are options, not a measure of study time.

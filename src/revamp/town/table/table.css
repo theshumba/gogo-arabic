@@ -1,0 +1,149 @@
+.ts .ts-talk,
+.ts .ts-ledger,
+.ts .ts-dialogue,
+.ts .ts-option {
+  display: grid;
+  gap: 12px;
+  align-items: start;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ts .ts-talk .ts-row,
+.ts .ts-talk p,
+.ts .ts-talk canvas,
+.ts .ts-talk .ts-go {
+  margin: 0;
+}
+.ts .ts-talk-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(320px, 1fr);
+  gap: 18px;
+}
+.ts .ts-talk-body > div {
+  min-width: 0;
+}
+.ts .ts-talk .ts-porch {
+  touch-action: manipulation;
+  cursor: pointer;
+  outline: 3px solid var(--surface-frame);
+  outline-offset: -2px;
+}
+.ts .ts-dialogue,
+.ts .ts-ledger {
+  align-self: start;
+  padding: 16px;
+  border: 3px solid var(--surface-frame);
+  background: var(--surface-panel-light);
+}
+.ts .ts-dialogue .ts-quote,
+.ts .ts-ledger .ts-note,
+.ts .ts-talk button.ts-note {
+  background: var(--surface-panel);
+  color: var(--ink);
+}
+.ts .ts-talk .ts-note:hover,
+.ts .ts-talk .ts-note:focus-visible {
+  background: var(--accent-light);
+}
+.ts .ts-talk button small {
+  color: inherit;
+}
+.ts .ts-option {
+  border-top: 2px dashed var(--surface-frame-soft);
+  padding-top: 10px;
+}
+.ts .ts-trays,
+.ts .ts-speaker-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.ts .ts-speaker-cards button {
+  padding: 6px 3px;
+  min-height: 60px;
+}
+.ts .ts-speaker-cards .ts-term {
+  justify-content: center;
+  font-size: 0.9em;
+}
+.ts .ts-speaker-cards bdi {
+  font-size: clamp(21px, 2vw, 24px);
+  white-space: nowrap;
+}
+.ts .ts-talk .ts-trays button {
+  padding-inline: 1px;
+}
+.ts .ts-talk .ts-porch + .ts-trays,
+.ts .ts-talk .ts-talking,
+.ts .ts-talk .ts-table-foot {
+  margin-top: 12px;
+}
+.ts .ts-talk .ts-clock {
+  border-top: 2px solid var(--surface-frame-soft);
+  padding-top: 12px;
+}
+@media (max-width: 800px) {
+  .ts .ts-talk-body {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .ts .ts-talk .ts-table-foot {
+    display: none;
+  }
+  .ts .ts-talk .ts-talking {
+    margin-top: 8px;
+  }
+  .ts .ts-talk .ts-ledger,
+  .ts .ts-talk .ts-dialogue {
+    padding: 9px;
+    gap: 8px;
+  }
+  .ts .ts-talk .ts-trays span {
+    display: none;
+  }
+  .ts .ts-talk,
+  .ts .ts-talk .ts-row {
+    gap: 8px;
+  }
+}
+@media (max-width: 355px) {
+  .ts .ts-talk .ts-speaker-cards {
+    grid-template-columns: 1fr;
+  }
+  .ts .ts-talk .ts-speaker-cards button {
+    min-height: 44px;
+  }
+  .ts .ts-talk .ts-trays {
+    font-size: 0.93em;
+  }
+}
+.ts .ts-authors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-block: 8px;
+}
+.ts .ts-talk .ts-table-options {
+  margin-top: 10px;
+}
+.ts .ts-note-text {
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  border-left: 3px solid var(--surface-frame);
+  background: var(--surface-panel);
+}
+.ts .ts-talk details > button {
+  margin-top: 8px;
+}
+.ts .ts-talk button:disabled {
+  background: var(--surface-panel);
+  color: var(--ink);
+  opacity: 1;
+  border-style: dashed;
+}
+
+.ts .ts-ledger input {
+  width: 100%;
+  min-width: 0;
+}

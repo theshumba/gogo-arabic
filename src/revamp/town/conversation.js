@@ -5,6 +5,8 @@ import { portrait } from './portraits.js';
 import { eventFor } from './festival.js';
 import { request } from './barter.js';
 import { traditions } from './tea.js';
+import { conversationLine, tablePlan } from './table/table.js';
+import { signature } from './table/shared.js';
 
 // On a first meeting the resident always tells the original memory.
 // Later chats can pick up a visit or delivery without losing that memory
@@ -98,6 +100,8 @@ export function greeting(s, id) {
   if (s.day > 0 && r.fair === s.day - 1) return eventFor(r.fair).reply;
   if (stage(s, id) === 'done' && r.project.finished >= s.day - 1) return recollection(s, id);
   if (r.talk === s.day && r.firstChat === s.day) return recollection(s, id);
+  const line = signature(s, id) || conversationLine(s, id);
+  if (line) return line;
   if ((s.day + id) % 3 === 0) return seasonalLine(s, id);
   if ((s.day + id) % 3 === 1 && m.ate != null) return guestNote(s, id) || recollection(s, id);
   return recollection(s, id);
@@ -106,7 +110,7 @@ export function planFor(s, id, period) {
   const r = record(s, id),
     m = r.studio || {};
   const task = (s.day + id) % 3;
-  if (period === task) return activity(s, id, period);
+  if (period === task) return tablePlan(s, id, period) || activity(s, id, period);
   if (period === (task + 1) % 3) {
     if (r.delivery?.day === s.day) return 'Unpacking the delivery you brought';
     if (m.served === s.day && neighbours[m.shared])
@@ -116,5 +120,5 @@ export function planFor(s, id, period) {
     if (r.wish === s.day) return 'Writing birthday thank-you notes';
     if (r.fair === s.day) return 'Collecting the pennants after “' + eventFor(r.fair).title + '”';
   }
-  return activity(s, id, period);
+  return tablePlan(s, id, period) || activity(s, id, period);
 }

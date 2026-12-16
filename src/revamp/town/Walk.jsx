@@ -361,6 +361,14 @@ function Meeting({ s, id, pos, update, go, find }) {
         >
           Step inside
         </button>
+        <button
+          onClick={() => {
+            update(visit({ ...s, id }));
+            go('Conversation');
+          }}
+        >
+          Sit and talk
+        </button>
         <Pin s={s} id={id} update={update} />
       </div>
       <Lesson s={s} id={id} pos={pos} update={update} go={go} />

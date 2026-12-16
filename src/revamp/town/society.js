@@ -1,6 +1,8 @@
 import { neighbours, lanes, wares, trade, visit, prices } from './town.js';
 import { projects } from './projects.js';
 import { memoryOf } from './memories.js';
+import { voice } from './table/voices.js';
+import { returnLine } from './table/returns.js';
 import { residents, townMap, inPerson, isHome, available, counters, reached } from './lane.js';
 
 export const record = (s, id) => s.friends[id] ?? { points: 0 };
@@ -48,7 +50,44 @@ export function readMail(s, id) {
   const r = record(s, id);
   return plus(s, id, 0, { read: Math.max(r.present ?? -1, r.wish ?? -1) });
 }
+export function cardWord(s, id) {
+  const n = record(s, id).conversation;
+  if (
+    !neighbours[id] ||
+    !Number.isSafeInteger(n?.marked) ||
+    n.marked < 0 ||
+    n.marked > s.day ||
+    ![0, 1].includes(n.way)
+  )
+    return null;
+  return voice(neighbours[id]).word;
+}
+export function sendLine(s, id, word) {
+  if (
+    !Number.isInteger(id) ||
+    !neighbours[id] ||
+    !word ||
+    cardWord(s, id) !== word ||
+    !occasion(s, id) ||
+    record(s, id).cardMemory === s.day
+  )
+    return s;
+  const next = greet(s, id, 0);
+  return plus(next, id, 0, { cardMemory: s.day });
+}
 export function thankYou(s, id) {
+  const r = record(s, id);
+  const note = thanks(s, id);
+  if (
+    !Number.isInteger(r.cardMemory) ||
+    r.cardMemory !== r.wish ||
+    r.present > r.wish ||
+    !cardWord(s, id)
+  )
+    return note;
+  return note + ' ' + returnLine(neighbours[id]);
+}
+function thanks(s, id) {
   const r = record(s, id);
   if ((r.present ?? -1) >= (r.wish ?? 0)) {
     return [
