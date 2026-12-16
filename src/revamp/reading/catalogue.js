@@ -1,6 +1,9 @@
-import { first, books as records } from './bindings.js';
+import { oven } from './cases/oven.js';
+import { investigation } from './paper.js';
+import { first, records as cases, books as records } from './bindings.js';
 export { unlocked, area } from './bindings.js';
-export const books = [...first];
+const texts = { ...oven };
+export const books = [...first, ...cases.map((c) => investigation(c, texts[c.id]))];
 export const index = new Map(books.map((b) => [b.id, b]));
 // Every signal that can restore a paper on Continue must have a real text.
 if (records.length !== books.length || index.size !== books.length)

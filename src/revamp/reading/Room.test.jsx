@@ -86,3 +86,42 @@ it('keeps a promised report, never the text, and reopens a hidden paper after a 
   click('My record');
   expect(screen.getByText('8 messages delivered · 1 decision kept')).toBeTruthy();
 }, 20000);
+
+it('browses a stack of messages by street or Arabic subject without losing the spot on return', () => {
+  render(
+    <Room
+      opening={{ facts: { errand: true, heardMumRoad: true, boundManuscript: true } }}
+      onClose={() => {}}
+    />
+  );
+  const title = (id) => document.querySelector('[data-file="' + id + '"]');
+  const search = () => screen.getByRole('searchbox', { name: 'Find a case' });
+  const enter = (text) => fireEvent.change(search(), { target: { value: text } });
+  const district = () => screen.getByRole('combobox', { name: 'Choose a district' });
+  fireEvent.change(district(), { target: { value: 'palace' } });
+  expect(title('one-evening')).toBeTruthy();
+  expect(title('ladder')).toBeNull();
+  fireEvent.change(district(), { target: { value: 'oasis' } });
+  click('Next cases');
+  const next = document.querySelector('[data-file]').dataset.file;
+  expect(next).not.toBe('ladder');
+  fireEvent.click(title(next));
+  click('All papers');
+  expect(title(next)).toBeTruthy();
+  expect(title('ladder')).toBeNull();
+  click('Previous cases');
+  expect(title('ladder')).toBeTruthy();
+  enter('حمار ضال');
+  expect(title('halter')).toBeTruthy();
+  fireEvent.click(title('halter'));
+  click(/Open first note/);
+  click('All papers');
+  expect(search().value).toBe('حمار ضال');
+  click('Open');
+  expect(title('halter').textContent).toBe('Carry on');
+  enter("Khadija's table");
+  expect(title('halter')).toBeNull();
+  click('Show all');
+  expect(district().value).toBe('all');
+  expect(search().value).toBe('');
+});

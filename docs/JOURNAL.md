@@ -3388,4 +3388,12 @@ One customer had been right to ask what was in the jar. At street scale Hassan�
 
 The earlier picture of the soap and the new plates went side by side before they joined the reading room’s drawing tools. Each mark on the paper means one message has actually gone. The wax tells which ending was kept, never which answer to choose.
 
-Where the story stands, the sixteen pictures have a place in the reading room. Their letters still have to reach the desk.
+### 360. Each one had the first turn
+
+At the spring, Khadija and Yasmin had each been promised the first water of the day. They both had the keeper’s mark. Last week there had been two channels. One was now closed. The first urgent message was about getting a little tray of seedlings out of the sun.
+
+Four more of the Mini’s outlines became thirty-two written exchanges. Fatima had two orders for the same table, the porter could not get through the gate and Omar had brought home more than his barley. Each reply allowed a second way of saying it. The cases could be found at their own objects between trials. Sami’s hens started beside the grain jar so that a visit to the town at the washing line could stay where it was.
+
+The desk could be searched in Arabic without vowel marks. Returning from a case kept the same page, district and search. A damaged copy stayed untouched. The first eight village cases and Mum’s later papers held seventy-one different reports including the hidden replies. The words are drafts.
+
+Where the story stands, the reading room now reaches out into the village. The next four accounts belong beside the stalls and the fountain.

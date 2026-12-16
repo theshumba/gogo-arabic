@@ -300,3 +300,18 @@
     padding-inline: 7px;
   }
 }
+.rr-turn {
+  margin-block: 8px 0;
+  scroll-margin-top: 12px;
+}
+.rr-follow .rr-search {
+  min-width: 0;
+  flex: 1 1 12rem;
+}
+.rr-sheet .rr-search:lang(ar) {
+  font-family: var(--font-ar);
+}
+.rr-search[dir='auto']:dir(rtl) {
+  font-family: var(--font-ar);
+  line-height: 1.7;
+}

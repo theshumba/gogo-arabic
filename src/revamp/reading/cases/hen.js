@@ -220,6 +220,7 @@ export const hen = file(
     find: 7,
     place: 'village-corner',
     object: 'laundry line',
+    invitation: 'storage jar',
     extra: 'Someone has slipped a scrap of paper under the third bowl. There is no name on it.',
   }
 );

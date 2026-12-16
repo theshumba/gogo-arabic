@@ -90,8 +90,20 @@ export function investigation(
         report = rows.pop(),
         replies = rows.splice(-3),
         ask = rows.pop();
-      if (!twists[twist] || !name || !to || !end || rows.length < 2 || replies.length !== 3)
+      if (
+        !twists[twist] ||
+        !name ||
+        !to ||
+        !end ||
+        !ask ||
+        !report ||
+        rows.length < 2 ||
+        replies.length !== 3
+      )
         throw Error(source + ' sheet ' + (i + 1));
+      const [message, meaning, ...alternates] = report.split('|');
+      if (!meaning || alternates.some((form) => !form.trim()))
+        throw Error(source + ' report ' + (i + 1));
       return letter(
         twist,
         name,
@@ -103,8 +115,9 @@ export function investigation(
         }),
         ask,
         replies,
-        report,
-        end
+        message + '|' + meaning,
+        end,
+        alternates
       );
     });
   if (sheets.length !== 8) throw Error(source + ' needs its eighth document');

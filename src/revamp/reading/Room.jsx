@@ -7,6 +7,7 @@ import { mainCount, loadLog, saveLog, act, pageAt, record, flag } from './log.js
 import { Evidence, Compose, Delivered, Quotation, Button } from './Message.jsx';
 import { drawFile } from './drawing.js';
 import { twists } from './paper.js';
+import { onShelf, shelfStart } from './shelf.js';
 import './reading.css';
 
 function Window({ book, f }) {
@@ -26,21 +27,15 @@ function Window({ book, f }) {
   }, [book.scene, f.turn, f.chosen]);
   return <canvas className="rr-window" aria-hidden="true" ref={ref} width="192" height="64" />;
 }
-function Shelf({ log, available, choose, history, backToStudy }) {
-  const [filter, setFilter] = useState('All');
-  const [query, find] = useState('');
-  const rows = available.filter((b) => {
-    const f = log.files[b.id];
-    return (
-      (filter === 'All' ||
-        (filter === 'New' && !f) ||
-        (filter === 'Kept' && f?.chosen != null) ||
-        (filter === 'Open' && f && f.chosen == null)) &&
-      (b.title + ' ' + b.person + ' ' + area(b).en + ' ' + b.subject)
-        .toLowerCase()
-        .includes(query.toLowerCase().trim())
-    );
-  });
+function Shelf({ log, available, choose, history, backToStudy, shelf, setShelf }) {
+  const { filter, query, district } = shelf;
+  const { rows, districts, current, pages, count, offset } = onShelf(log, available, shelf);
+  const update = (values) => setShelf({ ...shelf, page: 0, ...values });
+  const jump = useRef(null);
+  function move(page) {
+    jump.current?.scrollIntoView?.({ block: 'start' });
+    update({ page });
+  }
   const featured = rows[0];
   const status = record(log);
   return (
@@ -59,19 +54,41 @@ function Shelf({ log, available, choose, history, backToStudy }) {
         <div className="rr-row rr-follow">
           <nav className="rr-switch">
             {['All', 'Open', 'New', 'Kept'].map((s) => (
-              <Button flat key={s} aria-pressed={filter === s} onClick={() => setFilter(s)}>
+              <Button
+                flat
+                key={s}
+                aria-pressed={filter === s}
+                onClick={() => update({ filter: s })}
+              >
                 {s}
               </Button>
             ))}
           </nav>
+          {districts.length > 1 && (
+            <select
+              data-nav
+              className="rr-search"
+              aria-label="Choose a district"
+              value={district}
+              onChange={(e) => update({ district: e.target.value })}
+            >
+              <option value="all">All districts</option>
+              {districts.map((w) => (
+                <option key={w.id} value={w.id}>
+                  {w.en}
+                </option>
+              ))}
+            </select>
+          )}
           {available.length > 4 && (
             <input
               className="rr-search"
               type="search"
               aria-label="Find a case"
               value={query}
-              placeholder="Person or place"
-              onChange={(e) => find(e.target.value)}
+              placeholder="Person, place or word"
+              dir="auto"
+              onChange={(e) => update({ query: e.target.value })}
             />
           )}
         </div>
@@ -82,14 +99,30 @@ function Shelf({ log, available, choose, history, backToStudy }) {
           <Button
             flat
             onClick={() => {
-              setFilter('All');
-              find('');
+              setShelf(shelfStart);
             }}
           >
             Show all
           </Button>
         </p>
       )}
+      <div ref={jump} className="rr-row rr-turn">
+        {pages > 1 && (
+          <Button flat disabled={!current} onClick={() => move(current - 1)}>
+            Previous cases
+          </Button>
+        )}
+        {count > 0 && (
+          <small role="status">
+            {offset + 1} to {offset + rows.length} of {count}
+          </small>
+        )}
+        {pages > 1 && (
+          <Button flat disabled={current + 1 === pages} onClick={() => move(current + 1)}>
+            Next cases
+          </Button>
+        )}
+      </div>
       <div className="rr-pile">
         {rows.map((b, j) => {
           const { f, phase } = pageAt(log, b);
@@ -126,6 +159,16 @@ function Shelf({ log, available, choose, history, backToStudy }) {
           );
         })}
       </div>
+      {pages > 1 && (
+        <nav aria-label="Browse more cases" className="rr-row">
+          <Button flat disabled={!current} onClick={() => move(current - 1)}>
+            Go back a page
+          </Button>
+          <Button flat disabled={current + 1 === pages} onClick={() => move(current + 1)}>
+            More cases
+          </Button>
+        </nav>
+      )}
       <footer className="rr-row">
         <Button flat onClick={backToStudy}>
           Practise at the long table
@@ -295,6 +338,7 @@ function Frame({ children, back, close, top, anchor }) {
 }
 export default function Room({ opening, onClose, onSection, onActivity, entry, sound }) {
   const [log, setLog] = useState(() => loadLog());
+  const [shelf, setShelf] = useState(shelfStart);
   const state = useRef(log);
   const [warning, warn] = useState(false);
   const [mode, style] = useState('type');
@@ -359,6 +403,8 @@ export default function Room({ opening, onClose, onSection, onActivity, entry, s
         <MyRecord log={log} back={back} />
       ) : !book ? (
         <Shelf
+          shelf={shelf}
+          setShelf={setShelf}
           log={log}
           available={available}
           choose={go}
