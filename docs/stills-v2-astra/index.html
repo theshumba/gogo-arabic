@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · Astra stills</title>
+<style>
+@font-face{font-family:Pixeloid;src:url('assets/PixeloidSans.ttf')}@font-face{font-family:'Noto Naskh Arabic';src:url('assets/NotoNaskhArabic.ttf')}
+:root{--surface-world:#e4a066;--surface-paper:#fff0ce;--surface-selected:#e0bf88;--surface-ink:#2c1815;--ink:#2c1815;--ink-muted:#6f5140;--ink-inverse:#fff0ce;--line:#8b5b24;--accent:#477947;--shadow:0 3px 0 rgba(44,24,21,.23);--font-ui:Pixeloid,monospace;--font-ar:'Noto Naskh Arabic',serif}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--surface-world);color:var(--ink);font:14px/1.5 var(--font-ui)}
+#stage{position:fixed;inset:0}#world{width:100%;height:100%;display:block;object-fit:cover;image-rendering:pixelated}body.fit #world{object-fit:contain}
+button,select{font:inherit;color:var(--ink);background:var(--surface-paper);border:1px solid var(--line);border-radius:3px;padding:9px 13px;cursor:pointer}button:hover,button[aria-pressed=true]{background:var(--surface-selected)}button:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.top{position:fixed;top:16px;left:16px;display:flex;gap:10px;align-items:flex-start;max-width:calc(100% - 150px)}.identity{background:var(--surface-paper);border:1px solid var(--line);box-shadow:var(--shadow);padding:9px 14px;max-width:650px}.brand{color:var(--ink-muted);font-size:10px;letter-spacing:.1em}.brand .ar{font:19px/1 var(--font-ar);direction:rtl;letter-spacing:0;margin-left:8px}h1{font:16px/1.5 var(--font-ui);margin:2px 0}#description{font-size:12px;color:var(--ink-muted);margin:2px 0 0;max-width:590px}.tools{position:fixed;right:16px;top:16px;display:flex;gap:7px}
+.bottom{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:7px;background:var(--surface-paper);padding:7px;border:1px solid var(--line);box-shadow:var(--shadow);max-width:calc(100% - 32px)}#picker{max-width:410px;min-width:170px}#count{white-space:nowrap;font-size:12px;min-width:48px;text-align:center}.sizing{display:flex;gap:5px;margin-left:5px}.sizing button{font-size:11px;padding:9px}
+#gallery{position:fixed;inset:86px 16px 86px;background:var(--surface-paper);border:2px solid var(--line);padding:20px;overflow:auto;box-shadow:var(--shadow)}#gallery[hidden]{display:none}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:15px}.thumb{display:flex;flex-direction:column;text-align:left;padding:5px}.thumb img{width:100%;aspect-ratio:1.65;object-fit:contain;background:var(--surface-world);image-rendering:pixelated}.thumb span{padding:8px 5px;font-size:12px}.thumb.active{outline:3px solid var(--accent)}
+#reveal{display:none;position:fixed;right:12px;bottom:12px;opacity:.5}body.clean .chrome,body.clean #gallery{display:none}body.clean #reveal{display:block}#help{position:fixed;right:16px;top:64px;max-width:300px;background:var(--surface-paper);border:1px solid var(--line);padding:14px;box-shadow:var(--shadow)}#help p{margin:5px 0}#help[hidden]{display:none}a{color:var(--ink)}
+@media(max-width:850px){.sizing{display:none}.identity #description{display:none}.identity{padding:6px 10px}h1{font-size:12px}.top{top:8px;left:8px;max-width:calc(100% - 122px)}.tools{top:8px;right:8px}.tools button{padding:7px}.bottom{bottom:8px;padding:4px;gap:4px}#picker{max-width:45vw;font-size:11px}.bottom button{padding:8px}#count{font-size:10px;min-width:38px}}
+</style>
+</head>
+<body class="fit">
+<main id="stage"><img id="world" alt=""></main>
+<header class="top chrome"><div class="identity"><div class="brand">GOGO ARABIC · ASTRA <span class="ar" lang="ar">الْوَاحَةُ</span></div><h1 id="title"></h1><p id="description"></p></div></header>
+<div class="tools chrome"><button id="galleryButton" aria-label="Browse all 44 stills" aria-expanded="false">Browse</button><button id="helpButton" aria-label="Viewer help" aria-expanded="false">?</button></div>
+<nav class="bottom chrome" aria-label="Stills navigation"><button id="prev" aria-label="Previous still">←</button><span id="count"></span><select id="picker" aria-label="Choose a still"></select><button id="next" aria-label="Next still">→</button><div class="sizing" aria-label="Compare screen sizes"><button data-size="full-map">Whole</button><button data-size="phone">Phone</button><button data-size="laptop">Laptop</button><button data-size="monitor">Monitor</button></div><button id="fit" aria-pressed="true">Fit</button><button id="hide" aria-label="Hide viewer controls">Hide</button></nav>
+<section id="gallery" aria-label="All stills" hidden><div class="grid" id="grid"></div></section>
+<aside id="help" hidden><p>Arrow keys move through the stills.</p><p>F switches between the whole still and filling the window.</p><p>H hides the controls. Escape brings them back.</p><p>Phone, laptop and monitor show the same place with more world around it.</p><p><a id="pngLink" target="_blank">Open the original PNG</a></p></aside>
+<button id="reveal">Show controls</button>
+<script src="screens.js"></script>
+<script>
+const $=s=>document.querySelector(s);let current=0;const world=$('#world');
+const groups=new Map();SCREENS.forEach((s,i)=>{if(!groups.has(s.group)){const g=document.createElement('optgroup');g.label=s.group;groups.set(s.group,g);$('#picker').append(g)}const o=document.createElement('option');o.value=i;o.textContent=String(i+1).padStart(2,'0')+' · '+s.title;groups.get(s.group).append(o);const b=document.createElement('button');b.className='thumb';b.innerHTML='<img loading="lazy" alt=""><span></span>';b.querySelector('img').src='png/'+s.file;b.querySelector('span').textContent=String(i+1).padStart(2,'0')+' · '+s.title;b.onclick=()=>{show(i);toggleGallery(false)};$('#grid').append(b)});
+function show(i){current=(i+SCREENS.length)%SCREENS.length;const s=SCREENS[current];world.src='png/'+s.file;world.alt=s.title+'. '+s.description;$('#title').textContent=s.title;$('#description').textContent=s.description;$('#picker').value=current;$('#count').textContent=(current+1)+' / '+SCREENS.length;$('#pngLink').href=world.src;document.title=s.title+' · Gogo Arabic';history.replaceState(null,'','#'+(current+1));document.querySelectorAll('.thumb').forEach((b,j)=>b.classList.toggle('active',j===current));document.querySelectorAll('[data-size]').forEach(b=>{b.disabled=!SCREENS.some(q=>q.group===s.group&&q.file.endsWith('-'+b.dataset.size+'.png'));b.setAttribute('aria-pressed',s.file.endsWith('-'+b.dataset.size+'.png'))})}
+function toggleGallery(on){$('#gallery').hidden=!on;$('#galleryButton').setAttribute('aria-expanded',on)}
+$('#picker').onchange=e=>show(Number(e.target.value));$('#prev').onclick=()=>show(current-1);$('#next').onclick=()=>show(current+1);$('#galleryButton').onclick=()=>toggleGallery($('#gallery').hidden);
+$('#fit').onclick=()=>{const fit=document.body.classList.toggle('fit');$('#fit').setAttribute('aria-pressed',fit);$('#fit').textContent=fit?'Fit':'Fill'};
+$('#hide').onclick=()=>{document.body.classList.add('clean');$('#help').hidden=true};$('#reveal').onclick=()=>document.body.classList.remove('clean');$('#helpButton').onclick=()=>{const on=$('#help').hidden;$('#help').hidden=!on;$('#helpButton').setAttribute('aria-expanded',on)};
+document.querySelectorAll('[data-size]').forEach(b=>b.onclick=()=>{const i=SCREENS.findIndex(s=>s.group===SCREENS[current].group&&s.file.endsWith('-'+b.dataset.size+'.png'));if(i>=0)show(i)});
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1);if(e.key.toLowerCase()==='h')document.body.classList.toggle('clean');if(e.key.toLowerCase()==='f')$('#fit').click();if(e.key==='Escape'){document.body.classList.remove('clean');toggleGallery(false);$('#help').hidden=true}});
+const requested=parseInt(location.hash.slice(1),10);show(Number.isFinite(requested)&&requested>=1&&requested<=SCREENS.length?requested-1:0);
+</script>
+</body>
+</html>
