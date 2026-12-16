@@ -4,6 +4,8 @@ This is the story of how Melusi built Gogo Arabic, told from the beginning so it
 
 ## The threads that run through the story
 
+- **When does the road end?** Melusi wants the adventure to last at least as long as a beginner needs to become fluent in Arabic. A satisfying ending to one story could give the player a reason to start the next.
+
 - **Who designs the journey?** The Royal Court made Melusi wonder how far one visual direction could carry the whole game, and which parts of the work a second model could take on.
 
 - **One place, three ways.** In December Melusi came back to the question of how it feels to walk through the world. He asked to see the existing game beside a refinement and a completely free interpretation of one section. He liked both new pixel courts. The first 3D walk showed him the potential of the place, but the blocky models fell short.
@@ -3073,4 +3075,12 @@ On 16 December Melusi said the Fable 5.2 comparison had fallen well short of wha
 
 The Spring offered a small way to try the idea. Khadija already tells the traveller where to look. Among the lines written for her was a question the current scene never asks, about where the water was found. What if, on the way home, somebody else needed directions and the traveller could give them? That became a proposal for the next playable experiment.
 
-Where the story stands: the eight worlds remain at /play. The court experiments are separate. Melusi is weighing a new direction for the journey. No rebuild has begun.
+### 316. The day after the eighth page
+
+The first suggestion for a second writer had been a parcel in the bazaar. Melusi wanted to know what that writer could do across the whole game. He wanted the freedom to keep adding to the world and wondered whether the story should ever end. The thought that mattered most was that the player might run out of adventure before learning to speak Arabic.
+
+Sakina already leaves the road open when she puts the manuscript together. One possibility was to let that scene close the first story. Years later, the traveller who had once needed help buying bread could be the person a family trusted to sort out a misunderstanding at the harbour. The challenge was to give that traveller something new to say.
+
+Melusi asked for a separate copy to take by AirDrop to a Mac mini. The writer there would have the stories, the learning material and the recordings to consult. The game itself would stay on the first Mac, where work on the opening could proceed while the writer followed the consequences of a choice across all eight worlds.
+
+Where the story stands, the eight worlds remain playable at /play. A continuing journey after the manuscript is a proposal. The length has yet to be tested with learners.
