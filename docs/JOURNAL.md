@@ -3402,4 +3402,10 @@ Ibrahim knew he had called Noor’s name five times. He had never heard her answ
 
 Eight more cases came into the village. The player could compare a washed offcut, trace a missing handspan of rope, match a wet sandal by the thread on a bead and leave two jars closed when the shopkeeper did not know what was in them. The stone in the honey could be weighed and the customer repaid without accusing anybody of putting it there.
 
-Where the story stands, sixteen of the Mini’s cases are at their objects. The most curious route through those and Mum’s papers has 135 individual messages. Four cases remain in the Oasis list.
+### 362. The visitor’s place
+
+On Acacia Lane it had been easy to stop and speak to somebody. Now an invitation could take Amal inside. Rana Hassan had a tray to fill and only so much room. A choice between rounds, twists and rings changed the space left on the board. When there was room to sit down again, a friend could come to tea. Both homes kept the visit.
+
+The town’s 500 residents gained individual errands, clues and replies. Ten trade setups shared four room plans and their reflections. Twenty-five family traditions, deliveries to a named neighbour and four little trails made the lanes worth following after the first job. The market paid the agreed price or offered a fixed exchange. Over four weeks each festival left a sign at the right stall.
+
+Where the story stands, all ten workrooms have been played through by touch. The narrowest phone needs a vertical scroll to reach the lower choices.

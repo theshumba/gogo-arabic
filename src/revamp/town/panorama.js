@@ -436,7 +436,10 @@ function prop(b, o, x, y, s, map, frame, position) {
             : o.x % 5 === 0
               ? 'right'
               : 'down';
-      person(x, y, n.row, dir);
+      const pause = (frame + n.id * 7) % 43;
+      const close = Math.abs(px - o.x) + Math.abs(py - o.y) <= 1;
+      const glance = !close && pause > 32 ? (o.x % 2 ? 'right' : 'left') : dir;
+      person(x, y, n.row, glance, !close && pause > 27 && pause < 31 ? [1, 2, 3][pause - 28] : 0);
       if (occasion(s, n.id) || greeting) {
         const extra = (frame + o.id) % 16 < 8 ? 0 : 1;
         edge(x + 3, y - 20 + extra, 10, 10, greeting ? 'paper' : 'rose');

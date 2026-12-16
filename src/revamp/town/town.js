@@ -88,6 +88,7 @@ export function visit(s, gift = false) {
   if (record[gift ? 'gift' : 'talk'] === s.day || (gift && !s.inventory[like])) return s;
   const updated = {
     ...record,
+    ...(!gift && record.talk == null ? { firstChat: s.day } : {}),
     [gift ? 'gift' : 'talk']: s.day,
     points: Math.min(20, record.points + (gift ? (s.day % 28 === birthday ? 4 : 2) : 1)),
   };

@@ -1,4 +1,5 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useMemo, useRef } from 'react';
+import { Handover } from './Orders.jsx';
 import { WORDS } from '../../data/opening/learning.js';
 import { readCharacter } from '../character/profile.js';
 import { readLook } from '../shell/looks.js';
@@ -43,6 +44,9 @@ import {
 import { detail, discover } from './discoveries.js';
 import { sprites, drawLane, drawParlour, camera } from './panorama.js';
 import { Word, ProjectBoard, Pin, Birthday, Lesson } from './Journal.jsx';
+import { greeting, planFor } from './conversation.js';
+import { StreetEvent } from './Calendar.jsx';
+import { fairCanopy } from './fairArt.js';
 import './walk.css';
 
 let bundle;
@@ -92,7 +96,7 @@ function StreetCanvas({ s, map, art, look, walker, target, route, choose, speed,
   useEffect(() => {
     if (!art) return;
     const g = canvas.current.getContext('2d');
-    let id;
+    let id, idle;
     const to = camera(walker.position, w, h),
       from = camera(walker.previous, w, h);
     const c = {
@@ -123,11 +127,19 @@ function StreetCanvas({ s, map, art, look, walker, target, route, choose, speed,
         route,
         frame: still ? 0 : Math.floor(now / 120),
       });
+      fairCanopy(g, s, map, c, still ? 0 : Math.floor(now / 120));
       g.restore();
       if (t < 1) id = requestAnimationFrame(paint);
+      else if (!still && !plan)
+        idle = setTimeout(() => {
+          id = requestAnimationFrame(paint);
+        }, 220);
     }
     paint(performance.now());
-    return () => cancelAnimationFrame(id);
+    return () => {
+      cancelAnimationFrame(id);
+      clearTimeout(idle);
+    };
   }, [s, art, map, look, walker, target, route, w, h, speed, still, plan]);
   function select(e) {
     if (!display.current) return;
@@ -161,7 +173,7 @@ function StreetCanvas({ s, map, art, look, walker, target, route, choose, speed,
     />
   );
 }
-function HomeCard({ s, id, pos, update, art, look, find }) {
+function HomeCard({ s, id, pos, update, art, look, find, go }) {
   const canvas = useRef();
   const [note, say] = useState(''),
     [hint, help] = useState(false);
@@ -187,6 +199,14 @@ function HomeCard({ s, id, pos, update, art, look, find }) {
     <>
       <canvas ref={canvas} width="256" height="144" aria-label="Reception room" />
       <p>“{recollection(s, id)}”</p>
+      <button
+        onClick={() => {
+          update({ ...s, id });
+          go('Workroom');
+        }}
+      >
+        Step into workroom
+      </button>
       {seen ? (
         <p>Shared the table · {record(s, id).visits} visits</p>
       ) : (
@@ -309,16 +329,18 @@ function Meeting({ s, id, pos, update, go, find }) {
       <small>
         {n.job} · {bond(s, id)} · {r.points}/20
       </small>
+      <small>{planFor(s, id, s.period)}</small>
+      <Handover key={id} {...{ s, id, pos, update, go }} />
       {request && <Delivery s={s} owner={owner} guest={id} pos={pos} update={update} go={go} />}
       <p className="ts-quote">
-        {note || (r.talk != null ? '“' + recollection(s, id) + '”' : 'Stop for a chat.')}
+        {note || (r.talk != null ? '“' + greeting(s, id) + '”' : 'Stop for a chat.')}
       </p>
       <div className="ts-actions">
         <button
           disabled={r.talk === s.day}
           onClick={() => {
             update(visit({ ...s, id }));
-            say('“' + recollection(s, id) + '”');
+            say('“' + greeting(s, id) + '”');
           }}
         >
           {r.talk === s.day ? 'Spoken today' : 'Say hello'}
@@ -330,6 +352,14 @@ function Meeting({ s, id, pos, update, go, find }) {
           }}
         >
           Visit and help
+        </button>
+        <button
+          onClick={() => {
+            update({ ...s, id });
+            go('Workroom');
+          }}
+        >
+          Step inside
         </button>
         <Pin s={s} id={id} update={update} />
       </div>
@@ -363,7 +393,7 @@ function Nearby({ s, target, walker, update, go, map, art, look, find }) {
   const meeting = () => {
     switch (target.type) {
       case 'house':
-        return <HomeCard {...args} art={art} look={look} />;
+        return <HomeCard {...args} art={art} look={look} go={go} />;
       case 'person':
         return <Meeting {...args} go={go} />;
       case 'shop':
@@ -386,6 +416,9 @@ function Nearby({ s, target, walker, update, go, map, art, look, find }) {
           )}
         </div>
       )}
+      {target.type === 'mark' && (
+        <StreetEvent {...{ s, update, go, target }} pos={walker.position} />
+      )}
       {meeting()}
     </>
   );
@@ -393,7 +426,7 @@ function Nearby({ s, target, walker, update, go, map, art, look, find }) {
 
 export default function Walk({ s, update, go }) {
   const lane = neighbours[s.id].lane,
-    map = townMap(s, lane);
+    map = useMemo(() => townMap(s, lane), [s, lane]);
   const [art, loaded] = useState(null),
     [error, fail] = useState(false);
   const [look] = useState(() => {

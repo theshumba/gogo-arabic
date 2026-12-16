@@ -1,3 +1,5 @@
+import { RoomNotes } from './RoomNotes.jsx';
+import { studioList, studioStory } from './resident.js';
 import { useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { neighbours, lanes, times, spots, place, toDate, seasons } from './town.js';
@@ -353,23 +355,40 @@ export function Post({ s, update, go }) {
   const pins = savedPins(s),
     current = tracked(s);
   const pending = groups.carry.length + groups.tomorrow.length;
+  const roomReplies = studioList(s).filter((id) => {
+    const h = studioStory(s, id);
+    return h.reply && !h.read;
+  }).length;
   return (
     <>
       <div className="ts-row">
         <h3>Post and calendar</h3>
         <small>
-          {groups.reply.length + groups.letters.length} new · {pending} in progress
+          {groups.reply.length + groups.letters.length + roomReplies} new · {pending} in progress
         </small>
       </div>
       <div className="ts-actions">
-        {['Inbox', 'Birthdays', 'Pins', 'Streets', 'Craft album', 'Street book', 'Families'].map(
-          (label) => (
-            <button key={label} aria-pressed={page === label} onClick={() => turn(label)}>
-              {label}
-            </button>
-          )
-        )}
+        {[
+          'Inbox',
+          'Birthdays',
+          'Pins',
+          'Streets',
+          'Craft album',
+          'Street book',
+          'Families',
+          'Workrooms',
+        ].map((label) => (
+          <button key={label} aria-pressed={page === label} onClick={() => turn(label)}>
+            {label}
+          </button>
+        ))}
       </div>
+      {page === 'Workrooms' && <RoomNotes {...{ s, update, go }} />}
+      {page === 'Inbox' && roomReplies > 0 && (
+        <button className="ts-go" onClick={() => turn('Workrooms')}>
+          Workroom replies · {roomReplies}
+        </button>
+      )}
       {page === 'Families' && <FamilyBook s={s} update={update} go={go} />}
       {page === 'Street book' && (
         <>

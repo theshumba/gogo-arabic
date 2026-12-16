@@ -19,11 +19,17 @@ import {
   nextDay,
 } from './town.js';
 import Street from './Street.jsx';
+import { Orders } from './Orders.jsx';
+import Workroom from './Workroom.jsx';
+import { RoomLink, Schedule } from './RoomNotes.jsx';
+import { greeting, planFor } from './conversation.js';
+import { Calendar, FairNotice } from './Calendar.jsx';
+import { studioList, studioStory } from './resident.js';
 import Pairs from './Pairs.jsx';
 import './town.css';
 import Walk from './Walk.jsx';
 import { Pin, Birthday, Post, Invitation, Project, FamilyBook, selectStreet } from './Journal.jsx';
-import { links, bond, give, recollection, savedPins, stage, mailDue } from './society.js';
+import { links, bond, give, savedPins, stage, mailDue } from './society.js';
 
 function Label({ i }) {
   const word = WORDS[wares[i]];
@@ -60,8 +66,10 @@ function Directory({ s, update, go }) {
         return pins.has(n.id);
       case 'Open requests':
         return ['carry', 'tomorrow'].includes(stage(s, n.id));
-      case 'New replies':
-        return mailDue(s, n.id) || stage(s, n.id) === 'reply';
+      case 'New replies': {
+        const story = studioStory(s, n.id);
+        return mailDue(s, n.id) || stage(s, n.id) === 'reply' || (story.reply && !story.read);
+      }
       case 'Friends':
         return s.friends[n.id]?.points >= 5;
       default:
@@ -124,6 +132,7 @@ function Directory({ s, update, go }) {
                 {lanes[n.lane]} Lane · {spots[place(n.id, s.day, s.period)]} ·{' '}
                 {s.friends[n.id]?.points || 0}/20
               </small>
+              <small>{planFor(s, n.id, s.period)}</small>
             </div>
             <button
               onClick={() => {
@@ -207,7 +216,7 @@ function Visit({ s, update, go }) {
           (given
             ? '“I set your gift by the door so I wouldn’t forget to take it home.”'
             : met
-              ? '“' + recollection(s, p.id) + '”'
+              ? '“' + greeting(s, p.id) + '”'
               : points > 0
                 ? '“Come in! I was hoping to see you again.”'
                 : 'Say hello. Tap another neighbour in the street to visit them.')}
@@ -220,7 +229,7 @@ function Visit({ s, update, go }) {
             say(
               '“' +
                 (info.gift != null && !given ? 'I remember what you brought me. ' : '') +
-                recollection(s, p.id) +
+                greeting(s, p.id) +
                 '”'
             );
           }}
@@ -232,6 +241,7 @@ function Visit({ s, update, go }) {
         </span>
         <Pin s={s} id={p.id} update={update} />
       </div>
+      <RoomLink s={s} go={go} />
       <Project s={s} id={p.id} update={update} go={go} />
       <Birthday s={s} id={p.id} update={update} />
       <p>
@@ -252,7 +262,7 @@ function Visit({ s, update, go }) {
           {today ? 'Birthday today · double gift points' : 'Birthday · ' + toDate(p.birthday)}
         </span>
       </div>
-      <small>{times.map((t, i) => t + ' · ' + spots[place(p.id, s.day, i)]).join(' / ')}</small>
+      <Schedule {...{ s, go, update }} />
       <Invitation s={s} id={p.id} update={update} go={go} />
       {Number.isInteger(info.talk) && (
         <details>
@@ -303,6 +313,7 @@ function Market({ s, update, go }) {
     <>
       <p>Buy or sell for the same price. Serve at the fair to earn more.</p>
       <div className="ts-row">
+        <button onClick={() => go('Orders')}>Neighbour orders</button>
         <button onClick={() => go('Visit')}>Visit {p.name}</button>
         <span role="status">{message}</span>
       </div>
@@ -334,7 +345,7 @@ function Market({ s, update, go }) {
   );
 }
 
-function Fair({ s, update }) {
+function Fair({ s, update, go }) {
   const [note, say] = useState('');
   const [hint, reveal] = useState(false);
   const season = Math.floor(s.day / 7) % 4;
@@ -354,6 +365,7 @@ function Fair({ s, update }) {
           </button>
         </div>
       </div>
+      <FairNotice {...{ s, go }} />
       {cards ? (
         <Pairs s={s} update={update} />
       ) : (
@@ -441,20 +453,41 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
     s = house.book.town;
   const [tab, change] = useState(() => (Object.hasOwn(tabs, entry) ? entry : 'Visit'));
   const book = useRef(null);
-  const Current = tabs[tab];
+  const inside = tab === 'Workroom' || tab === 'Trail';
+  const Current = tab === 'Calendar' ? Calendar : tab === 'Orders' ? Orders : tabs[tab];
   const post = links(s);
-  const count = post.reply.length + post.letters.length;
+  const count =
+    post.reply.length +
+    post.letters.length +
+    studioList(s).filter((id) => {
+      const note = studioStory(s, id);
+      return note.reply && !note.read;
+    }).length;
   const pageKey = [
     s.day,
     tab,
-    tab === 'Walk' ? s.period + '/' + neighbours[s.id].lane : tab === 'Visit' ? s.id : '',
+    inside
+      ? s.period + '/' + s.id
+      : tab === 'Walk'
+        ? s.period + '/' + neighbours[s.id].lane
+        : tab === 'Visit'
+          ? s.id
+          : '',
   ].join('-');
   function update(next) {
     house.change('town', next);
   }
   function go(next) {
     change(next);
-    onSection?.(next);
+    onSection?.(
+      next === 'Calendar'
+        ? 'Fair'
+        : next === 'Orders'
+          ? 'Market'
+          : next === 'Workroom' || next === 'Trail'
+            ? 'Visit'
+            : next
+    );
     book.current.scrollTop = 0;
     sound?.shot('page');
   }
@@ -467,13 +500,17 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
   }, [onClose]);
   return (
     <section role="dialog" aria-modal="true" aria-label="Town square" className="ts">
-      <div className={'ts-book' + (tab === 'Walk' ? ' ts-wide' : '')} ref={book}>
-        <header className="ts-row">
-          <h2>Town square</h2>
-          <button onClick={onClose}>Back to game</button>
-        </header>
+      <div className={'ts-book' + (tab === 'Walk' || inside ? ' ts-wide' : '')} ref={book}>
+        {!inside && (
+          <header className="ts-row">
+            <h2>Town square</h2>
+            <button onClick={onClose}>Back to game</button>
+          </header>
+        )}
         {house.warning && <p role="alert">{house.warning}</p>}
-        {tab === 'Photo' ? (
+        {inside ? (
+          <Workroom key={pageKey} {...{ s, update, go }} secret={tab === 'Trail'} />
+        ) : tab === 'Photo' ? (
           <>
             <Street s={s} photo />
             <div className="ts-row">
@@ -509,7 +546,11 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
                 <button
                   key={t}
                   aria-label={t}
-                  aria-pressed={tab === t}
+                  aria-pressed={
+                    tab === t ||
+                    (tab === 'Orders' && t === 'Market') ||
+                    (tab === 'Calendar' && t === 'Fair')
+                  }
                   onClick={() => {
                     if (t === 'Walk' && tab !== 'Walk') update(selectStreet(s, s.id));
                     go(t);

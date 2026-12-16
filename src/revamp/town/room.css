@@ -1,0 +1,170 @@
+.ts .ts-room-link {
+  margin-block: 10px;
+}
+.ts .ts-room-link .ts-row {
+  margin: 4px 0;
+}
+.ts .ts-room,
+.ts .ts-room-panel,
+.ts .ts-room-body,
+.ts .ts-floor {
+  display: grid;
+  align-items: start;
+  gap: 12px;
+  min-width: 0;
+}
+.ts .ts-room p,
+.ts .ts-room h3 {
+  margin: 2px 0;
+}
+.ts .ts-room > header {
+  margin: 0;
+}
+.ts .ts-room canvas {
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.ts .ts-room .ts-room-route {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 7px;
+  margin-block: 6px;
+}
+.ts .ts-room select {
+  min-width: 0;
+  width: 100%;
+  text-overflow: ellipsis;
+}
+.ts .ts-room .ts-room-route button {
+  white-space: nowrap;
+}
+.ts .ts-floor {
+  grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr);
+  gap: 18px;
+}
+.ts .ts-room .ts-floor > * {
+  min-width: 0;
+}
+.ts .ts-room-panel {
+  overflow-wrap: anywhere;
+  padding: 12px;
+  background: var(--surface-panel-light);
+  border: 2px solid var(--surface-frame);
+}
+.ts .ts-room-panel .ts-go {
+  margin: 0;
+}
+.ts .ts-room-panel .ts-quote {
+  background: var(--surface-panel);
+}
+.ts .ts-meter,
+.ts .ts-sample {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-block: 4px;
+}
+.ts .ts-meter-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.ts .ts-meter > span {
+  padding: 5px 3px;
+  text-align: center;
+  color: var(--ink);
+  background: var(--surface-panel);
+  border: 1px solid var(--accent-dark);
+}
+.ts .ts-meter > span[data-ink='true'] {
+  color: var(--ink-on-dark);
+  background: var(--surface-frame);
+}
+.ts .ts-sample button {
+  overflow-wrap: anywhere;
+}
+.ts .ts-sample button:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.ts .ts-sample button[aria-pressed='true'] {
+  background: var(--accent-light);
+  color: var(--ink);
+}
+.ts .ts-extra {
+  margin-block: 8px;
+}
+.ts .ts-tray button span {
+  display: block;
+  font-size: 0.92em;
+}
+.ts .ts-tray button:disabled {
+  opacity: 1;
+  background: var(--surface-panel);
+  color: var(--ink);
+  border-style: dotted;
+}
+.ts .ts-season-list {
+  margin-block: 10px;
+}
+.ts .ts-fair-week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+  margin-block: 5px;
+}
+.ts .ts-fair-week button {
+  padding: 5px 2px;
+  min-width: 0;
+  border-bottom: 5px solid transparent;
+}
+.ts .ts-fair-week button[data-done='true'] {
+  border-bottom-color: var(--lane-sky);
+}
+.ts .ts-fair-week button[aria-current='date'] {
+  outline: 2px solid var(--accent-red);
+}
+@media (max-width: 840px) {
+  .ts .ts-floor {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 7px;
+  }
+  .ts .ts-room {
+    gap: 8px;
+  }
+  .ts .ts-room-panel {
+    padding: 8px;
+  }
+  .ts .ts-room-panel,
+  .ts .ts-room-body {
+    gap: 7px;
+  }
+  .ts .ts-room canvas {
+    max-width: 512px;
+    margin: 0 auto 6px;
+  }
+  .ts .ts-room-hint {
+    display: none;
+  }
+  .ts .ts-room .ts-room-route button {
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 510px) {
+  .ts .ts-book:not(.ts-wide) nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .ts .ts-book:not(.ts-wide) nav button {
+    font-size: 12px;
+    min-width: 0;
+    padding-inline: 0;
+    overflow-wrap: anywhere;
+  }
+  .ts .ts-book:not(.ts-wide) {
+    max-width: calc(100vw - 12px);
+  }
+}
+@media (max-width: 360px) {
+  .ts .ts-book:not(.ts-wide) nav button {
+    font-size: 11px;
+  }
+}
