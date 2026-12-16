@@ -1,9 +1,11 @@
+import { playRound, coach, clubId, rivalTeam } from './grounds/league.js';
+import { cleanPassport, fixture, recordAway } from './grounds/away.js';
 import { readBook, resultsBook } from './circuit/almanac.js';
 import { validNote, weekRecord, validWeek } from './circuit/history.js';
 import { standardise, validRules } from './circuit/rules.js';
 import { signedDraft } from './circuit/draft.js';
 import { openCourt, replay, tick, inPlay } from './arena.js';
-import { athletes, settings, legal, editDraft, autofill, sideCount } from './athletes.js';
+import { athletes, settings, legal, editDraft, sideCount } from './athletes.js';
 import { gameLength } from './court.js';
 import { lanes as streets } from '../town/town.js';
 import { courses } from './match.js';
@@ -23,6 +25,7 @@ export const newLeague = (runner = 0) => ({
   previous: [],
   saved: null,
   book: {},
+  passport: {},
   results: [],
   kudos: {},
   favourites: [],
@@ -53,7 +56,12 @@ const validFixture = (f) =>
 export function readLeague(data, runner = 0) {
   const blank = newLeague(runner);
   if (!legal(data?.draft)) return blank;
-  const state = { ...blank, ...data, book: readBook(data.book) };
+  const state = {
+    ...blank,
+    ...data,
+    book: readBook(data.book),
+    passport: cleanPassport(data.passport),
+  };
   if (!validFixture(state.active) || state.active.tick >= gameLength) state.active = null;
   if (!Array.isArray(state.results)) state.results = [];
   if (!state.kudos || typeof state.kudos !== 'object' || Array.isArray(state.kudos))
@@ -138,19 +146,39 @@ export function matchConfig(league, course = 0) {
   const ranked = d.ranked && !d.watching;
   const seed = ranked ? league.year * seasonGames + league.week : d.seed;
   const index = ranked ? (seed * 17 + 3) % courses.length : courses[d.route] ? d.route : course;
-  const fixed = standardise({ ...d, ranked, seed, course: index, season: league.year % 4 });
+  const fixed = standardise({
+    ...d,
+    grounds: 1,
+    away: undefined,
+    homeStyle: undefined,
+    coach: undefined,
+    ranked,
+    seed,
+    course: index,
+    season: league.year % 4,
+  });
   fixed.signed = signedDraft(fixed, d.slate);
   fixed.slate = undefined;
   if (!ranked) return fixed;
   const limit = sideCount(d.format);
   // The opponent fills its own side. Both teams have identical buying power.
   const difficulty = Math.min(2, Math.max(1, Math.floor(league.ranking / 550)));
-  const pins = fixed.signed ? d.picks : autofill(d.format, d.picks.slice(0, limit), d.bans, seed);
-  return { ...fixed, picks: pins, difficulty, opponent: club(league.year, league.week) };
+  const id = clubId(league.year, league.week);
+  const home = d.picks.slice(0, limit);
+  const pins = fixed.signed
+    ? d.picks
+    : [...home, ...rivalTeam(id, league.year, d.picks.length - limit, [...home, ...d.bans])];
+  return {
+    ...fixed,
+    picks: pins,
+    coach: coach(id),
+    difficulty,
+    opponent: club(league.year, league.week),
+  };
 }
-export function begin(league, course) {
+export function begin(league, course, away = false) {
   if (league.active) return league;
-  const config = matchConfig(league, course);
+  const config = away ? fixture(league, course) : matchConfig(league, course);
   if (!legal(config) || !courses[config.course]) return league;
   return { ...league, active: { orders: {}, config, tick: 0 } };
 }
@@ -159,22 +187,8 @@ export function resume(active) {
   return active.tick > 0 ? replay(active, active.tick).at(-1) : openCourt(active.config);
 }
 function ladder(league, points, record) {
-  const index = league.year * seasonGames + league.week;
-  // Round-robin wheel. The seventh round is played during the human team's bye.
-  const rivalPoints = (i, week) => {
-    const opponent = (week + 6 - i + 7) % 7;
-    if (opponent === i) return 0;
-    if (opponent === 6) return points === 1 ? 1 : 3 - points;
-    const match = (Math.min(i, opponent) * 11 + index * 3 + week) % 7;
-    if (match === 6) return 1;
-    const winner = match < 3 ? Math.min(i, opponent) : Math.max(i, opponent);
-    return i === winner ? 3 : 0;
-  };
-  const others = Array.from(
-    { length: 6 },
-    (_, i) => rivalPoints(i, league.week) + (league.week === 5 ? rivalPoints(i, 6) : 0)
-  );
-  const table = [...league.table, { ...record, points, others }];
+  const { others, matches } = playRound(league.year, league.week, record.format, points);
+  const table = [...league.table, { ...record, points, others, matches }];
   const ranking = Math.max(650, league.ranking + (points === 3 ? 25 : points === 1 ? 4 : -12));
   const week = league.week + 1;
   if (week < seasonGames) return { ...league, week, table, ranking };
@@ -198,7 +212,7 @@ function finish(league, g, fixture) {
   const record = { ...league, active: null, results: [entry, ...league.results].slice(0, 5) };
   if (g.config.watching) return record;
   const tally = {
-    ...resultsBook(record, g),
+    ...recordAway(resultsBook(record, g), g),
     played: league.played + 1,
     won: league.won + Number(won),
   };

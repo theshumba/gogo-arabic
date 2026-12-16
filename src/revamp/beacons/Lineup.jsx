@@ -1,3 +1,4 @@
+import Chase from './grounds/Chase.jsx';
 import { FormationDesk, Signature } from './circuit/Handbook.jsx';
 import { advantage, bonusValue, secondSeat } from './circuit/rules.js';
 import { HouseRules, Venue } from './circuit/HouseRules.jsx';
@@ -250,7 +251,7 @@ export function Draft({ league, course, change, back }) {
     </>
   );
 }
-export function Lobby({ league, course, change, show, start, calmDefault }) {
+export function Lobby({ league, course, change, show, start, tour, calmDefault }) {
   const d = league.draft,
     cfg = matchConfig(league, course);
   const [spot, focus] = useState(0);
@@ -269,6 +270,9 @@ export function Lobby({ league, course, change, show, start, calmDefault }) {
         <span>
           {standing(league.ranking)} · {league.ranking} rating
         </span>
+        <button className="ba-main" onClick={tour}>
+          Away fixtures · {Object.keys(league.passport).length}/100
+        </button>
         <button onClick={() => show('book')}>Captain book</button>
         <button onClick={() => show('table')}>Standings</button>
         <button onClick={() => show('tapes')}>Replays · {league.results.length}</button>
@@ -302,6 +306,7 @@ export function Lobby({ league, course, change, show, start, calmDefault }) {
               </select>
             </label>
           )}
+          {cfg.ranked && <Chase league={league} />}
           <Venue cfg={cfg} />
           <small>
             {courses[cfg.course].weather} · {weatherRule[courses[cfg.course].weather]}

@@ -1,8 +1,10 @@
+import { travel } from '../grounds/maps.js';
+import { routeCall } from '../grounds/phrases.js';
 import { useState } from 'react';
 import { Signature } from './Handbook.jsx';
 import { WORDS } from '../../../data/opening/learning.js';
 import { athletes, kit, teamColours } from '../athletes.js';
-import { lanes, distance } from '../court.js';
+import { lanes } from '../court.js';
 import { focus } from './circuit.js';
 import { signalFor } from './signals.js';
 import { budget, eventFor, gateMap, stage } from './rules.js';
@@ -38,7 +40,7 @@ export function Signal({ g, p, send, back }) {
   const decoded = p.decoded === period || submitted?.code === call.token;
   const missed = submitted && submitted.code !== call.token;
   const next = period !== stage(g);
-  const closest = call.cells.reduce((a, b) => (distance(a, p.pos) <= distance(b, p.pos) ? a : b));
+  const closest = call.cells.reduce((a, b) => (travel(g, p.pos, a) <= travel(g, p.pos, b) ? a : b));
   return (
     <>
       <div className="ba-line">
@@ -47,7 +49,7 @@ export function Signal({ g, p, send, back }) {
       </div>
       <div className="ba-signal">
         <bdi lang="ar" dir="rtl" className="ba-lang">
-          {call.words.map((id) => WORDS[id].ar).join(' ')}
+          {call.phrase ?? call.words.map((id) => WORDS[id].ar).join(' ')}
         </bdi>
         {decoded || missed ? (
           <p role="status">
@@ -74,19 +76,48 @@ export function Signal({ g, p, send, back }) {
         )}
         {(decoded || missed) && (
           <div className="ba-choices">
-            {call.words.map((id, index) => (
-              <div key={index}>
-                <bdi lang="ar" dir="rtl" className="ba-lang">
-                  {WORDS[id].ar}
-                </bdi>
-                <small>
-                  {WORDS[id].tr} · {WORDS[id].en}
-                </small>
-              </div>
-            ))}
+            {call.pieces
+              ? call.pieces.map(([ar, en], i) => (
+                  <div key={i}>
+                    <bdi className="ba-lang" dir="rtl" lang="ar">
+                      {ar}
+                    </bdi>
+                    <small>{en}</small>
+                  </div>
+                ))
+              : call.words.map((id, index) => (
+                  <div key={index}>
+                    <bdi lang="ar" dir="rtl" className="ba-lang">
+                      {WORDS[id].ar}
+                    </bdi>
+                    <small>
+                      {WORDS[id].tr} · {WORDS[id].en}
+                    </small>
+                  </div>
+                ))}
           </div>
         )}
         <p>{call.tip}</p>
+        {call.phrase && (
+          <>
+            <p>
+              Follow the route on the pitch for two stamina and a strength boost. Any matching stop
+              counts, even if the supplies are gone.
+            </p>
+            {!next && decoded && p.delivered !== stage(g) && (
+              <button
+                className="ba-main"
+                onClick={() => {
+                  send({ routeRun: true });
+                  back();
+                }}
+              >
+                Run this route
+              </button>
+            )}
+            {!next && p.delivered === stage(g) && <p>Route complete.</p>}
+          </>
+        )}
         {next && <button onClick={() => change(stage(g))}>Read next call</button>}
         {!decoded && !next && (
           <button
@@ -165,7 +196,7 @@ export function FixtureEvent({ g, p, send, disabled, signal }) {
         )}
         {signal && (
           <button disabled={disabled} onClick={signal}>
-            Signal desk{p.decoded === stage(g) ? ' · Collected' : ''}
+            Signal desk{p.decoded === stage(g) ? ' · Collected' : routeCall(g) ? ' · Route' : ''}
           </button>
         )}
       </div>
@@ -183,6 +214,13 @@ export function RunnerLog({ g, p }) {
           {p.events} events · {p.reads} calls read · {p.signals - p.reads} diamonds
         </small>
       </div>
+      {p.ringTime && (
+        <small>
+          {p.customs > 0 && p.customs + ' local bonuses · '}
+          {p.pads} sprint mats · {p.sunk} ridge delays · {p.deliveries} routes · North / Crossing /
+          South {p.ringTime.join(' / ')} beats
+        </small>
+      )}
       <Signature id={p.id} player={p} />
       <p>{p.bag.length ? p.bag.map((i) => kit[i].name).join(' · ') : 'No kit equipped'}</p>
       <Receipt g={g} p={p} />

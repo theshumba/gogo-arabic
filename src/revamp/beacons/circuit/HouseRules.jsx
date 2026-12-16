@@ -1,3 +1,5 @@
+import { hasGround, ground } from '../grounds/maps.js';
+import { footing } from '../grounds/feet.js';
 import { options, budget, secondSeat, venues, groundAt } from './rules.js';
 import { athletes } from '../athletes.js';
 import { useEffect, useRef } from 'react';
@@ -5,7 +7,8 @@ import { paintStadium } from './stadium.js';
 import { openCourt } from '../arena.js';
 export function Venue({ cfg }) {
   const ref = useRef(null),
-    [label, description] = venues[groundAt(cfg)];
+    [label, description] = venues[groundAt(cfg)],
+    m = hasGround(cfg) ? ground(cfg.course) : null;
   useEffect(() => {
     const ctx = ref.current.getContext('2d');
     ctx.imageSmoothingEnabled = false;
@@ -15,8 +18,24 @@ export function Venue({ cfg }) {
     <div className="ba-banner">
       <canvas ref={ref} width="400" height="31" aria-hidden="true" />
       <small>
-        <b>{label}</b> · {description}
+        <b>{m?.title ?? label}</b> · {m?.crossing ?? description}
       </small>
+      {m && (
+        <details className="ba-box">
+          <summary>Read this pitch</summary>
+          <p>
+            {m.advice} {footing}
+          </p>
+          <canvas
+            ref={(el) => {
+              if (el) paintStadium(el.getContext('2d'), openCourt(cfg));
+            }}
+            width="400"
+            height="240"
+            aria-label={m.title + ' · ' + m.crossing}
+          />
+        </details>
+      )}
     </div>
   );
 }

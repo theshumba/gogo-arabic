@@ -3598,4 +3598,10 @@ Turn each piece until the flatbreads fit. One square of the tray has seen too ma
 
 The room at the end of a visit now holds a place at the table. One of the neighbours can share a tomato flatbread and remember what was on the plate. Three place cards use words already in the lessons.
 
-Where the story stands, the 619 bakery and 294 drink recipes share twelve tray layouts and eight sets of vessel sizes. The last hundred portions in stock can carry a label. Nothing leaves the pantry until the kitchen finishes the dish. A prepared dish stays there until it is served.
+### 395. The long way to Copper Court
+
+Each of the ten touring cups takes the team to ten clubs. A rival notices the lane you took last time. You can rehearse the opening, follow an Arabic call across a real crossing and keep the better result when you go back. Even a defeat can earn the local captain’s stamp.
+
+The other clubs now play out their fixtures using the same game. Watch them from the stands before meeting them on the court. Earlier replays keep the old shape of the ground.
+
+Where the story stands, this is solo play. Ten district designs and ten types of crossing give one hundred mirrored plans. The spoken instructions on the page are draft text. The local game includes the first cabinet and the club itineraries.

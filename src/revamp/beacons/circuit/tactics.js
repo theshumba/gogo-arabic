@@ -1,3 +1,4 @@
+import { travel, hasGround } from '../grounds/maps.js';
 // All coaches see the same public rules, rings and supplies as the player.
 // Planning happens at a whistle. Nobody sees a future order, walks through
 // a gate, raises free stamina or gets different item prices.
@@ -45,9 +46,17 @@ export const approaches = [
   ],
 ];
 export const clubStyle = (cfg, team = 1) =>
-  team === 1 && Number.isInteger(cfg.rival) && approaches[cfg.rival] && !cfg.ranked
-    ? cfg.rival
-    : (cfg.seed + cfg.season * 3 + team + 5) % approaches.length;
+  hasGround(cfg) && team === 0 && Number.isInteger(cfg.homeStyle) && approaches[cfg.homeStyle]
+    ? cfg.homeStyle
+    : hasGround(cfg) &&
+        team === 1 &&
+        cfg.ranked &&
+        Number.isInteger(cfg.coach) &&
+        approaches[cfg.coach]
+      ? cfg.coach
+      : team === 1 && Number.isInteger(cfg.rival) && approaches[cfg.rival] && !cfg.ranked
+        ? cfg.rival
+        : (cfg.seed + cfg.season * 3 + team + 5) % approaches.length;
 export const baseLanes = [1, 0, 2, 0, 2];
 export const validShape = (id) => Number.isInteger(id) && !!formations[id];
 export function startingPlan(config) {
@@ -128,7 +137,9 @@ function split(g, team, plan, event) {
   function weight(p, targets) {
     const speed =
       Number(athletes[p.id].role === 0) * 2 + Number(p.sprint > 0) + Number(p.stamina > 1);
-    return (targets.length ? Math.min(...targets.map((cell) => distance(cell, p.pos))) : 0) - speed;
+    return (
+      (targets.length ? Math.min(...targets.map((cell) => travel(g, p.pos, cell))) : 0) - speed
+    );
   }
   function nearest(a, b) {
     return weight(a, need) - weight(b, need) || a.slot - b.slot;
@@ -166,7 +177,7 @@ function createPlan(g, team, previous, event, selection) {
         const surface = (courses[g.config.course].terrain[lane] + g.season * 3 + stage(g) * 5) % 24;
         return (
           Math.round(scale(athletes[p.id].element, surface) * 10) -
-          distance(lanes[lane].cell, p.pos) / 2
+          travel(g, p.pos, lanes[lane].cell) / 2
         );
       }
       let best = i;
@@ -184,7 +195,26 @@ function createPlan(g, team, previous, event, selection) {
     carrier: base.carrier,
     changes: changes + Number(!!selection),
   };
-  return split(g, team, plan, event);
+  const chosen = split(g, team, plan, event);
+  if (
+    g.tick === 0 &&
+    team === 1 &&
+    auto &&
+    hasGround(g.config) &&
+    g.config.away === 1 &&
+    [0, 1, 2, 4].includes(g.config.response)
+  ) {
+    // Leave one runner free for the field event. Choose a pair on the
+    // remembered lane without moving the carrier away from the first mark.
+    const lane = g.config.response === 4 ? g.hot : g.config.response;
+    const pair = places
+      .map((_, i) => i)
+      .filter((i) => i !== chosen.delivery)
+      .slice(0, 2);
+    for (const i of pair) places[i] = lane;
+    chosen.reason = 'Open with two runners at ' + lanes[lane].name + ' after the last visit.';
+  }
+  return chosen;
 }
 export function preparePlans(g, announce) {
   if (!g.meet || g.config.format === 'open' || (g.meet.plans && g.meet.whistle === stage(g)))
@@ -213,9 +243,9 @@ export function setPlay(g, p, command, announce) {
   g.meet.plans = g.meet.plans.map((current, team) => (team === p.team ? plan : current));
   announce(g, teamColours[p.team] + ' call ' + formations[plan.shape][0] + '.', 'shape');
 }
-function closest(p, options) {
+function closest(g, p, options) {
   return options.reduce((best, cell) =>
-    distance(p.pos, cell) < distance(p.pos, best) ? cell : best
+    travel(g, p.pos, cell) < travel(g, p.pos, best) ? cell : best
   );
 }
 function stop(g, p, plan) {
@@ -225,10 +255,11 @@ function stop(g, p, plan) {
   );
   if (!fresh.length) return null;
   const target = closest(
+    g,
     p,
     fresh.map((c) => c.cell)
   );
-  const range = distance(p.pos, target);
+  const range = travel(g, p.pos, target);
   if (plan?.shape === 4 && range <= 9 && (p.stamina < 3 || p.stops < 1 || g.tick % episode < 7))
     return target;
   if (scout && range <= 3 && (g.tick < 10 || p.stamina <= 2)) return target;
@@ -239,7 +270,7 @@ function extraGoal(g, p, site) {
   if (!computer(g, p.team) || p.slot || g.config.difficulty === 0) return null;
   if (p.wonHalf === p.playHalf || g.tick % 90 >= 40) return null;
   const goal = plays[p.id].goal;
-  if (goal === 9 && p.decoded !== stage(g)) return closest(p, decoders);
+  if (goal === 9 && p.decoded !== stage(g)) return closest(g, p, decoders);
   if (goal === 3 || goal === 7 || goal === 11 || goal === 14)
     return lanes[goal === 3 ? 0 : goal === 7 ? 2 : goal === 11 ? 1 : g.hot].cell;
   if (goal === 13 || goal === 16 || goal === 5) {
@@ -248,6 +279,7 @@ function extraGoal(g, p, site) {
     );
     if (options.length)
       return closest(
+        g,
         p,
         options.map((c) => c.cell)
       );
@@ -275,7 +307,7 @@ export function runAssignment(g, p, i, strength) {
     const rank =
       strength(g, p, index) +
       hold -
-      distance(p.pos, cell) -
+      travel(g, p.pos, cell) -
       pressure * 6 +
       Number(g.hot === index) * bonusValue(g) * 3 -
       Number(g.towers[index].owner === p.team && !pressure) * 8;
@@ -319,7 +351,7 @@ export function skillChoice(g, p, i, canUse) {
     if (canUse(p, 3) && !p.power && g.tick >= 12 && (level < 2 || contested || g.hot === site))
       return 3;
     if (!p.power && canUse(p, 1)) return 1;
-  } else if (p.goal != null && !p.sprint && distance(p.pos, p.goal) > 1) {
+  } else if (p.goal != null && !p.sprint && travel(g, p.pos, p.goal) > 1) {
     if (athletes[p.id].role === 4 && allies.length && canUse(p, 3) && g.tick >= 20) return 3;
     if (canUse(p, 0)) return 0;
   }

@@ -1,3 +1,7 @@
+import { PlanRun } from './grounds/Paths.jsx';
+import { Conditions } from './grounds/Trips.jsx';
+import { footing } from './grounds/feet.js';
+import { pitchOf, isPlayable } from './grounds/maps.js';
 import { Signature, Huddle } from './circuit/Handbook.jsx';
 import { FixtureEvent, Signal, RunnerLog, Receipt } from './circuit/FieldOffice.jsx';
 import { budget, secondSeat, bonusValue, trade } from './circuit/rules.js';
@@ -131,7 +135,8 @@ function Pitch({ game, select, aim, send, animate, speed }) {
             centre = lanes.findIndex((l) => l.cell === cell);
           const target = lane !== -1 ? lane : centre;
           if (target !== -1) send({ lane: target });
-          else if (isTarget(cell)) send({ goal: cell });
+          else if (pitchOf(game) ? isPlayable(pitchOf(game), cell) : isTarget(cell))
+            send({ goal: cell });
         }}
       />
       {art === false && (
@@ -339,6 +344,13 @@ function Tips({ g }) {
           player selectors to access either runner’s shop, signals and lane orders.
         </p>
       )}
+      {pitchOf(g) && (
+        <p>
+          {pitchOf(g).advice} {footing} Every second signal includes a route. Visit either named
+          stop, then enter the right ring for extra strength and stamina. You can do this on foot
+          without answering.
+        </p>
+      )}
       <Skills id={g.people[0].id} trade={!!g.meet} />
     </>
   );
@@ -464,6 +476,7 @@ export default function Live({
     lock(false);
     pause(false);
   }
+  if (panel === 'paths') return <PlanRun g={g} p={p} send={issue} back={back} />;
   if (panel === 'huddle') return <Huddle g={g} p={p} send={issue} back={back} />;
   if (panel === 'signal') return <Signal g={g} p={p} send={issue} back={back} />;
   if (panel === 'buy') return <Markets g={g} p={p} send={issue} back={back} />;
@@ -535,6 +548,7 @@ export default function Live({
               </button>
             </div>
           )}
+          <Conditions g={g} p={p} />
           {g.meet && <Signature id={p.id} player={p} />}
           <div className="ba-line ba-call">
             <Word id={word} />
@@ -577,6 +591,9 @@ export default function Live({
             <button onClick={() => changeTempo(!calm)}>
               {calm ? 'Use live play' : 'Use calm turns'}
             </button>
+            {!viewer && pitchOf(g) && (
+              <button onClick={() => openPanel('paths')}>Plan a run</button>
+            )}
             {!viewer && <button onClick={() => openPanel('buy')}>Shop · {p.coins}</button>}
           </div>
         </section>

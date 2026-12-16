@@ -4,7 +4,7 @@ import { athletes, modes } from '../athletes.js';
 import { courses } from '../match.js';
 import { club, seasonGames } from '../scoreboard.js';
 import { topics, landmarks, validWeek, validNote, trail } from './history.js';
-import { venues, groundAt } from './rules.js';
+import { ground } from '../grounds/maps.js';
 
 export function FixtureList({ year, log = [] }) {
   return (
@@ -19,7 +19,7 @@ export function FixtureList({ year, log = [] }) {
                 {week + 1} · {club(year, week)}
               </b>
               <small>
-                {courses[course].name} · {venues[groundAt({ course })][0]}
+                {courses[course].name} · {ground(course).title}
               </small>
             </span>
             {validWeek(record) ? (

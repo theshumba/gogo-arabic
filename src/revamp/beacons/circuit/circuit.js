@@ -1,3 +1,4 @@
+import { travel } from '../grounds/maps.js';
 import { siteAt, lanes, distance, episode } from '../court.js';
 import { eventFor, budget, stage, trade, secondSeat } from './rules.js';
 import { signalFor, decoders } from './signals.js';
@@ -120,7 +121,7 @@ export function focus(g, p, event = eventFor(g)) {
   const stage = event.k === 1 ? g.meet.relay[p.team] : p.pickup;
   if (stage >= event.stops.length) return lanes[event.destination]?.cell ?? null;
   const stops = event.stops[stage];
-  return stops.reduce((best, k) => (distance(k, p.pos) < distance(best, p.pos) ? k : best));
+  return stops.reduce((best, k) => (travel(g, p.pos, k) < travel(g, p.pos, best) ? k : best));
 }
 export function diversion(g, p, event) {
   if (!g.meet || !event || g.meet.winner != null) return null;
@@ -134,7 +135,7 @@ export function diversion(g, p, event) {
     if (p.slot !== plan.delivery && p.slot !== plan.helper) return null;
     if (p.slot === plan.helper && event.k === 1 && !g.meet.relay[p.team]) {
       const [a, b] = event.stops[1];
-      return distance(a, p.pos) < distance(b, p.pos) ? a : b;
+      return travel(g, p.pos, a) < travel(g, p.pos, b) ? a : b;
     }
     if (p.slot === plan.helper && event.destination >= 0) return lanes[event.destination].cell;
   }
@@ -196,6 +197,8 @@ export const keys = [
   'rally',
   'goal',
   'code',
+  'routeRun',
+  'after',
   'buy',
   'shape',
   'carrier',

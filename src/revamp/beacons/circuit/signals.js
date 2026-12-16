@@ -1,3 +1,4 @@
+import { routeCall } from '../grounds/phrases.js';
 import { WORDS } from '../../../data/opening/learning.js';
 import { mix } from '../../expedition/routes.js';
 import { tile } from '../court.js';
@@ -92,6 +93,8 @@ function pairedCall(row, salt) {
 export function signalFor(g) {
   const period = stage(g),
     { course, seed } = g.config;
+  const run = routeCall(g);
+  if (run) return { ...run, cells: decoders };
   const salt = mix(course * 173 + seed * 7 + period * 1789 + 33);
   const pack = period === 2 || period >= 4;
   const index = (period + course + seed) % routes.length;

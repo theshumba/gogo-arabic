@@ -25,6 +25,17 @@ export const secondSeat = (config) =>
           : 1
     : -1;
 export function validRules(config) {
+  if (config?.grounds != null && (config.grounds !== 1 || config.circuit !== 2)) return false;
+  if (
+    config?.away != null &&
+    (config.away !== 1 ||
+      config.grounds !== 1 ||
+      config.ranked ||
+      config.watching ||
+      config.format === 'open' ||
+      config.rules?.second)
+  )
+    return false;
   if (config?.circuit == null) return true;
   if (config.circuit !== 2 || !config.rules) return false;
   return (

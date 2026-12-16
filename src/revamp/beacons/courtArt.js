@@ -1,3 +1,4 @@
+import { hasGround } from './grounds/maps.js';
 import { paintStadium } from './circuit/stadium.js';
 import { secondSeat, bonusValue } from './circuit/rules.js';
 
@@ -211,9 +212,10 @@ export function paint(canvas, art, s, frame = 0, t = 1, selected = 0) {
   const layers = [];
   const layer = (depth, fn) => layers.push([depth, fn]);
   if (!s.meet) for (const [x, y] of palms) layer(0, () => sprite('palm', x * 16 - 16, y * 16 - 40));
-  for (const [a, b] of streams)
-    for (let i = 0; i < 3; i++)
-      box(16 * a + 3 + ((i * 11 + frame) % 38), b * 16 + 5 + i * 3, 4, 1, 'foam');
+  if (!hasGround(s.config))
+    for (const [a, b] of streams)
+      for (let i = 0; i < 3; i++)
+        box(16 * a + 3 + ((i * 11 + frame) % 38), b * 16 + 5 + i * 3, 4, 1, 'foam');
   for (const [i, label] of camps.entries()) {
     const [x, y] = point(label.cell),
       ready = !s.stock[i];
@@ -331,6 +333,17 @@ export function paint(canvas, art, s, frame = 0, t = 1, selected = 0) {
     const step = moving ? [1, 2, 3, 0][Math.floor(u * 4)] : 0;
     layer(active ? 300 : y + 15, () => {
       disc(x + 8, y + 14, 7, 2, 'shadow');
+      if (active && hasGround(s.config)) {
+        for (const side of [-1, 1]) {
+          const xx = x + 8 + side * 10;
+          box(xx - 1, y + 1, 3, 11, 'ink');
+          box(xx, y + 2, 1, 9, 'pale');
+          for (const yy of [y + 1, y + 10]) {
+            box(xx - 1 - (side > 0 ? 3 : 0), yy, 6, 3, 'ink');
+            box(xx - (side > 0 ? 3 : 0), yy + 1, 4, 1, tint(p.team));
+          }
+        }
+      }
       if (p.flash > 0) {
         disc(x + 8, y + 14, 10 + (frame % 3), 3, tint(p.team));
         disc(x + 8, y + 14, 7, 2, 'shadow');

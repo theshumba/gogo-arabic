@@ -1,3 +1,5 @@
+import { AwayDesk } from './grounds/Trips.jsx';
+import { awayGame } from './grounds/away.js';
 import { Yearbook } from './circuit/Almanac.jsx';
 import { pick } from './athletes.js';
 import { annotate } from './circuit/history.js';
@@ -34,6 +36,8 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
     return { league, game: resume(league.active) };
   });
   const [{ league, game }, set] = useState(init);
+  const [stopId, visit] = useState(null),
+    [guest, scout] = useState(null);
   const [page, go] = useState(init.game ? 'live' : 'lobby');
   const [paused, pause] = useState(!!init.game),
     [locked, lock] = useState(false);
@@ -69,8 +73,14 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
     choose(i);
     show('replay');
   }
-  function start() {
-    const next = begin(league, relay.course);
+  function desk(id) {
+    visit(id);
+    show('away');
+  }
+  function start(awayId) {
+    const next = Number.isInteger(awayId)
+      ? begin(league, awayId, true)
+      : begin(league, relay.course);
     if (!next.active) return;
     const first = resume(next.active);
     commit({ league: next, game: first });
@@ -100,7 +110,11 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
       command.two_buy != null ||
       command.code != null ||
       command.two_code != null ||
+      command.planRun ||
+      command.two_planRun ||
       command.decode ||
+      command.routeRun ||
+      command.two_routeRun ||
       command.shape != null ||
       command.two_shape != null
     ) {
@@ -270,8 +284,21 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
             course={relay.course}
             show={show}
             change={change}
-            start={start}
+            start={() => start()}
+            tour={() => desk(null)}
             calmDefault={calmTrials}
+          />
+        ) : page === 'away' ? (
+          <AwayDesk opening={stopId} league={league} play={start} change={change} />
+        ) : page === 'scout' ? (
+          <Review
+            entry={guest}
+            back={() => show('table')}
+            scout
+            saveMark={(at, seat, topic) => {
+              const a = { results: [guest] };
+              scout(annotate(a, 0, at, seat, topic).results[0]);
+            }}
           />
         ) : page === 'rivals' ? (
           <RivalDraft
@@ -292,7 +319,13 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
             back={() => show('lobby')}
           />
         ) : page === 'table' ? (
-          <Table league={league} />
+          <Table
+            league={league}
+            watch={(entry) => {
+              scout(entry);
+              show('scout');
+            }}
+          />
         ) : page === 'tapes' ? (
           <Replays league={league} watch={watch} change={change} />
         ) : page === 'replay' ? (
@@ -307,7 +340,9 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
             league={league}
             change={change}
             watch={watch}
-            again={start}
+            again={() => start(awayGame(game.config) ? game.config.course : undefined)}
+            desk={desk}
+            table={() => show('table')}
             back={() => show('lobby')}
           />
         ) : (
@@ -339,7 +374,8 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
             }}
             leave={() => {
               commit({ league: leave(league), game: null });
-              show('lobby');
+              if (awayGame(game.config)) desk(game.config.course);
+              else show('lobby');
             }}
           />
         )}

@@ -32,7 +32,7 @@ export default function Practice({ g, seat }) {
       </div>
       <div className="ba-signal">
         <bdi lang="ar" dir="rtl" className="ba-lang">
-          {call.words.map((id) => WORDS[id].ar).join(' ')}
+          {call.phrase ?? call.words.map((id) => WORDS[id].ar).join(' ')}
         </bdi>
         <div className="ba-choices">
           {call.choices.map((line, i) => (
@@ -56,16 +56,25 @@ export default function Practice({ g, seat }) {
                 ? 'During play, you chose ' + call.choices[submitted.code] + '.'
                 : 'No answer submitted during this period.'}
             </small>
-            {call.words.map((id, i) => (
-              <div className="ba-line" key={i}>
-                <bdi className="ba-lang" lang="ar" dir="rtl">
-                  {WORDS[id].ar}
-                </bdi>
-                <span>
-                  {WORDS[id].tr} · {WORDS[id].en}
-                </span>
-              </div>
-            ))}
+            {call.pieces
+              ? call.pieces.map(([ar, en], i) => (
+                  <div key={i}>
+                    <bdi className="ba-lang" dir="rtl" lang="ar">
+                      {ar}
+                    </bdi>
+                    <small>{en}</small>
+                  </div>
+                ))
+              : call.words.map((id, i) => (
+                  <div className="ba-line" key={i}>
+                    <bdi className="ba-lang" lang="ar" dir="rtl">
+                      {WORDS[id].ar}
+                    </bdi>
+                    <span>
+                      {WORDS[id].tr} · {WORDS[id].en}
+                    </span>
+                  </div>
+                ))}
             <button onClick={() => show((period + 1) % 6)}>Next call</button>
           </>
         )}

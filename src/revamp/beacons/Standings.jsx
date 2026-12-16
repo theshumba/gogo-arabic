@@ -1,3 +1,6 @@
+import Chase from './grounds/Chase.jsx';
+import { AwayResult, Scout } from './grounds/Trips.jsx';
+import { awayGame } from './grounds/away.js';
 import Practice from './circuit/Practice.jsx';
 import { Analysis } from './circuit/Almanac.jsx';
 import { Broadcast, FixtureList, Track } from './circuit/Broadcast.jsx';
@@ -11,7 +14,7 @@ import { ScoreView, TeamStats } from './Pitch.jsx';
 import { courses } from './match.js';
 const outcome = (entry) =>
   entry.result.winner == null ? 'Level finish' : teamColours[entry.result.winner] + ' win';
-export function Table({ league: l }) {
+export function Table({ league: l, watch }) {
   const rows = standings(l);
   const top = Object.keys(l.kudos).sort((a, b) => l.kudos[b] - l.kudos[a]);
   return (
@@ -57,6 +60,8 @@ export function Table({ league: l }) {
                 .join(' · ')
             : 'Choose Ranked to begin a season.'}
         </p>
+        {l.draft.ranked && <Chase league={l} />}
+        <Scout year={l.year} log={l.table} watch={watch} />
         <FixtureList year={l.year} log={l.table} />
         {l.previous.map((entry) => (
           <details className="ba-box" key={entry.year}>
@@ -64,7 +69,10 @@ export function Table({ league: l }) {
               Season {entry.year + 1} · Place {entry.place} · {entry.rating} rating
             </summary>
             {entry.log?.length ? (
-              <FixtureList year={entry.year} log={entry.log} />
+              <>
+                <Scout year={entry.year} log={entry.log} watch={watch} />
+                <FixtureList year={entry.year} log={entry.log} />
+              </>
             ) : (
               <p>Only the final ranking was recorded for this season.</p>
             )}
@@ -87,7 +95,7 @@ export function Table({ league: l }) {
   );
 }
 
-export function Review({ entry: e, back, saveMark }) {
+export function Review({ entry: e, back, saveMark, scout = false }) {
   const frames = useMemo(
       () => replay({ config: e.config, orders: e.orders }),
       [e.config, e.orders]
@@ -118,7 +126,8 @@ export function Review({ entry: e, back, saveMark }) {
     <>
       <div className="ba-line">
         <strong>Replay · {courses[e.config.course].name}</strong>
-        <button onClick={back}>Back to replays</button>
+        {scout && <small>Club scouting · Notes last until you leave this replay.</small>}
+        <button onClick={back}>{scout ? 'Back to standings' : 'Back to replays'}</button>
       </div>
       <div className="ba-field">
         <div>
@@ -211,7 +220,13 @@ export function Replays({ league, watch, change }) {
             </strong>
             <small>
               {modes.find(([key]) => key === e.config.format)[1]} · {e.score.join(' / ')} ·{' '}
-              {e.config.ranked ? 'Ranked' : e.config.watching ? 'Watched' : 'Practice'}
+              {awayGame(e.config)
+                ? 'Away'
+                : e.config.ranked
+                  ? 'Ranked'
+                  : e.config.watching
+                    ? 'Watched'
+                    : 'Practice'}
             </small>
           </span>
           <div className="ba-line">
@@ -223,7 +238,7 @@ export function Replays({ league, watch, change }) {
     </>
   );
 }
-export function EndCard({ g, league, change, watch, again, back }) {
+export function EndCard({ g, league, change, watch, again, back, desk, table }) {
   const [seat, pick] = useState(1),
     [id, set] = useState(0);
   const r = league.results[0];
@@ -244,9 +259,11 @@ export function EndCard({ g, league, change, watch, again, back }) {
                 : 'The blue team held the lead at the whistle.'}{' '}
         {g.config.ranked ? 'Rating ' + league.ranking + ' · ' + standing(league.ranking) : ''}
       </p>
+      {g.config.ranked && <Chase league={league} wrap watch={table} />}
       <div className="ba-line">
+        {awayGame(g.config) && <AwayResult league={league} g={g} desk={desk} />}
         <button className="ba-main" onClick={again}>
-          {g.config.ranked ? 'Next fixture' : 'Play another'}
+          {awayGame(g.config) ? 'Rematch' : g.config.ranked ? 'Next fixture' : 'Play another'}
         </button>
         <button onClick={() => watch(0)}>Watch replay</button>
         <button onClick={back}>Return to teams</button>

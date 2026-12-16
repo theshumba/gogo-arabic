@@ -1,0 +1,56 @@
+.ba .ba-tour {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 4px;
+  margin: 8px 0 12px;
+}
+.ba .ba-tour button {
+  padding: 4px 1px;
+  position: relative;
+}
+.ba .ba-tour small {
+  display: block;
+}
+.ba .ba-tour i {
+  display: block;
+  position: absolute;
+  right: 2px;
+  top: 2px;
+  background-color: var(--team-gold);
+  border: 1px solid var(--surface-frame);
+  width: 8px;
+  height: 8px;
+}
+.ba .ba-line small,
+.ba .ba-box {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1020px) {
+  .ba .ba-tour {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+.ba .ba-prizes {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 2px;
+}
+.ba .ba-prizes button {
+  display: block;
+  padding: 1px;
+  border: 2px solid var(--surface-frame);
+}
+.ba .ba-prizes button[aria-pressed='true'] {
+  border-color: var(--team-gold);
+}
+.ba .ba-prizes canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+@media (max-width: 930px) {
+  .ba .ba-prizes {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}

@@ -1,3 +1,5 @@
+import { pitchFloor } from '../grounds/art.js';
+import { hasGround } from '../grounds/maps.js';
 // All course art is painted in native 16px squares. Static architecture is
 // cached per venue and season. The live layer uses the same cells as scoring.
 import { paint as p, threads, workbench } from '../../art/craft/pixel.js';
@@ -296,7 +298,7 @@ function stamps() {
   return cache.get('stamps');
 }
 export function paintStadium(ctx, g, frame = 0, selected = 0) {
-  ctx.drawImage(floor(g), 0, 0);
+  ctx.drawImage(hasGround(g.config) ? pitchFloor(g.config.course, g.season) : floor(g), 0, 0);
   const marker = (cell, k) => {
     const [x, y] = point(cell);
     ctx.drawImage(stamps(), k * 24, 0, 24, 24, x - 12, y - 14, 24, 24);

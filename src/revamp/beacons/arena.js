@@ -1,3 +1,8 @@
+import { custom } from './grounds/customs.js';
+import { isPlayable, pitchOf, runTo, travel } from './grounds/maps.js';
+import { lace, tread, routeGoal, carry, considerRoute } from './grounds/feet.js';
+import { routeCall } from './grounds/phrases.js';
+import { stage } from './circuit/rules.js';
 import { preparePlans, runAssignment, setPlay, shopping, skillChoice } from './circuit/tactics.js';
 import { startPlays, preparePlays, checkPlay, half } from './circuit/captains.js';
 import {
@@ -122,7 +127,10 @@ export function openCourt(config) {
     result: null,
   });
   if (g.meet) {
-    for (const p of g.people) startPlays(p);
+    for (const p of g.people) {
+      startPlays(p);
+      if (pitchOf(g)) lace(p);
+    }
     preparePlans(g);
     const other = secondSeat(g.config);
     if (other >= 0) g.people[other].goal = lanes[g.people[other].home].cell;
@@ -250,6 +258,10 @@ function capture(g, i) {
   for (const p of group) {
     count[p.team] += strength(g, p, i);
     p.time++;
+    if (p.ringTime) {
+      p.ringTime = [...p.ringTime];
+      p.ringTime[i]++;
+    }
   }
   const [first, second] = count.map((s, i) => [i, s]).sort((a, b) => b[1] - a[1]);
   const [team, max] = first;
@@ -272,6 +284,7 @@ function capture(g, i) {
       if (g.meet) g.meet.lights[team][i] += 3;
       for (const p of group.filter((o) => o.team === team)) {
         p.captures++;
+        if (p.ringTime) p.litSites |= 1 << i;
         income(p, 'beacons', 5);
         if (g.meet && trade(p) === 'Potter') fill(p, 1);
         p.flash = 5;
@@ -294,7 +307,14 @@ function botGoal(g, p, index, event) {
   if (called) return lanes[instruction.lane].cell;
   const next = diversion(g, p, event);
   if (next != null) return next;
-  if (g.meet) return runAssignment(g, p, index, strength);
+  if (
+    g.config.away === 1 &&
+    p.team === 1 &&
+    g.tick < 10 &&
+    [0, 1, 2, 4].includes(g.config.response)
+  )
+    return lanes[g.meet.plans[p.team].slots[p.slot]].cell;
+  if (g.meet) return considerRoute(g, p) ?? runAssignment(g, p, index, strength);
   const tactic = p.team === 0 && !open ? g.config.tactic : 0;
   if (tactic === 1) return lanes[p.home].cell;
   if (tactic === 2 && p.slot <= 2) return lanes[g.hot].cell;
@@ -361,30 +381,44 @@ function bot(g, p, i, event) {
 function move(g, p, i, occupied, event, gates) {
   const from = p.pos,
     lane = targetLane(p.goal);
-  const dest = lane >= 0 ? alternateTile(lane, from, occupied, i) : p.goal;
+  const terrain = pitchOf(g);
+  const dest = lane >= 0 && !terrain ? alternateTile(lane, from, occupied, i) : p.goal;
   if (from === dest || dest == null) return;
   if (!gates.includes(from)) occupied.delete(from);
-  const next = stepToward(from, dest, occupied, g.tick + i, lane);
+  const next = terrain
+    ? runTo(terrain, from, dest, occupied, gates, g.tick + i)
+    : stepToward(from, dest, occupied, g.tick + i, lane);
   if (from !== next) {
     p.dir = { 1: 2, '-1': 1, [cols]: 0, [-cols]: 3 }[next - from];
     p.pos = next;
     p.moves++;
+    if (terrain) tread(g, p, terrain, announce);
     collect(g, p);
     contact(g, p, event, announce, fill);
+    if (p.ringTime) carry(g, p, announce, fill);
     if (p.pos === p.goal) {
       const stopped = camps.some((c) => c.cell === p.goal);
-      p.goal = stopped && p.resume != null ? p.resume : null;
+      p.goal = (stopped || terrain) && p.resume != null ? p.resume : null;
       p.resume = null;
     }
   }
   occupied.add(p.pos);
 }
 function order(g, command, actor = 0) {
-  const p = g.people[actor];
+  const p = g.people[actor],
+    m = pitchOf(g);
   answer(g, p, command, announce, fill);
   setPlay(g, p, command, announce);
   if (canBuy(p, command.buy)) buy(p, command.buy);
-  if (Number.isInteger(command.lane) && lanes[command.lane]) {
+  if (m && command.routeRun && p.decoded === stage(g)) {
+    const dest = routeGoal(g, p),
+      call = routeCall(g);
+    if (dest != null) {
+      p.goal = p.pos === dest ? lanes[call.lane].cell : dest;
+      p.resume = targetLane(p.goal) < 0 ? lanes[call.lane].cell : null;
+      p.cue = 'masar';
+    }
+  } else if (Number.isInteger(command.lane) && lanes[command.lane]) {
     p.goal = lanes[command.lane].cell;
     p.cue = lanes[command.lane].word;
     p.resume = null;
@@ -394,7 +428,7 @@ function order(g, command, actor = 0) {
       );
       const others = allies.filter((o) => siteAt(o.pos) !== command.lane);
       const help = (others.length ? others : allies).sort(
-        (a, b) => distance(a.pos, p.goal) - distance(b.pos, p.goal)
+        (a, b) => travel(g, a.pos, p.goal) - travel(g, b.pos, p.goal)
       )[0];
       const request = { slot: help.slot, lane: command.lane, expires: g.tick + 24 };
       if (p.team === 0) g.order = request;
@@ -405,14 +439,20 @@ function order(g, command, actor = 0) {
         'order'
       );
     }
-  } else if (isTarget(command.goal)) {
+  } else if (m ? isPlayable(m, command.goal) : isTarget(command.goal)) {
     p.resume =
       camps.some((c) => c.cell === command.goal) && targetLane(p.goal) >= 0 ? p.goal : null;
     p.goal = command.goal;
+    if (m && targetLane(command.after) >= 0) {
+      if (p.pos === p.goal) {
+        p.goal = command.after;
+        p.resume = null;
+      } else p.resume = command.after;
+    }
     p.cue = camps.find((c) => c.cell === command.goal)?.word ?? 'masar';
   } else if (directions.includes(command.step)) {
     p.cue = { [cols]: 'janub', [-cols]: 'shamal', 1: 'sharq', '-1': 'gharb' }[command.step];
-    p.goal = walkable.has(p.pos + command.step) ? p.pos + command.step : null;
+    p.goal = (m?.cells ?? walkable).has(p.pos + command.step) ? p.pos + command.step : null;
     p.resume = null;
   } else if (command.hold) {
     p.cue = 'waqfa';
@@ -451,12 +491,21 @@ export function tick(before, command = {}) {
     const i = (g.tick + n) % g.people.length;
     const p = g.people[i];
     contact(g, p, event, announce, fill);
+    if (p.ringTime) carry(g, p, announce, fill);
+    if (p.recover) {
+      p.recover = 0;
+      if (!p.sprint) {
+        p.sunk++;
+        continue;
+      }
+    }
     move(g, p, i, occupied, event, gates);
     if (p.sprint && p.goal != null && p.pos !== p.prev) {
       p.via = p.pos;
       move(g, p, i, occupied, event, gates);
     }
   }
+  if (g.config.away === 1) for (const p of g.people) custom(g, p, fill, announce);
   timeTrial(g, event, announce);
   for (let i = 0; i < 3; i++) capture(g, i);
   for (const p of g.people) {
