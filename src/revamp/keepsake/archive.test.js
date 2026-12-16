@@ -223,3 +223,40 @@ it('keeps the sides of a conversation but never an argument in the player’s ow
   storage.setItem(k, ' '.repeat(8192) + JSON.stringify(book));
   expect(() => snapshot(o, storage)).toThrow();
 });
+
+it('can move the full shelf and the circle between devices without private notes', async () => {
+  const { o, storage, f } = fixture();
+  const before = snapshot(o, storage);
+  const k = key('bookshelf-v1');
+  const marks = {};
+  for (let i = 1; i <= 164; i++) {
+    const id =
+      i <= 140
+        ? 'SHE-' + Math.ceil(i / 20) + '-' + String(((i - 1) % 20) + 1).padStart(2, '0')
+        : 'CIR-' + String(i - 140).padStart(2, '0');
+    marks[id] = [i, 1, i % 2, 1];
+  }
+  const shelf = { last: 'CIR-24', marks };
+  storage.setItem(k, JSON.stringify(shelf));
+  const copy = await decode(await encode(snapshot(o, storage)));
+  restore(before, copy, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(copy, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(shelf);
+  wipeSave(vi.fn(), storage);
+  expect(f.has(k)).toBe(false);
+  for (const bad of [
+    { ...shelf, draft: 'private' },
+    { last: 'SHE-1-01', marks: {} },
+    { last: null, marks: { 'CIR-25': [1, 1, 0, 1] } },
+    ...[[1, 1, 0, 1, 'words'], [256, 1, 1, 1], [1, 0, 1, 0], [2, 3, 1, 0], true].map((m) => ({
+      last: null,
+      marks: { 'SHE-2-02': m },
+    })),
+  ]) {
+    storage.setItem(k, JSON.stringify(bad));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+  storage.setItem(k, ' '.repeat(8192) + JSON.stringify(shelf));
+  expect(() => snapshot(o, storage)).toThrow();
+});

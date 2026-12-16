@@ -62,7 +62,7 @@ export const stops = [
   ['manuscript-hall', 'the manuscript', 'manuscript', 'Read your pages'],
   ['palace-gate', 'petition board', 'work', 'See who needs a hand'],
 ];
-const destinations = new Set(['homecoming', 'thread', ...stops.map((s) => s[2])]);
+const destinations = new Set(['homecoming', 'thread', 'conversations', 'bookshelf', ...stops.map((s) => s[2])]);
 export function stopAt(place, object) {
   const row = stops.find(([p, o]) => place === p && object === o);
   if (!row) return undefined;

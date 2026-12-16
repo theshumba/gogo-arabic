@@ -1,0 +1,168 @@
+import { it, expect } from 'vitest';
+import {
+  isBookshelf,
+  cleanBookshelf,
+  changeMark,
+  readBookshelf,
+  bookshelfKey,
+  validBook,
+} from './progress.js';
+import {
+  books,
+  byId,
+  wordGuide,
+  available,
+  arrange,
+  sufficient,
+  nearby,
+  clues,
+  noteWords,
+} from './catalogue.js';
+const empty = cleanBookshelf(null);
+function memory() {
+  const cache = new Map();
+  return { getItem: (k) => cache.get(k) ?? null, setItem: (k, v) => cache.set(k, v) };
+}
+const left = 'SHE-1-01',
+  right = 'CIR-01';
+it('has space for every unsealed book and no drafts or unwritten classics', () => {
+  const marks = {};
+  for (let n = 1; n <= 7; n++)
+    for (let j = 1; j <= 20; j++)
+      marks['SHE-' + n + '-' + String(j).padStart(2, '0')] = [255, 1, 1, 1];
+  for (let j = 1; j <= 24; j++) marks['CIR-' + String(j).padStart(2, '0')] = [180, 2, 1, 1];
+  const full = { marks, last: 'SHE-7-20' };
+  expect(Object.keys(marks)).toHaveLength(164);
+  expect(isBookshelf(full)).toBe(true);
+  expect(JSON.stringify(full).length).toBeLessThan(8192);
+  expect(cleanBookshelf(full)).toEqual(full);
+  for (const id of [
+    'CLA-01',
+    'SHE-0-01',
+    'SHE-4-21',
+    'SHE-3-1',
+    'CIR-0',
+    'CIR-00',
+    'CIR-25',
+    'CIR-01\n',
+    null,
+    'constructor',
+    '__proto__',
+  ])
+    expect(validBook(id)).toBe(false);
+  for (const v of [
+    [-1, 1, 1, 1],
+    [0, 0, 1, 1],
+    [256, 0, 0, 0],
+    [0, 3, 1, 1],
+    [1, null, 0, 1],
+    [1, 1, 2, 0],
+    [1, 2, 1, 2],
+    new Array(4),
+    [0, 1, 1, 1, 'my note'],
+    ['0', 1, 1, 1],
+    [],
+  ]) {
+    const old = { marks: { [left]: v }, last: left };
+    expect(isBookshelf(old)).toBe(false);
+    expect(cleanBookshelf(old)).toEqual(empty);
+  }
+  expect(isBookshelf({ ...full, private: 'my note' })).toBe(false);
+  expect(isBookshelf({ ...empty, last: left })).toBe(false);
+});
+it('keeps other windows, favourites and closed books intact', () => {
+  const s = memory();
+  const a = changeMark(empty, left, [0, 0, 0, 0], s);
+  const b = changeMark(empty, right, [2, 0, 0, 0], s);
+  expect(b.marks[left]).toEqual(a.marks[left]);
+  const star = changeMark(a, left, [0, 0, 0, 1], s);
+  const leaf = changeMark(a, left, [1, 0, 0, 0], s);
+  expect(leaf.marks[left]).toEqual([1, 0, 0, 1]);
+  expect(leaf.marks[right]).toEqual([2, 0, 0, 0]);
+  expect(changeMark(star, left, [1, 1, 0, 1], s)).toBeNull();
+  expect(readBookshelf(s)).toEqual(leaf);
+  s.setItem(bookshelfKey, '{');
+  expect(changeMark(leaf, left, [2, 0, 0, 1], s)).toBeNull();
+  expect(readBookshelf(s)).toEqual(empty);
+  expect(changeMark(empty, left, [0, 0, 0, 0], {})).toBeNull();
+});
+it('offers a local book, a return ribbon and only the right evenings', () => {
+  const first = byId.get(left),
+    council = byId.get(right);
+  const opening = { facts: { errand: true } };
+  expect(available(first, {})).toBe(false);
+  expect(available(first, opening)).toBe(true);
+  expect(available(council, opening)).toBe(false);
+  expect(available(council, opening, null, { records: { 'PAL-1': { step: 1 } } })).toBe(true);
+  expect(available(council, { facts: { errand: true, palaceCouncilPassed: true } })).toBe(true);
+  const home = { region: 8, id: 'SHE-1-16' };
+  expect(available(home, opening)).toBe(false);
+  expect(
+    available(home, { facts: { errand: true, boundManuscript: true, heardMumRoad: true } })
+  ).toBe(true);
+  const other = { region: 1, id: 'SHE-1-09' };
+  expect(available(other, opening, 'village-corner')).toBe(false);
+  expect(available(other, opening, 'tea-room')).toBe(true);
+  expect(nearby(opening, 'tea-room')).toBe(1);
+  expect(arrange(books, empty, 0)[0]).toBe(first);
+  expect(arrange(books, { marks: { [right]: [1, 0, 0, 0] }, last: right }, 0)[0]).toBe(council);
+});
+it('checks the complete text, attached glossary, answers and evidence on every page', () => {
+  expect(books.length).toBe(byId.size);
+  const good = (s, id) => {
+    if (!s || /[a-z|]/iu.test(s) || s.split(/\s+/).some((w) => !/[\u064b-\u0652]/u.test(w)))
+      throw Error(id + ' check vowel marks ' + s);
+  };
+  for (const t of books) {
+    expect(t.pages.length).toBeLessThanOrEqual(255);
+    expect(t.wordCount, t.id).toBeGreaterThanOrEqual(60);
+    if (t.isCircle) expect(t.chapters.length).toBe(5);
+    else expect(!!t.find).toBe(Number(t.id.slice(-2)) > 16);
+    good(t.ar, t.id);
+    if (t.find) {
+      expect([0, 1, 2]).toContain(t.find.drawer);
+      good(t.find.clue.ar, t.id);
+    }
+    for (const v of t.vocabulary) {
+      good(v.ar, t.id);
+      expect(
+        t.pages.some((p) => p.pair?.words.some((w) => wordGuide(t, w) === v)),
+        t.id + ' ' + v.ar
+      ).toBe(true);
+    }
+    for (const h of t.chapters) {
+      const c = h.check;
+      expect(t.pages[h.start].chapter).toBe(h);
+      expect(h.lines[c.at]).toBeTruthy();
+      expect(c.answer.ar).not.toBe(c.miss.ar);
+      const choices = clues(h, t.id + h.index);
+      expect(choices.filter((o) => o.line === h.lines[c.at])).toHaveLength(1);
+      for (const l of [...h.lines, c.answer, c.miss, t.yes.model, t.no.model]) {
+        good(l.ar, t.id);
+        if (!l.en || /[\u0600-\u06ff]/u.test(l.en)) throw Error(t.id + ' invalid caption');
+      }
+      for (const { answer, deck } of [
+        noteWords(t, 1, c.answer, c.miss, t.id + h.index),
+        noteWords(t, 1),
+        noteWords(t, 2),
+      ]) {
+        const text = deck
+          .filter((d) => d.id < answer.length)
+          .sort((a, b) => a.id - b.id)
+          .map((d) => d.word);
+        expect(text, t.id).toEqual(answer);
+      }
+    }
+  }
+});
+it('only checks script, word count and reuse of a printed model', () => {
+  const t = byId.get(left);
+  expect(sufficient('abc three words', t).enough).toBe(false);
+  expect(sufficient('نعم نعم نعم', t).enough).toBe(false);
+  expect(sufficient(t.no.model.ar, t).copied).toBe(true);
+  expect(sufficient('أين الدجاجة السوداء', t)).toMatchObject({
+    count: 3,
+    enough: true,
+    copied: false,
+  });
+});

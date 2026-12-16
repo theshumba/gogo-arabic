@@ -3856,4 +3856,8 @@ Maryam can sign the slip on the bag handle or the new column in the register at 
 
 By the well you hear one account as the traveller and one as Suad. A Camp morning asks you to put three remarks back with the people who made them. There are eight places to find a story in the streets. Adil keeps the name on a folded delivery private. Layla hears the tale at the fire. When everyone has packed, its ashes are still there.
 
-Where the story stands, there are now 120 single evening stories across five worlds. Six Camp scenes and twelve pairs of linked outcomes come with the latest twenty-four. The release walk opens stories in the farm and the Camp as well as the two ends of the Palace collection.
+### 447. Three hens
+
+Sami has written his first book. It has an illustration of a basket of eggs and a question about one of his hens. The bookseller keeps a separate drawer for the first four finds. By night the desks make way for the first circle, five evenings about the guest who paid. A reader can take a bookmark, recommendation or star to another device in the local save. Their personal replies stay with them.
+
+Where the story stands, the first shelf has twenty books and one short reading circle. Together they contain 2,231 words of story on 167 pages. Continue can reopen this room and Conversations. The longer books and other circles remain in progress.

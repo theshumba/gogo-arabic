@@ -1,0 +1,233 @@
+// Disposable playthrough. Send no text to services. Use the shared silent slot only.
+import { createServer } from 'vite';
+import { mkdirSync } from 'node:fs';
+import { join } from 'node:path';
+import assert from 'node:assert/strict';
+import { firefox } from '../silent-firefox.mjs';
+import { bookshelfKey } from '../../../src/revamp/bookshelf/progress.js';
+import { byId } from '../../../src/revamp/bookshelf/catalogue.js';
+const port = 3198,
+  folder = process.env.GOGO_SHELF_PLAY || '/tmp/gogo-shelf-dec/play';
+mkdirSync(folder, { recursive: true });
+const server = await createServer({
+  configFile: 'scripts/revamp/vite.play.config.mjs',
+  cacheDir: '/tmp/gogo-shelf-dec/vite',
+  server: { port, strictPort: true, host: '127.0.0.1', hmr: false },
+  logLevel: 'error',
+});
+const laptop = { width: 1360, height: 930 },
+  small = { width: 320, height: 690 },
+  phone = { width: 390, height: 844 };
+let browser;
+try {
+  await server.listen();
+  browser = await firefox.launch();
+  const p = await browser.newPage({ viewport: laptop, hasTouch: true });
+  p.setDefaultTimeout(6200);
+  const errors = [];
+  p.on('pageerror', (e) => errors.push(e.message));
+  await p.addInitScript(() => {
+    localStorage.setItem('gogo-revamp:sound-off', '1');
+    localStorage.setItem(
+      'gogo-revamp:settings',
+      JSON.stringify({ reducedMotion: true, largeText: true })
+    );
+    window.demoPad = {
+      connected: true,
+      buttons: Array.from({ length: 16 }, () => ({ pressed: false })),
+      axes: [0, 0],
+    };
+    Object.defineProperty(navigator, 'getGamepads', { value: () => [window.demoPad] });
+  });
+  const pad = async (i) => {
+    for (const held of [true, false]) {
+      await p.evaluate(
+        ([idx, v]) => {
+          window.demoPad.buttons[idx].pressed = v;
+        },
+        [i, held]
+      );
+      await p.waitForTimeout(145);
+    }
+  };
+  const panel = p.locator('.ls-frame'),
+    paper = p.locator('.ls-sheet');
+  const tap = (name) =>
+    panel
+      .getByRole('button', { name, exact: typeof name === 'string' })
+      .first()
+      .tap();
+  const stack = (text) =>
+    paper.locator('.ls-options button').filter({ hasText: text }).first().tap();
+  const next = () => paper.locator('.ls-next').first().tap();
+  const status = () => p.evaluate((k) => JSON.parse(localStorage.getItem(k)), bookshelfKey);
+  const shot = async (name, top = true) => {
+    await p.evaluate(() => document.fonts.ready);
+    const overflow = await panel.evaluate((el, top) => {
+      if (top) el.scrollTop = 0;
+      return el.scrollWidth - el.clientWidth;
+    }, top);
+    await p.screenshot({ path: join(folder, name + '.png') });
+    assert(overflow <= 1, name + ' horizontal overflow ' + overflow);
+    assert.deepEqual(errors, []);
+  };
+  async function boot(palace = true) {
+    await p.goto('http://127.0.0.1:' + port + '/play?skip-title', {
+      waitUntil: 'domcontentloaded',
+      timeout: 90000,
+    });
+    await p.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 60000 });
+    await p.evaluate(async (pal) => {
+      const { restoreJourney } = await import('/src/store/slices/openingSlice.js');
+      const { store } = window.__gogoRevamp;
+      const o = store.getState().opening;
+      store.dispatch(
+        restoreJourney({
+          ...o,
+          facts: {
+            ...o.facts,
+            errand: true,
+            metMum: true,
+            ...(pal ? { boundManuscript: true, heardMumRoad: true } : {}),
+          },
+        })
+      );
+    }, palace);
+    await p.waitForTimeout(820);
+    await p.keyboard.press('Escape');
+    await p.getByRole('menuitem', { name: 'The long shelf', exact: true }).tap();
+    await panel.waitFor();
+  }
+  async function build(line) {
+    for (const word of line.ar.split(' '))
+      await paper
+        .getByRole('button', { name: word, exact: true })
+        .and(paper.locator('.ls-tiles button:enabled'))
+        .first()
+        .tap();
+    await next();
+  }
+
+  const find = (text) => paper.locator('.ls-grid button').filter({ hasText: text }).first().tap();
+  async function read(t, start = 0) {
+    for (const [i, row] of t.pages.entries()) {
+      if (i < start) continue;
+      const h = row.chapter;
+      if (row.test) {
+        const offered = paper.locator('.ls-options button');
+        await offered.first().waitFor();
+        if (!h.index) {
+          await offered.filter({ hasNotText: h.lines[h.check.at].ar }).first().tap();
+          await tap('Compare pages');
+          await shot('clue-' + t.id);
+        }
+        await stack(h.lines[h.check.at].ar);
+        if (!h.index) {
+          await stack(h.check.miss.ar);
+          await tap('Read the page again');
+          await shot('reader-' + t.id);
+        }
+        await stack(h.check.answer.ar);
+        await build(h.check.answer);
+      } else {
+        await paper.locator('.ls-line').waitFor();
+        if (row.within === 0) {
+          await tap('Show meaning');
+          await shot('read-' + t.id + '-' + h.index);
+        }
+        await next();
+      }
+    }
+  }
+  const hen = byId.get('SHE-1-01'),
+    drawer = byId.get('SHE-1-17'),
+    circle = byId.get('CIR-01');
+  try {
+    await boot(false);
+    await shot('01-window');
+    await tap('Evening circle');
+    await paper.getByText(/Visit Sadiqa/).waitFor();
+    await tap('Invitation');
+    await paper.locator('.ls-next').focus();
+    await pad(0);
+    await tap('Show meaning');
+    await paper.locator('.ls-term').first().tap();
+    await tap('Mark favourite');
+    await shot('02-eggs');
+    await tap('Resume');
+    await tap('Pause');
+    await tap('Next word');
+    await next();
+    await pad(1);
+    assert.deepEqual((await status()).marks[hen.id], [1, 0, 0, 1]);
+    await tap('Favourites');
+    await find(hen.title);
+    await tap('Ribbon');
+    await tap('Back a page');
+    await tap('Ribbon');
+    await tap('Jump to ribbon');
+    await read(hen, 1);
+    await tap('Pass it on');
+    await tap('My own Arabic');
+    await tap('Word tray');
+    await tap('أُحِبُّ');
+    await tap('Undo word');
+    await tap('Fold word tray');
+    const text = 'ابحث عن الدجاجة التي تختفي من الكتاب';
+    const draft = paper.locator('textarea');
+    await draft.fill('أين أين أين');
+    assert(await paper.getByRole('button', { name: 'Read back' }).isDisabled());
+    await draft.fill(text);
+    await tap('Read back');
+    await shot('03-private');
+    await tap('Revise');
+    await tap('Read back');
+    await tap(/I gave a reason/);
+    await tap('Leave the slip');
+    assert(!JSON.stringify(await status()).includes(text));
+    assert.deepEqual((await status()).marks[hen.id], [hen.pages.length, 1, 1, 1]);
+    await tap('Read again');
+    await p.keyboard.press('Escape');
+    await p.setViewportSize(phone);
+    await tap('All books');
+    await paper.getByRole('searchbox').fill('Huda');
+    await find('An unmarked drawer');
+    await tap('Left drawer');
+    await tap('Middle drawer');
+    await shot('04-hidden');
+    await tap('Open this copy');
+    await p.setViewportSize(small);
+    await read(drawer);
+    await tap('Save it for later');
+    await build(drawer.no.model);
+    assert.deepEqual((await status()).marks[drawer.id], [drawer.pages.length, 2, 0, 0]);
+    await tap('Another invitation');
+    await shot('05-small');
+    await p.setViewportSize(laptop);
+    await boot(true);
+    await tap('Evening circle');
+    await shot('06-circle');
+    await find(circle.title);
+    await read(circle);
+    await tap('Pass it on');
+    await build(circle.yes.model);
+    await shot('07-done');
+    assert.deepEqual((await status()).marks[circle.id], [circle.pages.length, 1, 0, 0]);
+    await tap('My shelf');
+    await tap('Evening circle');
+    await find(circle.title);
+    await paper.getByText(circle.yes.ending).waitFor();
+    assert.deepEqual(errors, []);
+    console.log('Shelf and circle reopened', await status());
+  } catch (e) {
+    await p.screenshot({ path: join(folder, 'failure.png') });
+    console.log((await p.locator('body').innerText()).slice(0, 900), errors);
+    throw e;
+  }
+} finally {
+  try {
+    await browser?.close();
+  } finally {
+    await server.close();
+  }
+}
