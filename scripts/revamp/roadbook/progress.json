@@ -1,14 +1,14 @@
 {
-  "stamp": "2026-12-16T20:39:00Z",
+  "stamp": "2026-12-16T20:46:14Z",
   "release": "c574949e",
   "next": ["2026-12-16T21:35:00Z", "2026-12-16T22:35:00Z"],
-  "note": "Tasnim is sorting out a disagreement over the school signs. The next update also brings a book press, a longer shelf and evenings on the Mountain.",
+  "note": "There are 24 new Mountain evenings. Keep a message intact on its way from one house to the next. The new school lesson and the book press will travel with them.",
   "recent": "The Palace is open for cases. You can hear back from people you helped in earlier worlds.",
-  "headline": "Tasnim’s school",
+  "headline": "The call across seven terraces",
   "writing": [
     ["Story scenes", 2, 2, 182, "Sentences and Faris’s account. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 120, 120, 264, "One evening or one complete serial counts as a title."],
+    ["Evenings", 120, 144, 264, "One evening or one complete serial counts as a title."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
     ["Books and circles", 0, 21, 176, "A title can be a short book or several readings."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],

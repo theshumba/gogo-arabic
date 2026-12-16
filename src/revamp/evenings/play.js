@@ -25,6 +25,7 @@ export const regions = {
   MKT: { id: 'market', name: 'Marketplace' },
   FRM: { id: 'farm', name: 'Farmland' },
   CMP: { id: 'camp', name: 'Camp' },
+  MTN: { id: 'mountain', name: 'Mountain' },
 };
 export function shelves(opening, placeId, files) {
   const earned = Object.keys(regions).filter((code) => {
@@ -53,8 +54,8 @@ export function progress(file, book) {
   if (isDone(file)) return 'Retold';
   if (file.page < 8) return 'Read ' + (file.page + 1) + ' of 8';
   if (file.turn < 6) return 'Retell ' + (file.turn + 1) + ' of 6';
-  if (book?.proof?.note.voices && !file.proven)
-    return 'At the fire · ' + (file.slate.length + 1) + ' of 3';
+  if ((book?.proof?.note.voices || book?.proof?.note.path) && !file.proven)
+    return book.proof.heading + ' · ' + (file.slate.length + 1) + ' of 3';
   return book?.proof && !file.proven ? book.proof.heading : 'Last question';
 }
 export function spoken(turn, slate) {
@@ -99,9 +100,9 @@ export function action(log, event) {
   if (page < 8) return type === 'next' ? amend({ page: page + 1 }) : log;
   if (turn === 6 && library[id].proof && !file.proven) {
     const proof = library[id].proof;
-    if (proof.note.voices) {
+    if (proof.note.voices || proof.note.path) {
       const at = slate.length;
-      if (type !== 'speaker' || value !== proof.right[at]) return log;
+      if (type !== (proof.note.path ? 'relay' : 'speaker') || value !== proof.right[at]) return log;
       return at === 2 ? amend({ slate: '', proven: true }) : amend({ slate: slate + at });
     }
     if (proof.note.sequence) {

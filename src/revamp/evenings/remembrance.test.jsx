@@ -5,6 +5,7 @@ import { neighbours } from './tales/neighbours.js';
 import { blank, fresh, loadLog, logKey } from './log.js';
 import Evenings from './Evenings.jsx';
 
+vi.mock('./art/peaks.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/canvas.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/green.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/yard.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
@@ -224,5 +225,37 @@ describe('By the fire', () => {
     for (const v of note.voices)
       expect(document.querySelector('.ev-before').textContent).toContain(v.ar);
     expect(loadLog().files[id].ending).toBe(1);
+  });
+});
+describe('Seven terraces', () => {
+  it('carries the last accurate paraphrase forward across a pause and explains a changed message', () => {
+    fixture([]);
+    const id = 'EVE-MTN-20',
+      book = books.find((b) => b.id === id),
+      { note, quote } = book.proof;
+    const old = loadLog();
+    old.files[id] = { ...fresh(), page: 8, turn: 6 };
+    localStorage.setItem(logKey, JSON.stringify(old));
+    const show = () => render(<Evenings entry={id} placeId="rest-house" onClose={() => {}} />);
+    const hit = (name) => fireEvent.click(screen.getByRole('button', { name }));
+    const call = () => document.querySelector('.ev-before [lang=ar]').textContent;
+    const [one, two, three] = note.path;
+    const view = show();
+    expect(call()).toBe(quote);
+    hit(one.choices[1 - one.right].ar);
+    expect(screen.getByRole('status').textContent).toContain(one.hint);
+    hit(one.ar);
+    expect(call()).toBe(one.ar);
+    view.unmount();
+    show();
+    expect(call()).toBe(one.ar);
+    hit(two.ar);
+    expect(loadLog().files[id].slate).toBe('01');
+    hit(three.ar);
+    expect(loadLog().files[id].proven).toBe(true);
+    hit(book.endings[0].ar);
+    hit('Your retelling');
+    for (const v of note.path)
+      expect(document.querySelector('.ev-before').textContent).toContain(v.ar);
   });
 });

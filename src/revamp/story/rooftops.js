@@ -281,6 +281,62 @@ const places = [
     'Open the folio on the table in the council tent.',
     'Read what the sand remembers',
   ],
+  [
+    'EVE-MTN-17',
+    'mountain-arrival',
+    'the rest house',
+    'Look at the outside of the rest house on the Arrival bend.',
+    'See which door opens today',
+  ],
+  [
+    'EVE-MTN-18',
+    'hearth-kitchen',
+    'kitchen table',
+    'Look at the table in the kitchen off Hearth Lane.',
+    'Count six plates at lunch',
+  ],
+  [
+    'EVE-MTN-19',
+    'weather-station',
+    'covered route',
+    'Look along the covered route beneath the cliff at the weather station.',
+    'Join the last crossing',
+  ],
+  [
+    'EVE-MTN-20',
+    'rest-house',
+    'table',
+    'Go into the rest house on the Arrival bend. Look at the table.',
+    'Walk one step farther',
+  ],
+  [
+    'EVE-MTN-21',
+    'weather-hut',
+    'record table',
+    'Look at the record table in Widad’s hut at the weather station.',
+    'Write to Lamis about a star',
+  ],
+  [
+    'EVE-MTN-22',
+    'shelter-workshop',
+    'workbench',
+    'Look at the workbench inside the workshop at the Shelter yard.',
+    'Name the fourth quiet',
+  ],
+  [
+    'EVE-MTN-23',
+    'clinic',
+    'shelf',
+    'Look at the shelf on the left inside the clinic off the Healer’s court.',
+    'Count nine house numbers',
+  ],
+  [
+    'EVE-MTN-24',
+    'scholar-house',
+    'folio table',
+    'Look at the folio table in Adila’s house at the Pass gate.',
+    'Write to Sakina from the wall',
+  ],
 ];
 export const eveningPlaces = Object.fromEntries(
   places.map(([entry, place, object, clue, label]) => [entry, { place, object, clue, label }])
@@ -292,3 +348,63 @@ export const eveningInvitations = places.map(([entry, place, object, , label]) =
   label,
   entry,
 ]);
+
+// A handful of painted interiors have a table or shelf but no Look there.
+// Keep these descriptions next to the routes so entering a house does not load a story.
+const inside = {
+  'hearth-kitchen': [
+    'kitchen table',
+    'One of the bowls has a layer of fine mist inside.',
+    [
+      [4, 5],
+      [5, 5],
+      [3, 5],
+    ],
+  ],
+  'rest-house': [
+    'table',
+    'There are two cups on the table. Someone has been rehearsing a sentence here.',
+    [
+      [5, 5],
+      [6, 5],
+      [4, 5],
+    ],
+  ],
+  'weather-hut': [
+    'record table',
+    'The weather book lies open at a page of tiny points of light.',
+    [
+      [3, 5],
+      [4, 5],
+      [2, 5],
+    ],
+  ],
+  'shelter-workshop': [
+    'workbench',
+    'A strip of wood has four lines cut into it, each a little shorter.',
+    [
+      [4, 5],
+      [5, 5],
+      [3, 5],
+    ],
+  ],
+  clinic: [
+    'shelf',
+    'A small straw nest sits on the shelf. Its label has nine house numbers.',
+    [
+      [1, 2],
+      [0, 2],
+    ],
+  ],
+};
+export function extraEveningLooks(place) {
+  const row = inside[place?.id];
+  if (!row) return [];
+  const [name, text, tiles] = row;
+  if (!place.objects?.some((o) => o.name === name) || place.looks?.some((o) => o.name === name))
+    return [];
+  const squares = tiles.filter(
+    ([x, y]) => !place.looks?.some((o) => o.squares.some(([i, j]) => i === x && j === y))
+  );
+  return squares.length ? [{ name, text, squares, word: null, walkable: false }] : [];
+}

@@ -22,9 +22,12 @@ import * as gallery from './art/gallery.js';
 import * as yard from './art/yard.js';
 import * as green from './art/green.js';
 import * as canvas from './art/canvas.js';
-const backdrop = { OAS: oasis, LIB: gallery, MKT: yard, FRM: green, CMP: canvas };
+import * as peaks from './art/peaks.js';
+const backdrop = { OAS: oasis, LIB: gallery, MKT: yard, FRM: green, CMP: canvas, MTN: peaks };
 const inWriting = (book) =>
-  ['EVE-FRM-07', 'EVE-CMP-01', 'EVE-CMP-14', 'EVE-CMP-21'].includes(book.id);
+  ['EVE-FRM-07', 'EVE-CMP-01', 'EVE-CMP-14', 'EVE-CMP-21', 'EVE-MTN-21', 'EVE-MTN-24'].includes(
+    book.id
+  );
 const inSentence = (name) => name.replace(/^The /, 'the ');
 const privateNotes = (book) => book.id === 'EVE-LIB-15';
 import './dusk.css';
@@ -639,11 +642,20 @@ function Heading({ book, send, onWord }) {
     </>
   );
 }
-function FireCircle({ book, slate, send }) {
+function PassItOn({ book, slate, send }) {
   const at = slate.length,
     { right, options, note } = book.proof,
     answer = right[at],
-    voice = note.voices[answer];
+    relay = note.path?.[at],
+    voice = relay
+      ? at === 0
+        ? { ar: book.proof.quote, en: book.pages[book.proof.page].en }
+        : note.path[at - 1]
+      : note.voices[answer],
+    page = relay ? book.proof.page : voice.page,
+    cards = relay
+      ? relay.choices
+      : options.map((i) => ({ ar: note.voices[i].role, en: note.voices[i].name }));
   const [meaning, show] = useState(false),
     [source, open] = useState(false),
     [miss, mark] = useState(null),
@@ -660,7 +672,7 @@ function FireCircle({ book, slate, send }) {
       step(null);
       mark(null);
       open(false);
-      send('speaker', i);
+      send(relay ? 'relay' : 'speaker', i);
     } else {
       mark(i);
       areas.current?.querySelector('button:not([disabled])')?.focus({ preventScroll: true });
@@ -674,9 +686,18 @@ function FireCircle({ book, slate, send }) {
   return (
     <>
       <div ref={prompt} className="ev-kicker">
-        At the fire · Account {at + 1} of 3
+        {relay
+          ? 'Terrace call · ' + (at * 2 + 1) + ' to ' + (at * 2 + 3)
+          : 'At the fire · Account ' + (at + 1) + ' of 3'}
       </div>
-      <p>Who is telling this part? You may be the traveller or the letter writer.</p>
+      {relay ? (
+        <p>
+          Take the call from house {at * 2 + 1} up two terraces. Change the words and keep the
+          meaning.
+        </p>
+      ) : (
+        <p>Who is telling this part? You may be the traveller or the letter writer.</p>
+      )}
       {book.id === 'EVE-CMP-20' && (
         <small>These three memories stay in your notebook. You choose what to tell Sahm.</small>
       )}
@@ -691,20 +712,25 @@ function FireCircle({ book, slate, send }) {
             </span>
           ))}
         </Arabic>
-        {meaning && <p className="ev-gloss">{voice.en}</p>}
+        {meaning && (
+          <p className="ev-gloss">
+            {relay && at === 0 ? 'Full line · ' : null}
+            {voice.en}
+          </p>
+        )}
       </div>
       {miss !== null && (
         <p role="status" className="ev-message">
-          {voice.hint}
+          {(relay || voice).hint}
         </p>
       )}
       <div className="ev-cards" ref={areas}>
-        {options.map((i, k) => {
-          const part = note.voices[i];
+        {cards.map((part, k) => {
+          const i = relay ? k : options[k];
           return (
             <Key key={i} first={k === 0} className="ev-end" onClick={() => choose(i)}>
-              <Arabic>{part.role}</Arabic>
-              {meaning && <small>{part.name}</small>}
+              <Arabic>{part.ar}</Arabic>
+              {meaning && <small>{part.en}</small>}
             </Key>
           );
         })}
@@ -723,20 +749,22 @@ function FireCircle({ book, slate, send }) {
       {source && (
         <div className="ev-before">
           <small>
-            Line {voice.page + 1} · {book.teller}
+            Line {page + 1} · {book.teller}
           </small>
-          <Arabic>{book.pages[voice.page].ar}</Arabic>
-          {meaning && <p className="ev-gloss">{book.pages[voice.page].en}</p>}
+          <Arabic>{book.pages[page].ar}</Arabic>
+          {meaning && <p className="ev-gloss">{book.pages[page].en}</p>}
         </div>
       )}
       {at > 0 && (
         <div className="ev-before">
-          <small>Already placed</small>
-          {right.slice(0, at).map((i) => (
-            <Arabic key={i}>
-              {note.voices[i].role} · {note.voices[i].ar}
-            </Arabic>
-          ))}
+          <small>{relay ? 'Passed along' : 'Already placed'}</small>
+          {relay
+            ? note.path.slice(0, at).map((v, i) => <Arabic key={i}>{v.ar}</Arabic>)
+            : right.slice(0, at).map((i) => (
+                <Arabic key={i}>
+                  {note.voices[i].role} · {note.voices[i].ar}
+                </Arabic>
+              ))}
         </div>
       )}
     </>
@@ -744,7 +772,8 @@ function FireCircle({ book, slate, send }) {
 }
 
 function Challenge(props) {
-  return props.book.proof.note.voices ? <FireCircle {...props} /> : <Evidence {...props} />;
+  const { voices, path } = props.book.proof.note;
+  return voices || path ? <PassItOn {...props} /> : <Evidence {...props} />;
 }
 function Evidence({ book, send, slate, practice = false }) {
   const [meaning, show] = useState(false);
@@ -879,6 +908,19 @@ function Citation({ book, meaning, brief = false }) {
   const { page, quote, note } = book.proof;
   return (
     <div className="ev-before">
+      {note.path && !brief && (
+        <>
+          <small>Over seven terraces</small>
+          <Arabic>{quote}</Arabic>
+          {note.path.map((call, i) => (
+            <div key={i}>
+              <small>House {i * 2 + 3}</small>
+              <Arabic>{call.ar}</Arabic>
+              {meaning && <p className="ev-gloss">{call.en}</p>}
+            </div>
+          ))}
+        </>
+      )}
       {note.voices && !brief && (
         <>
           <small>Three accounts</small>
@@ -913,8 +955,12 @@ function Citation({ book, meaning, brief = false }) {
       <small>Marked in your notebook · Line {page + 1}</small>
       <Arabic>{quote}</Arabic>
       {meaning && <p className="ev-gloss">{book.pages[page].en}</p>}
-      <Arabic>{note.ar}</Arabic>
-      {meaning && <p className="ev-gloss">{note.en}</p>}
+      {(!note.path || brief) && (
+        <>
+          <Arabic>{note.ar}</Arabic>
+          {meaning && <p className="ev-gloss">{note.en}</p>}
+        </>
+      )}
     </div>
   );
 }

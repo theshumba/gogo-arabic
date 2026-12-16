@@ -1,3 +1,4 @@
+import { hills } from './mountain/hills.js';
 import { echoes } from './camp/echoes.js';
 import { visits } from './farm/visits.js';
 import { rounds } from './market/rounds.js';
@@ -99,4 +100,5 @@ export const neighbours = {
   ...paired(rounds, 'MKT'),
   ...paired(visits, 'FRM'),
   ...paired(echoes, 'CMP'),
+  ...paired(hills, 'MTN'),
 };

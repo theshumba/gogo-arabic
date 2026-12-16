@@ -17,6 +17,7 @@ const mode = process.argv.slice(2);
 const inLibrary = mode.includes('library') || mode.includes('all');
 const inMarket = mode.includes('market') || mode.includes('all');
 const inFarm = mode.includes('farm') || mode.includes('all');
+const inMountain = mode.includes('mountain') || mode.includes('all');
 const inCamp = mode.includes('camp') || mode.includes('all');
 const errors = [];
 const browser = await firefox.launch();
@@ -48,12 +49,13 @@ try {
   assert.deepEqual(
     await passTrials(
       page,
-      inCamp
+      inMountain || inCamp
         ? [
             ...OASIS_AND_LIBRARY,
             ...WORLDS.market.trials,
             ...WORLDS.farm.trials,
             ...WORLDS.camp.trials,
+            ...(inMountain ? WORLDS.mountain.trials : []),
           ]
         : inFarm
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
@@ -580,6 +582,76 @@ try {
     await tap('Close');
     console.log(
       'Eight Camp street entries, Adil’s delivery, private account, both sides at the well, ashes and speaker recognition passed.'
+    );
+  }
+  if (inMountain) {
+    if (await room.count()) await tap('Close');
+    for (const [i, id] of Object.keys(eveningPlaces)
+      .filter((k) => k.startsWith('EVE-MTN-'))
+      .entries()) {
+      await page.setViewportSize([small, phone, wide][i % 3]);
+      await street(id);
+    }
+    await page.setViewportSize(wide);
+    await open();
+    await tap('Choose a story');
+    await tap('In the streets');
+    assert.equal(await room.locator('.ev-grid button').count(), 8);
+    await tap('All');
+    await snap('mountain-shelf');
+    for (const [id, name] of [
+      ['EVE-MTN-01', 'count'],
+      ['EVE-MTN-05', 'cloud'],
+      ['EVE-MTN-20', 'bend'],
+      ['EVE-MTN-24', 'wall'],
+    ]) {
+      const { proof } = library[id];
+      await morning('mountain', name, id);
+      const choose = (i) => room.locator('.ev-cards button').nth(i).tap();
+      await choose(1 - proof.right[0]);
+      await room.getByRole('status').waitFor();
+      assert((await room.getByRole('status').innerText()).includes(proof.note.path[0].hint));
+      await snap('mountain-' + name + '-hint');
+      await tap('Word by word');
+      await tap('Next word');
+      await tap('Read the source');
+      await tap('Meaning');
+      await snap('mountain-' + name + '-phone');
+      await page.setViewportSize(wide);
+      await snap('mountain-' + name + '-source');
+      await choose(proof.right[0]);
+      await tap('Close');
+      await open();
+      await tap(/^Continue · Terrace call/);
+      assert.equal((await log()).files[id].slate, '0');
+      await choose(proof.right[1]);
+      await page.setViewportSize(small);
+      await snap('mountain-' + name + '-return');
+      await choose(proof.right[2]);
+      assert((await log()).files[id].proven);
+      await tap('Meaning');
+      await page.setViewportSize(wide);
+      await snap('mountain-' + name + '-choice');
+      await page.setViewportSize(small);
+      await snap('mountain-' + name + '-choice-phone');
+      await page.setViewportSize(wide);
+      await room.locator('.ev-end').last().tap();
+      assert.equal((await log()).files[id].ending, 1);
+      await tap('Meaning');
+      await snap('mountain-' + name + '-ending');
+      await tap('Your retelling');
+      for (const v of proof.note.path)
+        assert((await room.locator('.ev-before').last().innerText()).includes(v.ar));
+      await tap('Another evening');
+      await tap('Choose a story');
+      await tap('All');
+    }
+    await tap(/^Library ·/);
+    await tap(/^How to hold a pen/);
+    assert.equal((await log()).current, 'EVE-LIB-04');
+    await tap('Close');
+    console.log(
+      'Eight Mountain street entries, four seven-terrace calls, a promise of privacy, weather report, letter to Sakina and saved relay passed.'
     );
   }
   assert(isEvenings(await log()));

@@ -1,5 +1,5 @@
 import { books as reading } from '../reading/bindings.js';
-import { eveningPlaces } from './rooftops.js';
+import { eveningPlaces, extraEveningLooks } from './rooftops.js';
 import { expect, test } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { stops, rememberTrip, lastTrip, stopAt, tripAvailable } from './activities.js';
@@ -9,7 +9,7 @@ test('side trips start at real objects with a description or a word', () => {
   const conflicts = [];
   for (const [place, name, id] of stops) {
     const p = JSON.parse(readFileSync('public/revamp/places/' + place + '/place.json'));
-    const object = p.looks.find((o) => o.name === name);
+    const object = [...p.looks, ...extraEveningLooks(p)].find((o) => o.name === name);
     expect(!!(object?.text || object?.word), place + ' ' + name).toBe(true);
     expect(stopAt(place, name).id).toBe(id);
     expect(panelFor(id)?.Panel).toBeTruthy();
@@ -46,7 +46,7 @@ test('each discovery in the streets opens and resumes its own evening', () => {
   const opening = { facts: { errand: true } };
   expect(tripAvailable('evenings', { facts: {} }, panelFor)).toBe(false);
   expect(tripAvailable('evenings', opening, panelFor)).toBe(true);
-  expect(Object.keys(eveningPlaces)).toHaveLength(40);
+  expect(Object.keys(eveningPlaces)).toHaveLength(48);
   for (const [entry, { place, object, label }] of Object.entries(eveningPlaces)) {
     expect(stopAt(place, object)).toEqual({ id: 'evenings', label, entry });
     expect(
@@ -55,5 +55,27 @@ test('each discovery in the streets opens and resumes its own evening', () => {
     ).toBe(false);
     rememberTrip('evenings', storage, entry);
     expect(lastTrip(opening, panelFor, storage)?.entry).toBe(entry);
+  }
+});
+
+test('the five Mountain interiors point to actual painted, solid objects without taking over another Look', () => {
+  for (const name of [
+    'hearth-kitchen',
+    'rest-house',
+    'weather-hut',
+    'shelter-workshop',
+    'clinic',
+  ]) {
+    const place = JSON.parse(readFileSync('public/revamp/places/' + name + '/place.json'));
+    const [look] = extraEveningLooks(place);
+    expect(look?.text).toBeTruthy();
+    expect(place.objects.some((o) => o.name === look.name)).toBe(true);
+    expect(look.squares.length).toBeGreaterThan(0);
+    for (const square of look.squares) {
+      expect(place.solid).toContainEqual(square);
+      expect(place.looks.flatMap((o) => o.squares)).not.toContainEqual(square);
+    }
+    expect(extraEveningLooks({ ...place, looks: [look, ...place.looks] })).toEqual([]);
+    expect(extraEveningLooks({ ...place, objects: [] })).toEqual([]);
   }
 });

@@ -3878,4 +3878,10 @@ Melusi wanted to look up from his work and see how far the game still had to go.
 
 The first reading of the rail shows 35 of 64 milestones. A second view counts 1,004 playable adaptations against the 1,850 subjects with work attached to them. A third holds the estimates from the two Macs away from the hours still to be measured. The Desktop copy can pick up a new checkpoint even with the game closed.
 
-Where the story stands, the length of the remaining road is uncertain. A full hearing, an hour of recording and a change to a chair all take different amounts of work.
+### 451. Seven terraces
+
+A message has to reach the other side of the Mountain. A neighbour hears the end differently. One little change on a landing can make the whole thing mean something else by the time the voice reaches the seventh terrace.
+
+The 24 new evenings have 72 ways of putting the call into other words. A slip earns an explanation. A player can stop on a terrace and come back to the same word. Eight stories begin at things on the road or in the houses. One concerns a message Kamal only meant one person to hear. Another depends on the night it first turned warm.
+
+Where the story stands, six shelves hold 144 evenings. The Coast is next.
