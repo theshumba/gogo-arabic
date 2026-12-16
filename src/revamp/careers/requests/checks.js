@@ -4,11 +4,27 @@ import { coastStops } from './coast.js';
 import { joinersStops } from './joiners.js';
 import { bindersStops } from './binders.js';
 import { guidesStops } from './guides.js';
+import { oasisTrailStops } from './oasisTrail.js';
+import { libraryTrailStops } from './libraryTrail.js';
+import { marketTrailStops } from './marketTrail.js';
+import { farmTrailStops } from './farmTrail.js';
+import { campTrailStops } from './campTrail.js';
+import { mountainTrailStops } from './mountainTrail.js';
+import { coastTrailStops } from './coastTrail.js';
+import { palaceTrailStops } from './palaceTrail.js';
 import { line } from './form.js';
 
 // Secondary documents encountered on the way to the writing desk. Sign
 // strings use only the established word book. Newly written text is a draft.
 export const checks = {
+  ...palaceTrailStops,
+  ...coastTrailStops,
+  ...mountainTrailStops,
+  ...campTrailStops,
+  ...farmTrailStops,
+  ...marketTrailStops,
+  ...libraryTrailStops,
+  ...oasisTrailStops,
   ...guidesStops,
   ...bindersStops,
   ...joinersStops,

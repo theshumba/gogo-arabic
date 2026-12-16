@@ -5,6 +5,7 @@ import { jobs } from './occupations.js';
 import { stationNames } from './shops.js';
 import { WorkshopRoom, useRoom } from './WorkshopRoom.jsx';
 import { requests } from './requests/list.js';
+import { earlierRequest } from './requests/remember.js';
 import {
   FIND,
   ASK,
@@ -89,7 +90,7 @@ export function Invitation({ state, act, go, station }) {
   );
 }
 
-function PinnedNote({ r, e, again }) {
+function PinnedNote({ r, e, again, reason }) {
   const branch = r.paths[e.choice];
   const [answer, guess] = useState(null);
   const right = again ? r.echo.question : e.choice;
@@ -97,11 +98,17 @@ function PinnedNote({ r, e, again }) {
   return (
     <details className="rq rq-station">
       <summary>
-        {again ? 'At the second workshop' : r.client} · {r.title}
+        {reason
+          ? 'Remember ' + r.client + ' in ' + r.world
+          : again
+            ? 'At the second workshop'
+            : r.client}{' '}
+        · {r.title}
       </summary>
       <div className="rq-visit cr-stack">
         <Slip symbol={{ id: r.id, kind: r.kind, stage: 3, branch: e.choice }} />
         <small>Draft Arabic · Practice</small>
+        {reason && <p className="rq-kept">{reason}</p>}
         <p>{again ? r.echo.situation : branch.kept}</p>
         <Speech line={cue} who={again ? 'At the counter' : r.client} help={false} />
         <strong>{again ? 'What would you ask here?' : 'Which question did this answer?'}</strong>
@@ -122,6 +129,7 @@ function PinnedNote({ r, e, again }) {
         {answer === right && (
           <>
             <Speech line={cue} />
+            {reason && <Speech line={branch.write} who="You wrote" />}
             <button onClick={() => guess(null)}>Read again</button>
           </>
         )}
@@ -756,6 +764,10 @@ function Visit({ v, state, send, room }) {
   const { request: r, entry, branch, step, symbol } = v;
   const help = state.requests.help;
   const title = nameOf(r, entry);
+  const previous =
+    room.ready &&
+    [ASK, HEAR, DONE, CLOSED].includes(step) &&
+    earlierRequest(r.id, state.requests.entries);
   const goal = room.target.name;
   const common = { r, branch, entry, step, send, help, state };
   return (
@@ -768,6 +780,7 @@ function Visit({ v, state, send, room }) {
       </div>
       <h3>{title}</h3>
       <Slip symbol={symbol} />
+      {previous && <PinnedNote r={previous.request} e={previous.entry} reason={previous.reason} />}
       {!room.ready ? (
         <div className="cr-stack">
           <p>

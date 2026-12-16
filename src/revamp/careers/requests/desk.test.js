@@ -1,7 +1,8 @@
 import { expect, it } from 'vitest';
 import { checkHarakat, checkMechanical } from '../../../../scripts/revamp/check-arabic.mjs';
 import { WORDS } from '../../../data/opening/learning.js';
-import { requests } from './list.js';
+import { requests, requestsById } from './list.js';
+import { pairs, earlierRequest } from './remember.js';
 import { displayFor, paintDisplay } from './samples.js';
 import { dialogue } from './form.js';
 import { initial, update, restore, book } from '../work.js';
@@ -268,5 +269,26 @@ it('gives every posted route a shelf of three objects connected to that choice',
     expect(b).not.toEqual(a);
     expect(paintDisplay(g, a).map((q) => q.name)).toEqual(a);
     expect(paintDisplay(g, b).map((q) => q.name)).toEqual(b);
+  }
+});
+it('recalls an actual earlier choice across places, with no reward and no hidden-note spoilers', () => {
+  const across = new Set(
+    pairs.filter(([a, b]) => requestsById.get(a)?.world !== requestsById.get(b)?.world).flat()
+  );
+  expect(across.size).toBeGreaterThan(32);
+  for (const [a, b] of pairs) {
+    expect(requestsById.has(a) && requestsById.has(b), a + ' x ' + b).toBe(true);
+    expect(a).not.toBe(b);
+    for (const [here, previous] of [
+      [a, b],
+      [b, a],
+    ]) {
+      expect(earlierRequest(here, {})).toBe(null);
+      expect(earlierRequest(here, { [previous]: { step: SEND, choice: 1 } })).toBe(null);
+      const record = { step: DONE, choice: 1 };
+      const seen = earlierRequest(here, { [previous]: record });
+      expect(seen.request.id).toBe(previous);
+      expect(seen.entry).toEqual(record);
+    }
   }
 });

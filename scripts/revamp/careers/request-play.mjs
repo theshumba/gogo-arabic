@@ -237,7 +237,8 @@ try {
     ]) {
       await tap('All requests');
       await p.getByLabel('Find a request').fill(term);
-      if (!(await p.locator('[data-brief="' + id + '"]').count())) await tap('Next');
+      for (let n = 0; n < 8 && !(await p.locator('[data-brief="' + id + '"]').count()); n++)
+        await tap('Next');
       await press('brief', id);
       await travel();
       if ((await model()).step === 0) await tap('Unfold the note');
@@ -255,6 +256,36 @@ try {
       await shot(name + '-phone', '.ws-paper');
     }
     assert.equal((await model()).committed, 11);
+    for (const [id, title, choice, remember, name] of [
+      ['JOU-LIB-2', 'One story per book', 0, 1, 'memory'],
+      ['JOU-PAL-2', 'One mark above the door', 1, 0, 'marks'],
+      ['JOU-CST-4', 'A pocket full of sentences', 1, null, 'shore'],
+    ]) {
+      await tap('All requests');
+      await p.getByLabel('Find a request').fill(title);
+      await press('brief', id);
+      await travel();
+      if (remember !== null) {
+        const note = p.locator('.rq-visit .rq-station').first();
+        await note.locator('summary').first().tap();
+        await note.locator('.rq-reply').nth(remember).tap();
+        await note.getByText('Read again', { exact: true }).waitFor();
+        await shot(name + '-phone', '.rq-station');
+        await note.locator('summary').first().tap();
+      }
+      await press('question', choice);
+      await tap(/Prepare at/);
+      for (const i of (await model()).request.check.sequence) {
+        await travel();
+        if (id === 'JOU-PAL-2' && i === 2) await shot('two-readings', '.ws-paper');
+        await press('stop', i);
+      }
+      await travel();
+      await sendByHand();
+      await p.locator('[data-shelf="' + id + '"]').waitFor();
+      if (remember === null) await shot(name + '-phone', '.ws-paper');
+    }
+    assert.equal((await model()).committed, 14);
     await p.setViewportSize(desktop);
     await tap('All requests');
     await p.getByLabel('Request group').selectOption('Answered');
@@ -269,7 +300,7 @@ try {
     assert.equal((await state()).career, 0);
     assert.deepEqual(errors, []);
     console.log(
-      '11 sent, 2 recalled, quiet, typing, tiles, keyboard, controller, touch, two reloads, 320/390/1366, no page errors'
+      '14 sent, 2 recalled, 2 memories, quiet, typing, tiles, keyboard, controller, touch, two reloads, 320/390/1366, no page errors'
     );
   } catch (err) {
     await p.screenshot({ path: join(out, 'issue.png') });

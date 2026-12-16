@@ -3768,4 +3768,8 @@ Yunus has mended the wrong net, and beautifully. The clue is a strand of blue th
 
 I drew twenty small pictures around the same port. Some show the backs of the warehouses. On others the light is on the left of the channel as the player looks out to sea. The work board in the boatyard can now keep the striped sail, and the store has somewhere dry to leave a load.
 
-Where the story stands, the first five Coast investigations opened from their own objects. The reading room has 125 of the 160 proposals, plus Mum’s file.
+### 426. When a pot helps read a door
+
+The trade desk now offers all 48 journeys in RETURN as well as its 64 trade problems, one petition and one letter. A folded slip has to be found first. Carry the answer between trades, sometimes over two or three stops. Remember shows the earlier customer's own question and the answer that went out. The marks on a pot can help two readers choose between the readings over a door at the Palace. The routes and the writing are drafts.
+
+Where the story stands, the workshop has 114 requests on this branch. The last public build has 68. A quoted duration in the list is never booked to the learner.

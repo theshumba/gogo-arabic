@@ -2,11 +2,13 @@
 
 Open Careers after the first errand. Choose a background, then open Arabic at work from Orders or Workshop. A first visit to the bakery begins with a customer who quietly asks for softer bread. A folded note only opens at its piece of furniture. The white marker and ribbon show where to go. Tap the floor or use the station list, E, or the controller. Arrive now skips the walk.
 
-Both replies are useful. They change the answer, what you write, where you work, which trade benefits and what the customer remembers. Some routes add a document at a second station. One asks you to follow directions from a book in reverse. A petition asks how many adults signed. You can hide the readings and bring them back. Asking again costs nothing while the order is open.
+Both replies are useful. They change the answer, what you write, where you work, which trade benefits and what the customer remembers. Some routes add a document at a second station. All 48 journeys add a task. Longer routes take you to two or three places in sequence, saving each correct step. One asks you to follow directions from a book in reverse. A petition asks how many adults signed. You can hide the readings and bring them back. Asking again costs nothing while the order is open.
 
 Use word tiles, or type the short model from memory. The check accepts the same words in order, with or without the vowel marks. A mark you supply must match. It does not grade free composition or alternative phrasings. Word hint identifies the first position to revisit. An unfinished tile reply saves between sessions. Typed text stays on the local screen and clears when you leave it.
 
 Posting fixes the route. The second visitor needs one of the two questions in a different trade. You can leave that conversation for later. The illustrated shelf changes with your choice. The workstation holds a note from the first visitor and, after the follow-up, the second visitor’s station also holds a practice prompt. Practice pays no further reward. Use Answered in the directory to see your shelves together. Search in Arabic with or without vowels, in the English translation or by the Latin reading. The search includes lines you have encountered, and it keeps folded notes hidden until you open them. After the follow-up you can read the other path too.
+
+When a related request has already been answered, open Remember to revisit the earlier customer’s words and your own reply. This practice uses your chosen path in either visiting order. It can link places as far apart as the coast and the palace. It will never reveal the name inside a folded note.
 
 ## Content and review
 
