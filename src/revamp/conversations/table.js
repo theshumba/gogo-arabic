@@ -6,6 +6,7 @@ import lecterns from './words/lecterns.js';
 import bridge from './words/bridge.js';
 import bridgeEnd from './words/bridgeEnd.js';
 import ring from './words/ring.js';
+import questions from './words/questions.js';
 import lessons from './words/lessons.js';
 import lessonBook from './words/lessonBook.js';
 
@@ -107,7 +108,7 @@ export function parse(text) {
       return { id, kind, title, sides, region, item: kind === 'DEB' ? where : 'Book', more };
     });
 }
-export const topics = [talks, lecterns, bridge, bridgeEnd, ring, lessons, lessonBook]
+export const topics = [talks, lecterns, bridge, bridgeEnd, ring, questions, lessons, lessonBook]
   .flatMap(parse)
   .sort((a, b) => a.region - b.region || a.id.localeCompare(b.id));
 export const byId = new Map(topics.map((t) => [t.id, t]));

@@ -4,6 +4,7 @@ import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { firefox } from '../silent-firefox.mjs';
+import { reverseTitles, rounds } from '../../../src/revamp/conversations/rounds.js';
 import { conversationsKey } from '../../../src/revamp/conversations/progress.js';
 import { byId, evidenceOptions, floor } from '../../../src/revamp/conversations/table.js';
 const port = 3198,
@@ -151,7 +152,36 @@ try {
     }
     await tap(options[Number(s.supported)]);
     if (shots) await shot('05-' + id + '-' + v);
-    await tap('Give my response');
+    if (!v) await tap('Give my response');
+    else {
+      await tap(reverseTitles[t.kind]);
+      for (const [k, card] of rounds(t, side).entries()) {
+        if (shots) await shot('reverse-' + id + '-' + k);
+        if (mistakes) {
+          await stack(card.choices.find((o) => o.n !== card.n).line.ar);
+          await paper.getByRole('status').waitFor();
+        }
+        await stack(card.wanted.ar);
+        await next();
+      }
+      if (t.kind === 'DEB') {
+        const choose = async (i, support) =>
+          paper
+            .locator('[data-claim="' + i + '"]')
+            .getByRole('button', { name: support ? 'Keep' : 'Leave out' })
+            .tap();
+        for (const [i, record] of t.sides.entries())
+          await choose(i, mistakes ? !record.supported : record.supported);
+        await tap('Check the record');
+        if (mistakes) {
+          await tap('Edit the record');
+          for (const [i, record] of t.sides.entries()) await choose(i, record.supported);
+          await tap('Check the record');
+        }
+        if (shots) await shot('scribe-' + id);
+        await tap('Take the floor');
+      }
+    }
     if (mode === 'guided') {
       if (v) await tap('Guided reply');
       await build(s.reply);
@@ -198,6 +228,25 @@ try {
     assert.deepEqual((await status()).seats['DEB-001'], [4]);
     await tap('Change places');
     await seat('DEB-001', 1, 1, 'tray', true);
+    await tap('Try a third view');
+    assert.equal(await paper.getByRole('button', { name: 'Guided reply' }).count(), 0);
+    const own = paper.getByRole('textbox');
+    await own.fill(byId.get('DEB-001').sides[1].reply.ar);
+    assert(await paper.getByRole('button', { name: 'Compare my reply' }).isDisabled());
+    await own.fill('نعم نعم نعم نعم');
+    assert(await paper.getByRole('button', { name: 'Compare my reply' }).isDisabled());
+    await tap('Evidence');
+    await own.fill('أقر أن الطين ضعيف لكن الخريطة بقيت على الحائط شهرا');
+    await shot('independent');
+    await tap('Compare my reply');
+    await tap('Revise');
+    await tap('Compare my reply');
+    await paper.locator('button[aria-pressed=false]').first().tap();
+    await paper.locator('button[aria-pressed=false]').first().tap();
+    await tap('Finish this turn');
+    await tap('Return to both visits');
+    await tap('Rehearse Hazim');
+    await seat('DEB-001', 1, 1, 'guided', false, true);
     assert.deepEqual((await status()).seats['DEB-001'], [4, 3]);
     await tap('Other conversations');
     await stack('Is it a nail?');
@@ -214,13 +263,21 @@ try {
     await stack('What follows good morning?');
     await seat('TEA-01', 0, 0, 'guided', true);
     await tap('Next lesson');
-    await seat('TEA-01', 1, 1, 'guided');
+    await seat('TEA-01', 1, 1, 'guided', true, true);
     await p.keyboard.press('Escape');
     await p.setViewportSize(small);
     await tap('Two speakers');
     await shot('09-small');
     await stack('The last date in the jar');
     await seat('TAL-OAS-1', 0, 0, 'guided', true);
+    await tap('Second speaker');
+    await seat('TAL-OAS-1', 1, 1, 'guided', true);
+    await tap('Try a third view');
+    await shot('independent-small');
+    await p.keyboard.press('Escape');
+    await stack('The last date in the jar');
+    await tap('Rehearse Husna');
+    await seat('TAL-OAS-1', 0, 0, 'guided');
     await tap('Other conversations');
     await tap('Between two people');
     await stack('Two words for one pot');

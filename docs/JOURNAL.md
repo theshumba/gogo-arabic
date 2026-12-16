@@ -3818,4 +3818,8 @@ Pages build efecabad came from local 7b74758a, the last checkpoint with all the 
 
 Sadiqa's new visitor chose the door step so her feet would touch the ground. A drawing made before the council chair arrived explains what went missing. The first five Palace files also involve two sisters, a spreading stain, two people who are both first and a misnamed family painting. The seat fits beside the door clear of the ladder. The other changes stay on a desk, on the dry edge by the fountain, beside the register and at the bottom of a frame.
 
-Where the story stands, 145 of the 160 listed cases are on the branch alongside the seven letters for Mum. The Palace pictures share their colours with the manuscript but they have their own courtyard light.
+### 438. A third view
+
+Two sides and a message for the absent neighbour were a good start. The Palace scribe now needs you to put the arguments back together and judge them separately. After the two visits you can try your own position, including the point you are willing to concede. Only the result of each visit goes in the save. The player keeps responsibility for the meaning of a free reply.
+
+Where the story stands, the working game has 188 subjects with two visits each, including the first forty arguments at court.

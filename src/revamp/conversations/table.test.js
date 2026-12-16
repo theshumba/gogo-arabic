@@ -1,4 +1,5 @@
 import { it, expect } from 'vitest';
+import { independent, challenge, rounds } from './rounds.js';
 import {
   topics,
   pupils,
@@ -155,4 +156,40 @@ it('checks every authored passage, reply and evidence puzzle', () => {
         throw Error(t.id + ' unplayable evidence');
     }
   }
+});
+
+it('puts both visits to work in every return journey without giving away the reply', () => {
+  for (const t of topics) {
+    expect(challenge[t.kind]?.prompt, t.id).toBeTruthy();
+    for (const index of t.kind === 'DEB' ? [0, 1] : [1]) {
+      const cards = rounds(t, index);
+      expect(cards.map((c) => c.n).sort(), t.id).toEqual([0, 1]);
+      if (t.kind === 'DEB') expect(cards[0].n).not.toBe(index);
+      for (const c of cards) {
+        expect(c.choices.filter((ch) => ch.line.ar === c.wanted.ar).length).toBe(1);
+        expect(c.choices.find((ch) => ch.n === c.n).line, t.id).toBe(c.wanted);
+        expect(c.prompt.ar).not.toBe(c.wanted.ar);
+        for (const l of [c.prompt, c.proof, c.wanted, ...c.choices.map((o) => o.line)])
+          expect(l.ar, t.id).not.toBe(t.sides[index].reply.ar);
+      }
+    }
+  }
+});
+it('keeps the independent floor model-free and rejects copied replies with or without marks', () => {
+  const t = byId.get('DEB-001');
+  expect(independent('نعم نعم نعم نعم', t)).toMatchObject({ count: 1, ready: false });
+  expect(independent('حمل الخريطة فهو مسمار', t)).toMatchObject({
+    count: 4,
+    copy: true,
+    ready: false,
+  });
+  expect(independent('لكن القلم أيضا يحمل الورقة', t)).toMatchObject({
+    count: 5,
+    copy: false,
+    ready: true,
+  });
+  for (const subject of topics)
+    for (const s of subject.sides)
+      for (const l of [s.meaning, s.reply, s.voice, s.test, s.clue])
+        if (independent(l.ar, subject).ready) throw Error(subject.id + ' copied line');
 });

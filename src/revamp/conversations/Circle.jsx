@@ -20,6 +20,8 @@ import {
 } from './table.js';
 import { scene, width, height } from './halls.js';
 import { Note, Inference, Match, Assemble, Answer, Recall, Ar } from './Slate.jsx';
+import { Rounds } from './Rounds.jsx';
+import { reverseTitles, challenge } from './rounds.js';
 import './circle.css';
 
 function Hall({ topic, speaker, visit, kind = topic?.kind }) {
@@ -162,7 +164,7 @@ function Sitting({ topic, visit, book, record, back, again, practice, journal })
           </button>
         )}
         {notes &&
-          speaks.map((i) => (
+          (page === 'rounds' ? [0, 1] : speaks).map((i) => (
             <section key={i}>
               <strong>{sides[i].name}</strong>
               <Note line={sides[i].voice} />
@@ -278,7 +280,16 @@ function Sitting({ topic, visit, book, record, back, again, practice, journal })
           />
         )}
         {page === 'inference' && (
-          <Inference side={caseFor} kind={kind} guide={help} done={() => turn('reply')} />
+          <Inference
+            side={caseFor}
+            kind={kind}
+            guide={help}
+            label={visit ? reverseTitles[kind] : null}
+            done={() => turn(visit ? 'rounds' : 'reply')}
+          />
+        )}
+        {page === 'rounds' && (
+          <Rounds topic={topic} index={sideNo} guide={help} done={() => turn('reply')} />
         )}
         {page === 'reply' && (
           <>
@@ -311,6 +322,11 @@ function Sitting({ topic, visit, book, record, back, again, practice, journal })
               <button data-nav data-nav-first={visit === 1 || practice || undefined} onClick={back}>
                 Other conversations
               </button>
+              {visit === 1 && (
+                <button data-nav onClick={() => again(3, true)}>
+                  Try a third view
+                </button>
+              )}
               <button data-nav onClick={() => again(visit, true)}>
                 Practise again
               </button>
@@ -328,6 +344,55 @@ function Sitting({ topic, visit, book, record, back, again, practice, journal })
     </article>
   );
 }
+function OpenFloor({ topic, again, back }) {
+  const [done, finish] = useState(false);
+  const pane = useRef(null);
+  const exercise = challenge[topic.kind];
+  useEffect(() => {
+    const root = pane.current;
+    root.closest('.tc-frame').scrollTop = 0;
+    root.querySelector('[data-nav-first]')?.focus({ preventScroll: true });
+  }, [done]);
+  return (
+    <article ref={pane} className="tc-pair">
+      <aside>
+        <Hall topic={topic} speaker={2} visit={1} />
+        <h2>{topic.title}</h2>
+        <p>{exercise.title} · Private rehearsal</p>
+        {!done &&
+          topic.sides.map((s, i) => (
+            <section key={i}>
+              <strong>{s.name}</strong>
+              <Note line={s.voice} />
+            </section>
+          ))}
+      </aside>
+      <div className="tc-paper">
+        {done ? (
+          <>
+            <h3>{exercise.ending}</h3>
+            <p role="status">Your rehearsal is finished. No words were saved.</p>
+            <button data-nav data-nav-first className="tc-next" onClick={() => again(2, true)}>
+              Return to both visits
+            </button>
+            <button data-nav onClick={back}>
+              Other conversations
+            </button>
+          </>
+        ) : (
+          <Answer
+            topic={topic}
+            index={1}
+            visit={1}
+            openFloor
+            finish={() => finish(true)}
+            guide={() => {}}
+          />
+        )}
+      </div>
+    </article>
+  );
+}
 function Record({ topic, book, again }) {
   return (
     <article className="tc-pair">
@@ -338,6 +403,10 @@ function Record({ topic, book, again }) {
           Both visits complete. Your original writing stays private. Rehearsals leave your choices
           intact.
         </p>
+        <button data-nav className="tc-next" onClick={() => again(3, true)}>
+          <small>Try a third view · Without a model</small>
+          {challenge[topic.kind].title}
+        </button>
       </aside>
       <div className="tc-paper">
         {book.seats[topic.id].map((value, i) => {
@@ -560,6 +629,8 @@ export default function Circle({ opening, placeId, onClose }) {
               </section>
             </div>
           </>
+        ) : session.visit === 3 ? (
+          <OpenFloor {...{ topic: session.topic, again, back }} />
         ) : session.visit === 2 ? (
           <Record {...{ topic: session.topic, book, again }} />
         ) : (

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { challenge, independent } from './rounds.js';
 import { mix, canonical } from '../study/text.js';
 import { bankFor, reflect, evidenceOptions } from './table.js';
 
@@ -250,15 +251,35 @@ const starters = [
   'أَمَّا',
   'فَهُوَ',
 ];
-function wordShelf(topic, i) {
+function wordShelf(topic, i, openFloor) {
   const side = topic.sides[i];
   const rows = [
     ...starters,
-    ...[side.voice, side.clue, side.meaning, side.reply].flatMap((l) => canonical(l.ar).split(' ')),
+    ...(openFloor
+      ? [
+          'عِنْدِي',
+          'أُوَافِقُ',
+          'فَقَطْ',
+          'وَلَكِنْ',
+          'لَوْ',
+          'وَأَمَّا',
+          'قَالَ',
+          'قَالَتْ',
+          'ثُمَّ',
+          'رُبَّمَا',
+          'كَيْفَ',
+          'مِثْلَ',
+          ...topic.sides.flatMap((s) =>
+            [s.voice, s.clue, s.meaning].flatMap((l) => canonical(l.ar).split(' '))
+          ),
+        ]
+      : [side.voice, side.clue, side.meaning, side.reply].flatMap((l) =>
+          canonical(l.ar).split(' ')
+        )),
   ];
   return [...new Set(rows)];
 }
-export function Answer({ topic, index, visit, finish, guide }) {
+export function Answer({ topic, index, visit, finish, guide, openFloor = false }) {
   const side = topic.sides[index],
     other = topic.sides[1 - index];
   const [path, set] = useState(visit ? 'own' : 'model'),
@@ -269,18 +290,24 @@ export function Answer({ topic, index, visit, finish, guide }) {
   const [fair, agree] = useState(false),
     [reason, check] = useState(false);
   const { enough, same, echoed } = reflect(text, side);
-  const issue = {
-    DEB: 'I answered the objection fairly.',
-    MED: 'The neighbour can act on my note.',
-    TAL: 'My account keeps the speakers distinct.',
-    TEA: 'My explanation fits this pupil.',
-  }[topic.kind];
-  const reasonLine = {
-    DEB: 'I gave a reason for this position.',
-    MED: 'I kept the original meaning.',
-    TAL: 'I included a detail from the talk.',
-    TEA: 'I gave a usable example.',
-  }[topic.kind];
+  const checkOwn = openFloor && independent(text, topic);
+  const exercise = challenge[topic.kind];
+  const issue = openFloor
+    ? exercise.task
+    : {
+        DEB: 'I answered the objection fairly.',
+        MED: 'The neighbour can act on my note.',
+        TAL: 'My account keeps the speakers distinct.',
+        TEA: 'My explanation fits this pupil.',
+      }[topic.kind];
+  const reasonLine = openFloor
+    ? exercise.second
+    : {
+        DEB: 'I gave a reason for this position.',
+        MED: 'I kept the original meaning.',
+        TAL: 'I included a detail from the talk.',
+        TEA: 'I gave a usable example.',
+      }[topic.kind];
   const pane = useRef(null);
   useEffect(() => {
     if (compare) pane.current?.querySelector('button[aria-pressed]')?.focus();
@@ -292,27 +319,45 @@ export function Answer({ topic, index, visit, finish, guide }) {
   }
   return (
     <section ref={pane}>
-      <h3>{side.task}</h3>
+      <h3>{openFloor ? exercise.prompt : side.task}</h3>
       {compare ? (
         <>
           <p>My answer</p>
           <p lang="ar" dir="rtl" className="tc-answer">
             {text}
           </p>
-          <strong>One possible answer</strong>
-          <Note line={side.reply} show />
-          <p>
-            {same ? (
-              'You used the model wording.'
-            ) : echoed.length ? (
-              <>
-                You used these words from the speaker’s notes <Ar>{echoed.join(' · ')}</Ar>.
-              </>
-            ) : (
-              'You used different words from the notes.'
-            )}{' '}
-            Only you can judge your argument. The game checks no grammar here.
-          </p>
+          {openFloor ? (
+            <>
+              <strong>Compare both notes</strong>
+              {topic.sides.map((s, i) => (
+                <section key={i}>
+                  <small>{s.name}</small>
+                  <Note line={s.meaning} show />
+                </section>
+              ))}
+              <p>
+                You made the final choice. Only you can judge whether your words do the job. The
+                game checks no grammar here.
+              </p>
+            </>
+          ) : (
+            <>
+              <strong>One possible answer</strong>
+              <Note line={side.reply} show />
+              <p>
+                {same ? (
+                  'You used the model wording.'
+                ) : echoed.length ? (
+                  <>
+                    You used these words from the speaker’s notes <Ar>{echoed.join(' · ')}</Ar>.
+                  </>
+                ) : (
+                  'You used different words from the notes.'
+                )}{' '}
+                Only you can judge your argument. The game checks no grammar here.
+              </p>
+            </>
+          )}
           <div className="tc-stack">
             <button data-nav aria-pressed={fair} onClick={() => agree(!fair)}>
               {fair ? 'Yes · ' : ''}
@@ -346,19 +391,23 @@ export function Answer({ topic, index, visit, finish, guide }) {
       ) : (
         <>
           <div className="tc-row">
-            <button data-nav aria-pressed={path === 'own'} onClick={() => set('own')}>
-              My own Arabic
-            </button>
-            <button
-              data-nav
-              aria-pressed={path === 'model'}
-              onClick={() => {
-                if (path !== 'model') guide();
-                set('model');
-              }}
-            >
-              Guided reply
-            </button>
+            {!openFloor && (
+              <>
+                <button data-nav aria-pressed={path === 'own'} onClick={() => set('own')}>
+                  My own Arabic
+                </button>
+                <button
+                  data-nav
+                  aria-pressed={path === 'model'}
+                  onClick={() => {
+                    if (path !== 'model') guide();
+                    set('model');
+                  }}
+                >
+                  Guided reply
+                </button>
+              </>
+            )}
             <button
               data-nav
               aria-expanded={notes}
@@ -370,7 +419,17 @@ export function Answer({ topic, index, visit, finish, guide }) {
               Evidence
             </button>
           </div>
-          {notes && <Note line={side.clue} />}
+          {notes &&
+            (openFloor ? (
+              topic.sides.map((s, i) => (
+                <section key={i}>
+                  <strong>{s.name}</strong>
+                  <Note line={s.clue} />
+                </section>
+              ))
+            ) : (
+              <Note line={side.clue} />
+            ))}
           {path === 'model' ? (
             <Assemble
               line={side.reply}
@@ -383,8 +442,10 @@ export function Answer({ topic, index, visit, finish, guide }) {
           ) : (
             <>
               <p>
-                Try three or more different Arabic words, then compare. Your words stay on this
-                screen and are never saved.
+                {openFloor
+                  ? 'Use four different Arabic words or more. Compose a fresh line. There’s no model this time.'
+                  : 'Try three or more different Arabic words, then compare.'}{' '}
+                Your words stay on this screen and are never saved.
               </p>
               <textarea
                 dir="rtl"
@@ -397,10 +458,17 @@ export function Answer({ topic, index, visit, finish, guide }) {
                 onChange={(e) => change(e.target.value)}
               />
               <div className="tc-row">
+                {openFloor && (
+                  <small role="status">
+                    {checkOwn.copy
+                      ? 'That repeats a line in the notes. Make it your own.'
+                      : checkOwn.count + ' different words'}
+                  </small>
+                )}
                 <button
                   data-nav
                   className="tc-next"
-                  disabled={!enough}
+                  disabled={openFloor ? !checkOwn.ready : !enough}
                   onClick={() => review(true)}
                 >
                   Compare my reply
@@ -419,7 +487,7 @@ export function Answer({ topic, index, visit, finish, guide }) {
               </div>
               {shelf && (
                 <div className="tc-row tc-pieces" dir="rtl">
-                  {wordShelf(topic, index).map((w) => (
+                  {wordShelf(topic, index, openFloor).map((w) => (
                     <button
                       data-nav
                       key={w}
@@ -440,7 +508,7 @@ export function Answer({ topic, index, visit, finish, guide }) {
   );
 }
 
-export function Inference({ side, kind, guide, done }) {
+export function Inference({ side, kind, guide, done, label }) {
   const [result, decide] = useState(null),
     [open, show] = useState(false);
   const source = {
@@ -482,7 +550,7 @@ export function Inference({ side, kind, guide, done }) {
           </p>
           {result === false && <Note line={side.clue} show />}
           <button data-nav className="tc-next" onClick={result ? done : () => decide(null)}>
-            {result ? 'Give my response' : 'Try the claim again'}
+            {result ? label || 'Give my response' : 'Try the claim again'}
           </button>
         </>
       )}

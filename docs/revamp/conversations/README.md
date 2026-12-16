@@ -7,7 +7,9 @@ Open Conversations after Mum’s first errand. The four rooms use original draft
 - The ring of cushions opens at the Palace. Choose a position, recognise and rebuild the opposing summary, recall the evidence, then challenge or accept the scribe’s claim. In the next meeting you must take the other seat.
 - Teach a lesson opens once the PAL-1 encounter with Sadiqa has begun. Watch how each pupil approaches the same idea. The eight pupil cards are profiles, separate from the conversations.
 
-The second visit starts with your own words. Type or choose from the word tray and compare your argument with a model. The screen asks for three distinct Arabic words before comparison. It cannot assess meaning, grammar or fluency. A guided exact-word reply remains available on either visit. All private words, drafts and rehearsal choices stay out of the archive.
+On the second visit you fit notes to both speakers, carry two messages across the bridge, return each pupil’s slate or restore both arguments and judge both claims for the Palace scribe. The reply opens with your own words. Type or choose from the word tray and compare your argument with a model. The screen asks for three distinct Arabic words before comparison. It cannot assess meaning, grammar or fluency. A guided exact-word reply remains available on either visit. All private words, drafts and rehearsal choices stay out of the archive.
+
+Choose “Try a third view” after both visits for a private rehearsal without a model. Concede a point while defending your own view, summarise the talks for a latecomer, compose one message both neighbours can act on or devise a final question for a pupil. It checks for four distinct Arabic words and rejects a single copied line. You judge your own meaning. You may use a word tray or type.
 
 A finished visit records one integer under `gogo-revamp:conversations-v1`. The three bits indicate side, use of own wording and use of assistance. Two visits fill a topic. Later rehearsals cannot replace that record. There is no real-time waiting period.
 
