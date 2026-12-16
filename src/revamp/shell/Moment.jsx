@@ -8,6 +8,7 @@ import { taughtOpeningDistractors } from '../../data/opening/questionChoices.js'
 import { TextBox } from './TextBox.jsx';
 import { PageEarned } from './PageEarned.jsx';
 import { earnedPageStep } from '../story/manuscript.js';
+import { firstAttempt } from './active.js';
 import { quiet, playWord, stopWord } from './sound.js';
 import { getSettings, trialOptions } from './settings.js';
 
@@ -36,6 +37,25 @@ function Box({ who, whoAr, children, onPlay }) {
 function Choice({ step, onDone }) {
   const [options] = useState(() => (step.keepOrder ? step.options : shuffled(step.options)));
   const [note, setNote] = useState(null);
+  const [attempt] = useState(()=>step.activity ? firstAttempt(step.activity) : null);
+  const pause = () => { attempt?.pause(); stopWord(); };
+  useEffect(()=>{
+    const hidden = () => { if(document.hidden) pause(); };
+    window.addEventListener('blur',pause);
+    window.addEventListener('pagehide',pause);
+    document.addEventListener('visibilitychange',hidden);
+    return ()=>{
+      window.removeEventListener('blur',pause);
+      window.removeEventListener('pagehide',pause);
+      document.removeEventListener('visibilitychange',hidden);
+      pause();
+    };
+  },[attempt]);
+  const preview = (option) => {
+    if(!option?.voice) return;
+    const fresh = attempt?.preview(option.key);
+    playWord(option.voice,option.ar,undefined,fresh ? attempt.sound : undefined);
+  };
   const [missing,setMissing] = useState(false);
   useEffect(()=>{
     const warn=()=>setMissing(true);
@@ -46,6 +66,8 @@ function Choice({ step, onDone }) {
   const [focus, setFocus] = useState(step.firstLit ?? -1);
   useEffect(() => { if (step.sound) playWord(step.sound, step.ar || '', step.who); return () => stopWord(); }, [step.sound, step.ar]);
   const pick = (option) => {
+    attempt?.finish();
+    stopWord();
     if (option.correct === false) { option.miss?.(); setNote(option.gentle || step.gentle || 'Not quite. Try again.'); return; }
     onDone(missing ? { ...option, missing:true } : option);
   };
@@ -54,10 +76,13 @@ function Choice({ step, onDone }) {
       if (['ArrowLeft', 'ArrowUp'].includes(e.key)) setFocus((f) => (f <= 0 ? options.length - 1 : f - 1));
       if (['ArrowRight', 'ArrowDown'].includes(e.key)) setFocus((f) => (f + 1) % options.length);
       if (['Space', 'Enter', 'KeyZ'].includes(e.code)) { e.preventDefault(); if (focus >= 0) pick(options[focus]); }
-      if (e.code === 'KeyR' && step.sound) playWord(step.sound, step.ar || '', step.who);
+      if(e.code==='KeyR' && !e.repeat && options[focus]?.voice) preview(options[focus]);
+      else if (e.code === 'KeyR' && step.sound) playWord(step.sound, step.ar || '', step.who);
     };
+    const release = e => {if(e.code==='KeyR')attempt?.release();};
+    window.addEventListener('keyup',release);
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    return () => {window.removeEventListener('keydown', onKey); window.removeEventListener('keyup',release);};
   });
   return (
     <Box who={step.who} whoAr={step.whoAr} onPlay={step.sound && !quiet() ? () => playWord(step.sound, step.ar || '', step.who) : null}>
@@ -69,12 +94,20 @@ function Choice({ step, onDone }) {
       {step.en && <div className={`en-line${step.lit ? ' centred' : ''}`}>{step.en}</div>}
       <div className="choices" role="group">
         {options.map((o, i) => (
-          <button type="button" key={o.key || o.label} className={`choice${i === focus ? ' on' : ''}${o.ar ? ' is-ar' : ''}`}
+          <div className="answer-pair" key={o.key || o.label}>
+          <button type="button" data-answer={o.key} className={`choice${i === focus ? ' on' : ''}${o.ar ? ' is-ar' : ''}`}
             onPointerDown={(e) => { e.stopPropagation(); pick(o); }} onMouseEnter={() => setFocus(i)}>
             {o.picture && <img className="choice-picture" src={`${ICONS}word-${o.picture}.png`} alt="" />}
-            {o.ar ? <span lang="ar">{o.ar}</span> : o.label}
+            {o.ar ? <span lang="ar" dir="rtl">{o.ar.split(/\s+/).map((word,j)=><span key={j} className="reply-word" style={{animationDelay:(j*135)+'ms'}}>{j?' ':''}{word}</span>)}</span> : o.label}
             {o.tr && <small>{o.tr}</small>}
           </button>
+          {o.voice && <button type="button" className="preview-reply" aria-label={(quiet()?'Study ':'Hear ')+o.ar}
+            onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);preview(o);}}
+            onPointerUp={()=>attempt?.release()} onPointerCancel={pause}
+            onClick={e=>{if(e.detail===0)preview(o);}}>
+            {quiet()?'Hold to read':'Hear'}
+          </button>}
+          </div>
         ))}
       </div>
       {step.hint && <button type="button" className="repeat-voice" onClick={()=>{step.onHelp?.(); setNote(step.hint);}}>Help</button>}
@@ -95,8 +128,11 @@ function expand(step) {
       { kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.intro || `This is ${word.en}.`, voiceSpeaker: 'Narrator' } },
       { kind: 'page', page: { word, wordId: id }, run: () => store.dispatch(hearOpeningWord({ id, at: Date.now() })) },
       { kind: 'run', run: () => store.dispatch(teachOpeningWord({ id, modality, at: Date.now(), context: step.context })) },
-      { kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: id, en: 'Which word is this?', sound: id, ar: decoys.length ? undefined : word.ar,
-        options: [{ key: id, ar: word.ar, tr: s.profile === 'reader' ? undefined : word.tr }, ...decoys.map((d) => ({ key: d, ar: WORDS[d].ar, correct: false, gentle: `That is ${WORDS[d].en}. Listen once more.` }))],
+      // With no taught contrast yet, the demonstration above is the practice.
+      !decoys.length
+        ? {kind:'run', run:()=>store.dispatch(answerOpeningWord({id,modality,correct:true,assisted:true,at:Date.now(),token,context:step.context}))}
+        : { kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: id, en: 'Which word is this?',
+        options: [{ key: id, ar: word.ar, tr: s.profile === 'reader' ? undefined : word.tr }, ...decoys.map((d) => ({ key: d, ar: WORDS[d].ar, tr: s.profile === 'reader' ? undefined : WORDS[d].tr, correct: false, gentle: `That is ${WORDS[d].en}. Try again.` }))],
         onPick: () => store.dispatch(answerOpeningWord({ id, modality, correct: true, assisted: true, at: Date.now(), token, context: step.context })) } },
     ];
   }

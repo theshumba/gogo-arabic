@@ -1,3 +1,4 @@
+import { activeSeconds } from './active.js';
 import { useRef } from 'react';
 import { useNavKeys } from './keys.js';
 
@@ -28,6 +29,7 @@ export function PauseMenu({ items, onPick, onClose, status }) {
             <div className="plabel">Right now</div>
             <div className="pause-place">{status.label}{status.labelAr && <span className="ar" lang="ar">{status.labelAr}</span>}</div>
             <div className="pause-rule" /><p className="pause-count">{status.next}</p>
+            {activeSeconds()>0 && <p className="pause-count">Arabic preview sample · {activeSeconds().toFixed(1)} s on this save</p>}
             <div className="pause-count">{status.words} {status.words === 1 ? 'word' : 'words'} met · {status.due} to review</div>
           </div>
         )}

@@ -3101,4 +3101,14 @@ The old manuscript opening was still in the history of the game. Its lines now r
 
 On the first walk in Firefox, the traveller stopped there and saved. The next time the pond appeared it remembered the promised loaf. Asking for water at the bakery put a cup beside the tea at breakfast. The basket was empty until the bread arrived.
 
-Where the story stands, the first trip home works on a local Firefox save. The walk to the Spring is next.
+### 319. The word on the other side of the well
+
+At the Spring you could have followed the blue paint and gone home without understanding Khadija. Now she can repeat the direction. A pot slips behind a basket. Below the stones there is a dry channel. Behind the falls there is a way through.
+
+The water starts the wheel back in the village. Sami needs a direction there, away from the coloured outlets. His question has three replies in a different order each time. The game remembers a hint or a second try separately. The first bread lesson had offered a choice of one. It now shows the word and saves the choice for when there is something to choose between.
+
+A small clock on the save samples deliberate study and listening before a first answer. It stops when the player leaves. Hearing and reading together occupy one stretch of time. No one has measured the whole journey with learners yet.
+
+In Firefox a traveller took the wrong bank, corrected a reply, brought the water back and directed Sami. A separate traveller found all seven crossings closed before their challenges and walked through each after them. The earlier learning on that trip was simulated.
+
+Where the story stands, the next task is to bring the traveller's choices home after the eighth page.

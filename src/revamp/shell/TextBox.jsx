@@ -66,6 +66,7 @@ export function TextBox({ pages, onDone }) {
       {page.who && <div className="who">{page.who}{page.whoAr && <span className="ar">{page.whoAr}</span>}</div>}
       {page.word ? <WordPage page={page} /> : (
         <>
+          {page.demo && <div className="behind-demo" aria-label="A pot passes behind a basket"><i /><b /></div>}
           {arWords.length > 0 && (
             <div className="ar-line" lang="ar">
               {arWords.map((w, i) => <span key={i} className={`w${reduced || i < shown ? ' on' : ''}`}>{w}</span>)}

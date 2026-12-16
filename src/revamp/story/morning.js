@@ -14,26 +14,36 @@ const promise = 'Ask Fatima to set a loaf aside for Khadija.';
 export function nextMorning(o, place) {
   const f = o?.facts || {};
   if (!f.errand)
-    return place === 'bedroom' ? 'Take the stairs on the right. Mum is downstairs.' : 'Speak to Mum by the fire.';
+    return place === 'bedroom'
+      ? 'Take the stairs on the right. Mum is downstairs.'
+      : 'Speak to Mum by the fire.';
   if (f.promisedLoaf && !f.reservedLoaf) return promise;
   if (!f.bread) return 'Follow the queue to Fatima’s striped awning.';
   if (!f.delivered) return 'Take the warm loaf to Mum at the hearth.';
   if (f.reservedLoaf && !f.toldKhadija) return 'Tell Khadija by the washing line her loaf is safe.';
   if (place === 'spring-cave')
-    return f.springFlowing ? 'Go through the falls to Khadija.' : 'Look for loose stones on the right.';
-  if (place === 'spring')
+    return f.springFlowing
+      ? 'Go through the falls to Khadija.'
+      : 'Look for loose stones on the right.';
+  if (place === 'spring' && !f.gaveWater && !f.springPassed)
     return f.springFlowing
       ? 'Bring the water back to Khadija by the herbs.'
       : f.metKhadija
         ? 'Follow the stepping stones. Ask Khadija to repeat if you need help.'
         : 'Speak to Khadija by the herb beds.';
-  if (f.springFlowing && !f.guidedSami && !f.roadOpen) return 'Find Sami between the washing line and the well.';
-  if (!f.springFlowing && !f.roadOpen) return 'Meet Khadija at the washing line to visit the Spring.';
+  if (f.springFlowing && !f.gaveWater && !f.springPassed)
+    return 'Take the water to Khadija at the Spring.';
+  if (f.gaveWater && !f.guidedSami && !f.roadOpen)
+    return 'Find Sami between the washing line and the well.';
+  if (!f.springFlowing && !f.roadOpen)
+    return 'Meet Khadija at the washing line to visit the Spring.';
   if (!f.roadOpen) return 'Bring village words to Shaykh Tariq under the striped canopy.';
   if (!f.grovesPassed) return 'Follow the north road to Omar in the groves.';
   if (!f.springPassed) return 'Visit Khadija for the Spring trial.';
   const next = MANUSCRIPT_PAGES.find((page) => !f[page.fact]);
-  return next ? `Find ${next.who} in the ${next.short} for page ${next.n}.` : 'Visit Sakina in the manuscript hall.';
+  return next
+    ? `Find ${next.who} in the ${next.short} for page ${next.n}.`
+    : 'Visit Sakina in the manuscript hall.';
 }
 
 export function washingLine(o) {
@@ -42,14 +52,20 @@ export function washingLine(o) {
   if (!f.errand) return [line('Khadija', 'Your mum was calling you. Best go back inside.')];
   if (f.reservedLoaf && !f.toldKhadija) {
     steps.push(
-      line('Khadija', 'She saved me one? Then I can finish here without racing back to that queue.'),
+      line(
+        'Khadija',
+        'She saved me one? Then I can finish here without racing back to that queue.'
+      ),
       remember('toldKhadija')
     );
   }
   if (!f.delivered) {
     if (!f.promisedLoaf && !f.bread)
       return [
-        line('Khadija', 'Can you smell the bread? By the time I hang the last sheet, Fatima will have sold the lot.'),
+        line(
+          'Khadija',
+          'Can you smell the bread? By the time I hang the last sheet, Fatima will have sold the lot.'
+        ),
         {
           kind: 'ask',
           en: 'Save a place for Khadija?',
@@ -85,7 +101,13 @@ export function washingLine(o) {
           : 'I can hear the wheel from here. Sami is looking for his things.'
       )
     );
-  else steps.push(line('Khadija', 'The wheel has stopped. I’m taking the short path up to my plants. Will you come?'));
+  else
+    steps.push(
+      line(
+        'Khadija',
+        'The wheel has stopped. I’m taking the short path up to my plants. Will you come?'
+      )
+    );
   return [
     ...steps,
     {
@@ -124,8 +146,10 @@ export function reserveLoaf() {
 
 export function guide(o) {
   const f = o.facts;
-  if (!f.springFlowing)
-    return [line('Sami', 'The wheel used to splash me all the way over here. Ask Khadija what happened.')];
+  if (!f.gaveWater)
+    return [
+      line('Sami', 'The wheel used to splash me all the way over here. Ask Khadija what happened.'),
+    ];
   if (f.guidedSami) {
     if (openingDueWords(o).includes('khubz'))
       return [

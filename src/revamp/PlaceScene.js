@@ -85,7 +85,18 @@ export class PlaceScene extends Phaser.Scene {
     this.input.keyboard.on('keydown', (event) => {
       if (['Space', 'Enter', 'KeyZ'].includes(event.code)) this.interact();
     });
-    this.input.on('pointerdown', (pointer) => this.tap(Math.floor(pointer.worldX / SQUARE), Math.floor(pointer.worldY / SQUARE)));
+    // React dialogue can disappear between pointerdown and touchend. Use the
+    // browser's primary contact directly so a stale Phaser touch cannot swallow the next one.
+    const canvas = this.game.canvas;
+    const pointer = (e) => {
+      if (!e.isPrimary || e.button !== 0) return;
+      const rect = canvas.getBoundingClientRect(), cam = this.cameras.main;
+      const world = cam.getWorldPoint((e.clientX - rect.left) * cam.width / rect.width,
+        (e.clientY - rect.top) * cam.height / rect.height);
+      this.tap(Math.floor(world.x / SQUARE), Math.floor(world.y / SQUARE));
+    };
+    canvas.addEventListener('pointerdown', pointer);
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => canvas.removeEventListener('pointerdown', pointer));
     this.fit = () => this.fitCamera();
     this.scale.on('resize', this.fit);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.scale.off('resize', this.fit));
@@ -112,6 +123,10 @@ export class PlaceScene extends Phaser.Scene {
       if (on && o.solid) o.solid.forEach(([x, y]) => this.solid.add(key(x, y)));
     }
     this.doors = new Map(place.doors.filter((d) => activeIn(d, facts)).map((d) => [key(d.x, d.y), d]));
+    // The walking visit returns to its own lane. It never unlocks the road through the Groves.
+    if (place.id === 'spring' && !facts.grovesPassed) {
+      for (const [k,d] of this.doors) if (d.to === 'palm-groves') this.doors.set(k,{...d,to:'village-corner',at:{x:4,y:12,dir:'up'}});
+    }
     this.looks = place.looks.filter((l) => activeIn(l, facts));
     for (const person of this.allPeople) person.sprite.setVisible(activeIn(person, facts));
     this.people = this.allPeople.filter((person) => activeIn(person, facts));
@@ -128,7 +143,7 @@ export class PlaceScene extends Phaser.Scene {
   wanderPause() { return Phaser.Math.Between(...WANDER_PAUSE_MS); }
 
   wander(person, delta) {
-    if (!person.wander || person.talking) { person.walker.tick(delta); return; }
+    if (!person.wander || person.talking || this.pendingFace?.person === person) { person.walker.tick(delta); return; }
     if (person.walker.motion) { person.walker.tick(delta); return; }
     person.pause -= delta;
     if (person.pause > 0) { person.walker.tick(delta); return; }
@@ -251,6 +266,10 @@ export class PlaceScene extends Phaser.Scene {
     if (below && this.solid.has(key(x, y)) && ['door', 'stairs', 'cave'].includes(below.kind)) y++;
     if (this.placeId === 'bedroom' && x === 9 && y === 3) x = 8;
     const target = this.occupiedBy(x, y, 'player');
+    // A walker can already be part way to the next tile. Meet there, then
+    // keep that person waiting while we approach rather than chasing the old tile.
+    if (target?.walker?.motion) ({x,y} = target.walker.motion.to);
+    this.pendingFace = null;
     const thing = this.looks.find((l) => l.squares.some(([sx, sy]) => sx === x && sy === y));
     if ((target && target !== 'player') || (thing && !thing.walkable) || this.solid.has(key(x, y))) {
       const sides = Object.entries(GRID_DIRECTIONS).map(([dir, [dx, dy]]) => ({ x: x - dx, y: y - dy, dir }));
@@ -261,10 +280,11 @@ export class PlaceScene extends Phaser.Scene {
         : [];
       const here = (s) => s.x === this.walker.position.x && s.y === this.walker.position.y;
       const reach = (s) => !this.doors.has(key(s.x, s.y)) && !this.blocked(s.x, s.y, 'player') && this.walker.walkTo(s, this.place.width, this.place.height, this.passingDoor(s));
-      const best = sides.find(here) || sides.find(reach) || across.find(here) || across.find(reach);
+      const distance = s => Math.abs(s.x-this.walker.position.x)+Math.abs(s.y-this.walker.position.y);
+      const best = [...sides, ...across].sort((a,b)=>distance(a)-distance(b)).find(s=>here(s)||reach(s));
       // A tapped thing is looked at even when someone stands behind it (a book on a counter).
       const look = !(target && target !== 'player') && thing && !thing.walkable ? thing : null;
-      if (best) { this.pendingFace = { ...best, act: Boolean((target && target !== 'player') || thing), look }; this.tapTarget = { x, y }; }
+      if (best) { this.pendingFace = { ...best, person: target, act: Boolean((target && target !== 'player') || thing), look }; this.tapTarget = { x:best.x, y:best.y }; }
       return;
     }
     this.pendingFace = null;
