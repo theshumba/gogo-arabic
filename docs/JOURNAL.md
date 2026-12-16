@@ -3444,4 +3444,10 @@ The learner who knew the word for a register could now find Noor’s papers with
 
 The new edition reached the public address with the film ready while the larger game loaded. A failed download could be tried again, with the old journey still waiting. On the quiet phone route Amal asked Fatima for water, found the bread, brought it home and went on to guide Sami. No recording played.
 
-Where the story stands, edition 39df2331 includes the new Oasis stories, household visits, field trails and cistern competitions. A fresh tab without a connection reached Continue, the long table and the Palace map. Removing the copy left the journey intact. Twenty pictures for the Library are on the drawing table.
+### 369. The number on the slip
+
+A man came into the Library and held two fingers over a slip marked eleven. The library had been closed for nine of those days. The reader wanted it put right without the whole room hearing his name. One possible ending gives the night porter a stamp. In the other the reader gets a second slip.
+
+At the bookstall a map was doing service as a bookmark. Muna had a book out drying. Dima put two books on the counter with exactly the same title. An empty groove led to a pen in a visitor’s notebook. The three-letter line in Najwa’s room took that last clue, leaving the table free for writing practice. Twenty pictures of work in the Library showed the wet leaves, tied records and the brass dial above a star chart.
+
+Where the story stands, five Library files join twenty from the Oasis and the later evening with Mum. There are now 182 reports on a direct or quiet route and 207 on an exploring route. The desk works on a single simulated save. A second local breakfast kept the promised loaf after a reload even when the sound files were withheld.

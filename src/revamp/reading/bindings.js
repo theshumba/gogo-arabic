@@ -1,3 +1,4 @@
+import { libraryFiles } from './cases/libraryFiles.js';
 import { ovenFiles, soukFiles, schoolFiles, roadFiles } from './cases/oasisFiles.js';
 import { key } from './cases/key.js';
 import { soap } from './cases/soap.js';
@@ -14,7 +15,7 @@ export function docket(card) {
   return { ...card, find: 7, letters: [...count].map((n) => ({ lines: { length: Number(n) } })) };
 }
 export const first = [ladder, hen, key, soap, evening];
-export const records = [...ovenFiles, ...soukFiles, ...schoolFiles, ...roadFiles];
+export const records = [...ovenFiles, ...soukFiles, ...schoolFiles, ...roadFiles, ...libraryFiles];
 export const books = [...first, ...records.map(docket)];
 export const index = new Map(books.map((b) => [b.id, b]));
 if (index.size !== books.length) throw Error('Duplicate entry in the reading room');

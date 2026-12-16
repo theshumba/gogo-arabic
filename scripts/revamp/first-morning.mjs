@@ -161,7 +161,8 @@ async function run() {
     assert((await facts()).promisedLoaf);
     await key('Escape');
     await click(page.getByRole('menuitem', { name: /Save and quit/ }));
-    await page.reload();
+    await page.reload({ waitUntil: 'domcontentloaded', timeout: 90000 });
+    await page.locator('.prologue').waitFor({ timeout: 45000 });
     await btn('Skip');
     await page.getByText(/set a loaf/).waitFor();
     await snap('continue');
@@ -273,9 +274,14 @@ try {
   await run();
   assert.deepEqual(errors, []);
 } catch (e) {
-  console.error((await page.locator('body').innerText()).slice(0, 500));
-  console.error(await page.evaluate(() => window.__gogoRevamp?.scene()?.walker?.position));
-  await snap('stuck');
+  // A browser still navigating may have no document. Keep the original failure.
+  try {
+    console.error((await page.locator('body').innerText({ timeout: 2000 })).slice(0, 500));
+    console.error(await page.evaluate(() => window.__gogoRevamp?.scene()?.walker?.position));
+    await snap('stuck');
+  } catch (error) {
+    console.warn('The page closed during capture.', error.message);
+  }
   throw e;
 } finally {
   await browser.close();
