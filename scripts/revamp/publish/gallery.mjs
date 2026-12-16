@@ -2,7 +2,7 @@
 import {readFileSync,writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {homedir} from 'node:os';
-import {csv} from '../../../src/revamp/expedition/routes.js';
+import {masterTable as csv} from '../../../src/revamp/expedition/quarters/catalogue.js';
 import {chart} from '../../../src/revamp/beacons/match.js';
 const release=process.env.GOGO_BUILD||'';
 if (!/^[a-f0-9]{7,40}$/.test(release)) throw new Error('Set GOGO_BUILD to the published game revision.');
@@ -28,6 +28,7 @@ const places=[
  ['readings','One letter, three readings','Search the Library for سجل البر. Yusra and Tasnim disagree about a word on the door. Can you help the painter?'],
  ['painted','One small mark','Add the vowel that gives the word its meaning. The word tray has all three readings.'],
  ['returned','Two copies on a cart','A reader borrowed one book. Two came back. Find out what happened, then decide where the new book belongs.'],
+ ['pottery','A crack in the cup','In the Marketplace, choose The cracked cup. Read two accounts and explain in Arabic what the porter and the potter both saw.'],
  ['Wardrobe','From the chest','The chest in the bedroom opens the wardrobe. Choose a fabric, change the stitching and try a parcel delivery. Choose Wear outfit to see it on the road.'],
  ['walking','Tend the garden','After Mum gives you the errand, open Homestead and choose Walk. Tap twice on a plot to use it.'],
  ['joinery','Build a single piece','Under Home choose Edit layout and Joinery. Change the profile and supports or keep a plan for later.'],
@@ -35,6 +36,9 @@ const places=[
  ['lamps','Fit a reading light','The Aids tab in Wardrobe offers devices for seven parts of your outfit. Choose how you want the lamp to work.'],
  ['quay','A commission across the water','In Wardrobe, choose Harbour. Carry goods from the counter to the right family. The short road is not always the easiest one.'],
  ['house','Choose a place for the tea table','Under Home, choose a room and walk inside. Invite someone for the day and keep a page from their visit.'],
+ ['village-walk','Take a parcel down the street','In Homestead, choose Village. Walk to your neighbour, listen to the request and find the label that matches.'],
+ ['letter-room','A house to visit','You can choose the layout and keep a different set of furniture at every address.'],
+ ['cooling','The cooling room','Find the bakery in the street diary. Step inside to help the baker and earn flour.'],
  ['Town-square','An evening in town','Meet a neighbour, bring a gift or take a photograph.'],
  ['lane','The street where they live','Walk beneath a washing line or cross the canal to a neighbour’s door. Come back after work to catch them at home.'],
  ['shop','A shop of your own','On the Town square screen choose My shop. Set out a tray and help the customer find the right label.'],
@@ -42,8 +46,11 @@ const places=[
  ['wildlife','Three signs in the grass','Follow a real animal’s tracks. Keep a picture or help a ranger on the trail.'],
  ['paddock','The reed house','Under Field guide, choose Paddock. Refresh the pool and feed the ducks.'],
  ['stable','An errand for the keepers','At the yard, read the slip, collect what it asks for and meet the keeper. Follow tomorrow’s news for another job.'],
+ ['keeper','An outing for two','In Field guide, choose League. Ask Moss to wait by the sign before carrying on.'],
+ ['projection','A seat by the glass','Open Gallery. Follow the current to focus on your own records, or try the practice glass.'],
  ['paths','Cross the islands','Open Expeditions and choose Explore on foot. Follow a path to a marker.'],
  ['port','Take an order','In Expeditions, visit Port and walk to the work yard. Find the reply someone needs and bring it back.'],
+ ['quarter','A wall and a memory','Choose Quarter at a landing. Help a keeper put a picture back together or take a task to a neighbour on the back streets.'],
  ['chamber-2','The great wheel','Open Cisterns. Step on the Arabic sign matching the word and guard just as the water rises.'],
  ['relay','The beacon run','Take a lane, recover stamina and reach two towers first.'],
  ['arena','A side of your own','Visit Team arena in Beacon trials. Draft a team, hold the crossing and keep a replay.'],
@@ -73,7 +80,7 @@ dialog{background:var(--night);border:0;max-width:98vw;max-height:98vh;padding:6
 <nav><strong>GoGo Arabic · December</strong><a href="#places">Places</a><a href="#light">Old and new</a><a class="play" href="https://theshumba.github.io/gogo-arabic/play/?v=${release.slice(0,8)}&amp;quiet">Play quietly</a></nav>
 <section id="places"><h1>The empty basket</h1><p>Choose a picture to see it at full size. These are Firefox captures from a disposable save. Later screens use simulated progress.</p>
 <main>${places.map(([file,title,text])=>'<figure><img loading="lazy" tabindex="0" alt="'+title+'" src="'+img('/tmp/gogo-release-'+file)+'"><figcaption><h3>'+title+'</h3><p>'+text+'</p></figcaption></figure>').join('')}</main></section>
-<footer>Download the game tables ${link('300-worlds',csv('worlds'))} ${link('1280-biomes',csv('biomes'))} ${link('24-types',chart.map(r=>r.join(',')).join('\n'))}</footer>
+<footer>Download the game tables ${link('300-worlds',csv('worlds'))} ${link('1280-biomes',csv('biomes'))} ${link('9-routes',csv('routes'))} ${link('24-types',chart.map(r=>r.join(',')).join('\n'))}</footer>
 <section id="light"><h2>Old and new</h2>
 ${compare.map(([file,title])=>'<h3>'+title+'</h3><main>'+['before','after'].map((k,i)=>'<figure><p>'+(i?'New':'Old')+'</p><img loading="lazy" tabindex="0" alt="'+title+' '+k+'" src="'+img('docs/stills-first-light/png/'+file+'-'+k)+'"></figure>').join('')+'</main>').join('')}</section>
 <dialog><button>Close</button><img alt=""></dialog>

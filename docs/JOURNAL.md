@@ -3544,4 +3544,10 @@ In the yard people kept trying to buy doors from Nabil. One word had blown off h
 
 The last five stories on the market streets also brought a late apology, a price that changed at noon, the lost key in sixty loaves and Adnan’s many new friends. In each place the answer you choose stays in view. There are forty possible changes to these streets. You see one from each pair.
 
-Where the story stands, all twenty marketplace cases are in the local game. With the Oasis, Library and Mum’s own case that is 427 reports on the direct route or 487 with the extra papers. The written Arabic is for review. No number of reports has been converted to hours.
+### 386. The first house on the live street
+
+A new traveller could come from Mum’s kitchen, open the village and go into the letter room. The same traveller could leave the house, look up flour and follow the address to the cooling room. At the other end of the map, a keeper was waiting beside the wall at Pear Steps.
+
+At the pottery the clerk accepted a second way of saying what two people saw. In the village a cook could sit at a neighbour’s table. There was enough room in the offline copy for all the released places and the 543 existing recordings.
+
+Where the story stands, d2b6612b is live. The 568 remake checks passed. A fresh offline visit reached Continue, the long table and the Palace. The journeys used disposable saves and earlier progress supplied for later places. These runs do not measure a learner’s day. The next volume is Farmland.

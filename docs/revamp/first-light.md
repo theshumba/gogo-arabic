@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=d1f5da1e). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=d1f5da1e&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=d2b6612b). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=d2b6612b&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -25,6 +25,10 @@ In Promises the Marketplace decision changes the jar’s journey. Speak to Lubab
 At Yusra’s vowel desk open A word on a door. The painter needs the vowel on the letter ba. You can type the message or use the word tray. At the returns cart, two copies of a single loan should take you back to the school. The cases also open in The reading room. Look for the Library in Choose a district.
 
 Under Homestead, open Home and choose an empty square. Use Joinery to compare two plans. A piece can hold supplies after you change its base. In Wardrobe, select Harbour and take a commission. To visit a working bakery, choose Workshop under Careers. Another person can join beside you on one device. To try a season on Lantern Coast, open Beacon trials. Leave district competition unchecked for a rescue route.
+
+At the tomato stall in the provision square, ask about Rami’s stall. Work through seven questions. Mark the feet with tiles or leave a coil of cord on the post. Come back to the same street after a visit to the coffee room. The eighth paper is optional. The same story opens from The reading room under Marketplace.
+
+After Mum’s errand, open Homestead and choose Village. Step into the house and walk to the letter desk. Back outside, open Work diary, look for flour and walk to the bakery. Under Field guide, choose League and Walk with Moss. For a quiet puzzle, choose Gallery and Try the practice glass. Under Expeditions choose Quarter to see the picture at Pear Steps. Logbook has the three tables.
 
 ## After the last page
 
@@ -59,7 +63,7 @@ The working branch is revamp/look-and-feel. The public branch gh-pages holds onl
 - Run `node scripts/revamp/first-morning.mjs` for the spoken detour. Use the argument `phone` for the quiet touch route and `missing` for an opening with failed audio requests.
 - Run `node scripts/revamp/quiet-review.mjs` for missing word media and the separate reading record.
 - Run `node scripts/revamp/road.mjs` for the three accounts and `node scripts/revamp/folio.mjs` for four sizes of open book. These tests give the reader earlier progress.
-- Run `node scripts/revamp/reading/walk.mjs oasis` for twenty visits from Oasis room entrances. Repeat with `library` to visit the twenty Library locations and try the distinguishing vowel. This uses simulated prior learning. The name pad visit includes a full case and a return.
+- Run `node scripts/revamp/reading/walk.mjs oasis` for twenty visits from Oasis room entrances. Repeat with `library` to visit the twenty Library locations and try the distinguishing vowel. Use `market` for the twenty market cases. This uses simulated prior learning. The name pad and tomato stall visits include a full case and a return. Run `node scripts/revamp/reading/after.mjs market` then `node scripts/revamp/reading/comparison.mjs` to compare the two decisions at each location.
 - Run `node scripts/revamp/crossings.mjs` for the roads, Sakina, home and Suha’s first order. It simulates learning through the store and places a traveller at each gate. It cannot establish unassisted completion.
 - Run `node_modules/.bin/vitest run src/revamp --maxWorkers=1` for the remake tests. The district tests follow the old errands and check the three words in each new decision. The six trades share one simulated save.
 

@@ -61,6 +61,8 @@ try {
         roadOpen: true,
         oasisMasterPassed: true,
         libraryMasterPassed: true,
+        marketArrivalReady: true,
+        marketMasterPassed: true,
         delivered: true,
         bread: true,
       };
@@ -170,6 +172,21 @@ try {
         await btn(/Open first/);
         await page.waitForTimeout(700);
         await shot('returned');
+        await btn('All papers');
+        await find.fill('');
+        await page.getByLabel('Choose a district').selectOption('market');
+        await find.fill('The cracked cup');
+        await page.locator('[data-file="cup"]').click();
+        await btn(/Open first/);
+        await btn(/Next note/);
+        await btn('Show meanings');
+        await page.getByText('There was a fine line and it was not a crack.').waitFor();
+        await page.waitForTimeout(900);
+        await shot('pottery');
+        await page.locator('[data-pick="0"]').click();
+        await box.fill('كان الخط ظاهرا لهما قبل النقل');
+        await btn('Deliver message');
+        await page.getByText(/Delivered to Salma/).waitFor();
         await btn('All papers');
       }
       if (label === 'Promises') {
@@ -287,6 +304,23 @@ try {
         assert.equal(await page.locator('.hs-recipes strong').first().innerText(), 'Wheat loaf');
         await page.waitForTimeout(350);
         await shot('cookbook');
+        await btn(/^Village$/);
+        await page.locator('.hs-street-info').waitFor();
+        await page.waitForTimeout(470);
+        await shot('village-walk');
+        await btn(/^Enter house$/);
+        await page.getByRole('img', { name: 'Walking in the letter room' }).waitFor();
+        await page.waitForTimeout(370);
+        await shot('letter-room');
+        await btn('Back outside');
+        await page.getByText(/^Work diary/).click();
+        await page.getByRole('searchbox', { name: /Find a room/ }).fill('flour');
+        await btn(/^Walk over .*Village 2/);
+        await btn(/^Enter bakery$/);
+        await page.getByRole('img', { name: 'Walking in the cooling room' }).waitFor();
+        await page.waitForTimeout(420);
+        await shot('cooling');
+        await btn('Back outside');
       }
       if (label === 'Expeditions') {
         await btn('Explore on foot');
@@ -296,6 +330,11 @@ try {
         await btn(/^Port$/);
         await page.waitForTimeout(580);
         await shot('port');
+        await btn(/^Quarter$/);
+        await page.getByLabel('Walk around the quarter').waitFor();
+        await page.locator('.eq-quarter canvas').first().waitFor();
+        await page.waitForTimeout(510);
+        await shot('quarter');
       }
       if (label === 'Field guide') {
         await btn('Trails');
@@ -309,6 +348,15 @@ try {
         await btn(/^Yard$/);
         await page.waitForTimeout(480);
         await shot('stable');
+        await btn(/^League$/);
+        await btn('Walk with Moss');
+        await page.locator('canvas.cc-picture').waitFor();
+        await page.waitForTimeout(430);
+        await shot('keeper');
+        await btn(/^Gallery$/);
+        await page.getByText(/^Projection room · /).waitFor();
+        await page.waitForTimeout(420);
+        await shot('projection');
       }
       if (label === 'Beacon trials') {
         await btn(/^Lantern Coast$/);
