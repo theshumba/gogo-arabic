@@ -60,6 +60,61 @@ try {
     console.log(from, 'to', to);
   }
   assert.deepEqual(await passTrials(page, batches.at(-1)), []);
+  const talk = async (id) => {
+    await page.evaluate((id) => {
+      const s = window.__gogoRevamp.scene(),
+        p = s.people.find((q) => q.id === id).walker.position;
+      s.tap(p.x, p.y);
+    }, id);
+    await page.locator('.tb').waitFor({ timeout: 8000 });
+  };
+  const press = async () => {
+    await page.keyboard.press('Space');
+    await page.waitForTimeout(210);
+  };
+  const choose = async (label) => {
+    await page.locator('[data-answer="' + label + '"]').click({ timeout: 5000 });
+    await page.waitForTimeout(230);
+  };
+  const snap = async (name) => page.screenshot({ path: '/tmp/gogo-' + name + '.png' });
+  await page.evaluate(
+    () => window.__gogoRevamp.scene().scene.restart({ placeId: 'manuscript-hall' }) && null
+  );
+  await arrive('manuscript-hall');
+  await talk('sakina');
+  for (let i = 0; i < 15 && !(await page.locator('.choice').count()); i++) await press();
+  await snap('sakina');
+  await choose('home');
+  await arrive('downstairs');
+  await talk('umm');
+  for (let i = 0; i < 15 && (await page.locator('.tb').count()); i++) await press();
+  await page.keyboard.press('Escape');
+  await page.getByRole('menuitem', { name: 'Work', exact: true }).click({ timeout: 5000 });
+  await snap('work');
+  await page.getByRole('button', { name: /Cook/ }).click();
+  await arrive('souk-bakery');
+  await talk('suha');
+  await choose('job');
+  await snap('order');
+  await choose('Fish for a meal');
+  assert.equal(
+    await page.evaluate(() => window.__gogoRevamp.store.getState().opening.work?.cook || 0),
+    0
+  );
+  await choose('Two pieces of bread');
+  await page.waitForTimeout(1250);
+  await page.reload();
+  await arrive('souk-bakery');
+  await talk('suha');
+  await choose('job');
+  await snap('resume');
+  await choose('Two separate pieces');
+  await choose('4');
+  assert.equal(
+    await page.evaluate(() => window.__gogoRevamp.store.getState().opening.work.cook),
+    3
+  );
+  console.log('Home after Sakina, wrong order, reload during work and completion with Suha.');
   assert.deepEqual(errors, []);
   console.log('All eight pages earned with simulated learning.');
 } finally {

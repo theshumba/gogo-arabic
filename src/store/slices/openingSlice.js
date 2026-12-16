@@ -56,7 +56,15 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   rememberBinders(state) {if(state.facts.libraryEntrancePassed)state.facts.bindersReady=true;},
   rememberLibraryEntrance(state) {if(state.facts.oasisMasterPassed)state.facts.libraryEntranceReady=true;},
   rememberCaravanSurvey(state) {if(state.facts.scholarsPassed)state.facts.caravanSurveyed=true;},
+  completeWorkTurn(state, { payload }) {
+    const {trade,turn} = payload || {};
+    if (!state.facts.boundManuscript || !['cook','calligrapher','blacksmith','herbalist','weaver','builder'].includes(trade)) return;
+    if (!Number.isInteger(turn) || turn < 0 || turn >= 9 || turn !== (state.work?.[trade] || 0)) return;
+    state.work ||= {};
+    state.work[trade] = turn + 1;
+  },
   setOpeningFact(state, { payload }) {
+    if (payload === 'boundManuscript' && state.facts.royalMasterPassed) state.facts.boundManuscript = true;
     if (['errand', 'metMum', 'greetedFatima', 'readSign'].includes(payload)) state.facts[payload] = true;
     const morning = {
       promisedLoaf: 'errand', cup: 'errand', reservedLoaf: 'promisedLoaf', toldKhadija: 'reservedLoaf',
@@ -179,7 +187,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   },
   leaveOpeningTrial(state) { if (state.trial?.status !== 'active') state.trial = null; },
 } });
-export const { startOpening, setOpeningPosition, setOpeningProfile, setOpeningSupport, setOpeningFact, hearOpeningWord, teachOpeningWord, answerOpeningWord,
+export const { completeWorkTurn, startOpening, setOpeningPosition, setOpeningProfile, setOpeningSupport, setOpeningFact, hearOpeningWord, teachOpeningWord, answerOpeningWord,
   recognizeOpeningLetter, recordOpeningExchange, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } = slice.actions;
 export const {rememberCoastalPlayerIntegration,rememberCoastalBoatyard}=slice.actions;
 export const { recordOpeningVoice } = slice.actions;

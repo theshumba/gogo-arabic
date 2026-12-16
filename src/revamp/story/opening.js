@@ -2,6 +2,7 @@ import { store } from '../../store/store.js';
 import { setOpeningProfile, hearOpeningWord, setOpeningFact, startOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
 import { LETTERS, WORDS, DISTRICT, openingProgress } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
+import { workVisit, workDone } from './work.js';
 import { washingLine, reserveLoaf, guide } from './morning.js';
 import { GROVE_STORY } from './groves.js';
 import { SPRING_STORY } from './spring.js';
@@ -120,6 +121,14 @@ function sign(o) {
 }
 
 function mum(o) {
+  if (o.facts?.boundManuscript) {
+    const done = workDone(o);
+    return [
+      {kind:'line',...MUM,en:o.facts.cup?'Let me move that cup. I remember the morning you brought it home with the bread.':'Put it here, next to the bread. Let me see the first page.'},
+      {kind:'line',...MUM,en:done===18?'Eighteen orders! We’ll need another book for your work.':done?'Tell me what they asked for this time.':'Eight pages. Sit with me and read a little. Then you can choose a trade from Work in the menu.'},
+      ...(o.words?.khubz?.taughtAt ? [{kind:'page',page:{word:WORDS.khubz,wordId:'khubz'}}] : [])
+    ];
+  }
   const f = o.facts || {};
   if (!f.metMum) {
     return [
@@ -239,5 +248,5 @@ export function storyFor(type, placeId, key) {
   // any other way, such as an older save, arrives the next time the player speaks to that master.
   const page = type === 'talk' && steps?.length ? pageForTalk(placeId, key) : null;
   if (page && o.facts?.[page.fact] && !pageSeen(page.id)) return [{ kind: 'pageEarned', page: page.id }, ...steps];
-  return steps;
+  return type==='talk' ? workVisit(o,placeId,key,steps) : steps;
 }

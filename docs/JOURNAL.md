@@ -3111,4 +3111,12 @@ A small clock on the save samples deliberate study and listening before a first 
 
 In Firefox a traveller took the wrong bank, corrected a reply, brought the water back and directed Sami. A separate traveller found all seven crossings closed before their challenges and walked through each after them. The earlier learning on that trip was simulated.
 
-Where the story stands, the next task is to bring the traveller's choices home after the eighth page.
+### 320. Two pieces of bread
+
+Eight pages used to end with Sakina inviting you to visit friends. Melusi wanted a reason to go back. At the manuscript table she now remembers the loaf you put aside or the directions you gave Sami, if either happened. There is room beside the bread for the finished book.
+
+The game already had written orders for six trades. Only three orders per trade had different requests. Those eighteen are available from Work after visiting Sakina. At the Souk bakery it falls to you to understand why a single large piece of bread will not do. Each answer saves a place in the conversation. In Firefox the traveller chose fish by mistake, corrected it, closed the game and returned to agree the details and the price.
+
+The names of the voice files were in the catalogue. The recordings themselves were missing. For now these are reading activities with help, pending language review.
+
+Where the story stands, all six trades can share a save. The Spring bank still needs a stronger path to the water.

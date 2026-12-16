@@ -246,7 +246,7 @@ function World({ soundScape, playerRow, onQuit }) {
         status={place && { next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
       {panel === 'settings' && <SettingsScreen sound={sound.current} over onClose={() => setPanel('menu')} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
-      {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} onClose={closePanel} sound={sound.current} />}
+      {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} onTravel={door=>{closePanel();scene()?.leave(door)}} onClose={closePanel} sound={sound.current} />}
     </>
   );
 }

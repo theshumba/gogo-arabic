@@ -89,7 +89,7 @@ function Choice({ step, onDone }) {
       {step.counter && <div className="tb-counter">{step.counter}</div>}
       {step.picture && <img className="tb-picture" src={`${ICONS}word-${step.picture}.png`} alt="" />}
       {step.lit && <div className="tb-word" lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: step.lit }} />}
-      {step.ar && !step.lit && <div className="ar-line on" lang="ar">{step.ar}</div>}
+      {step.ar && !step.lit && <div className="ar-line on" lang="ar" dir="rtl">{step.ar.split(/\s+/).map((word,j)=><span key={j} className="reply-word" style={{animationDelay:(j*135)+'ms'}}>{j?' ':''}{word}</span>)}</div>}
       {missing && <div className="tb-note">Recording unavailable. {step.silentWord && <bdi lang="ar">{step.silentWord}</bdi>}</div>}
       {step.en && <div className={`en-line${step.lit ? ' centred' : ''}`}>{step.en}</div>}
       <div className="choices" role="group">

@@ -1,3 +1,4 @@
+import { remember } from './morning.js';
 import { district, villager, worldMaster, mergeStories } from './district.js';
 
 // The Royal Palace, the eighth world, kept from Codex's six Palace districts (palace_arrival,
@@ -237,7 +238,14 @@ function sakina(o) {
   return [
     { kind: 'line', ...SAKINA, en: 'Eight pages. The Oasis, the Library, the Marketplace, the Farmland, the Camp, the Mountain, the Coast and the Palace.' },
     { kind: 'line', ...SAKINA, en: 'Every one of them earned word by word. Look at how far you have come since that first bread for your mother.' },
-    { kind: 'line', ...SAKINA, en: 'The manuscript is whole. The road is not finished, and it never will be. Go back and visit anyone you like: they will be glad to see you.' },
+    ...(f.toldKhadija ? [{kind:'line',...SAKINA,en:'Khadija sent a note with your pages. “You remembered my loaf. I remembered your name.”'}] : []),
+    ...(f.guidedSami ? [{kind:'line',...SAKINA,en:'Sami drew a well in the margin. Look closely. Can you see the little sandals behind it?'}] : []),
+    {kind:'line',...SAKINA,en:'The thread goes through the last page. There. Your book is ready to take home.'},
+    remember('boundManuscript'),
+    {kind:'ask',...SAKINA,en:'Six trades have work for you. You can visit them from Work in the menu.', options:[
+      {key:'home',label:'Show Mum the book',then:()=>[{kind:'travel',to:'downstairs'}]},
+      {key:'stay',label:'Stay in the hall'}
+    ]},
   ];
 }
 

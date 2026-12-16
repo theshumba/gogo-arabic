@@ -2,6 +2,8 @@
 import { store } from '../../store/store.js';
 import { setOpeningFact } from '../../store/slices/openingSlice.js';
 import { WORDS, openingDueWords } from '../../data/opening/learning.js';
+import { WORLDS } from '../atlas.js';
+import { trades, progress, workDone } from './work.js';
 import { MANUSCRIPT_PAGES } from './manuscript.js';
 
 export const remember = (id) => ({ kind: 'run', run: () => store.dispatch(setOpeningFact(id)) });
@@ -13,6 +15,17 @@ const promise = 'Ask Fatima to set a loaf aside for Khadija.';
 
 export function nextMorning(o, place) {
   const f = o?.facts || {};
+  if (f.boundManuscript) {
+    const host = trades.find((t) => t.to === place && progress(o, t) < 9);
+    if (host)
+      return (
+        'Speak to ' +
+        host.who +
+        (progress(o, host) % 3 ? ' to finish the order.' : ' for the next order.')
+      );
+    if (workDone(o) === 18) return 'All 18 orders are in the books. Visit Mum or revisit a trade.';
+    return 'Open Work to visit a trade or take your book home to Mum.';
+  }
   if (!f.errand)
     return place === 'bedroom'
       ? 'Take the stairs on the right. Mum is downstairs.'
@@ -41,6 +54,12 @@ export function nextMorning(o, place) {
   if (!f.grovesPassed) return 'Follow the north road to Omar in the groves.';
   if (!f.springPassed) return 'Visit Khadija for the Spring trial.';
   const next = MANUSCRIPT_PAGES.find((page) => !f[page.fact]);
+  if (next) {
+    const world = WORLDS[next.n - 1];
+    const district = world.districts.find((d) => !f[d.fact]);
+    if (district)
+      return world.en + ' · ' + district.en + '. Meet the teacher there for your next errand.';
+  }
   return next
     ? `Find ${next.who} in the ${next.short} for page ${next.n}.`
     : 'Visit Sakina in the manuscript hall.';
