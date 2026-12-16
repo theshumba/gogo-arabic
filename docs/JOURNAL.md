@@ -3750,4 +3750,10 @@ The portable journey can keep which side a player took when talking through a qu
 
 In the disposable release walk the evening region appeared, but the test waited for a dialogue box. The walk now follows the actual region and uses Close, since Escape first returns to the shelf.
 
-Where the story stands, the archive is ready locally. The conversations themselves are a separate piece of work.
+### 423. Turn the light down on the roof
+
+Public build 094b48a5073f704f42633c9c093bc8ac8720c5db comes from the isolated 9221a1494f7d8a2cfffc414f538d304dd190be70 tree. The door at the bottom of the stairs now leads to Jaddah’s evening stories. Look at the window for the roof nobody climbs. The workbench opens 68 requests. There are 180 long letters through the Palace and 120 adapted investigations through Mountain Village. Mum’s later case is separate.
+
+All 673 checks in 132 files passed on the frozen source. The language check covered 14,012 strings and the registry still contains 543 V4 files. I changed the browser check to recognise the rooftop region, then opened all fifteen activities on both the local build and the Pages release. The opening recovered after a dropped file. A fresh live tab with the network disabled continued a saved game, reopened the desk and reached the Palace map. The download contains 1,729 files in thirteen packs, 31,691,166 bytes. Removing the copy left the journey alone.
+
+Where the story stands, the picture guide on the Desktop and the quiet link now point to this version. The simulated campaign flags and the learner’s own study time remain separate. All 7,920,000 seconds still need evidence on each route. The Coast volume is under construction locally.
