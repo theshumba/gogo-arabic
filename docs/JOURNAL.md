@@ -3956,4 +3956,8 @@ There are six children to keep warm and four people with something to say about 
 
 Five more books carry the reader through the Camp and up to the Coast. Dima’s shelf now holds 54 titles and 117 sittings. The word notes pay attention to the marks when two readings of the same letters are possible.
 
-Where the story stands, 27,658 words of draft Arabic are on the long shelf. The first reading circle is a short edition.
+### 464. A story you can keep
+
+In Home the empty shelf has space for 24 books. Finish a page, save a scrap and put it beside one from a different book. An event can become the opening of your own edition. Take a text copy when you leave.
+
+Where the story stands, the writing room has 174 of the 192 subjects in short form. Its 432 stages include 192 book pages. Longer commissions and plays are next.

@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { Button, Dispatch, Language } from './Writing.jsx';
-import { linesOn, partLabel } from './forms.js';
+import { homeShelf, pairPages, firstPages } from './bindings.js';
+import { linesOn, partLabel, ideas } from './forms.js';
 import { issues } from './clippings.js';
 import { keptVisits, recallVisit, transcript } from './encounters.js';
 import { tokens } from './forms.js';
@@ -281,18 +282,106 @@ function Exchange({ s, v, help, notes, act, allowed, visitors }) {
     </>
   );
 }
-function PrintedWork({ v, help, notes }) {
-  const [reverse, reorder] = useState(false);
+function LoosePages({ s, v, allowed, help, gather, act }) {
+  const books = homeShelf(s, allowed);
+  const [kind, pick] = useState(7);
+  const [at, turn] = useState(() => books.indexOf(v.book));
+  const [attempt, match] = useState(null);
+  if (books.length < 2)
+    return <small>Bind a second book to compare pages from both in the scrap drawer.</small>;
+  const pair = pairPages(s, books, kind, at);
+  if (!pair) return null;
+  const { correct, options } = pair;
+  const done = attempt === correct;
+  const guessed = options[attempt];
+  return (
+    <details className="wl-inset" data-loose>
+      <summary>Scrap drawer · {books.length} books</summary>
+      <p>
+        Pair two lines from the same page. Both are yours. The other choice belongs to another book.
+      </p>
+      <select
+        data-nav
+        aria-label="Compare pages"
+        value={kind}
+        onChange={(e) => {
+          pick(Number(e.target.value));
+          match(null);
+        }}
+      >
+        {ideas.map((title, i) => (
+          <option key={title} value={i}>
+            {title}
+          </option>
+        ))}
+      </select>
+      <section data-pair={pair.book} className="wl-paper">
+        <small>
+          {pair.reader} · {at + 1} / {books.length}
+        </small>
+        <Language text={pair.first} help={help} />
+        <strong>{pair.question}</strong>
+        {done ? (
+          <>
+            <div data-paired className="wl-reply">
+              <small>
+                {pair.title} · {pair.subtitle}
+              </small>
+              <Language text={pair.last} help={help} />
+              <p>{pair.last.response}</p>
+            </div>
+            <Button
+              main
+              onClick={() => {
+                turn((at + 1) % books.length);
+                match(null);
+              }}
+            >
+              Pair another page
+            </Button>
+            <Button onClick={() => act('open', pair.book)}>Go to this book</Button>
+          </>
+        ) : (
+          <>
+            {options.map((o, i) => (
+              <Button data-join={i} key={o.book} onClick={() => match(i)}>
+                <Language text={o.last} help={help} />
+              </Button>
+            ))}
+            {guessed && (
+              <small role="status">
+                You wrote that one for {guessed.title}. Which words complete the other page?
+              </small>
+            )}
+          </>
+        )}
+      </section>
+      <small>
+        Collect this kind of page from all your completed books. Your private paragraphs on these
+        pages go into the download too.
+      </small>
+      <Button onClick={() => gather(kind)}>Download these pages (.txt)</Button>
+    </details>
+  );
+}
+function PrintedWork({ v, help, notes, reverse, reorder, ...props }) {
   const { book: w, f } = v;
   const cut = w.finalPages;
-  const order = cut ? cut.map((i) => i - 1) : w.pages.map((_, i) => i);
-  if (w.form === 'book' && reverse) order.unshift(order.pop());
+  const order =
+    w.form === 'book'
+      ? firstPages(reverse)
+      : cut
+        ? cut.map((i) => i - 1)
+        : w.pages.map((_, i) => i);
   return (
     <>
       {w.form === 'book' && (
-        <Button onClick={() => reorder(!reverse)}>
-          {reverse ? 'Put the beginning back at the end' : 'Read the beginning first'}
-        </Button>
+        <>
+          <LoosePages {...props} v={v} help={help} />
+          <Button onClick={() => reorder(!reverse)}>
+            {reverse ? 'Put the beginning back at the end' : 'Read the beginning first'}
+          </Button>
+        </>
       )}
       {w.finalPages && (
         <p>
@@ -305,7 +394,7 @@ function PrintedWork({ v, help, notes }) {
           row = linesOn(p, f.bound[j]),
           extra = notes[noteKey(w, j)];
         return (
-          <div className="wl-inset" key={j}>
+          <div data-leaf={j} className="wl-inset" key={j}>
             <small>
               {partLabel(w, j)} · {p.title}
             </small>
@@ -338,6 +427,7 @@ function PrintedWork({ v, help, notes }) {
 }
 export function Reading({ point, ...props }) {
   const { v, show, help } = props;
+  const [reverse, reorder] = useState(false);
   const playing = v.book.form === 'play';
   return (
     <div className="wl-paper" data-finished={v.book.form}>
@@ -350,13 +440,15 @@ export function Reading({ point, ...props }) {
       ) : v.book.form === 'visitor' ? (
         <Exchange {...props} />
       ) : (
-        <PrintedWork {...props} />
+        <PrintedWork {...props} reverse={reverse} reorder={reorder} />
       )}
       {v.book.form === 'news' && <Issues {...props} />}
       <div className="wl-row">
         <Button onClick={() => show(!help)}>{help ? 'Hide meaning' : 'Help with Arabic'}</Button>
         {v.book.finalPages && <Button onClick={props.clean}>Download reading copy (.txt)</Button>}
-        <Button onClick={props.copy}>Download this work (.txt)</Button>
+        <Button onClick={reverse && v.book.form === 'book' ? props.beginning : props.copy}>
+          Download this work (.txt)
+        </Button>
         <Button onClick={() => point(null)}>Return to pages</Button>
       </div>
     </div>

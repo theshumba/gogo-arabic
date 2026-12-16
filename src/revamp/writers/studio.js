@@ -4,6 +4,7 @@ import { proofCount } from './cuts.js';
 import { WORLDS, isReached } from '../atlas.js';
 import { canonical, mix } from '../study/text.js';
 import { catalogue, works } from './cases.js';
+import { firstPages } from './bindings.js';
 import { printedLines } from './clippings.js';
 import { tokens, linesOn, partLabel } from './forms.js';
 
@@ -149,6 +150,14 @@ export function save(s, storage) {
 export function nextBook(s, allowed) {
   const order = works.filter((w) => allowed(w) && !ready(s, w));
   const writing = catalogue.get(s.work);
+  if (['book', 'project', 'play'].includes(writing.form)) {
+    const follow = order.filter((w) => w.form === writing.form && w !== writing);
+    const same =
+      follow.find((w) => s.files[w.id]?.draft) ||
+      follow.find((w) => w.id > writing.id) ||
+      follow[0];
+    if (same) return same;
+  }
   if (writing.form === 'visitor') {
     const sameWorld = order.find(
       (w) => w.form === 'visitor' && w.world === writing.world && w !== writing
@@ -307,13 +316,17 @@ export function change(s, op, n, allowed = () => true) {
   return s;
 }
 export const noteKey = (w, i) => w.id + '/' + i;
-export function plainCopy(s, notes = {}, finished = false) {
+export function plainCopy(s, notes = {}, finished = false, reverse = false) {
   const { book: w, f } = view(s),
     sections = [w.title];
   const rows = [...f.bound];
   if (!finished && f.draft?.pair.length) rows[f.draft.at] = f.draft.pair;
   const order =
-    finished && w.finalPages ? w.finalPages.map((n) => n - 1) : w.pages.map((_, j) => j);
+    w.form === 'book'
+      ? firstPages(reverse)
+      : finished && w.finalPages
+        ? w.finalPages.map((n) => n - 1)
+        : w.pages.map((_, j) => j);
   for (const i of order) {
     const note = notes[noteKey(w, i)]?.trim();
     const p = w.pages[i];

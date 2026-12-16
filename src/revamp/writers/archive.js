@@ -1,7 +1,7 @@
 // Archive guard. Do not import the contents of the books into the opening game.
 export const key = 'gogo-revamp:writers-v1';
 const shelves = {
-  BOK: [1, 8],
+  BOK: [24, 8],
   PLA: [1, 20],
   PRO: [1, 20],
   'STR-OAS': [12, 1],

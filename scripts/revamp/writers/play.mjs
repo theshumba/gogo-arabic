@@ -8,6 +8,7 @@ import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
 import { firefox } from '../silent-firefox.mjs';
 import { key, isWriters } from '../../../src/revamp/writers/archive.js';
 import { initial, restore, view, total } from '../../../src/revamp/writers/studio.js';
+import { pairPages } from '../../../src/revamp/writers/bindings.js';
 import { recallVisit, keptVisits } from '../../../src/revamp/writers/encounters.js';
 import { catalogue } from '../../../src/revamp/writers/cases.js';
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153';
@@ -161,6 +162,68 @@ try {
     if (stop) return;
     await dot('publish');
     assert.equal((await model()).stage, 'read');
+  }
+  async function books() {
+    await enter(true);
+    const rows = [...catalogue.values()].filter((w) => w.form === 'book');
+    await open(rows[0].id);
+    const accents = {
+      'BOK-03': 1,
+      'BOK-05': 0,
+      'BOK-06': 4,
+      'BOK-08': 3,
+      'BOK-13': 2,
+      'BOK-21': 6,
+      'BOK-24': 7,
+    };
+    for (const [i, w] of rows.entries()) {
+      if (i) {
+        await dot('next');
+        assert.equal((await model()).book.id, w.id);
+        await tap('Open the first page');
+      }
+      if (i % 4 === 0) await p.setViewportSize([small, phone, desktop][(i / 4) % 3]);
+      for (let j = 0; j < 8; j++) {
+        if (j) await dot('next');
+        await write({ pic: accents[w.id] === j ? 'book-' + (i + 1) : null });
+      }
+      await dot('performance');
+      assert.equal(await p.locator('[data-leaf]').count(), 8);
+      await tap('Read the beginning first');
+      assert.equal(await p.locator('[data-leaf]').first().getAttribute('data-leaf'), '7');
+      if (i > 0) {
+        await p.locator('[data-loose] summary').tap();
+        const kind = i % 8;
+        await p.getByLabel('Compare pages').selectOption('' + kind);
+        const pair = pairPages(await get(), rows.slice(0, i + 1), kind, i);
+        await dot('join', 1 - pair.correct);
+        assert.equal(await p.locator('[data-paired]').count(), 0);
+        await dot('join', pair.correct);
+        assert.equal(await p.locator('[data-paired] .kt-ar').textContent(), pair.last.ar);
+        if (i === 1 || i === 8 || i === rows.length - 1) await shot('scraps-' + (i + 1));
+        if (i === rows.length - 1) {
+          let pending = p.waitForEvent('download');
+          await tap('Download these pages (.txt)');
+          const pack = readFileSync(await (await pending).path(), 'utf8');
+          for (const row of rows) assert(pack.includes(row.title));
+          pending = p.waitForEvent('download');
+          await tap('Download this work (.txt)');
+          const printed = readFileSync(await (await pending).path(), 'utf8');
+          assert(printed.indexOf(w.pages[7].title) < printed.indexOf(w.pages[0].title));
+        }
+        await tap('Pair another page');
+        assert.equal(await p.locator('[data-pair]').getAttribute('data-pair'), rows[0].id);
+      }
+      await p.locator('.wl-right').getByRole('button', { name: 'Return to pages' }).tap();
+      if ((i + 1) % 4 === 0) console.log('Bound', i + 1, 'books');
+    }
+    assert.deepEqual(errors, []);
+    console.log(
+      rows.length,
+      'books,',
+      rows.length * 8,
+      'pages, scrap drawer, reading orders and download passed'
+    );
   }
   async function visits() {
     await enter('palace');
@@ -321,7 +384,8 @@ try {
     );
   }
   try {
-    if (process.env.GOGO_WRITER_VISIT === '1') await visits();
+    if (process.env.GOGO_WRITER_BOOK === '1') await books();
+    else if (process.env.GOGO_WRITER_VISIT === '1') await visits();
     else if (process.env.GOGO_WRITER_PRESS === '1') await press();
     else {
       await enter();

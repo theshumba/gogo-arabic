@@ -3,6 +3,7 @@ import { useNavKeys } from '../shell/keys.js';
 import { useMenuPad } from '../vault/deckInput.js';
 import { canonical } from '../study/text.js';
 import { visitorsBook } from './encounters.js';
+import { anthology } from './bindings.js';
 import { newspaper } from './clippings.js';
 import { actionFor, Reading } from './Reading.jsx';
 import { Room } from './Room.jsx';
@@ -281,11 +282,15 @@ function download(s, notes, finished, paper, allowed) {
   const url = URL.createObjectURL(
     new Blob(
       [
-        paper === 'visits'
-          ? visitorsBook(s, notes, allowed)
-          : paper
-            ? newspaper(s, notes)
-            : plainCopy(s, notes, finished),
+        paper?.kind !== undefined
+          ? anthology(s, notes, allowed, paper.kind)
+          : paper?.reverse
+            ? plainCopy(s, notes, true, true)
+            : paper === 'visits'
+              ? visitorsBook(s, notes, allowed)
+              : paper
+                ? newspaper(s, notes)
+                : plainCopy(s, notes, finished),
       ],
       {
         type: 'text/plain;charset=utf-8',
@@ -295,11 +300,15 @@ function download(s, notes, finished, paper, allowed) {
   const a = document.createElement('a');
   a.href = url;
   a.download =
-    paper === 'visits'
-      ? 'My-visitors.txt'
-      : paper
-        ? 'My-harbour-paper.txt'
-        : (finished ? 'Reading-copy-' : 'My-writing-') + s.work + '.txt';
+    paper?.kind !== undefined
+      ? 'My-home-pages-' + (paper.kind + 1) + '.txt'
+      : paper?.reverse
+        ? 'First-moments-' + s.work + '.txt'
+        : paper === 'visits'
+          ? 'My-visitors.txt'
+          : paper
+            ? 'My-harbour-paper.txt'
+            : (finished ? 'Reading-copy-' : 'My-writing-') + s.work + '.txt';
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
@@ -351,7 +360,13 @@ export default function Writers({ opening, placeId, onClose }) {
       download({ ...s, work: w.id, mode: 'invite' }, notes, finished, paper, allowed);
       setCopied(
         'Text copy requested · ' +
-          (paper === 'visits' ? 'My visitors' : paper ? 'Harbour paper' : w.title)
+          (paper?.kind !== undefined
+            ? 'My home pages'
+            : paper === 'visits'
+              ? 'My visitors'
+              : paper === true
+                ? 'Harbour paper'
+                : w.title)
       );
     } catch {
       setCopied('The download did not open. Keep the room open and copy your writing by hand.');
@@ -447,6 +462,8 @@ export default function Writers({ opening, placeId, onClose }) {
     allowed,
     copy: () => copy(),
     clean: () => copy(book, true),
+    beginning: () => copy(book, true, { reverse: true }),
+    gather: (kind) => copy(book, true, { kind }),
     journal: () => copy(book, true, true),
     visitors: () => copy(book, true, 'visits'),
     notes,
