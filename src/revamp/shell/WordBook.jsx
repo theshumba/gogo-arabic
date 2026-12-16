@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
-import { quiet, playWord } from './sound.js';
+import { voiceFor, quiet, playWord } from './sound.js';
 
 const ICONS = `${import.meta.env.BASE_URL}assets/opening/`;
 
@@ -50,7 +50,7 @@ export function WordBook({ words, onClose }) {
             <div className="wb-head"><Icon id={selected} size="big" /><div><div className="wb-big" lang="ar">{word.ar}</div><div className="wb-big-en">{word.en}</div></div></div>
             <p className="wb-say">{`"${word.tr}"`}</p>
             <p className="wb-note">{wordStatus(words[selected]) === 'learned' ? 'Learned. It will come back in your reviews.' : 'Heard in the world. You learn it properly when someone teaches you.'}</p>
-            <div className="wb-actions"><button hidden={quiet()} type="button" className="btn btn-dark" onClick={() => playWord(selected, word.ar)}>Hear it</button><button type="button" className="btn" onClick={onClose}>Back</button></div>
+            <div className="wb-actions"><button hidden={quiet() || !voiceFor(selected,word.ar)} type="button" className="btn btn-dark" onClick={() => playWord(selected, word.ar)}>Hear it</button><button type="button" className="btn" onClick={onClose}>Back</button></div>
           </>
         ) : <div className="wb-actions"><button type="button" className="btn" onClick={onClose}>Back</button></div>}
       </div>

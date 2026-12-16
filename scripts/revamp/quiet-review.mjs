@@ -52,13 +52,14 @@ try {
         this.addEventListener('playing', () => (file = this.currentSrc));
       }
     };
-    const ok = await playWord('ghurub', WORDS.ghurub.ar);
+    if (await playWord('ghurub', WORDS.ghurub.ar)) throw Error('Played a development voice');
+    const ok = await playWord('kitab', WORDS.kitab.ar);
     return ok && file;
   });
-  assert.match(src, /mountain-pass-ghurub\.wav/);
+  assert.match(src, /voices\/v4\/.+\.mp3/);
   assert.deepEqual(errors, []);
   console.log(
-    'Missing clip and image, separate reading credit and district voice playback passed.'
+    'Missing clip and image, separate reading credit and V4 voice playback passed.'
   );
 } finally {
   await browser.close();

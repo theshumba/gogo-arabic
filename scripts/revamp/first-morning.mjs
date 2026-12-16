@@ -183,6 +183,7 @@ async function run() {
       /مَاءً/,
       /خُبْزًا/,
       ...(phone ? [] : [/خُبْزٌ/]),
+      phone ? /home/ : /Hassan/,
     ],
     'fatima'
   );
@@ -200,6 +201,7 @@ async function run() {
   await snap('breakfast');
   await lines();
   assert((await facts()).delivered);
+  assert((await facts())[phone?'loafHome':'loafShared']);
   if (!missing && !phone)
     assert(
       played.some((s) => s.includes('voices/v4/')),

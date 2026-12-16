@@ -60,6 +60,10 @@ try {
     console.log(from, 'to', to);
   }
   assert.deepEqual(await passTrials(page, batches.at(-1)), []);
+  await page.evaluate(async () => {
+    const s = await import('/src/store/slices/openingSlice.js');
+    window.__gogoRevamp.store.dispatch(s.setOpeningFact('basketKnot'));
+  });
   const talk = async (id) => {
     await page.evaluate((id) => {
       const s = window.__gogoRevamp.scene(),
@@ -84,10 +88,22 @@ try {
   await talk('sakina');
   for (let i = 0; i < 15 && !(await page.locator('.choice').count()); i++) await press();
   await snap('sakina');
+  await choose('khubz');
+  const untilChoice = async () => {
+    for (let i = 0; i < 22 && !(await page.locator('.choice').count()); i++) await press();
+  };
+  await untilChoice();
+  await choose('agree');
+  await untilChoice();
   await choose('home');
   await arrive('downstairs');
   await talk('umm');
+  await untilChoice();
+  await choose('sea');
   for (let i = 0; i < 15 && (await page.locator('.tb').count()); i++) await press();
+  assert(
+    await page.evaluate(() => window.__gogoRevamp.store.getState().opening.facts.heardMumRoad)
+  );
   await page.keyboard.press('Escape');
   await page.getByRole('menuitem', { name: 'Work', exact: true }).click({ timeout: 5000 });
   await snap('work');

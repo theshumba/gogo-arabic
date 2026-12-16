@@ -66,7 +66,10 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   setOpeningFact(state, { payload }) {
     if (payload === 'boundManuscript' && state.facts.royalMasterPassed) state.facts.boundManuscript = true;
     if (['errand', 'metMum', 'greetedFatima', 'readSign'].includes(payload)) state.facts[payload] = true;
+    const routes = ['loafHome','loafShared','loafLayla'];
+    if (routes.includes(payload) && state.facts.bread && !state.facts.delivered && !routes.some(k=>state.facts[k])) state.facts[payload] = true;
     const morning = {
+      basketKnot:'errand', sawLoaf:'errand', openedKnot:'basketKnot', toldFaris:'royalMasterPassed', heardMumRoad:'boundManuscript',
       promisedLoaf: 'errand', cup: 'errand', reservedLoaf: 'promisedLoaf', toldKhadija: 'reservedLoaf',
       springVisit: 'delivered', checkedBank: 'metKhadija', askedAgain: 'delivered',
       gaveWater: 'springFlowing', guideRetry: 'springFlowing', guideHelp: 'springFlowing', guidedSami: 'springFlowing',

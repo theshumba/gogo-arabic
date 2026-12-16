@@ -1,3 +1,4 @@
+import { kitchen, loafChoice, breakfast, homecoming, firstMorning } from './basket.js';
 import { store } from '../../store/store.js';
 import { setOpeningProfile, hearOpeningWord, setOpeningFact, startOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
 import { LETTERS, WORDS, DISTRICT, openingProgress } from '../../data/opening/learning.js';
@@ -125,6 +126,7 @@ function mum(o) {
   if (o.facts?.boundManuscript) {
     const done = workDone(o);
     return [
+      ...homecoming(o.facts),
       {kind:'line',...MUM,en:o.facts.cup?'Let me move that cup. I remember the morning you brought it home with the bread.':'Put it here, next to the bread. Let me see the first page.'},
       {kind:'line',...MUM,en:done===18?'Eighteen orders! We’ll need another book for your work.':done?'Tell me what they asked for this time.':'Eight pages. Sit with me and read a little. Then you can choose a trade from Work in the menu.'},
       ...(o.words?.khubz?.taughtAt ? [{kind:'page',page:{word:WORDS.khubz,wordId:'khubz'}}] : [])
@@ -136,12 +138,13 @@ function mum(o) {
       { kind: 'say', ...MUM, phrase: 'sabah' },
       { kind: 'reply', ...MUM, prompt: "Answer Mum's good morning", answer: 'sabahReply', wrong: ['shukran'], gentle: 'Mum smiles and waits. Try the morning reply.' },
       fact('metMum'),
-      { kind: 'line', ...MUM, en: "We have dates and water, but the bread basket is empty. Bring a loaf from Fatima’s bakery. Look for the red stripes. Khadija’s still at the washing line if you have a minute." },
-      fact('errand'),
+      { kind: 'line', ...MUM, en: "We have dates and water, but the bread basket is empty. Bring a loaf from Fatima's bakery, just along from our door." },
+      fact('errand'), fact('basketKnot'),
+      {kind:'line',...MUM,en:'Leave this knot for Sakina. Look for the red stripes. Khadija’s still at the washing line if you have a minute.'},
     ];
   }
   if (f.delivered) return [{ kind: 'line', ...MUM, en: 'The bread is on the table. Go and see who is out in the village, Shaykh Tariq was asking for you.' }];
-  if (f.bread) return [fact('delivered'), { kind: 'line', ...MUM, en: f.cup ? 'Warm bread and a cup of water! Pass me the cup. I’ve been standing at this fire all morning.' : 'You brought the warm bread home. Breakfast is ready.' },
+  if (f.bread) return [fact('delivered'),breakfast(f), { kind: 'line', ...MUM, en: f.cup ? 'Warm bread and a cup of water! Pass me the cup. I’ve been standing at this fire all morning.' : 'You brought the warm bread home. Breakfast is ready.' },
     {kind:'line',...MUM,en: f.reservedLoaf && !f.toldKhadija ? 'Go and tell Khadija about her loaf. She’s by the washing line.' : 'It’s quiet outside. I can usually hear the wheel. Ask Khadija by the washing line.' }];
   return [{ kind: 'line', ...MUM, en: "Fatima's bakery is just along from our door. Follow the smell of the oven." }];
 }
@@ -157,6 +160,7 @@ function breadLesson(o) {
   if (p !== 'reader') steps.push({ kind: 'say', ...FATIMA, phrase: 'hadhaKhubz' });
   steps.push({ kind: 'line', en: 'You take the warm loaf. Mum is waiting for it.' }, fact('bread'));
   if(o.facts.promisedLoaf && !o.facts.reservedLoaf) steps.push(...reserveLoaf());
+  steps.push(loafChoice());
   return steps;
 }
 
@@ -206,6 +210,7 @@ function hassan(o) {
   const f = o.facts || {};
   if (!f.foundBag || f.returnedBag) return null;
   return [
+    ...(f.loafShared?[{kind:'line',...HASSAN,en:'First half your bread, now this!'}]:[]),
     { kind: 'line', ...HASSAN, en: 'My bag! I walked all night and never felt it fall. Everything I own for the journey is in there.' },
     { kind: 'lesson', ...HASSAN, word: 'musafir', context: 'road', intro: 'Hassan taps his chest and smiles: that is what he is, a traveller.' },
     fact('returnedBag'),
@@ -218,7 +223,7 @@ const STORY = {
   bedroom: { look: { 'writing desk': sign, window: o => [
     {kind:'line',en:o.facts.springFlowing?'Beyond the striped awning the wheel is turning again.':'Red stripes over Fatima’s door. The waterwheel below the washing line is still.'},
     {kind:'page',page:{word:WORDS.nafidha,wordId:'nafidha'},run:()=>store.dispatch(hearOpeningWord({id:'nafidha',at:Date.now()}))}] } },
-  downstairs: { talk: { umm: mum },look:{bread:o=>o.facts.delivered?null:[{kind:'line',en:'Just crumbs in the basket. Mum is by the fire.'}]} },
+  downstairs: { talk: { umm: mum },look:{bread:kitchen} },
   bakery: { talk: { fatima } },
   'village-corner': { talk: { tariq, noor, khadija:washingLine, sami:guide },look:{wheel:o=>[{kind:'line',en:o.facts.springFlowing?'The paddles throw spray onto the bridge.':'Dry paddles. Khadija is carrying buckets up to the washing line.'}]} },
   'north-road': { talk: { omar: omarOnTheRoad, hassan }, look: { 'dropped bag': droppedBag } },
@@ -243,6 +248,7 @@ const STORY = {
 
 export function storyFor(type, placeId, key) {
   const o = store.getState().opening || {};
+  if(type==='talk' && placeId==='palace-gate' && key==='faris' && o.facts.royalMasterPassed) return firstMorning(o.facts);
   const fn = STORY[placeId]?.[type]?.[key];
   const steps = fn ? fn(o) : null;
   // A page usually arrives inside the master's challenge (src/revamp/shell/Moment.jsx). One earned

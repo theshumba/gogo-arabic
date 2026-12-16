@@ -28,6 +28,7 @@ describe('recorded voices in the rebuilt opening', () => {
   it('does not start another recording or browser speech after a stopped request fails', async () => {
     let reject;
     globalThis.Audio = class { constructor() { this.pause = vi.fn(); this.play = () => new Promise((_, no) => { reject = no; }); players.push(this); } };
+    fakes.line.mockReturnValue({file:'assets/voices/v4/kitab.mp3'});
     const pending = playWord('kitab', 'كِتَابٌ');
     stopWord(); reject(new Error('old request failed'));
     await pending;

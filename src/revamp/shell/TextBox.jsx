@@ -1,6 +1,6 @@
 import { useEffect, useState, useCallback } from 'react';
 import { splitFirstLetter } from './letters.js';
-import { quiet, playWord, playPage, stopWord } from './sound.js';
+import { voiceFor, quiet, playWord, playPage, stopWord } from './sound.js';
 import { useSettings, textTiming } from './settings.js';
 
 // Text speed from docs/FEEL-GAPS.md: Platinum offers 8, 4 or 1 frames per letter, chosen in
@@ -17,7 +17,7 @@ function WordPage({ page }) {
       <div className="tb-word-line">
         {`"${page.word.tr}"`} · {page.word.en}{name ? <> · it starts with the letter {name}</> : null}
       </div>
-      <button type="button" className="tb-play" hidden={quiet()} aria-label="Hear the word"
+      <button type="button" className="tb-play" hidden={quiet() || !voiceFor(page.wordId,page.word.ar)} aria-label="Hear the word"
         onPointerDown={(e) => { e.stopPropagation(); playWord(page.wordId, page.word.ar); }} />
     </>
   );

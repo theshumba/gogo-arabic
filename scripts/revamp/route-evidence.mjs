@@ -7,30 +7,25 @@ import { professionDepthConversation } from '../../src/data/oasis/professionDept
 import { targetSeconds } from '../../src/revamp/shell/active.js';
 
 const load = (file) => JSON.parse(fs.readFileSync('src/data/opening/' + file));
-const models = Object.assign(
-  {},
-  ...fs
-    .readdirSync('src/data/opening')
-    .filter((f) => /audioModels\.json$/i.test(f) && !f.startsWith('professionDepth'))
-    .map(load)
-);
 const voices = load('elevenV4Audio.json');
 const words = [...new Set(Object.values(NATIVE_TRIALS).flatMap((t) => t.words))];
 const keys = new Set(words.map((id) => WORDS[id].ar.normalize('NFC')));
 const absent = [],
   noPicture = [],
-  generated = [],
-  local = [];
+  generated = [];
 for (const id of words) {
-  const row = models[id];
-  const canonical = row?.ar === WORDS[id].ar ? 'public/assets/opening/audio/' + row.file : null;
+  const ar = WORDS[id].ar;
+  const byName = (speaker) => voices.clips[voices.lookups[JSON.stringify([speaker, 'ar', ar])]];
   const clip =
-    voices.clips[
-      voices.lookups[JSON.stringify(['Narrator', 'ar', WORDS[id].ar])] ||
-        voices.replacements[canonical]
-    ];
+    byName('Narrator') ||
+    ['m4a', 'wav']
+      .map(
+        (ext) => voices.clips[voices.replacements['public/assets/opening/audio/' + id + '.' + ext]]
+      )
+      .find((c) => c?.text === ar) ||
+    byName('Arabic teacher') ||
+    byName('Arabic narrator');
   if (clip && fs.existsSync('public/' + clip.file)) generated.push(id);
-  else if (canonical && fs.existsSync(canonical)) local.push(id);
   else absent.push(id);
   if (!fs.existsSync('public/assets/opening/word-' + id + '.png')) noPicture.push(id);
 }
@@ -38,8 +33,7 @@ console.log({
   trialIds: words.length,
   distinctWrittenForms: keys.size,
   v4: generated.length,
-  otherLocalClips: local.length,
-  missingClips: absent.length,
+  unavailableV4: absent.length,
   missingPictures: noPicture.length,
 });
 if (process.argv.includes('--list')) console.log({ absent, noPicture });

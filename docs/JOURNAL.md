@@ -3147,4 +3147,10 @@ The first count stopped at the first row. Several forms of practice shared one h
 
 Melusi wanted a life outside the manuscript too. A place to build a house, raise crops, learn the habits of real animals and travel far beyond the orchard. He asked for a small team and a playable release, with the existing limits on faces, music and gambling intact.
 
-Where the story stands, the writing has arrived. The next step is to put the decisions into the player's hands.
+### 325. Half a loaf
+
+There were now two loaves in the kitchen, if Amal thought to look. She could lift the cloth, unpick the sewing or carry the knot intact all the way to Sakina. Hassan could have half the bread from Fatima. Layla might delay breakfast. At the other end of the journey Faris asked what Amal had said first. A player who had asked for water by mistake had a different true story to tell.
+
+The game kept its registered V4 voices. The old stand-ins fell silent. A missing voice could take a learner to reading, but could earn them nothing for listening.
+
+Where the story stands, the first knot can reach the last room. Most of the district words still need their voices.

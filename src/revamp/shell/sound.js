@@ -1,9 +1,7 @@
-import { openingClip } from '../../services/openingAudio.js';
-import { stopSpeech } from '../../services/ttsService.js';
 import { generatedLine, generatedReplacement } from '../../services/elevenV4Audio.js';
 
 const BASE = import.meta.env.BASE_URL;
-const AUDIO = `${BASE}assets/opening/audio/`;
+
 let current = null;
 let generation = 0;
 export function quiet() {
@@ -42,14 +40,24 @@ async function playFiles(files, token, track) {
   return false;
 }
 
+export function voiceFor(id, ar, speaker) {
+  return (
+    generatedLine(speaker, 'ar', ar) ||
+    ['m4a', 'wav']
+      .map((ext) => generatedReplacement('public/assets/opening/audio/' + id + '.' + ext))
+      .find((clip) => clip && (!ar || clip.text === ar)) ||
+    generatedLine('Arabic teacher', 'ar', ar) ||
+    generatedLine('Arabic narrator', 'ar', ar)
+  );
+}
+
 export async function playWord(id, ar, speaker, track) {
   stopWord();
   if (quiet()) return false;
   const token = generation;
-  const cast = generatedLine(speaker, 'ar', ar);
-  const file = openingClip(id, ar);
-  const generated = cast || (file && generatedReplacement('public/assets/opening/audio/' + file));
-  const files = [...(generated ? [BASE + generated.file] : []), ...(file ? [AUDIO + file] : [])];
+  // Voice release policy: no development synthesiser or unregistered file fallback.
+  const generated = voiceFor(id, ar, speaker);
+  const files = generated ? [BASE + generated.file] : [];
   const ok = await playFiles(files, token, track);
   if (!ok && token === generation) window.dispatchEvent(new Event('gogo:missing-voice'));
   return ok;
@@ -73,5 +81,4 @@ export function stopWord() {
   generation += 1;
   current?.pause();
   current = null;
-  stopSpeech();
 }

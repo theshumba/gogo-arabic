@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { BUILT_PLACES, FIRST_PLACE } from '../places.js';
 import { hasSave, heardWords, wordOfTheDay, readPlace, placeLabel } from './save.js';
-import { quiet, playWord, stopWord } from './sound.js';
+import { voiceFor, quiet, playWord, stopWord } from './sound.js';
 import { nextMorning } from '../story/morning.js';
 import { useNavKeys } from './keys.js';
 
@@ -23,8 +23,8 @@ function WordOfTheDay({ opening }) {
         <span className="wod-ar" lang="ar" dir="rtl">{word.ar}</span>
       </div>
       <div className="wod-en">{word.en} · <span className="wod-tr">{`"${word.tr}"`}</span></div>
-      <div className="wod-note">{met ? 'A word you have met. It changes every day.' : 'Your first word to listen to.'}</div>
-      <button hidden={quiet()} type="button" className="wod-play" data-nav onClick={() => playWord(id, word.ar)}><i className="tri tri-r" /> Hear it</button>
+      <div className="wod-note">{met ? 'A word you have met. It changes every day.' : 'Your first word.'}</div>
+      <button hidden={quiet() || !voiceFor(id,word.ar)} type="button" className="wod-play" data-nav onClick={() => playWord(id, word.ar)}><i className="tri tri-r" /> Hear it</button>
     </section>
   );
 }
