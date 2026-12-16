@@ -3806,4 +3806,8 @@ All twenty Coast files have a different correspondent. The optional exercise lea
 
 The workshop has the 48 petitions, including 26 hearings. A witness may have seen a thing, heard it from a neighbour or simply assumed it. Walk from one speaker to another before writing the answer. In the school case the difference is children and tents. In the meadow case a long custom is being taken for written permission. At the narrowest width the count is now kept inside the list.
 
-Where the story stands, 161 requests run in the build, with 48 folded notes and 116 extra tasks. Ninety-five short scribe letters remain in the work list.
+### 435. Someone who missed the talk
+
+All 64 two-speaker subjects are in the local Conversations list. The game asks for a note for somebody who was away. Each subject has another visit, this time from the other point of view. The words to compare with are a draft. One answer can be personal, but the app does not evaluate the meaning of a free sentence.
+
+Where the story stands, the local collection has 168 subjects and 336 visits. The build for the Coast contains 120 of those subjects.

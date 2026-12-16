@@ -2,6 +2,7 @@ import { WORLDS, isReached } from '../atlas.js';
 import { canonical, mix } from '../study/text.js';
 import { validTopic } from './progress.js';
 import talks from './words/talks.js';
+import lecterns from './words/lecterns.js';
 import bridge from './words/bridge.js';
 import bridgeEnd from './words/bridgeEnd.js';
 import ring from './words/ring.js';
@@ -106,7 +107,7 @@ export function parse(text) {
       return { id, kind, title, sides, region, item: kind === 'DEB' ? where : 'Book', more };
     });
 }
-export const topics = [talks, bridge, bridgeEnd, ring, lessons, lessonBook]
+export const topics = [talks, lecterns, bridge, bridgeEnd, ring, lessons, lessonBook]
   .flatMap(parse)
   .sort((a, b) => a.region - b.region || a.id.localeCompare(b.id));
 export const byId = new Map(topics.map((t) => [t.id, t]));
