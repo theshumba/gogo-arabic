@@ -6,7 +6,7 @@ This is the story of how Melusi built Gogo Arabic, told from the beginning so it
 
 - **When does the road end?** Melusi set a minimum of 2,200 hours spent using Arabic on one journey. A satisfying ending to one story could give the player a reason to start the next.
 
-- **Who designs the journey?** The Royal Court made Melusi wonder how far one visual direction could carry the whole game, and which parts of the work a second model could take on.
+- **Who designs the journey?** The Royal Court made Melusi wonder how far one visual direction could carry the whole game, and which parts of the work a second model could take on. In December he split the writing and the playable remake between two computers.
 
 - **One place, three ways.** In December Melusi came back to the question of how it feels to walk through the world. He asked to see the existing game beside a refinement and a completely free interpretation of one section. He liked both new pixel courts. The first 3D walk showed him the potential of the place, but the blocky models fell short.
 
@@ -3091,4 +3091,10 @@ The writer now has to account for three travellers separately. The person follow
 
 Melusi wants one return trip by AirDrop, once the writing is finished. The writer can still save a place after each scene and pick it up again later.
 
-Where the story stands, the 2,200 hours are a requirement for the remake. The current game has no verified total. Timing real encounters with learners is still ahead.
+### 318. Two kitchens
+
+“Show me the game.” Melusi gave the go-ahead for the whole remake. One computer would have the time to follow a promise all the way to the Coast. The other had to make the first walk home worth playing.
+
+There was already a kitchen full of props and a story about an empty basket. Inspecting the basket told you it was full of fresh bread. You could ask Fatima for water by mistake, but by the time you reached home the cup had vanished from the story. The first job was to make what Mum said, what you could see and what you brought through the door agree.
+
+Where the story stands, the remake has begun on the existing eight-world game. The first milestone is breakfast.
