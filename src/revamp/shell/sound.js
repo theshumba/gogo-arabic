@@ -25,8 +25,8 @@ async function playFiles(files, token, track) {
         audio.onwaiting =
         audio.onended =
         audio.onerror =
-          () => {
-            if (generation === token && current === audio) track(false);
+          (event) => {
+            if (generation === token && current === audio) track(false,event?.type);
           };
     }
     try {

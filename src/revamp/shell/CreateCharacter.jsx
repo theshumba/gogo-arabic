@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { PLAYER_LOOKS, DIRECTIONS, CAST_URL, frameRect, lookById } from './looks.js';
+import Starting from '../study/Starting.jsx';
 import { useNavKeys } from './keys.js';
 
 let atlas = null;
@@ -45,7 +46,9 @@ export function CreateCharacter({ initial, still, onDone, onBack }) {
   const [step, setStep] = useState(0);
   const look = lookById(pick);
   const dir = DIRECTIONS[turn];
-  useNavKeys(ref, { onBack });
+  const [openStart, setOpenStart] = useState(false);
+  const [start, setStart] = useState(null);
+  useNavKeys(ref, { onBack, active:!openStart });
 
   useEffect(() => {
     if (still) { setStep(0); return undefined; }
@@ -59,6 +62,7 @@ export function CreateCharacter({ initial, still, onDone, onBack }) {
     setPick(id);
   };
 
+  if (openStart) return <Starting initial={start} onBack={()=>setOpenStart(false)} onSave={p=>{setStart(p);setOpenStart(false)}}/>;
   return (
     <div className="screen-night">
       <div className="ppanel create" ref={ref} role="dialog" aria-label="Create your character">
@@ -85,10 +89,11 @@ export function CreateCharacter({ initial, still, onDone, onBack }) {
               </button>
             ))}
           </div>
-          <p className="pnote">Every look plays the same journey. You choose it once, here at the start.</p>
+          <p className="pnote">You can begin straight away. My Arabic lets you choose what help you want.</p>
           <div className="create-actions">
             <button type="button" className="pbtn" onClick={onBack}>Back</button>
-            <button type="button" ref={begin} className="pbtn primary" data-nav onClick={() => onDone(pick)}>Begin <i className="tri tri-r" /></button>
+            <button type="button" className="pbtn" data-nav onClick={()=>setOpenStart(true)}>My Arabic</button>
+            <button type="button" ref={begin} className="pbtn primary" data-nav onClick={() => onDone(pick,start)}>Begin <i className="tri tri-r" /></button>
           </div>
         </div>
       </div>

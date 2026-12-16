@@ -1,25 +1,26 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { store } from '../../store/store.js';
 import { WORDS, LETTERS, wordModality } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
 import { litWord } from '../../../experiments/five/shared/learning.js';
-import { useWrittenPrompt, hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningLetter, recordOpeningExchange, answerOpeningTrial } from '../../store/slices/openingSlice.js';
+import { useWrittenPrompt as switchToWritten, hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningLetter, recordOpeningExchange, answerOpeningTrial } from '../../store/slices/openingSlice.js';
 import { taughtOpeningDistractors } from '../../data/opening/questionChoices.js';
 import { TextBox } from './TextBox.jsx';
 import { PageEarned } from './PageEarned.jsx';
 import { earnedPageStep } from '../story/manuscript.js';
 import { firstAttempt } from './active.js';
-import { quiet, playWord, stopWord } from './sound.js';
+import { writtenContrasts, newMode, showExamples } from '../study/starting.js';
+import { quiet, playWord, stopWord, voiceFor } from './sound.js';
 import { getSettings, trialOptions } from './settings.js';
 
 const ICONS = `${import.meta.env.BASE_URL}assets/opening/`;
 const shuffled = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i -= 1) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const profile = () => store.getState().opening?.profile || 'beginner';
+const withExamples = () => showExamples(store.getState().opening);
 
 // A phrase line as the player's level allows: readers get no English line (approved still 12).
 export function phrasePage(who, whoAr, id) {
   const p = PHRASES[id];
-  return { who, whoAr, ar: p.ar, tr: profile() === 'reader' ? undefined : p.tr, en: profile() === 'reader' ? undefined : p.en, sound: id };
+  return { who, whoAr, ar: p.ar, tr: !withExamples() ? undefined : p.tr, en: !withExamples() ? undefined : p.en, sound: id };
 }
 
 function Picture({id, prompt=false}) {
@@ -44,7 +45,7 @@ function Choice({ step, onDone }) {
   const [options] = useState(() => (step.keepOrder ? step.options : shuffled(step.options)));
   const [note, setNote] = useState(null);
   const [attempt] = useState(()=>step.activity ? firstAttempt(step.activity) : null);
-  const pause = () => { attempt?.pause(); stopWord(); };
+  const pause = useCallback(() => { attempt?.pause(); stopWord(); }, [attempt]);
   useEffect(()=>{
     const hidden = () => { if(document.hidden) pause(); };
     window.addEventListener('blur',pause);
@@ -56,7 +57,7 @@ function Choice({ step, onDone }) {
       document.removeEventListener('visibilitychange',hidden);
       pause();
     };
-  },[attempt]);
+  },[pause]);
   const preview = (option) => {
     if(!option?.voice) return;
     const fresh = attempt?.preview(option.key);
@@ -70,7 +71,7 @@ function Choice({ step, onDone }) {
   },[]);
   // No option is lit until the player moves between them, so nothing looks like a hint.
   const [focus, setFocus] = useState(step.firstLit ?? -1);
-  useEffect(() => { if (step.sound) playWord(step.sound, step.ar || step.silentWord || '', step.who); return () => stopWord(); }, [step.sound, step.ar]);
+  useEffect(() => { if (step.sound) playWord(step.sound, step.ar || step.silentWord || '', step.who); return () => stopWord(); }, [step.sound, step.ar, step.silentWord, step.who]);
   const pick = (option) => {
     attempt?.finish();
     stopWord();
@@ -127,8 +128,10 @@ function expand(step) {
   const s = store.getState().opening;
   if (step.kind === 'lesson') {
     // See and hear, then connect the word to its picture (the see, hear, connect, practise steps).
-    const id = step.word, word = WORDS[id], modality = quiet() && !s.words?.[id]?.primary ? 'read' : wordModality(s, id);
-    const decoys = shuffled(taughtOpeningDistractors(s, id, modality)).slice(0, 2);
+    const id = step.word, word = WORDS[id], modality = newMode(s, id, !!voiceFor(id, word.ar), quiet());
+    const same = taughtOpeningDistractors(s, id, modality);
+    // The picture prompt shows written labels, even for a word first taught aloud.
+    const decoys = shuffled(same.length ? same : writtenContrasts(s, id, WORDS)).slice(0, 2);
     const token = crypto.randomUUID();
     return [
       { kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.intro || `This is ${word.en}.`, voiceSpeaker: 'Narrator' } },
@@ -138,7 +141,7 @@ function expand(step) {
       !decoys.length
         ? {kind:'run', run:()=>store.dispatch(answerOpeningWord({id,modality,correct:true,assisted:true,at:Date.now(),token,context:step.context}))}
         : { kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: id, en: 'Which word is this?',
-        options: [{ key: id, ar: word.ar, voice:id, tr: s.profile === 'reader' ? undefined : word.tr }, ...decoys.map((d) => ({ key: d, ar: WORDS[d].ar, voice:d, tr: s.profile === 'reader' ? undefined : WORDS[d].tr, correct: false, gentle: `That is ${WORDS[d].en}. Try again.` }))],
+        options: [{ key: id, ar: word.ar, voice:id, tr: !withExamples() ? undefined : word.tr }, ...decoys.map((d) => ({ key: d, ar: WORDS[d].ar, voice:d, tr: !withExamples() ? undefined : WORDS[d].tr, correct: false, gentle: `That is ${WORDS[d].en}. Try again.` }))],
         onPick: () => store.dispatch(answerOpeningWord({ id, modality, correct: true, assisted: true, at: Date.now(), token, context: step.context })) } },
     ];
   }
@@ -152,7 +155,7 @@ function expand(step) {
       onPick: () => store.dispatch(recognizeOpeningLetter({ letter: L.letter, correct: true })) } }];
   }
   if (step.kind === 'reply') {
-    const right = PHRASES[step.answer], reader = profile() === 'reader';
+    const right = PHRASES[step.answer], reader = !withExamples();
     return [{ kind: 'choice', step: { activity: 'reply.' + step.answer, who: step.prompt ? undefined : step.who, en: step.prompt, gentle: `Try ${right.ar}.`,
       options: [{ key: step.answer, voice:step.answer, ar: right.ar, tr: reader ? undefined : right.tr },
         ...step.wrong.map((w) => ({ key: w, voice:w, miss:step.miss, ar: PHRASES[w].ar, tr: reader ? undefined : PHRASES[w].tr, correct: false, gentle: step.gentle || `Not that one. Try ${right.ar}.` }))],
@@ -166,7 +169,7 @@ function expand(step) {
     // Mixed sound settings can leave one word alone in its group. Every taught
     // word has appeared in writing, so use a written contrast in that case.
     const mixed = !decoys.length;
-    if(mixed)decoys.push(...shuffled(Object.keys(s.words).filter(k=>s.words[k]?.taughtAt && WORDS[k] && WORDS[k].ar!==word.ar && WORDS[k].en!==word.en)).slice(0,2));
+    if (mixed) decoys.push(...shuffled(writtenContrasts(s, id, WORDS)).slice(0, 2));
     const token = crypto.randomUUID();
     // With nothing to choose between yet, it is practice with support, not recall (Codex's rule).
     if (!decoys.length && !step.trial) return [
@@ -175,7 +178,7 @@ function expand(step) {
     ];
     const record = (correct, missing) => {
       const written = modality === 'listen' && (quiet() || missing || mixed);
-      if(written)store.dispatch(useWrittenPrompt(id));
+      if(written)store.dispatch(switchToWritten(id));
       const answer={id,correct,assisted:!decoys.length,at:Date.now(),token};
       if (step.trial) store.dispatch(answerOpeningTrial({ ...answer, context: 'trial' }));
       else store.dispatch(answerOpeningWord({ ...answer, modality:written?'read':modality, context: step.context || 'review' }));
@@ -216,7 +219,7 @@ export function Moment({ steps, onDone, onTravel }) {
     if (current.kind === 'run') { current.run(); next(); }
     else if (current.kind === 'do') { const more = current.run?.() || []; queue.current.splice(index + 1, 0, ...more.flatMap(expand)); next(); }
     else if (current.kind === 'page') { current.run?.(); }
-  }, [current, index, onDone]);
+  }, [current, index, onDone, onTravel]);
 
   const pages = useMemo(() => (current?.kind === 'page' ? [current.page] : null), [current]);
   if (!current || current.kind === 'travel' || current.kind === 'run' || current.kind === 'do') return null;

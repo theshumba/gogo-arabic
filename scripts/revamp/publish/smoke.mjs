@@ -70,6 +70,7 @@ try {
     await page.locator('canvas').first().waitFor();
     await page.waitForTimeout(900);
     for (const label of [
+      'The long table',
       'Cisterns',
       'Homestead',
       'Expeditions',
@@ -87,6 +88,24 @@ try {
       await page.getByRole('dialog').first().waitFor();
       await page.waitForTimeout(650);
       await shot(label.replaceAll(' ', '-'));
+      if (label === 'The long table') {
+        await btn(/^Reading/);
+        await btn('bread');
+        await page.getByText(/Matched without help/).waitFor();
+        await shot('long-table');
+        await btn('Put away');
+      }
+      if (label === 'Town square') {
+        await btn('My shop');
+        await page.getByLabel('Stock from home').selectOption('crops/Carrot');
+        await btn(/Fill tray/);
+        await shot('shop');
+        await page.reload();
+        await btn('Skip');
+        await btn(/continue/i);
+        await page.getByLabel('Price for Carrot').waitFor();
+        await btn(/Take back/);
+      }
       if (label === 'Cisterns') {
         await btn('Enter the cistern');
         let state = enter(initial());

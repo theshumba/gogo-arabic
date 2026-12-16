@@ -3212,4 +3212,12 @@ A trail begins with a sign, then tracks and a choice about how close to go. A fr
 
 Seven domestic animals have different ways of helping. A duck scouts, a horse carries you and a goose keeps watch. The paddock remembers care, parents and inherited traits. These are real animals, and the sizes and inheritance rules belong to the game. Three hundred fish records still share shadow artwork.
 
-Where the story stands, a player can follow tracks, take a photograph, complete the keeper’s letter and come back to the same part of the field guide. The next set of shelves brings words and voices from the old world into the new one.
+### 335. The long table
+
+A beginner can walk straight downstairs. My Arabic is a choice beside the door, with separate answers for reading, listening, writing and speaking. You can remember a book and chapter without turning either into a grade. A reader who needs slow speech can still ask for examples. At the writing desk you can put down a listening sample halfway, write with the letter tray and come back to the next phrase.
+
+The long table brings back 65 sets of passages from the original Arabic game. Together with the word books there are 115 shelves and 3,529 distinct vowelled entries. 452 match a V4 recording. A missing take offers the words on paper. A private speaking replay lasts only until you put it down. The learner judges it. No recording goes into a save. There is no claim of native approval, course equivalence or a measured number of hours.
+
+A visit to the dry channel turned up a lost choice. Fatima had taught bread with a recording and Khadija introduced below on paper. Both had appeared in writing, so the learner can now compare them on paper. The written comparison cannot earn a listening result. The walk through the spring, the return with water and the directions to Sami worked in disposable Firefox play. The desk kept a place through a reload on desktop and touch.
+
+Where the story stands, the table has four ways to practise and a separate clock for a first reading hold, one playback and connected typing. The next return home needs a gentler welcome than a count of overdue words.

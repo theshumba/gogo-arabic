@@ -1,3 +1,4 @@
+import { readStart, skills, modes } from '../../study/starting.js';
 import { useEffect } from 'react';
 import { WORDS } from '../../../data/opening/learning.js';
 import { journeyNumbers, nextStep, anyLearned, PROFILES } from '../journey.js';
@@ -21,6 +22,7 @@ function Stat({ label, value, of, note, tone }) {
 function Journey({ opening, onClose }) {
   const n = journeyNumbers(opening);
   const who = PROFILES[n.profile];
+  const path = readStart();
   useEffect(() => {
     const onKey = (e) => { if (['Escape', 'KeyX'].includes(e.code)) onClose(); };
     window.addEventListener('keydown', onKey);
@@ -38,9 +40,9 @@ function Journey({ opening, onClose }) {
           </div>
           <div className="jy-main">
             <div className="ms-head"><span className="ms-title">Your journey</span><span className="ms-title-ar" lang="ar" dir="rtl">{WORDS.rihla.ar}</span></div>
-            <div className="jy-profile"><div className="jy-stat-label">How the game speaks to you</div><p>{who.text}</p></div>
+            <div className="jy-profile"><div className="jy-stat-label">How the game speaks to you</div><p>{path?modes.map(k=>skills[k][path[k]+1]).join(' · '):who.text}</p></div>
             <div className="jy-stats">
-              <Stat label="Words heard" value={n.heard} note="Met in the world and kept in your word book." />
+              <Stat label="Words met" value={n.heard} note="Met in the world and kept in your word book." />
               <Stat label="Words learned" value={n.learned} of={n.heard} tone="good" note="Taught, practised and coming back in reviews." />
               <Stat label="Trials passed" value={n.trialsPassed} of={n.trialsTotal} note="One at the end of every district." />
               <Stat label="Manuscript pages" value={n.pages} of={n.pagesTotal} note="One from the master scholar of every world." />

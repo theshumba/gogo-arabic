@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { mkdirSync } from 'node:fs';
 const out = process.env.GOGO_SHOTS || '/tmp/gogo-first-morning';
 mkdirSync(out, { recursive: true });
+const local = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
 const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale': '0.0' } });
 const phone = process.argv.includes('phone'),
   missing = process.argv.includes('missing');
@@ -33,7 +34,7 @@ await page.addInitScript(() => {
 await page.route('**/*', (r) => {
   const url = r.request().url();
   if (
-    !/^(http:\/\/127.0.0.1:3131\/|data:|blob:)/.test(url) ||
+    (!url.startsWith(local + '/') && !/^(data:|blob:)/.test(url)) ||
     (missing && /\/voices\/|\/opening\/audio\//.test(url))
   )
     return r.abort();
@@ -117,7 +118,7 @@ async function lines(choices = [], name = '') {
   await wait(530);
 }
 async function run() {
-  await page.goto('http://127.0.0.1:3131/play');
+  await page.goto(local + '/play');
   await page.locator('.prologue').waitFor();
   if (phone) await btn('Skip');
   else {

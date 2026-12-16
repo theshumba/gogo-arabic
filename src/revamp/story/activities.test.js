@@ -13,7 +13,7 @@ test('side trips start at real objects with a description or a word', () => {
     expect(panelFor(id)?.Panel).toBeTruthy();
     if (storyFor('look', place, name)?.length) conflicts.push([place, name]);
   }
-  expect(conflicts).toEqual([]);
+  expect(conflicts).toEqual([['bedroom', 'writing desk']]);
 });
 test('only resume unlocked trips, behind an active trial and until the player returns home', () => {
   const slots = new Map();

@@ -20,7 +20,8 @@ import { nextMorning } from './story/morning.js';
 import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
 import { clearSeenPages } from './story/manuscript.js';
-import { restoreJourney, hearOpeningWord } from '../store/slices/openingSlice.js';
+import { profiles, saveStart } from './study/starting.js';
+import { restoreJourney, setOpeningProfile, hearOpeningWord } from '../store/slices/openingSlice.js';
 import { WORDS, openingDueWords } from '../data/opening/learning.js';
 import { SoundScape } from './sound/SoundScape.js';
 import { readPlace as readSavedPlace, writePlace, wipeSave, SEEN_KEY } from './shell/save.js';
@@ -209,6 +210,7 @@ function World({ soundScape, playerRow, onQuit }) {
 
   useEffect(() => {
     const events = bus.current;
+    const placeSound = sound.current;
     let firstArrival = true;
     const listeners = {
       look: (e) => open('look', e.detail),
@@ -272,12 +274,14 @@ function World({ soundScape, playerRow, onQuit }) {
     return () => {
       unfollow();
       Object.entries(listeners).forEach(([type, fn]) => events.removeEventListener(type, fn));
-      sound.current.stopAll();
+      placeSound.stopAll();
       game.current?.destroy(true);
       game.current = null;
       if (import.meta.env.DEV) delete window.__gogoRevamp;
     };
   }, [open, playerRow]);
+
+  const followDoor = useCallback((door) => { close(); scene()?.leave(door); }, [close]);
 
   // Only what is unlocked: the word book once a word is heard, review when words are due, the
   // panels from src/revamp/shell/panels/ once they say so, then Settings and the way back to the title.
@@ -311,7 +315,7 @@ function World({ soundScape, playerRow, onQuit }) {
           <div className="wb-actions"><button type="button" className="btn btn-dark" onClick={startReview}>Review first</button><button type="button" className="btn" onClick={() => setWelcome(null)}>Carry on</button></div>
         </div>
       )}
-      {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} onTravel={(door) => { close(); scene()?.leave(door); }} />}
+      {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} onTravel={followDoor} />}
       {panel === 'menu' && <PauseMenu items={menuItems} onPick={pick} onClose={closePanel}
         status={place && { supper:opening.facts?.delivered?supperProgress(opening.facts):null, next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
       {panel === 'settings' && <SettingsScreen opening={opening} sound={sound.current} over onClose={() => setPanel('menu')} />}
@@ -333,9 +337,10 @@ export default function RevampWorld() {
   const [look, setLook] = useState(() => readLook().id);
 
   // New game: the old journey is cleared only when the player presses Begin, so Back keeps it.
-  const begin = useCallback((id) => {
+  const begin = useCallback((id, start) => {
     clearSeenPages();
     wipeSave(store.dispatch);
+    if(start){ saveStart(start); store.dispatch(setOpeningProfile(profiles[start.read])); }
     writeLook(id);
     setLook(id);
     setScreen('world');

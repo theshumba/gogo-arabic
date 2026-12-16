@@ -1,5 +1,15 @@
 // Optional side trips. Story actions always have first refusal on the same object.
 export const stops = [
+  ['bedroom', 'writing desk', 'study', 'Sit at the long table'],
+  ['kuttab', 'slate board', 'study', 'Find your letters'],
+  ['catalogue-hall', 'dictionaries', 'study', 'Read at the long table'],
+  ['library-court', 'reading stand', 'study', 'Read at the long table'],
+  ['courier-desk', 'pen', 'study', 'Practise writing'],
+  ['letter-workshop', 'writing table', 'study', 'Practise writing'],
+  ['archive-hall', 'registers', 'study', 'Read the records'],
+  ['observatory-court', 'sundial', 'study', 'Read weather reports'],
+  ['coastal-scholar-room', 'folio table', 'study', 'Study the coast'],
+  ['palace-scholar-room', 'folio table', 'study', 'Study the palace'],
   ['bedroom', 'bed', 'homestead', 'Arrange your home'],
   ['bedroom', 'bookshelf', 'letters', 'Read your letters'],
   ['downstairs', 'hearth', 'homestead', 'Visit your kitchen'],

@@ -11,6 +11,7 @@ const batches = [
   ...worlds.map((w) => w.trials),
 ];
 const gates = [['caravan-road', 'library-court'], ...worlds.map((w) => w.enter)];
+const local = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
 const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale': '0.0' } });
 try {
   const page = await browser.newPage({ viewport: { width: 1366, height: 820 } });
@@ -20,7 +21,7 @@ try {
     errors.push(e.message);
   });
   await page.clock.install();
-  await page.goto('http://127.0.0.1:3131/play?skip-title');
+  await page.goto(local + '/play?skip-title');
   const arrive = async (id) => {
     await page.waitForFunction(
       (id) => {

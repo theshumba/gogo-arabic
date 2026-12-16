@@ -1,13 +1,14 @@
 // Verify the player can change from listening to reading without gaining listening credit.
 import { firefox } from 'playwright';
 import assert from 'node:assert/strict';
+const local = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
 const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale': '0.0' } });
 try {
   const page = await browser.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.setDefaultTimeout(10000);
-  await page.goto('http://127.0.0.1:3131/play?skip-title');
+  await page.goto(local + '/play?skip-title');
   await page.waitForFunction(() => window.__gogoRevamp?.scene()?.walker);
   await page.waitForTimeout(500);
   await page.evaluate(async () => {

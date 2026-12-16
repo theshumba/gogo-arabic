@@ -121,7 +121,7 @@ export function evaluate(item, buyer) {
 const change = (s, patch) => ({ ...s, market: { ...s.market, ...patch } });
 export function changeSign(s, name, colour) {
   const str = String(name)
-    .replace(/[\u0000-\u001f\u202a-\u202e\u2066-\u2069]/g, '')
+    .replace(/[\p{Cc}\u202a-\u202e\u2066-\u2069]/gu, '')
     .trim()
     .slice(0, 26);
   if (!str || ![0, 1, 2, 3].includes(colour)) return s;

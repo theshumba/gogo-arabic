@@ -1,10 +1,11 @@
 import { firefox } from 'playwright';
 import assert from 'node:assert/strict';
+const local = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
 const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale': '0.0' } });
 try {
   const page = await browser.newPage();
   page.setDefaultTimeout(12000);
-  await page.goto('http://127.0.0.1:3131/play?skip-title');
+  await page.goto(local + '/play?skip-title');
   const arrived = () => page.waitForFunction(() => window.__gogoRevamp?.scene()?.walker);
   await arrived();
   const ids = await page.evaluate(async () => {
