@@ -18,12 +18,12 @@ function WordPage({ page }) {
         {`"${page.word.tr}"`} · {page.word.en}{name ? <> · it starts with the letter {name}</> : null}
       </div>
       <button type="button" className="tb-play" hidden={quiet() || !voiceFor(page.wordId,page.word.ar)} aria-label="Hear the word"
-        onPointerDown={(e) => { e.stopPropagation(); playWord(page.wordId, page.word.ar); }} />
+        onClick={() => playWord(page.wordId, page.word.ar)} />
     </>
   );
 }
 
-export function TextBox({ pages, onDone }) {
+export function TextBox({ pages, onDone, onTrip }) {
   const [index, setIndex] = useState(0);
   const [shown, setShown] = useState(0);
   const page = pages[index];
@@ -52,17 +52,24 @@ export function TextBox({ pages, onDone }) {
 
   useEffect(() => {
     const onKey = (event) => {
+      if (event.target?.matches?.('button') && ['Space','Enter'].includes(event.code)) return;
+      if (event.code === 'KeyE' && finished && page.trip) {
+        event.preventDefault();
+        if (!event.repeat) onTrip(page.trip.id);
+        return;
+      }
       if (['Space', 'Enter', 'KeyZ', 'Escape', 'KeyX'].includes(event.code)) { event.preventDefault(); advance(); }
       if (event.code === 'KeyR') { if(page.word) playWord(page.wordId, page.word.ar); else playPage(page); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [advance, page]);
+  }, [advance, page, finished, onTrip]);
 
   const enShown = reduced ? en : en.slice(0, Math.max(0, shown - arWords.length));
   return (
     <div className={`tb${page.word ? ' tb-is-word' : ''}`} role="dialog" aria-live="polite"
-      onPointerDown={(e) => { e.stopPropagation(); advance(); }}>
+      onPointerDown={(e) => e.stopPropagation()}
+      onClick={(e) => { e.stopPropagation(); if (!e.target.closest('button')) advance(); }}>
       {page.who && <div className="who">{page.who}{page.whoAr && <span className="ar">{page.whoAr}</span>}</div>}
       {page.word ? <WordPage page={page} /> : (
         <>
@@ -72,11 +79,13 @@ export function TextBox({ pages, onDone }) {
               {arWords.map((w, i) => <span key={i} className={`w${reduced || i < shown ? ' on' : ''}`}>{w}</span>)}
             </div>
           )}
-          {page.sound && !quiet() && <button className="repeat-voice" aria-label="Hear again" onPointerDown={e=>{e.stopPropagation();playPage(page);}}>Hear again</button>}
+          {page.sound && !quiet() && <button className="repeat-voice" aria-label="Hear again" onClick={() => playPage(page)}>Hear again</button>}
           {page.tr && (reduced || shown >= arWords.length) && <div className="tr">{page.tr}</div>}
           {en && <div className="en-line">{enShown}</div>}
         </>
       )}
+      {finished && page.trip && <button type="button" className="tb-trip" onPointerDown={e => e.stopPropagation()}
+        onClick={() => onTrip(page.trip.id)}>{page.trip.label}<kbd aria-hidden="true">E</kbd></button>}
       {finished && <div className="more" aria-hidden="true" />}
     </div>
   );

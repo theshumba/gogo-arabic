@@ -3,6 +3,8 @@ import { WORDS } from '../../data/opening/learning.js';
 import { BUILT_PLACES, FIRST_PLACE } from '../places.js';
 import { hasSave, heardWords, wordOfTheDay, readPlace, placeLabel } from './save.js';
 import { voiceFor, quiet, playWord, stopWord } from './sound.js';
+import { lastTrip } from '../story/activities.js';
+import { panelFor } from './panels/index.js';
 import { nextMorning } from '../story/morning.js';
 import { useNavKeys } from './keys.js';
 
@@ -54,6 +56,7 @@ export function Title({ opening, still, onContinue, onNewGame, onSettings }) {
   const ref = useRef(null);
   const saved = hasSave(opening);
   const words = heardWords(opening).length;
+  const away = lastTrip(opening, panelFor);
   const [where, setWhere] = useState(null);
   const [confirm, setConfirm] = useState(false);
   useNavKeys(ref, { active: !confirm });
@@ -76,7 +79,7 @@ export function Title({ opening, still, onContinue, onNewGame, onSettings }) {
           {saved && (
             <button type="button" className="pbtn title-btn" data-nav data-nav-first onClick={onContinue}>
               <span>Continue</span>
-              <small>{nextMorning(opening, readPlace(BUILT_PLACES, FIRST_PLACE).id)}</small>
+              <small>{away ? 'Return to ' + away.label : nextMorning(opening, readPlace(BUILT_PLACES, FIRST_PLACE).id)}</small>
               <small>{where ? <>{where.label}{where.labelAr && <> <bdi lang="ar">{where.labelAr}</bdi></>} · </> : null}{wordsText(words)}</small>
             </button>
           )}

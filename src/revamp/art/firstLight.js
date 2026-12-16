@@ -642,9 +642,14 @@ export function dress(base) {
     add('Flowering vines on the gate', 241, 0, 64, 19, 31, () => {
       for (let x of [6, 56]) bush(x, 5, 7, 6, jade, true);
     });
+    // The front of the wheel rises one square above the original channel.
+    // Nobody can stand hidden inside its spokes, including after restoring an old save.
+    const rimSquares = [[5, 15], [6, 15]];
+    p.solid = [...p.solid, ...rimSquares];
     p.looks.unshift({
       name: 'wheel',
       squares: [
+        ...rimSquares,
         [5, 16],
         [6, 16],
       ],

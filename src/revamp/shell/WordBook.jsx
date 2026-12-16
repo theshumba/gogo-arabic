@@ -35,7 +35,7 @@ export function WordBook({ words, onClose }) {
           {found.map(([id, record], i) => (
             <button type="button" key={id} className={`wb-card${id === selected ? ' on' : ''}`} onClick={() => setSelected(id)}>
               <span className="wb-num">{String(i + 1).padStart(3, '0')}</span>
-              <span className={`wb-status ${wordStatus(record)}`}>{wordStatus(record)}</span>
+              <span className={`wb-status ${wordStatus(record)}`}>{wordStatus(record) === 'heard' ? 'met' : 'learned'}</span>
               <Icon id={id} />
               <span className="wb-ar" lang="ar">{WORDS[id].ar}</span>
               <span className="wb-en">{WORDS[id].en}</span>
@@ -49,7 +49,7 @@ export function WordBook({ words, onClose }) {
           <>
             <div className="wb-head"><Icon id={selected} size="big" /><div><div className="wb-big" lang="ar">{word.ar}</div><div className="wb-big-en">{word.en}</div></div></div>
             <p className="wb-say">{`"${word.tr}"`}</p>
-            <p className="wb-note">{wordStatus(words[selected]) === 'learned' ? 'Learned. It will come back in your reviews.' : 'Heard in the world. You learn it properly when someone teaches you.'}</p>
+            <p className="wb-note">{wordStatus(words[selected]) === 'learned' ? 'Learned. It will come back in your reviews.' : 'You met this word on your travels. Look out for it in conversation.'}</p>
             <div className="wb-actions"><button hidden={quiet() || !voiceFor(selected,word.ar)} type="button" className="btn btn-dark" onClick={() => playWord(selected, word.ar)}>Hear it</button><button type="button" className="btn" onClick={onClose}>Back</button></div>
           </>
         ) : <div className="wb-actions"><button type="button" className="btn" onClick={onClose}>Back</button></div>}

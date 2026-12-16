@@ -15,7 +15,7 @@ export function useNavKeys(ref, { onBack, onKey, axis = 'both', active = true } 
 
   useEffect(() => {
     if (!active) return undefined;
-    const items = () => [...(ref.current?.querySelectorAll('[data-nav]') || [])].filter((el) => !el.disabled);
+    const items = () => [...(ref.current?.querySelectorAll('[data-nav]') || [])].filter((el) => !el.disabled && !el.hidden && !el.closest('[hidden]'));
     const start = ref.current?.querySelector('[data-nav-first]') || items()[0];
     start?.focus({ preventScroll: true });
 
@@ -23,6 +23,13 @@ export function useNavKeys(ref, { onBack, onKey, axis = 'both', active = true } 
       const list = items();
       const at = list.indexOf(document.activeElement);
       if (opts.current.onKey?.(e, at >= 0 ? list[at] : null)) return;
+      if (opts.current.axis === 'grid' && at >= 0 && ['ArrowUp', 'ArrowDown'].includes(e.code)) {
+        e.preventDefault();
+        const column = list.filter((el) => Math.abs(el.offsetLeft-list[at].offsetLeft) <= 1);
+        const current = column.indexOf(list[at]);
+        column[(current + (e.code === 'ArrowUp' ? -1 : 1) + column.length) % column.length].focus();
+        return;
+      }
       const vertical = opts.current.axis === 'vertical';
       const back = vertical ? ['ArrowUp'] : ['ArrowUp', 'ArrowLeft'];
       const ahead = vertical ? ['ArrowDown'] : ['ArrowDown', 'ArrowRight'];

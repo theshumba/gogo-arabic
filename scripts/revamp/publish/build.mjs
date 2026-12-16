@@ -1,4 +1,5 @@
 import { build } from 'vite';
+import { wildlifeAssets } from '../../../src/revamp/nature/assets.js';
 import react from '@vitejs/plugin-react';
 import { createHash } from 'node:crypto';
 import {
@@ -34,6 +35,10 @@ const copy = (f) => {
   mkdirSync(dirname(dest), { recursive: true });
   copyFileSync(join(pub, f), dest);
 };
+for (const path of wildlifeAssets) {
+  assert(/^assets\/(opening|kenmi)\/[A-Za-z0-9_-][A-Za-z0-9_\/-]*\.png$/.test(path));
+  copy(path);
+}
 const visit = (folder, test) => {
   for (const f of readdirSync(join(pub, folder), { recursive: true }))
     if (test.test(f)) copy(join(folder, f));

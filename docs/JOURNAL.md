@@ -3192,4 +3192,10 @@ A learner with a year of work on one machine should not have to begin again on a
 
 The first test froze the clock that the shelf itself needed to finish writing. Running the storage call on its normal clock let the copy finish. In two fresh Firefox profiles, a promise at the washing line left a laptop and was still waiting on a phone after a reload. A broken file left the journey alone.
 
-Where the story stands, the shelf works locally. The next step is to let the places people visit lead naturally to what they can do there.
+### 332. A fishing spot
+
+There was already a word for the village pond and there was already a place to fish. They were a menu apart. Forty-three familiar things now lead on to something the player can do. The dough at the bakery leads to a trade. The ship at the quay opens the chart. The well takes you below ground. If there is a story waiting at the same place, it comes first.
+
+At the pond, a saved position had put the player inside the wheel. Its spokes now take up space on the bank too. On a phone a tap to turn the page could land on the new button underneath and send the player away. A finger now has to lift before the word appears. The pond worked on a keyboard and a touch screen, including closing the game at the fishing spot and coming back to the same patch of grass.
+
+Where the story stands, journeys can survive changing devices and side trips have a way back. The player still has two purses and two different mornings.

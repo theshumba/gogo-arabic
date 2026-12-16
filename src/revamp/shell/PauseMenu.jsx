@@ -8,7 +8,7 @@ import { useNavKeys } from './keys.js';
  */
 export function PauseMenu({ items, onPick, onClose, status }) {
   const ref = useRef(null);
-  useNavKeys(ref, { onBack: onClose, axis: 'vertical' });
+  useNavKeys(ref, { onBack: onClose, axis: 'grid' });
   return (
     <div className="pause">
       <div className="pause-dim" onPointerDown={(e) => { e.stopPropagation(); onClose(); }} />

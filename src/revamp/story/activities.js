@@ -1,0 +1,82 @@
+// Optional side trips. Story actions always have first refusal on the same object.
+export const stops = [
+  ['bedroom', 'bed', 'homestead', 'Arrange your home'],
+  ['bedroom', 'bookshelf', 'letters', 'Read your letters'],
+  ['downstairs', 'hearth', 'homestead', 'Visit your kitchen'],
+  ['bakery', 'dough', 'careers', 'Learn a trade'],
+  ['village-corner', 'pond', 'nature', 'Go fishing'],
+  ['village-corner', 'well', 'cisterns', 'Follow the water underground'],
+  ['village-corner', 'cart', 'expedition', 'Set out on an expedition'],
+  ['village-corner', 'laundry line', 'town', 'Meet the neighbours'],
+  ['north-road', 'milestone', 'expedition', 'Choose a route'],
+  ['spring', 'fish', 'nature', 'Go fishing'],
+  ['spring-cave', 'cave pool', 'cisterns', 'Find the cisterns'],
+  ['palm-groves', 'planting table', 'homestead', 'Tend your garden'],
+  ['date-store', 'counted orders', 'careers', 'Find work'],
+  ['souk', 'the square', 'town', 'Visit the market'],
+  ['caravan-road', 'route board', 'expedition', 'Choose a route'],
+  ['caravan-road', 'horse', 'nature', 'Visit the paddocks'],
+  ['courier-desk', 'letters', 'letters', 'Read your letters'],
+  ['library', 'globe', 'expedition', 'Explore the atlas'],
+  ['binders-yard', 'book press', 'careers', 'Learn a trade'],
+  ['observatory-court', 'weather vane', 'expedition', 'Plan an expedition'],
+  ['market-arrival', 'camel', 'nature', 'Visit the paddocks'],
+  ['makers-court', 'workbench', 'careers', 'Take an order'],
+  ['exchange-plaza', 'coin table', 'town', 'Trade in the square'],
+  ['evening-square', 'the courtyard', 'town', 'Visit the neighbours'],
+  ['farm-square', 'seed bed', 'homestead', 'Plant your plot'],
+  ['keepers-yard', 'pasture', 'nature', 'Visit the paddocks'],
+  ['canal-junction', 'basin', 'cisterns', 'Follow the channel'],
+  ['harvest-green', 'the fields', 'homestead', 'Check your crops'],
+  ['camp-arrival', 'well', 'cisterns', 'Visit the cisterns'],
+  ['watch-ground', 'first stop', 'beacons', 'Enter a beacon trial'],
+  ['story-circle', 'campfire', 'letters', 'Read letters from home'],
+  ['weather-station', 'upper station', 'expedition', 'Choose a route'],
+  ['shelter-yard', 'timber', 'careers', 'Take an order'],
+  ['harbour-quay', 'lighthouse', 'beacons', 'Join a beacon trial'],
+  ['harbour-quay', 'the ship', 'expedition', 'Plan a voyage'],
+  ['islets', 'the ferry', 'nature', 'Go fishing'],
+  ['boatyard', 'the hull', 'careers', 'Learn a trade'],
+  ['departure-quay', 'the ship', 'expedition', 'Plan a voyage'],
+  ['palace-gardens', 'the water channels', 'cisterns', 'Visit the cisterns'],
+  ['palace-gardens', 'the young beds', 'homestead', 'Tend your garden'],
+  ['gallery-court', 'passage board', 'letters', 'Read your letters'],
+  ['chancery-court', "the runner's horse", 'nature', 'Visit the paddocks'],
+  ['palace-gate', 'petition board', 'work', 'See who needs a hand'],
+];
+const destinations = new Set(stops.map((s) => s[2]));
+export function stopAt(place, object) {
+  const row = stops.find(([p, o]) => place === p && object === o);
+  if (!row) return undefined;
+  const [, , id, label] = row;
+  let entry;
+  if (id === 'homestead')
+    entry = object === 'bed' ? 'home' : object === 'hearth' ? 'kitchen' : 'garden';
+  if (id === 'nature') entry = ['pond', 'fish', 'the ferry'].includes(object) ? 'fish' : 'paddocks';
+  return { id, label, entry };
+}
+export function tripAvailable(id, opening, panelFor) {
+  return !!(destinations.has(id) && opening && panelFor(id)?.unlocked(opening));
+}
+
+// Keep the place save on the player's square. Side trips keep their own independent progress.
+const marker = 'gogo-revamp:current-activity';
+export function rememberTrip(id, storage) {
+  try {
+    const db = storage ?? globalThis.localStorage;
+    if (destinations.has(id)) db.setItem(marker, id);
+    else db.removeItem(marker);
+  } catch {
+    /* Storage is optional. */
+  }
+}
+export function lastTrip(opening, panelFor, storage) {
+  if (opening?.trial?.status === 'active') return null;
+  try {
+    const id = (storage ?? globalThis.localStorage).getItem(marker);
+    if (tripAvailable(id, opening, panelFor)) return panelFor(id);
+  } catch {
+    /* Continue from the square. */
+  }
+  return null;
+}

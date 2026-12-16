@@ -371,3 +371,18 @@
  .settings .settings-actions .pbtn{min-width:100px;flex-grow:1}
  .journey-shelf .srow {padding-inline:0}
 }
+.tb-trip { display:inline-flex;align-items:center;gap:14px;margin-top:10px;min-height:40px;max-width:100%;
+  background:var(--surface-frame);color:var(--ink-on-dark);border:2px solid var(--surface-frame-deep);
+  padding:6px 12px;font:calc(14 * var(--t))/1.35 var(--font-ui);cursor:pointer; }
+.tb-trip:hover,.tb-trip:focus-visible { outline:3px solid var(--accent-dark);outline-offset:2px; }
+.tb-trip kbd { font:inherit;border:1px solid currentColor;padding:0 5px; }
+@media(pointer:coarse) { .tb-trip kbd {display:none} }
+@media(max-width:959px){
+  .plate:has(+ .toast) { display:none; }
+  .revamp .plate { max-width:calc(100% - 110px); }
+  .revamp .journey-menu { padding:14px min(6vw,22px) 36px; }
+  .journey-menu .pause-status { order:-1; padding:12px 16px; }
+  .journey-menu .pause-status .pause-rule { margin:7px 0; }
+  .journey-menu .pause-status .pause-count { line-height:1.45; }
+  .journey-menu .pause-list { padding:15px; }
+}

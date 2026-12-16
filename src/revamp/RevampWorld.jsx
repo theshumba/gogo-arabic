@@ -12,6 +12,8 @@ import { CreateCharacter } from './shell/CreateCharacter.jsx';
 import { SettingsScreen } from './shell/Settings.jsx';
 import { Moment } from './shell/Moment.jsx';
 import { PANELS, panelFor } from './shell/panels/index.js';
+import { loadTrailBonuses } from './nature/companion.js';
+import { stopAt, tripAvailable, rememberTrip, lastTrip } from './story/activities.js';
 import { resumeTrial } from './story/resume.js';
 import { supperProgress } from './story/supper.js';
 import { nextMorning } from './story/morning.js';
@@ -67,6 +69,8 @@ function World({ soundScape, playerRow, onQuit }) {
   const [toast, setToast] = useState(null);
   const [place, setPlace] = useState(null);
   const [panel, setPanel] = useState(null);
+  const panelStack = useRef([]);
+  const [entry, setEntry] = useState();
   const [welcome, setWelcome] = useState(null);
   const due = openingDueWords(store.getState().opening || { words: {} });
   const words = useSyncExternalStore(subscribe, openingWords);
@@ -91,8 +95,10 @@ function World({ soundScape, playerRow, onQuit }) {
       if (!page.wordId) continue;
       const before = store.getState().opening?.words?.[page.wordId]?.heardAt;
       store.dispatch(hearOpeningWord({ id: page.wordId, at: Date.now() }));
-      if (!before) { setToast({ text: `${page.word.en} added to your word book · heard`, at: Date.now() }); sound.current.shot('word-added'); }
+      if (!before) { setToast({ text: `${page.word.en} added to your word book`, at: Date.now() }); sound.current.shot('word-added'); }
     }
+    const trip = type === 'look' && stopAt(placeId.current, detail.name);
+    if (trip && tripAvailable(trip.id, openingState(), panelFor)) next.at(-1).trip = trip;
     setPages(next);
   }, []);
 
@@ -139,13 +145,43 @@ function World({ soundScape, playerRow, onQuit }) {
   });
 
   const openPanel = useCallback((name) => { scene()?.freeze(); sound.current.shot('book-open'); setPanel(name); }, []);
-  const closePanel = useCallback(() => { setPanel(null); requestAnimationFrame(() => scene()?.release()); }, []);
+  const visit = useCallback((id) => {
+    if (!tripAvailable(id, openingState(), panelFor) || id === panel) return;
+    stopWord();
+    setEntry(pages?.at(-1)?.trip?.entry);
+    if (pages) {
+      setPages(null);
+      release.current?.();
+      release.current = null;
+    }
+    if (panel && panel !== 'menu') {
+      const previous = panelStack.current.indexOf(id);
+      if (previous >= 0) panelStack.current.splice(previous);
+      else panelStack.current.push(panel);
+    }
+    rememberTrip(id);
+    setWelcome(null);
+    openPanel(id);
+  }, [pages, panel, openPanel]);
+  const closePanel = useCallback(() => {
+    const previous = panelStack.current.pop() || null;
+    setEntry(undefined);
+    rememberTrip(previous);
+    setPanel(previous);
+    if (!previous) requestAnimationFrame(() => scene()?.release());
+  }, []);
+  const travel = useCallback((door) => {
+    panelStack.current = [];
+    closePanel();
+    scene()?.leave(door);
+  }, [closePanel]);
 
   // Save and quit to title: the place and square are written now (they are also written on every step).
   const quit = useCallback(() => {
     const position = scene()?.walker?.position;
     if (placeId.current && position) writePlace(placeId.current, { ...position });
     stopWord();
+    rememberTrip(null);
     onQuit();
   }, [onQuit]);
 
@@ -181,7 +217,15 @@ function World({ soundScape, playerRow, onQuit }) {
         if(steps.length){
           scene()?.freeze();
           setWelcome(null);
+          rememberTrip(null);
           setMoment({steps,at:Date.now()});
+          return;
+        }
+        const previous = lastTrip(openingState(), panelFor);
+        if (previous) {
+          scene()?.freeze();
+          setWelcome(null);
+          setPanel(previous.id);
         }
       },
       moved: (e) => writePlace(e.detail.id, e.detail.position),
@@ -240,6 +284,7 @@ function World({ soundScape, playerRow, onQuit }) {
   const pick = (id) => {
     if (id === 'review') { startReview(); return; }
     if (id === 'quit') { quit(); return; }
+    if (tripAvailable(id, openingState(), panelFor)) { visit(id); return; }
     sound.current.shot('page');
     setPanel(id);
   };
@@ -250,8 +295,8 @@ function World({ soundScape, playerRow, onQuit }) {
       <PlacePlate place={place} />
       <Toast toast={toast} />
       {!pages && !moment && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady />}
-      {pages && <TextBox pages={pages} onDone={close} />}
-      {welcome && !moment && !pages && (
+      {pages && <TextBox pages={pages} onDone={close} onTrip={visit} />}
+      {welcome && !moment && !pages && !panel && (
         <div className="welcome" role="dialog">
           <p>Welcome back. {welcome.waiting} {welcome.waiting === 1 ? 'word is' : 'words are'} ready to review.</p>
           <div className="wb-actions"><button type="button" className="btn btn-dark" onClick={startReview}>Review first</button><button type="button" className="btn" onClick={() => setWelcome(null)}>Carry on</button></div>
@@ -262,7 +307,7 @@ function World({ soundScape, playerRow, onQuit }) {
         status={place && { supper:opening.facts?.delivered?supperProgress(opening.facts):null, next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
       {panel === 'settings' && <SettingsScreen opening={opening} sound={sound.current} over onClose={() => setPanel('menu')} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
-      {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} onTravel={door=>{closePanel();scene()?.leave(door)}} onClose={closePanel} sound={sound.current} />}
+      {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} entry={entry} trail={loadTrailBonuses()} onActivity={visit} onTravel={travel} onClose={closePanel} sound={sound.current} />}
     </>
   );
 }
