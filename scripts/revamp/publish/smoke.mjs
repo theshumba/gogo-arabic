@@ -83,6 +83,9 @@ try {
       'The way home',
       'The long table',
       'The reading room',
+      'The long shelf',
+      'Writing room',
+      'The inquiry desk',
       'Evening stories',
       'Conversations',
       'Promises',
@@ -279,6 +282,26 @@ try {
         await shot('late-invite');
         await btn('All papers');
       }
+      if (label === 'The inquiry desk') {
+        await page.locator('[data-pattern="PAT-001"] button').click();
+        await btn('Show meanings');
+        await page.waitForTimeout(1300);
+        await shot('school-board');
+        await btn('The next consonant');
+        await page.getByText('Slip 1 / 14').waitFor();
+      }
+      if (label === 'The long shelf') {
+        await page.locator('.ls-frame .ls-next').first().click();
+        await btn(/^Show meaning$/);
+        await page.waitForTimeout(1150);
+        await shot('little-hens');
+      }
+      if (label === 'Writing room') {
+        await btn(/^Open the first page$/);
+        await page.locator('[data-mark]').first().waitFor();
+        await page.waitForTimeout(1200);
+        await shot('first-guest');
+      }
       if (label === 'Evening stories') {
         await btn('Sit with Jaddah');
         await page.locator('.ev-read').waitFor();
@@ -294,6 +317,7 @@ try {
         for (const [area, title, capture] of [
           [/^Farmland ·/, 'The weather, according to ants', 'ants'],
           [/^Camp ·/, 'Two girls and one camel', 'girls-camel'],
+          [/^Mountain/, 'The call that came back different', 'high-call'],
         ]) {
           await btn(/^Stories$/);
           await btn('Choose a story');
@@ -605,7 +629,16 @@ try {
         await page.getByRole('button', { name: 'Play again' }).waitFor({ timeout: 22500 });
       }
       console.log(label, errors.slice(0, 4));
-      if (['Evening stories', 'Conversations'].includes(label)) await btn(/^Close$/);
+      if (
+        [
+          'Evening stories',
+          'Conversations',
+          'Writing room',
+          'The long shelf',
+          'The inquiry desk',
+        ].includes(label)
+      )
+        await btn(/^Close$/);
       else await page.keyboard.press('Escape');
       if (label === 'Wardrobe') {
         // The reading light is a real fitting. Keep it on the disposable traveller.

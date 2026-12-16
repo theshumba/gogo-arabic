@@ -3902,4 +3902,10 @@ A child writes an extra letter at the end of a parcel label. He heard the sound 
 
 The lesson board in the Script court opens Tasnim’s table. A player tries to find the pattern before she explains it. There are 86 slips, six sentences for each lesson and a note from someone who used the words outside school. The first 78 slips can use 75 distinct registered recordings. All ten patterns work quietly. The desk remembers where the learner needed a clue without keeping any of their own sentences. A journey copy also has room for the much longer books that are coming.
 
-Where the story stands, the first ten of 120 patterns have reached the school. Their Arabic, the choice of examples and their order still need a teacher.
+### 455. One bridge on paper
+
+A traveller waits by a door and a carpenter waits by the door. The class helps them find one another. A basket comes down the river with a collection of maps. One of them has fallen two bridges behind.
+
+There are now twenty patterns in the Script court. The public tour also visits the shelf, Luay’s press, Tasnim’s table and the Mountain evenings. It can follow the next edition from a local copy before anyone sees it on the road.
+
+Where the story stands, twenty puzzles are in the local school. The Arabic remains a draft.
