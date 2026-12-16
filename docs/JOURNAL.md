@@ -3792,4 +3792,8 @@ A hat comes under the little bridge, seals take the landing and four people meet
 
 The third evening collection takes place after the Marketplace closes. Twenty-four stories sit alongside the Library and Oasis collections. Some leave their invitation in the place itself. At dawn, two reports can differ by one indiscreet detail. Go back to the speaker's words before correcting the account. All the new Arabic is silent. The readings are short adaptations, at 80 to 125 Arabic words for the main text, well below the proposed 900.
 
-Where the story stands, 72 short evenings are in the local build. The Marketplace has eight object invitations and 48 reports to weigh.
+### 432. A full word at the edge of the page
+
+At phone width, showing the English beside a saved evening passage could leave too little space for even one Arabic word. The passage now gets its own line when it needs one. The conversation rooms have also grown to include all 36 mediation subjects and 48 lessons. Their second visits revisit the same idea with a different misunderstanding.
+
+Where the story stands, there are 120 conversation subjects on this branch, with 240 possible visits on one save. They are silent drafts.

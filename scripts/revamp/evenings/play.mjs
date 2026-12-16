@@ -68,6 +68,17 @@ try {
     await page.evaluate(() => document.fonts.ready);
     const overflow = await room.evaluate((el) => el.scrollWidth - el.clientWidth);
     assert(overflow <= 1, name + ' overflow ' + overflow);
+    // Checking only the screen width missed flex children squeezed to one Arabic letter per line.
+    const notes = await room
+      .locator('.ev-before [lang=ar]')
+      .evaluateAll((nodes) =>
+        nodes.map((n) => [n.clientWidth, n.scrollWidth, n.closest('.ev-paper').clientWidth])
+      );
+    for (const [width, content, body] of notes)
+      assert(
+        width >= body - 60 && content <= width + 1,
+        name + ' note widths ' + [width, content, body]
+      );
     await page.screenshot({ path: out + 'live-' + name + '.png' });
   };
   const open = async () => {
@@ -366,6 +377,9 @@ try {
       await tap(/^Continue · Last question/);
       await tap('Meaning');
       await snap('market-' + name + '-choice');
+      await page.setViewportSize(small);
+      await snap('market-' + name + '-choice-phone');
+      await page.setViewportSize(wide);
       await options.first().tap();
       assert.equal((await log()).files[id].ending, 0);
       await tap('Meaning');

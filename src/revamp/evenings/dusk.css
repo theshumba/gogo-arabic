@@ -195,6 +195,10 @@
 .ev-gloss {
   color: var(--ink-muted);
 }
+.ev-room .ev-before small {
+  text-align: left;
+  white-space: normal;
+}
 .ev-feature,
 .ev-slate,
 .ev-before {
@@ -206,10 +210,15 @@
   justify-content: space-between;
   padding: 8px 14px;
 }
-.ev-before {
+/* Let the citation, account and explanation each keep a full line for Arabic. */
+.ev-room .ev-before {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5px;
+  overflow-wrap: break-word;
   background: none;
   border-bottom: 2px dotted var(--surface-panel-shade);
-  padding: 0;
+  padding: 2px 0 6px;
 }
 .ev-before [lang='ar'] {
   font-size: 1.38em;
