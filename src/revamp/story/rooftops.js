@@ -393,6 +393,62 @@ const places = [
     'Look at the railing on the wet boards of the Delivery quay.',
     'Read the highest tide mark',
   ],
+  [
+    'EVE-PAL-17',
+    'palace-gate',
+    'fountain',
+    'At the Palace gate, look at the fountain. How can its bowl still rustle in the wind?',
+    'Listen at the dry fountain',
+  ],
+  [
+    'EVE-PAL-18',
+    'gallery-court',
+    'the endings room',
+    'In the Reading gallery, look at the entrance to the endings room. Rasha has lost the first line.',
+    'Offer a beginning',
+  ],
+  [
+    'EVE-PAL-19',
+    'consultation-court',
+    'the discussion circle',
+    'In the Consultation court, look at the discussion circle. Afaf has kept a first lesson to herself.',
+    'Sit with Afaf',
+  ],
+  [
+    'EVE-PAL-20',
+    'audience-court',
+    'the manuscript room',
+    'In the Royal court, look at the entrance to the manuscript room. Ghassan keeps a cracked cup there.',
+    'Ask about the cup',
+  ],
+  [
+    'EVE-PAL-21',
+    'petition-register',
+    'desk',
+    'At the Petition register, look at the desk. The first page of the day arrived in the dark.',
+    'Read the night petition',
+  ],
+  [
+    'EVE-PAL-22',
+    'writing-room',
+    'desk',
+    'In the Writing room, look at the desk. The last line runs right off the page.',
+    'Read with Badia',
+  ],
+  [
+    'EVE-PAL-23',
+    'gallery-court',
+    'a passage',
+    'In the Reading gallery, look at the first passage. Someone remembers the wall before a door was cut.',
+    'Hear about the old wall',
+  ],
+  [
+    'EVE-PAL-24',
+    'palace-gardens',
+    'the seed room',
+    'In the Palace gardens, look at the entrance to the seed room. A single seed has lost its label.',
+    'Write about the seed',
+  ],
 ];
 export const eveningPlaces = Object.fromEntries(
   places.map(([entry, place, object, clue, label]) => [entry, { place, object, clue, label }])

@@ -5,6 +5,7 @@ import { neighbours } from './tales/neighbours.js';
 import { blank, fresh, loadLog, logKey, isEvenings } from './log.js';
 import Evenings from './Evenings.jsx';
 
+vi.mock('./art/court.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/harbour.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/peaks.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/canvas.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
@@ -324,4 +325,42 @@ describe('Quay register', () => {
       expect(loadLog().files[id].ending).toBe(which);
     }
   );
+});
+describe('Above the line', () => {
+  it('finds and replaces each slip, restores even between those two actions, and only shares the approved part of Afaf’s account', () => {
+    fixture([]);
+    const id = 'EVE-PAL-19',
+      book = books.find((b) => b.id === id),
+      { note } = book.proof;
+    const old = loadLog();
+    old.files[id] = { ...fresh(), page: 8, turn: 6 };
+    localStorage.setItem(logKey, JSON.stringify(old));
+    const show = () =>
+      render(<Evenings entry={id} placeId="consultation-court" onClose={() => {}} />);
+    const hit = (name) => fireEvent.click(screen.getByRole('button', { name }));
+    let view = show();
+    for (const [i, line] of note.edits.entries()) {
+      expect(document.querySelector('.ev-before [lang=ar]').textContent).toBe(line.draft.ar);
+      hit(line.original[(line.part + 1) % 3]);
+      expect(screen.getByRole('status').textContent).toContain(line.hint);
+      hit('Read the source');
+      expect(screen.getByText(book.pages[line.page].ar)).toBeTruthy();
+      hit(line.original[line.part]);
+      view.unmount();
+      view = show();
+      expect(loadLog().files[id].slate).toBe('01234'.slice(0, i * 2 + 1));
+      expect(document.querySelector('.ev-before mark').textContent).toBe(line.original[line.part]);
+      hit(line.choices[(line.right + 1) % 3].ar);
+      expect(screen.getByRole('status').textContent).toContain(line.hint);
+      hit(line.choices[line.right].ar);
+    }
+    expect(loadLog().files[id].proven).toBe(true);
+    hit(book.endings[0].ar);
+    hit('Your retelling');
+    const noteText = document.querySelector('.ev-before').textContent;
+    for (const line of note.edits) expect(noteText).toContain(line.ar);
+    expect(noteText).not.toContain('سِتَّ مَرَّاتٍ');
+    expect(document.querySelectorAll('.ev-before del')).toHaveLength(3);
+    expect(loadLog().files[id].ending).toBe(0);
+  });
 });

@@ -46,7 +46,7 @@ test('each discovery in the streets opens and resumes its own evening', () => {
   const opening = { facts: { errand: true } };
   expect(tripAvailable('evenings', { facts: {} }, panelFor)).toBe(false);
   expect(tripAvailable('evenings', opening, panelFor)).toBe(true);
-  expect(Object.keys(eveningPlaces)).toHaveLength(56);
+  expect(Object.keys(eveningPlaces)).toHaveLength(64);
   for (const [entry, { place, object, label }] of Object.entries(eveningPlaces)) {
     expect(stopAt(place, object)).toEqual({ id: 'evenings', label, entry });
     expect(

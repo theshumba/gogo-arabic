@@ -9,6 +9,7 @@ export const counts = Object.freeze({
   CMP: 24,
   MTN: 24,
   CST: 24,
+  PAL: 24,
 });
 export const storyId = (n, world = 'OAS') => 'EVE-' + world + '-' + String(n).padStart(2, '0');
 const natural = (x, n) => Number.isSafeInteger(x) && x >= 0 && x <= n;
@@ -51,21 +52,19 @@ function validStory(file, id) {
     !natural(repair, (1 << (turn < 6 ? turn + 1 : turn)) - 1)
   )
     return false;
-  if (
-    typeof slate !== 'string' ||
-    !/^[0-3]{0,3}$/.test(slate) ||
-    new Set(slate).size !== slate.length
-  )
-    return false;
-  if (page < 8 && (turn || slate || repair || typed)) return false;
-  if (turn === 6 && slate) {
-    // Farm notes are ordered by the reader. Other multi-step questions keep the number reached.
-    const pending = id.startsWith('EVE-FRM-')
-      ? !slate.includes('3')
-      : id.startsWith('EVE-CST-')
-        ? ['0', '01', '012'].includes(slate)
-        : /^EVE-(CMP|MTN)-/.test(id) && ['0', '01'].includes(slate);
-    if (proven || !pending) return false;
+  if (typeof slate !== 'string' || (page < 8 && (turn || slate || repair || typed))) return false;
+  // Three held pieces before a retelling, an ordered set for field notes,
+  // or a strict prefix of the steps already completed in a longer task.
+  if (turn < 6) {
+    if (!/^[0-3]{0,3}$/.test(slate) || new Set(slate).size !== slate.length) return false;
+  } else if (slate) {
+    if (proven) return false;
+    if (id.startsWith('EVE-FRM-')) {
+      if (!/^[0-2]{1,3}$/.test(slate) || new Set(slate).size !== slate.length) return false;
+    } else {
+      const prefix = { CMP: '01', MTN: '01', CST: '012', PAL: '01234' }[id.slice(4, 7)];
+      if (!prefix?.startsWith(slate)) return false;
+    }
   }
   return ending === null || (turn === 6 && natural(ending, 1));
 }

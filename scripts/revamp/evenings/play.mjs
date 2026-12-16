@@ -17,6 +17,7 @@ const mode = process.argv.slice(2);
 const inLibrary = mode.includes('library') || mode.includes('all');
 const inMarket = mode.includes('market') || mode.includes('all');
 const inFarm = mode.includes('farm') || mode.includes('all');
+const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
 const inMountain = mode.includes('mountain') || mode.includes('all');
 const inCamp = mode.includes('camp') || mode.includes('all');
@@ -50,14 +51,15 @@ try {
   assert.deepEqual(
     await passTrials(
       page,
-      inMountain || inCamp || inCoast
+      inMountain || inCamp || inCoast || inPalace
         ? [
             ...OASIS_AND_LIBRARY,
             ...WORLDS.market.trials,
             ...WORLDS.farm.trials,
             ...WORLDS.camp.trials,
-            ...(inMountain || inCoast ? WORLDS.mountain.trials : []),
-            ...(inCoast ? WORLDS.coast.trials : []),
+            ...(inMountain || inCoast || inPalace ? WORLDS.mountain.trials : []),
+            ...(inCoast || inPalace ? WORLDS.coast.trials : []),
+            ...(inPalace ? WORLDS.palace.trials : []),
           ]
         : inFarm
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
@@ -607,7 +609,7 @@ try {
     for (const [num, name] of cases) {
       const id = 'EVE-' + code + '-' + String(num).padStart(2, '0');
       const { proof } = library[id];
-      const records = proof.note.path || proof.note.manifest;
+      const records = proof.note.path || proof.note.manifest || proof.note.edits;
       await morning(world, name, id);
       const choose = (i) => room.locator('.ev-cards button').nth(i).tap();
       await choose(proof.right[0] === 0 ? 1 : 0);
@@ -626,11 +628,21 @@ try {
       await open();
       await tap(new RegExp('^Continue · ' + proof.heading));
       assert.equal((await log()).files[id].slate, '0');
+      if (proof.note.edits) {
+        assert.equal(
+          await room.locator('.ev-before mark').innerText(),
+          records[0].original[records[0].part]
+        );
+        await choose((proof.right[1] + 1) % 3);
+        assert((await room.getByRole('status').innerText()).includes(records[0].hint));
+        await tap('Meaning');
+        await snap(world + '-' + name + '-replace');
+      }
       await choose(proof.right[1]);
       await page.setViewportSize(small);
       await snap(world + '-' + name + '-return');
-      for (let i = 2; i < records.length; i++) {
-        assert.equal((await log()).files[id].slate, '012'.slice(0, i));
+      for (let i = 2; i < proof.right.length; i++) {
+        assert.equal((await log()).files[id].slate, '01234'.slice(0, i));
         await choose(proof.right[i]);
       }
       assert((await log()).files[id].proven);
@@ -676,6 +688,18 @@ try {
     ]);
     console.log(
       'Eight Coast street entries, four quay registers, letter home, Shakir at the Palace, Hani’s confidence and the final crate passed.'
+    );
+  }
+  if (inPalace) {
+    await handover('palace', 'PAL', [
+      [7, 'lemons'],
+      [10, 'ladder'],
+      [19, 'strip'],
+      [22, 'cuff'],
+      [24, 'seed'],
+    ]);
+    console.log(
+      'Eight Palace street entries, five complete corrections including bad amendments and restore, two letters and Afaf’s confidence passed.'
     );
   }
   assert(isEvenings(await log()));

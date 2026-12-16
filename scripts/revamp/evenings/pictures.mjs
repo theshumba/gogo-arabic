@@ -8,6 +8,17 @@ const route = process.env.GOGO_STUDY || 'oasis';
 const out = '/tmp/gogo-evenings' + (route === 'oasis' ? '' : '/' + route);
 fs.mkdirSync(out, { recursive: true });
 const studies = {
+  palace: [
+    [
+      'palace-gate',
+      'writing-room',
+      'gallery-court',
+      'palace-gardens',
+      'consultation-court',
+      'manuscript-room',
+    ],
+    [17, 8, 4, 7, 12, 20],
+  ],
   coast: [
     ['harbour-quay', 'departure-quay', 'hani-home', 'islets', 'sail-loft', 'repair-shed'],
     [1, 16, 3, 17, 20, 18],
@@ -64,19 +75,21 @@ try {
       const base = await import('/src/revamp/evenings/art/twilight.js');
       const { castArt, paint } = base;
       const { composition, scene } =
-        route === 'coast'
-          ? await import('/src/revamp/evenings/art/harbour.js')
-          : route === 'mountain'
-            ? await import('/src/revamp/evenings/art/peaks.js')
-            : route === 'camp'
-              ? await import('/src/revamp/evenings/art/canvas.js')
-              : route === 'farm'
-                ? await import('/src/revamp/evenings/art/green.js')
-                : route === 'market'
-                  ? await import('/src/revamp/evenings/art/yard.js')
-                  : route === 'library'
-                    ? await import('/src/revamp/evenings/art/gallery.js')
-                    : base;
+        route === 'palace'
+          ? await import('/src/revamp/evenings/art/court.js')
+          : route === 'coast'
+            ? await import('/src/revamp/evenings/art/harbour.js')
+            : route === 'mountain'
+              ? await import('/src/revamp/evenings/art/peaks.js')
+              : route === 'camp'
+                ? await import('/src/revamp/evenings/art/canvas.js')
+                : route === 'farm'
+                  ? await import('/src/revamp/evenings/art/green.js')
+                  : route === 'market'
+                    ? await import('/src/revamp/evenings/art/yard.js')
+                    : route === 'library'
+                      ? await import('/src/revamp/evenings/art/gallery.js')
+                      : base;
       const people = await castArt(),
         screens = {},
         images = {};

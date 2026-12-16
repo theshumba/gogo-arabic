@@ -41,6 +41,7 @@ export const regions = {
   CMP: { id: 'camp', name: 'Camp' },
   MTN: { id: 'mountain', name: 'Mountain' },
   CST: { id: 'coast', name: 'Coast' },
+  PAL: { id: 'palace', name: 'Palace' },
 };
 export function shelves(opening, placeId, files) {
   const earned = Object.keys(regions).filter((code) => {
@@ -119,11 +120,7 @@ export function action(log, event) {
     const proof = library[id].proof;
     if (Array.isArray(proof.right)) {
       const at = slate.length;
-      if (
-        type !== (proof.note.manifest ? 'file' : proof.note.path ? 'relay' : 'speaker') ||
-        value !== proof.right[at]
-      )
-        return log;
+      if (type !== proof.method || value !== proof.right[at]) return log;
       return at + 1 === proof.right.length
         ? amend({ slate: '', proven: true })
         : amend({ slate: slate + at });

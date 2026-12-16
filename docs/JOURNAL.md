@@ -3944,4 +3944,10 @@ When someone has asked for help at the long table or on the road, Tasnim can fol
 
 The school on a laptop now has room for a view across the desk. The story stays on the left while the two examples and the choices fit on the right. The class learns to count beyond ten, sort parcels, divide a loaf and keep four appointments. The paper dials and the plates of bread each have their own picture with a readable label.
 
-Where the story stands, 48 patterns can be read in the local school. Forty are in the public edition.
+### 462. A second line in smaller writing
+
+Someone has heard the story and set it down a little too confidently. Which part of the clerk’s record do you trust? Under the Palace lamps the reader can find the wrong phrase and put the right one above it. The journey remembers which one they were working on.
+
+Eight things among the streets lead to 24 more evenings. Their 72 corrections include a staircase that can be mistaken for peace. Afaf has learnt to recognise a word. She can show someone else the trick without having to explain how she learnt it.
+
+Where the story stands, the first eight worlds have 192 short evenings in the local story book. Home and the longer serials are still to come.

@@ -1,3 +1,4 @@
+import { composition as court } from './art/court.js';
 import { composition as harbour } from './art/harbour.js';
 import { composition as peaks } from './art/peaks.js';
 import { composition as camp } from './art/canvas.js';
@@ -87,6 +88,7 @@ describe('Evening stories', () => {
           CMP: camp,
           MTN: peaks,
           CST: harbour,
+          PAL: court,
         }[b.world](b.number, day, 106);
         expect(c.k).toBeGreaterThanOrEqual(0);
         expect(c.seats[0].row).toEqual(106);
@@ -100,6 +102,8 @@ describe('Evening stories', () => {
             'EVE-MTN-21',
             'EVE-MTN-24',
             'EVE-CST-03',
+            'EVE-PAL-07',
+            'EVE-PAL-24',
           ].includes(b.id) &&
           day
         )
@@ -117,6 +121,12 @@ describe('Evening stories', () => {
         ...(b.proof?.note.sequence || []),
         ...(b.proof?.note.manifest || []),
         ...(b.proof?.note.trays || []),
+        ...(b.proof?.note.edits || []).flatMap(({ ar, en, draft, choices }) => [
+          { ar, en },
+          draft,
+          ...choices,
+        ]),
+        ...(b.proof?.note.repair ? [{ ar: b.proof.note.repair, en: b.proof.note.replace }] : []),
         ...(b.proof?.note.path || []).flatMap((p) => p.choices),
         ...(b.proof?.note.voices || []).flatMap((v) => [v, { ar: v.role, en: v.name }]),
         ...(b.proof?.note.lead ? [b.proof.note.lead] : []),
@@ -199,17 +209,19 @@ describe('Evening stories', () => {
       }
       if (b.proof) {
         expect(progress(file(log), b)).toBe(
-          b.world === 'CST'
-            ? 'Quay register · 1 of 4'
-            : b.world === 'MTN'
-              ? 'Terrace call · 1 of 3'
-              : b.world === 'CMP'
-                ? 'At the fire · 1 of 3'
-                : b.world === 'FRM'
-                  ? 'Field notes'
-                  : b.world === 'MKT'
-                    ? 'Witness account'
-                    : 'Find the line'
+          b.world === 'PAL'
+            ? 'Above the line · 1 of 6'
+            : b.world === 'CST'
+              ? 'Quay register · 1 of 4'
+              : b.world === 'MTN'
+                ? 'Terrace call · 1 of 3'
+                : b.world === 'CMP'
+                  ? 'At the fire · 1 of 3'
+                  : b.world === 'FRM'
+                    ? 'Field notes'
+                    : b.world === 'MKT'
+                      ? 'Witness account'
+                      : 'Find the line'
         );
         if (b.world === 'MKT') {
           expect(b.proof.note.claims).toHaveLength(3);
@@ -229,6 +241,20 @@ describe('Evening stories', () => {
           expect(new Set(b.proof.note.voices.map((v) => v.role)).size).toBe(3);
           expect(b.proof.note.voices.every((v) => v.hint && b.pages[v.page])).toBe(true);
           expect([...b.proof.right].sort().join('')).toBe('012');
+        } else if (b.proof.note.edits) {
+          expect(b.proof.note.edits).toHaveLength(3);
+          expect(b.proof.right).toHaveLength(6);
+          for (const e of b.proof.note.edits) {
+            expect(e.hint && b.pages[e.page]).toBeTruthy();
+            expect(new Set(e.original.map((v) => canonical(v, false))).size).toBe(3);
+            const change = e.original[e.part];
+            expect(
+              new Set([change, ...e.choices.map((v) => v.ar)].map((v) => canonical(v, false))).size
+            ).toBe(4);
+            const corrected = [...e.original];
+            corrected[e.part] = e.choices[e.right].ar;
+            expect(corrected.join(' ') + '.').toBe(e.ar);
+          }
         } else if (b.proof.note.path) {
           expect(b.proof.note.path).toHaveLength(3);
           expect(new Set(b.proof.right).size).toBe(2);
@@ -261,7 +287,13 @@ describe('Evening stories', () => {
           for (const digit of '012') step('card', digit);
         }
         if (Array.isArray(b.proof.right)) {
-          const emit = b.proof.note.manifest ? 'file' : b.proof.note.path ? 'relay' : 'speaker';
+          const emit = b.proof.note.edits
+            ? 'amend'
+            : b.proof.note.manifest
+              ? 'file'
+              : b.proof.note.path
+                ? 'relay'
+                : 'speaker';
           for (const [i, n] of b.proof.right.entries()) {
             const before = log;
             step(emit, (n + 1) % (b.proof.note.path ? 2 : 3));
@@ -269,7 +301,7 @@ describe('Evening stories', () => {
             expect(log).toBe(before);
             step(emit, n);
             expect(file(log).slate).toBe(
-              (b.proof.note.manifest ? ['0', '01', '012', ''] : ['0', '01', ''])[i]
+              i === b.proof.right.length - 1 ? '' : '01234'.slice(0, i + 1)
             );
           }
         }
@@ -323,6 +355,7 @@ it('uses the actual district, prior master, earned facts or a found story on res
   expect(shelves({}, 'bedroom', {})).toEqual({ local: 'OAS', earned: ['OAS'] });
   expect(shelves({}, 'library', {}).local).toBe('OAS');
   expect(shelves({}, 'script-class', {}).local).toBe('LIB');
+  expect(shelves({}, 'palace-gate', {}).local).toBe('PAL');
   expect(shelves({}, 'harbour-quay', {}).local).toBe('CST');
   expect(shelves({}, 'mountain-arrival', {}).local).toBe('MTN');
   expect(shelves({}, 'camp-arrival', {}).local).toBe('CMP');
@@ -354,4 +387,28 @@ it('changes seats for the visitor from the Palace and for the mother at the kitc
   expect(harbour(9, true, 0, 'Salwa').seats[1].row).toBe(220);
   expect(harbour(22, true, 0, 'Hani').seats[1].row).toBe(243);
   expect(harbour(22, true, 0, 'Lubaba').seats[1].row).toBe(255);
+});
+
+it('keeps only exact prefixes of the clerk’s six actions and rejects them in other stories', () => {
+  const valid = (id, slate, turn = 6, extra = {}) =>
+    isEvenings({
+      ...blank(),
+      current: id,
+      files: { [id]: { ...fresh(), page: 8, turn, slate, ...extra } },
+    });
+  const id = 'EVE-PAL-09';
+  for (const slate of ['', '0', '01', '012', '0123', '01234']) expect(valid(id, slate)).toBe(true);
+  for (const slate of ['4', '1', '023', '012345', '0132', '021', '0x', '01233'])
+    expect(valid(id, slate)).toBe(false);
+  expect(valid(id, '01234', 4)).toBe(false);
+  expect(valid(id, '01234', 6, { proven: true })).toBe(false);
+  for (const key of [
+    'EVE-MTN-01',
+    'EVE-LIB-01',
+    'EVE-CST-22',
+    'EVE-CMP-03',
+    'EVE-FRM-12',
+    'EVE-OAS-22',
+  ])
+    expect(valid(key, '01234')).toBe(false);
 });

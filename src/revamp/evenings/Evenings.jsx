@@ -26,6 +26,7 @@ import * as green from './art/green.js';
 import * as canvas from './art/canvas.js';
 import * as peaks from './art/peaks.js';
 import * as harbour from './art/harbour.js';
+import * as court from './art/court.js';
 const backdrop = {
   OAS: oasis,
   LIB: gallery,
@@ -34,6 +35,7 @@ const backdrop = {
   CMP: canvas,
   MTN: peaks,
   CST: harbour,
+  PAL: court,
 };
 const inWriting = (book) =>
   [
@@ -44,6 +46,8 @@ const inWriting = (book) =>
     'EVE-MTN-21',
     'EVE-MTN-24',
     'EVE-CST-03',
+    'EVE-PAL-07',
+    'EVE-PAL-24',
   ].includes(book.id);
 const inSentence = (name) => name.replace(/^The /, 'the ');
 const privateNotes = (book) => book.id === 'EVE-LIB-15';
@@ -670,13 +674,38 @@ function Heading({ book, send, onWord }) {
     </>
   );
 }
+function Amendments({ note, stop = note.edits.length, meaning }) {
+  return note.edits.slice(0, stop).map((line, i) => (
+    <div key={i}>
+      <small>
+        Correction {i + 1} · Source line {line.page + 1}
+      </small>
+      <Arabic>{line.ar}</Arabic>
+      {meaning && <p className="ev-gloss">{line.en}</p>}
+      <small>Clerk’s copy</small>
+      <Arabic>
+        {line.original.map((part, k) => (
+          <span key={k}>
+            {k ? ' ' : ''}
+            {line.part === k ? <del>{part}</del> : part}
+          </span>
+        ))}
+        .
+      </Arabic>
+    </div>
+  ));
+}
 function PassItOn({ book, slate, send }) {
   const at = slate.length,
     { right, options, note } = book.proof,
     answer = right[at],
     relay = note.path?.[at],
     slip = note.manifest?.[at],
+    line = Math.floor(at / 2),
+    edit = note.edits?.[line],
+    repairing = !!edit && at % 2 === 1,
     voice =
+      (edit && { ...edit.draft, page: edit.page }) ||
       slip ||
       (relay
         ? at === 0
@@ -684,11 +713,14 @@ function PassItOn({ book, slate, send }) {
           : note.path[at - 1]
         : note.voices[answer]),
     page = relay ? book.proof.page : voice.page,
-    cards =
-      note.trays ||
-      (relay
-        ? relay.choices
-        : options.map((i) => ({ ar: note.voices[i].role, en: note.voices[i].name })));
+    cards = edit
+      ? repairing
+        ? edit.choices
+        : edit.original.map((ar) => ({ ar }))
+      : note.trays ||
+        (relay
+          ? relay.choices
+          : options.map((i) => ({ ar: note.voices[i].role, en: note.voices[i].name })));
   const [meaning, show] = useState(false),
     [source, open] = useState(false),
     [miss, mark] = useState(null),
@@ -705,7 +737,7 @@ function PassItOn({ book, slate, send }) {
       step(null);
       mark(null);
       open(false);
-      send(slip ? 'file' : relay ? 'relay' : 'speaker', i);
+      send(book.proof.method, i);
     } else {
       mark(i);
       areas.current?.querySelector('button:not([disabled])')?.focus({ preventScroll: true });
@@ -719,13 +751,21 @@ function PassItOn({ book, slate, send }) {
   return (
     <>
       <div ref={prompt} className="ev-kicker">
-        {slip
-          ? 'Quay register · Slip ' + (at + 1) + ' of ' + right.length
-          : relay
-            ? 'Terrace call · ' + (at * 2 + 1) + ' to ' + (at * 2 + 3)
-            : 'At the fire · Account ' + (at + 1) + ' of 3'}
+        {edit
+          ? 'Above the line · Copy ' + (line + 1) + ' of 3'
+          : slip
+            ? 'Quay register · Slip ' + (at + 1) + ' of ' + right.length
+            : relay
+              ? 'Terrace call · ' + (at * 2 + 1) + ' to ' + (at * 2 + 3)
+              : 'At the fire · Account ' + (at + 1) + ' of 3'}
       </div>
-      {slip ? (
+      {edit ? (
+        <p>
+          {repairing
+            ? 'Choose what belongs in place of the marked phrase.'
+            : 'The clerk changed one detail. Choose the part that does not fit.'}
+        </p>
+      ) : slip ? (
         <p>
           Read as the narrator. What did you witness? What did someone tell you? What is still a
           plan?
@@ -738,12 +778,20 @@ function PassItOn({ book, slate, send }) {
       ) : (
         <p>Who is telling this part? You may be the traveller or the letter writer.</p>
       )}
+      {book.id === 'EVE-PAL-19' && (
+        <small>Keep Afaf’s first lesson out of the copy. Sadiqa only needs the method.</small>
+      )}
       {book.id === 'EVE-CMP-20' && (
         <small>These three memories stay in your notebook. You choose what to tell Sahm.</small>
       )}
-      <Arabic className="ev-request">{note.question}</Arabic>
-      {meaning && <p className="ev-gloss">{note.meaning}</p>}
+      <Arabic className="ev-request">{repairing ? note.repair : note.question}</Arabic>
+      {meaning && <p className="ev-gloss">{repairing ? note.replace : note.meaning}</p>}
       <div className="ev-before" aria-live="polite">
+        {edit && (
+          <small>
+            {repairing ? 'Clerk’s copy · One change' : 'Clerk’s copy · Find the mistake'}
+          </small>
+        )}
         <Arabic>
           {words.map((w, i) => (
             <span key={i}>
@@ -752,6 +800,14 @@ function PassItOn({ book, slate, send }) {
             </span>
           ))}
         </Arabic>
+        {repairing && (
+          <>
+            <small>Replace {meaning ? ' · ' + edit.lift : ''}</small>
+            <Arabic>
+              <mark>{edit.original[edit.part]}</mark>
+            </Arabic>
+          </>
+        )}
         {meaning && (
           <p className="ev-gloss">
             {relay && at === 0 ? 'Full line · ' : null}
@@ -761,16 +817,16 @@ function PassItOn({ book, slate, send }) {
       </div>
       {miss !== null && (
         <p role="status" className="ev-message">
-          {(relay || voice).hint}
+          {(edit || relay || voice).hint}
         </p>
       )}
       <div className="ev-cards" ref={areas}>
         {cards.map((part, k) => {
-          const i = relay || slip ? k : options[k];
+          const i = relay || slip || edit ? k : options[k];
           return (
             <Key key={i} first={k === 0} className="ev-end" onClick={() => choose(i)}>
               <Arabic>{part.ar}</Arabic>
-              {meaning && <small>{part.en}</small>}
+              {meaning && part.en && <small>{part.en}</small>}
             </Key>
           );
         })}
@@ -795,12 +851,20 @@ function PassItOn({ book, slate, send }) {
           {meaning && <p className="ev-gloss">{book.pages[page].en}</p>}
         </div>
       )}
-      {at > 0 && (
+      {(edit ? line : at) > 0 && (
         <div className="ev-before">
           <small>
-            {slip ? 'Filed in the register' : relay ? 'Passed along' : 'Already placed'}
+            {edit
+              ? 'In your hand'
+              : slip
+                ? 'Filed in the register'
+                : relay
+                  ? 'Passed along'
+                  : 'Already placed'}
           </small>
-          {slip ? (
+          {edit ? (
+            <Amendments note={note} stop={line} meaning={meaning} />
+          ) : slip ? (
             <Register note={note} stop={at} meaning={meaning} />
           ) : relay ? (
             note.path.slice(0, at).map((v, i) => <Arabic key={i}>{v.ar}</Arabic>)
@@ -836,8 +900,8 @@ function Register({ note, stop = note.manifest.length, meaning }) {
   });
 }
 function Challenge(props) {
-  const { voices, path, manifest } = props.book.proof.note;
-  return voices || path || manifest ? <PassItOn {...props} /> : <Evidence {...props} />;
+  const { voices, path, manifest, edits } = props.book.proof.note;
+  return voices || path || manifest || edits ? <PassItOn {...props} /> : <Evidence {...props} />;
 }
 function Evidence({ book, send, slate, practice = false }) {
   const [meaning, show] = useState(false);
@@ -972,6 +1036,7 @@ function Citation({ book, meaning, brief = false }) {
   const { page, quote, note } = book.proof;
   return (
     <div className="ev-before">
+      {note.edits && !brief && <Amendments note={note} meaning={meaning} />}
       {note.manifest && !brief && <Register note={note} meaning={meaning} />}
       {note.path && !brief && (
         <>
