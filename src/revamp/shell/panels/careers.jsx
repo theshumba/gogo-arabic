@@ -1,4 +1,5 @@
-import Careers from '../../careers/Careers.jsx';
+import { whenOpened } from '../WhenOpened.jsx';
+const Careers = whenOpened('Careers', () => import('../../careers/Careers.jsx'));
 export default {
   id: 'careers',
   order: 27,

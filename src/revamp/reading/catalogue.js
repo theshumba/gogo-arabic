@@ -1,17 +1,16 @@
-import { key } from './cases/key.js';
-import { soap } from './cases/soap.js';
-import { evening } from './cases/evening.js';
-import { hen } from './cases/hen.js';
-import { ladder } from './cases/ladder.js';
-import { WORLDS } from '../atlas.js';
-
-export const books = [ladder, hen, key, soap, evening];
+import { first, books as records } from './bindings.js';
+export { unlocked, area } from './bindings.js';
+export const books = [...first];
 export const index = new Map(books.map((b) => [b.id, b]));
-if (index.size !== books.length) throw Error('Duplicate entry in the reading room');
-export const area = (b) => WORLDS.find((w) => w.id === b.world);
-export function unlocked(book, f = {}) {
-  if (!book || !f.errand) return false;
-  if (book.need) return !!f[book.need];
-  const w = area(book);
-  return w && (!w.readyFact || f[w.readyFact] || f[w.master.fact] || f.boundManuscript);
+// Every signal that can restore a paper on Continue must have a real text.
+if (records.length !== books.length || index.size !== books.length)
+  throw Error('A reading file is missing');
+for (const note of records) {
+  const full = index.get(note.id);
+  if (
+    !full ||
+    full.letters.length !== note.letters.length ||
+    full.letters.some((l, i) => l.lines.length !== note.letters[i].lines.length)
+  )
+    throw Error('The witnesses do not match the record for ' + note.id);
 }

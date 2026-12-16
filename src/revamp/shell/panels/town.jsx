@@ -1,4 +1,5 @@
-import Town from '../../town/Town.jsx';
+import { whenOpened } from '../WhenOpened.jsx';
+const Town = whenOpened('Town square', () => import('../../town/Town.jsx'));
 export default {
   id: 'town',
   order: 26,

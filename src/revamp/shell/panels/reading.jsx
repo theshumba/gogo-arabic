@@ -1,4 +1,5 @@
-import Room from '../../reading/Room.jsx';
+import { whenOpened } from '../WhenOpened.jsx';
+const Room = whenOpened('The reading room', () => import('../../reading/Room.jsx'));
 export default {
   id: 'reading',
   label: 'The reading room',

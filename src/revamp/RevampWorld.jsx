@@ -337,12 +337,12 @@ function World({ soundScape, playerRow, onQuit }) {
 // Which screen is up: the title, Settings from the title, Create your character, or the world.
 const skipTitle = () => typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('skip-title');
 
-export default function RevampWorld() {
+export default function RevampWorld({ afterFilm = false } = {}) {
   const sound = useRef(null);
   if (!sound.current) sound.current = new SoundScape();
   const settings = useSettings();
   const opening = useSyncExternalStore(subscribe, openingState);
-  const [screen, setScreen] = useState(() => (skipTitle() ? 'world' : 'prologue'));
+  const [screen, setScreen] = useState(() => (skipTitle() ? 'world' : afterFilm ? 'title' : 'prologue'));
   const [look, setLook] = useState(() => readLook().id);
 
   // New game: the old journey is cleared only when the player presses Begin, so Back keeps it.

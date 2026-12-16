@@ -1,4 +1,5 @@
-import Garden from '../../life/Garden.jsx';
+import { whenOpened } from '../WhenOpened.jsx';
+const Garden = whenOpened('Homestead', () => import('../../life/Garden.jsx'));
 export default {
   id: 'homestead',
   label: 'Homestead',

@@ -2,7 +2,7 @@
 // account or Redux persistence into a file. Device preferences stay on the device.
 import { WORDS, freshOpeningLearning, reuseOpeningToolWord } from '../../data/opening/learning.js';
 import { NATIVE_TRIALS } from '../../data/oasis/districtTrials.js';
-import { restoreLog } from '../reading/log.js';
+import { restoreLog } from '../reading/storage.js';
 import { restore as readKnots } from '../thread/journal.js';
 import { BUILT_PLACES } from '../places.js';
 

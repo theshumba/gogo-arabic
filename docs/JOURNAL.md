@@ -3376,4 +3376,10 @@ The public copy now includes the illustrated manuscript. Two questions at the en
 
 The same copy carries the lending slip, the jar, the account at the window, the seed library, the brick oven, the keeper’s yards and the team arena. All fourteen screens opened from a disposable save on the published site. A damaged download stayed inactive. A new tab opened without a network connection, continued the game and reached the reading desk and the palace gate.
 
-Where the story stands, the public build is 86900365. The gallery includes the new pages. The direct, exploring and quiet routes are still short of the evidence needed for 2,200 active hours.
+### 358. Light before the map
+
+Opening the first sky had been waiting on the whole walking engine, the kitchens, the pitches and the later rooms. The first script in the public copy was just over six megabytes before compression.
+
+The next build starts the same sky with a script of about 215 kilobytes. It fetches the walking game under the opening and the larger activities as they are needed. The complete offline download still includes them all. A traveller can back out while a room opens. A failed transfer has a way back and a retry. The save checks for a paper and the memories left by it have their own small record, independent of the longer writing.
+
+Where the story stands, these are file sizes in a local build. The earlier game is still live. The two new tests cover a slow arrival, leaving, reopening and an interrupted transfer.

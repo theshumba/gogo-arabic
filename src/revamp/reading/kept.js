@@ -1,5 +1,5 @@
-import { books, unlocked } from './catalogue.js';
-import { loadLog } from './log.js';
+import { books, unlocked } from './bindings.js';
+import { loadLog } from './storage.js';
 const places = new Map(
   books.filter((b) => b.place && b.object).map((b) => [b.place + '|' + b.object, b])
 );

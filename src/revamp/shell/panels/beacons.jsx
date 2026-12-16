@@ -1,4 +1,5 @@
-import Panel from '../../beacons/Trials.jsx';
+import { whenOpened } from '../WhenOpened.jsx';
+const Panel = whenOpened('Beacon trials', () => import('../../beacons/Trials.jsx'));
 export default {
   id: 'beacons',
   label: 'Beacon trials',

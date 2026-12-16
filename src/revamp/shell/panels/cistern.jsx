@@ -1,4 +1,5 @@
-import Panel from '../../vault/Cistern.jsx';
+import { whenOpened } from '../WhenOpened.jsx';
+const Panel = whenOpened('Cisterns', () => import('../../vault/Cistern.jsx'));
 export default {
   id: 'cisterns',
   order: 23,
