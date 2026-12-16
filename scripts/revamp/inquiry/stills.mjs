@@ -1,6 +1,7 @@
 import { createRequire } from 'node:module';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { drawChoice } from '../../../src/revamp/inquiry/objects.js';
 import { drawRoom, size } from '../../../src/revamp/inquiry/scene.js';
 const { PNG } = createRequire(import.meta.url)('playwright-core/lib/utilsBundle');
 const dest = resolve(process.argv[2] || '/tmp/gogo-inquiry');
@@ -73,5 +74,11 @@ for (const [current, id, label] of [
     );
   }
 }
+sheet('bread', 'Shares for three households', 180, 48, (plot, _paste, _actor, take) => {
+  for (let i = 0; i < 3; i++) drawChoice(plot, 'PAT-047', i, take, i * 60);
+});
+sheet('sun', 'Morning dials', 240, 48, (plot, _paste, _actor, take) => {
+  for (let i = 0; i < 4; i++) drawChoice(plot, 'PAT-048', i, take, i * 60);
+});
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

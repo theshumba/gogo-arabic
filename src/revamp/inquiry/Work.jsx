@@ -1,4 +1,6 @@
-import { useState, useEffect, useRef } from 'react';
+import { useLayoutEffect, useState, useEffect, useRef } from 'react';
+import { drawChoice, badgeSize } from './objects.js';
+import { Scene } from './Scene.jsx';
 import { Line } from '../thread/Reading.jsx';
 import { Button } from '../reading/Message.jsx';
 import { quiet, playWord, stopWord, voiceFor } from '../shell/sound.js';
@@ -12,6 +14,31 @@ const messages = {
   ambiguous: 'Put in the mark that tells these readings apart.',
   empty: 'Add your first word.',
 };
+function ChoicePicture({ id, n }) {
+  const el = useRef(null);
+  useLayoutEffect(() => {
+    const g = el.current.getContext('2d');
+    if (!g) return;
+    g.clearRect(0, 0, ...badgeSize);
+    drawChoice(
+      (x, y, w, h, c) => {
+        g.fillStyle = c;
+        g.fillRect(x, y, w, h);
+      },
+      id,
+      n
+    );
+  }, [id, n]);
+  return (
+    <canvas
+      ref={el}
+      className="iq-picture"
+      width={badgeSize[0]}
+      height={badgeSize[1]}
+      aria-hidden="true"
+    />
+  );
+}
 function useMoment(token, enabled) {
   const [moment] = useState(() => (enabled ? observe(token) : null));
   useEffect(() => {
@@ -341,64 +368,86 @@ export function Work({ lesson, at, mark, style, swap, byEar, setEar, send, revie
     if (result !== 'right') hint(result);
     if (result !== 'empty') send(result);
   };
+  const stops = ['Notice', 'Sort', 'Write', 'Reply'];
+  const phase = notice ? 0 : writing ? 2 : post ? 3 : 1;
   return (
     <>
-      {post ? (
-        <>
+      <div className="iq-setting">
+        <Scene room={lesson.room} phase={Math.min(phase, 2)} />
+        {post ? (
           <p>A note has come back to the class.</p>
-          <After t={t} moment={moment} aid={aid} visible={opened} show={open} />
-        </>
-      ) : notice ? (
-        <>
+        ) : notice ? (
           <p>{lesson.brief}</p>
+        ) : at === 1 ? (
+          <div className="rr-quote">
+            <span className="rr-by">Tasnim</span>
+            <p>{lesson.why}</p>
+          </div>
+        ) : (
+          <Fold label="Recall the pattern">
+            <p>{lesson.why}</p>
+          </Fold>
+        )}
+        <div className="iq-stages" role="group" aria-label="Four parts of the lesson">
+          {stops.map((name, i) => (
+            <span
+              key={name}
+              aria-current={phase === i ? 'step' : undefined}
+              className={i < phase ? 'complete' : undefined}
+            >
+              {name}
+            </span>
+          ))}
+        </div>
+      </div>
+      <div className="iq-task">
+        {post ? (
+          <After t={t} moment={moment} aid={aid} visible={opened} show={open} />
+        ) : notice ? (
           <Examples
             example={lesson.example}
             bins={lesson.bins}
             preview={(n) => moment?.preview(n)}
           />
-        </>
-      ) : at === 1 ? (
-        <div className="rr-quote">
-          <span className="rr-by">Tasnim</span>
-          <p>{lesson.why}</p>
-        </div>
-      ) : (
-        <Fold label="Recall the pattern">
-          <p>{lesson.why}</p>
-        </Fold>
-      )}
-      {post && !opened ? null : writing ? (
-        <Writer {...{ id: lesson.id, t, style, swap, at, answer, hint, mistake, help: aid }} />
-      ) : (
-        <>
-          {t.kind === 'sort' && (
-            <div className="rr-by">
-              Slip {t.n} / {t.length}
+        ) : null}
+        {post && !opened ? null : writing ? (
+          <Writer {...{ id: lesson.id, t, style, swap, at, answer, hint, mistake, help: aid }} />
+        ) : (
+          <>
+            {t.kind === 'sort' && (
+              <div className="rr-by">
+                Slip {t.n} / {t.length}
+              </div>
+            )}
+            <p className="rr-question">{t.prompt}</p>
+            {t.kind === 'sort' && <Slip {...{ t, moment, byEar, setEar, aid }} />}
+            <div className="rr-answers">
+              {optionsFor(lesson.id, at).map((x, i) => (
+                <Button
+                  key={x}
+                  first={
+                    !i && !(byEar && t.ar && !quiet() && voiceFor('', t.ar, 'Arabic narrator'))
+                  }
+                  onClick={() => answer(x)}
+                >
+                  {t.kind === 'sort' && ['PAT-047', 'PAT-048'].includes(lesson.id) && (
+                    <ChoicePicture id={lesson.id} n={i} />
+                  )}
+                  {x}
+                </Button>
+              ))}
             </div>
-          )}
-          <p className="rr-question">{t.prompt}</p>
-          {t.kind === 'sort' && <Slip {...{ t, moment, byEar, setEar, aid }} />}
-          <div className="rr-answers">
-            {optionsFor(lesson.id, at).map((x, i) => (
-              <Button
-                key={x}
-                first={!i && !(byEar && t.ar && !quiet() && voiceFor('', t.ar, 'Arabic narrator'))}
-                onClick={() => answer(x)}
-              >
-                {x}
-              </Button>
-            ))}
-          </div>
-          {mistake && (
-            <p className="rr-mistake" role="status">
-              {notice ? 'Try another set of examples.' : t.clue}
-            </p>
-          )}
-          <Fold label="Ask for a clue" onOpen={aid}>
-            <p>{t.clue}</p>
-          </Fold>
-        </>
-      )}
+            {mistake && (
+              <p className="rr-mistake" role="status">
+                {notice ? 'Try another set of examples.' : t.clue}
+              </p>
+            )}
+            <Fold label="Ask for a clue" onOpen={aid}>
+              <p>{t.clue}</p>
+            </Fold>
+          </>
+        )}
+      </div>
     </>
   );
 }

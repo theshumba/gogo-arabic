@@ -47,6 +47,16 @@ try {
   try {
     await begin();
     assert.deepEqual(await passTrials(p, OASIS_AND_LIBRARY), []);
+    // Only the earlier journey is a fixture. Use an ordinary study record for
+    // the word with a mark the learner requested help with.
+    const prior = await p.evaluate(async () => {
+      const { rows } = await import('/src/revamp/study/shelf.js');
+      const { blank, record, saveStudy } = await import('/src/revamp/study/progress.js');
+      const flag = rows.find((c) => c.source === 'alam');
+      saveStudy(record(blank(), 'read', flag, 1, null, Date.now()));
+      return localStorage.getItem('gogo-revamp:learning-v1');
+    });
+    assert(prior);
     await p.locator('.menu-btn').first().tap();
     await p.getByRole('menuitem', { name: 'The inquiry desk' }).tap();
     await p.locator('.iq-desk').waitFor({ timeout: 17000 });
@@ -120,8 +130,16 @@ try {
     await tap('Read the class book');
     await p.keyboard.press('Escape');
     await btn('Read again').waitFor();
-    await p.getByRole('searchbox').fill('PAT-010');
-    await tap('Look for the pattern');
+    const letter = p.locator('[data-letter="PAT-010"]');
+    await letter.waitFor();
+    await p.setViewportSize(small);
+    await shot('corner');
+    const search = p.getByRole('searchbox');
+    await search.fill('PAT-023');
+    assert(!(await letter.count()));
+    await search.clear();
+    await letter.locator('button').tap();
+    assert.equal(await p.evaluate(() => localStorage.getItem('gogo-revamp:learning-v1')), prior);
     await p.setViewportSize(phone);
     const t = await p.evaluate(
       async () => (await import('/src/revamp/inquiry/catalogue.js')).index['PAT-010'].tasks
@@ -134,6 +152,9 @@ try {
     assert.equal(await visible.textContent(), t[1].ar);
     await tap(t[1].labels[t[1].answer]);
     assert.equal((await log()).files['PAT-010'].marks, '02');
+    await tap('All patterns');
+    assert(!(await letter.count()));
+    assert.equal(await p.evaluate(() => localStorage.getItem('gogo-revamp:learning-v1')), prior);
     assert.deepEqual(errors, []);
     console.log('Pattern completed', result.files);
   } catch (e) {

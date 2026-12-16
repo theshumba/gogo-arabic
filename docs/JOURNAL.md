@@ -3938,4 +3938,10 @@ The new public game adds three doors. The shelf offers books at three reading le
 
 The December edition at 9ce08193 includes 1,254 playable draft subjects from the nine lists. The time needed to read, write and listen to them is still a separate question. The offline copy has 1,738 files. Removing that copy leaves the saved journey intact.
 
-Where the story stands, the public build has 35 of the 64 whole game milestones in the harbour log. They vary in size. The log counts them once each. A teacher has yet to review the new work, and the full length remains unproven.
+### 461. The fold in the page
+
+When someone has asked for help at the long table or on the road, Tasnim can fold the corner on a related lesson. If she already has the very same line in her class, she brings it out. She makes no claim about why a person asked and she leaves the original record alone.
+
+The school on a laptop now has room for a view across the desk. The story stays on the left while the two examples and the choices fit on the right. The class learns to count beyond ten, sort parcels, divide a loaf and keep four appointments. The paper dials and the plates of bread each have their own picture with a readable label.
+
+Where the story stands, 48 patterns can be read in the local school. Forty are in the public edition.

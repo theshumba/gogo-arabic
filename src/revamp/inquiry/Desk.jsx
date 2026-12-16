@@ -6,12 +6,15 @@ import { Button } from '../reading/Message.jsx';
 import { Line } from '../thread/Reading.jsx';
 import { readDesk, saveDesk, resultOf, step } from './progress.js';
 import { lessons } from './catalogue.js';
+import { invite } from './invitations.js';
 import { Scene } from './Scene.jsx';
 import { Work } from './Work.jsx';
 import '../reading/reading.css';
 import './desk.css';
 
-function Table({ items, log, open, take, filter, find, scope, seek, page }) {
+function Table({ items, opening, log, open, take, filter, find, scope, seek, page }) {
+  const [fold] = useState(() => invite(opening, log));
+  const offer = fold && !filter.trim() && scope === 'All' && !page;
   const entries = items.map((l) => ({ l, n: resultOf(log, l.id).marks.length }));
   const match = entries.filter(
     ({ l, n }) =>
@@ -39,6 +42,19 @@ function Table({ items, log, open, take, filter, find, scope, seek, page }) {
         Look for a pattern in the signs and letters. Sort the slips, then write something for the
         class.
       </p>
+      {offer && (
+        <article className="rr-quote" data-letter={fold.id}>
+          <span className="rr-by">A folded corner from Tasnim</span>
+          <p>
+            You met this {fold.place}. {fold.prompt}
+          </p>
+          <Line ar={fold.card.ar} />
+          <p>{fold.card.en}</p>
+          <Button main first onClick={() => open(fold.id)}>
+            Try · {fold.lesson.title}
+          </Button>
+        </article>
+      )}
       {items.length > 1 && (
         <>
           <div className="rr-switch">
@@ -92,7 +108,7 @@ function Table({ items, log, open, take, filter, find, scope, seek, page }) {
           <h3>{l.title}</h3>
           <p>{l.brief}</p>
           <div className="rr-row">
-            <Button main first={i === 0} onClick={() => open(l.id)}>
+            <Button main first={!offer && i === 0} onClick={() => open(l.id)}>
               {n === l.tasks.length ? 'Read again' : n ? 'Carry on' : 'Look for the pattern'}
             </Button>
             <small>
@@ -150,7 +166,7 @@ function Kept({ lesson, marks, practise, next, open }) {
     </>
   );
 }
-export default function Desk({ onClose, onSection, entry }) {
+export default function Desk({ opening, onClose, onSection, entry }) {
   const [snapshot, setSnapshot] = useState(() => readDesk());
   const live = useRef(snapshot);
   const { log, locked } = snapshot;
@@ -165,7 +181,6 @@ export default function Desk({ onClose, onSection, entry }) {
   const file = lesson && resultOf(log, code);
   const at = queue?.[0] ?? file?.marks.length;
   const done = lesson && at === lesson.tasks.length;
-  const turn = lesson?.tasks[at];
   function open(id) {
     stopWord();
     review(null);
@@ -238,6 +253,7 @@ export default function Desk({ onClose, onSection, entry }) {
         ) : !lesson ? (
           <Table
             items={lessons}
+            opening={opening}
             {...{ log, open, scope, filter, page, seek }}
             find={(x) => {
               seek(0);
@@ -270,7 +286,6 @@ export default function Desk({ onClose, onSection, entry }) {
               />
             ) : (
               <div key={at} className="iq-work">
-                <Scene room={lesson.room} phase={at === 0 ? 0 : turn.kind === 'sort' ? 1 : 2} />
                 <Work
                   lesson={lesson}
                   at={at}

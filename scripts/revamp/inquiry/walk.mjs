@@ -97,6 +97,14 @@ try {
           if (manual) await text.press('Control+Enter');
           else await btn('Check the line').click();
         } else {
+          if (t.kind === 'sort' && t.n === 2 && ['PAT-047', 'PAT-048'].includes(l.id)) {
+            const icons = p.locator('.iq-picture');
+            assert.equal(await icons.count(), t.labels.length);
+            const rendered = await icons.evaluateAll((cs) => cs.map((c) => c.toDataURL()));
+            assert.equal(new Set(rendered).size, t.labels.length);
+            await p.locator('.rr-answers').scrollIntoViewIfNeeded();
+            await shot(l.id + '-choices');
+          }
           const option = btn(t.labels[t.answer]);
           if (manual && i === 0) {
             await option.focus();
