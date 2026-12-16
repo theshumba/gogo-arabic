@@ -1,8 +1,9 @@
 import { useState, useEffect } from 'react';
+import { clipping } from './clippings.js';
 import { Line } from '../thread/Reading.jsx';
 import { WORDS } from '../../data/opening/learning.js';
 import { quiet, voiceFor, playWord, stopWord } from '../shell/sound.js';
-import { publication, tokens, partLabel } from './forms.js';
+import { dispatch, publication, tokens, partLabel } from './forms.js';
 import { noteKey, choicesFor, checkText, fromTiles } from './studio.js';
 export function Button({ children, first, main, ...props }) {
   return (
@@ -107,7 +108,38 @@ function Remember({ v, act, help }) {
     </>
   );
 }
-function Margin({ v, act, help, show }) {
+export function Earlier({ s, v, help, act }) {
+  const saved = clipping(s, v.book);
+  if (!saved) return null;
+  return (
+    <details data-earlier={saved.id}>
+      <summary>
+        {saved.rows.length ? 'From my paper' : 'Previous issue'} · {saved.title}
+      </summary>
+      {saved.rows.length ? (
+        <>
+          <p>{saved.question}</p>
+          {saved.rows.map((row) => (
+            <div className="wl-inset" key={row.name}>
+              <strong>{row.name}</strong>
+              {row.lines.map((t) => (
+                <Language key={t.ar} text={t} help={help} />
+              ))}
+            </div>
+          ))}
+        </>
+      ) : (
+        <p>You can write the earlier story first or begin here.</p>
+      )}
+      {saved.rows.length < 2 && (
+        <Button onClick={() => act('open', saved.id)}>
+          {saved.rows.length ? 'Finish' : 'Open'} the earlier issue
+        </Button>
+      )}
+    </details>
+  );
+}
+function Margin({ s, v, act, help, show }) {
   const [tip, say] = useState('');
   const { page, draft } = v;
   const words = tokens(page.witness.ar);
@@ -115,6 +147,7 @@ function Margin({ v, act, help, show }) {
   return (
     <>
       <p>{page.context}</p>
+      <Earlier s={s} v={v} help={help} act={act} />
       <div className="wl-inset">
         <strong>{page.person}</strong>
         <Language text={page.witness} help={help} />
@@ -166,7 +199,10 @@ function SortCopy({ v, act, help }) {
       <small>
         {c.heading} · {at + 1} / {c.steps.length}
       </small>
-      <p>{c.steps[at]}</p>
+      <div className="wl-direction">
+        <p>{c.steps[at]}</p>
+        {clue && <small role="status">{c.clue}</small>}
+      </div>
       {at > 0 && (
         <div className="wl-inset">
           {c.order.slice(0, at).map((i) => (
@@ -176,17 +212,36 @@ function SortCopy({ v, act, help }) {
       )}
       {c.rows.map((item, i) =>
         c.order.slice(0, at).includes(i) ? null : (
-          <Button key={i} data-set={i} first={i === 0} onClick={() => hint(!act('set', i))}>
+          <Button
+            key={i}
+            data-set={i}
+            first={i === c.rows.findIndex((_r, n) => !c.order.slice(0, at).includes(n))}
+            onClick={() => hint(!act('set', i))}
+          >
             <Language text={item} help={help} />
           </Button>
         )
       )}
-      {clue && (
-        <div className="wl-reply" role="status">
-          {c.clue}
-        </div>
+      {v.book.id === 'NEW-46' && v.recall && (
+        <details>
+          <summary>Look back at my first review</summary>
+          {v.recall.lines.map((r) => (
+            <Language key={r.ar} text={r} help={help} />
+          ))}
+        </details>
       )}
     </>
+  );
+}
+export function Dispatch({ page, help }) {
+  const rows = dispatch(page);
+  if (!rows.length) return null;
+  return (
+    <section data-copy={rows.length}>
+      {rows.map((r) => (
+        <Language text={r} help={help} key={r.ar} />
+      ))}
+    </section>
   );
 }
 function Pair({ v, act, help }) {
@@ -197,6 +252,7 @@ function Pair({ v, act, help }) {
   return (
     <>
       <p>{page.context}</p>
+      <Dispatch page={page} help={help} />
       {j === 0 ? (
         <aside className="wl-margin">
           <small>{page.cut ? page.cut.heading : 'In the margin'}</small>
@@ -348,6 +404,7 @@ export function Printed({ v, help, note }) {
   return (
     <div className={'wl-printed' + (two ? ' wl-two' : '')}>
       <section>
+        <Dispatch page={v.page} help={help} />
         {two && <strong>My account</strong>}
         <Language text={selected[0]} help={help} />
       </section>

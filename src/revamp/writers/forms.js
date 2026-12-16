@@ -92,6 +92,7 @@ export function partLabel(book, i) {
 }
 export const spine = (id) => id[0] + id.slice(-2);
 export const linesOn = (p, selection) => p.parts.map((pair, i) => pair[selection[i]]);
+export const dispatch = (p) => (p.cut?.printed ? p.cut.order.map((i) => p.cut.rows[i]) : []);
 export const sentences = (p) => [p.witness, ...p.parts.flat()];
 export const tokens = (ar) =>
   ar

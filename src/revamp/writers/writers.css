@@ -324,6 +324,14 @@
 .wl-panel .wl-find input {
   flex: 1 1 154px;
 }
+.wl-panel select {
+  min-width: 0;
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+.wl-panel .wl-inset > select {
+  width: 100%;
+}
 .wl-panel .wl-find select {
   flex: 1 0 auto;
 }
@@ -355,6 +363,22 @@
 }
 .wl-panel .wl-paper > small:empty {
   display: none;
+}
+.wl-panel .wl-direction {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 7px 9px;
+  background: var(--p-parch-light);
+  color: var(--ink);
+  border-inline-start: 3px solid var(--surface-frame);
+}
+.wl-panel .wl-direction small {
+  display: block;
+  margin-top: 6px;
+}
+.wl-panel [data-set] {
+  scroll-margin-top: 8em;
 }
 .wl-panel .wl-paper:only-child {
   height: auto;
@@ -457,6 +481,9 @@
   }
 }
 @media (max-height: 540px) {
+  .wl-panel .wl-direction {
+    position: static;
+  }
   .wl-panel.wl-full .wl-left {
     max-width: 310px;
   }

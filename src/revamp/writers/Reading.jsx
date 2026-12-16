@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
-import { Button, Language } from './Writing.jsx';
+import { Button, Dispatch, Language } from './Writing.jsx';
 import { linesOn, partLabel } from './forms.js';
+import { issues } from './clippings.js';
 import { noteKey } from './studio.js';
 const paperTitles = {
   book: 'Read my bound book',
@@ -105,6 +106,38 @@ function Play({ v, help, notes, point }) {
     </>
   );
 }
+function Issues({ s, v, journal, act }) {
+  const bound = issues(s);
+  if (bound.length < 2) return null;
+  const selected = bound.findIndex((w) => w.id === v.book.id);
+  const next = bound[selected + 1] || bound[0];
+  return (
+    <div className="wl-inset">
+      <strong>My harbour paper</strong>
+      <small>{bound.length} reports with letters and replies</small>
+      <select
+        data-nav
+        aria-label="Read issue"
+        value={v.book.id}
+        onChange={(ev) => act('open', ev.target.value)}
+      >
+        {bound.map((w) => (
+          <option key={w.id} value={w.id}>
+            {w.id.slice(-2)} · {w.title}
+          </option>
+        ))}
+      </select>
+      <Button onClick={() => act('open', next.id)}>
+        {selected === bound.length - 1 ? 'First' : 'Next'} report · {next.title}
+      </Button>
+      <Button onClick={journal}>Download my whole paper (.txt)</Button>
+      <small>
+        Includes your private paragraphs on these completed reports. Unfinished reports stay
+        separate.
+      </small>
+    </div>
+  );
+}
 function PrintedWork({ v, help, notes }) {
   const [reverse, reorder] = useState(false);
   const { book: w, f } = v;
@@ -133,13 +166,27 @@ function PrintedWork({ v, help, notes }) {
             <small>
               {partLabel(w, j)} · {p.title}
             </small>
-            <Language text={row[0]} help={help} />
-            {extra && (
-              <p className="wl-note" dir="auto">
-                {extra}
-              </p>
+            <Dispatch page={p} help={help} />
+            {w.id === 'NEW-51' && !extra ? (
+              <Language
+                text={{
+                  ar: row[0].ar + ' ' + row[1].ar,
+                  tr: row[0].tr + ' ' + row[1].tr,
+                  en: row[0].en + ' ' + row[1].en,
+                }}
+                help={help}
+              />
+            ) : (
+              <>
+                <Language text={row[0]} help={help} />
+                {extra && (
+                  <p className="wl-note" dir="auto">
+                    {extra}
+                  </p>
+                )}
+                <Language text={row[1]} help={help} />
+              </>
             )}
-            <Language text={row[1]} help={help} />
           </div>
         );
       })}
@@ -156,6 +203,7 @@ export function Reading({ point, ...props }) {
       </small>
       <h3>{v.book.title}</h3>
       {playing ? <Play {...props} point={point} /> : <PrintedWork {...props} />}
+      {v.book.form === 'news' && <Issues {...props} />}
       <div className="wl-row">
         <Button onClick={() => show(!help)}>{help ? 'Hide meaning' : 'Help with Arabic'}</Button>
         {v.book.finalPages && <Button onClick={props.clean}>Download reading copy (.txt)</Button>}

@@ -3890,4 +3890,10 @@ Mum said she had read the story so many times she could finish it with the light
 
 The twenty second-shelf books last two sittings apiece. A tucked-away drawer holds four of them. Together with the first shelf and the short reading circle there are 41 titles and 525 pages of new draft Arabic. The limit on the pages a bookmark can remember will have to grow before the longest books arrive.
 
-Where the story stands, the new books and the Mountain are at home on the Mac.
+### 453. A reader writes back
+
+A crowded ferry notice gives the passenger twelve rules. The paper has room for three. What must a new passenger find out before setting foot on the quay?
+
+Luay now has a year of stories. Every one of his 52 issues has a second edition and a letter back. In five, the reporter can turn to the exact words they chose for an earlier issue. Harun will read his criticism twice if asked. The much longer letter about seals has to give way to five lines.
+
+Where the story stands, the writing press has 67 subjects and 164 steps. A reporter can download their own paper and leave private additions out of the save.

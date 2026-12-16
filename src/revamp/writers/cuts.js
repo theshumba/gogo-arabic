@@ -1,6 +1,7 @@
 // Real pieces of copy for the editor, director and printer. Each highlighted
 // action leaves a reproducible sequence in the reader's margin.
 import { line } from './forms.js';
+import { dispatches } from './dispatches.js';
 const set = (heading, steps, order, clue, ...rows) => ({ heading, steps, order, clue, rows });
 const kitchen = [
   line('أَضَعُ الْغِطَاءَ.', 'Aḍaʿu l-ghiṭāʾ.', 'I put on the lid.'),
@@ -8,6 +9,7 @@ const kitchen = [
   line('أَسْكُبُ الْحَسَاءَ.', 'Askubu l-ḥasāʾ.', 'I pour the soup.'),
 ];
 export const cuts = {
+  ...dispatches,
   'BOK-01/4': set(
     'Help from another room',
     ['Begin with the empty vessel.', 'What happens before the lid goes on?', 'Finish the job.'],

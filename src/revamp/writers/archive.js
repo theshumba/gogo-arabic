@@ -5,7 +5,7 @@ const shelves = {
   PLA: [1, 20],
   PRO: [1, 20],
   'STR-OAS': [12, 1],
-  NEW: [2, 2],
+  NEW: [52, 2],
 };
 export const subjects = new Map(
   Object.entries(shelves).flatMap(([prefix, [size, count]]) =>

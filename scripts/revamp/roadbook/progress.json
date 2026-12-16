@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-16T20:52:47Z",
+  "stamp": "2026-12-16T20:56:40Z",
   "release": "c574949e",
   "next": ["2026-12-16T21:35:00Z", "2026-12-16T22:35:00Z"],
-  "note": "Twenty new books have reached the second shelf. You can cover a line, tell it from memory and uncover a word when you need it. The Mountain has 24 new evenings.",
+  "note": "The paper has 52 issues with a letter back for each. Read what you wrote last week and decide what to print next. Twenty longer books and Mountain evenings are also ready here.",
   "recent": "The Palace is open for cases. You can hear back from people you helped in earlier worlds.",
-  "headline": "The night the lamp went out",
+  "headline": "A year at the harbour",
   "writing": [
     ["Story scenes", 2, 2, 182, "Sentences and Faris’s account. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -13,7 +13,7 @@
     ["Books and circles", 0, 41, 176, "A title can be a short book or several readings."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
-    ["Writing projects", 0, 17, 192, "Books, visitors, issues, commissions and plays."],
+    ["Writing projects", 0, 67, 192, "Books, visitors, issues, commissions and plays."],
     ["Inquiries", 0, 0, 192, "Language patterns, hearings and six-part investigations."]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],

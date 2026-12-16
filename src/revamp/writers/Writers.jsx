@@ -2,9 +2,10 @@ import { useRef, useState, useLayoutEffect, useEffect } from 'react';
 import { useNavKeys } from '../shell/keys.js';
 import { useMenuPad } from '../vault/deckInput.js';
 import { canonical } from '../study/text.js';
+import { newspaper } from './clippings.js';
 import { actionFor, Reading } from './Reading.jsx';
 import { Room } from './Room.jsx';
-import { Button, Writing, ReadingSlip, Printed, Personal } from './Writing.jsx';
+import { Button, Earlier, Writing, ReadingSlip, Printed, Personal } from './Writing.jsx';
 import { labels, partLabel } from './forms.js';
 import { works } from './cases.js';
 import {
@@ -39,6 +40,8 @@ function Shelf({ s, allowed, act, mine, query, setQuery }) {
             w.world,
             labels[w.form],
             w.title,
+            w.id,
+            w.about,
             ...(s.files[w.id]?.bound || []).flatMap((pair, j) =>
               w.pages[j].parts.map((rows, k) => rows[pair[k]].ar)
             ),
@@ -109,6 +112,7 @@ function Shelf({ s, allowed, act, mine, query, setQuery }) {
         <Button key={w.id} data-work={w.id} first={!i} onClick={() => act('open', w.id)}>
           <small>
             {w.world} · {labels[w.form]}
+            {w.form === 'news' && ' · ' + w.id.slice(-2)}
           </small>
           <strong>{w.title}</strong>
           <span>
@@ -156,7 +160,7 @@ const actions = {
   project: 'Take the commission',
   play: 'Read the first cue',
 };
-function Open({ v, act }) {
+function Open({ v, act, s, help }) {
   const { book: w, page, i, draft, f } = v;
   return (
     <div className="wl-paper">
@@ -165,6 +169,7 @@ function Open({ v, act }) {
       </small>
       <h3>{w.title}</h3>
       <p>{w.about}</p>
+      <Earlier s={s} v={v} act={act} help={help} />
       <div className="wl-inset">
         <small>
           {partLabel(w, i)} · {i + 1} of {w.pages.length}
@@ -232,6 +237,7 @@ function Kept(props) {
           {selected[0].response} {selected[1].response}
         </p>
       </div>
+      <Earlier {...props} />
       {ready(s, w) && actionFor(w) && (
         <Button main first data-performance onClick={() => props.point(0)}>
           {actionFor(w)}
@@ -266,13 +272,17 @@ function Kept(props) {
     </div>
   );
 }
-function download(s, notes, finished) {
+function download(s, notes, finished, paper) {
   const url = URL.createObjectURL(
-    new Blob([plainCopy(s, notes, finished)], { type: 'text/plain;charset=utf-8' })
+    new Blob([paper ? newspaper(s, notes) : plainCopy(s, notes, finished)], {
+      type: 'text/plain;charset=utf-8',
+    })
   );
   const a = document.createElement('a');
   a.href = url;
-  a.download = (finished ? 'Reading-copy-' : 'My-writing-') + s.work + '.txt';
+  a.download = paper
+    ? 'My-harbour-paper.txt'
+    : (finished ? 'Reading-copy-' : 'My-writing-') + s.work + '.txt';
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
@@ -319,10 +329,10 @@ export default function Writers({ opening, placeId, onClose }) {
     annotate((old) => ({ ...old, [k]: value }));
   }
   const unsaved = works.filter((w) => w.pages.some((_, i) => notes[noteKey(w, i)]?.trim()));
-  function copy(w = book, finished = false) {
+  function copy(w = book, finished = false, paper = false) {
     try {
-      download({ ...s, work: w.id, mode: 'invite' }, notes, finished);
-      setCopied('Text copy requested · ' + w.title);
+      download({ ...s, work: w.id, mode: 'invite' }, notes, finished, paper);
+      setCopied('Text copy requested · ' + (paper ? 'Harbour paper' : w.title));
     } catch {
       setCopied('The download did not open. Keep the room open and copy your writing by hand.');
     }
@@ -345,7 +355,11 @@ export default function Writers({ opening, placeId, onClose }) {
       : station !== null
         ? 'station' + station
         : stage;
-  const anchor = s.work + panel + v.i + (stage === 'choose' ? v.pair.length : '');
+  const anchor =
+    s.work +
+    panel +
+    v.i +
+    (stage === 'sort' ? '/' + draft.proof : stage === 'choose' ? v.pair.length : '');
   useNavKeys(wrap, {
     onBack: back,
     onKey(e) {
@@ -413,6 +427,7 @@ export default function Writers({ opening, placeId, onClose }) {
     allowed,
     copy: () => copy(),
     clean: () => copy(book, true),
+    journal: () => copy(book, true, true),
     notes,
     point,
     edit,
@@ -420,8 +435,10 @@ export default function Writers({ opening, placeId, onClose }) {
   const full = away || shelf || stage === 'invite' || (scene !== null && book.form === 'play');
   function look(i) {
     if (i === 3) return gesture('stacks');
+    if (i === 1 && shelf && ready(s, book) && !draft) return gesture('open', book.id);
     if (i === 1) return gesture('begin') || visit(null);
     if (i === 2) return gesture('owned');
+    if (shelf && ready(s, book) && !draft) return gesture('open', book.id);
     if (shelf || stage === 'invite') return gesture('begin');
     visit(0);
   }

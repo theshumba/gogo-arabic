@@ -15,6 +15,7 @@ import {
   plainCopy,
   noteKey,
 } from './studio.js';
+import { clipping, issues, newspaper } from './clippings.js';
 import { catalogue, works } from './cases.js';
 import { tokens, sentences } from './forms.js';
 const noMarks = (str) => str.replace(/[\u064b-\u0652\u0670]/gu, '');
@@ -97,6 +98,8 @@ describe('Writing room', () => {
       }
     }
     expect(checkText('كَتَبَ', ['كُتُبٌ'])).toBe(0);
+    const quoted = catalogue.get('NEW-47').pages[0].parts[1][1].ar;
+    expect(checkText(quoted.replace('«', '“').replace('»', '”'), tokens(quoted))).toBe(-1);
     expect(checkText('كتب', ['كُتُبٌ'])).toBe(-1);
   });
   it('keeps the old page until its revision is accepted and never puts private text in a save', () => {
@@ -193,4 +196,59 @@ it('separates the final reading copy of a guide from its private notes and retir
   expect(clean).toContain('Corrected first page');
   expect(clean.split('\n\n').slice(1)).toHaveLength(w.finalPages.length);
   expect(clean.startsWith(w.title + '\n\n' + w.pages[17].parts[0][1].ar)).toBe(true);
+});
+
+it('keeps Mays’s three field notes in order and omits her packed lunch from the five-line report', () => {
+  const w = catalogue.get('NEW-12'),
+    s = finish(open(w)),
+    p = w.pages[0];
+  const lines = plainCopy(s)
+    .split('\n')
+    .filter((v) => /\p{Script=Arabic}/u.test(v));
+  expect(lines).toHaveLength(5);
+  expect(lines.slice(0, 3)).toEqual([3, 1, 4].map((i) => p.cut.rows[i].ar));
+  expect(plainCopy(s)).not.toContain(p.cut.rows[0].ar);
+});
+it('keeps previous issues on hand without filling in anyone’s unwritten words', () => {
+  const earlier = catalogue.get('NEW-15'),
+    correction = catalogue.get('NEW-16');
+  const first = finish(open(earlier), 1, 1);
+  expect(clipping(initial(), correction).rows).toEqual([]);
+  const lines = clipping(first, correction).rows;
+  expect(lines).toHaveLength(1);
+  expect(lines[0].lines.map((r) => r.ar)).toEqual(earlier.pages[0].parts.map((p) => p[1].ar));
+  const s = finish(move(first, 'begin'), 0, 1);
+  const revised = finish(move(move(s, 'read', 0), 'revise'), 0, 1);
+  expect(clipping(revised, correction).rows[0].lines[0].ar).toBe(earlier.pages[0].parts[0][0].ar);
+});
+
+it('repeats both lines of the critic’s review in order before allowing Harun an update', () => {
+  const w = catalogue.get('NEW-46');
+  for (const praise of [0, 1])
+    for (const spoon of [0, 1]) {
+      const s = move(finish(open(w), praise, spoon), 'begin');
+      const c = view(s).page.cut;
+      expect(c.order.map((i) => c.rows[i].ar)).toEqual([
+        w.pages[0].parts[0][praise].ar,
+        w.pages[0].parts[1][spoon].ar,
+      ]);
+      expect(ready(finish(s), w)).toBe(true);
+    }
+});
+it('prints whole editions with their edits and keeps unbound pages out', () => {
+  let s = initial();
+  for (const id of ['NEW-25', 'NEW-12', 'NEW-51', 'NEW-52']) {
+    const a = finish(move(move(s, 'open', id), 'begin'));
+    s = id === 'NEW-52' ? a : finish(move(a, 'begin'));
+  }
+  const orig = JSON.stringify(s);
+  const paper = newspaper(s, { 'NEW-25/1': 'Additional private section', 'NEW-52/0': 'Pending' });
+  expect(paper).toContain('Additional private section');
+  expect(paper).not.toContain('Pending');
+  expect(issues(s).map((w) => w.id)).toEqual(['NEW-12', 'NEW-25', 'NEW-51']);
+  const names = issues(s).map((w) => w.title);
+  expect(paper.indexOf(names[0])).toBeLessThan(paper.indexOf(names[1]));
+  const single = catalogue.get('NEW-51').pages[0];
+  expect(paper).toContain(single.parts[0][0].ar + ' ' + single.parts[1][1].ar);
+  expect(JSON.stringify(s)).toBe(orig);
 });

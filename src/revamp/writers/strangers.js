@@ -10,7 +10,7 @@ export const strangers = [
         'Only the door',
         'A visitor',
         'fanus',
-        'Two doors open onto the square. The blue one belongs to a weaver. The one opposite is marked by a copper ring. Listen to the visitor before you choose what to put on her note.',
+        'Two doors open onto the square. The blue one belongs to a weaver. The one opposite is marked by a copper ring. Read the visitor’s words before you write her note.',
         'What is the mark made of?',
         line(
           'مُصْلِحُ الْمَصَابِيحِ لَهُ بَابٌ عَلَيْهِ حَلْقَةٌ مِنْ *نُحَاسٍ.',

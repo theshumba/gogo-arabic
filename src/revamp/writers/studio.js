@@ -4,6 +4,7 @@ import { proofCount } from './cuts.js';
 import { WORLDS, isReached } from '../atlas.js';
 import { canonical, mix } from '../study/text.js';
 import { catalogue, works } from './cases.js';
+import { printedLines } from './clippings.js';
 import { tokens, linesOn, partLabel } from './forms.js';
 
 import { key, isWriters } from './archive.js';
@@ -52,6 +53,24 @@ function consistent(tiles, words) {
     return false;
   return tiles.every((i) => index(i, words.length));
 }
+// The critic insists both parts of this player's review are repeated.
+// A revision of that review will also change the two recall targets.
+function pageAt(w, bound, i) {
+  const page = w.pages[i];
+  if (w.id !== 'NEW-46' || i !== 1 || !bound[0]) return page;
+  const [good, bad] = bound[0];
+  const [praise, criticism] = w.pages[0].parts;
+  return {
+    ...page,
+    cut: {
+      heading: 'An encore for Harun',
+      steps: ['Repeat the exact praise you chose.', 'Now repeat your reservation.'],
+      order: [good + 2, bad],
+      rows: [...criticism, ...praise],
+      clue: 'Both lines must be exactly as you printed them. Refer to the earlier review below.',
+    },
+  };
+}
 function scrub(w, f) {
   const bound = [];
   for (const row of Array.isArray(f?.bound) ? f.bound.slice(0, w.pages.length) : []) {
@@ -66,7 +85,7 @@ function scrub(w, f) {
     (w.form === 'visitor' && bound.length)
   )
     return { bound };
-  const p = w.pages[src.at],
+  const p = pageAt(w, bound, src.at),
     d = empty(src.at);
   d.remembered = p.recall !== undefined && src.remembered === true;
   if (index(src.proof, proofCount(p) + 1)) d.proof = src.proof;
@@ -129,6 +148,13 @@ export function save(s, storage) {
 }
 export function nextBook(s, allowed) {
   const order = works.filter((w) => allowed(w) && !ready(s, w));
+  const writing = catalogue.get(s.work);
+  const issue = (w) => w.form === 'news' && s.files[w.id]?.bound?.length === 1;
+  if (writing.form === 'news') {
+    const nextIssue = order.find((w) => w.form === 'news' && w.id > writing.id);
+    const unfinished = order.find((w) => issue(w) && w !== writing);
+    if (unfinished || nextIssue) return unfinished || nextIssue;
+  }
   return (
     order.find((w) => s.files[w.id]?.draft && w.id !== s.work) ||
     order.find((w) => w.id !== s.work) ||
@@ -141,7 +167,7 @@ export function view(s) {
     draft = f.draft;
   const i =
     s.mode === 'read' ? s.cursor : (draft?.at ?? Math.min(f.bound.length, book.pages.length - 1));
-  const page = book.pages[i],
+  const page = pageAt(book, f.bound, i),
     pair = s.mode === 'read' ? f.bound[i] : draft?.pair || [];
   const selected = linesOn(page, pair);
   const recall =
@@ -197,7 +223,8 @@ function matchesWord(typed, model) {
 }
 export function checkText(text, words) {
   if (typeof text !== 'string' || text.length > 1000) return 0;
-  const list = canonical(text).split(' ');
+  // A quoted title can carry a joined conjunction before the opening quote.
+  const list = canonical(text.replace(/[«»“”"]/gu, '')).split(' ');
   for (let i = 0; i < words.length; i++) if (!list[i] || !matchesWord(list[i], words[i])) return i;
   return list.length === words.length ? -1 : words.length;
 }
@@ -290,9 +317,7 @@ export function plainCopy(s, notes = {}, finished = false) {
         finished && w.finalPages
           ? null
           : partLabel(w, i) + ' · ' + p.title + (!finished && f.draft?.at === i ? ' (draft)' : ''),
-        a?.ar,
-        note,
-        b?.ar,
+        ...printedLines(w, p, a?.ar, note, b?.ar),
       ]
         .filter(Boolean)
         .join('\n')

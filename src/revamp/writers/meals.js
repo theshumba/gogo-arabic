@@ -4,7 +4,7 @@ export const meals = [
     'BOK-01',
     'Home',
     'A bowl for the late traveller',
-    'One rainy evening you cooked lentil soup. The last person arrived after dark. Eight people want to remember that meal for entirely different reasons.',
+    'One rainy evening you cooked lentil soup. The last person arrived after dark. Eight pages will tell the story of that meal. Each one starts with a different question.',
     [
       page(
         'The seat kept free',

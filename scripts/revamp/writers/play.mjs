@@ -143,120 +143,186 @@ try {
     await dot('publish');
     assert.equal((await model()).stage, 'read');
   }
-  try {
-    await enter();
-    await shot('home');
-    await btn('Open the first page').focus();
-    await p.keyboard.press('Enter');
-    await dot('mark', 0);
-    assert.equal((await model()).stage, 'source');
-    await dot('mark', (await model()).page.proof[0]);
-    await p.setViewportSize(phone);
-    await shot('opening');
-    await dot('choice', 1);
-    await dot('choice', 0);
-    await dot('write', 0);
-    await dot('tile', 0);
-    await enter();
-    assert.deepEqual((await model()).draft.tiles, [0]);
-    await tap('Check my line');
-    assert.equal((await model()).stage, 'write');
-    await shot('tiles');
-    for (let i = 1; i < (await model()).words.length; i++) await dot('tile', i);
-    await tap('Check my line');
-    await dot('publish');
-    await btn('Write the next page').focus();
-    await pause();
-    await pressPad(0);
-    assert.equal((await model()).i, 1);
-    await dot('mark', (await model()).page.proof[0]);
-    await dot('choice', 0);
-    await dot('choice', 1);
-    await dot('write', 1);
-    await tap('Type in Arabic');
-    const input = p.getByLabel('Write the chosen line');
-    await input.fill('Private practice');
-    await input.press('Enter');
-    assert(!JSON.stringify(await raw()).includes('Private practice'));
-    await input.fill((await model()).write.ar);
-    await input.press('Enter');
-    await dot('publish');
-    await p.setViewportSize(small);
-    for (let i = 2; i < 8; i++) {
-      await dot('next');
-      await write({ pic: i === 6 ? 'two' : null });
-    }
-    await dot('performance');
-    await tap('Read the beginning first');
-    await shot('reading');
-    await p.locator('.wl-right').getByRole('button', { name: 'Return to pages' }).tap();
-    assert.equal(total(await get()), 8);
-    console.log('Book kept across reload, controller and keyboard, eight original pages');
-    await open('STR-OAS-01');
-    await tap('Help with Arabic');
-    await write({ pic: 'visitor' });
-    assert.equal(await btn('Rewrite this page').count(), 0);
-    await p.setViewportSize(desktop);
+  async function press() {
     await enter(true);
-    await open('NEW-01');
-    await write({ pic: 'news' });
-    await tap('A week later');
-    await write({ pic: 'week' });
+    const stories = [...catalogue.values()].filter((w) => w.form === 'news');
+    const captures = {
+      10: 'tide',
+      12: 'seals',
+      16: 'weight',
+      25: 'route',
+      29: 'ferry',
+      42: 'correction',
+      52: 'letter',
+    };
+    await open(stories[0].id);
+    for (const [n, w] of stories.entries()) {
+      const number = n + 1;
+      if (n) {
+        await dot('next');
+        assert.equal((await model()).book.id, w.id);
+        await tap('Visit the quay');
+      }
+      if ([1, 12, 20, 35, 41, 51].includes(number))
+        await p.setViewportSize(
+          [1, 12, 41].includes(number) ? desktop : [20, 51].includes(number) ? phone : small
+        );
+      if ([16, 19, 31, 42, 52].includes(number)) {
+        const clipping = p.locator('[data-earlier]');
+        await clipping.locator('summary').tap();
+        assert.equal((await clipping.locator('.wl-language').count()) >= 4, true);
+        if (number === 16) await shot('earlier-issue');
+      }
+      await write({ pic: captures[number] });
+      if (number === 12) assert.equal(await p.locator('.wl-printed .wl-language').count(), 5);
+      await tap('A week later');
+      await write();
+      assert.equal(total(await get()), 2 * number);
+      if (number === 25) {
+        await dot('performance');
+        await shot('route-copy');
+        await p.locator('.wl-right').getByRole('button', { name: 'Return to pages' }).tap();
+      }
+      if (number % 10 === 0) console.log(number, 'complete reports with follow-up letters');
+    }
     await dot('performance');
-    await shot('both');
-    await open('PRO-01');
-    await write({ pic: 'guide' });
-    if (!fast) {
-      for (let i = 1; i < 20; i++) {
-        await dot('next');
-        await write();
-      }
-      await dot('performance');
-      await shot('handover');
-      console.log('20 editorial steps and the complete reader copy');
-    }
-    await open('PLA-1');
-    await write({ pic: 'play' });
-    if (!fast) {
-      for (let i = 1; i < 20; i++) {
-        await dot('next');
-        await write();
-      }
-      await dot('performance');
-      await tap('Take the second part');
-      await dot('cue', 0);
-      await dot('actor', 0);
-      await tap('Ask the prompter');
-      await dot('cue', 1);
-      await p.getByLabel('Choose scene').selectOption('19');
-      await dot('cue', 38);
-      await dot('actor', 0);
-      await shot('curtain');
-      assert(await p.getByText(/All 20 scenes performed/).count());
-      console.log('20 linked cues through curtain, recast the second role');
-    }
-    await p.setViewportSize(phone);
-    await open('STR-OAS-02');
-    await write({ stop: true });
-    await tap('Add my own words');
-    const note = 'Private mock-up writing';
-    await p.getByLabel('Personal paragraph').fill(note);
-    const event = p.waitForEvent('download');
-    await tap('Download this work (.txt)');
-    const file = await event;
-    assert(readFileSync(await file.path(), 'utf8').includes(note));
-    await dot('publish');
-    assert(!JSON.stringify(await raw()).includes(note));
-    await tap('Close');
-    await tap('Stay in the room');
-    await tap('Close');
-    await tap('Close without keeping private text in the game');
-    await p.locator('.wl-panel').waitFor({ state: 'detached' });
+    await shot('letter-copy');
+    const downloaded = p.waitForEvent('download');
+    await tap('Download my whole paper (.txt)');
+    const copy = readFileSync(await (await downloaded).path(), 'utf8');
+    for (const w of stories) assert(copy.includes(w.title));
+    await p.getByLabel('Read issue').selectOption('NEW-51');
+    await dot('performance');
+    assert.equal(await p.locator('[data-finished] .wl-language').count(), 2);
     assert.deepEqual(errors, []);
+    const count = total(await get());
+    await tap('My shelf');
+    await p.getByLabel('Find a work').fill('NEW-12');
+    await dot('work', 'NEW-12');
+    await dot('performance');
+    assert.equal(await p.locator('[data-finished] .wl-language').count(), 7);
     console.log(
-      total(await get()),
-      'steps, protected writing and download, 320/390/1366, no page errors'
+      count,
+      'newspaper pages through shelf, clippings, mobile and reading copies, no page errors'
     );
+  }
+  try {
+    if (process.env.GOGO_WRITER_PRESS === '1') await press();
+    else {
+      await enter();
+      await shot('home');
+      await btn('Open the first page').focus();
+      await p.keyboard.press('Enter');
+      await dot('mark', 0);
+      assert.equal((await model()).stage, 'source');
+      await dot('mark', (await model()).page.proof[0]);
+      await p.setViewportSize(phone);
+      await shot('opening');
+      await dot('choice', 1);
+      await dot('choice', 0);
+      await dot('write', 0);
+      await dot('tile', 0);
+      await enter();
+      assert.deepEqual((await model()).draft.tiles, [0]);
+      await tap('Check my line');
+      assert.equal((await model()).stage, 'write');
+      await shot('tiles');
+      for (let i = 1; i < (await model()).words.length; i++) await dot('tile', i);
+      await tap('Check my line');
+      await dot('publish');
+      await btn('Write the next page').focus();
+      await pause();
+      await pressPad(0);
+      assert.equal((await model()).i, 1);
+      await dot('mark', (await model()).page.proof[0]);
+      await dot('choice', 0);
+      await dot('choice', 1);
+      await dot('write', 1);
+      await tap('Type in Arabic');
+      const input = p.getByLabel('Write the chosen line');
+      await input.fill('Private practice');
+      await input.press('Enter');
+      assert(!JSON.stringify(await raw()).includes('Private practice'));
+      await input.fill((await model()).write.ar);
+      await input.press('Enter');
+      await dot('publish');
+      await p.setViewportSize(small);
+      for (let i = 2; i < 8; i++) {
+        await dot('next');
+        await write({ pic: i === 6 ? 'two' : null });
+      }
+      await dot('performance');
+      await tap('Read the beginning first');
+      await shot('reading');
+      await p.locator('.wl-right').getByRole('button', { name: 'Return to pages' }).tap();
+      assert.equal(total(await get()), 8);
+      console.log('Book kept across reload, controller and keyboard, eight original pages');
+      await open('STR-OAS-01');
+      await tap('Help with Arabic');
+      await write({ pic: 'visitor' });
+      assert.equal(await btn('Rewrite this page').count(), 0);
+      await p.setViewportSize(desktop);
+      await enter(true);
+      await open('NEW-01');
+      await write({ pic: 'news' });
+      await tap('A week later');
+      await write({ pic: 'week' });
+      await dot('performance');
+      await shot('both');
+      await open('PRO-01');
+      await write({ pic: 'guide' });
+      if (!fast) {
+        for (let i = 1; i < 20; i++) {
+          await dot('next');
+          await write();
+        }
+        await dot('performance');
+        await shot('handover');
+        console.log('20 editorial steps and the complete reader copy');
+      }
+      await open('PLA-1');
+      await write({ pic: 'play' });
+      if (!fast) {
+        for (let i = 1; i < 20; i++) {
+          await dot('next');
+          await write();
+        }
+        await dot('performance');
+        await tap('Take the second part');
+        await dot('cue', 0);
+        await dot('actor', 0);
+        await tap('Ask the prompter');
+        await dot('cue', 1);
+        await p.getByLabel('Choose scene').selectOption('19');
+        await dot('cue', 38);
+        await dot('actor', 0);
+        await shot('curtain');
+        assert(await p.getByText(/All 20 scenes performed/).count());
+        console.log('20 linked cues through curtain, recast the second role');
+      }
+      await p.setViewportSize(phone);
+      await open('STR-OAS-02');
+      await write({ stop: true });
+      await tap('Add my own words');
+      const note = 'Private mock-up writing';
+      await p.getByLabel('Personal paragraph').fill(note);
+      const event = p.waitForEvent('download');
+      await tap('Download this work (.txt)');
+      const file = await event;
+      assert(readFileSync(await file.path(), 'utf8').includes(note));
+      await dot('publish');
+      assert(!JSON.stringify(await raw()).includes(note));
+      await tap('Close');
+      await tap('Stay in the room');
+      await tap('Close');
+      await tap('Close without keeping private text in the game');
+      await p.locator('.wl-panel').waitFor({ state: 'detached' });
+      assert.deepEqual(errors, []);
+      console.log(
+        total(await get()),
+        'steps, protected writing and download, 320/390/1366, no page errors'
+      );
+    }
   } catch (err) {
     await p.screenshot({ path: join(out, 'issue.png') });
     const v = await model();
