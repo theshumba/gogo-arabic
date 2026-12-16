@@ -6,6 +6,8 @@ import { OASIS_AND_LIBRARY, WORLDS } from '../worlds.mjs';
 import { books, library } from '../../../src/revamp/evenings/catalogue.js';
 import { isEvenings, logKey } from '../../../src/revamp/evenings/log.js';
 import { eveningPlaces } from '../../../src/revamp/story/rooftops.js';
+import { well, pilot } from '../../../src/revamp/evenings/tales/well/index.js';
+import { WELL } from '../../../src/revamp/evenings/serialLog.js';
 import { canonical } from '../../../src/revamp/study/text.js';
 import { mkdir } from 'node:fs/promises';
 import assert from 'node:assert/strict';
@@ -14,6 +16,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
 const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
+const inWell = mode.includes('well') || mode.includes('all');
 const inLibrary = mode.includes('library') || mode.includes('all');
 const inMarket = mode.includes('market') || mode.includes('all');
 const inFarm = mode.includes('farm') || mode.includes('all');
@@ -729,6 +732,129 @@ try {
     ]);
     console.log(
       'Eight Home discoveries, clues after binding, private morning notes, a letter and five readings with restores passed.'
+    );
+  }
+  if (inWell) {
+    await page.setViewportSize(wide);
+    const title = /^The well with two owners/;
+    const state = async () => (await log()).series[WELL];
+    const cards = room.locator('.ev-cards button');
+    const bookcase = async () => {
+      await open();
+      if (await button('Stories').count()) await tap('Stories');
+      if (!(await button(title).count())) {
+        await tap('Choose a story');
+        if (await button(/^Oasis ·/).count()) await tap(/^Oasis ·/);
+        if (!(await button(title).count())) {
+          await tap('Sit with Jaddah');
+          await tap('Stories');
+        }
+      }
+      await tap(title);
+    };
+    await bookcase();
+    await button('Start night 1').waitFor();
+    await snap('well');
+    await tap('Start night 1');
+    await tap('Read the extended first night');
+    await tap('Meaning');
+    await tap('Word by word');
+    await tap('Next word');
+    assert.equal(await room.locator('mark').innerText(), pilot.paragraphs[0].ar.split(' ')[1]);
+    await tap('Next passage');
+    await tap('Chapters');
+    await tap(/^3 · The wall/);
+    await snap('well-long');
+    const chapter = pilot.chapters[2].start;
+    assert.equal((await state()).long, chapter);
+    await tap('Close');
+    await bookcase();
+    await tap(/^Extended first night · Passage/);
+    assert.equal(await room.locator('.ev-read').textContent(), pilot.paragraphs[chapter].ar);
+    await tap('Chapters');
+    await tap(/^8 · /);
+    for (let j = 0; j < pilot.chapters[7].length - 1; j++) await press('Enter');
+    await tap('Close the chapter');
+    await tap('Return to the first night');
+    assert.equal((await state()).long, pilot.paragraphs.length);
+    for (const b of well) {
+      const n = b.number;
+      if (n === 1) {
+        await page.setViewportSize(small);
+        await tap('Next page');
+        await tap('Previous');
+        assert.equal((await state()).step, 1);
+      }
+      if (n === 2) {
+        const choice = well[0].keepsakes[1];
+        assert.equal(await room.locator('.ev-before [lang=ar]').textContent(), choice.after);
+        await snap('well-remember');
+      }
+      if (n === 3) await page.setViewportSize(wide);
+      if (n === 10 || n === 23) await snap('well-night-' + n);
+      await tap('Next page');
+      await tap('Next page');
+      await tap('Where were we?');
+      for (const [i, q] of b.questions.entries()) {
+        const index = q.choices.findIndex((c) => c.ar === q.answer);
+        if (n === 1 && i === 0) {
+          await cards.nth(1 - index).tap();
+          assert.equal((await state()).corrections, 1);
+          await tap('Jaddah’s words');
+          await tap('In the extended reading');
+          assert.equal((await state()).long, pilot.paragraphs.length);
+          await tap('Meaning');
+          await tap('Type instead');
+          await snap('well-type');
+          await room.getByRole('textbox').fill(canonical(q.answer, false));
+          await press('Enter');
+          assert.equal((await state()).step, 4);
+          await tap('Choose instead');
+        } else {
+          await cards.nth(index).tap();
+        }
+      }
+      if (b.recap) {
+        assert.equal((await state()).step, 12);
+        for (const [j, line] of b.recap.entries()) {
+          if (n === 6 && j === 2) {
+            await tap('Close');
+            await bookcase();
+            await tap(/^Continue night 6/);
+            assert.equal((await state()).summary, 2);
+            await tap('Your summary');
+            await snap('well-recap');
+          }
+          if (n === 12 && j === 0) {
+            await tap('Look back at the story');
+            await tap('Type instead');
+            const input = room.getByRole('textbox');
+            await input.fill(canonical(line.ar, false));
+            await snap('well-summary');
+            await press('Enter');
+            assert.equal((await state()).summary, 1);
+            await tap('Choose instead');
+          } else await cards.filter({ hasText: line.ar }).tap();
+        }
+        console.log('Reached the end of night ' + n + ' with its five-part summary.');
+      }
+      await cards.nth(n % 2).tap();
+      assert.equal((await state()).marks.length, n);
+      if (n < 24) await tap('Start night ' + (n + 1));
+    }
+    await tap('All 24 nights');
+    await tap('Meaning');
+    await snap('well-final');
+    await tap('Return to the last night');
+    await tap('Summary');
+    await page.setViewportSize(phone);
+    await snap('well-record');
+    await tap('Back to the tale');
+    await tap('Stories');
+    await tap('Back to game');
+    assert.equal((await state()).marks, '10'.repeat(12));
+    console.log(
+      'All 24 nights, 216 replies, four summaries, one wrong answer, a typed repair, a chapter and a recap restored.'
     );
   }
   assert(isEvenings(await log()));

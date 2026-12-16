@@ -1,0 +1,108 @@
+import { mix, compareWritten, canonical } from '../study/text.js';
+import { firstEpisode, recapDue, WELL, longPages } from './serialLog.js';
+// A stable order across restores. Give both sides four or five right answers
+// and avoid long runs of a single position among the nine questions.
+const orders = mix(
+  Array.from({ length: 512 }, (_, i) => i.toString(2).padStart(9, '0')).filter(
+    (order) =>
+      !order.includes('0000') &&
+      !order.includes('1111') &&
+      [4, 5].includes(order.split('1').length - 1)
+  ),
+  WELL
+);
+export function firstDifference(input, answer) {
+  const words = canonical(input, false).split(' '),
+    model = canonical(answer, false).split(' ');
+  const index = words.findIndex((word, i) => word !== model[i]);
+  return index < 0 ? words.length + 1 : index + 1;
+}
+export function taleOf(source) {
+  return source
+    .trim()
+    .split('\n\n')
+    .map((block, i) => {
+      const [header, ...rows] = block.split('\n').map((s) => s.split('|'));
+      const [number, title] = header;
+      if (+number !== i + 1 || rows.length !== 14) throw Error('Incomplete night ' + number);
+      const pages = rows.slice(0, 3).map(([ar, en]) => ({ ar, en }));
+      const questions = rows.slice(3, 12).map(([ar, en, yes, right, no, wrong, hint], j) => {
+        const choices = [
+          { ar: yes, en: right },
+          { ar: no, en: wrong },
+        ];
+        if (orders[i][j] === '1') choices.reverse();
+        return { ar, en, answer: yes, choices, hint, page: Math.floor(j / 3) };
+      });
+      const keepsakes = rows
+        .slice(12)
+        .map(([ar, en, after, meaning]) => ({ ar, en, after, meaning }));
+      return {
+        id: WELL + ':' + number,
+        world: 'WELL',
+        number: +number,
+        title,
+        teller: 'Jaddah',
+        listener: 'Jaddah',
+        pages,
+        questions,
+        keepsakes,
+      };
+    });
+}
+export function longReading(source) {
+  const chapters = [];
+  const paragraphs = source
+    .trim()
+    .split('\n\n')
+    .flatMap((block, index) => {
+      const [header, ...rows] = block.split('\n').map((s) => s.split('|'));
+      const [number, title] = header;
+      const start = chapters.reduce((n, ch) => n + ch.length, 0);
+      if (+number !== index + 1) throw Error('Missing chapter ' + number);
+      chapters.push({ start, length: rows.length, title });
+      return rows.map(([ar, en], line) => ({ chapter: index, line, ar, en }));
+    });
+  if (paragraphs.length !== longPages) throw Error('Reading length and saved positions disagree');
+  return { chapters, paragraphs };
+}
+export function seriesEvent(log, event, series) {
+  const file = log.series?.[WELL] ?? firstEpisode(),
+    { type, value } = event;
+  const amend = (fields) => ({
+    ...log,
+    series: { ...log.series, [WELL]: { ...file, ...fields } },
+    rev: log.rev + 1,
+  });
+  const right = () => amend({ step: file.step + 1 });
+  const retry = () =>
+    file.corrections === 65535 ? log : amend({ corrections: file.corrections + 1 });
+  if (type === 'begin' && !log.series?.[WELL]) return amend({});
+  if (
+    type === 'page' &&
+    Number.isInteger(value) &&
+    value >= 0 &&
+    value <= longPages &&
+    value !== file.long
+  )
+    return amend({ long: value });
+  const n = file.marks.length,
+    episode = series[n];
+  if (!episode) return log;
+  if (file.step < 3) return type === 'read' ? right() : log;
+  if (file.step < 12) {
+    if (type !== 'reply' || typeof value !== 'string') return log;
+    const answer = episode.questions[file.step - 3].answer;
+    return ['exact', 'letters'].includes(compareWritten(value, answer)) ? right() : retry();
+  }
+  if (recapDue(file)) {
+    if (type !== 'recap' || typeof value !== 'string') return log;
+    const expected = episode.recap[file.summary].ar;
+    return ['exact', 'letters'].includes(compareWritten(value, expected))
+      ? amend({ summary: file.summary + 1 })
+      : retry();
+  }
+  return type === 'choose' && (value === 0 || value === 1)
+    ? amend({ step: 0, summary: 0, marks: file.marks + value })
+    : log;
+}

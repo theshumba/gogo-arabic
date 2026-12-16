@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { books as cases } from '../../../src/revamp/reading/bindings.js';
 import { books as evenings } from '../../../src/revamp/evenings/catalogue.js';
+import { well } from '../../../src/revamp/evenings/tales/well/index.js';
+import { WELL } from '../../../src/revamp/evenings/serialLog.js';
 import { writers } from '../../../src/revamp/letters/threads.js';
 import { topics } from '../../../src/revamp/conversations/table.js';
 import { books } from '../../../src/revamp/bookshelf/catalogue.js';
@@ -19,7 +21,15 @@ const totals = [182, 160, 264, 180, 176, 256, 248, 192, 192];
 const subjects = [
   null,
   cases.filter((b) => b.source?.startsWith('CAS-')).map((b) => b.source),
-  evenings.map((b) => b.id),
+  [
+    ...evenings.map((b) => b.id),
+    ...[[WELL, well]]
+      .filter(
+        ([, nights]) =>
+          nights.length === 24 && nights.every((n) => n.pages.length && n.questions.length)
+      )
+      .map(([id]) => id),
+  ],
   writers.flatMap((w) => w.stories.map((s) => s.id)),
   books.map((b) => b.id),
   requests.map((r) => r.id),

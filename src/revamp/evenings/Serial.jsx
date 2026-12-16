@@ -1,0 +1,616 @@
+import { useEffect, useRef, useState } from 'react';
+import { useNavKeys } from '../shell/keys.js';
+import { mix, compareWritten } from '../study/text.js';
+import { Arabic, Key } from './Leaf.jsx';
+import * as wellArt from './art/well.js';
+import { firstEpisode, recapDue, WELL, longPages } from './serialLog.js';
+import { firstDifference, seriesEvent } from './serial.js';
+import { well, pilot } from './tales/well/index.js';
+
+const position = (file) =>
+  file.step < 3
+    ? 'Page ' + (file.step + 1) + ' of 3'
+    : file.step < 12
+      ? 'Reply ' + (file.step - 2) + ' of 9'
+      : recapDue(file)
+        ? 'Summary ' + (file.summary + 1) + ' of 5'
+        : 'Choose a keepsake';
+const kept = (file, n) => well[n]?.keepsakes[Number(file.marks[n])];
+
+function Lines({ line, meaning }) {
+  return (
+    <>
+      <Arabic>{line.ar}</Arabic>
+      {meaning && <p className="ev-gloss">{line.en}</p>}
+    </>
+  );
+}
+function Bookmark({ choice, meaning }) {
+  return (
+    <div className="ev-before">
+      <small>Your keepsake{meaning ? ' · ' + choice.en : ''}</small>
+      <Arabic>{choice.after}</Arabic>
+      {meaning && <p className="ev-gloss">{choice.meaning}</p>}
+    </div>
+  );
+}
+function ReadingAid({ line, meaning, label, children, small = false }) {
+  const [at, setAt] = useState(-1);
+  const words = line.ar.split(' ');
+  return (
+    <>
+      <Arabic className={small ? 'ev-request' : 'ev-read'}>
+        {words.map((word, i) => (
+          <span key={i}>
+            {i ? ' ' : ''}
+            {at === i ? <mark>{word}</mark> : word}
+          </span>
+        ))}
+      </Arabic>
+      {at >= 0 && (
+        <small aria-live="polite">
+          Word {at + 1} of {words.length}
+        </small>
+      )}
+      {meaning && <p className="ev-gloss">{line.en}</p>}
+      <div className="ev-actions">
+        {children}
+        {label}
+        {at >= 0 && <Key onClick={() => setAt(at - 1)}>Previous word</Key>}
+        <Key onClick={() => setAt(at === words.length - 1 ? -1 : at + 1)}>
+          {at === -1 ? 'Word by word' : at === words.length - 1 ? 'Whole line' : 'Next word'}
+        </Key>
+      </div>
+    </>
+  );
+}
+
+function Evening({ book, file, meaning, label, send, open }) {
+  const [earlier, move] = useState(null),
+    i = earlier ?? file.step;
+  const clue = kept(file, file.marks.length - 1);
+  return (
+    <>
+      <div className="ev-kicker">
+        Night {book.number} · {book.title} · {i + 1} of 3
+      </div>
+      {i === 0 && clue && <Bookmark choice={clue} meaning={meaning} />}
+      <ReadingAid key={i} line={book.pages[i]} meaning={meaning} label={label}>
+        <Key
+          first
+          className="ev-primary"
+          onClick={() => {
+            if (i === file.step) {
+              move(null);
+              send('read');
+            } else move(i + 1);
+          }}
+        >
+          {i < 2 ? 'Next page' : 'Where were we?'}
+        </Key>
+        {i > 0 && <Key onClick={() => move(i - 1)}>Previous</Key>}
+      </ReadingAid>
+      {book.number === 1 && <Key onClick={() => open('long')}>Read the extended first night</Key>}
+    </>
+  );
+}
+
+function Trace({ evidence, meaning, children }) {
+  const [show, reveal] = useState(false);
+  return (
+    <>
+      <Key aria-expanded={show} onClick={() => reveal(!show)}>
+        {children}
+      </Key>
+      {show &&
+        evidence.map(({ citation, line }) => (
+          <div className="ev-before" key={citation}>
+            <small>{citation}</small>
+            <Lines line={line} meaning={meaning} />
+          </div>
+        ))}
+    </>
+  );
+}
+function Respond({ book, file, meaning, label, send, typed, setTyped }) {
+  const summary = recapDue(file),
+    i = summary ? file.summary : file.step - 3;
+  const step = summary ? book.recap[i] : book.questions[i];
+  const Editor = summary ? 'textarea' : 'input';
+  const passage = summary ? null : book.pages[step.page];
+  const answer = summary ? step.ar : step.answer;
+  const cards = summary ? mix(book.recap.slice(i), book.id + ':catchup' + i) : step.choices;
+  const [text, setText] = useState(''),
+    [wrong, report] = useState(false),
+    [show, source] = useState(false),
+    [help, model] = useState(false);
+  const top = useRef(null),
+    field = useRef(null);
+  useEffect(() => {
+    if (typed) field.current?.focus({ preventScroll: true });
+  }, [typed]);
+  const submit = (value) => {
+    if (!['exact', 'letters'].includes(compareWritten(value, answer))) {
+      report(true);
+      top.current?.scrollIntoView?.({ block: 'start' });
+    }
+    send(summary ? 'recap' : 'reply', value);
+  };
+  return (
+    <>
+      <div ref={top} className="ev-kicker">
+        Night {book.number} · {summary ? 'A late listener' : 'Where were we?'} · {position(file)}
+      </div>
+      {summary ? (
+        <>
+          <p>
+            Help a late listener catch up on nights {book.number - 5} to {book.number}. Rebuild the
+            five lines in order.
+          </p>
+          {i > 0 && (
+            <div className="ev-before">
+              <small>Last line</small>
+              <Lines line={book.recap[i - 1]} meaning={meaning} />
+            </div>
+          )}
+          <p>
+            {i === 0
+              ? 'How did these six nights begin?'
+              : i === 4
+                ? 'How did this part end?'
+                : 'What comes next?'}
+          </p>
+          <div className="ev-actions">
+            {label}
+            <Key aria-expanded={show} onClick={() => source(!show)}>
+              Your summary
+            </Key>
+          </div>
+          <Trace evidence={step.evidence} meaning={meaning}>
+            Look back at the story
+          </Trace>
+          {show && (
+            <div className="ev-before">
+              {i === 0 ? (
+                <p>Your first line will go here.</p>
+              ) : (
+                book.recap
+                  .slice(0, i)
+                  .map((row, j) => <Lines key={j} line={row} meaning={meaning} />)
+              )}
+            </div>
+          )}
+        </>
+      ) : (
+        <>
+          <ReadingAid small line={step} meaning={meaning} label={label}>
+            <Key aria-expanded={show} onClick={() => source(!show)}>
+              Jaddah’s words
+            </Key>
+          </ReadingAid>
+          {show && (
+            <div className="ev-before">
+              <small>Page {step.page + 1}</small>
+              <Lines line={passage} meaning={meaning} />
+              {step.evidence && (
+                <Trace evidence={step.evidence} meaning={meaning}>
+                  In the extended reading
+                </Trace>
+              )}
+            </div>
+          )}
+        </>
+      )}
+      {wrong && (
+        <div className="ev-message" role="status">
+          {typed ? 'Check word ' + firstDifference(text, answer) + ' against the notebook. ' : ''}
+          {summary ? 'Look for the next event after the one you placed.' : step.hint}
+        </div>
+      )}
+      {help && (
+        <div className="ev-before">
+          <small>Notebook line</small>
+          <Lines line={summary ? step : cards.find((q) => q.ar === answer)} meaning={meaning} />
+        </div>
+      )}
+      {typed ? (
+        <>
+          <label>
+            Write the notebook line. Vowels are optional.
+            <Editor
+              rows={summary ? 4 : undefined}
+              lang="ar"
+              dir="rtl"
+              ref={field}
+              maxLength={420}
+              value={text}
+              onChange={(e) => {
+                setText(e.target.value);
+                report(false);
+              }}
+              autoComplete="off"
+              autoCorrect="off"
+              spellCheck={false}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && !e.repeat && !e.nativeEvent.isComposing && text.trim()) {
+                  e.preventDefault();
+                  submit(text);
+                }
+              }}
+            />
+          </label>
+          <Key disabled={!text.trim()} className="ev-primary" onClick={() => submit(text)}>
+            Keep this line
+          </Key>
+        </>
+      ) : (
+        <div className="ev-cards">
+          {cards.map((choice, j) => (
+            <Key first={j === 0} key={j} className="ev-end" onClick={() => submit(choice.ar)}>
+              <Arabic>{choice.ar}</Arabic>
+              {meaning && <small>{choice.en}</small>}
+            </Key>
+          ))}
+        </div>
+      )}
+      <div className="ev-actions">
+        <Key
+          onClick={() => {
+            report(false);
+            setTyped(!typed);
+          }}
+        >
+          {typed ? 'Choose instead' : 'Type instead'}
+        </Key>
+        <Key aria-expanded={help} onClick={() => model(!help)}>
+          Notebook line
+        </Key>
+      </div>
+    </>
+  );
+}
+
+function Keepsake({ book, meaning, label, send, finish }) {
+  return (
+    <>
+      <div className="ev-kicker">
+        Night {book.number} · {book.title}
+      </div>
+      <h3>
+        {book.number === 24
+          ? 'How will you end Jaddah’s story?'
+          : 'What will you keep until tomorrow?'}
+      </h3>
+      <p>
+        {book.number === 24
+          ? 'You can visit this ending again.'
+          : 'Your choice stays in the notebook and returns on the next night.'}
+      </p>
+      <div className="ev-cards">
+        {book.keepsakes.map((mark, j) => (
+          <Key
+            key={j}
+            first={!j}
+            className="ev-end"
+            onClick={() => {
+              send('choose', j);
+              finish();
+            }}
+          >
+            <Arabic>{mark.ar}</Arabic>
+            {meaning && <small>{mark.en}</small>}
+          </Key>
+        ))}
+      </div>
+      <div className="ev-actions">{label}</div>
+    </>
+  );
+}
+
+function LongBook({ file, label, meaning, open, send }) {
+  const at = file.long;
+  const [index, show] = useState(false);
+  const page = pilot.paragraphs[at],
+    chapter = pilot.chapters[page?.chapter];
+  return (
+    <>
+      <div className="ev-kicker">
+        Extended first night ·{' '}
+        {page ? 'Passage ' + (at + 1) + ' of ' + longPages : 'End of the reading'}
+      </div>
+      {page ? (
+        <>
+          <h3>
+            {page.chapter + 1} · {chapter.title}
+          </h3>
+          <ReadingAid key={at} label={label} meaning={meaning} line={page}>
+            <Key first className="ev-primary" onClick={() => send('page', at + 1)}>
+              {at === longPages - 1
+                ? 'Close the chapter'
+                : page.line + 1 === chapter.length
+                  ? 'Next chapter'
+                  : 'Next passage'}
+            </Key>
+            {at > 0 && <Key onClick={() => send('page', at - 1)}>Previous passage</Key>}
+          </ReadingAid>
+        </>
+      ) : (
+        <>
+          <p>
+            Jaddah has asked you to keep two promises in mind. The nine replies belong to the
+            shorter first reading.
+          </p>
+          <Key
+            first
+            className="ev-primary"
+            onClick={() => open(file.marks.length ? 'overview' : 'play')}
+          >
+            {file.marks.length ? 'Return to the tale' : 'Return to the first night'}
+          </Key>
+          <Key onClick={() => send('page', longPages - 1)}>Last passage</Key>
+        </>
+      )}
+      <div className="ev-actions">
+        <Key aria-expanded={index} onClick={() => show(!index)}>
+          Chapters
+        </Key>
+        {page && (
+          <Key onClick={() => open(file.marks.length ? 'overview' : 'play')}>
+            {file.marks.length ? 'Return to the tale' : 'Return to the first night'}
+          </Key>
+        )}
+      </div>
+      {index && (
+        <>
+          <small>
+            Choosing a chapter moves your bookmark. The shorter reading keeps its own place.
+          </small>
+          <div className="ev-grid">
+            {pilot.chapters.map((ch, i) => (
+              <Key
+                key={i}
+                aria-pressed={i === page?.chapter}
+                onClick={() => {
+                  show(false);
+                  send('page', ch.start);
+                }}
+              >
+                {i + 1} · {ch.title}
+                <small>Passage {ch.start + 1}</small>
+              </Key>
+            ))}
+          </div>
+        </>
+      )}
+    </>
+  );
+}
+
+function Review({ file, n, meaning, label, open }) {
+  const book = well[n],
+    [what, set] = useState('Reading');
+  return (
+    <>
+      <div className="ev-kicker">
+        Night {book.number} · {book.title}
+      </div>
+      <Bookmark choice={kept(file, n)} meaning={meaning} />
+      <div className="ev-actions">
+        {['Reading', 'Replies', ...(book.recap ? ['Summary'] : [])].map((name, i) => (
+          <Key key={name} first={i === 0} aria-pressed={what === name} onClick={() => set(name)}>
+            {name}
+          </Key>
+        ))}
+        {label}
+      </div>
+      <div className="ev-script">
+        {what === 'Replies'
+          ? book.questions.map((q, i) => (
+              <div key={i}>
+                <Lines line={q} meaning={meaning} />
+                <div className="ev-before">
+                  <Lines line={q.choices.find((c) => q.answer === c.ar)} meaning={meaning} />
+                </div>
+              </div>
+            ))
+          : (what === 'Reading' ? book.pages : book.recap).map((page, i) => (
+              <div key={i}>
+                <Lines line={page} meaning={meaning} />
+              </div>
+            ))}
+      </div>
+      <Key onClick={() => open('overview')}>Back to the tale</Key>
+    </>
+  );
+}
+
+function Overview({ file, open, meaning, label, review }) {
+  const n = file.marks.length,
+    book = well[n];
+  return (
+    <>
+      <div className="ev-kicker">Jaddah · {n} of 24 nights retold</div>
+      {book ? (
+        <>
+          <h3>
+            {book.number} · {book.title}
+          </h3>
+          {n === 0 && file.step === 0 && (
+            <p>
+              Two families own the same well. Both were promised the first bucket. Keep track of the
+              promises and help Jaddah remember what happened.
+            </p>
+          )}
+          <Key first className="ev-primary" onClick={() => open('play')}>
+            {file.step === 0
+              ? 'Start night ' + book.number
+              : 'Continue night ' + book.number + ' · ' + position(file)}
+          </Key>
+        </>
+      ) : (
+        <>
+          <h3>The two palms</h3>
+          <Bookmark choice={kept(file, 23)} meaning={meaning} />
+          <div className="ev-actions">
+            <Key first className="ev-primary" onClick={() => review(23)}>
+              Return to the last night
+            </Key>
+            {label}
+          </div>
+        </>
+      )}
+      <Key onClick={() => open('long')}>
+        {file.long === 0
+          ? 'Extended first night · 8 chapters'
+          : file.long === longPages
+            ? 'Extended first night · Last page'
+            : 'Extended first night · Passage ' + (file.long + 1)}
+      </Key>
+      {n === 0 ? (
+        <small>
+          The extended version has its own bookmark. You can move between both versions of the same
+          night.
+        </small>
+      ) : (
+        <>
+          <h3>Your nights</h3>
+          <div className="ev-grid">
+            {Array.from({ length: n }, (_, j) => {
+              const i = n - 1 - j,
+                earlier = well[i];
+              return (
+                <Key key={i} onClick={() => review(i)}>
+                  <strong>
+                    {i + 1} · {earlier.title}
+                  </strong>
+                  <small>
+                    {kept(file, i).en}
+                    {earlier.recap ? ' · Summary' : ''}
+                  </small>
+                </Key>
+              );
+            })}
+          </div>
+        </>
+      )}
+    </>
+  );
+}
+
+export default function Serial({ log, commit, onClose, leave, Painting }) {
+  const root = useRef(null),
+    file = log.series?.[WELL] ?? firstEpisode();
+  const [view, setView] = useState('overview'),
+    [selected, select] = useState(0),
+    [meaning, show] = useState(false),
+    [typed, setTyped] = useState(false);
+  const n = file.marks.length,
+    book =
+      well[
+        view === 'long'
+          ? 0
+          : view === 'review'
+            ? selected
+            : view === 'finish'
+              ? n - 1
+              : Math.min(23, n)
+      ];
+  const current =
+    (view === 'play' && file.step >= 3) || view === 'finish' || (view === 'overview' && n === 24);
+  const step =
+    view === 'long'
+      ? file.long
+      : view === 'play'
+        ? file.step + '-' + file.summary
+        : view === 'review'
+          ? selected
+          : n;
+  const send = (type, value) => commit((old) => seriesEvent(old, { type, value }, well));
+  const open = (next) => {
+    if (next !== 'overview' && !log.series?.[WELL]) send('begin');
+    setView(next);
+  };
+  const review = (i) => {
+    select(i);
+    open('review');
+  };
+  const back = view === 'overview' ? leave : () => open('overview');
+  useNavKeys(root, {
+    onBack: back,
+    onKey: (e) => {
+      if (e.key !== 'Tab') return;
+      const keys = Array.from(
+        root.current.querySelectorAll('button:enabled,input:enabled,textarea:enabled')
+      );
+      const i = keys.indexOf(document.activeElement);
+      if (i < 0 || (e.shiftKey ? i === 0 : i === keys.length - 1)) {
+        e.preventDefault();
+        (e.shiftKey ? keys.at(-1) : keys[0])?.focus();
+      }
+      return true;
+    },
+  });
+  useEffect(() => {
+    root.current.scrollTop = 0;
+    const field =
+      root.current.querySelector('input,textarea') ||
+      root.current.querySelector('[data-nav-first]');
+    field?.focus({ preventScroll: true });
+  }, [step, view]);
+  const label = (
+    <Key aria-pressed={meaning} onClick={() => show(!meaning)}>
+      Meaning
+    </Key>
+  );
+  const props = { book, file, send, meaning, label, open };
+  return (
+    <div ref={root} role="region" className="ev-room" aria-label="Jaddah’s long tale">
+      <div className="ev-bound">
+        <header>
+          <Key onClick={back}>{view === 'overview' ? 'Stories' : 'Your nights'}</Key>
+          <h2>The well with two owners</h2>
+          <Key onClick={onClose}>Close</Key>
+        </header>
+        {log.locked && (
+          <p className="ev-message" role="alert">
+            This notebook cannot be saved. Progress lasts until you close the stories.
+          </p>
+        )}
+        <Painting book={book} morning={current} artwork={wellArt} />
+        <section className="ev-paper">
+          {view === 'overview' ? (
+            <Overview {...props} review={review} />
+          ) : view === 'review' ? (
+            <Review {...props} n={selected} />
+          ) : view === 'finish' ? (
+            <>
+              <div className="ev-kicker">
+                Night {book.number} · {book.title}
+              </div>
+              <Bookmark choice={kept(file, n - 1)} meaning={meaning} />
+              <div className="ev-actions">
+                <Key
+                  first
+                  className="ev-primary"
+                  onClick={() => open(n === 24 ? 'overview' : 'play')}
+                >
+                  {n === 24 ? 'All 24 nights' : 'Start night ' + (n + 1)}
+                </Key>
+                {label}
+                <Key onClick={() => review(n - 1)}>Your retelling</Key>
+              </div>
+            </>
+          ) : view === 'long' ? (
+            <LongBook {...props} />
+          ) : file.step < 3 ? (
+            <Evening {...props} />
+          ) : file.step < 12 || recapDue(file) ? (
+            <Respond {...props} key={step} typed={typed} setTyped={setTyped} />
+          ) : (
+            <Keepsake {...props} finish={() => open('finish')} />
+          )}
+        </section>
+      </div>
+    </div>
+  );
+}

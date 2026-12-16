@@ -92,7 +92,8 @@
   color: var(--ink-muted);
 }
 .ev-room button:focus-visible,
-.ev-room input:focus-visible {
+.ev-room input:focus-visible,
+.ev-room textarea:focus-visible {
   outline: 3px solid var(--accent-red);
   outline-offset: 2px;
 }
@@ -246,7 +247,8 @@
   border-left: 4px solid var(--accent);
   padding: 8px 12px;
 }
-.ev-room input {
+.ev-room input,
+.ev-room textarea {
   display: block;
   width: 100%;
   max-width: 100%;

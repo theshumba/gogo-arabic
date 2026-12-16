@@ -1,3 +1,4 @@
+import { validSeries } from './serialLog.js';
 // The save and its validator are deliberately separate from the story text.
 // Files hold small indices, never typed replies, personal names or audio.
 export const logKey = 'gogo-revamp:evenings-v1';
@@ -72,7 +73,8 @@ function validStory(file, id) {
 export function isEvenings(data) {
   if (
     !plain(data) ||
-    !fields(data, blank()) ||
+    !fields(data, Object.hasOwn(data, 'series') ? { ...blank(), series: {} } : blank()) ||
+    (Object.hasOwn(data, 'series') && !validSeries(data.series)) ||
     data.v !== 1 ||
     !natural(data.rev, 1e9) ||
     !plain(data.files)

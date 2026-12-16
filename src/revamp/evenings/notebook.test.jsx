@@ -1,0 +1,148 @@
+import { afterEach, describe, it, expect, vi } from 'vitest';
+import { act, render, screen, fireEvent, cleanup } from '@testing-library/react';
+import Evenings from './Evenings.jsx';
+import { blank, loadLog, logKey } from './log.js';
+import { firstEpisode, WELL } from './serialLog.js';
+import { well, pilot } from './tales/well/index.js';
+import { canonical } from '../study/text.js';
+
+vi.mock('./art/twilight.js', async (importOriginal) => ({
+  ...(await importOriginal()),
+  composition: () => ({ seats: [] }),
+  scene: () => null,
+  paint: () => null,
+  castArt: async () => null,
+}));
+vi.mock('./art/well.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
+
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
+const status = () => loadLog().series[WELL];
+const get = (name) => screen.getByRole('button', { name });
+const click = (name) => fireEvent.click(get(name));
+const key = (code, shiftKey = false) =>
+  fireEvent.keyDown(document.activeElement, { key: code, code, shiftKey });
+function fixture(file) {
+  const value = blank();
+  if (file) value.series = { [WELL]: { ...firstEpisode(), ...file } };
+  const data = new Map([[logKey, JSON.stringify(value)]]);
+  vi.stubGlobal('localStorage', {
+    getItem: (key) => data.get(key) ?? null,
+    setItem: (key, v) => data.set(key, v),
+  });
+}
+const show = (props) =>
+  render(
+    <Evenings
+      opening={{ facts: { errand: true } }}
+      placeId="bedroom"
+      onClose={() => {}}
+      {...props}
+    />
+  );
+describe('the folded notebook', () => {
+  it('keeps the first invitation open and restores the longer edition without moving the short reading', async () => {
+    fixture();
+    const section = vi.fn();
+    const first = show({ onSection: section });
+    expect(screen.queryByRole('button', { name: /^The well with two owners/ })).toBeNull();
+    click('Sit with Jaddah');
+    click('Stories');
+    click(/^The well with two owners/);
+    expect(section).toHaveBeenLastCalledWith(WELL);
+    await act(async () => vi.dynamicImportSettled());
+    expect(document.activeElement).toBe(get('Start night 1'));
+    key('Enter');
+    click('Next page');
+    click('Read the extended first night');
+    click('Chapters');
+    click(/^3 · The wall/);
+    const at = pilot.chapters[2].start;
+    expect(status()).toMatchObject({ step: 1, long: at });
+    first.unmount();
+    show({ entry: WELL, onSection: section });
+    click(/^Extended first night · Passage/);
+    expect(screen.queryByText(pilot.paragraphs[at].en)).toBeNull();
+    click('Meaning');
+    expect(screen.getByText(pilot.paragraphs[at].en)).toBeTruthy();
+    click('Word by word');
+    click('Next word');
+    expect(document.querySelector('mark').textContent).toBe(pilot.paragraphs[at].ar.split(' ')[1]);
+    click('Return to the first night');
+    expect(screen.getByText(well[0].pages[1].en)).toBeTruthy();
+    click('Next page');
+    click('Where were we?');
+    const q = well[0].questions[0];
+    click(new RegExp(q.choices.find((c) => c.ar !== q.answer).ar));
+    expect(status().corrections).toBe(1);
+    expect(screen.getByText(q.hint)).toBeTruthy();
+    click('Jaddah’s words');
+    click('In the extended reading');
+    expect(screen.getByText(pilot.paragraphs[7].en)).toBeTruthy();
+    expect(status().long).toBe(at);
+    click('Type instead');
+    const input = screen.getByRole('textbox');
+    expect(document.activeElement).toBe(input);
+    fireEvent.change(input, { target: { value: canonical(q.answer, false) } });
+    key('Enter');
+    expect(status()).toMatchObject({ step: 4 });
+    expect(localStorage.getItem(logKey)).not.toContain(q.answer);
+    click('Choose instead');
+    get('Your nights').focus();
+    key('Tab', true);
+    expect(document.activeElement).toBe(get('Notebook line'));
+    key('Escape');
+    key('Escape');
+    expect(section).toHaveBeenLastCalledWith(undefined);
+    expect(get('Continue · Read 1 of 8')).toBeTruthy();
+  });
+  it('unfolds a partly assembled recap and remembers the chosen object on the following night', async () => {
+    fixture({ marks: '00011', step: 12, summary: 3 });
+    const first = show({ entry: WELL });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 6/);
+    const recap = well[5].recap;
+    click(recap[4].ar);
+    expect(status()).toMatchObject({ corrections: 1, summary: 3 });
+    click('Look back at the story');
+    expect(screen.getByText(well[3].pages[2].ar)).toBeTruthy();
+    click('Type instead');
+    const input = screen.getByRole('textbox');
+    expect(input.tagName).toBe('TEXTAREA');
+    fireEvent.change(input, { target: { value: canonical(recap[3].ar, false) } });
+    key('Enter');
+    click('Choose instead');
+    click(recap[4].ar);
+    click(well[5].keepsakes[1].ar);
+    expect(status()).toMatchObject({ marks: '000111', step: 0, summary: 0 });
+    first.unmount();
+    show({ entry: WELL });
+    click('Start night 7');
+    expect(screen.getByText(well[5].keepsakes[1].after)).toBeTruthy();
+    click('Your nights');
+    click(/^6 · /);
+    click('Summary');
+    expect(screen.getByText(recap[0].ar)).toBeTruthy();
+    click('Replies');
+    expect(screen.getByText(well[5].questions[8].answer)).toBeTruthy();
+  });
+  it('permits an ending to be read again without recording a second night', async () => {
+    fixture({ marks: '1'.repeat(23), step: 12, summary: 5, long: 50 });
+    show({ entry: WELL });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 24/);
+    click(well[23].keepsakes[0].ar);
+    click('All 24 nights');
+    click('Return to the last night');
+    expect(screen.getByText(well[23].keepsakes[0].after)).toBeTruthy();
+    click('Back to the tale');
+    click(/^Extended first night/);
+    click('Last passage');
+    click('Close the chapter');
+    click('Return to the tale');
+    expect(status().marks).toBe('1'.repeat(23) + '0');
+    expect(get('Return to the last night')).toBeTruthy();
+  });
+});

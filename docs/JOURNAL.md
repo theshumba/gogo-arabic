@@ -3998,4 +3998,10 @@ It is possible to uncover every line. A second pass will still remember how the 
 
 All 120 patterns in the school are playable. Their 968 slips and 720 sentences include just 75 different complete sorting lines with recorded matches. The word for mirror also uncovered a fault in the way the spelling check handled a long vowel.
 
-Where the story stands, the school has 15,424 words of draft reading and 5,212 in the written replies. The Palace hearings and the longer investigations remain.
+### 471. The two buckets
+
+The wall in the middle of the well does not come down in a night. Jaddah starts a story in the Oasis that takes 24 evenings. A choice survives each visit. At the end of every sixth night it is time to put what happened into words. The last page looks back at the choices as the street opens up again.
+
+The first evening has two editions. The longer one has 1,200 words across 50 passages. A reader can leave a bookmark and still go back to the shorter account. The same night only counts once.
+
+Where the story stands, 216 single evenings and the first of 48 serials can be played. The shorter pages are silent drafts.

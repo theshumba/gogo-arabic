@@ -59,20 +59,15 @@ const inSentence = (name) => name.replace(/^The /, 'the ');
 const privateNotes = (book) => ['EVE-LIB-15', 'EVE-HOM-20', 'EVE-HOM-24'].includes(book.id);
 import './dusk.css';
 
-const Arabic = ({ children, ...props }) => (
-  <div dir="rtl" lang="ar" {...props}>
-    {children}
-  </div>
-);
-const Key = ({ children, first, ...props }) => (
-  <button type="button" data-nav="" data-nav-first={first ? '' : undefined} {...props}>
-    {children}
-  </button>
-);
-function Painting({ book, morning }) {
+import { Arabic, Key } from './Leaf.jsx';
+import { whenOpened } from '../shell/WhenOpened.jsx';
+import { canAskJaddah, WELL } from './serialLog.js';
+
+const WellStory = whenOpened('The well with two owners', () => import('./Serial.jsx'));
+function Painting({ book, morning, artwork }) {
   const ref = useRef(null);
   useEffect(() => {
-    const { composition, scene } = backdrop[book.world];
+    const { composition, scene } = artwork ?? backdrop[book.world];
     const info = composition(book.number, morning, readLook().row, book.listener),
       paper = scene(info);
     const canvas = ref.current;
@@ -86,7 +81,7 @@ function Painting({ book, morning }) {
     return () => {
       live = false;
     };
-  }, [book, morning]);
+  }, [artwork, book, morning]);
   return (
     <canvas
       ref={ref}
@@ -94,24 +89,26 @@ function Painting({ book, morning }) {
       height="144"
       role="img"
       aria-label={
-        morning
-          ? privateNotes(book)
-            ? 'A morning alone with the register'
-            : inWriting(book)
-              ? 'Writing to ' + inSentence(book.listener) + ' in the morning'
-              : 'Sitting with ' + book.listener + ' in the morning'
-          : book.world === 'HOM'
-            ? book.number <= 2
-              ? 'Upstairs, listening to voices below'
-              : book.number === 20
-                ? 'A basket left at the door'
-                : 'An evening at home with ' + book.teller
-            : 'An evening with ' + book.teller + ' in the ' + regions[book.world].name
+        artwork
+          ? 'Night ' + book.number + ' with ' + book.teller + ' · ' + book.title
+          : morning
+            ? privateNotes(book)
+              ? 'A morning alone with the register'
+              : inWriting(book)
+                ? 'Writing to ' + inSentence(book.listener) + ' in the morning'
+                : 'Sitting with ' + book.listener + ' in the morning'
+            : book.world === 'HOM'
+              ? book.number <= 2
+                ? 'Upstairs, listening to voices below'
+                : book.number === 20
+                  ? 'A basket left at the door'
+                  : 'An evening at home with ' + book.teller
+              : 'An evening with ' + book.teller + ' in the ' + regions[book.world].name
       }
     />
   );
 }
-function Invitation({ log, visit, world, chooseWorld, earned }) {
+function Invitation({ log, visit, world, chooseWorld, earned, ready, enter }) {
   const [shelf, showShelf] = useState(false);
   const book = withAudience(invitation(log.files, log.current, world), log.files);
   const file = log.files[book.id];
@@ -173,6 +170,14 @@ function Invitation({ log, visit, world, chooseWorld, earned }) {
             {shelf ? 'Close the shelf' : 'Choose a story'}
           </Key>
         </div>
+        {world === 'OAS' &&
+          (ready ? (
+            <Key onClick={enter}>
+              The well with two owners · {log.series?.[WELL]?.marks.length ?? 0}/24 nights
+            </Key>
+          ) : (
+            <small>Sit with Jaddah to start a tale that lasts 24 nights.</small>
+          ))}
         {shelf && (
           <div className="ev-shelf">
             {earned.length > 1 && (
@@ -1271,6 +1276,7 @@ function Rehearsal({ book, finish }) {
 export default function Evenings({ opening, placeId, entry, onClose, onSection }) {
   const root = useRef(null);
   const [log, setLog] = useState(() => loadLog());
+  const [serial, setSerial] = useState(() => entry === WELL && canAskJaddah(opening, log));
   const { earned, local } = shelves(opening, placeId, log.files);
   const [arrival] = useState(() =>
     validId(entry) && earned.includes(library[entry].world) ? entry : null
@@ -1284,15 +1290,18 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
   const book = practice && id === 'EVE-CST-22' ? library[id] : withAudience(library[id], log.files),
     file = log.files[id];
   function send(type, value) {
+    commit((old) => action(old, { type, value }));
+  }
+  function commit(change) {
     const old = current.current,
-      next = action(old, { type, value });
+      next = change(old);
     if (next === old) return;
     if (old.locked || !saveLog(next, old)) next.locked = true;
     current.current = next;
     setLog(next);
   }
   useEffect(() => {
-    if (arrival) send('street', arrival);
+    if (arrival) commit((old) => action(old, { type: 'street', value: arrival }));
   }, [arrival]);
   function visit(value) {
     if (value && !openTo(current.current.files, value)) return;
@@ -1307,6 +1316,7 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
   const shelf = () => visit(null);
   const back = practice ? () => rehearse(false) : book ? shelf : onClose;
   useNavKeys(root, {
+    active: !serial,
     onBack: back,
     onKey: (e, el) => {
       if (e.key === 'Tab') {
@@ -1339,9 +1349,24 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
           : 'tell';
   const step = phase === 'tell' ? (file?.proven ? 7 : file?.turn) : null;
   useEffect(() => {
+    if (serial) return;
     root.current.scrollTop = 0;
     root.current.querySelector('[data-nav-first]')?.focus({ preventScroll: true });
-  }, [id, phase, step]);
+  }, [id, phase, step, serial]);
+  if (serial)
+    return (
+      <WellStory
+        Painting={Painting}
+        log={log}
+        commit={commit}
+        onClose={onClose}
+        leave={() => {
+          setSerial(false);
+          chooseWorld('OAS');
+          onSection?.(undefined);
+        }}
+      />
+    );
   return (
     <div ref={root} className="ev-room" role="region" aria-label="Evening stories">
       <div className="ev-bound">
@@ -1360,6 +1385,11 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
         )}
         {!book ? (
           <Invitation
+            ready={canAskJaddah(opening, log)}
+            enter={() => {
+              setSerial(true);
+              onSection?.(WELL);
+            }}
             log={log}
             visit={visit}
             world={world}
