@@ -8,7 +8,11 @@ import maz from './mail/maz.js';
 
 import san from './mail/san.js';
 
-const mail = { san, maz, hud, kha, sam };
+import rid from './mail/rid.js';
+
+import akr from './mail/akr.js';
+
+const mail = { akr, rid, san, maz, hud, kha, sam };
 const addresses = [
   ['kha', 'Khadija', 'Oasis', 0],
   ['sam', 'Sami', 'Oasis', 0],

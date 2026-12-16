@@ -3692,4 +3692,8 @@ Hana has six guests, five blankets and a room full of people who say they are pe
 
 The other four Mountain investigations involve yesterday’s soup, the icy step, a goat above the roofline and a cup in the clinic. I walked to all five invitations. Each has seven exchanges, another sheet to read later and two small changes to the street or room. The twenty illustrated Mountain stories share a worktop but have separate objects and changes of light.
 
-Where the story stands, 105 of the 160 proposals have playable case files here. The five new sets are draft Arabic and give no evidence of learner time.
+### 413. A letter on wet clay
+
+Rida has sent the fourth letter before the first. One path sorts them by time of day and another by the marks on a drawing. On the farm Akram asks for the texture of the soil because five different plots are brown.
+
+Where the story stands, seven correspondents now have fifteen four-turn exchanges each. The alternative replies can make someone answer differently but only one branch counts on a single trip. Drafts only.
