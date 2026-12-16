@@ -1,5 +1,6 @@
+import { licensed } from './benefits.js';
 import { bonus } from '../progress/trades.js';
-import { SPECIES } from './species.js';
+import { SPECIES } from './catalogue.js';
 
 import { storageKey, getTrailBonuses, core } from './companion.js';
 import { newReserve, zone, tide, travelNeeds, environment } from './wildlife.js';
@@ -9,8 +10,7 @@ import { selectedTank, setTank } from './aquarium.js';
 import { cups, finishRound, currentEvent } from './contests.js';
 export { storageKey, insects };
 export const sites = maps.map((m) => m.name);
-export const poles = ['Bamboo', 'Cork', 'Ash'];
-export const baits = ['Bread', 'Peas', 'Corn'];
+export { poles, baits, baitEffects } from './beds.js';
 export const friends = [
   {
     name: 'Duck',
@@ -38,12 +38,8 @@ export const friends = [
   },
 ];
 export const fossils = ['Ammonite', 'Trilobite', 'Brachiopod', 'Crinoid', 'Sea urchin', 'Coral'];
-export const gear = (id) => ({
-  site: Math.floor(id / 50),
-  pole: id % 3,
-  bait: Math.floor(id / 3) % 3,
-});
-
+import { gear, recordSurvey, surveyRule } from './beds.js';
+export { gear };
 export function fresh() {
   return {
     reserve: newReserve(),
@@ -99,12 +95,12 @@ export const track = (s, id) =>
 export const tideNames = ['Low', 'Rising', 'High', 'Falling'];
 export const primeTide = (id) => tideNames[(Math.floor(id / 9) + id) % 4];
 export const sizeBand = (n) => (n >= 75 ? 'Large' : n >= 40 ? 'Medium' : 'Small');
-export const baitEffects = ['Broadens the ring', 'Slows the net', 'Adds four size marks'];
 export function encounter(s, bug = false) {
   const { tide, weather } = conditions(s);
   const cup = s.reserve.cup ? cups[s.site] : null;
   if (cup) bug = currentEvent(s) === 'b';
   const pet = getTrailBonuses(s);
+  const partner = licensed(s, pet);
   const { water, bloom } = environment(s);
   const matches = (id) =>
     gear(id).pole === s.pole && gear(id).bait === s.bait && gear(id).site === s.site;
@@ -120,9 +116,11 @@ export function encounter(s, bug = false) {
   const prime = bug
     ? zone(s).plots.some((p) => p?.[1] === 2 && p[0] === insectRoute(id).plant)
     : primeTide(id) === tide;
+  const rule = bug ? { spread: 0, pace: 1, size: 0 } : surveyRule(s, id, weather === 'rih', tide);
   const speed =
-    (bug ? 1 : [1, 1.1, 0.88][s.pole]) *
-    (weather === 'rih' ? 1.2 : 1) *
+    (bug ? 1 : [1, 1.1, 0.88, 1.02][s.pole]) *
+    rule.pace *
+    (weather === 'rih' && !(bug && partner === 'horse') ? 1.2 : 1) *
     (bug && pet.mount ? 0.75 : 1) *
     (!bug && s.bait === 1 ? 0.85 : 1) *
     (cup?.speed ?? 1) *
@@ -132,10 +130,12 @@ export function encounter(s, bug = false) {
     Math.max(
       6,
       9 +
+        rule.spread +
         (tide === 'High' ? 3 : 0) +
         (weather === 'matar' ? 2 : 0) +
         Math.min(4, s.tended[s.site]) +
         (!bug && pet.scout ? 5 : 0) +
+        ((bug && partner === 'chicken') || (!bug && partner === 'duck' && tide === 'Low') ? 2 : 0) +
         (bug ? Math.min(bloom, 2) : s.bait === 0 ? 2 : 0) +
         (prime ? 2 : 0) +
         Number(s.reserve.exhibits.length >= 3) +
@@ -151,8 +151,15 @@ export function encounter(s, bug = false) {
     speed,
     tolerance,
     prime,
+    ...rule,
     wave: !!cup?.wave,
-    bonus: bug ? 0 : (prime ? 6 : 0) + (s.bait === 2 ? 4 : 0) + (water === 4 ? 2 : 0),
+    bonus: bug
+      ? 0
+      : rule.size +
+        (prime && partner === 'goose' ? 3 : 0) +
+        (prime ? 6 : 0) +
+        (s.bait === 2 ? 4 : 0) +
+        (water === 4 ? 2 : 0),
   };
 }
 export function sweep(ms, round) {
@@ -206,12 +213,15 @@ export function land(s, round, pos) {
     Math.round(10 * (1 - Math.abs(pos - centre) / tolerance));
   const old = s.guide[id];
   const trophy = old?.trophy || Math.abs(pos - centre) <= 2;
+  const { tide: lastTide, weather } = conditions(s);
+  const last = { tide: lastTide, weather, rig: s.reserve.rig ?? 0, score, length };
   next.guide = {
     ...s.guide,
-    [id]: { count: (old?.count || 0) + 1, best: Math.max(old?.best || 0, length), trophy },
+    [id]: { count: (old?.count || 0) + 1, best: Math.max(old?.best || 0, length), trophy, last },
   };
   next.target = null;
   if (!old && selectedTank(s).length < 6) next = setTank(next, [...selectedTank(s), id]);
+  next = recordSurvey(s, next, round, score, lastTide, weather);
   const award = !old ? 'New entry' : old.best < length ? 'Personal best' : 'Recorded again';
   return [
     next,
@@ -222,7 +232,9 @@ export function land(s, round, pos) {
       award +
       '.' +
       (!old?.trophy && trophy ? ' Trophy size!' : '') +
-      ' Released.',
+      ' Released. ' +
+      score +
+      '/100.',
   ];
 }
 export function careFor(s, task, careBonus) {

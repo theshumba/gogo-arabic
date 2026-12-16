@@ -1,3 +1,4 @@
+import { surveyZone } from './beds.js';
 export const tankNames = ['Lagoon', 'Grotto', 'Estuary'];
 export const exhibits = [
   {
@@ -7,7 +8,7 @@ export const exhibits = [
   },
   {
     name: 'Three pairs',
-    hint: 'Two fish for each rod.',
+    hint: 'Two fish each for bamboo, cork and ash.',
     test: (rows) => [0, 1, 2].every((i) => rows.filter((r) => r.pole === i).length === 2),
   },
   {
@@ -29,6 +30,27 @@ export const exhibits = [
     name: 'Small to large',
     hint: 'Six entries in strictly increasing size order.',
     test: (rows) => rows.length === 6 && rows.every((r, i) => i === 0 || r.best > rows[i - 1].best),
+  },
+  {
+    name: 'Four waters',
+    hint: 'One entry from each of the four survey habitats.',
+    test: (rows) => new Set(rows.map((r) => r.bed)).size === 4,
+  },
+  {
+    name: 'The changing sky',
+    hint: 'Four different kinds of weather across your last lifts.',
+    test: (rows) => new Set(rows.map((r) => r.last?.weather).filter(Boolean)).size === 4,
+  },
+  {
+    name: 'Tide clock',
+    hint: 'One entry each for low, rising, high and falling tide. Your last lift counts.',
+    test: (rows) => new Set(rows.map((r) => r.last?.tide).filter(Boolean)).size === 4,
+  },
+  {
+    name: 'At the water’s edge',
+    hint: 'Four entries, each lifted with matching survey tackle and a score of 80 or more.',
+    test: (rows) =>
+      rows.filter((r) => r.last?.score >= 80 && r.last?.rig === r.bed + 1).length >= 4,
   },
 ];
 export function tanks(s) {
@@ -53,7 +75,7 @@ export function moveDisplay(s, i, delta) {
   return setTank(s, list);
 }
 export function inspectExhibits(s, gear) {
-  const rows = selectedTank(s).map((id) => ({ ...gear(id), ...s.guide[id] }));
+  const rows = selectedTank(s).map((id) => ({ ...gear(id), bed: surveyZone(id), ...s.guide[id] }));
   return exhibits.map((item, i) => ({
     ...item,
     open: s.reserve.exhibits.includes(i),

@@ -1,3 +1,4 @@
+import { select as chooseKeeper, current as activeJob } from './keeperJobs.js';
 import { useMemo, useRef, useState } from 'react';
 import { Keeper } from './Keeper.jsx';
 import { letter } from './stewardship.js';
@@ -306,7 +307,7 @@ function Race({ s, save, jump, end }) {
     </>
   );
 }
-function TrailActions({ s, commit, jump, note, show, open, go }) {
+function TrailActions({ s, commit, jump, note, show, open, go, house }) {
   const z = zone(s),
     next = nextTrack(s),
     id = animalId(s),
@@ -453,6 +454,20 @@ function TrailActions({ s, commit, jump, note, show, open, go }) {
                 Take along
               </button>
             )}
+            {house && (
+              <button
+                onClick={() => {
+                  house.change('town', chooseKeeper(house.book.town, id));
+                  go('Yard');
+                }}
+              >
+                {activeJob(house.book.town)
+                  ? 'Resume keeper route'
+                  : isDomestic(id)
+                    ? 'Visit the yard'
+                    : 'Visit the hide'}
+              </button>
+            )}
             <button onClick={() => commit(restartTrail(s), '')}>Track again</button>
             <button onClick={() => open('Register')}>Next animal</button>
           </div>
@@ -468,7 +483,7 @@ function TrailActions({ s, commit, jump, note, show, open, go }) {
   );
 }
 
-export default function Trails({ state: s, save, go, sound }) {
+export default function Trails({ state: s, save, go, sound, house }) {
   const board = useRef(null),
     container = useRef(null);
   const [travelling, setTravelling] = useState(false);
@@ -602,6 +617,7 @@ export default function Trails({ state: s, save, go, sound }) {
             <div>
               <fieldset className="fg-check" disabled={travelling}>
                 <TrailActions
+                  house={house}
                   key={s.site + '-' + guest}
                   s={s}
                   commit={commit}

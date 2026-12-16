@@ -1,5 +1,6 @@
+import { surveyZone, waters, habitats } from './beds.js';
 import { useState } from 'react';
-import { SPECIES } from './species.js';
+import { SPECIES } from './catalogue.js';
 import { sites, gear, poles, baits, sizeBand, primeTide, track, displayFish } from './field.js';
 import { insectKind, insectRecords, insectRoute, followBug } from './insects.js';
 import { FieldWord } from './FieldWords.jsx';
@@ -28,6 +29,7 @@ export default function Archive({ state: s, save, go }) {
   const [query, search] = useState(''),
     [filter, show] = useState('All'),
     [bugs, studyBugs] = useState(false),
+    [bed, area] = useState(-1),
     [region, choose] = useState(-1);
   const list = bugs ? insectRecords : SPECIES;
   const results = list
@@ -36,6 +38,7 @@ export default function Archive({ state: s, save, go }) {
       return { name, latin, id, route, seen: bugs ? s.bugs.includes(id) : !!s.guide[id] };
     })
     .filter(({ name, latin, id, seen, route }) => {
+      if (!bugs && bed !== -1 && bed !== surveyZone(id)) return false;
       if (region !== -1 && region !== route.site) return false;
       if (!(name + ' ' + (latin || '')).toLowerCase().includes(query.trim().toLowerCase()))
         return false;
@@ -114,10 +117,24 @@ export default function Archive({ state: s, save, go }) {
             </option>
           ))}
         </select>
+        {!bugs && (
+          <select
+            aria-label="Filter survey habitat"
+            value={bed}
+            onChange={(e) => area(Number(e.target.value))}
+          >
+            <option value={-1}>All habitats</option>
+            {habitats.map((v, i) => (
+              <option value={i} key={v}>
+                {v}
+              </option>
+            ))}
+          </select>
+        )}
         {!bugs && <SwitchTank s={s} save={save} />}
         <small>{results.length} found</small>
       </div>
-      <div className="fg-list" key={[filter, query, region, bugs].join()}>
+      <div className="fg-list" key={[filter, query, region, bed, bugs].join()}>
         {!results.length && <p>No matches. Try another name or filter.</p>}
         {results.map(({ id, name, latin, route, seen }) => {
           const entry = bugs ? s.reserve.bugLog[id] : s.guide[id];
@@ -129,7 +146,12 @@ export default function Archive({ state: s, save, go }) {
                   {sites[route.site]} ·{' '}
                   {bugs
                     ? insectKind(id) + ' · ' + plantNames[route.plant]
-                    : [poles[route.pole], baits[route.bait], primeTide(id) + ' tide'].join(' · ')}
+                    : [
+                        waters(id)[0],
+                        poles[route.pole],
+                        baits[route.bait],
+                        primeTide(id) + ' tide',
+                      ].join(' · ')}
                 </small>
                 {seen && (
                   <small>

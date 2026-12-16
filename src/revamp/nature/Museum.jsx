@@ -1,8 +1,9 @@
+import { waters, rigs } from './beds.js';
 import { useState } from 'react';
 import { useSettings } from '../shell/settings.js';
 import { FieldWord } from './FieldWords.jsx';
 import Water from './Water.jsx';
-import { SPECIES } from './species.js';
+import { SPECIES } from './catalogue.js';
 import { fossils, excavate, gear, displayFish, sites, baits, poles } from './field.js';
 import { insects } from './insects.js';
 import { selectedTank, inspectExhibits, moveDisplay, certify } from './aquarium.js';
@@ -159,9 +160,19 @@ function Aquarium({ s, save, go }) {
             <strong>{s.guide[chosen].best} marks</strong>
           </div>
           <small>
-            {sites[gear(chosen).site]} · {poles[gear(chosen).pole]} · {baits[gear(chosen).bait]}
+            <i>{SPECIES[chosen][1]}</i> · {waters(chosen)[0]} · {sites[gear(chosen).site]} ·{' '}
+            {poles[gear(chosen).pole]} · {baits[gear(chosen).bait]}
             {s.guide[chosen].trophy ? ' · Trophy' : ''}
           </small>
+          {s.guide[chosen].last && (
+            <div className="fg-row">
+              <small>
+                Last lift · {s.guide[chosen].last.length} marks · {s.guide[chosen].last.score}/100 ·{' '}
+                {s.guide[chosen].last.tide} tide · {rigs[s.guide[chosen].last.rig]?.name}
+              </small>
+              <FieldWord id={s.guide[chosen].last.weather} listen={false} />
+            </div>
+          )}
           <div className="fg-actions">
             {[-1, 1].map((d) => (
               <button

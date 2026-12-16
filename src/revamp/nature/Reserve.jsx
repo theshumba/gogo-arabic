@@ -1,5 +1,6 @@
+import { readBadges } from './benefits.js';
 import { noteMilestones, wildlifeMilestones } from '../progress/trades.js';
-import { useEffect, useState, useRef } from 'react';
+import { useEffect, useState, useRef, useMemo } from 'react';
 import { loadField, storageKey } from './field.js';
 import './reserve.css';
 import Ranch from './Pasture.jsx';
@@ -9,9 +10,25 @@ import Archive from './Archive.jsx';
 import Museum from './Museum.jsx';
 import Sanctuary from './Sanctuary.jsx';
 import './wildlife.css';
-const screens = { Shore: Outing, Trails, Fish: Archive, Museum, Sanctuary, Paddock: Ranch };
+import Yard from './Yard.jsx';
+import { align } from './calendar.js';
+import { useHousehold } from '../household/useHousehold.js';
+import { nextDay } from '../town/town.js';
+const screens = {
+  Shore: Outing,
+  Trails,
+  Fish: Archive,
+  Museum,
+  Sanctuary,
+  Paddock: Ranch,
+  Yard,
+  Trials: Yard,
+};
 export default function Reserve({ onClose, sound, entry, onSection }) {
-  const [state, setState] = useState(loadField);
+  const house = useHousehold();
+  const [loaded, setState] = useState(loadField);
+  const today = house.book.town;
+  const state = useMemo(() => readBadges(align(loaded, today.day), today), [loaded, today]);
   const [tab, setTab] = useState(
     () =>
       ({
@@ -21,6 +38,8 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
         trail: 'Trails',
         sanctuary: 'Sanctuary',
         museum: 'Museum',
+        yard: 'Yard',
+        fieldTrials: 'Trials',
       })[entry] ?? 'Shore'
   );
   const [lost, setLost] = useState(false);
@@ -35,11 +54,18 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
         Paddock: 'paddocks',
         Trails: 'trail',
         Museum: 'museum',
+        Yard: 'yard',
+        Trials: 'fieldTrials',
         Sanctuary: 'sanctuary',
       }[next]
     );
     container.current.scrollTop = 0;
     sound?.shot('page');
+  }
+  function advanceDay(base = state) {
+    if (!house.change('town', nextDay(today))) return false;
+    save(align(base, today.day + 1));
+    return true;
   }
   function save(next) {
     setState(next);
@@ -60,7 +86,16 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
   }, [onClose]);
   return (
     <section className="fg" role="dialog" aria-modal="true" aria-label="Field guide">
-      <div className={tab === 'Trails' ? 'fg-book fg-wide' : 'fg-book'} ref={container}>
+      <div
+        className={
+          tab === 'Trails'
+            ? 'fg-book fg-wide'
+            : tab === 'Yard' || tab === 'Trials'
+              ? 'fg-book fg-yard'
+              : 'fg-book'
+        }
+        ref={container}
+      >
         <header className="fg-row">
           <h2>Field guide</h2>
           <button onClick={onClose}>Back to game</button>
@@ -73,7 +108,17 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
           ))}
         </nav>
         {lost && <p role="alert">Storage unavailable. This visit cannot be saved.</p>}
-        <Current state={state} save={save} go={go} sound={sound} />
+        {house.warning && <p role="alert">{house.warning}</p>}
+        <Current
+          key={tab}
+          state={state}
+          save={save}
+          go={go}
+          sound={sound}
+          house={house}
+          tab={tab}
+          advanceDay={advanceDay}
+        />
       </div>
     </section>
   );

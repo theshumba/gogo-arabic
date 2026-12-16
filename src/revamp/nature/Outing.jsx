@@ -1,7 +1,9 @@
+import { poleEffects } from './beds.js';
+import Survey from './Survey.jsx';
 import { useState, useRef, useEffect } from 'react';
 import { useSettings } from '../shell/settings.js';
 import { FieldWord } from './FieldWords.jsx';
-import { SPECIES } from './species.js';
+import { SPECIES } from './catalogue.js';
 import { insects, insectRoute } from './insects.js';
 import {
   encounter,
@@ -252,8 +254,8 @@ export default function Outing({ state: s, save, sound, go }) {
         <p className="fg-small">
           {mode === 'fish' ? (
             <>
-              {baitEffects[s.bait]} · Best tide for {SPECIES[preview.id][0]} ·{' '}
-              {primeTide(preview.id)}
+              {poleEffects[s.pole]} · {baitEffects[s.bait]} · Best tide for {SPECIES[preview.id][0]}{' '}
+              · {primeTide(preview.id)}
             </>
           ) : (
             <>Garden lure · {plantNames[insectRoute(preview.id).plant]}</>
@@ -261,6 +263,9 @@ export default function Outing({ state: s, save, sound, go }) {
           {preview.prime ? ' · Active' : ''}
           {environment(s).water <= 1 ? ' · Disturbed bank. Clear it in Trails.' : ''}
         </p>
+      )}
+      {!cup && !round && mode === 'fish' && (
+        <Survey {...{ s, preview, save, go, competing }} note={setLast} />
       )}
       {!cup && mode === 'fish' && (
         <>

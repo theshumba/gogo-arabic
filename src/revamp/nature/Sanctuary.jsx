@@ -1,3 +1,5 @@
+import { benefit } from './benefits.js';
+import { select as selectPartner } from './keeperJobs.js';
 import { readPerks } from '../careers/links.js';
 import { bonus as earnedBonus } from '../progress/trades.js';
 import { useState } from 'react';
@@ -77,7 +79,7 @@ export function Portrait({ id, coat }) {
     </svg>
   );
 }
-export default function Sanctuary({ state: s, save, go }) {
+export default function Sanctuary({ state: s, save, go, house }) {
   const [careBonus] = useState(() => readPerks().careBonus);
   const id = leadId(s),
     status = companionCare(s, id),
@@ -136,6 +138,11 @@ export default function Sanctuary({ state: s, save, go }) {
       <p>
         Bond {status.bond}/30 · {ready ? 'Ready to help' : 'Needs care'}. {pet.gift}
       </p>
+      {s.reserve.badges?.[id] && (
+        <p className="fg-caption">
+          Keeper badge · {benefit[id]} {ready ? '' : 'Rest first.'}
+        </p>
+      )}
       {!!careBonus && <p>Animal care training · +{careBonus} bond when you meet a need.</p>}
       <div className="fg-row">
         {pet.care.map((label, i) => (
@@ -168,6 +175,16 @@ export default function Sanctuary({ state: s, save, go }) {
           {taught ? 'Practised this tide' : training ? 'Close practice' : 'Practise care'}
         </button>
         <button onClick={() => go('Trails')}>Walk together</button>
+        {house && (
+          <button
+            onClick={() => {
+              house.change('town', selectPartner(house.book.town, id));
+              go('Yard');
+            }}
+          >
+            Work together
+          </button>
+        )}
       </div>
       {training && <Memory key={id} id={id} round={s.turn} hard complete={finish} />}
       <p role="status">{note}</p>

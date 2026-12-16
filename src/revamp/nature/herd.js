@@ -69,7 +69,8 @@ export const chores = [
   ['Autumn', 'Fill the water store', 'maa'],
   ['Winter', 'Seal the windbreak', 'rih'],
 ];
-export const seasonOf = (p) => Math.floor(p.day / 3) % 4;
+export const seasonOf = (p) =>
+  Math.floor(Number.isInteger(p.houseDay) ? p.houseDay / 7 : p.day / 3) % 4;
 
 export const stage = (p, a) => (p.day - a.born < 3 ? 'Young' : 'Adult');
 export const mood = (a) =>
@@ -155,7 +156,7 @@ export function advance(p) {
       family: [...mother.family, ...father.family, id],
       coat: paleVariant ? 2 : herd[parents[coatFrom]].coat,
       variant: paleVariant,
-      birthSeason: Math.floor(day / 3) % 4,
+      birthSeason: seasonOf({ ...p, day }),
       trait: herd[parents[1 - coatFrom]].trait,
       female: id % 2 === 0,
       needs: newNeeds(),

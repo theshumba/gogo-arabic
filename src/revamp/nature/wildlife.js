@@ -1,3 +1,4 @@
+import {licensed} from './benefits.js';
 // Common names from the project's licensed Kenmi animal sheets. The locations,
 // individual behaviour and keeper instructions belong to the game.
 import { maps, start, features, pathTo, neighboursOf } from './grounds.js';
@@ -341,6 +342,7 @@ export function finishVisit(s) {
 }
 export function travelNeeds(s) {
   const id = leadId(s);
+  if(licensed(s)==='camel'&&s.turn%3===2)return s;
   if (getTrailBonuses(s).trait === 'Patient' && s.turn % 2 === 1) return s;
   return updateCare(s, id, (p) => ({
     ...p,
@@ -387,7 +389,8 @@ export function prepareRelease(s) {
 export function cleanBank(s) {
   const z = zone(s);
   if (z.pressure <= 0) return s;
-  return changeZone(s, {
+  const local=licensed(s)==='cow'?{...s,tended:s.tended.map((n,i)=>i===s.site?Math.min(4,n+1):n)}:s;
+  return changeZone(local, {
     pressure: Math.max(0, z.pressure - 4),
     cleaned: z.cleaned + 1,
     compost: Math.min(9, z.compost + 1),
@@ -419,7 +422,7 @@ export function harvest(s, i) {
       9,
       z.compost +
         1 +
-        Number(getTrailBonuses(s).supply) +
+        Number(getTrailBonuses(s).supply) + Number(licensed(s)==='sheep') +
         Number(getTrailBonuses(s).trait === 'Curious')
     ),
     plots: z.plots.map((p, j) => (i === j ? null : p)),
@@ -431,7 +434,8 @@ export function tide(s, { rain = false, outing = false } = {}) {
     plots = z.plots.map((p) => p && [p[0], Math.min(2, p[1] + Number(p[2] || rain)), false]);
   const localOutings = (z.localOutings ?? 0) + Number(outing);
   const neighbours = outing && !!z.signed && localOutings % 2 === 0;
-  const pressure = Math.min(8, Math.max(0, z.pressure + (outing ? 1 : -1) - Number(neighbours)));
+  const patrol=outing&&localOutings%3===0&&maps[s.site].guests.some(id=>!isDomestic(id)&&s.reserve.badges?.[id]);
+  const pressure = Math.min(8, Math.max(0, z.pressure + (outing ? 1 : -1) - Number(neighbours)-Number(patrol)));
   return changeZone({ ...s, turn: s.turn + 1 }, { plots, pressure, localOutings });
 }
 // Survey race. Walking through the four markers in a smart order beats a straight

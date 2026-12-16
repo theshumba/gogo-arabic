@@ -1,3 +1,6 @@
+import { penOn } from './calendar.js';
+import { toDate } from '../town/town.js';
+import { select as selectPartner } from './keeperJobs.js';
 import { useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { trainee, paddockIds, companionCare, perks } from './companion.js';
@@ -214,13 +217,13 @@ function Pasture({ p, kind, select, focus }) {
   );
 }
 
-export default function Ranch({ state: s, save }) {
+export default function Ranch({ state: s, save, house, go, advanceDay }) {
   const [kind, change] = useState(s.pastureKind ?? 0);
   const [focus, select] = useState(0);
   const [f, setF] = useState(0),
     [m, setM] = useState(3);
   const [note, say] = useState('');
-  const p = s.pastures?.[kind] ?? pasture();
+  const p = house ? penOn(s, kind, house.book.town.day) : (s.pastures?.[kind] ?? pasture());
   const group = breeds[kind];
   const current = p.herd[focus];
   const [season, task, id] = chores[seasonOf(p)];
@@ -249,9 +252,14 @@ export default function Ranch({ state: s, save }) {
     showAnswer('');
     const next = advance(p);
     const arrival = next.herd.length !== p.herd.length;
+    if (
+      advanceDay &&
+      !advanceDay({ ...s, pastureKind: kind, pastures: { ...s.pastures, [kind]: p } })
+    )
+      return;
     if (arrival) select(next.herd.length - 1);
-    commit(
-      next,
+    if (!advanceDay) commit(next);
+    say(
       arrival
         ? 'Welcome ' +
             group.names[next.herd.length - 1] +
@@ -304,10 +312,26 @@ export default function Ranch({ state: s, save }) {
           ))}
         </select>
         <strong>
-          {season} · Day {p.day + 1} · {p.herd.length}/{capacity}
+          {house ? toDate(house.book.town.day) : season} · Round {p.day + 1} · {p.herd.length}/
+          {capacity}
         </strong>
       </div>
       <Pasture p={p} kind={kind} focus={focus} select={select} />
+      {house && (
+        <div className="fg-row">
+          <small>
+            {house.book.coins} shared coins · A new care day also moves town and farm forward.
+          </small>
+          <button
+            onClick={() => {
+              house.change('town', selectPartner(house.book.town, companion));
+              go('Yard');
+            }}
+          >
+            Keeper’s yard
+          </button>
+        </div>
+      )}
       <div className="fg-row">
         <select aria-label="Animal" value={focus} onChange={(e) => select(Number(e.target.value))}>
           {p.herd.map((a) => (
@@ -398,8 +422,8 @@ export default function Ranch({ state: s, save }) {
       </div>
       {p.expecting ? (
         <p>
-          {p.expecting.parents.map((i) => group.names[i]).join(' and ')} · {group.young} due on day{' '}
-          {p.expecting.due + 1}.
+          {p.expecting.parents.map((i) => group.names[i]).join(' and ')} · {group.young} due in
+          round {p.expecting.due + 1}.
         </p>
       ) : (
         <>
@@ -445,10 +469,10 @@ export default function Ranch({ state: s, save }) {
         </div>
       )}
       <small>
-        Each pasture has its own clock. Seasons last three care days. Young animals grow up in three
-        days and normally inherit one parent’s colour and the other’s temperament. A rare coat can
-        appear every fourth day with two different colours and six trust each. Parents rest for
-        three days. These are game rules.
+        One household day advances every fully cared-for group by one round. Unfinished rounds wait.
+        Young animals grow up in three care rounds and normally inherit one parent’s colour and the
+        other’s temperament. A rare coat can appear every fourth round with two different colours
+        and six trust each. Parents rest for three rounds. These are game rules.
       </small>
     </div>
   );

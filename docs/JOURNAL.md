@@ -3346,4 +3346,12 @@ Melusi wanted competitive games and then set online play aside. A table at home 
 
 The two hundred captains have individual histories and named plays. Their moves draw from common rules. One hundred pitches share four illustrations. The new clues at the signal desk, the huddle, the league table and the match replay all work offline. A saved match can be picked up again. On a narrow phone the pitch fits and the lower controls still take a scroll.
 
-Where the story stands, the team game and the three stories are in the local build. The whole Camp route has played through with a tap on each person and object and no missed first tap.
+### 354. A job for tomorrow
+
+A visit to an animal used to start and finish in the same place. Now a request at the stable can mean crossing a yard to find the right basket, carrying a slip back and finding out what the keepers need the next day. Twelve walkable yards and rooms have thirty-six assignments between them, with seasonal work and twenty-one trials against local rivals. The Arabic on a slip comes from the existing word book.
+
+Looking after the animals follows the household calendar. There is no hunger penalty for time away from the game. Each of seven domestic partners can help in a different way. Wild animals stay in the wild. Watching from a hide, recording the weather and restoring a bank can change the habitat.
+
+The guide has three hundred and sixty fish names with corresponding scientific names checked against a local copy of the FDA Seafood List. The twenty-four survey areas, sizes and catch rules belong to the game. Nobody should use those as natural history records. The phone kept the last room open on return, so the walk home can start there.
+
+Where the story stands, all of the new keeper routes are local. The public game still has the earlier field guide.
