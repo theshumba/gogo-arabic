@@ -1,3 +1,7 @@
+import { useMenuPad } from './deckInput.js';
+import Headworks from './Headworks.jsx';
+import { readLedger, release } from './dockets.js';
+import { commissions } from './commissions.js';
 import { useEffect, useState, useRef } from 'react';
 import MachineRoom, { Roster, RoomImage, Blueprint, Word } from './MachineRoom.jsx';
 import { launch, loadOffice, equip, buy, leaderBoard, details } from './operation.js';
@@ -242,18 +246,28 @@ function Debrief({ s, retry, end }) {
     </div>
   );
 }
-export default function Crew({ legacy, onChange, back, onClose, sound, issue }) {
+export default function Crew({ legacy, onChange, back, onClose, sound, issue, openWorks }) {
   const [s, set] = useState(() => {
     const value = loadOffice(legacy);
-    return { ...value, cup: readCup(value.cup) };
+    return { ...value, cup: readCup(value.cup), headworks: readLedger(value) };
   });
-  const [page, turn] = useState(s.cup.race ? 'Club races' : 'Mission'),
-    [resumed, resume] = useState(!!s.active || !!s.cup.race);
+  const hr = s.headworks.active;
+  const [page, turn] = useState(
+      s.cup.race ? 'Club races' : hr || openWorks ? 'Headworks' : 'Mission'
+    ),
+    [resumed, resume] = useState(!!s.active || !!s.cup.race || !!hr);
   const ref = useRef(null);
   const r = s.active;
   const race = s.cup.race;
-  const outside = (!r || !!r.done) && !race;
-  const screen = r ? 'operation' + r.done : race ? 'race' + race.done : page;
+  const outside = (!r || !!r.done) && !race && (!hr || !!hr.done);
+  useMenuPad(ref, outside, onClose);
+  const screen = hr
+    ? 'work' + hr.phase + hr.done
+    : r
+      ? 'operation' + r.done
+      : race
+        ? 'race' + race.done
+        : page;
   useEffect(() => {
     if (!outside) return;
     function key(e) {
@@ -284,12 +298,19 @@ export default function Crew({ legacy, onChange, back, onClose, sound, issue }) 
       <div className="cis-frame">
         <header>
           <strong>
-            {r ? routes[r.config.course].name : race ? wards[race.id].name : 'Crew operations'}
+            {hr
+              ? commissions[hr.config.machine].name
+              : r
+                ? routes[r.config.course].name
+                : race
+                  ? wards[race.id].name
+                  : 'Crew operations'}
           </strong>
           {outside && (
             <button
               onClick={() => {
                 if (r) save({ ...s, active: null });
+                if (hr) save(release(s));
                 back();
               }}
             >
@@ -309,13 +330,24 @@ export default function Crew({ legacy, onChange, back, onClose, sound, issue }) 
           )
         ) : (
           <>
-            <nav className="op-line">
-              {['Mission', 'Shifts', 'Workshop', 'Records', 'Club races'].map((tab) => (
-                <button key={tab} aria-pressed={page === tab} onClick={() => turn(tab)}>
-                  {tab}
-                </button>
-              ))}
-            </nav>
+            {!hr && (
+              <nav className="op-line">
+                {['Mission', 'Headworks', 'Shifts', 'Workshop', 'Records', 'Club races'].map(
+                  (tab) => (
+                    <button key={tab} aria-pressed={page === tab} onClick={() => turn(tab)}>
+                      {tab}
+                    </button>
+                  )
+                )}
+              </nav>
+            )}
+            {page === 'Headworks' && (
+              <Headworks
+                {...{ s, save, turn, edit, resumed }}
+                close={onClose}
+                onStart={() => resume(false)}
+              />
+            )}
             {page === 'Club races' && <ClubCup office={s} save={save} />}
             {page === 'Mission' && <Briefing s={s} edit={edit} begin={begin} />}
             {page === 'Shifts' && (

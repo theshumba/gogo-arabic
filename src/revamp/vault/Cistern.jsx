@@ -16,6 +16,7 @@ import {
 } from './engine.js';
 import { paint } from './draw.js';
 import './vault.css';
+import { useMenuPad } from './deckInput.js';
 import Crew from './Crew.jsx';
 const buttonMap = {
   ArrowUp: 'up',
@@ -84,6 +85,8 @@ function Cistern({ onClose, sound, entry }) {
   const input = useRef(),
     r = s.run,
     active = !crew && r && !r.ended && !hold;
+  const menuRef = useRef(null);
+  useMenuPad(menuRef, !crew && (!r || r.ended), onClose);
   function play(move) {
     if (!active) return;
     const next = tick(s, move);
@@ -151,6 +154,7 @@ function Cistern({ onClose, sound, entry }) {
   if (crew)
     return (
       <Crew
+        openWorks={crew === 'Headworks'}
         legacy={s}
         onChange={(ops) => set((old) => ({ ...old, ops }))}
         back={() => openCrew(false)}
@@ -167,7 +171,7 @@ function Cistern({ onClose, sound, entry }) {
   );
   const m = machines[s.machine];
   return (
-    <div className="cis" role="dialog" aria-label="Cisterns">
+    <div className="cis" ref={menuRef} role="dialog" aria-label="Cisterns">
       <div className="cis-frame">
         <header>
           <strong>Cisterns</strong>
@@ -176,9 +180,16 @@ function Cistern({ onClose, sound, entry }) {
             <button onClick={() => pause(!hold)}>{hold ? 'Resume' : 'Pause'}</button>
           )}
           {(!r || r.ended) && (
-            <button onClick={() => openCrew(true)}>
-              {s.ops?.active || s.ops?.cup?.race ? 'Resume crew' : 'Crew operations'}
-            </button>
+            <>
+              {!s.ops?.active && !s.ops?.cup?.race && !s.ops?.headworks?.active && (
+                <button onClick={() => openCrew('Headworks')}>Headworks</button>
+              )}
+              <button onClick={() => openCrew(true)}>
+                {s.ops?.active || s.ops?.cup?.race || s.ops?.headworks?.active
+                  ? 'Resume crew'
+                  : 'Crew operations'}
+              </button>
+            </>
           )}
           <button onClick={onClose}>Close</button>
         </header>

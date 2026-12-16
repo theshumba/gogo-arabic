@@ -3408,4 +3408,10 @@ On Acacia Lane it had been easy to stop and speak to somebody. Now an invitation
 
 The town’s 500 residents gained individual errands, clues and replies. Ten trade setups shared four room plans and their reflections. Twenty-five family traditions, deliveries to a named neighbour and four little trails made the lanes worth following after the first job. The market paid the agreed price or offered a fixed exchange. Over four weeks each festival left a sign at the right stall.
 
-Where the story stands, all ten workrooms have been played through by touch. The narrowest phone needs a vertical scroll to reach the lower choices.
+### 363. The canal behind the fair
+
+There was a queue of bakers waiting for a sack of flour. Below them a meter had stopped. The player could take a shift with the crew, carry a short Arabic instruction across the room and bring the dial back to its mark. The shutter rack, ribbon board and wheels each asked for a different way of thinking. A missed combination could come out to a quiet workbench and be rehearsed without losing the shift.
+
+The Cisterns now had 160 named repairs across ten sorts of instrument, 120 changing routes and crews of ten, twenty or forty. The crew members and the three captains in a race were local. The four canal charts borrowed their dates and neighbours from the fair above. Previous weeks stayed available. Darkening the labels brought the highlighted Arabic from invisible to a contrast of over eleven to one. The phone journey was repeated at 320 pixels. The controller used in the run was simulated.
+
+Where the story stands, the town and the water crews keep the same festival dates. One shift can be resumed without reopening a network connection.
