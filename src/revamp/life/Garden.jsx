@@ -1,4 +1,5 @@
 import { useRef, useState, useEffect } from 'react';
+import { readPerks } from '../careers/links.js';
 import { useHousehold } from '../household/useHousehold.js';
 import { PLAYER_LOOKS, readLook, lookById } from '../shell/looks.js';
 import { stopWord } from '../shell/sound.js';
@@ -108,6 +109,7 @@ function SectionPicker({ places, place, navigate }) {
 
 export default function Garden({ onClose, sound, entry, onActivity }) {
   const household = useHousehold();
+  const [perks] = useState(() => readPerks());
   const farm = household.book.farm;
   const [place, setPlace] = useState(
     entry === 'home' ? 'Home' : entry === 'kitchen' ? 'Kitchen' : 'Garden'
@@ -141,11 +143,11 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const board = Boolean(spaces[place]);
   const photo = mode !== 'play',
     peace = mode === 'quiet';
-  const action = board ? visit(farm, place, index) : null;
+  const action = board ? visit(farm, place, index, perks) : null;
   const busy = destination != null;
   const cell = board && farm[place][index];
   function act(a) {
-    const [next, msg] = step(farm, { place, i: index, ...a });
+    const [next, msg] = step(farm, { place, i: index, ...a, perks });
     notify(msg);
     if (next === farm) return false;
     if (a.type === 'care' && cell && (ready(cell) || cell.output)) {
@@ -294,6 +296,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   }
   const props = {
     farm,
+    perks,
     place,
     index,
     harvest,
@@ -320,6 +323,20 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
           <strong>{farm.coins} coins</strong>
           <button onClick={onClose}>Close</button>
         </header>
+        {!photo && place === 'Garden' && !!perks.gardenYield && (
+          <p className="hs-meta">Garden training · +{perks.gardenYield} per ripe bed</p>
+        )}
+        {!photo && place === 'Workshop' && !!perks.workshopYield && (
+          <p className="hs-meta">
+            Workshop training · +{perks.workshopYield} when a station is used for the first time
+            today
+          </p>
+        )}
+        {!photo && place === 'Kitchen' && !!perks.kitchenScraps && (
+          <p className="hs-meta">
+            Kitchen training · +{perks.kitchenScraps} compost for hands-on dishes
+          </p>
+        )}
         {household.warning && <p role="alert">{household.warning}</p>}
         {!photo && (
           <>

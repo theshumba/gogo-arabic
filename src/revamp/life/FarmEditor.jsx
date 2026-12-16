@@ -101,7 +101,7 @@ function Catalogue({ farm, place, act, focusName }) {
     </>
   );
 }
-function Crop({ farm, place, index, act, cell }) {
+function Crop({ farm, place, index, act, cell, perks }) {
   const seed = seedBank[cell.crop];
   const state = growth(farm, index, place);
   const ripe = ready(cell);
@@ -120,7 +120,7 @@ function Crop({ farm, place, index, act, cell }) {
       </p>
       <button className="hs-primary" onClick={() => act({ type: 'care' })}>
         {ripe
-          ? 'Harvest ' + yieldOf(cell, farm.day)
+          ? 'Harvest ' + yieldOf(cell, farm.day, perks)
           : cell.pest
             ? 'Remove pests and water'
             : 'Water plot'}

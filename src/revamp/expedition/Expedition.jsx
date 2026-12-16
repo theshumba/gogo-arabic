@@ -1,3 +1,5 @@
+import { readPerks } from '../careers/links.js';
+import { routeMilestones, noteMilestones } from '../progress/trades.js';
 import { useState, useRef, useEffect } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import {
@@ -88,6 +90,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
   const [walk, walkTo] = useState(null);
   const actions = useRef(null);
   const [st, set] = useState(loadState);
+  const [perks] = useState(() => readPerks());
   const [page, show] = useState(sections.includes(entry) ? entry : 'Chart');
   useEffect(() => onSection?.(page), [page, onSection]);
   const [arriveInField, setFieldArrival] = useState(false);
@@ -107,11 +110,11 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
     mask = surveyed(st, site),
     marks = countMarks(mask);
   const dest = siteFor(siteId),
-    route = transit(st, dest, mode),
+    route = transit(st, dest, mode, perks),
     target = worlds[selectedWorld],
     point = chart(site)[selected];
   const forecast = weatherAt(w, site, st.turn),
-    cost = effort(st, point),
+    cost = effort(st, point, perks),
     ecology = st.health[w.id] ?? 3;
   const board = terrain(site);
   const nearby = walk && here(board, walk);
@@ -177,7 +180,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
     return () => window.removeEventListener('keydown', close);
   }, [onClose]);
   function change(action) {
-    const next = action.type === 'field' ? fieldMove(st, action, trail) : move(st, action);
+    const next = action.type === 'field' ? fieldMove(st, action, trail) : move(st, action, perks);
     if (next === st) return;
     if (next.site !== st.site) {
       if (action.act === 'sail') openTask('');
@@ -190,6 +193,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
     set(next);
     try {
       localStorage.setItem(saveKey, JSON.stringify(next));
+      noteMilestones(routeMilestones(next));
       save(true);
     } catch {
       save(false);
@@ -389,7 +393,8 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                 ) : (
                   <>
                     <div className="ex-kicker">
-                      {point.kind} · {cost} provisions
+                      {point.kind} · {quantity(cost, 'provision')}
+                      {perks.surveyRange > 0 ? ' · Reduced hazard cost' : ''}
                     </div>
                     <h3>{point.title}</h3>
                     {isDone ? (
@@ -558,14 +563,20 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                     <label>
                       Travel by
                       <select value={mode} onChange={(e) => setMode(Number(e.target.value))}>
-                        {travel.map(([name, cost], i) => (
-                          <option key={name} value={i}>
-                            {name} · {cost ? cost + ' fare' + (cost === 1 ? '' : 's') : 'Free'}
-                          </option>
-                        ))}
+                        {travel.map(([name], i) => {
+                          const { cost } = transit(st, dest, i, perks);
+                          return (
+                            <option key={name} value={i}>
+                              {name} · {cost ? cost + ' fare' + (cost === 1 ? '' : 's') : 'Free'}
+                            </option>
+                          );
+                        })}
                       </select>
                     </label>
                     <p>
+                      {perks.travelDiscount > 0 && (
+                        <span>Riding · save up to {perks.travelDiscount} fares. </span>
+                      )}
                       {route.why ||
                         (!mode
                           ? 'Two days. Arrive with four provisions.'

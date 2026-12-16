@@ -3246,4 +3246,10 @@ Settings in the Pages edition now offers Offline play. A learner can keep a loca
 
 A damaged download was refused, cancellation left no active copy and the next download finished. We shut off the local server and opened a fresh Firefox tab with the connection off. Continue, the long table, the map at the palace gates and Mum's actual recording worked, including partial requests for audio. Removing the downloaded game left the save in place. No private browser profiles were used.
 
-Where the story stands, the offline copy is ready in the release build. The public edition at this point is 63f4faa7. The next release includes the download control and the trade links.
+### 340. At home and at work
+
+A grower earns a little more at harvest and a rider pays less on the road. The kitchen can keep some scraps, a craftsperson can finish extra work and a keeper finds it easier to win an animal’s trust. Commission records and the work a player does out in the world meet at the trade desk. The 42 trades have three assignments each. The independent long table record contributes once for each question in a skill. A repeated answer, a self assessment or a cooking bonus cannot pass an Arabic trial.
+
+The public copy is now f5bf748d. Downloading the game from the real site and reopening it in a new tab with Firefox offline reached the saved square, the reading desk, the palace map and partial audio requests. Removing the copy left the save. The desktop album includes the offline screen.
+
+Where the story stands, the trade benefits are in the local game. The trade desk itself is still being fitted out.

@@ -1,3 +1,4 @@
+import { noteMilestones, wildlifeMilestones } from '../progress/trades.js';
 import { useEffect, useState, useRef } from 'react';
 import { loadField, storageKey } from './field.js';
 import './reserve.css';
@@ -44,6 +45,7 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
     setState(next);
     try {
       localStorage.setItem(storageKey, JSON.stringify(next));
+      noteMilestones(wildlifeMilestones(next));
       setLost(false);
     } catch {
       setLost(true);

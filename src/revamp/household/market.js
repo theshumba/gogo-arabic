@@ -1,3 +1,4 @@
+import { bonus } from '../progress/trades.js';
 // Physical stock stays in one place. Loading a tray moves real items out of the kitchen.
 // Same-day purchase and sale of a share have the same price. No loans or random payouts.
 import { byRecipe, seedBank, pantryPrices, arabic } from '../life/catalog.js';
@@ -66,11 +67,11 @@ export function readMarket(value) {
     m.signs = value.signs.filter((s) => typeof s === 'string').slice(0, 180);
   return m;
 }
-export function priceTag(item) {
+export function priceTag(item, premium) {
   const { kind, name, rate } = item;
   const base =
     kind === 'dishes' ? counterPrice(byRecipe[name]) : seedBank[name]?.price || pantryPrices[name];
-  return base + [0, 2, 4][rate];
+  return base + [0, 2, 4][rate] + bonus(premium);
 }
 // These two words are learner drafts and have no approved reading yet.
 // 'tin' in the opening vocabulary means clay, not figs.
@@ -147,13 +148,13 @@ export function reprice(s, i, rate) {
   if (!Number.isInteger(i) || !s.market.trays[i] || ![0, 1, 2].includes(rate)) return s;
   return change(s, { trays: s.market.trays.map((t, k) => (i === k ? { ...t, rate } : t)) });
 }
-export function ringUp(s, i, sign) {
+export function ringUp(s, i, sign, premium) {
   const t = s.market.trays[i],
     buyer = customer(s);
   if (!Number.isInteger(i) || !t || !buyer || !evaluate(t, buyer).available || signFor(t) !== sign)
     return s;
   const next = structuredClone(s);
-  const earned = priceTag(t);
+  const earned = priceTag(t, premium);
   if (--next.market.trays[i].count === 0) next.market.trays.splice(i, 1);
   const m = next.market;
   m.sold++;

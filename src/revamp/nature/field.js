@@ -1,3 +1,4 @@
+import { bonus } from '../progress/trades.js';
 import { SPECIES } from './species.js';
 
 import { storageKey, getTrailBonuses, core } from './companion.js';
@@ -224,7 +225,7 @@ export function land(s, round, pos) {
       ' Released.',
   ];
 }
-export function careFor(s, task) {
+export function careFor(s, task, careBonus) {
   const pet = s.care[s.friend];
   if (!pet.needs[task]) return s;
   return {
@@ -232,7 +233,7 @@ export function careFor(s, task) {
     care: s.care.map((p, i) =>
       i === s.friend
         ? {
-            bond: Math.min(p.bond + 1, 30),
+            bond: Math.min(p.bond + 1 + bonus(careBonus), 30),
             needs: p.needs.map((n, k) => (k === task ? 0 : n)),
           }
         : p

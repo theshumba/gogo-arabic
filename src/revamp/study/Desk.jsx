@@ -1,3 +1,4 @@
+import { noteMilestones, deskMilestones } from '../progress/trades.js';
 import { useEffect, useRef, useState } from 'react';
 import { store } from '../../store/store.js';
 import { setOpeningProfile, answerOpeningWord } from '../../store/slices/openingSlice.js';
@@ -300,6 +301,7 @@ export default function Desk({ opening, placeId, onClose, entry, onSection, soun
   const write = (p) => {
     set(p);
     if (!saveStudy(p)) warn('Storage unavailable. These pages cannot be saved this visit.');
+    else noteMilestones(deskMilestones(p));
   };
   const scroll = () => {
     if (pane.current) pane.current.scrollTop = 0;

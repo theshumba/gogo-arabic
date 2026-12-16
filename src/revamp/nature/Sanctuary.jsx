@@ -1,3 +1,5 @@
+import { readPerks } from '../careers/links.js';
+import { bonus as earnedBonus } from '../progress/trades.js';
 import { useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { coatFilter } from './coats.js';
@@ -39,11 +41,15 @@ const extended = {
     gift: 'Finds extra compost at harvest.',
   },
 };
-function lookAfter(s, id, i) {
-  if (core.includes(id)) return careFor(s, i);
+function lookAfter(s, id, i, careBonus) {
+  if (core.includes(id)) return careFor(s, i, careBonus);
   return updateCare(s, id, (p) =>
     p.needs[i]
-      ? { ...p, needs: p.needs.map((n, k) => (k === i ? 0 : n)), bond: Math.min(30, p.bond + 1) }
+      ? {
+          ...p,
+          needs: p.needs.map((n, k) => (k === i ? 0 : n)),
+          bond: Math.min(30, p.bond + 1 + earnedBonus(careBonus)),
+        }
       : p
   );
 }
@@ -72,6 +78,7 @@ export function Portrait({ id, coat }) {
   );
 }
 export default function Sanctuary({ state: s, save, go }) {
+  const [careBonus] = useState(() => readPerks().careBonus);
   const id = leadId(s),
     status = companionCare(s, id),
     bonus = getTrailBonuses(s);
@@ -129,13 +136,14 @@ export default function Sanctuary({ state: s, save, go }) {
       <p>
         Bond {status.bond}/30 · {ready ? 'Ready to help' : 'Needs care'}. {pet.gift}
       </p>
+      {!!careBonus && <p>Animal care training · +{careBonus} bond when you meet a need.</p>}
       <div className="fg-row">
         {pet.care.map((label, i) => (
           <button
             key={label}
             disabled={!status.needs[i]}
             onClick={() => {
-              save(lookAfter(s, id, i));
+              save(lookAfter(s, id, i, careBonus));
               say('');
             }}
           >

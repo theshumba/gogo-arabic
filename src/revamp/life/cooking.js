@@ -1,3 +1,4 @@
+import { bonus } from '../progress/trades.js';
 import {
   recipes,
   seedBank,
@@ -88,8 +89,16 @@ export function cook(next, act) {
   gain(next.prepared, recipe.name);
   if (act.round) {
     gain(next.mastered, recipe.name);
-    next.compost++;
-    return [next, 'Finished ' + recipe.name + '. The scraps made one compost.'];
+    const scraps = 1 + bonus(act.perks?.kitchenScraps);
+    next.compost += scraps;
+    return [
+      next,
+      'Finished ' +
+        recipe.name +
+        '. The scraps made ' +
+        (scraps === 1 ? 'one' : scraps) +
+        ' compost.',
+    ];
   }
   return [next, recipe.name + ' is ready to serve or sell.'];
 }

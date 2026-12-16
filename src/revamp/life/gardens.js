@@ -1,5 +1,6 @@
 // No wall clock. The parent household can advance all beds with a single
 // pure day transition, regardless of which room is on screen.
+import { bonus } from '../progress/trades.js';
 import { plots, seedBank, seasons } from './catalog.js';
 import { gain, transfer, describe } from './workshop.js';
 
@@ -9,8 +10,12 @@ export const weather = (d) =>
     (d - 1) % 11
   ];
 export const ready = (c) => c?.crop && c.age >= seedBank[c.crop].days;
-export const yieldOf = (c, day) =>
-  2 + c.soil + (season(day) === seedBank[c.crop].season ? 1 : 0) + (c.pollinated ? 1 : 0);
+export const yieldOf = (c, day, perks) =>
+  2 +
+  bonus(perks?.gardenYield) +
+  c.soil +
+  (season(day) === seedBank[c.crop].season ? 1 : 0) +
+  (c.pollinated ? 1 : 0);
 export const plant = (name, age = 0, soil = 1) => ({
   crop: name,
   age,
@@ -318,7 +323,7 @@ export function tend(next, act, c) {
         c.wet = true;
         return ok(c.crop + ' watered.');
       }
-      const amount = yieldOf(c, day);
+      const amount = yieldOf(c, day, act.perks);
       gain(next.crops, c.crop, amount);
       gain(next.harvested, c.crop, amount);
       if (seedBank[c.crop].orchard) {

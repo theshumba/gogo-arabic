@@ -14,6 +14,7 @@ const compare=[
  ['north-road','The road north'],['palm-groves','The palm groves']
 ];
 const places=[
+ ['offline','Take it with you','In Settings choose Offline play, then Keep offline. Wait for Ready before closing the game. Removing the download keeps your save.'],
  ['room','Wake up','Take the stairs and speak to Mum. Leave the knot for Sakina or inspect it at home.'],
  ['long-table','Sit at the long table','Choose your own starting point. Listen, read or put the letters back in their places.'],
  ['The-way-home','When you come back','Mum has kept a place for you. Follow the knots in the basket or correct Adil’s memory.'],

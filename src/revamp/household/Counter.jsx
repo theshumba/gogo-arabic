@@ -1,3 +1,4 @@
+import { readPerks } from '../careers/links.js';
 import { useEffect, useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { voiceFor, quiet, playWord, stopWord } from '../shell/sound.js';
@@ -134,6 +135,7 @@ function Sign({ h, commit }) {
   );
 }
 export function Counter({ house, go, onActivity }) {
+  const [premium] = useState(() => readPerks().shopPremium);
   const { book: h, commit } = house;
   const { market: m } = h;
   const [slot, pick] = useState(null);
@@ -174,6 +176,7 @@ export function Counter({ house, go, onActivity }) {
       ) : (
         <p>The shutters are down. Six neighbours will call again tomorrow.</p>
       )}
+      {!!premium && <p>Market training adds {premium} coins to each sale.</p>}
       {note && (
         <p className="ts-quote" role="status">
           {note}
@@ -185,8 +188,8 @@ export function Counter({ house, go, onActivity }) {
           id={signFor(item)}
           seed={h.day * 3 + m.sold}
           onPick={(k) => {
-            const amount = priceTag(item);
-            commit(ringUp(h, slot, k));
+            const amount = priceTag(item, premium);
+            commit(ringUp(h, slot, k, premium));
             pick(null);
             say(
               visitor.name +
@@ -249,7 +252,7 @@ export function Counter({ house, go, onActivity }) {
                     >
                       {['Neighbour', 'Street', 'Special'].map((name, k) => (
                         <option key={k} value={k}>
-                          {name} · {priceTag({ ...t, rate: k })}
+                          {name} · {priceTag({ ...t, rate: k }, premium)}
                         </option>
                       ))}
                     </select>
@@ -268,7 +271,7 @@ export function Counter({ house, go, onActivity }) {
                         pick(i);
                       }}
                     >
-                      Serve · {priceTag(t)}
+                      Serve · {priceTag(t, premium)}
                     </button>
                   </div>
                 </div>

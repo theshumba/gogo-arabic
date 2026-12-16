@@ -11,6 +11,7 @@ import {
   defaultStyles,
   roomNames,
 } from './furnishings.js';
+import { bonus } from '../progress/trades.js';
 import { layout } from './gardens.js';
 import {
   gain,
@@ -125,19 +126,20 @@ export function stationIn(farm, use) {
 export function bonusReady(farm, task) {
   return farm.stationDay[task.station] !== farm.day && stationIn(farm, task.station);
 }
-export function makeSupplies(next, taskName) {
+export function makeSupplies(next, taskName, perks) {
   const task = tasks.find((t) => t.name === taskName);
   if (!task) return [null, 'Choose a workshop task.'];
   if (!covers(next.materials, task.uses) || !covers(next.crops, task.food))
     return [null, 'Gather the supplies first.'];
   const extra = bonusReady(next, task);
+  const added = 1 + bonus(perks?.workshopYield);
   transfer(next.materials, task.uses, -1);
   transfer(next.crops, task.food, -1);
   transfer(next.materials, task.makes);
   transfer(next.crops, task.produce);
   const item = Object.keys({ ...task.makes, ...task.produce })[0];
   if (extra) {
-    gain(Object.hasOwn(task.makes, item) ? next.materials : next.crops, item);
+    gain(Object.hasOwn(task.makes, item) ? next.materials : next.crops, item, added);
     next.stationDay[task.station] = next.day;
   }
   gain(next.projects, task.name);
@@ -146,7 +148,9 @@ export function makeSupplies(next, taskName) {
     'Made ' +
       describe({ ...task.makes, ...task.produce }) +
       '.' +
-      (extra ? ' Extra ' + item + ' from the ' + extra.label + '.' : ''),
+      (extra
+        ? ' Extra ' + (added > 1 ? added + ' ' : '') + item + ' from the ' + extra.label + '.'
+        : ''),
   ];
 }
 

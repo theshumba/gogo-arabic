@@ -8,6 +8,7 @@ import { firefox } from '../silent-firefox.mjs';
 import { once } from 'node:events';
 
 const folder = resolve(process.argv[2]);
+const live = process.argv.includes('--live');
 const packs = await readdir(join(folder, 'packs'));
 const catalogue = JSON.parse(
   await readFile(
@@ -57,9 +58,13 @@ const server = createServer(async (req, res) => {
     res.end();
   }
 });
-server.listen(0, '127.0.0.1');
-await once(server, 'listening');
-const base = 'http://127.0.0.1:' + server.address().port + root;
+if (!live) {
+  server.listen(0, '127.0.0.1');
+  await once(server, 'listening');
+}
+const base = live
+  ? 'https://theshumba.github.io' + root
+  : 'http://127.0.0.1:' + server.address().port + root;
 const browser = await firefox.launch();
 const errors = [];
 const context = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true });
@@ -80,26 +85,28 @@ const btn = (name) =>
 const ready = () => page.getByText(/Ready\. You can open/).waitFor({ timeout: 150000 });
 try {
   watch(await context.newPage());
-  await page.goto(base + 'play/');
+  await page.goto(base + 'play/?v=' + catalogue.version);
   await btn('Skip');
   await btn('Settings');
   await btn(/^Offline play/);
   await btn('Keep offline');
-  await page.getByText(/Download interrupted/).waitFor();
-  assert.equal(calls, 1);
-  assert.equal(
-    await page.evaluate(
-      async () => (await caches.keys()).filter((k) => k.includes('journey-pack-')).length
-    ),
-    0
-  );
-  console.log('Rejected a damaged pack without making it active.');
-  corrupt = false;
-  await btn('Keep offline');
-  await page.locator('progress').waitFor();
-  await btn('Cancel');
-  await page.getByText(/^Stopped/).waitFor();
-  await btn('Keep offline');
+  if (!live) {
+    await page.getByText(/Download interrupted/).waitFor();
+    assert.equal(calls, 1);
+    assert.equal(
+      await page.evaluate(
+        async () => (await caches.keys()).filter((k) => k.includes('journey-pack-')).length
+      ),
+      0
+    );
+    console.log('Rejected a damaged pack without making it active.');
+    corrupt = false;
+    await btn('Keep offline');
+    await page.locator('progress').waitFor();
+    await btn('Cancel');
+    await page.getByText(/^Stopped/).waitFor();
+    await btn('Keep offline');
+  }
   await ready();
   await page.screenshot({ path: '/tmp/gogo-release-offline.png' });
   await btn('Back');
@@ -109,8 +116,10 @@ try {
   await page.waitForFunction(() => localStorage.getItem('gogo-revamp:place'));
   const save = await page.evaluate(() => localStorage.getItem('gogo-revamp:place'));
   await page.close();
-  server.close();
-  server.closeAllConnections();
+  if (server.listening) {
+    server.close();
+    server.closeAllConnections();
+  }
   await context.setOffline(true);
   watch(await context.newPage());
   await page.goto(base + 'play/?v=airplane');
@@ -151,7 +160,7 @@ try {
   }, base);
   assert.deepEqual(result, [206, 90, 416, 206, 57, 'palace-gate', true, catalogue.count]);
   console.log(
-    'Server closed, cold offline navigation plus Continue, desk, last world and partial audio all passed.',
+    'Network disabled, cold offline navigation plus Continue, desk, last world and partial audio all passed.',
     result
   );
   await page.goto(base);
@@ -186,7 +195,9 @@ try {
   await page?.screenshot({ path: '/tmp/gogo-world/offline-failure.png' }).catch(() => {});
   throw e;
 } finally {
-  server.close();
-  server.closeAllConnections();
+  if (server.listening) {
+    server.close();
+    server.closeAllConnections();
+  }
   await browser.close();
 }

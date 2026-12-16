@@ -124,7 +124,7 @@ const routes = {
   decorate: { label: 'Decorate the top', edit: true },
   ornament: { label: 'Play word pairs', tab: 'Games', section: 'Word pairs' },
 };
-export function visit(farm, place, index) {
+export function visit(farm, place, index, perks) {
   const c = farm[place][index];
   const edit = { label: 'Edit this plot', edit: true };
   if (place === 'Wilds') {
@@ -146,7 +146,7 @@ export function visit(farm, place, index) {
   if (c.crop)
     return {
       label: ready(c)
-        ? 'Harvest ' + yieldOf(c, farm.day)
+        ? 'Harvest ' + yieldOf(c, farm.day, perks)
         : c.pest
           ? 'Remove pests and water'
           : 'Water this plot',

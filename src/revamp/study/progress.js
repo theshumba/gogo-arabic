@@ -10,6 +10,7 @@ export const blank = () => ({
   rev: 1,
   seen: {},
   samples: {},
+  matched: [],
   stars: [],
   results: {},
   attempt: null,
@@ -27,6 +28,17 @@ export function loadStudy(storage) {
       if (validKey(k) && Array.isArray(v) && v.length >= 5 && v.every(number)) s.seen[k] = v;
     for (const [k, v] of Object.entries(saved.samples || {}))
       if (validKey(k) && Array.isArray(v) && v.length === 3 && v.every(number)) s.samples[k] = v;
+    const previous = Array.isArray(saved.matched) ? saved.matched : [];
+    s.matched = Array.from(
+      new Set([
+        ...previous.filter(
+          (k) => typeof k === 'string' && s.seen[k] && validKey(k) && modeId(k) !== 'speak'
+        ),
+        ...Object.keys(s.seen).filter(
+          (k) => modeId(k) !== 'speak' && (s.seen[k][0] === 2 || s.seen[k][1] === 2)
+        ),
+      ])
+    );
     if (Array.isArray(saved.stars)) s.stars = saved.stars.filter((k) => cards.has(k));
     if (number(saved.batch)) s.batch = saved.batch;
     if (
@@ -149,6 +161,7 @@ export function record(s, mode, card, mark, sample, now = Date.now()) {
   }
   // Turning straight back to the page never adds recall or changes the next review.
   if (prior && prior[2] > now) return next;
+  if (mark === 2 && !s.matched.includes(key)) next.matched = [...s.matched, key];
   let due = now + day,
     memory = [];
   if (mark === 0 || mark === 2) {

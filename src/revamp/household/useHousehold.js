@@ -1,3 +1,4 @@
+import { householdMilestones, noteMilestones } from '../progress/trades.js';
 import { useState, useCallback, useRef } from 'react';
 import {
   joinHousehold,
@@ -36,6 +37,7 @@ export function useHousehold() {
           warning: e.message?.startsWith('Another visit') ? e.message : unavailable,
         };
       }
+    if (!result.warning) noteMilestones(householdMilestones(result.book));
     current.current = result;
     set(result);
     return !result.warning;

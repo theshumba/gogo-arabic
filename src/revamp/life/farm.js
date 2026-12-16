@@ -318,7 +318,7 @@ export function step(f, act) {
     gain(goods ? next.materials : next.crops, name, quantity);
     return say('Bought ' + quantity + ' ' + name + ' for ' + total + ' coins.');
   }
-  if (type === 'refine') return wrap(makeSupplies(next, name));
+  if (type === 'refine') return wrap(makeSupplies(next, name, act.perks));
   if (type === 'craft') return wrap(makePiece(next, name));
   if (type === 'outfit') {
     next.outfit = name;

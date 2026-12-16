@@ -1,3 +1,4 @@
+import { bonus } from '../progress/trades.js';
 import { orders } from './dispatches.js';
 import { clusters, families } from './regions.js';
 
@@ -233,7 +234,7 @@ export function loadState() {
   }
   return initial();
 }
-export function transit(st, dest, index) {
+export function transit(st, dest, index, perks) {
   const w = worlds[dest.world],
     { weather } = weatherAt(w, dest, st.turn);
   const opts = [
@@ -247,7 +248,8 @@ export function transit(st, dest, index) {
     st.visited[dest.id] && st.turn - st.lastJump >= 2,
     st.ship,
   ];
-  const [name, cost, rule] = travel[index];
+  const [name, standard, rule] = travel[index];
+  const cost = Math.max(0, standard - bonus(perks?.travelDiscount));
   const why = !opts[index]
     ? index === 7 && st.visited[dest.id]
       ? 'One more survey or caravan leg before recharging'
@@ -260,14 +262,22 @@ export function transit(st, dest, index) {
 export const surveyed = (st, s) => st.done[s.id] || 0;
 export const countMarks = (mask) => mask.toString(2).replaceAll('0', '').length;
 export const totalMarks = (st) => Object.values(st.done).reduce((n, x) => n + countMarks(x), 0);
-export function effort(st, pin) {
+export function effort(st, pin, perks) {
   const site = siteFor(st.site);
   if (site.bonus === 0 && pin.i === 0) return 0;
   const w = worlds[site.world],
     { event } = weatherAt(w, site, st.turn);
-  return 1 + Number(event === 'Heavy going') + Number(w.hazard >= 4 && pin.i === 4);
+  return (
+    1 +
+    Math.max(
+      0,
+      Number(event === 'Heavy going') +
+        Number(w.hazard >= 4 && pin.i === 4) -
+        bonus(perks?.surveyRange)
+    )
+  );
 }
-export function move(st, action) {
+export function move(st, action, perks) {
   const current = siteFor(st.site),
     w = worlds[current.world],
     mask = surveyed(st, current);
@@ -285,11 +295,13 @@ export function move(st, action) {
   if (action.type === 'travel') {
     const dest = byId.get(action.site);
     if (!dest || dest.id === st.site || !travel[action.mode]) return st;
-    const { why, cost } = transit(st, dest, action.mode);
+    const { why, cost } = transit(st, dest, action.mode, perks);
     if (why) return st;
     return {
       ...st,
       fares: st.fares - cost,
+      mountLegs:
+        (Number.isSafeInteger(st.mountLegs) ? st.mountLegs : 0) + Number(action.mode === 1),
       turn: st.turn + (action.mode === 0 ? 2 : 1),
       site: dest.id,
       visited: { ...st.visited, [dest.id]: true },
@@ -307,7 +319,7 @@ export function move(st, action) {
       (pin.i === 4 && countMarks(mask) < 3)
     )
       return st;
-    const cost = effort(st, pin);
+    const cost = effort(st, pin, perks);
     if (cost > st.supplies) return st;
     const extra = current.bonus === pin.i;
     const harvest = action.collect && ecology > 1;

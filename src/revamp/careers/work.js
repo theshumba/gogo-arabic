@@ -1,3 +1,8 @@
+import {jobs} from './occupations.js';
+import {badges,limits,totalSeals,kitCost} from './skills.js';
+import {domains,validCount,entitlement,domainFor} from './practice.js';
+import {blankJob,dispatch,workActions} from './fieldwork.js';
+export {branches} from './skills.js';
 import { careers, guilds } from './guilds.js';
 
 export const key = 'gogo-revamp:careers-v1';
@@ -6,12 +11,6 @@ export const backgrounds = [
   ['Market runner', 'Earn 1 extra token per order'],
   ['School assistant', 'Gain 1 extra point every 4 orders'],
 ];
-export const branches = [
-  ['Endurance', 'Add 1 energy to each shift'],
-  ['Barter', 'Earn 1 more token on each order'],
-  ['Practice', 'Add 2 study marks per order'],
-  ['Rhythm', 'Add 2 rest marks per order'],
-];
 export const gear = [
   ['Lunch tin', 'Raise shift energy by 3'],
   ['Ledger', 'Earn 2 extra tokens per order'],
@@ -19,50 +18,51 @@ export const gear = [
 ];
 export const initial = { career: 0, background: null, books: {} };
 export function book(state) {
-  return (
-    state.books[state.career] || {
-      earned: 0,
-      orders: 0,
-      spent: 0,
-      tokens: 0,
-      sequence: 0,
-      study: 0,
-      rest: 0,
-      gear: [0, 0, 0],
-      ranks: Array(12).fill(0),
-    }
-  );
+  return {...blankJob(),...state.books[state.career]};
+}
+function cleanRuns(raw){
+ const runs={};
+ for(const spec of [0,1,2]){
+   const run=raw?.[spec];
+   if(!Array.isArray(run?.moves)||run.moves.length>180||run.moves.some(n=>!validCount(n)||n>=25))continue;
+   runs[spec]={
+     moves:run.moves, hints:validCount(run.hints)?run.hints:0,
+     clue:run.clue===true,boost:run.boost===true,ultimate:run.ultimate===true,
+     guided:validCount(run.guided)&&run.guided<=3?run.guided:0,
+   };
+ }
+ return runs;
+}
+function checked(b){
+ const tuple=(a,n,max)=>Array.isArray(a)&&a.length===n&&a.every(v=>validCount(v)&&v<=max);
+ if(!b||![b.earned,b.orders,b.spent,b.tokens,b.sequence,b.study,b.rest].every(validCount)||
+    !tuple(b.ranks,12,10)||!tuple(b.gear,3,5)||b.gear[2]>1)return null;
+ const out={...blankJob(),...b};
+ for(const [key,max] of Object.entries({focus:2,prestige:limits.prestige,power:limits.resource,tools:3,equipped:2})){
+   if(!validCount(out[key])||out[key]>max)out[key]=blankJob()[key];
+ }
+ if(out.equipped&&!(out.tools&out.equipped))out.equipped=0;
+ if(!tuple(out.completed,3,Number.MAX_SAFE_INTEGER))out.completed=[0,0,0];
+ if(!tuple(out.ratings,3,3))out.ratings=[0,0,0];
+ out.dispatches=cleanRuns(out.dispatches);
+ if(out.last&&![out.last.spec,out.last.stars,out.last.xp,out.last.tokens,out.last.moves,out.last.helping].every(validCount))delete out.last;
+ return out;
 }
 export function restore(raw) {
-  try {
-    const s = JSON.parse(raw);
-    const valid = (n) => Number.isSafeInteger(n) && n >= 0;
-    if (
-      !s ||
-      !valid(s.career) ||
-      !careers[s.career] ||
-      !(s.background === null || (valid(s.background) && backgrounds[s.background])) ||
-      !s.books ||
-      typeof s.books !== 'object' ||
-      Array.isArray(s.books)
-    )
-      return initial;
-    for (const b of Object.values(s.books)) {
-      if (
-        ![b.earned, b.orders, b.spent, b.tokens, b.sequence, b.study, b.rest].every(valid) ||
-        !Array.isArray(b.ranks) ||
-        b.ranks.length !== 12 ||
-        !b.ranks.every((n) => valid(n) && n <= 10) ||
-        !Array.isArray(b.gear) ||
-        b.gear.length !== 3 ||
-        !b.gear.every((n, i) => valid(n) && n <= (i === 2 ? 1 : 5))
-      )
-        return initial;
-    }
-    return s;
-  } catch {
-    return initial;
-  }
+ try{
+   const s=JSON.parse(raw);
+   if(!s||!validCount(s.career)||!careers[s.career]||
+       !(s.background===null||(validCount(s.background)&&backgrounds[s.background]))||
+       !s.books||typeof s.books!=='object'||Array.isArray(s.books))return initial;
+   const books={};
+   for(const [id,b] of Object.entries(s.books)){
+     if(!validCount(+id)||id!==String(+id)||!careers[id])continue;
+     const clean=checked(b);
+     if(clean)books[id]=clean;
+   }
+   if('claimed' in s)s.claimed=Object.fromEntries(Object.entries(s.claimed||{}).filter(([k,n])=>Object.hasOwn(domains,k)&&validCount(n)));
+   return {...s,books};
+ }catch{return initial;}
 }
 export function passport(state) {
   return guilds.map((g, i) => {
@@ -74,7 +74,7 @@ export function passport(state) {
       district: g,
       orders,
       trained: entries.filter((b) => b.orders > 0).length,
-      bonus: entries.filter((b) => b.earned >= 27).length,
+      bonus: entries.filter((b) => b.earned >= 27||b.prestige).length,
     };
   });
 }
@@ -86,16 +86,20 @@ export function stats(state) {
     b.ranks.slice(specialism * 4, specialism * 4 + 4).reduce((sum, n) => sum + n, 0) / 4
   );
   const district = passport(state)[careers[state.career].district].bonus;
-  const cap = 8 + district + total(0) + 3 * b.gear[0] + (state.background === 0 ? 4 : 0);
+  const info=badges(state,b,jobs[state.career],b.focus);
+  const seals=Math.min(6,totalSeals(state));
+  const raw=8 + district + total(0) + 3 * b.gear[0] + (state.background === 0 ? 4 : 0)+seals+info.skill.shift;
+  const cap = Math.min(limits.energy,raw<=40?raw:40+Math.floor((raw-40)/2));
+  const basePay=3+total(1)+2*b.gear[1]+(state.background===1?1:0);
   return {
-    cap,
+    cap, raw,basePay,seals,
     energy: Math.max(0, cap - b.spent),
     premium,
     district,
-    pay: 3 + premium + total(1) + 2 * b.gear[1] + (state.background === 1 ? 1 : 0),
+    pay:basePay+premium,
     practice: 12 + 2 * total(2),
     recovery: 10 + 2 * total(3),
-    spare: Math.min(120, b.earned) - b.ranks.reduce((a, v) => a + v, 0),
+    spare: Math.max(0,Math.min(120, b.earned) - b.ranks.reduce((a, v) => a + v, 0)),
     level: Math.min(40, 1 + Math.floor(b.earned / 3)),
   };
 }
@@ -124,7 +128,27 @@ export function update(state, type, arg) {
   if (state.background === null) return state;
   const b = book(state);
   const s = stats(state);
+  const info=badges(state,b,jobs[state.career],b.focus);
+  if(workActions.includes(type))return dispatch(state,b,s,type,arg);
   let patch;
+  if(type==='focus'&&Number.isInteger(arg)&&arg>=0&&arg<3)patch={focus:arg};
+  if(type==='equip'&&Number.isInteger(arg)&&arg>=0&&arg<=2){
+    const cost=b.tools&arg?0:kitCost[arg];
+    if(b.tokens<cost)return state;
+    patch={tools:b.tools|arg,equipped:arg,tokens:b.tokens-cost};
+  }
+  if(type==='claim'){
+    const domain=arg?.domain;
+    if(!Object.hasOwn(domains,domain)||!validCount(arg.total)||domainFor(jobs[state.career],b.focus)!==domain)return state;
+    const xp=Math.min(entitlement(state,domain,arg.total),limits.points-b.earned);
+    if(xp<=0)return state;
+    const claimed={...state.claimed,[domain]:(state.claimed?.[domain]||0)+xp};
+    return {...state,claimed,books:{...state.books,[state.career]:{...b,earned:b.earned+xp}}};
+  }
+  if(type==='prestige'){
+    if(b.prestige>=limits.prestige||b.earned<limits.points)return state;
+    patch={prestige:b.prestige+1,earned:0,ranks:Array(12).fill(0),spent:0,study:0,rest:0};
+  }
   if (type === 'rest') patch = { spent: 0 };
   if (type === 'respec') patch = { ranks: Array(12).fill(0) };
   if (
@@ -136,7 +160,7 @@ export function update(state, type, arg) {
   ) {
     patch = { tokens: b.tokens - price(b, arg), gear: b.gear.map((n, i) => n + Number(i === arg)) };
   }
-  if (type === 'train' && Number.isInteger(arg) && s.spare > 0 && b.ranks[arg] < 10)
+  if (type === 'train' && Number.isInteger(arg) && arg>=0 && arg<12 && s.spare > 0 && b.ranks[arg] < 10)
     patch = { ranks: b.ranks.map((n, i) => n + Number(i === arg)) };
   if (type === 'answer' && s.energy > 0) {
     const { options, right, large } = order(state);
@@ -150,7 +174,8 @@ export function update(state, type, arg) {
       study: (b.study + Number(ok) * s.practice) % 100,
       rest: (b.rest + Number(ok) * s.recovery) % 100,
       spent: Math.max(0, b.spent + 1 - Number(ok && b.rest + s.recovery >= 100) * 2),
-      earned: b.earned + (ok ? points : 0),
+      earned:b.earned>=limits.points?b.earned:Math.min(limits.points,b.earned+(ok?points:0)),
+      power:ok?Math.min(info.cap,info.power+1):b.power,
       sequence: b.sequence + Number(ok),
       tokens: b.tokens + (ok ? s.pay * (large ? 2 : 1) : 0),
     };
