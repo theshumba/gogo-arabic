@@ -134,4 +134,140 @@ export const coastFiles = [
     ],
     extra: 'Ruqayya has found a use for a boat that comes back to the same post.',
   },
+  {
+    id: 'gull',
+    source: 'CAS-CST-06',
+    title: 'Basma’s bill for a gull',
+    world: 'coast',
+    subject: 'حِسَابُ النَّوْرَسِ',
+    person: 'Basma',
+    place: 'harbour-quay',
+    object: 'crane',
+    brief:
+      'Basma wants the price of her bread back. She has written a bill and left the first line blank. Who should pay?',
+    scene: 'gull',
+    decision: 'What will you put out for the next break?',
+    options: [
+      [
+        'Fit a lidded lunch box.',
+        'Basma puts the bill in the lid to remind the last person to shut it.',
+        'The small red lid is closed. You can see half of Basma’s bill under it.',
+      ],
+      [
+        'Hang a netted bread bag.',
+        'Basma raises her lunch. The gull settles down on the warm timber.',
+        'A blue bag swings from the crane with a round loaf inside.',
+      ],
+    ],
+    extra: 'The carpenter keeps his lunch here too. Ask what he had in the empty box.',
+  },
+  {
+    id: 'sailPatch',
+    source: 'CAS-CST-07',
+    title: 'A triangle of blue',
+    world: 'coast',
+    subject: 'رُقْعَةٌ زَرْقَاءُ',
+    person: 'Dana',
+    place: 'sail-loft',
+    object: 'cutting table',
+    brief:
+      'Dana unpicks her patch one stitch at a time. Each time she goes to the door she finds the russet thread has been put away again.',
+    scene: 'sailPatch',
+    decision: 'How will the next crew know which sail is theirs?',
+    options: [
+      [
+        'Put the two colours side by side.',
+        'Dana hangs the agreed colours above the table. She has sewn the scraps together as neatly as a sail.',
+        'A sea-blue triangle sits at the foot of a russet square on the table.',
+      ],
+      [
+        'Make a harbour pennant.',
+        'Dana copies the blue corner onto a little flag for the boat.',
+        'A two-colour pennant hangs by the cutting table. Dana keeps the first loose stitch in the hem.',
+      ],
+    ],
+    extra: 'The owner’s daughter sends back a drawing with one detail added.',
+  },
+  {
+    id: 'earlyBoat',
+    source: 'CAS-CST-08',
+    title: 'Yesterday’s supper',
+    world: 'coast',
+    subject: 'عَشَاءُ الْأَمْسِ',
+    person: 'Nawal',
+    place: 'travel-office',
+    object: 'ticket counter',
+    brief:
+      'A traveller has been here since yesterday evening with a ticket for today. He would like yesterday’s supper, even if it is cold.',
+    scene: 'earlyBoat',
+    decision: 'What should an early traveller see at the counter?',
+    options: [
+      [
+        'Show the crossing and the meal separately.',
+        'Nawal clips a little bowl token below the sailing date.',
+        'A brass dish hangs under the sample ticket. It slides out when the meal is served.',
+      ],
+      [
+        'Leave a place for late arrivals.',
+        'Nawal sets a covered bowl beside the evening list and asks the last passenger to bring it in.',
+        'A white cover keeps the soup warm. At closing time the clerk uses it to find the last name.',
+      ],
+    ],
+    extra:
+      'The cook has already been told to make a second supper. Find out who else is holding one.',
+  },
+  {
+    id: 'soldFish',
+    source: 'CAS-CST-09',
+    title: 'One bream, two pans',
+    world: 'coast',
+    subject: 'سَمَكَةٌ وَمِقْلَاتَانِ',
+    person: 'Qasim',
+    place: 'islets',
+    object: 'the ferry stop',
+    brief:
+      'Two buyers come down to the ferry with a pan apiece and a receipt for a whole sea bream. Qasim has one fish left.',
+    scene: 'soldFish',
+    decision: 'What should the next sale leave behind?',
+    options: [
+      [
+        'Tie the halves of the receipt together.',
+        'Qasim threads the seller’s stub through the copy when a fish is collected.',
+        'Two paper slips hang from a blue loop at the ferry stop. Only the unpaired stubs count.',
+      ],
+      [
+        'Use a marker in the buyer’s pan.',
+        'A wooden fish follows each pan until its order arrives.',
+        'A carved bream lies in a copper pan. The tail has two tiny cuts where somebody has tried the edge.',
+      ],
+    ],
+    extra: 'Rafiq has a third slip. Before anybody orders another fish, read the back.',
+  },
+  {
+    id: 'hardKnot',
+    source: 'CAS-CST-10',
+    title: 'Nadia’s knot',
+    world: 'coast',
+    subject: 'عُقْدَةُ نَادِيَةَ',
+    person: 'Adil',
+    place: 'harbour-quay',
+    object: 'anchor',
+    brief:
+      'There is a bundle to open, a ferry about to leave and a knot nobody can undo. Nadia is on the islets. The bundle has to get there before she gets back.',
+    scene: 'hardKnot',
+    decision: 'What will show the next person where to start?',
+    options: [
+      [
+        'Leave a knot to practise on.',
+        'Adil ties a second, smaller knot to the anchor. Both loops stay loose enough for small hands.',
+        'A little double loop of pale rope hangs against the iron.',
+      ],
+      [
+        'Mark the end that moves.',
+        'Adil wraps the short end in a strip of red. The wrapping is still there next time.',
+        'A red tab pokes out from the anchor ring. You barely have to touch it.',
+      ],
+    ],
+    extra: 'Find out why the sender put so much work into a box of ordinary cups.',
+  },
 ];

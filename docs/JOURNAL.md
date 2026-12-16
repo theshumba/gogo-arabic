@@ -3772,4 +3772,8 @@ I drew twenty small pictures around the same port. Some show the backs of the wa
 
 The trade desk now offers all 48 journeys in RETURN as well as its 64 trade problems, one petition and one letter. A folded slip has to be found first. Carry the answer between trades, sometimes over two or three stops. Remember shows the earlier customer's own question and the answer that went out. The marks on a pot can help two readers choose between the readings over a door at the Palace. The routes and the writing are drafts.
 
-Where the story stands, the workshop has 114 requests on this branch. The last public build has 68. A quoted duration in the list is never booked to the learner.
+### 427. A quarter of a loaf
+
+Basma's lunch goes missing in one beakful. The clerk needs the difference between seeing a box and agreeing to look after it. A patch, a meal, a fish and Nadia's knot carry the reader from the crane to the anchor. Each has its own signed outcome. On the ferry post, one choice leaves two loops of paper and the other suspends a pan with a carved fish. A small wooden foot keeps the new flag upright on Dana's table.
+
+Where the story stands, ten Coast files bring the local total to 130 from the cases list. Mum's additional file takes the ordinary route to 917 questions and replies. Arabic is still draft.
