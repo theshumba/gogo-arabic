@@ -3426,4 +3426,10 @@ After all eight pages came home, Amal followed the forty crossings back to the P
 
 Now Sakina recognises a finished volume. Anybody can stay to read or ask to go home. Somebody who has sat with Mum and heard about her journey can also tell Sakina in Arabic what Mum said about her knots. She gives the thread one more little tug. The stand opens the illustrated manuscript itself.
 
-Where the story stands, one disposable journey passed through the seven borders, took the book home, heard Mum’s account and returned to Sakina. Both choices to stay ended beside the stand with all eight pages available. The earlier learning was simulated.
+### 366. The rest of the loaf
+
+Amal found two half loaves. The job seemed to be to count the bread. One small slip made all the difference. Only one of the two halves was waiting for her. In the last four Oasis cases a reader can carry a wrong piece of news, look at the evidence again and put it right in their own words.
+
+All twenty Oasis cases can now be read at the desk. Together with Mum’s later story there are 147 messages on a straight journey, or 167 with the hidden papers. A reader can finish with the sound off. One walk to the jars stopped with the onions in the way. The two shops need more room before the same claim can be made about finding all the stories on foot.
+
+Where the story stands, the writing is still a draft. The extra messages count towards the work a traveller can find. They have added no measured hours.

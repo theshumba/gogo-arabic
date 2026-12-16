@@ -324,3 +324,102 @@ export const schoolFiles = [
     'The youngest apprentice has written a very short question on the back of the fallen label.'
   ),
 ];
+
+export const roadFiles = [
+  pocket(
+    17,
+    'markers',
+    'The stones that moved',
+    'حِجَارَةُ الطَّرِيقِ',
+    'Nabil',
+    'caravan-road',
+    'compass rose',
+    'Three walkers left at sunrise. Where the track divides, the longest of Nabil’s marker stones now points into the empty channel.',
+    'What else can tell a traveller which fork to take?',
+    [
+      [
+        'Sketch the arch on the route board',
+        'Nabil hands over a piece of ochre. The three walkers take turns drawing the gaps between the stones.',
+        'A tiny arch beside the compass shows the shape of the hill from the fork. There is even a gap where a rock fell.',
+      ],
+      [
+        'Put directions in the caravan book',
+        'Nabil reads back your directions while the youngest walker covers the map. She reaches the well before he has finished the last line.',
+        'The page beside the compass opens at the fork. A dark thumbprint sits on the word for left.',
+      ],
+    ],
+    'A runner returns with a note folded like the pointed end of a stone.'
+  ),
+  pocket(
+    18,
+    'drink',
+    'The horse that will not drink',
+    'فَرَسٌ عَطْشَى',
+    'Safiya',
+    'caravan-road',
+    'trough',
+    'The captain has filled the trough twice. Safiya knows where the mare last stopped to drink. He has already sent her back to the bags.',
+    'How should the next rider hear Safiya’s account?',
+    [
+      [
+        'Give her the first word at the trough',
+        'The captain passes Safiya the route book before he calls the riders together.',
+        'The riders have gathered round Safiya at the trough. The captain is the one taking notes.',
+      ],
+      [
+        'Keep a page for the keeper',
+        'The captain rules a line down the page. He leaves the first column for the keeper and the second for his own observations.',
+        'In the route book the first entry is Safiya’s, with her small drawing of a water pail.',
+      ],
+    ],
+    'A folded slip drops out of the route book. The handwriting belongs to the captain.'
+  ),
+  pocket(
+    19,
+    'present',
+    'A present for Shaykh Tariq',
+    'هَدِيَّةٌ لِلشَّيْخِ',
+    'Shaykh Tariq',
+    'scholars',
+    'reading stand',
+    'Three parcels sit by the reading stand. Each makes exactly the same sound. Shaykh Tariq has two of what is inside in his pocket already.',
+    'What will the pupils give him together?',
+    [
+      [
+        'Bind a book of their first attempts',
+        'The teacher recognises the uneven line of his oldest pupil. He asks her to read it to the newest one.',
+        'The little book has a ribbon between a first attempt and a careful second one.',
+      ],
+      [
+        'Make a case for his two old pens',
+        'The pupils cut two pockets. The teacher puts the longer pen in the wrong one and makes them laugh.',
+        'A cloth case lies on the reading stand. One pocket is longer than the other.',
+      ],
+    ],
+    'Tucked under the third parcel is an invitation in the teacher’s own hand.'
+  ),
+  pocket(
+    20,
+    'half',
+    'Bread that was for somebody else',
+    'نِصْفُ رَغِيفٍ',
+    'Fatima',
+    'bakery',
+    'bread',
+    'You have eaten half the loaf before you find a name on the underside of the wrapping. It is not yours.',
+    'How should Fatima mark the bread she has promised someone?',
+    [
+      [
+        'Put each name on top',
+        'You write the first name on a long slip. The ends stick out from under the knot, whichever way up the loaf is carried.',
+        'The names on the bread are right on top of the knots, where a hungry traveller can see them.',
+      ],
+      [
+        'Keep a separate basket by the window',
+        'Fatima finds a shallow tray that fits the sill. You carry the first replacement to the door yourself.',
+        'The bread by the window is all spoken for. Fatima leaves a little tasting piece on the other side.',
+      ],
+    ],
+    'At closing time you find your own name under the last piece of bread. There is a message on top as well.'
+  ),
+];
