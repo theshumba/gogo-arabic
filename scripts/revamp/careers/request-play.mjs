@@ -278,7 +278,17 @@ try {
       for (const i of (await model()).request.check.sequence) {
         await travel();
         if (id === 'JOU-PAL-2' && i === 2) await shot('two-readings', '.ws-paper');
-        await press('stop', i);
+        if (id === 'JOU-PAL-2' && i === 2) {
+          await tap('Write from memory');
+          const input = p.getByLabel('Enter the Arabic');
+          await input.fill('كتب');
+          await input.press('Enter');
+          await p.getByText(/Two entries use the same letters/).waitFor();
+          assert.equal((await model()).entry.progress, 0);
+          await shot('vowel-phone', '.ws-paper');
+          await input.fill('كَتب');
+          await tap('Record entry');
+        } else await press('stop', i);
       }
       await travel();
       await sendByHand();
@@ -286,6 +296,86 @@ try {
       if (remember === null) await shot(name + '-phone', '.ws-paper');
     }
     assert.equal((await model()).committed, 14);
+    await tap('All requests');
+    await p.getByLabel('Request group').selectOption('Hearings');
+    await p.getByLabel('Find a request').fill('The blank page');
+    await press('brief', 'PET-PAL-6');
+    await travel();
+    await press('question', 1);
+    await tap(/Prepare at/);
+    await travel();
+    await tap('Hide readings');
+    await press('stop', 2);
+    await enter();
+    await travel();
+    assert.equal((await model()).entry.progress, 1);
+    await p.getByText(/^Earlier answers/).tap();
+    await shot('testimony', '.ws-paper');
+    await p.getByText(/^Earlier answers/).tap();
+    await tap('Show readings');
+    await tap('Write from memory');
+    const written = p.getByLabel('Enter the Arabic');
+    await written.fill('No names on this form');
+    await tap('Record entry');
+    assert.equal((await model()).entry.progress, 1);
+    assert(
+      !(await p.evaluate((k) => localStorage.getItem(k), key)).includes('No names on this form')
+    );
+    await written.fill('نسخة من السجل');
+    await written.press('Enter');
+    await travel();
+    await press('stop', 1);
+    await travel();
+    await p
+      .getByText(/^Read the record/)
+      .first()
+      .tap();
+    await shot('record', '.rq-visit .rq-review');
+    await p
+      .getByText(/^Read the record/)
+      .first()
+      .tap();
+    await sendByHand();
+    await p.locator('[data-shelf="PET-PAL-6"]').waitFor();
+    await p.setViewportSize({ width: 320, height: 690 });
+    await tap('All requests');
+    await p.getByLabel('Request group').selectOption('Related work');
+    await p.getByLabel('Find a request').fill('No name in the corner');
+    await press('brief', 'PET-PAL-3');
+    await travel();
+    await press('question', 1);
+    await tap(/Prepare at/);
+    await travel();
+    await press('stop', 0);
+    assert.equal((await model()).entry.progress, 0);
+    await press('stop', 1);
+    await shot('hearing', '.ws-paper');
+    await press('stop', 2);
+    await travel();
+    await sendByHand();
+    await tap('All requests');
+    await p.setViewportSize(phone);
+    await p.getByLabel('Find a request').fill('The first place in the yard');
+    await press('brief', 'PET-MKT-3');
+    await travel();
+    await press('question', 0);
+    await tap(/Prepare at/);
+    for (const i of [2, 0, 1]) {
+      await travel();
+      if (i === 1) await shot('turns', '.ws-paper');
+      await press('stop', i);
+    }
+    await travel();
+    await sendByHand();
+    await p.getByText(/^Related work ·/).tap();
+    const next = p.locator('[data-related]').first();
+    assert((await next.count()) > 0);
+    const destination = await next.getAttribute('data-related');
+    await next.tap();
+    await travel();
+    assert.equal((await model()).request.id, destination);
+    await p.locator('.rq-station').first().waitFor();
+    assert.equal((await model()).committed, 17);
     await p.setViewportSize(desktop);
     await tap('All requests');
     await p.getByLabel('Request group').selectOption('Answered');
@@ -300,7 +390,7 @@ try {
     assert.equal((await state()).career, 0);
     assert.deepEqual(errors, []);
     console.log(
-      '14 sent, 2 recalled, 2 memories, quiet, typing, tiles, keyboard, controller, touch, two reloads, 320/390/1366, no page errors'
+      '17 sent, 2 recalled, 2 memories, 3 hearings, linked work, ambiguous vowels, quiet, typing, tiles, keyboard, controller, touch, three reloads, 320/390/1366, no page errors'
     );
   } catch (err) {
     await p.screenshot({ path: join(out, 'issue.png') });

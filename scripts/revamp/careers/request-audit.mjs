@@ -29,7 +29,11 @@ for (const r of requests) {
   if (r.source) found++;
   if (r.check) checksInUse++;
   const extra = r.check
-    ? [r.check.speech, ...r.check.options.filter((q) => typeof q !== 'string')]
+    ? [
+        r.check.speech,
+        ...(r.check.further || []).map((v) => v.speech),
+        ...r.check.options.filter((q) => typeof q !== 'string'),
+      ]
     : [];
   for (const l of [...dialogue(r), ...extra]) all.push({ id: r.id, text: l.ar });
 }

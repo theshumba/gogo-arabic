@@ -72,6 +72,10 @@
   background: var(--surface-panel);
   gap: 2px;
 }
+.rq .rq-visit form ol {
+  list-style-position: inside;
+  padding-inline-start: 0.25rem;
+}
 .rq .rq-page {
   display: flex;
   flex-wrap: wrap;

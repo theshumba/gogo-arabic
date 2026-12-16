@@ -106,3 +106,36 @@ it('requires the bookbinder to find the note and lets a typed reply omit vowels'
   expect(document.querySelector('[data-shelf]')?.dataset.shelf).toBe(view().request.id);
   expect(saved().books[r.job].earned).toBe(2);
 });
+it('opens a council hearing and keeps the first entry without saving the typed evidence', () => {
+  mount();
+  tap(/Workshop apprentice/);
+  tap('All requests');
+  fireEvent.change(screen.getByLabelText('Request group'), { target: { value: 'Hearings' } });
+  fireEvent.change(screen.getByLabelText('Find a request'), {
+    target: { value: 'The blank page' },
+  });
+  press('[data-brief="PET-PAL-6"]');
+  press('[data-question="0"]');
+  tap(/Prepare at/);
+  go();
+  press('[data-stop="2"]');
+  go();
+  cleanup();
+  mount();
+  expect(view().entry.progress).toBe(1);
+  expect(screen.getByText(/Earlier answers/)).toBeTruthy();
+  tap('Write from memory');
+  const input = screen.getByLabelText('Enter the Arabic');
+  fireEvent.change(input, { target: { value: 'Personal letter to be discarded' } });
+  tap('Record entry');
+  expect(view().entry.progress).toBe(1);
+  expect(localStorage.getItem(key)).not.toContain('Personal letter');
+  fireEvent.change(input, { target: { value: 'نسخة من السجل' } });
+  tap('Record entry');
+  expect(view().entry.progress).toBe(2);
+  go();
+  press('[data-stop="1"]');
+  go();
+  expect(view().entry.progress).toBe(3);
+  expect(screen.getAllByText(/Read the record/).length).toBeGreaterThan(0);
+});

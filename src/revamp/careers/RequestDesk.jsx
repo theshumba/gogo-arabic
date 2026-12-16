@@ -5,7 +5,7 @@ import { jobs } from './occupations.js';
 import { stationNames } from './shops.js';
 import { WorkshopRoom, useRoom } from './WorkshopRoom.jsx';
 import { requests } from './requests/list.js';
-import { earlierRequest } from './requests/remember.js';
+import { earlierRequest, connections } from './requests/remember.js';
 import {
   FIND,
   ASK,
@@ -22,6 +22,7 @@ import {
   freshAtStation,
   between,
   checkMessage,
+  entryFor,
   blocks,
   wordsOf,
 } from './requests/desk.js';
@@ -178,6 +179,9 @@ function Directory({ state, send, room }) {
     'Under way',
     'Folded notes',
     'Answered',
+    'Second visits',
+    'Hearings',
+    'Related work',
     ...new Set(requests.map((r) => r.family)),
   ];
   const places = ['Every place', ...new Set(requests.map((r) => r.world))];
@@ -191,6 +195,12 @@ function Directory({ state, send, room }) {
         'Under way': !!entry && entry.step < CLOSED,
         'Folded notes': q.source && (!entry || entry.step === FIND),
         Answered: entry?.step >= DONE,
+        'Second visits': entry?.step === DONE || entry?.step === RECALL,
+        Hearings: !!q.check?.further,
+        'Related work':
+          (!q.source || entry?.step > FIND) &&
+          (!entry || entry.step === ASK) &&
+          !!earlierRequest(q.id, entries),
       }[section] || section === q.family;
     if (!group || (area !== places[0] && area !== q.world)) return false;
     const { matches, found } = matchingRequest(q, entry, text);
@@ -205,7 +215,13 @@ function Directory({ state, send, room }) {
       <h3>Arabic at work</h3>
       <p>
         Choose a visitor, ask a question and write a short reply. Each route stays in your book.
-        Folded notes open at the marked furniture.
+        {section === 'Hearings'
+          ? 'Compare two or three voices and record what each says.'
+          : section === 'Related work'
+            ? 'Your earlier replies can help with these conversations.'
+            : section === 'Second visits'
+              ? 'Use a familiar question again in another workshop.'
+              : 'Folded notes open at the marked furniture.'}
       </p>
       {here ? (
         <button data-first className="cr-primary" onClick={() => start(here)}>
@@ -268,6 +284,7 @@ function Directory({ state, send, room }) {
           {hits.has(r.id) && <Speech line={hits.get(r.id)} help={file.help} />}
           <small>
             {r.world} · {jobs[r.job].title} · {statusOf(r, entries[r.id])}
+            {!entries[r.id] && r.check?.further ? ' · Hearing' : ''}
           </small>
         </button>
       ))}
@@ -394,8 +411,11 @@ function Answer({ r, branch, help, send }) {
       <RouteNote {...{ branch, r }} />
       {r.check?.route && (
         <small>
-          Trace the journey in this room. Follow the white marker for each of the{' '}
-          {r.check.route.length} stops. Your place saves after each one.
+          {r.check.further
+            ? 'Each witness has a different question.'
+            : 'Trace the journey in this room.'}{' '}
+          Follow the white marker for each of the {r.check.route.length} stops. Your place saves
+          after each one.
         </small>
       )}
       <button className="cr-primary" data-first onClick={() => send('plan')}>
@@ -405,6 +425,47 @@ function Answer({ r, branch, help, send }) {
     </>
   );
 }
+function Minutes({ r, count = r.check?.sequence.length, help = true }) {
+  const check = r.check;
+  if (!check || !count) return null;
+  const first = { who: check.who ?? r.client, speech: check.speech, prompt: check.prompt };
+  const cues = [first, ...(check.further || [])].slice(0, count);
+  return (
+    <details className="rq-review">
+      <summary>
+        {count < check.sequence.length ? 'Earlier answers' : 'Read the record'} · {check.title}
+      </summary>
+      {cues.map((cue, index) => {
+        const answer = check.options[check.sequence[index]];
+        return (
+          <div key={index} className="cr-stack">
+            <Speech line={cue.speech} help={help} who={cue.who} />
+            <small>{cue.prompt}</small>
+            {check.further && (
+              <Speech
+                line={typeof answer === 'string' ? WORDS[answer] : answer}
+                help={help}
+                who="Your entry"
+              />
+            )}
+          </div>
+        );
+      })}
+      {!check.further &&
+        check.sequence.slice(0, count).map((k, i) => {
+          const answer = check.options[k];
+          return (
+            <Speech
+              key={i}
+              line={typeof answer === 'string' ? WORDS[answer] : answer}
+              help={help}
+            />
+          );
+        })}
+      {count === check.sequence.length && <p>{check.outcome}</p>}
+    </details>
+  );
+}
 function Review({ r, branch }) {
   return (
     <details className="rq-review">
@@ -412,13 +473,77 @@ function Review({ r, branch }) {
       <Speech line={r.speech} who={r.client} />
       <Speech line={branch.ask} who="You" />
       <Speech line={branch.answer} who={r.client} />
+      <Minutes r={r} />
     </details>
   );
 }
+function WriteEntry({ rows, choose, help, wrong }) {
+  const [draft, setDraft] = useState('');
+  const [note, explain] = useState('');
+  function file(e) {
+    e.preventDefault();
+    const hit = entryFor(rows, draft);
+    if (hit.status === 'found') {
+      explain('');
+      choose(hit.index);
+      return;
+    }
+    explain(
+      hit.status === 'ambiguous'
+        ? 'Two entries use the same letters. Add enough vowel marks to tell them apart.'
+        : 'Use the wording from one option below. Open the list to see the Arabic.'
+    );
+  }
+  return (
+    <form className="cr-stack" onSubmit={file}>
+      <label>
+        Enter the Arabic
+        <input
+          type="text"
+          data-first
+          autoComplete="off"
+          autoCapitalize="off"
+          spellCheck="false"
+          lang="ar"
+          dir="rtl"
+          maxLength={180}
+          value={draft}
+          onKeyDown={contain}
+          onChange={(e) => {
+            setDraft(e.target.value);
+            explain('');
+          }}
+        />
+      </label>
+      <small>
+        Write the exact Arabic for one meaning. Vowels are optional unless two answers share the
+        same letters. Typed words stay here until you leave.
+      </small>
+      <button className="cr-primary" type="submit" disabled={!draft.trim()}>
+        Record entry
+      </button>
+      {note && <p role="status">{note}</p>}
+      {!note && wrong !== null && <p role="status">That says “{rows[wrong].en}” Try again.</p>}
+      <ol>
+        {rows.map((v, i) => (
+          <li key={i}>{v.en}</li>
+        ))}
+      </ol>
+      <details>
+        <summary>See the Arabic options</summary>
+        {rows.map((v, i) => (
+          <Speech key={i} line={v} help={help} />
+        ))}
+      </details>
+    </form>
+  );
+}
 function Document({ r, entry, send, help }) {
+  const [typing, type] = useState(false);
   const [wrong, tryAgain] = useState(null);
-  const { title, prompt, speech, sequence, options, outcome } = r.check;
+  const { title, sequence, options, outcome, further } = r.check;
   const index = entry.progress;
+  const { prompt, speech, who = r.check.who ?? r.client } = further?.[index - 1] ?? r.check;
   const rows = options.map((o) => (typeof o === 'string' ? WORDS[o] : o));
   const picked = sequence.slice(0, index).map((j) => rows[j]);
   const choose = (i) => {
@@ -442,9 +567,19 @@ function Document({ r, entry, send, help }) {
           ))}
         </small>
       )}
-      <Speech line={speech} help={help} who={r.client} />
-      <p>{prompt}</p>
-      {sequence.length > 1 && (
+      <div key={'cue-' + index} aria-live="polite" className="cr-stack">
+        <Speech line={speech} help={help} who={who} />
+        <p>{prompt}</p>
+      </div>
+      {further && (
+        <>
+          <small>
+            Entry {index + 1} of {sequence.length}
+          </small>
+          <Minutes r={r} count={index} help={help} />
+        </>
+      )}
+      {!further && sequence.length > 1 && (
         <div className="rq-steps cr-stack" aria-live="polite">
           <small>
             {index} / {sequence.length}{' '}
@@ -453,25 +588,39 @@ function Document({ r, entry, send, help }) {
           {!!index && <Arabic text={picked.map((a) => a.ar).join(' ')} />}
         </div>
       )}
-      {rows.map((v, i) => (
-        <button
-          key={i}
-          data-first={i === 0 ? '' : undefined}
-          data-stop={i}
-          className="rq-reply"
-          onClick={() => choose(i)}
-        >
-          <Speech line={v} help={help} />
-        </button>
-      ))}
-      {wrong !== null && <p role="status">That says “{rows[wrong].en}” Try again.</p>}
+      <button
+        aria-pressed={typing}
+        onClick={() => {
+          type(!typing);
+          tryAgain(null);
+        }}
+      >
+        {typing ? 'Use the options' : 'Write from memory'}
+      </button>
+      {typing ? (
+        <WriteEntry key={'entry-' + index} rows={rows} choose={choose} help={help} wrong={wrong} />
+      ) : (
+        rows.map((v, i) => (
+          <button
+            key={i}
+            data-first={i === 0 ? '' : undefined}
+            data-stop={i}
+            className="rq-reply"
+            onClick={() => choose(i)}
+          >
+            <Speech line={v} help={help} />
+          </button>
+        ))
+      )}
+      {!typing && wrong !== null && <p role="status">That says “{rows[wrong].en}” Try again.</p>}
       <details>
         <summary>Read the original request</summary>
         <Speech line={r.speech} who={r.client} />
       </details>
       <details>
         <summary>Help with this stop</summary>
-        <p>{outcome}</p>
+        {(!further || index === sequence.length - 1) && <p>{outcome}</p>}
+        {further && <Speech line={speech} who={who} />}
         <Speech line={rows[sequence[index]]} />
       </details>
     </>
@@ -525,17 +674,21 @@ function Composer({ r, entry, branch, send, help }) {
   const all = !typing && cards.length === words.length;
   return (
     <>
-      {r.check && (
-        <details className="rq-review">
-          <summary>{r.check.title} · Confirmed</summary>
-          <p>{r.check.outcome}</p>
-          <Arabic
-            text={r.check.sequence
-              .map((i) => r.check.options[i])
-              .map((o) => (typeof o === 'string' ? WORDS[o] : o).ar)
-              .join(' ')}
-          />
-        </details>
+      {r.check?.further ? (
+        <Minutes r={r} help={help} />
+      ) : (
+        r.check && (
+          <details className="rq-review">
+            <summary>{r.check.title} · Confirmed</summary>
+            <p>{r.check.outcome}</p>
+            <Arabic
+              text={r.check.sequence
+                .map((i) => r.check.options[i])
+                .map((o) => (typeof o === 'string' ? WORDS[o] : o).ar)
+                .join(' ')}
+            />
+          </details>
+        )
       )}
       <strong>Write this reply</strong>
       <p>{phrase.en}</p>
@@ -700,6 +853,7 @@ function Receipt({ r, branch, step, send, state }) {
     more = next && next.id !== r.id;
   const closed = step === CLOSED;
   const again = jobs[r.echo.job].title;
+  const nearby = connections(r.id, state.requests.entries, true);
   return (
     <>
       {closed && (
@@ -744,6 +898,17 @@ function Receipt({ r, branch, step, send, state }) {
           <OtherPath branch={r.paths.find((p) => p !== branch)} r={r} />
         </details>
       )}
+      {!!nearby.length && (
+        <details className="rq-review">
+          <summary>Related work · {nearby.length}</summary>
+          <p>Carry this reply into another conversation. Open Remember when you arrive.</p>
+          {nearby.map(({ request: q }) => (
+            <button data-related={q.id} key={q.id} onClick={() => send('start', undefined, q.id)}>
+              {q.title} · {q.world}
+            </button>
+          ))}
+        </details>
+      )}
       <button onClick={() => send('list')}>Browse requests</button>
     </>
   );
@@ -767,7 +932,7 @@ function Visit({ v, state, send, room }) {
   const previous =
     room.ready &&
     [ASK, HEAR, DONE, CLOSED].includes(step) &&
-    earlierRequest(r.id, state.requests.entries);
+    connections(r.id, state.requests.entries);
   const goal = room.target.name;
   const common = { r, branch, entry, step, send, help, state };
   return (
@@ -780,7 +945,10 @@ function Visit({ v, state, send, room }) {
       </div>
       <h3>{title}</h3>
       <Slip symbol={symbol} />
-      {previous && <PinnedNote r={previous.request} e={previous.entry} reason={previous.reason} />}
+      {previous &&
+        previous.map((x) => (
+          <PinnedNote key={x.request.id} r={x.request} e={x.entry} reason={x.reason} />
+        ))}
       {!room.ready ? (
         <div className="cr-stack">
           <p>
@@ -837,7 +1005,13 @@ export function RequestDesk({ state, b, act, period }) {
     act('request', { op: name, id, station: room.present?.id, value });
   const last = useRef('');
   useEffect(() => {
-    const point = [v.request?.id, v.step, v.station, room.ready].join('/');
+    const point = [
+      v.request?.id,
+      v.step,
+      v.station,
+      room.ready,
+      v.request?.check?.further ? v.entry?.progress : 0,
+    ].join('/');
     const prev = last.current;
     last.current = point;
     if (point === prev) return;
@@ -847,7 +1021,7 @@ export function RequestDesk({ state, b, act, period }) {
     );
     if (phone) target?.scrollIntoView?.({ block: 'start' });
     if (!phone && prev) region.current?.scrollIntoView?.({ block: 'start' });
-  }, [room.ready, v.step, v.request, v.station]);
+  }, [room.ready, v.step, v.request, v.station, v.entry?.progress]);
   return (
     <section className="ws rq cr-stack" data-still={room.reducedMotion}>
       <div className="cr-row cr-ends rq-head">

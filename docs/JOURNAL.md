@@ -3802,4 +3802,8 @@ Alya has a hat in the water and a guest from the Mountain. Basim's extra note de
 
 All twenty Coast files have a different correspondent. The optional exercise leaves the learner clock and the saved record untouched. On a single exploring route there are 20 such notes alongside 1,127 questions and 1,127 reports. No alternate outcomes are added to those totals. Small-screen captures of the two versions are in the BlueBand comparison.
 
-Where the story stands, the last public build ends its reading room investigations in Mountain Village. The Palace is the last group waiting to be written for the cases list.
+### 434. Three people before the clerk
+
+The workshop has the 48 petitions, including 26 hearings. A witness may have seen a thing, heard it from a neighbour or simply assumed it. Walk from one speaker to another before writing the answer. In the school case the difference is children and tents. In the meadow case a long custom is being taken for written permission. At the narrowest width the count is now kept inside the list.
+
+Where the story stands, 161 requests run in the build, with 48 folded notes and 116 extra tasks. Ninety-five short scribe letters remain in the work list.

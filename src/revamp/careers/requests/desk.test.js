@@ -2,7 +2,7 @@ import { expect, it } from 'vitest';
 import { checkHarakat, checkMechanical } from '../../../../scripts/revamp/check-arabic.mjs';
 import { WORDS } from '../../../data/opening/learning.js';
 import { requests, requestsById } from './list.js';
-import { pairs, earlierRequest } from './remember.js';
+import { pairs, earlierRequest, connections } from './remember.js';
 import { displayFor, paintDisplay } from './samples.js';
 import { dialogue } from './form.js';
 import { initial, update, restore, book } from '../work.js';
@@ -14,6 +14,7 @@ import {
   matchingRequest,
   nextRequest,
   checkMessage,
+  entryFor,
   blocks,
   stationFor,
   wordsOf,
@@ -89,7 +90,11 @@ it('exposes two distinct questions and commissions with complete draft readings'
     for (const x of [
       ...dialogue(r),
       ...(r.check
-        ? [r.check.speech, ...r.check.options.map((q) => (typeof q === 'string' ? WORDS[q] : q))]
+        ? [
+            r.check.speech,
+            ...(r.check.further || []).map((v) => v.speech),
+            ...r.check.options.map((q) => (typeof q === 'string' ? WORDS[q] : q)),
+          ]
         : []),
     ]) {
       expect(x.ar && x.en && x.tr, r.id).toBeTruthy();
@@ -291,4 +296,62 @@ it('recalls an actual earlier choice across places, with no reward and no hidden
       expect(seen.entry).toEqual(record);
     }
   }
+});
+
+it('waits for a distinguishing mark when two options share the same letters', () => {
+  const c = requestsById.get('JOU-PAL-2').check;
+  expect(entryFor(c.options, 'كتب')).toEqual({ status: 'ambiguous' });
+  expect(entryFor(c.options, 'كُتب')).toEqual({ status: 'found', index: 0 });
+  expect(entryFor(c.options, 'كَتب')).toEqual({ status: 'found', index: 2 });
+  expect(entryFor(c.options, 'كتاب')).toEqual({ status: 'unknown' });
+  expect(entryFor(c.options, ' ')).toEqual({ status: 'missing' });
+  expect(entryFor(c.options, [1])).toEqual({ status: 'missing' });
+});
+it('allows each document answer to be written, preserving a separate voice per hearing entry', () => {
+  for (const r of requests) {
+    const c = r.check;
+    if (!c) continue;
+    const rows = c.options.map((o) => (typeof o === 'string' ? WORDS[o] : o));
+    for (const j of c.sequence)
+      expect(entryFor(rows, rows[j].ar), r.id).toEqual({ status: 'found', index: j });
+    if (!c.further) continue;
+    expect(c.further, r.id).toHaveLength(c.sequence.length - 1);
+    for (const cue of c.further) {
+      expect(cue.who && cue.prompt, r.id).toBeTruthy();
+      expect(cue.speech.ar).not.toEqual(c.speech.ar);
+    }
+  }
+});
+it('reveals the later part of a hearing only when the previous answer has been recorded', () => {
+  const r = requestsById.get('PET-PAL-6');
+  const next = r.check.further[0].speech;
+  const third = r.check.further[1].speech;
+  let s = move(move(open(start(), r), 'ask', 1), 'plan');
+  const search = (phrase) => matchingRequest(r, requestView(s).entry, stripped(phrase.ar));
+  expect(search(next).matches).toBe(false);
+  s = saved(move(s, 'mark', r.check.sequence[0]));
+  expect(search(next).found).toEqual(next);
+  expect(search(third).matches).toBe(false);
+  s = saved(move(s, 'mark', r.check.sequence[1]));
+  expect(search(third).found).toEqual(third);
+  expect(s.books).toEqual({});
+});
+it('connects every journey and petition across places and never offers a folded note by its title', () => {
+  const byId = requestsById;
+  const covered = new Set();
+  for (const [a, b] of pairs) {
+    const first = byId.get(a),
+      next = byId.get(b);
+    if (first.world !== next.world) {
+      covered.add(a);
+      covered.add(b);
+    }
+    const visible = (records) => connections(a, records, true).some((x) => x.request === next);
+    expect(visible({})).toBe(!next.source);
+    expect(visible({ [b]: { step: ASK } })).toBe(true);
+    expect(visible({ [b]: { step: HEAR, choice: 0 } })).toBe(false);
+    expect(visible({ [b]: { step: CLOSED, choice: 0 } })).toBe(false);
+    if (next.source) expect(visible({ [b]: { step: FIND } })).toBe(false);
+  }
+  expect(requests.filter((r) => r.family !== 'Letters' && !covered.has(r.id))).toEqual([]);
 });

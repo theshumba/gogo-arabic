@@ -66,6 +66,20 @@ export function checkMessage(line, input) {
   }
   return { ok: written.length === target.length, at: target.length };
 }
+// Typed register entries never reach the passport. Where the same letters
+// have different readings, at least one distinguishing mark is needed.
+export function entryFor(rows, input) {
+  const matches = [];
+  if (typeof input !== 'string' || !input.trim()) return { status: 'missing' };
+  rows.forEach((row, i) => {
+    if (checkMessage(row, input).ok) matches.push(i);
+  });
+  return matches.length > 1
+    ? { status: 'ambiguous' }
+    : matches.length === 1
+      ? { status: 'found', index: matches[0] }
+      : { status: 'unknown' };
+}
 export const between = (r, e) =>
   e?.step === WRITE && r.check && (e.progress || 0) < r.check.sequence.length;
 export const stationFor = (r, e) => {
@@ -328,7 +342,17 @@ export function matchingRequest(r, entry, query) {
     const lines = [r.speech, ...r.paths.map((v) => v.ask)];
     if (p) {
       lines.push(p.answer);
-      if (entry.step >= WRITE) lines.push(p.write);
+      if (entry.step >= WRITE) {
+        const c = r.check;
+        if (c) {
+          lines.push(c.speech);
+          if (c.further) {
+            const read = entry.step > WRITE ? c.further.length : entry.progress || 0;
+            for (const row of c.further.slice(0, read)) lines.push(row.speech);
+          }
+        }
+        if (!between(r, entry)) lines.push(p.write);
+      }
       if (entry.step >= DONE) lines.push(p.reply);
       if (entry.step >= RECALL) lines.push(r.echo.speech);
       if (entry.step === CLOSED) for (const v of r.paths) lines.push(v.answer, v.write, v.reply);

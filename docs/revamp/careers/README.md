@@ -8,7 +8,9 @@ Use word tiles, or type the short model from memory. The check accepts the same 
 
 Posting fixes the route. The second visitor needs one of the two questions in a different trade. You can leave that conversation for later. The illustrated shelf changes with your choice. The workstation holds a note from the first visitor and, after the follow-up, the second visitor’s station also holds a practice prompt. Practice pays no further reward. Use Answered in the directory to see your shelves together. Search in Arabic with or without vowels, in the English translation or by the Latin reading. The search includes lines you have encountered, and it keeps folded notes hidden until you open them. After the follow-up you can read the other path too.
 
-When a related request has already been answered, open Remember to revisit the earlier customer’s words and your own reply. This practice uses your chosen path in either visiting order. It can link places as far apart as the coast and the palace. It will never reveal the name inside a folded note.
+Each of the 48 petitions includes a short task. In Hearings, compare two or three spoken parts on the page and enter the meaning, a measured quantity or a form of a word. Earlier answers shows the testimony already heard. A finished record stays with its conversation. Write from memory lets you use the Arabic keyboard for an entry. Use a distinguishing vowel if two options share the same letters, as with the verb for “he wrote” and the noun “books”. The typed entry disappears when you leave the step.
+
+When a related request has already been answered, open Remember to revisit the earlier customer’s words and your own reply. This practice uses your chosen path in either visiting order. It can link places as far apart as the coast and the palace. Related work on a receipt offers a direct route to another visitor. The same filter in All requests finds all such leads. It will never reveal the name inside a folded note.
 
 ## Content and review
 
