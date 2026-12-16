@@ -26,17 +26,6 @@
   --grass: #668d6e;
   --blade: #436b5a;
 }
-.fg nav {
-  grid-template-columns: repeat(5, 1fr);
-}
-@media (max-width: 580px) {
-  .fg nav {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .fg nav button:last-child {
-    grid-column: 1/-1;
-  }
-}
 .fg .ranch-lesson {
   padding: 10px;
   background: var(--surface-panel-light);
@@ -54,6 +43,6 @@
     transform: translateX(0);
   }
   78% {
-    transform: translateX(-32px);
+    transform: translateX(var(--animal-frame));
   }
 }

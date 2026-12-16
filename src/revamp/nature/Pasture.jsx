@@ -1,6 +1,10 @@
 import { useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
-import { friends } from './field.js';
+import { trainee, paddockIds, companionCare, perks } from './companion.js';
+import { atlas } from './assets.js';
+import { wildSprites } from './trailArt.js';
+import { coatFilter } from './coats.js';
+import { FieldCue, FieldWord } from './FieldWords.jsx';
 import { useSettings } from '../shell/settings.js';
 import {
   pasture,
@@ -19,6 +23,8 @@ import {
   prompts,
   wordFor,
   mentor,
+  assignmentRule,
+  trainAdult,
 } from './herd.js';
 import './pasture.css';
 
@@ -36,6 +42,9 @@ const sceneOrchard = [
 function Pasture({ p, kind, select, focus }) {
   const { reducedMotion } = useSettings();
   const season = seasonOf(p);
+  const animal = paddockIds[kind];
+  const size = animal === 'camel' ? 48 : 32;
+
   const houseReady = p.herd.every((a) => !a.needs[2]);
   const showShade = p.prepared && season === 1;
   return (
@@ -146,11 +155,7 @@ function Pasture({ p, kind, select, focus }) {
           y = 44 + Math.floor(i / 4) * 42;
         const child = stage(p, a) === 'Young';
         const scale = child ? 0.7 : 1;
-        const filter = [
-          ['grayscale(1) sepia(1)', 'grayscale(1) brightness(1.6)'],
-          ['none', 'grayscale(1) brightness(.45)'],
-          ['none', 'brightness(.52)'],
-        ][kind][a.coat];
+        const filter = coatFilter(animal, a.coat);
         return (
           <g key={a.id} onClick={() => select(a.id)} style={{ cursor: 'pointer' }}>
             <ellipse cx={x + 16} cy={y + 28} rx={14 * scale} ry="4" fill="var(--grass-shadow)" />
@@ -166,21 +171,22 @@ function Pasture({ p, kind, select, focus }) {
               />
             )}
             <svg
-              x={x + 16 * (1 - scale)}
+              x={x + 16 - (size * scale) / 2}
               y={y + (1 - scale) * 26}
-              width={32 * scale}
+              width={size * scale}
               height={32 * scale}
-              viewBox="0 0 32 32"
+              viewBox={'0 0 ' + size + ' 32'}
               overflow="hidden"
             >
               <image
                 className={reducedMotion ? '' : 'ranch-idle'}
                 style={{
                   filter,
+                  '--animal-frame': -size + 'px',
                   animationDelay: -(i * 0.32) + 's',
                   animationDuration: 1.8 + i * 0.13 + 's',
                 }}
-                href={art + 'kenmi/base/animals/' + friends[kind].image + '.png'}
+                href={import.meta.env.BASE_URL + atlas[wildSprites[animal]]}
               />
             </svg>
             {!a.needs[0] && (
@@ -218,7 +224,10 @@ export default function Ranch({ state: s, save }) {
   const group = breeds[kind];
   const current = p.herd[focus];
   const [season, task, id] = chores[seasonOf(p)];
-  const word = WORDS[id];
+  const companion = paddockIds[kind];
+  const status = companionCare(s, companion);
+  const assigned = trainee(s, companion)?.id === focus;
+  const warning = assignmentRule(p, current);
   const block = reason(p, f, m);
   const prompt = wordFor(p, kind);
   const [answer, showAnswer] = useState('');
@@ -288,8 +297,9 @@ export default function Ranch({ state: s, save }) {
           }}
         >
           {breeds.map((g, i) => (
-            <option value={i} key={g.home}>
+            <option value={i} key={g.home} disabled={!companionCare(s, paddockIds[i])}>
               {g.home} · {g.adult}
+              {!companionCare(s, paddockIds[i]) ? ' · Track first' : ''}
             </option>
           ))}
         </select>
@@ -312,11 +322,41 @@ export default function Ranch({ state: s, save }) {
       </div>
       <p>
         {current.female ? 'Female' : 'Male'} · {group.coats[current.coat]} · {traits[current.trait]}{' '}
-        · {p.day - current.born} care days old
+        · {p.day - current.born} care days old{current.variant ? ' · Rare coat' : ''}
       </p>
       {current.parents.length > 0 && (
         <small>Parents · {current.parents.map((i) => group.names[i]).join(' and ')}</small>
       )}
+      <details>
+        <summary>
+          {group.names[current.id]} · {assigned ? 'Helping on trails' : 'Trail training'}
+        </summary>
+        <p>
+          {traits[current.trait]} · {perks[current.trait]}
+        </p>
+        {warning ? (
+          <small>{warning}</small>
+        ) : (
+          <button
+            disabled={assigned}
+            onClick={() => {
+              save(trainAdult(s, kind, focus));
+              say(
+                group.names[focus] +
+                  (status.needs.some((n) => n >= 6)
+                    ? ' is assigned. Visit Sanctuary for care before heading out.'
+                    : ' can now help on field outings.')
+              );
+            }}
+          >
+            {assigned ? 'Assigned' : 'Choose this animal'}
+          </button>
+        )}
+        <p className="fg-small">
+          Extra help pauses when an animal needs care or parental rest. Meet more companions on
+          Trails to open their pastures.
+        </p>
+      </details>
       <p role="status" className="fg-caption">
         {note || 'Care for the whole group, then complete the seasonal job.'}
       </p>
@@ -348,12 +388,7 @@ export default function Ranch({ state: s, save }) {
         >
           {p.prepared ? 'Job done' : task}
         </button>
-        <span className="fg-word">
-          <bdi dir="rtl" lang="ar">
-            {word.ar}
-          </bdi>{' '}
-          {word.tr} · {word.en}
-        </span>
+        <FieldWord id={id} />
       </div>
       <div className="fg-row">
         <strong>Family register</strong>
@@ -389,19 +424,14 @@ export default function Ranch({ state: s, save }) {
       {canRest(p) && (
         <div className="ranch-lesson">
           <strong>
-            Sanctuary bond · {group.adult} · {s.care[kind].bond}/30
+            Sanctuary bond · {group.adult} · {status?.bond || 0}/30
           </strong>
           {p.taught ? (
             <p role="status">The keeper thanks you. Come back next care day.</p>
           ) : (
             <>
-              <p>
-                Help the keeper read{' '}
-                <bdi dir="rtl" lang="ar">
-                  {WORDS[prompt].ar}
-                </bdi>{' '}
-                to strengthen your bond.
-              </p>
+              <p>Read with the keeper to strengthen your bond.</p>
+              <FieldCue id={prompt} />
               <div className="fg-row">
                 {prompts.map((key) => (
                   <button key={key} onClick={() => practice(key)}>
@@ -416,8 +446,9 @@ export default function Ranch({ state: s, save }) {
       )}
       <small>
         Each pasture has its own clock. Seasons last three care days. Young animals grow up in three
-        days and inherit one parent’s colour and the other’s temperament. Parents rest for three
-        days. These are game rules.
+        days and normally inherit one parent’s colour and the other’s temperament. A rare coat can
+        appear every fourth day with two different colours and six trust each. Parents rest for
+        three days. These are game rules.
       </small>
     </div>
   );

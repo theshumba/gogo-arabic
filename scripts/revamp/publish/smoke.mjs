@@ -143,6 +143,11 @@ try {
         await shot('paths');
       }
       if (label === 'Field guide') {
+        await btn('Trails');
+        await page.locator('canvas.fg-path').waitFor();
+        await btn('Go to sign');
+        await page.getByText(/Track 2 of 3/).waitFor();
+        await shot('wildlife');
         await btn('Paddock');
         await page.waitForTimeout(450);
         await shot('paddock');

@@ -50,9 +50,12 @@ it('changes conditions on a missed lift, retains the target and limits care to n
 });
 it('allows all insects to be released and fossils found without duplicate records', () => {
   let s = fresh();
-  for (let i = 0; i < 10; i++) {
-    const r = encounter(s, true);
-    s = land(s, r, r.centre)[0];
+  for (let site = 0; site < 6; site++) {
+    s = { ...s, site };
+    for (let i = 0; i < 10; i++) {
+      const r = encounter(s, true);
+      s = land(s, r, r.centre)[0];
+    }
   }
   expect(s.bugs.length).toBe(insects.length);
   for (let i = 0; i < fossils.length; i++) for (let j = 0; j < 16; j++) s = excavate(s, j)[0];

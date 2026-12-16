@@ -3206,4 +3206,10 @@ In a little shop called The two palms, a player brought two carrots from home an
 
 The village exchange has six working co-ops. Their prices follow orders, seasons and output. Each share makes room for a batch of real goods. You have to bring the ingredients. A day without work pays nothing.
 
-Where the story stands, home, crops, friends and the market share a day. The next visitor at the kitchen door may know how to read a whole page and still struggle to hear one word.
+### 334. A frog on a flat stone
+
+A trail begins with a sign, then tracks and a choice about how close to go. A frog on a flat stone can be photographed. An animal in trouble can bring a ranger. Twelve encounters lead into a little album. At six shores a keeper writes when you have done enough for the place and the people living there start looking after it too.
+
+Seven domestic animals have different ways of helping. A duck scouts, a horse carries you and a goose keeps watch. The paddock remembers care, parents and inherited traits. These are real animals, and the sizes and inheritance rules belong to the game. Three hundred fish records still share shadow artwork.
+
+Where the story stands, a player can follow tracks, take a photograph, complete the keeper’s letter and come back to the same part of the field guide. The next set of shelves brings words and voices from the old world into the new one.

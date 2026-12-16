@@ -1,3 +1,6 @@
+import { traits, companionCare, paddockIds } from './companion.js';
+import { keep, updateCare, takeAlong } from './wildlife.js';
+export { traits };
 // Each pasture keeps a small, independent family register. Days and growth are
 // game turns. The two inherited traits are not a model of animal genetics.
 export const capacity = 8;
@@ -6,7 +9,7 @@ export const breeds = [
     names: ['Puddle', 'Pebble', 'Splash', 'Rush', 'Dawn', 'Rain', 'Brook', 'Lake'],
     young: 'Duckling',
     adult: 'Duck',
-    coats: ['Brown', 'Grey'],
+    coats: ['Brown', 'Grey', 'White'],
     home: 'Reed house',
     care: ['Bring feed', 'Fill bathing pool', 'Line nests'],
   },
@@ -14,7 +17,7 @@ export const breeds = [
     names: ['Saffron', 'Sesame', 'Atlas', 'Cedar', 'Amber', 'Copper', 'Olive', 'Reed'],
     young: 'Foal',
     adult: 'Horse',
-    coats: ['Chestnut', 'Black'],
+    coats: ['Chestnut', 'Black', 'Grey'],
     home: 'Stable',
     care: ['Bring hay', 'Brush coats', 'Lay bedding'],
   },
@@ -22,9 +25,42 @@ export const breeds = [
     names: ['Cloud', 'Hazel', 'Cotton', 'Flint', 'Snow', 'Ash', 'Bramble', 'Oak'],
     young: 'Lamb',
     adult: 'Sheep',
-    coats: ['White', 'Grey'],
+    coats: ['White', 'Grey', 'Brown'],
     home: 'Fold',
     care: ['Bring grass', 'Brush fleece', 'Lay straw'],
+  },
+
+  {
+    names: ['Fern', 'Pearl', 'Shell', 'Ash', 'Reed', 'Silver', 'Cove', 'Willow'],
+    young: 'Gosling',
+    adult: 'Goose',
+    coats: ['White', 'Grey', 'Pale grey'],
+    home: 'Pond shelter',
+    care: ['Scatter feed', 'Refill pool', 'Line nests'],
+  },
+  {
+    names: ['Sand', 'Ochre', 'Clay', 'Flint', 'Rose', 'Jasper', 'Dune', 'Salt'],
+    young: 'Calf',
+    adult: 'Camel',
+    coats: ['Sandy', 'Brown', 'Cream'],
+    home: 'Caravan yard',
+    care: ['Fill trough', 'Brush coats', 'Check shade'],
+  },
+  {
+    names: ['Buttercup', 'Clover', 'Birch', 'Barley', 'Daisy', 'Nutmeg', 'Ginger', 'Peach'],
+    young: 'Calf',
+    adult: 'Cow',
+    coats: ['Brown', 'Black', 'White'],
+    home: 'Cattle shed',
+    care: ['Set out hay', 'Brush coats', 'Lay straw'],
+  },
+  {
+    names: ['Pip', 'Pea', 'Oat', 'Rye', 'Hazel', 'Corn', 'Cherry', 'Flax'],
+    young: 'Chick',
+    adult: 'Chicken',
+    coats: ['White', 'Brown', 'Black'],
+    home: 'Hen house',
+    care: ['Bring feed', 'Refresh bath', 'Line nests'],
   },
 ];
 export const chores = [
@@ -34,7 +70,7 @@ export const chores = [
   ['Winter', 'Seal the windbreak', 'rih'],
 ];
 export const seasonOf = (p) => Math.floor(p.day / 3) % 4;
-export const traits = ['Calm', 'Watchful', 'Curious', 'Patient'];
+
 export const stage = (p, a) => (p.day - a.born < 3 ? 'Young' : 'Adult');
 export const mood = (a) =>
   a.needs[0]
@@ -108,13 +144,18 @@ export function advance(p) {
     const [mother, father] = parents.map((i) => herd[i]);
     const id = herd.length;
     mother.restUntil = father.restUntil = day + 3;
-    const coatFrom = (id + mother.id + father.id) % 2;
+    const coatFrom = (id + father.id) % 2;
+    const paleVariant =
+      mother.trust >= 6 && father.trust >= 6 && mother.coat !== father.coat && day % 4 === 0;
+
     herd.push({
       id,
       born: day,
       parents,
       family: [...mother.family, ...father.family, id],
-      coat: herd[parents[coatFrom]].coat,
+      coat: paleVariant ? 2 : herd[parents[coatFrom]].coat,
+      variant: paleVariant,
+      birthSeason: Math.floor(day / 3) % 4,
       trait: herd[parents[1 - coatFrom]].trait,
       female: id % 2 === 0,
       needs: newNeeds(),
@@ -130,12 +171,33 @@ export const prompts = ['maraa', 'maa', 'malja', 'riaya', 'qati'];
 export const wordFor = (p, kind) => prompts[(p.day + kind) % prompts.length];
 export function mentor(state, kind, answer) {
   const p = state.pastures?.[kind];
-  if (!p || !canRest(p) || p.taught || wordFor(p, kind) !== answer) return state;
-  return {
-    ...state,
-    pastures: { ...state.pastures, [kind]: { ...p, taught: true } },
-    care: state.care.map((friend, i) =>
-      i === kind ? { ...friend, bond: Math.min(30, friend.bond + 1) } : friend
-    ),
-  };
+  if (
+    !p ||
+    !canRest(p) ||
+    p.taught ||
+    wordFor(p, kind) !== answer ||
+    !companionCare(state, paddockIds[kind])
+  )
+    return state;
+
+  return updateCare(
+    { ...state, pastures: { ...state.pastures, [kind]: { ...p, taught: true } } },
+    paddockIds[kind],
+    (friend) => ({ ...friend, bond: Math.min(30, friend.bond + 1) })
+  );
+}
+export function assignmentRule(p, a) {
+  if (!a || stage(p, a) !== 'Adult') return 'Young animals stay at home.';
+  if (a.restUntil > p.day || p.expecting?.parents.includes(a.id))
+    return 'Parents stay with the family during rest days.';
+  if (a.trust < 6 || a.needs.some(Boolean))
+    return 'Reach six trust and finish care to help on trails.';
+  return '';
+}
+export function trainAdult(s, kind, focus) {
+  const id = paddockIds[kind],
+    p = s.pastures?.[kind];
+  if (!p || !companionCare(s, id) || assignmentRule(p, p.herd[focus])) return s;
+  const earned = updateCare(s, id, (friend) => ({ ...friend, bond: Math.max(1, friend.bond) }));
+  return takeAlong(keep(earned, { trained: { ...s.reserve.trained, [id]: focus } }), id);
 }

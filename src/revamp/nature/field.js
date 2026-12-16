@@ -1,14 +1,13 @@
 import { SPECIES } from './species.js';
 
-export const storageKey = 'gogo-revamp:field-guide-v1';
-export const sites = [
-  'The reed beds',
-  'The painted pier',
-  'Sandy shallows',
-  'The outer buoys',
-  'The stone steps',
-  'The old ferry',
-];
+import { storageKey, getTrailBonuses, core } from './companion.js';
+import { newReserve, zone, tide, travelNeeds, environment } from './wildlife.js';
+import { maps } from './grounds.js';
+import { insects, nextInsect, insectRoute } from './insects.js';
+import { selectedTank, setTank } from './aquarium.js';
+import { cups, finishRound, currentEvent } from './contests.js';
+export { storageKey, insects };
+export const sites = maps.map((m) => m.name);
 export const poles = ['Bamboo', 'Cork', 'Ash'];
 export const baits = ['Bread', 'Peas', 'Corn'];
 export const friends = [
@@ -37,16 +36,6 @@ export const friends = [
     care: ['Bring grass', 'Brush fleece', 'Refresh straw'],
   },
 ];
-export const insects = [
-  'Honey bee',
-  'Bumblebee',
-  'Mason bee',
-  'Leafcutter bee',
-  'Painted lady',
-  'Red admiral',
-  'Swallowtail',
-  'Small white',
-];
 export const fossils = ['Ammonite', 'Trilobite', 'Brachiopod', 'Crinoid', 'Sea urchin', 'Coral'];
 export const gear = (id) => ({
   site: Math.floor(id / 50),
@@ -56,6 +45,7 @@ export const gear = (id) => ({
 
 export function fresh() {
   return {
+    reserve: newReserve(),
     site: 0,
     pole: 0,
     bait: 0,
@@ -73,9 +63,9 @@ export function fresh() {
     records: [0, 0, 0, 0, 0, 0],
   };
 }
-export function loadField() {
+export function loadField(storage) {
   try {
-    const data = JSON.parse(localStorage.getItem(storageKey));
+    const data = JSON.parse((storage ?? globalThis.localStorage).getItem(storageKey));
     if (
       data &&
       sites[data.site] &&
@@ -83,7 +73,7 @@ export function loadField() {
       Array.isArray(data.care) &&
       data.care.length === 3
     )
-      return { ...fresh(), ...data };
+      return { ...fresh(), ...data, reserve: { ...newReserve(), ...data.reserve } };
   } catch {
     /* unavailable or corrupt */
   }
@@ -93,59 +83,88 @@ export const conditions = (s) => ({
   tide: ['Low', 'Rising', 'High', 'Falling'][(s.turn + s.site) % 4],
   weather: ['shams', 'rih', 'sahab', 'matar', 'shams', 'sahab', 'rih'][(s.turn * 3 + s.site) % 7],
 });
-export const activeFriend = (s) =>
-  s.care[s.friend].bond > 0 && s.care[s.friend].needs.every((value) => value < 6);
+export const activeFriend = (s) => getTrailBonuses(s).id === core[s.friend];
+export const nextTide = (s) => tide(s, { rain: conditions(s).weather === 'matar' });
 export const track = (s, id) =>
-  SPECIES[id]
-    ? { ...s, ...gear(id), target: id, contest: gear(id).site === s.site ? s.contest : null }
+  SPECIES[id] && !s.reserve.cup
+    ? {
+        ...s,
+        ...gear(id),
+        target: id,
+        contest: gear(id).site === s.site ? s.contest : null,
+        reserve: { ...s.reserve, bugTarget: null },
+      }
     : s;
+export const tideNames = ['Low', 'Rising', 'High', 'Falling'];
+export const primeTide = (id) => tideNames[(Math.floor(id / 9) + id) % 4];
+export const sizeBand = (n) => (n >= 75 ? 'Large' : n >= 40 ? 'Medium' : 'Small');
+export const baitEffects = ['Broadens the ring', 'Slows the net', 'Adds four size marks'];
 export function encounter(s, bug = false) {
   const { tide, weather } = conditions(s);
+  const cup = s.reserve.cup ? cups[s.site] : null;
+  if (cup) bug = currentEvent(s) === 'b';
+  const pet = getTrailBonuses(s);
+  const { water, bloom } = environment(s);
   const matches = (id) =>
     gear(id).pole === s.pole && gear(id).bait === s.bait && gear(id).site === s.site;
   const pool = SPECIES.map((_, i) => i).filter(matches);
-  const first = pool.find((id) => !s.guide[id]);
+  const first =
+    pool.find((id) => primeTide(id) === tide && !s.guide[id]) ?? pool.find((id) => !s.guide[id]);
   const id = bug
-    ? (s.turn + s.site * 3) % insects.length
+    ? nextInsect(s)
     : s.target != null && matches(s.target)
       ? s.target
       : (first ?? pool[s.turn % pool.length]);
   const centre = 22 + ((id * 19 + s.turn * 7 + s.site) % 57);
+  const prime = bug
+    ? zone(s).plots.some((p) => p?.[1] === 2 && p[0] === insectRoute(id).plant)
+    : primeTide(id) === tide;
   const speed =
-    [1, 1.1, 0.88][s.pole] *
+    (bug ? 1 : [1, 1.1, 0.88][s.pole]) *
     (weather === 'rih' ? 1.2 : 1) *
-    (bug && s.friend === 1 && activeFriend(s) ? 0.75 : 1);
-  const tolerance =
-    10 +
-    (tide === 'High' ? 3 : 0) +
-    (weather === 'matar' ? 2 : 0) +
-    Math.min(4, s.tended[s.site]) +
-    (!bug && s.friend === 0 && activeFriend(s) ? 5 : 0);
-  return { id, bug, centre, speed, tolerance };
+    (bug && pet.mount ? 0.75 : 1) *
+    (!bug && s.bait === 1 ? 0.85 : 1) *
+    (cup?.speed ?? 1) *
+    (pet.trait === 'Calm' ? 0.9 : 1);
+  const tolerance = Math.min(
+    21,
+    Math.max(
+      6,
+      9 +
+        (tide === 'High' ? 3 : 0) +
+        (weather === 'matar' ? 2 : 0) +
+        Math.min(4, s.tended[s.site]) +
+        (!bug && pet.scout ? 5 : 0) +
+        (bug ? Math.min(bloom, 2) : s.bait === 0 ? 2 : 0) +
+        (prime ? 2 : 0) +
+        Number(s.reserve.exhibits.length >= 3) +
+        (pet.trait === 'Watchful' ? 2 : 0) -
+        (water <= 1 ? 2 : 0) -
+        (cup?.tight ?? 0)
+    )
+  );
+  return {
+    id,
+    bug,
+    centre,
+    speed,
+    tolerance,
+    prime,
+    wave: !!cup?.wave,
+    bonus: bug ? 0 : (prime ? 6 : 0) + (s.bait === 2 ? 4 : 0) + (water === 4 ? 2 : 0),
+  };
 }
 export function sweep(ms, round) {
-  const phase = ((ms * round.speed) / 20) % 200;
+  const phase = ((ms * round.speed) / 20 + (round.wave ? 5 * Math.sin(ms / 190) : 0)) % 200;
   return Math.round(100 - Math.abs(100 - phase));
 }
 export function land(s, round, pos) {
   const { id, bug, centre, tolerance } = round;
   const miss = Math.abs(pos - centre) > tolerance;
-  const next = {
-    ...s,
-    turn: s.turn + 1,
-    care: s.care.map((pet, i) =>
-      i !== s.friend
-        ? pet
-        : {
-            ...pet,
-            needs: pet.needs.map((n, k) => Math.min(6, n + Number(s.turn % (k + 1) === 0))),
-          }
-    ),
-  };
+  const score = miss ? 0 : Math.max(1, Math.round(100 * (1 - Math.abs(pos - centre) / tolerance)));
+  let next = tide(travelNeeds(s), { rain: conditions(s).weather === 'matar', outing: true });
+  if (s.reserve.cup) next = finishRound(next, score);
   if (!bug && s.contest && s.contest.length < 3) {
-    const score = miss
-      ? 0
-      : Math.max(1, Math.round(100 * (1 - Math.abs(pos - centre) / tolerance)));
     const casts = [...s.contest, score];
     next.contest = casts;
     if (casts.length === 3) {
@@ -157,6 +176,19 @@ export function land(s, round, pos) {
   if (bug) {
     const known = s.bugs.includes(id);
     next.bugs = known ? s.bugs : [...s.bugs, id];
+    const prev = s.reserve.bugLog[id];
+    next.reserve = {
+      ...next.reserve,
+      bugTarget: null,
+      bugLog: {
+        ...s.reserve.bugLog,
+        [id]: {
+          count: (prev?.count ?? Number(known)) + 1,
+          best: Math.max(prev?.best ?? 0, score),
+          site: s.site,
+        },
+      },
+    };
     return [
       next,
       insects[id] +
@@ -166,7 +198,11 @@ export function land(s, round, pos) {
     ];
   }
   // Game units. The target centre is the highest possible measurement for each species.
-  const length = 10 + ((id * 11) % 72) + Math.round(10 * (1 - Math.abs(pos - centre) / tolerance));
+  const length =
+    10 +
+    (round.bonus ?? 0) +
+    ((id * 11) % 72) +
+    Math.round(10 * (1 - Math.abs(pos - centre) / tolerance));
   const old = s.guide[id];
   const trophy = old?.trophy || Math.abs(pos - centre) <= 2;
   next.guide = {
@@ -174,7 +210,7 @@ export function land(s, round, pos) {
     [id]: { count: (old?.count || 0) + 1, best: Math.max(old?.best || 0, length), trophy },
   };
   next.target = null;
-  if (!old && s.tank.length < 6) next.tank = [...s.tank, id];
+  if (!old && selectedTank(s).length < 6) next = setTank(next, [...selectedTank(s), id]);
   const award = !old ? 'New entry' : old.best < length ? 'Personal best' : 'Recorded again';
   return [
     next,
@@ -207,14 +243,15 @@ export function restore(s) {
   return {
     ...s,
     tended: s.tended.map((n, i) =>
-      i === s.site ? Math.min(4, n + (s.friend === 2 && activeFriend(s) ? 2 : 1)) : n
+      i === s.site ? Math.min(4, n + (getTrailBonuses(s).graze ? 2 : 1)) : n
     ),
   };
 }
 export function displayFish(s, id) {
   if (!s.guide[id]) return s;
-  const tank = s.tank.includes(id) ? s.tank.filter((n) => n !== id) : [...s.tank, id].slice(-6);
-  return { ...s, tank };
+  const list = selectedTank(s);
+  const tank = list.includes(id) ? list.filter((n) => n !== id) : [...list, id].slice(-6);
+  return setTank(s, tank);
 }
 const hidden = [5, 14, 3, 10, 8, 7];
 export function excavate(s, tile) {

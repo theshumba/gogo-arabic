@@ -10,6 +10,32 @@ export const companions = {
   chicken: { name: 'Chicken', role: 'Forager', supply: true },
 };
 export const core = ['duck', 'horse', 'sheep'];
+// Permanent order in existing paddock saves. Wild visitors are never assigned.
+export const paddockIds = [...core, 'goose', 'camel', 'cow', 'chicken'];
+export const traits = ['Calm', 'Watchful', 'Curious', 'Patient'];
+export const perks = [
+  'Slows the moving net.',
+  'Widens the target ring.',
+  'Finds more compost at harvest.',
+  'Needs rest half as often.',
+];
+export function trainee(s, id) {
+  const kind = paddockIds.indexOf(id),
+    p = s.pastures?.[kind],
+    animal = p?.herd?.[s.reserve?.trained?.[id]];
+  if (
+    !animal ||
+    p.day - animal.born < 3 ||
+    animal.trust < 6 ||
+    animal.restUntil > p.day ||
+    p.expecting?.parents?.includes(animal.id) ||
+    !Array.isArray(animal.needs) ||
+    animal.needs.some(Boolean)
+  )
+    return null;
+  return animal;
+}
+
 export function companionCare(s, id) {
   const slot = core.indexOf(id);
   return slot >= 0 ? s?.care?.[slot] : s?.reserve?.helpers?.[id];
@@ -26,6 +52,7 @@ export function getTrailBonuses(s) {
     graze: false,
     supply: false,
     bond: 0,
+    trait: null,
   };
   if (
     !id ||
@@ -37,7 +64,13 @@ export function getTrailBonuses(s) {
     !profile.needs.every((n) => Number.isInteger(n) && n >= 0 && n < 6)
   )
     return empty;
-  return { ...empty, ...companions[id], id, bond: Math.min(30, profile.bond) };
+  return {
+    ...empty,
+    ...companions[id],
+    id,
+    bond: Math.min(30, profile.bond),
+    trait: traits[trainee(s, id)?.trait] ?? null,
+  };
 }
 export function loadTrailBonuses(storage) {
   try {
