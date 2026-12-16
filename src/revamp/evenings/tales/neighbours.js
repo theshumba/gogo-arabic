@@ -1,3 +1,4 @@
+import { visits } from './farm/visits.js';
 import { rounds } from './market/rounds.js';
 import { links } from './library/links.js';
 // Pairs can be completed in either order. The first two rows remember the
@@ -95,4 +96,5 @@ export const neighbours = {
   ...paired(meetings, 'OAS'),
   ...paired(links, 'LIB'),
   ...paired(rounds, 'MKT'),
+  ...paired(visits, 'FRM'),
 };

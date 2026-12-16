@@ -169,6 +169,62 @@ const places = [
     'Find the empty basket in the shared kitchen beside the provision stalls.',
     'Leave with Maysun after closing',
   ],
+  [
+    'EVE-FRM-17',
+    'farm-square',
+    'fields',
+    'Stand by the fields on the edge of Farm Square.',
+    'Keep a gate clear for the owner',
+  ],
+  [
+    'EVE-FRM-18',
+    'keepers-yard',
+    'pasture gate',
+    'Look at the pasture gate in the keepers’ yard.',
+    'Stay until dusk with Anis',
+  ],
+  [
+    'EVE-FRM-19',
+    'workshop-court',
+    'bag of wheat',
+    'Find a bag of wheat outside the mill in the workshop court.',
+    'Follow the knocking',
+  ],
+  [
+    'EVE-FRM-20',
+    'sorting-yard',
+    'well',
+    'Look into the well in the sorting yard.',
+    'Measure ten steps with Lubna',
+  ],
+  [
+    'EVE-FRM-21',
+    'sorting-yard',
+    'red fruit',
+    'Look at the red fruit in the sorting yard.',
+    'Ask what survived the birds',
+  ],
+  [
+    'EVE-FRM-22',
+    'canal-junction',
+    'seedlings',
+    'Look among the seedlings at the canal junction.',
+    'Find a rain-spotted envelope',
+  ],
+  [
+    'EVE-FRM-23',
+    'joinery',
+    'plank',
+    'Find the plank inside the joinery off the workshop court.',
+    'Look for the warmest seat',
+  ],
+  [
+    'EVE-FRM-24',
+    'harvest-green',
+    'plan board',
+    'Read the plan board on the harvest green.',
+    'Take the last cart home',
+  ],
 ];
 export const eveningPlaces = Object.fromEntries(
   places.map(([entry, place, object, clue, label]) => [entry, { place, object, clue, label }])

@@ -1,3 +1,4 @@
+import { composition as green } from './art/green.js';
 import { composition as yard } from './art/yard.js';
 import { describe, it, expect } from 'vitest';
 import {
@@ -75,14 +76,18 @@ describe('Evening stories', () => {
         expect(attempt(t, wrong)).toEqual({ ok: false, message: t.repair });
       }
       for (const day of [false, true]) {
-        const c = (b.world === 'OAS' ? composition : b.world === 'MKT' ? yard : gallery)(
-          b.number,
-          day,
-          106
-        );
+        const c = (
+          b.world === 'OAS'
+            ? composition
+            : b.world === 'MKT'
+              ? yard
+              : b.world === 'FRM'
+                ? green
+                : gallery
+        )(b.number, day, 106);
         expect(c.k).toBeGreaterThanOrEqual(0);
         expect(c.seats[0].row).toEqual(106);
-        if (b.id === 'EVE-LIB-15' && day) expect(c.seats.length).toBe(1);
+        if (['EVE-LIB-15', 'EVE-FRM-07'].includes(b.id) && day) expect(c.seats.length).toBe(1);
         else expect(c.seats[1].row).toBeGreaterThan(0);
       }
     }
@@ -93,6 +98,8 @@ describe('Evening stories', () => {
       for (const line of [
         ...neighbours[b.id].news,
         ...(b.proof?.note.claims || []),
+        ...(b.proof?.note.sequence || []),
+        ...(b.proof?.note.lead ? [b.proof.note.lead] : []),
         ...(b.proof ? [b.proof.note, { ar: b.proof.note.question, en: b.proof.goal }] : []),
         ...b.pages,
         ...b.words,
@@ -172,7 +179,11 @@ describe('Evening stories', () => {
       }
       if (b.proof) {
         expect(progress(file(log), b)).toBe(
-          b.world === 'MKT' ? 'Witness account' : 'Find the line'
+          b.world === 'FRM'
+            ? 'Field notes'
+            : b.world === 'MKT'
+              ? 'Witness account'
+              : 'Find the line'
         );
         if (b.world === 'MKT') {
           expect(b.proof.note.claims).toHaveLength(3);
@@ -181,12 +192,28 @@ describe('Evening stories', () => {
           expect(b.proof.note.repairs.every(Boolean)).toBe(true);
         }
         expect(new Set(b.proof.options).size).toBe(3);
-        expect(b.proof.options).toContain(b.proof.right);
+        if (b.proof.note.sequence) {
+          expect(b.proof.note.sequence).toHaveLength(3);
+          expect(b.proof.note.meaning).toMatch(/\?$/);
+          expect(b.proof.options.join('')).not.toBe('012');
+          expect(b.proof.right).toBe('012');
+          for (const s of ['0', '02', '001', '021', '102', '120', '201', '210']) step('prove', s);
+        } else expect(b.proof.options).toContain(b.proof.right);
         expect(b.pages[b.proof.page].ar).toContain(b.proof.quote);
         const prev = log;
         for (const i of b.proof.options.filter((n) => n !== b.proof.right)) step('prove', i);
         step('end', 0);
         expect(log).toBe(prev);
+        if (b.proof.note.sequence) {
+          for (const wrong of ['021', '102', '120', '201', '210']) {
+            for (const digit of wrong) step('card', digit);
+            expect(file(log).slate).toBe(wrong);
+            step('prove', wrong);
+            expect(file(log).slate).toBe(wrong.startsWith('0') ? '0' : '');
+            if (file(log).slate) step('card', '0');
+          }
+          for (const digit of '012') step('card', digit);
+        }
         step('prove', b.proof.right);
       }
       expect(progress(file(log), b)).toBe('Last question');
@@ -237,6 +264,7 @@ it('uses the actual district, prior master, earned facts or a found story on res
   expect(shelves({}, 'bedroom', {})).toEqual({ local: 'OAS', earned: ['OAS'] });
   expect(shelves({}, 'library', {}).local).toBe('OAS');
   expect(shelves({}, 'script-class', {}).local).toBe('LIB');
+  expect(shelves({}, 'farm-square', {}).local).toBe('FRM');
   expect(shelves({}, 'evening-square', {}).local).toBe('MKT');
   expect(shelves({ facts: { libraryMasterPassed: true } }, null, {}).earned).toEqual([
     'OAS',

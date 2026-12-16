@@ -1,7 +1,7 @@
 // The save and its validator are deliberately separate from the story text.
 // Files hold small indices, never typed replies, personal names or audio.
 export const logKey = 'gogo-revamp:evenings-v1';
-export const counts = Object.freeze({ OAS: 24, LIB: 24, MKT: 24 });
+export const counts = Object.freeze({ OAS: 24, LIB: 24, MKT: 24, FRM: 24 });
 export const storyId = (n, world = 'OAS') => 'EVE-' + world + '-' + String(n).padStart(2, '0');
 const natural = (x, n) => Number.isSafeInteger(x) && x >= 0 && x <= n;
 export function validId(id) {
@@ -45,7 +45,9 @@ function validStory(file, id) {
   )
     return false;
   if (page < 8 && (turn || slate || repair || typed)) return false;
-  if (turn === 6 && slate) return false;
+  // In the Farm challenge the slate holds up to three ordered field notes.
+  if (turn === 6 && slate && (proven || !id.startsWith('EVE-FRM-') || slate.includes('3')))
+    return false;
   return ending === null || (turn === 6 && natural(ending, 1));
 }
 export function isEvenings(data) {

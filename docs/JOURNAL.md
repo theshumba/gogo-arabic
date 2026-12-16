@@ -3822,4 +3822,8 @@ Sadiqa's new visitor chose the door step so her feet would touch the ground. A d
 
 Two sides and a message for the absent neighbour were a good start. The Palace scribe now needs you to put the arguments back together and judge them separately. After the two visits you can try your own position, including the point you are willing to concede. Only the result of each visit goes in the save. The player keeps responsibility for the meaning of a free reply.
 
-Where the story stands, the working game has 188 subjects with two visits each, including the first forty arguments at court.
+### 439. The well you remember
+
+The first time you hear Dalia, she has one word to offer. By the end she wants ten. More of the farm opens up after that. Beside the well Shafi tells it one way and Hanan another. A scrap at the cart turns into a letter from Samah to Sami. Eight of the twenty-four stories can be found during the day and the other sixteen come by invitation. A half-sorted note keeps its order when you leave. Twelve pairs of stories remember the earlier choice.
+
+Where the story stands, 96 of the scheduled 216 single evening stories now have a place to sit, a decision and a return. Their Arabic is still in short draft form.

@@ -23,6 +23,7 @@ export const regions = {
   OAS: { id: 'oasis', name: 'Oasis' },
   LIB: { id: 'library', name: 'Library' },
   MKT: { id: 'market', name: 'Marketplace' },
+  FRM: { id: 'farm', name: 'Farmland' },
 };
 export function shelves(opening, placeId, files) {
   const earned = Object.keys(regions).filter((code) => {
@@ -93,8 +94,20 @@ export function action(log, event) {
     return help === file.help ? log : amend({ help });
   }
   if (page < 8) return type === 'next' ? amend({ page: page + 1 }) : log;
-  if (turn === 6 && library[id].proof && !file.proven)
-    return type === 'prove' && value === library[id].proof.right ? amend({ proven: true }) : log;
+  if (turn === 6 && library[id].proof && !file.proven) {
+    const proof = library[id].proof;
+    if (proof.note.sequence) {
+      if (type === 'card' && typeof value === 'string' && /^[0-2]$/.test(value)) {
+        const at = slate.indexOf(value);
+        return amend({ slate: at < 0 ? slate + value : slate.slice(0, at) });
+      }
+      if (type === 'prove' && value === slate && slate.length === 3) {
+        const missed = [...slate].findIndex((v, i) => v !== proof.right[i]);
+        if (missed >= 0) return amend({ slate: slate.slice(0, missed) });
+      } else return log;
+    }
+    return type === 'prove' && value === proof.right ? amend({ proven: true, slate: '' }) : log;
+  }
   if (turn === 6)
     return type === 'end' && (value === 0 || value === 1) ? amend({ ending: value }) : log;
   if (type === 'undo' && slate) return amend({ slate: slate.slice(0, -1) });

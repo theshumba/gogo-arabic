@@ -5,6 +5,7 @@ import { neighbours } from './tales/neighbours.js';
 import { blank, fresh, loadLog, logKey } from './log.js';
 import Evenings from './Evenings.jsx';
 
+vi.mock('./art/green.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/yard.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/gallery.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/twilight.js', () => ({
@@ -145,5 +146,43 @@ describe('a Marketplace witness', () => {
     hit('Choose a story');
     hit(/^Oasis ·/);
     expect(screen.getByRole('button', { name: 'Sit with Jaddah' })).toBeTruthy();
+  });
+});
+describe('A field notebook', () => {
+  it('keeps a partly ordered sequence on return and accepts ten words after a one-word heading', () => {
+    fixture([]);
+    const id = 'EVE-FRM-13',
+      book = books.find((b) => b.id === id);
+    const old = loadLog();
+    old.files[id] = { ...fresh(), page: 8, turn: 6 };
+    localStorage.setItem(logKey, JSON.stringify(old));
+    const hit = (name) => fireEvent.click(screen.getByRole('button', { name }));
+    const card = (n) =>
+      fireEvent.click(document.querySelectorAll('.ev-cards button')[book.proof.options.indexOf(n)]);
+    const show = () => render(<Evenings entry={id} placeId="farm-square" onClose={() => {}} />);
+    const v = show();
+    hit(book.words[2].ar);
+    expect(screen.getByRole('status').textContent).toContain('hat');
+    hit(book.words[1].ar);
+    expect(screen.getByText('قَشٌّ')).toBeTruthy();
+    card(0);
+    card(2);
+    v.unmount();
+    show();
+    expect(loadLog().files[id].slate).toBe('02');
+    card(1);
+    hit('Check the order');
+    expect(loadLog().files[id].slate).toBe('0');
+    expect(screen.getByRole('status').textContent).toContain('Where did it fall?');
+    card(1);
+    card(2);
+    expect(screen.getByText(/10 of 10 words/)).toBeTruthy();
+    hit('Check the order');
+    expect(loadLog().files[id].proven).toBe(true);
+    expect(loadLog().files[id].slate).toBe('');
+    hit(book.endings[1].ar);
+    hit('Your retelling');
+    expect(screen.getByText(book.proof.note.sequence.map((x) => x.ar).join(' '))).toBeTruthy();
+    expect(loadLog().files[id].ending).toBe(1);
   });
 });

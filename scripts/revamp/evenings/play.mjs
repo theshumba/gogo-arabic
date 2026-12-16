@@ -16,6 +16,7 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLibrary = mode.includes('library') || mode.includes('all');
 const inMarket = mode.includes('market') || mode.includes('all');
+const inFarm = mode.includes('farm') || mode.includes('all');
 const errors = [];
 const browser = await firefox.launch();
 let page;
@@ -46,11 +47,13 @@ try {
   assert.deepEqual(
     await passTrials(
       page,
-      inMarket
-        ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
-        : inLibrary
-          ? OASIS_AND_LIBRARY
-          : OASIS_AND_LIBRARY.slice(0, 7)
+      inFarm
+        ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
+        : inMarket
+          ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
+          : inLibrary
+            ? OASIS_AND_LIBRARY
+            : OASIS_AND_LIBRARY.slice(0, 7)
     ),
     []
   );
@@ -401,6 +404,96 @@ try {
     await tap('Close');
     console.log(
       'Eight Market stops, paired footsteps and lamp accounts, private weighing, repairs and returns passed.'
+    );
+  }
+  if (inFarm) {
+    if (await room.count()) await tap('Close');
+    for (const [i, id] of Object.keys(eveningPlaces)
+      .filter((k) => k.startsWith('EVE-FRM-'))
+      .entries()) {
+      await page.setViewportSize([small, phone, wide][i % 3]);
+      await street(id);
+    }
+    await page.setViewportSize(wide);
+    await open();
+    await tap('Choose a story');
+    await tap('In the streets');
+    assert.equal(await room.locator('.ev-grid button').count(), 8);
+    await tap('All');
+    await snap('farm-shelf');
+    for (const [id, name] of [
+      ['EVE-FRM-13', 'straw'],
+      ['EVE-FRM-20', 'wells'],
+      ['EVE-FRM-07', 'letter'],
+    ]) {
+      const book = library[id],
+        { proof } = book;
+      await tap(new RegExp('^' + book.title));
+      await button('Next line').focus();
+      await snap('farm-' + name + '-dusk');
+      for (let i = 0; i < 7; i++) await press('Enter');
+      await tap(/^(Answer |Retell to |Write to )/);
+      for (const [i, t] of book.turns.entries()) {
+        if (i % 2 === 0) {
+          await tap('Type instead');
+          await room.getByRole('textbox').fill(canonical(t.ar, false));
+          await press('Enter');
+        } else {
+          for (const letter of '012') await tap(t.choices[letter]);
+          if (i === 1) await snap('farm-' + name + '-dawn');
+          await room.locator('.ev-primary').first().tap();
+        }
+        assert.equal((await log()).files[id].turn, i + 1);
+      }
+      await page.setViewportSize(small);
+      if (proof.note.lead) {
+        await tap(book.words[0].ar);
+        await room.getByRole('status').waitFor();
+        await snap('farm-one-word');
+        await tap(book.words[1].ar);
+      }
+      const cards = room.locator('.ev-cards button');
+      const pick = (n) => cards.nth(proof.options.indexOf(n)).tap();
+      await pick(0);
+      await pick(2);
+      await snap('farm-' + name + '-cards');
+      await tap('Close');
+      await open();
+      await tap(/^Continue · Field notes/);
+      assert.equal((await log()).files[id].slate, '02');
+      await pick(1);
+      await tap('Check the order');
+      await room.getByRole('status').waitFor();
+      assert.equal((await log()).files[id].slate, '0');
+      await tap('Meaning');
+      await tap('Read the source');
+      await snap('farm-' + name + '-phone');
+      await page.setViewportSize(wide);
+      await snap('farm-' + name + '-source');
+      await pick(1);
+      await pick(2);
+      await snap('farm-' + name + '-order');
+      await tap('Check the order');
+      assert((await log()).files[id].proven);
+      await tap('Meaning');
+      await snap('farm-' + name + '-choice');
+      await page.setViewportSize(small);
+      await snap('farm-' + name + '-choice-phone');
+      await page.setViewportSize(wide);
+      await room.locator('.ev-end').last().tap();
+      assert.equal((await log()).files[id].ending, 1);
+      await tap('Meaning');
+      await snap('farm-' + name + '-ending');
+      await tap('Another evening');
+      await tap('Choose a story');
+      await tap('All');
+    }
+    await tap(/^Library ·/);
+    await tap(/^How to hold a pen/);
+    assert.equal((await log()).current, 'EVE-LIB-04');
+    await tap('Close');
+    console.log(
+      'Eight Farm street entries, Dalia’s ten words, two family accounts, letter to Sami, repairs and saved field notes passed.'
     );
   }
   assert(isEvenings(await log()));

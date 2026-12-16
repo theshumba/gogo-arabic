@@ -28,6 +28,13 @@ import { weights } from './tales/market/weights.js';
 import { whispers } from './tales/market/whispers.js';
 import { closing } from './tales/market/closing.js';
 import { testimony } from './tales/market/reports.js';
+import { field } from './tales/farm/field.js';
+import { canal } from './tales/farm/canal.js';
+import { orchard } from './tales/farm/orchard.js';
+import { harvest } from './tales/farm/harvest.js';
+import { kin } from './tales/farm/kin.js';
+import { cart } from './tales/farm/cart.js';
+import { cards } from './tales/farm/cards.js';
 const asides = Object.fromEntries(
   [pauses, later].flatMap((part) =>
     part.split('\n\n').map((group) => {
@@ -112,5 +119,6 @@ export const books = [
   ...oasis,
   ...readVolume('LIB', [desk, ink, paper, witnesses, behind, late], notes),
   ...readVolume('MKT', [witness, marks, debts, weights, whispers, closing], testimony),
+  ...readVolume('FRM', [field, canal, orchard, harvest, kin, cart], cards),
 ];
 export const library = Object.fromEntries(books.map((book) => [book.id, book]));
