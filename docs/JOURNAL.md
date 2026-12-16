@@ -4010,4 +4010,8 @@ The printed sentence no longer says quite what was on the page the copyist read.
 
 For someone reading on a small phone, a whole chapter can now unroll on one screen. The ribbon remembers which page to come back to.
 
-Where the story stands, Dima has 63 titles with 161 sittings and 44,230 Arabic words. The next books can be collected from the game’s own files when the reader asks for them.
+### 473. Counting a serial once
+
+An evening story can last one night or twenty-four. The little harbour now follows both lists. A whole serial needs a full set of nights before it moves Amal along the writing route. The library’s longer books are opened from their individual files as well.
+
+Where the story stands, the harbour shows 1,420 adapted subjects, including the first complete run at the well and both books in the new section of the library.

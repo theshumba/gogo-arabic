@@ -5,11 +5,10 @@ import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { books as cases } from '../../../src/revamp/reading/bindings.js';
 import { books as evenings } from '../../../src/revamp/evenings/catalogue.js';
-import { well } from '../../../src/revamp/evenings/tales/well/index.js';
-import { WELL } from '../../../src/revamp/evenings/serialLog.js';
+import { serials } from '../../../src/revamp/evenings/tales/serials.js';
 import { writers } from '../../../src/revamp/letters/threads.js';
 import { topics } from '../../../src/revamp/conversations/table.js';
-import { books } from '../../../src/revamp/bookshelf/catalogue.js';
+import { titles, openVolume } from '../../../src/revamp/bookshelf/volumes.js';
 import { works } from '../../../src/revamp/writers/cases.js';
 import { requests } from '../../../src/revamp/careers/requests/list.js';
 import { limits } from '../../../src/revamp/inquiry/progress.js';
@@ -18,12 +17,13 @@ const text = (f) => readFileSync(resolve(dir, f), 'utf8');
 const b64 = (f) => readFileSync(resolve(dir, '../../../public/assets', f)).toString('base64');
 const state = JSON.parse(text('progress.json'));
 const totals = [182, 160, 264, 180, 176, 256, 248, 192, 192];
+const books = await Promise.all(titles.map(openVolume));
 const subjects = [
   null,
   cases.filter((b) => b.source?.startsWith('CAS-')).map((b) => b.source),
   [
     ...evenings.map((b) => b.id),
-    ...[[WELL, well]]
+    ...Object.entries(serials)
       .filter(
         ([, nights]) =>
           nights.length === 24 && nights.every((n) => n.pages.length && n.questions.length)
