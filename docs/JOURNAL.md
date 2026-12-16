@@ -3872,4 +3872,10 @@ A choice made far away can turn up on a postcard. The player can now settle a ca
 
 The public game reached c574949e. A fresh visit with the network turned off recovered the journey, the long table and the palace gate from 1,731 stored files. The journey can stay when the download goes. The walk through the public build now returns to All papers before leaving a finished file.
 
-Where the story stands, the public game has 160 cases and Mum’s file, 120 evenings, 248 subjects of conversation and 256 requests at work. The long shelf and the writing press are still local.
+### 450. A light on the pier
+
+Melusi wanted to look up from his work and see how far the game still had to go. Amal now walks along a pier between two lamps. The palace on the other side of the harbour borrows the colours of the old moon court.
+
+The first reading of the rail shows 35 of 64 milestones. A second view counts 1,004 playable adaptations against the 1,850 subjects with work attached to them. A third holds the estimates from the two Macs away from the hours still to be measured. The Desktop copy can pick up a new checkpoint even with the game closed.
+
+Where the story stands, the length of the remaining road is uncertain. A full hearing, an hour of recording and a change to a chair all take different amounts of work.

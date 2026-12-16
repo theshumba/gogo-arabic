@@ -1,0 +1,92 @@
+import { readFileSync, writeFileSync, mkdirSync, renameSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import assert from 'node:assert/strict';
+import { books as cases } from '../../../src/revamp/reading/bindings.js';
+import { books as evenings } from '../../../src/revamp/evenings/catalogue.js';
+import { writers } from '../../../src/revamp/letters/threads.js';
+import { topics } from '../../../src/revamp/conversations/table.js';
+import { books } from '../../../src/revamp/bookshelf/catalogue.js';
+import { works } from '../../../src/revamp/writers/cases.js';
+import { requests } from '../../../src/revamp/careers/requests/list.js';
+const dir = dirname(fileURLToPath(import.meta.url));
+const text = (f) => readFileSync(resolve(dir, f), 'utf8');
+const b64 = (f) => readFileSync(resolve(dir, '../../../public/assets', f)).toString('base64');
+const state = JSON.parse(text('progress.json'));
+const totals = [182, 160, 264, 180, 176, 256, 248, 192, 192];
+const subjects = [
+  null,
+  cases.filter((b) => b.source?.startsWith('CAS-')).map((b) => b.source),
+  evenings.map((b) => b.id),
+  writers.flatMap((w) => w.stories.map((s) => s.id)),
+  books.map((b) => b.id),
+  requests.map((r) => r.id),
+  topics.map((t) => t.id),
+  works.map((w) => w.id),
+  null,
+];
+assert.equal(state.steps.length, 8);
+assert.equal(state.writing.length, 9);
+state.steps.forEach(([, s]) => {
+  assert.equal(s.length, 8);
+  assert(s.every((t) => /^[PBW] [^<>]+$/u.test(t)));
+});
+assert(!state.next || Date.parse(state.next[1]) > Date.parse(state.next[0]));
+for (const [i, [key, live, done, total]] of state.writing.entries()) {
+  assert(
+    total === totals[i] &&
+      Number.isInteger(live) &&
+      Number.isInteger(done) &&
+      live >= 0 &&
+      live <= done &&
+      done <= total,
+    key
+  );
+  if (subjects[i])
+    assert(
+      new Set(subjects[i].filter(Boolean)).size >= done,
+      key + ' is ahead of the local catalogue'
+    );
+}
+const all = state.steps.flatMap(([, s]) => s);
+const pieces = state.writing.map((r) => r[2]).reduce((s, n) => s + n);
+console.log(
+  all.filter((s) => s[0] !== 'W').length,
+  'of',
+  all.length,
+  'milestones.',
+  pieces,
+  'of',
+  totals.reduce((s, n) => s + n),
+  'adaptations.'
+);
+const html = text('index.html')
+  .replace(
+    '<link rel="stylesheet" href="board.css">',
+    () =>
+      '<style>' +
+      text('board.css').replace(
+        '/assets/fonts/PixeloidSans.ttf',
+        'data:font/ttf;base64,' + b64('fonts/PixeloidSans.ttf')
+      ) +
+      '</style>'
+  )
+  .replace('/assets/opening/people.png', 'data:image/png;base64,' + b64('opening/people.png'))
+  .replace('<script src="road.js"></script>', () => '<script>' + text('road.js') + '</script>')
+  .replace(
+    '<script src="board.js"></script>',
+    () =>
+      '<script>window.harbourSnapshot=' +
+      JSON.stringify(state).replaceAll('<', '\\u003c') +
+      ';\n' +
+      text('board.js') +
+      '</script>'
+  );
+assert(html.includes('harbourSnapshot=') && !html.includes('src="/assets'));
+const root = resolve(process.env.GOGO_HARBOUR_DIR || homedir() + '/Desktop');
+mkdirSync(root, { recursive: true });
+const file = resolve(root, 'GoGo-Arabic-Progress.html');
+writeFileSync(file + '.new', html);
+renameSync(file + '.new', file);
+console.log(file);

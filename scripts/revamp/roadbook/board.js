@@ -1,0 +1,361 @@
+/* global seafront */
+(() => {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const insert = (id, s) => {
+    $(id).textContent = s;
+  };
+  const fmt = (n) => n.toLocaleString('en-GB');
+  const time = (d, short = true) =>
+    new Date(d).toLocaleString('en-GB', {
+      timeZone: 'Europe/London',
+      hour: '2-digit',
+      minute: '2-digit',
+      ...(!short ? { day: 'numeric', month: 'short' } : {}),
+    });
+  const local = location.protocol === 'file:';
+  const onDisk = window.harbourSnapshot;
+  const hash = new URLSearchParams(location.search);
+  if (local && hash.has('check') && window.parent !== window) {
+    window.parent.postMessage({ key: 'GoGo-progress', data: onDisk }, '*');
+    return;
+  }
+  let current,
+    mode = 'game';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  let still = reduce.matches;
+  let paint,
+    pos = 0,
+    target = 0,
+    prev = 0,
+    started = 0,
+    ts = 0,
+    ongoing = false;
+  const cast = $('cast'),
+    canvas = document.querySelector('canvas');
+  function art() {
+    paint = seafront(canvas, cast, still);
+    insert('move', still ? 'Play motion' : 'Pause motion');
+  }
+  function animate(t) {
+    if (document.hidden) {
+      ongoing = false;
+      return;
+    }
+    if (!started) started = t;
+    const elapsed = Math.min(1, (t - started) / Math.max(380, Math.abs(target - prev) * 4600));
+    const walking = !still && elapsed < 1 && prev !== target;
+    pos = walking ? prev + (target - prev) * elapsed : target;
+    if (!walking && still) {
+      paint(pos, 1, 0);
+      ongoing = false;
+      return;
+    }
+    if (t - ts >= (walking ? 45 : 92) || !ts) {
+      ts = t;
+      const tick = Math.floor(t / 112);
+      paint(
+        pos,
+        tick,
+        walking ? Math.floor((t - started) / (1000 / 15)) % 4 : 0,
+        walking && prev > target ? -1 : 1
+      );
+    }
+    requestAnimationFrame(animate);
+  }
+  function wake() {
+    if (ongoing || !paint) return;
+    ongoing = true;
+    requestAnimationFrame(animate);
+  }
+  function meter(total, n, label, optional) {
+    insert(
+      'percent',
+      optional || (n === total ? 100 : Math.min(99.9, Math.round((1000 * n) / total) / 10)) + '%'
+    );
+    insert('value', label);
+    const bar = $('art');
+    bar.setAttribute('aria-valuemax', total);
+    bar.setAttribute('aria-valuenow', n);
+    bar.setAttribute('aria-valuetext', label);
+    bar.setAttribute('aria-label', $('cap').textContent);
+    if (target !== n / total) {
+      prev = pos;
+      target = n / total;
+      started = 0;
+    }
+    wake();
+  }
+  function tag(t, label) {
+    return '<span class="tag"><i class="dot ' + t + '" aria-hidden="true"></i>' + label + '</span>';
+  }
+  const labels = { P: 'Published', B: 'Ready here', W: 'Still open' };
+  const legend =
+    '<div class="legendKey">' +
+    Object.keys(labels)
+      .map((k) => tag(k, labels[k]))
+      .join('') +
+    '</div>';
+  function group(name, total, n, live, detail) {
+    return (
+      '<details><summary><div class="line"><span class="label">' +
+      name +
+      '</span><span class="number">' +
+      fmt(n) +
+      ' / ' +
+      fmt(total) +
+      '</span></div><div class="track"><i class="B" style="width:' +
+      (n / total) * 100 +
+      '%"></i><i class="P" style="width:' +
+      (live / total) * 100 +
+      '%"></i></div></summary>' +
+      detail +
+      '</details>'
+    );
+  }
+  const esc = (s) =>
+    String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  function refresh() {
+    if (!current) return;
+    const { steps, writing, estimates } = current;
+    const content = $('content');
+    const open = Array.from(content.querySelectorAll('details')).map((d) => d.open);
+    let total = 0,
+      n = 0,
+      live = 0,
+      inner = '';
+    if (mode === 'time') {
+      insert('cap', 'Arabic hours');
+      insert('heading', 'One complete journey');
+      const passed = steps
+        .at(-1)[1]
+        .slice(4, 7)
+        .map((s) => s[0] === 'P' || s[0] === 'B');
+      const count = passed.filter(Boolean).length;
+      meter(3, count, count + ' of 3 routes confirmed', count ? '' : 'Open');
+      insert('legend', 'A route needs 2,200 active hours on one save. Playing quietly counts too.');
+      content.innerHTML =
+        '<p class="note">These hours come from the original writing plan. Most of the plan consisted of short ideas. Playable Arabic and time spent learning are measured separately.</p><table><thead><tr><th>Journey</th><th>On paper</th><th>2,200 hours in play</th></tr></thead><tbody>' +
+        estimates
+          .map(
+            ([k, s], i) =>
+              '<tr><td>' +
+              esc(k) +
+              '</td><td>' +
+              fmt(Math.round(s / 3600)) +
+              ' h</td><td>' +
+              (passed[i] ? 'Confirmed' : 'Unverified') +
+              '</td></tr>'
+          )
+          .join('') +
+        '</tbody></table><p class="note">Only active reading, writing, speaking and listening count. Overlapping speech and text count once. Walking, waiting, repeat attempts and alternative endings add no time. We cannot yet put a reliable number on the hours left to build.</p>';
+      return;
+    }
+    if (mode === 'game') {
+      for (const [name, items] of steps) {
+        const pub = items.filter((s) => s[0] === 'P').length;
+        const done = pub + items.filter((s) => s[0] === 'B').length;
+        live += pub;
+        n += done;
+        total += items.length;
+        inner += group(
+          esc(name),
+          items.length,
+          done,
+          pub,
+          '<ul>' +
+            items
+              .map(
+                (s) =>
+                  '<li><i class="dot ' +
+                  s[0] +
+                  '" role="img" aria-label="' +
+                  labels[s[0]] +
+                  '"></i>' +
+                  esc(s.slice(2)) +
+                  '</li>'
+              )
+              .join('') +
+            '</ul>'
+        );
+      }
+      insert('cap', 'Whole game · milestones');
+      insert('heading', 'The road to release');
+      meter(total, n, n + ' of ' + total + ' built');
+      insert('legend', total - n + ' milestones left. Each counts once, however long it takes.');
+    } else {
+      for (const [k, pub, done, count, details] of writing) {
+        total += count;
+        live += pub;
+        n += done;
+        inner += group(
+          esc(k),
+          count,
+          done,
+          pub,
+          '<p>' +
+            fmt(pub) +
+            ' published · ' +
+            fmt(done - pub) +
+            ' ready here · ' +
+            fmt(count - done) +
+            ' still open</p><p>' +
+            esc(details) +
+            '</p>'
+        );
+      }
+      insert('cap', 'The nine writing lists');
+      insert('heading', 'Stories taking shape');
+      meter(total, n, fmt(n) + ' of ' + fmt(total) + ' adapted');
+      insert(
+        'legend',
+        fmt(total - n) +
+          ' subjects left. These are playable drafts. A book and a letter each count once.'
+      );
+    }
+    content.innerHTML =
+      '<div class="spread">' +
+      legend +
+      '<p>' +
+      fmt(live) +
+      ' published · ' +
+      fmt(n - live) +
+      ' ready here · ' +
+      fmt(total - n) +
+      ' still open</p></div><div class="groups">' +
+      inner +
+      '</div>';
+    content.querySelectorAll('details').forEach((d, i) => {
+      d.open = !!open[i];
+    });
+  }
+  function dates() {
+    if (!current) return;
+    const d = Date.now(),
+      stamp = Date.parse(current.stamp),
+      same =
+        Math.abs(d - stamp) < 86400000 &&
+        time(d, false).slice(0, 6) === time(stamp, false).slice(0, 6);
+    insert('fresh', (same ? 'Updated ' : 'As of ') + time(stamp, same));
+    if (!current.next?.length) {
+      insert('when', 'To be set');
+      insert('window', 'The latest release is available below.');
+      return;
+    }
+    const [lo, hi] = current.next.map(Date.parse);
+    const min = (x) => Math.ceil((x - d) / 60000);
+    const range = time(lo, false) + ' to ' + time(hi);
+    if (d > hi) {
+      insert('when', 'Estimate passed');
+      insert('window', 'Last target was ' + range + '. Waiting for a new checkpoint.');
+    } else {
+      insert(
+        'when',
+        d >= lo
+          ? 'Within ' + min(hi) + ' min'
+          : min(lo) > 150
+            ? 'About ' + Math.round(min(hi) / 60) + ' hours'
+            : min(lo) + ' to ' + min(hi) + ' min'
+      );
+      insert('window', 'Rough target · ' + range);
+    }
+  }
+  function present(d, manual = false) {
+    if (
+      !d?.stamp ||
+      !Array.isArray(d.steps) ||
+      !Array.isArray(d.writing) ||
+      !/^[0-9a-f]{8}$/.test(d.release)
+    )
+      return;
+    if (!current || Date.parse(d.stamp) > Date.parse(current.stamp)) {
+      current = d;
+      insert('now', d.headline);
+      insert('note', d.note);
+      insert('recent', d.recent);
+      insert('version', 'Published · ' + d.release);
+      $('play').href = 'https://theshumba.github.io/gogo-arabic/play/?v=' + d.release + '&quiet';
+      refresh();
+    }
+    dates();
+    insert('status', manual ? 'Showing the latest saved checkpoint.' : '');
+  }
+  let probe;
+  // The standalone copy checks its own saved version, even with the game closed.
+  // It reads only its embedded record. No request goes out to a remote server.
+  async function sync(manual = false) {
+    if (document.hidden && !manual) return;
+    if (local) {
+      if (probe) return;
+      const frame = document.createElement('iframe');
+      frame.hidden = true;
+      frame.setAttribute('aria-hidden', 'true');
+      frame.tabIndex = -1;
+      const stop = () => {
+        frame.remove();
+        probe = null;
+        window.removeEventListener('message', accept);
+      };
+      const timeout = setTimeout(() => {
+        stop();
+        if (manual) location.reload();
+      }, 6000);
+      function accept(e) {
+        if (e.source !== frame.contentWindow || e.data?.key !== 'GoGo-progress') return;
+        clearTimeout(timeout);
+        stop();
+        present(e.data.data, manual);
+      }
+      window.addEventListener('message', accept);
+      const url = new URL(location.href);
+      url.searchParams.set('check', String(Date.now()));
+      probe = frame;
+      frame.src = url.toString();
+      document.body.append(frame);
+      return;
+    }
+    try {
+      const reply = await fetch('./progress.json', { cache: 'no-store' });
+      if (!reply.ok) throw Error();
+      present(await reply.json(), manual);
+    } catch {
+      insert('status', 'Local build unavailable. The Desktop copy keeps the last update.');
+    }
+  }
+  document.querySelectorAll('[data-mode]').forEach((b) =>
+    b.addEventListener('click', () => {
+      if (mode === b.dataset.mode) return;
+      mode = b.dataset.mode;
+      document
+        .querySelectorAll('[data-mode]')
+        .forEach((el) => el.setAttribute('aria-pressed', el === b));
+      $('content').replaceChildren();
+      refresh();
+      if ($('art').getBoundingClientRect().top < 0)
+        $('art').scrollIntoView({ block: 'center', behavior: still ? 'instant' : 'smooth' });
+    })
+  );
+  $('move').onclick = () => {
+    still = !still;
+    art();
+    wake();
+  };
+  $('sync').onclick = () => sync(true);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) {
+      dates();
+      sync();
+      wake();
+    }
+  });
+  cast.onload = () => {
+    if (still) paint(target, 1, 0);
+  };
+  art();
+  if (onDisk) present(onDisk);
+  else sync();
+  setInterval(() => {
+    if (!document.hidden) dates();
+  }, 15000);
+  setInterval(() => sync(false), 45000);
+})();

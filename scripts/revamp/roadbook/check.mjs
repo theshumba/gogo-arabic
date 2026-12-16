@@ -1,0 +1,94 @@
+import assert from 'node:assert/strict';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { firefox } from '../silent-firefox.mjs';
+import { pathToFileURL } from 'node:url';
+const out = '/tmp/gogo-roadbook';
+mkdirSync(out, { recursive: true });
+const file = out + '/test.html';
+const html = readFileSync(
+  (process.env.GOGO_HARBOUR_DIR || homedir() + '/Desktop') + '/GoGo-Arabic-Progress.html',
+  'utf8'
+);
+const state = JSON.parse(readFileSync('scripts/revamp/roadbook/progress.json', 'utf8'));
+writeFileSync(file, html);
+const live = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
+assert(['127.0.0.1', 'localhost'].includes(new URL(live).hostname));
+const browser = await firefox.launch();
+try {
+  const errors = [];
+  for (const target of ['standalone', 'local']) {
+    const p = await browser.newPage({
+      viewport: { width: 1390, height: 990 },
+      hasTouch: true,
+      reducedMotion: target === 'local' ? 'reduce' : 'no-preference',
+    });
+    p.setDefaultTimeout(7000);
+    p.on('pageerror', (e) => errors.push(e.message));
+    const requests = [];
+    p.on('request', (r) => {
+      if (!r.url().startsWith(live) && !r.url().startsWith('file:') && !r.url().startsWith('data:'))
+        requests.push(r.url().slice(0, 90));
+    });
+    await p.goto(
+      target === 'standalone' ? pathToFileURL(file).toString() : live + '/scripts/revamp/roadbook/'
+    );
+    await p.waitForFunction(() => document.querySelector('#value').textContent.includes('built'));
+    await p.evaluate(async () => {
+      await document.fonts.ready;
+      await document.querySelector('#cast').decode();
+    });
+    const states = state.steps.flatMap((row) => row[1]);
+    const built = states.filter((t) => t[0] !== 'W').length;
+    assert.equal(await p.locator('#art').getAttribute('aria-valuenow'), String(built));
+    assert.equal(await p.locator('details').count(), 8);
+    await p.waitForTimeout(target === 'standalone' ? 2850 : 60);
+    const shot = async (name) => {
+      assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await p.screenshot({ path: out + '/' + name + '.png' });
+    };
+    if (target === 'standalone') {
+      await shot('large');
+      await p.locator('#move').click();
+      await p.locator('summary').first().click();
+      assert.equal(await p.locator('details[open] li').count(), 8);
+      writeFileSync(
+        file,
+        html
+          .replace(state.stamp, new Date(Date.parse(state.stamp) + 1000).toISOString())
+          .replace(state.headline, 'New checkpoint arrived')
+      );
+      await p.locator('#sync').click();
+      await p.waitForFunction(
+        () => document.querySelector('#now').textContent === 'New checkpoint arrived'
+      );
+      assert.equal(await p.locator('details[open] li').count(), 8);
+    } else {
+      assert.equal(await p.locator('#move').innerText(), 'Play motion');
+    }
+    await p.setViewportSize({ width: 390, height: 844 });
+    await p.evaluate(() => window.scrollTo(0, 0));
+    await shot('mobile-' + target);
+    await p.locator('[data-mode=stories]').tap();
+    assert.equal(await p.locator('details').count(), 9);
+    await p.locator('details').last().locator('summary').tap();
+    await p.evaluate(() => window.scrollTo(0, 0));
+    await shot('writing-' + target);
+    await p.locator('[data-mode=time]').tap();
+    assert.equal(await p.locator('tbody tr').count(), 3);
+    await p.setViewportSize({ width: 320, height: 684 });
+    await shot('hours-' + target);
+    await p.locator('[data-mode=game]').tap();
+    await shot('narrow-' + target);
+    await p.setViewportSize({ width: 1280, height: 720 });
+    await p.evaluate(() => window.scrollTo(0, 0));
+    await shot('laptop-' + target);
+    assert.equal(await p.locator('audio').count(), 0);
+    assert.deepEqual(requests, []);
+    await p.close();
+    console.log(target, 'passed', built);
+  }
+  assert.deepEqual(errors, []);
+} finally {
+  await browser.close();
+}
