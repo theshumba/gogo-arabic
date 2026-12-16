@@ -160,3 +160,31 @@ it('travels with sent replies only and clears later replies on an older journey'
   storage.setItem(address, ' '.repeat(8192) + JSON.stringify(sent));
   expect(() => snapshot(o, storage)).toThrow();
 });
+it('resumes an evening retelling with the same slate without exporting private writing', async () => {
+  const { o, storage, f } = fixture();
+  const older = snapshot(o, storage);
+  const id = 'EVE-OAS-18';
+  const k = key('evenings-v1');
+  const record = { page: 8, turn: 2, slate: '30', help: 1, repair: 1, typed: 2, ending: null };
+  const book = (e) => ({ v: 1, rev: 3, current: id, files: { [id]: e } });
+  storage.setItem(k, JSON.stringify(book(record)));
+  const saved = await decode(await encode(snapshot(o, storage)));
+  restore(older, saved, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(saved, older, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(book(record));
+  expect(f.get(key('sound-off'))).toBe('1');
+  for (const bad of [
+    { page: 9 },
+    { page: 0 },
+    { slate: 'my draft' },
+    { slate: '33' },
+    { turn: 7 },
+    { draft: 'real words' },
+    { typed: 32 },
+    { ending: 0 },
+  ]) {
+    storage.setItem(k, JSON.stringify(book({ ...record, ...bad })));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});

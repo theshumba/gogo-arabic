@@ -3672,4 +3672,8 @@ The picture book of the release now goes to the loom, past the outpost and into 
 
 Huda has three observations about a book of camels that came back late. By the time she reaches the sand you may already know where it has been. Mazin’s exchange moves from the words he wrote to the words his mother actually read.
 
-Where the story stands, another thirty exchanges are on the local desk. The first two districts now have sixty between them. Their two hundred and forty turns are writing opportunities, independent of any recording.
+### 409. A bookmark on the roof
+
+What someone tried to write stays private. A traveller can pack the page of an evening story, the position of a few tiles and their choice of ending. Restoring an older journey closes the later pages.
+
+Where the story stands, eight places in Oasis have a clue ready for a morning retelling. The street connections and the rooftop scene are in progress.
