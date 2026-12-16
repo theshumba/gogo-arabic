@@ -1,3 +1,4 @@
+import mountain3 from './mountain3.js';
 import mountain2 from './mountain2.js';
 import mountain1 from './mountain1.js';
 import camp4 from './camp4.js';
@@ -31,6 +32,7 @@ export const alterations = {
   ...camp4,
   ...mountain1,
   ...mountain2,
+  ...mountain3,
 };
 // Preview an entire new group from the same drawing routine without making
 // any change to what a player sees on entry.

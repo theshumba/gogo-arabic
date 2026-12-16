@@ -3720,4 +3720,10 @@ Jaddah remembers a bucket and a second knock at the door. After eight pages unde
 
 Evening stories opens after the errand. Sixteen Oasis stories are on the shelf and eight more open by looking around, from the downstairs window to Safiya’s tent. The last trip marker remembers the actual story when it starts in the street. Silent Firefox reached those eight invitations and took Jaddah from the first knock to the next morning.
 
-Where the story stands, this is 24 of 264 proposed nights, including twelve paired memories. There are neither new recordings nor study hours attached to the drafts.
+### 418. A short way on foot
+
+Iyad chooses the steps. A cart gets there sooner by going the long way because the driver can leave the books on board. After you work this out, mark the crossing with footprints or a cartwheel. A second message asks whether all the books need to go at once.
+
+In the waiting garden two brothers sat by different gates. A request for rope arrived without a rope. A bowl of flatbread crossed a garden wall. Mahir gave a fine lesson to a row of coats. All five of these stories have somewhere to begin and something to see when you return.
+
+Where the story stands, 115 of the 160 case proposals have reached the player. The newest five opened from their streets in silent Firefox.
