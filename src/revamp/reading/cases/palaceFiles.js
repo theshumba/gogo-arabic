@@ -413,4 +413,139 @@ export const palaceFiles = [
     extra:
       'Somebody at the date store has already settled the return. Your message may be sending two people in the wrong direction.',
   },
+  {
+    id: 'closedGift',
+    source: 'CAS-PAL-16',
+    title: 'A parcel that ticks',
+    world: 'palace',
+    subject: 'هَدِيَّةٌ تُحْدِثُ صَوْتًا',
+    person: 'Maha',
+    place: 'chancery-court',
+    object: 'the collation room',
+    brief:
+      'A parcel from the woodworkers ticks when you put it on the table. Everyone has a theory. Nobody wants to open it in front of the sender.',
+    scene: 'closedGift',
+    decision: 'Where should the little box stay until the sender takes it home?',
+    options: [
+      [
+        'Keep a clear cover over the box.',
+        'Maha sets a high cover over the closed box with room for air. The woodworker can see the neat little holes in the lid.',
+        'A transparent cover stands on four brass feet. Beneath it a brown box has three pinpricks of light.',
+      ],
+      [
+        'Give the woodworker a tray outside.',
+        'Wafiq carries the closed box to a shaded tray beside the courtyard door. The woodworker can collect it without crossing the paper store.',
+        'A small cedar box waits on a tray under a striped cover. A white slip sticks out from the handle.',
+      ],
+    ],
+    extra: 'There are two objects on the receipt, but only one in the box.',
+  },
+  {
+    id: 'hundredSeats',
+    source: 'CAS-PAL-17',
+    title: 'The last four places',
+    world: 'palace',
+    subject: 'أَرْبَعَةُ أَمَاكِنَ',
+    person: 'Lama',
+    place: 'consultation-court',
+    object: 'the council hall',
+    brief:
+      'One hundred guests are coming to the council. Ninety-six chairs are ready. Four chalk squares beside the aisle have a little wheel drawn inside each of them.',
+    scene: 'hundredSeats',
+    decision: 'How will the stewards remember all the places at the next meeting?',
+    options: [
+      [
+        'Keep four spaces on the seating board.',
+        'The board shows a clear route from the door to the four wheel marks. A sliding bead beside each mark shows when the guest arrives.',
+        'A little plan on the wall has four white circles along a dark aisle and a row of bright beads.',
+      ],
+      [
+        'Give the row ends folding seats.',
+        'The four seats fold up against the wall before the guests arrive. The whole aisle remains open.',
+        'Four seats with striped backs fold up against the council wall. Their folded legs make four small diamonds.',
+      ],
+    ],
+    extra: 'The next invitation asks whether the escort needs a place as well.',
+  },
+  {
+    id: 'silentClerks',
+    source: 'CAS-PAL-18',
+    title: 'One desk apart',
+    world: 'palace',
+    subject: 'مَكْتَبٌ بَيْنَ اثْنَيْنِ',
+    person: 'Marwa',
+    place: 'chancery-court',
+    object: 'the writing room',
+    brief:
+      'Two clerks at the same desk have stopped speaking. Every note goes out through the courtyard and back through the same door. You are carrying both halves of a sentence.',
+    scene: 'silentClerks',
+    decision: 'What can the two clerks share while they work?',
+    options: [
+      [
+        'Place a turning tray between them.',
+        'Jumana and Badia turn the little tray once to offer a line and again to return it. Neither needs to get up.',
+        'A round tray with a gold arrow sits between two ink pots. A small folded slip rests on its rim.',
+      ],
+      [
+        'Give each side a margin.',
+        'A green line runs down a page between the two books. Each writer has a side for questions and a side for replies.',
+        'An open book with a green middle line stands in a timber cradle at the writing room door.',
+      ],
+    ],
+    extra: 'On the way home you receive the first note addressed to you.',
+  },
+  {
+    id: 'rule',
+    source: 'CAS-PAL-19',
+    title: 'Two steps clear',
+    world: 'palace',
+    subject: 'خُطْوَتَانِ',
+    person: 'Thurayya',
+    place: 'gallery-court',
+    object: 'the amendment room',
+    brief:
+      'An order on a heavy chain tells everyone to keep two steps away from a blank wall. Nobody knows who wrote it. Nobody will let the new bench go there.',
+    scene: 'rule',
+    decision: 'How will a visitor know when to leave the two steps clear?',
+    options: [
+      [
+        'Keep the old board and add its reason.',
+        'Thurayya adds a line in lighter wood with a little drawing of the shutter. The chain stays where it was.',
+        'A pale strip and a tiny gold hinge sit below the old sign. An arrow traces the swing of the shutter.',
+      ],
+      [
+        'Mark the space on the paving.',
+        'The old order goes into the archive. A line on the paving shows where the shutter will reach when it opens.',
+        'A half circle of brass studs runs across the stones beneath a square shutter.',
+      ],
+    ],
+    extra: 'The worker who ordered the bench has brought you two worn leather shoes.',
+  },
+  {
+    id: 'lateInvite',
+    source: 'CAS-PAL-20',
+    title: 'A week and a cake',
+    world: 'palace',
+    subject: 'أُسْبُوعٌ وَكَعْكَةٌ',
+    person: 'Wafiq',
+    place: 'chancery-court',
+    object: 'the address desk',
+    brief:
+      'The celebration was last week. At the address desk a man in his best clothes is holding an invitation that came this morning. He has brought a cake for twelve.',
+    scene: 'lateInvite',
+    decision: 'Where will the next gathering begin?',
+    options: [
+      [
+        'Leave two places at the post table.',
+        'One place is for the person bringing the news and one for the person who came a long way to hear it. Tonight the two plates touch.',
+        'A linen cloth covers the little table outside the address desk. Two blue plates rest beside the cake.',
+      ],
+      [
+        'Keep one invitation on the way home.',
+        'Every bag going back to the Coast carries a small card for the next gathering. The date is written twice, outside and in.',
+        'A letter with a little slice of cake painted on the flap peeks out of the blue return bag.',
+      ],
+    ],
+    extra: 'There is a second invitation in the desk. This one is addressed to you.',
+  },
 ];

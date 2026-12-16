@@ -1,3 +1,4 @@
+import palace4 from './palace4.js';
 import palace3 from './palace3.js';
 import palace2 from './palace2.js';
 import palace1 from './palace1.js';
@@ -49,6 +50,7 @@ export const alterations = {
   ...palace1,
   ...palace2,
   ...palace3,
+  ...palace4,
 };
 // Preview an entire new group from the same drawing routine without making
 // any change to what a player sees on entry.

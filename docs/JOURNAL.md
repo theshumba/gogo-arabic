@@ -3842,4 +3842,10 @@ The last discussion at court lets you speak only in questions. A small clay nail
 
 A long ladder and a short ladder came from the same carpenter. Only one came from the village store. You leave out a detail when you write to Omar so he can tell you what is under the last rung. A tiny line runs through the lowest frond of the little palm. The next loan can travel with its own book. Or two halves of a palm will have to come together again.
 
-Where the story stands, 155 of the 160 listed cases have reached the streets. Shakir’s arch, a rug you can turn, a three-card speech, a window for the sparrow and the loan record now stay where the decisions were made.
+### 444. A week and a cake
+
+The last invitation travelled to the wrong town and came back in Maryam’s bag. Twelve people divide their slices and put twelve corners in a box for her. The other cases at the Palace include two clerks who keep sending letters round the building to the other end of their own desk, a ticking box, four spaces for people bringing their own chairs and a rule nobody can explain until the rain comes.
+
+The first two walks to the address desk ran out of time. The traveller made it all the way in a traced walk. The street check now records the square where a walk actually stalls and allows progress on longer paths. All five final invitations then opened together.
+
+Where the story stands, all 160 cases now have eight exchanges, two possible outcomes and a way to return. Seven letters for Mum sit beside them. The ordinary path through this collection has 1,127 messages to send, and there are 160 further sheets to find. No part of this count is a learner’s elapsed time.

@@ -89,7 +89,27 @@ try {
       },
       kept ? object : invitation || object
     );
-    await box.waitFor();
+    // A long walk may span many slow frames under software rendering.
+    // Accept progress up to the cap, but report a stopped walk at its real square.
+    let at = '',
+      lastChange = Date.now();
+    const deadline = lastChange + 45000;
+    while (!(await box.isVisible())) {
+      const state = await page.evaluate(() => {
+        const s = window.__gogoRevamp.scene();
+        const { x, y } = s.walker.position;
+        return [s.placeId, x, y, s.walker.path.length, !!s.walker.motion, s.frozen].join(' ');
+      });
+      if (state !== at) {
+        at = state;
+        lastChange = Date.now();
+      }
+      assert.ok(
+        Date.now() < deadline && Date.now() - lastChange < 8000,
+        b.id + ' stopped at ' + state + ', heading for ' + dest
+      );
+      await page.waitForTimeout(150);
+    }
     await page.waitForTimeout(120);
     for (
       let j = 0;
