@@ -4,6 +4,8 @@ This is the story of how Melusi built Gogo Arabic, told from the beginning so it
 
 ## The threads that run through the story
 
+- **Who designs the journey?** The Royal Court made Melusi wonder how far one visual direction could carry the whole game, and which parts of the work a second model could take on.
+
 - **One place, three ways.** In December Melusi came back to the question of how it feels to walk through the world. He asked to see the existing game beside a refinement and a completely free interpretation of one section. He liked both new pixel courts. The first 3D walk showed him the potential of the place, but the blocky models fell short.
 
 - **The look that never felt right.** From March onwards the game's systems grew fast, but the world never looked or felt the way Melusi pictured it. It was declared fixed in March, rebuilt in April, closed out in July, rebuilt again in July and August, and questioned again in September. It only turned when the method changed: measure the games he loves, draw stills first, build the game last. On 1 October he approved the original pixel animations and asked for a much larger library in that same look. On 13 October the Look Bible brought exact object proportions, room shells and Romestead depth rules together, and Gemini 4 Argon drew a full 44-still Oasis comparison set (`docs/stills-v2-argon/`) built to those rules.
@@ -3065,4 +3067,10 @@ The recordings, Arabic type, footsteps and water sounds carried over, as did the
 
 After walking through the 3D court, Melusi could see the promise of the place but found the shapes too blocky. He wanted the detail to hold up when the traveller stood beside a tower, with the characters still completely faceless. He asked whether Blender could help reach that standard.
 
-Where the story stands: the eight worlds remain playable at /play. The two new pixel courts are liked. The 3D study has yet to reach the quality Melusi wants. The choice of direction for the whole game remains open.
+### 315. Who gives the directions?
+
+On 16 December Melusi said the Fable 5.2 comparison had fallen well short of what he liked in Astra’s courts. He was considering giving one designer freedom over the look of the whole game and the way players move through it. He wanted to talk through where Claude could help before starting another rebuild.
+
+The Spring offered a small way to try the idea. Khadija already tells the traveller where to look. Among the lines written for her was a question the current scene never asks, about where the water was found. What if, on the way home, somebody else needed directions and the traveller could give them? That became a proposal for the next playable experiment.
+
+Where the story stands: the eight worlds remain at /play. The court experiments are separate. Melusi is weighing a new direction for the journey. No rebuild has begun.
