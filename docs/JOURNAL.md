@@ -3258,4 +3258,12 @@ The cisterns still have their original short routes. Crew operations adds a long
 
 There are 120 routes, each with eight layouts and three halls. The 160 governors combine ten mechanisms, four patterns and four faults. These are combinations. The club contests cover eighteen territories. The runs and the cup can be resumed on this device.
 
-Where the story stands, the public game has offline play and the local game has the new crews. The next step is giving the people from the road a memory of what each player said.
+### 342. The way past Sami
+
+On the way back from the Souk, the walk sometimes stopped one square from Sami. The lamp and the window were suddenly missing because the player was still in the street. Sami had wandered onto a square the player was about to use. Neighbours now give way to a tapped path. Changing destination in the middle of a step also takes effect at the very next square.
+
+The first reproduction put Omar’s cart across the road by dropping the player on the far side before the village trial. That gave 300 misses. After earning the road through the same trial as the player, 300 walks home reached the door. A hundred of them started with a change of destination halfway through a step.
+
+The eight morning scenes keep their light. The other rooms and streets now get furnishings and details for their work. The chart tent has a drawing on the wall. The sail loft has a window on the water. The 22 comparisons are in GoGo-Arabic-Workrooms.html on the desktop. The new paper at the courier’s desk can be reached on a phone.
+
+Where the story stands, the first set of new rooms is in the local game. Some of the outdoor changes are still hard to distinguish at a distance.

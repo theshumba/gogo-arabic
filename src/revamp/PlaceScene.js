@@ -1,3 +1,4 @@
+import { craft } from './art/craft/index.js';
 import { dress, firstPlaces } from './art/firstLight.js';
 import Phaser from 'phaser';
 import { NativeGridWalker, GRID_DIRECTIONS } from '../game/systems/NativeGridWalker.js';
@@ -52,7 +53,7 @@ export class PlaceScene extends Phaser.Scene {
   }
 
   create() {
-    const place = dress(this.cache.json.get(`place:${this.placeId}`));
+    const place = craft(dress(this.cache.json.get(`place:${this.placeId}`)));
     this.pendingFace = this.pendingStand = this.queuedTap = this.tapTarget = null;
     this.place = place;
     this.baseSolid = place.solid.map(([x, y]) => key(x, y));
@@ -166,6 +167,10 @@ export class PlaceScene extends Phaser.Scene {
     const dir = dirs[Phaser.Math.Between(0, 3)];
     const next = facingSquare({ ...person.walker.position, dir });
     if (next.x < x0 || next.x > x1 || next.y < y0 || next.y > y1) { person.walker.position.dir = dir; return; }
+    // Take the next free step without crossing a route the player has already
+    // chosen. The path was clear when tapped. Entering it here cancels the
+    // walk at a narrow crossing even if the neighbour moves on immediately.
+    if (this.walker?.path.some(p => p.x === next.x && p.y === next.y)) return;
     person.walker.step(dir);
     person.walker.tick(delta);
   }
@@ -271,9 +276,16 @@ export class PlaceScene extends Phaser.Scene {
   tap(x, y) {
     if (this.frozen || this.leaving) return;
     // Mid-step, a route would be planned from the square being left: wait for the step to land.
-    if (this.walker.motion) { this.queuedTap = { x, y }; return; }
+    if (this.walker.motion) {
+      // Finish only the step in progress, never the rest of a superseded walk.
+      this.walker.path = [];
+      this.pendingStand = this.pendingFace = null;
+      this.queuedTap = { x, y };
+      return;
+    }
     this.queuedTap = null;
-    this.pendingStand = null;
+    this.pendingStand = this.tapTarget = null;
+    this.walker.path = [];
     // A fingertip lands just as often on a lintel as a threshold.
     const below = this.doors.get(key(x, y + 1));
     if (below && this.solid.has(key(x, y)) && ['door', 'stairs', 'cave'].includes(below.kind)) y++;
