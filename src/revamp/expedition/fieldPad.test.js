@@ -1,0 +1,21 @@
+import { expect, it } from 'vitest';
+import { buttonEdges } from './fieldPad.js';
+const button = (n) => ({ buttons: Array.from({ length: 16 }, (_, i) => ({ pressed: i === n })) });
+it('arms only on release, repeats only movement and does not accept drift', () => {
+  const input = buttonEdges();
+  expect(input(button(0), 0)).toBe(null);
+  expect(input(button(0), 400)).toBe(null);
+  expect(input(button(-1), 416)).toBe(null);
+  expect(input(button(0), 432)).toBe('accept');
+  expect(input(button(0), 1000)).toBe(null);
+  expect(input(button(14), 1050)).toBe('ArrowLeft');
+  expect(input(button(14), 1200)).toBe(null);
+  expect(input(button(14), 1410)).toBe('ArrowLeft');
+  expect(input({ axes: [0, 0.37] }, 1440)).toBe(null);
+  expect(input({ axes: [0.51, 0.73] }, 1450)).toBe('ArrowDown');
+  expect(input({ axes: [0.96, -0.38] }, 1510)).toBe('ArrowRight');
+  expect(input(null, 1560)).toBe(null);
+  expect(input(button(1), 1900)).toBe(null);
+  expect(input(button(-1), 1910)).toBe(null);
+  expect(input(button(1), 1940)).toBe('back');
+});

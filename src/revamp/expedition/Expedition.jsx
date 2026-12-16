@@ -26,6 +26,9 @@ import { terrain, startWalk, here, step, routeTo, advance, directions } from './
 import { paint } from './map.js';
 import './expedition.css';
 import Field from './Field.jsx';
+import { postMove } from './editions/trails.js';
+import { roundMove } from './rounds/day.js';
+import { insideMove } from './inside/visit.js';
 import { Chronicle } from './FieldCards.jsx';
 import { fieldMove, guides, links } from './fieldProgress.js';
 
@@ -88,6 +91,7 @@ function Chart({ site, state, pick, selected, walk, aim }) {
     </div>
   );
 }
+const activities = { postcard: postMove, round: roundMove, room: insideMove, port: portMove };
 const sections = ['Chart', 'Field', 'Port', 'Post road', 'Travel', 'Logbook'];
 export default function Expedition({ entry, onSection, onClose, onActivity, sound, trail }) {
   const [walk, walkTo] = useState(null);
@@ -183,13 +187,14 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
     return () => window.removeEventListener('keydown', close);
   }, [onClose]);
   function change(action) {
-    const next =
-      action.type === 'port'
-        ? portMove(st, action)
-        : action.type === 'field'
-          ? fieldMove(st, action, trail)
-          : move(st, action, perks);
-    if (next === st) return;
+    const activity = activities[action.type];
+    const result = activity
+      ? activity(st, action)
+      : action.type === 'field'
+        ? fieldMove(st, action, trail)
+        : move(st, action, perks);
+    if (result === st) return;
+    const next = result.site !== st.site && result.below ? { ...result, below: null } : result;
     if (next.site !== st.site) {
       if (action.act === 'sail') openTask('');
       chooseSite(siteFor(next.site));

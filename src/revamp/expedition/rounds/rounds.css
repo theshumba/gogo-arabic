@@ -1,0 +1,76 @@
+.ed-kit,
+.ed-grid,
+.ed-keys,
+.ed-jars,
+.ed-picture,
+.ed-level {
+  display: grid;
+  gap: 5px;
+  margin: 10px 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.ed-kit {
+  grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+}
+.ed-jars,
+.ed-keys {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ed-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.ed-kit .ef-token bdi {
+  font-size: 21px;
+}
+.ed-grid button small {
+  display: block;
+  font-size: 12px;
+}
+.ex-atlas .ed-grid button,
+.ex-atlas .ed-kit button {
+  padding: 4px 1px;
+  font-size: 14px;
+}
+.ex-atlas .ed-guide {
+  outline: 3px dashed var(--accent-red);
+  outline-offset: -5px;
+}
+.ex-atlas .ed-path button:disabled {
+  opacity: 0.78;
+}
+.ex-atlas .ed-path button:enabled {
+  border-color: var(--field-blue);
+  background: var(--ink-on-dark);
+}
+.ex-atlas .ed-path button.ed-closed {
+  color: var(--ink-on-dark);
+  background: var(--surface-frame);
+}
+.ed-picture {
+  gap: 0;
+  grid-template-columns: repeat(5, 1fr);
+  line-height: 1.4;
+  font-size: 24px;
+  text-align: center;
+}
+.ed-picture .ed-target {
+  color: var(--ink-on-dark);
+  background: var(--field-blue);
+}
+.ed-level {
+  display: flex;
+  gap: 2px;
+}
+.ed-level i {
+  flex: 1;
+  height: 22px;
+  background: var(--surface-panel-shade);
+}
+.ed-level .ed-wet {
+  background: var(--field-blue);
+}
+.ed-forecast {
+  border-left: 4px solid var(--field-blue);
+  background: var(--surface-panel-shade);
+  padding: 6px 9px;
+}

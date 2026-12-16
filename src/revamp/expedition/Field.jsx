@@ -14,6 +14,17 @@ import Habitat from './Habitat.jsx';
 import { job } from './habitats.js';
 import Shipping from './Shipping.jsx';
 import './field.css';
+import Inside from './inside/Inside.jsx';
+import { ticket } from './inside/visit.js';
+import { lanes } from './rounds/lane.js';
+import { dressLanes } from './rounds/courtyard.js';
+import { outlook } from './rounds/day.js';
+import Rounds from './rounds/Rounds.jsx';
+import Postcards from './editions/Postcards.jsx';
+import { traces } from './editions/trails.js';
+import { edition } from './editions/book.js';
+import { connectFieldPad } from './fieldPad.js';
+import { roomFor } from './inside/rooms.js';
 
 const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
 const onFoot = (x, y) => ({ x, y });
@@ -44,7 +55,7 @@ function viewAt(m, t) {
   };
 }
 
-function Vista({ board, motion, st, route, ride, cache, claimed, flags, onTap }) {
+function Vista({ board, motion, st, route, ride, cache, claimed, flags, onTap, street }) {
   const canvas = useRef(null),
     frame = useRef(null);
   const [scene, stage] = useState(null);
@@ -53,7 +64,7 @@ function Vista({ board, motion, st, route, ride, cache, claimed, flags, onTap })
   useEffect(() => {
     let alive = true;
     loadArt().then((art) => {
-      if (alive) stage(prepare(board, art));
+      if (alive) stage(dressLanes(prepare(board, art)));
     });
     return () => {
       alive = false;
@@ -82,6 +93,7 @@ function Vista({ board, motion, st, route, ride, cache, claimed, flags, onTap })
           pennant: st.field?.flag,
           restored,
           flags,
+          street,
           frame: reduced ? 0 : Math.floor(time * 0.06),
         };
         render(canvas.current, scene, view);
@@ -92,7 +104,20 @@ function Vista({ board, motion, st, route, ride, cache, claimed, flags, onTap })
     };
     draw(performance.now());
     return () => cancelAnimationFrame(request);
-  }, [scene, motion, st.turn, st.field?.flag, row, ride, route, cache, claimed, flags, restored]);
+  }, [
+    scene,
+    motion,
+    st.turn,
+    st.field?.flag,
+    row,
+    ride,
+    route,
+    cache,
+    claimed,
+    flags,
+    restored,
+    street,
+  ]);
   function tap(e) {
     if (!frame.current) return;
     const box = canvas.current.getBoundingClientRect();
@@ -140,7 +165,12 @@ export default function Field({
   arrivalTask,
   openPort,
 }) {
-  const board = useMemo(() => country(site), [site]);
+  const board = useMemo(() => lanes(country(site)), [site]);
+  const round = useMemo(() => outlook(st), [st]);
+  const street = useMemo(
+    () => ({ condition: round.condition, fed: round.total > 0, weather: round.today.weather }),
+    [round.condition, round.total, round.today.weather]
+  );
   const world = board.world;
   const [motion, setMotion] = useState(() => standing(startPoint(board, st)));
   const [ride, mount] = useState(false),
@@ -160,6 +190,9 @@ export default function Field({
     moving = motion.path.length > 0,
     here = pinAt(board, at, study >= 2);
   const survey = Number.isInteger(here?.id);
+  const inside = ticket(st);
+  const outdoors = !inside;
+  useEffect(() => (outdoors ? connectFieldPad(focus.current) : undefined), [outdoors]);
   const dock = here?.id === 'west' || here?.id === 'east';
   const currentChapter =
     arc.step < 4 && (!arc.target || arc.target.id === site.id) && arc.stop === here?.id;
@@ -168,12 +201,29 @@ export default function Field({
     (benefits.scout || Math.hypot(board.cache.x - at.x, board.cache.y - at.y) <= 2 || study === 3);
   const request = fieldRequest(st, board);
   const onOrder = manual === 'Port work';
-  const target = onOrder ? request.pin : mission(st, board, pursuit);
-  const suggested = target.id === 'cache' && !findBox ? null : target;
+  const onPost = manual === 'Postcards';
+  const prints = useMemo(() => (onPost ? traces(board) : null), [board, onPost]);
+  const stage = edition(st);
+  const impression = prints?.[stage];
+  const nearMark = impression?.path.some((p) => same(at, p));
+  const district = manual === 'Neighbourhood' || Number.isInteger(here?.round);
+  const target = onPost
+    ? stage === 2
+      ? board.inn
+      : nearMark
+        ? null
+        : impression?.from
+    : onOrder
+      ? request.pin
+      : district && round.goal !== null
+        ? board.buildings[round.goal].pin
+        : mission(st, board, pursuit);
+  const suggested = target?.id === 'cache' && !findBox ? null : target;
   const otherSide = suggested && Math.sign(suggested.x - 18.5) !== Math.sign(at.x - 18.5);
   const near = at.x < 19 ? board.west : board.east;
-  const hotSpot =
-    here?.id === 'haven'
+  const hotSpot = Number.isInteger(here?.round)
+    ? 'Neighbourhood'
+    : here?.id === 'haven'
       ? 'Habitat'
       : dock
         ? 'Crossing'
@@ -191,6 +241,8 @@ export default function Field({
     ...(survey ? ['Survey'] : []),
     ...(manual === 'Habitat' ? ['Habitat'] : []),
     'Port work',
+    'Neighbourhood',
+    'Postcards',
   ].filter((t, i, a) => a.indexOf(t) === i);
   const tab = choices.includes(manual) ? manual : hotSpot;
   const reducedMotion = useMemo(() => readSettings().reducedMotion, []);
@@ -225,6 +277,7 @@ export default function Field({
     return () => clearTimeout(timer);
   }, [motion, moving]);
   useEffect(() => {
+    if (inside) return;
     if (!moving || (motion.auto && !motion.vehicle && motion.path.length % 6 === 0)) {
       const last = st.field?.location;
       if (last?.site !== site.id || !same(last, at)) act('arrive', onFoot(at.x, at.y));
@@ -232,7 +285,7 @@ export default function Field({
   });
   function interact() {
     if (moving || sailing) return;
-    if (!onOrder) setTab('');
+    if (!onOrder && !onPost) setTab('');
     requestAnimationFrame(() => {
       card.current?.focus({ preventScroll: true });
       card.current?.scrollIntoView({ block: 'nearest' });
@@ -250,7 +303,7 @@ export default function Field({
       signal('bump');
       return;
     }
-    if (!onOrder || !same(p, request.pin)) setTab('');
+    if (!onPost && (!onOrder || !same(p, request.pin))) setTab('');
     tell('');
     pointTo(p);
     setMotion(underway(at, list, reducedMotion ? 36 : ride ? 86 : 142, true));
@@ -258,6 +311,17 @@ export default function Field({
     landscape.current?.scrollIntoView({ block: 'nearest' });
   }
   function tap(square) {
+    const lane = board.buildings.find(
+      (item) =>
+        square.x >= item.a &&
+        square.x <= item.b &&
+        square.y <= item.y &&
+        square.y >= item.y - (item.index === 1 ? 2 : 3)
+    );
+    if (lane) {
+      aim(lane.pin);
+      return;
+    }
     const hit = board.art.find(
       (p) =>
         p.tag !== undefined &&
@@ -278,7 +342,10 @@ export default function Field({
       if (motion.auto) setMotion(standing(at));
       if (!queue.length) {
         const hit = board.art.find((p) => p.x === next.x && p.y === next.y);
-        const stop = hit && board.pins.find((p) => p.id === hit.tag);
+        const stop =
+          board.buildings.find((item) => next.x >= item.a && next.x <= item.b && next.y === item.y)
+            ?.pin ||
+          (hit && board.pins.find((p) => p.id === hit.tag));
         tell(
           stop?.id !== undefined
             ? 'Press E or tap the entrance for ' + stop.name + '.'
@@ -290,7 +357,7 @@ export default function Field({
     }
     tell('');
     pointTo(null);
-    if (!onOrder) setTab('');
+    if (!onOrder && !onPost) setTab('');
     setMotion(
       queue.length
         ? { ...motion, path: [...queue, next] }
@@ -308,7 +375,7 @@ export default function Field({
     setTab(pursuit || (study === 1 || study === 2 ? 'Study' : 'Story'));
   }
   useEffect(() => {
-    if (sailing) return;
+    if (sailing || inside) return;
     function onKey(event) {
       if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest?.('select,input'))
         return;
@@ -325,9 +392,30 @@ export default function Field({
   useEffect(() => {
     if (moving && !motion.vehicle) sound?.shot?.('step');
   }, [motion.at, moving, motion.vehicle, sound]);
+  function indoors(action) {
+    const next = change(action);
+    if (next && !ticket(next)) {
+      setMotion(standing(startPoint(board, next)));
+      if (action.act === 'door') {
+        setTab('');
+        pointTo(null);
+      }
+      tell('');
+      requestAnimationFrame(() => {
+        focus.current?.focus({ preventScroll: true });
+        landscape.current?.scrollIntoView({ block: 'nearest' });
+      });
+    }
+    return next;
+  }
+  if (inside) return <Inside st={st} change={indoors} onActivity={onActivity} />;
   return (
     <div className="ef-world" ref={focus} tabIndex={-1}>
       <section className="ef-land" ref={landscape}>
+        <p className="ef-controller">
+          Controller · Stick to move, A to interact, Y to browse controls, B to go back. Use left
+          and right on lists, then A.
+        </p>
         <div className="ef-caption">
           <h3>{world.name}</h3>
           <small>
@@ -343,6 +431,7 @@ export default function Field({
           cache={findBox}
           claimed={study === 3}
           flags={arc.step === 4}
+          street={street}
           onTap={tap}
         />
         {!sailing && (
@@ -407,8 +496,36 @@ export default function Field({
                 </div>
               </div>
             </div>
+            {!moving && survey && (
+              <div className="ex-actions er-door">
+                <button
+                  className="primary"
+                  onClick={() => {
+                    stopWord();
+                    change({ type: 'room', site: site.id, act: 'enter', id: here.id });
+                  }}
+                >
+                  Enter {roomFor(site, here.id)}
+                </button>
+                <small>
+                  {st.interiors?.[site.id]?.choice &&
+                  !st.interiors[site.id].returned &&
+                  st.turn > st.interiors[site.id].day
+                    ? 'A reply waits in the vault.'
+                    : 'Five linked rooms · hidden workshop'}
+                </small>
+              </div>
+            )}
+            {!moving && here?.id === 'inn' && (
+              <div className="ex-actions er-door">
+                <button onClick={() => aim(board.pins[0])}>Walk to outpost rooms</button>
+              </div>
+            )}
             <p className="ef-hint" role="status">
               {note ||
+                (impression && same(at, impression.at)
+                  ? 'A label lies under your feet. Press E to read it.'
+                  : '') ||
                 (moving && motion.auto
                   ? motion.path.length + (motion.path.length === 1 ? ' step left' : ' steps left')
                   : here && intent && same(intent, at)
@@ -436,7 +553,7 @@ export default function Field({
       <section tabIndex={-1} ref={card} className="ex-side ef-card">
         {sailing ? (
           <Shipping st={st} act={act} back={() => sail(false)} />
-        ) : moving ? (
+        ) : moving && !onPost ? (
           <>
             <div className="ex-kicker">{world.cluster}</div>
             <h3>{motion.vehicle ? board.vehicle[1] : intent?.name || site.name}</h3>
@@ -466,6 +583,32 @@ export default function Field({
                 </button>
               ))}
             </div>
+            {tab === 'Postcards' && (
+              <fieldset className="eb-trail" disabled={moving}>
+                <Postcards
+                  st={st}
+                  at={at}
+                  board={board}
+                  traces={prints}
+                  walk={aim}
+                  send={(act, value, msg) =>
+                    apply({ type: 'postcard', site: site.id, act, value, stage }, msg)
+                  }
+                />
+              </fieldset>
+            )}
+            {tab === 'Neighbourhood' && (
+              <Rounds
+                key={site.id + '-' + here?.id + '-' + round.day}
+                q={round}
+                board={board}
+                here={here}
+                walk={aim}
+                send={(act, value, msg) =>
+                  apply({ type: 'round', site: site.id, pin: here?.id, act, value }, msg)
+                }
+              />
+            )}
             {tab === 'Port work' && (
               <Errand
                 request={request}
@@ -512,15 +655,16 @@ export default function Field({
                 <small>Walk to {near.name.toLowerCase()} and ride across.</small>
               </button>
             )}
-            {((tab !== 'Story' && tab !== 'Port work' && currentChapter) ||
-              (tab !== 'Study' && study === 2 && here?.id === 'cache')) && (
-              <button
-                className="ef-option"
-                onClick={() => setTab(currentChapter ? 'Story' : 'Study')}
-              >
-                {currentChapter ? 'Continue the letter' : 'Open field notes'}
-              </button>
-            )}
+            {!onPost &&
+              ((tab !== 'Story' && tab !== 'Port work' && currentChapter) ||
+                (tab !== 'Study' && study === 2 && here?.id === 'cache')) && (
+                <button
+                  className="ef-option"
+                  onClick={() => setTab(currentChapter ? 'Story' : 'Study')}
+                >
+                  {currentChapter ? 'Continue the letter' : 'Open field notes'}
+                </button>
+              )}
             {trail?.id && (
               <div className="ef-companion">
                 <small>

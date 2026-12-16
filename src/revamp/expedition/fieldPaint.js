@@ -1,3 +1,5 @@
+import { onStreet } from './rounds/courtyard.js';
+export const liveLanes = true;
 import { replaceCrown } from './ports/verges.js';
 import { fieldStation, fieldHouse, streetscape } from './ports/buildings.js';
 export const regionalPaint = true;
@@ -854,6 +856,7 @@ export function render(surface, scene, view) {
         }
       }
     }
+    if (scene.built) onStreet(ctx, scene, view, i);
     if (i === Math.round(view.y)) avatar(ctx, art, view);
   }
   if (dark || weather !== 'Clear') {

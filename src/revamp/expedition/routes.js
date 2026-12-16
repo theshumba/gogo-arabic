@@ -1,3 +1,4 @@
+import { air } from './rounds/climate.js';
 import { bonus } from '../progress/trades.js';
 import { orders } from './dispatches.js';
 import { clusters, families } from './regions.js';
@@ -152,9 +153,7 @@ export const weatherAt = (w, s, turn) => {
   const season = seasons[Math.floor(turn / 6) % 4],
     value = mix(s.seed + turn) % 10;
   const weather = value < 5 ? 'Clear' : w.weather[(value + turn) % 4];
-  const temperature = Math.round(
-    s.low + (s.high - s.low) * [0.52, 0.92, 0.45, 0.08][Math.floor(turn / 6) % 4]
-  );
+  const { temperature, humidity } = air(s, turn, weather);
   const event =
     weather === 'Clear'
       ? 'Open trails'
@@ -163,7 +162,7 @@ export const weatherAt = (w, s, turn) => {
         : weather === 'Meteor shower'
           ? 'Rare mineral fall'
           : 'Heavy going';
-  return { season, weather, temperature, event };
+  return { season, weather, temperature, humidity, event };
 };
 export function chart(s) {
   const positions = [

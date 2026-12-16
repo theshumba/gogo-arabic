@@ -3410,8 +3410,14 @@ The town’s 500 residents gained individual errands, clues and replies. Ten tra
 
 ### 363. The canal behind the fair
 
-There was a queue of bakers waiting for a sack of flour. Below them a meter had stopped. The player could take a shift with the crew, carry a short Arabic instruction across the room and bring the dial back to its mark. The shutter rack, ribbon board and wheels each asked for a different way of thinking. A missed combination could come out to a quiet workbench and be rehearsed without losing the shift.
+There was a queue of bakers waiting for a sack of flour. Below them a meter had stopped. The player could take a shift with the crew, carry a short Arabic instruction across the room and bring the dial back to its mark. The shutter rack, tower clock and wheels each asked for a different way of thinking. A missed combination could come out to a quiet workbench and be rehearsed without losing the shift.
 
 The Cisterns now had 160 named repairs across ten sorts of instrument, 120 changing routes and crews of ten, twenty or forty. The crew members and the three captains in a race were local. The four canal charts borrowed their dates and neighbours from the fair above. Previous weeks stayed available. Darkening the labels brought the highlighted Arabic from invisible to a contrast of over eleven to one. The phone journey was repeated at 320 pixels. The controller used in the run was simulated.
 
-Where the story stands, the town and the water crews keep the same festival dates. One shift can be resumed without reopening a network connection.
+### 364. The room beyond the vault
+
+A landing used to be enough to mark the chart. Now a player could actually walk through the door. A second stair led back to the right landmark. By the time Amal reached the archive she could use what she had learnt at the lookout to open a sixth, hidden room. There she fitted the last labels into a district atlas.
+
+Five linked rooms and an annex reached all 1,280 fields through shared drawings and seeded layouts. Out on the road four neighbourhood stops, 64 local projects and two clue trails on each field made the weather matter. In one heat wave the orchard asked for water and shade. A learner who followed the labels could take a print home from the station. Twelve drawings made up the pocket album.
+
+Where the story stands, the outward trip, a saved return, the school oven and the album work on a phone. The controller actions were exercised with a simulated pad.

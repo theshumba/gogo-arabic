@@ -2,6 +2,7 @@ import { mix, worlds, siteFor, weatherAt, move, surveyed } from './routes.js';
 import { stories } from './stories.js';
 import { plans, flags, harbour, shipAt, steer, delivered } from './shipping.js';
 import { tend } from './habitats.js';
+import { mapCopies } from './inside/benefits.js';
 import { fieldNotes } from './fieldNotes.js';
 
 export const guides = ['careers', 'cisterns', 'beacons', 'nature', 'homestead'];
@@ -128,13 +129,16 @@ export function mission(st, board, pursuit) {
     board.inn
   );
 }
-export const mapBenefits = (st, trail) => ({
-  scout: Boolean(trail?.scout || field(st).gear & 1),
-  ride: canRide(st, trail),
-  replenish: Boolean(trail?.supply),
-  care: Boolean(trail?.graze),
-  rack: Boolean(field(st).gear & 2),
-});
+export const mapBenefits = (st, trail) => {
+  const copies = mapCopies(st);
+  return {
+    scout: Boolean(trail?.scout || copies.trail || field(st).gear & 1),
+    ride: canRide(st, trail),
+    replenish: Boolean(trail?.supply || copies.pier),
+    care: Boolean(trail?.graze),
+    rack: Boolean(field(st).gear & 2),
+  };
+};
 export function fieldMove(st, action, trail) {
   if (action.site !== st.site) return st;
   const site = siteFor(st.site),

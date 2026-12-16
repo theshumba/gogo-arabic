@@ -1,0 +1,148 @@
+.er-rooms .ef-controls select {
+  max-width: min(100%, 218px);
+  text-overflow: ellipsis;
+}
+.er-rooms .er-route {
+  justify-content: space-between;
+}
+.er-rooms .er-route button {
+  flex: 1 0 auto;
+}
+.er-rooms .er-route-book {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 8px 0 12px;
+}
+.er-route-book span {
+  font-size: 12px;
+  line-height: 1.5;
+  border-bottom: 2px solid var(--accent-dark);
+  background: var(--surface-panel-shade);
+  padding: 3px 6px;
+}
+.er-route-book span.er-done {
+  color: var(--ink-on-dark);
+  background: var(--field-leaf);
+}
+.er-route-book span[aria-current] {
+  border-color: var(--field-red);
+  font-weight: bold;
+}
+.er-rack,
+.er-map {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  margin: 10px 0;
+}
+.ex-atlas .er-rack button,
+.ex-atlas .er-map button {
+  font-size: 14px;
+  padding: 6px 2px;
+  min-width: 0;
+}
+.er-rack > button > small,
+.er-rack > button > b {
+  display: block;
+}
+.er-rack > button > b {
+  font-size: 28px;
+}
+.er-map button bdi {
+  display: block;
+  font: 600 21px/1.6 var(--font-ar);
+}
+.er-map button small {
+  white-space: nowrap;
+}
+.er-info,
+.er-receipt {
+  background: var(--accent-light);
+  border-left: 3px solid var(--accent-dark);
+  padding: 6px 12px;
+}
+.er-imprint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-top: 2px dotted var(--accent-dark);
+  margin-top: 14px;
+  padding-top: 8px;
+}
+.ex-atlas .er-imprint .ex-link {
+  font-size: 13px;
+  padding: 6px;
+  min-height: 32px;
+}
+.er-rooms details {
+  margin-top: 14px;
+  padding: 6px 0;
+}
+.er-rooms summary {
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ef-world .er-door {
+  margin-top: 12px;
+}
+@media (max-width: 820px) {
+  .er-rooms .ef-controls {
+    gap: 10px;
+  }
+  .er-rooms .ef-country {
+    margin: 0 auto;
+  }
+  .er-rooms .ef-caption h3 {
+    font-size: 19px;
+  }
+  .er-rooms .ef-hint {
+    margin: 10px 0 6px;
+  }
+  .er-rooms .er-route button {
+    padding: 5px;
+    font-size: 13px;
+  }
+  .er-rooms .ef-caption small {
+    font-size: 12px;
+    max-width: 42%;
+  }
+  .er-rooms .ef-card {
+    padding: 10px;
+  }
+}
+@media (max-width: 495px) {
+  .er-rooms .ef-controls select {
+    width: 100%;
+    max-width: 100%;
+  }
+  .er-rooms .ef-controls > div:last-child > .ex-actions {
+    gap: 4px;
+  }
+  .er-rooms .ef-controls > div:last-child button {
+    width: 100%;
+  }
+}
+@media (min-width: 930px) and (prefers-reduced-motion: no-preference) {
+  .er-rooms .er-arrival {
+    animation: er-arrival 267ms steps(8, end);
+  }
+}
+@keyframes er-arrival {
+  from {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.ef-controller {
+  display: none;
+}
+.ef-world[data-gamepad] .ef-controller {
+  display: block;
+  font-size: 13px;
+}

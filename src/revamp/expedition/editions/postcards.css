@@ -1,0 +1,67 @@
+.eb-stamp {
+  display: block;
+  width: min(100%, 264px);
+  image-rendering: pixelated;
+  height: auto;
+  margin: 8px auto;
+}
+.eb-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.eb-pair button {
+  min-width: 0;
+}
+.eb-word {
+  display: grid;
+  text-align: center;
+}
+.eb-word bdi,
+.eb-steps bdi {
+  font: 600 24px/1.65 var(--font-ar);
+}
+.eb-steps {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+.eb-steps li {
+  display: grid;
+  grid-template-columns: 1fr 1fr 35px;
+  align-items: center;
+  text-align: center;
+  padding: 5px;
+  border-bottom: 1px dashed var(--accent-dark);
+}
+.eb-steps .eb-walked {
+  color: var(--field-leaf);
+}
+.eb-steps li[aria-current] {
+  background: var(--accent-light);
+  border-left: 4px solid var(--field-blue);
+}
+.eb-steps small {
+  display: block;
+}
+.eb-perk {
+  background: var(--surface-panel-shade);
+  padding: 8px;
+  margin-bottom: 9px;
+}
+.eb-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.ex-atlas .eb-header .ex-link {
+  font-size: 13px;
+  min-height: 30px;
+}
+.eb-trail {
+  min-inline-size: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
