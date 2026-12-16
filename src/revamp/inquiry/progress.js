@@ -3,11 +3,11 @@ export const deskKey = 'gogo-revamp:inquiry-v1';
 const record = (v) => !!v && typeof v === 'object' && !Array.isArray(v);
 const exact = (v, fields) =>
   record(v) && Object.keys(v).length === fields.length && fields.every((k) => Object.hasOwn(v, k));
-const patternCount = 20;
+const patternCount = 40;
 export const limits = Object.fromEntries(
   Array.from({ length: patternCount }, (_, i) => [
     'PAT-' + String(i + 1).padStart(3, '0'),
-    i === 0 ? 22 : 16,
+    i === 0 ? 22 : i === 20 ? 18 : 16,
   ])
 );
 export const fresh = () => ({ v: 1, files: {} });

@@ -3914,4 +3914,10 @@ There are four places in the register for each of the Coast stories. Hani asks t
 
 Eight more invitations sit among the things already in the street. The place now tells the storyteller what the traveller has done, so that a later return can feel different from the first night.
 
-Where the story stands, 168 evenings have a local draft. The Coast adds 96 slips. The Palace, the return home and the serials are still to come.
+### 457. Two sizes of small
+
+A carpenter makes a wooden house that fits in a child’s hand. His mother still calls him her little boy. He is the tallest man in the family. In the market, a second child wants to know why the baker carrying a heavy sack has not become a porter.
+
+The class now has forty patterns to discover. One of the exercises follows ten different objects from single samples to bundles. Another asks a brother to recognise his sister’s appointment by the one vowel the rain has spared. All the discoveries still leave something to read back in the class book.
+
+Where the story stands, there are 328 slips and 240 little pieces of writing at the table. No new recording has been made for these drafts.

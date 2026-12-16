@@ -1,25 +1,65 @@
-import breath from './patterns/breath.js';
-import bridges from './patterns/bridges.js';
-import doorway from './patterns/doorway.js';
-import marks from './patterns/marks.js';
-import paint from './patterns/paint.js';
-import parcel from './patterns/parcel.js';
-import pause from './patterns/pause.js';
-import stalls from './patterns/stalls.js';
-import twins from './patterns/twins.js';
-import voices from './patterns/voices.js';
-import workers from './patterns/workers.js';
+import set_aprons from './patterns/aprons.js';
+import set_balance from './patterns/balance.js';
+import set_baskets from './patterns/baskets.js';
+import set_brass from './patterns/brass.js';
+import set_breath from './patterns/breath.js';
+import set_bridges from './patterns/bridges.js';
+import set_cloth from './patterns/cloth.js';
+import set_counting from './patterns/counting.js';
+import set_doorway from './patterns/doorway.js';
+import set_envelopes from './patterns/envelopes.js';
+import set_handles from './patterns/handles.js';
+import set_homeports from './patterns/homeports.js';
+import set_implements from './patterns/implements.js';
+import set_loop from './patterns/loop.js';
+import set_marks from './patterns/marks.js';
+import set_model from './patterns/model.js';
+import set_oddments from './patterns/oddments.js';
+import set_paint from './patterns/paint.js';
+import set_pairs from './patterns/pairs.js';
+import set_parcel from './patterns/parcel.js';
+import set_pause from './patterns/pause.js';
+import set_pointing from './patterns/pointing.js';
+import set_sacks from './patterns/sacks.js';
+import set_signposts from './patterns/signposts.js';
+import set_stack from './patterns/stack.js';
+import set_stalls from './patterns/stalls.js';
+import set_tower from './patterns/tower.js';
+import set_twins from './patterns/twins.js';
+import set_visitors from './patterns/visitors.js';
+import set_voices from './patterns/voices.js';
+import set_workers from './patterns/workers.js';
 
 export const source = [
-  ...breath,
-  ...bridges,
-  ...doorway,
-  ...marks,
-  ...paint,
-  ...parcel,
-  ...pause,
-  ...stalls,
-  ...twins,
-  ...voices,
-  ...workers,
+  ...set_aprons,
+  ...set_balance,
+  ...set_baskets,
+  ...set_brass,
+  ...set_breath,
+  ...set_bridges,
+  ...set_cloth,
+  ...set_counting,
+  ...set_doorway,
+  ...set_envelopes,
+  ...set_handles,
+  ...set_homeports,
+  ...set_implements,
+  ...set_loop,
+  ...set_marks,
+  ...set_model,
+  ...set_oddments,
+  ...set_paint,
+  ...set_pairs,
+  ...set_parcel,
+  ...set_pause,
+  ...set_pointing,
+  ...set_sacks,
+  ...set_signposts,
+  ...set_stack,
+  ...set_stalls,
+  ...set_tower,
+  ...set_twins,
+  ...set_visitors,
+  ...set_voices,
+  ...set_workers,
 ];
