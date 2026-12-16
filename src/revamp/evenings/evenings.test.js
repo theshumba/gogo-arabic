@@ -1,3 +1,4 @@
+import { composition as home } from './art/return.js';
 import { composition as court } from './art/court.js';
 import { composition as harbour } from './art/harbour.js';
 import { composition as peaks } from './art/peaks.js';
@@ -89,11 +90,12 @@ describe('Evening stories', () => {
           MTN: peaks,
           CST: harbour,
           PAL: court,
+          HOM: home,
         }[b.world](b.number, day, 106);
         expect(c.k).toBeGreaterThanOrEqual(0);
         expect(c.seats[0].row).toEqual(106);
         if (
-          [
+          ([
             'EVE-LIB-15',
             'EVE-FRM-07',
             'EVE-CMP-01',
@@ -104,8 +106,15 @@ describe('Evening stories', () => {
             'EVE-CST-03',
             'EVE-PAL-07',
             'EVE-PAL-24',
+            'EVE-HOM-13',
+            'EVE-HOM-14',
+            'EVE-HOM-17',
+            'EVE-HOM-22',
+            'EVE-HOM-20',
+            'EVE-HOM-24',
           ].includes(b.id) &&
-          day
+            day) ||
+          (['EVE-HOM-01', 'EVE-HOM-02', 'EVE-HOM-20'].includes(b.id) && !day)
         )
           expect(c.seats.length).toBe(1);
         else expect(c.seats[1].row).toBeGreaterThan(0);
@@ -209,19 +218,21 @@ describe('Evening stories', () => {
       }
       if (b.proof) {
         expect(progress(file(log), b)).toBe(
-          b.world === 'PAL'
-            ? 'Above the line · 1 of 6'
-            : b.world === 'CST'
-              ? 'Quay register · 1 of 4'
-              : b.world === 'MTN'
-                ? 'Terrace call · 1 of 3'
-                : b.world === 'CMP'
-                  ? 'At the fire · 1 of 3'
-                  : b.world === 'FRM'
-                    ? 'Field notes'
-                    : b.world === 'MKT'
-                      ? 'Witness account'
-                      : 'Find the line'
+          b.world === 'HOM'
+            ? 'Between the lines · 1 of 3'
+            : b.world === 'PAL'
+              ? 'Above the line · 1 of 6'
+              : b.world === 'CST'
+                ? 'Quay register · 1 of 4'
+                : b.world === 'MTN'
+                  ? 'Terrace call · 1 of 3'
+                  : b.world === 'CMP'
+                    ? 'At the fire · 1 of 3'
+                    : b.world === 'FRM'
+                      ? 'Field notes'
+                      : b.world === 'MKT'
+                        ? 'Witness account'
+                        : 'Find the line'
         );
         if (b.world === 'MKT') {
           expect(b.proof.note.claims).toHaveLength(3);
@@ -258,6 +269,11 @@ describe('Evening stories', () => {
         } else if (b.proof.note.path) {
           expect(b.proof.note.path).toHaveLength(3);
           expect(new Set(b.proof.right).size).toBe(2);
+          if (b.world === 'HOM') {
+            const pages = b.proof.note.path.map((p) => p.page);
+            expect(new Set(pages).size).toBe(3);
+            expect(pages.every((i) => b.pages[i])).toBe(true);
+          }
           for (const p of b.proof.note.path) {
             expect(p.choices[p.right].ar).toBe(p.ar);
             expect(new Set(p.choices.map((o) => canonical(o.ar, false))).size).toBe(2);
@@ -353,6 +369,12 @@ describe('Evening stories', () => {
 
 it('uses the actual district, prior master, earned facts or a found story on restore', () => {
   expect(shelves({}, 'bedroom', {})).toEqual({ local: 'OAS', earned: ['OAS'] });
+  expect(shelves({ facts: { royalMasterPassed: true } }, 'bedroom', {}).earned).not.toContain(
+    'HOM'
+  );
+  for (const flag of ['boundManuscript', 'heardMumRoad'])
+    expect(shelves({ facts: { [flag]: true } }, 'bedroom', {}).local).toBe('HOM');
+  expect(shelves({}, 'bedroom', { 'EVE-HOM-21': fresh() }).earned).toContain('HOM');
   expect(shelves({}, 'library', {}).local).toBe('OAS');
   expect(shelves({}, 'script-class', {}).local).toBe('LIB');
   expect(shelves({}, 'palace-gate', {}).local).toBe('PAL');

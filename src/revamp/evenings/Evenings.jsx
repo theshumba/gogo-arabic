@@ -27,6 +27,7 @@ import * as canvas from './art/canvas.js';
 import * as peaks from './art/peaks.js';
 import * as harbour from './art/harbour.js';
 import * as court from './art/court.js';
+import * as home from './art/return.js';
 const backdrop = {
   OAS: oasis,
   LIB: gallery,
@@ -36,6 +37,7 @@ const backdrop = {
   MTN: peaks,
   CST: harbour,
   PAL: court,
+  HOM: home,
 };
 const inWriting = (book) =>
   [
@@ -48,9 +50,13 @@ const inWriting = (book) =>
     'EVE-CST-03',
     'EVE-PAL-07',
     'EVE-PAL-24',
+    'EVE-HOM-13',
+    'EVE-HOM-14',
+    'EVE-HOM-17',
+    'EVE-HOM-22',
   ].includes(book.id);
 const inSentence = (name) => name.replace(/^The /, 'the ');
-const privateNotes = (book) => book.id === 'EVE-LIB-15';
+const privateNotes = (book) => ['EVE-LIB-15', 'EVE-HOM-20', 'EVE-HOM-24'].includes(book.id);
 import './dusk.css';
 
 const Arabic = ({ children, ...props }) => (
@@ -94,7 +100,13 @@ function Painting({ book, morning }) {
             : inWriting(book)
               ? 'Writing to ' + inSentence(book.listener) + ' in the morning'
               : 'Sitting with ' + book.listener + ' in the morning'
-          : 'An evening with ' + book.teller + ' in the ' + regions[book.world].name
+          : book.world === 'HOM'
+            ? book.number <= 2
+              ? 'Upstairs, listening to voices below'
+              : book.number === 20
+                ? 'A basket left at the door'
+                : 'An evening at home with ' + book.teller
+            : 'An evening with ' + book.teller + ' in the ' + regions[book.world].name
       }
     />
   );
@@ -126,18 +138,22 @@ function Invitation({ log, visit, world, chooseWorld, earned }) {
         <h2>{book.title}</h2>
         <p>
           {privateNotes(book)
-            ? 'Latif tells the story. Keep the morning for your own notes.'
-            : inWriting(book)
-              ? book.teller +
-                ' tells the story. Write to ' +
-                inSentence(book.listener) +
-                ' in the morning.'
-              : book.teller === book.listener
-                ? book.teller + ' tells the story. Come back with an answer in the morning.'
-                : book.teller +
-                  ' tells the story. In the morning, tell it to ' +
+            ? book.world === 'HOM'
+              ? 'Keep this one to yourself. Use your private notebook in the morning.'
+              : 'Latif tells the story. Keep the morning for your own notes.'
+            : book.id === 'EVE-HOM-02'
+              ? 'Mum and Khadija are talking below. Decide what to tell Mum tomorrow.'
+              : inWriting(book)
+                ? book.teller +
+                  ' tells the story. Write to ' +
                   inSentence(book.listener) +
-                  '.'}
+                  ' in the morning.'
+                : book.teller === book.listener
+                  ? book.teller + ' tells the story. Come back with an answer in the morning.'
+                  : book.teller +
+                    ' tells the story. In the morning, tell it to ' +
+                    inSentence(book.listener) +
+                    '.'}
         </p>
         <p>{book.aim}</p>
         {trail && <p>Another story is waiting. {eveningPlaces[trail.id].clue}</p>}
@@ -147,7 +163,11 @@ function Invitation({ log, visit, world, chooseWorld, earned }) {
               ? isDone(file)
                 ? 'Read again'
                 : 'Continue · ' + progress(file, book)
-              : 'Sit with ' + inSentence(book.teller)}
+              : book.world === 'HOM' && book.number <= 2
+                ? 'Go upstairs'
+                : book.id === 'EVE-HOM-20'
+                  ? 'Wait by the door'
+                  : 'Sit with ' + inSentence(book.teller)}
           </Key>
           <Key aria-expanded={shelf} onClick={() => showShelf(!shelf)}>
             {shelf ? 'Close the shelf' : 'Choose a story'}
@@ -187,8 +207,10 @@ function Invitation({ log, visit, world, chooseWorld, earned }) {
                   <Key key={b.id} onClick={() => visit(b.id)}>
                     <strong>{b.title}</strong>
                     <small>
-                      {b.teller} to {withAudience(b, log.files).listener} ·{' '}
-                      {progress(log.files[b.id], b)}
+                      {privateNotes(b)
+                        ? b.teller + ' · Private notes'
+                        : b.teller + ' to ' + withAudience(b, log.files).listener}{' '}
+                      · {progress(log.files[b.id], b)}
                     </small>
                   </Key>
                 ) : (
@@ -706,13 +728,14 @@ function PassItOn({ book, slate, send }) {
     repairing = !!edit && at % 2 === 1,
     voice =
       (edit && { ...edit.draft, page: edit.page }) ||
+      (note.home && book.pages[relay.page]) ||
       slip ||
       (relay
         ? at === 0
           ? { ar: book.proof.quote, en: book.pages[book.proof.page].en }
           : note.path[at - 1]
         : note.voices[answer]),
-    page = relay ? book.proof.page : voice.page,
+    page = relay ? (relay.page ?? book.proof.page) : voice.page,
     cards = edit
       ? repairing
         ? edit.choices
@@ -756,7 +779,9 @@ function PassItOn({ book, slate, send }) {
           : slip
             ? 'Quay register · Slip ' + (at + 1) + ' of ' + right.length
             : relay
-              ? 'Terrace call · ' + (at * 2 + 1) + ' to ' + (at * 2 + 3)
+              ? note.home
+                ? 'Between the lines · ' + (at + 1) + ' of 3'
+                : 'Terrace call · ' + (at * 2 + 1) + ' to ' + (at * 2 + 3)
               : 'At the fire · Account ' + (at + 1) + ' of 3'}
       </div>
       {edit ? (
@@ -770,6 +795,8 @@ function PassItOn({ book, slate, send }) {
           Read as the narrator. What did you witness? What did someone tell you? What is still a
           plan?
         </p>
+      ) : note.home ? (
+        <p>Read a line from the evening. Which thought fits what happened?</p>
       ) : relay ? (
         <p>
           Take the call from house {at * 2 + 1} up two terraces. Change the words and keep the
@@ -810,7 +837,7 @@ function PassItOn({ book, slate, send }) {
         )}
         {meaning && (
           <p className="ev-gloss">
-            {relay && at === 0 ? 'Full line · ' : null}
+            {relay && !note.home && at === 0 ? 'Full line · ' : null}
             {voice.en}
           </p>
         )}
@@ -842,15 +869,20 @@ function PassItOn({ book, slate, send }) {
           {word === null ? 'Word by word' : word === words.length - 1 ? 'Whole line' : 'Next word'}
         </Key>
       </div>
-      {source && (
-        <div className="ev-before">
-          <small>
-            Line {page + 1} · {book.teller}
-          </small>
-          <Arabic>{book.pages[page].ar}</Arabic>
-          {meaning && <p className="ev-gloss">{book.pages[page].en}</p>}
-        </div>
-      )}
+      {source &&
+        (note.home ? [page - 1, page + 1] : [page]).map(
+          (i) =>
+            book.pages[i] && (
+              <div key={i} className="ev-before">
+                <small>
+                  {note.home ? (i < page ? 'Just before · ' : 'Just after · ') : ''}Line {i + 1} ·{' '}
+                  {book.teller}
+                </small>
+                <Arabic>{book.pages[i].ar}</Arabic>
+                {meaning && <p className="ev-gloss">{book.pages[i].en}</p>}
+              </div>
+            )
+        )}
       {(edit ? line : at) > 0 && (
         <div className="ev-before">
           <small>
@@ -859,7 +891,9 @@ function PassItOn({ book, slate, send }) {
               : slip
                 ? 'Filed in the register'
                 : relay
-                  ? 'Passed along'
+                  ? note.home
+                    ? 'What you noticed'
+                    : 'Passed along'
                   : 'Already placed'}
           </small>
           {edit ? (
@@ -1040,11 +1074,11 @@ function Citation({ book, meaning, brief = false }) {
       {note.manifest && !brief && <Register note={note} meaning={meaning} />}
       {note.path && !brief && (
         <>
-          <small>Over seven terraces</small>
-          <Arabic>{quote}</Arabic>
+          <small>{note.home ? 'Between the lines' : 'Over seven terraces'}</small>
+          {!note.home && <Arabic>{quote}</Arabic>}
           {note.path.map((call, i) => (
             <div key={i}>
-              <small>House {i * 2 + 3}</small>
+              {note.home ? <small>Line {call.page + 1}</small> : <small>House {i * 2 + 3}</small>}
               <Arabic>{call.ar}</Arabic>
               {meaning && <p className="ev-gloss">{call.en}</p>}
             </div>

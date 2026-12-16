@@ -449,6 +449,62 @@ const places = [
     'In the Palace gardens, look at the entrance to the seed room. A single seed has lost its label.',
     'Write about the seed',
   ],
+  [
+    'EVE-HOM-17',
+    'downstairs',
+    'herb trough',
+    'Look beside the tiled herb trough downstairs at home.',
+    'A broom between three',
+  ],
+  [
+    'EVE-HOM-18',
+    'courier-desk',
+    'bookshelf',
+    'Look on the bookshelf in the Oasis courier’s office.',
+    'Two envelopes',
+  ],
+  [
+    'EVE-HOM-19',
+    'village-corner',
+    'stone bench',
+    'Look at the stone bench on the village corner.',
+    'Khadija’s mistake',
+  ],
+  [
+    'EVE-HOM-20',
+    'downstairs',
+    'herb pot',
+    'Look at the herb pot by the herb trough downstairs at home.',
+    'A quiet knock',
+  ],
+  [
+    'EVE-HOM-21',
+    'souk-bakery',
+    "baker's table",
+    'Look at the wooden table on the right inside Suha’s bakery.',
+    'Read the sack',
+  ],
+  [
+    'EVE-HOM-22',
+    'palm-groves',
+    'shade cloth',
+    'Look at the edge of the northern shade cloth in the palm groves.',
+    'An old word',
+  ],
+  [
+    'EVE-HOM-23',
+    'village-corner',
+    "Amal's house",
+    'Stand by the right wall of your house on the village corner and look at the wall.',
+    'A list for you',
+  ],
+  [
+    'EVE-HOM-24',
+    'downstairs',
+    'majlis seat',
+    'Look along the long seat to the left downstairs at home.',
+    'One quiet evening',
+  ],
 ];
 export const eveningPlaces = Object.fromEntries(
   places.map(([entry, place, object, clue, label]) => [entry, { place, object, clue, label }])
@@ -509,14 +565,92 @@ const inside = {
     ],
   ],
 };
-export function extraEveningLooks(place) {
-  const row = inside[place?.id];
-  if (!row) return [];
-  const [name, text, tiles] = row;
-  if (!place.objects?.some((o) => o.name === name) || place.looks?.some((o) => o.name === name))
-    return [];
-  const squares = tiles.filter(
-    ([x, y]) => !place.looks?.some((o) => o.squares.some(([i, j]) => i === x && j === y))
-  );
-  return squares.length ? [{ name, text, squares, word: null, walkable: false }] : [];
+// Back in the Oasis, the familiar objects keep their usual uses. New looks
+// are on painted, blocked squares only, beyond every door and earlier Look.
+const returning = {
+  downstairs: [
+    [
+      'herb trough',
+      'A broom rests by the tiled herb trough. Three different hands have tied up its bristles.',
+      [
+        [9, 7],
+        [10, 7],
+      ],
+    ],
+    ['herb pot', 'A willow strand lies on the rim. There is a soft knock.', [[8, 7]]],
+    [
+      'majlis seat',
+      'Tonight all the cushions are straight. There are only two cups.',
+      [
+        [0, 4],
+        [0, 5],
+        [0, 6],
+        [0, 7],
+      ],
+    ],
+  ],
+  'courier-desk': [
+    [
+      'bookshelf',
+      'Adil has kept two empty envelopes. Mum has written the same address on both.',
+      [
+        [0, 3],
+        [1, 3],
+      ],
+    ],
+  ],
+  'village-corner': [
+    [
+      'stone bench',
+      'Khadija has made room for Mum. The story she tells has a familiar beginning.',
+      [
+        [9, 12],
+        [10, 12],
+      ],
+    ],
+    ["Amal's house", 'On the wall beside your door hangs a list in Mum’s own hand.', [[5, 4]]],
+  ],
+  'souk-bakery': [
+    [
+      "baker's table",
+      'Suha has brushed the flour off an empty sack. Under the seam there are two lines of writing.',
+      [
+        [8, 5],
+        [7, 5],
+        [8, 4],
+        [7, 4],
+      ],
+    ],
+  ],
+  'palm-groves': [
+    [
+      'shade cloth',
+      'Here beneath the cloth, Jaddah has a word of her own for the day’s heat.',
+      [
+        [29, 8],
+        [32, 8],
+      ],
+    ],
+  ],
+};
+export const homecoming = (facts) => !!(facts?.boundManuscript || facts?.heardMumRoad);
+export function extraEveningLooks(place, facts) {
+  const rows = inside[place?.id] ? [inside[place.id]] : [];
+  if (homecoming(facts)) rows.push(...(returning[place?.id] || []));
+  return rows.flatMap(([name, text, tiles]) => {
+    // First Light redresses the original jars as a tiled trough on these same two tiles.
+    const matches = name === 'herb trough' ? ['Herbs in a tiled trough', 'storage jars'] : [name];
+    if (
+      !place.objects?.some((o) => matches.includes(o.name)) ||
+      place.looks?.some((o) => o.name === name)
+    )
+      return [];
+    const squares = tiles.filter(
+      ([x, y]) =>
+        !place.looks?.some((o) => o.squares.some(([i, j]) => i === x && j === y)) &&
+        !place.doors?.some((d) => d.x === x && d.y === y) &&
+        place.solid?.some(([i, j]) => i === x && j === y)
+    );
+    return squares.length ? [{ name, text, squares, word: null, walkable: false }] : [];
+  });
 }

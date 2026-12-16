@@ -63,6 +63,13 @@ import { folds } from './tales/palace/folds.js';
 import { margins } from './tales/palace/margins.js';
 import { lastLight } from './tales/palace/lastLight.js';
 import { amendments } from './tales/palace/copy.js';
+import { upstairs } from './tales/home/upstairs.js';
+import { guests } from './tales/home/guests.js';
+import { pantry } from './tales/home/pantry.js';
+import { chair } from './tales/home/chair.js';
+import { basket } from './tales/home/basket.js';
+import { stillness } from './tales/home/stillness.js';
+import { implications } from './tales/home/implications.js';
 const asides = Object.fromEntries(
   [pauses, later].flatMap((part) =>
     part.split('\n\n').map((group) => {
@@ -152,5 +159,6 @@ export const books = [
   ...readVolume('MTN', [terraces, signals, threshold, thaw, shelter, summit], relays),
   ...readVolume('CST', [arrivals, pilots, letters, weather, knot, tide], registers),
   ...readVolume('PAL', [petitions, doorways, minutes, folds, margins, lastLight], amendments),
+  ...readVolume('HOM', [upstairs, guests, pantry, chair, basket, stillness], implications),
 ];
 export const library = Object.fromEntries(books.map((book) => [book.id, book]));

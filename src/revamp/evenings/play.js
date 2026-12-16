@@ -1,5 +1,5 @@
 import { compareWritten, canonical } from '../study/text.js';
-import { eveningPlaces } from '../story/rooftops.js';
+import { eveningPlaces, homecoming } from '../story/rooftops.js';
 import { fresh, validId } from './log.js';
 import { library, books } from './catalogue.js';
 
@@ -42,9 +42,12 @@ export const regions = {
   MTN: { id: 'mountain', name: 'Mountain' },
   CST: { id: 'coast', name: 'Coast' },
   PAL: { id: 'palace', name: 'Palace' },
+  HOM: { id: 'home', name: 'Home' },
 };
 export function shelves(opening, placeId, files) {
+  const home = homecoming(opening?.facts);
   const earned = Object.keys(regions).filter((code) => {
+    if (code === 'HOM') return home || Object.keys(files).some((id) => library[id]?.world === code);
     const world = worldById(regions[code].id);
     return (
       isReached(world, opening, placeId) ||
@@ -53,7 +56,13 @@ export function shelves(opening, placeId, files) {
       Object.keys(files).some((id) => library[id]?.world === code)
     );
   });
-  return { earned, local: earned.find((code) => regions[code].id === worldOf(placeId)?.id) };
+  return {
+    earned,
+    local:
+      home && worldOf(placeId)?.id === 'oasis'
+        ? 'HOM'
+        : earned.find((code) => regions[code].id === worldOf(placeId)?.id),
+  };
 }
 export function invitation(files, current, world = library[current]?.world || 'OAS') {
   const free = books.filter((b) => b.world === world && openTo(files, b.id));

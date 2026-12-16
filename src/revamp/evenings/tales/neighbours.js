@@ -1,3 +1,4 @@
+import { visitors } from './home/visitors.js';
 import { postscript } from './palace/postscript.js';
 import { returns } from './coast/returns.js';
 import { hills } from './mountain/hills.js';
@@ -105,4 +106,5 @@ export const neighbours = {
   ...paired(hills, 'MTN'),
   ...paired(returns, 'CST'),
   ...paired(postscript, 'PAL'),
+  ...paired(visitors, 'HOM'),
 };

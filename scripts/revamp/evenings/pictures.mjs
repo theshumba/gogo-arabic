@@ -8,6 +8,10 @@ const route = process.env.GOGO_STUDY || 'oasis';
 const out = '/tmp/gogo-evenings' + (route === 'oasis' ? '' : '/' + route);
 fs.mkdirSync(out, { recursive: true });
 const studies = {
+  home: [
+    ['bedroom', 'village-corner', 'bakery', 'downstairs', 'palm-groves', 'courier-desk'],
+    [1, 20, 12, 24, 6, 18],
+  ],
   palace: [
     [
       'palace-gate',
@@ -75,21 +79,23 @@ try {
       const base = await import('/src/revamp/evenings/art/twilight.js');
       const { castArt, paint } = base;
       const { composition, scene } =
-        route === 'palace'
-          ? await import('/src/revamp/evenings/art/court.js')
-          : route === 'coast'
-            ? await import('/src/revamp/evenings/art/harbour.js')
-            : route === 'mountain'
-              ? await import('/src/revamp/evenings/art/peaks.js')
-              : route === 'camp'
-                ? await import('/src/revamp/evenings/art/canvas.js')
-                : route === 'farm'
-                  ? await import('/src/revamp/evenings/art/green.js')
-                  : route === 'market'
-                    ? await import('/src/revamp/evenings/art/yard.js')
-                    : route === 'library'
-                      ? await import('/src/revamp/evenings/art/gallery.js')
-                      : base;
+        route === 'home'
+          ? await import('/src/revamp/evenings/art/return.js')
+          : route === 'palace'
+            ? await import('/src/revamp/evenings/art/court.js')
+            : route === 'coast'
+              ? await import('/src/revamp/evenings/art/harbour.js')
+              : route === 'mountain'
+                ? await import('/src/revamp/evenings/art/peaks.js')
+                : route === 'camp'
+                  ? await import('/src/revamp/evenings/art/canvas.js')
+                  : route === 'farm'
+                    ? await import('/src/revamp/evenings/art/green.js')
+                    : route === 'market'
+                      ? await import('/src/revamp/evenings/art/yard.js')
+                      : route === 'library'
+                        ? await import('/src/revamp/evenings/art/gallery.js')
+                        : base;
       const people = await castArt(),
         screens = {},
         images = {};
@@ -167,7 +173,7 @@ try {
             note: 'Exported frame',
           });
         }
-        const focal = place.people[0];
+        const focal = place.people[0] || place.start;
         const crop = (n, w, v) =>
           n < w
             ? Math.floor((n - w) / 2)

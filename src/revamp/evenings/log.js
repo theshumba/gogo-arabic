@@ -10,6 +10,7 @@ export const counts = Object.freeze({
   MTN: 24,
   CST: 24,
   PAL: 24,
+  HOM: 24,
 });
 export const storyId = (n, world = 'OAS') => 'EVE-' + world + '-' + String(n).padStart(2, '0');
 const natural = (x, n) => Number.isSafeInteger(x) && x >= 0 && x <= n;
@@ -62,7 +63,7 @@ function validStory(file, id) {
     if (id.startsWith('EVE-FRM-')) {
       if (!/^[0-2]{1,3}$/.test(slate) || new Set(slate).size !== slate.length) return false;
     } else {
-      const prefix = { CMP: '01', MTN: '01', CST: '012', PAL: '01234' }[id.slice(4, 7)];
+      const prefix = { CMP: '01', MTN: '01', CST: '012', PAL: '01234', HOM: '01' }[id.slice(4, 7)];
       if (!prefix?.startsWith(slate)) return false;
     }
   }

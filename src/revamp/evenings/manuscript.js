@@ -77,7 +77,9 @@ export function readVolume(world, groups, notes) {
             : manifest
               ? 'Quay register'
               : path
-                ? 'Terrace call'
+                ? note.home
+                  ? 'Between the lines'
+                  : 'Terrace call'
                 : voices
                   ? 'At the fire'
                   : sequence

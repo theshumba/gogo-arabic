@@ -17,6 +17,7 @@ const mode = process.argv.slice(2);
 const inLibrary = mode.includes('library') || mode.includes('all');
 const inMarket = mode.includes('market') || mode.includes('all');
 const inFarm = mode.includes('farm') || mode.includes('all');
+const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
 const inMountain = mode.includes('mountain') || mode.includes('all');
@@ -51,15 +52,15 @@ try {
   assert.deepEqual(
     await passTrials(
       page,
-      inMountain || inCamp || inCoast || inPalace
+      inMountain || inCamp || inCoast || inPalace || inHome
         ? [
             ...OASIS_AND_LIBRARY,
             ...WORLDS.market.trials,
             ...WORLDS.farm.trials,
             ...WORLDS.camp.trials,
-            ...(inMountain || inCoast || inPalace ? WORLDS.mountain.trials : []),
-            ...(inCoast || inPalace ? WORLDS.coast.trials : []),
-            ...(inPalace ? WORLDS.palace.trials : []),
+            ...(inMountain || inCoast || inPalace || inHome ? WORLDS.mountain.trials : []),
+            ...(inCoast || inPalace || inHome ? WORLDS.coast.trials : []),
+            ...(inPalace || inHome ? WORLDS.palace.trials : []),
           ]
         : inFarm
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
@@ -121,7 +122,15 @@ try {
     const dest = await page.evaluate((name) => {
       const s = window.__gogoRevamp.scene(),
         item = s.looks.find((q) => q.name === name);
-      if (!item) throw Error('Missing site ' + s.placeId + ' ' + name);
+      if (!item)
+        throw Error(
+          'Missing site ' +
+            s.placeId +
+            ' ' +
+            name +
+            ' · Active looks ' +
+            s.looks.map((o) => o.name).join(', ')
+        );
       const own = item.squares.filter(
         ([x, y]) => s.looks.find((q) => q.squares.some(([a, b]) => a === x && b === y)) === item
       );
@@ -429,7 +438,7 @@ try {
     if (id === 'EVE-CST-09') {
       await tap('Retell to Shakir');
       assert.equal((await log()).files[id].audience, 'Shakir');
-    } else await tap(/^(Answer |Retell to |Write to )/);
+    } else await tap(/^(Answer |Retell to |Write to |Open your notebook)/);
     for (const [i, t] of book.turns.entries()) {
       if (i % 2 === 0) {
         await tap('Type instead');
@@ -700,6 +709,26 @@ try {
     ]);
     console.log(
       'Eight Palace street entries, five complete corrections including bad amendments and restore, two letters and Afaf’s confidence passed.'
+    );
+  }
+  if (inHome) {
+    assert(
+      await page.evaluate(async () => {
+        const { store } = window.__gogoRevamp;
+        const s = await import('/src/store/slices/openingSlice.js');
+        store.dispatch(s.setOpeningFact('boundManuscript'));
+        return store.getState().opening.facts.boundManuscript;
+      })
+    );
+    await handover('home', 'HOM', [
+      [1, 'onion'],
+      [17, 'letter'],
+      [20, 'basket'],
+      [21, 'sack'],
+      [24, 'quiet'],
+    ]);
+    console.log(
+      'Eight Home discoveries, clues after binding, private morning notes, a letter and five readings with restores passed.'
     );
   }
   assert(isEvenings(await log()));

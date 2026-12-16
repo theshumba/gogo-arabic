@@ -5,6 +5,7 @@ import { neighbours } from './tales/neighbours.js';
 import { blank, fresh, loadLog, logKey, isEvenings } from './log.js';
 import Evenings from './Evenings.jsx';
 
+vi.mock('./art/return.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/court.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/harbour.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/peaks.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
@@ -363,4 +364,65 @@ describe('Above the line', () => {
     expect(document.querySelectorAll('.ev-before del')).toHaveLength(3);
     expect(loadLog().files[id].ending).toBe(0);
   });
+});
+
+describe('Home after the manuscript', () => {
+  const hit = (name) => fireEvent.click(screen.getByRole('button', { name }));
+  it('keeps the return off the early shelf and honours a separately restored discovery', () => {
+    fixture([]);
+    const id = 'EVE-HOM-17';
+    const show = () => render(<Evenings entry={id} placeId="bedroom" onClose={() => {}} />);
+    const early = show();
+    hit('Choose a story');
+    expect(screen.queryByText('The mouse')).toBeNull();
+    expect(loadLog().files[id]).toBeUndefined();
+    early.unmount();
+    const log = loadLog();
+    log.files[id] = { ...fresh(), page: 4 };
+    localStorage.setItem(logKey, JSON.stringify(log));
+    show();
+    expect(screen.getByText('The mouse')).toBeTruthy();
+    expect(screen.getByText('Mum · 5 of 8')).toBeTruthy();
+  });
+  it.each(['EVE-HOM-20', 'EVE-HOM-24'])(
+    'leaves %s in the notebook after an interruption and implication choices',
+    (id) => {
+      fixture([]);
+      const book = books.find((b) => b.id === id);
+      const log = loadLog();
+      log.files[id] = { ...fresh(), page: 8, turn: 6 };
+      localStorage.setItem(logKey, JSON.stringify(log));
+      const show = () =>
+        render(
+          <Evenings
+            entry={id}
+            placeId="downstairs"
+            opening={{ facts: { heardMumRoad: true } }}
+            onClose={() => {}}
+          />
+        );
+      let view = show();
+      for (const [i, step] of book.proof.note.path.entries()) {
+        expect(document.querySelector('.ev-before [lang=ar]').textContent).toEqual(
+          book.pages[step.page].ar
+        );
+        hit(step.choices[1 - step.right].ar);
+        expect(screen.getByRole('status').textContent).toContain(step.hint);
+        hit('Read the source');
+        expect(screen.getByText(book.pages[step.page === 7 ? 6 : step.page + 1].ar)).toBeTruthy();
+        hit(step.ar);
+        if (i === 0) {
+          view.unmount();
+          view = show();
+          expect(loadLog().files[id].slate).toEqual('0');
+        }
+      }
+      expect(screen.getByText(/One last entry/)).toBeTruthy();
+      hit(book.endings[1].ar);
+      hit('Your retelling');
+      for (const line of book.proof.note.path)
+        expect(document.querySelector('.ev-before').textContent).toContain(line.ar);
+      expect(loadLog().files[id].ending).toBe(1);
+    }
+  );
 });

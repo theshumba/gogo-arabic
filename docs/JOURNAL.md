@@ -3972,4 +3972,10 @@ Marwan finds a child beside a broken cup. The passenger who says the child broke
 
 Fourteen new patterns reach the harbour board. Its first five notices each belong in a different space. A traveller can look back at filed slips while working. Every finished puzzle now has a collection of sorted lines as well as its class book.
 
-Where the story stands, 80 patterns have reached the school. They contain 648 slips and 480 replies.
+### 467. After the binding
+
+When the book comes home, the house has stories of its own. Sixteen invitations arrive and another eight are there to find. One waits beside the herb trough where there used to be pots. Follow a pair of stories and the second can remember how the first ended.
+
+All 216 single evenings now have short readings and retellings. The 24 at Home have six new views between dusk and morning, four letters and two private entries.
+
+Where the story stands, the single evenings are silent drafts. The 48 serials are still to come.
