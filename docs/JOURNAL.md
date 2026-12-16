@@ -3266,4 +3266,12 @@ The first reproduction put Omar’s cart across the road by dropping the player 
 
 The eight morning scenes keep their light. The other rooms and streets now get furnishings and details for their work. The chart tent has a drawing on the wall. The sail loft has a window on the water. The 22 comparisons are in GoGo-Arabic-Workrooms.html on the desktop. The new paper at the courier’s desk can be reached on a phone.
 
-Where the story stands, the first set of new rooms is in the local game. Some of the outdoor changes are still hard to distinguish at a distance.
+### 343. The thread and the chest
+
+Whom did you meet? Mum’s question is the first knot. Let her keep the names or bring a small thing home to show her. Go looking for someone to hear a promise and the game remembers what you told them. In the tea room a friend wants to know about a reader. On the quay there are two Laylas. At the gate the same message has to reach three different travellers. On the way home, take the seven stops yourself or send the basket on the cart.
+
+All fifty entries on the returned list have a playable adaptation. There are 122 readings, 101 decisions to take and a way back from each refusal. That is the collection, not the contents of one playthrough. The language is new, fully marked draft text. Help can use an existing recording for a separate word. A request for help, a mistake and a promise are saved separately. The game checks the person and the district before it offers the next reply. The test walking all branches reopened the record at every turn. One played example with Mum used a wrong answer, help, refusal, Continue and a return in the kitchen on phone and desktop.
+
+The chest in the bedroom has the wardrobe. Appearance stays as it was until Wear outfit. Twenty-four backgrounds are human communities. Worn aids have a power and heat budget. Their uses include parcel routes. The character has a private sheet of walk frames, so the wardrobe never changes a neighbour’s clothes. The narrow labels originally overran the edge by 17 pixels. With the controls in two rows the outfit, colour, fit, gear, background and delivery screens fit a 390 pixel phone. A complete delivery, restoring the starting appearance and discarding a change all worked.
+
+Where the story stands, these are local changes. The coast run finished. With the Mac busy, three long simultaneous attempts at the opening, camp and palace were interrupted. Use one silent game session at a time.

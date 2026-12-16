@@ -1,3 +1,4 @@
+import { refreshWardrobe, wardrobeFrame } from './character/world.js';
 import { craft } from './art/craft/index.js';
 import { dress, firstPlaces } from './art/firstLight.js';
 import Phaser from 'phaser';
@@ -93,6 +94,7 @@ export class PlaceScene extends Phaser.Scene {
     }
     this.walker = new NativeGridWalker({ ...start }, (x, y) => this.blocked(x, y, 'player'), (pos) => this.arrived(pos));
     this.player = this.add.sprite(0, 0, 'cast').setOrigin(0);
+    refreshWardrobe(this);
     this.drawWalker(this.player, this.walker, this.playerRow);
 
     this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SHIFT,SPACE,ENTER,Z');
@@ -369,7 +371,8 @@ export class PlaceScene extends Phaser.Scene {
   drawWalker(sprite, walker, row) {
     const d = walker.display;
     sprite.setPosition(Math.round(d.x * SQUARE), Math.round(d.y * SQUARE - 8 - d.lift));
-    sprite.setFrame(row * 16 + DIRECTION_COLUMN[walker.position.dir || 'down'] * 4 + d.frame);
+    const frame = row * 16 + DIRECTION_COLUMN[walker.position.dir || 'down'] * 4 + d.frame;
+    sprite.setFrame(sprite === this.player ? wardrobeFrame(this, walker, frame) : frame);
     sprite.setDepth(Math.round(d.y * SQUARE + SQUARE));
   }
 
@@ -457,5 +460,5 @@ export class PlaceScene extends Phaser.Scene {
   // ---------------------------------------------------------------- shell link
   emit(type, detail) { this.bus?.dispatchEvent(new CustomEvent(type, { detail })); }
   freeze() { this.frozen = true; this.walker.path = []; }
-  release() { this.frozen = false; }
+  release() { refreshWardrobe(this); this.frozen = false; }
 }

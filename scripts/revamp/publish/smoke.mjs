@@ -72,6 +72,8 @@ try {
     for (const label of [
       'The way home',
       'The long table',
+      'Promises',
+      'Wardrobe',
       'Cisterns',
       'Homestead',
       'Expeditions',
@@ -95,6 +97,18 @@ try {
         await page.getByText(/Matched without help/).waitFor();
         await shot('long-table');
         await btn('Put away');
+      }
+      if (label === 'Promises') {
+        await page.locator('[data-knot="HOME-1"]').click();
+        await btn('Read the line');
+        await page.waitForTimeout(1300);
+        await shot('knot');
+        await btn('Who did you meet on the road?');
+        await btn('Bring her the names');
+        await btn('Read the reply');
+        await btn('I met Fatima at the oven.');
+        await page.getByText(/Mum tries to put everyone/).waitFor();
+        await btn('All promises');
       }
       if (label === 'Town square') {
         await btn('My shop');

@@ -18,6 +18,7 @@ import { readyForHome } from './returning/road.js';
 import { resumeTrial } from './story/resume.js';
 import { supperProgress } from './story/supper.js';
 import { nextMorning } from './story/morning.js';
+import { contactTip } from './thread/journal.js';
 import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
 import { clearSeenPages } from './story/manuscript.js';
@@ -81,10 +82,11 @@ function World({ soundScape, playerRow, onQuit }) {
 
   const open = useCallback((type, detail) => {
     const story = type === 'door-missing' ? null : storyFor(type, placeId.current, type === 'talk' ? detail.id : detail.name);
+    const offer = type === 'talk' && openingState()?.trial?.status !== 'active' && contactTip(openingState(), placeId.current, detail.id);
     if (story?.length) {
       scene()?.freeze();
       release.current = detail.release || null;
-      setMoment({ steps: story, at: Date.now() });
+      setMoment({ steps: story, at: Date.now(), trip: offer });
       return;
     }
     const next = pagesFor(type, detail);
@@ -97,7 +99,7 @@ function World({ soundScape, playerRow, onQuit }) {
       store.dispatch(hearOpeningWord({ id: page.wordId, at: Date.now() }));
       if (!before) { setToast({ text: `${page.word.en} added to your word book`, at: Date.now() }); sound.current.shot('word-added'); }
     }
-    const trip = type === 'look' && stopAt(placeId.current, detail.name);
+    const trip = offer || (type === 'look' && stopAt(placeId.current, detail.name));
     if (trip && tripAvailable(trip.id, openingState(), panelFor)) next.at(-1).trip = trip;
     setPages(next);
   }, []);
@@ -149,8 +151,10 @@ function World({ soundScape, playerRow, onQuit }) {
     if (!tripAvailable(id, openingState(), panelFor) || id === panel) return;
     stopWord();
     let target = destination || pages?.at(-1)?.trip?.entry;
-    if (pages) {
+    if (pages || moment) {
       setPages(null);
+      setMoment(null);
+      if (moment) scene()?.applyFacts?.();
       release.current?.();
       release.current = null;
     }
@@ -164,7 +168,7 @@ function World({ soundScape, playerRow, onQuit }) {
     setEntry(target);
     rememberTrip(id,undefined,target,panelStack.current);
     openPanel(id);
-  }, [pages, panel, openPanel, entry]);
+  }, [pages, moment, panel, openPanel, entry]);
   const onSection = useCallback((name) => {
     setEntry(name);
     rememberTrip(panel,undefined,name,panelStack.current);
@@ -310,7 +314,7 @@ function World({ soundScape, playerRow, onQuit }) {
       <Toast toast={toast} />
       {!pages && !moment && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady />}
       {pages && <TextBox pages={pages} onDone={close} onTrip={visit} />}
-      {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} onTravel={followDoor} />}
+      {moment && <Moment key={moment.at} steps={moment.steps} trip={moment.trip} onTrip={visit} onDone={close} onTravel={followDoor} />}
       {panel === 'menu' && <PauseMenu items={menuItems} onPick={pick} onClose={closePanel}
         status={place && { supper:opening.facts?.delivered?supperProgress(opening.facts):null, next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
       {panel === 'settings' && <SettingsScreen opening={opening} sound={sound.current} over onClose={() => setPanel('menu')} />}

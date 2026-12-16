@@ -170,6 +170,7 @@ export function Homecoming({ opening, placeId, onClose, onActivity }) {
               ))}
             </ol>
             <p>{next}</p>
+            <Button onClick={()=>onActivity('thread')}>Open promises</Button>
             <Button onClick={home}>Back to the basket</Button>
           </>
         )}

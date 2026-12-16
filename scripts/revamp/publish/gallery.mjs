@@ -18,6 +18,8 @@ const places=[
  ['room','Wake up','Take the stairs and speak to Mum. Leave the knot for Sakina or inspect it at home.'],
  ['long-table','Sit at the long table','Choose your own starting point. Listen, read or put the letters back in their places.'],
  ['The-way-home','When you come back','Mum has kept a place for you. Follow the knots in the basket or correct Adil’s memory.'],
+ ['knot','A knot for Mum','After taking the basket, choose Promises. Read a line, give someone your word and carry their question into the next town. New Arabic here is draft text.'],
+ ['Wardrobe','From the chest','The chest in the bedroom opens the wardrobe. Choose a fabric, change the stitching and try a parcel delivery. Wear outfit changes what you see on the road.'],
  ['walking','Tend the garden','After Mum gives you the errand, open Homestead and choose Walk. Tap twice on a plot to use it.'],
  ['Town-square','An evening in town','Meet a neighbour, bring a gift or take a photograph.'],
  ['shop','A shop of your own','On the Town square screen choose My shop. Set out a tray and help the customer find the right label.'],

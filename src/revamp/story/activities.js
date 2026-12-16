@@ -1,5 +1,6 @@
 // Optional side trips. Story actions always have first refusal on the same object.
 export const stops = [
+  ['bedroom', 'chest', 'wardrobe', 'Try on an outfit'],
   ['bedroom', 'writing desk', 'study', 'Sit at the long table'],
   ['kuttab', 'slate board', 'study', 'Find your letters'],
   ['catalogue-hall', 'dictionaries', 'study', 'Read at the long table'],
@@ -54,7 +55,7 @@ export const stops = [
   ['chancery-court', "the runner's horse", 'nature', 'Visit the paddocks'],
   ['palace-gate', 'petition board', 'work', 'See who needs a hand'],
 ];
-const destinations = new Set(['homecoming', ...stops.map((s) => s[2])]);
+const destinations = new Set(['homecoming', 'thread', ...stops.map((s) => s[2])]);
 export function stopAt(place, object) {
   const row = stops.find(([p, o]) => place === p && object === o);
   if (!row) return undefined;

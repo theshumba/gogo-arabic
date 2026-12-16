@@ -206,7 +206,7 @@ function expand(step) {
 }
 
 /** Plays one story moment: a list of steps from src/revamp/story/. */
-export function Moment({ steps, onDone, onTravel }) {
+export function Moment({ steps, onDone, onTravel, trip, onTrip }) {
   const queue = useRef(null);
   if (!queue.current) queue.current = steps.flatMap(expand);
   const [index, setIndex] = useState(0);
@@ -221,9 +221,14 @@ export function Moment({ steps, onDone, onTravel }) {
     else if (current.kind === 'page') { current.run?.(); }
   }, [current, index, onDone, onTravel]);
 
-  const pages = useMemo(() => (current?.kind === 'page' ? [current.page] : null), [current]);
+  const pages = useMemo(() => {
+    if (current?.kind !== 'page') return null;
+    // Never strand the learner before a fact, a choice or a door.
+    const offer = trip && onTrip && index === queue.current.length - 1 && !current.page.word;
+    return [offer ? { ...current.page, trip } : current.page];
+  }, [current, trip, index, onTrip]);
   if (!current || current.kind === 'travel' || current.kind === 'run' || current.kind === 'do') return null;
-  if (current.kind === 'page') return <TextBox key={index} pages={pages} onDone={next} />;
+  if (current.kind === 'page') return <TextBox key={index} pages={pages} onDone={next} onTrip={(id)=>onTrip(id, trip?.entry)} />;
   if (current.kind === 'pageEarned') return <PageEarned key={index} id={current.page} onDone={next} />;
   return <Choice key={index} step={current.step} onDone={(option) => {
     current.step.onPick?.(option);
