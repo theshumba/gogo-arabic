@@ -200,6 +200,46 @@ const topics = [
     'fvNext acNext wwAfterReading fzTidyQuestion grCloseWest grCloseEast tiLeave tiKeep tiSecond tiReturnGuest',
     'Does the job come before or after?',
   ],
+  [
+    104,
+    'wwOneStation wwCarryOld wwOneArrived wsTwoCurtains tiOne',
+    'Try moving “only” to three places in a sentence.',
+  ],
+  [
+    105,
+    'dpTellCouncil dpCouncilTold dpCouncilNotTold dpReportBefore dpReportAfter tiSource',
+    'Whose view should a retelling keep?',
+  ],
+  [
+    106,
+    'mhWhatSecondVisitor mhMunaMessage mhDoctorMessage mhYesRelay',
+    'Was there also a request to pass on?',
+  ],
+  [107, 'maRequestedPlace chWhatChanged', 'Follow the link to the person being described.'],
+  [110, 'mhIChoose wwBothArrived', 'What would you put first if someone were waiting for news?'],
+  [
+    111,
+    'wwBothArrived wwNotesArrived wpVisitorsHere wpInventArrival',
+    'Which word shows you that there are two?',
+  ],
+  [112, 'hammal', 'A tiny mark can give away who did the job.'],
+  [
+    114,
+    'maGuestLodge maWantRoom maRestedRoom mhWantRoom mhNowRoom mhPrepareRoom mhPreparedRoom',
+    'What comes right after the word for “in”?',
+  ],
+  [
+    117,
+    'kitab caThisBook caThatBook maktaba libWantWrite',
+    'What connects a book, a writer and a desk?',
+  ],
+  [118, 'ilm alam dars', 'Try predicting two new words from a family you know.'],
+  [
+    119,
+    'wantWater wantBread springRouteRepeat marketRepeat recordsPaper recordsPen dpRepeatMale dpRepeatFemale wwRepeatMale wwRepeatFemale chHelpFemale cwCome',
+    'Can you make a direct request sound more courteous?',
+  ],
+  [120, 'kitab alam ilm libWantWrite', 'Try a whole story with the marks covered.'],
 ];
 export const links = new Map();
 for (const [n, keys, prompt] of topics) {
@@ -210,10 +250,19 @@ for (const [n, keys, prompt] of topics) {
   }
 }
 function match(card, log) {
-  const open = (id) => !!index[id] && !log.files[id]?.marks.length && !log.files[id]?.now;
-  const exactId = exact.get(canonical(card.ar))?.find(open);
-  if (exactId) return { id: exactId, prompt: 'This very line is on one of Tasnim’s slips.' };
-  return links.get(card.source)?.find((link) => open(link.id));
+  const exactIds = exact.get(canonical(card.ar)) || [];
+  const nearby = links.get(card.source) || [];
+  const offered = [
+    ...exactIds.map((id) => ({ id, prompt: 'This very line is on one of Tasnim’s slips.' })),
+    ...nearby.filter((item) => !exactIds.includes(item.id)),
+  ];
+  // A difficult line can be used in several lessons. Do not offer a
+  // second lesson for it while a related first attempt is still open.
+  for (const { id } of offered) {
+    const row = log.files[id];
+    if (row && (row.now || row.marks.length) && row.marks.length < index[id].tasks.length) return;
+  }
+  return offered.find(({ id }) => !log.files[id]?.marks.length);
 }
 function roadTime(word) {
   let at = 0;

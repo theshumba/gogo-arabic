@@ -155,3 +155,18 @@ it('shows only sorted slips on the board and fills each space before any further
     expect(sortedRack(l, l.sort.length)).toEqual(complete);
   }
 });
+
+it('keeps the printer’s marked readings with their unpointed counterparts throughout the final lesson', () => {
+  const l = index['PAT-120'];
+  const bare = l.tasks.filter((t) => t.cover);
+  expect(bare).toHaveLength(9);
+  for (const t of bare) {
+    expect(t.cover).not.toBe(t.ar);
+    expect(t.cover).not.toMatch(/[\u064b-\u0652\u0670]/u);
+    expect(canonical(t.cover, false)).toBe(canonical(t.ar, false));
+    expect(t.cover).toContain('كتب');
+  }
+  for (const t of l.tasks.filter((t) => t.kind === 'ink')) {
+    expect(response(t, canonical(t.ar, false))).toBe('ambiguous');
+  }
+});

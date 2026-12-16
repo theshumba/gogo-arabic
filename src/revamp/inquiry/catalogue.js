@@ -18,6 +18,10 @@ export function sortedRack({ id, tasks, bins }, through) {
   const done = tasks.filter((t) => t.kind === 'sort' && t.n <= count && t.n <= through);
   return bins.map((label, i) => ({ label, rows: done.filter((t) => t.answer === i) }));
 }
+// Keep spelling, hamza, quotes and punctuation when covering vocalisation.
+export function unpointed(ar) {
+  return ar.normalize('NFC').replace(/[\u064b-\u0652\u0670]/gu, '');
+}
 const plan = (row) => {
   const { id, options, question, sort, bins, ink } = row;
   const [letter, meaning, prompt, yes, second, third, clue] = row.note;
@@ -38,9 +42,11 @@ const plan = (row) => {
       ar,
       en,
       cover:
-        id === 'PAT-010'
-          ? canonical(ar.split(' ')[0], false) + ' ' + ar.slice(ar.indexOf(' ') + 1)
-          : null,
+        id === 'PAT-120'
+          ? unpointed(ar)
+          : id === 'PAT-010'
+            ? canonical(ar.split(' ')[0], false) + ' ' + ar.slice(ar.indexOf(' ') + 1)
+            : null,
       labels: bins,
       answer,
       clue: clue || row.tip,
@@ -57,6 +63,7 @@ const plan = (row) => {
     {
       kind: 'post',
       ar: letter,
+      cover: id === 'PAT-120' ? unpointed(letter) : null,
       en: meaning,
       prompt,
       answer: 0,

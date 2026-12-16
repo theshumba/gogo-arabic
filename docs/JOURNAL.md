@@ -3990,4 +3990,12 @@ The clock in the bakery has stopped at four. The baskets must be ready before th
 
 A blue jug leads six people to answer six different questions. A missing question leaves an answer that no one knows where to put. A porter encounters three people named Nabil in one street.
 
-Where the story stands, the school has a hundred puzzles, 808 slips and 600 sentences to make. The last twenty patterns are next.
+### 470. A letter under the books
+
+The printer sends a page without the little marks. Three of the same letters can mean books, that somebody wrote something, or that something was written. A mother opens a parcel and finds something that was never on the packing list.
+
+It is possible to uncover every line. A second pass will still remember how the first went. A word that connects to more than one puzzle waits until the current one is finished before it brings another invitation.
+
+All 120 patterns in the school are playable. Their 968 slips and 720 sentences include just 75 different complete sorting lines with recorded matches. The word for mirror also uncovered a fault in the way the spelling check handled a long vowel.
+
+Where the story stands, the school has 15,424 words of draft reading and 5,212 in the written replies. The Palace hearings and the longer investigations remain.

@@ -348,7 +348,7 @@ export function placementFaults(word) {
     if (i === 0 && /\u0651/.test(l.marks)) faults.push('shadda on the first letter');
     if (i === 0 && /\u0652/.test(l.marks)) faults.push('sukun on the first letter');
     if ((l.base === 'ا' || l.base === 'ى') && /\u0652/.test(l.marks)) faults.push('sukun on a long alif');
-    if (l.base === 'ة' && i > 0 && letters[i - 1].base !== 'ا' && !/\u064E/.test(letters[i - 1].marks)) faults.push('no fatha before ة');
+    if (l.base === 'ة' && i > 0 && !['ا', 'آ'].includes(letters[i - 1].base) && !/\u064E/.test(letters[i - 1].marks)) faults.push('no fatha before ة');
     if (l.base === 'ى' && i > 0 && /\u0650/.test(letters[i - 1].marks)) faults.push('ى after a kasra (probably ي)');
     if (i > 0 && i < last && /\u0652/.test(l.marks) && /\u0652/.test(letters[i - 1].marks)) faults.push('two sukuns in a row');
   });

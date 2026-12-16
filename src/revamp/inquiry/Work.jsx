@@ -5,7 +5,15 @@ import { Line } from '../thread/Reading.jsx';
 import { Button } from '../reading/Message.jsx';
 import { quiet, playWord, stopWord, voiceFor } from '../shell/sound.js';
 import { observe } from './sample.js';
-import { pieces, compareWords, optionsFor, response, rackCount, sortedRack } from './catalogue.js';
+import {
+  pieces,
+  compareWords,
+  optionsFor,
+  response,
+  rackCount,
+  sortedRack,
+  unpointed,
+} from './catalogue.js';
 
 const messages = {
   try: 'Have another look at the two examples.',
@@ -115,7 +123,21 @@ export function SortedSlips({ lesson, through, aid }) {
     </div>
   );
 }
-function Examples({ example, bins, preview }) {
+function Marks({ show, aid }) {
+  return (
+    <Button
+      flat
+      onClick={() => {
+        show(true);
+        aid();
+      }}
+    >
+      Uncover the marks
+    </Button>
+  );
+}
+function Examples({ example, bins, preview, bare, aid }) {
+  const [marks, showMarks] = useState(false);
   const groups = bins.map((_, b) => example.filter(([bin]) => bin === b));
   const n = Math.max(...groups.map((g) => g.length));
   const [turn, change] = useState(0);
@@ -127,12 +149,13 @@ function Examples({ example, bins, preview }) {
         {shown.map(([group, ar, en]) => (
           <div key={group} className="rr-quote">
             <span className="rr-by">{bins[group]}</span>
-            <Line ar={ar} />
+            <Line ar={bare && !marks ? unpointed(ar) : ar} />
             {translate && <div className="rr-english">{en}</div>}
           </div>
         ))}
       </div>
       <div className="rr-row">
+        {bare && !marks && <Marks show={showMarks} aid={aid} />}
         {n > 1 && (
           <Button
             flat
@@ -180,17 +203,7 @@ function Slip({ t, moment, byEar, setEar, aid }) {
         )}
         {failed && <small role="status">The recording did not open. Read the line instead.</small>}
         <div className="rr-row">
-          {!!t.cover && !marks && (
-            <Button
-              flat
-              onClick={() => {
-                setMarks(true);
-                aid();
-              }}
-            >
-              Uncover the marks
-            </Button>
-          )}
+          {!!t.cover && !marks && <Marks show={setMarks} aid={aid} />}
           {sound && (
             <Button first={hidden} onClick={play}>
               Hear the line
@@ -224,6 +237,7 @@ function Slip({ t, moment, byEar, setEar, aid }) {
   );
 }
 function After({ t, moment, aid, visible, show }) {
+  const [marks, setMarks] = useState(false);
   if (!visible)
     return (
       <div className="rr-row">
@@ -241,7 +255,8 @@ function After({ t, moment, aid, visible, show }) {
     );
   return (
     <div className="rr-quote">
-      <Line ar={t.ar} />
+      <Line ar={t.cover && !marks ? t.cover : t.ar} />
+      {t.cover && !marks && <Marks show={setMarks} aid={aid} />}
       <Fold onOpen={aid} label="Read the translation">
         <div>{t.en}</div>
       </Fold>
@@ -420,6 +435,14 @@ export function Work({ lesson, at, mark, style, swap, byEar, setEar, send, revie
           <div className="rr-quote">
             <span className="rr-by">Tasnim</span>
             <p>{lesson.why}</p>
+            {lesson.id === 'PAT-118' && (
+              <>
+                <span>Teacher</span>
+                <Line ar="مُعَلِّمٌ" />
+                <span>Learner</span>
+                <Line ar="مُتَعَلِّمٌ" />
+              </>
+            )}
           </div>
         ) : (
           <Fold label="Recall the pattern">
@@ -443,6 +466,8 @@ export function Work({ lesson, at, mark, style, swap, byEar, setEar, send, revie
           <After t={t} moment={moment} aid={aid} visible={opened} show={open} />
         ) : notice ? (
           <Examples
+            bare={lesson.id === 'PAT-120'}
+            aid={aid}
             example={lesson.example}
             bins={lesson.bins}
             preview={(n) => moment?.preview(n)}

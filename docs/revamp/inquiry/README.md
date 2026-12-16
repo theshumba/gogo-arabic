@@ -26,6 +26,10 @@ Patterns 67 to 80 move from a grower showing a child how to identify a palm to t
 
 Patterns 81 to 100 include a kitchen report with six questions and a single broken jug. A porter has to find one of three men named Nabil. The clock stops in the bakery. Read the two notes on the wall to work out what to do. These bring the school to 808 sorting slips and 600 sentences, with 12,815 words in the reading lines and 4,339 in the replies.
 
+Patterns 101 to 120 finish the proposed set. An island tower has a reflection. Two sentences with exactly the same letters can describe a merchant helping a porter or the reverse. A learner predicts two words in a family before seeing the labels. The last sheet hides the vowel marks on all the examples, the sorting slips and the note. Uncover them on any page. The tray and the class book always retain them.
+
+All 120 have been through the desk. There are 968 sorting slips and 720 different replies. The 1,830 different reading lines contain 15,424 Arabic words. The model replies contain 5,212. Only 75 distinct slips have a complete matching recording so far. No additional voices or study durations are implied. Hearings and investigations are separate parts of List 9.
+
 A folded corner can appear when you visit the table after a difficult word on the road or at the long table. An exact slip comes first for the same word or phrase. A nearby topic can be suggested instead. The invitation uses a learner’s saved attempts without grading them again. No claim is made about the reason for a missed answer. It clears on starting that exercise or revisiting the earlier word successfully.
 
 Each first attempt stores a single digit for any wrong answer and any explicit help, and a small number for the open turn. The school log never keeps typed prose. A journey file checks the shape and limits of the log. A second tab with an older copy must first read the current one. The existing private activity sample observes only explicit first reveals and the first uninterrupted playback. Retrying a passage cannot increase it. The activity samples are partial. They do not establish the length of a course.

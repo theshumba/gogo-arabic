@@ -23,6 +23,10 @@ describe('the rules themselves', () => {
     expect(placementFaults('الْكِتَابٌ')).toContain('tanwin on a word with al-');
     expect(placementFaults('مَعًهُ')).toContain('tanwin before the end of the word');
     expect(placementFaults('كِتَابٌ')).toEqual([]);
+    expect(placementFaults('مِرْآةٌ')).toEqual([]);
+    expect(placementFaults('الْمِرْآةُ')).toEqual([]);
+    expect(placementFaults('سَلَّةٌ')).toEqual([]);
+    expect(placementFaults('سَلِّةٌ')).toContain('no fatha before ة');
   });
   it('finds mechanical faults', () => {
     expect(mechanicalFaults('مَاذَا تُرِيدِينَ?').join()).toMatch(/Latin/);

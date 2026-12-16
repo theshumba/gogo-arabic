@@ -49,3 +49,13 @@ it('uses the more recent line, skips a self-rating and matches a slip verbatim',
     expect(invite(saved, log, l).id).toBe('PAT-010');
   }
 });
+
+it('keeps one invitation at a time when a familiar word belongs to several patterns', () => {
+  const book = visit('kitab', { lastCorrect: false, lastIndependentAt: 34 });
+  const log = fresh();
+  const first = invite(book, log, {});
+  expect(first).toBeDefined();
+  expect(links.get('kitab').length).toBeGreaterThan(2);
+  expect(invite(book, step(log, first.id, 0, 'help'), {})).toBeUndefined();
+  expect(invite(book, step(log, first.id, 0, 'right'), {})).toBeUndefined();
+});

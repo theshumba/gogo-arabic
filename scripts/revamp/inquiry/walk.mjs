@@ -99,6 +99,14 @@ try {
       const manual = selected[0] === l;
       for (const [i, t] of l.tasks.entries()) {
         if (t.kind === 'post') await btn('Open the note').tap();
+        if (l.id === 'PAT-120' && t.kind !== 'ink') {
+          const view = panel.locator('.iq-task .kt-ar').first();
+          const letters = await view.innerText();
+          assert.doesNotMatch(letters, /[\u064b-\u0652\u0670]/u);
+          if (t.cover) assert.equal(letters, t.cover);
+          assert(await btn('Uncover the marks').isVisible());
+          if (t.kind === 'post') await shot('bare-note');
+        }
         if (t.kind === 'ink') {
           if (t.n === 1 && (await btn('Type').getAttribute('aria-pressed')) !== 'true')
             await btn('Type').tap();
@@ -154,8 +162,32 @@ try {
     const log = await p.evaluate((k) => JSON.parse(localStorage.getItem(k)), deskKey);
     assert(isInquiry(log));
     for (const l of selected) assert.equal(log.files[l.id].marks, '0'.repeat(l.tasks.length));
-    assert.deepEqual(errors, []);
     await shot('all-solved');
+    if (selected.some((l) => l.id === 'PAT-120')) {
+      await p.getByRole('searchbox').fill('PAT-120');
+      await p.locator('[data-pattern="PAT-120"] button').tap();
+      await btn('Try it all again').tap();
+      const final = selected.find((l) => l.id === 'PAT-120');
+      for (const [n, t] of final.tasks.entries()) {
+        if (t.kind === 'post') await btn('Open the note').tap();
+        if (t.kind === 'ink') {
+          if (n === 9 && (await btn('Type').getAttribute('aria-pressed')) !== 'true')
+            await btn('Type').tap();
+          await p.locator('.iq-work textarea').fill(t.ar);
+          await btn('Check the line').tap();
+        } else {
+          await btn('Uncover the marks').tap();
+          const marked = await panel.locator('.iq-task .kt-ar').first().innerText();
+          assert.match(marked, /[\u064b-\u0652\u0670]/u);
+          if (t.ar) assert.equal(marked, t.ar);
+          if (t.kind === 'post') await shot('restored-note');
+          await btn(t.labels[t.answer]).tap();
+        }
+      }
+      await btn('Try it all again').waitFor();
+      assert.deepEqual(await p.evaluate((k) => JSON.parse(localStorage.getItem(k)), deskKey), log);
+    }
+    assert.deepEqual(errors, []);
   } catch (e) {
     await shot('walk-failure');
     console.log(errors, (await p.locator('body').innerText()).slice(-400));
