@@ -90,6 +90,38 @@ export function Reading({ line, t, first = false }) {
     </div>
   );
 }
+export function Recall({ line, t, leave }) {
+  const [count, reveal] = useState(1);
+  const done = count >= line.words.length;
+  return (
+    <div className="ls-reading">
+      <p>
+        {done
+          ? 'Compare the words you remembered.'
+          : 'Recall the rest as you read. Take one word at a time if you need it.'}
+      </p>
+      <p className="ls-line" dir="rtl" lang="ar" aria-live="polite">
+        {line.words.slice(0, count).join(' ')}
+        {!done && ' …'}
+      </p>
+      <small>
+        {count} of {line.words.length} words · {t.reader}
+      </small>
+      <div className="ls-row">
+        <button data-nav data-nav-first disabled={done} onClick={() => reveal(count + 1)}>
+          Uncover a word
+        </button>
+        <button data-nav onClick={() => reveal(done ? 1 : line.words.length)}>
+          {done ? 'Cover again' : 'Uncover the page'}
+        </button>
+        <button data-nav onClick={leave}>
+          Return to print
+        </button>
+      </div>
+      {done && <p className="ls-caption">{line.en}</p>}
+    </div>
+  );
+}
 export function CloseRead({ t, chapter, finish }) {
   const [stage, turn] = useState('proof'),
     [slip, warn] = useState(false),

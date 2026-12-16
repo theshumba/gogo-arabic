@@ -116,6 +116,11 @@ it('checks the complete text, attached glossary, answers and evidence on every p
   for (const t of books) {
     expect(t.pages.length).toBeLessThanOrEqual(255);
     expect(t.wordCount, t.id).toBeGreaterThanOrEqual(60);
+    if (t.grade === 2) {
+      expect(t.chapters.length).toBe(2);
+      for (const h of t.chapters)
+        expect(h.lines.flatMap((l) => l.words).length, t.id).toBeGreaterThanOrEqual(150);
+    }
     if (t.isCircle) expect(t.chapters.length).toBe(5);
     else expect(!!t.find).toBe(Number(t.id.slice(-2)) > 16);
     good(t.ar, t.id);

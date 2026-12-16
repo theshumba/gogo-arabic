@@ -2,6 +2,10 @@ import { WORLDS, worldOf, isReached } from '../atlas.js';
 import { canonical, mix } from '../study/text.js';
 import { validBook } from './progress.js';
 import first from './stories/first.js';
+import pairs from './stories/pairs.js';
+import desk from './stories/desk.js';
+import roads from './stories/roads.js';
+import corners from './stories/corners.js';
 import village from './stories/village.js';
 import circle from './stories/circle.js';
 import lastEvenings from './stories/circleTail.js';
@@ -132,9 +136,15 @@ export function parseBooks(text) {
       };
     });
 }
-export const books = [first, village, circle.trim() + '\n' + lastEvenings.trim()].flatMap(
-  parseBooks
-);
+export const books = [
+  first,
+  village,
+  pairs,
+  desk,
+  roads,
+  corners,
+  circle.trim() + '\n' + lastEvenings.trim(),
+].flatMap(parseBooks);
 export const byId = new Map(books.map((t) => [t.id, t]));
 export function available(t, opening, placeId, journal, book) {
   if (book?.marks?.[t.id]) return true;

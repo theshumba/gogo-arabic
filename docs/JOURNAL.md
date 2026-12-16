@@ -3884,4 +3884,10 @@ A message has to reach the other side of the Mountain. A neighbour hears the end
 
 The 24 new evenings have 72 ways of putting the call into other words. A slip earns an explanation. A player can stop on a terrace and come back to the same word. Eight stories begin at things on the road or in the houses. One concerns a message Kamal only meant one person to hear. Another depends on the night it first turned warm.
 
-Where the story stands, six shelves hold 144 evenings. The Coast is next.
+### 452. The night the lamp went out
+
+Mum said she had read the story so many times she could finish it with the light out. Now the player can see what that feels like. Keep the start of a line and cover the rest. Ask for a word or put the whole page back. The ribbon stays in the book whichever way you read it.
+
+The twenty second-shelf books last two sittings apiece. A tucked-away drawer holds four of them. Together with the first shelf and the short reading circle there are 41 titles and 525 pages of new draft Arabic. The limit on the pages a bookmark can remember will have to grow before the longest books arrive.
+
+Where the story stands, the new books and the Mountain are at home on the Mac.

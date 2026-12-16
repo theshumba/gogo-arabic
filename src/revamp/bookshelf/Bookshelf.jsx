@@ -9,7 +9,7 @@ import { stall, width, height } from './stall.js';
 import { folio, plateWidth, plateHeight } from './folio.js';
 import { books, available, arrange, stops, nearby } from './catalogue.js';
 import { readBookshelf, changeMark } from './progress.js';
-import { Ar, Reading, CloseRead, Recommendation } from './Page.jsx';
+import { Ar, Reading, Recall, CloseRead, Recommendation } from './Page.jsx';
 import './shelf.css';
 
 function Illustration({ t, finished, page, stage, open }) {
@@ -65,12 +65,16 @@ function usePad(ref, back) {
       if (document.hidden || !ref.current) return;
       const edge = edges(Array.from(navigator.getGamepads()).find(Boolean), performance.now());
       if (!edge) return;
-      const items = [...ref.current.querySelectorAll('[data-nav]:enabled')];
+      const items = [...ref.current.querySelectorAll('[data-nav]:enabled,select:enabled')];
       const at = items.indexOf(document.activeElement);
       if (edge === 'back') exit.current();
-      else if (edge === 'accept')
-        (items[at] || ref.current.querySelector('[data-nav-first]:enabled'))?.click();
-      else if (edge.startsWith('Arrow') && items.length) {
+      else if (edge === 'accept') {
+        const target = items[at] || ref.current.querySelector('[data-nav-first]:enabled');
+        if (target?.matches('select')) {
+          target.selectedIndex = (target.selectedIndex + 1) % target.options.length;
+          target.dispatchEvent(new Event('change', { bubbles: true }));
+        } else target?.click();
+      } else if (edge.startsWith('Arrow') && items.length) {
         const next = edge === 'ArrowDown' || edge === 'ArrowRight';
         items[
           at < 0
@@ -262,8 +266,11 @@ function Bound({ t, yes, typed, reopen, another, practice }) {
         <button data-nav data-nav-first className="ls-next" onClick={another}>
           Another invitation
         </button>
-        <button data-nav onClick={reopen}>
+        <button data-nav onClick={() => reopen(false)}>
           Read again
+        </button>
+        <button data-nav onClick={() => reopen(true)}>
+          From memory
         </button>
       </div>
       <small>Rereading leaves your first choice in place.</small>
@@ -512,7 +519,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                   yes={currentValues[1] === 1}
                   typed={!!currentValues[2]}
                   practice={session.practice}
-                  reopen={() => enter({ t, reading: true, at: 0, practice: true })}
+                  reopen={(recall) => enter({ t, reading: true, at: 0, practice: true, recall })}
                   another={() => {
                     enter(null);
                     choose('Invitation');
@@ -533,11 +540,19 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                     <CloseRead t={t} chapter={page.chapter} finish={() => seek(session.at + 1)} />
                   ) : (
                     <>
-                      <Reading line={page.pair} t={t} />
+                      {session.recall ? (
+                        <Recall
+                          line={page.pair}
+                          t={t}
+                          leave={() => enter({ ...session, recall: false })}
+                        />
+                      ) : (
+                        <Reading line={page.pair} t={t} />
+                      )}
                       <div className="ls-row">
                         <button
                           data-nav
-                          data-nav-first
+                          data-nav-first={!session.recall || undefined}
                           className="ls-next"
                           onClick={() => seek(session.at + 1)}
                         >
@@ -551,7 +566,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                           Page {page.within + 1} of {page.chapter.lines.length}
                         </small>
                       </div>
-                      {page.within === 0 && (
+                      {!session.recall && page.within === 0 && (
                         <small>Underlined words have a gloss. Tap one or choose Word help.</small>
                       )}
                     </>
