@@ -3642,4 +3642,10 @@ A label follows a carrot from the plot into the soup and out to a customer. An o
 
 The six trays can hold different harvests and prepared food. The notices tell you who will bring supplies next. On the next visit a neighbour might ask for yesterday’s order or for the meal you shared at their house.
 
-Where the story stands, all five hundred neighbours get a turn at the shop in a hundred days. Receipts keep the last eighteen sales. Where an old cooperative holding has no purchase price, the game takes its displayed value once.
+### 403. The way a guest says enough
+
+Nine cups of coffee have come and gone. The guest has learnt the right words but the helper has heard only the thank you. In another tent Qudama has to stand where a woman stands with her jar of water before he will believe what she can see.
+
+There is a road with two names, a copy made from one side of the sheet and an old family pattern that has turned up on a stranger’s bag.
+
+Where the story stands, fifteen Camp stories open on foot and in the reading room. On returning to the fire you can see the tray or the lids. The two choices cost the guest nothing.
