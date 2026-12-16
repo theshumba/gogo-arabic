@@ -1,8 +1,8 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=86900365). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=86900365&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=39df2331). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=39df2331&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
-After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Open Letters after the village trial. No side activity is needed for a manuscript page.
+After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
 Open [the game](http://127.0.0.1:3131/play) and [the comparisons](http://127.0.0.1:3131/docs/stills-first-light/index.html) in a fresh Firefox profile. If the server has stopped, run `node_modules/.bin/vite --host 127.0.0.1 --port 3131` in the project folder. To recreate the local pictures with that server running, use `node docs/stills-first-light/build.mjs`.
 
@@ -53,6 +53,7 @@ The working branch is revamp/look-and-feel. The public branch gh-pages holds onl
 - Run `node scripts/revamp/first-morning.mjs` for the spoken detour. Use the argument `phone` for the quiet touch route and `missing` for an opening with failed audio requests.
 - Run `node scripts/revamp/quiet-review.mjs` for missing word media and the separate reading record.
 - Run `node scripts/revamp/road.mjs` for the three accounts and `node scripts/revamp/folio.mjs` for four sizes of open book. These tests give the reader earlier progress.
+- Run `node scripts/revamp/reading/walk.mjs oasis` for twenty visits from room entrances. This uses simulated prior learning. The name pad visit includes a full case and a return.
 - Run `node scripts/revamp/crossings.mjs` for the roads, Sakina, home and Suha’s first order. It simulates learning through the store and places a traveller at each gate. It cannot establish unassisted completion.
 - Run `node_modules/.bin/vitest run src/revamp --maxWorkers=1` for the remake tests. The district tests follow the old errands and check the three words in each new decision. The six trades share one simulated save.
 

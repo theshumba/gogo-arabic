@@ -132,6 +132,20 @@ try {
         await page.waitForTimeout(600);
         await shot('letter');
         await btn('All papers');
+        // Find an unplayed case in Arabic after doing some writing on another one.
+        const find = page.getByRole('searchbox', { name: 'Find a case' });
+        await find.fill('سجل الحضور');
+        await page.locator('[data-file="attendance"]').waitFor();
+        assert.equal(await page.locator('[data-file="ladder"]').count(), 0);
+        await shot('register');
+        await page.locator('[data-file="attendance"]').click();
+        await btn(/Open first/);
+        await btn(/Next note/);
+        await btn('Show meanings');
+        await page.getByText('I entered the school every morning.').waitFor();
+        await page.waitForTimeout(1050);
+        await shot('two-rooms');
+        await btn('All papers');
       }
       if (label === 'Promises') {
         await page.locator('[data-knot="HOME-1"]').click();

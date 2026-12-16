@@ -3438,4 +3438,10 @@ The ladder was missing, but Amal could not get near enough to the jars to ask ab
 
 A harder thing to find was the timber gate. After the trial it stood wide open and a tap in the middle took Amal up the road. The two posts now keep the story of the latch. A tap on the far corner of a wide stall can also lead to its open side.
 
-Where the story stands, on disposable walks from each entrance all twenty Oasis cases opened in the street. At school two teachers compared notes before breakfast. When Amal returned to the name pad she saw their initials, one still wet. The earlier lessons were simulated.
+### 368. A search without the marks
+
+The learner who knew the word for a register could now find Noor’s papers without knowing how to write the small marks over every letter. When the case opened the marks were all there. A separate reading of the two accounts showed why a pupil could enter a school every day and never once appear in Ibrahim’s class.
+
+The new edition reached the public address with the film ready while the larger game loaded. A failed download could be tried again, with the old journey still waiting. On the quiet phone route Amal asked Fatima for water, found the bread, brought it home and went on to guide Sami. No recording played.
+
+Where the story stands, edition 39df2331 includes the new Oasis stories, household visits, field trails and cistern competitions. A fresh tab without a connection reached Continue, the long table and the Palace map. Removing the copy left the journey intact. Twenty pictures for the Library are on the drawing table.

@@ -118,8 +118,8 @@ async function lines(choices = [], name = '') {
   await wait(530);
 }
 async function run() {
-  await page.goto(local + '/play');
-  await page.locator('.prologue').waitFor();
+  await page.goto(local + '/play', { waitUntil: 'domcontentloaded', timeout: 90000 });
+  await page.locator('.prologue').waitFor({ timeout: 45000 });
   if (phone) await btn('Skip');
   else {
     await wait(1350);
