@@ -115,13 +115,19 @@ export function Arabic({ ar, large = true }) {
   );
 }
 
-const layout = ['ضصثقفغعهخحجد', 'شسيبلاتنمكط', 'ئءؤرلىةوزظ', 'أإآٱًٌٍَُِّْٰ'];
+// Single key caps, including isolated marks. Never read a row as an Arabic word.
+const layout = [
+  ['ض', 'ص', 'ث', 'ق', 'ف', 'غ', 'ع', 'ه', 'خ', 'ح', 'ج', 'د'],
+  ['ش', 'س', 'ي', 'ب', 'ل', 'ا', 'ت', 'ن', 'م', 'ك', 'ط'],
+  ['ئ', 'ء', 'ؤ', 'ر', 'ل', 'ى', 'ة', 'و', 'ز', 'ظ'],
+  ['أ', 'إ', 'آ', 'ٱ', 'َ', 'ُ', 'ِ', 'ّ', 'ْ', 'ً', 'ٌ', 'ٍ', 'ٰ'],
+];
 export function LetterTray({ press }) {
   return (
     <section aria-label="Letter tray" className="letter-tray">
       {layout.map((line, k) => (
         <div key={k} dir="ltr">
-          {[...line].map((c, i) => (
+          {line.map((c, i) => (
             <button type="button" key={i} className="desk-key" onClick={() => press(c)} lang="ar">
               {/\p{M}/u.test(c) ? '◌' + c : c}
             </button>

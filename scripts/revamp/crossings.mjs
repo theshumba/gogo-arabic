@@ -96,6 +96,10 @@ try {
   await untilChoice();
   await choose('agree');
   await untilChoice();
+  await choose('finish');
+  await untilChoice();
+  await choose('farisBasket');
+  await untilChoice();
   await choose('home');
   await arrive('downstairs');
   await talk('umm');

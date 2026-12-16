@@ -21,6 +21,12 @@ export const ITEMS = [
     line: (f) => (f.driedPages ? 'For Rafiq. Dry now: Farid binds them in his workshop.' : 'For Rafiq. Still damp: Muna dries them in her drying room.') },
   { id: 'rafiqs-book', icon: 'bound-book', en: "Rafiq's bound book", word: 'kitab', from: 'boundBook', until: 'bindersReady',
     line: () => "For Rafiq at his table in the binders' yard." },
+  { id:'coast-cup',icon:'portion',en:'Lubaba’s cup',from:'jarUnwrapped',until:'jarHome',
+    line:()=> 'Wrapped in red checks. Put it on the table for Mum.' },
+  { id:'borrowers-slip',icon:'note',en:'Torn lending slip',word:'kitab',from:'camelSlip',until:'camelFiled',
+    line:f=>f.camelProved
+      ? (f.camelWaiting && !f.camelShelf?'Inspect the pile of books beside your bed.':'Take the slip to Huda at the Library entrance.')
+      : (f.camelBasil||f.camelRead?'Show Nadim the evidence in the Catalogue hall.':'Find Basil in the Catalogue hall or turn the slip over with Nadim.') },
   { id: 'dictionary', icon: 'dictionary', en: 'The dictionary', word: 'mujam', from: 'copy_a', until: 'given_a',
     line: () => 'For Nadim, reading in the Catalogue hall.' },
   { id: 'story-book', icon: 'story-book', en: 'The story book', word: 'qissa', from: 'copy_b', until: 'given_b',

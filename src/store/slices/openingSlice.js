@@ -108,6 +108,36 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     const stops = { stop_north: 'metRashid', stop_east: 'stop_north', stop_west: 'stop_east', caravanSurveyed: 'stop_west' };
     if (stops[payload] && state.facts[stops[payload]]) state.facts[payload] = true;
     // The Ancient Library entrance (src/revamp/story/library.js)
+    if (payload === 'camelShelf') state.facts.camelShelf = true;
+    const f = state.facts;
+    if (payload === 'camelSlip' && (f.given_a || f.cataloguePassed)) f.camelSlip = true;
+    if (['camelRead','camelBasil','camelAmended'].includes(payload) && f.camelSlip) f[payload] = true;
+    if (payload === 'camelByPaper' && f.camelRead) f.camelByPaper = true;
+    if (payload === 'camelByVoice' && f.camelBasil) f.camelByVoice = true;
+    if (payload === 'camelProved' && (f.camelByPaper || f.camelByVoice)) f.camelProved = true;
+    if (payload === 'camelPartners' && f.camelProved) f.camelPartners = true;
+    if (payload === 'camelListened' && f.camelPartners) f.camelListened = true;
+    if (payload === 'camelWaiting' && f.camelProved) f.camelWaiting = true;
+    if (payload === 'camelFiled' && f.camelShelf && f.camelProved) f.camelFiled = true;
+    // The guard cannot retell things the player only did after he wrote his account.
+    if (payload === 'toldFaris' && f.toldFaris && !f.farisDated) {
+      f.farisDated = true;
+      for (const event of ['sawLoaf','openedKnot','reservedLoaf','guidedSami','camelFiled','jarStory'])
+        if (f[event]) f['then_'+event] = true;
+    }
+    if (payload === 'farisCorrection' && f.royalMasterPassed) f.farisCorrection = true;
+    if (payload === 'farisRecited' && f.toldFaris) f.farisRecited = true;
+    if (payload === 'farisHelp' && f.toldFaris) f.farisHelp = true;
+    const titles = ['farisBasket','farisDoor','farisRoad'];
+    if (titles.includes(payload) && f.farisRecited && !titles.some(k=>f[k])) f[payload] = true;
+    const carriers = ['jarViaMazhar','jarViaRida','jarViaMunawar','jarViaSanaa'];
+    if (f.mountainMasterPassed && !carriers.some(k=>f[k]) && carriers.includes(payload)) f[payload] = true;
+    if (payload === 'jarRepaired' && f.mountainMasterPassed) f.jarRepaired = true;
+    if (payload === 'jarUnwrapped' && carriers.some(k=>f[k])) f.jarUnwrapped = true;
+    if (payload === 'jarStory' && f.jarUnwrapped) f.jarStory = true;
+    if (payload === 'jarMother' && f.jarStory) f.jarMother = true;
+    if (payload === 'jarHome' && f.jarUnwrapped) f.jarHome = true;
+    if (payload === 'jarAnswered' && f.jarStory && f.heardMumRoad) f.jarAnswered = true;
     if (payload === 'metHuda' && state.facts.oasisMasterPassed) state.facts.metHuda = true;
     for (const v of ['leen', 'ruba', 'mazin']) {
       if (payload === `sent_${v}` && state.facts.metHuda) state.facts[payload] = true;

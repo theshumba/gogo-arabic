@@ -141,6 +141,26 @@ const latinCount = (s) => (s.match(LATIN_G) || []).length;
 export const isArabicString = (s) => hasArabic(s) && arabicCount(s) > latinCount(s);
 const isSingleLetter = (s) => { const t = s.replace(/[\s\u0640]/g, '').replace(new RegExp(MARK.source, 'g'), ''); return t.length === 1 && AR_LETTER.test(t); };
 
+// Bilingual manuscripts store the player line separately from its translation.
+// Check each Arabic field as displayed, keeping exact source line numbers and
+// preserving accidental spaces or Latin letters inside the Arabic itself.
+export function displayedLiterals(src, file) {
+  const out = [];
+  const paired = /(?:^|[/\\])(?:reading[/\\]cases|thread)(?:[/\\])/.test(file);
+  for (const lit of jsLiterals(src)) {
+    if (!hasArabic(lit.value)) continue;
+    if (!paired || !lit.value.includes('|')) {
+      out.push(lit);
+      continue;
+    }
+    lit.value.split('\n').forEach((row, index) => {
+      for (const value of row.split('|'))
+        if (hasArabic(value)) out.push({ ...lit, value, line: lit.line + index });
+    });
+  }
+  return out;
+}
+
 // Every Arabic literal in the data files, so a value from WORDS or PHRASES can be traced to file and line.
 function literalIndex() {
   const index = new Map();
@@ -235,6 +255,9 @@ export async function collect() {
   // literals written straight into the rebuilt game's code
   const sourceRefs = [];
   for (const f of walk(path.join(ROOT, 'src/revamp'), ['.js', '.jsx'], ['__tests__'])) {
+    // Player-typed samples deliberately contain bare or incorrect answers.
+    // Co-located tests have the same status as files in __tests__.
+    if (/\.(?:test|spec)\.jsx?$/.test(f)) continue;
     const src = fs.readFileSync(f, 'utf8');
     const base = path.basename(f).replace(/\.jsx?$/, '');
     const world = f.includes(`${path.sep}story${path.sep}`) ? (STORY_WORLD[base] || 'Shared') : 'Shared';
@@ -242,8 +265,7 @@ export async function collect() {
     lines.forEach((text, k) => {
       if (/\b(surah|sura|ayah|ayat|verses?)\b|سُورَة|سورة|آيَة|آية/i.test(text)) sourceRefs.push({ where: `${rel(f)}:${k + 1}`, text: text.trim().slice(0, 160), world });
     });
-    for (const lit of jsLiterals(src)) {
-      if (!hasArabic(lit.value)) continue;
+    for (const lit of displayedLiterals(src, f)) {
       const field = (lit.before.match(/([A-Za-z_$][\w$]*)\s*:\s*$/) || [])[1];
       const person = (lit.before.match(/(?:\bP|villager)\(\s*['"]([^'"]+)['"]\s*,\s*$/) || [])[1];
       // a verse written into story code: a surah and ayah number next to the Arabic
@@ -457,6 +479,8 @@ export function checkVerses(items, quran, sourceRefs = [], expectedSha = null) {
   const norm = [...quran.verses].map(([ref, t]) => [ref, ` ${normaliseForSearch(t)} `]);
   for (const it of items.filter((x) => x.kind !== 'verse')) {
     const n = normaliseForSearch(it.text), size = n ? n.split(' ').length : 0;
+    // A single keyboard key or isolated letter is not a verse fragment.
+    if (isSingleLetter(it.text)) continue;
     const uthmani = /[\u0671\u06D6-\u06ED]/.test(it.text);
     // three words or more: anywhere in a verse; two words: a whole verse; any Quran-only mark: anywhere
     const refs = size < 2 && !uthmani ? [] : norm.filter(([, t]) => (size >= 3 || uthmani ? t.includes(` ${n} `) : t === ` ${n} `)).map(([r]) => r);

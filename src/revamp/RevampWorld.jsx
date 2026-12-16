@@ -1,3 +1,4 @@
+import { topBook } from './road/library.js';
 import { useEffect, useRef, useState, useCallback, useSyncExternalStore } from 'react';
 import Phaser from 'phaser';
 import { PlaceScene } from './PlaceScene.js';
@@ -24,7 +25,7 @@ import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
 import { clearSeenPages } from './story/manuscript.js';
 import { profiles, saveStart } from './study/starting.js';
-import { restoreJourney, setOpeningProfile, hearOpeningWord } from '../store/slices/openingSlice.js';
+import { restoreJourney, setOpeningFact, setOpeningProfile, hearOpeningWord } from '../store/slices/openingSlice.js';
 import { WORDS, openingDueWords } from '../data/opening/learning.js';
 import { SoundScape } from './sound/SoundScape.js';
 import { readPlace as readSavedPlace, writePlace, wipeSave, SEEN_KEY } from './shell/save.js';
@@ -99,6 +100,11 @@ function World({ soundScape, playerRow, onQuit }) {
       const before = store.getState().opening?.words?.[page.wordId]?.heardAt;
       store.dispatch(hearOpeningWord({ id: page.wordId, at: Date.now() }));
       if (!before) { setToast({ text: `${page.word.en} added to your word book`, at: Date.now() }); sound.current.shot('word-added'); }
+    }
+    if (type === 'look' && placeId.current === 'bedroom' && detail.name === 'bookshelf') {
+      store.dispatch(setOpeningFact('camelShelf'));
+      const note = topBook(openingState().facts);
+      if (note) next.push({ en:note });
     }
     const memory = type==='look' && memoryAt(placeId.current,detail.name,openingState()?.facts);
     if(memory) next.push({en:memory.en});

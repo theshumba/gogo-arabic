@@ -1,4 +1,5 @@
-// The two journeys in RETURN, 01 and 09. Only existing word cards carry Arabic here.
+// The two journeys in RETURN, 01 and 09.
+import { letHimTell, threeQuestions } from '../road/palace.js';
 import { WORDS } from '../../data/opening/learning.js';
 import { remember } from './morning.js';
 
@@ -101,7 +102,7 @@ export function breakfast(f) {
   return line('Mum', 'You got here before the butter softened.');
 }
 
-export function firstMorning(f) {
+export function firstMorning(f, fromHall = false) {
   const want = f.cup ? 'maa' : 'khubz';
   const memory = f.loafShared
     ? 'Hassan carried half away.'
@@ -132,8 +133,13 @@ export function firstMorning(f) {
             (f.cup ? 'Water, then bread. ' : 'Bread. ') + memory + ' Did I get it right?'
           ),
           ask(null, 'Faris holds out his note.', [
-            { key: 'agree', label: 'Let him tell it', then: () => [remember('toldFaris')] },
-            { key: 'again', label: 'Start again', then: () => firstMorning(f) },
+            { key: 'agree', label: 'Let him tell it', then: () => letHimTell(f, fromHall) },
+            {
+              key: 'questions',
+              label: 'Tell him the whole story',
+              then: () => threeQuestions(f, fromHall),
+            },
+            { key: 'again', label: 'Start again', then: () => firstMorning(f, fromHall) },
           ]),
         ],
       })),

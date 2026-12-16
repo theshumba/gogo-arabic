@@ -1,3 +1,6 @@
+import { courtScene } from '../road/palace.js';
+import { coastScene, cupForMum } from '../road/coast.js';
+import {libraryScene} from '../road/library.js';
 import { kitchenTable } from './supper.js';
 import { kitchen, loafChoice, breakfast, homecoming, firstMorning } from './basket.js';
 import { store } from '../../store/store.js';
@@ -252,10 +255,22 @@ export function storyFor(type, placeId, key) {
   if(type==='talk' && placeId==='palace-gate' && key==='faris' && o.facts.royalMasterPassed) return firstMorning(o.facts);
   if(type==='talk' && placeId==='downstairs' && key==='umm' && o.facts.delivered && (!o.facts.boundManuscript || o.facts.heardMumRoad || !o.facts.basketKnot)){
     const invitation = kitchenTable(o.facts);
-    if(invitation.length)return [...mum(o),...invitation];
+    if(invitation.length)return [...cupForMum(o.facts),...mum(o),...invitation];
   }
   const fn = STORY[placeId]?.[type]?.[key];
-  const steps = fn ? fn(o) : null;
+  let steps = fn ? fn(o) : null;
+  if (type === 'talk' && o.trial?.status !== 'active') {
+    const f = o.facts || {};
+    if (placeId === 'downstairs' && key === 'umm' && f.delivered && f.jarUnwrapped && !f.jarHome)
+      steps = [...cupForMum(f), ...(steps || [])];
+    const other = libraryScene(placeId, key, f) || coastScene(placeId, key, f) || courtScene(placeId, key, f);
+    // Basil has other readers waiting. Complete their requests first.
+    if (other) steps = key === 'basil' && (!f.copy_a || !f.copy_b || !f.copy_c) && !f.cataloguePassed
+      ? [...(steps || []), ...other] : other;
+    // Start after the requested dictionary and its lesson, never before.
+    if (placeId === 'catalogue-hall' && key === 'reader-a' && f.copy_a && !f.given_a && !other)
+      steps = [...(steps || []), { kind:'do', run:()=> libraryScene(placeId,key,store.getState().opening.facts) }];
+  }
   // A page usually arrives inside the master's challenge (src/revamp/shell/Moment.jsx). One earned
   // any other way, such as an older save, arrives the next time the player speaks to that master.
   const page = type === 'talk' && steps?.length ? pageForTalk(placeId, key) : null;

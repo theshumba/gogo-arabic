@@ -1,3 +1,4 @@
+import { letHimTell } from '../road/palace.js';
 import { firstMorning, lining } from './basket.js';
 import { remember } from './morning.js';
 import { district, villager, worldMaster, mergeStories } from './district.js';
@@ -241,7 +242,8 @@ function sakina(o) {
     { kind: 'line', ...SAKINA, en: 'Every one of them earned word by word. Look at how far you have come since that first bread for your mother.' },
     ...(f.toldKhadija ? [{kind:'line',...SAKINA,en:'Khadija sent a note with your pages. “You remembered my loaf. I remembered your name.”'}] : []),
     ...(f.guidedSami ? [{kind:'line',...SAKINA,en:'Sami drew a well in the margin. Look closely. Can you see the little sandals behind it?'}] : []),
-    ...(!f.toldFaris && !f.boundManuscript?[{kind:'line',...SAKINA,en:'Faris has come up from the gate. He has one question.'},...firstMorning(f)]:[]),
+    ...(!f.toldFaris && !f.boundManuscript?[{kind:'line',...SAKINA,en:'Faris has come up from the gate. He has one question.'},...firstMorning(f,true)]:[]),
+    ...(f.toldFaris && !f.farisRecited && !f.boundManuscript?letHimTell(f,true):[]),
     ...lining(f),
     {kind:'line',...SAKINA,en:'The thread goes through the last page. There. Your book is ready to take home.'},
     remember('boundManuscript'),

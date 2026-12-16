@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeAll } from 'vitest';
 import fs from 'node:fs';
 import {
-  runArabicCheck, harakatOf, placementFaults, mechanicalFaults, checkVerses, checkTrialWords, readQuran, QURAN_FILE,
+  displayedLiterals, runArabicCheck, harakatOf, placementFaults, mechanicalFaults, checkVerses, checkTrialWords, readQuran, QURAN_FILE,
 } from '../../../scripts/revamp/check-arabic.mjs';
 
 // Every Arabic string the rebuilt game can show, checked by scripts/revamp/check-arabic.mjs (the rules are
@@ -75,4 +75,13 @@ describe('the Arabic the rebuilt game shows', () => {
     if (soft.length) console.warn(`Arabic check, for a human to look at:\n${soft.join('\n')}`);
     expect(Array.isArray(soft)).toBe(true);
   });
+});
+
+it('checks Arabic separately from the English in each note, preserving errors within a field', () => {
+  const src = "`A|An object|A witness\nSomeone|هَذَا كِتَابٌ.|This is a book.\nقَلَمٌ?|A pen?\nبَابٌ X|A door.`";
+  const fields = displayedLiterals(src, 'src/revamp/reading/cases/test-paper.js');
+  expect(fields.map(r => r.line)).toEqual([2,3,4]);
+  expect(mechanicalFaults(fields[0].value)).toEqual([]);
+  expect(mechanicalFaults(fields[1].value).length).toBeGreaterThan(0);
+  expect(mechanicalFaults(fields[2].value).length).toBeGreaterThan(0);
 });

@@ -27,3 +27,16 @@ Rebuild the local reading desk with `node scripts/revamp/speech-review.mjs ~/Dow
 | 971 | All 543 files checked against the V4 register. All are still marked pending native review. The sound names, credits and file integrity do not settle stress, accent, emotion or intelligibility. |
 
 REV-011 raised a separate concern with the verb on the Camp distance card. The remake keeps the bookmark, uses the written draft لَا تُوجَدُ مَسَافَةٌ مُسَجَّلَةٌ. and withholds the older recording. There are now 451 recorded entries on the long table. The earlier register and full archive are intact.
+
+## The lending slip, the parcel and the gate
+
+The scenes in `src/revamp/road` are adaptations of 03 LIB-CAT, 08 CST-JAR and 09 palaceMaster. All new language is draft text. Run `node scripts/revamp/road.mjs` in development for the quiet route. This sets up earlier progress and moves between places, then approaches the actual characters and plays the conversations.
+
+| Place | What is in the story | How to recognise the recording |
+| --- | --- | --- |
+| Catalogue hall | Give Nadim his dictionary and read the slip. Check the other side or go to Basil. Put the mark on the title and justify it. | Basil's single word for camel uses teacher take 68ca3c42c23f43d6d23215f4. The contrast word is written. The title choices give neither an audio nor colour clue. |
+| Library entrance | Huda asks for the book. If the shelf was never examined, she keeps the question open until the player goes home. | The register question and the house answer have narrator takes 9fed0c023d1e530c9fa074e1 and c72cb313c4315317102bc9d6. The confession uses teacher take efd6eacb5eddee1dbe49c94a. |
+| Hani’s home | Lubaba has a different note for Mazhar, Rida, Munawar and the parcel Sanaa put aside. The last night has a missing witness. Her question about the cloth can be answered after Mum speaks. | This is written. The older cdReport asks about a packet and addresses a man. The new line asks about a jar. |
+| Palace gate and scholar’s room | The guard checks the first morning, then tells Rashida. Ask to read again, ask for meanings or leave before choosing a title. | The exact requests have player takes 5df03ee7e4735739efda6716 and 4f71aba29e6ea781e47eef42. The guard’s account stays in writing. |
+
+The first telling freezes the optional events the guard could know about. A later discovery cannot rewrite the old account. No story decision here proves spontaneous speech, and none of these tests contributes any learner time.

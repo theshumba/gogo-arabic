@@ -3328,4 +3328,16 @@ The public game at e520fc3d carries the messages, rooms, lanes and ports. Its qu
 
 A different problem on foot showed up when the player stood on flowers and faced a passing neighbour. The final tap could start a conversation even though it had landed on the flowers. On the working branch a deliberate tap keeps the object, while pressing the ordinary action key still speaks to the person. Somebody walking up to Amal finishes the last step before turning to speak.
 
-Where the story stands, the public game runs solo. The next work here is following a request as it moves between houses and districts, and keeping the reading room useful beyond the first shelf.
+### 352. The other end of the hall
+
+The writing Mac had left three scenes to try first. Nadim had spent three years working on a grammar book that turned out to have a camel on the cover. Basil knew what it was. The two of them worked in the same room. It was a long room.
+
+The reason for a vowel matters now. Nadim needs something stronger than a lucky guess. Basil can give it, or a reader can see what the borrower asked for on the other side of the slip. Huda waits until the player has actually found the book at home. The slip travels in the bag.
+
+The second story starts at the scales. A decision in the Marketplace changes the note that reaches Lubaba. Something is missing from all four possible accounts. Hani has been waiting for somebody to admit they don’t know. The kitchen cloth then tells another story, and the cup goes home to Mum.
+
+At the last gate a guard wants to know about the first morning. Faris can ask the player three questions, get interrupted by a cart and start the wrong story. He remembers the water if it came before the bread. He tells Rashida in written Arabic, and she leaves the title to the player. A new discovery tomorrow cannot change what he told her today. There is a way to come back if the player left the page blank.
+
+The Arabic checker used to mistake a row of keyboard keys for a word and count deliberately incomplete practice answers among the lessons. The keys now stand alone. Paired manuscripts are read one Arabic field at a time. An error inside an Arabic field still shows up.
+
+Where the story stands, the three conversations run in the places where their people live. New dialogue is written for review. The existing voices used here are listed in reading-and-listening.md. The game’s public version is still e520fc3d.
