@@ -3896,4 +3896,10 @@ A crowded ferry notice gives the passenger twelve rules. The paper has room for 
 
 Luay now has a year of stories. Every one of his 52 issues has a second edition and a letter back. In five, the reporter can turn to the exact words they chose for an earlier issue. Harun will read his criticism twice if asked. The much longer letter about seals has to give way to five lines.
 
-Where the story stands, the writing press has 67 subjects and 164 steps. A reporter can download their own paper and leave private additions out of the save.
+### 454. The same three letters
+
+A child writes an extra letter at the end of a parcel label. He heard the sound perfectly. The person helping him writes two marks instead. Later on, a drawing of a teacher underneath a flag can take four captions that all begin with the same three letters.
+
+The lesson board in the Script court opens Tasnim’s table. A player tries to find the pattern before she explains it. There are 86 slips, six sentences for each lesson and a note from someone who used the words outside school. The first 78 slips can use 75 distinct registered recordings. All ten patterns work quietly. The desk remembers where the learner needed a clue without keeping any of their own sentences. A journey copy also has room for the much longer books that are coming.
+
+Where the story stands, the first ten of 120 patterns have reached the school. Their Arabic, the choice of examples and their order still need a teacher.

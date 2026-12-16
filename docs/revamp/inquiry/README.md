@@ -1,0 +1,19 @@
+# Tasnim’s table
+
+Meet Tasnim in the Script court. Inspect her lesson board and choose **Sit with Tasnim**, or open **The inquiry desk** in Pause. A learner who has already passed the school can return at any time.
+
+## The first set
+
+Hamid and Wafa disagree about how to read two signs. Look at the pairs, change examples or open their meanings. Pick a pattern before Tasnim explains it. Sort fourteen slips by sound or by their marks. With sound enabled, choose **Cover the next lines** and then **Hear the line**. A missing recording uncovers the text. There is no automatic speech.
+
+Make six lines for the class by typing or choosing words. The game compares one draft sentence at a time. It can accept a missing short vowel, except when that vowel separates two competing readings. Another valid sentence may fail this comparison. Use **See Tasnim’s line** to compare. A final note asks you to follow the meaning into a new situation.
+
+The tenth pattern covers only the marks on a single word. The letters are the same for a flag, knowledge, knowing and teaching. The full vocalisation is always available. An answer based on a clue or an earlier attempt can be rehearsed again separately.
+
+## What counts
+
+The school adapts List 9. The first ten patterns give 86 slips, 60 sentences to put together, ten inferences and ten final questions. Among the first 78 slips, 75 distinct complete lines have exact V4 matches. A match means that the registered text and speaker were found. A working recording does not establish pronunciation or teacher approval. The writing and the order of the patterns are drafts. A sound recording cannot decide whether the learner spoke correctly.
+
+Each first attempt stores a single digit for any wrong answer and any explicit help, and a small number for the open turn. The school log never keeps typed prose. A journey file checks the shape and limits of the log. A second tab with an older copy must first read the current one. The existing private activity sample observes only explicit first reveals and the first uninterrupted playback. Retrying a passage cannot increase it. The activity samples are partial. They do not establish the length of a course.
+
+From the project root, run `node scripts/revamp/inquiry/audit.mjs` with the optional local List 9 TSV as the argument for title matching. The report separates displayed words, original replies and actual recordings. The quiet Firefox scripts use `http://127.0.0.1:3131` by default. The walk script accepts pattern IDs, while play follows a wrong answer, reload and rehearsal. Listen requests the V4 files in a muted disposable browser and deliberately withholds one.

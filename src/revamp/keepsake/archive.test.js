@@ -3,6 +3,7 @@ import { indexedDB } from 'fake-indexeddb';
 import { webcrypto } from 'node:crypto';
 import { freshOpeningLearning } from '../../data/opening/learning.js';
 import { snapshot, encode, decode, restore, details } from './archive.js';
+import { lastBookPage } from '../bookshelf/progress.js';
 import { wipeSave } from '../shell/save.js';
 import { slots, keep, take } from './shelf.js';
 import reducer, { restoreJourney } from '../../store/slices/openingSlice.js';
@@ -234,7 +235,7 @@ it('can move the full shelf and the circle between devices without private notes
       i <= 140
         ? 'SHE-' + Math.ceil(i / 20) + '-' + String(((i - 1) % 20) + 1).padStart(2, '0')
         : 'CIR-' + String(i - 140).padStart(2, '0');
-    marks[id] = [i, 1, i % 2, 1];
+    marks[id] = [i % 2 ? i : lastBookPage, 1, i % 2, 1];
   }
   const shelf = { last: 'CIR-24', marks };
   storage.setItem(k, JSON.stringify(shelf));
@@ -249,10 +250,12 @@ it('can move the full shelf and the circle between devices without private notes
     { ...shelf, draft: 'private' },
     { last: 'SHE-1-01', marks: {} },
     { last: null, marks: { 'CIR-25': [1, 1, 0, 1] } },
-    ...[[1, 1, 0, 1, 'words'], [256, 1, 1, 1], [1, 0, 1, 0], [2, 3, 1, 0], true].map((m) => ({
-      last: null,
-      marks: { 'SHE-2-02': m },
-    })),
+    ...[[1, 1, 0, 1, 'words'], [lastBookPage + 1, 1, 1, 1], [1, 0, 1, 0], [2, 3, 1, 0], true].map(
+      (m) => ({
+        last: null,
+        marks: { 'SHE-2-02': m },
+      })
+    ),
   ]) {
     storage.setItem(k, JSON.stringify(bad));
     expect(() => snapshot(o, storage)).toThrow();
@@ -286,6 +289,30 @@ it('resumes the bound page in the writing room without retaining any personal pr
     altered({ ...file, words: 'private' }),
   ]) {
     storage.setItem(k, JSON.stringify(bad));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});
+
+it('keeps the school slip and first attempts but refuses private notes or impossible positions', async () => {
+  const { o, storage, f } = fixture();
+  const k = key('inquiry-v1');
+  const before = snapshot(o, storage);
+  const slip = { marks: '1230', now: 1 };
+  const data = { v: 1, files: { 'PAT-001': slip } };
+  storage.setItem(k, JSON.stringify(data));
+  const saved = await decode(await encode(snapshot(o, storage)));
+  restore(before, saved, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(saved, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(data);
+  for (const files of [
+    { 'PAT-999': slip },
+    { 'PAT-001': { ...slip, ownText: 'home' } },
+    { 'PAT-001': { ...slip, marks: '4' } },
+    { 'PAT-001': { ...slip, marks: '1'.repeat(25) } },
+    { 'PAT-001': { ...slip, now: 8 } },
+  ]) {
+    storage.setItem(k, JSON.stringify({ ...data, files }));
     expect(() => snapshot(o, storage)).toThrow();
   }
 });

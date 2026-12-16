@@ -1,4 +1,5 @@
 // An index into public pages only. Draft replies and private notes stay in memory.
+export const lastBookPage = 4095;
 export const bookshelfKey = 'gogo-revamp:bookshelf-v1';
 export const validBook = (id) =>
   typeof id === 'string' && /^(SHE-[1-7]-(0[1-9]|1\d|20)|CIR-(0[1-9]|1\d|2[0-4]))$/.test(id);
@@ -9,7 +10,7 @@ const bookmark = (v) =>
   v.length === 4 &&
   Number.isInteger(v[0]) &&
   v[0] >= 0 &&
-  v[0] <= 255 &&
+  v[0] <= lastBookPage &&
   [0, 1, 2].includes(v[1]) &&
   bit(v[2]) &&
   (v[1] !== 0 || !v[2]) &&

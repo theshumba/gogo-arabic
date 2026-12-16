@@ -1,0 +1,77 @@
+import { createRequire } from 'node:module';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { drawRoom, size } from '../../../src/revamp/inquiry/scene.js';
+const { PNG } = createRequire(import.meta.url)('playwright-core/lib/utilsBundle');
+const dest = resolve(process.argv[2] || '/tmp/gogo-inquiry');
+mkdirSync(dest, { recursive: true });
+const read = (name) => PNG.sync.read(readFileSync(name));
+const cast = read('public/assets/opening/people.png');
+const screens = {};
+const dir = 'public/revamp/places/';
+function sheet(id, label, width, height, render, zoom = 4) {
+  const scene = new PNG({ width: width * zoom, height: height * zoom });
+  const things = [];
+  function object({ label, x, y, width, height }) {
+    things.push({ name: label, x: x / 16, y: y / 16, w: width / 16, h: height / 16, kind: 'room' });
+  }
+  function block(x, y, w, h, color) {
+    if (!color || !Number.isInteger(x) || !Number.isInteger(y))
+      throw Error(id + ' invalid paint ' + [x, y, w, h, color]);
+    const rgb = typeof color === 'string' ? parseInt(color.slice(1) + 'ff', 16) : color;
+    for (let i = Math.max(0, y * zoom); i < Math.min((y + h) * zoom, scene.height); i++)
+      for (let j = Math.max(0, x * zoom); j < Math.min((x + w) * zoom, scene.width); j++)
+        scene.data.writeUInt32BE(rgb, 4 * (i * scene.width + j));
+  }
+  const paste = (b, s, t, w, h, x, y) => {
+    for (let i = 0; i < h; i++)
+      for (let j = 0; j < w; j++) {
+        const rgb = b.data.readUInt32BE(4 * ((t + i) * b.width + s + j));
+        if (rgb & 255) block(x + j, y + i, 1, 1, rgb);
+      }
+  };
+  const actor = (row, dir, x, y) => paste(cast, dir * 64, row * 24, 16, 24, x, y);
+  render(block, paste, actor, object);
+  const filename = id + '.png';
+  screens[filename] = { label, zoom, squarePx: 16, camera: [0, 0], things };
+  writeFileSync(resolve(dest, filename), PNG.sync.write(scene));
+}
+for (const [current, id, label] of [
+  ['script-class', 'school', 'Tasnim at the school'],
+  ['small-council', 'court', 'A second sitting'],
+  ['palm-groves', 'grove', 'The crooked row of palms'],
+]) {
+  const root = dir + current + '/';
+  const p = JSON.parse(readFileSync(root + 'place.json')),
+    ground = read(root + 'ground.png'),
+    art = read(root + 'objects.png');
+  sheet(
+    id + '-before',
+    p.label,
+    ground.width,
+    ground.height,
+    (_, paste, actor, take) => {
+      paste(ground, 0, 0, ground.width, ground.height, 0, 0);
+      for (const ob of p.objects.sort((a, b) => a.depth - b.depth)) {
+        if (ob.when && !ob.when.startsWith('!')) continue;
+        const [u, v, w, h] = ob.frame;
+        paste(art, u, v, w, h, ob.x, ob.y);
+        take({ label: ob.name, x: ob.x, y: ob.y, width: w, height: h });
+      }
+      for (const k of p.people) {
+        const x = k.x * 16,
+          y = k.y * 16 - 8;
+        actor(k.row, ['down', 'left', 'right', 'up'].indexOf(k.dir), x, y);
+        take({ label: k.name, x, y, width: 16, height: 24 });
+      }
+    },
+    current === 'palm-groves' ? 1 : 4
+  );
+  for (const n of [0, 3]) {
+    sheet(id + n, label, ...size, (plot, _paste, actor, take) =>
+      drawRoom(plot, id, n, actor, take)
+    );
+  }
+}
+writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
+console.log(dest);

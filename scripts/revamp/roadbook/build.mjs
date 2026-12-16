@@ -10,6 +10,7 @@ import { topics } from '../../../src/revamp/conversations/table.js';
 import { books } from '../../../src/revamp/bookshelf/catalogue.js';
 import { works } from '../../../src/revamp/writers/cases.js';
 import { requests } from '../../../src/revamp/careers/requests/list.js';
+import { limits } from '../../../src/revamp/inquiry/progress.js';
 const dir = dirname(fileURLToPath(import.meta.url));
 const text = (f) => readFileSync(resolve(dir, f), 'utf8');
 const b64 = (f) => readFileSync(resolve(dir, '../../../public/assets', f)).toString('base64');
@@ -24,7 +25,7 @@ const subjects = [
   requests.map((r) => r.id),
   topics.map((t) => t.id),
   works.map((w) => w.id),
-  null,
+  Object.keys(limits),
 ];
 assert.equal(state.steps.length, 8);
 assert.equal(state.writing.length, 9);

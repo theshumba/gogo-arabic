@@ -29,12 +29,14 @@ it('has space for every unsealed book and no drafts or unwritten classics', () =
   const marks = {};
   for (let n = 1; n <= 7; n++)
     for (let j = 1; j <= 20; j++)
-      marks['SHE-' + n + '-' + String(j).padStart(2, '0')] = [255, 1, 1, 1];
-  for (let j = 1; j <= 24; j++) marks['CIR-' + String(j).padStart(2, '0')] = [180, 2, 1, 1];
+      marks['SHE-' + n + '-' + String(j).padStart(2, '0')] = [4095, 1, 1, 1];
+  for (let j = 1; j <= 24; j++) marks['CIR-' + String(j).padStart(2, '0')] = [4095, 2, 1, 1];
   const full = { marks, last: 'SHE-7-20' };
   expect(Object.keys(marks)).toHaveLength(164);
   expect(isBookshelf(full)).toBe(true);
-  expect(JSON.stringify(full).length).toBeLessThan(8192);
+  expect(new TextEncoder().encode(JSON.stringify(full)).length).toBeLessThan(8192);
+  const old = { marks: { [left]: [255, 2, 1, 1] }, last: left };
+  expect(cleanBookshelf(old)).toEqual(old);
   expect(cleanBookshelf(full)).toEqual(full);
   for (const id of [
     'CLA-01',
@@ -53,7 +55,7 @@ it('has space for every unsealed book and no drafts or unwritten classics', () =
   for (const v of [
     [-1, 1, 1, 1],
     [0, 0, 1, 1],
-    [256, 0, 0, 0],
+    [4096, 0, 0, 0],
     [0, 3, 1, 1],
     [1, null, 0, 1],
     [1, 1, 2, 0],

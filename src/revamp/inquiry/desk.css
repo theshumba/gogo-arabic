@@ -1,0 +1,49 @@
+.iq-desk .iq-strip {
+  width: min(100%, 68vh);
+  max-height: none;
+  aspect-ratio: 240 / 88;
+  height: auto;
+  object-fit: contain;
+}
+.iq-pair {
+  display: grid;
+  gap: 4px 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 216px), 1fr));
+}
+.iq-pair .rr-quote {
+  margin: 0;
+  min-width: 0;
+}
+.iq-desk .rr-quote > p:last-child {
+  margin-bottom: 0;
+}
+.iq-work .rr-rack {
+  justify-content: center;
+}
+.iq-work .rr-lineup bdi {
+  flex: 1;
+}
+.iq-work .rr-lineup {
+  margin-top: 6px;
+}
+.iq-work :is(.rr-quote, .rr-lineup) .kt-ar {
+  overflow-wrap: anywhere;
+}
+.iq-work .rr-answers {
+  gap: 7px;
+}
+.iq-desk :is(.rr-flat, .pbtn, .rr-chip) {
+  touch-action: manipulation;
+}
+@media (max-height: 520px) and (min-width: 670px) {
+  .iq-work .iq-strip {
+    float: right;
+    width: 38%;
+    margin: 4px 0 8px 10px;
+  }
+  .iq-pair,
+  .iq-work .rr-answers,
+  .iq-work .rr-lineup {
+    clear: both;
+  }
+}
