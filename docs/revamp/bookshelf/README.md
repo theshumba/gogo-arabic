@@ -29,3 +29,5 @@ The first Grade 4 book, The night copyist, has 4,931 Arabic words over eight sit
 Longer books have a short catalogue card in `editions.js` and a literal local import of a complete text in `stories`. Opening checks the title, word count, length label, drawer and chapter count before moving a bookmark. A missing volume can be retried or left for later. The audit opens every local edition, including those served separately from the library screen.
 
 How to get lost is a shorter Grade 4 edition with 1,763 words across eight sittings. Rafa’s family annotate a guide whose advice keeps travellers from reaching their destination. Reconstruct a torn page, then compare your reading against the one her father brings home.
+
+In the Marketplace, The partnership is a shorter edition with eight sittings and 1,741 words. A tea boy sees two friends on separate shifts. A drawing pupil, two colours of ink and a toy boat help him see why their records disagree. Thirty customers gives another eight full sittings, 4,860 words and thirty numbered encounters over one day. Look for a knot, a measure and the third half of an apple. The clues combine in the last sitting.

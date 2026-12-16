@@ -4032,4 +4032,10 @@ A dog goes home to one family in the morning and another at night. A woman deliv
 
 The words to choose from are all on the page. Only one extract answers the question. Write back the account and get a nod from the person who gave it. The first choice brings out a folded paper. The second determines what happens when the two families meet again.
 
-Where the story stands, the first hearing has two sittings, thirty questions and twenty-four lines to write. The journey keeps both choices. It leaves the actual words out. These are draft accounts to read.
+### 477. Thirty customers
+
+Two friends take turns in a shop. The tea boy brings a different account of their working day. At another stall Salih’s sister has been through and left something for a careful reader to notice.
+
+The partnership has eight shorter sittings. Thirty customers has eight full ones with all thirty visits in a day.
+
+Where the story stands, Dima has 64 books and a circle. Together they carry 50,831 words of draft Arabic over 177 sittings.

@@ -123,7 +123,7 @@ it('checks the complete text, attached glossary, answers and evidence on every p
     expect(t.pages.length).toBeLessThanOrEqual(4095);
     expect(t.wordCount, t.id).toBeGreaterThanOrEqual(60);
     expect(t.chapters.length, t.id).toBe(sittingCounts[t.grade]);
-    if ((t.grade > 0 && t.grade <= 3) || t.id === 'SHE-4-01') {
+    if ((t.grade > 0 && t.grade <= 3) || ['SHE-4-01', 'SHE-4-04'].includes(t.id)) {
       expect(t.shortEdition, t.id).toBe(false);
       for (const h of t.chapters)
         expect(h.lines.flatMap((l) => l.words).length, t.id).toBeGreaterThanOrEqual(
@@ -279,4 +279,24 @@ it('uses only a title card to choose and resume a long book and can retry a fail
   expect(calls).toBe(2);
   await expect(openVolume({ ...t, wordCount: 1 })).rejects.toThrow('Wrong edition');
   await expect(openVolume({ ...t, heading: 'stale' })).rejects.toThrow('Wrong volume');
+});
+
+it('keeps the clue to the sibling in the market day before the answer is revealed', () => {
+  const t = byId.get('SHE-4-04');
+  const guests = [];
+  for (const h of t.chapters)
+    for (const line of h.lines) {
+      if (
+        /^(One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Eleven|Twelve|Thirteen|Fourteen|Fifteen|Sixteen|Seventeen|Eighteen|Nineteen|Twenty(?:-[a-z]+)?|Thirty)\./.test(
+          line.en
+        )
+      )
+        guests.push(line);
+    }
+  expect(guests.length).toBe(30);
+  expect(guests[21].en).toContain('a woman in grey');
+  expect(t.chapters[5].lines[10].en).toContain('her left hand');
+  const last = t.chapters.at(-1);
+  expect(last.lines[last.check.at].en).toContain('woman in grey');
+  expect(last.check.answer.en).toMatch(/^Twenty-two/);
 });

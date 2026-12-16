@@ -14,4 +14,16 @@ export const editions = [
     true,
     () => import('./stories/lost.js'),
   ],
+  [
+    'SHE-4-03|Marketplace|The partnership|الشَّرَاكَةُ|Idris|Door|I gave them a key each. The tea boy says I should have given them a tour. Watch the doors on page three.',
+    1741,
+    true,
+    () => import('./stories/partners.js'),
+  ],
+  [
+    'SHE-4-04|Marketplace|Thirty customers|ثَلَاثُونَ زَبُونًا|Salih|Thread|One called me brother, another ate my lunch. Find my sister among the thirty people who crossed the threshold that day. I’ve left her number off the cover.',
+    4860,
+    false,
+    () => import('./stories/thirty.js'),
+  ],
 ];
