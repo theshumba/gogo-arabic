@@ -59,6 +59,8 @@ try {
         errand: true,
         basketKnot: true,
         roadOpen: true,
+        oasisMasterPassed: true,
+        libraryMasterPassed: true,
         delivered: true,
         bread: true,
       };
@@ -70,6 +72,7 @@ try {
     await page.locator('canvas').first().waitFor();
     await page.waitForTimeout(900);
     for (const label of [
+      'Manuscript',
       'The way home',
       'The long table',
       'The reading room',
@@ -92,6 +95,18 @@ try {
       await page.getByRole('dialog').first().waitFor();
       await page.waitForTimeout(650);
       await shot(label.replaceAll(' ', '-'));
+      if (label === 'Manuscript') {
+        await btn(/^Page 1,/);
+        await btn('Next line');
+        await btn('Meanings');
+        await page.getByText('The basket was empty.').waitFor();
+        await page.waitForTimeout(850);
+        await shot('first-leaf');
+        await btn(/^Next · Library/);
+        await page.waitForTimeout(1100);
+        await shot('last-reader');
+        await btn('Back to the book');
+      }
       if (label === 'The long table') {
         await btn(/^Reading/);
         await btn('bread');
@@ -195,6 +210,11 @@ try {
         await btn(/^Home$/);
         await page.waitForTimeout(680);
         await shot('house');
+        await btn(/^Kitchen$/);
+        await page.getByRole('searchbox', { name: 'Find a dish or ingredient' }).fill('Wheat loaf');
+        assert.equal(await page.locator('.hs-recipes strong').first().innerText(), 'Wheat loaf');
+        await page.waitForTimeout(350);
+        await shot('cookbook');
       }
       if (label === 'Expeditions') {
         await btn('Explore on foot');
@@ -214,6 +234,9 @@ try {
         await btn('Paddock');
         await page.waitForTimeout(450);
         await shot('paddock');
+        await btn(/^Yard$/);
+        await page.waitForTimeout(480);
+        await shot('stable');
       }
       if (label === 'Beacon trials') {
         await btn('Team arena');

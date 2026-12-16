@@ -3362,4 +3362,12 @@ The vegetable under glass, the lavender by the hive and the tree in the fruit gr
 
 One of three orders each morning can be a reason to read a name on a slip, work out what will grow and serve the dish with a side. The words come from the existing book. The hand that moves the plate at the counter can also undo the sale and put the ingredients and coins back.
 
-Where the story stands, the three new stories have played on a laptop and two phone sizes after setting up earlier progress. The nursery, new keepers and team matches are ready for the same public build.
+### 356. The page opposite
+
+A player could open the manuscript again and find the seal, the scholar and the next road. The page opposite was missing. It now has a picture and a short story in vowelled Arabic. The book can unfold in full or let a beginner take one line at a time. There is a detail to find in each picture. Meanings are a separate choice. A missed detail gives a clue.
+
+The first picture has the bakery, the baskets and the queue. A blue cloth hangs over the rim of one basket. If water came first, the reader kept it for Mum. The Library entry changes after the lending slip. At the Coast the right courier stays with the jar. If the last page has a title, the guard’s account goes under it exactly as he knew it then.
+
+Each of the eight pictures is drawn on a grid of 240 by 88. Eight missing pixels behind the market gate came to light when each mark was checked against the blank paper. The sand now reaches under the stall. The book and the return to the right page worked with keys and taps on four screen sizes. The same player planted the new broccoli variety and found the exact dishes in the cookbook.
+
+Where the story stands, the sealed pages remain in place. The new facing pages are written drafts. Passage through the seven gates, binding the manuscript, home and the work with Suha ran again after simulated earlier learning.
