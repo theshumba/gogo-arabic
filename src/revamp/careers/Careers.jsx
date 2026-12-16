@@ -1,3 +1,5 @@
+import Workshop from './Workshop.jsx';
+import { useMenuPad } from '../vault/deckInput.js';
 import { useState, useRef, useEffect } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { playWord, quiet, stopWord } from '../shell/sound.js';
@@ -14,7 +16,7 @@ import { Fieldwork, Powers } from './Puzzle.jsx';
 import { Atelier, Meter, count } from './Atelier.jsx';
 import './careers.css';
 
-const pages = ['Orders', 'Commissions', 'Skills', 'Gear', 'Practice', 'Profile'];
+const pages = ['Orders', 'Workshop', 'Commissions', 'Skills', 'Gear', 'Practice', 'Profile'];
 const sections = [...pages, 'Projects', 'Exhibitions'];
 const unsaved = 'Storage unavailable. You can play, but these changes will not be saved.';
 function openBook() {
@@ -145,6 +147,7 @@ function Orders({ state, b, s, job, act, notice, go }) {
         <button className="cr-primary" onClick={() => go('Commissions')}>
           Take a commission
         </button>
+        <button onClick={() => go('Workshop')}>Enter workshop</button>
       </div>
     </div>
   );
@@ -310,6 +313,8 @@ export default function Careers({ onClose, entry, onSection, onActivity }) {
           equip: 'Tool selection saved.',
           buy: 'Upgrade fitted.',
           train: 'One point spent.',
+          learn: 'One point spent.',
+          returnSpec: 'Specialism points returned.',
           respec: 'Points refunded.',
           pin: arg === null ? 'Stamp unpinned.' : 'Stamp pinned for all trades.',
           prestige: 'A new apprenticeship has begun.',
@@ -346,9 +351,16 @@ export default function Careers({ onClose, entry, onSection, onActivity }) {
   };
   const started = state.background !== null;
   const activePage = pages.includes(tab) ? tab : 'Profile';
-  const Screen = { Orders, Commissions: Fieldwork, Skills, Gear, Profile: Record, Practice }[
-    activePage
-  ];
+  useMenuPad(panel, !started || activePage !== 'Workshop', onClose);
+  const Screen = {
+    Orders,
+    Workshop,
+    Commissions: Fieldwork,
+    Skills,
+    Gear,
+    Profile: Record,
+    Practice,
+  }[activePage];
   return (
     <div
       ref={panel}
@@ -381,8 +393,28 @@ export default function Careers({ onClose, entry, onSection, onActivity }) {
           <Introduction {...props} />
         ) : (
           <>
-            <nav className="cr-controls">
-              <TradePicker {...{ state, select }} />
+            <nav
+              className={activePage === 'Workshop' ? 'cr-controls ws-nav' : 'cr-controls'}
+              aria-label="Career pages"
+            >
+              <TradePicker
+                {...{ state, select: activePage === 'Workshop' ? (i) => act('select', i) : select }}
+              />
+              {activePage === 'Workshop' && (
+                <select
+                  className="ws-page"
+                  aria-label="Career page"
+                  value={activePage}
+                  onChange={(e) => go(e.target.value)}
+                >
+                  {pages.map((page) => (
+                    <option key={page} value={page}>
+                      {page}
+                      {page === 'Skills' ? ' (' + s.spare + ')' : ''}
+                    </option>
+                  ))}
+                </select>
+              )}
               {pages.map((n) => (
                 <button key={n} aria-pressed={activePage === n} onClick={() => go(n)}>
                   {n}
@@ -390,22 +422,28 @@ export default function Careers({ onClose, entry, onSection, onActivity }) {
                 </button>
               ))}
             </nav>
-            <div className="cr-mobile">
-              <Atelier {...{ job, b, state }} />
-              <Meter name="Energy" value={s.energy} max={s.cap} />
-              <Meter name={job.resource} value={work.info.power} max={work.info.cap} />
-            </div>
-            <div className="cr-columns">
-              <section className="cr-stack">
-                <Screen
-                  {...props}
-                  key={tab === 'Practice' ? tab : tab + state.career}
-                  advance={() => sign(null)}
-                />
-                {tab !== 'Orders' && notice && <small role="status">{notice}</small>}
-              </section>
-              <Side {...props} />
-            </div>
+            {activePage === 'Workshop' ? (
+              <Workshop {...props} key={state.career} />
+            ) : (
+              <>
+                <div className="cr-mobile">
+                  <Atelier {...{ job, b, state }} />
+                  <Meter name="Energy" value={s.energy} max={s.cap} />
+                  <Meter name={job.resource} value={work.info.power} max={work.info.cap} />
+                </div>
+                <div className="cr-columns">
+                  <section className="cr-stack">
+                    <Screen
+                      {...props}
+                      key={tab === 'Practice' ? tab : tab + state.career}
+                      advance={() => sign(null)}
+                    />
+                    {tab !== 'Orders' && notice && <small role="status">{notice}</small>}
+                  </section>
+                  <Side {...props} />
+                </div>
+              </>
+            )}
           </>
         )}
       </div>

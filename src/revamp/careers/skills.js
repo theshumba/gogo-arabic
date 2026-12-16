@@ -1,3 +1,4 @@
+import { lessons, fieldBenefits, entrances, prior } from './lessons.js';
 import { fieldNotes } from './notes.js';
 import { activePin } from './exhibitions.js';
 import { honours } from './district.js';
@@ -37,89 +38,79 @@ const extras = {
   shift: (n) => '+' + n + ' energy on a new shift',
   mentor: (n, job) => job.partner + ' earns ' + n + ' career XP when helping',
 };
-// The graph is four ten-step paths in each of a profession’s three books.
-// Every step has its original rank benefit plus a commission-specific benefit.
-// Four paths stay independent so old allocations are valid without rewriting.
+// Keep the original commission benefits and the order of the rank counters.
 const paths = [
   [
-    ['Pacing', 'grace'],
-    ['Tool care', 'reserve'],
-    ['Comfort break', 'rest'],
-    ['Steady hands', 'tolerance'],
-    ['End of shift', 'shift'],
-    ['Measured effort', 'grace'],
-    ['Team lift', 'partner', 2],
-    ['Extra capacity', 'reserve'],
-    ['Second wind', 'rest'],
-    ['Lead by example', 'mentor'],
+    ['grace'],
+    ['reserve'],
+    ['rest'],
+    ['tolerance'],
+    ['shift'],
+    ['grace'],
+    ['partner', 2],
+    ['reserve'],
+    ['rest'],
+    ['mentor'],
   ],
   [
-    ['First invoice', 'fee'],
-    ['Quality check', 'perfect'],
-    ['Joint order', 'partner'],
-    ['Stock allowance', 'fee'],
-    ['Finishing touch', 'perfect', 2],
-    ['Repeat buyers', 'fee'],
-    ['Shared delivery', 'partner', 2],
-    ['Signed receipt', 'fee'],
-    ['Special order', 'perfect', 3],
-    ['Guild contract', 'fee', 3],
+    ['fee'],
+    ['perfect'],
+    ['partner'],
+    ['fee'],
+    ['perfect', 2],
+    ['fee'],
+    ['partner', 2],
+    ['fee'],
+    ['perfect', 3],
+    ['fee', 3],
   ],
   [
-    ['Margin notes', 'help'],
-    ['Apprentice journal', 'base'],
-    ['Tutor feedback', 'bonus'],
-    ['Rehearsal', 'grace'],
-    ['Cross check', 'tolerance'],
-    ['Annotated plan', 'help'],
-    ['Field notes', 'base'],
-    ['Demonstration', 'bonus'],
-    ['Partner lesson', 'mentor'],
-    ['Teaching licence', 'bonus', 2],
+    ['help'],
+    ['base'],
+    ['bonus'],
+    ['grace'],
+    ['tolerance'],
+    ['help'],
+    ['base'],
+    ['bonus'],
+    ['mentor'],
+    ['bonus', 2],
   ],
   [
-    ['Tool reset', 'recharge'],
-    ['Hand rhythm', 'grace'],
-    ['Busy morning', 'reserve'],
-    ['Quick recovery', 'rest'],
-    ['Second set', 'recharge'],
-    ['Reserve stock', 'refund'],
-    ['Spare tools', 'reserve'],
-    ['Clean handover', 'grace'],
-    ['Finish early', 'refund'],
-    ['Perfect cadence', 'discount'],
+    ['recharge'],
+    ['grace'],
+    ['reserve'],
+    ['rest'],
+    ['recharge'],
+    ['refund'],
+    ['reserve'],
+    ['grace'],
+    ['refund'],
+    ['discount'],
   ],
 ];
-const specialNames = {
-  steps: ['Dry run', 'Batch pricing', 'Process notes', 'Smooth handover'],
-  weigh: ['Light load', 'Portion pricing', 'Scale readings', 'Weight check'],
-  agenda: ['Time buffer', 'Slot pricing', 'Planning notes', 'Shift change'],
-  weave: ['Steady repeat', 'Pattern pricing', 'Colour key', 'Clean edges'],
-  path: ['Trail rest', 'Route pricing', 'Landmark notes', 'Short crossing'],
-  flow: ['Steady current', 'Connection pricing', 'Line diagram', 'Balanced flow'],
-  sort: ['Extra shelf', 'Grade pricing', 'Reference labels', 'Fast filing'],
-  inspect: ['Second glance', 'Inspection fee', 'Comparison notes', 'Final review'],
-};
 export function skillTree(job, spec) {
-  const project = commissions[job.index][spec];
+  const project = commissions[job.index][spec],
+    id = job.index * 3 + spec,
+    cards = lessons(id);
   return paths.flatMap((nodes, branch) =>
-    nodes.map(([label, stat, amount = 1], k) => {
-      let name = label;
+    nodes.map(([stat, amount = 1], k) => {
+      const card = cards[k],
+        skill = card.titles[branch],
+        index = branch * 10 + k;
       const notes = branch === 2 && k === 3 ? fieldNotes[project.kind] : null;
-      if (notes) name = notes[0];
-      if (k === 0) name = specialNames[project.kind][branch];
-      if (k === 4)
-        name = [
-          job.tool + ' care',
-          job.partner + ' orders',
-          job.instrument + ' notes',
-          job.signature,
-        ][branch];
+      const name = notes ? notes[0] : skill;
       const slot = branch + 4 * spec;
       return {
         id: job.index + '.' + spec + '.' + branch + '.' + k,
         parent: k ? job.index + '.' + spec + '.' + branch + '.' + (k - 1) : null,
         title: name,
+        skill,
+        index,
+        card: card.titles[0],
+        kind: card.kind,
+        parents: entrances(id, index),
+        field: fieldBenefits[branch] + ' on “' + card.titles[0] + '”.',
         track: branches[branch][0],
         tier: k + 1,
         branch,
@@ -138,9 +129,9 @@ export function skillTree(job, spec) {
 }
 export const allocation = (book, spec) => {
   const output = Object.fromEntries(Object.keys(extras).map((k) => [k, 0]));
-  for (const [branch, track] of paths.entries()) {
-    const n = book.ranks[spec * 4 + branch];
-    for (const [, kind, nudge = 1] of track.slice(0, n)) output[kind] += nudge;
+  for (const i of prior(book, spec)) {
+    const [kind, nudge = 1] = paths[Math.floor(i / 10)][i % 10];
+    output[kind] += nudge;
   }
   return output;
 };
@@ -176,7 +167,7 @@ export function badges(state, record, job, spec) {
       Math.min(2, record.prestige || 0)
   );
   const power = Math.min(record.power ?? 2, cap);
-  const annotated = record.ranks[spec * 4 + 2] >= 4;
+  const annotated = prior(record, spec).has(23);
   const personal = record.completed?.[spec] || 0;
   const rest = skill.rest + (active === 1 ? 1 : 0);
   const endgame = personal >= 6;

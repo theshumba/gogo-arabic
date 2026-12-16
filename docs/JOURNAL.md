@@ -3472,4 +3472,10 @@ Four clubs contest the eighteen districts. The council can ask for a season of s
 
 The Lantern Coast log was separate from the old races. That helped somebody who wanted to go back to a familiar trial, but it also meant a traveller carrying a copy of the journey to another browser would leave their crew behind. The shelf now packs both records. The full rules of the crossing are loaded when the traveller moves a coastal log, so an ordinary trip to the bakery need not load the competition.
 
-Where the story stands, a local file moved a crew mid-run, kept its position and could be replaced by an earlier journey without a coastal log. A copy with a runner outside the course was refused. Sound choices remain on the device.
+### 374. The first ferry and the last reader
+
+The baker has one question before the ferry leaves. How do you get the bread into the right baskets in time? A weaver has half a pattern from a chest, and a translator hears two people telling different versions of the same walk. Across forty-two trades, each of three specialities now has a story in three chapters. There are nine ways of playing the bench puzzles, 1,260 work cards and a forty-point skill tree for each speciality. Three of the 126 little pictures earned for the wall will fit above the looms at a time. A second player can join at the same table by passing the device.
+
+In the Library a pupil copied a page so well that even the ink blot was there. A visitor thanked Leen for the quiet and sat outside to read. An argument over two keys could be settled by noticing that the rule about the gate had changed. Uncle Hasan, who wanted someone to read the second half of a book, could listen to a pupil reciting the first half from memory. Finally two copies of one loan arrived on the returns cart. One was a gift.
+
+Where the story stands, all twenty Library cases have opened at their own objects in local play. Taken with the Oasis work and Mum’s papers that gives 287 messages, or 327 with the extra sheets on the same save. The workshop stories are in English with Arabic drawn from the existing lessons. No new voice or language approval has been assumed.

@@ -1,3 +1,7 @@
+import { prior, canLearn } from './lessons.js';
+import { chapter } from './catalogue.js';
+import { capstone } from './careerMastery.js';
+import { mastered } from './service.js';
 import { Exhibition } from './Exhibition.jsx';
 import { useState } from 'react';
 import { jobs } from './occupations.js';
@@ -15,15 +19,19 @@ import {
 import { districtPlans, districtReport } from './district.js';
 import { Tabs, count, Meter } from './Atelier.jsx';
 
-function Tree({ job, b, s, act }) {
+function Tree({ job, b, s, act, go }) {
   const [focused, setFocus] = useState(null);
   const [confirm, ask] = useState(false);
   const tree = skillTree(job, b.focus);
-  const def = tree.find((node) => b.ranks[node.slot] === node.tier - 1);
+  const story = chapter(job, b.focus);
+  const record = b.workshops?.[b.focus];
+  const known = prior(b, b.focus);
+  const allowed = (n) => canLearn(story.id, known, n.index);
+  const def = tree.find(allowed);
   const node = tree.find((it) => it.id === focused) || def || tree[0];
-  const progress = b.ranks[node.slot];
-  const next = node.tier === progress + 1;
-  const owned = node.tier <= progress;
+  const next = allowed(node),
+    owned = known.has(node.index);
+  const badge = record && mastered(record);
   const inspect = (entry, target) => {
     setFocus(entry.id);
     ask(false);
@@ -43,7 +51,7 @@ function Tree({ job, b, s, act }) {
   }
   function learn() {
     if (!next || s.spare < 1) return;
-    act('train', node.slot);
+    act('learn', node.index);
     ask(false);
     if (node.tier < 10) setFocus(tree[node.branch * 10 + node.tier].id);
     else setFocus(null);
@@ -52,7 +60,7 @@ function Tree({ job, b, s, act }) {
     <>
       <div className="cr-row cr-ends">
         <strong>{count(s.spare, 'point')} available</strong>
-        <small>{tree.filter((n) => b.ranks[n.slot] >= n.tier).length}/40 trained here</small>
+        <small>{known.size}/40 trained here</small>
       </div>
       <div className="cr-skillset">
         {branches.map(([name], branch) => (
@@ -62,9 +70,8 @@ function Tree({ job, b, s, act }) {
             </small>
             <div className="cr-nodes">
               {tree.slice(branch * 10, branch * 10 + 10).map((n) => {
-                const rank = b.ranks[n.slot],
-                  chosen = n === node;
-                const status = n.tier <= rank ? 'trained' : n.tier === rank + 1 ? 'next' : 'locked';
+                const chosen = n === node;
+                const status = known.has(n.index) ? 'trained' : allowed(n) ? 'next' : 'locked';
                 const index = branch * 10 + n.tier - 1;
                 return (
                   <button
@@ -72,8 +79,8 @@ function Tree({ job, b, s, act }) {
                     data-node={index}
                     tabIndex={chosen ? 0 : -1}
                     aria-pressed={chosen}
-                    aria-label={n.track + ' ' + n.tier + ' · ' + n.title + ' · ' + status}
-                    title={n.title + ' · ' + n.effect}
+                    aria-label={n.track + ' ' + n.tier + ' · ' + n.skill + ' · ' + status}
+                    title={n.skill + ' · ' + n.field}
                     data-status={status}
                     onClick={() => inspect(n)}
                     onKeyDown={(e) => key(e, index)}
@@ -90,7 +97,8 @@ function Tree({ job, b, s, act }) {
         <small>
           {node.track} · Step {node.tier}
         </small>
-        <strong>{node.title}</strong>
+        <strong>{node.skill}</strong>
+        <p>{node.field}</p>
         <p>{node.effect}</p>
         {next ? (
           <button
@@ -103,28 +111,37 @@ function Tree({ job, b, s, act }) {
           </button>
         ) : (
           <div className="cr-row">
-            <small>
-              {owned ? 'Trained.' : 'Requires step ' + (node.tier - 1) + ' in this path.'}
-            </small>
-            {progress < 10 && (
-              <button onClick={() => inspect(tree[node.branch * 10 + progress])}>
-                See step {progress + 1}
-              </button>
+            {owned ? (
+              <small>Trained</small>
+            ) : (
+              <>
+                <small>Learn either</small>
+                {node.parents.map((i) => (
+                  <button key={i} onClick={() => inspect(tree[i])}>
+                    {tree[i].track} {tree[i].tier} · {tree[i].skill}
+                  </button>
+                ))}
+              </>
             )}
+            {owned && def && <button onClick={() => inspect(def)}>Next open step</button>}
           </div>
         )}
       </section>
       <p>
-        Each path starts at 1. Rank benefits apply across the trade. Extra effects apply in this
-        specialism. Four steps add 1 token to matching work. Practice step 4 puts a guide beside the
-        board.
+        Start with any step 1. A step opens the next one in its row and a crossing into another row.
+        Choose a locked step to see both ways in. Rank benefits apply across this trade. The other
+        effects belong to {job.specs[b.focus].toLowerCase()}.
       </p>
+      <div className="cr-ticket cr-stack">
+        <strong>
+          {story.capstone} · {badge ? 'Mastered' : 'Master trial'}
+        </strong>
+        <p>{capstone(story.id).text}</p>
+        <button onClick={() => go('Workshop')}>Visit {story.title}</button>
+      </div>
       {confirm ? (
         <div className="cr-row">
-          <p>
-            Refund points in all three specialisms for this trade? Your XP, tools and work records
-            stay with you.
-          </p>
+          <p>Choose which points to return. Your XP, tools and work records stay with you.</p>
           <button
             onClick={() => {
               act('respec');
@@ -133,6 +150,16 @@ function Tree({ job, b, s, act }) {
             }}
           >
             Refund all points
+          </button>
+          <button
+            disabled={!known.size}
+            onClick={() => {
+              act('returnSpec');
+              setFocus(null);
+              ask(false);
+            }}
+          >
+            Refund {job.specs[b.focus]} only
           </button>
           <button onClick={() => ask(false)}>Keep skills</button>
         </div>
@@ -152,7 +179,8 @@ export function Skills(props) {
     </div>
   );
 }
-export function Gear({ b, job, act, station }) {
+export function Gear({ b, job, act, station, go }) {
+  const workshop = chapter(job, b.focus);
   return (
     <div className="cr-stack">
       <h3>{job.title} tools</h3>
@@ -180,6 +208,17 @@ export function Gear({ b, job, act, station }) {
           </div>
         );
       })}
+      <div className="cr-branch">
+        <div>
+          <strong>{workshop.tool}</strong>
+          <p>
+            {b.workshops?.[b.focus]?.complete
+              ? 'Collect at Specialist kit for a free first use each shift.'
+              : 'Finish the first chapter in ' + job.specs[b.focus] + ' to earn it.'}
+          </p>
+        </div>
+        <button onClick={() => go('Workshop')}>Specialist kit</button>
+      </div>
       <h3>Permanent upgrades</h3>
       {gear.map(([name, effect], i) => {
         const max = i === 2 ? 1 : 5;

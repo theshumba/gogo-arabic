@@ -1,3 +1,6 @@
+import { cleanShelf, exhibit } from './souvenirs.js';
+import { restoreCases, shift } from './service.js';
+import { prior, buyNode, cleanChoices } from './lessons.js';
 import { eligible, pinLevel } from './exhibitions.js';
 import { jobs } from './occupations.js';
 import { badges, limits, totalSeals, toolPrice } from './skills.js';
@@ -45,7 +48,7 @@ function cleanRuns(raw) {
   }
   return runs;
 }
-function checked(b) {
+function checked(b, career) {
   const tuple = (a, n, max) =>
     Array.isArray(a) && a.length === n && a.every((v) => validCount(v) && v <= max);
   if (
@@ -57,6 +60,8 @@ function checked(b) {
   )
     return null;
   const out = { ...blankJob(), ...b };
+  if ('workshops' in b) out.workshops = restoreCases(b.workshops, career);
+  if ('learned' in b) out.learned = cleanChoices(b, career);
   for (const [key, max] of Object.entries({
     focus: 2,
     prestige: limits.prestige,
@@ -108,7 +113,7 @@ export function restore(raw) {
     const books = {};
     for (const [id, b] of Object.entries(s.books)) {
       if (!validCount(+id) || id !== String(+id) || !careers[id]) continue;
-      const clean = checked(b);
+      const clean = checked(b, +id);
       if (clean) books[id] = clean;
     }
     if (!validCount(s.pin) || !pinLevel(books[s.pin])) delete s.pin;
@@ -118,6 +123,7 @@ export function restore(raw) {
           ([k, n]) => Object.hasOwn(domains, k) && validCount(n)
         )
       );
+    if ('shelf' in s) s.shelf = cleanShelf(s.shelf, books);
     return { ...s, books };
   } catch {
     return initial;
@@ -195,6 +201,7 @@ export function update(state, type, arg) {
   if (type === 'start' && state.background === null && Number.isInteger(arg) && backgrounds[arg])
     return { ...state, background: arg };
   if (state.background === null) return state;
+  if (type === 'shelf') return exhibit(state, arg);
   if (type === 'take') {
     const { career, focus, exhibit = false } = arg || {};
     if (!validCount(career) || !careers[career] || !validCount(focus) || focus > 2) return state;
@@ -209,6 +216,7 @@ export function update(state, type, arg) {
   const b = book(state);
   const s = stats(state);
   const info = badges(state, b, jobs[state.career], b.focus);
+  if (type === 'workshop') return shift(state, b, s, arg);
   if (workActions.includes(type)) return dispatch(state, b, s, type, arg);
   let patch;
   if (type === 'pin') {
@@ -251,13 +259,20 @@ export function update(state, type, arg) {
       prestige: b.prestige + 1,
       earned: 0,
       ranks: Array(12).fill(0),
+      learned: {},
       spent: 0,
       study: 0,
       rest: 0,
     };
   }
   if (type === 'rest') patch = { spent: 0 };
-  if (type === 'respec') patch = { ranks: Array(12).fill(0) };
+  if (type === 'respec') patch = { ranks: Array(12).fill(0), learned: {} };
+  if (type === 'returnSpec') {
+    const learned = { ...b.learned };
+    delete learned[b.focus];
+    patch = { ranks: b.ranks.map((v, i) => (Math.floor(i / 4) === b.focus ? 0 : v)), learned };
+  }
+  if (type === 'learn' && s.spare > 0) patch = buyNode(b, state.career, b.focus, arg);
   if (
     type === 'buy' &&
     Number.isInteger(arg) &&
@@ -274,8 +289,13 @@ export function update(state, type, arg) {
     arg < 12 &&
     s.spare > 0 &&
     b.ranks[arg] < 10
-  )
-    patch = { ranks: b.ranks.map((n, i) => n + Number(i === arg)) };
+  ) {
+    const spec = Math.floor(arg / 4),
+      known = prior(b, spec);
+    let n = 10 * (arg % 4);
+    while (known.has(n)) n++;
+    patch = buyNode(b, state.career, spec, n);
+  }
   if (type === 'answer' && s.energy > 0) {
     const { options, right, large } = order(state);
     if (!options.includes(arg)) return state;
