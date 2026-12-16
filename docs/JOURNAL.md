@@ -3133,4 +3133,10 @@ There are twelve quieter ways back into a lesson in the Oasis and Library. When 
 
 A save could remember the first three answers of a challenge but forget to show the fourth question. After a reload in Firefox, the traveller now picked up at four, gave thirteen more answers and opened the north road. The player can leave an unfinished attempt and keep the practice. A timed attempt keeps its original deadline.
 
-Where the story stands, the first morning, return visits and the road through the Palace share one save. The next stretch of the visual remake is the north road into Omar's palm groves. The full length and independent language outcomes remain open.
+### 323. Tracks in the dust
+
+The old road was a long sandy bend. The new tracks turn between two pairs of tiled stones. A line of footprints heads off towards the shade where Hassan left his bag.
+
+In the orchard, the first palms hid Jaddah. The fronds now lean away from the people standing beside them. Water at the sluice changes the beds below the trees. A traveller in Firefox passed through the village gate, walked between the stones and across the channel, then turned into Omar’s hut.
+
+Where the story stands, eight places have the new look. The next rooms are Omar’s hut and the date store. The whole route still needs independent play and timing with learners.

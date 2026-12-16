@@ -57,6 +57,48 @@ try {
   assert.equal(result.trial.status, 'passed');
   assert(result.facts.roadOpen);
   console.log('Reload at 4 of 16. Completed the remaining 13 decisions. Road open.');
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(200);
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(400);
+  const place = async (id) => {
+    await page.waitForFunction(
+      (id) => {
+        const sc = window.__gogoRevamp.scene();
+        return sc?.place?.id === id && sc?.walker && !sc.leaving;
+      },
+      id,
+      { timeout: 20000 }
+    );
+    await page.waitForTimeout(600);
+  };
+  const photo = async (name) => page.screenshot({ path: '/tmp/gogo-' + name + '.png' });
+  const tap = (x, y) => page.evaluate(([x, y]) => window.__gogoRevamp.scene().tap(x, y), [x, y]);
+  await page.evaluate(
+    () =>
+      window.__gogoRevamp
+        .scene()
+        .scene.restart({ placeId: 'village-corner', position: { x: 16, y: 1, dir: 'up' } }) && null
+  );
+  await place('village-corner');
+  await tap(16, 0);
+  await place('north-road');
+  await photo('tracks');
+  await tap(13, 0);
+  await place('palm-groves');
+  await photo('orchard');
+  await tap(27, 11);
+  await page.waitForFunction(() => window.__gogoRevamp.scene().walker.position.y === 11, null, {
+    timeout: 20000,
+  });
+  await page.waitForTimeout(600);
+  await photo('yard');
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.waitForTimeout(550);
+  await photo('yard-phone');
+  await tap(22, 5);
+  await place('omar-hut');
+  console.log('Through the village gate and standing stones, over the bridge, into Omar’s hut.');
 } finally {
   await browser.close();
 }

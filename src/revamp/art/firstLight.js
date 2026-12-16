@@ -348,6 +348,8 @@ export const firstPlaces = [
   'village-corner',
   'spring',
   'spring-cave',
+  'north-road',
+  'palm-groves',
 ];
 
 // Compose against the original map, retaining walkable squares, speech, saves and doors.
@@ -837,6 +839,153 @@ export function dress(base) {
         fill(j, h - j - 1, w - j * 2, 1, '#31174111');
       }
     });
+  }
+  if (p.id === 'north-road' || p.id === 'palm-groves') {
+    const farm = p.id === 'palm-groves';
+    const sand = ['#bd875a', '#e0ad73', '#ecc68e', '#edc281', '#ffe6b6'];
+    // Keep the cast, harvest markers, palm feet and all original path squares.
+    for (const o of p.objects.filter((o) => o.name === 'date palm')) {
+      const neighbour = p.people.find(
+        (q) =>
+          Math.abs(q.y * 16 + 3 - (o.depth - 53)) < 26 && Math.abs(q.x * 16 + 8 - (o.x + 16)) < 44
+      );
+      const flip = neighbour
+        ? neighbour.x * 16 + 8 < o.x + 16
+          ? -1
+          : 1
+        : (o.x + o.depth) % 48 === 0
+          ? -1
+          : 1;
+      add('Date palm', o.x - 24, o.depth - 80, 80, 85, o.depth, () => {
+        palm(40, 76, flip);
+        if ((o.x + o.depth) % 5 < 2) bush(41, 76, 10, 4, jade, false);
+      });
+    }
+    remove('date palm');
+    for (const o of p.objects.filter((o) => o.name === 'bush')) {
+      add('Roadside sage', o.x - 8, o.y - 10, 32, 26, o.depth, () =>
+        bush(15, 14, 11, 7, jade, o.x % 3 === 0)
+      );
+    }
+    if (!farm) {
+      add('Caravan tracks', 0, 0, w, h, floor, () => {
+        for (let y = 0; y < 398; y++) {
+          const centre = R(204 + Math.min(1, Math.max(0, (y - 173) / 145)) * 67);
+          for (const offset of [-13, 13]) {
+            if (int(6)) fill(centre + offset, y, 3, 1, dayStone[2]);
+            if (int(3)) fill(centre + offset - 1, y, 1, 1, sand[4]);
+          }
+          if (y % 13 === 3) {
+            const a = centre + (y % 2 ? 3 : -3);
+            oval(a, y, 1, 2, dayStone[2]);
+            fill(a - 1, y - 4, 3, 1, dayStone[2]);
+          }
+          if (y % 39 === 1)
+            for (let k = 0; k < 12; k++) fill(centre - 24 + int(48), y + int(9), 2, 1, pick(sand));
+        }
+        for (let y of [30, 103, 370]) {
+          const x = y === 370 ? 247 : 184;
+          paving(x, y, 48, 16, sand);
+          strip(x, y, 48, dayStone);
+          rosette(x + 24, y + 8, 7, copper, sun, tile[2]);
+        }
+        // A second set of tracks leads from the road to the shaded trough.
+        for (let i = 0; i < 23; i++)
+          oval(231 - 6 * i, 285 + R(sin(i / 6) * 16) + (i % 2 ? 3 : 0), 2, 1, sand[0]);
+        for (let i = 0; i < 50; i++)
+          fill(392 + int(149), 142 + int(72), 2, 1, pick([gold, lit, copper]));
+      });
+      for (const o of p.objects.filter((o) => o.name === 'standing stone')) {
+        const ht = o.frame[3];
+        add('Tiled capstone', o.x - 3, o.y, 26, ht, o.depth + 1, () => {
+          rim(0, 0, 26, 7, dayStone);
+          strip(3, 7, 20, tile);
+          fill(6, 16, 2, ht - 23, dayStone[5]);
+          rim(1, ht - 6, 24, 6, dayStone);
+          diamond(13, 23, 5, copper);
+          diamond(13, 23, 3, sun);
+          diamond(13, 23, 2, tile[2]);
+          for (let j = 0; j < 6; j++) dot(11 + int(10), 29 + int(10), dayStone[2]);
+        });
+      }
+      add('Shade of the crossing', 177, 0, 60, 130, floor + 1, () => {
+        ctx.globalAlpha = 0.23;
+        for (let y of [42, 112]) for (let j = 0; j < 12; j++) fill(0, y + j, 52 - j * 3, 1, ink);
+      });
+      add('Light on the north road', 0, 0, w, h, light, () => {
+        glow(346, 76, 148, sun, 0.21);
+        glow(112, 276, 73, lit, 0.15);
+      });
+    } else {
+      add('Omar’s threshing yard', 328, 96, 289, 96, floor, () => {
+        paving(16, 0, 227, 24, sand);
+        paving(84, 20, 48, 72, sand);
+        for (let x of [32, 108, 224]) rosette(x, 11, 9, copper, sun, jade[2]);
+        for (let j = 0; j < 90; j++) fill(6 + int(260), 22 + int(54), 2, 1, pick(sand.slice(1)));
+      });
+      for (const name of ["Omar's hut", 'date storehouse']) {
+        const o = p.objects.find((q) => q.name === name),
+          width = o.frame[2];
+        add('Orchard eaves', o.x - 3, o.y, width + 6, o.frame[3], 97, () => {
+          const b = o.frame[3];
+          for (let x of [4, width - 1]) {
+            rim(x, b - 38, 5, 37, dayStone);
+            rim(x - 1, b - 7, 7, 7, dayStone);
+          }
+          rim(0, b - 45, width + 6, 8, dayStone);
+          strip(2, b - 44, width + 2, jade);
+          for (let j = 0; j < width / 8; j++) fill(4 + j * 8, b - 37, 4, 4, copper);
+          for (let x of [7, width - 8]) bush(x, b - 49, 8, 5, jade, true);
+          if (width === 80)
+            for (let j = 0; j < 3; j++) {
+              const u = 46 + j * 7;
+              fill(u, b - 34, 1, 9, dark);
+              for (let k = 0; k < 13; k++)
+                fill(u - 2 + int(5), b - 27 + int(9), 2, 2, pick([rose[0], copper, gold]));
+            }
+        });
+      }
+      add('Sluice bridge', 414, 476, 52, 24, -98000, () => {
+        for (let j = 0; j < 8; j++) {
+          rim(j * 6 + 2, 3, 7, 18, dayStone);
+          dot(5 + j * 6, 6, dark);
+          dot(5 + j * 6, 18, dark);
+        }
+        for (let x of [0, 47]) for (let y of [0, 17]) rim(x, y, 5, 7, tile);
+      });
+      add('Old palm crown', 345, 272, 80, 84, 353, () => {
+        palm(39, 76, -1);
+        bush(38, 75, 12, 5, jade, true);
+      });
+      remove('the old palm');
+      for (const o of p.objects.filter(
+        (o) => o.name === 'seedling bed' && o.when === 'channelOpen'
+      )) {
+        add(
+          'Watered seedlings',
+          o.x,
+          o.y - 4,
+          64,
+          36,
+          o.depth + 1,
+          () => {
+            for (let j = 0; j < 3; j++)
+              for (let k = 0; k < 5; k++)
+                bush(6 + 12 * k, 7 + j * 11, 4, 4, jade, (j + k + o.x) % 4 === 0);
+          },
+          'channelOpen'
+        );
+      }
+      for (let x of [21, 236, 470]) {
+        add('Patches of shade', x, 178, 156, 255, floor + 3, () => {
+          for (let y = 0; y < 225; y += 64) {
+            ctx.globalAlpha = 0.12;
+            oval(86, y + 29, 64, 15, ink);
+            for (let j = 0; j < 50; j++) fill(27 + int(108), y + 17 + int(26), 3, 2, ink);
+          }
+        });
+      }
+    }
   }
   return p;
 }

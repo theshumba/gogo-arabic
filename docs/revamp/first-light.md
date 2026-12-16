@@ -41,6 +41,10 @@ The remake runs on the local revamp/look-and-feel branch. Only code, notes and t
 - Run `node scripts/revamp/crossings.mjs` for the roads, Sakina, home and Suha’s first order. It simulates learning through the store and places a traveller at each gate. It cannot establish unassisted completion.
 - Run `node_modules/.bin/vitest run src/revamp --maxWorkers=1` for the remake tests. The district tests follow the old errands and check the three words in each new decision. The six trades share one simulated save.
 
-The 157 remake tests and a temporary Vite production build passed. The build warns about large bundles. The full legacy suite and offline packaging were outside this run. The new look covers six opening places. Elsewhere the old art remains. None of the automated runs represents a whole unassisted learner journey.
+The 157 remake tests and a temporary Vite production build passed. The build warns about large bundles. The full legacy suite and offline packaging were outside this run. The new look covers eight places through the north road and palm groves. Elsewhere the old art remains. None of the automated runs represents a whole unassisted learner journey.
 
 Use `node scripts/revamp/resume.mjs` to exercise reloading a partly answered trial. The timer stays in force. Shelving ends that attempt without awarding a page. Each of the first twelve districts now has a person who can offer a due word on a visit after the district trial.
+
+## Next rooms
+
+Start with Omar’s hut and the date store. Both doors on the orchard square still lead to older interiors. Make before and after pictures with the Stillroom builder. Check the scale and positions of the furniture against the 16 by 24 traveller, then carry the chosen layers into play. Extend the Firefox walk in `scripts/revamp/resume.mjs` through both doors, the ring errand and the water gate. The current run finishes inside Omar’s hut after crossing the bridge. Keep Claude’s writing separate until the finished RETURN arrives.

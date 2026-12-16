@@ -4,8 +4,8 @@
 :root{--ink:#fff2d5;--label:#f1bf6c;--night:#100e19;--muted:#c5b8ab}body{background:var(--night);color:var(--ink);margin:4vw;font:16px/1.5 system-ui}h1{font:clamp(30px,5vw,66px) Georgia;margin:0}h2{font:28px Georgia;margin:48px 0 8px}section{display:grid;grid-template-columns:1fr 1fr;gap:16px}figure{margin:0}img{display:block;width:100%;image-rendering:pixelated}a,figcaption{color:var(--label)}p{color:var(--muted)}figcaption{margin:0 0 10px}@media(max-width:680px){section{grid-template-columns:1fr}}
 </style><h1>The first morning</h1><p>GoGo Arabic · Open a picture to see the full map. <a href="http://127.0.0.1:3131/play">Play in Firefox</a></p>
 <script>
-for(const [id,label] of Object.entries({'village-corner':'The two streets',bedroom:'A glimpse of the awning',downstairs:'An empty basket',bakery:'The first batch',spring:'Behind the water','spring-cave':'The moon on the wall'})){
- document.body.insertAdjacentHTML('beforeend','<h2>'+label+'</h2><section>'+['before','after',...(['spring','village-corner'].includes(id)?['return']:[])].map(k=>{
+for(const [id,label] of Object.entries({'village-corner':'The two streets',bedroom:'A glimpse of the awning',downstairs:'An empty basket',bakery:'The first batch',spring:'Behind the water','spring-cave':'The moon on the wall','north-road':'The road beyond the gate','palm-groves':'Omar’s orchard'})){
+ document.body.insertAdjacentHTML('beforeend','<h2>'+label+'</h2><section>'+['before','after',...(['spring','village-corner','palm-groves'].includes(id)?['return']:[])].map(k=>{
  const file='png/'+id+'-'+k+'.png';return '<figure><figcaption>'+(k==='before'?'Old look':k==='return'?'When the water returns':'New look')+'</figcaption><a href="'+file+'"><img src="'+file+'" alt="'+label+' '+k+'"></a></figure>'}).join('')+'</section>')
 }
 </script></html>

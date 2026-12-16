@@ -9,7 +9,16 @@ const screens = {};
 try {
   const page = await browser.newPage();
   await page.goto('http://127.0.0.1:3131/revamp/places/bedroom/ground.png');
-  for (const id of ['bedroom', 'downstairs', 'village-corner', 'bakery', 'spring', 'spring-cave']) {
+  for (const id of [
+    'bedroom',
+    'downstairs',
+    'village-corner',
+    'bakery',
+    'spring',
+    'spring-cave',
+    'north-road',
+    'palm-groves',
+  ]) {
     const result = await page.evaluate(async (id) => {
       const { dress } = await import('/src/revamp/art/firstLight.js');
       const root = '/revamp/places/' + id + '/';
@@ -28,7 +37,7 @@ try {
       for (const [key, q] of [
         ['before', base],
         ['after', p],
-        ...(['village-corner', 'spring'].includes(id) ? [['return', p]] : []),
+        ...(['village-corner', 'spring', 'palm-groves'].includes(id) ? [['return', p]] : []),
       ]) {
         const poses = {
           bedroom: [4, 5],
@@ -37,12 +46,26 @@ try {
           'village-corner': [2, 6],
           spring: [27, 6],
           'spring-cave': [6, 7],
+          'north-road': [16, 23],
+          'palm-groves': [27, 10],
         };
         const restored = key === 'return';
         const facts = restored
-          ? { bread: true, springFlowing: true, gaveWater: true, delivered: true }
+          ? {
+              channelOpen: true,
+              bread: true,
+              springFlowing: true,
+              gaveWater: true,
+              delivered: true,
+            }
           : {};
-        const [x, y] = restored ? (id === 'spring' ? [37, 15] : [4, 12]) : poses[id];
+        const [x, y] = restored
+          ? id === 'spring'
+            ? [37, 15]
+            : id === 'palm-groves'
+              ? [42, 30]
+              : [4, 12]
+          : poses[id];
         const actors = [...q.people, { name: 'Amal', x, y, row: 0, dir: 'up' }].map((a) => ({
           name: a.name,
           kind: 'person',
