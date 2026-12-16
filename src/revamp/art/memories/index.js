@@ -1,3 +1,4 @@
+import camp4 from './camp4.js';
 import camp3 from './camp3.js';
 import camp2 from './camp2.js';
 import camp1 from './camp1.js';
@@ -25,6 +26,7 @@ export const alterations = {
   ...camp1,
   ...camp2,
   ...camp3,
+  ...camp4,
 };
 // Preview an entire new group from the same drawing routine without making
 // any change to what a player sees on entry.
@@ -48,7 +50,12 @@ export function makePainter(alterations) {
         for (const [i, [name, anchor, x, y, width, height, draw, adjust = 2, light]] of alterations[
           b.id
         ].entries()) {
-          const o = place.objects.find((a) => a.name === anchor);
+          // Repeated props such as camels may need one particular location.
+          const o = place.objects.find((a) =>
+            typeof anchor === 'string'
+              ? a.name === anchor
+              : a.name === anchor.name && a.x === anchor.x && a.y === anchor.y
+          );
           if (!o) throw Error('The site for ' + b.id + ' has moved');
           w.layer(name, o.x + x, o.y + y, width, height, o.depth + adjust, draw, o);
           w.extras.at(-1).caseId = b.id;

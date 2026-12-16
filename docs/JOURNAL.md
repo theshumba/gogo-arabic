@@ -3658,4 +3658,10 @@ The first two readings at the oak will matter again when you reach the vault. Yo
 
 A field book keeps your place if you leave halfway through. Each of sixty-four kinds of country has a second find to draw. There are four seasonal jobs on the beds behind the landmark.
 
-Where the story stands, a single simulated expedition reached all six stops, the return visit and one seasonal job at each of 1,280 sites. The simulation supplies arrivals. It does not time a journey or a person’s Arabic. The first orchard walk also ran in Firefox, including reopening it on a phone.
+### 406. The picture nobody may turn over
+
+Yusra has lost her voice. She still knows how to make a roomful of children lean forward. Wait for her hand before you show them the third picture.
+
+Firyal follows a moving address, Tamim discovers how six pieces can leave five rounds on a shelf and Rafi solves a problem for a family trying to sleep. There is one brown thread in Haniya’s wool.
+
+Where the story stands, the first hundred of the hundred and sixty returned cases have reached the game. All twenty Camp cases can be opened on foot. Every one has a private choice of two lasting changes. These are draft texts and these counts do not give a duration.
