@@ -127,3 +127,200 @@ export const ovenFiles = [
     'After the reunion a little lad runs back up the path. He has a message for Omar.'
   ),
 ];
+
+export const soukFiles = [
+  pocket(
+    9,
+    'honey',
+    'A stone in the honey',
+    'حَجَرٌ فِي الْعَسَلِ',
+    'Hassan',
+    'souk',
+    "Hassan's honey stall",
+    'The last spoonful brings a small stone to the surface. The customer wraps it carefully. She paid Hassan by weight.',
+    'What will Hassan put beside the scales?',
+    [
+      [
+        'A waiting shelf for empty jars',
+        'Hassan sets aside a clean, dry shelf. The next customer turns her jar upside down there before putting it on the pan.',
+        'A row of jars stands mouth down on the new shelf. One customer has left a lid here twice.',
+      ],
+      [
+        'A second slip for the empty weight',
+        'Hassan tears his slips in pairs. He ties the first to the neck of the jar before he fills it.',
+        'An empty jar is wearing a folded slip like a little white collar.',
+      ],
+    ],
+    'Under the scales a child has pushed a question written on a strip of sackcloth.'
+  ),
+  pocket(
+    10,
+    'shrink',
+    'The cloth that shrank',
+    'قُمَاشٌ قَصِيرٌ',
+    'Maryam',
+    'weaver-room',
+    'loom',
+    'The tailor comes back with a curtain a hand above the floor. Maryam remembers warning him. He remembers her finger resting on a different roll.',
+    'Where will Maryam put the sample of washed cloth?',
+    [
+      [
+        'Stitch a corner to each roll',
+        'The tailor lends Maryam his finest thread. She sews through a single corner so the little square will hang freely.',
+        'A square of cloth flutters from the corner of each roll as the shuttle passes.',
+      ],
+      [
+        'Hang two lengths at the door',
+        'Maryam hangs the two lengths where the tailors usually wait. One ends exactly a hand above the other.',
+        'Children waiting at the loom measure the difference between the hanging lengths with their fingers.',
+      ],
+    ],
+    'A thread was caught in the last page of the account. There is a question on the other side.'
+  ),
+  pocket(
+    11,
+    'sandal',
+    'One sandal',
+    'نَعْلٌ وَاحِدَةٌ',
+    'Zahra',
+    'souk',
+    'fountain',
+    'One sandal lies on the dry side of the fountain. Four people have wet feet. Zahra hands you a cloth and asks you to find its owner.',
+    'Where should the fountain keeper keep things people lose?',
+    [
+      [
+        'A low shelf behind the fountain',
+        'The keeper finds two bricks for a shelf low enough for a child. The first thing on it is the scarf he forgot this morning.',
+        'There is a little shelf in the shade. A folded scarf is waiting for its owner.',
+      ],
+      [
+        'A basket at the towel stand',
+        'Zahra ties a basket to the stand. One handle is red, like the bead on the sandal.',
+        'A girl with a dripping towel lowers a lost comb into the red-handled basket.',
+      ],
+    ],
+    'Someone has tied a fresh string to the tap. A wet note is drying on it.'
+  ),
+  pocket(
+    12,
+    'shade',
+    'The shade tree',
+    'ظِلُّ الشَّجَرَةِ',
+    'Jaddah',
+    'souk-bakery',
+    'oven',
+    'An old branch reaches the bakery wall. Jaddah has saved a place under it for the people in the queue. The smith would rather take the whole branch off.',
+    'How will the neighbours keep the queue in shade while the tree is tended?',
+    [
+      [
+        'Move Jaddah’s long bench',
+        'Four neighbours take a corner each. Nobody asks Jaddah to give up her seat.',
+        'A long bench under the far branches has crumbs in the cracks and a woven cushion at one end.',
+      ],
+      [
+        'Open the shaded courtyard',
+        'Fatima unhooks the little side door. People in the queue start passing hot loaves down the line.',
+        'The side door is still open. You hear a child calling out each order from the cool courtyard.',
+      ],
+    ],
+    'The gardener sends a note folded around three small leaves.'
+  ),
+];
+export const schoolFiles = [
+  pocket(
+    13,
+    'attendance',
+    'The pupil who is never there',
+    'سِجِلُّ الْحُضُورِ',
+    'Ibrahim',
+    'kuttab',
+    'name pad',
+    'Ibrahim has five crosses by Noor’s name. Noor has five pieces of work in her bag. Every morning this week she has been the first pupil through the gate.',
+    'How will the two rooms keep one register?',
+    [
+      [
+        'Carry a slip with the chalk',
+        'Noor takes the chalk to the little room. On her way back she slides the slip into the fold of the name pad.',
+        'A streak of chalk crosses the name pad. A little slip is tucked safely inside.',
+      ],
+      [
+        'Let the two teachers meet at the gate',
+        'The teachers compare their lists before the first lesson. Noor holds an end of each sheet in the breeze.',
+        'Two sets of initials sit under the last name. The ink on one of them is still wet.',
+      ],
+    ],
+    'Another cross appears on the last page, beside a name you have never seen before.'
+  ),
+  pocket(
+    14,
+    'guests',
+    'The room with the window',
+    'غُرْفَةٌ بِنَافِذَةٍ',
+    'Rima',
+    'travellers-inn',
+    'low table',
+    'Rima has two guests at the door. Each has a note promising the room with the window. One has travelled through the night.',
+    'How should the inn describe its rooms?',
+    [
+      [
+        'Paint the view on each key tag',
+        'Rima puts a little palm on one tag and the top of a blue gate on another.',
+        'A palm and the top of a gate swing from the two keys on Rima’s table.',
+      ],
+      [
+        'Let the guest choose a card',
+        'Rima draws the windows on pieces of stiff paper. The next traveller chooses a card and carries it upstairs.',
+        'A gap in the row of window cards tells Rima straight away which room has been taken.',
+      ],
+    ],
+    'The porter puts down a third key. A message from the guest upstairs is knotted through it.'
+  ),
+  pocket(
+    15,
+    'short',
+    'The well rope',
+    'حَبْلُ الْبِئْرِ',
+    'Omar',
+    'palm-groves',
+    'grove well',
+    'The pail has stopped a hand above the water. Yesterday a child filled it to the brim. Omar runs the rope through his hands and stops at a new knot.',
+    'What should stay by the well to help tomorrow’s keeper?',
+    [
+      [
+        'A marked stick',
+        'The keeper cuts a notch at the old reach. She hangs the stick beside the rope, well back from the rim.',
+        'The stick has two neat marks. The keeper’s thumb rests between them as she compares the ropes.',
+      ],
+      [
+        'A small keeper’s book',
+        'Omar lends the last pages of an old accounts book. The first entry gives the day, the length and the keeper’s name.',
+        'A length is written beside every date. The keeper draws a loop whenever a rope is replaced.',
+      ],
+    ],
+    'A loose page in Omar’s pocket mentions a handspan twice. The second time it has been crossed out.'
+  ),
+  pocket(
+    16,
+    'spice',
+    'The spice with no name',
+    'بِطَاقَةٌ سَاقِطَةٌ',
+    'Bashir',
+    'spice-shop',
+    'storage jars',
+    'A label lies on the floor between two jars. Bashir tells his apprentice to fetch the usual spice. The apprentice keeps both lids on.',
+    'How will Bashir keep the name with the next jar?',
+    [
+      [
+        'Tie a copy around the neck',
+        'Bashir copies the supplier’s slip, threads it on a loop and ties it under the lip of the jar.',
+        'A paper loop rustles every time the lid is lifted. The copy stays with the jar.',
+      ],
+      [
+        'Number a jar and its matching place on the shelf',
+        'The apprentice paints a number on the jar and a smaller one on the shelf directly beneath it.',
+        'Each jar has a number of its own. The shelf shows exactly where a missing jar belongs.',
+      ],
+    ],
+    'The youngest apprentice has written a very short question on the back of the fallen label.'
+  ),
+];

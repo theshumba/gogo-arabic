@@ -3396,4 +3396,10 @@ Four more of the Mini’s outlines became thirty-two written exchanges. Fatima h
 
 The desk could be searched in Arabic without vowel marks. Returning from a case kept the same page, district and search. A damaged copy stayed untouched. The first eight village cases and Mum’s later papers held seventy-one different reports including the hidden replies. The words are drafts.
 
-Where the story stands, the reading room now reaches out into the village. The next four accounts belong beside the stalls and the fountain.
+### 361. No reply from the other room
+
+Ibrahim knew he had called Noor’s name five times. He had never heard her answer. Noor could put five pieces of work on the table. A changed timetable, handwriting in a different room and two gates made both accounts true. The pupil who sat beside her the next day arrived by the other gate.
+
+Eight more cases came into the village. The player could compare a washed offcut, trace a missing handspan of rope, match a wet sandal by the thread on a bead and leave two jars closed when the shopkeeper did not know what was in them. The stone in the honey could be weighed and the customer repaid without accusing anybody of putting it there.
+
+Where the story stands, sixteen of the Mini’s cases are at their objects. The most curious route through those and Mum’s papers has 135 individual messages. Four cases remain in the Oasis list.
