@@ -309,3 +309,15 @@
   box-shadow: none;
   background: transparent;
 }
+
+.ls-clips {
+  flex-basis: 100%;
+  min-width: 0;
+  margin: 4px 0;
+}
+.ls-clips .ls-line {
+  font-size: 1.52em;
+}
+.ls-clips .ls-gloss {
+  background: var(--ms-page-light);
+}

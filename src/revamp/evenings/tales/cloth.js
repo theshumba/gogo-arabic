@@ -38,16 +38,16 @@ Now reveal the visitor.|كَانَتِ|اللِّصَّةُ|مَاعِزَةً|T
 
 7|A story about a horse|Captain Rashid|Safiya|The captain always stops at the same place in his tale. Safiya wants to know whether he got any further this time.
 فَرَسٌ|faras|a horse|خَيْمَةٌ|khayma|a tent|خُطْوَةٌ|khuṭwa|a step
-كُلَّ عَامٍ يَبْدَأُ رَشِيدٌ حِكَايَتَهُ عَنِ الْفَرَسِ السَّرِيعَةِ.|Every year Rashid begins his story about the swift mare.
+كُلَّ عَامٍ يَبْدَأُ رَاشِدٌ حِكَايَتَهُ عَنِ الْفَرَسِ السَّرِيعَةِ.|Every year Rashid begins his story about the swift mare.
 وَكُلَّ عَامٍ تَقِفُ الْفَرَسُ عِنْدَ خَيْمَةِ صَفِيَّةَ.|Every year the mare stops at Safiya’s tent.
-يَقُولُ رَشِيدٌ: «لَا وَقْتَ عِنْدِي لِلْوُقُوفِ.» ثُمَّ يَسْكُتُ.|“I have no time to stop,” says Rashid. Then he falls silent.
+يَقُولُ رَاشِدٌ: «لَا وَقْتَ عِنْدِي لِلْوُقُوفِ.» ثُمَّ يَسْكُتُ.|“I have no time to stop,” says Rashid. Then he falls silent.
 هَذِهِ الْمَرَّةَ سَأَلَهُ سَامِي: «وَكَمْ دَامَ السُّكُوتُ؟»|This time Sami asked, “How long did the silence last?”
-فَكَّرَ رَشِيدٌ وَقَالَ: «حَتَّى شَرِبَتِ الْفَرَسُ مِنَ الْحَوْضِ.»|Rashid thought. “Until the mare had drunk from the trough.”
+فَكَّرَ رَاشِدٌ وَقَالَ: «حَتَّى شَرِبَتِ الْفَرَسُ مِنَ الْحَوْضِ.»|Rashid thought. “Until the mare had drunk from the trough.”
 ثُمَّ تَقَدَّمَتْ خُطْوَةً وَاحِدَةً، فَصَفَّقْنَا جَمِيعًا.|Then she took one step forward. We all clapped.
-قَالَ رَشِيدٌ: «وَلَكِنَّهَا عَادَتْ خُطْوَةً إِلَى الْوَرَاءِ.»|“But then she took a step back,” said Rashid.
+قَالَ رَاشِدٌ: «وَلَكِنَّهَا عَادَتْ خُطْوَةً إِلَى الْوَرَاءِ.»|“But then she took a step back,” said Rashid.
 كَانَ فِي الْحَوْضِ تَمْرَةٌ وَاحِدَةٌ لَمْ تَرَهَا مِنْ قَبْلُ.|There was one date in the trough she had missed.
 Start where the tale usually stops.|وَقَفَتِ|الْفَرَسُ|عِنْدَ خَيْمَتِكِ|The mare stopped at your tent.|2|عِنْدَ الْبَابِ|It always happens outside Safiya’s tent.
-Who got Rashid talking again?|طَرَحَ|سَامِي|سُؤَالًا|Sami asked a question.|1|رَشِيدٌ|Rashid was the one who had gone quiet.
+Who got Rashid talking again?|طَرَحَ|سَامِي|سُؤَالًا|Sami asked a question.|1|رَاشِدٌ|Rashid was the one who had gone quiet.
 How long was the pause?|سَكَتَ|حَتَّى شَرِبَتِ|الْفَرَسُ|He fell silent until the mare drank.|1|حَتَّى نَامَتِ|She drank rather than slept.
 Give her the good news.|تَقَدَّمَتِ|الْفَرَسُ|خُطْوَةً|The mare went a step forward.|2|مِيلًا|One step, hardly a mile.
 Then the correction.|ثُمَّ|رَجَعَتْ|خُطْوَةً|Then she went a step back.|1|تَقَدَّمَتْ|That second step undid the first.

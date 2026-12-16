@@ -39,8 +39,8 @@ export const pauses = `1
 7
 1|يَقُولُ إِنَّهَا تَسْبِقُ الرِّيحَ، وَإِنَّ رَاكِبَهَا يَصِلُ إِلَى الْقَرْيَةِ قَبْلَ أَنْ يَجِفَّ حِبْرُ رِسَالَتِهِ.|He says she outruns the wind. Her rider reaches the village before the ink on his letter dries.
 3|وَكُنَّا نَعْرِفُ أَنَّنَا إِذَا سَأَلْنَاهُ عَنِ الطَّرِيقِ عَادَ إِلَى أَوَّلِ الْحِكَايَةِ.|We knew that if we asked about the road he would go back to the beginning of the story.
-5|فَنَظَرْنَا إِلَى سَامِي. لَمْ يَقُلْ شَيْئًا. ظَلَّ يَنْظُرُ إِلَى رَشِيدٍ كَأَنَّهُ مَا زَالَ يَنْتَظِرُ الْجَوَابَ.|We looked at Sami. He said nothing. He kept looking at Rashid as though he was still waiting for an answer.
-7|قُلْنَا: «أَفِي الْخَيْمَةِ شَيْءٌ نَسِيَتْهُ؟» هَزَّ رَشِيدٌ رَأْسَهُ وَنَظَرَ إِلَى حَوْضِ الْمَاءِ.|“Did she forget something in the tent?” we asked. Rashid shook his head and looked at the trough.
+5|فَنَظَرْنَا إِلَى سَامِي. لَمْ يَقُلْ شَيْئًا. ظَلَّ يَنْظُرُ إِلَى رَاشِدٍ كَأَنَّهُ مَا زَالَ يَنْتَظِرُ الْجَوَابَ.|We looked at Sami. He said nothing. He kept looking at Rashid as though he was still waiting for an answer.
+7|قُلْنَا: «أَفِي الْخَيْمَةِ شَيْءٌ نَسِيَتْهُ؟» هَزَّ رَاشِدٌ رَأْسَهُ وَنَظَرَ إِلَى حَوْضِ الْمَاءِ.|“Did she forget something in the tent?” we asked. Rashid shook his head and looked at the trough.
 
 8
 1|«وَأَوَّلُ مَا قَالَهُ حِينَ رَآنِي هُوَ اسْمِي.» هَكَذَا كَانَ أَبُوهَا يَحْكِي لَهَا.|“The very first thing he said when he saw me was my name.” That was how her father told it to her.

@@ -26,4 +26,10 @@ export const editions = [
     false,
     () => import('./stories/thirty.js'),
   ],
+  [
+    'SHE-4-05|Marketplace|The case of the light loaf|قَضِيَّةُ الرَّغِيفِ الْخَفِيفِ|Iman|Loaf|I’m two chapters ahead of you. No, I won’t tell you what’s on the last page. I will lend you my ruler if you want to cover the next line.',
+    1471,
+    true,
+    () => import('./stories/light.js'),
+  ],
 ];

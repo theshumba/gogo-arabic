@@ -7,7 +7,9 @@ import { books, library } from '../../../src/revamp/evenings/catalogue.js';
 import { isEvenings, logKey } from '../../../src/revamp/evenings/log.js';
 import { eveningPlaces } from '../../../src/revamp/story/rooftops.js';
 import { well, pilot } from '../../../src/revamp/evenings/tales/well/index.js';
-import { WELL } from '../../../src/revamp/evenings/serialLog.js';
+import { caravan } from '../../../src/revamp/evenings/tales/caravan/index.js';
+import { nextMatch, letters } from '../../../src/revamp/evenings/tales/caravan/matching.js';
+import { CARAVAN, WELL } from '../../../src/revamp/evenings/serialLog.js';
 import { canonical } from '../../../src/revamp/study/text.js';
 import { mkdir } from 'node:fs/promises';
 import assert from 'node:assert/strict';
@@ -16,6 +18,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
 const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
+const inCaravan = mode.includes('caravan') || mode.includes('all');
 const inWell = mode.includes('well') || mode.includes('all');
 const inLibrary = mode.includes('library') || mode.includes('all');
 const inMarket = mode.includes('market') || mode.includes('all');
@@ -855,6 +858,130 @@ try {
     assert.equal((await state()).marks, '10'.repeat(12));
     console.log(
       'All 24 nights, 216 replies, four summaries, one wrong answer, a typed repair, a chapter and a recap restored.'
+    );
+  }
+  if (inCaravan) {
+    await page.setViewportSize(wide);
+    const state = async () => (await log()).series[CARAVAN];
+    const title = /^The caravan that went home/;
+    const cards = room.locator('.ev-cards button');
+    const openRoll = async () => {
+      await open();
+      if (await button('Stories').count()) await tap('Stories');
+      if (!(await button(title).count())) {
+        await tap('Choose a story');
+        if (await button(/^Oasis ·/).count()) await tap(/^Oasis ·/);
+        if (!(await button(title).count())) {
+          await room.locator('.ev-grid button').filter({ hasText: 'A story about a horse' }).tap();
+          await tap('Stories');
+        }
+      }
+      await tap(title);
+    };
+    await openRoll();
+    await button('Start night 1').waitFor();
+    await snap('caravan');
+    await tap('Check the ledger');
+    await tap('Returning · 0');
+    await tap('Close the ledger');
+    await tap('Start night 1');
+    for (const b of caravan) {
+      const n = b.number;
+      if (n === 1) await page.setViewportSize(small);
+      if (n === 2) await page.setViewportSize(wide);
+      if ([1, 5, 9, 13, 17, 24].includes(n)) await snap('caravan-night-' + n);
+      await tap('Next page');
+      await tap('Next page');
+      await tap('Where were we?');
+      for (const [i, q] of b.questions.entries()) {
+        const pick = q.choices.findIndex((c) => c.ar === q.answer);
+        if (n === 1 && i === 2) {
+          await tap('Captain Rashid’s words');
+          await tap('Meaning');
+          await tap('Word by word');
+          await tap('Next word');
+          await tap('Type instead');
+          await room.getByRole('textbox').fill(canonical(q.answer, false));
+          await press('Enter');
+          await tap('Choose instead');
+          continue;
+        }
+        if (n === 1 && i === 5) {
+          await snap('caravan-slip');
+          await tap('Close');
+          await openRoll();
+          await tap(/^Continue night 1 /);
+          assert.equal((await state()).step, 8);
+        }
+        if (n === 1 && i === 6) {
+          await tap('Check the ledger');
+          await tap('Returning · 1');
+          await tap('Inspect ' + b.passenger.name.ar);
+          await snap('caravan-first');
+          await tap('Put the ledger away');
+        }
+        if (n === 12 && i === 6) {
+          await tap('Check the ledger');
+          await tap('Returning · 12');
+          await tap('Inspect ' + b.passenger.name.ar);
+          await tap('Meaning');
+          await snap('caravan-ledger');
+          await tap('Close the ledger');
+        }
+        if (n === 18 && i === 7) {
+          await tap('Captain Rashid’s words');
+          await snap('caravan-trace');
+        }
+        await cards.nth(pick).tap();
+      }
+      if (b.recap) {
+        assert.equal((await state()).step, 12);
+        for (const row of b.recap) await cards.filter({ hasText: row.ar }).tap();
+      }
+      await cards.nth(n % 2).tap();
+      assert.equal((await state()).marks.length, n);
+      if (n === 24) await tap('All 24 nights');
+      if (b.recap) {
+        await tap(/^Baggage table/);
+        for (let j = 0; j < 12; j++) {
+          const pack = nextMatch(await state());
+          const labels = room.locator('.ev-grid button, .ev-cards button');
+          if (n === 6 && j === 0) {
+            await labels.nth(pack.choices.findIndex((c) => c.ar !== pack.target.ar)).tap();
+            await tap('Show the slip');
+            await snap('caravan-pack');
+          }
+          if (n === 6 && j === 1) {
+            await tap('Close');
+            await openRoll();
+            await tap(/^Baggage table/);
+            assert.equal((await state()).packed, 1);
+          }
+          if (n === 18 && j === 3) {
+            await page.setViewportSize(phone);
+            await snap('caravan-phone');
+            await page.setViewportSize(wide);
+          }
+          await labels.filter({ hasText: pack.target.ar }).tap();
+        }
+        await room.getByText(letters[n / 6 - 1].ar, { exact: true }).waitFor();
+        if (n === 24) await snap('caravan-letters');
+        await tap('Back to the journey');
+        console.log('Filed ' + n + ' departures and matched ' + n + ' bundles.');
+      }
+      if (n < 24) await tap('Start night ' + (n + 1));
+    }
+    assert.equal((await state()).packed, 48);
+    await tap('Check the ledger');
+    await tap('On the road · 0');
+    await snap('caravan-end');
+    await tap('Close the ledger');
+    await tap('Return to the last night');
+    await tap('Summary');
+    await tap('Close');
+    if (inWell) assert.equal((await log()).series[WELL].marks.length, 24);
+    console.log(
+      'All 24 journeys, four letters, final roster, typed answer, return slip and bundle restores passed.'
     );
   }
   assert(isEvenings(await log()));

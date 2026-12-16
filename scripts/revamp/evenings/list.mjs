@@ -3,8 +3,9 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { books } from '../../../src/revamp/evenings/catalogue.js';
-import { WELL } from '../../../src/revamp/evenings/serialLog.js';
-import { well, pilot } from '../../../src/revamp/evenings/tales/well/index.js';
+import { WELL, CARAVAN } from '../../../src/revamp/evenings/serialLog.js';
+import { serials } from '../../../src/revamp/evenings/tales/serials.js';
+import { pilot } from '../../../src/revamp/evenings/tales/well/index.js';
 import { regions } from '../../../src/revamp/evenings/play.js';
 import { eveningPlaces } from '../../../src/revamp/story/rooftops.js';
 if (!process.argv[2]) throw Error('Pass the local 11-List-3-evenings.tsv file.');
@@ -45,33 +46,38 @@ for (const [world, { name }] of Object.entries(regions)) {
 const planned = entries.filter((row) => row[0].startsWith('EVE-')).length;
 console.log(books.length + ' of ' + planned + ' single-evening drafts present.');
 
-const serials = entries.filter((row) => row[0].startsWith('SER-'));
+const plannedSerials = entries.filter((row) => row[0].startsWith('SER-')).length;
 const length = (rows) => rows.reduce((n, row) => n + row.ar.trim().split(/\s+/u).length, 0);
-const source = list.get(WELL);
-assert.equal(source.title, 'The well with two owners');
-assert.equal(source.region, 'Oasis');
-assert.equal(source.kind, 'comes');
-assert.equal(source.units, well.length);
-const lengths = well.map((b) => length(b.pages));
-const summaries = well.filter((b) => b.recap).map((b) => length(b.recap));
-assert.deepEqual(summaries, [70, 70, 70, 70]);
-assert(well.every((b) => b.questions.length === 9));
+const titles = { [WELL]: 'The well with two owners', [CARAVAN]: 'The caravan that went home' };
+console.log(
+  Object.keys(serials).length + ' of ' + plannedSerials + ' planned serials in short form.'
+);
+for (const [id, nights] of Object.entries(serials)) {
+  const source = list.get(id);
+  assert.equal(source.title, titles[id]);
+  assert.equal(source.region, 'Oasis');
+  assert.equal(source.kind, 'comes');
+  assert.equal(source.units, nights.length);
+  const lengths = nights.map((b) => length(b.pages));
+  assert.deepEqual(
+    nights.filter((b) => b.recap).map((b) => length(b.recap)),
+    [70, 70, 70, 70]
+  );
+  assert(nights.every((b) => b.questions.length === 9));
+  console.log(
+    source.title +
+      ' has ' +
+      nights.length +
+      ' nights of ' +
+      Math.min(...lengths) +
+      ' to ' +
+      Math.max(...lengths) +
+      ' words, nine replies per night and four 70-word summaries.'
+  );
+}
 assert.equal(length(pilot.paragraphs), 1200);
 console.log(
-  '1 of ' +
-    serials.length +
-    ' planned serials in short form. ' +
-    source.title +
-    ' has ' +
-    well.length +
-    ' nights of ' +
-    Math.min(...lengths) +
-    ' to ' +
-    Math.max(...lengths) +
-    ' words, nine replies per night and four 70-word summaries.'
-);
-console.log(
-  'Night 1 also has an extended reading of ' +
+  'The first night of the well story also has an extended reading of ' +
     length(pilot.paragraphs) +
     ' Arabic words. No judgement of language accuracy or listening time.'
 );

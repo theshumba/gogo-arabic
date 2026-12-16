@@ -300,3 +300,26 @@ it('keeps the clue to the sibling in the market day before the answer is reveale
   expect(last.lines[last.check.at].en).toContain('woman in grey');
   expect(last.check.answer.en).toMatch(/^Twenty-two/);
 });
+
+import { flipPin, chaptersSoFar } from './casebook.js';
+it('lets readers compare three passages without offering later pages or exercises', () => {
+  const t = byId.get('SHE-4-04');
+  const highest = t.chapters[2].start + 2;
+  const soFar = chaptersSoFar(t, highest);
+  expect(soFar).toHaveLength(3);
+  expect(soFar.at(-1).count).toBe(3);
+  let pins = [];
+  for (const i of [
+    highest + 1,
+    -1,
+    t.chapters[1].start - 1,
+    NaN,
+    0,
+    highest,
+    t.chapters[1].start,
+    2,
+  ])
+    pins = flipPin(t, pins, i, highest);
+  expect(pins).toEqual([0, highest, t.chapters[1].start]);
+  expect(flipPin(t, pins, highest, highest)).toEqual([0, t.chapters[1].start]);
+});

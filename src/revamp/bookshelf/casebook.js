@@ -1,0 +1,28 @@
+// All references point back to existing pages. The pins are intentionally local
+// to the reader and have no bearing on marks, the ribbon or manuscript progress.
+const opening = {
+  'SHE-4-01': 'Which copy did the writer intend? Keep the competing accounts together.',
+  'SHE-4-02': 'What did the guide say? Compare it with what happened on the journey.',
+  'SHE-4-03': 'Compare the two shops as the partners describe them. Is there one room or two?',
+  'SHE-4-04':
+    'Which customer is Salih’s sister? Keep three clues and look for the one person who fits all of them.',
+  'SHE-4-05': 'Keep the observations that tell you exactly what went on each side of the scales.',
+};
+
+export const promptFor = (t) =>
+  opening[t.id] || 'Pick a detail from an earlier page to compare with what you’re reading.';
+export function flipPin(t, pins, at, furthest) {
+  if (pins.includes(at)) return pins.filter((i) => i !== at);
+  if (pins.length >= 3 || !Number.isInteger(at) || at > furthest || !t.pages[at]?.pair) return pins;
+  return [...pins, at];
+}
+export function chaptersSoFar(t, furthest) {
+  return t.chapters
+    .filter((h) => h.start <= furthest)
+    .map((h) => ({
+      name: h.name,
+      index: h.index,
+      start: h.start,
+      count: Math.min(h.lines.length, furthest - h.start + 1),
+    }));
+}

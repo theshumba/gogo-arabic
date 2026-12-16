@@ -46,7 +46,7 @@ export const summit = `21|A star on the hill|Widad|Lamis|Write to Lamis about th
 وَكَانَ فِي كُلِّ بَيْتٍ مَنْ يَحْتَاجُ إِلَى بَيْضَتَيْنِ الْيَوْمَ وَمَنْ تَبِيضُ دَجَاجَتُهُ غَدًا.|In each house someone needed two eggs today and someone’s hen was going to lay tomorrow.
 دَارَتِ السَّلَّةُ عَلَى تِسْعَةِ بُيُوتٍ. كُلَّمَا جَاءَ دَوْرُ بَيْتٍ وَضَعَ أَهْلُهُ فِيهَا بَيْضَتَيْنِ جَدِيدَتَيْنِ.|The basket went round nine houses. Each time a household’s turn came, they put two new eggs inside.
 وَلَمَّا عَادَتْ إِلَيَّ وَجَدْتُ فِيهَا بَيْضَةً وَاحِدَةً مَا زَالَتْ دَافِئَةً وَوَرَقَةً صَغِيرَةً.|When it came back I found just one egg, still warm, and a little slip of paper.
-كَتَبَ فِيهَا رَشِيدٌ: «الثَّانِيَةُ تَأَخَّرَتْ. هَلْ لَكِ أَنْ تَنْتَظِرِي حَتَّى الْغَدِ؟»|Rashid had written, “The second is late. Could you wait until tomorrow?”
+كَتَبَ فِيهَا رَاشِدٌ: «الثَّانِيَةُ تَأَخَّرَتْ. هَلْ لَكِ أَنْ تَنْتَظِرِي حَتَّى الْغَدِ؟»|Rashid had written, “The second is late. Could you wait until tomorrow?”
 كَتَبْتُ لَهُ: «نَعَمْ، وَلَكِنْ هَلْ عِنْدَكَ قَلِيلٌ مِنَ الدَّقِيقِ؟» ثُمَّ قَلَبْتُ السَّلَّةَ وَكَتَبْتُ رَقْمَ بَيْتِي.|I wrote back, “Yes, but do you have a little flour?” Then I turned over the basket and wrote my own house number.
 مَاذَا أَقْرَضَتْ نَائِلَةُ جَارَتَهَا؟|What did Nayla lend her neighbour?|أَقْرَضَتْهَا|بَيْضَتَيْنِ|لِلْكَعْكَةِ|Two eggs for a cake.|1|رَغِيفَيْنِ|They came from hens.
 مَاذَا كَتَبُوا عَلَى السَّلَّةِ؟|What did they write on the basket?|كَتَبُوا|أَرْقَامَ|الْبُيُوتِ|House numbers.|1|أَلْوَانَ|Each house added a number.

@@ -2,8 +2,10 @@ import { afterEach, describe, it, expect, vi } from 'vitest';
 import { act, render, screen, fireEvent, cleanup } from '@testing-library/react';
 import Evenings from './Evenings.jsx';
 import { blank, loadLog, logKey } from './log.js';
-import { firstEpisode, WELL } from './serialLog.js';
+import { firstEpisode, WELL, CARAVAN } from './serialLog.js';
 import { well, pilot } from './tales/well/index.js';
+import { caravan } from './tales/caravan/index.js';
+import { nextMatch, letters } from './tales/caravan/matching.js';
 import { canonical } from '../study/text.js';
 
 vi.mock('./art/twilight.js', async (importOriginal) => ({
@@ -13,6 +15,7 @@ vi.mock('./art/twilight.js', async (importOriginal) => ({
   paint: () => null,
   castArt: async () => null,
 }));
+vi.mock('./art/caravan.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/well.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 
 afterEach(() => {
@@ -144,5 +147,68 @@ describe('the folded notebook', () => {
     click('Return to the tale');
     expect(status().marks).toBe('1'.repeat(23) + '0');
     expect(get('Return to the last night')).toBeTruthy();
+  });
+
+  it('makes Rashid’s ledger reveal exactly one passenger after a completed return slip', async () => {
+    fixture({ long: 13 });
+    const first = show({ opening: { facts: { errand: true, metRashid: true } } });
+    click(/^The caravan that went home/);
+    await act(async () => vi.dynamicImportSettled());
+    expect(screen.queryByRole('button', { name: /^Extended first night/ })).toBeNull();
+    click('Check the ledger');
+    click('Returning · 0');
+    expect(screen.getByText('Nobody has set out for home yet.')).toBeTruthy();
+    click('Close the ledger');
+    click('Start night 1');
+    click('Next page');
+    click('Next page');
+    click('Where were we?');
+    for (const q of caravan[0].questions.slice(0, 5)) click(q.answer);
+    expect(screen.getByText(caravan[0].passenger.reason.ar)).toBeTruthy();
+    first.unmount();
+    show({ entry: CARAVAN });
+    click(/^Continue night 1/);
+    click(caravan[0].questions[5].answer);
+    click('Check the ledger');
+    click('Returning · 1');
+    click('Inspect ' + caravan[0].passenger.name.ar);
+    expect(screen.getByText(caravan[0].passenger.cargo.ar)).toBeTruthy();
+    expect(screen.queryByText(caravan[1].passenger.cargo.ar)).toBeNull();
+    click('Put the ledger away');
+    click('Your nights');
+    click('Stories');
+    click(/^The well with two owners/);
+    await act(async () => vi.dynamicImportSettled());
+    expect(get(/^Extended first night · Passage 14/)).toBeTruthy();
+    expect(loadLog().series[CARAVAN].step).toBe(9);
+  });
+  it('persists a partly sorted bundle and awards the first letter only when all six are matched', async () => {
+    fixture({ long: 20 });
+    const initial = loadLog();
+    initial.series[CARAVAN] = { ...firstEpisode(), marks: '001011' };
+    localStorage.setItem(logKey, JSON.stringify(initial));
+    const first = show({ entry: CARAVAN });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Baggage table/);
+    const file = () => loadLog().series[CARAVAN];
+    const pack = () => nextMatch(file());
+    click(pack().choices.find((c) => c.ar !== pack().target.ar).ar);
+    expect(screen.getByRole('status').textContent).toContain('different bundle');
+    click(pack().target.ar);
+    expect(file().packed).toBe(1);
+    first.unmount();
+    show({ entry: CARAVAN });
+    click(/^Baggage table/);
+    for (let i = 1; i < 12; i++) {
+      expect(screen.queryByText(letters[0].ar)).toBeNull();
+      click(pack().target.ar);
+    }
+    expect(file().packed).toBe(12);
+    expect(screen.getByText(letters[0].ar)).toBeTruthy();
+    expect(screen.queryByText(letters[1].ar)).toBeNull();
+    click('Back to the journey');
+    click('Read letters from home');
+    expect(screen.getByText(letters[0].ar)).toBeTruthy();
+    expect(status().long).toBe(20);
   });
 });

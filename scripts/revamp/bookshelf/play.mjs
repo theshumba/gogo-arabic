@@ -167,6 +167,33 @@ try {
           await paper.getByText(/Page 2 of/).waitFor();
           await tap('Back a page');
         }
+        if (t.id === 'SHE-4-04' && h.index === 0 && row.within === 9) {
+          await tap('Case notes');
+          const notes = panel.locator('.ls-clips');
+          const chapters = notes.getByRole('combobox', { name: 'Chapter to compare' });
+          const pages = notes.getByRole('combobox', { name: 'Page to compare' });
+          assert.equal(await chapters.locator('option').count(), 1);
+          assert.equal(await pages.locator('option').count(), 10);
+          await tap('Pin this page');
+          await tap('Back to the text');
+          assert.equal((await status()).marks[t.id][0], i);
+        }
+        if (t.id === 'SHE-4-04' && h.index === 5 && row.within === 10) {
+          await tap('Case notes · 1/3');
+          const notes = panel.locator('.ls-clips');
+          await tap('Pin this page');
+          await notes.getByRole('combobox', { name: 'Chapter to compare' }).selectOption('2');
+          await notes.getByRole('combobox', { name: 'Page to compare' }).selectOption('3');
+          await tap('Pin this page');
+          await tap('1 · Ch 1, p 10');
+          await notes.getByRole('button', { name: 'Show meaning' }).tap();
+          await notes.getByText(/On the back of my measure/).waitFor();
+          await shot('notes-' + t.id, false);
+          await tap('2 · Ch 6, p 11');
+          await tap('Unpin this page');
+          await tap('Fold notes · 2/3');
+          assert.equal((await status()).marks[t.id][0], i);
+        }
         if (t.id === 'SHE-3-16' && h.index === 2 && row.within === 1) {
           await paper.locator('.ls-term').filter({ hasText: 'الْجَمَلِ' }).first().tap();
           await paper

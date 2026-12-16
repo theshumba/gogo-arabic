@@ -2,10 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { useNavKeys } from '../shell/keys.js';
 import { mix, compareWritten } from '../study/text.js';
 import { Arabic, Key } from './Leaf.jsx';
-import * as wellArt from './art/well.js';
-import { firstEpisode, recapDue, WELL, longPages } from './serialLog.js';
+import { firstEpisode, recapDue, longPages } from './serialLog.js';
 import { firstDifference, seriesEvent } from './serial.js';
-import { well, pilot } from './tales/well/index.js';
 
 const position = (file) =>
   file.step < 3
@@ -15,7 +13,7 @@ const position = (file) =>
       : recapDue(file)
         ? 'Summary ' + (file.summary + 1) + ' of 5'
         : 'Choose a keepsake';
-const kept = (file, n) => well[n]?.keepsakes[Number(file.marks[n])];
+const kept = (tale, file, n) => tale.nights[n]?.keepsakes[Number(file.marks[n])];
 
 function Lines({ line, meaning }) {
   return (
@@ -65,10 +63,10 @@ function ReadingAid({ line, meaning, label, children, small = false }) {
   );
 }
 
-function Evening({ book, file, meaning, label, send, open }) {
+function Evening({ tale, book, file, meaning, label, send, open }) {
   const [earlier, move] = useState(null),
     i = earlier ?? file.step;
-  const clue = kept(file, file.marks.length - 1);
+  const clue = kept(tale, file, file.marks.length - 1);
   return (
     <>
       <div className="ev-kicker">
@@ -90,7 +88,9 @@ function Evening({ book, file, meaning, label, send, open }) {
         </Key>
         {i > 0 && <Key onClick={() => move(i - 1)}>Previous</Key>}
       </ReadingAid>
-      {book.number === 1 && <Key onClick={() => open('long')}>Read the extended first night</Key>}
+      {tale.pilot && book.number === 1 && (
+        <Key onClick={() => open('long')}>Read the extended first night</Key>
+      )}
     </>
   );
 }
@@ -112,12 +112,12 @@ function Trace({ evidence, meaning, children }) {
     </>
   );
 }
-function Respond({ book, file, meaning, label, send, typed, setTyped }) {
+function Respond({ tale, book, file, meaning, label, send, typed, setTyped }) {
   const summary = recapDue(file),
     i = summary ? file.summary : file.step - 3;
   const step = summary ? book.recap[i] : book.questions[i];
   const Editor = summary ? 'textarea' : 'input';
-  const passage = summary ? null : book.pages[step.page];
+  const passage = summary ? null : (step.source?.line ?? book.pages[step.page]);
   const answer = summary ? step.ar : step.answer;
   const cards = summary ? mix(book.recap.slice(i), book.id + ':catchup' + i) : step.choices;
   const [text, setText] = useState(''),
@@ -139,7 +139,8 @@ function Respond({ book, file, meaning, label, send, typed, setTyped }) {
   return (
     <>
       <div ref={top} className="ev-kicker">
-        Night {book.number} · {summary ? 'A late listener' : 'Where were we?'} · {position(file)}
+        Night {book.number} · {summary ? 'A late listener' : (step.task ?? 'Where were we?')} ·{' '}
+        {position(file)}
       </div>
       {summary ? (
         <>
@@ -185,12 +186,14 @@ function Respond({ book, file, meaning, label, send, typed, setTyped }) {
         <>
           <ReadingAid small line={step} meaning={meaning} label={label}>
             <Key aria-expanded={show} onClick={() => source(!show)}>
-              Jaddah’s words
+              {book.teller}’s words
             </Key>
           </ReadingAid>
           {show && (
             <div className="ev-before">
-              <small>Page {step.page + 1}</small>
+              <small>
+                {step.source && 'Night ' + step.source.night + ' · '}Page {step.page + 1}
+              </small>
               <Lines line={passage} meaning={meaning} />
               {step.evidence && (
                 <Trace evidence={step.evidence} meaning={meaning}>
@@ -201,6 +204,7 @@ function Respond({ book, file, meaning, label, send, typed, setTyped }) {
           )}
         </>
       )}
+      {tale.Ledger && <tale.Ledger file={file} meaning={meaning} task={step.task ?? 'Summary'} />}
       {wrong && (
         <div className="ev-message" role="status">
           {typed ? 'Check word ' + firstDifference(text, answer) + ' against the notebook. ' : ''}
@@ -278,7 +282,7 @@ function Keepsake({ book, meaning, label, send, finish }) {
       </div>
       <h3>
         {book.number === 24
-          ? 'How will you end Jaddah’s story?'
+          ? 'How will you end ' + book.teller + '’s story?'
           : 'What will you keep until tomorrow?'}
       </h3>
       <p>
@@ -307,7 +311,8 @@ function Keepsake({ book, meaning, label, send, finish }) {
   );
 }
 
-function LongBook({ file, label, meaning, open, send }) {
+function LongBook({ tale, file, label, meaning, open, send }) {
+  const { pilot } = tale;
   const at = file.long;
   const [index, show] = useState(false);
   const page = pilot.paragraphs[at],
@@ -386,15 +391,15 @@ function LongBook({ file, label, meaning, open, send }) {
   );
 }
 
-function Review({ file, n, meaning, label, open }) {
-  const book = well[n],
+function Review({ tale, file, n, meaning, label, open }) {
+  const book = tale.nights[n],
     [what, set] = useState('Reading');
   return (
     <>
       <div className="ev-kicker">
         Night {book.number} · {book.title}
       </div>
-      <Bookmark choice={kept(file, n)} meaning={meaning} />
+      <Bookmark choice={kept(tale, file, n)} meaning={meaning} />
       <div className="ev-actions">
         {['Reading', 'Replies', ...(book.recap ? ['Summary'] : [])].map((name, i) => (
           <Key key={name} first={i === 0} aria-pressed={what === name} onClick={() => set(name)}>
@@ -424,23 +429,20 @@ function Review({ file, n, meaning, label, open }) {
   );
 }
 
-function Overview({ file, open, meaning, label, review }) {
+function Overview({ tale, file, open, meaning, label, review }) {
   const n = file.marks.length,
-    book = well[n];
+    book = tale.nights[n];
   return (
     <>
-      <div className="ev-kicker">Jaddah · {n} of 24 nights retold</div>
+      <div className="ev-kicker">
+        {tale.nights[0].teller} · {n} of 24 nights retold
+      </div>
       {book ? (
         <>
           <h3>
             {book.number} · {book.title}
           </h3>
-          {n === 0 && file.step === 0 && (
-            <p>
-              Two families own the same well. Both were promised the first bucket. Keep track of the
-              promises and help Jaddah remember what happened.
-            </p>
-          )}
+          {n === 0 && file.step === 0 && <p>{tale.intro}</p>}
           <Key first className="ev-primary" onClick={() => open('play')}>
             {file.step === 0
               ? 'Start night ' + book.number
@@ -449,8 +451,8 @@ function Overview({ file, open, meaning, label, review }) {
         </>
       ) : (
         <>
-          <h3>The two palms</h3>
-          <Bookmark choice={kept(file, 23)} meaning={meaning} />
+          <h3>{tale.closing}</h3>
+          <Bookmark choice={kept(tale, file, 23)} meaning={meaning} />
           <div className="ev-actions">
             <Key first className="ev-primary" onClick={() => review(23)}>
               Return to the last night
@@ -459,32 +461,38 @@ function Overview({ file, open, meaning, label, review }) {
           </div>
         </>
       )}
-      <Key onClick={() => open('long')}>
-        {file.long === 0
-          ? 'Extended first night · 8 chapters'
-          : file.long === longPages
-            ? 'Extended first night · Last page'
-            : 'Extended first night · Passage ' + (file.long + 1)}
-      </Key>
+      {tale.Ledger && <tale.Ledger file={file} meaning={meaning} label={book ? label : null} />}
+      {tale.MatchingLink && <tale.MatchingLink file={file} open={open} />}
+      {tale.pilot && (
+        <Key onClick={() => open('long')}>
+          {file.long === 0
+            ? 'Extended first night · 8 chapters'
+            : file.long === longPages
+              ? 'Extended first night · Last page'
+              : 'Extended first night · Passage ' + (file.long + 1)}
+        </Key>
+      )}
       {n === 0 ? (
-        <small>
-          The extended version has its own bookmark. You can move between both versions of the same
-          night.
-        </small>
+        tale.pilot && (
+          <small>
+            The extended version has its own bookmark. You can move between both versions of the
+            same night.
+          </small>
+        )
       ) : (
         <>
           <h3>Your nights</h3>
           <div className="ev-grid">
             {Array.from({ length: n }, (_, j) => {
               const i = n - 1 - j,
-                earlier = well[i];
+                earlier = tale.nights[i];
               return (
                 <Key key={i} onClick={() => review(i)}>
                   <strong>
                     {i + 1} · {earlier.title}
                   </strong>
                   <small>
-                    {kept(file, i).en}
+                    {kept(tale, file, i).en}
                     {earlier.recap ? ' · Summary' : ''}
                   </small>
                 </Key>
@@ -497,37 +505,45 @@ function Overview({ file, open, meaning, label, review }) {
   );
 }
 
-export default function Serial({ log, commit, onClose, leave, Painting }) {
+export default function Serial({ tale, title, log, commit, onClose, leave, Painting }) {
+  const { id, nights } = tale;
   const root = useRef(null),
-    file = log.series?.[WELL] ?? firstEpisode();
+    file = log.series?.[id] ?? firstEpisode();
   const [view, setView] = useState('overview'),
     [selected, select] = useState(0),
     [meaning, show] = useState(false),
     [typed, setTyped] = useState(false);
   const n = file.marks.length,
     book =
-      well[
-        view === 'long'
-          ? 0
-          : view === 'review'
-            ? selected
-            : view === 'finish'
-              ? n - 1
-              : Math.min(23, n)
+      nights[
+        view === 'matching'
+          ? tale.desk(file)
+          : view === 'long'
+            ? 0
+            : view === 'review'
+              ? selected
+              : view === 'finish'
+                ? n - 1
+                : Math.min(23, n)
       ];
   const current =
-    (view === 'play' && file.step >= 3) || view === 'finish' || (view === 'overview' && n === 24);
+    view === 'matching' ||
+    (view === 'play' && file.step >= 3) ||
+    view === 'finish' ||
+    (view === 'overview' && n === 24);
   const step =
-    view === 'long'
-      ? file.long
-      : view === 'play'
-        ? file.step + '-' + file.summary
-        : view === 'review'
-          ? selected
-          : n;
-  const send = (type, value) => commit((old) => seriesEvent(old, { type, value }, well));
+    view === 'matching'
+      ? (file.packed ?? 0)
+      : view === 'long'
+        ? file.long
+        : view === 'play'
+          ? file.step + '-' + file.summary
+          : view === 'review'
+            ? selected
+            : n;
+  const send = (type, value) => commit((old) => seriesEvent(old, { type, value }, nights, id));
   const open = (next) => {
-    if (next !== 'overview' && !log.series?.[WELL]) send('begin');
+    if (next !== 'overview' && !log.series?.[id]) send('begin');
     setView(next);
   };
   const review = (i) => {
@@ -562,13 +578,13 @@ export default function Serial({ log, commit, onClose, leave, Painting }) {
       Meaning
     </Key>
   );
-  const props = { book, file, send, meaning, label, open };
+  const props = { tale, book, file, send, meaning, label, open };
   return (
-    <div ref={root} role="region" className="ev-room" aria-label="Jaddah’s long tale">
+    <div ref={root} role="region" className="ev-room" aria-label={book.teller + '’s long tale'}>
       <div className="ev-bound">
         <header>
           <Key onClick={back}>{view === 'overview' ? 'Stories' : 'Your nights'}</Key>
-          <h2>The well with two owners</h2>
+          <h2>{title}</h2>
           <Key onClick={onClose}>Close</Key>
         </header>
         {log.locked && (
@@ -576,10 +592,19 @@ export default function Serial({ log, commit, onClose, leave, Painting }) {
             This notebook cannot be saved. Progress lasts until you close the stories.
           </p>
         )}
-        <Painting book={book} morning={current} artwork={wellArt} />
+        <Painting book={book} morning={current} artwork={tale.artwork} />
         <section className="ev-paper">
           {view === 'overview' ? (
             <Overview {...props} review={review} />
+          ) : view === 'matching' ? (
+            <tale.Matching
+              key={step}
+              file={file}
+              open={open}
+              commit={commit}
+              label={label}
+              meaning={meaning}
+            />
           ) : view === 'review' ? (
             <Review {...props} n={selected} />
           ) : view === 'finish' ? (
@@ -587,7 +612,7 @@ export default function Serial({ log, commit, onClose, leave, Painting }) {
               <div className="ev-kicker">
                 Night {book.number} · {book.title}
               </div>
-              <Bookmark choice={kept(file, n - 1)} meaning={meaning} />
+              <Bookmark choice={kept(tale, file, n - 1)} meaning={meaning} />
               <div className="ev-actions">
                 <Key
                   first
@@ -599,6 +624,7 @@ export default function Serial({ log, commit, onClose, leave, Painting }) {
                 {label}
                 <Key onClick={() => review(n - 1)}>Your retelling</Key>
               </div>
+              {tale.MatchingLink && n % 6 === 0 && <tale.MatchingLink file={file} open={open} />}
             </>
           ) : view === 'long' ? (
             <LongBook {...props} />

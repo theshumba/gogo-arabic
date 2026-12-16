@@ -13,6 +13,7 @@ import { available, arrange, stops, nearby } from './catalogue.js';
 import { readBookshelf, changeMark } from './progress.js';
 import { Ar, Reading, Recall, CloseRead, Recommendation } from './Page.jsx';
 import Binding from './Binding.jsx';
+import Casebook from './Casebook.jsx';
 import './shelf.css';
 
 function Illustration({ t, finished, page, stage, open }) {
@@ -460,6 +461,14 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                     <button data-nav aria-expanded={show} onClick={() => expand(!show)}>
                       Ribbon
                     </button>
+                    {t.grade >= 4 && !session.recall && (
+                      <Casebook
+                        key={t.id}
+                        t={t}
+                        at={session.at}
+                        furthest={Math.max(session.at, m[0])}
+                      />
+                    )}
                   </div>
                   {showTerms && (
                     <div className="ls-bank">

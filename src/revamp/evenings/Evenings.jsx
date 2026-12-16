@@ -61,9 +61,24 @@ import './dusk.css';
 
 import { Arabic, Key } from './Leaf.jsx';
 import { whenOpened } from '../shell/WhenOpened.jsx';
-import { canAskJaddah, WELL } from './serialLog.js';
+import { canAskJaddah, canAskRashid, WELL, CARAVAN } from './serialLog.js';
 
-const WellStory = whenOpened('The well with two owners', () => import('./Serial.jsx'));
+const longTales = [
+  {
+    id: WELL,
+    title: 'The well with two owners',
+    ready: canAskJaddah,
+    hint: 'Sit with Jaddah to start a tale that lasts 24 nights.',
+    load: () => import('./Well.jsx'),
+  },
+  {
+    id: CARAVAN,
+    title: 'The caravan that went home',
+    ready: canAskRashid,
+    hint: 'Meet Captain Rashid on Caravan Road or sit with him for A story about a horse.',
+    load: () => import('./Caravan.jsx'),
+  },
+].map((t) => ({ ...t, Screen: whenOpened(t.title, t.load) }));
 function Painting({ book, morning, artwork }) {
   const ref = useRef(null);
   useEffect(() => {
@@ -108,7 +123,7 @@ function Painting({ book, morning, artwork }) {
     />
   );
 }
-function Invitation({ log, visit, world, chooseWorld, earned, ready, enter }) {
+function Invitation({ log, visit, world, chooseWorld, earned, opening, enter }) {
   const [shelf, showShelf] = useState(false);
   const book = withAudience(invitation(log.files, log.current, world), log.files);
   const file = log.files[book.id];
@@ -171,13 +186,15 @@ function Invitation({ log, visit, world, chooseWorld, earned, ready, enter }) {
           </Key>
         </div>
         {world === 'OAS' &&
-          (ready ? (
-            <Key onClick={enter}>
-              The well with two owners · {log.series?.[WELL]?.marks.length ?? 0}/24 nights
-            </Key>
-          ) : (
-            <small>Sit with Jaddah to start a tale that lasts 24 nights.</small>
-          ))}
+          longTales.map((t) =>
+            t.ready(opening, log) ? (
+              <Key key={t.id} onClick={() => enter(t)}>
+                {t.title} · {log.series?.[t.id]?.marks.length ?? 0}/24 nights
+              </Key>
+            ) : (
+              <small key={t.id}>{t.hint}</small>
+            )
+          )}
         {shelf && (
           <div className="ev-shelf">
             {earned.length > 1 && (
@@ -1276,7 +1293,9 @@ function Rehearsal({ book, finish }) {
 export default function Evenings({ opening, placeId, entry, onClose, onSection }) {
   const root = useRef(null);
   const [log, setLog] = useState(() => loadLog());
-  const [serial, setSerial] = useState(() => entry === WELL && canAskJaddah(opening, log));
+  const [serial, setSerial] = useState(() =>
+    longTales.find((t) => entry === t.id && t.ready(opening, log))
+  );
   const { earned, local } = shelves(opening, placeId, log.files);
   const [arrival] = useState(() =>
     validId(entry) && earned.includes(library[entry].world) ? entry : null
@@ -1355,13 +1374,14 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
   }, [id, phase, step, serial]);
   if (serial)
     return (
-      <WellStory
+      <serial.Screen
+        title={serial.title}
         Painting={Painting}
         log={log}
         commit={commit}
         onClose={onClose}
         leave={() => {
-          setSerial(false);
+          setSerial(null);
           chooseWorld('OAS');
           onSection?.(undefined);
         }}
@@ -1385,10 +1405,10 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
         )}
         {!book ? (
           <Invitation
-            ready={canAskJaddah(opening, log)}
-            enter={() => {
-              setSerial(true);
-              onSection?.(WELL);
+            opening={opening}
+            enter={(t) => {
+              setSerial(t);
+              onSection?.(t.id);
             }}
             log={log}
             visit={visit}

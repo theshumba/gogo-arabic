@@ -66,19 +66,20 @@ export function longReading(source) {
   if (paragraphs.length !== longPages) throw Error('Reading length and saved positions disagree');
   return { chapters, paragraphs };
 }
-export function seriesEvent(log, event, series) {
-  const file = log.series?.[WELL] ?? firstEpisode(),
+export function seriesEvent(log, event, series, id = WELL) {
+  const file = log.series?.[id] ?? firstEpisode(),
     { type, value } = event;
   const amend = (fields) => ({
     ...log,
-    series: { ...log.series, [WELL]: { ...file, ...fields } },
+    series: { ...log.series, [id]: { ...file, ...fields } },
     rev: log.rev + 1,
   });
   const right = () => amend({ step: file.step + 1 });
   const retry = () =>
     file.corrections === 65535 ? log : amend({ corrections: file.corrections + 1 });
-  if (type === 'begin' && !log.series?.[WELL]) return amend({});
+  if (type === 'begin' && !log.series?.[id]) return amend({});
   if (
+    id === WELL &&
     type === 'page' &&
     Number.isInteger(value) &&
     value >= 0 &&

@@ -57,17 +57,17 @@ Leave the question to the traveller.|هَلْ|لِلْبَحْرِ|بَابٌ|Do
 
 16|What the stars are called here|Captain Rashid|Suhayb|The road and the village use different nicknames. Give Suhayb the shapes before the names.
 نَجْمٌ|najm|a star|إِبْرَةٌ|ibra|a needle|صَفٌّ|ṣaff|a row
-أَشَارَ رَشِيدٌ إِلَى ثَلَاثَةِ نُجُومٍ مُتَقَارِبَةٍ فِي صَفٍّ وَاحِدٍ.|Rashid pointed to three stars close together in a row.
+أَشَارَ رَاشِدٌ إِلَى ثَلَاثَةِ نُجُومٍ مُتَقَارِبَةٍ فِي صَفٍّ وَاحِدٍ.|Rashid pointed to three stars close together in a row.
 قَالَ: «نُسَمِّيهَا فِي قَافِلَتِنَا الْقَافِلَةَ الصَّغِيرَةَ.»|“In our caravan we call them the Little Caravan.”
 ضَحِكَتْ مَرْيَمُ وَقَالَتْ: «هَذِهِ غُرَزِي الثَّلَاثُ.»|Maryam laughed. “Those are my Three Stitches.”
 وَأَشَارَتْ إِلَى نَجْمٍ وَحِيدٍ فَوْقَهَا: «وَتِلْكَ إِبْرَتِي.»|She pointed to a lone star above them. “And that is my needle.”
-قَالَ رَشِيدٌ: «هَذَا عِنْدَنَا دَلِيلُ الْقَافِلَةِ.»|Rashid said, “For us that is the caravan guide.”
+قَالَ رَاشِدٌ: «هَذَا عِنْدَنَا دَلِيلُ الْقَافِلَةِ.»|Rashid said, “For us that is the caravan guide.”
 طَلَبَ سَامِي مِنْهُمَا أَنْ يَرْسُمَا مَا يَرَيَانِ فِي الرَّمْلِ.|Sami asked them to draw what they saw in the sand.
 رَسَمَ كُلٌّ مِنْهُمَا ثَلَاثَ نِقَاطٍ وَنُقْطَةً فَوْقَهَا.|Each drew three dots and one dot above them.
 مَسَحَ سَامِي الرَّسْمَيْنِ وَقَالَ: «وَأَنَا أُسَمِّيهَا أَصَابِعَ يَدِي إِلَّا وَاحِدَةً.»|Sami rubbed out both drawings. “I call them all my fingers but one.”
 Give the number in the row.|فِي الصَّفِّ|ثَلَاثَةُ|نُجُومٍ|There are three stars in the row.|1|أَرْبَعَةُ|The fourth is outside the row.
 Locate the single star.|نَجْمٌ|وَاحِدٌ|فَوْقَهَا|One star is above them.|2|تَحْتَهَا|The fourth dot goes above.
-Start with the road nickname.|سَمَّاهَا|رَشِيدٌ|الْقَافِلَةَ الصَّغِيرَةَ|Rashid called them the Little Caravan.|1|سَامِي|Sami counted his fingers.
+Start with the road nickname.|سَمَّاهَا|رَاشِدٌ|الْقَافِلَةَ الصَّغِيرَةَ|Rashid called them the Little Caravan.|1|سَامِي|Sami counted his fingers.
 Give the village nickname.|سَمَّتْهَا|مَرْيَمُ|الْغُرَزَ الثَّلَاثَ|Maryam called them the Three Stitches.|2|الْقَافِلَةَ الصَّغِيرَةَ|She was thinking of sewing.
 What did Maryam call the guide?|الدَّلِيلُ|عِنْدَ مَرْيَمَ|إِبْرَةٌ|For Maryam the guide is a needle.|2|مِقَصٌّ|A needle goes with her stitches.
 Settle the disagreement.|تَشَابَهَ|الرَّسْمَانِ|فِي الرَّمْلِ|The drawings in the sand looked alike.|0|اِخْتَلَفَ|The names differed, but the dots matched.

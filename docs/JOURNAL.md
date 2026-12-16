@@ -4044,4 +4044,10 @@ A painter has stopped exactly where the shadow of the gate told her to stop. A g
 
 There is one name on the school recipe card. A meal that turned out badly helps the class show why there ought to be two.
 
-Where the story stands, Sadiqa has three matters to hear. Each has a different question to take into the second sitting and two ways for the neighbours to settle it.
+### 479. Letters from the caravan
+
+Rashid left with twenty-four travellers. There is a flag for each one still on the road, a bundle for each person to come home to and a letter for each six you have reunited with their things. Read the clues on the slips before deciding who came to furnish the benches.
+
+At Dima’s desk, a loaf is lighter than it ought to be. Pin three clues as you go, put two passages side by side and keep your ribbon in the book. The little notes stay in the room until you put that copy away.
+
+Where the story stands, both serials can be played over forty-eight nights. The shelf holds 65 books and one circle.

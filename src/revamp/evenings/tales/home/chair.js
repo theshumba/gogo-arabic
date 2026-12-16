@@ -1,13 +1,13 @@
 export const chair = `13|A visitor who knew your mother before|Captain Rashid|Sakina|Write to Sakina about the captain’s hat. She was there when Mum first put a hand to the lining.
 قُبَّعَةٌ|qubbaʿa|a hat|بِطَانَةٌ|biṭāna|a lining|دَبُّوسٌ|dabbūs|a pin
-طَرَقَ رَشِيدٌ بَابَنَا وَقُبَّعَتُهُ فِي يَدِهِ. قُلْتُ: «تَفَضَّلْ يَا قَائِدَ الْقَافِلَةِ.» قَالَ: «الْيَوْمَ جِئْتُ أَطْلُبُ دَبُّوسًا.»|Rashid knocked with his hat in his hand. “Come in, captain.” “Today I’ve come to ask for a pin.”
+طَرَقَ رَاشِدٌ بَابَنَا وَقُبَّعَتُهُ فِي يَدِهِ. قُلْتُ: «تَفَضَّلْ يَا قَائِدَ الْقَافِلَةِ.» قَالَ: «الْيَوْمَ جِئْتُ أَطْلُبُ دَبُّوسًا.»|Rashid knocked with his hat in his hand. “Come in, captain.” “Today I’ve come to ask for a pin.”
 أَخَذَتْ أُمِّي الْقُبَّعَةَ وَقَلَبَتْهَا. «أَمَا زِلْتَ تَحْمِلُ الطَّرِيقَ كُلَّهَا فَوْقَ رَأْسِكَ؟» فَقَالَ: «نِصْفَهَا فَقَطْ.»|Mum turned the hat inside out. “Still carrying the entire road on your head?” “Only half of it,” he said.
-رَأَيْتُ عَلَى الْبِطَانَةِ قِطَعًا صَغِيرَةً مِنَ الْقُمَاشِ تَخْتَلِفُ أَلْوَانُهَا. كُلَّمَا لَمَسَ رَشِيدٌ قِطْعَةً ذَكَرَ اسْمَ مَكَانٍ.|On the lining I saw little pieces of cloth in different colours. Whenever Rashid touched a patch he named a place.
+رَأَيْتُ عَلَى الْبِطَانَةِ قِطَعًا صَغِيرَةً مِنَ الْقُمَاشِ تَخْتَلِفُ أَلْوَانُهَا. كُلَّمَا لَمَسَ رَاشِدٌ قِطْعَةً ذَكَرَ اسْمَ مَكَانٍ.|On the lining I saw little pieces of cloth in different colours. Whenever Rashid touched a patch he named a place.
 «كَانَ الشَّقُّ الْأَوَّلُ هُنَا. يَوْمَئِذٍ كَانَتْ مَعِي فِي الْقَافِلَةِ صَدِيقَتَانِ، إِحْدَاهُمَا تَخِيطُ وَالْأُخْرَى تَكْتُبُ.»|“The first tear was here. At the time two friends were travelling with me. One sewed, the other wrote.”
 «خَاطَتْ أُمُّكَ فَوْقَهُ رُقْعَةً مِنْ قُمَاشِ كِيسِ الدَّقِيقِ، وَكَتَبَتْ سَكِينَةُ عَلَيْهَا اسْمَ الْبِئْرِ الَّتِي نَزَلْنَا عِنْدَهَا.»|“Your mum patched it with cloth from a flour sack. Sakina wrote on it the name of the well where we had stopped.”
 «وَالْيَوْمَ اِنْفَكَّ طَرَفُهَا. خِفْتُ أَنْ أَفْقِدَهَا قَبْلَ أَنْ أَجِدَ خَيَّاطًا.» قَالَتْ أُمِّي: «وَجَدْتَهُ.»|“Today one end came loose. I was afraid I’d lose it before I found someone to sew it.” “You’ve found someone,” said Mum.
 أَتَمَّتِ الْخِيَاطَةَ ثُمَّ أَخَذَتِ الْقَلَمَ. كَانَ بَعْضُ الْحُرُوفِ قَدْ زَالَ، فَرَدَّتْهَا إِلَى مَكَانِهَا وَاحِدًا وَاحِدًا.|When she’d finished sewing she picked up a pen. Some letters had faded. One by one she put them back.
-رَدَّ رَشِيدٌ الْقُبَّعَةَ إِلَى رَأْسِهِ وَقَالَ: «أَخْبِرْ سَكِينَةَ أَنَّ اسْمَ الْبِئْرِ الْآنَ بِخَطَّيْنِ.»|Rashid put the hat on. “Tell Sakina the well’s name is in two hands now.”
+رَدَّ رَاشِدٌ الْقُبَّعَةَ إِلَى رَأْسِهِ وَقَالَ: «أَخْبِرْ سَكِينَةَ أَنَّ اسْمَ الْبِئْرِ الْآنَ بِخَطَّيْنِ.»|Rashid put the hat on. “Tell Sakina the well’s name is in two hands now.”
 مَنْ زَارَكُمْ؟|Who came to see you?|زَارَنَا|قَائِدُ|الْقَافِلَةِ|The caravan captain visited us.|2|السَّفِينَةِ|He knew the desert wells.
 مَاذَا طَلَبَ؟|What did he ask for?|طَلَبَ|مِنَّا|دَبُّوسًا|He asked us for a pin.|2|قَلَمًا|Something to hold fabric in place.
 أَيْنَ الرُّقَعُ؟|Where are the patches?|عَلَى|بِطَانَةِ|الْقُبَّعَةِ|On the lining of the hat.|2|الْحَقِيبَةِ|He carries them above him.

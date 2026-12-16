@@ -53,7 +53,7 @@ export const visitors = `1|23
 تَرَكْتُ لِخَدِيجَةَ الْكَلِمَةَ الْأُولَى وَالْأَخِيرَةَ هَذِهِ الْمَرَّةَ.|This time I let Khadija have both the first word and the last.
 
 13|18
-وَجَدَ رَشِيدٌ النُّقْطَةَ تَحْتَ الْخَيْطِ.|Rashid finds the dot under a thread.
+وَجَدَ رَاشِدٌ النُّقْطَةَ تَحْتَ الْخَيْطِ.|Rashid finds the dot under a thread.
 عَلَى ظَرْفِ سَكِينَةَ رَسْمُ قُبَّعَتَيْنِ، بَيْنَهُمَا مَسَافَةٌ صَغِيرَةٌ.|Two hats on Sakina’s envelope have a narrow space between them.
 قَاسَتْ أُمِّي بِالشَّرِيطِ طُولَ الرُّقْعَةِ.|Mum measures the patch with her paper strip.
 قَرَأَ عَادِلٌ اسْمَ الْبِئْرِ كَمَا قَرَأَ الْعُنْوَانَ، دُونَ تَوَقُّفٍ.|Adil reads the well’s name as easily as the address.

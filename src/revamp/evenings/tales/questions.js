@@ -50,7 +50,7 @@ export const questions = `1
 
 7
 أَيْنَ وَقَفَتْ هَذِهِ الْمَرَّةَ؟|Where did she stop this time?
-مَنْ سَأَلَ رَشِيدًا عَنْهَا؟|Who asked Rashid about her?
+مَنْ سَأَلَ رَاشِدًا عَنْهَا؟|Who asked Rashid about her?
 أَطَالَ السُّكُوتَ كَعَادَتِهِ؟|Did he pause for ages as usual?
 هَلْ تَقَدَّمَتْ أَخِيرًا؟|Did she finally move forward?
 وَكَمْ قَطَعَتْ بَعْدَ ذَلِكَ؟|And how far did she get after that?
