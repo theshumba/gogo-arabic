@@ -132,9 +132,31 @@ try {
           await shot('reader-' + t.id);
         }
         await stack(h.check.answer.ar);
-        await build(h.check.answer);
+        if (t.id === 'SHE-3-16' && h.index === 3) {
+          const tiles = paper.locator('.ls-tiles');
+          await tiles.getByRole('button', { name: 'وَجَدَ', exact: true }).tap();
+          await tiles.getByRole('button', { name: 'الْجَمَلَ', exact: true }).tap();
+          await paper.getByText(/Compare the last vowel/).waitFor();
+          await shot('case-' + t.id);
+          await tiles.getByRole('button', { name: 'الْجَمَلُ', exact: true }).tap();
+          await tiles.getByRole('button', { name: 'يُوسُفَ', exact: true }).tap();
+          await next();
+        } else await build(h.check.answer);
       } else {
         await paper.locator('.ls-line').waitFor();
+        if (t.id === 'SHE-3-16' && h.index === 2 && row.within === 1) {
+          await paper.locator('.ls-term').filter({ hasText: 'الْجَمَلِ' }).first().tap();
+          await paper
+            .locator('.ls-gloss')
+            .filter({ hasText: /the camel/ })
+            .waitFor();
+          await paper.locator('.ls-term').filter({ hasText: 'الْجُمَلِ' }).first().tap();
+          await paper
+            .locator('.ls-gloss')
+            .filter({ hasText: /the sentences/ })
+            .waitFor();
+          await shot('gloss-' + t.id, false);
+        }
         if (row.within === 0) {
           await tap('Show meaning');
           await shot('read-' + t.id + '-' + h.index);

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { canonical, mix } from '../study/text.js';
-import { wordGuide, clues, noteWords, sufficient } from './catalogue.js';
+import { wordGuide, clues, noteWords, sufficient, tileFeedback } from './catalogue.js';
 export function Ar({ children }) {
   return (
     <span className="ls-ar" dir="rtl" lang="ar">
@@ -253,7 +253,7 @@ function Tiles({ t, sample, other, seed, done, label }) {
                 disabled={used.includes(id)}
                 onClick={() => {
                   if (word !== remaining) {
-                    tell('Another word comes first. You can ask for it below.');
+                    tell(tileFeedback(word, remaining));
                     return;
                   }
                   tell('');

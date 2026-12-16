@@ -16,6 +16,7 @@ import {
   available,
   arrange,
   sufficient,
+  tileFeedback,
   nearby,
   clues,
   noteWords,
@@ -214,4 +215,29 @@ it('uses short vowels to tell apart the camel and the sentences on a borrowed bo
     expect(wordGuide(title, 'الْجُمَلَ')).toBe(sentences);
     expect(wordGuide(title, 'الجمل')).toBeUndefined();
   }
+});
+
+it('distinguishes a different case ending from a different word during tile work', () => {
+  expect(tileFeedback('الْجَمَلَ', 'الْجَمَلُ')).toMatch(/last vowel/);
+  expect(tileFeedback('الْجَمَلُ', 'الْجُمَلُ')).toMatch(/inside/);
+  expect(tileFeedback('الْجَمَلَ', 'يُوسُفَ')).toMatch(/Another word/);
+});
+
+it('keeps all three foundation shelves complete and the four hidden books per grade discoverable', () => {
+  for (let grade = 1; grade <= 3; grade++) {
+    const volumes = books.filter((t) => t.grade === grade);
+    expect(volumes.map((t) => t.id).sort()).toEqual(
+      Array.from({ length: 20 }, (_, i) => 'SHE-' + grade + '-' + String(i + 1).padStart(2, '0'))
+    );
+    expect(volumes.filter((t) => t.find)).toHaveLength(4);
+  }
+  const copy = byId.get('SHE-3-16');
+  const p = copy.chapters[2].lines[1];
+  expect(p.words.map((w) => wordGuide(copy, w)?.en).filter(Boolean)).toEqual(
+    expect.arrayContaining(['the camel', 'the sentences'])
+  );
+  const { answer, miss } = copy.chapters[3].check;
+  const { deck } = noteWords(copy, 1, answer, miss, copy.id + 3);
+  expect(deck.map((d) => d.word)).toContain('الْجَمَلَ');
+  expect(deck.map((d) => d.word)).toContain('الْجَمَلُ');
 });

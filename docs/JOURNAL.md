@@ -3978,4 +3978,10 @@ When the book comes home, the house has stories of its own. Sixteen invitations 
 
 All 216 single evenings now have short readings and retellings. The 24 at Home have six new views between dusk and morning, four letters and two private entries.
 
-Where the story stands, the single evenings are silent drafts. The 48 serials are still to come.
+### 468. A little mark changes the reading
+
+At the mountain a book waits in a drawer. The word a reader thought meant a camel can turn into sentences. Look at the mark before deciding. In Mum’s book another change at the end of a word can put the reader on the wrong track.
+
+All sixty books across the first three grades now have readings at their intended lengths. The circle is still a shorter edition. Across the shelf, 145 sittings contain 37,536 Arabic story words, with no extra allowance for putting pages back in order.
+
+Where the story stands, longer chapters are next. These drafts still need language review.

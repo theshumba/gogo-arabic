@@ -7,6 +7,7 @@ import desk from './stories/desk.js';
 import roads from './stories/roads.js';
 import corners from './stories/corners.js';
 import village from './stories/village.js';
+import pagesFromBooks from './stories/pages.js';
 import tracks from './stories/tracks.js';
 import field from './stories/field.js';
 import market from './stories/market.js';
@@ -157,6 +158,7 @@ export const books = [
   market,
   field,
   tracks,
+  pagesFromBooks,
   circle.trim() + '\n' + lastEvenings.trim(),
 ].flatMap(parseBooks);
 export const byId = new Map(books.map((t) => [t.id, t]));
@@ -224,6 +226,13 @@ export function noteWords(
   );
   if (answer.every((w, i) => w === deck[i].word)) deck.push(deck.shift());
   return { answer, deck };
+}
+export function tileFeedback(word, target) {
+  if (canonical(word, false) !== canonical(target, false))
+    return 'Another word comes first. You can ask for it below.';
+  if (stem(canonical(word)) === stem(canonical(target)))
+    return 'Same letters. Compare the last vowel. In this sentence the ending changes what the word does.';
+  return 'Same letters. Look inside the word for a different vowel.';
 }
 export function arabicWords(text) {
   return [
