@@ -3538,4 +3538,10 @@ The street used to take you as far as a bakery door. Inside is a cooling room wi
 
 The house, market, farmhouse and weaving room each have their own arrangement of work. Move a piece next to another and a stocked counter can appear between them. Turn it and the counter comes apart. Two bakers may share an errand but each keeps a separate cupboard.
 
-Where the story stands, twenty room types have sixty places to help with work. All 32 addresses can keep their own fittings. The daily work belongs to the type of room. Your exact step inside stays with you while Homestead is open.
+### 385. One word over the door
+
+In the yard people kept trying to buy doors from Nabil. One word had blown off his sign. A girl found it under a length of cloth. The apprentice still had to tell the painter to turn back before he spent a morning lettering a sign they no longer needed.
+
+The last five stories on the market streets also brought a late apology, a price that changed at noon, the lost key in sixty loaves and Adnan’s many new friends. In each place the answer you choose stays in view. There are forty possible changes to these streets. You see one from each pair.
+
+Where the story stands, all twenty marketplace cases are in the local game. With the Oasis, Library and Mum’s own case that is 427 reports on the direct route or 487 with the extra papers. The written Arabic is for review. No number of reports has been converted to hours.
