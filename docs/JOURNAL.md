@@ -3526,4 +3526,10 @@ A keeper in Pear Steps remembers who used to send down the first pears. Part of 
 
 Each of the 300 landings now has a quarter to walk through. There are 25 pictures to mend and a memory for every landing. Four visitors can be found in the back streets. Sixty-four kinds of work vary with the weather across 1,280 sites. If you take the controls on the way there, you can put the game away halfway over the water and keep your position.
 
-Where the story stands, the local logbook offers the tables of worlds, biomes and nine ways to travel. The quarters use shared plans with local buildings and details. The roads, pictures and crossing positions belong to the same expedition save.
+### 383. The visitor drew a circle
+
+Bashir kept reaching for the oil. The visitor who had lost his voice meant the stopper behind it. A circle inside a second circle on the slate finally made sense of his gesture. A note from his brother stopped the assistant charging him twice.
+
+In the next court Salma could tell where the painted line on a cup ended and the crack began. There was no proof of who broke it. Her decision was what to do with the cup. Look up at the top window and you can see the mint growing in it, or the two pieces she kept for the apprentices.
+
+Where the story stands, fifteen of the twenty marketplace cases have their own street entrances and visible endings locally. The five latest stories also include the size of a handful, the unpaid supper and a basket for twenty eggs.
