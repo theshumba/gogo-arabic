@@ -110,3 +110,22 @@ nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/life/prep.test.js 
 ```
 
 With the muted Firefox slot and dedicated preview on 3153, run `nice -n 15 node scripts/revamp/life/tray-play.mjs`.
+
+# The shop under the awning
+
+Harvest the carrots at Homestead, make a bowl of soup in Kitchen and take the rest to Town square. Choose My shop. Pick one lot from Stock from home. Fill tray moves actual food onto the numbered shelf. Front lot chooses which portion to sell, pack or take back. A sale consumes one portion. The other portions stay on the tray through the seasons. Check the latest 18 receipts in Account book.
+
+A tray holds up to 128 distinct lots of the same product. At home the latest 120 picking labels and 100 serving notes fit in the book. An older portion without a label still earns its base price. Groceries bought after this update keep a separate count. Selling them unchanged cannot earn more than their purchase cost. Cooking and cooperative processing make new goods. The price details show which work, freshness, demand, order and transport amounts actually apply.
+
+Five new neighbours visit the counter each morning. Over 100 days that gives all 500 residents a turn. On the second day, yesterday's first visitor also returns and can remember a sale. A guest can ask again for the dish they tasted in their room. A neighbour price, a matching order or a fitting choice earns a service mark on your own food. Choose a free fitting after 2, 5, 9 and 14 marks. The bench changes the order of the queue, the cart carries a second parcel, the scales move up to three units of one lot and the cupboard preserves a second day of freshness pay.
+
+On Local orders, visit the produce and kitchen stalls. Each sells three kinds of ingredients, up to three of each per day. A customer order follows a route of two or three stops and opens once per day. Show readings reveals the place names. Following English signs pays the same. A wrong turn keeps the parcel safe. Cancel to take the portion home or continue after a reload. Resting sends unfinished parcels home before the next round.
+
+In Exchange each share holds its original contribution. A share from an earlier save without a recorded cost uses the amount displayed on the first load. Each share lets the member send one ingredient for processing per day. Cancel the last batch to recover that same ingredient. Completed batches bring two transformed goods each the next morning. Once there are no pending batches, redeem the most recent share at the amount paid for it.
+
+```sh
+GOGO_ESTATE_PROOF=/tmp/houseproof/shop-front nice -n 15 node scripts/revamp/life/shop-study.mjs
+nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/household/ledger.test.js --maxWorkers=1
+```
+
+With the muted Firefox slot and the dedicated preview on 3153, run `nice -n 15 node scripts/revamp/life/shop-play.mjs`. The preview starts a fresh profile just after the errand unlock and uses on-screen controls for stock, sales, routes and membership.

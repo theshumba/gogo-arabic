@@ -1,5 +1,8 @@
 // The counter is an optional trading game. The household only records
 // completed sales. Hints, retries and matching words never affect lessons.
+import { validLots } from './pickings.js';
+import { counterPlate, cleanPlate } from './dishLabels.js';
+import { homeCount } from './purchases.js';
 import { byRecipe, recipes, seedBank } from './catalog.js';
 import { counterPrice, recipeCost } from './cooking.js';
 import { equivalents, foodGroup } from './nursery.js';
@@ -101,7 +104,7 @@ export function markFresh(farm, name, amount) {
 export function settleHarvest(farm) {
   farm.fresh = Object.fromEntries(
     Object.entries(farm.fresh || {}).flatMap(([name, count]) => {
-      const held = farm.crops[name],
+      const held = homeCount(farm, name),
         n = Math.min(count, held);
       return homeFood(name) && Number.isSafeInteger(n) && n > 0 ? [[name, n]] : [];
     })
@@ -113,6 +116,11 @@ export function counterTotal(ticket, recipe, side, sidePrice = 0) {
     ticket.fee +
     (side ? sidePrice + (foodGroup(side) === ticket.answer ? 5 : 2) : 0)
   );
+}
+export function extraSide(farm, side) {
+  return side && farm.fresh?.[side]
+    ? farm.pickings?.find((p) => p.name === side && p.day === farm.day && p.count > 0)
+    : undefined;
 }
 export function tradeMeal(farm, act, price) {
   const { stand, day, answer, name, side } = act;
@@ -127,13 +135,23 @@ export function tradeMeal(farm, act, price) {
   if (side && !sideOptions(farm).includes(side))
     return [null, 'Add a portion of today’s harvest or remove the side.'];
   const paid = counterTotal(ticket, byRecipe[name], side, side ? price(farm, side) : 0);
+  const plate = counterPlate(farm, name);
+  const portion = extraSide(farm, side);
   gain(farm.dishes, name, -1);
   if (side) {
     gain(farm.crops, side, -1);
     gain(farm.fresh, side, -1);
   }
   farm.receipts ||= {};
-  farm.receipts[stand] = { day, name, paid, side: side || '' };
+  farm.receipts[stand] = {
+    day,
+    name,
+    paid,
+    side: side || '',
+    ...(plate ? { plate } : {}),
+    ...(portion ? { picking: { ...portion, count: 1 } } : {}),
+  };
+  if (portion) portion.count--;
   farm.counterServed = (farm.counterServed || 0) + 1;
   farm.coins += paid;
   farm.sold++;
@@ -156,6 +174,20 @@ export function restoreCounter(farm) {
       paid: order.paid,
       side: homeFood(order.side) ? order.side : '',
     };
+    const plate = cleanPlate(order.plate, order.day);
+    if (plate?.name === order.name) tickets[stand].plate = plate;
+    if (
+      tickets[stand].side &&
+      order.picking?.name === order.side &&
+      order.picking?.day === order.day
+    ) {
+      const picking = validLots({
+        crops: { [order.side]: 1 },
+        day: order.day,
+        pickings: [order.picking],
+      })[0];
+      if (picking) tickets[stand].picking = picking;
+    }
   }
   farm.receipts = tickets;
   settleHarvest(farm);

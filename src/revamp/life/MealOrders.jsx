@@ -1,5 +1,14 @@
 import { useState, useMemo } from 'react';
-import { dailyTicket, standsToday, ticketMenu, sideOptions, counterTotal } from './counter.js';
+import { sourceText } from '../household/labels.js';
+import { counterPlate, plateSummary } from './dishLabels.js';
+import {
+  dailyTicket,
+  standsToday,
+  ticketMenu,
+  sideOptions,
+  counterTotal,
+  extraSide,
+} from './counter.js';
 import { price } from './farm.js';
 import { foodGroup } from './nursery.js';
 import { byRecipe } from './catalog.js';
@@ -43,6 +52,8 @@ function Options({ ticket, farm, act, navigate, initial }) {
   const item = list.find((row) => row.recipe.name === chosen) || list[0];
   const supplies = sideOptions(farm);
   const chosenSide = supplies.includes(side) ? side : '';
+  const plate = item && counterPlate(farm, item.recipe.name);
+  const picking = extraSide(farm, chosenSide);
   const sale =
     item && counterTotal(ticket, item.recipe, chosenSide, chosenSide ? price(farm, side) : 0);
   return (
@@ -87,6 +98,7 @@ function Options({ ticket, farm, act, navigate, initial }) {
           <p>{Object.keys(item.recipe.ingredients).join(' · ')}</p>
           {item.shelf ? (
             <>
+              {plate && <small>{plateSummary(plate)}</small>}
               {supplies.length ? (
                 <>
                   <Pick
@@ -95,6 +107,7 @@ function Options({ ticket, farm, act, navigate, initial }) {
                     selected={chosenSide || 'Dish only'}
                     onChange={pick}
                   />
+                  {picking && <small>Side · {sourceText({ picking })}</small>}
                   <small>
                     {chosenSide
                       ? foodGroup(chosenSide) === ticket.answer
@@ -160,6 +173,8 @@ function Ticket({ farm, act, navigate, stand, returned }) {
           {receipt.name}
           {receipt.side ? ' with ' + receipt.side : ''} · {receipt.paid} coins
         </p>
+        {receipt.plate && <small>{plateSummary(receipt.plate)}</small>}
+        {receipt.picking && <small>Side · {sourceText({ picking: receipt.picking })}</small>}
         <small>New orders arrive tomorrow.</small>
       </section>
     );

@@ -1,3 +1,5 @@
+import { quickLot, sourceText } from '../household/labels.js';
+import { bought, homeCount } from './purchases.js';
 import { PrepBench } from './PrepBench.jsx';
 import { PrepJump } from './PrepJump.jsx';
 import { CarryDish } from './Tasting.jsx';
@@ -659,6 +661,12 @@ function Buy({ farm, act, focusName }) {
         <Pick label="Shelf" selected={shelf} options={shopping} onChange={open} />
         <Pick label="Quantity" selected={qty} options={['1', '2', '3', '5']} onChange={setQty} />
       </div>
+      {farm.recentSale && (
+        <small>
+          Last sale · Day {farm.recentSale.day} · {farm.recentSale.name} · {farm.recentSale.paid}{' '}
+          coins · {sourceText(farm.recentSale.lot)}
+        </small>
+      )}
       <Pages data={lines} size={9}>
         {(data) => (
           <div className="hs-stock">
@@ -706,22 +714,34 @@ function Sell({ farm, act }) {
               : 'Plant it in the garden.'}
         </p>
       )}
-      <p>Match the order or sell another harvest. Your household shares the proceeds.</p>
+      <p>
+        Orders need your own harvest. You can cook with bought groceries or sell them for the price
+        shown.
+      </p>
+      {farm.recentSale && (
+        <small>
+          Last sale · Day {farm.recentSale.day} · {farm.recentSale.name} · {farm.recentSale.paid}{' '}
+          coins · {sourceText(farm.recentSale.lot)}
+        </small>
+      )}
       <Pages data={lines} size={9} empty="No matching stock. Check the pantry.">
         {(data) => (
           <div className="hs-stock">
             {data.map(([name, count]) => {
               const recipe = byRecipe[name];
+              const batch = sourceText(quickLot(farm, recipe ? 'dishes' : 'crops', name));
               return (
                 <div key={name}>
                   <strong>
                     {name} × {count}
                   </strong>
+                  {batch !== 'Pantry' && batch !== 'Shop purchase' && <small>{batch}</small>}
+                  {!!bought(farm, name) && <small>From the shop · {bought(farm, name)}</small>}
                   <div className="hs-row">
                     <button onClick={() => act({ type: 'sell', name, recipe })}>
                       Sell · {recipe ? counterPrice(recipe) : price(farm, name)}
                     </button>
-                    {arabic[foodGroup(name)] && (
+                    {arabic[foodGroup(name)] && !!homeCount(farm, name) && (
                       <button
                         onClick={() => {
                           show(false);

@@ -43,10 +43,17 @@ export function plateDish(farm, recipe, need, act) {
     plate.picking = { ...source, count: 1 };
     // The ordinary recipe transfer below still removes the actual quantity.
     source.count--;
+    // This fresh portion now belongs to the plate, even when the same
+    // ingredient is also in the cupboard from an earlier day.
+    if (source.day === farm.day && farm.fresh?.[source.name]) farm.fresh[source.name]--;
   }
   farm.plates ||= [];
   farm.plates.unshift(plate);
   if (farm.plates.length > limit) farm.plates.length = limit;
+}
+export function counterPlate(farm, name) {
+  const labels = (farm.plates || []).filter((p) => p.name === name);
+  return farm.dishes[name] && labels.length === farm.dishes[name] ? labels.at(-1) : undefined;
 }
 export function latestPlate(farm, name) {
   return farm.dishes[name] ? farm.plates?.find((p) => p.name === name) : undefined;

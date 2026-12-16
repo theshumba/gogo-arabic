@@ -34,6 +34,8 @@ import {
 } from './streetWork.js';
 import { insideAction, restoreRooms, returnRoom } from './annex.js';
 import { streets } from './streetMap.js';
+import { cleanSource, quickLot } from '../household/labels.js';
+import { homeCount, recordPurchase, settlePurchases } from './purchases.js';
 import { tradeMeal, restoreCounter, settleHarvest } from './counter.js';
 import { seasonAction, seasonActions, restoreSeason } from './seasonWork.js';
 import { sellToHost, restoreFieldSales } from './dayMarket.js';
@@ -255,6 +257,16 @@ export function normalizeFarm(raw) {
     delete meal.plate;
     f.lastMeal = { ...meal, ...attachedPlate(f.lastMeal) };
   }
+  if (f.recentSale !== undefined) {
+    const { day, name, paid, kind, lot } = f.recentSale || {};
+    const sale =
+      kind === 'dishes'
+        ? Object.hasOwn(byRecipe, name)
+        : kind === 'crops' && (Object.hasOwn(pantryPrices, name) || Object.hasOwn(seedBank, name));
+    if (sale && typeof name === 'string' && integer(paid, 1) && integer(day, 1) && day <= f.day)
+      f.recentSale = { day, name, paid, kind, lot: cleanSource(lot, kind, name, day) };
+    else delete f.recentSale;
+  }
   restorePrep(f);
   restoreSuppers(f);
   settlePlates(f, true);
@@ -264,6 +276,7 @@ export function normalizeFarm(raw) {
   restoreVisitors(f);
   restoreFields(f);
   restoreSeason(f);
+  settlePurchases(f);
   settlePickings(f);
   restoreFieldSales(f);
   restoreCounter(f);
@@ -303,6 +316,7 @@ export function step(f, act) {
     grid = next[place],
     c = grid?.[i];
   const say = (msg) => {
+    settlePurchases(next);
     settleHarvest(next);
     settlePickings(next);
     settlePlates(next);
@@ -353,7 +367,14 @@ export function step(f, act) {
   if (type === 'order') {
     const target = Object.keys(arabic)[f.orders % Object.keys(arabic).length];
     if (name !== target && foodGroup(name) !== target) return refuse('Try the Arabic label again.');
-    if (!f.crops[name]) return refuse('Grow or collect this first.');
+    if (!homeCount(f, name)) return refuse('Use your own harvest for this order.');
+    next.recentSale = {
+      name,
+      day: f.day,
+      kind: 'crops',
+      paid: 12,
+      lot: quickLot(f, 'crops', name),
+    };
     gain(next.crops, name, -1);
     next.orders++;
     next.coins += 12;
@@ -398,6 +419,8 @@ export function step(f, act) {
     const store = recipe ? next.dishes : next.crops;
     if (!integer(store[name], 1)) return refuse('The shelf is empty.');
     const earned = recipe ? counterPrice(recipe) : price(f, name);
+    const kind = recipe ? 'dishes' : 'crops';
+    next.recentSale = { name, day: f.day, kind, paid: earned, lot: quickLot(f, kind, name) };
     next.coins += earned;
     next.sold++;
     gain(store, name, -1);
@@ -413,6 +436,7 @@ export function step(f, act) {
     if (next.coins < total) return refuse('Sell a harvest to buy supplies.');
     next.coins -= total;
     gain(goods ? next.materials : next.crops, name, quantity);
+    if (!goods) recordPurchase(next, name, quantity);
     return say('Bought ' + quantity + ' ' + name + ' for ' + total + ' coins.');
   }
   if (type === 'refine') return wrap(makeSupplies(next, name, act.perks));

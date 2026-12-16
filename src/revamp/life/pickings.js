@@ -1,6 +1,7 @@
 // A picking is a label on food already in the household, never a second
 // stockpile. If a shop, guest or the kitchen uses some, keep only labels
 // which still fit the remaining cupboard. Oldest portions are used first.
+import { homeCount } from './purchases.js';
 import { seedBank, plots } from './catalog.js';
 import { nectarKinds } from './fieldwork.js';
 const labels = [
@@ -36,7 +37,9 @@ export function notePicking(farm, name, count, place, i, label = 'Hand picked', 
 }
 export function validLots(farm) {
   if (!Array.isArray(farm.pickings)) return [];
-  const left = { ...farm.crops },
+  const left = Object.fromEntries(
+      Object.keys(farm.crops).map((name) => [name, homeCount(farm, name)])
+    ),
     list = [];
   for (const r of farm.pickings.slice(0, cap)) {
     if (

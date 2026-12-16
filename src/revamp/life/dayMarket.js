@@ -81,7 +81,7 @@ export function sellToHost(farm, act, price) {
   };
   farm.sold++;
   farm.coins += paid;
-  if (farm.fresh?.[v.name]) farm.fresh[v.name]--;
+  if (v.day === farm.day && farm.fresh?.[v.name]) farm.fresh[v.name]--;
   return [farm, b.host.name + ' paid ' + paid + ' coins for ' + v.name + '.'];
 }
 export function restoreFieldSales(farm) {

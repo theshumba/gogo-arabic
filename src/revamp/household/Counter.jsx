@@ -1,5 +1,5 @@
 import { readPerks } from '../careers/links.js';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { voiceFor, quiet, playWord, stopWord } from '../shell/sound.js';
 import {
@@ -10,7 +10,13 @@ import {
   changeSign,
   signFor,
   isProduct,
-  priceTag,
+  receiptFor,
+  faceLot,
+  queue,
+  serveDirect,
+  helpsCustomer,
+  redemption,
+  withdrawBatch,
   evaluate,
   marketDrafts,
   companies,
@@ -18,8 +24,11 @@ import {
   share,
   supply,
 } from './market.js';
-import { neighbours, toDate, lanes } from '../town/town.js';
-import Street from '../town/Street.jsx';
+import { frontLot, pantryBatches, portions, sourceKey, sourceText } from './labels.js';
+import { ShopWindow } from '../life/ShopWindow.jsx';
+import { OrderDesk, SalesBook, ShopFixtures, PriceNote, BatchPicker } from '../life/ShopDesks.jsx';
+import { routeBoard, localVendors, matchesRoute, nextFixtures } from '../life/stallCalendar.js';
+import { neighbours, lanes } from '../town/town.js';
 import './counter.css';
 
 const label = (id) => marketDrafts[id] || WORDS[id];
@@ -41,14 +50,14 @@ const pool = [
   'salla',
 ];
 function optionsFor(id, seed) {
-  const offset = (pool.indexOf(id) * 3 + seed * 5) % pool.length;
+  const offset = (Math.max(0, pool.indexOf(id)) * 3 + seed * 5) % pool.length;
   const options = [...pool.slice(offset), ...pool.slice(0, offset)]
     .filter((k) => k !== id)
     .slice(0, 2);
   options.splice((seed + pool.indexOf(id) * 2) % 3, 0, id);
   return options;
 }
-function Tags({ id, seed, onPick, back }) {
+function Tags({ id, seed, onPick, back, direct, directLabel }) {
   const [help, show] = useState(false);
   const [miss, set] = useState('');
   useEffect(() => () => stopWord(), []);
@@ -91,6 +100,7 @@ function Tags({ id, seed, onPick, back }) {
       {miss && <p role="status">{miss}</p>}
       <div className="ts-actions">
         <button onClick={() => show(!help)}>{help ? 'Hide help' : 'Help'}</button>
+        {direct && <button onClick={direct}>{directLabel}</button>}
         <button onClick={back}>Back</button>
       </div>
     </div>
@@ -134,180 +144,369 @@ function Sign({ h, commit }) {
     </details>
   );
 }
+function Customer({ visitor, orders }) {
+  return visitor ? (
+    <div className="counter-buyer">
+      <strong>{visitor.name}</strong> · {visitor.job} · {lanes[visitor.lane]} Lane
+      <small>
+        {visitor.request.line} · <strong>{visitor.request.name}</strong>
+      </small>
+      <small>
+        Also likes {visitor.likes.join(' or ').toLowerCase()}
+        {visitor.dish ? ' or a cooked dish' : ''}.{' '}
+        {visitor.loyal ? 'Regular customer.' : 'Street price always welcome.'}
+      </small>
+      <small>
+        {orders.season} favourites · {orders.produce} and {orders.dish.toLowerCase()}
+      </small>
+    </div>
+  ) : (
+    <p>All six served. Bring more stock or finish a local order before tomorrow.</p>
+  );
+}
+function StockShelf({ h, goods, selected, choose, run, onActivity, focus }) {
+  const [key, set] = useState('');
+  const m = h.market;
+  const batches = selected ? pantryBatches(h.farm, selected.kind, selected.name) : [];
+  const lot = batches.find((p) => sourceKey(p) === key) || batches[0];
+  const at = selected
+    ? m.trays.findIndex((t) => t.kind === selected.kind && t.name === selected.name)
+    : -1;
+  const room = at !== -1 || m.trays.length < 6;
+  const amount = Math.min(3, lot?.count || 0);
+  const guest = customer(h);
+  const groups = new Map();
+  for (const good of goods) {
+    const match = guest ? evaluate(good, guest) : {};
+    const title = match.personal
+      ? 'First choice'
+      : match.favourite || match.dish || match.wanted
+        ? 'Also welcome today'
+        : good.kind === 'dishes'
+          ? 'Prepared dishes'
+          : 'Pantry';
+    if (!groups.has(title)) groups.set(title, []);
+    groups.get(title).push(good);
+  }
+  const option = (t) => (
+    <option key={t.key} value={t.key}>
+      {t.name} × {t.n}
+    </option>
+  );
+  function load(n) {
+    if (!lot) return;
+    const next = stock(h, selected.kind, selected.name, 1, sourceKey(lot), n);
+    if (run(next, selected.name + ' × ' + n + ' on display.'))
+      focus(at === -1 ? m.trays.length : at);
+  }
+  return (
+    <div className="counter-stock">
+      <div className="ts-actions">
+        {selected && (
+          <>
+            <select
+              aria-label="Stock from home"
+              value={selected.key}
+              onChange={(e) => {
+                choose(e.target.value);
+                set('');
+              }}
+            >
+              {['First choice', 'Also welcome today', 'Prepared dishes', 'Pantry'].map((title) =>
+                groups.has(title) ? (
+                  <optgroup key={title} label={title}>
+                    {groups.get(title).map(option)}
+                  </optgroup>
+                ) : null
+              )}
+            </select>
+            <button disabled={!room || !lot} onClick={() => load(1)}>
+              Fill tray
+            </button>
+            {m.fixtures.includes('weigh') && amount > 1 && (
+              <button disabled={!room} onClick={() => load(amount)}>
+                Weigh {amount}
+              </button>
+            )}
+          </>
+        )}
+        <button onClick={() => onActivity('homestead')}>Go home</button>
+      </div>
+      {selected ? (
+        <BatchPicker title="Lot from home" {...{ batches }} selected={lot} onPick={set} />
+      ) : (
+        <small>Your shelves are empty. Bring a harvest or dish from home.</small>
+      )}
+      {!room && <small>Six trays full. Choose an existing product or take one back.</small>}
+      {!m.trays.length && selected && (
+        <small>Start with one tray of {selected.name}. Take it back any time.</small>
+      )}
+    </div>
+  );
+}
+function Tray({ h, t, i, visitor, premium, run, serve, orders, vendors, focused, focus }) {
+  const deal = evaluate(t, visitor),
+    bill = receiptFor(t, premium, visitor),
+    lot = frontLot(t);
+  const destination = vendors.find(
+    (v) =>
+      !lot.bought &&
+      matchesRoute(t, v) &&
+      !h.market.delivered.includes(v.index) &&
+      !h.market.shipments.some((s) => s.index === v.index)
+  );
+  const caption =
+    visitor && !deal.available
+      ? 'Try the street price for this visitor.'
+      : lot.bought
+        ? 'Retail stock · Returns up to its shop cost.'
+        : deal.personal
+          ? 'Their first choice.'
+          : deal.wanted
+            ? 'In season today.'
+            : deal.favourite
+              ? 'Customer favourite.'
+              : deal.dish
+                ? 'Asked for a prepared dish.'
+                : '';
+  return (
+    <section className={'ts-rule counter-tray' + (focused ? ' counter-focus' : '')} data-shelf={i}>
+      <div className="ts-row">
+        <strong>
+          {i + 1}. {t.name} × {t.count}
+        </strong>
+        <div className="ts-actions">
+          <select
+            value={t.rate}
+            aria-label={'Price for ' + t.name}
+            onChange={(e) => {
+              focus(i);
+              run(reprice(h, i, Number(e.target.value)), '');
+            }}
+          >
+            {['Neighbour', 'Street', 'Special'].map((name, k) => (
+              <option key={k} value={k}>
+                {name} · {receiptFor({ ...t, rate: k }, premium, visitor).earned}
+              </option>
+            ))}
+          </select>
+          <button
+            onClick={() => {
+              run(stock(h, t.kind, t.name, -1), t.name + ' went back to the kitchen.');
+              focus(-1);
+            }}
+          >
+            Take back
+          </button>
+          <button disabled={!deal.available} onClick={() => serve(i)}>
+            Serve · {bill.earned}
+          </button>
+        </div>
+      </div>
+      <BatchPicker
+        title={'Front lot for ' + t.name}
+        batches={portions(t)}
+        selected={lot}
+        onPick={(key) => {
+          focus(i);
+          run(faceLot(h, i, key), 'Moved that lot to the front.');
+        }}
+      />
+      {(caption || (visitor && deal.available && helpsCustomer(t, visitor))) && (
+        <small>
+          {caption}
+          {visitor && deal.available && helpsCustomer(t, visitor) ? ' Earns a service mark.' : ''}
+        </small>
+      )}
+      <div className="ts-actions">
+        <PriceNote bill={bill} />
+        {destination && (
+          <button onClick={() => orders(destination.index)}>Order for {destination.name}</button>
+        )}
+      </div>
+    </section>
+  );
+}
 export function Counter({ house, go, onActivity }) {
   const [premium] = useState(() => readPerks().shopPremium);
-  const { book: h, commit } = house;
-  const { market: m } = h;
-  const [slot, pick] = useState(null);
-  const [note, say] = useState('');
-  const [product, choose] = useState('');
+  const { book: h, commit } = house,
+    m = h.market;
+  const [slot, pick] = useState(null),
+    [focus, highlight] = useState(-1);
+  const [note, say] = useState(''),
+    [product, choose] = useState(''),
+    [desk, setDesk] = useState('Trays');
+  const [first, select] = useState(0);
+  const panel = useRef(null);
   const goods = ['dishes', 'crops'].flatMap((kind) =>
     Object.entries(h.farm[kind])
       .filter(([name, n]) => n > 0 && isProduct(kind, name))
       .map(([name, n]) => ({ name, n, kind, key: kind + '/' + name }))
   );
   const selected = goods.find((t) => t.key === product) || goods[0];
-  const visitor = customer(h);
-  const item = m.trays[slot];
-  const stocked =
-    selected && m.trays.some((t) => t.kind === selected.kind && t.name === selected.name);
+  const visitor = customer(h),
+    item = m.trays[slot],
+    vendors = localVendors(h.day);
+  const waiting = queue(h),
+    plan = nextFixtures(m);
+  const bill = item && visitor ? receiptFor(item, premium, visitor) : null;
+  function run(next, msg) {
+    if (next === h) {
+      say('That stock is unavailable. Choose another tray.');
+      return false;
+    }
+    const good = commit(next);
+    say(good ? msg : 'This visit cannot be saved. Your last save is unchanged.');
+    return good;
+  }
+  function scroll(selector) {
+    requestAnimationFrame(() =>
+      panel.current
+        ?.querySelector(selector)
+        ?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+    );
+  }
+  function tab(next) {
+    pick(null);
+    setDesk(next);
+    say('');
+  }
+  function seeTray(index) {
+    tab('Trays');
+    highlight(index);
+    scroll('[data-shelf="' + index + '"]');
+  }
+  function orders(index) {
+    tab('Local orders');
+    select(index);
+    scroll('[data-merchant="' + index + '"]');
+  }
+  function loadFor(vendor) {
+    tab('Trays');
+    if (!vendor) return;
+    const found = goods.find(
+      (g) => matchesRoute(g, vendor) && pantryBatches(h.farm, g.kind, g.name).some((p) => !p.bought)
+    );
+    if (found) {
+      choose(found.key);
+      say('Choose Fill tray to offer ' + found.name + ' to ' + vendor.name + '.');
+      scroll('.counter-stock');
+      return;
+    }
+    const matching = m.trays.findIndex(
+      (t) => matchesRoute(t, vendor) && portions(t).some((p) => !p.bought)
+    );
+    if (matching >= 0) {
+      seeTray(matching);
+      say('Choose a home-grown lot from the tray.');
+    } else
+      say(
+        'Bring ' +
+          vendor.need.toLowerCase() +
+          ' from home for ' +
+          vendor.name +
+          '. The request stays open today.'
+      );
+  }
+  function finish(word, skip = false) {
+    const next = skip ? serveDirect(h, slot, premium) : ringUp(h, slot, word, premium);
+    if (
+      run(
+        next,
+        visitor.name +
+          ' took the ' +
+          item.name +
+          ' for ' +
+          bill.earned +
+          ' coins.' +
+          (item.rate === 0 && !frontLot(item).bought
+            ? ' A friendship point for the neighbour price.'
+            : '') +
+          (next.market.service > m.service ? ' One service mark.' : '')
+      )
+    ) {
+      pick(null);
+      highlight(-1);
+    }
+  }
   return (
-    <>
+    <div ref={panel} className="counter-home">
       <div className={'counter-sign shade-' + m.colour}>
         <strong dir="auto">{m.name}</strong>
-        <span>{m.served} of 6 served</span>
+        <span>
+          {m.served} of 6 served · {m.service} marks
+        </span>
       </div>
-      {visitor && (
-        <div className="counter-street">
-          <Street s={{ ...h.town, id: visitor.id }} />
-        </div>
-      )}
-      {visitor ? (
-        <div>
-          <strong>{visitor.name}</strong> · {visitor.job} · {lanes[visitor.lane]} Lane
-          <p>
-            Looking for {visitor.likes.join(' or ').toLowerCase()}
-            {visitor.dish ? ' or a cooked dish' : ''}.{' '}
-            {visitor.loyal
-              ? 'A friend will pay your top price.'
-              : 'Every visitor accepts the middle price.'}
-          </p>
-        </div>
-      ) : (
-        <p>The shutters are down. Six neighbours will call again tomorrow.</p>
-      )}
-      {!!premium && <p>Market training adds {premium} coins to each sale.</p>}
+      <ShopWindow {...{ h, waiting, vendors, focus }} tray={seeTray} visit={orders} />
+      <div className="counter-tabs">
+        {['Trays', 'Local orders', 'Fittings'].map((title, i) => (
+          <button key={title} aria-pressed={desk === title} onClick={() => tab(title)}>
+            {title}
+            {i === 1 && m.shipments.length
+              ? ' · ' + m.shipments.length
+              : i === 2 && plan.available
+                ? ' · ' + plan.available
+                : ''}
+          </button>
+        ))}
+      </div>
       {note && (
-        <p className="ts-quote" role="status">
+        <p role="status" className="ts-quote">
           {note}
         </p>
       )}
-      {item && visitor ? (
-        <Tags
-          key={m.sold}
-          id={signFor(item)}
-          seed={h.day * 3 + m.sold}
-          onPick={(k) => {
-            const amount = priceTag(item, premium);
-            commit(ringUp(h, slot, k, premium));
-            pick(null);
-            say(
-              visitor.name +
-                ' took the ' +
-                item.name +
-                ' for ' +
-                amount +
-                ' coins.' +
-                (item.rate === 0 ? ' A friendship point for the neighbour price.' : '')
-            );
-          }}
-          back={() => pick(null)}
-        />
+      {m.returns.length > 0 && <small>Returned overnight · {m.returns.join(' · ')}</small>}
+      {desk === 'Local orders' ? (
+        <OrderDesk {...{ h, vendors, first, run, premium, Tags }} back={loadFor} />
+      ) : desk === 'Fittings' ? (
+        <ShopFixtures {...{ h, run, waiting }} />
       ) : (
         <>
-          <div className="ts-actions">
-            {selected && (
-              <>
-                <select
-                  aria-label="Stock from home"
-                  value={selected.key}
-                  onChange={(e) => choose(e.target.value)}
-                >
-                  {goods.map((t) => (
-                    <option key={t.key} value={t.key}>
-                      {t.name} × {t.n}
-                    </option>
-                  ))}
-                </select>
-                <button
-                  disabled={m.trays.length === 6 && !stocked}
-                  onClick={() => {
-                    commit(stock(h, selected.kind, selected.name));
-                    say(selected.name + ' is on display.');
+          <Customer visitor={visitor} orders={routeBoard(h.day)} />
+          {!!premium && <small>Market training adds {premium} coins on eligible goods.</small>}
+          {item && visitor ? (
+            <div className="counter-pay">
+              <strong>
+                {item.name} · {bill.earned} coins
+              </strong>
+              <small>{sourceText(frontLot(item))}</small>
+              <Tags
+                key={m.sold}
+                id={signFor(item)}
+                seed={h.day * 3 + m.sold}
+                onPick={finish}
+                direct={() => finish(null, true)}
+                directLabel="Complete sale in English"
+                back={() => pick(null)}
+              />
+            </div>
+          ) : (
+            <>
+              <StockShelf {...{ h, goods, selected, choose, run, onActivity }} focus={highlight} />
+              {m.trays.map((t, i) => (
+                <Tray
+                  key={t.kind + t.name}
+                  {...{ h, t, i, visitor, premium, run, orders, vendors }}
+                  focused={focus === i}
+                  focus={highlight}
+                  serve={(index) => {
+                    say('');
+                    highlight(index);
+                    pick(index);
+                    scroll('.counter-pay');
                   }}
-                >
-                  Fill tray
-                </button>
-              </>
-            )}
-            <button onClick={() => onActivity('homestead')}>Go home</button>
-          </div>
-          {!selected && <p>Your shelves are empty. Bring a harvest or dish from home.</p>}
-          {!m.trays.length && selected && (
-            <p>Start with one tray of {selected.name}. You can take it back any time.</p>
+                />
+              ))}
+              <Sign {...{ h, commit }} />
+              <SalesBook market={m} />
+              <button onClick={() => go('Exchange')}>Visit the co-ops</button>
+            </>
           )}
-          {m.trays.map((t, i) => {
-            const deal = evaluate(t, visitor);
-            return (
-              <div key={t.kind + t.name} className="ts-rule">
-                <div className="ts-row">
-                  <strong>
-                    {t.name} × {t.count}
-                  </strong>
-                  <div className="ts-actions">
-                    <select
-                      value={t.rate}
-                      aria-label={'Price for ' + t.name}
-                      onChange={(e) => commit(reprice(h, i, Number(e.target.value)))}
-                    >
-                      {['Neighbour', 'Street', 'Special'].map((name, k) => (
-                        <option key={k} value={k}>
-                          {name} · {priceTag({ ...t, rate: k }, premium)}
-                        </option>
-                      ))}
-                    </select>
-                    <button
-                      onClick={() => {
-                        commit(stock(h, t.kind, t.name, -1));
-                        say(t.name + ' went back to the kitchen.');
-                      }}
-                    >
-                      Take back
-                    </button>
-                    <button
-                      disabled={!deal.available}
-                      onClick={() => {
-                        say('');
-                        pick(i);
-                      }}
-                    >
-                      Serve · {priceTag(t, premium)}
-                    </button>
-                  </div>
-                </div>
-                {visitor && !deal.available && (
-                  <small>Try the street price for this visitor.</small>
-                )}
-              </div>
-            );
-          })}
-          <Sign h={h} commit={commit} />
-          <details>
-            <summary>
-              Account book · {m.sold} sales · {m.earned} coins
-            </summary>
-            <small>
-              Six trays. Six customers per day. The neighbour price earns friendship. Special prices
-              suit favourite goods.
-            </small>
-            {m.records.map((r, i) => (
-              <div className="ts-row ts-rule" key={i}>
-                <span>
-                  {toDate(r.day - 1)} · {neighbours[r.id].name}
-                </span>
-                <strong>
-                  {r.name} · {r.earned}
-                </strong>
-              </div>
-            ))}
-          </details>
-          <button onClick={() => go('Exchange')}>Visit the co-ops</button>
         </>
       )}
-    </>
+    </div>
   );
 }
-
 function History({ prices }) {
   const high = Math.max(...prices);
   return (
@@ -325,12 +524,21 @@ export function Exchange({ house, onActivity }) {
   const { book: h, commit } = house;
   const [selected, set] = useState(companies[0].id);
   const [packing, pack] = useState(false);
+  const [batch, select] = useState('');
   const c = companies.find((r) => r.id === selected);
   const { id } = c;
   const owned = h.market.shares[id] || 0;
   const load = h.market.work[id] || 0;
   const n = h.farm.crops[c.in] || 0;
   const today = quote(h, id);
+  const contributions = h.market.deposits[id] || [];
+  const operator = neighbours[20 * (companies.indexOf(c) + 1) + 2];
+  const lots = pantryBatches(h.farm, 'crops', c.in),
+    chosen = lots.find((v) => sourceKey(v) === batch) || lots[0];
+  const send = (word) => {
+    commit(supply(h, id, word, chosen ? sourceKey(chosen) : ''));
+    pack(false);
+  };
   const series = [today, ...h.market.closes.map((r) => r[id]).filter(Number.isSafeInteger)]
     .slice(0, 7)
     .reverse();
@@ -341,6 +549,13 @@ export function Exchange({ house, onActivity }) {
         <div className="ts-quote">
           Delivered to your pantry this morning ·{' '}
           {h.market.kept.map((r) => r.count + ' ' + r.item).join(' · ')}
+          {h.market.kept.map((r, i) =>
+            r.sources?.length ? (
+              <small key={i}>
+                {r.item} · {r.sources.map(sourceText).join(' · ')}
+              </small>
+            ) : null
+          )}
         </div>
       )}
       <div className="counter-firms">
@@ -351,6 +566,7 @@ export function Exchange({ house, onActivity }) {
             onClick={() => {
               set(f.id);
               pack(false);
+              select('');
             }}
           >
             {f.name}
@@ -361,17 +577,24 @@ export function Exchange({ house, onActivity }) {
         ))}
       </div>
       <div className="ts-row">
-        <strong>{c.name}</strong>
+        <strong>
+          {c.name} · {operator.name}
+        </strong>
         <span>
-          {owned} of 3 shares · {today} coins each
+          {owned} of 3 shares · Join today for {today} coins each
         </span>
       </div>
       <History prices={series} />
       <small>
-        Daily price, oldest first. Local orders, harvest season and completed batches set the next
-        price. It can fall.
+        Daily joining cost, oldest first. Orders, the harvest season and completed batches set
+        tomorrow’s contribution. Redeem a share for exactly what you put in.
       </small>
       <p>{c.line}</p>
+      {!!owned && (
+        <small>
+          Contributions held · {contributions.join(' · ')} coins. The newest comes back first.
+        </small>
+      )}
       <div className="ts-actions">
         <button
           disabled={h.coins < today || owned >= 3 || !!load}
@@ -380,7 +603,7 @@ export function Exchange({ house, onActivity }) {
           Buy a share · {today}
         </button>
         <button disabled={!owned || !!load} onClick={() => commit(share(h, id, -1))}>
-          Sell a share · {today}
+          Sell a share · {redemption(h, id) || today}
         </button>
       </div>
       <p>
@@ -395,15 +618,25 @@ export function Exchange({ house, onActivity }) {
           {load} of {owned} batches sent
         </span>
       </div>
+      {chosen && (
+        <BatchPicker
+          title="Batch from home"
+          batches={lots}
+          selected={chosen}
+          onPick={(k) => {
+            select(k);
+            pack(false);
+          }}
+        />
+      )}
       {packing ? (
         <Tags
           key={id}
           id={c.word}
           seed={h.day + owned + load}
-          onPick={(word) => {
-            commit(supply(h, id, word));
-            pack(false);
-          }}
+          onPick={send}
+          direct={() => send(c.word)}
+          directLabel="Send in English"
           back={() => pack(false)}
         />
       ) : (
@@ -414,7 +647,20 @@ export function Exchange({ house, onActivity }) {
           <button onClick={() => onActivity('homestead')}>Go home</button>
         </div>
       )}
-      {load > 0 && <p>Shares are held here until the morning delivery.</p>}
+      {load > 0 && (
+        <div className="ts-quote">
+          <p>Shares are held here until delivery. You can bring an unfinished batch home.</p>
+          <small>{h.market.supplies[id].map(sourceText).join(' · ')}</small>
+          <button
+            onClick={() => {
+              commit(withdrawBatch(h, id));
+              pack(false);
+            }}
+          >
+            Cancel last batch
+          </button>
+        </div>
+      )}
     </>
   );
 }

@@ -93,7 +93,7 @@ export function decodeHousehold(raw) {
     ...raw,
     farm: normalizeFarm(raw.farm),
     town: normalizeTown(raw.town),
-    market: readMarket(raw.market),
+    market: readMarket(raw.market, raw.day),
   });
 }
 export function readHousehold(storage) {

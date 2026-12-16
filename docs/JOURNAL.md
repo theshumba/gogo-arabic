@@ -3636,4 +3636,10 @@ Suhayr chooses a spot for her tent, Suad finds out who has the waterskin and a b
 
 Khadija has written about the path again. If you offer to prune the plant, she mentions the flowers on every branch. Offer to move it and she writes back about roots growing through the bottom of its pot. Four replies later you might find yourself following Sami home.
 
-Where the story stands, Khadija has fifteen exchanges in the sorting room. The original short letters and their recordings still have their own place. These longer letters are for reading and writing, with two longer notes tucked into the envelopes.
+### 402. A carrot from your own garden
+
+A label follows a carrot from the plot into the soup and out to a customer. An older carrot on the pantry shelf stays there when you use the new one. At the till you can find the word on the tag, ask for help or finish the sale in English.
+
+The six trays can hold different harvests and prepared food. The notices tell you who will bring supplies next. On the next visit a neighbour might ask for yesterday’s order or for the meal you shared at their house.
+
+Where the story stands, all five hundred neighbours get a turn at the shop in a hundred days. Receipts keep the last eighteen sales. Where an old cooperative holding has no purchase price, the game takes its displayed value once.

@@ -87,3 +87,170 @@
   max-width: 100%;
   overflow-wrap: anywhere;
 }
+
+.ts .counter-window {
+  position: relative;
+  margin: 6px auto 10px;
+  max-width: 580px;
+}
+.ts .counter-window canvas {
+  margin: 0;
+}
+.ts .counter-window .counter-spot {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  min-height: 0;
+  min-width: 0;
+  box-shadow: none;
+  background: transparent;
+  touch-action: manipulation;
+}
+.ts .counter-window .counter-spot:is(:hover, :focus-visible) {
+  outline: 2px solid var(--ink-on-dark);
+  outline-offset: -2px;
+  box-shadow: inset 0 0 0 4px var(--surface-frame);
+}
+.ts .counter-home {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.ts .counter-home :is(button, select, input) {
+  min-width: 0;
+}
+.ts .counter-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr;
+  gap: 6px;
+}
+.ts .counter-buyer,
+.ts .counter-stock {
+  margin: 10px 0;
+}
+.ts .counter-buyer small,
+.ts .counter-stock small {
+  margin-top: 4px;
+}
+.ts .counter-stock select {
+  flex: 1 1 9rem;
+}
+.ts .counter-lots {
+  display: grid;
+  gap: 4px;
+  margin-block: 8px;
+}
+.ts .counter-lots label {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 6px;
+  align-items: center;
+}
+.ts .counter-home .counter-tray {
+  margin-block: 10px;
+}
+.ts .counter-focus {
+  border-inline-start: 4px solid var(--accent-dark);
+  padding-inline-start: 8px;
+}
+.ts .counter-pay {
+  padding-block: 8px;
+}
+.ts .counter-package,
+.ts .counter-way,
+.ts .counter-pay,
+.ts .counter-desk,
+.ts .counter-merchant {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.ts .counter-desk .ts-row,
+.ts .counter-desk p {
+  margin-block: 4px;
+}
+.ts .counter-note summary,
+.ts .counter-supplies summary {
+  font-size: 0.9em;
+  padding-block: 9px;
+}
+.ts .counter-note[open] {
+  width: 100%;
+}
+.ts .counter-note dl {
+  margin: 0;
+}
+.ts .counter-note dl div {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 8px;
+  font-variant-numeric: tabular-nums;
+}
+.ts .counter-note dl div:last-child {
+  background: var(--surface-frame);
+  color: var(--ink-on-dark);
+}
+.ts .counter-direction small {
+  color: inherit;
+}
+.ts .counter-direction bdi {
+  font: 700 24px/1.5 var(--font-ar);
+}
+.ts .counter-way .counter-direction,
+.ts .counter-tags .ts-actions > div {
+  flex: 1 1 auto;
+  max-width: 100%;
+  min-width: 0;
+}
+.ts .counter-way .counter-direction bdi,
+.ts .counter-word bdi {
+  white-space: nowrap;
+}
+.ts .counter-tags .ts-actions > div {
+  min-width: min(5.1rem, 100%);
+  flex-basis: 27%;
+}
+.ts .counter-merchant .counter-voice,
+.ts .counter-home .counter-voice {
+  color: var(--ink);
+}
+.ts .counter-firms button:is(:hover, [aria-pressed='true']) small,
+.ts .counter-direction:is(:hover, [aria-pressed='true']) small {
+  color: inherit;
+}
+@media (max-width: 460px) {
+  .ts .counter-tabs button {
+    font-size: 13px;
+    padding-inline: 4px;
+  }
+  .ts .counter-stock .ts-actions > select {
+    flex: 1 0 100%;
+  }
+  .ts .counter-stock button {
+    flex: 1;
+  }
+  .ts .counter-merchant,
+  .ts .counter-buyer,
+  .ts .counter-stock,
+  .ts .counter-tray,
+  .ts .counter-pay {
+    font-size: 14px;
+  }
+  .ts .counter-way .counter-direction,
+  .ts .counter-word {
+    padding-inline: 3px;
+  }
+  .ts .counter-home .counter-spot {
+    outline-offset: -2px;
+  }
+  .ts .counter-tags button.counter-word {
+    padding-inline: 2px;
+  }
+}
+.ts .counter-firms ~ .ts-actions + .ts-quote {
+  margin-top: 12px;
+}
+@media (max-width: 380px) {
+  .ts .ts-book:not(.ts-wide):has(.counter-home, .counter-firms) > nav {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 0.85fr) minmax(0, 1.26fr) minmax(0, 1.09fr);
+  }
+}
