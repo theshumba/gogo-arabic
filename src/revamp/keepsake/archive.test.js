@@ -260,3 +260,32 @@ it('can move the full shelf and the circle between devices without private notes
   storage.setItem(k, ' '.repeat(8192) + JSON.stringify(shelf));
   expect(() => snapshot(o, storage)).toThrow();
 });
+
+it('resumes the bound page in the writing room without retaining any personal prose', async () => {
+  const { o, storage, f } = fixture();
+  const before = snapshot(o, storage),
+    k = key('writers-v1');
+  const file = { bound: [[0, 1]] };
+  const valid = { v: 1, work: 'BOK-01', mode: 'read', cursor: 0, files: { 'BOK-01': file } };
+  storage.setItem(k, JSON.stringify(valid));
+  const saved = await decode(await encode(snapshot(o, storage)));
+  restore(before, saved, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(saved, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(valid);
+  wipeSave(vi.fn(), storage);
+  expect(f.has(k)).toBe(false);
+  const altered = (data) => ({ ...valid, files: { 'BOK-01': data } });
+  for (const bad of [
+    { ...valid, work: 'BOK-99' },
+    { ...valid, mode: 'outside' },
+    { ...valid, cursor: 7 },
+    { ...valid, ownText: 'personal text' },
+    altered({ bound: [['answer', 0]] }),
+    altered({ ...file, draft: { at: 0, text: 'my words' } }),
+    altered({ ...file, words: 'private' }),
+  ]) {
+    storage.setItem(k, JSON.stringify(bad));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});

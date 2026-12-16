@@ -1,0 +1,268 @@
+// Quiet, disposable and local. The only seeded facts are a delivered errand
+// and fixture trials through Mountain to reach the Coast. The whole manuscript is made in the UI.
+import assert from 'node:assert/strict';
+import { mkdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { passTrials } from '../trial-fixture.mjs';
+import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
+import { firefox } from '../silent-firefox.mjs';
+import { key, isWriters } from '../../../src/revamp/writers/archive.js';
+import { initial, restore, view, total } from '../../../src/revamp/writers/studio.js';
+import { catalogue } from '../../../src/revamp/writers/cases.js';
+const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153';
+assert(['localhost', '127.0.0.1'].includes(new URL(base).hostname));
+const out = process.env.GOGO_WRITER_PLAY || '/tmp/houseproof/writers/play';
+const fast = process.env.GOGO_WRITER_SHORT === '1';
+mkdirSync(out, { recursive: true });
+const browser = await firefox.launch();
+try {
+  const desktop = { width: 1366, height: 940 },
+    phone = { width: 390, height: 844 },
+    small = { width: 320, height: 690 };
+  const p = await browser.newPage({ viewport: desktop, hasTouch: true });
+  const errors = [];
+  p.on('pageerror', (e) => errors.push(e.message));
+  p.setDefaultTimeout(6300);
+  await p.addInitScript(() => {
+    const pad = { buttons: Array.from({ length: 16 }, () => ({ pressed: false })), axes: [0, 0] };
+    window.demoPad = pad;
+    Object.defineProperty(navigator, 'getGamepads', { value: () => [pad] });
+    localStorage.setItem('gogo-revamp:sound-off', '1');
+  });
+  const pause = () =>
+    p.evaluate(
+      () =>
+        new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(() => done(true))))
+    );
+  async function pressPad(i) {
+    await p.evaluate((n) => {
+      window.demoPad.buttons[n].pressed = true;
+    }, i);
+    await pause();
+    await p.evaluate((n) => {
+      window.demoPad.buttons[n].pressed = false;
+    }, i);
+    await pause();
+  }
+  const btn = (name) => p.getByRole('button', { name, exact: typeof name === 'string' }).first();
+  const tap = (name) => btn(name).tap();
+  const dot = (name, value) =>
+    p
+      .locator('[data-' + name + (value === undefined ? '' : '="' + value + '"') + ']')
+      .first()
+      .tap();
+  const raw = () => p.evaluate((k) => JSON.parse(localStorage.getItem(k)), key);
+  const get = async () => {
+    const z = await raw();
+    if (!z) return initial();
+    assert(isWriters(z));
+    return restore(z);
+  };
+  const model = async () => view(await get());
+  async function enter(port = false) {
+    if (port) await p.clock.install();
+    await p.goto(base + '/play?skip-title', { waitUntil: 'domcontentloaded', timeout: 120000 });
+    await p.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 60000 });
+    await p.evaluate(async () => {
+      const { setOpeningFact } = await import('/src/store/slices/openingSlice.js');
+      const send = (id) => window.__gogoRevamp.store.dispatch(setOpeningFact(id));
+      send('errand');
+    });
+    if (port) {
+      const trials = [
+        ...OASIS_AND_LIBRARY,
+        ...['market', 'farm', 'camp', 'mountain'].flatMap((k) => WORLDS[k].trials),
+      ];
+      assert.deepEqual(await passTrials(p, trials), []);
+      assert(
+        await p.evaluate(
+          () => window.__gogoRevamp.store.getState().opening.facts.mountainMasterPassed
+        )
+      );
+    }
+    await p.locator('.menu-btn:visible,.wl-panel:visible').first().waitFor({ timeout: 45000 });
+    if (!(await p.locator('.wl-panel').count())) {
+      await p.locator('.menu-btn').first().tap();
+      await p.getByRole('menuitem', { name: 'Writing room', exact: true }).tap();
+    }
+    await p.locator('.wl-panel').waitFor({ timeout: 45000 });
+    await p.evaluate(() => document.fonts.ready);
+    await pause();
+  }
+  async function shot(name) {
+    await p.waitForFunction(
+      () =>
+        document.querySelector('.wl-stage canvas')?.getContext('2d').getImageData(0, 0, 1, 1)
+          .data[3]
+    );
+    const w = await p.evaluate(() => {
+      const panel = document.querySelector('.wl-panel');
+      const sheet = document.querySelector('.wl-right');
+      panel.scrollTop = 0;
+      sheet.scrollTop = 0;
+      return Math.max(panel.scrollWidth - panel.clientWidth, sheet.scrollWidth - sheet.clientWidth);
+    });
+    assert(w < 2, name + ' overflow ' + w);
+    await p.waitForTimeout(480);
+    await p.screenshot({ path: join(out, name + '.png') });
+  }
+  async function open(id) {
+    const w = catalogue.get(id);
+    await tap('Browse');
+    await p.getByLabel('Find a work').fill(w.title);
+    await dot('work', id);
+    await p.locator('.wl-paper [data-nav-first]').first().tap();
+    assert.equal((await model()).book.id, id);
+  }
+  async function write({ stop = false, pic = null } = {}) {
+    let v = await model();
+    if (v.stage === 'remember') {
+      const n = v.f.bound[v.page.recall][0];
+      await dot('recall', 1 - n);
+      assert.equal((await model()).stage, 'remember');
+      if (pic) await shot(pic + '-recall');
+      await dot('recall', n);
+    }
+    v = await model();
+    assert.equal(v.stage, 'source', v.book.id + ' ' + v.i);
+    if (pic) await shot(pic + '-source');
+    for (const index of v.page.proof) await dot('mark', index);
+    if (pic && v.page.cut) await shot(pic + '-sort');
+    for (const id of v.page.cut?.order || []) await dot('set', id);
+    await dot('choice', v.i % 2);
+    await dot('choice', 1 - (v.i % 2));
+    await dot('write', v.i % 2);
+    const compose = await model();
+    await tap('Type in Arabic');
+    const input = p.getByLabel('Write the chosen line');
+    await input.fill(compose.write.ar.replace(/[\u064b-\u0652\u0670]/gu, ''));
+    await input.press('Enter');
+    assert.equal((await model()).stage, 'proof');
+    if (pic) await shot(pic + '-proof');
+    if (stop) return;
+    await dot('publish');
+    assert.equal((await model()).stage, 'read');
+  }
+  try {
+    await enter();
+    await shot('home');
+    await btn('Open the first page').focus();
+    await p.keyboard.press('Enter');
+    await dot('mark', 0);
+    assert.equal((await model()).stage, 'source');
+    await dot('mark', (await model()).page.proof[0]);
+    await p.setViewportSize(phone);
+    await shot('opening');
+    await dot('choice', 1);
+    await dot('choice', 0);
+    await dot('write', 0);
+    await dot('tile', 0);
+    await enter();
+    assert.deepEqual((await model()).draft.tiles, [0]);
+    await tap('Check my line');
+    assert.equal((await model()).stage, 'write');
+    await shot('tiles');
+    for (let i = 1; i < (await model()).words.length; i++) await dot('tile', i);
+    await tap('Check my line');
+    await dot('publish');
+    await btn('Write the next page').focus();
+    await pause();
+    await pressPad(0);
+    assert.equal((await model()).i, 1);
+    await dot('mark', (await model()).page.proof[0]);
+    await dot('choice', 0);
+    await dot('choice', 1);
+    await dot('write', 1);
+    await tap('Type in Arabic');
+    const input = p.getByLabel('Write the chosen line');
+    await input.fill('Private practice');
+    await input.press('Enter');
+    assert(!JSON.stringify(await raw()).includes('Private practice'));
+    await input.fill((await model()).write.ar);
+    await input.press('Enter');
+    await dot('publish');
+    await p.setViewportSize(small);
+    for (let i = 2; i < 8; i++) {
+      await dot('next');
+      await write({ pic: i === 6 ? 'two' : null });
+    }
+    await dot('performance');
+    await tap('Read the beginning first');
+    await shot('reading');
+    await p.locator('.wl-right').getByRole('button', { name: 'Return to pages' }).tap();
+    assert.equal(total(await get()), 8);
+    console.log('Book kept across reload, controller and keyboard, eight original pages');
+    await open('STR-OAS-01');
+    await tap('Help with Arabic');
+    await write({ pic: 'visitor' });
+    assert.equal(await btn('Rewrite this page').count(), 0);
+    await p.setViewportSize(desktop);
+    await enter(true);
+    await open('NEW-01');
+    await write({ pic: 'news' });
+    await tap('A week later');
+    await write({ pic: 'week' });
+    await dot('performance');
+    await shot('both');
+    await open('PRO-01');
+    await write({ pic: 'guide' });
+    if (!fast) {
+      for (let i = 1; i < 20; i++) {
+        await dot('next');
+        await write();
+      }
+      await dot('performance');
+      await shot('handover');
+      console.log('20 editorial steps and the complete reader copy');
+    }
+    await open('PLA-1');
+    await write({ pic: 'play' });
+    if (!fast) {
+      for (let i = 1; i < 20; i++) {
+        await dot('next');
+        await write();
+      }
+      await dot('performance');
+      await tap('Take the second part');
+      await dot('cue', 0);
+      await dot('actor', 0);
+      await tap('Ask the prompter');
+      await dot('cue', 1);
+      await p.getByLabel('Choose scene').selectOption('19');
+      await dot('cue', 38);
+      await dot('actor', 0);
+      await shot('curtain');
+      assert(await p.getByText(/All 20 scenes performed/).count());
+      console.log('20 linked cues through curtain, recast the second role');
+    }
+    await p.setViewportSize(phone);
+    await open('STR-OAS-02');
+    await write({ stop: true });
+    await tap('Add my own words');
+    const note = 'Private mock-up writing';
+    await p.getByLabel('Personal paragraph').fill(note);
+    const event = p.waitForEvent('download');
+    await tap('Download this work (.txt)');
+    const file = await event;
+    assert(readFileSync(await file.path(), 'utf8').includes(note));
+    await dot('publish');
+    assert(!JSON.stringify(await raw()).includes(note));
+    await tap('Close');
+    await tap('Stay in the room');
+    await tap('Close');
+    await tap('Close without keeping private text in the game');
+    await p.locator('.wl-panel').waitFor({ state: 'detached' });
+    assert.deepEqual(errors, []);
+    console.log(
+      total(await get()),
+      'steps, protected writing and download, 320/390/1366, no page errors'
+    );
+  } catch (err) {
+    await p.screenshot({ path: join(out, 'issue.png') });
+    const v = await model();
+    console.log(errors, v.book.id, v.i, v.stage);
+    throw err;
+  }
+} finally {
+  await browser.close();
+}

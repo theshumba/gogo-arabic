@@ -4,6 +4,7 @@ import { WORDS, freshOpeningLearning, reuseOpeningToolWord } from '../../data/op
 import { NATIVE_TRIALS } from '../../data/oasis/districtTrials.js';
 import { restoreLog } from '../reading/storage.js';
 import { restore as readKnots } from '../thread/journal.js';
+import { isWriters } from '../writers/archive.js';
 import { isBookshelf } from '../bookshelf/progress.js';
 import { isConversations } from '../conversations/progress.js';
 import { isEvenings } from '../evenings/log.js';
@@ -26,6 +27,7 @@ export const portable = [
   'evenings-v1',
   'conversations-v1',
   'bookshelf-v1',
+  'writers-v1',
   'beacons-v1',
   'lantern-coast-v1',
   'careers-v1',
@@ -107,6 +109,7 @@ function checkField(key, value) {
   }
   valid(record(data));
   if (key === 'evenings-v1') valid(value.length <= 512 * 1024 && isEvenings(data));
+  if (key === 'writers-v1') valid(value.length <= 128 * 1024 && isWriters(data));
   if (key === 'bookshelf-v1') valid(value.length <= 8192 && isBookshelf(data));
   if (key === 'conversations-v1') valid(value.length <= 8192 && isConversations(data));
   if (key === 'correspondence-v1') valid(value.length <= 8192 && isCorrespondence(data));

@@ -3860,4 +3860,10 @@ By the well you hear one account as the traveller and one as Suad. A Camp mornin
 
 Sami has written his first book. It has an illustration of a basket of eggs and a question about one of his hens. The bookseller keeps a separate drawer for the first four finds. By night the desks make way for the first circle, five evenings about the guest who paid. A reader can take a bookmark, recommendation or star to another device in the local save. Their personal replies stay with them.
 
-Where the story stands, the first shelf has twenty books and one short reading circle. Together they contain 2,231 words of story on 167 pages. Continue can reopen this room and Conversations. The longer books and other circles remain in progress.
+### 448. A meal worth keeping
+
+A guest arrives after everybody has sat down. A player who helps him find the right place can go on to make eight pages out of that supper. They can read the book backwards. A different kind of reading starts when the traveller is asked to print a village guide, edit a harbour paper or take the second part in a play.
+
+These are the first seventeen subjects from the eighth list. The writing room remembers the parts the player chose, even across a journey copy. A paragraph in their own words goes only into a copy they choose to download. It never goes into a game save.
+
+Where the story stands, the writing room has 64 of the 792 proposed steps. The Arabic is a draft and the time to write it is still unknown.
