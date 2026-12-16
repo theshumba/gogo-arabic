@@ -1,0 +1,472 @@
+{
+ "id": "bookstall",
+ "label": "Basim's bookstall",
+ "labelAr": "كُتُبُ بَاسِم",
+ "width": 10,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "library-court",
+   "at": {
+    "x": 3,
+    "y": 15,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Ancient Library.",
+   "walkable": true
+  },
+  {
+   "name": "big book",
+   "squares": [
+    [
+     3,
+     5
+    ]
+   ],
+   "word": "kabir",
+   "text": "A big book, so heavy Basim uses both hands."
+  },
+  {
+   "name": "small book",
+   "squares": [
+    [
+     4,
+     5
+    ]
+   ],
+   "word": "saghir",
+   "text": "A small book that fits in a pocket."
+  },
+  {
+   "name": "old copy",
+   "squares": [
+    [
+     5,
+     5
+    ]
+   ],
+   "word": "qadim",
+   "text": "An old copy, its cover soft with age."
+  },
+  {
+   "name": "new copy",
+   "squares": [
+    [
+     6,
+     5
+    ]
+   ],
+   "word": "jadid",
+   "text": "A new copy, the ink still bright."
+  },
+  {
+   "name": "bookshelf",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ]
+   ],
+   "word": "kitab",
+   "text": "Books, and more books."
+  }
+ ],
+ "people": [
+  {
+   "id": "basim",
+   "cast": "basimbookseller",
+   "row": 26,
+   "x": 5,
+   "y": 4,
+   "dir": "down",
+   "name": "Basim",
+   "wander": null,
+   "talk": [
+    "Big or small, old or new, every book here has been read at least once. Usually by me."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    189,
+    0,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "bookshelf",
+   "kind": "shelf",
+   "frame": [
+    0,
+    0,
+    30,
+    30
+   ],
+   "x": 2,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "bookshelf",
+   "kind": "shelf",
+   "frame": [
+    30,
+    0,
+    30,
+    30
+   ],
+   "x": 34,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "bookshelf",
+   "kind": "shelf",
+   "frame": [
+    60,
+    0,
+    30,
+    30
+   ],
+   "x": 106,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "bookshelf",
+   "kind": "shelf",
+   "frame": [
+    90,
+    0,
+    30,
+    30
+   ],
+   "x": 138,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "counter",
+   "kind": "counter",
+   "frame": [
+    120,
+    0,
+    69,
+    27
+   ],
+   "x": 48,
+   "y": 74,
+   "depth": 101
+  },
+  {
+   "name": "big book",
+   "kind": "book",
+   "frame": [
+    219,
+    0,
+    16,
+    10
+   ],
+   "x": 52,
+   "y": 67,
+   "depth": 300
+  },
+  {
+   "name": "small book",
+   "kind": "book",
+   "frame": [
+    12,
+    30,
+    8,
+    6
+   ],
+   "x": 72,
+   "y": 71,
+   "depth": 300
+  },
+  {
+   "name": "old copy",
+   "kind": "book",
+   "frame": [
+    235,
+    0,
+    12,
+    8
+   ],
+   "x": 84,
+   "y": 69,
+   "depth": 300
+  },
+  {
+   "name": "new copy",
+   "kind": "book",
+   "frame": [
+    0,
+    30,
+    12,
+    8
+   ],
+   "x": 100,
+   "y": 69,
+   "depth": 300
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

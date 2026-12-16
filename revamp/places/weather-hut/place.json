@@ -1,0 +1,278 @@
+{
+ "id": "weather-hut",
+ "label": "The weather hut",
+ "labelAr": "كُوخُ الطَّقْسِ",
+ "width": 9,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 4,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 4,
+   "y": 7,
+   "to": "weather-station",
+   "at": {
+    "x": 5,
+    "y": 12,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     4,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Weather station.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "widad",
+   "cast": "weatherwidadarchivist",
+   "row": 195,
+   "x": 6,
+   "y": 5,
+   "dir": "left",
+   "name": "Widad",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    109,
+    0,
+    30,
+    18
+   ],
+   "x": 57,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "records",
+   "kind": "wall piece",
+   "frame": [
+    45,
+    0,
+    32,
+    28
+   ],
+   "x": 3,
+   "y": 19,
+   "depth": 47
+  },
+  {
+   "name": "records",
+   "kind": "wall piece",
+   "frame": [
+    77,
+    0,
+    32,
+    28
+   ],
+   "x": 98,
+   "y": 19,
+   "depth": 47
+  },
+  {
+   "name": "record table",
+   "kind": "table",
+   "frame": [
+    0,
+    0,
+    45,
+    29
+   ],
+   "x": 40,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "record table goods",
+   "kind": "goods",
+   "frame": [
+    139,
+    0,
+    10,
+    12
+   ],
+   "x": 44,
+   "y": 68,
+   "depth": 101
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

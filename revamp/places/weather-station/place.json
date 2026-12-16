@@ -1,0 +1,1635 @@
+{
+ "id": "weather-station",
+ "label": "The Weather station",
+ "labelAr": "مَحَطَّةُ الطَّقْسِ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   17
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   6,
+   20
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   7,
+   20
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   24
+  ],
+  [
+   11,
+   0
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   11,
+   2
+  ],
+  [
+   11,
+   6
+  ],
+  [
+   11,
+   15
+  ],
+  [
+   12,
+   0
+  ],
+  [
+   12,
+   1
+  ],
+  [
+   12,
+   2
+  ],
+  [
+   13,
+   0
+  ],
+  [
+   13,
+   1
+  ],
+  [
+   13,
+   2
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   13,
+   22
+  ],
+  [
+   13,
+   24
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   14,
+   1
+  ],
+  [
+   14,
+   2
+  ],
+  [
+   14,
+   22
+  ],
+  [
+   15,
+   0
+  ],
+  [
+   15,
+   1
+  ],
+  [
+   15,
+   2
+  ],
+  [
+   16,
+   6
+  ],
+  [
+   23,
+   12
+  ],
+  [
+   24,
+   15
+  ],
+  [
+   25,
+   15
+  ],
+  [
+   25,
+   24
+  ],
+  [
+   26,
+   24
+  ],
+  [
+   27,
+   21
+  ],
+  [
+   28,
+   10
+  ],
+  [
+   30,
+   10
+  ],
+  [
+   30,
+   14
+  ],
+  [
+   30,
+   18
+  ],
+  [
+   31,
+   18
+  ],
+  [
+   32,
+   10
+  ],
+  [
+   34,
+   10
+  ],
+  [
+   34,
+   23
+  ],
+  [
+   35,
+   23
+  ],
+  [
+   36,
+   4
+  ],
+  [
+   36,
+   14
+  ],
+  [
+   37,
+   4
+  ],
+  [
+   37,
+   14
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "hearth-lane",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "shelter-yard",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "mountainWeatherPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "hearth-lane",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "shelter-yard",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "mountainWeatherPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "hearth-lane",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "shelter-yard",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "mountainWeatherPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "hearth-lane",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "shelter-yard",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "mountainWeatherPassed"
+  },
+  {
+   "x": 5,
+   "y": 11,
+   "to": "weather-hut",
+   "at": {
+    "x": 4,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "covered route",
+   "squares": [
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "word": null,
+   "text": "The covered route runs under the cliff, out of the wind.",
+   "walkable": true
+  },
+  {
+   "name": "the weather hut",
+   "squares": [
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "word": null,
+   "text": "The weather hut, where Widad keeps the old records."
+  },
+  {
+   "name": "upper station",
+   "squares": [
+    [
+     29,
+     10
+    ],
+    [
+     31,
+     10
+    ]
+   ],
+   "word": null,
+   "text": "The upper station.",
+   "walkable": true
+  },
+  {
+   "name": "lower station",
+   "squares": [
+    [
+     12,
+     15
+    ]
+   ],
+   "word": null,
+   "text": "The lower station: two vessels, nearly empty.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "nadir",
+   "cast": "weathernadircoordinator",
+   "row": 192,
+   "x": 22,
+   "y": 9,
+   "dir": "left",
+   "name": "Nadir",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "husam",
+   "cast": "weatherhusamvisitor",
+   "row": 196,
+   "x": 15,
+   "y": 13,
+   "dir": "left",
+   "name": "Husam",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "bushra",
+   "cast": "weatherbushramessenger",
+   "row": 197,
+   "x": 22,
+   "y": 17,
+   "dir": "left",
+   "name": "Bushra",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "aziz",
+   "cast": "weatherazizobserver",
+   "row": 194,
+   "x": 30,
+   "y": 12,
+   "dir": "up",
+   "name": "Aziz",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "cliff",
+   "kind": "cliff",
+   "frame": [
+    0,
+    64,
+    256,
+    48
+   ],
+   "x": 0,
+   "y": 0,
+   "depth": -100000
+  },
+  {
+   "name": "the weather hut",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "x": 64,
+   "y": 128,
+   "depth": 192
+  },
+  {
+   "name": "rain vessel",
+   "kind": "vessel",
+   "frame": [
+    68,
+    160,
+    12,
+    18
+   ],
+   "x": 450,
+   "y": 158,
+   "depth": 176
+  },
+  {
+   "name": "rain vessel",
+   "kind": "vessel",
+   "frame": [
+    80,
+    160,
+    12,
+    18
+   ],
+   "x": 482,
+   "y": 158,
+   "depth": 176
+  },
+  {
+   "name": "rain vessel",
+   "kind": "vessel",
+   "frame": [
+    92,
+    160,
+    12,
+    18
+   ],
+   "x": 514,
+   "y": 158,
+   "depth": 176
+  },
+  {
+   "name": "weather vane",
+   "kind": "post",
+   "frame": [
+    160,
+    112,
+    14,
+    34
+   ],
+   "x": 545,
+   "y": 142,
+   "depth": 176
+  },
+  {
+   "name": "rain vessel",
+   "kind": "vessel",
+   "frame": [
+    104,
+    160,
+    12,
+    18
+   ],
+   "x": 178,
+   "y": 238,
+   "depth": 256
+  },
+  {
+   "name": "rain vessel",
+   "kind": "vessel",
+   "frame": [
+    116,
+    160,
+    12,
+    18
+   ],
+   "x": 210,
+   "y": 238,
+   "depth": 256
+  },
+  {
+   "name": "boulder",
+   "kind": "rock",
+   "frame": [
+    174,
+    112,
+    34,
+    30
+   ],
+   "x": 384,
+   "y": 226,
+   "depth": 256
+  },
+  {
+   "name": "boulder",
+   "kind": "rock",
+   "frame": [
+    208,
+    112,
+    34,
+    30
+   ],
+   "x": 480,
+   "y": 274,
+   "depth": 304
+  },
+  {
+   "name": "boulder",
+   "kind": "rock",
+   "frame": [
+    0,
+    160,
+    34,
+    30
+   ],
+   "x": 96,
+   "y": 306,
+   "depth": 336
+  },
+  {
+   "name": "boulder",
+   "kind": "rock",
+   "frame": [
+    34,
+    160,
+    34,
+    30
+   ],
+   "x": 544,
+   "y": 354,
+   "depth": 384
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    208,
+    160,
+    13,
+    10
+   ],
+   "x": 257,
+   "y": 102,
+   "depth": 112
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    221,
+    160,
+    13,
+    10
+   ],
+   "x": 369,
+   "y": 198,
+   "depth": 208
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    234,
+    160,
+    13,
+    10
+   ],
+   "x": 433,
+   "y": 342,
+   "depth": 352
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    0,
+    190,
+    13,
+    10
+   ],
+   "x": 161,
+   "y": 390,
+   "depth": 400
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    13,
+    190,
+    13,
+    10
+   ],
+   "x": 33,
+   "y": 230,
+   "depth": 240
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    0,
+    112,
+    32,
+    48
+   ],
+   "x": 576,
+   "y": 192,
+   "depth": 240
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    32,
+    112,
+    32,
+    48
+   ],
+   "x": 16,
+   "y": 240,
+   "depth": 288
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    64,
+    112,
+    32,
+    48
+   ],
+   "x": 208,
+   "y": 320,
+   "depth": 368
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    96,
+    112,
+    32,
+    48
+   ],
+   "x": 400,
+   "y": 352,
+   "depth": 400
+  },
+  {
+   "name": "pine",
+   "kind": "tree",
+   "frame": [
+    128,
+    112,
+    32,
+    48
+   ],
+   "x": 576,
+   "y": 32,
+   "depth": 80
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    26,
+    190,
+    11,
+    9
+   ],
+   "x": 608,
+   "y": 183,
+   "depth": 192
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    37,
+    190,
+    11,
+    9
+   ],
+   "x": 579,
+   "y": 165,
+   "depth": 174
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    48,
+    190,
+    11,
+    9
+   ],
+   "x": 243,
+   "y": 71,
+   "depth": 80
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    59,
+    190,
+    11,
+    9
+   ],
+   "x": 528,
+   "y": 373,
+   "depth": 382
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    70,
+    190,
+    9,
+    9
+   ],
+   "x": 20,
+   "y": 180,
+   "depth": 189
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    79,
+    190,
+    11,
+    9
+   ],
+   "x": 498,
+   "y": 374,
+   "depth": 383
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    90,
+    190,
+    9,
+    9
+   ],
+   "x": 532,
+   "y": 165,
+   "depth": 174
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    99,
+    190,
+    11,
+    9
+   ],
+   "x": 257,
+   "y": 183,
+   "depth": 192
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    110,
+    190,
+    9,
+    9
+   ],
+   "x": 384,
+   "y": 311,
+   "depth": 320
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    119,
+    190,
+    9,
+    9
+   ],
+   "x": 404,
+   "y": 148,
+   "depth": 157
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    128,
+    190,
+    9,
+    9
+   ],
+   "x": 434,
+   "y": 310,
+   "depth": 319
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    137,
+    190,
+    11,
+    9
+   ],
+   "x": 481,
+   "y": 324,
+   "depth": 333
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    148,
+    190,
+    11,
+    9
+   ],
+   "x": 16,
+   "y": 101,
+   "depth": 110
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    159,
+    190,
+    11,
+    9
+   ],
+   "x": 516,
+   "y": 263,
+   "depth": 272
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    170,
+    190,
+    11,
+    9
+   ],
+   "x": 228,
+   "y": 150,
+   "depth": 159
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    181,
+    190,
+    11,
+    9
+   ],
+   "x": 228,
+   "y": 372,
+   "depth": 381
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    192,
+    190,
+    9,
+    9
+   ],
+   "x": 468,
+   "y": 423,
+   "depth": 432
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    201,
+    190,
+    9,
+    9
+   ],
+   "x": 212,
+   "y": 181,
+   "depth": 190
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    210,
+    190,
+    11,
+    9
+   ],
+   "x": 240,
+   "y": 247,
+   "depth": 256
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    221,
+    190,
+    9,
+    9
+   ],
+   "x": 451,
+   "y": 214,
+   "depth": 223
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    230,
+    190,
+    9,
+    9
+   ],
+   "x": 608,
+   "y": 215,
+   "depth": 224
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    239,
+    190,
+    11,
+    9
+   ],
+   "x": 581,
+   "y": 196,
+   "depth": 205
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    0,
+    200,
+    9,
+    9
+   ],
+   "x": 98,
+   "y": 227,
+   "depth": 236
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    9,
+    200,
+    11,
+    9
+   ],
+   "x": 98,
+   "y": 259,
+   "depth": 268
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    20,
+    200,
+    11,
+    9
+   ],
+   "x": 400,
+   "y": 309,
+   "depth": 318
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    31,
+    200,
+    9,
+    9
+   ],
+   "x": 229,
+   "y": 323,
+   "depth": 332
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    40,
+    200,
+    9,
+    9
+   ],
+   "x": 212,
+   "y": 103,
+   "depth": 112
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    49,
+    200,
+    11,
+    9
+   ],
+   "x": 20,
+   "y": 260,
+   "depth": 269
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    60,
+    200,
+    9,
+    9
+   ],
+   "x": 577,
+   "y": 197,
+   "depth": 206
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    69,
+    200,
+    9,
+    9
+   ],
+   "x": 240,
+   "y": 293,
+   "depth": 302
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    78,
+    200,
+    11,
+    9
+   ],
+   "x": 69,
+   "y": 244,
+   "depth": 253
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    89,
+    200,
+    9,
+    9
+   ],
+   "x": 228,
+   "y": 182,
+   "depth": 191
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    98,
+    200,
+    9,
+    9
+   ],
+   "x": 226,
+   "y": 406,
+   "depth": 415
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    107,
+    200,
+    9,
+    9
+   ],
+   "x": 465,
+   "y": 197,
+   "depth": 206
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    116,
+    200,
+    9,
+    9
+   ],
+   "x": 531,
+   "y": 388,
+   "depth": 397
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    125,
+    200,
+    11,
+    9
+   ],
+   "x": 128,
+   "y": 339,
+   "depth": 348
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    136,
+    200,
+    11,
+    9
+   ],
+   "x": 449,
+   "y": 243,
+   "depth": 252
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    147,
+    200,
+    11,
+    9
+   ],
+   "x": 449,
+   "y": 199,
+   "depth": 208
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    158,
+    200,
+    9,
+    9
+   ],
+   "x": 513,
+   "y": 374,
+   "depth": 383
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    167,
+    200,
+    9,
+    9
+   ],
+   "x": 132,
+   "y": 291,
+   "depth": 300
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    176,
+    200,
+    11,
+    9
+   ],
+   "x": 580,
+   "y": 390,
+   "depth": 399
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    187,
+    200,
+    9,
+    9
+   ],
+   "x": 192,
+   "y": 277,
+   "depth": 286
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    196,
+    200,
+    9,
+    9
+   ],
+   "x": 145,
+   "y": 341,
+   "depth": 350
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    205,
+    200,
+    11,
+    9
+   ],
+   "x": 244,
+   "y": 195,
+   "depth": 204
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    216,
+    200,
+    9,
+    9
+   ],
+   "x": 453,
+   "y": 277,
+   "depth": 286
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    225,
+    200,
+    11,
+    9
+   ],
+   "x": 546,
+   "y": 243,
+   "depth": 252
+  },
+  {
+   "name": "flowers",
+   "kind": "plant",
+   "frame": [
+    236,
+    200,
+    11,
+    9
+   ],
+   "x": 562,
+   "y": 355,
+   "depth": 364
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    128,
+    160,
+    16,
+    14
+   ],
+   "x": 480,
+   "y": 224,
+   "depth": 238
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    144,
+    160,
+    16,
+    14
+   ],
+   "x": 208,
+   "y": 384,
+   "depth": 398
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    160,
+    160,
+    16,
+    14
+   ],
+   "x": 80,
+   "y": 240,
+   "depth": 254
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    176,
+    160,
+    16,
+    14
+   ],
+   "x": 16,
+   "y": 240,
+   "depth": 254
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    192,
+    160,
+    16,
+    14
+   ],
+   "x": 176,
+   "y": 96,
+   "depth": 110
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

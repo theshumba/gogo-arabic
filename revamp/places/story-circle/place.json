@@ -1,0 +1,1354 @@
+{
+ "id": "story-circle",
+ "label": "The Story circle",
+ "labelAr": "حَلْقَةُ الْحِكَايَاتِ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   1,
+   25
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   4,
+   23
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   23
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   4
+  ],
+  [
+   6,
+   17
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   9,
+   24
+  ],
+  [
+   10,
+   24
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   13,
+   11
+  ],
+  [
+   14,
+   11
+  ],
+  [
+   14,
+   17
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   15,
+   25
+  ],
+  [
+   17,
+   20
+  ],
+  [
+   24,
+   24
+  ],
+  [
+   25,
+   12
+  ],
+  [
+   26,
+   12
+  ],
+  [
+   27,
+   5
+  ],
+  [
+   27,
+   6
+  ],
+  [
+   27,
+   7
+  ],
+  [
+   27,
+   19
+  ],
+  [
+   27,
+   20
+  ],
+  [
+   27,
+   21
+  ],
+  [
+   28,
+   5
+  ],
+  [
+   28,
+   6
+  ],
+  [
+   28,
+   19
+  ],
+  [
+   28,
+   20
+  ],
+  [
+   29,
+   5
+  ],
+  [
+   29,
+   19
+  ],
+  [
+   30,
+   5
+  ],
+  [
+   30,
+   6
+  ],
+  [
+   30,
+   16
+  ],
+  [
+   30,
+   19
+  ],
+  [
+   30,
+   20
+  ],
+  [
+   31,
+   5
+  ],
+  [
+   31,
+   6
+  ],
+  [
+   31,
+   7
+  ],
+  [
+   31,
+   19
+  ],
+  [
+   31,
+   20
+  ],
+  [
+   31,
+   21
+  ],
+  [
+   32,
+   12
+  ],
+  [
+   32,
+   13
+  ],
+  [
+   32,
+   16
+  ],
+  [
+   33,
+   12
+  ],
+  [
+   34,
+   12
+  ],
+  [
+   34,
+   13
+  ],
+  [
+   35,
+   12
+  ],
+  [
+   35,
+   13
+  ],
+  [
+   35,
+   14
+  ],
+  [
+   37,
+   25
+  ],
+  [
+   38,
+   2
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "weavers-court",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "watch-ground",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campStoriesPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "weavers-court",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "watch-ground",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campStoriesPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "weavers-court",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "watch-ground",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campStoriesPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "weavers-court",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "watch-ground",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campStoriesPassed"
+  },
+  {
+   "x": 29,
+   "y": 6,
+   "to": "record-tent",
+   "at": {
+    "x": 4,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "campfire",
+   "squares": [
+    [
+     11,
+     14
+    ]
+   ],
+   "word": "hikaya",
+   "text": "The story fire. Everyone tells the day here, in turn."
+  },
+  {
+   "name": "the record tent",
+   "squares": [
+    [
+     27,
+     5
+    ],
+    [
+     27,
+     6
+    ],
+    [
+     28,
+     5
+    ],
+    [
+     28,
+     6
+    ],
+    [
+     29,
+     5
+    ],
+    [
+     30,
+     5
+    ],
+    [
+     30,
+     6
+    ],
+    [
+     31,
+     5
+    ],
+    [
+     31,
+     6
+    ]
+   ],
+   "word": null,
+   "text": "Burhan's record tent, where the day's stories are written down."
+  },
+  {
+   "name": "record board",
+   "squares": [
+    [
+     25,
+     12
+    ],
+    [
+     26,
+     12
+    ]
+   ],
+   "word": "wasf",
+   "text": "The record board: each day's events, with a short description of each."
+  },
+  {
+   "name": "coffee",
+   "squares": [
+    [
+     9,
+     14
+    ]
+   ],
+   "word": null,
+   "text": "Coffee for the storytellers."
+  }
+ ],
+ "people": [
+  {
+   "id": "husam",
+   "cast": "husamcirclehost",
+   "row": 159,
+   "x": 22,
+   "y": 9,
+   "dir": "left",
+   "name": "Husam",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "yusra",
+   "cast": "yusrastoryteller",
+   "row": 156,
+   "x": 10,
+   "y": 16,
+   "dir": "up",
+   "name": "Yusra",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "arwa",
+   "cast": "arwawitness",
+   "row": 158,
+   "x": 15,
+   "y": 13,
+   "dir": "left",
+   "name": "Arwa",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "nabila",
+   "cast": "nabilareflector",
+   "row": 160,
+   "x": 8,
+   "y": 13,
+   "dir": "right",
+   "name": "Nabila",
+   "wander": null,
+   "talk": [
+    "I listen more than I tell. You learn more that way."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "campfire",
+   "kind": "fire",
+   "frame": [
+    152,
+    160,
+    24,
+    24
+   ],
+   "x": 172,
+   "y": 218,
+   "depth": 242,
+   "frames": [
+    [
+     152,
+     160,
+     24,
+     24
+    ],
+    [
+     176,
+     160,
+     24,
+     24
+    ],
+    [
+     200,
+     160,
+     24,
+     24
+    ],
+    [
+     224,
+     160,
+     24,
+     24
+    ]
+   ],
+   "fps": 6
+  },
+  {
+   "name": "bench",
+   "kind": "seat",
+   "frame": [
+    40,
+    190,
+    32,
+    18
+   ],
+   "x": 112,
+   "y": 174,
+   "depth": 192
+  },
+  {
+   "name": "bench",
+   "kind": "seat",
+   "frame": [
+    72,
+    190,
+    32,
+    18
+   ],
+   "x": 208,
+   "y": 174,
+   "depth": 192
+  },
+  {
+   "name": "bench",
+   "kind": "seat",
+   "frame": [
+    104,
+    190,
+    32,
+    18
+   ],
+   "x": 96,
+   "y": 270,
+   "depth": 288
+  },
+  {
+   "name": "bench",
+   "kind": "seat",
+   "frame": [
+    136,
+    190,
+    32,
+    18
+   ],
+   "x": 224,
+   "y": 270,
+   "depth": 288
+  },
+  {
+   "name": "the record tent",
+   "kind": "building",
+   "frame": [
+    112,
+    0,
+    80,
+    48
+   ],
+   "x": 432,
+   "y": 64,
+   "depth": 112
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    168,
+    190,
+    44,
+    18
+   ],
+   "x": 450,
+   "y": 111,
+   "depth": -99889
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    108,
+    214,
+    11,
+    16
+   ],
+   "x": 434,
+   "y": 112,
+   "depth": 128
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    174,
+    214,
+    14,
+    15
+   ],
+   "x": 497,
+   "y": 113,
+   "depth": 128
+  },
+  {
+   "name": "record board",
+   "kind": "board",
+   "frame": [
+    0,
+    190,
+    40,
+    24
+   ],
+   "x": 400,
+   "y": 198,
+   "depth": 222
+  },
+  {
+   "name": "lamp",
+   "kind": "light",
+   "frame": [
+    128,
+    112,
+    16,
+    32
+   ],
+   "x": 65,
+   "y": 113,
+   "depth": 145
+  },
+  {
+   "name": "lamp",
+   "kind": "light",
+   "frame": [
+    144,
+    112,
+    16,
+    32
+   ],
+   "x": 273,
+   "y": 305,
+   "depth": 337
+  },
+  {
+   "name": "a family tent",
+   "kind": "building",
+   "frame": [
+    0,
+    64,
+    80,
+    48
+   ],
+   "x": 48,
+   "y": 32,
+   "depth": 80
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    212,
+    190,
+    44,
+    18
+   ],
+   "x": 66,
+   "y": 79,
+   "depth": -99921
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    119,
+    214,
+    11,
+    16
+   ],
+   "x": 50,
+   "y": 80,
+   "depth": 96
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    188,
+    214,
+    14,
+    15
+   ],
+   "x": 113,
+   "y": 81,
+   "depth": 96
+  },
+  {
+   "name": "a family tent",
+   "kind": "building",
+   "frame": [
+    80,
+    64,
+    80,
+    48
+   ],
+   "x": 432,
+   "y": 288,
+   "depth": 336
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    0,
+    214,
+    44,
+    18
+   ],
+   "x": 450,
+   "y": 335,
+   "depth": -99665
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    130,
+    214,
+    11,
+    16
+   ],
+   "x": 434,
+   "y": 336,
+   "depth": 352
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    202,
+    214,
+    14,
+    15
+   ],
+   "x": 497,
+   "y": 337,
+   "depth": 352
+  },
+  {
+   "name": "a family tent",
+   "kind": "building",
+   "frame": [
+    160,
+    64,
+    64,
+    48
+   ],
+   "x": 512,
+   "y": 176,
+   "depth": 224
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    44,
+    214,
+    44,
+    18
+   ],
+   "x": 514,
+   "y": 223,
+   "depth": -99777
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    141,
+    214,
+    11,
+    16
+   ],
+   "x": 562,
+   "y": 224,
+   "depth": 240
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    0,
+    160,
+    38,
+    30
+   ],
+   "x": 62,
+   "y": 360,
+   "depth": 390,
+   "frames": [
+    [
+     0,
+     160,
+     38,
+     30
+    ],
+    [
+     38,
+     160,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    76,
+    160,
+    38,
+    30
+   ],
+   "x": 142,
+   "y": 376,
+   "depth": 406,
+   "frames": [
+    [
+     76,
+     160,
+     38,
+     30
+    ],
+    [
+     114,
+     160,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "story rug",
+   "kind": "rug",
+   "frame": [
+    0,
+    0,
+    112,
+    64
+   ],
+   "x": 92,
+   "y": 190,
+   "depth": -99810
+  },
+  {
+   "name": "coffee",
+   "kind": "brazier",
+   "frame": [
+    88,
+    214,
+    20,
+    18
+   ],
+   "x": 142,
+   "y": 222,
+   "depth": 240
+  },
+  {
+   "name": "laundry",
+   "kind": "laundry",
+   "frame": [
+    160,
+    112,
+    48,
+    32
+   ],
+   "x": 480,
+   "y": 240,
+   "depth": 272,
+   "frames": [
+    [
+     160,
+     112,
+     48,
+     32
+    ],
+    [
+     208,
+     112,
+     48,
+     32
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    152,
+    214,
+    11,
+    16
+   ],
+   "x": 34,
+   "y": 80,
+   "depth": 96
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    163,
+    214,
+    11,
+    16
+   ],
+   "x": 130,
+   "y": 80,
+   "depth": 96
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    0,
+    112,
+    64,
+    48
+   ],
+   "x": 560,
+   "y": 368,
+   "depth": 416
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    64,
+    112,
+    64,
+    48
+   ],
+   "x": -16,
+   "y": 368,
+   "depth": 416
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    216,
+    214,
+    13,
+    10
+   ],
+   "x": 609,
+   "y": 38,
+   "depth": 48
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    229,
+    214,
+    13,
+    10
+   ],
+   "x": 241,
+   "y": 406,
+   "depth": 416
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    242,
+    214,
+    13,
+    10
+   ],
+   "x": 385,
+   "y": 390,
+   "depth": 400
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    0,
+    232,
+    11,
+    9
+   ],
+   "x": 434,
+   "y": 391,
+   "depth": 400
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    11,
+    232,
+    11,
+    9
+   ],
+   "x": 98,
+   "y": 103,
+   "depth": 112
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    22,
+    232,
+    9,
+    9
+   ],
+   "x": 532,
+   "y": 38,
+   "depth": 47
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    31,
+    232,
+    9,
+    9
+   ],
+   "x": 224,
+   "y": 293,
+   "depth": 302
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    40,
+    232,
+    11,
+    9
+   ],
+   "x": 419,
+   "y": 68,
+   "depth": 77
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    51,
+    232,
+    11,
+    9
+   ],
+   "x": 32,
+   "y": 359,
+   "depth": 368
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    62,
+    232,
+    11,
+    9
+   ],
+   "x": 208,
+   "y": 309,
+   "depth": 318
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    73,
+    232,
+    11,
+    9
+   ],
+   "x": 176,
+   "y": 101,
+   "depth": 110
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    84,
+    232,
+    9,
+    9
+   ],
+   "x": 386,
+   "y": 295,
+   "depth": 304
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    93,
+    232,
+    11,
+    9
+   ],
+   "x": 451,
+   "y": 276,
+   "depth": 285
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    104,
+    232,
+    9,
+    9
+   ],
+   "x": 80,
+   "y": 135,
+   "depth": 144
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    113,
+    232,
+    11,
+    9
+   ],
+   "x": 448,
+   "y": 134,
+   "depth": 143
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    124,
+    232,
+    11,
+    9
+   ],
+   "x": 368,
+   "y": 132,
+   "depth": 141
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    135,
+    232,
+    11,
+    9
+   ],
+   "x": 612,
+   "y": 69,
+   "depth": 78
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    146,
+    232,
+    9,
+    9
+   ],
+   "x": 18,
+   "y": 295,
+   "depth": 304
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    155,
+    232,
+    11,
+    9
+   ],
+   "x": 496,
+   "y": 167,
+   "depth": 176
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    166,
+    232,
+    11,
+    9
+   ],
+   "x": 225,
+   "y": 373,
+   "depth": 382
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    177,
+    232,
+    9,
+    9
+   ],
+   "x": 146,
+   "y": 116,
+   "depth": 125
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    186,
+    232,
+    11,
+    9
+   ],
+   "x": 497,
+   "y": 149,
+   "depth": 158
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    197,
+    232,
+    11,
+    9
+   ],
+   "x": 36,
+   "y": 279,
+   "depth": 288
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    208,
+    232,
+    11,
+    9
+   ],
+   "x": 497,
+   "y": 359,
+   "depth": 368
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    219,
+    232,
+    11,
+    9
+   ],
+   "x": 400,
+   "y": 150,
+   "depth": 159
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    230,
+    232,
+    11,
+    9
+   ],
+   "x": 212,
+   "y": 260,
+   "depth": 269
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

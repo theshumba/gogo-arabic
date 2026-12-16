@@ -1,0 +1,2637 @@
+{
+ "id": "north-road",
+ "label": "The road north",
+ "labelAr": "الطَّرِيقُ إِلَى الشَّمَالِ",
+ "width": 36,
+ "height": 26,
+ "squarePx": 16,
+ "start": {
+  "x": 16,
+  "y": 24,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   10
+  ],
+  [
+   0,
+   15
+  ],
+  [
+   0,
+   21
+  ],
+  [
+   0,
+   25
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   18
+  ],
+  [
+   1,
+   25
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   2,
+   22
+  ],
+  [
+   2,
+   24
+  ],
+  [
+   2,
+   25
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   3,
+   13
+  ],
+  [
+   3,
+   16
+  ],
+  [
+   3,
+   25
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   4,
+   17
+  ],
+  [
+   4,
+   19
+  ],
+  [
+   4,
+   25
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   5,
+   19
+  ],
+  [
+   5,
+   25
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   16
+  ],
+  [
+   6,
+   19
+  ],
+  [
+   6,
+   25
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   7,
+   25
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   8
+  ],
+  [
+   8,
+   25
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   9,
+   25
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   3
+  ],
+  [
+   10,
+   5
+  ],
+  [
+   10,
+   7
+  ],
+  [
+   10,
+   9
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   10,
+   25
+  ],
+  [
+   11,
+   16
+  ],
+  [
+   11,
+   25
+  ],
+  [
+   12,
+   21
+  ],
+  [
+   12,
+   25
+  ],
+  [
+   13,
+   25
+  ],
+  [
+   14,
+   10
+  ],
+  [
+   14,
+   19
+  ],
+  [
+   14,
+   22
+  ],
+  [
+   14,
+   25
+  ],
+  [
+   15,
+   0
+  ],
+  [
+   15,
+   3
+  ],
+  [
+   15,
+   5
+  ],
+  [
+   15,
+   7
+  ],
+  [
+   15,
+   9
+  ],
+  [
+   15,
+   13
+  ],
+  [
+   15,
+   22
+  ],
+  [
+   15,
+   25
+  ],
+  [
+   16,
+   4
+  ],
+  [
+   16,
+   5
+  ],
+  [
+   17,
+   4
+  ],
+  [
+   17,
+   5
+  ],
+  [
+   18,
+   4
+  ],
+  [
+   18,
+   5
+  ],
+  [
+   18,
+   25
+  ],
+  [
+   19,
+   4
+  ],
+  [
+   19,
+   7
+  ],
+  [
+   19,
+   14
+  ],
+  [
+   19,
+   18
+  ],
+  [
+   19,
+   25
+  ],
+  [
+   20,
+   7
+  ],
+  [
+   20,
+   11
+  ],
+  [
+   20,
+   18
+  ],
+  [
+   20,
+   22
+  ],
+  [
+   20,
+   25
+  ],
+  [
+   21,
+   13
+  ],
+  [
+   21,
+   21
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   21,
+   25
+  ],
+  [
+   22,
+   1
+  ],
+  [
+   22,
+   9
+  ],
+  [
+   22,
+   24
+  ],
+  [
+   22,
+   25
+  ],
+  [
+   23,
+   1
+  ],
+  [
+   23,
+   6
+  ],
+  [
+   23,
+   25
+  ],
+  [
+   24,
+   2
+  ],
+  [
+   24,
+   14
+  ],
+  [
+   24,
+   15
+  ],
+  [
+   24,
+   25
+  ],
+  [
+   25,
+   9
+  ],
+  [
+   25,
+   14
+  ],
+  [
+   25,
+   15
+  ],
+  [
+   25,
+   24
+  ],
+  [
+   25,
+   25
+  ],
+  [
+   26,
+   2
+  ],
+  [
+   26,
+   5
+  ],
+  [
+   26,
+   11
+  ],
+  [
+   26,
+   14
+  ],
+  [
+   26,
+   15
+  ],
+  [
+   26,
+   25
+  ],
+  [
+   27,
+   3
+  ],
+  [
+   27,
+   14
+  ],
+  [
+   27,
+   15
+  ],
+  [
+   27,
+   25
+  ],
+  [
+   28,
+   8
+  ],
+  [
+   28,
+   14
+  ],
+  [
+   28,
+   15
+  ],
+  [
+   28,
+   25
+  ],
+  [
+   29,
+   1
+  ],
+  [
+   29,
+   8
+  ],
+  [
+   29,
+   14
+  ],
+  [
+   29,
+   15
+  ],
+  [
+   29,
+   17
+  ],
+  [
+   29,
+   20
+  ],
+  [
+   29,
+   25
+  ],
+  [
+   30,
+   5
+  ],
+  [
+   30,
+   12
+  ],
+  [
+   30,
+   14
+  ],
+  [
+   30,
+   15
+  ],
+  [
+   30,
+   25
+  ],
+  [
+   31,
+   10
+  ],
+  [
+   31,
+   14
+  ],
+  [
+   31,
+   15
+  ],
+  [
+   31,
+   23
+  ],
+  [
+   31,
+   25
+  ],
+  [
+   32,
+   9
+  ],
+  [
+   32,
+   14
+  ],
+  [
+   32,
+   15
+  ],
+  [
+   32,
+   20
+  ],
+  [
+   32,
+   25
+  ],
+  [
+   33,
+   3
+  ],
+  [
+   33,
+   5
+  ],
+  [
+   33,
+   7
+  ],
+  [
+   33,
+   14
+  ],
+  [
+   33,
+   15
+  ],
+  [
+   33,
+   23
+  ],
+  [
+   33,
+   25
+  ],
+  [
+   34,
+   2
+  ],
+  [
+   34,
+   13
+  ],
+  [
+   34,
+   14
+  ],
+  [
+   34,
+   15
+  ],
+  [
+   34,
+   18
+  ],
+  [
+   34,
+   25
+  ],
+  [
+   35,
+   7
+  ],
+  [
+   35,
+   14
+  ],
+  [
+   35,
+   15
+  ],
+  [
+   35,
+   21
+  ],
+  [
+   35,
+   24
+  ],
+  [
+   35,
+   25
+  ]
+ ],
+ "doors": [
+  {
+   "x": 16,
+   "y": 25,
+   "to": "village-corner",
+   "at": {
+    "x": 16,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "gate"
+  },
+  {
+   "x": 17,
+   "y": 25,
+   "to": "village-corner",
+   "at": {
+    "x": 17,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "gate"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "to": "palm-groves",
+   "at": {
+    "x": 26,
+    "y": 38,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "to": "palm-groves",
+   "at": {
+    "x": 27,
+    "y": 38,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "to": "palm-groves",
+   "at": {
+    "x": 28,
+    "y": 38,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "to": "palm-groves",
+   "at": {
+    "x": 28,
+    "y": 38,
+    "dir": "up"
+   },
+   "kind": "path"
+  }
+ ],
+ "looks": [
+  {
+   "name": "standing stone",
+   "squares": [
+    [
+     10,
+     3
+    ]
+   ],
+   "word": "bawwaba",
+   "text": "Standing stones, older than the village. Travellers call them the gate of the north."
+  },
+  {
+   "name": "standing stone",
+   "squares": [
+    [
+     15,
+     3
+    ]
+   ],
+   "word": "bawwaba",
+   "text": "Standing stones, older than the village. Travellers call them the gate of the north."
+  },
+  {
+   "name": "standing stone",
+   "squares": [
+    [
+     10,
+     7
+    ]
+   ],
+   "word": "bawwaba",
+   "text": "Standing stones, older than the village. Travellers call them the gate of the north."
+  },
+  {
+   "name": "standing stone",
+   "squares": [
+    [
+     15,
+     7
+    ]
+   ],
+   "word": "bawwaba",
+   "text": "Standing stones, older than the village. Travellers call them the gate of the north."
+  },
+  {
+   "name": "fallen stone",
+   "squares": [
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "word": "sakhra",
+   "text": "A standing stone that fell before anyone can remember. Children sit on it."
+  },
+  {
+   "name": "Omar's cart",
+   "squares": [
+    [
+     16,
+     4
+    ],
+    [
+     16,
+     5
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     18,
+     4
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "word": "araba",
+   "text": "Omar's cart, loaded with flour for the caravan."
+  },
+  {
+   "name": "Omar's camel",
+   "squares": [
+    [
+     19,
+     7
+    ],
+    [
+     20,
+     7
+    ]
+   ],
+   "word": "jamal",
+   "text": "The camel has walked this road a hundred times. It does not look impressed."
+  },
+  {
+   "name": "milestone",
+   "squares": [
+    [
+     10,
+     13
+    ]
+   ],
+   "word": "shamal",
+   "text": "A milestone. The arrow carved into it points north, up the road."
+  },
+  {
+   "name": "water trough",
+   "squares": [
+    [
+     4,
+     19
+    ],
+    [
+     5,
+     19
+    ]
+   ],
+   "word": "hawd",
+   "text": "A stone trough, kept full for travellers and their animals."
+  },
+  {
+   "name": "shade",
+   "squares": [
+    [
+     4,
+     16
+    ],
+    [
+     5,
+     16
+    ]
+   ],
+   "word": "zill",
+   "text": "Cool shade under the cloth. The sand here is not hot at all.",
+   "walkable": true
+  },
+  {
+   "name": "large rock",
+   "squares": [
+    [
+     28,
+     8
+    ],
+    [
+     29,
+     8
+    ]
+   ],
+   "word": "sakhra",
+   "text": "A rock warm from the sun. The goats like to stand on top of it."
+  },
+  {
+   "name": "dropped bag",
+   "squares": [
+    [
+     11,
+     19
+    ]
+   ],
+   "word": null,
+   "text": "",
+   "when": "!foundBag"
+  },
+  {
+   "name": "ruined wall",
+   "squares": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ]
+   ],
+   "word": null,
+   "text": "All that is left of an old shelter, where caravans once slept the night."
+  },
+  {
+   "name": "the road north",
+   "squares": [
+    [
+     16,
+     21
+    ],
+    [
+     17,
+     21
+    ],
+    [
+     18,
+     21
+    ],
+    [
+     19,
+     21
+    ]
+   ],
+   "word": "tariq",
+   "text": "The road north. Cart wheels have pressed two long lines into it.",
+   "walkable": true
+  },
+  {
+   "name": "date palm",
+   "squares": [
+    [
+     15,
+     22
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     22,
+     24
+    ],
+    [
+     9,
+     15
+    ],
+    [
+     2,
+     22
+    ],
+    [
+     33,
+     23
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     0,
+     15
+    ],
+    [
+     0,
+     21
+    ],
+    [
+     2,
+     24
+    ],
+    [
+     3,
+     13
+    ],
+    [
+     34,
+     2
+    ],
+    [
+     33,
+     5
+    ],
+    [
+     34,
+     18
+    ],
+    [
+     35,
+     21
+    ],
+    [
+     35,
+     24
+    ],
+    [
+     29,
+     1
+    ]
+   ],
+   "word": "nakhla",
+   "text": "A date palm, heavy with fruit."
+  }
+ ],
+ "people": [
+  {
+   "id": "omar",
+   "cast": "omar",
+   "row": 9,
+   "x": 17,
+   "y": 7,
+   "dir": "left",
+   "name": "Omar",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "hassan",
+   "cast": "hassan",
+   "row": 4,
+   "x": 5,
+   "y": 18,
+   "dir": "up",
+   "name": "Hassan",
+   "wander": null,
+   "talk": [
+    "I walked all night from the groves. Rest in the shade while you can: past the stones there is not much of it.",
+    "The camels drink first, then the travellers. That is the rule of the road."
+   ]
+  },
+  {
+   "id": "zahra",
+   "cast": "zahra",
+   "row": 11,
+   "x": 27,
+   "y": 12,
+   "dir": "left",
+   "name": "Zahra",
+   "wander": [
+    25,
+    10,
+    33,
+    13
+   ],
+   "talk": [
+    "Three goats, and every one of them wants to go a different way!"
+   ]
+  },
+  {
+   "id": "layla",
+   "cast": "layla",
+   "row": 5,
+   "x": 7,
+   "y": 20,
+   "dir": "left",
+   "name": "Layla",
+   "wander": null,
+   "talk": [
+    "Mum sends me out here for water when the village well is busy. The trough water is for the animals, but the spring above it is sweet."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "village wall",
+   "kind": "wall",
+   "frame": [
+    0,
+    304,
+    256,
+    20
+   ],
+   "x": 0,
+   "y": 400,
+   "depth": 420
+  },
+  {
+   "name": "village gate",
+   "kind": "gate",
+   "frame": [
+    256,
+    304,
+    32,
+    20
+   ],
+   "x": 256,
+   "y": 400,
+   "depth": 420
+  },
+  {
+   "name": "village wall",
+   "kind": "wall",
+   "frame": [
+    0,
+    324,
+    288,
+    20
+   ],
+   "x": 288,
+   "y": 400,
+   "depth": 420
+  },
+  {
+   "name": "standing stone",
+   "kind": "stone",
+   "frame": [
+    84,
+    128,
+    20,
+    59
+   ],
+   "x": 158,
+   "y": 5,
+   "depth": 64
+  },
+  {
+   "name": "standing stone",
+   "kind": "stone",
+   "frame": [
+    64,
+    128,
+    20,
+    63
+   ],
+   "x": 238,
+   "y": 1,
+   "depth": 64
+  },
+  {
+   "name": "standing stone",
+   "kind": "stone",
+   "frame": [
+    224,
+    192,
+    20,
+    47
+   ],
+   "x": 158,
+   "y": 81,
+   "depth": 128
+  },
+  {
+   "name": "standing stone",
+   "kind": "stone",
+   "frame": [
+    104,
+    128,
+    20,
+    49
+   ],
+   "x": 238,
+   "y": 79,
+   "depth": 128
+  },
+  {
+   "name": "fallen stone",
+   "kind": "stone",
+   "frame": [
+    0,
+    344,
+    41,
+    20
+   ],
+   "x": 96,
+   "y": 126,
+   "depth": 146
+  },
+  {
+   "name": "stone",
+   "kind": "rock",
+   "frame": [
+    91,
+    378,
+    13,
+    10
+   ],
+   "x": 161,
+   "y": 82,
+   "depth": 92
+  },
+  {
+   "name": "stone",
+   "kind": "rock",
+   "frame": [
+    104,
+    378,
+    13,
+    10
+   ],
+   "x": 241,
+   "y": 82,
+   "depth": 92
+  },
+  {
+   "name": "stone",
+   "kind": "rock",
+   "frame": [
+    117,
+    378,
+    13,
+    10
+   ],
+   "x": 161,
+   "y": 18,
+   "depth": 28
+  },
+  {
+   "name": "stone",
+   "kind": "rock",
+   "frame": [
+    130,
+    378,
+    13,
+    10
+   ],
+   "x": 241,
+   "y": 2,
+   "depth": 12
+  },
+  {
+   "name": "stone",
+   "kind": "rock",
+   "frame": [
+    143,
+    378,
+    13,
+    10
+   ],
+   "x": 161,
+   "y": 146,
+   "depth": 156
+  },
+  {
+   "name": "stone",
+   "kind": "rock",
+   "frame": [
+    156,
+    378,
+    13,
+    10
+   ],
+   "x": 241,
+   "y": 146,
+   "depth": 156
+  },
+  {
+   "name": "cairn",
+   "kind": "rock",
+   "frame": [
+    169,
+    378,
+    13,
+    10
+   ],
+   "x": 480,
+   "y": 82,
+   "depth": 92
+  },
+  {
+   "name": "cairn",
+   "kind": "rock",
+   "frame": [
+    182,
+    378,
+    13,
+    10
+   ],
+   "x": 488,
+   "y": 82,
+   "depth": 92
+  },
+  {
+   "name": "cairn",
+   "kind": "rock",
+   "frame": [
+    195,
+    378,
+    13,
+    10
+   ],
+   "x": 484,
+   "y": 76,
+   "depth": 86
+  },
+  {
+   "name": "Omar's cart",
+   "kind": "cart",
+   "frame": [
+    0,
+    240,
+    48,
+    32
+   ],
+   "x": 256,
+   "y": 64,
+   "depth": 96
+  },
+  {
+   "name": "Omar's camel",
+   "kind": "animal",
+   "frame": [
+    64,
+    272,
+    38,
+    30
+   ],
+   "x": 288,
+   "y": 90,
+   "depth": 120,
+   "frames": [
+    [
+     64,
+     272,
+     38,
+     30
+    ],
+    [
+     102,
+     272,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "sacks",
+   "kind": "sack",
+   "frame": [
+    196,
+    344,
+    14,
+    15
+   ],
+   "x": 306,
+   "y": 67,
+   "depth": 82
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    210,
+    344,
+    14,
+    15
+   ],
+   "x": 321,
+   "y": 79,
+   "depth": 94
+  },
+  {
+   "name": "milestone",
+   "kind": "stone",
+   "frame": [
+    41,
+    344,
+    16,
+    20
+   ],
+   "x": 161,
+   "y": 204,
+   "depth": 224
+  },
+  {
+   "name": "shade cloth",
+   "kind": "shade",
+   "frame": [
+    48,
+    240,
+    64,
+    32
+   ],
+   "x": 48,
+   "y": 242,
+   "depth": 274
+  },
+  {
+   "name": "bench in the shade",
+   "kind": "seat",
+   "frame": [
+    121,
+    344,
+    32,
+    18
+   ],
+   "x": 64,
+   "y": 260,
+   "depth": 278
+  },
+  {
+   "name": "water trough",
+   "kind": "trough",
+   "frame": [
+    153,
+    344,
+    32,
+    16
+   ],
+   "x": 64,
+   "y": 308,
+   "depth": 324
+  },
+  {
+   "name": "water jar",
+   "kind": "jar",
+   "frame": [
+    185,
+    344,
+    11,
+    16
+   ],
+   "x": 100,
+   "y": 305,
+   "depth": 321
+  },
+  {
+   "name": "bundle",
+   "kind": "sack",
+   "frame": [
+    224,
+    344,
+    14,
+    15
+   ],
+   "x": 114,
+   "y": 270,
+   "depth": 285
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    0,
+    0,
+    32,
+    64
+   ],
+   "x": 224,
+   "y": 304,
+   "depth": 368
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    32,
+    0,
+    32,
+    64
+   ],
+   "x": 320,
+   "y": 288,
+   "depth": 352
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    124,
+    128,
+    32,
+    48
+   ],
+   "x": 208,
+   "y": 272,
+   "depth": 320
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    64,
+    0,
+    32,
+    64
+   ],
+   "x": 336,
+   "y": 336,
+   "depth": 400
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    96,
+    0,
+    32,
+    64
+   ],
+   "x": 128,
+   "y": 192,
+   "depth": 256
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    156,
+    128,
+    32,
+    48
+   ],
+   "x": 320,
+   "y": 176,
+   "depth": 224
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    128,
+    0,
+    32,
+    64
+   ],
+   "x": 16,
+   "y": 304,
+   "depth": 368
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    160,
+    0,
+    32,
+    64
+   ],
+   "x": 512,
+   "y": 320,
+   "depth": 384
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    192,
+    0,
+    32,
+    64
+   ],
+   "x": 96,
+   "y": 16,
+   "depth": 80
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    188,
+    128,
+    32,
+    48
+   ],
+   "x": 48,
+   "y": 112,
+   "depth": 160
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    224,
+    0,
+    32,
+    64
+   ],
+   "x": -16,
+   "y": 16,
+   "depth": 80
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    256,
+    0,
+    32,
+    64
+   ],
+   "x": 0,
+   "y": 64,
+   "depth": 128
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    220,
+    128,
+    32,
+    48
+   ],
+   "x": -16,
+   "y": 128,
+   "depth": 176
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    0,
+    64,
+    32,
+    64
+   ],
+   "x": 0,
+   "y": 144,
+   "depth": 208
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    32,
+    64,
+    32,
+    64
+   ],
+   "x": -16,
+   "y": 192,
+   "depth": 256
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    252,
+    128,
+    32,
+    48
+   ],
+   "x": 0,
+   "y": 256,
+   "depth": 304
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    64,
+    64,
+    32,
+    64
+   ],
+   "x": -16,
+   "y": 288,
+   "depth": 352
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    96,
+    64,
+    32,
+    64
+   ],
+   "x": 16,
+   "y": 336,
+   "depth": 400
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    0,
+    192,
+    32,
+    48
+   ],
+   "x": 16,
+   "y": 48,
+   "depth": 96
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    128,
+    64,
+    32,
+    64
+   ],
+   "x": 32,
+   "y": 160,
+   "depth": 224
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    160,
+    64,
+    32,
+    64
+   ],
+   "x": 528,
+   "y": -16,
+   "depth": 48
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    192,
+    64,
+    32,
+    64
+   ],
+   "x": 512,
+   "y": 32,
+   "depth": 96
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    32,
+    192,
+    32,
+    48
+   ],
+   "x": 544,
+   "y": 80,
+   "depth": 128
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    224,
+    64,
+    32,
+    64
+   ],
+   "x": 528,
+   "y": 240,
+   "depth": 304
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    256,
+    64,
+    32,
+    64
+   ],
+   "x": 544,
+   "y": 288,
+   "depth": 352
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    64,
+    192,
+    32,
+    48
+   ],
+   "x": 496,
+   "y": 288,
+   "depth": 336
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    0,
+    128,
+    32,
+    64
+   ],
+   "x": 544,
+   "y": 336,
+   "depth": 400
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    96,
+    192,
+    32,
+    48
+   ],
+   "x": 480,
+   "y": 336,
+   "depth": 384
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    32,
+    128,
+    32,
+    64
+   ],
+   "x": 448,
+   "y": -32,
+   "depth": 32
+  },
+  {
+   "name": "young palm",
+   "kind": "tree",
+   "frame": [
+    128,
+    192,
+    32,
+    48
+   ],
+   "x": 400,
+   "y": 0,
+   "depth": 48
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    160,
+    192,
+    64,
+    48
+   ],
+   "x": 432,
+   "y": 288,
+   "depth": 336
+  },
+  {
+   "name": "raised ground",
+   "kind": "ledge",
+   "frame": [
+    112,
+    240,
+    64,
+    32
+   ],
+   "x": 384,
+   "y": 224,
+   "depth": 256
+  },
+  {
+   "name": "raised ground",
+   "kind": "ledge",
+   "frame": [
+    176,
+    240,
+    64,
+    32
+   ],
+   "x": 448,
+   "y": 224,
+   "depth": 256
+  },
+  {
+   "name": "raised ground",
+   "kind": "ledge",
+   "frame": [
+    0,
+    272,
+    64,
+    32
+   ],
+   "x": 512,
+   "y": 224,
+   "depth": 256
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    208,
+    378,
+    13,
+    10
+   ],
+   "x": 401,
+   "y": 147,
+   "depth": 157
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    221,
+    378,
+    13,
+    10
+   ],
+   "x": 497,
+   "y": 163,
+   "depth": 173
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    234,
+    378,
+    13,
+    10
+   ],
+   "x": 545,
+   "y": 211,
+   "depth": 221
+  },
+  {
+   "name": "large rock",
+   "kind": "rock",
+   "frame": [
+    140,
+    272,
+    34,
+    30
+   ],
+   "x": 448,
+   "y": 114,
+   "depth": 144
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    254,
+    344,
+    16,
+    14
+   ],
+   "x": 417,
+   "y": 177,
+   "depth": 191,
+   "frames": [
+    [
+     254,
+     344,
+     16,
+     14
+    ],
+    [
+     270,
+     344,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    0,
+    364,
+    16,
+    14
+   ],
+   "x": 481,
+   "y": 193,
+   "depth": 207,
+   "frames": [
+    [
+     0,
+     364,
+     16,
+     14
+    ],
+    [
+     16,
+     364,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    32,
+    364,
+    16,
+    14
+   ],
+   "x": 513,
+   "y": 145,
+   "depth": 159,
+   "frames": [
+    [
+     32,
+     364,
+     16,
+     14
+    ],
+    [
+     48,
+     364,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    247,
+    378,
+    13,
+    10
+   ],
+   "x": 144,
+   "y": 172,
+   "depth": 182
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    260,
+    378,
+    13,
+    10
+   ],
+   "x": 153,
+   "y": 177,
+   "depth": 187
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    273,
+    378,
+    13,
+    10
+   ],
+   "x": 224,
+   "y": 156,
+   "depth": 166
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    0,
+    392,
+    13,
+    10
+   ],
+   "x": 233,
+   "y": 161,
+   "depth": 171
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    13,
+    392,
+    13,
+    10
+   ],
+   "x": 227,
+   "y": 165,
+   "depth": 175
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    26,
+    392,
+    13,
+    10
+   ],
+   "x": 112,
+   "y": 92,
+   "depth": 102
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    39,
+    392,
+    13,
+    10
+   ],
+   "x": 121,
+   "y": 97,
+   "depth": 107
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    52,
+    392,
+    13,
+    10
+   ],
+   "x": 176,
+   "y": 252,
+   "depth": 262
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    65,
+    392,
+    13,
+    10
+   ],
+   "x": 185,
+   "y": 257,
+   "depth": 267
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    78,
+    392,
+    13,
+    10
+   ],
+   "x": 179,
+   "y": 261,
+   "depth": 271
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    91,
+    392,
+    13,
+    10
+   ],
+   "x": 304,
+   "y": 284,
+   "depth": 294
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    104,
+    392,
+    13,
+    10
+   ],
+   "x": 313,
+   "y": 289,
+   "depth": 299
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    117,
+    392,
+    13,
+    10
+   ],
+   "x": 224,
+   "y": 348,
+   "depth": 358
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    130,
+    392,
+    13,
+    10
+   ],
+   "x": 233,
+   "y": 353,
+   "depth": 363
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    143,
+    392,
+    13,
+    10
+   ],
+   "x": 227,
+   "y": 357,
+   "depth": 367
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    156,
+    392,
+    13,
+    10
+   ],
+   "x": 320,
+   "y": 348,
+   "depth": 358
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    169,
+    392,
+    13,
+    10
+   ],
+   "x": 329,
+   "y": 353,
+   "depth": 363
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    182,
+    392,
+    13,
+    10
+   ],
+   "x": 240,
+   "y": 204,
+   "depth": 214
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    195,
+    392,
+    13,
+    10
+   ],
+   "x": 249,
+   "y": 209,
+   "depth": 219
+  },
+  {
+   "name": "rocks by the road",
+   "kind": "rock",
+   "frame": [
+    208,
+    392,
+    13,
+    10
+   ],
+   "x": 243,
+   "y": 213,
+   "depth": 223
+  },
+  {
+   "name": "dropped bag",
+   "kind": "bag",
+   "frame": [
+    238,
+    344,
+    16,
+    15
+   ],
+   "x": 177,
+   "y": 306,
+   "depth": 321,
+   "when": "!foundBag",
+   "solid": []
+  },
+  {
+   "name": "balloon over the bag",
+   "kind": "balloon",
+   "frame": [
+    80,
+    378,
+    11,
+    12
+   ],
+   "x": 179,
+   "y": 290,
+   "depth": 640,
+   "when": "!foundBag",
+   "solid": []
+  },
+  {
+   "name": "large rock",
+   "kind": "rock",
+   "frame": [
+    174,
+    272,
+    34,
+    30
+   ],
+   "x": 16,
+   "y": 18,
+   "depth": 48
+  },
+  {
+   "name": "large rock",
+   "kind": "rock",
+   "frame": [
+    208,
+    272,
+    34,
+    30
+   ],
+   "x": 352,
+   "y": 2,
+   "depth": 32
+  },
+  {
+   "name": "ruined wall",
+   "kind": "wall",
+   "frame": [
+    57,
+    344,
+    64,
+    20
+   ],
+   "x": 32,
+   "y": 32,
+   "depth": 52
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    64,
+    364,
+    16,
+    14
+   ],
+   "x": 32,
+   "y": 176,
+   "depth": 190
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    80,
+    364,
+    16,
+    14
+   ],
+   "x": 32,
+   "y": 256,
+   "depth": 270
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    96,
+    364,
+    16,
+    14
+   ],
+   "x": 48,
+   "y": 112,
+   "depth": 126
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    112,
+    364,
+    16,
+    14
+   ],
+   "x": 320,
+   "y": 288,
+   "depth": 302
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    128,
+    364,
+    16,
+    14
+   ],
+   "x": 384,
+   "y": 32,
+   "depth": 46
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    144,
+    364,
+    16,
+    14
+   ],
+   "x": 432,
+   "y": 48,
+   "depth": 62
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    160,
+    364,
+    16,
+    14
+   ],
+   "x": 528,
+   "y": 48,
+   "depth": 62
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    176,
+    364,
+    16,
+    14
+   ],
+   "x": 128,
+   "y": 16,
+   "depth": 30
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    192,
+    364,
+    16,
+    14
+   ],
+   "x": 544,
+   "y": 288,
+   "depth": 302
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    208,
+    364,
+    16,
+    14
+   ],
+   "x": 192,
+   "y": 336,
+   "depth": 350
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    224,
+    364,
+    16,
+    14
+   ],
+   "x": 400,
+   "y": 384,
+   "depth": 398
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    240,
+    364,
+    16,
+    14
+   ],
+   "x": 320,
+   "y": 176,
+   "depth": 190
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    256,
+    364,
+    16,
+    14
+   ],
+   "x": 352,
+   "y": 144,
+   "depth": 158
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    272,
+    364,
+    16,
+    14
+   ],
+   "x": 304,
+   "y": 224,
+   "depth": 238
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    0,
+    378,
+    16,
+    14
+   ],
+   "x": 368,
+   "y": 96,
+   "depth": 110
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    16,
+    378,
+    16,
+    14
+   ],
+   "x": 528,
+   "y": 112,
+   "depth": 126
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    32,
+    378,
+    16,
+    14
+   ],
+   "x": 416,
+   "y": 80,
+   "depth": 94
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    48,
+    378,
+    16,
+    14
+   ],
+   "x": 336,
+   "y": 368,
+   "depth": 382
+  },
+  {
+   "name": "bush",
+   "kind": "plant",
+   "frame": [
+    64,
+    378,
+    16,
+    14
+   ],
+   "x": 464,
+   "y": 272,
+   "depth": 286
+  }
+ ],
+ "sounds": [
+  {
+   "name": "water",
+   "x": 5,
+   "y": 19,
+   "radius": 5,
+   "volume": 0.5
+  }
+ ],
+ "ambience": [],
+ "outdoor": true
+}

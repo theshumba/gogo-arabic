@@ -1,0 +1,396 @@
+{
+ "id": "grain-store",
+ "label": "The grain store",
+ "labelAr": "مَخْزَنُ الْحُبُوبِ",
+ "width": 10,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   4
+  ],
+  [
+   9,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "provision-square",
+   "at": {
+    "x": 11,
+    "y": 11,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Produce square.",
+   "walkable": true
+  },
+  {
+   "name": "rice",
+   "squares": [
+    [
+     3,
+     5
+    ]
+   ],
+   "word": "ruzz",
+   "text": "Rice, long-grained.",
+   "walkable": false
+  },
+  {
+   "name": "lentils",
+   "squares": [
+    [
+     4,
+     5
+    ]
+   ],
+   "word": "adas",
+   "text": "The lentil bin: empty, except for the last few.",
+   "walkable": false
+  },
+  {
+   "name": "fava beans",
+   "squares": [
+    [
+     5,
+     5
+    ]
+   ],
+   "word": "ful",
+   "text": "Fava beans, a whole bin of them.",
+   "walkable": false
+  },
+  {
+   "name": "flour",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "word": "daqiq",
+   "text": "Flour in tall sacks.",
+   "walkable": false
+  }
+ ],
+ "people": [
+  {
+   "id": "harun",
+   "cast": "harungrainkeeper",
+   "row": 68,
+   "x": 7,
+   "y": 5,
+   "dir": "left",
+   "name": "Harun",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    113,
+    0,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "sacks",
+   "kind": "wall piece",
+   "frame": [
+    0,
+    0,
+    34,
+    36
+   ],
+   "x": 2,
+   "y": 32,
+   "depth": 68
+  },
+  {
+   "name": "sacks",
+   "kind": "wall piece",
+   "frame": [
+    34,
+    0,
+    34,
+    36
+   ],
+   "x": 130,
+   "y": 32,
+   "depth": 68
+  },
+  {
+   "name": "grain table",
+   "kind": "table",
+   "frame": [
+    68,
+    0,
+    45,
+    29
+   ],
+   "x": 48,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "grain table goods",
+   "kind": "goods",
+   "frame": [
+    143,
+    0,
+    12,
+    9
+   ],
+   "x": 52,
+   "y": 71,
+   "depth": 101
+  },
+  {
+   "name": "grain table goods",
+   "kind": "goods",
+   "frame": [
+    155,
+    0,
+    12,
+    9
+   ],
+   "x": 64,
+   "y": 71,
+   "depth": 101
+  },
+  {
+   "name": "grain table goods",
+   "kind": "goods",
+   "frame": [
+    167,
+    0,
+    12,
+    9
+   ],
+   "x": 76,
+   "y": 71,
+   "depth": 101
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

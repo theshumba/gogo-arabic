@@ -1,0 +1,1425 @@
+{
+ "id": "weavers-court",
+ "label": "The Weavers court",
+ "labelAr": "سَاحَةُ النَّسَّاجِينَ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   2,
+   15
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   22
+  ],
+  [
+   3,
+   23
+  ],
+  [
+   3,
+   24
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   22
+  ],
+  [
+   4,
+   23
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   22
+  ],
+  [
+   6,
+   4
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   6,
+   22
+  ],
+  [
+   6,
+   23
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   14
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   7,
+   22
+  ],
+  [
+   7,
+   23
+  ],
+  [
+   7,
+   24
+  ],
+  [
+   8,
+   17
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   16
+  ],
+  [
+   12,
+   24
+  ],
+  [
+   13,
+   12
+  ],
+  [
+   15,
+   12
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   26,
+   23
+  ],
+  [
+   27,
+   25
+  ],
+  [
+   29,
+   16
+  ],
+  [
+   29,
+   17
+  ],
+  [
+   30,
+   4
+  ],
+  [
+   30,
+   5
+  ],
+  [
+   30,
+   6
+  ],
+  [
+   30,
+   16
+  ],
+  [
+   30,
+   22
+  ],
+  [
+   30,
+   23
+  ],
+  [
+   30,
+   24
+  ],
+  [
+   31,
+   4
+  ],
+  [
+   31,
+   5
+  ],
+  [
+   31,
+   12
+  ],
+  [
+   31,
+   22
+  ],
+  [
+   31,
+   23
+  ],
+  [
+   32,
+   4
+  ],
+  [
+   32,
+   22
+  ],
+  [
+   33,
+   4
+  ],
+  [
+   33,
+   5
+  ],
+  [
+   33,
+   22
+  ],
+  [
+   33,
+   23
+  ],
+  [
+   34,
+   4
+  ],
+  [
+   34,
+   5
+  ],
+  [
+   34,
+   6
+  ],
+  [
+   34,
+   12
+  ],
+  [
+   34,
+   22
+  ],
+  [
+   34,
+   23
+  ],
+  [
+   34,
+   24
+  ],
+  [
+   36,
+   12
+  ],
+  [
+   37,
+   16
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "herd-gate",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "story-circle",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campWeaversPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "herd-gate",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "story-circle",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campWeaversPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "herd-gate",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "story-circle",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campWeaversPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "herd-gate",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "story-circle",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campWeaversPassed"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "to": "loom-tent",
+   "at": {
+    "x": 4,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  },
+  {
+   "x": 32,
+   "y": 5,
+   "to": "dye-tent",
+   "at": {
+    "x": 4,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "finished cloth",
+   "squares": [
+    [
+     25,
+     13
+    ],
+    [
+     26,
+     13
+    ]
+   ],
+   "word": null,
+   "text": "The weaving frame.",
+   "walkable": true
+  },
+  {
+   "name": "the loom tent",
+   "squares": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "Haniya's loom tent. You can hear the shuttle clacking."
+  },
+  {
+   "name": "the dye tent",
+   "squares": [
+    [
+     30,
+     4
+    ],
+    [
+     30,
+     5
+    ],
+    [
+     31,
+     4
+    ],
+    [
+     31,
+     5
+    ],
+    [
+     32,
+     4
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     33,
+     5
+    ],
+    [
+     34,
+     4
+    ],
+    [
+     34,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "Sundus's dye tent. The sand by the door is stained every colour."
+  },
+  {
+   "name": "red cloth",
+   "squares": [
+    [
+     10,
+     12
+    ]
+   ],
+   "word": "color_red",
+   "text": "A red cloth, still dripping.",
+   "walkable": true
+  },
+  {
+   "name": "blue cloth",
+   "squares": [
+    [
+     14,
+     12
+    ]
+   ],
+   "word": "color_blue",
+   "text": "A blue cloth, drying in the sun.",
+   "walkable": true
+  },
+  {
+   "name": "pattern board",
+   "squares": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     17
+    ]
+   ],
+   "word": "murabba",
+   "text": "The pattern board: squares in a row."
+  },
+  {
+   "name": "pattern lines",
+   "squares": [
+    [
+     9,
+     17
+    ]
+   ],
+   "word": "khatt",
+   "text": "And straight lines between them.",
+   "walkable": true
+  },
+  {
+   "name": "wool",
+   "squares": [
+    [
+     29,
+     16
+    ]
+   ],
+   "word": null,
+   "text": "Raw wool, waiting to be spun."
+  }
+ ],
+ "people": [
+  {
+   "id": "munim",
+   "cast": "munimcoordinator",
+   "row": 151,
+   "x": 22,
+   "y": 9,
+   "dir": "left",
+   "name": "Munim",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "jalal",
+   "cast": "jalalthreadkeeper",
+   "row": 153,
+   "x": 16,
+   "y": 15,
+   "dir": "left",
+   "name": "Jalal",
+   "wander": null,
+   "talk": [
+    "Every thread is counted twice. Once going on, once coming off."
+   ]
+  },
+  {
+   "id": "rabia",
+   "cast": "rabiapatternkeeper",
+   "row": 154,
+   "x": 9,
+   "y": 18,
+   "dir": "left",
+   "name": "Rabia",
+   "wander": null,
+   "talk": [
+    "The pattern is older than my grandmother. We keep it exactly."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "weaving frame",
+   "kind": "frame",
+   "frame": [
+    0,
+    96,
+    64,
+    44
+   ],
+   "x": 384,
+   "y": 180,
+   "depth": 224,
+   "when": "!step:campWeavers:2",
+   "solid": [
+    [
+     24,
+     13
+    ],
+    [
+     27,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "weaving frame",
+   "kind": "frame",
+   "frame": [
+    64,
+    96,
+    64,
+    44
+   ],
+   "x": 384,
+   "y": 180,
+   "depth": 224,
+   "when": "step:campWeavers:2",
+   "solid": [
+    [
+     24,
+     13
+    ],
+    [
+     27,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "the loom tent",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    80,
+    48
+   ],
+   "x": 48,
+   "y": 48,
+   "depth": 96
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    136,
+    140,
+    44,
+    18
+   ],
+   "x": 66,
+   "y": 95,
+   "depth": -99905
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    88,
+    170,
+    11,
+    16
+   ],
+   "x": 50,
+   "y": 96,
+   "depth": 112
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    132,
+    170,
+    14,
+    15
+   ],
+   "x": 113,
+   "y": 97,
+   "depth": 112
+  },
+  {
+   "name": "the dye tent",
+   "kind": "building",
+   "frame": [
+    80,
+    0,
+    80,
+    48
+   ],
+   "x": 480,
+   "y": 48,
+   "depth": 96
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    180,
+    140,
+    44,
+    18
+   ],
+   "x": 498,
+   "y": 95,
+   "depth": -99905
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    99,
+    170,
+    11,
+    16
+   ],
+   "x": 482,
+   "y": 96,
+   "depth": 112
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    146,
+    170,
+    14,
+    15
+   ],
+   "x": 545,
+   "y": 97,
+   "depth": 112
+  },
+  {
+   "name": "dye line",
+   "kind": "dye",
+   "frame": [
+    0,
+    140,
+    48,
+    30
+   ],
+   "x": 144,
+   "y": 178,
+   "depth": 208
+  },
+  {
+   "name": "dye line",
+   "kind": "dye",
+   "frame": [
+    48,
+    140,
+    48,
+    30
+   ],
+   "x": 208,
+   "y": 178,
+   "depth": 208
+  },
+  {
+   "name": "pattern board",
+   "kind": "board",
+   "frame": [
+    96,
+    140,
+    40,
+    24
+   ],
+   "x": 112,
+   "y": 278,
+   "depth": 302
+  },
+  {
+   "name": "wool",
+   "kind": "wool",
+   "frame": [
+    188,
+    170,
+    16,
+    14
+   ],
+   "x": 464,
+   "y": 258,
+   "depth": 272
+  },
+  {
+   "name": "wool",
+   "kind": "wool",
+   "frame": [
+    204,
+    170,
+    16,
+    14
+   ],
+   "x": 480,
+   "y": 258,
+   "depth": 272
+  },
+  {
+   "name": "wool",
+   "kind": "wool",
+   "frame": [
+    220,
+    170,
+    16,
+    14
+   ],
+   "x": 464,
+   "y": 274,
+   "depth": 288
+  },
+  {
+   "name": "wool",
+   "kind": "wool",
+   "frame": [
+    236,
+    170,
+    16,
+    14
+   ],
+   "x": 176,
+   "y": 258,
+   "depth": 272
+  },
+  {
+   "name": "spun thread",
+   "kind": "basket",
+   "frame": [
+    128,
+    188,
+    13,
+    11
+   ],
+   "x": 241,
+   "y": 277,
+   "depth": 288
+  },
+  {
+   "name": "spun thread",
+   "kind": "basket",
+   "frame": [
+    141,
+    188,
+    13,
+    11
+   ],
+   "x": 497,
+   "y": 197,
+   "depth": 208
+  },
+  {
+   "name": "a family tent",
+   "kind": "building",
+   "frame": [
+    160,
+    0,
+    80,
+    48
+   ],
+   "x": 48,
+   "y": 336,
+   "depth": 384
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    0,
+    170,
+    44,
+    18
+   ],
+   "x": 66,
+   "y": 383,
+   "depth": -99617
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    110,
+    170,
+    11,
+    16
+   ],
+   "x": 50,
+   "y": 384,
+   "depth": 400
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    160,
+    170,
+    14,
+    15
+   ],
+   "x": 113,
+   "y": 385,
+   "depth": 400
+  },
+  {
+   "name": "a family tent",
+   "kind": "building",
+   "frame": [
+    0,
+    48,
+    80,
+    48
+   ],
+   "x": 480,
+   "y": 336,
+   "depth": 384
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    44,
+    170,
+    44,
+    18
+   ],
+   "x": 498,
+   "y": 383,
+   "depth": -99617
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    121,
+    170,
+    11,
+    16
+   ],
+   "x": 482,
+   "y": 384,
+   "depth": 400
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    174,
+    170,
+    14,
+    15
+   ],
+   "x": 545,
+   "y": 385,
+   "depth": 400
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    0,
+    188,
+    16,
+    14
+   ],
+   "x": 193,
+   "y": 385,
+   "depth": 399,
+   "frames": [
+    [
+     0,
+     188,
+     16,
+     14
+    ],
+    [
+     16,
+     188,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    32,
+    188,
+    16,
+    14
+   ],
+   "x": 417,
+   "y": 369,
+   "depth": 383,
+   "frames": [
+    [
+     32,
+     188,
+     16,
+     14
+    ],
+    [
+     48,
+     188,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    64,
+    188,
+    16,
+    14
+   ],
+   "x": 433,
+   "y": 401,
+   "depth": 415,
+   "frames": [
+    [
+     64,
+     188,
+     16,
+     14
+    ],
+    [
+     80,
+     188,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "laundry",
+   "kind": "laundry",
+   "frame": [
+    128,
+    96,
+    48,
+    32
+   ],
+   "x": 544,
+   "y": 176,
+   "depth": 208,
+   "frames": [
+    [
+     128,
+     96,
+     48,
+     32
+    ],
+    [
+     176,
+     96,
+     48,
+     32
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "wool",
+   "kind": "wool",
+   "frame": [
+    96,
+    188,
+    16,
+    14
+   ],
+   "x": 96,
+   "y": 210,
+   "depth": 224
+  },
+  {
+   "name": "wool",
+   "kind": "wool",
+   "frame": [
+    112,
+    188,
+    16,
+    14
+   ],
+   "x": 112,
+   "y": 226,
+   "depth": 240
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    80,
+    48,
+    64,
+    48
+   ],
+   "x": 560,
+   "y": 224,
+   "depth": 272
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    144,
+    48,
+    64,
+    48
+   ],
+   "x": 0,
+   "y": 208,
+   "depth": 256
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    154,
+    188,
+    11,
+    9
+   ],
+   "x": 434,
+   "y": 391,
+   "depth": 400
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    165,
+    188,
+    11,
+    9
+   ],
+   "x": 98,
+   "y": 103,
+   "depth": 112
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    176,
+    188,
+    9,
+    9
+   ],
+   "x": 532,
+   "y": 38,
+   "depth": 47
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    185,
+    188,
+    9,
+    9
+   ],
+   "x": 224,
+   "y": 293,
+   "depth": 302
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    194,
+    188,
+    11,
+    9
+   ],
+   "x": 419,
+   "y": 68,
+   "depth": 77
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    205,
+    188,
+    11,
+    9
+   ],
+   "x": 32,
+   "y": 359,
+   "depth": 368
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    216,
+    188,
+    11,
+    9
+   ],
+   "x": 208,
+   "y": 309,
+   "depth": 318
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    227,
+    188,
+    11,
+    9
+   ],
+   "x": 176,
+   "y": 101,
+   "depth": 110
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    238,
+    188,
+    9,
+    9
+   ],
+   "x": 386,
+   "y": 295,
+   "depth": 304
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    0,
+    202,
+    11,
+    9
+   ],
+   "x": 451,
+   "y": 276,
+   "depth": 285
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    11,
+    202,
+    9,
+    9
+   ],
+   "x": 80,
+   "y": 135,
+   "depth": 144
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    20,
+    202,
+    11,
+    9
+   ],
+   "x": 448,
+   "y": 134,
+   "depth": 143
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    31,
+    202,
+    11,
+    9
+   ],
+   "x": 368,
+   "y": 132,
+   "depth": 141
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    42,
+    202,
+    11,
+    9
+   ],
+   "x": 612,
+   "y": 69,
+   "depth": 78
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    53,
+    202,
+    9,
+    9
+   ],
+   "x": 18,
+   "y": 295,
+   "depth": 304
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    62,
+    202,
+    11,
+    9
+   ],
+   "x": 496,
+   "y": 167,
+   "depth": 176
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    73,
+    202,
+    11,
+    9
+   ],
+   "x": 225,
+   "y": 373,
+   "depth": 382
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    84,
+    202,
+    9,
+    9
+   ],
+   "x": 146,
+   "y": 116,
+   "depth": 125
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    93,
+    202,
+    11,
+    9
+   ],
+   "x": 497,
+   "y": 149,
+   "depth": 158
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    104,
+    202,
+    11,
+    9
+   ],
+   "x": 36,
+   "y": 279,
+   "depth": 288
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    115,
+    202,
+    11,
+    9
+   ],
+   "x": 417,
+   "y": 134,
+   "depth": 143
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    126,
+    202,
+    11,
+    9
+   ],
+   "x": 532,
+   "y": 230,
+   "depth": 239
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

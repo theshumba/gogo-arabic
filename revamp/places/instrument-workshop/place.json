@@ -1,0 +1,278 @@
+{
+ "id": "instrument-workshop",
+ "label": "The instrument workshop",
+ "labelAr": "وَرْشَةُ الْآلَاتِ",
+ "width": 10,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "observatory-court",
+   "at": {
+    "x": 33,
+    "y": 11,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Observatory.",
+   "walkable": true
+  },
+  {
+   "name": "darkness",
+   "squares": [
+    [
+     1,
+     5
+    ],
+    [
+     8,
+     5
+    ]
+   ],
+   "word": "zalam",
+   "text": "The room is kept dark on purpose.",
+   "walkable": true
+  },
+  {
+   "name": "beam of light",
+   "squares": [
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "word": "daw",
+   "text": "One beam of light through a pinhole draws the sun on the floor.",
+   "walkable": true
+  },
+  {
+   "name": "armillary",
+   "squares": [
+    [
+     2,
+     3
+    ]
+   ],
+   "word": null,
+   "text": "An armillary sphere being mended."
+  }
+ ],
+ "people": [],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    18,
+    0,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "armillary",
+   "kind": "instrument",
+   "frame": [
+    0,
+    0,
+    18,
+    24
+   ],
+   "x": 32,
+   "y": 56,
+   "depth": 80
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

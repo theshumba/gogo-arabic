@@ -1,0 +1,1141 @@
+{
+ "id": "harvest-green",
+ "label": "The Harvest green",
+ "labelAr": "سَاحَةُ الْحَصَادِ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   1,
+   25
+  ],
+  [
+   3,
+   15
+  ],
+  [
+   3,
+   16
+  ],
+  [
+   3,
+   17
+  ],
+  [
+   3,
+   18
+  ],
+  [
+   3,
+   19
+  ],
+  [
+   4,
+   15
+  ],
+  [
+   4,
+   16
+  ],
+  [
+   4,
+   17
+  ],
+  [
+   4,
+   18
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   5,
+   16
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   5,
+   18
+  ],
+  [
+   5,
+   19
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   6,
+   16
+  ],
+  [
+   6,
+   17
+  ],
+  [
+   6,
+   18
+  ],
+  [
+   6,
+   19
+  ],
+  [
+   7,
+   15
+  ],
+  [
+   7,
+   16
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   7,
+   18
+  ],
+  [
+   7,
+   19
+  ],
+  [
+   9,
+   17
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   9,
+   19
+  ],
+  [
+   9,
+   20
+  ],
+  [
+   9,
+   21
+  ],
+  [
+   9,
+   22
+  ],
+  [
+   9,
+   23
+  ],
+  [
+   10,
+   17
+  ],
+  [
+   10,
+   18
+  ],
+  [
+   10,
+   19
+  ],
+  [
+   10,
+   20
+  ],
+  [
+   10,
+   21
+  ],
+  [
+   10,
+   22
+  ],
+  [
+   10,
+   23
+  ],
+  [
+   11,
+   17
+  ],
+  [
+   11,
+   18
+  ],
+  [
+   11,
+   19
+  ],
+  [
+   11,
+   20
+  ],
+  [
+   11,
+   21
+  ],
+  [
+   11,
+   22
+  ],
+  [
+   12,
+   17
+  ],
+  [
+   12,
+   18
+  ],
+  [
+   12,
+   19
+  ],
+  [
+   12,
+   20
+  ],
+  [
+   12,
+   21
+  ],
+  [
+   12,
+   22
+  ],
+  [
+   12,
+   23
+  ],
+  [
+   13,
+   17
+  ],
+  [
+   13,
+   18
+  ],
+  [
+   13,
+   19
+  ],
+  [
+   13,
+   20
+  ],
+  [
+   13,
+   21
+  ],
+  [
+   13,
+   22
+  ],
+  [
+   13,
+   23
+  ],
+  [
+   14,
+   17
+  ],
+  [
+   14,
+   18
+  ],
+  [
+   14,
+   19
+  ],
+  [
+   14,
+   20
+  ],
+  [
+   14,
+   21
+  ],
+  [
+   14,
+   22
+  ],
+  [
+   14,
+   23
+  ],
+  [
+   15,
+   13
+  ],
+  [
+   16,
+   13
+  ],
+  [
+   17,
+   19
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   22,
+   13
+  ],
+  [
+   23,
+   13
+  ],
+  [
+   23,
+   20
+  ],
+  [
+   26,
+   12
+  ],
+  [
+   26,
+   13
+  ],
+  [
+   26,
+   14
+  ],
+  [
+   27,
+   12
+  ],
+  [
+   27,
+   13
+  ],
+  [
+   27,
+   14
+  ],
+  [
+   28,
+   12
+  ],
+  [
+   28,
+   13
+  ],
+  [
+   29,
+   12
+  ],
+  [
+   29,
+   13
+  ],
+  [
+   29,
+   14
+  ],
+  [
+   30,
+   12
+  ],
+  [
+   30,
+   13
+  ],
+  [
+   30,
+   14
+  ],
+  [
+   31,
+   12
+  ],
+  [
+   31,
+   13
+  ],
+  [
+   31,
+   14
+  ],
+  [
+   38,
+   18
+  ],
+  [
+   38,
+   25
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "workshop-court",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "camp-arrival",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "farmlandMasterPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "workshop-court",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "camp-arrival",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "farmlandMasterPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "workshop-court",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "camp-arrival",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "farmlandMasterPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "workshop-court",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "camp-arrival",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "farmlandMasterPassed"
+  },
+  {
+   "x": 4,
+   "y": 19,
+   "to": "harvest-kitchen",
+   "at": {
+    "x": 5,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  },
+  {
+   "x": 11,
+   "y": 23,
+   "to": "seed-library",
+   "at": {
+    "x": 5,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "the fields",
+   "squares": [
+    [
+     8,
+     12
+    ],
+    [
+     30,
+     9
+    ]
+   ],
+   "word": "ajma",
+   "text": "Golden wheat, waiting to be gathered.",
+   "walkable": true
+  },
+  {
+   "name": "the barn",
+   "squares": [
+    [
+     26,
+     12
+    ],
+    [
+     26,
+     13
+    ],
+    [
+     26,
+     14
+    ],
+    [
+     27,
+     12
+    ],
+    [
+     27,
+     13
+    ],
+    [
+     27,
+     14
+    ],
+    [
+     28,
+     12
+    ],
+    [
+     28,
+     13
+    ],
+    [
+     29,
+     12
+    ],
+    [
+     29,
+     13
+    ],
+    [
+     29,
+     14
+    ],
+    [
+     30,
+     12
+    ],
+    [
+     30,
+     13
+    ],
+    [
+     30,
+     14
+    ],
+    [
+     31,
+     12
+    ],
+    [
+     31,
+     13
+    ],
+    [
+     31,
+     14
+    ]
+   ],
+   "word": null,
+   "text": "The assembly barn, where a third of the harvest is kept."
+  },
+  {
+   "name": "the communal kitchen",
+   "squares": [
+    [
+     3,
+     15
+    ],
+    [
+     3,
+     16
+    ],
+    [
+     3,
+     17
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     3,
+     19
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     16
+    ],
+    [
+     4,
+     17
+    ],
+    [
+     4,
+     18
+    ],
+    [
+     5,
+     15
+    ],
+    [
+     5,
+     16
+    ],
+    [
+     5,
+     17
+    ],
+    [
+     5,
+     18
+    ],
+    [
+     5,
+     19
+    ],
+    [
+     6,
+     15
+    ],
+    [
+     6,
+     16
+    ],
+    [
+     6,
+     17
+    ],
+    [
+     6,
+     18
+    ],
+    [
+     6,
+     19
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     7,
+     16
+    ],
+    [
+     7,
+     17
+    ],
+    [
+     7,
+     18
+    ],
+    [
+     7,
+     19
+    ]
+   ],
+   "word": null,
+   "text": "The communal kitchen: harvest stew for everyone."
+  },
+  {
+   "name": "the seed library",
+   "squares": [
+    [
+     9,
+     17
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     9,
+     19
+    ],
+    [
+     9,
+     20
+    ],
+    [
+     9,
+     21
+    ],
+    [
+     9,
+     22
+    ],
+    [
+     9,
+     23
+    ],
+    [
+     10,
+     17
+    ],
+    [
+     10,
+     18
+    ],
+    [
+     10,
+     19
+    ],
+    [
+     10,
+     20
+    ],
+    [
+     10,
+     21
+    ],
+    [
+     10,
+     22
+    ],
+    [
+     10,
+     23
+    ],
+    [
+     11,
+     17
+    ],
+    [
+     11,
+     18
+    ],
+    [
+     11,
+     19
+    ],
+    [
+     11,
+     20
+    ],
+    [
+     11,
+     21
+    ],
+    [
+     11,
+     22
+    ],
+    [
+     12,
+     17
+    ],
+    [
+     12,
+     18
+    ],
+    [
+     12,
+     19
+    ],
+    [
+     12,
+     20
+    ],
+    [
+     12,
+     21
+    ],
+    [
+     12,
+     22
+    ],
+    [
+     12,
+     23
+    ],
+    [
+     13,
+     17
+    ],
+    [
+     13,
+     18
+    ],
+    [
+     13,
+     19
+    ],
+    [
+     13,
+     20
+    ],
+    [
+     13,
+     21
+    ],
+    [
+     13,
+     22
+    ],
+    [
+     13,
+     23
+    ],
+    [
+     14,
+     17
+    ],
+    [
+     14,
+     18
+    ],
+    [
+     14,
+     19
+    ],
+    [
+     14,
+     20
+    ],
+    [
+     14,
+     21
+    ],
+    [
+     14,
+     22
+    ],
+    [
+     14,
+     23
+    ]
+   ],
+   "word": "badhra",
+   "text": "The seed library: a seed from every plant the farm has ever grown."
+  },
+  {
+   "name": "plan board",
+   "squares": [
+    [
+     15,
+     13
+    ],
+    [
+     16,
+     13
+    ]
+   ],
+   "word": "tartib",
+   "text": "The harvest plan: who goes where, and in what order."
+  },
+  {
+   "name": "season board",
+   "squares": [
+    [
+     22,
+     13
+    ],
+    [
+     23,
+     13
+    ]
+   ],
+   "word": "sayf",
+   "text": "The season board: summer, autumn, winter, spring."
+  },
+  {
+   "name": "season kharif",
+   "squares": [
+    [
+     21,
+     14
+    ]
+   ],
+   "word": "kharif",
+   "text": "Autumn: the harvest.",
+   "walkable": true
+  },
+  {
+   "name": "season shita",
+   "squares": [
+    [
+     22,
+     14
+    ]
+   ],
+   "word": "shita",
+   "text": "Winter: rest and repair.",
+   "walkable": true
+  },
+  {
+   "name": "season rabiSeason",
+   "squares": [
+    [
+     23,
+     14
+    ]
+   ],
+   "word": "rabiSeason",
+   "text": "Spring: sowing.",
+   "walkable": true
+  },
+  {
+   "name": "carriers",
+   "squares": [
+    [
+     24,
+     22
+    ]
+   ],
+   "word": "ahmil",
+   "text": "Harvesters carrying sheaves to the barn.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "fathi",
+   "cast": "fathicoordinator",
+   "row": 130,
+   "x": 20,
+   "y": 12,
+   "dir": "down",
+   "name": "Fathi",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "bushra",
+   "cast": "bushraroutekeeper",
+   "row": 128,
+   "x": 17,
+   "y": 15,
+   "dir": "right",
+   "name": "Bushra",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "hamza",
+   "cast": "hamzagrower",
+   "row": 131,
+   "x": 10,
+   "y": 12,
+   "dir": "down",
+   "name": "Hamza",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "munawar",
+   "cast": "munawarcarrier",
+   "row": 132,
+   "x": 30,
+   "y": 18,
+   "dir": "up",
+   "name": "Munawar",
+   "wander": null,
+   "talk": [
+    "Sheaf after sheaf. My arms will remember this harvest for a week."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "the barn",
+   "kind": "building",
+   "frame": [
+    96,
+    0,
+    96,
+    80
+   ],
+   "x": 416,
+   "y": 160,
+   "depth": 240
+  },
+  {
+   "name": "the communal kitchen",
+   "kind": "building",
+   "frame": [
+    0,
+    112,
+    80,
+    80
+   ],
+   "x": 48,
+   "y": 240,
+   "depth": 320
+  },
+  {
+   "name": "the seed library",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    96,
+    112
+   ],
+   "x": 144,
+   "y": 272,
+   "depth": 384
+  },
+  {
+   "name": "plan board",
+   "kind": "board",
+   "frame": [
+    36,
+    192,
+    40,
+    24
+   ],
+   "x": 240,
+   "y": 214,
+   "depth": 238
+  },
+  {
+   "name": "season board",
+   "kind": "board",
+   "frame": [
+    76,
+    192,
+    40,
+    24
+   ],
+   "x": 352,
+   "y": 214,
+   "depth": 238
+  },
+  {
+   "name": "sheaf",
+   "kind": "straw",
+   "frame": [
+    176,
+    112,
+    36,
+    32
+   ],
+   "x": 272,
+   "y": 284,
+   "depth": 316
+  },
+  {
+   "name": "sheaf",
+   "kind": "straw",
+   "frame": [
+    212,
+    112,
+    36,
+    32
+   ],
+   "x": 288,
+   "y": 284,
+   "depth": 316
+  },
+  {
+   "name": "sheaf",
+   "kind": "straw",
+   "frame": [
+    0,
+    192,
+    36,
+    32
+   ],
+   "x": 368,
+   "y": 300,
+   "depth": 332
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    80,
+    112,
+    32,
+    64
+   ],
+   "x": 0,
+   "y": 352,
+   "depth": 416
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    144,
+    112,
+    32,
+    48
+   ],
+   "x": 592,
+   "y": 368,
+   "depth": 416
+  },
+  {
+   "name": "date palm",
+   "kind": "tree",
+   "frame": [
+    112,
+    112,
+    32,
+    64
+   ],
+   "x": 592,
+   "y": 240,
+   "depth": 304
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

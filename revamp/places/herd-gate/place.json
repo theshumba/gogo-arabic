@@ -1,0 +1,1798 @@
+{
+ "id": "herd-gate",
+ "label": "The Herd gate",
+ "labelAr": "بَوَّابَةُ الْقَطِيعِ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   3,
+   16
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   4,
+   16
+  ],
+  [
+   4,
+   22
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   5,
+   22
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   25
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   18
+  ],
+  [
+   8,
+   25
+  ],
+  [
+   9,
+   5
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   10,
+   5
+  ],
+  [
+   11,
+   5
+  ],
+  [
+   11,
+   21
+  ],
+  [
+   12,
+   5
+  ],
+  [
+   12,
+   21
+  ],
+  [
+   13,
+   5
+  ],
+  [
+   13,
+   16
+  ],
+  [
+   14,
+   5
+  ],
+  [
+   14,
+   24
+  ],
+  [
+   15,
+   5
+  ],
+  [
+   16,
+   26
+  ],
+  [
+   23,
+   13
+  ],
+  [
+   24,
+   18
+  ],
+  [
+   24,
+   26
+  ],
+  [
+   25,
+   4
+  ],
+  [
+   25,
+   5
+  ],
+  [
+   25,
+   13
+  ],
+  [
+   26,
+   4
+  ],
+  [
+   26,
+   5
+  ],
+  [
+   27,
+   4
+  ],
+  [
+   27,
+   13
+  ],
+  [
+   27,
+   24
+  ],
+  [
+   28,
+   4
+  ],
+  [
+   28,
+   5
+  ],
+  [
+   28,
+   24
+  ],
+  [
+   29,
+   4
+  ],
+  [
+   29,
+   5
+  ],
+  [
+   29,
+   13
+  ],
+  [
+   29,
+   22
+  ],
+  [
+   30,
+   10
+  ],
+  [
+   30,
+   20
+  ],
+  [
+   30,
+   22
+  ],
+  [
+   31,
+   9
+  ],
+  [
+   31,
+   13
+  ],
+  [
+   31,
+   20
+  ],
+  [
+   32,
+   9
+  ],
+  [
+   32,
+   25
+  ],
+  [
+   33,
+   13
+  ],
+  [
+   33,
+   22
+  ],
+  [
+   33,
+   25
+  ],
+  [
+   34,
+   10
+  ],
+  [
+   34,
+   22
+  ],
+  [
+   35,
+   7
+  ],
+  [
+   35,
+   20
+  ],
+  [
+   35,
+   24
+  ],
+  [
+   36,
+   7
+  ],
+  [
+   36,
+   9
+  ],
+  [
+   36,
+   24
+  ],
+  [
+   37,
+   9
+  ],
+  [
+   37,
+   17
+  ],
+  [
+   38,
+   2
+  ],
+  [
+   38,
+   14
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "camp-arrival",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "weavers-court",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campHerdsPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "camp-arrival",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "weavers-court",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campHerdsPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "camp-arrival",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "weavers-court",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campHerdsPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "camp-arrival",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "weavers-court",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campHerdsPassed"
+  },
+  {
+   "x": 27,
+   "y": 5,
+   "to": "supply-tent",
+   "at": {
+    "x": 4,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "far grazing",
+   "squares": [
+    [
+     27,
+     17
+    ]
+   ],
+   "word": "color_green",
+   "text": "Green grazing, far out past the stones.",
+   "walkable": true
+  },
+  {
+   "name": "bay post",
+   "squares": [
+    [
+     3,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "A bay post painted with a triangle."
+  },
+  {
+   "name": "bay post",
+   "squares": [
+    [
+     7,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "A bay post painted with a square."
+  },
+  {
+   "name": "bay post",
+   "squares": [
+    [
+     11,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "A bay post painted with a circle."
+  },
+  {
+   "name": "bay post",
+   "squares": [
+    [
+     15,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "A bay post painted with a square."
+  },
+  {
+   "name": "the supply tent",
+   "squares": [
+    [
+     25,
+     4
+    ],
+    [
+     25,
+     5
+    ],
+    [
+     26,
+     4
+    ],
+    [
+     26,
+     5
+    ],
+    [
+     27,
+     4
+    ],
+    [
+     28,
+     4
+    ],
+    [
+     28,
+     5
+    ],
+    [
+     29,
+     4
+    ],
+    [
+     29,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "The supply tent: feed, water bags and spare rope."
+  },
+  {
+   "name": "trough",
+   "squares": [
+    [
+     31,
+     9
+    ],
+    [
+     32,
+     9
+    ]
+   ],
+   "word": "maa",
+   "text": "Water for the herd."
+  },
+  {
+   "name": "triangle group",
+   "squares": [
+    [
+     29,
+     22
+    ],
+    [
+     30,
+     22
+    ]
+   ],
+   "word": null,
+   "text": "Five camels with a triangle on their bay rope, lying in the shade."
+  },
+  {
+   "name": "the herd",
+   "squares": [
+    [
+     3,
+     15
+    ],
+    [
+     4,
+     15
+    ]
+   ],
+   "word": null,
+   "text": "The rest of the herd, grazing near the camp.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "rafi",
+   "cast": "rafiherdkeeper",
+   "row": 144,
+   "x": 22,
+   "y": 8,
+   "dir": "left",
+   "name": "Rafi",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "sahla",
+   "cast": "sahlaherder",
+   "row": 145,
+   "x": 9,
+   "y": 7,
+   "dir": "up",
+   "name": "Sahla",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "suad",
+   "cast": "suadwaterkeeper",
+   "row": 147,
+   "x": 33,
+   "y": 10,
+   "dir": "left",
+   "name": "Suad",
+   "wander": null,
+   "talk": [
+    "A camel can go days without water, but not happily."
+   ]
+  },
+  {
+   "id": "burhan-route",
+   "cast": "burhanroutescribe",
+   "row": 148,
+   "x": 16,
+   "y": 10,
+   "dir": "down",
+   "name": "Burhan",
+   "wander": null,
+   "talk": [
+    "I write down which group grazes where. Today the triangle group wandered furthest."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "bay post",
+   "kind": "post",
+   "frame": [
+    190,
+    140,
+    16,
+    28
+   ],
+   "x": 48,
+   "y": 68,
+   "depth": 96
+  },
+  {
+   "name": "bay stones",
+   "kind": "rock",
+   "frame": [
+    229,
+    170,
+    13,
+    10
+   ],
+   "x": 65,
+   "y": 86,
+   "depth": 96
+  },
+  {
+   "name": "bay stones",
+   "kind": "rock",
+   "frame": [
+    242,
+    170,
+    13,
+    10
+   ],
+   "x": 81,
+   "y": 86,
+   "depth": 96
+  },
+  {
+   "name": "bay stones",
+   "kind": "rock",
+   "frame": [
+    0,
+    188,
+    13,
+    10
+   ],
+   "x": 97,
+   "y": 86,
+   "depth": 96
+  },
+  {
+   "name": "bay post",
+   "kind": "post",
+   "frame": [
+    206,
+    140,
+    16,
+    28
+   ],
+   "x": 112,
+   "y": 68,
+   "depth": 96
+  },
+  {
+   "name": "bay stones",
+   "kind": "rock",
+   "frame": [
+    13,
+    188,
+    13,
+    10
+   ],
+   "x": 129,
+   "y": 86,
+   "depth": 96
+  },
+  {
+   "name": "bay stones",
+   "kind": "rock",
+   "frame": [
+    26,
+    188,
+    13,
+    10
+   ],
+   "x": 145,
+   "y": 86,
+   "depth": 96
+  },
+  {
+   "name": "bay stones",
+   "kind": "rock",
+   "frame": [
+    39,
+    188,
+    13,
+    10
+   ],
+   "x": 161,
+   "y": 86,
+   "depth": 96
+  },
+  {
+   "name": "bay post",
+   "kind": "post",
+   "frame": [
+    222,
+    140,
+    16,
+    28
+   ],
+   "x": 176,
+   "y": 68,
+   "depth": 96
+  },
+  {
+   "name": "bay stones",
+   "kind": "rock",
+   "frame": [
+    52,
+    188,
+    13,
+    10
+   ],
+   "x": 193,
+   "y": 86,
+   "depth": 96
+  },
+  {
+   "name": "bay stones",
+   "kind": "rock",
+   "frame": [
+    65,
+    188,
+    13,
+    10
+   ],
+   "x": 209,
+   "y": 86,
+   "depth": 96
+  },
+  {
+   "name": "bay stones",
+   "kind": "rock",
+   "frame": [
+    78,
+    188,
+    13,
+    10
+   ],
+   "x": 225,
+   "y": 86,
+   "depth": 96
+  },
+  {
+   "name": "bay post",
+   "kind": "post",
+   "frame": [
+    238,
+    140,
+    16,
+    28
+   ],
+   "x": 240,
+   "y": 68,
+   "depth": 96
+  },
+  {
+   "name": "the supply tent",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    80,
+    48
+   ],
+   "x": 400,
+   "y": 48,
+   "depth": 96
+  },
+  {
+   "name": "trough",
+   "kind": "trough",
+   "frame": [
+    44,
+    170,
+    32,
+    16
+   ],
+   "x": 496,
+   "y": 144,
+   "depth": 160
+  },
+  {
+   "name": "line of stones",
+   "kind": "rock",
+   "frame": [
+    91,
+    188,
+    13,
+    10
+   ],
+   "x": 369,
+   "y": 214,
+   "depth": 224
+  },
+  {
+   "name": "line of stones",
+   "kind": "rock",
+   "frame": [
+    104,
+    188,
+    13,
+    10
+   ],
+   "x": 401,
+   "y": 214,
+   "depth": 224
+  },
+  {
+   "name": "line of stones",
+   "kind": "rock",
+   "frame": [
+    117,
+    188,
+    13,
+    10
+   ],
+   "x": 433,
+   "y": 214,
+   "depth": 224
+  },
+  {
+   "name": "line of stones",
+   "kind": "rock",
+   "frame": [
+    130,
+    188,
+    13,
+    10
+   ],
+   "x": 465,
+   "y": 214,
+   "depth": 224
+  },
+  {
+   "name": "line of stones",
+   "kind": "rock",
+   "frame": [
+    143,
+    188,
+    13,
+    10
+   ],
+   "x": 497,
+   "y": 214,
+   "depth": 224
+  },
+  {
+   "name": "line of stones",
+   "kind": "rock",
+   "frame": [
+    156,
+    188,
+    13,
+    10
+   ],
+   "x": 529,
+   "y": 214,
+   "depth": 224
+  },
+  {
+   "name": "big rock",
+   "kind": "rock",
+   "frame": [
+    72,
+    48,
+    34,
+    30
+   ],
+   "x": 480,
+   "y": 306,
+   "depth": 336
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    80,
+    0,
+    64,
+    48
+   ],
+   "x": 528,
+   "y": 288,
+   "depth": 336
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    106,
+    48,
+    38,
+    30
+   ],
+   "x": 462,
+   "y": 344,
+   "depth": 374,
+   "frames": [
+    [
+     106,
+     48,
+     38,
+     30
+    ],
+    [
+     144,
+     48,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    182,
+    48,
+    38,
+    30
+   ],
+   "x": 526,
+   "y": 344,
+   "depth": 374,
+   "frames": [
+    [
+     182,
+     48,
+     38,
+     30
+    ],
+    [
+     0,
+     80,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    38,
+    80,
+    38,
+    30
+   ],
+   "x": 430,
+   "y": 376,
+   "depth": 406,
+   "frames": [
+    [
+     38,
+     80,
+     38,
+     30
+    ],
+    [
+     76,
+     80,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    114,
+    80,
+    38,
+    30
+   ],
+   "x": 510,
+   "y": 392,
+   "depth": 422,
+   "frames": [
+    [
+     114,
+     80,
+     38,
+     30
+    ],
+    [
+     152,
+     80,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    190,
+    80,
+    38,
+    30
+   ],
+   "x": 558,
+   "y": 376,
+   "depth": 406,
+   "frames": [
+    [
+     190,
+     80,
+     38,
+     30
+    ],
+    [
+     0,
+     110,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    38,
+    110,
+    38,
+    30
+   ],
+   "x": 46,
+   "y": 248,
+   "depth": 278,
+   "frames": [
+    [
+     38,
+     110,
+     38,
+     30
+    ],
+    [
+     76,
+     110,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    114,
+    110,
+    38,
+    30
+   ],
+   "x": 126,
+   "y": 280,
+   "depth": 310,
+   "frames": [
+    [
+     114,
+     110,
+     38,
+     30
+    ],
+    [
+     152,
+     110,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    190,
+    110,
+    38,
+    30
+   ],
+   "x": 62,
+   "y": 344,
+   "depth": 374,
+   "frames": [
+    [
+     190,
+     110,
+     38,
+     30
+    ],
+    [
+     0,
+     140,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    38,
+    140,
+    38,
+    30
+   ],
+   "x": 174,
+   "y": 328,
+   "depth": 358,
+   "frames": [
+    [
+     38,
+     140,
+     38,
+     30
+    ],
+    [
+     76,
+     140,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "camel",
+   "kind": "animal",
+   "frame": [
+    114,
+    140,
+    38,
+    30
+   ],
+   "x": 110,
+   "y": 392,
+   "depth": 422,
+   "frames": [
+    [
+     114,
+     140,
+     38,
+     30
+    ],
+    [
+     152,
+     140,
+     38,
+     30
+    ]
+   ],
+   "fps": 1
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    101,
+    170,
+    16,
+    14
+   ],
+   "x": 209,
+   "y": 257,
+   "depth": 271,
+   "frames": [
+    [
+     101,
+     170,
+     16,
+     14
+    ],
+    [
+     117,
+     170,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    133,
+    170,
+    16,
+    14
+   ],
+   "x": 225,
+   "y": 385,
+   "depth": 399,
+   "frames": [
+    [
+     133,
+     170,
+     16,
+     14
+    ],
+    [
+     149,
+     170,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "the herders' tent",
+   "kind": "building",
+   "frame": [
+    144,
+    0,
+    80,
+    48
+   ],
+   "x": 32,
+   "y": 128,
+   "depth": 176
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    0,
+    170,
+    44,
+    18
+   ],
+   "x": 50,
+   "y": 175,
+   "depth": -99825
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    76,
+    170,
+    11,
+    16
+   ],
+   "x": 34,
+   "y": 176,
+   "depth": 192
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    87,
+    170,
+    14,
+    15
+   ],
+   "x": 97,
+   "y": 177,
+   "depth": 192
+  },
+  {
+   "name": "bucket",
+   "kind": "bucket",
+   "frame": [
+    234,
+    188,
+    8,
+    9
+   ],
+   "x": 484,
+   "y": 167,
+   "depth": 176
+  },
+  {
+   "name": "bucket",
+   "kind": "bucket",
+   "frame": [
+    242,
+    188,
+    8,
+    9
+   ],
+   "x": 548,
+   "y": 167,
+   "depth": 176
+  },
+  {
+   "name": "hay",
+   "kind": "straw",
+   "frame": [
+    0,
+    48,
+    36,
+    32
+   ],
+   "x": 560,
+   "y": 92,
+   "depth": 124
+  },
+  {
+   "name": "hay",
+   "kind": "straw",
+   "frame": [
+    36,
+    48,
+    36,
+    32
+   ],
+   "x": 576,
+   "y": 124,
+   "depth": 156
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    165,
+    170,
+    16,
+    14
+   ],
+   "x": 385,
+   "y": 289,
+   "depth": 303,
+   "frames": [
+    [
+     165,
+     170,
+     16,
+     14
+    ],
+    [
+     181,
+     170,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    197,
+    170,
+    16,
+    14
+   ],
+   "x": 593,
+   "y": 273,
+   "depth": 287,
+   "frames": [
+    [
+     197,
+     170,
+     16,
+     14
+    ],
+    [
+     213,
+     170,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    169,
+    188,
+    13,
+    10
+   ],
+   "x": 17,
+   "y": 38,
+   "depth": 48
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    182,
+    188,
+    13,
+    10
+   ],
+   "x": 609,
+   "y": 38,
+   "depth": 48
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    195,
+    188,
+    13,
+    10
+   ],
+   "x": 609,
+   "y": 230,
+   "depth": 240
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    208,
+    188,
+    13,
+    10
+   ],
+   "x": 385,
+   "y": 422,
+   "depth": 432
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    221,
+    188,
+    13,
+    10
+   ],
+   "x": 257,
+   "y": 422,
+   "depth": 432
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    0,
+    198,
+    11,
+    9
+   ],
+   "x": 82,
+   "y": 53,
+   "depth": 62
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    11,
+    198,
+    11,
+    9
+   ],
+   "x": 611,
+   "y": 150,
+   "depth": 159
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    22,
+    198,
+    11,
+    9
+   ],
+   "x": 560,
+   "y": 295,
+   "depth": 304
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    33,
+    198,
+    11,
+    9
+   ],
+   "x": 577,
+   "y": 54,
+   "depth": 63
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    44,
+    198,
+    9,
+    9
+   ],
+   "x": 547,
+   "y": 326,
+   "depth": 335
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    53,
+    198,
+    11,
+    9
+   ],
+   "x": 482,
+   "y": 343,
+   "depth": 352
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    64,
+    198,
+    11,
+    9
+   ],
+   "x": 19,
+   "y": 421,
+   "depth": 430
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    75,
+    198,
+    11,
+    9
+   ],
+   "x": 529,
+   "y": 308,
+   "depth": 317
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    86,
+    198,
+    11,
+    9
+   ],
+   "x": 404,
+   "y": 276,
+   "depth": 285
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    97,
+    198,
+    11,
+    9
+   ],
+   "x": 208,
+   "y": 116,
+   "depth": 125
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    108,
+    198,
+    11,
+    9
+   ],
+   "x": 562,
+   "y": 311,
+   "depth": 320
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    119,
+    198,
+    11,
+    9
+   ],
+   "x": 242,
+   "y": 359,
+   "depth": 368
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    130,
+    198,
+    9,
+    9
+   ],
+   "x": 593,
+   "y": 183,
+   "depth": 192
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    139,
+    198,
+    9,
+    9
+   ],
+   "x": 513,
+   "y": 260,
+   "depth": 269
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    148,
+    198,
+    11,
+    9
+   ],
+   "x": 516,
+   "y": 390,
+   "depth": 399
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    159,
+    198,
+    9,
+    9
+   ],
+   "x": 417,
+   "y": 230,
+   "depth": 239
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    168,
+    198,
+    11,
+    9
+   ],
+   "x": 372,
+   "y": 100,
+   "depth": 109
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    179,
+    198,
+    11,
+    9
+   ],
+   "x": 34,
+   "y": 133,
+   "depth": 142
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    190,
+    198,
+    9,
+    9
+   ],
+   "x": 386,
+   "y": 325,
+   "depth": 334
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    199,
+    198,
+    11,
+    9
+   ],
+   "x": 48,
+   "y": 340,
+   "depth": 349
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    210,
+    198,
+    9,
+    9
+   ],
+   "x": 611,
+   "y": 389,
+   "depth": 398
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    219,
+    198,
+    9,
+    9
+   ],
+   "x": 196,
+   "y": 263,
+   "depth": 272
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    228,
+    198,
+    11,
+    9
+   ],
+   "x": 162,
+   "y": 391,
+   "depth": 400
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

@@ -1,0 +1,310 @@
+{
+ "id": "dispatch-office",
+ "label": "The dispatch office",
+ "labelAr": "مَكْتَبُ الْإِرْسَالِ",
+ "width": 11,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   7
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "delivery-quay",
+   "at": {
+    "x": 5,
+    "y": 20,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Delivery quay.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "nisrin",
+   "cast": "coastnisrin",
+   "row": 247,
+   "x": 7,
+   "y": 5,
+   "dir": "left",
+   "name": "Nisrin",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    109,
+    0,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "records",
+   "kind": "wall piece",
+   "frame": [
+    45,
+    0,
+    32,
+    28
+   ],
+   "x": 3,
+   "y": 19,
+   "depth": 47
+  },
+  {
+   "name": "records",
+   "kind": "wall piece",
+   "frame": [
+    77,
+    0,
+    32,
+    28
+   ],
+   "x": 136,
+   "y": 19,
+   "depth": 47
+  },
+  {
+   "name": "dispatch desk",
+   "kind": "table",
+   "frame": [
+    0,
+    0,
+    45,
+    29
+   ],
+   "x": 56,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "dispatch desk goods",
+   "kind": "goods",
+   "frame": [
+    139,
+    0,
+    10,
+    12
+   ],
+   "x": 60,
+   "y": 68,
+   "depth": 101
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

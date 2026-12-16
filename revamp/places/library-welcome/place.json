@@ -1,0 +1,615 @@
+{
+ "id": "library-welcome",
+ "label": "The welcome reading room",
+ "labelAr": "غُرْفَةُ الْقِرَاءَةِ",
+ "width": 12,
+ "height": 9,
+ "squarePx": 16,
+ "start": {
+  "x": 6,
+  "y": 7,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   8
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   8
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   5
+  ],
+  [
+   9,
+   8
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   3
+  ],
+  [
+   10,
+   8
+  ],
+  [
+   11,
+   0
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   11,
+   2
+  ],
+  [
+   11,
+   3
+  ],
+  [
+   11,
+   8
+  ]
+ ],
+ "doors": [
+  {
+   "x": 6,
+   "y": 8,
+   "to": "library-court",
+   "at": {
+    "x": 21,
+    "y": 11,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     6,
+     8
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Ancient Library.",
+   "walkable": true
+  },
+  {
+   "name": "bookshelf",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "word": "raff",
+   "text": "Shelf on shelf, up to the ceiling."
+  },
+  {
+   "name": "joined-word board",
+   "squares": [
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "word": null,
+   "text": ""
+  },
+  {
+   "name": "reading table",
+   "squares": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "word": "tawila",
+   "text": "A reading table with a book left open."
+  },
+  {
+   "name": "chair",
+   "squares": [
+    [
+     1,
+     6
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "word": "kursi",
+   "text": "A chair pulled up to the table.",
+   "walkable": true
+  },
+  {
+   "name": "room",
+   "squares": [
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "word": "ghurfa",
+   "text": "The welcome reading room: quiet, cool and full of light.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "leen-in",
+   "cast": "leenreader",
+   "row": 29,
+   "x": 3,
+   "y": 6,
+   "dir": "up",
+   "name": "Leen",
+   "wander": null,
+   "talk": [],
+   "when": "sent_leen"
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    40,
+    30,
+    30,
+    18
+   ],
+   "x": 89,
+   "y": 127,
+   "depth": 156
+  },
+  {
+   "name": "bookshelf",
+   "kind": "shelf",
+   "frame": [
+    0,
+    0,
+    30,
+    30
+   ],
+   "x": 2,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "bookshelf",
+   "kind": "shelf",
+   "frame": [
+    30,
+    0,
+    30,
+    30
+   ],
+   "x": 34,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "bookshelf",
+   "kind": "shelf",
+   "frame": [
+    60,
+    0,
+    30,
+    30
+   ],
+   "x": 140,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "bookshelf",
+   "kind": "shelf",
+   "frame": [
+    90,
+    0,
+    30,
+    30
+   ],
+   "x": 172,
+   "y": 30,
+   "depth": 60
+  },
+  {
+   "name": "joined-word board",
+   "kind": "board",
+   "frame": [
+    0,
+    30,
+    40,
+    24
+   ],
+   "x": 74,
+   "y": -6,
+   "depth": 18
+  },
+  {
+   "name": "lantern",
+   "kind": "light",
+   "frame": [
+    120,
+    0,
+    18,
+    30
+   ],
+   "x": 120,
+   "y": 8,
+   "depth": 38,
+   "frames": [
+    [
+     120,
+     0,
+     18,
+     30
+    ],
+    [
+     138,
+     0,
+     18,
+     30
+    ]
+   ],
+   "fps": 3
+  },
+  {
+   "name": "reading table",
+   "kind": "table",
+   "frame": [
+    156,
+    0,
+    45,
+    29
+   ],
+   "x": 24,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "book",
+   "kind": "paper",
+   "frame": [
+    90,
+    30,
+    14,
+    10
+   ],
+   "x": 36,
+   "y": 67,
+   "depth": 101
+  },
+  {
+   "name": "chair",
+   "kind": "chair",
+   "frame": [
+    70,
+    30,
+    10,
+    13
+   ],
+   "x": 36,
+   "y": 85,
+   "depth": 108
+  },
+  {
+   "name": "reading table",
+   "kind": "table",
+   "frame": [
+    201,
+    0,
+    45,
+    29
+   ],
+   "x": 120,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "book",
+   "kind": "paper",
+   "frame": [
+    104,
+    30,
+    14,
+    10
+   ],
+   "x": 132,
+   "y": 67,
+   "depth": 101
+  },
+  {
+   "name": "chair",
+   "kind": "chair",
+   "frame": [
+    80,
+    30,
+    10,
+    13
+   ],
+   "x": 132,
+   "y": 85,
+   "depth": 108
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

@@ -1,0 +1,1065 @@
+{
+ "id": "watch-ground",
+ "label": "The Watch ground",
+ "labelAr": "مَرْصَدُ التَّلِّ",
+ "width": 40,
+ "height": 28,
+ "squarePx": 16,
+ "start": {
+  "x": 19,
+  "y": 1,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   3,
+   16
+  ],
+  [
+   3,
+   17
+  ],
+  [
+   4,
+   12
+  ],
+  [
+   4,
+   16
+  ],
+  [
+   4,
+   24
+  ],
+  [
+   5,
+   16
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   6,
+   16
+  ],
+  [
+   6,
+   17
+  ],
+  [
+   6,
+   18
+  ],
+  [
+   8,
+   17
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   10,
+   20
+  ],
+  [
+   12,
+   10
+  ],
+  [
+   14,
+   9
+  ],
+  [
+   15,
+   23
+  ],
+  [
+   24,
+   25
+  ],
+  [
+   26,
+   17
+  ],
+  [
+   26,
+   18
+  ],
+  [
+   26,
+   19
+  ],
+  [
+   27,
+   17
+  ],
+  [
+   27,
+   18
+  ],
+  [
+   28,
+   9
+  ],
+  [
+   28,
+   17
+  ],
+  [
+   29,
+   9
+  ],
+  [
+   29,
+   17
+  ],
+  [
+   29,
+   18
+  ],
+  [
+   30,
+   17
+  ],
+  [
+   30,
+   18
+  ],
+  [
+   30,
+   19
+  ],
+  [
+   32,
+   4
+  ],
+  [
+   33,
+   13
+  ],
+  [
+   36,
+   10
+  ],
+  [
+   36,
+   23
+  ],
+  [
+   37,
+   10
+  ],
+  [
+   38,
+   2
+  ]
+ ],
+ "doors": [
+  {
+   "x": 18,
+   "y": 0,
+   "to": "story-circle",
+   "at": {
+    "x": 18,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 18,
+   "y": 27,
+   "to": "departure-circle",
+   "at": {
+    "x": 18,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campStarsPassed"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "story-circle",
+   "at": {
+    "x": 19,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 19,
+   "y": 27,
+   "to": "departure-circle",
+   "at": {
+    "x": 19,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campStarsPassed"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "to": "story-circle",
+   "at": {
+    "x": 20,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 20,
+   "y": 27,
+   "to": "departure-circle",
+   "at": {
+    "x": 20,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campStarsPassed"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "story-circle",
+   "at": {
+    "x": 21,
+    "y": 26,
+    "dir": "up"
+   },
+   "kind": "path"
+  },
+  {
+   "x": 21,
+   "y": 27,
+   "to": "departure-circle",
+   "at": {
+    "x": 21,
+    "y": 1,
+    "dir": "down"
+   },
+   "kind": "path",
+   "when": "campStarsPassed"
+  },
+  {
+   "x": 28,
+   "y": 18,
+   "to": "chart-tent",
+   "at": {
+    "x": 4,
+    "y": 6,
+    "dir": "up"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "first stop",
+   "squares": [
+    [
+     6,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "A cairn on the hill top."
+  },
+  {
+   "name": "second stop",
+   "squares": [
+    [
+     32,
+     4
+    ]
+   ],
+   "word": null,
+   "text": "The peak marker."
+  },
+  {
+   "name": "third stop",
+   "squares": [
+    [
+     10,
+     20
+    ]
+   ],
+   "word": null,
+   "text": "The night-watch lamp."
+  },
+  {
+   "name": "the chart tent",
+   "squares": [
+    [
+     26,
+     17
+    ],
+    [
+     26,
+     18
+    ],
+    [
+     27,
+     17
+    ],
+    [
+     27,
+     18
+    ],
+    [
+     28,
+     17
+    ],
+    [
+     29,
+     17
+    ],
+    [
+     29,
+     18
+    ],
+    [
+     30,
+     17
+    ],
+    [
+     30,
+     18
+    ]
+   ],
+   "word": null,
+   "text": "Siham's chart tent. Rolled maps lean in the doorway."
+  }
+ ],
+ "people": [
+  {
+   "id": "nafisa",
+   "cast": "nafisasurveyor",
+   "row": 162,
+   "x": 22,
+   "y": 9,
+   "dir": "left",
+   "name": "Nafisa",
+   "wander": null,
+   "talk": []
+  },
+  {
+   "id": "mahdi",
+   "cast": "mahdiguide",
+   "row": 163,
+   "x": 8,
+   "y": 7,
+   "dir": "left",
+   "name": "Mahdi",
+   "wander": null,
+   "talk": [
+    "I have walked this ridge a thousand times. Each stop shows something the last one hid."
+   ]
+  },
+  {
+   "id": "lamis",
+   "cast": "lamisobserver",
+   "row": 166,
+   "x": 30,
+   "y": 6,
+   "dir": "left",
+   "name": "Lamis",
+   "wander": null,
+   "talk": [
+    "On a clear night you can see the coast fires from here."
+   ]
+  },
+  {
+   "id": "nawfal",
+   "cast": "nawfaltraveller",
+   "row": 165,
+   "x": 13,
+   "y": 20,
+   "dir": "left",
+   "name": "Nawfal",
+   "wander": null,
+   "talk": [
+    "I came over that ridge last week. The chart sent me the long way round."
+   ]
+  },
+  {
+   "id": "safwan",
+   "cast": "safwanpathkeeper",
+   "row": 161,
+   "x": 24,
+   "y": 21,
+   "dir": "up",
+   "name": "Safwan",
+   "wander": null,
+   "talk": [
+    "I keep the path clear of fallen rocks. Somebody has to."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "cairn",
+   "kind": "cairn",
+   "frame": [
+    202,
+    48,
+    16,
+    26
+   ],
+   "x": 96,
+   "y": 70,
+   "depth": 96
+  },
+  {
+   "name": "peak marker",
+   "kind": "flag",
+   "frame": [
+    64,
+    48,
+    18,
+    40
+   ],
+   "x": 511,
+   "y": 56,
+   "depth": 96,
+   "frames": [
+    [
+     64,
+     48,
+     18,
+     40
+    ],
+    [
+     82,
+     48,
+     18,
+     40
+    ],
+    [
+     100,
+     48,
+     18,
+     40
+    ]
+   ],
+   "fps": 3
+  },
+  {
+   "name": "night lamp",
+   "kind": "light",
+   "frame": [
+    118,
+    48,
+    16,
+    32
+   ],
+   "x": 161,
+   "y": 305,
+   "depth": 337
+  },
+  {
+   "name": "the chart tent",
+   "kind": "building",
+   "frame": [
+    0,
+    0,
+    80,
+    48
+   ],
+   "x": 416,
+   "y": 256,
+   "depth": 304
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    0,
+    96,
+    44,
+    18
+   ],
+   "x": 434,
+   "y": 303,
+   "depth": -99697
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    88,
+    96,
+    11,
+    16
+   ],
+   "x": 418,
+   "y": 304,
+   "depth": 320
+  },
+  {
+   "name": "sack",
+   "kind": "sack",
+   "frame": [
+    110,
+    96,
+    14,
+    15
+   ],
+   "x": 481,
+   "y": 305,
+   "depth": 320
+  },
+  {
+   "name": "slope rocks",
+   "kind": "rock",
+   "frame": [
+    188,
+    96,
+    13,
+    10
+   ],
+   "x": 33,
+   "y": 182,
+   "depth": 192
+  },
+  {
+   "name": "slope rocks",
+   "kind": "rock",
+   "frame": [
+    201,
+    96,
+    13,
+    10
+   ],
+   "x": 65,
+   "y": 198,
+   "depth": 208
+  },
+  {
+   "name": "slope rocks",
+   "kind": "rock",
+   "frame": [
+    214,
+    96,
+    13,
+    10
+   ],
+   "x": 97,
+   "y": 198,
+   "depth": 208
+  },
+  {
+   "name": "slope rocks",
+   "kind": "rock",
+   "frame": [
+    227,
+    96,
+    13,
+    10
+   ],
+   "x": 145,
+   "y": 182,
+   "depth": 192
+  },
+  {
+   "name": "slope rocks",
+   "kind": "rock",
+   "frame": [
+    240,
+    96,
+    13,
+    10
+   ],
+   "x": 193,
+   "y": 166,
+   "depth": 176
+  },
+  {
+   "name": "slope rocks",
+   "kind": "rock",
+   "frame": [
+    0,
+    114,
+    13,
+    10
+   ],
+   "x": 225,
+   "y": 150,
+   "depth": 160
+  },
+  {
+   "name": "large rock",
+   "kind": "rock",
+   "frame": [
+    134,
+    48,
+    34,
+    30
+   ],
+   "x": 448,
+   "y": 130,
+   "depth": 160
+  },
+  {
+   "name": "large rock",
+   "kind": "rock",
+   "frame": [
+    168,
+    48,
+    34,
+    30
+   ],
+   "x": 576,
+   "y": 146,
+   "depth": 176
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    80,
+    0,
+    64,
+    48
+   ],
+   "x": 32,
+   "y": 352,
+   "depth": 400
+  },
+  {
+   "name": "acacia",
+   "kind": "tree",
+   "frame": [
+    144,
+    0,
+    64,
+    48
+   ],
+   "x": 544,
+   "y": 336,
+   "depth": 384
+  },
+  {
+   "name": "a lookout tent",
+   "kind": "building",
+   "frame": [
+    0,
+    48,
+    64,
+    48
+   ],
+   "x": 48,
+   "y": 240,
+   "depth": 288
+  },
+  {
+   "name": "door rug",
+   "kind": "rug",
+   "frame": [
+    44,
+    96,
+    44,
+    18
+   ],
+   "x": 50,
+   "y": 287,
+   "depth": -99713
+  },
+  {
+   "name": "jar",
+   "kind": "jar",
+   "frame": [
+    99,
+    96,
+    11,
+    16
+   ],
+   "x": 98,
+   "y": 288,
+   "depth": 304
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    124,
+    96,
+    16,
+    14
+   ],
+   "x": 129,
+   "y": 273,
+   "depth": 287,
+   "frames": [
+    [
+     124,
+     96,
+     16,
+     14
+    ],
+    [
+     140,
+     96,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "goat",
+   "kind": "animal",
+   "frame": [
+    156,
+    96,
+    16,
+    14
+   ],
+   "x": 529,
+   "y": 209,
+   "depth": 223,
+   "frames": [
+    [
+     156,
+     96,
+     16,
+     14
+    ],
+    [
+     172,
+     96,
+     16,
+     14
+    ]
+   ],
+   "fps": 2
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    13,
+    114,
+    13,
+    10
+   ],
+   "x": 17,
+   "y": 38,
+   "depth": 48
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    26,
+    114,
+    13,
+    10
+   ],
+   "x": 609,
+   "y": 38,
+   "depth": 48
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    39,
+    114,
+    13,
+    10
+   ],
+   "x": 241,
+   "y": 374,
+   "depth": 384
+  },
+  {
+   "name": "rock",
+   "kind": "rock",
+   "frame": [
+    52,
+    114,
+    13,
+    10
+   ],
+   "x": 385,
+   "y": 406,
+   "depth": 416
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    65,
+    114,
+    9,
+    9
+   ],
+   "x": 450,
+   "y": 294,
+   "depth": 303
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    74,
+    114,
+    9,
+    9
+   ],
+   "x": 436,
+   "y": 407,
+   "depth": 416
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    83,
+    114,
+    11,
+    9
+   ],
+   "x": 68,
+   "y": 213,
+   "depth": 222
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    94,
+    114,
+    11,
+    9
+   ],
+   "x": 212,
+   "y": 247,
+   "depth": 256
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    105,
+    114,
+    9,
+    9
+   ],
+   "x": 578,
+   "y": 180,
+   "depth": 189
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    114,
+    114,
+    9,
+    9
+   ],
+   "x": 468,
+   "y": 325,
+   "depth": 334
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    123,
+    114,
+    11,
+    9
+   ],
+   "x": 548,
+   "y": 37,
+   "depth": 46
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    134,
+    114,
+    9,
+    9
+   ],
+   "x": 211,
+   "y": 310,
+   "depth": 319
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    143,
+    114,
+    11,
+    9
+   ],
+   "x": 51,
+   "y": 102,
+   "depth": 111
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    154,
+    114,
+    11,
+    9
+   ],
+   "x": 402,
+   "y": 357,
+   "depth": 366
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    165,
+    114,
+    9,
+    9
+   ],
+   "x": 129,
+   "y": 54,
+   "depth": 63
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    174,
+    114,
+    11,
+    9
+   ],
+   "x": 160,
+   "y": 150,
+   "depth": 159
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    185,
+    114,
+    9,
+    9
+   ],
+   "x": 532,
+   "y": 327,
+   "depth": 336
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    194,
+    114,
+    11,
+    9
+   ],
+   "x": 97,
+   "y": 181,
+   "depth": 190
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    205,
+    114,
+    11,
+    9
+   ],
+   "x": 194,
+   "y": 135,
+   "depth": 144
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    216,
+    114,
+    11,
+    9
+   ],
+   "x": 116,
+   "y": 212,
+   "depth": 221
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    227,
+    114,
+    11,
+    9
+   ],
+   "x": 530,
+   "y": 164,
+   "depth": 173
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    238,
+    114,
+    9,
+    9
+   ],
+   "x": 594,
+   "y": 324,
+   "depth": 333
+  },
+  {
+   "name": "grass",
+   "kind": "plant",
+   "frame": [
+    0,
+    124,
+    11,
+    9
+   ],
+   "x": 436,
+   "y": 231,
+   "depth": 240
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": true
+}

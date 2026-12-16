@@ -1,0 +1,5 @@
+Sound effects and ambience for the rebuilt game. All CC0 (public domain). No music.
+Built by scripts/revamp/build-sfx.sh from asset-library/audio:
+- Kenney RPG Audio (kenney.nl, CC0): footsteps, bump, doors, book, page, word-added
+- BigSoundBank (bigsoundbank.com, CC0): stairs, goat, fireplace, morning and evening birds, night insects, hen house
+- OpenGameArt free general ambience (CC0): water stream

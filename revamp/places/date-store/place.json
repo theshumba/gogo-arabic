@@ -1,0 +1,600 @@
+{
+ "id": "date-store",
+ "label": "The date storehouse",
+ "labelAr": "مَخْزَنُ التَّمْرِ",
+ "width": 12,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 1,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   5
+  ],
+  [
+   9,
+   7
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   3
+  ],
+  [
+   10,
+   6
+  ],
+  [
+   10,
+   7
+  ],
+  [
+   11,
+   0
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   11,
+   2
+  ],
+  [
+   11,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 1,
+   "y": 7,
+   "to": "palm-groves",
+   "at": {
+    "x": 34,
+    "y": 6,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "crates of dates",
+   "squares": [
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ]
+   ],
+   "word": "tamr",
+   "text": "Crate on crate of dates, more than the village could eat in a year."
+  },
+  {
+   "name": "storage jars",
+   "squares": [
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ]
+   ],
+   "word": "jarra",
+   "text": "Jars of date syrup, sealed with clay."
+  },
+  {
+   "name": "counted orders",
+   "squares": [
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "Orders counted at the bench and waiting for the caravan."
+  }
+ ],
+ "people": [
+  {
+   "id": "husna",
+   "cast": "nahlacustodian",
+   "row": 142,
+   "x": 8,
+   "y": 4,
+   "dir": "down",
+   "name": "Husna",
+   "wander": null,
+   "talk": [
+    "Every crate in, every crate out, written down. Omar counts, and I check his counting."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "goods shelf",
+   "kind": "shelf",
+   "frame": [
+    105,
+    0,
+    32,
+    28
+   ],
+   "x": 3,
+   "y": 19,
+   "depth": 47
+  },
+  {
+   "name": "goods shelf",
+   "kind": "shelf",
+   "frame": [
+    137,
+    0,
+    32,
+    28
+   ],
+   "x": 35,
+   "y": 19,
+   "depth": 47
+  },
+  {
+   "name": "crate of dates",
+   "kind": "crate",
+   "frame": [
+    0,
+    36,
+    23,
+    19
+   ],
+   "x": 66,
+   "y": 42,
+   "depth": 61
+  },
+  {
+   "name": "crate on top",
+   "kind": "crate",
+   "frame": [
+    23,
+    36,
+    23,
+    19
+   ],
+   "x": 70,
+   "y": 29,
+   "depth": 58
+  },
+  {
+   "name": "crate of dates",
+   "kind": "crate",
+   "frame": [
+    46,
+    36,
+    23,
+    19
+   ],
+   "x": 84,
+   "y": 42,
+   "depth": 61
+  },
+  {
+   "name": "crate of dates",
+   "kind": "crate",
+   "frame": [
+    69,
+    36,
+    23,
+    19
+   ],
+   "x": 102,
+   "y": 42,
+   "depth": 61
+  },
+  {
+   "name": "crate on top",
+   "kind": "crate",
+   "frame": [
+    92,
+    36,
+    23,
+    19
+   ],
+   "x": 106,
+   "y": 29,
+   "depth": 58
+  },
+  {
+   "name": "crate of dates",
+   "kind": "crate",
+   "frame": [
+    115,
+    36,
+    23,
+    19
+   ],
+   "x": 120,
+   "y": 42,
+   "depth": 61
+  },
+  {
+   "name": "sacks",
+   "kind": "sack",
+   "frame": [
+    0,
+    0,
+    34,
+    36
+   ],
+   "x": 2,
+   "y": 32,
+   "depth": 68
+  },
+  {
+   "name": "storage jars",
+   "kind": "jar",
+   "frame": [
+    34,
+    0,
+    35,
+    31
+   ],
+   "x": 156,
+   "y": 39,
+   "depth": 70
+  },
+  {
+   "name": "lantern",
+   "kind": "light",
+   "frame": [
+    69,
+    0,
+    18,
+    30
+   ],
+   "x": 96,
+   "y": 8,
+   "depth": 38,
+   "frames": [
+    [
+     69,
+     0,
+     18,
+     30
+    ],
+    [
+     87,
+     0,
+     18,
+     30
+    ]
+   ],
+   "fps": 3
+  },
+  {
+   "name": "hanging herbs",
+   "kind": "wall detail",
+   "frame": [
+    238,
+    0,
+    16,
+    23
+   ],
+   "x": 174,
+   "y": 0,
+   "depth": 23
+  },
+  {
+   "name": "order counter",
+   "kind": "counter",
+   "frame": [
+    169,
+    0,
+    69,
+    27
+   ],
+   "x": 96,
+   "y": 74,
+   "depth": 101
+  },
+  {
+   "name": "counted order",
+   "kind": "food",
+   "frame": [
+    138,
+    36,
+    23,
+    19
+   ],
+   "x": 98,
+   "y": 68,
+   "depth": 300
+  },
+  {
+   "name": "counted order",
+   "kind": "food",
+   "frame": [
+    161,
+    36,
+    23,
+    19
+   ],
+   "x": 146,
+   "y": 68,
+   "depth": 300
+  },
+  {
+   "name": "crate",
+   "kind": "crate",
+   "frame": [
+    184,
+    36,
+    23,
+    19
+   ],
+   "x": 168,
+   "y": 93,
+   "depth": 112
+  },
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    207,
+    36,
+    30,
+    18
+   ],
+   "x": 9,
+   "y": 111,
+   "depth": 140
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

@@ -1,0 +1,670 @@
+{
+ "id": "bakery",
+ "label": "Fatima's bakery",
+ "labelAr": null,
+ "width": 11,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   4
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   4
+  ],
+  [
+   9,
+   5
+  ],
+  [
+   9,
+   7
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   3
+  ],
+  [
+   10,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "village-corner",
+   "at": {
+    "x": 11,
+    "y": 6,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "oven",
+   "squares": [
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "word": "furn",
+   "text": "The oven has been lit since before dawn. The first loaves are always for the neighbours."
+  },
+  {
+   "name": "flour",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "word": "daqiq",
+   "text": "Sacks of flour, stacked the way Fatima likes them."
+  },
+  {
+   "name": "crates",
+   "squares": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "word": "sunduq",
+   "text": "Crates of dates and onions waiting by the wall."
+  },
+  {
+   "name": "water",
+   "squares": [
+    [
+     5,
+     3
+    ]
+   ],
+   "word": "maa",
+   "text": "A big jar of water. Dough needs it more than anyone."
+  },
+  {
+   "name": "sign",
+   "squares": [
+    [
+     6,
+     3
+    ]
+   ],
+   "word": "lawha",
+   "text": "The board over the jar shows a loaf, so nobody has to ask what is sold here."
+  },
+  {
+   "name": "bread",
+   "squares": [
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "word": "khubz",
+   "text": "Trays of warm bread, laid out in rows."
+  },
+  {
+   "name": "dough",
+   "squares": [
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "word": "ajin",
+   "text": "Dough rising under a cloth, with the rolling pin ready beside it."
+  },
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back to the village.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "fatima",
+   "cast": "fatima",
+   "row": 2,
+   "x": 5,
+   "y": 4,
+   "dir": "down",
+   "name": "Fatima",
+   "wander": null,
+   "talk": [
+    "Bread is ready. Take what you need."
+   ]
+  },
+  {
+   "id": "customer",
+   "cast": "zahra",
+   "row": 11,
+   "x": 3,
+   "y": 6,
+   "dir": "up",
+   "name": "Zahra",
+   "wander": null,
+   "talk": [
+    "I come every morning. Nothing else tastes like this."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "flour sacks",
+   "kind": "sack",
+   "frame": [
+    160,
+    0,
+    34,
+    36
+   ],
+   "x": 2,
+   "y": 22,
+   "depth": 58
+  },
+  {
+   "name": "goods shelf",
+   "kind": "shelf",
+   "frame": [
+    34,
+    49,
+    32,
+    28
+   ],
+   "x": 3,
+   "y": 19,
+   "depth": 47
+  },
+  {
+   "name": "crate of dates",
+   "kind": "crate",
+   "frame": [
+    222,
+    49,
+    23,
+    19
+   ],
+   "x": 34,
+   "y": 42,
+   "depth": 61
+  },
+  {
+   "name": "crate of onions",
+   "kind": "crate",
+   "frame": [
+    0,
+    83,
+    23,
+    19
+   ],
+   "x": 52,
+   "y": 42,
+   "depth": 61
+  },
+  {
+   "name": "crate on top",
+   "kind": "crate",
+   "frame": [
+    23,
+    83,
+    23,
+    19
+   ],
+   "x": 40,
+   "y": 29,
+   "depth": 58
+  },
+  {
+   "name": "bread shelf",
+   "kind": "shelf",
+   "frame": [
+    194,
+    0,
+    52,
+    36
+   ],
+   "x": 34,
+   "y": 1,
+   "depth": 37
+  },
+  {
+   "name": "loaf sign",
+   "kind": "sign",
+   "frame": [
+    188,
+    49,
+    34,
+    24
+   ],
+   "x": 80,
+   "y": 5,
+   "depth": 29
+  },
+  {
+   "name": "water jar",
+   "kind": "water",
+   "frame": [
+    0,
+    49,
+    34,
+    34
+   ],
+   "x": 86,
+   "y": 27,
+   "depth": 61
+  },
+  {
+   "name": "bread oven",
+   "kind": "oven",
+   "frame": [
+    0,
+    0,
+    49,
+    49
+   ],
+   "x": 114,
+   "y": 12,
+   "depth": 61,
+   "frames": [
+    [
+     0,
+     0,
+     49,
+     49
+    ],
+    [
+     49,
+     0,
+     49,
+     49
+    ],
+    [
+     98,
+     0,
+     49,
+     49
+    ]
+   ],
+   "fps": 8
+  },
+  {
+   "name": "baker's peel",
+   "kind": "tool",
+   "frame": [
+    147,
+    0,
+    13,
+    40
+   ],
+   "x": 164,
+   "y": 22,
+   "depth": 62
+  },
+  {
+   "name": "counter",
+   "kind": "counter",
+   "frame": [
+    66,
+    49,
+    85,
+    27
+   ],
+   "x": 40,
+   "y": 74,
+   "depth": 101
+  },
+  {
+   "name": "bread tray",
+   "kind": "food",
+   "frame": [
+    76,
+    83,
+    28,
+    14
+   ],
+   "x": 44,
+   "y": 72,
+   "depth": 300
+  },
+  {
+   "name": "bread tray",
+   "kind": "food",
+   "frame": [
+    104,
+    83,
+    28,
+    14
+   ],
+   "x": 76,
+   "y": 72,
+   "depth": 300
+  },
+  {
+   "name": "bread basket",
+   "kind": "food",
+   "frame": [
+    132,
+    83,
+    16,
+    14
+   ],
+   "x": 106,
+   "y": 71,
+   "depth": 300
+  },
+  {
+   "name": "baker's table",
+   "kind": "table",
+   "frame": [
+    151,
+    49,
+    37,
+    27
+   ],
+   "x": 128,
+   "y": 71,
+   "depth": 98
+  },
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    46,
+    83,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  }
+ ],
+ "sounds": [
+  {
+   "name": "fire",
+   "x": 8,
+   "y": 2,
+   "radius": 8,
+   "volume": 1.0
+  }
+ ],
+ "ambience": [],
+ "outdoor": false
+}

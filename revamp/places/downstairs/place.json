@@ -1,0 +1,819 @@
+{
+ "id": "downstairs",
+ "label": "Home, downstairs",
+ "labelAr": null,
+ "width": 11,
+ "height": 9,
+ "squarePx": 16,
+ "start": {
+  "x": 7,
+  "y": 3,
+  "dir": "down"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   8
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   8
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   6
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   8,
+   8
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   7
+  ],
+  [
+   9,
+   8
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   3
+  ],
+  [
+   10,
+   7
+  ],
+  [
+   10,
+   8
+  ]
+ ],
+ "doors": [
+  {
+   "x": 7,
+   "y": 2,
+   "to": "bedroom",
+   "at": {
+    "x": 7,
+    "y": 3,
+    "dir": "down"
+   },
+   "kind": "stairs"
+  },
+  {
+   "x": 5,
+   "y": 8,
+   "to": "village-corner",
+   "at": {
+    "x": 2,
+    "y": 6,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "lamp",
+   "squares": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "word": "misbah",
+   "text": "The lamp on its bracket. Mum lights it before the sun goes down."
+  },
+  {
+   "name": "hearth",
+   "squares": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "word": "mawqid",
+   "text": "Mum's hearth. The pot has been on since before dawn."
+  },
+  {
+   "name": "bread",
+   "squares": [
+    [
+     4,
+     3
+    ]
+   ],
+   "word": "khubz",
+   "text": "Bread from this morning under a checked cloth, and Mum's flour bowl beside it."
+  },
+  {
+   "name": "window",
+   "squares": [
+    [
+     6,
+     2
+    ]
+   ],
+   "word": "nafidha",
+   "text": "Morning light through the lattice. It lands right on the carpet."
+  },
+  {
+   "name": "flour",
+   "squares": [
+    [
+     8,
+     3
+    ]
+   ],
+   "word": "daqiq",
+   "text": "A sack of flour for the week. Mum stamps each one with an ear of wheat."
+  },
+  {
+   "name": "water",
+   "squares": [
+    [
+     9,
+     3
+    ]
+   ],
+   "word": "maa",
+   "text": "The big jar keeps the water cool. The ladle rests on its lid."
+  },
+  {
+   "name": "shelf",
+   "squares": [
+    [
+     5,
+     3
+    ]
+   ],
+   "word": "raff",
+   "text": "Jars of oil and spice, plates and bowls, all within Mum's reach."
+  },
+  {
+   "name": "table",
+   "squares": [
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "word": "tawila",
+   "text": "A low table for tea and dates. Everyone sits on the cushions around it."
+  },
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     8
+    ]
+   ],
+   "word": "bab",
+   "text": "The door to the village. Your sandals are by the mat.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "umm",
+   "cast": "umm",
+   "row": 1,
+   "x": 2,
+   "y": 4,
+   "dir": "up",
+   "name": "Umm Amal",
+   "wander": null,
+   "talk": [
+    "Stirring the pot. Breakfast will not wait for anyone."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "hanging herbs",
+   "kind": "wall detail",
+   "frame": [
+    0,
+    100,
+    16,
+    23
+   ],
+   "x": 0,
+   "y": 0,
+   "depth": 23
+  },
+  {
+   "name": "broom",
+   "kind": "tool",
+   "frame": [
+    199,
+    0,
+    15,
+    37
+   ],
+   "x": 3,
+   "y": 24,
+   "depth": 61
+  },
+  {
+   "name": "hearth",
+   "kind": "hearth",
+   "frame": [
+    49,
+    0,
+    50,
+    47
+   ],
+   "x": 16,
+   "y": 14,
+   "depth": 61,
+   "frames": [
+    [
+     49,
+     0,
+     50,
+     47
+    ],
+    [
+     99,
+     0,
+     50,
+     47
+    ],
+    [
+     149,
+     0,
+     50,
+     47
+    ]
+   ],
+   "fps": 8
+  },
+  {
+   "name": "chimney breast",
+   "kind": "wall",
+   "frame": [
+    183,
+    100,
+    19,
+    12
+   ],
+   "x": 30,
+   "y": 2,
+   "depth": 14
+  },
+  {
+   "name": "wall picture",
+   "kind": "wall picture",
+   "frame": [
+    213,
+    69,
+    32,
+    24
+   ],
+   "x": 144,
+   "y": 5,
+   "depth": 29
+  },
+  {
+   "name": "counter",
+   "kind": "counter",
+   "frame": [
+    95,
+    69,
+    37,
+    29
+   ],
+   "x": 64,
+   "y": 32,
+   "depth": 61
+  },
+  {
+   "name": "bread basket",
+   "kind": "food",
+   "frame": [
+    167,
+    100,
+    16,
+    14
+   ],
+   "x": 67,
+   "y": 27,
+   "depth": 300
+  },
+  {
+   "name": "flour bowl",
+   "kind": "cookware",
+   "frame": [
+    242,
+    100,
+    12,
+    8
+   ],
+   "x": 83,
+   "y": 33,
+   "depth": 300
+  },
+  {
+   "name": "window",
+   "kind": "window",
+   "frame": [
+    35,
+    69,
+    24,
+    30
+   ],
+   "x": 87,
+   "y": 6,
+   "depth": 36
+  },
+  {
+   "name": "stairs from the bedroom",
+   "kind": "stairs",
+   "frame": [
+    22,
+    0,
+    27,
+    54
+   ],
+   "x": 109,
+   "y": 0,
+   "depth": 54
+  },
+  {
+   "name": "lantern",
+   "kind": "lantern",
+   "frame": [
+    59,
+    69,
+    18,
+    30
+   ],
+   "x": 132,
+   "y": 11,
+   "depth": 41,
+   "frames": [
+    [
+     59,
+     69,
+     18,
+     30
+    ],
+    [
+     77,
+     69,
+     18,
+     30
+    ]
+   ],
+   "fps": 3
+  },
+  {
+   "name": "flour sack",
+   "kind": "sack",
+   "frame": [
+    34,
+    100,
+    19,
+    21
+   ],
+   "x": 128,
+   "y": 40,
+   "depth": 61
+  },
+  {
+   "name": "wall shelf",
+   "kind": "shelf",
+   "frame": [
+    177,
+    69,
+    36,
+    28
+   ],
+   "x": 62,
+   "y": 4,
+   "depth": 32
+  },
+  {
+   "name": "water jar and basin",
+   "kind": "water",
+   "frame": [
+    214,
+    0,
+    34,
+    34
+   ],
+   "x": 144,
+   "y": 27,
+   "depth": 61
+  },
+  {
+   "name": "majlis seat",
+   "kind": "seat",
+   "frame": [
+    0,
+    0,
+    22,
+    69
+   ],
+   "x": 0,
+   "y": 62,
+   "depth": 131
+  },
+  {
+   "name": "low table",
+   "kind": "table",
+   "frame": [
+    132,
+    69,
+    45,
+    29
+   ],
+   "x": 64,
+   "y": 79,
+   "depth": 108
+  },
+  {
+   "name": "tea tray",
+   "kind": "food",
+   "frame": [
+    202,
+    100,
+    25,
+    12
+   ],
+   "x": 73,
+   "y": 80,
+   "depth": 300
+  },
+  {
+   "name": "cushion",
+   "kind": "cushion",
+   "frame": [
+    83,
+    100,
+    21,
+    15
+   ],
+   "x": 44,
+   "y": 88,
+   "depth": 90
+  },
+  {
+   "name": "cushion",
+   "kind": "cushion",
+   "frame": [
+    104,
+    100,
+    21,
+    15
+   ],
+   "x": 106,
+   "y": 88,
+   "depth": 90
+  },
+  {
+   "name": "cushion",
+   "kind": "cushion",
+   "frame": [
+    125,
+    100,
+    21,
+    15
+   ],
+   "x": 72,
+   "y": 69,
+   "depth": 70
+  },
+  {
+   "name": "cushion",
+   "kind": "cushion",
+   "frame": [
+    146,
+    100,
+    21,
+    15
+   ],
+   "x": 72,
+   "y": 109,
+   "depth": 130
+  },
+  {
+   "name": "sandals",
+   "kind": "detail",
+   "frame": [
+    227,
+    100,
+    15,
+    9
+   ],
+   "x": 66,
+   "y": 119,
+   "depth": 125
+  },
+  {
+   "name": "herb pot",
+   "kind": "plant",
+   "frame": [
+    16,
+    100,
+    18,
+    23
+   ],
+   "x": 129,
+   "y": 108,
+   "depth": 131
+  },
+  {
+   "name": "storage jars",
+   "kind": "jars",
+   "frame": [
+    0,
+    69,
+    35,
+    31
+   ],
+   "x": 141,
+   "y": 107,
+   "depth": 138
+  },
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    53,
+    100,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 127,
+   "depth": 140
+  }
+ ],
+ "sounds": [
+  {
+   "name": "fire",
+   "x": 2,
+   "y": 2,
+   "radius": 7,
+   "volume": 1.0
+  }
+ ],
+ "ambience": [],
+ "outdoor": false
+}

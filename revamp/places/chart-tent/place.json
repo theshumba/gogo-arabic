@@ -1,0 +1,280 @@
+{
+ "id": "chart-tent",
+ "label": "The chart tent",
+ "labelAr": "خَيْمَةُ الْخَرَائِطِ",
+ "width": 9,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 4,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 4,
+   "y": 7,
+   "to": "watch-ground",
+   "at": {
+    "x": 28,
+    "y": 19,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "chart table",
+   "squares": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "word": "jiha",
+   "text": "The road chart, with every direction marked round its edge."
+  }
+ ],
+ "people": [
+  {
+   "id": "siham",
+   "cast": "sihamchartkeeper",
+   "row": 164,
+   "x": 6,
+   "y": 4,
+   "dir": "down",
+   "name": "Siham",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "rolled charts",
+   "kind": "wall piece",
+   "frame": [
+    0,
+    0,
+    35,
+    31
+   ],
+   "x": 118,
+   "y": 39,
+   "depth": 70
+  },
+  {
+   "name": "chart table",
+   "kind": "table",
+   "frame": [
+    35,
+    0,
+    45,
+    29
+   ],
+   "x": 52,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "cushion",
+   "kind": "cushion",
+   "frame": [
+    80,
+    0,
+    21,
+    15
+   ],
+   "x": 36,
+   "y": 93,
+   "depth": 108
+  },
+  {
+   "name": "cushion",
+   "kind": "cushion",
+   "frame": [
+    101,
+    0,
+    21,
+    15
+   ],
+   "x": 112,
+   "y": 93,
+   "depth": 108
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

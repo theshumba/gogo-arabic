@@ -1,0 +1,428 @@
+{
+ "id": "tea-room",
+ "label": "Rima's tea room",
+ "labelAr": "مَقْهَى رِيمَا",
+ "width": 10,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "library-court",
+   "at": {
+    "x": 28,
+    "y": 25,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Ancient Library.",
+   "walkable": true
+  },
+  {
+   "name": "water station",
+   "squares": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "word": "maa",
+   "text": "Water first, always, for anyone who comes in from the road."
+  },
+  {
+   "name": "tea table",
+   "squares": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ]
+   ],
+   "word": "shay",
+   "text": "Glasses of mint tea, too hot to hold yet."
+  }
+ ],
+ "people": [
+  {
+   "id": "rima",
+   "cast": "rimahost",
+   "row": 27,
+   "x": 6,
+   "y": 3,
+   "dir": "down",
+   "name": "Rima",
+   "wander": null,
+   "talk": [
+    "Sit, sit. Tea first, books after."
+   ]
+  },
+  {
+   "id": "ruba-in",
+   "cast": "rubavisitor",
+   "row": 31,
+   "x": 4,
+   "y": 6,
+   "dir": "up",
+   "name": "Ruba",
+   "wander": null,
+   "talk": [],
+   "when": "sent_ruba"
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    196,
+    0,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "shelf",
+   "kind": "shelf",
+   "frame": [
+    160,
+    0,
+    36,
+    28
+   ],
+   "x": 8,
+   "y": 1,
+   "depth": 29
+  },
+  {
+   "name": "water station",
+   "kind": "water",
+   "frame": [
+    0,
+    0,
+    34,
+    34
+   ],
+   "x": 40,
+   "y": 27,
+   "depth": 61
+  },
+  {
+   "name": "lantern",
+   "kind": "light",
+   "frame": [
+    34,
+    0,
+    18,
+    30
+   ],
+   "x": 120,
+   "y": 8,
+   "depth": 38,
+   "frames": [
+    [
+     34,
+     0,
+     18,
+     30
+    ],
+    [
+     52,
+     0,
+     18,
+     30
+    ]
+   ],
+   "fps": 3
+  },
+  {
+   "name": "tea table",
+   "kind": "table",
+   "frame": [
+    70,
+    0,
+    45,
+    29
+   ],
+   "x": 20,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "tea",
+   "kind": "food",
+   "frame": [
+    226,
+    0,
+    12,
+    8
+   ],
+   "x": 33,
+   "y": 68,
+   "depth": 101
+  },
+  {
+   "name": "tea table",
+   "kind": "table",
+   "frame": [
+    115,
+    0,
+    45,
+    29
+   ],
+   "x": 104,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "tea",
+   "kind": "food",
+   "frame": [
+    238,
+    0,
+    12,
+    8
+   ],
+   "x": 117,
+   "y": 68,
+   "depth": 101
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

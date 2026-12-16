@@ -1,0 +1,514 @@
+{
+ "id": "bedroom",
+ "label": "Your room",
+ "labelAr": "غُرْفَتِي",
+ "width": 10,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 4,
+  "y": 5,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   5
+  ],
+  [
+   9,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 8,
+   "y": 3,
+   "to": "downstairs",
+   "at": {
+    "x": 7,
+    "y": 3,
+    "dir": "down"
+   },
+   "kind": "stairs"
+  }
+ ],
+ "looks": [
+  {
+   "name": "window",
+   "squares": [
+    [
+     6,
+     2
+    ]
+   ],
+   "word": "nafidha",
+   "text": "Morning light. You can hear the palms outside."
+  },
+  {
+   "name": "rug",
+   "squares": [
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "word": null,
+   "text": "The rug Grandmother wove. Soft under your feet.",
+   "walkable": true
+  },
+  {
+   "name": "bookshelf",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "word": "kitab",
+   "text": "Your books. The one on top has a camel on the cover."
+  },
+  {
+   "name": "writing desk",
+   "squares": [
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "word": null,
+   "text": "Your writing desk, under Mum's painting of home. The book is open where you stopped last night."
+  },
+  {
+   "name": "bed",
+   "squares": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "word": "sarir",
+   "text": "Your bed. Still a little warm."
+  },
+  {
+   "name": "bedside drawers",
+   "squares": [
+    [
+     2,
+     5
+    ]
+   ],
+   "word": null,
+   "text": "A jug of water and your cup, filled last night."
+  },
+  {
+   "name": "chest",
+   "squares": [
+    [
+     9,
+     5
+    ]
+   ],
+   "word": "khizana",
+   "text": "Your clothes chest. Your things for the journey will go in here."
+  },
+  {
+   "name": "potted tree",
+   "squares": [
+    [
+     9,
+     7
+    ]
+   ],
+   "word": "nabta",
+   "text": "A plant you water every evening."
+  }
+ ],
+ "people": [],
+ "water": [],
+ "objects": [
+  {
+   "name": "bookshelf",
+   "kind": "shelf",
+   "frame": [
+    26,
+    0,
+    30,
+    30
+   ],
+   "x": 6,
+   "y": 24,
+   "depth": 54
+  },
+  {
+   "name": "writing desk",
+   "kind": "table",
+   "frame": [
+    56,
+    0,
+    38,
+    26
+   ],
+   "x": 46,
+   "y": 32,
+   "depth": 58
+  },
+  {
+   "name": "open book",
+   "kind": "item on desk",
+   "frame": [
+    166,
+    0,
+    9,
+    6
+   ],
+   "x": 54,
+   "y": 34,
+   "depth": 59
+  },
+  {
+   "name": "ink and pen",
+   "kind": "item on desk",
+   "frame": [
+    161,
+    0,
+    5,
+    7
+   ],
+   "x": 67,
+   "y": 32,
+   "depth": 59
+  },
+  {
+   "name": "candle",
+   "kind": "item on desk",
+   "frame": [
+    156,
+    0,
+    5,
+    8
+   ],
+   "x": 75,
+   "y": 31,
+   "depth": 59
+  },
+  {
+   "name": "stool",
+   "kind": "chair",
+   "frame": [
+    139,
+    0,
+    10,
+    13
+   ],
+   "x": 55,
+   "y": 54,
+   "depth": 67
+  },
+  {
+   "name": "bed",
+   "kind": "bed",
+   "frame": [
+    0,
+    0,
+    26,
+    40
+   ],
+   "x": 5,
+   "y": 80,
+   "depth": 120
+  },
+  {
+   "name": "bedside drawers",
+   "kind": "drawers",
+   "frame": [
+    107,
+    0,
+    16,
+    18
+   ],
+   "x": 33,
+   "y": 80,
+   "depth": 98
+  },
+  {
+   "name": "water jug",
+   "kind": "item on drawers",
+   "frame": [
+    149,
+    0,
+    7,
+    9
+   ],
+   "x": 36,
+   "y": 75,
+   "depth": 99
+  },
+  {
+   "name": "cup",
+   "kind": "item on drawers",
+   "frame": [
+    175,
+    0,
+    4,
+    4
+   ],
+   "x": 43,
+   "y": 80,
+   "depth": 99
+  },
+  {
+   "name": "chest",
+   "kind": "chest",
+   "frame": [
+    123,
+    0,
+    16,
+    16
+   ],
+   "x": 144,
+   "y": 78,
+   "depth": 94
+  },
+  {
+   "name": "potted tree",
+   "kind": "plant",
+   "frame": [
+    94,
+    0,
+    13,
+    25
+   ],
+   "x": 144,
+   "y": 101,
+   "depth": 126
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

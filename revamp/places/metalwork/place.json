@@ -1,0 +1,341 @@
+{
+ "id": "metalwork",
+ "label": "The metalwork shop",
+ "labelAr": "وَرْشَةُ الْحِدَادَةِ",
+ "width": 10,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "makers-court",
+   "at": {
+    "x": 11,
+    "y": 11,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Makers' Court.",
+   "walkable": true
+  },
+  {
+   "name": "iron",
+   "squares": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "word": "hadid",
+   "text": "Iron glowing in the forge.",
+   "walkable": false
+  },
+  {
+   "name": "bench",
+   "squares": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "word": "mitraqa",
+   "text": "A hammer on the bench, its handle snapped.",
+   "walkable": false
+  }
+ ],
+ "people": [
+  {
+   "id": "idris",
+   "cast": "idrismetalworker",
+   "row": 74,
+   "x": 7,
+   "y": 5,
+   "dir": "left",
+   "name": "Idris",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    126,
+    0,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "forge",
+   "kind": "wall piece",
+   "frame": [
+    0,
+    0,
+    49,
+    49
+   ],
+   "x": 8,
+   "y": 12,
+   "depth": 61
+  },
+  {
+   "name": "tool rack",
+   "kind": "wall piece",
+   "frame": [
+    49,
+    0,
+    32,
+    30
+   ],
+   "x": 120,
+   "y": 28,
+   "depth": 58
+  },
+  {
+   "name": "bench",
+   "kind": "table",
+   "frame": [
+    81,
+    0,
+    45,
+    29
+   ],
+   "x": 56,
+   "y": 71,
+   "depth": 100
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

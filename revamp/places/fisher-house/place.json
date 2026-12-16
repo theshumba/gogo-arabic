@@ -1,0 +1,287 @@
+{
+ "id": "fisher-house",
+ "label": "The fisher's house",
+ "labelAr": "بَيْتُ الصَّيَّادَةِ",
+ "width": 9,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 4,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 4,
+   "y": 7,
+   "to": "islets",
+   "at": {
+    "x": 5,
+    "y": 11,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     4,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Islets.",
+   "walkable": true
+  }
+ ],
+ "people": [
+  {
+   "id": "layla",
+   "cast": "coastlayla",
+   "row": 242,
+   "x": 6,
+   "y": 5,
+   "dir": "left",
+   "name": "Layla",
+   "wander": null,
+   "talk": [
+    "The tide comes in twice a day. I have never once seen it forget."
+   ]
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    130,
+    0,
+    30,
+    18
+   ],
+   "x": 57,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "hearth",
+   "kind": "wall piece",
+   "frame": [
+    0,
+    0,
+    50,
+    47
+   ],
+   "x": 16,
+   "y": 14,
+   "depth": 61
+  },
+  {
+   "name": "jars",
+   "kind": "wall piece",
+   "frame": [
+    50,
+    0,
+    35,
+    31
+   ],
+   "x": 100,
+   "y": 39,
+   "depth": 70
+  },
+  {
+   "name": "table",
+   "kind": "table",
+   "frame": [
+    85,
+    0,
+    45,
+    29
+   ],
+   "x": 56,
+   "y": 71,
+   "depth": 100
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}

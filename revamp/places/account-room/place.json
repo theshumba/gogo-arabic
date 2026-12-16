@@ -1,0 +1,314 @@
+{
+ "id": "account-room",
+ "label": "The account room",
+ "labelAr": "غُرْفَةُ الْحِسَابَاتِ",
+ "width": 10,
+ "height": 8,
+ "squarePx": 16,
+ "start": {
+  "x": 5,
+  "y": 6,
+  "dir": "up"
+ },
+ "solid": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   9,
+   7
+  ]
+ ],
+ "doors": [
+  {
+   "x": 5,
+   "y": 7,
+   "to": "exchange-plaza",
+   "at": {
+    "x": 31,
+    "y": 11,
+    "dir": "down"
+   },
+   "kind": "door"
+  }
+ ],
+ "looks": [
+  {
+   "name": "door",
+   "squares": [
+    [
+     5,
+     7
+    ]
+   ],
+   "word": "bab",
+   "text": "The door back out to the Exchange Plaza.",
+   "walkable": true
+  },
+  {
+   "name": "ledgers",
+   "squares": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "word": "hisab",
+   "text": "Ledgers of accounts, every coin recorded.",
+   "walkable": false
+  }
+ ],
+ "people": [
+  {
+   "id": "mahir",
+   "cast": "mahirauditor",
+   "row": 78,
+   "x": 7,
+   "y": 5,
+   "dir": "left",
+   "name": "Mahir",
+   "wander": null,
+   "talk": []
+  }
+ ],
+ "water": [],
+ "objects": [
+  {
+   "name": "door",
+   "kind": "door",
+   "frame": [
+    109,
+    0,
+    30,
+    18
+   ],
+   "x": 73,
+   "y": 111,
+   "depth": 140
+  },
+  {
+   "name": "goods shelf",
+   "kind": "wall piece",
+   "frame": [
+    45,
+    0,
+    32,
+    28
+   ],
+   "x": 3,
+   "y": 19,
+   "depth": 47
+  },
+  {
+   "name": "goods shelf",
+   "kind": "wall piece",
+   "frame": [
+    77,
+    0,
+    32,
+    28
+   ],
+   "x": 112,
+   "y": 19,
+   "depth": 47
+  },
+  {
+   "name": "ledger desk",
+   "kind": "table",
+   "frame": [
+    0,
+    0,
+    45,
+    29
+   ],
+   "x": 56,
+   "y": 71,
+   "depth": 100
+  },
+  {
+   "name": "ledger desk goods",
+   "kind": "goods",
+   "frame": [
+    139,
+    0,
+    14,
+    10
+   ],
+   "x": 60,
+   "y": 70,
+   "depth": 101
+  }
+ ],
+ "sounds": [],
+ "ambience": [],
+ "outdoor": false
+}
