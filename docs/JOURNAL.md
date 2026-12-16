@@ -3726,4 +3726,10 @@ Iyad chooses the steps. A cart gets there sooner by going the long way because t
 
 In the waiting garden two brothers sat by different gates. A request for rope arrived without a rope. A bowl of flatbread crossed a garden wall. Mahir gave a fine lesson to a row of coats. All five of these stories have somewhere to begin and something to see when you return.
 
-Where the story stands, 115 of the 160 case proposals have reached the player. The newest five opened from their streets in silent Firefox.
+### 419. Where the snow begins
+
+The line on the duty list is a map. The pine marks the end of one person’s turn and the start of another. The last page asks you to catch the woman who has come back to finish something that is already done. Leave two coloured knots or a little blue pail at the well.
+
+A shutter in Imad’s workshop, five herb labels, a visitor in a straw hat and two men called Nabil finish the Mountain shelf. A sign with a sail points ahead to the coast. Each invitation opened from the place itself. I changed the workshop drawing so that the felt sits beside the left window and leaves the planter alone.
+
+Where the story stands, 120 of 160 proposals are on the shelf. All 20 Mountain investigations change their locations. There are now 80 such pairs of changes from the market onwards. No hour claim follows from that number.

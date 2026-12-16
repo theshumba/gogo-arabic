@@ -404,4 +404,140 @@ export const mountainFiles = [
     ],
     extra: 'Somebody is walking to the lower terrace with a second set of books.',
   },
+  {
+    id: 'shutter',
+    source: 'CAS-MTN-16',
+    title: 'Only when Imad sleeps',
+    world: 'mountain',
+    subject: 'حِينَ يَنَامُ عِمَادٌ',
+    person: 'Imad',
+    place: 'shelter-yard',
+    object: 'the workshop',
+    brief:
+      'There is a white mark on the workshop wall where the shutter hits it. Every time Imad gets up to listen, it stops.',
+    scene: 'shutter',
+    decision: 'What should go beside the shutter for the nights that follow?',
+    options: [
+      [
+        'Make a soft pad out of spare felt.',
+        'The moving shutter brushes a square of felt instead of the wall.',
+        'A patch of red felt shows beside the shutter.',
+      ],
+      [
+        'Keep the blue tie on the shutter itself.',
+        'Imad can open his door without taking the tie with him.',
+        'A blue length of cloth rests on the shutter.',
+      ],
+    ],
+    extra:
+      'There is still a tapping in the workshop. Ask what it is that Imad wants from a quiet night.',
+  },
+  {
+    id: 'bundledHerbs',
+    source: 'CAS-MTN-17',
+    title: 'The kindest mistake',
+    world: 'mountain',
+    subject: 'حُزَمٌ عَلَى غَيْرِ تَرْتِيبِهَا',
+    person: 'Samar',
+    place: 'healer-court',
+    object: 'herb beds',
+    brief:
+      'A visitor has put the fallen bundles back on the line in a beautiful run of colours. Samar’s five labels are exactly where she left them.',
+    scene: 'bundledHerbs',
+    decision: 'How should the garden keep each name with its bundle in the wind?',
+    options: [
+      [
+        'Tie the name to the bundle.',
+        'Each little label follows the stalks wherever they go.',
+        'Three cream labels hang from the bundles in the beds.',
+      ],
+      [
+        'Use a pair of matching pegs.',
+        'The garden keeps one marked peg and the basket carries its twin.',
+        'Pairs of coloured pegs mark the edge of the bed.',
+      ],
+    ],
+    extra: 'The visitor asks for a sixth label. There are still only five bundles.',
+  },
+  {
+    id: 'seaHat',
+    source: 'CAS-MTN-18',
+    title: 'Packed for the sea',
+    world: 'mountain',
+    subject: 'قُبَّعَةٌ مِنَ الْقَشِّ',
+    person: 'Basim',
+    place: 'shelter-yard',
+    object: 'the lower shelter',
+    brief:
+      'A week in the snow with a straw hat and a fishing rod. The visitor unfolds his ticket. Basim knows the name on it and starts laughing.',
+    scene: 'seaHat',
+    decision: 'What should travellers see beside the lower shelter?',
+    options: [
+      [
+        'Keep his straw hat above the borrowed coats.',
+        'A summer hat brings the next visitor to the winter shelf.',
+        'The hat with the blue band rests above the coat hooks.',
+      ],
+      [
+        'Make a board for the two places of the same name.',
+        'A small sail points one way and a snowy ridge the other.',
+        'A little boat and a white peak share the sign by the door.',
+      ],
+    ],
+    extra: 'The visitor has been carrying his rod for somebody else. Find out who.',
+  },
+  {
+    id: 'nabils',
+    source: 'CAS-MTN-19',
+    title: 'Two Nabils at supper',
+    world: 'mountain',
+    subject: 'نَبِيلَانِ فِي السِّجِلِّ',
+    person: 'Ruba',
+    place: 'pass-gate',
+    object: 'register board',
+    brief:
+      'One went over yesterday. The other is due back for supper. The pass register says Nabil twice, and Ruba has only one meal ticket.',
+    scene: 'nabils',
+    decision: 'What should the register keep beside a shared name?',
+    options: [
+      [
+        'Add a little picture of each man’s work.',
+        'A spool and a basket tell the two men apart.',
+        'The board has small brass pictures of a spool and a basket.',
+      ],
+      [
+        'Give each house a different colour of ribbon.',
+        'The families can follow their own ribbon down the page.',
+        'A red ribbon and a blue one hang on either side of the register.',
+      ],
+    ],
+    extra: 'Catch the runner before he invites a man on the other side of the mountain.',
+  },
+  {
+    id: 'snowPath',
+    source: 'CAS-MTN-20',
+    title: 'The path to the well',
+    world: 'mountain',
+    subject: 'عَلَى مَنْ جَاءَ الدَّوْرُ؟',
+    person: 'Badr',
+    place: 'healer-court',
+    object: 'well',
+    brief:
+      'Overnight a fresh fall of snow has filled the path. Three neighbours have brought the same old list to the well. Each is sure it is somebody’s turn.',
+    scene: 'snowPath',
+    decision: 'How will they pass on tomorrow’s turn?',
+    options: [
+      [
+        'Hang a small blue pail by the next name.',
+        'The last person moves it one place before going home.',
+        'A little blue pail hangs from the well frame.',
+      ],
+      [
+        'Give each part of the walk its own knot.',
+        'The two knots move together when one neighbour does both parts.',
+        'Red and green knots hang side by side at the well.',
+      ],
+    ],
+    extra: 'A pair of boots comes into view at the far end of the white path.',
+  },
 ];
