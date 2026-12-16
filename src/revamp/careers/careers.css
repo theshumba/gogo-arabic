@@ -1,0 +1,232 @@
+.cr-profile {
+  position: absolute;
+  inset: 0;
+  z-index: 21;
+  display: flex;
+  background: var(--surface-night);
+  color: var(--ink);
+  font: 15px/1.5 var(--font-ui);
+  overflow-y: auto;
+  touch-action: pan-y;
+  padding: 2vh 3vw;
+  outline: none;
+}
+.cr-ledger {
+  width: min(980px, 100%);
+  margin: auto;
+  background: var(--surface-panel);
+  border: 5px solid var(--surface-frame);
+  box-shadow: var(--shadow-panel);
+  box-sizing: border-box;
+}
+.cr-ledger header,
+.cr-controls,
+.cr-id,
+.cr-specs,
+.cr-branch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cr-ledger header,
+.cr-controls {
+  padding: 10px clamp(10px, 2vw, 22px);
+  flex-wrap: wrap;
+}
+.cr-ledger header {
+  color: var(--ink-title);
+  background: var(--surface-frame);
+  justify-content: space-between;
+}
+.cr-ledger :is(h2, h3) {
+  color: inherit;
+  line-height: 1.25;
+  margin: 4px 0;
+}
+.cr-ledger h2 {
+  font-size: clamp(20px, 3vw, 30px);
+}
+.cr-ledger h3 {
+  font-size: clamp(18px, 2vw, 24px);
+}
+.cr-ledger small {
+  font: 13px/1.4 var(--font-ui);
+}
+.cr-ledger p {
+  margin: 12px 0;
+}
+.cr-controls {
+  background: var(--surface-panel-shade);
+  border-bottom: 3px solid var(--accent-dark);
+}
+.cr-ledger :is(button, select) {
+  cursor: pointer;
+  font: inherit;
+  line-height: 1.4;
+  color: var(--ink);
+  background: var(--surface-panel-light);
+  padding: 9px 12px;
+  min-height: 43px;
+  border: 2px solid var(--surface-frame);
+  border-radius: 0;
+  box-shadow: 0 2px var(--surface-frame-deep);
+  max-width: 100%;
+}
+.cr-ledger select {
+  margin-right: auto;
+  min-width: min(290px, 100%);
+}
+.cr-ledger button:is(:hover, [aria-pressed='true']):not(:disabled) {
+  background: var(--accent-light);
+}
+.cr-ledger button:disabled {
+  opacity: 0.68;
+  cursor: default;
+  box-shadow: none;
+}
+.cr-ledger button:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+.cr-columns,
+.cr-start {
+  padding: clamp(12px, 2.2vw, 28px);
+}
+.cr-columns {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 24px;
+}
+.cr-columns aside {
+  background: var(--surface-panel-light);
+  border: 2px solid var(--accent-dark);
+  padding: 18px;
+  align-self: start;
+}
+.cr-columns progress {
+  display: block;
+  width: 100%;
+  height: 10px;
+  accent-color: var(--good);
+}
+.cr-columns hr {
+  border: 0;
+  border-bottom: 2px dotted var(--accent-dark);
+  margin: 18px 0;
+}
+.cr-columns section {
+  min-width: 0;
+}
+.cr-words,
+.cr-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.cr-cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.cr-ledger .cr-word,
+.cr-cards button {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 6px;
+  min-height: 96px;
+  overflow-wrap: anywhere;
+}
+.cr-cards button {
+  padding: 18px;
+}
+.cr-cards strong {
+  font-size: 18px;
+}
+.cr-word [lang='ar'] {
+  font: 30px/1.6 var(--font-ar);
+}
+.cr-specs {
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+.cr-branch {
+  justify-content: space-between;
+  padding: 12px 0;
+  border-top: 2px dotted var(--accent-dark);
+}
+.cr-branch button {
+  flex-shrink: 0;
+}
+.cr-nodes {
+  display: flex;
+  gap: 3px;
+  margin-top: 6px;
+}
+.cr-nodes i {
+  background: var(--surface-panel-light);
+  height: 12px;
+  width: 18px;
+  border: 1px solid var(--accent-dark);
+}
+.cr-nodes .filled {
+  background: var(--good);
+  border-color: var(--surface-frame);
+}
+@media (max-width: 740px) {
+  .cr-columns,
+  .cr-cards {
+    grid-template-columns: 1fr;
+  }
+  .cr-ledger :is(button, select) {
+    font-size: 14px;
+    padding: 8px;
+  }
+  .cr-ledger select {
+    width: 100%;
+  }
+  .cr-ledger header {
+    gap: 4px;
+  }
+  .cr-id svg {
+    width: 50px;
+    height: 50px;
+  }
+  .cr-controls {
+    gap: 6px;
+  }
+  .cr-controls button {
+    flex: 1 0 auto;
+  }
+  .cr-profile {
+    padding: 0;
+  }
+  .cr-cards button {
+    min-height: 78px;
+  }
+}
+.cr-stamps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(206px, 1fr));
+  gap: 10px;
+}
+.cr-stamp {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 2px dotted var(--accent-dark);
+  padding: 8px;
+  font-size: 13px;
+}
+.cr-stamp svg {
+  width: 52px;
+  height: 52px;
+  opacity: 0.6;
+  filter: grayscale(1);
+}
+.cr-stamp.active {
+  border-style: solid;
+  background: var(--surface-panel-light);
+}
+.cr-stamp.active svg {
+  opacity: 1;
+  filter: none;
+}

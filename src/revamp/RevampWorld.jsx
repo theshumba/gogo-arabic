@@ -13,6 +13,7 @@ import { SettingsScreen } from './shell/Settings.jsx';
 import { Moment } from './shell/Moment.jsx';
 import { PANELS, panelFor } from './shell/panels/index.js';
 import { resumeTrial } from './story/resume.js';
+import { supperProgress } from './story/supper.js';
 import { nextMorning } from './story/morning.js';
 import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
@@ -257,7 +258,7 @@ function World({ soundScape, playerRow, onQuit }) {
       )}
       {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} onTravel={(door) => { close(); scene()?.leave(door); }} />}
       {panel === 'menu' && <PauseMenu items={menuItems} onPick={pick} onClose={closePanel}
-        status={place && { next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
+        status={place && { supper:opening.facts?.delivered?supperProgress(opening.facts):null, next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
       {panel === 'settings' && <SettingsScreen sound={sound.current} over onClose={() => setPanel('menu')} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
       {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} onTravel={door=>{closePanel();scene()?.leave(door)}} onClose={closePanel} sound={sound.current} />}

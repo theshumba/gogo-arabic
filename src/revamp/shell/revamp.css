@@ -344,3 +344,17 @@
 .is-still .reply-word { animation:none; }
 @media(max-width:600px){.answer-pair {flex-direction:row;align-items:stretch}.preview-reply {max-width:60px}}
 @media(max-height:510px){.tb{max-height:64vh;overflow:auto;touch-action:pan-y}.tb .who{position:static;display:inline-block;margin:0 0 4px}.tb-choice .choices{margin-top:5px}.answer-pair{flex-direction:row}.tb.tb-choice{padding:6px}}
+
+/* Keep the full list within reach as districts and activities open. */
+.revamp .journey-menu { padding:clamp(14px,5vh,70px) 6vw; gap:clamp(14px,3vw,38px); }
+.journey-menu .pause-list { gap:8px; max-width:100%; }
+.journey-menu .pause-status { max-width:100%; }
+@media(min-width:960px){
+  .journey-menu .pause-list:has(button:nth-of-type(10)) {width:min(58vw,calc(750 * var(--u)));grid-template-columns:repeat(2,minmax(0,1fr));}
+  .journey-menu .pause-list .ptitle {grid-column:1/-1}
+  .journey-menu .pause-status {flex:1;min-width:0;max-width:calc(420 * var(--u))}
+}
+@media(max-width:959px){
+  .revamp .journey-menu { flex-direction:column;align-items:stretch; }
+  .journey-menu .pause-list,.journey-menu .pause-status {width:100%}
+}

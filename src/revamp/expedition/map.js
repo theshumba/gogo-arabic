@@ -1,4 +1,5 @@
 import { chart, mix, weatherAt, worlds, surveyed } from './routes.js';
+import { terrain, lodge } from './walk.js';
 // Ink, parchment, brass, roof and foam in the traveller's hand-drawn charts.
 const ink = '#241732',
   paper = '#ffe7ac',
@@ -7,7 +8,7 @@ const ink = '#241732',
   foam = '#fff4cc',
   shade = '#140e3738',
   glint = '#ffffd946';
-export function paint(canvas, site, state) {
+export function paint(canvas, site, state, walk) {
   const ctx = canvas.getContext('2d'),
     world = worlds[site.world],
     [water, grass, deep, sun] = world.palette;
@@ -28,7 +29,7 @@ export function paint(canvas, site, state) {
   };
   const pins = chart(site),
     done = surveyed(state, site),
-    rest = { x: 10, y: 6 };
+    rest = lodge;
   r(0, 0, 320, 192, water);
   for (let k = 0; k < 500; k++)
     r(rand(320), rand(192), rand(7) + 1, 1, rand(3) === 0 ? shade : glint);
@@ -63,17 +64,9 @@ export function paint(canvas, site, state) {
   ])
     for (const [x, y] of roads) r(x - w / 2, y - w / 2, w, w, col);
   for (const [x, y] of roads) if (rand(6) === 0) r(x + rand(4) - 2, y + rand(4) - 2, 1, 1, paper);
-  const occupied = [];
-  for (let k = 0; k < 330; k++) {
-    const x = 31 + rand(257),
-      y = 32 + rand(129);
-    if (
-      roads.some(([a, b]) => Math.abs(a - x) < 9 && Math.abs(b - y + 5) < 14) ||
-      points.some((p) => Math.abs(p.x * 16 + 8 - x) < 24 && Math.abs(p.y * 16 + 8 - y) < 25) ||
-      occupied.some((a) => Math.abs(a[0] - x) < 12 && Math.abs(a[1] - y) < 11)
-    )
-      continue;
-    occupied.push([x, y]);
+  for (const cell of terrain(site).blocks) {
+    const x = 8 + (cell % 20) * 16 + rand(5) - 2,
+      y = 11 + Math.floor(cell / 20) * 16 + rand(3) - 1;
     oval(x + 3, y, 7, 2, shade);
     const c = world.c;
     if (c < 2 || c === 6) {
@@ -134,14 +127,36 @@ export function paint(canvas, site, state) {
       r(x + 10, y - 14, 3, 1, foam);
     }
   }
-  const current = points[state.position < 0 ? 5 : state.position];
+  if (walk) {
+    for (const tile of walk.path) {
+      const x = tile.x * 16 + 8,
+        y = tile.y * 16 + 8;
+      oval(x, y, 2, 2, ink);
+      oval(x, y, 1, 1, foam);
+    }
+  }
+  const current = walk || points[state.position < 0 ? 5 : state.position];
   const xx = current.x * 16,
     yy = current.y * 16;
+  if (walk) {
+    oval(xx + 8, yy + 13, 7, 3, ink);
+    oval(xx + 8, yy + 13, 6, 2, foam);
+    r(xx + 7, yy - 2, 3, 2, foam);
+    r(xx + 6, yy - 4, 5, 2, ink);
+    r(xx + 5, yy - 5, 7, 1, foam);
+  }
   r(xx + 4, yy + 15, 9, 2, shade);
   r(xx + 6, yy + 6, 6, 9, ink);
   r(xx + 7, yy + 9, 4, 5, roof);
   r(xx + 5, yy + 4, 8, 5, ink);
   r(xx + 6, yy + 4, 6, 4, foam);
+  if (walk) {
+    const stride = (walk.x + walk.y) % 2;
+    r(xx + 6, yy + 14 + stride, 2, 2, ink);
+    r(xx + 10, yy + 15 - stride, 2, 2, ink);
+    r(xx + 4, yy + 10 - stride, 2, 3, brass);
+    r(xx + 12, yy + 9 + stride, 2, 3, brass);
+  }
   const { weather } = weatherAt(world, site, state.turn);
   if (weather !== 'Clear') {
     r(

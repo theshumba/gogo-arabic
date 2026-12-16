@@ -1,0 +1,223 @@
+.revamp .relay {
+  --team-gold: #ffce58;
+  --team-blue: #75d9ed;
+  --track: #341f1bca;
+  --night: #222237;
+  --brass: #946132;
+  --ink-cool: #194b57;
+  --sea: #116c70;
+  position: absolute;
+  inset: 0;
+  background: var(--surface-night);
+  font: 16px/1.5 var(--font-ui);
+  color: var(--ink);
+  overflow: auto;
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+  padding: clamp(6px, 3vh, 40px);
+}
+.relay * {
+  box-sizing: border-box;
+}
+.relay-card {
+  margin: auto;
+  max-width: 860px;
+  padding: clamp(10px, 3vw, 26px);
+  background: var(--surface-panel);
+  border: 5px double var(--surface-frame);
+  box-shadow: var(--shadow-panel);
+}
+.relay header {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.relay header b {
+  font-size: clamp(18px, 3vw, 30px);
+  margin-right: auto;
+}
+.relay p {
+  margin: 10px 0;
+}
+.relay button,
+.relay select {
+  border: 2px solid var(--surface-frame);
+  background: var(--p-parch-light);
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  min-height: 42px;
+  padding: 5px 9px;
+  border-radius: 4px;
+}
+.relay button:disabled {
+  opacity: 0.68;
+  cursor: default;
+}
+.relay button:focus-visible,
+.relay button:hover:not(:disabled) {
+  outline: 3px solid var(--sea);
+  outline-offset: 1px;
+}
+.relay .relay-primary {
+  width: 100%;
+  background: var(--sea);
+  color: var(--ink-on-dark);
+}
+.relay-hero,
+.relay-map {
+  image-rendering: pixelated;
+  background-size: cover;
+  background-position: center;
+  isolation: isolate;
+  border: 3px solid var(--brass);
+  padding: 14px;
+}
+.relay-hero > div {
+  position: relative;
+  padding: 12px 10px 12px 65px;
+  color: var(--ink-on-dark);
+  background: var(--track);
+  text-shadow: 2px 2px var(--night);
+}
+.relay-hero b {
+  color: var(--team-gold);
+}
+.relay-pick,
+.relay-moves {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 10px 0;
+}
+.relay-pick label {
+  font-size: 14px;
+}
+.relay select {
+  display: block;
+  width: 100%;
+  font-size: 16px;
+}
+.relay-map {
+  display: grid;
+  gap: 8px;
+  padding: 8px;
+  background-size: cover;
+}
+.relay-map button {
+  background: var(--track);
+  color: var(--ink-on-dark);
+  border: 3px solid var(--night);
+  padding: 3px 10px;
+  text-align: left;
+  font-size: 14px;
+}
+.relay-map button[aria-pressed='true'] {
+  border-color: var(--team-gold);
+}
+.relay-name {
+  display: block;
+  color: var(--ink-title);
+}
+.relay-run {
+  display: grid;
+  gap: 4px;
+  padding: 16px 54px 2px 10px;
+}
+.relay-line {
+  position: relative;
+  height: 19px;
+  border-bottom: 3px solid var(--brass);
+  color: var(--team-gold);
+}
+.relay-line.side-1 {
+  color: var(--team-blue);
+}
+.relay-line > span:first-child {
+  background: currentColor;
+  position: absolute;
+  bottom: -3px;
+  height: 3px;
+  transition: width 0.35s;
+}
+.relay-line strong {
+  position: absolute;
+  right: -54px;
+  font-weight: normal;
+}
+.relay-person {
+  position: absolute;
+  bottom: -1px;
+  transition: left 0.35s;
+  transform: translateX(-50%);
+  width: 16px;
+  height: 24px;
+}
+.relay-person span {
+  display: block;
+  width: 16px;
+  height: 24px;
+}
+.relay-hero .relay-person {
+  top: 50%;
+  transform: translate(25px, -50%) scale(3);
+}
+.relay-moves {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.relay small {
+  display: block;
+}
+.relay-table {
+  overflow: auto;
+  max-height: 55vh;
+  touch-action: pan-x pan-y;
+}
+.relay-table th,
+.relay-table td {
+  padding: 6px;
+  text-align: center;
+  background: var(--p-parch-light);
+}
+.relay-table th,
+.relay-table tr:first-child td {
+  position: sticky;
+  left: 0;
+  background: var(--surface-frame);
+  color: var(--ink-on-dark);
+}
+.relay-table tr:first-child > * {
+  top: 0;
+  z-index: 1;
+}
+.relay-table td[data-value='1.5'] {
+  background: var(--sea);
+  color: var(--ink-on-dark);
+}
+.relay-table td[data-value='0.75'] {
+  background: var(--p-gold);
+}
+.relay a {
+  color: var(--ink-cool);
+}
+@media (max-width: 600px) {
+  .relay-pick {
+    grid-template-columns: 1fr;
+  }
+  .relay-moves {
+    grid-template-columns: 1fr 1fr;
+  }
+  .relay {
+    font-size: 14px;
+  }
+  .relay-map button {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .relay-person,
+  .relay-line > span:first-child {
+    transition: none;
+  }
+}

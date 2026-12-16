@@ -1,0 +1,150 @@
+.revamp .ts {
+  --lane-blossom: #d84e70;
+  --lane-sky: #218886;
+  --lane-harvest: #af4e20;
+  --lane-water: #20468b;
+  --lane-drop: #d4f6ff87;
+  --lane-gold: #ffeb7a;
+  --lane-ink: #55344c;
+  --lane-shadow: #68393752;
+  --lane-glow: #ffe574f0;
+  --lane-evening: #38247257;
+  --lane-morning: #ffb35317;
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  background: var(--surface-dim);
+  color: var(--ink);
+  font: clamp(14px, 1.8vw, 16px)/1.4 var(--font-ui);
+  padding: 6px;
+  touch-action: pan-y;
+}
+.ts .ts-book {
+  width: min(680px, 100%);
+  height: min(850px, 100%);
+  max-height: calc(100dvh - 24px);
+  box-sizing: border-box;
+  background: var(--surface-panel);
+  border: 5px solid var(--surface-frame);
+  box-shadow: var(--shadow-panel);
+  padding: clamp(10px, 2vw, 20px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.ts :is(button, input, select) {
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface-panel-light);
+  box-sizing: border-box;
+  border: 2px solid var(--surface-frame);
+  padding: 6px 10px;
+  min-height: 40px;
+  max-width: 100%;
+  cursor: pointer;
+  border-radius: 0;
+}
+.ts button {
+  background: var(--surface-frame);
+  color: var(--ink-on-dark);
+  box-shadow: var(--shadow-btn);
+  padding-bottom: 10px;
+}
+.ts button:is(:hover, [aria-pressed='true']) {
+  background: var(--accent-light);
+  color: var(--ink);
+}
+.ts button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.ts :focus-visible {
+  outline: 3px solid var(--accent-dark);
+  outline-offset: 2px;
+}
+.ts h2,
+.ts h3,
+.ts p {
+  margin: 8px 0;
+}
+.ts .ts-row,
+.ts .ts-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+}
+.ts .ts-row {
+  margin: 10px 0;
+}
+.ts nav,
+.ts .ts-wares {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 14px 0;
+}
+.ts canvas {
+  image-rendering: pixelated;
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+}
+.ts .ts-quote {
+  padding: 10px;
+  background: var(--surface-panel-light);
+  border-left: 4px solid var(--accent-dark);
+}
+.ts .ts-rule,
+.ts header {
+  border-bottom: 2px solid var(--accent-dark);
+  padding-bottom: 10px;
+}
+.ts bdi {
+  font: 700 25px/1.25 var(--font-ar);
+}
+.ts small {
+  display: block;
+  color: var(--ink-muted);
+  font-size: 0.88em;
+}
+.ts summary {
+  cursor: pointer;
+  padding-block: 14px;
+}
+.ts .ts-list {
+  overflow: auto;
+  max-height: 50dvh;
+}
+@media (max-width: 510px) {
+  .ts nav,
+  .ts .ts-wares {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ts button {
+    padding-inline: 7px;
+  }
+  .ts input {
+    width: 60%;
+  }
+}
+
+.ts .ts-pairs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.ts .ts-pairs button {
+  min-height: 60px;
+  padding-inline: 2px;
+}
+.ts .ts-pairs button:disabled {
+  background: var(--accent-light);
+  color: var(--ink);
+  opacity: 1;
+}
+.ts .ts-pairs button[aria-pressed='true'] {
+  background: var(--surface-panel-light);
+}

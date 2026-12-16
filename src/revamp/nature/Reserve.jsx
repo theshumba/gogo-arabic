@@ -24,6 +24,7 @@ import {
   gear,
 } from './field.js';
 import './reserve.css';
+import Ranch from './Pasture.jsx';
 const root = import.meta.env.BASE_URL + 'assets/';
 const former = root + 'opening/';
 const kenmi = root + 'kenmi/base/';
@@ -201,6 +202,7 @@ function Outing({ state: s, save, sound }) {
   const [last, setLast] = useState(''),
     [manual, setManual] = useState(false);
   const settings = useSettings();
+  const competing = s.contest && s.contest.length < 3;
   const calm = manual || settings.reducedMotion;
   const [where, setWhere] = useState(0);
   const marker = useRef(null),
@@ -235,7 +237,7 @@ function Outing({ state: s, save, sound }) {
   const { weather, tide } = conditions(s);
   const editing = (k, v) => {
     setLast('');
-    save({ ...s, [k]: Number(v), target: null });
+    save({ ...s, [k]: Number(v), target: null, contest: k === 'site' ? null : s.contest });
   };
   return (
     <>
@@ -324,7 +326,11 @@ function Outing({ state: s, save, sound }) {
             .map(([k, name, list]) => (
               <label key={k}>
                 {name}
-                <select value={s[k]} onChange={(e) => editing(k, e.target.value)}>
+                <select
+                  disabled={k === 'site' && !!competing}
+                  value={s[k]}
+                  onChange={(e) => editing(k, e.target.value)}
+                >
                   {list.map((text, i) => (
                     <option key={text} value={i}>
                       {text}
@@ -334,6 +340,34 @@ function Outing({ state: s, save, sound }) {
               </label>
             ))}
         </div>
+      )}
+      {mode === 'fish' && (
+        <>
+          <div className="fg-row">
+            <strong>Three casts · Best here {s.records[s.site]} / 300</strong>
+            {!round && (
+              <button
+                onClick={() => {
+                  save({ ...s, contest: competing ? null : [], target: null });
+                  setLast('');
+                }}
+              >
+                {competing ? 'Leave contest' : 'Start contest'}
+              </button>
+            )}
+          </div>
+          {s.contest && (
+            <p role="status">
+              {competing
+                ? 'Lift three times. Aim for the centre for 100 points each.'
+                : 'Finished!'}{' '}
+              {s.contest.join(' + ')}{' '}
+              {s.contest.length === 3
+                ? ' = ' + s.contest.reduce((sum, n) => sum + n, 0) + ' points'
+                : ''}
+            </p>
+          )}
+        </>
       )}
       <p className="fg-small">
         {mode === 'fish'
@@ -574,7 +608,7 @@ function Sanctuary({ state: s, save }) {
   );
 }
 
-const screens = { Shore: Outing, Fish: Archive, Museum, Sanctuary };
+const screens = { Shore: Outing, Fish: Archive, Museum, Sanctuary, Paddock: Ranch };
 export default function Reserve({ onClose, sound }) {
   const [state, setState] = useState(loadField);
   const [tab, setTab] = useState('Shore');

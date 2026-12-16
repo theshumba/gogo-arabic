@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { carried, bagUnlocked } from '../../bag.js';
 import { WORDS } from '../../../data/opening/learning.js';
-import { quiet, playWord } from '../sound.js';
+import { invitations } from '../../story/supper.js';
+import { voiceFor, quiet, playWord } from '../sound.js';
 import './bag.css';
 
 // The bag (approved mockup "Bag"): what the player is carrying right now, each thing with its Arabic
@@ -17,6 +18,7 @@ function Icon({ item, size }) {
 
 function BagPanel({ opening, onClose, sound }) {
   const items = carried(opening?.facts || {});
+  if(opening.facts?.supperBook)items.push({id:'supper',icon:'notes',en:'Seven evenings',word:'safha',count:1,text:invitations.map(row=>WORDS[row[2]].ar).join(' · ')});
   const [selectedId, setSelectedId] = useState(items[0]?.id || null);
   const selected = items.find((i) => i.id === selectedId) || items[0] || null;
   const word = selected?.word && WORDS[selected.word];
@@ -70,7 +72,7 @@ function BagPanel({ opening, onClose, sound }) {
               </>
             ) : null}
             <div className="bag-actions">
-              {word && <button hidden={quiet()} type="button" className="btn btn-dark" onClick={() => playWord(selected.word, word.ar)}>Hear it</button>}
+              {word && <button hidden={quiet()||!voiceFor(selected.word,word.ar)} type="button" className="btn btn-dark" onClick={() => playWord(selected.word, word.ar)}>Hear it</button>}
               <button type="button" className="btn" onClick={onClose}>Back</button>
             </div>
           </div>
@@ -86,6 +88,6 @@ export default {
   label: 'Bag',
   ar: 'حَقِيبَة',
   // Joins the menu the first time the story hands the player something to carry.
-  unlocked: (opening) => bagUnlocked(opening?.facts || {}),
+  unlocked: (opening) => !!opening?.facts?.supperBook || bagUnlocked(opening?.facts || {}),
   Panel: BagPanel,
 };

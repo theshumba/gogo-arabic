@@ -1,0 +1,59 @@
+.fg .ranch-grass {
+  --grass: #88ba52;
+  --grass-shadow: #305b4b6b;
+  --blade: #659e3c;
+  --sun-tip: #fbec9e;
+  --wood: #bd8049;
+  --beam: #734039;
+  --stable: #38223b;
+  --straw: #edbf47;
+  --roof: #bc503c;
+  --roof-light: #ed8550;
+  --shade-cloth: #287a80;
+  --rain: #dfecff87;
+  width: 100%;
+  margin: 10px 0 14px;
+}
+.fg .ranch-season-1 {
+  --grass: #aec85d;
+  --blade: #849a4c;
+}
+.fg .ranch-season-2 {
+  --grass: #c0a453;
+  --blade: #8e743d;
+}
+.fg .ranch-season-3 {
+  --grass: #668d6e;
+  --blade: #436b5a;
+}
+.fg nav {
+  grid-template-columns: repeat(5, 1fr);
+}
+@media (max-width: 580px) {
+  .fg nav {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .fg nav button:last-child {
+    grid-column: 1/-1;
+  }
+}
+.fg .ranch-lesson {
+  padding: 10px;
+  background: var(--surface-panel-light);
+  margin: 12px 0;
+}
+.fg .ranch-grass {
+  --awning: #55b1a4;
+}
+.fg .ranch-idle {
+  animation: ranch-breathe 2s steps(1) infinite;
+}
+@keyframes ranch-breathe {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  78% {
+    transform: translateX(-32px);
+  }
+}

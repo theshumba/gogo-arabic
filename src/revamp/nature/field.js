@@ -69,6 +69,8 @@ export function fresh() {
     friend: 0,
     care: friends.map(() => ({ bond: 0, needs: [0, 0, 0] })),
     target: null,
+    contest: null,
+    records: [0, 0, 0, 0, 0, 0],
   };
 }
 export function loadField() {
@@ -93,7 +95,10 @@ export const conditions = (s) => ({
 });
 export const activeFriend = (s) =>
   s.care[s.friend].bond > 0 && s.care[s.friend].needs.every((value) => value < 6);
-export const track = (s, id) => (SPECIES[id] ? { ...s, ...gear(id), target: id } : s);
+export const track = (s, id) =>
+  SPECIES[id]
+    ? { ...s, ...gear(id), target: id, contest: gear(id).site === s.site ? s.contest : null }
+    : s;
 export function encounter(s, bug = false) {
   const { tide, weather } = conditions(s);
   const matches = (id) =>
@@ -137,6 +142,17 @@ export function land(s, round, pos) {
           }
     ),
   };
+  if (!bug && s.contest && s.contest.length < 3) {
+    const score = miss
+      ? 0
+      : Math.max(1, Math.round(100 * (1 - Math.abs(pos - centre) / tolerance)));
+    const casts = [...s.contest, score];
+    next.contest = casts;
+    if (casts.length === 3) {
+      const total = casts.reduce((sum, n) => sum + n, 0);
+      next.records = s.records.map((best, i) => (i === s.site ? Math.max(best, total) : best));
+    }
+  }
   if (miss) return [next, 'It slipped away. Try lifting the net inside the gold ring.'];
   if (bug) {
     const known = s.bugs.includes(id);

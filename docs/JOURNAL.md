@@ -3159,4 +3159,12 @@ Melusi asked to play it away from the development machine. A separate release we
 
 Outside the story there was a little house to furnish, a garden to tend, a field guide with three hundred real fish and a chart with three hundred destinations. The chart had twelve clusters and twenty variations on each of sixty-four kinds of country. Travelling meant paying a fare, reading a clue and deciding what to take or leave behind. It did not turn those places into another three hundred streets.
 
-Where the story stands, the preview is live. After Mum gives the errand, the menu opens onto the new places. The townsfolk and their trades are still arriving.
+### 327. Seven evenings
+
+Melusi took online play off the list for now. The five runners on the other side of a beacon trial could come from the same town as the player. The race could carry on at the pace of a turn, against the clock or with both captains making their own decisions. The rules took a move from each side. Nothing had to leave the machine.
+
+The larger question was what all those new places had to do with Mum. When Amal returned from the water, she could show Mum the fish in her notebook. A cooked dish needed a plate. A gift meant a return trip to the market. Seven things she could do away from home now gave them seven reasons to sit together. There was no extra exam to open the road.
+
+The forty-eight districts also sent letters. A word earned a stamp. Two possible replies led to different news, and eighteen later letters could bring that news back. On the travel chart each of the 1,280 little maps now let the player walk to its five landmarks.
+
+Where the story stands, the family table, the letters, the trades, the paddock, the footpaths and the beacon races are in the local game. The public preview still has the first three activities.

@@ -7,8 +7,10 @@
 const prices = ['price_asal', 'price_qumash', 'price_sabun'];
 
 export const ITEMS = [
+  {id:'the-knot',icon:'wool-bag',en:'Mum’s basket',word:'salla',from:'basketKnot',until:'heardMumRoad',
+    line:f=>f.boundManuscript?'Sakina’s knot. Leave it for Mum.':f.openedKnot?'Seven pages in the lining. You tied it back yourself.':'Leave this knot for Sakina. You can inspect the sewing in the kitchen.'},
   { id: 'bread', icon: 'bread', en: 'Warm bread', word: 'khubz', from: 'bread', until: 'delivered',
-    line: () => 'For Mum. She is waiting for it at home.' },
+    line: f => f.loafShared?'Half a loaf for Mum. Hassan has the other half.':'For Mum. She is waiting for it at home.' },
   { id: 'hassans-bag', icon: 'wool-bag', en: "Hassan's bag", word: 'haqiba', from: 'foundBag', until: 'returnedBag',
     line: () => 'For Hassan, the traveller who dropped it on the road north.' },
   { id: 'jaddahs-ring', icon: 'ring', en: "Jaddah's ring", word: 'khatam', from: 'foundRing', until: 'returnedRing',

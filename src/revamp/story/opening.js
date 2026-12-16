@@ -1,3 +1,4 @@
+import { kitchenTable } from './supper.js';
 import { kitchen, loafChoice, breakfast, homecoming, firstMorning } from './basket.js';
 import { store } from '../../store/store.js';
 import { setOpeningProfile, hearOpeningWord, setOpeningFact, startOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
@@ -133,7 +134,7 @@ function mum(o) {
     ];
   }
   const f = o.facts || {};
-  if (!f.metMum) {
+  if (!f.metMum || !f.errand) {
     return [
       { kind: 'say', ...MUM, phrase: 'sabah' },
       { kind: 'reply', ...MUM, prompt: "Answer Mum's good morning", answer: 'sabahReply', wrong: ['shukran'], gentle: 'Mum smiles and waits. Try the morning reply.' },
@@ -249,6 +250,10 @@ const STORY = {
 export function storyFor(type, placeId, key) {
   const o = store.getState().opening || {};
   if(type==='talk' && placeId==='palace-gate' && key==='faris' && o.facts.royalMasterPassed) return firstMorning(o.facts);
+  if(type==='talk' && placeId==='downstairs' && key==='umm' && o.facts.delivered && (!o.facts.boundManuscript || o.facts.heardMumRoad || !o.facts.basketKnot)){
+    const invitation = kitchenTable(o.facts);
+    if(invitation.length)return [...mum(o),...invitation];
+  }
   const fn = STORY[placeId]?.[type]?.[key];
   const steps = fn ? fn(o) : null;
   // A page usually arrives inside the master's challenge (src/revamp/shell/Moment.jsx). One earned

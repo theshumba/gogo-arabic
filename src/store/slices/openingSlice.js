@@ -66,6 +66,10 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   setOpeningFact(state, { payload }) {
     if (payload === 'boundManuscript' && state.facts.royalMasterPassed) state.facts.boundManuscript = true;
     if (['errand', 'metMum', 'greetedFatima', 'readSign'].includes(payload)) state.facts[payload] = true;
+    if (typeof payload === 'string' && /^supper[0-6]$/.test(payload) && state.facts.delivered) {
+      state.facts[payload]=true;
+      if (Array.from({length:7},(_,i)=>state.facts['supper'+i]).every(Boolean))state.facts.supperBook=true;
+    }
     const routes = ['loafHome','loafShared','loafLayla'];
     if (routes.includes(payload) && state.facts.bread && !state.facts.delivered && !routes.some(k=>state.facts[k])) state.facts[payload] = true;
     const morning = {

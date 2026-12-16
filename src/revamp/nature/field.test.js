@@ -58,3 +58,16 @@ it('allows all insects to be released and fossils found without duplicate record
   for (let i = 0; i < fossils.length; i++) for (let j = 0; j < 16; j++) s = excavate(s, j)[0];
   expect(s.excavated.length).toBe(fossils.length);
 });
+it('counts three casts including a miss, keeps the record and leaves free fishing untouched', () => {
+  let s = { ...fresh(), contest: [] };
+  const r = encounter(s);
+  s = land(s, r, 0)[0];
+  expect(s.contest).toEqual([0]);
+  for (let i = 0; i < 4; i++) {
+    const cast = encounter(s);
+    s = land(s, cast, cast.centre)[0];
+  }
+  expect(s.contest).toEqual([0, 100, 100]);
+  expect(s.records[0]).toBe(200);
+  expect(track(s, 151).contest).toBeNull();
+});

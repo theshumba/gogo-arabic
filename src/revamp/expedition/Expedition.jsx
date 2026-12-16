@@ -17,6 +17,7 @@ import {
   csv,
 } from './routes.js';
 import { clusters } from './regions.js';
+import { terrain, startWalk, here, step, routeTo, advance, directions } from './walk.js';
 import { paint } from './map.js';
 import './expedition.css';
 
@@ -30,29 +31,58 @@ function download(kind) {
   setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
 
-function Chart({ site, state, pick, selected }) {
+function Chart({ site, state, pick, selected, walk, aim }) {
   const ref = useRef(null);
-  useEffect(() => paint(ref.current, site, state), [site, state]);
+  useEffect(() => paint(ref.current, site, state, walk), [site, state, walk]);
   const mask = surveyed(state, site);
   return (
-    <div className="ex-chart">
-      <canvas ref={ref} width={320} height={192} aria-label={'Chart of ' + site.name} />
+    <div className={walk ? 'ex-chart ex-walking' : 'ex-chart'}>
+      <canvas
+        ref={ref}
+        onClick={
+          walk
+            ? (event) => {
+                const box = event.currentTarget.getBoundingClientRect();
+                aim({
+                  x: Math.floor(((event.clientX - box.left) * 20) / box.width),
+                  y: Math.floor(((event.clientY - box.top) * 12) / box.height),
+                });
+              }
+            : undefined
+        }
+        width={320}
+        height={192}
+        aria-label={'Chart of ' + site.name}
+      />
       {chart(site).map((p) => (
         <button
           key={p.i}
           className="ex-pin"
-          aria-pressed={selected === p.i}
+          aria-label={walk ? 'Walk to ' + p.kind : undefined}
+          aria-pressed={walk ? walk.x === p.x && walk.y === p.y : selected === p.i}
           style={{ left: (p.x + 0.5) * 5 + '%', top: ((p.y + 0.5) * 100) / 12 + '%' }}
-          onClick={() => pick(p.i)}
+          onClick={() => (walk ? aim(p) : pick(p.i))}
         >
-          {mask & (1 << p.i) ? '✓ ' : ''}
-          {p.kind}
+          {walk ? (
+            mask & (1 << p.i) ? (
+              '✓'
+            ) : (
+              p.i + 1
+            )
+          ) : (
+            <>
+              {mask & (1 << p.i) ? '✓ ' : ''}
+              {p.kind}
+            </>
+          )}
         </button>
       ))}
     </div>
   );
 }
 export default function Expedition({ onClose }) {
+  const [walk, walkTo] = useState(null);
+  const actions = useRef(null);
   const [st, set] = useState(loadState);
   const [page, show] = useState('Chart');
   const [selected, pick] = useState(0),
@@ -76,6 +106,59 @@ export default function Expedition({ onClose }) {
   const forecast = weatherAt(w, site, st.turn),
     cost = effort(st, point),
     ecology = st.health[w.id] ?? 3;
+  const board = terrain(site);
+  const nearby = walk && here(board, walk);
+  const waiting = walk && !walk.open;
+  useEffect(() => {
+    if (page !== 'Chart' || !walk?.path.length) return;
+    const timer = setTimeout(() => walkTo(advance), 115);
+    return () => clearTimeout(timer);
+  }, [walk, page]);
+  function approach(next) {
+    if (next && (!walk || walk.open || actions.current?.contains(document.activeElement))) {
+      panel.current?.focus({ preventScroll: true });
+      requestAnimationFrame(() =>
+        panel.current?.querySelector('.ex-chart')?.scrollIntoView({ block: 'nearest' })
+      );
+    }
+    walkTo(next);
+    hint(false);
+    tell('');
+  }
+  function interact() {
+    if (!nearby || walk.path.length) return;
+    pick(nearby.i);
+    walkTo({ ...walk, open: true, blocked: false });
+    requestAnimationFrame(() => {
+      const node = actions.current;
+      if (!node) return;
+      node.focus({ preventScroll: true });
+      node.scrollIntoView({ block: 'nearest' });
+    });
+  }
+  function aim(tile) {
+    if (tile.x === walk.x && tile.y === walk.y && nearby) interact();
+    else approach(routeTo(board, walk, tile));
+  }
+  function onKey(event) {
+    if (page !== 'Chart' || !walk || event.altKey || event.metaKey || event.ctrlKey) return;
+    const d = directions.find((d) => d.keys.includes(event.code));
+    if (!d && event.code !== 'KeyE') return;
+    event.preventDefault();
+    event.stopPropagation();
+    if (d) {
+      if (!panel.current?.contains(document.activeElement))
+        panel.current?.focus({ preventScroll: true });
+      approach(step(board, walk, d));
+    } else interact();
+  }
+  // A tapped button may disappear when an encounter begins. Keep keys routed
+  // to this modal while its walking mode is visible, including after a survey.
+  useEffect(() => {
+    if (!walk || page !== 'Chart') return;
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  });
   const isDone = Boolean(mask & (1 << point.i));
   const panel = useRef(null);
   useEffect(() => {
@@ -123,6 +206,7 @@ export default function Expedition({ onClose }) {
   }
   function go() {
     if (dest.id !== st.site && !change({ type: 'travel', site: dest.id, mode })) return;
+    walkTo(null);
     pick(0);
     hint(false);
     tell('');
@@ -180,6 +264,8 @@ export default function Expedition({ onClose }) {
                   {site.name} · {forecast.temperature} °C · {forecast.weather} · {forecast.event}
                 </p>
                 <Chart
+                  walk={walk}
+                  aim={aim}
                   state={st}
                   site={site}
                   selected={selected}
@@ -189,82 +275,154 @@ export default function Expedition({ onClose }) {
                     hint(false);
                   }}
                 />
+                {walk ? (
+                  <div className="ex-foot">
+                    <div className="ex-pad" role="group" aria-label="Walking directions">
+                      {directions.map((d) => (
+                        <button
+                          key={d.name}
+                          aria-label={'Move ' + d.name.toLowerCase()}
+                          onClick={() => approach(step(board, walk, d))}
+                        >
+                          {d.icon}
+                        </button>
+                      ))}
+                    </div>
+                    <div className="ex-foot-info">
+                      <div role="status">
+                        {walk.blocked
+                          ? 'Path blocked. Try another way.'
+                          : walk.path.length
+                            ? 'Following the trail…'
+                            : nearby
+                              ? nearby.kind + ' · ' + nearby.title
+                              : 'Tap a marker or use arrows / WASD.'}
+                      </div>
+                      <div className="ex-actions">
+                        <button
+                          className="primary"
+                          disabled={!nearby || !!walk.path.length}
+                          onClick={interact}
+                        >
+                          Interact (E)
+                        </button>
+                        <button onClick={() => approach(null)}>Map view</button>
+                      </div>
+                    </div>
+                  </div>
+                ) : (
+                  <button
+                    className="primary"
+                    onClick={() => approach(startWalk(site, st.position))}
+                  >
+                    Explore on foot
+                  </button>
+                )}
                 <p>
                   {marks}/5 mapped · Habitat {ecology}/5 · {w.fauna} · {w.flora}
                 </p>
                 <p>{site.mechanic}</p>
               </section>
-              <section className="ex-side">
-                <div className="ex-kicker">
-                  {point.kind} · {cost} provisions
-                </div>
-                <h3>{point.title}</h3>
-                {isDone ? (
-                  <p>
-                    {marks === 5
-                      ? 'The whole chart is complete. Choose Travel to start a fresh route.'
-                      : 'Already mapped. Choose another landmark on the chart.'}
-                  </p>
-                ) : selected === 4 && marks < 3 ? (
-                  <p>Map three other landmarks to reveal the vault. You still need {3 - marks}.</p>
-                ) : cost > st.supplies ? (
-                  <p>Rest to replenish your provisions before setting out.</p>
-                ) : (
+              <section className="ex-side" tabIndex={-1} ref={actions}>
+                {waiting ? (
                   <>
-                    <p>{point.question}</p>
-                    <div className="ex-actions">
-                      {point.options.map((id) => (
-                        <button className="ex-word" key={id} onClick={() => answer(id)}>
-                          <bdi dir="rtl" lang="ar">
-                            {WORDS[id].ar}
-                          </bdi>
-                          <small>{WORDS[id].tr}</small>
-                          {help && <small>{WORDS[id].en}</small>}
+                    <div className="ex-kicker">On foot</div>
+                    <h3>Follow the gold paths</h3>
+                    <p>Pick a stop to walk there. Use Interact or press E when you arrive.</p>
+                    <div className="ex-stops">
+                      {board.pins.map((p) => (
+                        <button key={p.i} aria-pressed={nearby?.i === p.i} onClick={() => aim(p)}>
+                          {p.i + 1} · {p.kind} {mask & (1 << p.i) ? '✓' : ''}
                         </button>
                       ))}
                     </div>
-                    <button className="ex-link" onClick={() => hint(!help)}>
-                      {help ? 'Hide meanings' : 'Show meanings'}
-                    </button>
-                    <p>After a correct answer</p>
+                  </>
+                ) : (
+                  <>
+                    <div className="ex-kicker">
+                      {point.kind} · {cost} provisions
+                    </div>
+                    <h3>{point.title}</h3>
+                    {isDone ? (
+                      <p>
+                        {marks === 5
+                          ? 'The whole chart is complete. Choose Travel to start a fresh route.'
+                          : 'Already mapped. Choose another landmark on the chart.'}
+                      </p>
+                    ) : selected === 4 && marks < 3 ? (
+                      <p>
+                        Map three other landmarks to reveal the vault. You still need {3 - marks}.
+                      </p>
+                    ) : cost > st.supplies ? (
+                      <p>Rest to replenish your provisions before setting out.</p>
+                    ) : (
+                      <>
+                        <p>{point.question}</p>
+                        <div className="ex-actions">
+                          {point.options.map((id) => (
+                            <button className="ex-word" key={id} onClick={() => answer(id)}>
+                              <bdi dir="rtl" lang="ar">
+                                {WORDS[id].ar}
+                              </bdi>
+                              <small>{WORDS[id].tr}</small>
+                              {help && <small>{WORDS[id].en}</small>}
+                            </button>
+                          ))}
+                        </div>
+                        <button className="ex-link" onClick={() => hint(!help)}>
+                          {help ? 'Hide meanings' : 'Show meanings'}
+                        </button>
+                        <p>After a correct answer</p>
+                        <div className="ex-actions">
+                          <button
+                            disabled={ecology <= 1}
+                            aria-pressed={collect && ecology > 1}
+                            onClick={() => gather(true)}
+                          >
+                            Take a sample
+                          </button>
+                          <button
+                            aria-pressed={!collect || ecology <= 1}
+                            onClick={() => gather(false)}
+                          >
+                            Protect for a fare
+                          </button>
+                        </div>
+                        {ecology <= 1 && (
+                          <p>The habitat needs time to recover. Samples are paused.</p>
+                        )}
+                      </>
+                    )}
+                    <p role="status">{note}</p>
                     <div className="ex-actions">
                       <button
-                        disabled={ecology <= 1}
-                        aria-pressed={collect && ecology > 1}
-                        onClick={() => gather(true)}
+                        onClick={() => {
+                          change({ type: 'rest' });
+                          tell('Rested one day. Provisions full.');
+                        }}
                       >
-                        Take a sample
+                        Rest a day
                       </button>
-                      <button aria-pressed={!collect || ecology <= 1} onClick={() => gather(false)}>
-                        Protect for a fare
-                      </button>
+                      {isDone && (!walk || marks === 5) && (
+                        <button
+                          className="primary"
+                          onClick={() => {
+                            if (marks === 5) show('Travel');
+                            else pick(chart(site).find((p) => !(mask & (1 << p.i))).i);
+                            tell('');
+                          }}
+                        >
+                          {marks === 5 ? 'Travel' : 'Next landmark'}
+                        </button>
+                      )}
+                      {walk && marks < 5 && (
+                        <button onClick={() => approach({ ...walk, open: false })}>
+                          Keep walking
+                        </button>
+                      )}
                     </div>
-                    {ecology <= 1 && <p>The habitat needs time to recover. Samples are paused.</p>}
                   </>
                 )}
-                <p role="status">{note}</p>
-                <div className="ex-actions">
-                  <button
-                    onClick={() => {
-                      change({ type: 'rest' });
-                      tell('Rested one day. Provisions full.');
-                    }}
-                  >
-                    Rest a day
-                  </button>
-                  {isDone && (
-                    <button
-                      className="primary"
-                      onClick={() => {
-                        if (marks === 5) show('Travel');
-                        else pick(chart(site).find((p) => !(mask & (1 << p.i))).i);
-                        tell('');
-                      }}
-                    >
-                      {marks === 5 ? 'Travel' : 'Next landmark'}
-                    </button>
-                  )}
-                </div>
               </section>
             </div>
           )}

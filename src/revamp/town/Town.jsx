@@ -1,0 +1,468 @@
+import { useEffect, useRef, useState } from 'react';
+import { WORDS } from '../../data/opening/learning.js';
+import {
+  key,
+  read,
+  neighbours,
+  lanes,
+  times,
+  spots,
+  toDate,
+  fairs,
+  place,
+  wares,
+  prices,
+  trade,
+  visit,
+  order,
+  serve,
+  nextDay,
+} from './town.js';
+import Street from './Street.jsx';
+import Pairs from './Pairs.jsx';
+import './town.css';
+
+function Label({ i }) {
+  const word = WORDS[wares[i]];
+  return (
+    <span>
+      <bdi dir="rtl" lang="ar">
+        {word.ar}
+      </bdi>{' '}
+      {word.tr} · {word.en}
+    </span>
+  );
+}
+
+function Directory({ s, update, go }) {
+  const [q, search] = useState('');
+  const [filter, setFilter] = useState('This lane');
+  const p = neighbours[s.id];
+  const visible = neighbours.filter((n) => {
+    if (
+      q &&
+      !n.name.toLowerCase().includes(q.toLowerCase()) &&
+      !n.job.toLowerCase().includes(q.toLowerCase())
+    )
+      return false;
+    switch (filter) {
+      case 'This lane':
+        return p.lane === n.lane;
+      case 'Birthdays':
+        return n.birthday === s.day % 28;
+      case 'Met':
+        return !!s.friends[n.id];
+      default:
+        return true;
+    }
+  });
+  return (
+    <>
+      <div className="ts-row">
+        <select
+          aria-label="Choose lane"
+          value={p.lane}
+          onChange={(e) => {
+            update({ ...s, id: Number(e.target.value) * 20 });
+            setFilter('This lane');
+            search('');
+          }}
+        >
+          {lanes.map((lane, i) => (
+            <option value={i} key={lane}>
+              {lane} Lane
+            </option>
+          ))}
+        </select>
+        <select aria-label="Show" value={filter} onChange={(e) => setFilter(e.target.value)}>
+          {['This lane', 'All', 'Birthdays', 'Met'].map((a) => (
+            <option key={a}>{a}</option>
+          ))}
+        </select>
+      </div>
+      <div className="ts-row">
+        <input
+          placeholder="Name or work"
+          aria-label="Find a neighbour"
+          value={q}
+          onChange={(e) => {
+            search(e.target.value);
+            setFilter('All');
+          }}
+        />
+        <span>
+          {visible.length} of {neighbours.length}
+        </span>
+      </div>
+      <div className="ts-list">
+        {visible.map((n) => (
+          <div key={n.id} className="ts-row ts-rule">
+            <div>
+              <strong>{n.name}</strong> · {n.job}
+              <small>
+                {lanes[n.lane]} Lane · {spots[place(n.id, s.day, s.period)]} ·{' '}
+                {s.friends[n.id]?.points || 0}/20
+              </small>
+            </div>
+            <button
+              onClick={() => {
+                update({ ...s, id: n.id });
+                go('Visit');
+              }}
+            >
+              Visit
+            </button>
+          </div>
+        ))}
+        {!visible.length && <p>Try another name or choose All.</p>}
+      </div>
+    </>
+  );
+}
+
+function Visit({ s, update, go }) {
+  const p = neighbours[s.id],
+    info = s.friends[p.id] || {};
+  const today = p.birthday === s.day % 28;
+  const here = spots[place(p.id, s.day, s.period)];
+  const [note, say] = useState('');
+  const met = info.talk === s.day,
+    given = info.gift === s.day;
+  const points = info.points || 0;
+  const design = s.designs[p.lane] || {};
+  function decorate(id, value) {
+    update({ ...s, designs: { ...s.designs, [p.lane]: { ...design, [id]: Number(value) } } });
+  }
+  return (
+    <>
+      <div className="ts-row">
+        <strong>
+          {lanes[p.lane]} Lane · {here}
+        </strong>
+        <button onClick={() => go('Photo')}>Photo mode</button>
+      </div>
+      <Street
+        s={s}
+        choose={(id) => {
+          say('');
+          update({ ...s, id });
+        }}
+      />
+      <div className="ts-row">
+        <button
+          aria-label="Previous neighbour"
+          onClick={() => {
+            say('');
+            update({ ...s, id: (s.id + 499) % 500 });
+          }}
+        >
+          Prev
+        </button>
+        <strong>
+          {p.name} · {p.job}
+        </strong>
+        <button
+          aria-label="Next neighbour"
+          onClick={() => {
+            say('');
+            update({ ...s, id: (s.id + 1) % 500 });
+          }}
+        >
+          Next
+        </button>
+      </div>
+      <p className="ts-quote" role="status">
+        {note ||
+          (given
+            ? '“I set your gift by the door so I wouldn’t forget to take it home.”'
+            : met
+              ? '“I’ll see you again tomorrow.”'
+              : points > 0
+                ? '“Come in! I was hoping to see you again.”'
+                : 'Say hello. Tap another neighbour in the street to visit them.')}
+      </p>
+      <div className="ts-row">
+        <button
+          disabled={met}
+          onClick={() => {
+            update(visit(s));
+            say(
+              '“' +
+                (info.gift != null && !given ? 'I remember what you brought me. ' : '') +
+                p.line +
+                '”'
+            );
+          }}
+        >
+          {met ? 'Spoken today' : 'Say hello'}
+        </button>
+        <span>
+          {points >= 12 ? 'Close friend' : points >= 5 ? 'Friend' : 'Neighbour'} · {points}/20
+        </span>
+      </div>
+      <p>
+        Favourite gift · <Label i={p.like} /> · {s.inventory[p.like]} in bag
+      </p>
+      <div className="ts-row">
+        <button
+          disabled={given}
+          onClick={() => {
+            if (!s.inventory[p.like]) return go('Market');
+            update(visit(s, true));
+            say('“You remembered my favourite. Thank you!”');
+          }}
+        >
+          {given ? 'Gift given' : s.inventory[p.like] ? 'Give gift' : 'Find at market'}
+        </button>
+        <span>
+          {today ? 'Birthday today · double gift points' : 'Birthday · ' + toDate(p.birthday)}
+        </span>
+      </div>
+      <small>{times.map((t, i) => t + ' · ' + spots[place(p.id, s.day, i)]).join(' / ')}</small>
+      <details>
+        <summary>Decorate {lanes[p.lane]} Lane</summary>
+        <div className="ts-row">
+          <label>
+            Frontage{' '}
+            <select
+              value={design.style ?? p.lane % 3}
+              onChange={(e) => decorate('style', e.target.value)}
+            >
+              {['Blue tiles', 'Arches', 'Towers'].map((t, i) => (
+                <option key={t} value={i}>
+                  {t}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Border{' '}
+            <select
+              value={design.trim ?? p.lane % 3}
+              onChange={(e) => decorate('trim', e.target.value)}
+            >
+              {['Flowers', 'Pots', 'Dates'].map((t, i) => (
+                <option key={t} value={i}>
+                  {t}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+      </details>
+    </>
+  );
+}
+
+function Market({ s, update, go }) {
+  const p = neighbours[s.id];
+  const [message, say] = useState('');
+  const items = [p.like, ...wares.map((_, i) => i).filter((i) => p.like !== i)];
+  return (
+    <>
+      <p>Buy or sell for the same price. Serve at the fair to earn more.</p>
+      <div className="ts-row">
+        <button onClick={() => go('Visit')}>Visit {p.name}</button>
+        <span role="status">{message}</span>
+      </div>
+      {items.map((i) => (
+        <div key={i} className="ts-row ts-rule">
+          <div>
+            <Label i={i} />
+            <small>
+              {s.inventory[i]} in bag {p.like === i ? '· Favourite' : ''}
+            </small>
+          </div>
+          <div className="ts-actions">
+            {[true, false].map((buy) => (
+              <button
+                key={String(buy)}
+                disabled={buy ? s.coins < prices[i] : !s.inventory[i]}
+                onClick={() => {
+                  update(trade(s, i, buy));
+                  say((buy ? 'Bought ' : 'Sold ') + WORDS[wares[i]].en + '.');
+                }}
+              >
+                {buy ? 'Buy' : 'Sell'} · {prices[i]}
+              </button>
+            ))}
+          </div>
+        </div>
+      ))}
+    </>
+  );
+}
+
+function Fair({ s, update }) {
+  const [note, say] = useState('');
+  const [hint, reveal] = useState(false);
+  const season = Math.floor(s.day / 7) % 4;
+  const [cards, showCards] = useState(false);
+  const item = order(s);
+  const word = WORDS[wares[item]];
+  return (
+    <>
+      <div className="ts-row">
+        <h3>{fairs[season]}</h3>
+        <div className="ts-actions">
+          <button aria-pressed={!cards} onClick={() => showCards(false)}>
+            Your stall
+          </button>
+          <button aria-pressed={cards} onClick={() => showCards(true)}>
+            Card pairs
+          </button>
+        </div>
+      </div>
+      {cards ? (
+        <Pairs s={s} update={update} />
+      ) : (
+        <>
+          <p>
+            Match each order to the right basket. The guild provides the goods and pays two coins
+            per order.
+          </p>
+          <p>
+            {s.score}/5 served · {s.stamps.length}/4 seasonal stamps
+          </p>
+          {s.score === 5 ? (
+            <p className="ts-quote">Stall closed. Your stamp is in the book. Come back tomorrow.</p>
+          ) : (
+            <>
+              <div className="ts-row ts-quote">
+                <strong>Order {s.score + 1}</strong>
+                {season % 2 ? (
+                  <strong>{word.en}</strong>
+                ) : (
+                  <bdi dir="rtl" lang="ar">
+                    {word.ar}
+                  </bdi>
+                )}
+                <button onClick={() => reveal(!hint)}>Help</button>
+              </div>
+              {hint && <Label i={item} />}
+              <div className="ts-wares">
+                {wares.map((id, i) => (
+                  <button
+                    key={id}
+                    onClick={() => {
+                      const next = serve(s, i);
+                      if (next === s) {
+                        say(WORDS[id].tr + ' means ' + WORDS[id].en + '. Try again.');
+                        return;
+                      }
+                      update(next);
+                      say('Served ' + word.en + '. Earned 2 coins.');
+                      reveal(false);
+                    }}
+                  >
+                    {season % 2 ? (
+                      <bdi dir="rtl" lang="ar">
+                        {WORDS[id].ar}
+                      </bdi>
+                    ) : (
+                      WORDS[id].en
+                    )}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+          <p role="status">{note}</p>
+        </>
+      )}
+      <h3>Stamp book</h3>
+      <small>
+        Each season lasts seven town days. Serve five orders in one day to collect its stamp.
+      </small>
+      <div className="ts-wares">
+        {fairs.map((name, i) => (
+          <span key={name} className={s.stamps.includes(i) ? 'ts-quote' : ''}>
+            {name} · {s.stamps.includes(i) ? 'Collected' : 'Open'}
+          </span>
+        ))}
+      </div>
+    </>
+  );
+}
+
+const tabs = { Visit, Neighbours: Directory, Market, Fair };
+export default function Town({ onClose, sound }) {
+  const [s, set] = useState(read),
+    [tab, change] = useState('Visit'),
+    [lost, warn] = useState(false);
+  const book = useRef(null);
+  const Current = tabs[tab];
+  function update(next) {
+    set(next);
+    try {
+      localStorage.setItem(key, JSON.stringify(next));
+      warn(false);
+    } catch {
+      warn(true);
+    }
+  }
+  function go(next) {
+    change(next);
+    book.current.scrollTop = 0;
+    sound?.shot('page');
+  }
+  useEffect(() => {
+    const close = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', close);
+    return () => window.removeEventListener('keydown', close);
+  }, [onClose]);
+  return (
+    <section role="dialog" aria-modal="true" aria-label="Town square" className="ts">
+      <div className="ts-book" ref={book}>
+        <header className="ts-row">
+          <h2>Town square</h2>
+          <button onClick={onClose}>Back to game</button>
+        </header>
+        {lost && <p role="alert">Storage unavailable. This visit cannot be saved.</p>}
+        {tab === 'Photo' ? (
+          <>
+            <Street s={s} photo />
+            <div className="ts-row">
+              <button onClick={() => go('Visit')}>Leave photo mode</button>
+              <select
+                aria-label="Light"
+                value={s.period}
+                onChange={(e) => update({ ...s, period: Number(e.target.value) })}
+              >
+                {times.map((t, i) => (
+                  <option key={t} value={i}>
+                    {t}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </>
+        ) : (
+          <>
+            <div className="ts-row">
+              <strong>
+                {toDate(s.day)} · {s.coins} coins
+              </strong>
+              <div className="ts-actions">
+                <button onClick={() => update({ ...s, period: (s.period + 1) % 3 })}>
+                  {times[s.period]} ›
+                </button>
+                <button onClick={() => update(nextDay(s))}>Next day</button>
+              </div>
+            </div>
+            <nav>
+              {Object.keys(tabs).map((t) => (
+                <button key={t} aria-pressed={tab === t} onClick={() => go(t)}>
+                  {t}
+                </button>
+              ))}
+            </nav>
+            <Current key={s.day + '-' + tab} s={s} update={update} go={go} />
+          </>
+        )}
+      </div>
+    </section>
+  );
+}
