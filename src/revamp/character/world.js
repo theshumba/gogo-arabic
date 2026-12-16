@@ -30,7 +30,8 @@ export function refreshWardrobe(scene, storage) {
     cache.set(scene, { wave: p.wave });
     return false;
   }
-  const signature = JSON.stringify(p.fit);
+  const worn = { ...p.fit, tools: p.kit };
+  const signature = JSON.stringify(worn);
   const textures = scene.textures;
   if (!textures || !scene.player) return false;
   let texture;
@@ -39,7 +40,7 @@ export function refreshWardrobe(scene, storage) {
     for (let i = 0; i < 48; i++) texture.add(i, 0, (i % 16) * 16, Math.floor(i / 16) * 24, 16, 24);
   } else texture = textures.get(name);
   if (before?.signature !== signature || before?.texture !== texture) {
-    drawSheet(texture.getCanvas(), p.fit);
+    drawSheet(texture.getCanvas(), worn);
     texture.refresh();
   }
   if (scene.player.texture?.key !== name) scene.player.setTexture(name, 0, false, false);

@@ -1,0 +1,28 @@
+// Family replies are handwritten English story text. Each family adds
+// its existing vocabulary card to a field book the first time they meet.
+export const greetings = [
+  'I thought the bottom of that basket was empty. It was the rope, coiled so neatly that it looked like another layer of straw.',
+  'The little apples on my counter are for the coach driver. She likes the sharp ones from the shady side of the wall.',
+  'I drew that waterline in winter. Hold the drawing against the bridge and you can see how far the river has fallen.',
+  'The loop on my bag is for a pencil. My brother stitched one on each side because I write with my left hand.',
+  'Can you see the little blue square in that patch? It came from my first market apron.',
+  'That pale plank is new wood. We left one narrow strip unpainted so the children can count its rings.',
+  'The first sack of wheat stays here. My neighbours come and feel the grain before choosing a sack for the mill.',
+  'When we take the sail down, the old folds are still there. They show us how to fit it into the cabin.',
+  'The undyed wool is the colour of the hill in the early morning. I keep a small twist of it in every border.',
+  'On coach days we bake the bread in pairs. The driver takes one out and brings the other back for the late shift.',
+  'Those small dents around the jar were made by my daughter. Her hands barely reached the rim then.',
+  'At the end of a long trip, salt gathers in the corners of the sack. We save it in a little blue tin for the kitchen.',
+  'The oldest book we have opens straight to the map. It was always the first page the children asked to see.',
+  'The same letter has been here twice. This time someone has drawn the missing street on the back.',
+  'The dates at the bottom are the softest. We put them aside for the bakers before we fill the trays.',
+  'We leave a basket by the door when the boat is late. Anyone who passes can leave a parcel under the lid.',
+  'I keep the first tile I made beside the clay. It leans so far to one side that it holds the door open.',
+  'We share that notebook. Every reader adds one question for the person who comes next.',
+  'The narrow tray fits right through the orchard gate. We measured the gap with the gate half open.',
+  'My father drew a long line across this map. It marks the place where the sun first reaches the road in winter.',
+  'The smallest parcel on the ferry gets a place by the tiller. We lost one under a seat once.',
+  'I moved that lamp to the left of the desk. Now my hand no longer throws a shadow over the words.',
+  'That plant was a cutting from the courtyard. I promised to bring the first new cutting back to the school.',
+  'I found the missing sheet of paper between two maps. Someone had used it to press a leaf.',
+];

@@ -1,5 +1,6 @@
 // Named dyes keep the native 16 by 24 silhouette and the cast's dark outlines.
 // Each fabric has a mid tone, a fold and a lit edge.
+import { dress, supports, signals, postures, habits } from './finishes.js';
 export const ink = '#20141a';
 export const dyes = [
   ['Lagoon', '#2f7f86', '#1c585f', '#6db4aa'],
@@ -78,10 +79,19 @@ export const aids = [
   'Walking brace',
   'Prosthetic hand',
   'Prosthetic foot',
+  ...supports,
 ];
-export const gestures = ['Wave', 'Nod', 'Open book', 'Signal flag', 'Parcel', 'Hands together'];
-export const idles = ['Still', 'Breathe', 'Rock gently', 'Look around'];
-export const stances = ['At ease', 'Ready', 'Hands folded', 'Carrying a map'];
+export const gestures = [
+  'Wave',
+  'Nod',
+  'Open book',
+  'Signal flag',
+  'Parcel',
+  'Hands together',
+  ...signals,
+];
+export const idles = ['Still', 'Breathe', 'Rock gently', 'Look around', ...habits];
+export const stances = ['At ease', 'Ready', 'Hands folded', 'Carrying a map', ...postures];
 export const directions = ['down', 'left', 'right', 'up'];
 export const presets = [
   // Head, dye, garment, dye, edging, skin, hair and pattern.
@@ -128,6 +138,9 @@ export function outfit(index = 0) {
     stance: 0,
     idle: 1,
     gesture: 0,
+    outer: 0,
+    edge: 0,
+    badge: 0,
   };
 }
 
@@ -403,7 +416,8 @@ export function grid(w, dir = 'down', step = 0, action = 'idle', phase = 0) {
       }
     }
   }
-  return right ? pixels.map((a) => a.reverse()) : pixels;
+  const facing = right ? pixels.map((a) => a.reverse()) : pixels;
+  return dress(facing, w, dir, step, action, phase);
 }
 export function palette(w) {
   const [, H, h] = dyes[w.head],

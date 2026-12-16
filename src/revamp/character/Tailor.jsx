@@ -18,7 +18,9 @@ import {
   directions,
   draw,
 } from './tailor.js';
-import { portrait } from './portrait.js';
+import { DisplayCase, ToolDesk } from './Cabinet.jsx';
+import { atelier, studioW, studioH } from './atelier.js';
+import { hems, edges, badges, familyFit } from './finishes.js';
 import {
   origins,
   slots,
@@ -68,7 +70,7 @@ export function Mirror({ w, action, change }) {
   useEffect(() => {
     const g = canvas.current.getContext('2d');
     let frame = still && action === 'emote' ? 1 : 0;
-    const render = () => portrait(g, w, directions[dir], action, frame);
+    const render = () => atelier(g, w, directions[dir], action, frame);
     render();
     if (still || (action === 'idle' && !w.idle)) return;
     const timer = setInterval(
@@ -84,8 +86,8 @@ export function Mirror({ w, action, change }) {
     <>
       <canvas
         className="wc-portrait"
-        width="56"
-        height="46"
+        width={studioW}
+        height={studioH}
         ref={canvas}
         aria-label={'Outfit preview, facing ' + directions[dir]}
       />
@@ -123,8 +125,11 @@ const basics = [
   ['foot', 'Footwear', footwear],
   ['pack', 'Baggage', baggage],
   ['support', 'Mobility aids', aids],
+  ['outer', 'Work layer', hems],
+  ['edge', 'Head trim', edges],
+  ['badge', 'Personal stitch', badges],
 ];
-export function Outfit({ w, edit }) {
+export function Outfit({ w, edit, origin = 0 }) {
   return (
     <>
       <div className="wc-line">
@@ -133,13 +138,22 @@ export function Outfit({ w, edit }) {
       </div>
       <div className="wc-cuts">
         {outfitNames.map((name, i) => (
-          <button key={name} onClick={() => edit(outfit(i))}>
+          <button key={name} onClick={() => edit({ ...outfit(i), support: w.support })}>
             <Thumb fit={outfit(i)} />
             {name}
           </button>
         ))}
       </div>
-      <p>Each starting look resets your clothes, fit and poses. Change any detail below.</p>
+      <div className="wc-line">
+        <button onClick={() => edit(familyFit(w, origin))}>
+          Try {origins[origin].name} workwear
+        </button>
+        <button onClick={() => edit({ outer: 0, edge: 0, badge: 0 })}>Clear work layers</button>
+      </div>
+      <p>
+        Starting looks change clothes, fit and poses. Community workwear keeps your size, skin tone
+        and supports.
+      </p>
       <div className="wc-fields">
         {basics.map(([field, label, names]) => (
           <FitSelect key={field} {...{ field, label, names, w, edit }} />
@@ -290,7 +304,7 @@ export function Stats({ p }) {
     </div>
   );
 }
-export function Origins({ p, change }) {
+export function Origins({ p, change, go }) {
   const home = origins[p.origin];
   return (
     <>
@@ -322,13 +336,19 @@ export function Origins({ p, change }) {
         </span>
         <button onClick={() => change(chooseOrigin(p, (p.origin + 1) % 24))}>Next</button>
       </div>
+      <div className="wc-line">
+        <button onClick={() => change({ ...p, fit: familyFit(p.fit, p.origin) })}>
+          Try family workwear
+        </button>
+        <button onClick={() => go(p.origin)}>Visit their harbour stall</button>
+      </div>
       <h3>Skills with your aids</h3>
       <Stats p={p} />
     </>
   );
 }
 
-export function Gear({ p, change }) {
+export function Gear({ p, change, saveWork, go }) {
   const [i, select] = useState(0);
   const part = slots[i],
     current = item(p, i),
@@ -357,6 +377,7 @@ export function Gear({ p, change }) {
           </button>
         ))}
       </div>
+      <DisplayCase p={p} i={i} change={change} />
       <div className="wc-fields">
         <label>
           {part.wear}
@@ -401,7 +422,7 @@ export function Gear({ p, change }) {
       ) : (
         <p role="alert">Over the limit. Lower a setting or take off an aid.</p>
       )}
-      <small>These tools fit under your clothing. Try them on a delivery round.</small>
+      <ToolDesk p={p} i={i} change={change} select={select} saveWork={saveWork} go={go} />
     </>
   );
 }

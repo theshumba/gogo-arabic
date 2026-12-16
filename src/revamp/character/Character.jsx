@@ -1,11 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
-import { readCharacter, writeCharacter, loadout, saveOutfit, origins } from './profile.js';
+import { decode, readCharacter, writeCharacter, loadout, saveOutfit, origins } from './profile.js';
 import { keepScore } from './round.js';
 import { Mirror, Outfit, Colours, Fit, Origins, Gear, Rail } from './Tailor.jsx';
 import { Rounds, Delivery } from './delivery.jsx';
+import { useWardrobePad } from './wardrobePad.js';
+import { HarbourDesk } from './HarbourDesk.jsx';
+import { journey } from './journey.js';
+import Harbour from './Harbour.jsx';
 import './wardrobe.css';
+import './harbour.css';
 
-const tabs = ['Outfit', 'Colours', 'Fit', 'Origins', 'Aids', 'Rail', 'Deliveries'];
+const tabs = ['Outfit', 'Colours', 'Fit', 'Origins', 'Aids', 'Rail', 'Deliveries', 'Harbour'];
 const storageIssue = 'This browser could not save changes. Your previous outfit is still in place.';
 export default function Character({ onClose, sound }) {
   const [saved, setSaved] = useState(() => readCharacter());
@@ -16,15 +21,23 @@ export default function Character({ onClose, sound }) {
     [confirm, ask] = useState(false);
   const [circuit, choose] = useState(0),
     [round, begin] = useState(null);
+  const [sailing, sail] = useState(false),
+    [first, chooseFirst] = useState(null);
   const ref = useRef(null);
+  useWardrobePad(ref);
   const dirty = JSON.stringify(p) !== JSON.stringify(saved);
-  const ready = loadout(p).ok;
+  const ready = loadout(p).ok,
+    hasOrder = !!p.work.active;
   function change(next) {
     set(next);
     report('');
   }
   const edit = (delta) => change({ ...p, fit: { ...p.fit, ...delta } });
   function commit(next) {
+    if (JSON.stringify(decode(readCharacter())) !== JSON.stringify(decode(saved))) {
+      report('Another window changed your wardrobe. Close and reopen to use the latest copy.');
+      return false;
+    }
     if (!writeCharacter(next)) {
       report(storageIssue);
       return false;
@@ -50,12 +63,35 @@ export default function Character({ onClose, sound }) {
     set(next);
     return ok;
   }
+  function saveWork(work) {
+    if (!commit({ ...saved, work })) return false;
+    change({ ...p, work });
+    return true;
+  }
+  function board(id = null) {
+    chooseFirst(id);
+    turn('Harbour');
+    sail(false);
+  }
+  function tools() {
+    turn('Aids');
+    sail(false);
+  }
+  function start(id) {
+    if (!ready) return;
+    if (!p.work.active) {
+      const work = journey(p, p.work, { kind: 'begin', id });
+      if (!work.active || !saveWork(work)) return;
+    }
+    sail(true);
+    ref.current.scrollTop = 0;
+  }
   function close() {
     if (dirty) ask(true);
     else onClose();
   }
   useEffect(() => {
-    if (round) return;
+    if (round || sailing) return;
     function onKey(e) {
       if (e.code === 'Escape' && !e.repeat && e.target.tagName !== 'SELECT') {
         if (confirm) ask(false);
@@ -65,10 +101,10 @@ export default function Character({ onClose, sound }) {
     }
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [round, confirm, dirty, onClose]);
+  }, [round, sailing, confirm, dirty, onClose]);
   useEffect(() => {
     ref.current.scrollTop = 0;
-  }, [page, round, confirm]);
+  }, [page, round, sailing, confirm, hasOrder]);
   return (
     <div
       className="wc"
@@ -80,7 +116,16 @@ export default function Character({ onClose, sound }) {
       ref={ref}
     >
       <div className="wc-page">
-        {round ? (
+        {sailing ? (
+          <Harbour
+            p={p}
+            saveWork={saveWork}
+            start={start}
+            back={() => board()}
+            tools={tools}
+            notice={notice}
+          />
+        ) : round ? (
           <Delivery
             initial={round}
             p={p}
@@ -115,8 +160,8 @@ export default function Character({ onClose, sound }) {
               <div className="wc-confirm">
                 <h2>Leave the fitting room?</h2>
                 <p>
-                  Your outfit has unsaved changes. Saved sets and delivery records will stay on this
-                  device.
+                  Your outfit has unsaved changes. Saved sets, tools, commissions and delivery
+                  records will stay on this device.
                 </p>
                 <div className="wc-line">
                   <button onClick={onClose}>Discard changes</button>
@@ -143,7 +188,7 @@ export default function Character({ onClose, sound }) {
                 </nav>
                 <div className="wc-layout">
                   <aside>
-                    <Mirror w={p.fit} action={action} change={show} />
+                    <Mirror w={{ ...p.fit, tools: p.kit }} action={action} change={show} />
                     <p className="wc-origin">{origins[p.origin].name}</p>
                     <div className="wc-line">
                       <button className="wc-main" disabled={!ready} onClick={() => wear(true)}>
@@ -171,14 +216,28 @@ export default function Character({ onClose, sound }) {
                     )}
                   </aside>
                   <section>
-                    {page === 'Outfit' && <Outfit w={p.fit} edit={edit} />}
+                    {page === 'Outfit' && <Outfit w={p.fit} edit={edit} origin={p.origin} />}
                     {page === 'Colours' && <Colours w={p.fit} edit={edit} />}
                     {page === 'Fit' && <Fit w={p.fit} edit={edit} show={show} />}
-                    {page === 'Origins' && <Origins p={p} change={change} />}
-                    {page === 'Aids' && <Gear p={p} change={change} />}
+                    {page === 'Origins' && <Origins p={p} change={change} go={board} />}
+                    {page === 'Aids' && (
+                      <Gear p={p} change={change} saveWork={saveWork} go={() => board()} />
+                    )}
+                    {page === 'Harbour' && (
+                      <HarbourDesk
+                        p={p}
+                        first={first}
+                        start={start}
+                        tools={tools}
+                        saveWork={saveWork}
+                      />
+                    )}
                     {page === 'Rail' && <Rail p={p} change={change} hang={hang} />}
                     {page === 'Deliveries' && (
-                      <Rounds p={p} circuit={circuit} choose={choose} begin={begin} />
+                      <>
+                        <Rounds p={p} circuit={circuit} choose={choose} begin={begin} />
+                        <button onClick={() => board()}>Longer orders at the harbour</button>
+                      </>
                     )}
                   </section>
                 </div>

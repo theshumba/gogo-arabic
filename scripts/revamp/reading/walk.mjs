@@ -32,9 +32,16 @@ try {
       b.source?.startsWith('CAS-') && (!ids.length || ids.includes(b.id) || ids.includes(b.world))
   );
   assert(list.length > 0);
-  const trials = list.every((b) => b.world === 'oasis')
-    ? OASIS_AND_LIBRARY.slice(0, 7)
-    : [...OASIS_AND_LIBRARY, ...Object.values(WORLDS).flatMap((w) => w.trials)];
+  const road = {
+    oasis: OASIS_AND_LIBRARY.slice(0, 7),
+    library: OASIS_AND_LIBRARY.slice(7),
+    ...Object.fromEntries(Object.entries(WORLDS).map(([id, w]) => [id, w.trials])),
+  };
+  const last = Math.max(...list.map((b) => Object.keys(road).indexOf(b.world)));
+  assert(last >= 0);
+  const trials = Object.values(road)
+    .slice(0, last + 1)
+    .flat();
   assert.deepEqual(await passTrials(page, trials), []);
   const one = (name) => page.getByRole('button', { name, exact: typeof name === 'string' }).first();
   const snap = (name) => page.screenshot({ path: out + '/' + name + '.png' });

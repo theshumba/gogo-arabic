@@ -3450,4 +3450,10 @@ A man came into the Library and held two fingers over a slip marked eleven. The 
 
 At the bookstall a map was doing service as a bookmark. Muna had a book out drying. Dima put two books on the counter with exactly the same title. An empty groove led to a pen in a visitor’s notebook. The three-letter line in Najwa’s room took that last clue, leaving the table free for writing practice. Twenty pictures of work in the Library showed the wet leaves, tied records and the brass dial above a star chart.
 
-Where the story stands, five Library files join twenty from the Oasis and the later evening with Mum. There are now 182 reports on a direct or quiet route and 207 on an exploring route. The desk works on a single simulated save. A second local breakfast kept the promised loaf after a reload even when the sound files were withheld.
+### 370. Under the arches by the water
+
+The lesson by the door at the Library used to ask a reader to be quiet. Now a boy needed the sound of his own voice to make sense of a line. A visitor could not think with anyone talking near him. At the fountain a third reader, who had left her glasses at home, could hear the end of the story. His was one of the next five files. The ten Library cases so far could all be found in their own rooms.
+
+A parcel mattered in much the same way. A word on a label told Amal what to carry. At the harbour six markets joined twenty-four counters into a district. A home greeting could get a story out of a family before the work began. The weaving yard, the fountain and the other four stops each had a different task. On the way out, the worn stones on a short turn offered a choice between a quick route and an easier one.
+
+Where the story stands, the fitting bench has seventy separate drawings and eight sorts of active effect. A device can be maintained and improved without putting a cost on accessibility. A local journey completed the six workshops, including a return to an unfinished order. Controller input was simulated. The later paving and greeting changes have yet to make that full journey.

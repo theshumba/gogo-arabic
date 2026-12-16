@@ -1,0 +1,283 @@
+.wc .wc-detail button.wc-main,
+.wc .wc-detail button[aria-pressed='true'] {
+  background: var(--accent);
+}
+.wc .wc-list {
+  display: grid;
+  gap: 7px;
+  margin: 8px 0;
+}
+.wc .wc-list button {
+  text-align: start;
+  width: 100%;
+}
+.wc .wc-line.wc-row {
+  border-bottom: 1px solid var(--surface-frame-soft);
+  padding: 6px 0;
+}
+.wc .wc-row:last-of-type {
+  margin-bottom: 6px;
+}
+.wc .wc-tool {
+  width: 60px;
+  height: 54px;
+}
+.wc-cabinet {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+  margin: 8px 0;
+}
+.wc .wc-cabinet button {
+  padding: 4px;
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.wc .wc-cabinet small {
+  padding: 4px 0;
+}
+.wc .wc-cabinet canvas {
+  width: min(60px, 100%);
+  height: auto;
+}
+.wc .wc-stock,
+.wc .wc-sample,
+.wc .wc-options,
+.wc .wc-compass {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 8px 0;
+}
+.wc .wc-stock span,
+.wc .wc-sample span {
+  padding: 5px 8px;
+  background: var(--surface-panel);
+  border-bottom: 3px solid var(--surface-frame-soft);
+  font-size: 0.92em;
+  flex-grow: 1;
+  text-align: center;
+}
+.wc .wc-line.wc-branches button,
+.wc .wc-options button {
+  flex: 1 1 min-content;
+  min-width: min-content;
+  padding-inline: 7px;
+  overflow-wrap: normal;
+}
+.wc .wc-line.wc-branches button {
+  min-width: 120px;
+}
+.wc .wc-line.wc-branches {
+  margin-bottom: 8px;
+}
+.wc .wc-detail.wc-tune .wc-line:first-child {
+  justify-content: start;
+}
+.wc .wc-use {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.wc .wc-use canvas {
+  flex: none;
+}
+.wc .wc-sample [data-swatch='Blue'] {
+  border-color: var(--surface-frame);
+}
+.wc .wc-sample [data-swatch='Gold'] {
+  border-color: var(--accent);
+}
+.wc .wc-sample [data-swatch='Red'] {
+  border-color: var(--accent-red);
+}
+.wc .wc-sample [data-swatch='Jade'] {
+  border-color: var(--ink-muted);
+}
+.wc-mail {
+  border-top: 2px solid var(--surface-frame-soft);
+  margin: 12px 0;
+  padding-top: 8px;
+}
+.wc-receipt {
+  max-width: 680px;
+  margin: auto;
+}
+.wc-port {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(320px, 1fr);
+  gap: clamp(14px, 2.2vw, 28px);
+  align-items: start;
+  margin-top: 10px;
+}
+.wc-panorama {
+  position: sticky;
+  top: 0;
+  min-width: 0;
+}
+.wc .wc-street {
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+  touch-action: manipulation;
+}
+.wc .wc-street-frame {
+  border: 3px solid var(--surface-frame-deep);
+}
+.wc .wc-street:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+.wc .wc-place {
+  padding-top: 6px;
+  gap: 4px;
+  font-size: 0.9em;
+}
+.wc .wc-vitals {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+.wc .wc-vitals small {
+  text-transform: capitalize;
+  line-height: 1.2;
+}
+.wc .wc-vitals progress {
+  display: block;
+  margin-top: 4px;
+}
+.wc .wc-compass button {
+  width: 50px;
+  padding: 2px;
+  font-size: 1.4em;
+}
+.wc .wc-task .wc-go {
+  width: 100%;
+  margin-top: 6px;
+}
+.wc .wc-next {
+  margin: 0 0 8px;
+}
+.wc .wc-next .wc-word + button {
+  margin-top: 5px;
+}
+.wc .wc-task > small {
+  padding-bottom: 4px;
+}
+.wc .wc-task .wc-word span {
+  line-height: 1.3;
+}
+.wc .wc-labels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin: 6px 0;
+}
+.wc .wc-labels button {
+  padding: 4px;
+  overflow-wrap: anywhere;
+}
+.wc .wc-labels bdi {
+  font: clamp(26px, 2.4vw, 35px)/1.6 var(--font-ar);
+  color: var(--surface-frame-deep);
+}
+.wc .wc-extras {
+  padding: 8px 12px;
+  margin: 6px 0 12px;
+  background: var(--p-parch-light);
+  border: 2px solid var(--surface-frame-soft);
+}
+.wc .wc-extras > small {
+  margin-bottom: 5px;
+}
+.wc .wc-remote {
+  gap: 3px;
+}
+.wc .wc-route h1 {
+  font-size: clamp(18px, 2.5vw, 30px);
+}
+.wc .wc-route .wc-header {
+  gap: 6px;
+}
+@media (max-width: 880px) {
+  .wc .wc-port {
+    display: block;
+  }
+  .wc .wc-panorama {
+    position: static;
+    margin-bottom: 6px;
+  }
+  .wc .wc-route .wc-header button {
+    font-size: 0.95em;
+    padding: 4px 8px;
+  }
+}
+@media (max-width: 540px) {
+  .wc .wc-vitals {
+    margin-top: 6px;
+    gap: 6px;
+  }
+  .wc .wc-place {
+    font-size: 0.84em;
+  }
+  .wc .wc-remote {
+    flex-wrap: nowrap;
+  }
+  .wc .wc-remote > button {
+    padding-inline: 5px;
+  }
+  .wc .wc-compass {
+    flex: none;
+  }
+  .wc .wc-compass button {
+    width: 44px;
+  }
+  .wc .wc-next,
+  .wc .wc-extras {
+    padding: 8px;
+  }
+  .wc .wc-route .wc-header {
+    flex-wrap: nowrap;
+  }
+  .wc .wc-route .wc-header h1 {
+    line-height: 1.2;
+  }
+  .wc .wc-route .wc-header button {
+    max-width: 33%;
+  }
+  .wc .wc-cabinet small {
+    font-size: 0.8em;
+  }
+  .wc .wc-cabinet button {
+    padding: 3px 1px;
+  }
+  .wc .wc-cabinet {
+    gap: 3px;
+  }
+}
+@media (max-width: 380px) {
+  .wc .wc-vitals small span {
+    display: block;
+  }
+  .wc .wc-options button {
+    flex-basis: 66px;
+  }
+}
+@media (max-width: 380px) {
+  .wc .wc-cabinet {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .wc .wc-remote > button {
+    font-size: 0.9em;
+  }
+}
+@media (max-height: 660px) {
+  .wc .wc-panorama {
+    position: static;
+  }
+}

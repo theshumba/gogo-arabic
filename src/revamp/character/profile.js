@@ -13,6 +13,8 @@ import {
   idles,
   stances,
 } from './tailor.js';
+import { fittingLimits } from './finishes.js';
+import { blankWork, readWork } from './workbook.js';
 export const key = 'gogo-revamp:character-v1';
 export const skills = ['stamina', 'pace', 'focus', 'carry', 'care', 'craft', 'safety'];
 export const perks = [
@@ -117,6 +119,7 @@ export const slots = [
   }),
 }));
 export const cutLimits = {
+  ...fittingLimits,
   cover: covers.length,
   head: dyes.length,
   robe: robes.length,
@@ -154,6 +157,7 @@ export const defaultCharacter = (index = 0) => ({
   outfits: Array(6).fill(null),
   scores: {},
   wave: 0,
+  work: blankWork(),
 });
 const number = (n, max, otherwise = 0) =>
   Number.isInteger(n) && n >= 0 && n < max ? n : otherwise;
@@ -250,6 +254,7 @@ export function decode(raw, index = 0) {
     origin: number(raw.origin, origins.length),
     wave: number(raw.wave, 1e9),
     enabled: raw.enabled === true,
+    work: readWork(raw.work),
   };
   for (let i = 0; i < 24; i++)
     if (Number.isSafeInteger(raw.scores?.[i]) && raw.scores[i] > 0) p.scores[i] = raw.scores[i];
