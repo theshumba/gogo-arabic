@@ -3550,4 +3550,10 @@ A new traveller could come from Mum’s kitchen, open the village and go into th
 
 At the pottery the clerk accepted a second way of saying what two people saw. In the village a cook could sit at a neighbour’s table. There was enough room in the offline copy for all the released places and the 543 existing recordings.
 
-Where the story stands, d2b6612b is live. The 568 remake checks passed. A fresh offline visit reached Continue, the long table and the Palace. The journeys used disposable saves and earlier progress supplied for later places. These runs do not measure a learner’s day. The next volume is Farmland.
+### 387. The other side of the stone
+
+Khadija first used the word for behind at the spring. Much later on the farm there is a drawing of the fence behind a white stone. Someone has to stand in the same spot and say where the fence is today. The hoofprints by the rope make the goats look guilty until a cart passes the gate.
+
+There is more work in the next field. The birds fear a coat that Dawud wants back. Now the player can lend the field a different coat, yellow patch and all, or hang three bright strips on the post.
+
+Where the story stands, the first five cases at the farm can be opened at their own objects and each decision leaves a trace. All twenty pictures have been drawn. The new readings are drafts.

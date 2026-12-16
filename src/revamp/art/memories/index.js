@@ -1,3 +1,4 @@
+import farm1 from './farm1.js';
 import market4 from './market4.js';
 import market3 from './market3.js';
 import market2 from './market2.js';
@@ -6,7 +7,7 @@ import { books, unlocked } from '../../reading/bindings.js';
 import { loadLog } from '../../reading/storage.js';
 import { shopMarks } from './market.js';
 
-export const alterations = { ...shopMarks, ...market2, ...market3, ...market4 };
+export const alterations = { ...shopMarks, ...market2, ...market3, ...market4, ...farm1 };
 // Preview an entire new group from the same drawing routine without making
 // any change to what a player sees on entry.
 export function makePainter(alterations) {

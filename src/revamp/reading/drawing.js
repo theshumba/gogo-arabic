@@ -1,3 +1,4 @@
+import { plates as farmPlates, drawFarm } from '../art/files/farm.js';
 import { plates as marketPlates, drawMarket } from '../art/files/market.js';
 import { plates as libraryPlates, drawLibrary } from '../art/files/library.js';
 import { plates, drawEvidence } from '../art/files/oasis.js';
@@ -37,9 +38,14 @@ const palette = {
   paper: '#fff3d5',
 };
 export function drawFile(paint, scene = 'ladder', turn = 0, chosen = null) {
-  if (Object.prototype.hasOwnProperty.call(marketPlates,scene)) return drawMarket(paint, scene, null, turn, chosen);
-  if (Object.prototype.hasOwnProperty.call(libraryPlates,scene)) return drawLibrary(paint, scene, null, turn, chosen);
-  if (Object.prototype.hasOwnProperty.call(plates,scene)) return drawEvidence(paint, scene, null, turn, chosen);
+  if (Object.prototype.hasOwnProperty.call(farmPlates, scene))
+    return drawFarm(paint, scene, null, turn, chosen);
+  if (Object.prototype.hasOwnProperty.call(marketPlates, scene))
+    return drawMarket(paint, scene, null, turn, chosen);
+  if (Object.prototype.hasOwnProperty.call(libraryPlates, scene))
+    return drawLibrary(paint, scene, null, turn, chosen);
+  if (Object.prototype.hasOwnProperty.call(plates, scene))
+    return drawEvidence(paint, scene, null, turn, chosen);
   const R = (x, y, w, h, c) => paint(x | 0, y | 0, w | 0, h | 0, palette[c]);
   const L = (x, y, dx, dy, n, c, w = 1, h = 1) => {
     for (let i = 0; i < n; i++) R(x + i * dx, y + i * dy, w, h, c);
