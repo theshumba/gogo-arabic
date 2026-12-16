@@ -3568,4 +3568,10 @@ Asma spoke about a noise by the jar. By the time it reached the yard, the jar it
 
 An orchard ladder, three growers on a single channel, two kinds of red thread and a borrowed tool also leave signs when you come back. A pair of bands or a tiny school door can tell you which tree the children tend.
 
-Where the story stands, seventy of the 160 cases from RETURN have a place on the walk. Forty more reports in draft Arabic and ten possible changes are in the local game. The comparison is in GoGo-Arabic-Returns.html on the Desktop.
+### 390. The last seat on the launch
+
+The jar maker is still on a dry landing when the crew opens the lock. In Copper Stairs the launch has room for one passenger. Bring both neighbours home and the next room starts with every bench ready.
+
+Ten houses in the Underways have three rooms apiece. The crew can stop to answer 30 messages from shore and take a rescue run on either tide. One last choice leaves trained apprentices or an extra crossing for the next visit.
+
+Where the story stands, the crew is simulated. A save with forty on the team reached the first rescue and the end of the three rooms in Firefox. The rest of the starting arrangements were solved in the game rules. Controller input was simulated, sound was off and the new Arabic is draft.

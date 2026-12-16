@@ -1,0 +1,115 @@
+.op .uw-plan select {
+  width: 100%;
+}
+.op .uw-plan .op-primary {
+  margin-top: 12px;
+}
+.op .uw-values {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 6px 0;
+}
+.op .uw-values div {
+  padding: 5px 9px;
+  color: var(--ink-on-dark);
+  background: var(--surface-frame-deep);
+  border-left: 3px solid var(--surface-frame-soft);
+}
+.op .uw-values div:last-child {
+  color: var(--accent-light);
+  border-color: var(--accent-light);
+}
+.op .uw-values small {
+  display: block;
+  font-size: 0.86em;
+  color: var(--ink-on-dark-muted);
+}
+.op .uw-bench .uw-focus {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.op .uw-bench .uw-now {
+  color: var(--accent-light);
+  font-weight: bold;
+}
+.op .uw-note {
+  min-height: 3em;
+  color: var(--accent-light);
+}
+.op .uw-help {
+  min-height: 2.8em;
+}
+.op .uw-play .op-status {
+  padding: 10px 12px;
+}
+.op .uw-letter .op-choice {
+  text-align: left;
+}
+.op .uw-letter p bdi {
+  line-height: 1.9;
+}
+.op .uw-hands {
+  margin-top: 8px;
+}
+@media (max-width: 940px) {
+  .op .uw-play .op-status {
+    padding: 5px 10px;
+  }
+  .op .uw-play .op-line {
+    margin: 4px 0;
+  }
+  .op .uw-play .uw-help,
+  .op .uw-note {
+    min-height: 1.4em;
+  }
+  .op .uw-bench .op-line {
+    font-size: 0.9em;
+  }
+  .op .uw-bench button {
+    min-height: 64px;
+  }
+  .op .uw-values div {
+    padding: 4px 6px;
+  }
+  .op .uw-play .op-gauges progress {
+    height: 6px;
+  }
+  .op .uw-play .op-gauges {
+    margin-bottom: 6px;
+  }
+}
+
+.op .uw-people {
+  display: flex;
+  gap: 3px 10px;
+  flex-wrap: wrap;
+  margin: 6px 0;
+  color: var(--ink-on-dark-muted);
+  font-size: 0.91em;
+}
+.op .uw-water .op-gauges {
+  margin-top: 8px;
+}
+@media (max-width: 520px) {
+  .op .uw-water .op-gauges button {
+    min-height: 54px;
+  }
+  .op .uw-water h3 {
+    font-size: 1em;
+  }
+  .op .uw-water .op-blueprint {
+    padding: 6px 8px;
+  }
+  .op .uw-water .op-line {
+    margin: 3px 0;
+  }
+  .op .uw-water .uw-note {
+    min-height: 1.4em;
+  }
+  .op .uw-play .cis-keys button {
+    font-size: 0.94em;
+  }
+  .op .uw-plan .op-pair {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}

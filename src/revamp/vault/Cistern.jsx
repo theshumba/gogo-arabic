@@ -181,11 +181,17 @@ function Cistern({ onClose, sound, entry }) {
           )}
           {(!r || r.ended) && (
             <>
-              {!s.ops?.active && !s.ops?.cup?.race && !s.ops?.headworks?.active && (
-                <button onClick={() => openCrew('Headworks')}>Headworks</button>
-              )}
+              {!s.ops?.active &&
+                !s.ops?.cup?.race &&
+                !s.ops?.headworks?.active &&
+                !s.ops?.underways?.active && (
+                  <button onClick={() => openCrew('Headworks')}>Headworks</button>
+                )}
               <button onClick={() => openCrew(true)}>
-                {s.ops?.active || s.ops?.cup?.race || s.ops?.headworks?.active
+                {s.ops?.active ||
+                s.ops?.cup?.race ||
+                s.ops?.headworks?.active ||
+                s.ops?.underways?.active
                   ? 'Resume crew'
                   : 'Crew operations'}
               </button>

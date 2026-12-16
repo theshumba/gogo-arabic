@@ -1,3 +1,6 @@
+import Underways from './underways/Underways.jsx';
+import { archive, release as releaseUnderways } from './underways/register.js';
+import { houses } from './underways/calls.js';
 import { useMenuPad } from './deckInput.js';
 import Headworks from './Headworks.jsx';
 import { readLedger, release } from './dockets.js';
@@ -249,25 +252,35 @@ function Debrief({ s, retry, end }) {
 export default function Crew({ legacy, onChange, back, onClose, sound, issue, openWorks }) {
   const [s, set] = useState(() => {
     const value = loadOffice(legacy);
-    return { ...value, cup: readCup(value.cup), headworks: readLedger(value) };
+    const ops = { ...value, cup: readCup(value.cup), headworks: readLedger(value) };
+    return { ...ops, underways: archive(ops) };
   });
   const hr = s.headworks.active;
+  const watch = s.underways.active;
   const [page, turn] = useState(
-      s.cup.race ? 'Club races' : hr || openWorks ? 'Headworks' : 'Mission'
+      watch ? 'Underways' : s.cup.race ? 'Club races' : hr || openWorks ? 'Headworks' : 'Mission'
     ),
-    [resumed, resume] = useState(!!s.active || !!s.cup.race || !!hr);
+    [resumed, resume] = useState(!!s.active || !!s.cup.race || !!hr || !!watch);
   const ref = useRef(null);
   const r = s.active;
   const race = s.cup.race;
-  const outside = (!r || !!r.done) && !race && (!hr || !!hr.done);
+  const outside = (!r || !!r.done) && !race && (!hr || !!hr.done) && (!watch || !!watch.done);
   useMenuPad(ref, outside, onClose);
-  const screen = hr
-    ? 'work' + hr.phase + hr.done
-    : r
-      ? 'operation' + r.done
-      : race
-        ? 'race' + race.done
-        : page;
+  const screen = watch
+    ? 'watch' +
+      watch.phase +
+      watch.done +
+      watch.between +
+      watch.stopped +
+      watch.desk +
+      !!watch.ferry
+    : hr
+      ? 'work' + hr.phase + hr.done
+      : r
+        ? 'operation' + r.done
+        : race
+          ? 'race' + race.done
+          : page;
   useEffect(() => {
     if (!outside) return;
     function key(e) {
@@ -280,7 +293,7 @@ export default function Crew({ legacy, onChange, back, onClose, sound, issue, op
     ref.current.scrollTop = 0;
   }, [screen]);
   function save(next) {
-    if (!s.cup.race && next.cup.race) resume(false);
+    if ((!s.cup.race && next.cup.race) || watch) resume(false);
     set(next);
     onChange(next);
   }
@@ -298,19 +311,22 @@ export default function Crew({ legacy, onChange, back, onClose, sound, issue, op
       <div className="cis-frame">
         <header>
           <strong>
-            {hr
-              ? commissions[hr.config.machine].name
-              : r
-                ? routes[r.config.course].name
-                : race
-                  ? wards[race.id].name
-                  : 'Crew operations'}
+            {watch
+              ? houses[watch.config.machine % 10].title
+              : hr
+                ? commissions[hr.config.machine].name
+                : r
+                  ? routes[r.config.course].name
+                  : race
+                    ? wards[race.id].name
+                    : 'Crew operations'}
           </strong>
           {outside && (
             <button
               onClick={() => {
                 if (r) save({ ...s, active: null });
                 if (hr) save(release(s));
+                if (watch) save(releaseUnderways(s));
                 back();
               }}
             >
@@ -330,16 +346,25 @@ export default function Crew({ legacy, onChange, back, onClose, sound, issue, op
           )
         ) : (
           <>
-            {!hr && (
+            {!hr && !watch && (
               <nav className="op-line">
-                {['Mission', 'Headworks', 'Shifts', 'Workshop', 'Records', 'Club races'].map(
-                  (tab) => (
-                    <button key={tab} aria-pressed={page === tab} onClick={() => turn(tab)}>
-                      {tab}
-                    </button>
-                  )
-                )}
+                {[
+                  'Mission',
+                  'Headworks',
+                  'Underways',
+                  'Shifts',
+                  'Workshop',
+                  'Records',
+                  'Club races',
+                ].map((tab) => (
+                  <button key={tab} aria-pressed={page === tab} onClick={() => turn(tab)}>
+                    {tab}
+                  </button>
+                ))}
               </nav>
+            )}
+            {page === 'Underways' && (
+              <Underways {...{ s, save, turn, resumed }} launch={() => resume(false)} />
             )}
             {page === 'Headworks' && (
               <Headworks
