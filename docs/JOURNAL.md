@@ -3370,4 +3370,10 @@ The first picture has the bakery, the baskets and the queue. A blue cloth hangs 
 
 Each of the eight pictures is drawn on a grid of 240 by 88. Eight missing pixels behind the market gate came to light when each mark was checked against the blank paper. The sand now reaches under the stall. The book and the return to the right page worked with keys and taps on four screen sizes. The same player planted the new broccoli variety and found the exact dishes in the cookbook.
 
-Where the story stands, the sealed pages remain in place. The new facing pages are written drafts. Passage through the seven gates, binding the manuscript, home and the work with Suha ran again after simulated earlier learning.
+### 357. A book for the journey home
+
+The public copy now includes the illustrated manuscript. Two questions at the end of the book address Amal in the feminine. The menu has the name of the manuscript in both languages. Reading only its English name had made a test miss a button that was in plain sight.
+
+The same copy carries the lending slip, the jar, the account at the window, the seed library, the brick oven, the keeper’s yards and the team arena. All fourteen screens opened from a disposable save on the published site. A damaged download stayed inactive. A new tab opened without a network connection, continued the game and reached the reading desk and the palace gate.
+
+Where the story stands, the public build is 86900365. The gallery includes the new pages. The direct, exploring and quiet routes are still short of the evidence needed for 2,200 active hours.

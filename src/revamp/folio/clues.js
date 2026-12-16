@@ -76,7 +76,7 @@ export const notes = {
   coast: {
     caption: 'A parcel on the quay',
     alt: 'There are two boats under sail. A parcel with a red ribbon rests on the left side of the quay, near the palm.',
-    ar: 'كَمْ مَرْكَبًا تَرَى؟',
+    ar: 'كَمْ مَرْكَبًا تَرَيْنَ؟',
     en: 'How many boats can you see?',
     right: ['مَرْكَبَيْنِ', 'Two boats'],
     others: [
@@ -88,7 +88,7 @@ export const notes = {
   palace: {
     caption: 'At the window',
     alt: 'The setting sun is reflected in the water between two domed gates. A curved arch frames the view, with a lamp on each side.',
-    ar: 'مَاذَا تَرَى بَيْنَ الْقُبَّتَيْنِ؟',
+    ar: 'مَاذَا تَرَيْنَ بَيْنَ الْقُبَّتَيْنِ؟',
     en: 'What do you see between the two domes?',
     right: ['الشَّمْسَ', 'The sun'],
     others: [

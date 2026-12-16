@@ -88,7 +88,7 @@ try {
       'Beacon trials',
     ]) {
       await page.keyboard.press('Escape');
-      const item = page.getByRole('menuitem', { name: label, exact: true });
+      const item = page.getByRole('menuitem', { name: label, exact: label !== 'Manuscript' });
       await item.waitFor();
       if (label === 'Homestead') await shot('menu');
       await item.click();
