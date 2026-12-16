@@ -1,3 +1,4 @@
+import { plates as mountainPlates, drawMountain } from '../art/files/mountain.js';
 import { plates as campPlates, drawCamp } from '../art/files/camp.js';
 import { plates as farmPlates, drawFarm } from '../art/files/farm.js';
 import { plates as marketPlates, drawMarket } from '../art/files/market.js';
@@ -39,6 +40,8 @@ const palette = {
   paper: '#fff3d5',
 };
 export function drawFile(paint, scene = 'ladder', turn = 0, chosen = null) {
+  if (Object.prototype.hasOwnProperty.call(mountainPlates, scene))
+    return drawMountain(paint, scene, null, turn, chosen);
   if (Object.prototype.hasOwnProperty.call(campPlates, scene))
     return drawCamp(paint, scene, null, turn, chosen);
   if (Object.prototype.hasOwnProperty.call(farmPlates, scene))

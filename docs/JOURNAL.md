@@ -3686,4 +3686,10 @@ The solo game on Pages now has Camp’s twenty cases, the six trays, Khadija and
 
 At the market a request for forty loaves grows by four and then a pair of water jars turns up in the wrong tally. Sanaa needs two carts and a reply. Look at the word after forty to find the thing she is counting.
 
-Where the story stands, five people have seventy-five exchanges on the local desk. A longer note keeps its place on a narrow phone. You can write without the vowel marks and choose to read them again. Every word count across all branches includes alternatives that one reply would leave unread.
+### 412. A sixth blanket
+
+Hana has six guests, five blankets and a room full of people who say they are perfectly warm. The last word of the sentence matters. It is still afternoon. After finding out how the sixth person can sleep, leave a folded red blanket for the next guest or give the quilt a peg by the window.
+
+The other four Mountain investigations involve yesterday’s soup, the icy step, a goat above the roofline and a cup in the clinic. I walked to all five invitations. Each has seven exchanges, another sheet to read later and two small changes to the street or room. The twenty illustrated Mountain stories share a worktop but have separate objects and changes of light.
+
+Where the story stands, 105 of the 160 proposals have playable case files here. The five new sets are draft Arabic and give no evidence of learner time.
