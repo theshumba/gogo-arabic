@@ -270,4 +270,143 @@ export const coastFiles = [
     ],
     extra: 'Find out why the sender put so much work into a box of ordinary cups.',
   },
+  {
+    id: 'wrongRock',
+    source: 'CAS-CST-11',
+    title: 'A lamp on the wrong rock',
+    world: 'coast',
+    subject: 'مِصْبَاحٌ عَلَى صَخْرَةٍ',
+    person: 'Usama',
+    place: 'islets',
+    object: 'the pole',
+    brief:
+      'Usama did precisely what the note asked. Now two families are waiting for each other on opposite ends of the same island.',
+    scene: 'wrongRock',
+    decision: 'What will help a visitor find the meeting place in the dark?',
+    options: [
+      [
+        'Put a red hood on the shore lamp.',
+        'Usama keeps the white light for the landing and the red glow for the path home.',
+        'A copper hood with red glass warms the post. Look below the light for the path.',
+      ],
+      [
+        'Give the post a daylight sign.',
+        'A carved circle shows which rock the note means. You can feel the hole in it in the dark.',
+        'A dark round board with a gold rim hangs below the post. The centre is open.',
+      ],
+    ],
+    extra:
+      'There are already lights at both houses. One family still has the wicks ready for a third.',
+  },
+  {
+    id: 'wetMail',
+    source: 'CAS-CST-12',
+    title: 'Wet letters',
+    world: 'coast',
+    subject: 'رَسَائِلُ مُبْتَلَّةٌ',
+    person: 'Taha',
+    place: 'delivery-quay',
+    object: 'the dispatch office',
+    brief:
+      'Taha has dropped the post into the harbour. Half the names have run. Nisrin asks you to save the addresses without reading anybody’s letter.',
+    scene: 'wetMail',
+    decision: 'How will the next bag cross the bridge?',
+    options: [
+      [
+        'Hang a drying line under the eaves.',
+        'Nisrin clips each empty cover by its dry corner. The envelopes never have to come off in a heap again.',
+        'Two folded covers dry in the sun. A third peg waits at the end.',
+      ],
+      [
+        'Give the bag a second fastening.',
+        'Taha puts a wide flap over the opening and sews a loop for his wrist.',
+        'A green mailbag with a bright buckle hangs beside the dispatch office.',
+      ],
+    ],
+    extra:
+      'Somebody has already set out with a replacement. Stop the same message reaching the wrong house twice.',
+  },
+  {
+    id: 'cargoCat',
+    source: 'CAS-CST-13',
+    title: 'A paw on the manifest',
+    world: 'coast',
+    subject: 'قِطَّةٌ فِي سِجِلِّ الْحُمُولَةِ',
+    person: 'Amira',
+    place: 'record-room',
+    object: 'record table',
+    brief:
+      'Somebody put the quay cat on the cargo list. Amira has to account for every entry before she signs, including this one.',
+    scene: 'cargoCat',
+    decision: 'How will the cat be remembered in the record room?',
+    options: [
+      [
+        'Print a paw on the scrap book.',
+        'A paw mark tells the next clerk which book is for rough work.',
+        'The little green book has a dark paw print on its cover.',
+      ],
+      [
+        'Give the sill a cushion.',
+        'Amira puts the finished list out of reach and the cat’s cushion where the light falls.',
+        'A striped cushion rests on the sill. There is a dip in the middle.',
+      ],
+    ],
+    extra:
+      'A boy has been out rattling a saucer since dawn. Get the latest news to him before the cat claims a third breakfast.',
+  },
+  {
+    id: 'returnedBarrel',
+    source: 'CAS-CST-14',
+    title: 'The barrel at the door',
+    world: 'coast',
+    subject: 'الْبِرْمِيلُ عِنْدَ الْبَابِ',
+    person: 'Rima',
+    place: 'harbour-quay',
+    object: 'the storehouse',
+    brief:
+      'Rima wants her deposit back. It is a good barrel. It is also the wrong barrel. Two customers may be standing at the wrong counters.',
+    scene: 'returnedBarrel',
+    decision: 'What will make the two stores easy to tell apart?',
+    options: [
+      [
+        'Put a coloured hoop on the returns.',
+        'Rima paints her hoop blue. The cooper paints his red.',
+        'An empty barrel by the door wears a blue band. Look inside the rim for a tiny notch.',
+      ],
+      [
+        'Cut the store sign into a tally.',
+        'A sliver of wood goes with the receipt. The other half hangs by the door.',
+        'Two halves of a cedar disc meet under the eaves. The shape of a wave runs across them.',
+      ],
+    ],
+    extra:
+      'The cooper and the clerk both say they have paid Rima back. Each is quite right about a different sum.',
+  },
+  {
+    id: 'bentPlank',
+    source: 'CAS-CST-15',
+    title: 'The plank that changed its mind',
+    world: 'coast',
+    subject: 'اللَّوْحُ الَّذِي انْحَنَى',
+    person: 'Suhaila',
+    place: 'repair-shed',
+    object: 'repair bench',
+    brief:
+      'Bilal cut the plank straight. It made up its own mind during the night. Suhaila has two jobs waiting and a very precise piece of string.',
+    scene: 'bentPlank',
+    decision: 'What should Suhaila leave on the bench?',
+    options: [
+      [
+        'Make a pattern from the bend.',
+        'Bilal traces the curve for the next boat. A second strip fits over it like a lid.',
+        'Two curved strips of cedar follow the same arc along the bench.',
+      ],
+      [
+        'Set up a straight edge.',
+        'Suhaila gives the line its own pegs. The space under a board tells her what happened overnight.',
+        'A pale line stretches between brass pins. The dark strip alongside it makes a gap easy to see.',
+      ],
+    ],
+    extra: 'Bilal is still looking for a perfectly straight board. Ask what he needs it for.',
+  },
 ];

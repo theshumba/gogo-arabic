@@ -3776,4 +3776,8 @@ The trade desk now offers all 48 journeys in RETURN as well as its 64 trade prob
 
 Basma's lunch goes missing in one beakful. The clerk needs the difference between seeing a box and agreeing to look after it. A patch, a meal, a fish and Nadia's knot carry the reader from the crane to the anchor. Each has its own signed outcome. On the ferry post, one choice leaves two loops of paper and the other suspends a pan with a carved fish. A small wooden foot keeps the new flag upright on Dana's table.
 
-Where the story stands, ten Coast files bring the local total to 130 from the cases list. Mum's additional file takes the ordinary route to 917 questions and replies. Arabic is still draft.
+### 428. What can you see through it?
+
+The meeting place on the islets has a hole through which you can see a pole. Usama needs to know which side of the rock you were on. Taha has wet mail and sealed envelopes. The clerk has counted a cat. A sound barrel comes back to the wrong store and a bent plank fits a different job. The wooden tally sits clear of the ladder and the marker on the pole has a hole cut through it.
+
+Where the story stands, fifteen Coast cases are on the branch. The list has 25 more across the Coast and the Palace.

@@ -1,3 +1,4 @@
+import coast3 from './coast3.js';
 import coast2 from './coast2.js';
 import coast1 from './coast1.js';
 import mountain4 from './mountain4.js';
@@ -39,6 +40,7 @@ export const alterations = {
   ...mountain4,
   ...coast1,
   ...coast2,
+  ...coast3,
 };
 // Preview an entire new group from the same drawing routine without making
 // any change to what a player sees on entry.
