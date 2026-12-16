@@ -41,7 +41,7 @@ function BagPanel({ opening, onClose, sound }) {
     <div className="bag" role="dialog" aria-label="Bag">
       <div className="bag-frame">
         <div className="bag-head">
-          <span className="bag-title">Bag <span lang="ar">حَقِيبَة</span></span>
+          <span className="bag-title">Bag <span lang="ar">حَقِيبَةٌ</span></span>
           <span className="bag-count">{items.length === 1 ? '1 thing carried' : `${items.length} things carried`}</span>
           <button type="button" className="bag-x" aria-label="Close the bag" onClick={onClose}>X</button>
         </div>
@@ -86,7 +86,7 @@ export default {
   id: 'bag',
   order: 30,
   label: 'Bag',
-  ar: 'حَقِيبَة',
+  ar: 'حَقِيبَةٌ',
   // Joins the menu the first time the story hands the player something to carry.
   unlocked: (opening) => !!opening?.facts?.supperBook || bagUnlocked(opening?.facts || {}),
   Panel: BagPanel,

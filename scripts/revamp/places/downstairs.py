@@ -36,7 +36,7 @@ def put(p, name, kind, made, left, floor, solid=None, depth=None, note='', top=N
 
 
 def build():
-    p = Place('downstairs', 'Home, downstairs', 11, 9)
+    p = Place('downstairs', 'Home, downstairs', 11, 9, label_ar='الطَّابِقُ السُّفْلِيُّ')
     shell, _ = K.kitchen_shell(11, 9, door_col=5, soot=(18, 62))
     p.paint(shell, 0, 0)
 

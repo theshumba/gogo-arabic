@@ -3490,4 +3490,10 @@ The reader could follow Salim into the classroom, earn a small picture above the
 
 The December release d1f5da1e brought the Library files, the harbour markets, the joinery studio, Lantern Coast and the new trade stories to the public game. The local gallery shows the rooms and the writer’s desk, with pictures taken from a separate journey. Twenty paintings for the next Marketplace stories follow the bent handle, the cracked cup and the grains falling through a seam.
 
-Where the story stands, 528 tests passed before the release. A cold offline start on the public build opened Continue, the long table and the Palace map. Its 1,727 files include 543 registered V4 recordings. There is still no measured 2,200-hour journey.
+### 377. Three names at the door
+
+The kitchen, village and bakery were the first places after the bedroom. They were also the last three places to arrive without an Arabic name. When the larger letters were switched on in a narrow phone, the two words for the lower floor got separated. Giving Arabic a line of its own brought them together again. The village now says simply Your village. There is room to see the street.
+
+The grove counting cards and the labels on the map, bag, review and manuscript have their written endings. Someone who pauses on a word may still pronounce it differently. No recording was reassigned in making this change.
+
+Where the story stands, all 148 built places have an Arabic name in the local game. The three arrivals fit their signs on a small phone with larger text, another at normal size and a laptop. The number and display changes are drafts awaiting language review.

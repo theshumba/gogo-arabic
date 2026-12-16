@@ -1,15 +1,15 @@
-// Existing vowelled counting stems and approved letter-path words, human review pending.
+// Existing counting stems with nominative endings and approved letter-path words, human review pending.
 const review = 'pending-native-review';
 const numbers = [
-  ['وَاحِد', 'wāḥid', 'one'], ['اِثْنَان', 'ithnān', 'two'], ['ثَلَاثَة', 'thalātha', 'three'],
-  ['أَرْبَعَة', "arbaʿa", 'four'], ['خَمْسَة', 'khamsa', 'five'], ['سِتَّة', 'sitta', 'six'],
-  ['سَبْعَة', 'sabʿa', 'seven'], ['ثَمَانِيَة', 'thamāniya', 'eight'], ['تِسْعَة', 'tisʿa', 'nine'], ['عَشَرَة', 'ʿashara', 'ten'],
+  ['وَاحِدٌ', 'wāḥid', 'one'], ['اِثْنَانِ', 'ithnān', 'two'], ['ثَلَاثَةٌ', 'thalātha', 'three'],
+  ['أَرْبَعَةٌ', "arbaʿa", 'four'], ['خَمْسَةٌ', 'khamsa', 'five'], ['سِتَّةٌ', 'sitta', 'six'],
+  ['سَبْعَةٌ', 'sabʿa', 'seven'], ['ثَمَانِيَةٌ', 'thamāniya', 'eight'], ['تِسْعَةٌ', 'tisʿa', 'nine'], ['عَشَرَةٌ', 'ʿashara', 'ten'],
 ];
 export const GROVE_NUMBERS = numbers.map((_, index) => `num_${index + 1}`);
 export const GROVE_WORDS = {
   nabta: { ar: 'نَبْتَةٌ', tr: 'nabta', en: 'plant', icon: 'seedling', source: 'docs/learning-journey/letter-path.json:steps[7]', review },
   khatam: { ar: 'خَاتَمٌ', tr: 'khātam', en: 'ring', icon: 'ring', source: 'docs/learning-journey/letter-path.json:steps[9]', review },
-  raml: { ar: 'رَمْل', tr: 'raml', en: 'sand', icon: 'sand', source: 'src/data/vocabulary.json#sand_w17', review },
+  raml: { ar: 'رَمْلٌ', tr: 'raml', en: 'sand', icon: 'sand', source: 'src/data/vocabulary.json#sand_w17', review },
   ...Object.fromEntries(numbers.map(([ar, tr, en], index) => [`num_${index + 1}`, { ar, tr, en, quantity: index + 1, icon: `quantity-${index + 1}`, source: `src/data/vocabulary.json#num_${index + 1}`, review }])),
 };
 export const GROVE_LETTERS = [

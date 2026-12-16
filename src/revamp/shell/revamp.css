@@ -65,6 +65,7 @@
 .plate { position: absolute; top: 16px; left: 16px; background: var(--surface-frame); color: var(--ink-on-dark);
   box-shadow: 0 0 0 3px var(--surface-frame-deep); padding: 7px 14px 8px; font: 15px var(--font-ui); animation: plate-in 200ms steps(3); }
 .plate .ar { font-family: var(--font-ar); font-size: 19px; margin-left: 10px; }
+@media (max-width: 480px) { .revamp .plate .ar { display: block; direction: rtl; text-align: right; margin: 0; } }
 @keyframes plate-in { from { opacity: 0; transform: translateY(-6px) } }
 
 /* Touch controls (approved still 22) */

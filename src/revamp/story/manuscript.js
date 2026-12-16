@@ -26,7 +26,7 @@ const ORDINALS = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seven
 const ARABIC_DIGITS = '٠١٢٣٤٥٦٧٨٩';
 
 export const MANUSCRIPT_PAGES = PAGES.map((p, i) => ({ ...p, n: i + 1, world: CAMPAIGN_WORLDS[i].name, ordinal: ORDINALS[i], numeral: ARABIC_DIGITS[i + 1] }));
-export const MANUSCRIPT_AR = 'مَخْطُوطَة';
+export const MANUSCRIPT_AR = 'مَخْطُوطَةٌ';
 
 export const pageById = (id) => MANUSCRIPT_PAGES.find((p) => p.id === id) || null;
 export const pageForTrial = (trial) => MANUSCRIPT_PAGES.find((p) => p.trial === trial) || null;

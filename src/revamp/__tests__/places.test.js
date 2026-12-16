@@ -17,6 +17,7 @@ describe('the built places', () => {
     for (const id of BUILT_PLACES) {
       const place = read(id);
       expect(place.id).toBe(id);
+      expect(place.labelAr, id).toMatch(/[\u064b-\u0652]/u);
       for (const d of place.doors) if (!BUILT_PLACES.includes(d.to) || !read(d.to).doors.some((back) => back.to === id)) lost.push(`${id} -> ${d.to}`);
     }
     expect([...new Set(lost)]).toEqual([]);

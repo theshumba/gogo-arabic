@@ -97,7 +97,7 @@ function MapPanel({ opening, placeId, onClose, sound }) {
     <div className={`mp${wide ? ' mp-wide' : ''}`} role="dialog" aria-label="World map">
       <div className="mp-frame">
         <div className="mp-head">
-          <span className="mp-title">Map <span lang="ar">خَرِيطَة</span></span>
+          <span className="mp-title">Map <span lang="ar">خَرِيطَةٌ</span></span>
           <span className="mp-count">{reached.length} of {WORLDS.length} worlds reached</span>
           <button type="button" className="mp-x" aria-label="Close the map" onClick={onClose}>X</button>
         </div>
@@ -145,7 +145,7 @@ export default {
   id: 'map',
   order: 40,
   label: 'Map',
-  ar: 'خَرِيطَة',
+  ar: 'خَرِيطَةٌ',
   // Useful once there is a second world on it: the Ancient Library is reached.
   unlocked: (opening) => reachedWorlds(opening).length > 1,
   Panel: MapPanel,

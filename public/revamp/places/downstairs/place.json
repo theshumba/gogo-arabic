@@ -1,7 +1,7 @@
 {
  "id": "downstairs",
  "label": "Home, downstairs",
- "labelAr": null,
+ "labelAr": "الطَّابِقُ السُّفْلِيُّ",
  "width": 11,
  "height": 9,
  "squarePx": 16,

@@ -126,6 +126,6 @@ describe('your journey', () => {
     expect(book.unlocked({ facts: {} })).toBe(false);
     expect(book.unlocked({ facts: { oasisMasterPassed: true } })).toBe(true);
     expect(book.label).toBe('Manuscript');
-    expect(book.ar).toBe('مَخْطُوطَة');
+    expect(book.ar).toBe('مَخْطُوطَةٌ');
   });
 });

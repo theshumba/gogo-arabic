@@ -302,7 +302,7 @@ function World({ soundScape, playerRow, onQuit }) {
   // panels from src/revamp/shell/panels/ once they say so, then Settings and the way back to the title.
   const menuItems = [
     anyHeard && { id: 'words', label: 'Word book', ar: 'دَفْتَرُ الْكَلِمَاتِ' },
-    due.length > 0 && { id: 'review', label: `Review (${due.length})`, ar: 'مُرَاجَعَة' },
+    due.length > 0 && { id: 'review', label: `Review (${due.length})`, ar: 'مُرَاجَعَةٌ' },
     ...PANELS.filter((p) => opening && p.unlocked(opening)).map((p) => ({ id: p.id, label: p.label, ar: p.ar })),
     { id: 'settings', label: 'Settings', ar: 'الْإِعْدَادَاتُ' },
     { id: 'quit', label: 'Save and quit to title' },

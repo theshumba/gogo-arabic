@@ -9,7 +9,7 @@ describe('the map and bag menu screens', () => {
   it('join the menu with their English and Arabic labels', () => {
     expect(PANELS).toContain(map);
     expect(PANELS).toContain(bag);
-    expect([map.label, map.ar, bag.label, bag.ar]).toEqual(['Map', 'خَرِيطَة', 'Bag', 'حَقِيبَة']);
+    expect([map.label, map.ar, bag.label, bag.ar]).toEqual(['Map', 'خَرِيطَةٌ', 'Bag', 'حَقِيبَةٌ']);
   });
 
   it('unlock the map at the Library and the bag at the first thing carried', () => {

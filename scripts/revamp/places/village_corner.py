@@ -45,7 +45,7 @@ PALMS = [(7, 5, False), (20, 5, False), (29, 5, False), (1, 13, False), (29, 11,
 
 
 def build():
-    p = Place('village-corner', 'The village outside your house', W, H)
+    p = Place('village-corner', 'Your village', W, H, label_ar='قَرْيَتِي')
     g = K.base_sand(W, H, seed=3)
     shadows = []                                      # (image, x, y) painted last on the ground
 

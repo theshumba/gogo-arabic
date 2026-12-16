@@ -22,7 +22,7 @@ BASE = 57
 
 
 def build():
-    p = Place('bakery', "Fatima's bakery", 11, 8)
+    p = Place('bakery', "Fatima's bakery", 11, 8, label_ar='مَخْبَزُ فَاطِمَةَ')
     shell, _ = K.bakery_shell(11, 8, door_col=5)
     p.paint(shell, 0, 0)
 
