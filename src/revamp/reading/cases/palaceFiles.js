@@ -277,4 +277,140 @@ export const palaceFiles = [
     ],
     extra: 'One cook cannot hear either call from behind the mill. Follow him on his lunch break.',
   },
+  {
+    id: 'button',
+    source: 'CAS-PAL-11',
+    title: 'Shakir’s button',
+    world: 'palace',
+    subject: 'زِرُّ شَاكِرٍ',
+    person: 'Shakir',
+    place: 'palace-gate',
+    object: 'the palace gate',
+    brief:
+      'Shakir cannot take his place at the Palace gate without the gold button on his coat. Everyone in the queue has offered him one. The oldest visitor has offered two.',
+    scene: 'button',
+    decision: 'How should the next guard start work if something goes missing?',
+    options: [
+      [
+        'Keep a spare on the inside of the coat.',
+        'Faris sews a second brass button inside the hem. Shakir opens his coat to show the next guard where it is.',
+        'The spare coat by the gate has a button on the front and another showing under the turned hem.',
+      ],
+      [
+        'Let the gate keep its own badge.',
+        'The badge stays on a short ribbon at the gate. Whoever is on duty wears it, whatever the state of their buttons.',
+        'A round brass badge with a little arch on it hangs from a green loop at the gate.',
+      ],
+    ],
+    extra: 'A small envelope from the tailor arrives with a request to borrow the gate.',
+  },
+  {
+    id: 'footsteps',
+    source: 'CAS-PAL-12',
+    title: 'The only way through',
+    world: 'palace',
+    subject: 'طَرِيقٌ فَوْقَ السَّجَّادَةِ',
+    person: 'Kinda',
+    place: 'gallery-court',
+    object: 'another passage',
+    brief:
+      'A carpet nobody may walk on has been unrolled across the only door to the gallery. Beyond it, a weaver waits to show how the last line was made.',
+    scene: 'footsteps',
+    decision: 'How will you show both sides and still let the weaver come in?',
+    options: [
+      [
+        'Hang the rug from a turning rail.',
+        'Kinda turns the rail for each group. The visitors see the knots before they see the flowers.',
+        'A narrow carpet hangs beside the arch on two brass rings. A corner turns back to show the knots.',
+      ],
+      [
+        'Use a sloping table.',
+        'The weaver lays the carpet across a sloping table with a little mirror underneath. Children need no help to see the back.',
+        'A red carpet slopes down to a silver strip on the gallery table. In it the last row appears twice.',
+      ],
+    ],
+    extra: 'Two people are still arguing about which end of the carpet is the beginning.',
+  },
+  {
+    id: 'longSpeech',
+    source: 'CAS-PAL-13',
+    title: 'Half a speech',
+    world: 'palace',
+    subject: 'نِصْفُ الْكَلِمَةِ',
+    person: 'Hilal',
+    place: 'audience-court',
+    object: 'the manuscript hall',
+    brief:
+      'Hilal has asked for half a speech. The speaker has brought the first half, including thanks to everyone who helped build the bridge. Nobody has heard where it is.',
+    scene: 'longSpeech',
+    decision: 'How will the next speaker keep the point in sight?',
+    options: [
+      [
+        'Give the speaker three small cards.',
+        'Each card holds one thing the audience came to hear. Hilal puts a fourth blank card in his pocket in case anyone asks a question.',
+        'Three small white cards stand in a row in a holder by the manuscript hall. A blue line runs across the top of each.',
+      ],
+      [
+        'Mark the short route through the speech.',
+        'A blue thread picks out one line on each page. On busy days the speaker can follow it from the greeting to the last crossing.',
+        'An open roll has a narrow blue thread running down it. The thread turns at three lines picked out in gold.',
+      ],
+    ],
+    extra: 'A listener asks for the long speech. She is holding a list of names.',
+  },
+  {
+    id: 'audienceBird',
+    source: 'CAS-PAL-14',
+    title: 'The next speaker',
+    world: 'palace',
+    subject: 'مَنْ يَتَكَلَّمُ الْآنَ؟',
+    person: 'Rafid',
+    place: 'audience-court',
+    object: 'the palace',
+    brief:
+      'A sparrow has been in the audience hall since morning. It has an opinion about every pause in every speech. A small crowd has come in to see it leave.',
+    scene: 'audienceBird',
+    decision: 'What will make the window easy to find next time?',
+    options: [
+      [
+        'Tie back the inner curtains at opening time.',
+        'Rafid ties the curtains with two bright loops. The high window stays clear while the hall fills.',
+        'Two gold ties gather the blue curtain beside the entrance. There is sky between the folds.',
+      ],
+      [
+        'Give the steward a window sign.',
+        'The steward turns a little panel when the upper window is open. The next speaker looks up before beginning.',
+        'A square of sky blue on a brass hinge faces the audience. A short white stroke shows the open window.',
+      ],
+    ],
+    extra: 'A clerk has written down three objections from an unnamed speaker.',
+  },
+  {
+    id: 'ladderBack',
+    source: 'CAS-PAL-15',
+    title: 'The palm on the ladder',
+    world: 'palace',
+    subject: 'نَخْلَةٌ عَلَى السُّلَّمِ',
+    person: 'Hazim',
+    place: 'palace-gardens',
+    object: 'the east channel',
+    brief:
+      'Hazim’s best ladder has the name of a village burnt into one side. You know the village. So does the woman who has written to ask where the ladder went.',
+    scene: 'ladderBack',
+    decision: 'How will the keeper and the village share the next loan?',
+    options: [
+      [
+        'Keep matching halves of a palm.',
+        'One half goes to the date store and the other stays by the water. Set them together to read the day the ladder is due home.',
+        'Half a green palm hangs beside the east channel. The left edge has a cut like a stair.',
+      ],
+      [
+        'Give the ladder a travelling book.',
+        'Hazim ties a waterproof sleeve under a rung. At each stop somebody adds a place, a name and the day the ladder must go on.',
+        'A little book in a blue sleeve hangs from the rail. A palm is pressed into its cover.',
+      ],
+    ],
+    extra:
+      'Somebody at the date store has already settled the return. Your message may be sending two people in the wrong direction.',
+  },
 ];

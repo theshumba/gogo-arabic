@@ -3838,4 +3838,8 @@ A family wants Salim to come home. You can add a question about when he will be 
 
 The last discussion at court lets you speak only in questions. A small clay nail comes back into the story. It matters which part of the earlier claim someone supported, and which part they were only willing to hear.
 
-Where the story stands, all 256 entries in the conversation list are accounted for. There are 248 subjects with two visits apiece and eight pupil profiles. A player can read 2,493 distinct captioned passages across these discussions. A self-assessed answer stays private and the game makes no claim to judge its argument.
+### 443. A palm with a broken frond
+
+A long ladder and a short ladder came from the same carpenter. Only one came from the village store. You leave out a detail when you write to Omar so he can tell you what is under the last rung. A tiny line runs through the lowest frond of the little palm. The next loan can travel with its own book. Or two halves of a palm will have to come together again.
+
+Where the story stands, 155 of the 160 listed cases have reached the streets. Shakir’s arch, a rug you can turn, a three-card speech, a window for the sparrow and the loan record now stay where the decisions were made.
