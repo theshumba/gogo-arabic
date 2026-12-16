@@ -4,7 +4,7 @@ This is the story of how Melusi built Gogo Arabic, told from the beginning so it
 
 ## The threads that run through the story
 
-- **When does the road end?** Melusi wants the adventure to last at least as long as a beginner needs to become fluent in Arabic. A satisfying ending to one story could give the player a reason to start the next.
+- **When does the road end?** Melusi set a minimum of 2,200 hours spent using Arabic on one journey. A satisfying ending to one story could give the player a reason to start the next.
 
 - **Who designs the journey?** The Royal Court made Melusi wonder how far one visual direction could carry the whole game, and which parts of the work a second model could take on.
 
@@ -3083,4 +3083,12 @@ Sakina already leaves the road open when she puts the manuscript together. One p
 
 Melusi asked for a separate copy to take by AirDrop to a Mac mini. The writer there would have the stories, the learning material and the recordings to consult. The game itself would stay on the first Mac, where work on the opening could proceed while the writer followed the consequences of a choice across all eight worlds.
 
-Where the story stands, the eight worlds remain playable at /play. A continuing journey after the manuscript is a proposal. The length has yet to be tested with learners.
+### 317. Four minutes in the market
+
+Before sending the folder to the Mac mini, Melusi made one word matter. He wanted a minimum of 2,200 hours of “calculated language time”. Imagine spending twelve minutes at a stall. If following an order, reading a note, speaking and writing a reply take four minutes between them, four minutes count. The rest might make the visit memorable. They still belong outside that total.
+
+The writer now has to account for three travellers separately. The person following the main road, the explorer and the person playing quietly each need enough to do on a single save. One person's road cannot borrow time from a choice they never made. The main Mac has a small calculator to check the figures when the drafts come back.
+
+Melusi wants one return trip by AirDrop, once the writing is finished. The writer can still save a place after each scene and pick it up again later.
+
+Where the story stands, the 2,200 hours are a requirement for the remake. The current game has no verified total. Timing real encounters with learners is still ahead.
