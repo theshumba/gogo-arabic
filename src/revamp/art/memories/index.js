@@ -1,3 +1,4 @@
+import farm4 from './farm4.js';
 import farm3 from './farm3.js';
 import farm2 from './farm2.js';
 import farm1 from './farm1.js';
@@ -17,6 +18,7 @@ export const alterations = {
   ...farm1,
   ...farm2,
   ...farm3,
+  ...farm4,
 };
 // Preview an entire new group from the same drawing routine without making
 // any change to what a player sees on entry.

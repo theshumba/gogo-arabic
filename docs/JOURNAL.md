@@ -3586,4 +3586,10 @@ Rana’s brother left a thumbprint in the first loaf she baked. A word from the 
 
 There are 25 subjects and two endings for each. The way writers are paired keeps a partner free for every one of the 500 neighbours. A saved page can be left with one label in place. A birthday reply can bring back the word you shared.
 
-Where the story stands, 173 words come from the game’s lessons and the English conversations are drafts. One route crossed town, returned after a reload and reached the next day in a disposable Firefox household. The 3,888 partnerships are options, not a measure of study time.
+### 393. A single apple
+
+Dalia said to take an apple from a branch. By the time the message arrived someone had picked the whole branch. Take the fruit to Asma, see where a word dropped out and leave one red bow or a little cup for tomorrow.
+
+A ferry brought six sheep, Tuesday replaced Wednesday, a forecast was passed on as a promise and Hajar’s cheese went astray. The owner of the basket gets to the bottom of the story before a neighbour can spread it any further.
+
+Where the story stands, the local game has 80 cases from RETURN across the first four regions. Direct and quiet each have 567 reports including Mum’s seven. With every extra page there are 647. The forty cases in the Market and Farmland have two different possible changes each. None of this counts as measured learner time.
