@@ -6,7 +6,9 @@ import hud from './mail/hud.js';
 
 import maz from './mail/maz.js';
 
-const mail = { maz, hud, kha, sam };
+import san from './mail/san.js';
+
+const mail = { san, maz, hud, kha, sam };
 const addresses = [
   ['kha', 'Khadija', 'Oasis', 0],
   ['sam', 'Sami', 'Oasis', 0],

@@ -77,6 +77,7 @@ function Sheet({ line, caption = false, controls = true }) {
   const [shown, show] = useState(false);
   const [cursor, set] = useState(-1);
   const [pace, play] = useState(0);
+  const paper = useRef(null);
   const words = line.ar.split(' ');
   const end = words.length - 1;
   useEffect(() => {
@@ -84,12 +85,41 @@ function Sheet({ line, caption = false, controls = true }) {
     const id = setTimeout(() => (cursor >= end ? play(0) : set(cursor + 1)), pace);
     return () => clearTimeout(id);
   }, [pace, cursor, end]);
+  // Follow long enclosures within the desk, keeping Stop in reach. Starting
+  // a second sheet in the transcript stops the preceding moving highlight.
+  useEffect(() => {
+    if (cursor < 0 || !paper.current) return;
+    const sheet = paper.current;
+    const frame = sheet.closest('.post-frame');
+    if (!frame) return;
+    const handoff = () => {
+      play(0);
+      set(-1);
+    };
+    for (const other of frame.querySelectorAll('.ink-playing')) {
+      if (other !== sheet) other.dispatchEvent(new Event('inkleave'));
+    }
+    sheet.addEventListener('inkleave', handoff);
+    return () => sheet.removeEventListener('inkleave', handoff);
+  }, [cursor]);
+  useEffect(() => {
+    if (cursor < 0 || !paper.current) return;
+    const sheet = paper.current;
+    const frame = sheet.closest('.post-frame');
+    const pos = sheet.querySelector('.ink-mark')?.getBoundingClientRect();
+    if (!frame || !pos) return;
+    const bounds = frame.getBoundingClientRect();
+    const controls = sheet.querySelector('.ink-controls');
+    const safeTop = bounds.top + 18;
+    const safeBottom = bounds.bottom - (controls?.offsetHeight || 0) - 28;
+    if (pos.top < safeTop || pos.bottom > safeBottom) frame.scrollTop += pos.top - safeTop - 18;
+  }, [cursor]);
   function step(n) {
     play(0);
     set(Math.max(0, Math.min(end, cursor + n)));
   }
   return (
-    <section className="ink-sheet">
+    <section ref={paper} className={'ink-sheet' + (cursor >= 0 ? ' ink-playing' : '')}>
       <p dir="rtl" lang="ar" className="ink-ar" tabIndex={-1}>
         {words.map((w, i) => (
           <span key={i}>
@@ -104,7 +134,7 @@ function Sheet({ line, caption = false, controls = true }) {
           <button
             data-nav
             onClick={() => {
-              if (cursor < 0 || cursor === end) set(0);
+              if (cursor < 0 || (!pace && cursor === end)) set(0);
               play(pace ? 0 : 850);
             }}
           >
@@ -167,6 +197,7 @@ function Compose({ options, pick, post, rehearsal, back }) {
   const [draft, write] = useState('');
   const [message, tell] = useState('');
   const head = useRef(null);
+
   const words = line.ar.split(' ');
   const answer = type ? draft : used.map((i) => bank[i].word).join(' ');
   const right = spell(answer) === spell(line.ar);
@@ -258,7 +289,7 @@ function Compose({ options, pick, post, rehearsal, back }) {
             {message ||
               (type
                 ? 'Vowels and punctuation are optional. Only the choice is saved.'
-                : 'Tap the words in order, starting with the first word on the right.')}
+                : 'Pick the words in order. Your reply fills from right to left.')}
           </p>
         </>
       )}

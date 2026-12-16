@@ -3682,4 +3682,8 @@ Look at the coffee tray again when you go back to the fire. What you did for one
 
 The solo game on Pages now has Camp’s twenty cases, the six trays, Khadija and Sami’s long letters, the loom, the touring cups and the survey walks. A first visit failed to open Homestead across a long interruption. A fresh visit opened all fourteen sections. The published download also opened a cold tab, the saved journey, the desk and the Palace map with the network disconnected.
 
-Where the story stands, Pages 9a95ea5c comes from local chapter 407. The isolated copy passed 649 checks in 128 files. The 1,727 files for offline play include 543 registered V4 recordings. The new writing awaits review. These visits provide no evidence of a learner’s duration.
+### 411. Forty of what?
+
+At the market a request for forty loaves grows by four and then a pair of water jars turns up in the wrong tally. Sanaa needs two carts and a reply. Look at the word after forty to find the thing she is counting.
+
+Where the story stands, five people have seventy-five exchanges on the local desk. A longer note keeps its place on a narrow phone. You can write without the vowel marks and choose to read them again. Every word count across all branches includes alternatives that one reply would leave unread.

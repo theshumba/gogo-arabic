@@ -215,3 +215,11 @@
 .ink-margin b {
   font: 600 23px/1.65 var(--font-ar);
 }
+
+.ink-page .ink-playing .ink-controls {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  padding-block: 7px;
+  background: var(--ms-page-light);
+}
