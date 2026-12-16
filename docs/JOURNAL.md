@@ -3848,4 +3848,8 @@ The last invitation travelled to the wrong town and came back in Maryam’s bag.
 
 The first two walks to the address desk ran out of time. The traveller made it all the way in a traced walk. The street check now records the square where a walk actually stalls and allows progress on longer paths. All five final invitations then opened together.
 
-Where the story stands, all 160 cases now have eight exchanges, two possible outcomes and a way to return. Seven letters for Mum sit beside them. The ordinary path through this collection has 1,127 messages to send, and there are 160 further sheets to find. No part of this count is a learner’s elapsed time.
+### 445. The line left by the cord
+
+Maryam can sign the slip on the bag handle or the new column in the register at the port. By the time she writes to you at the Palace, each clue has its own answer. A blue cord has left a line on an envelope. In the other telling, the date beside the second name proves that the party was already over. Nineteen other visitors carry an earlier choice into court. The check now counts only the numbered cases, leaving Mum’s letters in their own place.
+
+Where the story stands, forty later papers can receive notes. Eighty versions have been written and at most forty of those can occur on one save. The notes never hold up the first reading.

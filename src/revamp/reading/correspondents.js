@@ -1,3 +1,4 @@
+import { palaceNotes } from './cases/palaceNotes.js';
 import { coastNotes } from './cases/coastNotes.js';
 import { mix } from '../study/text.js';
 import { bilingual } from './paper.js';
@@ -22,7 +23,7 @@ function collect(text) {
   }
   return entries;
 }
-export const correspondence = collect(coastNotes);
+export const correspondence = collect([coastNotes, palaceNotes].join('\n\n'));
 export function noteFor(to, log, facts) {
   const item = correspondence.get(to);
   if (!item || !unlocked(index.get(to), facts) || !unlocked(item.earlier, facts)) return null;

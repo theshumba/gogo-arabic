@@ -17,10 +17,12 @@ function beforeDecision(b) {
   }
   return state;
 }
-it('ties every Coast file to a genuine decision elsewhere and honours the two visiting orders', () => {
-  const coast = books.filter((b) => b.world === 'coast');
-  expect(coast.length).toBe(20);
-  for (const b of coast) expect(correspondence.has(b.id)).toBe(true);
+it('ties every Coast and Palace file to a genuine decision elsewhere and honours the two visiting orders', () => {
+  const arrivals = books.filter(
+    (b) => b.source?.startsWith('CAS-') && ['coast', 'palace'].includes(b.world)
+  );
+  expect(arrivals.length).toBe(40);
+  for (const b of arrivals) expect(correspondence.has(b.id)).toBe(true);
   const positions = new Set();
   const lines = new Set();
   for (const [to, { from }] of correspondence) {

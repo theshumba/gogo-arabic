@@ -5,7 +5,9 @@ import assert from 'node:assert/strict';
 import { mkdirSync } from 'node:fs';
 import { index } from '../../../src/revamp/reading/catalogue.js';
 import { restoreLog, act, mainCount } from '../../../src/revamp/reading/log.js';
-import { noteFor } from '../../../src/revamp/reading/correspondents.js';
+import { noteFor, correspondence } from '../../../src/revamp/reading/correspondents.js';
+const to = process.argv.find((arg) => arg.startsWith('--case='))?.slice(7) || 'hatAgain';
+const later = index.get(to);
 const study = process.argv.includes('--study');
 const dest = process.env.GOGO_SHOTS || '/tmp/gogo-world/road-notes';
 mkdirSync(dest, { recursive: true });
@@ -42,7 +44,7 @@ try {
       if (r.url().includes('/voices/')) failures.push(r.url());
     });
     let log = restoreLog();
-    const book = index.get('seaHat'),
+    const book = index.get(correspondence.get(to).from),
       id = book.id;
     for (let t = 0; t < mainCount(book); t++) {
       const l = book.letters[t];
@@ -59,8 +61,10 @@ try {
       basketKnot: true,
       mountainArrivalReady: true,
       coastalArrivalReady: true,
+      palaceArrivalReady: true,
+      boundManuscript: true,
     };
-    const lead = noteFor('hatAgain', log, facts);
+    const lead = noteFor(to, log, facts);
     try {
       await page.goto(root + '?quiet&skip-title', {
         waitUntil: 'domcontentloaded',
@@ -81,8 +85,8 @@ try {
       );
       await page.keyboard.press('Escape');
       await press(page.getByRole('menuitem', { name: 'The reading room' }));
-      await page.getByRole('searchbox', { name: 'Find a case' }).fill('hat in the harbour');
-      await press(page.locator('[data-file=hatAgain]'));
+      await page.getByRole('searchbox', { name: 'Find a case' }).fill(later.title);
+      await press(page.locator('[data-file=' + to + ']'));
       await page.locator('.rr-file p').first().waitFor();
       if (study) {
         // Hide the live instance when recreating the earlier brief on the same build.
@@ -98,7 +102,7 @@ try {
         }, lead);
       }
       await snap('brief');
-      await btn(/Read a note from Basim/);
+      await btn(new RegExp('Read a note from ' + lead.person));
       await btn('Show meanings');
       await page.locator('[data-recall="2"]').scrollIntoViewIfNeeded();
       await snap('note');
@@ -116,7 +120,7 @@ try {
       if (!study) {
         await page.reload({ waitUntil: 'domcontentloaded' });
         await page.locator('.rr-file').waitFor();
-        await page.getByText('The hat in the harbour').waitFor();
+        await page.getByText(later.title).waitFor();
         await btn(/Next note/);
         await page.locator('[data-pick="0"]').waitFor();
       }
