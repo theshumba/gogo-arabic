@@ -57,6 +57,7 @@ export const stops = [
   ['palace-gardens', 'the young beds', 'homestead', 'Tend your garden'],
   ['gallery-court', 'passage board', 'letters', 'Read your letters'],
   ['chancery-court', "the runner's horse", 'nature', 'Visit the paddocks'],
+  ['manuscript-hall', 'the manuscript', 'manuscript', 'Read your pages'],
   ['palace-gate', 'petition board', 'work', 'See who needs a hand'],
 ];
 const destinations = new Set(['homecoming', 'thread', ...stops.map((s) => s[2])]);

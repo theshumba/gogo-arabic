@@ -237,13 +237,37 @@ const SAKINA = P('Sakina', 'سَكِينَة');
 function sakina(o) {
   const f = o.facts || {};
   if (!f.royalMasterPassed) return [{ kind: 'line', ...SAKINA, en: 'This is where the manuscript is put together. The frame has eight places, and some are still empty.' }];
+  const margins = [
+    ...(f.toldKhadija ? [{kind:'line',...SAKINA,en:'Khadija sent a note with your pages. “You remembered my loaf. I remembered your name.”'}] : []),
+    ...(f.guidedSami ? [{kind:'line',...SAKINA,en:'Sami drew a well in the margin. Look closely. Can you see the little sandals behind it?'}] : []),
+  ];
+  if (f.boundManuscript) {
+    const message = f.heardMumRoad
+      ? 'I left room for an eighth sheet in your mother’s lining. What did she say when she saw the thread?'
+      : 'The stitching is holding. Look at the book on the stand, or take yours back to your mother.';
+    return [
+      {kind:'line',...SAKINA,en:'There you are again. The book opens at the first page all by itself now.'},
+      ...margins,
+      {kind:'ask',...SAKINA,en:message,options:[
+        {key:'stay',label:'Stay and read',then:()=>[{kind:'line',...SAKINA,en:'The book on the stand is yours to open. Choose any page.'}]},
+        ...(f.heardMumRoad?[{
+          key:'knots',label:'Tell her about the knots',then:()=>[
+            {kind:'line',...SAKINA,ar:'مَاذَا قَالَتْ أُمُّكِ؟',en:'What did your mother say?'},
+            {kind:'line',who:'Amal',ar:'قَالَتْ إِنَّكِ مَا زِلْتِ تَشُدِّينَ الْعُقَدَ كَثِيرًا.',en:'She said you still pull the knots too tight.'},
+            {kind:'line',en:'Sakina looks at the loose end of the thread. She gives it one more little tug.'},
+            {kind:'line',...SAKINA,ar:'مَا زَالَتْ تَذْكُرُ ذَلِكَ.',en:'She still remembers that.'},
+          ],
+        }]:[]),
+        {key:'home',label:f.heardMumRoad?'Go home':'Show Mum the book',then:()=>[{kind:'travel',to:'downstairs'}]},
+      ]},
+    ];
+  }
   return [
     { kind: 'line', ...SAKINA, en: 'Eight pages. The Oasis, the Library, the Marketplace, the Farmland, the Camp, the Mountain, the Coast and the Palace.' },
     { kind: 'line', ...SAKINA, en: 'Every one of them earned word by word. Look at how far you have come since that first bread for your mother.' },
-    ...(f.toldKhadija ? [{kind:'line',...SAKINA,en:'Khadija sent a note with your pages. “You remembered my loaf. I remembered your name.”'}] : []),
-    ...(f.guidedSami ? [{kind:'line',...SAKINA,en:'Sami drew a well in the margin. Look closely. Can you see the little sandals behind it?'}] : []),
-    ...(!f.toldFaris && !f.boundManuscript?[{kind:'line',...SAKINA,en:'Faris has come up from the gate. He has one question.'},...firstMorning(f,true)]:[]),
-    ...(f.toldFaris && !f.farisRecited && !f.boundManuscript?letHimTell(f,true):[]),
+    ...margins,
+    ...(!f.toldFaris?[{kind:'line',...SAKINA,en:'Faris has come up from the gate. He has one question.'},...firstMorning(f,true)]:[]),
+    ...(f.toldFaris && !f.farisRecited?letHimTell(f,true):[]),
     ...lining(f),
     {kind:'line',...SAKINA,en:'The thread goes through the last page. There. Your book is ready to take home.'},
     remember('boundManuscript'),

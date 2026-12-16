@@ -136,6 +136,34 @@ try {
     3
   );
   console.log('Home after Sakina, wrong order, reload during work and completion with Suha.');
+  await page.evaluate(
+    () => window.__gogoRevamp.scene().scene.restart({ placeId: 'manuscript-hall' }) && null
+  );
+  await arrive('manuscript-hall');
+  const finish = async () => {
+    for (let i = 0; i < 20 && (await page.locator('.tb').count()); i++) await press();
+    await page.locator('.tb').waitFor({ state: 'detached' });
+  };
+  for (const branch of ['knots', 'stay']) {
+    await talk('sakina');
+    await untilChoice();
+    assert.equal(await page.locator('.choice').first().getAttribute('data-answer'), 'stay');
+    await choose(branch);
+    await finish();
+    await arrive('manuscript-hall');
+  }
+  await page.evaluate(() => {
+    const s = window.__gogoRevamp.scene();
+    const square = s.looks.find((q) => q.name === 'the manuscript').squares[0];
+    s.tap(...square);
+  });
+  await page.locator('.tb').waitFor();
+  for (let i = 0; i < 10 && !(await page.locator('.tb-trip').count()); i++) await press();
+  await page.locator('.tb-trip').click({ timeout: 6000 });
+  await page.locator('[data-slot="palace"]').waitFor();
+  assert.equal(await page.locator('[data-slot]').count(), 8);
+  await snap('second-visit');
+  console.log('Mum’s reply, unforced stay and the eight pages from the manuscript stand.');
   assert.deepEqual(errors, []);
   console.log('All eight pages earned with simulated learning.');
 } finally {

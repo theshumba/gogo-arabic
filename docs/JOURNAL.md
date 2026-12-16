@@ -3420,4 +3420,10 @@ A landing used to be enough to mark the chart. Now a player could actually walk 
 
 Five linked rooms and an annex reached all 1,280 fields through shared drawings and seeded layouts. Out on the road four neighbourhood stops, 64 local projects and two clue trails on each field made the weather matter. In one heat wave the orchard asked for water and shade. A learner who followed the labels could take a print home from the station. Twelve drawings made up the pocket album.
 
-Where the story stands, the outward trip, a saved return, the school oven and the album work on a phone. The controller actions were exercised with a simulated pad.
+### 365. The knot Sakina would not leave alone
+
+After all eight pages came home, Amal followed the forty crossings back to the Palace. The last visit to the manuscript hall ended downstairs again. Sakina was binding the same book a second time. The long walk had reached all twenty-four places in the Palace without a second tap but had left the book on the stand unread.
+
+Now Sakina recognises a finished volume. Anybody can stay to read or ask to go home. Somebody who has sat with Mum and heard about her journey can also tell Sakina in Arabic what Mum said about her knots. She gives the thread one more little tug. The stand opens the illustrated manuscript itself.
+
+Where the story stands, one disposable journey passed through the seven borders, took the book home, heard Mum’s account and returned to Sakina. Both choices to stay ended beside the stand with all eight pages available. The earlier learning was simulated.
