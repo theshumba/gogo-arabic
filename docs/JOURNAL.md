@@ -3826,4 +3826,8 @@ Two sides and a message for the absent neighbour were a good start. The Palace s
 
 The first time you hear Dalia, she has one word to offer. By the end she wants ten. More of the farm opens up after that. Beside the well Shafi tells it one way and Hanan another. A scrap at the cart turns into a letter from Samah to Sami. Eight of the twenty-four stories can be found during the day and the other sixteen come by invitation. A half-sorted note keeps its order when you leave. Twelve pairs of stories remember the earlier choice.
 
-Where the story stands, 96 of the scheduled 216 single evening stories now have a place to sit, a decision and a return. Their Arabic is still in short draft form.
+### 440. One bell and two doors
+
+Visitors in the kitchen are enjoying the soup and asking for more pepper. In the council room Afaf has just discovered that the guard meant a longer cord when she thought he meant a longer ring. Two flags in different shapes, or one wooden clapper and one brass bell, now appear over the notice. A gardener gets a day off. A little girl wins a place to read with her sister. An upside-down ship goes into a teacher’s collection.
+
+Where the story stands, the Palace has ten of its twenty cases. With Mum’s letters there are 1,057 reports on the main route through the collection.

@@ -139,4 +139,142 @@ export const palaceFiles = [
     extra:
       'A new label is coming from the writing room. The old one has turned up in an unexpected place.',
   },
+  {
+    id: 'dayOff',
+    source: 'CAS-PAL-06',
+    title: 'The gardener’s day off',
+    world: 'palace',
+    subject: 'يَوْمُ رَاحَةِ الْبُسْتَانِيِّ',
+    person: 'Wajdi',
+    place: 'palace-gardens',
+    object: "the keeper's room",
+    brief:
+      'Wajdi has a day off. Nobody has told the garden. A small boy at the pavilion has carried him four messages since breakfast.',
+    scene: 'dayOff',
+    decision: 'How can the next gardener leave without taking the garden home?',
+    options: [
+      [
+        'Hang a turning nameboard.',
+        'The person taking the garden for the day turns a blue leaf towards the path. Wajdi’s name is on the back.',
+        'A wooden leaf on the keeper’s door shows which gardener is here. One side is green, the other blue.',
+      ],
+      [
+        'Keep a message basket at the gate.',
+        'The morning keeper answers the questions. Only the letters that can wait go in the basket.',
+        'A flat basket hangs on a brass hook. A folded slip with Wajdi’s name is waiting inside.',
+      ],
+    ],
+    extra:
+      'The gardener who covered the morning has asked for tomorrow afternoon. Apparently an old promise has gone missing.',
+  },
+  {
+    id: 'upsideDown',
+    source: 'CAS-PAL-07',
+    title: 'The ship with its mast below',
+    world: 'palace',
+    subject: 'خَتْمٌ مَقْلُوبٌ',
+    person: 'Talal',
+    place: 'collation-room',
+    object: 'desk',
+    brief:
+      'A hundred letters have left with a ship sailing upside down in red wax. Two people have complained. A third has asked for six more.',
+    scene: 'upsideDown',
+    decision: 'What should show the top of the stamp?',
+    options: [
+      [
+        'Cut a notch in the handle.',
+        'Talal puts a notch where his thumb rests. His next ship floats the right way up.',
+        'The stamp stands on its side. There is a small bright mark at the top of the handle.',
+      ],
+      [
+        'Leave a trial print on the desk.',
+        'Talal keeps the first upright ship beside the stamp and checks the sail against it.',
+        'An upright sail in red wax sits in the middle of a little white card.',
+      ],
+    ],
+    extra:
+      'The third request has come from a school. They want three ships to sail one way and three the other.',
+  },
+  {
+    id: 'smallHand',
+    source: 'CAS-PAL-08',
+    title: 'A petition for more evening',
+    world: 'palace',
+    subject: 'مَسَاءٌ أَطْوَلُ',
+    person: 'Lina',
+    place: 'palace-gate',
+    object: 'the library office',
+    brief:
+      'The smallest petition in the register comes from a girl who would like a longer evening. She has drawn the sun three times and left a space for the answer.',
+    scene: 'smallHand',
+    decision: 'What would make the most of the last light?',
+    options: [
+      [
+        'Give the steps a reading stand.',
+        'Lina sets the little book where both girls can reach it. They start the story while they wait.',
+        'A low bookstand on the library step holds an open page with three yellow suns.',
+      ],
+      [
+        'Keep the first seat by the window.',
+        'Saleh sets aside the last sunny place in the room. It is just wide enough for two.',
+        'Two small cushions share a strip of sunlight under the window.',
+      ],
+    ],
+    extra: 'A new line appears under the three suns. The request is now for a shorter walk.',
+  },
+  {
+    id: 'visitorNods',
+    source: 'CAS-PAL-09',
+    title: 'Since Tuesday',
+    world: 'palace',
+    subject: 'مُنْذُ يَوْمِ الثُّلَاثَاءِ',
+    person: 'Abeer',
+    place: 'consultation-court',
+    object: 'the waiting room',
+    brief:
+      'A visitor has nodded to every question since Tuesday. According to the minutes he would like to travel by land, by sea and on no account to travel.',
+    scene: 'visitorNods',
+    decision: 'How should the next guest ask for a pause?',
+    options: [
+      [
+        'Set out the two cards.',
+        'One asks for a question again. The other tells the writer an answer is ready. Abeer uses the first herself.',
+        'Two cards hang from a silk cord. One has a curling arrow, the other a line ready for ink.',
+      ],
+      [
+        'Give every guest the floor.',
+        'The writer puts down the pen before a question. The guest picks it up to show when the reply can be written.',
+        'A red pen rests across the open hand carved on a low stand.',
+      ],
+    ],
+    extra:
+      'The boat office asks why you are still counting seats. A note signed yesterday has just come to light.',
+  },
+  {
+    id: 'twoSignals',
+    source: 'CAS-PAL-10',
+    title: 'One bell and two doors',
+    world: 'palace',
+    subject: 'جَرَسٌ وَبَابَانِ',
+    person: 'Afaf',
+    place: 'consultation-court',
+    object: 'the session notice',
+    brief:
+      'When the bell rings, the cooks bring lunch and the visitors walk straight into the kitchen. Somebody used to know the difference.',
+    scene: 'twoSignals',
+    decision: 'What will distinguish the two calls even from a distance?',
+    options: [
+      [
+        'Hang a cloth over each door.',
+        'Afaf lowers the green cloth at mealtimes. Blue means someone is waiting to be received.',
+        'A green square and a blue swallowtail hang below the bell. The square is down.',
+      ],
+      [
+        'Separate the cords.',
+        'A short cord at the dining room now pulls a wooden clapper. The long one by the gate still rings the brass bell.',
+        'A brass bell hangs over a wooden block. The ends of the two cords are tied in different knots.',
+      ],
+    ],
+    extra: 'One cook cannot hear either call from behind the mill. Follow him on his lunch break.',
+  },
 ];
