@@ -188,3 +188,38 @@ it('resumes an evening retelling with the same slate without exporting private w
     expect(() => snapshot(o, storage)).toThrow();
   }
 });
+
+it('keeps the sides of a conversation but never an argument in the player’s own words', async () => {
+  const { o, storage, f } = fixture();
+  const before = snapshot(o, storage);
+  const k = key('conversations-v1');
+  const book = {
+    last: 'DEB-100',
+    seats: { 'TAL-OAS-1': [0], 'DEB-100': [1, 7], 'TEA-48': [3], 'MED-36': [7, 0] },
+  };
+  storage.setItem(k, JSON.stringify(book));
+  const saved = await decode(await encode(snapshot(o, storage)));
+  restore(before, saved, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(saved, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(book);
+  wipeSave(vi.fn(), storage);
+  expect(f.has(k)).toBe(false);
+  expect(f.get(key('sound-off'))).toBe('1');
+  for (const bad of [
+    { ...book, draft: 'private notes' },
+    { ...book, last: 'DEB-005' },
+    ...['MED-37', 'TEA-00', 'DEB-101', 'DEB-01', 'TAL-FRM-9', 'TAL-FRM-1\n', '__proto__'].map(
+      (id) => ({ last: null, seats: { [id]: [0] } })
+    ),
+    ...[[], [1, 1, 0], [-1, 2], [1, 8], ['personal answer'], [true], [1.2]].map((answer) => ({
+      last: null,
+      seats: { 'TAL-LIB-8': answer },
+    })),
+  ]) {
+    storage.setItem(k, JSON.stringify(bad));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+  storage.setItem(k, ' '.repeat(8192) + JSON.stringify(book));
+  expect(() => snapshot(o, storage)).toThrow();
+});

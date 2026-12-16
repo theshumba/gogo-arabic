@@ -3744,4 +3744,10 @@ The twelfth correspondent is Sakina. Her last postscript speaks of the return to
 
 All 180 source letters are now adapted. There are 720 turns on a single journey, 180 places to stop over a word, and 46 extra sheets. The 17,852 written Arabic words in the source include incompatible paths. They are never all counted together. The two local proof journeys through the correspondence desk were Khadija and Sanaa.
 
-Where the story stands, the first complete letter set is a draft. Dialect, grammar, style and readings still need review. The release walk now visits the Mountain rest house, Jaddah’s rooftop and the softer loaf in the bakery.
+### 422. A record of the seat
+
+The portable journey can keep which side a player took when talking through a question. A second visit may take a different side. The file holds two small numbers per conversation, never a recording or a written argument. The 248 possible topics, two visits each, fit in the bounded record. Restoring an earlier copy clears later progress while leaving the player’s device preferences alone.
+
+In the disposable release walk the evening region appeared, but the test waited for a dialogue box. The walk now follows the actual region and uses Close, since Escape first returns to the shelf.
+
+Where the story stands, the archive is ready locally. The conversations themselves are a separate piece of work.

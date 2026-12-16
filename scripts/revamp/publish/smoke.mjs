@@ -98,7 +98,9 @@ try {
       await item.waitFor();
       if (label === 'Homestead') await shot('menu');
       await item.click();
-      await page.getByRole('dialog').first().waitFor();
+      const pane =
+        label === 'Evening stories' ? page.locator('.ev-room') : page.getByRole('dialog').first();
+      await pane.waitFor();
       await page.waitForTimeout(650);
       await shot(label.replaceAll(' ', '-'));
       if (label === 'Manuscript') {
@@ -539,7 +541,8 @@ try {
         await page.getByRole('button', { name: 'Play again' }).waitFor({ timeout: 22500 });
       }
       console.log(label, errors.slice(0, 4));
-      await page.keyboard.press('Escape');
+      if (label === 'Evening stories') await btn(/^Close$/);
+      else await page.keyboard.press('Escape');
       if (label === 'Wardrobe') {
         // The reading light is a real fitting. Keep it on the disposable traveller.
         await page.getByText('Leave the fitting room?').waitFor();
@@ -548,7 +551,7 @@ try {
           () => JSON.parse(localStorage.getItem('gogo-revamp:character-v1'))?.enabled
         );
       }
-      await page.getByRole('dialog').first().waitFor({ state: 'hidden' });
+      await pane.waitFor({ state: 'hidden' });
       await page.waitForTimeout(290);
     }
     assert.deepEqual(errors, []);
