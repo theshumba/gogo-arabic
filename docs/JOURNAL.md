@@ -4050,4 +4050,10 @@ Rashid left with twenty-four travellers. There is a flag for each one still on t
 
 At Dima’s desk, a loaf is lighter than it ought to be. Pin three clues as you go, put two passages side by side and keep your ribbon in the book. The little notes stay in the room until you put that copy away.
 
-Where the story stands, both serials can be played over forty-eight nights. The shelf holds 65 books and one circle.
+### 480. Two endings on the Mountain
+
+Write a play in twenty scenes. Take either part and ask the prompter for a first word when you need it. A small change of wording in the Library moves a sneeze from the building to the librarian. At the mountain performance the audience can decide how it ends.
+
+All eight plays are open. With the personal books, newspaper, visitors and commissions the writing room now has 192 subjects and 792 guided steps. A local copy can include a private paragraph. The game keeps the chosen lines without personal additions.
+
+Where the story stands, the harbour marker has moved to the thirty-sixth of sixty-four milestones. The writing room is in the local game and awaits the next crossing.

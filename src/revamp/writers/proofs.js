@@ -9,10 +9,21 @@ export function wordInventory(book, bound) {
   }
   return counts;
 }
+// Actor numbers stay stable when the roles change or the other actor speaks first.
+export function roleSlot(book, no, index) {
+  const reverse = book.reverse?.includes(no) || (book.id === 'PRO-08' && no !== 18 && no !== 17);
+  return reverse ? 1 - index : index;
+}
 export function roleName(book, no, index) {
   if (!book.voices || (book.finalPages && !book.finalPages.includes(no))) return '';
-  const reverse = book.id === 'PRO-08' && no !== 18 && no !== 17;
-  return book.voices[reverse ? 1 - index : index];
+  const slot = roleSlot(book, no, index);
+  if (book.company && slot === 1) return book.pages[no - 1].person;
+  if (book.cast) return book.cast[Math.floor((no - 1) / 5)][slot];
+  if (book.id === 'PLA-5') {
+    if (!slot) return no < 9 ? 'Narrator · The camel’s movements' : 'The first girl';
+    if (no >= 10 && no < 20) return 'The second girl';
+  }
+  return book.voices[slot];
 }
 // A late edit has to use the lines this writer actually chose. The
 // first guide keeps its original proofs to preserve partially written saves.

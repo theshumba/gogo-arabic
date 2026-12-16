@@ -4,6 +4,7 @@ import { proofCount } from './cuts.js';
 import { WORLDS, isReached } from '../atlas.js';
 import { canonical, mix } from '../study/text.js';
 import { catalogue, works } from './cases.js';
+import { scriptLines } from './performance.js';
 import { proofs } from './proofs.js';
 import { firstPages } from './bindings.js';
 import { printedLines } from './clippings.js';
@@ -340,7 +341,9 @@ export function plainCopy(s, notes = {}, finished = false, reverse = false) {
         finished && w.finalPages
           ? null
           : partLabel(w, i) + ' · ' + p.title + (!finished && f.draft?.at === i ? ' (draft)' : ''),
-        ...printedLines(w, p, a?.ar, note, b?.ar),
+        ...(w.form === 'play'
+          ? scriptLines(w, i, a, note, b)
+          : printedLines(w, p, a?.ar, note, b?.ar)),
       ]
         .filter(Boolean)
         .join('\n')

@@ -7,6 +7,7 @@ import { visits } from './visits.js';
 import { answers } from './answers.js';
 import { commissions } from './commissions.js';
 import { guide } from './guide.js';
+import { plays } from './plays.js';
 import { goats } from './goats.js';
 export const works = [
   ...meals,
@@ -17,6 +18,7 @@ export const works = [
   ...guide,
   ...commissions,
   ...goats,
+  ...plays,
 ];
 for (const w of works)
   for (const [i, p] of w.pages.entries()) {

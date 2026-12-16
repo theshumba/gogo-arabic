@@ -11,7 +11,7 @@ import { initial, restore, view, total, plainCopy } from '../../../src/revamp/wr
 import { pairPages } from '../../../src/revamp/writers/bindings.js';
 import { recallVisit, keptVisits } from '../../../src/revamp/writers/encounters.js';
 import { readerQuestion } from '../../../src/revamp/writers/returnNotes.js';
-import { roleName } from '../../../src/revamp/writers/proofs.js';
+import { roleSlot, roleName } from '../../../src/revamp/writers/proofs.js';
 import { eveningSlips } from '../../../src/revamp/writers/memorySlips.js';
 import { catalogue } from '../../../src/revamp/writers/cases.js';
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153';
@@ -207,7 +207,7 @@ try {
         assert.equal(await p.getByLabel('Choose scene').inputValue(), String(Math.floor(j / 2)));
         if (w.voices[take] === actor) {
           await dot('actor', 1 - idx);
-          assert(await p.getByText(/That line was in the first draft/).count());
+          assert(await p.getByText(/You kept the other line/).count());
           if (w.id === 'PRO-11' && j === 1) await shot('the-chair');
           await dot('actor', idx);
         }
@@ -256,6 +256,113 @@ try {
       await box.getByLabel('Edit this memory').fill('');
     }
     assert.deepEqual(await get(), s);
+  }
+  async function playback() {
+    await enter('council');
+    const plays = [...catalogue.values()].filter((w) => w.form === 'play');
+    await open(plays[0].id);
+    let spoken = 0;
+    for (const [i, w] of plays.entries()) {
+      if (i) {
+        await p.setViewportSize([desktop, small, phone][i % 3]);
+        await dot('next');
+        assert.equal((await model()).book.id, w.id);
+        await tap('Read the first cue');
+      }
+      for (let j = 0; j < 20; j++) {
+        if (j) await dot('next');
+        await write({
+          pic:
+            w.id === 'PLA-3' && j === 11
+              ? 'scales'
+              : w.id === 'PLA-8' && j === 4
+                ? 'petition'
+                : null,
+        });
+      }
+      const s = await get(),
+        f = s.files[w.id];
+      await dot('performance');
+      const part = [1, 0, 1, 0, 0, 1, 1, 0][i];
+      await dot('take', part);
+      async function act(cue, no) {
+        const line = cue % 2,
+          idx = f.bound[no - 1][line];
+        const chosen = w.pages[no - 1].parts[line][idx];
+        const id = (no - 1) * 2 + line;
+        assert.equal(await p.getByLabel('Choose scene').inputValue(), String(Math.floor(cue / 2)));
+        if (roleSlot(w, no, line) === part) {
+          if (cue < 2) {
+            await dot('actor', 1 - idx);
+            assert(await p.getByText(/You kept the other line/).count());
+          }
+          if (w.id === 'PLA-5' && no === 9) {
+            await tap('Write from memory');
+            const input = p.getByLabel('My part');
+            await input.fill('كتبت');
+            await input.press('Enter');
+            assert(await p.getByText(/Try word/).count());
+            await tap('First word');
+            await shot('camel-turn');
+            await input.fill(chosen.ar.replace(/[\u064b-\u0652\u0670]/gu, ''));
+            await input.press('Enter');
+          } else {
+            if (w.id === 'PLA-5' && no === 10) await tap('Show both lines');
+            if (w.id === 'PLA-2' && no === 7) await tap('Ask the prompter');
+            else await dot('actor', idx);
+          }
+        }
+        assert.equal(
+          await p.locator('[data-delivered="' + id + '"] .kt-ar').textContent(),
+          chosen.ar
+        );
+        const actor = roleName(w, no, line);
+        if (actor)
+          assert.equal(
+            await p
+              .locator('[data-delivered="' + id + '"] small')
+              .first()
+              .textContent(),
+            actor
+          );
+        spoken++;
+      }
+      const length = w.fork ? 36 : 40;
+      for (let cue = 0; cue < length; cue++) {
+        await act(cue, Math.floor(cue / 2) + 1);
+        if (w.id === 'PLA-4' && cue === 29) await shot('rain');
+        if (w.id === 'PLA-7' && cue === 17) await shot('adils');
+        if (w.id === 'PLA-8' && cue === 32) await shot('ruwayda');
+        if (w.fork && cue === 31) {
+          await shot('two-endings');
+          await dot('fork', 0);
+        } else if (cue + 1 < length) await dot('cue', cue);
+      }
+      const curtain = 'Curtain · All ' + length / 2 + ' scenes performed';
+      assert.equal(await p.getByText(curtain).count(), 1);
+      if (w.fork) {
+        await dot('other-ending');
+        for (let cue = 32; cue < 36; cue++) {
+          await act(cue, Math.floor(cue / 2) + 3);
+          if (cue !== 35) await dot('cue', cue);
+        }
+        assert.equal(await p.getByText(curtain).count(), 1);
+        await shot('flour');
+      }
+      if (w.id === 'PLA-6' || w.id === 'PLA-8') {
+        const pending = p.waitForEvent('download');
+        await tap('Download this work (.txt)');
+        assert.equal(readFileSync(await (await pending).path(), 'utf8'), plainCopy(s));
+      }
+      assert.deepEqual(await get(), s);
+      await p.locator('.wl-right').getByRole('button', { name: 'Return to pages' }).tap();
+      console.log(w.id, 'script and performance passed');
+    }
+    assert.equal(spoken, 320);
+    assert.deepEqual(errors, []);
+    console.log(
+      'All 8 scripts, 160 scenes, 320 cues including two endings, prompt, recall, two downloads and phone views passed.'
+    );
   }
   async function projectChecks() {
     const projects = [...catalogue.values()].filter((w) => w.form === 'project');
@@ -540,7 +647,8 @@ try {
     );
   }
   try {
-    if (process.env.GOGO_WRITER_PROJECT === '1') await projectChecks();
+    if (process.env.GOGO_WRITER_PLAYBACK === '1') await playback();
+    else if (process.env.GOGO_WRITER_PROJECT === '1') await projectChecks();
     else if (process.env.GOGO_WRITER_BOOK === '1') await books();
     else if (process.env.GOGO_WRITER_VISIT === '1') await visits();
     else if (process.env.GOGO_WRITER_PRESS === '1') await press();
@@ -633,7 +741,7 @@ try {
         await dot('cue', 38);
         await dot('actor', 0);
         await shot('curtain');
-        assert(await p.getByText(/All 20 scenes performed/).count());
+        assert(await p.getByText(/Curtain · Scene 20 of 20/).count());
         console.log('20 linked cues through curtain, recast the second role');
       }
       await p.setViewportSize(phone);

@@ -84,13 +84,15 @@ it('recasts the second actor using the player’s own rehearsal through a whole 
   tap('Take the second part');
   at('cue', 0);
   at('actor', 0);
-  expect(screen.getByText(/That line was in the first draft/)).toBeTruthy();
+  expect(screen.getByText(/You kept the other line/)).toBeTruthy();
   tap('Ask the prompter');
   at('cue', 1);
   fireEvent.change(screen.getByLabelText('Choose scene'), { target: { value: '19' } });
   at('cue', 38);
   at('actor', 0);
-  expect(screen.getByText(/All 20 scenes performed/)).toBeTruthy();
+  expect(screen.getByText(/Curtain · Scene 20 of 20/)).toBeTruthy();
+  tap('Find the first missed line');
+  expect(screen.getByLabelText('Choose scene').value).toBe('1');
   expect(now().i).toBe(19);
   tap('Return to pages');
   expect(screen.queryByText(/All 20 scenes performed/)).toBeNull();
@@ -113,7 +115,7 @@ it('can play either part of the short street play and see only ten selected scen
   expect(screen.getByLabelText('Choose scene').options).toHaveLength(10);
   tap('Play the caller');
   at('actor', 1);
-  expect(screen.getByText(/That line was in the first draft/)).toBeTruthy();
+  expect(screen.getByText(/You kept the other line/)).toBeTruthy();
   at('actor', 0);
   tap('Play the porter');
   at('cue', 0);
@@ -238,4 +240,66 @@ it('asks about another actual visit, keeps a typed recollection private and foll
   tap('Look at that visit');
   expect(now().book.id).toBe(prior);
   expect(now().stage).toBe('read');
+});
+
+function performAt(id) {
+  const s = {
+    v: 1,
+    work: id,
+    mode: 'read',
+    cursor: 19,
+    files: { [id]: { bound: Array.from({ length: 20 }, () => [0, 1]) } },
+  };
+  localStorage.setItem(key, JSON.stringify(s));
+  render(
+    <Writers opening={{ facts: { errand: true, boundManuscript: true } }} onClose={() => {}} />
+  );
+  tap('Perform my play');
+  return s;
+}
+it('invites an audience to change the ending without changing the saved rehearsal', () => {
+  const s = performAt('PLA-6');
+  const select = screen.getByLabelText('Choose scene');
+  expect(select.options.length).toBe(16);
+  for (let cue = 0; cue < 31; cue++) at('cue', cue);
+  at('fork', 1);
+  expect(select.options.length).toBe(18);
+  expect(screen.getByText(/Scene 19 · Flour/)).toBeTruthy();
+  for (let cue = 32; cue < 35; cue++) at('cue', cue);
+  expect(screen.getByText(/All 18 scenes performed/)).toBeTruthy();
+  tap('Try the other ending');
+  expect(screen.getByText(/Scene 17 · Snow/)).toBeTruthy();
+  for (let cue = 32; cue < 35; cue++) at('cue', cue);
+  expect(screen.getByText(/All 18 scenes performed/)).toBeTruthy();
+  tap('Start a new performance');
+  expect(select.options.length).toBe(16);
+  fireEvent.change(select, { target: { value: '15' } });
+  at('cue', 30);
+  at('fork', 0);
+  for (let cue = 32; cue < 35; cue++) at('cue', cue);
+  expect(screen.queryByText(/All 18 scenes performed/)).toBeNull();
+  expect(read().state).toEqual(s);
+});
+it('takes the clerks’ part, changes characters and writes one cue from memory without saving keystrokes', () => {
+  const s = performAt('PLA-8');
+  tap('Play the clerks');
+  tap('Write from memory');
+  const input = screen.getByLabelText('My part');
+  fireEvent.change(input, { target: { value: 'one private attempt' } });
+  tap('Give my line');
+  expect(screen.getByText(/Try word 1/)).toBeTruthy();
+  expect(localStorage.getItem(key)).not.toContain('private');
+  tap('First word');
+  const line = now().book.pages[0].parts[0][0].ar;
+  fireEvent.change(input, { target: { value: line.replace(/[\u064b-\u0652\u0670]/gu, '') } });
+  tap('Give my line');
+  expect(screen.queryByLabelText('My part')).toBeNull();
+  at('cue', 0);
+  expect(screen.getByText('The porter')).toBeTruthy();
+  fireEvent.change(screen.getByLabelText('Choose scene'), { target: { value: '15' } });
+  expect(screen.getByText(/Ruwayda · Start with/)).toBeTruthy();
+  expect(screen.getByLabelText('My part').value).toBe('');
+  tap('Show both lines');
+  at('actor', 0);
+  expect(read().state).toEqual(s);
 });

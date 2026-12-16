@@ -1,4 +1,5 @@
-import { useRef, useState } from 'react';
+import { Performance } from './Performance.jsx';
+import { useState } from 'react';
 import { Button, Dispatch, Language, MemoryMargin } from './Writing.jsx';
 import { homeShelf, pairPages, firstPages } from './bindings.js';
 import { linesOn, partLabel, ideas } from './forms.js';
@@ -17,120 +18,6 @@ const paperTitles = {
   visitor: 'Read our exchange',
 };
 export const actionFor = (w) => paperTitles[w.form];
-function Play({ v, help, notes, point }) {
-  const [cue, reveal] = useState(0);
-  const [part, ask] = useState(-1);
-  const [miss, say] = useState(false);
-  const [answer, cast] = useState(false);
-  const { book: w, f } = v;
-  const index = Math.floor(cue / 2),
-    line = cue % 2;
-  const scenes = w.finalPages || w.pages.map((_, i) => i + 1);
-  const no = scenes[index],
-    p = w.pages[no - 1],
-    pair = f.bound[no - 1];
-  const roles = w.voices || ['The cue', 'The answer'];
-  const who = roleName(w, no, line) || roles[line];
-  const tryIt = roles[part] === who;
-  function take(k) {
-    ask(part === k ? -1 : k);
-    cast(false);
-    say(false);
-  }
-  const speaker = linesOn(p, pair)[line];
-  const privateLine = notes[noteKey(w, no - 1)];
-  const end = cue === 2 * scenes.length - 1;
-  const first = useRef(null);
-  function move(next) {
-    const i = Math.floor(next / 2);
-    point(i);
-    reveal(next);
-    cast(false);
-    say(false);
-    first.current?.scrollIntoView?.({ block: 'nearest' });
-  }
-  return (
-    <>
-      <strong ref={first}>
-        Scene {index + 1} · {p.title}
-      </strong>
-      <div className="wl-row">
-        {[0, 1].map((k) => (
-          <Button key={k} aria-pressed={part === k} data-take={k} onClick={() => take(k)}>
-            {part === k
-              ? 'Let the actors speak'
-              : w.voices
-                ? 'Play ' + roles[k].toLowerCase()
-                : k
-                  ? 'Take the second part'
-                  : 'Take the first part'}
-          </Button>
-        ))}
-      </div>
-      {line === 1 && (
-        <div className="wl-inset">
-          <small>{roleName(w, no, 0) || 'The cue'}</small>
-          <Language text={linesOn(p, pair)[0]} help={help} />
-          {privateLine && (
-            <p className="wl-note" dir="auto">
-              {privateLine}
-            </p>
-          )}
-        </div>
-      )}
-      {tryIt && !answer ? (
-        <>
-          <p>
-            {who} · {line ? 'Give the reply' : 'Start with the line'} you kept in rehearsal.
-          </p>
-          {p.parts[line].map((row, k) => (
-            <Button
-              key={k}
-              data-actor={k}
-              onClick={() => (k === pair[line] ? cast(true) : say(true))}
-            >
-              <Language text={row} help={help} />
-            </Button>
-          ))}
-          <small role="status">
-            {miss
-              ? 'That line was in the first draft. Your prompter can remind you of the final one.'
-              : ''}
-          </small>
-          <Button onClick={() => cast(true)}>Ask the prompter</Button>
-        </>
-      ) : (
-        <>
-          <small>{who}</small>
-          <Language text={speaker} help={help} />
-          <div className="wl-reply">{speaker.response}</div>
-          {end ? (
-            <strong>Curtain · All {scenes.length} scenes performed</strong>
-          ) : (
-            <Button first main data-cue={cue} onClick={() => move(cue + 1)}>
-              {line ? 'Next scene' : 'Give the answer'}
-            </Button>
-          )}
-        </>
-      )}
-      <div className="wl-row">
-        {cue > 0 && <Button onClick={() => move(cue - 1)}>One line back</Button>}
-        <select
-          data-nav
-          aria-label="Choose scene"
-          value={index}
-          onChange={(e) => move(Number(e.target.value) * 2)}
-        >
-          {scenes.map((n, j) => (
-            <option value={j} key={j}>
-              {j + 1}. {w.pages[n - 1].title}
-            </option>
-          ))}
-        </select>
-      </div>
-    </>
-  );
-}
 function Issues({ s, v, journal, act }) {
   const bound = issues(s);
   if (bound.length < 2) return null;
@@ -604,7 +491,7 @@ export function Reading({ point, ...props }) {
         </Button>
       )}
       {playing ? (
-        <Play {...props} point={point} />
+        <Performance {...props} point={point} />
       ) : v.book.form === 'visitor' ? (
         <Exchange {...props} />
       ) : (

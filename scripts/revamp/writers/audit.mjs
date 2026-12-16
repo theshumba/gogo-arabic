@@ -1,6 +1,7 @@
 // Local review of topic IDs, numbers of pages and draft Arabic. This does
 // not import any part of the proposed writing into the game.
 import assert from 'node:assert/strict';
+import { answers as audience } from '../../../src/revamp/writers/performance.js';
 import { requests } from '../../../src/revamp/writers/returnNotes.js';
 import { eveningSlips } from '../../../src/revamp/writers/memorySlips.js';
 import { dirname, join } from 'node:path';
@@ -31,11 +32,15 @@ assert.deepEqual(
   story
 );
 assert.equal(works.length, catalogue.size);
+assert.equal(
+  works.length,
+  [...source.keys()].filter((id) => !id.startsWith('KIND-') && !id.startsWith('STEP-')).length
+);
 assert.equal(ideas.length, [...source.keys()].filter((k) => k.startsWith('KIND-')).length);
 assert.equal(jobs.length, [...source.keys()].filter((k) => k.startsWith('STEP-')).length);
 let linked = 0,
   liveProofs = 0;
-const all = [],
+const all = audience.map((item) => ({ id: 'PLA-6/audience', text: item.ar })),
   stats = {};
 for (const w of works) {
   const item = source.get(w.id);

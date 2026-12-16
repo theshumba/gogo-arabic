@@ -246,7 +246,7 @@ function Kept(props) {
       <h3>{page.title}</h3>
       <Printed v={v} help={help} note={notes[prior]} />
       <div className="wl-reply">
-        <small>{page.person} · After reading</small>
+        <small>{w.form === 'play' ? 'Stage directions' : page.person + ' · After reading'}</small>
         <p>
           {selected[0].response} {selected[1].response}
         </p>

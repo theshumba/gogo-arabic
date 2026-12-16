@@ -4,6 +4,7 @@ import { bundles } from './memorySlips.js';
 import { line } from './forms.js';
 import { bookNotes } from './bookNotes.js';
 import { projectNotes } from './projectNotes.js';
+import { stageNotes } from './stageNotes.js';
 import { guestNotes } from './guestNotes.js';
 import { dispatches } from './dispatches.js';
 const set = (heading, steps, order, clue, ...rows) => ({ heading, steps, order, clue, rows });
@@ -15,6 +16,7 @@ const kitchen = [
 export const cuts = {
   ...dispatches,
   ...guestNotes,
+  ...stageNotes,
   ...projectNotes,
   ...bundles,
   ...bookNotes,
