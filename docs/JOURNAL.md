@@ -3676,4 +3676,10 @@ Huda has three observations about a book of camels that came back late. By the t
 
 What someone tried to write stays private. A traveller can pack the page of an evening story, the position of a few tiles and their choice of ending. Restoring an older journey closes the later pages.
 
-Where the story stands, eight places in Oasis have a clue ready for a morning retelling. The street connections and the rooftop scene are in progress.
+### 410. The blue lids and the path past the oak
+
+Look at the coffee tray again when you go back to the fire. What you did for one guest is still there for the next. In the shop you can serve someone you visited yesterday, and in a very different place you can return to the oak to see what the keeper did while you were away.
+
+The solo game on Pages now has Camp’s twenty cases, the six trays, Khadija and Sami’s long letters, the loom, the touring cups and the survey walks. A first visit failed to open Homestead across a long interruption. A fresh visit opened all fourteen sections. The published download also opened a cold tab, the saved journey, the desk and the Palace map with the network disconnected.
+
+Where the story stands, Pages 9a95ea5c comes from local chapter 407. The isolated copy passed 649 checks in 128 files. The 1,727 files for offline play include 543 registered V4 recordings. The new writing awaits review. These visits provide no evidence of a learner’s duration.
