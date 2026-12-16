@@ -3180,4 +3180,10 @@ The cisterns gave Melusi a place for quick movement and timing without asking hi
 
 The pictures went together on the Desktop, the eight earlier rooms beside their replacements and ten captures from the release. Melusi could open the pictures, play, or take away the world, biome and type tables.
 
-Where the story stands, the December single-player preview is live. The eight-page journey can reach Mum and the first order after the book. The earlier learning on that test journey was simulated. Nobody has demonstrated a full 2,200 hours of active Arabic on one save. The next work is the missing language and voices, deeper stories in the charted places and the older interiors beyond the first village.
+### 330. The whole game, on one save
+
+Melusi had the link, but he had asked for a world. He wanted work to carry on until it was finished. He also wanted a small team to help without losing the thread of earlier decisions. Three people could go in different directions. One could stay at home, one could go out along the charted roads, one could follow the animals. The heart of the work was still bringing everybody back to the same kitchen.
+
+There was a practical obstacle. The garden had its own day, the town had a different day and money earned on one street could not be spent on the next. Everything depended on a browser remembering it. A long journey deserved a way to carry that progress safely.
+
+Where the story stands, the live release is intact. The next work joins the separate activities and protects the journey when a player changes device.

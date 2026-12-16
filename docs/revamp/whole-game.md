@@ -1,0 +1,27 @@
+# GoGo Arabic • continuing the solo game
+
+[Play the public release](https://theshumba.github.io/gogo-arabic/play/). For the last shipped content and its limits, see [December](december-release.md). The development game runs at [the local entrance](http://127.0.0.1:3131/play). Use separate disposable Firefox profiles. A release is a game that a player can reach from the title and reopen on the same save.
+
+## The journeys to finish
+
+| Journey | Proof of play to keep |
+| --- | --- |
+| Come home | Preserve Amal, the basket, Hassan, Layla, the wrong request for water, the washing line, the spring and guiding Sami. Remember every open promise across travel and return. |
+| Choose how to begin | Let a beginner start immediately. Offer help based on reading, listening, writing, speaking, books or optional placement. Keep each skill independent. Do not grant a certificate or a page on self-report. |
+| Live here | Link the town, farmland and house to the main streets. Share a purse, goods, seasons and consequences without losing old saves. Let players earn money at an actual shop and plan for a seasonal market. |
+| Go further | Give the twelve clusters reasons to visit, return, conserve and trade. Walking, animals and transport change what is accessible. Preserve the names, survey marks and route tables. |
+| Tell the story | Weave decisions in RETURN into all eight worlds. Let somebody else act on the player's account. Keep a way back after a refusal or a wrong answer. Read Mum's seven pages and follow the routes beyond the manuscript. |
+| Study for years | Build real reading, recall, composition, reasoning and spoken practice using reviewed material. A character should need the language. Keep writing private. Track active work separately from route estimates, without artificial waits. |
+| Have a profession | Work, learn and specialise. Give residents individual problems, homes and relationships. Skills, clothing, tools, ranks, teams and earned equipment affect the next expedition, trade or trial. |
+| Compete and repair | Solo trials, teams, local rivals, arenas, expeditions, territory and multi-stage mechanical challenges should feel different. Keep deterministic game rules separate from presentation. |
+| Stay awhile | Take pictures, furnish, garden, care for animals and relax. No wagering, invented creatures, music, faces, romance or open chat. Keep all solo progress usable without accounts. |
+
+## Release discipline
+
+The local story and Pages use separate storage. Preserve old format saves and test upgrades in a new browser profile. Keep controls reachable at phone, laptop and monitor sizes. Compare changed places against the approved work at native scale. Leave the owner's review records intact.
+
+Only release the output of the isolated build. Keep raw drafts, teaching review, recordings outside the V4 registry, personal writing, credentials, downloaded packs and test fixtures out of the published branch. Report unreviewed language, numerical variations, estimates and real limitations accurately. The target on each journey is 7,920,000 seconds of active Arabic available to one learner. Overlapping intervals, idle periods, duplicate prompts and incompatible choices never add to that total.
+
+## Working record
+
+The public December build is e3970216. Its 192 focused tests and the Firefox run covered all eight new activities. Crossing the original world gates used simulated earlier learning. No real learner timing is established. The next build starts with a portable save, routes into activities from the story, a shared household and a deeper language path. The world contributors are working separately in life, expedition and nature.
