@@ -1,29 +1,29 @@
 {
-  "stamp": "2026-12-16T21:46:41Z",
+  "stamp": "2026-12-16T21:50:39Z",
   "release": "9ce08193",
   "next": ["2026-12-16T23:05:00Z", "2026-12-17T00:35:00Z"],
-  "note": "The Palace adds 24 evening stories. Find the clerk’s false phrases and write the corrections above them. Afaf’s reading trick leaves her first lesson private.",
+  "note": "Five longer books have reached Dima. One has four narrators telling the story of a blanket for six children, with one corner left unsigned.",
   "recent": "Choose The long shelf or Writing room after Mum’s first errand. Meet Tasnim at the lesson board. Follow the new evening stories in Mountain and on the Coast.",
-  "headline": "A correction above the line",
+  "headline": "The blanket with one stitched dot",
   "writing": [
     ["Story scenes", 2, 2, 182, "Sentences and Faris’s account. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 168, 192, 264, "One evening or one complete serial counts as a title."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 49, 49, 176, "Forty-eight books and one short circle. The twelve classical works awaiting suitable texts are outside this count."],
+    ["Books and circles", 49, 54, 176, "Forty-eight books and one short circle. The twelve classical works awaiting suitable texts are outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 151, 151, 192, "Books, visitors, issues, commissions and plays."],
     ["Inquiries", 40, 48, 192, "Language patterns, hearings and six-part investigations."]
   ],
   "trail": [
+    ["2026-12-16T21:46:41Z", "9ce08193", "A correction above the line", "The Palace adds 24 evening stories. Find the clerk’s false phrases and write the corrections above them. Afaf’s reading trick leaves her first lesson private.", 35, 1286, 1254],
     ["2026-12-16T21:44:56Z", "9ce08193", "A loaf and four shadows", "Read the baker’s paper orders, choose the right share of bread, then match four sundials to appointments. A folded corner at Tasnim’s desk can bring back a line you met earlier.", 35, 1262, 1254],
     ["2026-12-16T21:36:15Z", "9ce08193", "Three new doors are open", "The shelf, the writing room and Tasnim’s puzzles have reached the public game. The next batch includes the rest of the Palace evenings and more books to write.", 35, 1254, 1254],
     ["2026-12-16T21:29:05Z", "c574949e", "A visitor remembers your words", "The writing room has 96 visitors. Meet the other person in the story to see what carried over from your first conversation.", 35, 1254, 966],
     ["2026-12-16T21:27:02Z", "c574949e", "Dima has dropped the pages", "Eight longer books have joined the shelf. Dima lets you put three loose pages back into the story by looking at the lines on either side.", 35, 1170, 966],
     ["2026-12-16T21:26:33Z", "c574949e", "One blue thread, one tiny house", "Forty puzzles are ready at Tasnim’s table. A colour settles a shopping list. A carpenter’s tiny model explains why a grown man is still his mother’s little boy.", 35, 1162, 966],
-    ["2026-12-16T21:16:42Z", "c574949e", "A new register on the quay", "Twenty-four Coast evenings are ready locally. File four slips after each story. Return after reaching the Palace and Shakir has a different ending.", 35, 1142, 966],
-    ["2026-12-16T21:10:54Z", "c574949e", "Where did the other bridges come from?", "Tasnim has twenty puzzles. A carpenter, a school map and a basket of drawings take you from one door to many bridges.", 35, 1118, 966]
+    ["2026-12-16T21:16:42Z", "c574949e", "A new register on the quay", "Twenty-four Coast evenings are ready locally. File four slips after each story. Return after reaching the Palace and Shakir has a different ending.", 35, 1142, 966]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "steps": [

@@ -199,3 +199,19 @@ it('makes every possible three-page repair reachable with distinct headings and 
       expect(excerpt(h.lines[0], 'end')).toContain(h.lines[0].words.at(-1));
     }
 });
+
+it('uses short vowels to tell apart the camel and the sentences on a borrowed book', () => {
+  const camel = { ar: 'الْجَمَلُ' },
+    sentences = { ar: 'الْجُمَلُ' };
+  for (const vocabulary of [
+    [camel, sentences],
+    [sentences, camel],
+  ]) {
+    const title = { vocabulary };
+    expect(wordGuide(title, 'الْجَمَلُ،')).toBe(camel);
+    expect(wordGuide(title, 'الْجُمَلُ؟')).toBe(sentences);
+    expect(wordGuide(title, 'الْجَمَلِ')).toBe(camel);
+    expect(wordGuide(title, 'الْجُمَلَ')).toBe(sentences);
+    expect(wordGuide(title, 'الجمل')).toBeUndefined();
+  }
+});

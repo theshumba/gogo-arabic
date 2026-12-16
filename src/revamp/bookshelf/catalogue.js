@@ -7,6 +7,7 @@ import desk from './stories/desk.js';
 import roads from './stories/roads.js';
 import corners from './stories/corners.js';
 import village from './stories/village.js';
+import tracks from './stories/tracks.js';
 import field from './stories/field.js';
 import market from './stories/market.js';
 import names from './stories/names.js';
@@ -155,6 +156,7 @@ export const books = [
   names,
   market,
   field,
+  tracks,
   circle.trim() + '\n' + lastEvenings.trim(),
 ].flatMap(parseBooks);
 export const byId = new Map(books.map((t) => [t.id, t]));
@@ -241,5 +243,31 @@ export function sufficient(text, t) {
     copied: sample.some((q) => canonical(q.ar, false) === canonical(text, false)),
   };
 }
-export const wordGuide = (t, w) =>
-  t.vocabulary.find((v) => canonical(v.ar, false) === canonical(w, false));
+// A printed vowel can change the meaning entirely, as in Mum’s book.
+// Prefer the exact marks, then allow a different case ending, and leave
+// unmarked homographs alone rather than guessing between two meanings.
+const glossaryCache = new WeakMap();
+function addUnique(map, key, entry) {
+  map.set(key, map.has(key) ? undefined : entry);
+}
+const stem = (s) => s.replace(/[\u064b-\u0650]$/u, '');
+export function wordGuide(t, w) {
+  let index = glossaryCache.get(t);
+  if (!index) {
+    const full = new Map(),
+      changeCase = new Map(),
+      bare = new Map();
+    for (const v of t.vocabulary) {
+      const ar = canonical(v.ar);
+      addUnique(full, ar, v);
+      addUnique(changeCase, stem(ar), v);
+      addUnique(bare, canonical(ar, false), v);
+    }
+    index = { full, changeCase, bare };
+    glossaryCache.set(t, index);
+  }
+  const key = canonical(w);
+  return (
+    index.full.get(key) ?? index.changeCase.get(stem(key)) ?? index.bare.get(canonical(key, false))
+  );
+}

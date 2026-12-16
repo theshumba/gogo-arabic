@@ -3950,4 +3950,10 @@ Someone has heard the story and set it down a little too confidently. Which part
 
 Eight things among the streets lead to 24 more evenings. Their 72 corrections include a staircase that can be mistaken for peace. Afaf has learnt to recognise a word. She can show someone else the trick without having to explain how she learnt it.
 
-Where the story stands, the first eight worlds have 192 short evenings in the local story book. Home and the longer serials are still to come.
+### 463. One mark on the cloth
+
+There are six children to keep warm and four people with something to say about how the blanket was made. A dot shows which side is which. The name that would usually go in one corner is missing.
+
+Five more books carry the reader through the Camp and up to the Coast. Dima’s shelf now holds 54 titles and 117 sittings. The word notes pay attention to the marks when two readings of the same letters are possible.
+
+Where the story stands, 27,658 words of draft Arabic are on the long shelf. The first reading circle is a short edition.
