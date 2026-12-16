@@ -1,7 +1,7 @@
 // The other activity panels only need these functions. Never write their
 // saves or assign language points. Earned totals may be reported repeatedly.
 import { careers } from './guilds.js';
-import { restore, key } from './work.js';
+import { readPassport, key } from './passport.js';
 import { domains, allDomains, validCount, playerPerks, emptyPerks } from './practice.js';
 
 export const practiceKey = 'gogo-revamp:practice-v1';
@@ -46,7 +46,7 @@ export function noteTotal(domain, total, storage) {
 }
 export function readPerks(storage) {
   try {
-    return playerPerks(restore((storage ?? globalThis.localStorage).getItem(key)), careers);
+    return playerPerks(readPassport((storage ?? globalThis.localStorage).getItem(key)), careers);
   } catch {
     return emptyPerks();
   }

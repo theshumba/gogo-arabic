@@ -1,0 +1,234 @@
+// Real UI, on the local development server only. The disposable profile
+// has the errand fact so it can open Careers. Arabic practice runs entirely through the UI. No user storage is read.
+import assert from 'node:assert/strict';
+import { mkdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { firefox } from '../silent-firefox.mjs';
+import { key, restore } from '../../../src/revamp/careers/work.js';
+import { requestView, wordsOf } from '../../../src/revamp/careers/requests/desk.js';
+const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
+assert(['localhost', '127.0.0.1'].includes(new URL(base).hostname));
+const out = process.env.GOGO_CAREERS_PLAY || '/tmp/gogo-requests/play';
+mkdirSync(out, { recursive: true });
+const browser = await firefox.launch();
+try {
+  const desktop = { width: 1366, height: 940 };
+  const phone = { width: 390, height: 844 };
+  const p = await browser.newPage({ viewport: desktop, hasTouch: true });
+  const errors = [];
+  p.on('pageerror', (e) => errors.push(e.message));
+  p.setDefaultTimeout(6500);
+  await p.addInitScript(() => {
+    const controller = {
+      buttons: Array.from({ length: 16 }, () => ({ pressed: false })),
+      axes: [0, 0],
+    };
+    window.demoPad = controller;
+    Object.defineProperty(navigator, 'getGamepads', { value: () => [controller] });
+    localStorage.setItem('gogo-revamp:sound-off', '1');
+  });
+  const pause = () =>
+    p.evaluate(
+      () =>
+        new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(() => done(true))))
+    );
+  async function pressPad(b) {
+    await p.evaluate((n) => {
+      window.demoPad.buttons[n].pressed = true;
+    }, b);
+    await pause();
+    await p.evaluate((n) => {
+      window.demoPad.buttons[n].pressed = false;
+    }, b);
+    await pause();
+  }
+  const btn = (name) => p.getByRole('button', { name, exact: typeof name === 'string' }).first();
+  const tap = (name) => btn(name).tap();
+  const state = async () => restore(await p.evaluate((k) => localStorage.getItem(k), key));
+  const model = async () => requestView(await state());
+  async function shot(name, target) {
+    await p.locator('.ws-picture canvas').first().waitFor();
+    await p.waitForFunction(
+      () =>
+        document.querySelector('.ws-picture canvas')?.getContext('2d').getImageData(0, 0, 1, 1)
+          .data[3]
+    );
+    await p.evaluate(() => document.fonts.ready);
+    const size = await p.locator('.cr-profile').evaluate((el, target) => {
+      el.scrollTop = 0;
+      if (target) el.querySelector(target)?.scrollIntoView({ block: 'start' });
+      return el.scrollWidth - el.clientWidth;
+    }, target);
+    assert(size < 2, name + ' horizontal scroll ' + size);
+    await pause();
+    await p.waitForTimeout(820);
+    await p.screenshot({ path: join(out, name + '.png') });
+  }
+  async function enter() {
+    await p.goto(base + '/play?skip-title', { waitUntil: 'domcontentloaded', timeout: 120000 });
+    await p.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 60000 });
+    await p.evaluate(async () => {
+      const { setOpeningFact } = await import('/src/store/slices/openingSlice.js');
+      window.__gogoRevamp.store.dispatch(setOpeningFact('errand'));
+    });
+    await p.locator('.menu-btn:visible,.cr-profile:visible').first().waitFor({ timeout: 45000 });
+    if (!(await p.locator('.cr-profile').count())) {
+      await p.locator('.menu-btn').first().tap();
+      await p.getByRole('menuitem', { name: 'Careers', exact: true }).tap();
+    }
+    await p.locator('.cr-profile').waitFor({ timeout: 45000 });
+    if (await btn(/Workshop apprentice/).count()) await tap(/Workshop apprentice/);
+    if (!(await p.locator('.ws').count())) await tap('Workshop');
+    await p.locator('.ws-picture').waitFor();
+  }
+  async function travel() {
+    const go = p.locator('[data-walk="goal"]');
+    if (await go.count()) {
+      await go.tap();
+      await pause();
+      if (await btn('Arrive now').count())
+        await btn('Arrive now')
+          .tap({ timeout: 600 })
+          .catch(() => {});
+      await go.waitFor({ state: 'detached' });
+    }
+  }
+
+  const press = (key, value) => p.locator('[data-' + key + '="' + value + '"]').tap();
+  async function sendByHand() {
+    const view = await model();
+    await tap('Type in Arabic');
+    const input = p.getByLabel('Write in Arabic');
+    await input.fill('Not to be saved.');
+    await tap('Fold reply');
+    assert(!(await p.evaluate((k) => localStorage.getItem(k), key)).includes('Not to be saved.'));
+    await input.fill(view.branch.write.ar.replace(/[\u064b-\u0652\u0670]/gu, ''));
+    await input.press('Enter');
+    assert.equal((await model()).step, 4);
+    await travel();
+    await tap('Send to ' + view.request.client);
+    assert.equal((await model()).step, 5);
+  }
+  try {
+    await enter();
+    await tap(/Arabic at work/);
+    assert.equal((await model()).request.id, 'WRK-BAK-1');
+    await shot('bakery', '.ws-picture');
+    await tap('Hide readings');
+    await press('question', 1);
+    await tap('Show readings');
+    await tap(/Prepare at/);
+    await shot('ribbon', '.ws-picture');
+    await travel();
+    await tap('Show model');
+    await press('tile', 0);
+    await tap('Word hint');
+    await shot('writing', '.ws-picture');
+    await enter();
+    assert.deepEqual((await model()).entry.cards, [0]);
+    const phrase = (await model()).branch.write;
+    await press('tile', 2);
+    await tap('Word hint');
+    await tap(/Lift word 2/);
+    for (let i = 1; i < wordsOf(phrase).length; i++) await press('tile', i);
+    await tap('Fold reply');
+    await travel();
+    await tap('Send to Salim');
+    await tap('Visit the cook');
+    await travel();
+    await press('recall', 0);
+    assert.equal((await model()).step, 6);
+    await press('recall', 1);
+    assert.equal((await model()).revisits, 1);
+    await shot('cook', '.ws-picture');
+    await tap('Back to workshop');
+    assert.equal((await state()).career, 0);
+    await p.locator('.ws-map summary').tap();
+    await tap(/^Partner/);
+    await p.locator('.ws-map summary').tap();
+    await p.locator('.rq-station summary').first().tap();
+    await p.locator('.rq-station .rq-reply').nth(1).tap();
+    assert.equal((await model()).revisits, 1);
+    await shot('pinned', '.rq-station');
+    await tap('All requests');
+    await p.getByLabel('Request group').selectOption('Folded notes');
+    await press('brief', 'WRK-BIN-1');
+    await p.setViewportSize({ width: 320, height: 690 });
+    await shot('note-phone', '.ws-picture');
+    await p.locator('.ws-picture').focus();
+    await p.keyboard.press('e');
+    await btn('Unfold the note').waitFor();
+    await tap('Unfold the note');
+    await shot('book-phone', '.ws-paper');
+    await press('question', 0);
+    await tap('Ask something else');
+    await press('question', 1);
+    await tap(/Prepare at/);
+    await travel();
+    await shot('word-phone', '.ws-paper');
+    await sendByHand();
+    await p.setViewportSize(phone);
+    await tap('All requests');
+    await p.getByLabel('Request group').selectOption('Journeys');
+    await press('brief', 'JOU-LIB-5');
+    await shot('road-phone', '.ws-picture');
+    await travel();
+    await tap('Unfold the note');
+    await press('question', 1);
+    await tap(/Prepare at/);
+    await travel();
+    await press('stop', 2);
+    assert.equal((await model()).entry.progress, 0);
+    await press('stop', 1);
+    await shot('path-phone', '.ws-paper');
+    await enter();
+    assert.equal((await model()).entry.progress, 1);
+    await press('stop', 0);
+    await press('stop', 2);
+    await travel();
+    await sendByHand();
+    await tap(/^Visit the /);
+    await p.locator('.ws-picture').focus();
+    await pressPad(0);
+    await p.locator('[data-recall="0"]').waitFor();
+    await press('recall', (await model()).request.echo.question);
+    assert.equal((await model()).revisits, 2);
+    await shot('visit-phone', '.ws-paper');
+    assert.equal((await model()).committed, 3);
+    await tap('All requests');
+    await p.getByLabel('Find a request').fill('Hind');
+    await press('brief', 'WRK-BAK-3');
+    await travel();
+    await press('question', 1);
+    await tap(/Prepare at/);
+    await travel();
+    await press('stop', 2);
+    assert.equal((await model()).entry.progress, 0);
+    await press('stop', 1);
+    await travel();
+    await p.setViewportSize({ width: 320, height: 690 });
+    const longest = (await model()).branch.write;
+    for (let i = 0; i < wordsOf(longest).length; i++) await press('tile', i);
+    await shot('guest-phone', '.ws-paper');
+    await tap('Fold reply');
+    await travel();
+    await tap('Edit reply');
+    await travel();
+    assert.equal((await model()).entry.cards.length, wordsOf(longest).length);
+    await tap('Fold reply');
+    await travel();
+    await tap('Send to Hind');
+    assert.equal((await model()).committed, 4);
+    await shot('receipt-phone', '.ws-paper');
+    assert.deepEqual(errors, []);
+    console.log(
+      '4 sent, 2 recalled, quiet, typing, tiles, keyboard, controller, touch, two reloads, 320/390/1366, no page errors'
+    );
+  } catch (err) {
+    await p.screenshot({ path: join(out, 'issue.png') });
+    console.log('Errors', errors);
+    throw err;
+  }
+} finally {
+  await browser.close();
+}

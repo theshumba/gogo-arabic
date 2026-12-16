@@ -3696,4 +3696,10 @@ The other four Mountain investigations involve yesterday’s soup, the icy step,
 
 Rida has sent the fourth letter before the first. One path sorts them by time of day and another by the marks on a drawing. On the farm Akram asks for the texture of the soil because five different plots are brown.
 
-Where the story stands, seven correspondents now have fifteen four-turn exchanges each. The alternative replies can make someone answer differently but only one branch counts on a single trip. Drafts only.
+### 414. A customer asks quietly
+
+There are nineteen requests at the workbench. A softer loaf leads to a second conversation in a different trade. Some replies depend on something you saw at another station. Follow a route on foot or go straight there. Write with word tiles or type the model from memory. Exact words are needed, and vowels are optional.
+
+Muted Firefox reached four letters and two returns, including a reload with the job half written. At phone width each reading has its own space under the Arabic. There is no new recorded dialogue.
+
+Where the story stands, fifteen trade problems, two journeys, one petition and one letter cover nineteen source rows. The work passport keeps the route and the position of the tiles, never the typed draft.

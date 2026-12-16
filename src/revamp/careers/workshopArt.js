@@ -1,3 +1,4 @@
+import { paintRoute, paintRequest } from './requestArt.js';
 import { displayShelf } from './keepsakes.js';
 // All stock and benches sit on the same native 16 px grid as the cast.
 // The upper wall is three tiles high. Behind the rail, changing light
@@ -493,11 +494,12 @@ export function paintWorkshop(g, people, run, f = 0, tween = 1) {
     p = pigments[map.shop.job.district];
   const { r, box, gem, aureole } = t;
   deck(t, map, p, run, f);
+  if (run.request) paintRoute(g, run, f);
   backWall(t, map, run, p, f);
   if (run.shelf?.length) displayShelf(g, run.shelf);
   for (const o of map.objects) prop(g, t, map.shop, o, p, run, f);
   smallWorks(t, map, run, p, f);
-  for (const p of run.walk ?? []) {
+  for (const p of run.request ? [] : (run.walk ?? [])) {
     const [x, y] = px(p);
     box(x + 5, y + 6, 6, 5, gold);
   }
@@ -514,6 +516,7 @@ export function paintWorkshop(g, people, run, f = 0, tween = 1) {
   person(g, t, people, u, v, run.look ?? 0, run.dir, step, run.fit);
   for (let j = 0; j < 6; j++) r(u + 2 + j, v - 18 + j, 12 - j * 2, 1, ink);
   for (let j = 0; j < 4; j++) r(u + 4 + j, v - 17 + j, 8 - j * 2, 1, cream);
+  if (run.request) return paintRequest(g, run, f);
   if (run.goal != null && map.stations[run.goal]) {
     const target = map.stations[run.goal];
     const gx = target.x * 16,

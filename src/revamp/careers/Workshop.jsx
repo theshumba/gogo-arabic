@@ -1,3 +1,4 @@
+import { Invitation, RequestDesk, StationBook } from './RequestDesk.jsx';
 import { Cabinet, Miniature } from './Cabinet.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { jobs } from './occupations.js';
@@ -407,6 +408,8 @@ function Shift(props) {
           </small>
         </div>
         <WorkshopRoom room={room} />
+        <Invitation {...{ state, act }} station={room.present?.id} />
+        <StationBook state={state} station={room.present?.id} />
       </div>
       <div className="cr-stack ws-paper">
         {run && (
@@ -483,6 +486,9 @@ function Shift(props) {
   );
 }
 export default function Workshop(props) {
+  const [clock] = useState(readDate);
+  if (props.state.requests?.open)
+    return <RequestDesk key={props.state.career} {...props} period={clock.period} />;
   return (
     <section className="ws cr-stack">
       <Tabs {...props} />

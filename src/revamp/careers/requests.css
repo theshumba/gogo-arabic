@@ -1,0 +1,219 @@
+.rq-invite {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: stretch;
+  gap: 6px;
+}
+.cr-ledger .rq-invite .rq-entry {
+  display: grid;
+  gap: 3px;
+  text-align: start;
+  border-inline-start: 5px solid var(--accent-dark);
+}
+.rq .cr-row {
+  gap: 6px;
+}
+.rq .rq-slip {
+  image-rendering: pixelated;
+  margin-inline: auto;
+  display: block;
+  width: min(100%, 320px);
+  height: auto;
+}
+.rq .ws-paper {
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+.rq .rq-speech,
+.rq .rq-reply,
+.rq .rq-library button {
+  display: grid;
+  gap: 3px;
+  text-align: start;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.38;
+}
+.rq .rq-speech > [lang='ar'] {
+  justify-self: end;
+  width: 100%;
+  text-align: right;
+}
+.rq .rq-speech strong {
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+.rq .rq-speech small {
+  line-height: 1.45;
+}
+.rq .rq-visit [lang='ar'],
+.rq .rq-key [lang='ar'] {
+  display: inline-block;
+  font: 600 clamp(22px, 2.05vw, 27px)/1.68 var(--font-ar);
+  color: inherit;
+  word-break: normal;
+}
+.rq .rq-speech + .rq-speech {
+  padding-top: 6px;
+  border-top: 1px solid var(--surface-panel-shade);
+}
+.rq .rq-speech + .rq-key {
+  background: var(--surface-panel);
+  padding: 4px 7px;
+  border-inline-start: 3px solid var(--accent-dark);
+}
+.rq .rq-key small {
+  flex: 1 1 auto;
+}
+.rq .rq-steps {
+  border-inline-start: 3px solid var(--good);
+  padding: 6px 9px;
+  background: var(--surface-panel);
+  gap: 2px;
+}
+.rq .rq-page {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  min-height: 56px;
+  padding: 6px;
+  background: var(--surface-panel);
+  border-block-end: 2px solid var(--accent-dark);
+}
+.rq .rq-page.rq-pool {
+  padding: 0;
+  background: none;
+  border: 0;
+  min-height: 0;
+}
+.rq .rq-page button {
+  min-width: 0;
+  max-width: 100%;
+  padding: 4px 9px;
+  text-align: center;
+}
+.rq .rq-page button small {
+  display: block;
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+.rq .rq-page button:disabled {
+  opacity: 0.47;
+  background: transparent;
+}
+.rq .rq-page button[data-hint='true'] {
+  outline: 3px dashed var(--good);
+  outline-offset: 1px;
+  background: var(--accent-light);
+}
+.rq .rq-visit input,
+.rq .rq-library input {
+  display: block;
+  margin-block-start: 4px;
+  min-height: 42px;
+  width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  background: var(--surface-panel-light);
+  border: 2px solid var(--surface-frame);
+  border-radius: 0;
+  outline-offset: 2px;
+  padding: 5px 8px;
+  font: inherit;
+}
+.rq input:focus-visible {
+  outline: 3px solid var(--accent-dark);
+}
+.rq .rq-visit .rq-kept {
+  border-inline-start: 3px solid var(--good);
+  padding: 5px 10px;
+  background: var(--surface-panel);
+}
+.rq .rq-visit p[role='status'] {
+  border-inline-start: 3px solid var(--accent-dark);
+  padding-inline-start: 8px;
+}
+.rq .ws-paper small {
+  overflow-wrap: anywhere;
+}
+.rq .ws-paper .cr-row button {
+  flex: auto;
+}
+.rq .rq-visit p {
+  white-space: normal;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .rq[data-still='false'] .rq-speech [lang='ar'] span {
+    animation: rq-appear 1ms step-end both;
+    animation-delay: calc(var(--rq-word) * 55ms);
+  }
+}
+@keyframes rq-appear {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@media (max-width: 810px) {
+  .rq-head {
+    width: min(100%, 560px);
+    margin: auto;
+  }
+  .rq .rq-visit,
+  .rq .rq-visit > .cr-stack,
+  .rq .rq-library {
+    gap: 9px;
+  }
+  .rq .ws-paper {
+    padding: 12px;
+    scroll-margin: 10px 0;
+  }
+  .rq .rq-visit [lang='ar'] {
+    font-size: 23px;
+  }
+  .rq .rq-visit .rq-slip {
+    width: min(72%, 210px);
+  }
+  .rq .ws-picture {
+    scroll-margin: 8px 0;
+  }
+  .rq .rq-speech {
+    line-height: 1.32;
+  }
+  .rq .rq-reply {
+    padding: 7px;
+  }
+  .rq .rq-visit .rq-key small {
+    font-size: 12px;
+  }
+}
+@media (max-width: 420px) {
+  .rq .rq-head button {
+    padding-inline: 6px;
+    font-size: 13px;
+  }
+  .rq .rq-visit [lang='ar'] {
+    font-size: 22px;
+  }
+  .rq .rq-page button {
+    padding-inline: 6px;
+  }
+  .rq .rq-page button small {
+    font-size: 12px;
+  }
+  .rq .rq-head .cr-row {
+    width: 100%;
+  }
+  .rq .rq-head button {
+    flex: 1 1 28%;
+  }
+  .rq-invite {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

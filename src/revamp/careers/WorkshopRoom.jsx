@@ -5,6 +5,7 @@ import { CAST_URL, readLook } from '../shell/looks.js';
 import { readCharacter } from '../character/profile.js';
 import { menuAction, useDeckInput } from '../vault/deckInput.js';
 import { pos, roomPlan, route, direction, stride, grid, stationNames } from './shops.js';
+import { requestMarker } from './requestArt.js';
 import { paintWorkshop, workshopSize } from './workshopArt.js';
 
 const duration = (1000 * 16) / 60;
@@ -77,6 +78,15 @@ function Picture({ model, choose, reducedMotion }) {
   }, [model, fit, cast, reducedMotion]);
   function tap(e) {
     const rect = e.currentTarget.getBoundingClientRect();
+    if (model.request) {
+      const x = ((e.clientX - rect.left) * workshopSize[0]) / rect.width;
+      const y = ((e.clientY - rect.top) * workshopSize[1]) / rect.height;
+      const icon = requestMarker(model);
+      if (icon && Math.abs(icon.x - x) <= 16 && Math.abs(icon.y - y) <= 14) {
+        choose(roomPlan(model.id, model.spec).stations[model.goal].target);
+        return;
+      }
+    }
     choose(
       pos(
         Math.floor((((e.clientX - rect.left) / rect.width) * workshopSize[0]) / grid),
@@ -104,7 +114,7 @@ export function useRoom({ d, b, region, period, shelf }) {
   const goal = step?.station ?? (r.last ? 5 : 0),
     target = map.stations[goal];
   const [actor, set] = useState(() => ({
-    position: target.target,
+    position: d.request ? map.stations[d.request.from].target : target.target,
     dir: 'up',
     prev: null,
     walk: [],
@@ -204,6 +214,7 @@ export function useRoom({ d, b, region, period, shelf }) {
   }
   useDeckInput((action, pad) => {
     if (!pad) {
+      if (document.activeElement?.tagName === 'INPUT') return false;
       if (action === 'travel') {
         go();
         return;
@@ -248,6 +259,7 @@ export function useRoom({ d, b, region, period, shelf }) {
   const model = {
     ...actor,
     shelf,
+    request: d.request,
     id: job.index,
     spec,
     goal,
@@ -331,8 +343,11 @@ export function WorkshopRoom({ room }) {
       <details className="ws-map">
         <summary>Visit a station · controls</summary>
         <p>
-          Tap furniture or the floor. The gold marker shows the next stop. Walk with arrow keys or
-          WASD. Press E to go there or to focus the task.
+          Tap furniture or the floor.{' '}
+          {model.request
+            ? 'Follow the ribbon to the white marker.'
+            : 'The gold marker shows the next stop.'}{' '}
+          Walk with arrow keys or WASD. Press E to go there or to focus the task.
         </p>
         <p>
           Controller · Move with the stick or D-pad. A goes to the task. B returns to walking. X

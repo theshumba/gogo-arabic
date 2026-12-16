@@ -1,3 +1,4 @@
+import { Invitation } from './RequestDesk.jsx';
 import Workshop from './Workshop.jsx';
 import { useMenuPad } from '../vault/deckInput.js';
 import { useState, useRef, useEffect } from 'react';
@@ -149,6 +150,7 @@ function Orders({ state, b, s, job, act, notice, go }) {
         </button>
         <button onClick={() => go('Workshop')}>Enter workshop</button>
       </div>
+      <Invitation {...{ state, act, go }} />
     </div>
   );
 }
@@ -300,7 +302,13 @@ export default function Careers({ onClose, entry, onSection, onActivity }) {
               (gain ? ' · +' + gain + ' career XP' : ' · Master')
           : WORDS[arg].tr + ' means ' + WORDS[arg].en + '. Try again.'
       );
-    } else if (type === 'take' || type === 'focus' || type === 'select' || type === 'exhibit') {
+    } else if (
+      type === 'request' ||
+      type === 'take' ||
+      type === 'focus' ||
+      type === 'select' ||
+      type === 'exhibit'
+    ) {
       say('');
       sign(null);
     } else if (after.completed[after.focus] > was.completed[after.focus]) {
