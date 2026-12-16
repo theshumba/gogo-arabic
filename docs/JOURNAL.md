@@ -3496,4 +3496,10 @@ The kitchen, village and bakery were the first places after the bedroom. They we
 
 The grove counting cards and the labels on the map, bag, review and manuscript have their written endings. Someone who pauses on a word may still pronounce it differently. No recording was reassigned in making this change.
 
-Where the story stands, all 148 built places have an Arabic name in the local game. The three arrivals fit their signs on a small phone with larger text, another at normal size and a laptop. The number and display changes are drafts awaiting language review.
+### 378. Walk to the bakery you put there
+
+The bakery was two doors away until I moved it. A neighbour at my house asked for a parcel. I had to pick out the Arabic label at the new bakery and bring it back to the right house. Where I put the shop now changes the errand.
+
+There are twelve plots in the village and twenty in town. A hammock goes with its plot. At night the shop lights come on, and from the hammock you can watch the rain without spending a day on the farm.
+
+Where the story stands, all 32 doorsteps are reachable on foot in the local game. Some doors still lead to the same room. The parcels and their labels are drafts.

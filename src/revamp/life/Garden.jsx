@@ -2,6 +2,11 @@ import { useRef, useState, useEffect } from 'react';
 import { readCharacter } from '../character/profile.js';
 import { readPerks } from '../careers/links.js';
 import { useHousehold } from '../household/useHousehold.js';
+import { visit as speak } from '../town/town.js';
+import { streets } from './streetMap.js';
+import { parcelAt } from './streetWork.js';
+import StreetCanvas from './StreetCanvas.jsx';
+import StreetPanel from './StreetPanel.jsx';
 import { PLAYER_LOOKS, readLook, lookById } from '../shell/looks.js';
 import { stopWord } from '../shell/sound.js';
 import {
@@ -133,6 +138,8 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const [destination, travel] = useState(null);
   const [walking, setWalking] = useState(false);
   const [zoom, magnify] = useState(false);
+  const [streetTab, showTab] = useState('Visit');
+  const [viewAll, showMap] = useState(false);
   const [fieldView, changeField] = useState('Plots');
   const controls = useRef(null),
     roomEntry = useRef(null);
@@ -164,6 +171,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     scroller = useRef(null);
   const board = Boolean(spaces[place]);
   const roving = walking && interior(place);
+  const street = streets(place);
   const photo = mode !== 'play',
     peace = mode === 'quiet';
   const action = board ? visit(farm, place, index, perks) : null;
@@ -187,6 +195,28 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     if (a.type !== 'moment') sound?.shot?.('page');
     return true;
   }
+  function talk(person) {
+    const town = household.book.town;
+    if (town.friends[person.id]?.talk === town.day) return;
+    undo(household.book);
+    household.change('town', speak({ ...town, id: person.id }));
+    notify('Spoke to ' + person.name + '. The visit also counts in Town square.');
+  }
+  function goTo(i) {
+    if (move || !walking) choose(i);
+    else controls.current?.go(i);
+  }
+  function useAt(i) {
+    if (i !== index) return;
+    const parcel = parcelAt(farm);
+    if (parcel?.stop.place === place && parcel.stop.i === i) {
+      if (parcel.collected) act({ type: 'deliver' });
+      else showTab('Visit');
+      return;
+    }
+    if (!cell || action.edit) showTab('Design');
+    else interact();
+  }
   function rewind() {
     if (!backup) return;
     household.commit(backup);
@@ -201,6 +231,11 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     stopWord();
     travel(null);
     if (board) positions.current[place] = index;
+    if (streets(tab)) {
+      showTab('Visit');
+      showMap(false);
+      setWalking(true);
+    }
     if (tab !== place) changeField('Plots');
     if (move && !(interior(move.place) && interior(tab))) startMove(null);
     if (tab === 'Kitchen' && interior(place)) setTable({ place, i: index });
@@ -244,6 +279,10 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     startMove(null);
     read(null);
     if (scroller.current) scroller.current.scrollTop = 0;
+    if (street) {
+      showMap(!walking ? false : true);
+      showTab(walking ? 'Design' : 'Visit');
+    }
     setWalking(!walking);
     notify(instructions(place, !walking));
   }
@@ -312,7 +351,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     } else select(i);
   }
   useEffect(() => {
-    if (!walking || !board || photo || roving) return;
+    if (!walking || !board || photo || roving || street) return;
     const walk = (e) => {
       if (e.altKey || e.metaKey || e.ctrlKey || e.target?.matches?.('select,textarea,input'))
         return;
@@ -383,7 +422,11 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   return (
     <div className="hs-layer" role="dialog" aria-label="Homestead">
       <div
-        className={'hs-page ppanel' + (photo ? ' hs-photo' : roving ? ' hs-walk' : '')}
+        className={
+          'hs-page ppanel' +
+          (street ? ' hs-streets' : '') +
+          (photo ? ' hs-photo' : roving || street ? ' hs-walk' : '')
+        }
         ref={scroller}
       >
         <header>
@@ -434,7 +477,34 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
         )}
         {board ? (
           <div className="hs-content">
-            {roving ? (
+            {street ? (
+              <StreetCanvas
+                key={'street-' + viewKey}
+                {...{
+                  farm,
+                  place,
+                  index,
+                  photo,
+                  canvas,
+                  walking,
+                  move,
+                  destination,
+                  arrive,
+                  travel,
+                  goTo,
+                  focusPlot,
+                  choose,
+                  controls,
+                  peace,
+                  viewAll,
+                  useAt,
+                  fit,
+                }}
+                toggleMap={() => showMap(!viewAll)}
+                row={look.row}
+                sky={peace && sky !== 'Local' ? sky : null}
+              />
+            ) : roving ? (
               <div className="hs-stage">
                 <RoomWalk
                   key={viewKey}
@@ -511,8 +581,34 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
                         ? 'Choose any room above, then an empty space.'
                         : 'Choose an empty plot.'}
                     </p>
+                    {street && (
+                      <select
+                        aria-label="Move to"
+                        value=""
+                        onChange={(event) => choose(Number(event.target.value))}
+                      >
+                        <option value="" disabled>
+                          Choose an empty plot
+                        </option>
+                        {Array.from(
+                          { length: spaces[place][0] * spaces[place][1] },
+                          (_, i) =>
+                            !farm[place][i] && (
+                              <option key={i} value={i}>
+                                Plot {i + 1}
+                              </option>
+                            )
+                        )}
+                      </select>
+                    )}
                     <button onClick={() => startMove(null)}>Cancel move</button>
                   </>
+                ) : street ? (
+                  <StreetPanel
+                    {...props}
+                    book={household.book}
+                    {...{ walking, busy, goTo, destination, streetTab, showTab, talk }}
+                  />
                 ) : walking ? (
                   <WalkPanel
                     {...props}
@@ -537,7 +633,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
                 ) : (
                   <FarmEditor {...props} />
                 )}
-                {!walking && readIndex != null && (
+                {!walking && !street && readIndex != null && (
                   <div className="hs-row">
                     <strong>{Object.keys(arabic)[readIndex]}</strong>
                     <Arabic name={Object.keys(arabic)[readIndex]} />

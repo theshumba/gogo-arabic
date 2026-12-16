@@ -25,6 +25,14 @@ import {
   studioAction,
   fixedToFloor,
 } from './joineryStore.js';
+import {
+  streetActions,
+  streetAction,
+  restoreStreets,
+  returnPorch,
+  parcelAt,
+} from './streetWork.js';
+import { streets } from './streetMap.js';
 import { tradeMeal, restoreCounter, settleHarvest } from './counter.js';
 import { nextSoil, restoreFields } from './fieldwork.js';
 import { foodGroup } from './nursery.js';
@@ -60,6 +68,8 @@ export function newFarm() {
     guestBook: {},
     savedSets: {},
     sketchbook: {},
+    roundBook: {},
+    blooms: {},
     packed: [],
     picked: {},
     gathered: {},
@@ -233,6 +243,7 @@ export function normalizeFarm(raw) {
   )
     delete f.lastMeal;
   restorePlans(f);
+  restoreStreets(f, cleanFurniture);
   restoreVisitors(f);
   restoreFields(f);
   restoreCounter(f);
@@ -273,6 +284,7 @@ export function step(f, act) {
     c = grid?.[i];
   const say = (msg) => {
     settleHarvest(next);
+    if (next.parcel && !parcelAt(next)) delete next.parcel;
     const pin = next.project;
     if (
       pin &&
@@ -284,6 +296,7 @@ export function step(f, act) {
   };
   const refuse = (msg) => [f, msg];
   const wrap = ([ok, msg]) => (ok ? say(msg) : refuse(msg));
+  if (streetActions.includes(type)) return wrap(streetAction(next, { ...act, place }));
   if (studioActions.includes(type)) return wrap(studioAction(next, { ...act, place }));
   if (['invite', 'delayVisit', 'host'].includes(type)) return wrap(guestAction(next, act));
   if (type === 'plan') {
@@ -407,6 +420,7 @@ export function step(f, act) {
     if (c) return refuse('Pick an empty space.');
     grid[i] = next[old][act.from];
     delete next[old][act.from];
+    if (next.parcel?.place === old && next.parcel.i === act.from) next.parcel.i = i;
     if (next.lastMeal?.place === old && next.lastMeal.i === act.from)
       Object.assign(next.lastMeal, { place, i });
     return say('Moved.');
@@ -428,6 +442,7 @@ export function step(f, act) {
   }
   if (type === 'clear') {
     if (place === 'Wilds' || wildNodes[c?.item]) return refuse('Keep the path intact.');
+    if (streets(place)) returnPorch(next, c);
     delete grid[i];
     return say('Space cleared.');
   }
