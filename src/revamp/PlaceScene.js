@@ -1,3 +1,4 @@
+import { dress, firstPlaces } from './art/firstLight.js';
 import Phaser from 'phaser';
 import { NativeGridWalker, GRID_DIRECTIONS } from '../game/systems/NativeGridWalker.js';
 import { SQUARE, zoomFor, viewCentre } from './camera.js';
@@ -51,19 +52,23 @@ export class PlaceScene extends Phaser.Scene {
   }
 
   create() {
-    const place = this.cache.json.get(`place:${this.placeId}`);
+    const place = dress(this.cache.json.get(`place:${this.placeId}`));
+    this.pendingFace = this.pendingStand = this.queuedTap = this.tapTarget = null;
     this.place = place;
     this.baseSolid = place.solid.map(([x, y]) => key(x, y));
     this.cameras.main.setBackgroundColor(VOID);
     this.cameras.main.setRoundPixels(true);
 
     this.add.image(0, 0, `ground:${place.id}`).setOrigin(0).setDepth(-1e6);
-    const atlas = this.textures.get(`objects:${place.id}`);
+
     this.moving = [];
     place.objects.forEach((o, index) => {
+      const texture = o.canvas ? `sun:${place.id}:${index}` : `objects:${place.id}`;
+      if (o.canvas && !this.textures.exists(texture)) this.textures.addCanvas(texture, o.canvas);
+      const atlas = this.textures.get(texture);
       const rects = o.frames || [o.frame];
       rects.forEach((rect, j) => { const name = `o${index}.${j}`; if (!atlas.has(name)) atlas.add(name, 0, ...rect); });
-      const image = this.add.image(o.x, o.y, `objects:${place.id}`, `o${index}.0`).setOrigin(0).setDepth(o.depth);
+      const image = this.add.image(o.x, o.y, texture, `o${index}.0`).setOrigin(0).setDepth(o.depth);
       o.image = image;
       // Things that move (water, fire, cloth) cycle their frames; each starts at its own point.
       if (rects.length > 1) this.moving.push({ image, index, count: rects.length, ms: 1000 / (o.fps || 6), t: (o.x * 7 + o.y * 13) % 997 });
@@ -215,7 +220,7 @@ export class PlaceScene extends Phaser.Scene {
 
   thingAt({ x, y }) {
     return this.place.objects.find((o) => {
-      if (o.image && !o.image.visible) return false;
+      if (o.canvas || (o.image && !o.image.visible)) return false;
       const [, , w, h] = o.frame;
       return x * SQUARE >= o.x - 8 && x * SQUARE < o.x + w - 8 && y * SQUARE + 8 >= o.y && y * SQUARE + 8 < o.y + h;
     });
@@ -241,6 +246,10 @@ export class PlaceScene extends Phaser.Scene {
     if (this.walker.motion) { this.queuedTap = { x, y }; return; }
     this.queuedTap = null;
     this.pendingStand = null;
+    // A fingertip lands just as often on a lintel as a threshold.
+    const below = this.doors.get(key(x, y + 1));
+    if (below && this.solid.has(key(x, y)) && ['door', 'stairs', 'cave'].includes(below.kind)) y++;
+    if (this.placeId === 'bedroom' && x === 9 && y === 3) x = 8;
     const target = this.occupiedBy(x, y, 'player');
     const thing = this.looks.find((l) => l.squares.some(([sx, sy]) => sx === x && sy === y));
     if ((target && target !== 'player') || (thing && !thing.walkable) || this.solid.has(key(x, y))) {
@@ -277,7 +286,7 @@ export class PlaceScene extends Phaser.Scene {
       ctx.fillStyle = grad; ctx.fillRect(0, 0, 64, 64); tex.refresh();
     }
     const warm = /lantern|lamp|light|oven|hearth|fire|brazier/i;
-    this.glows = place.objects.filter((o) => warm.test(`${o.kind} ${o.name}`)).map((o) => {
+    this.glows = place.objects.filter((o) => !o.canvas && warm.test(`${o.kind} ${o.name}`)).map((o) => {
       const [, , fw, fh] = o.frame;
       const fire = /oven|hearth|fire|brazier/i.test(`${o.kind} ${o.name}`);
       const r = fire ? 34 : 26;
@@ -290,7 +299,7 @@ export class PlaceScene extends Phaser.Scene {
   }
 
   applyLight(time) {
-    const { colour, glow } = lightFor(currentHour(), this.place.outdoor);
+    const { colour, glow } = lightFor(firstPlaces.includes(this.placeId) && !this.registry.get('facts')?.().delivered ? 9 : currentHour(), this.place.outdoor);
     this.shade.setFillStyle(colour, 1);
     this.shade.setVisible(colour !== 0xffffff);
     for (const l of this.glows) {

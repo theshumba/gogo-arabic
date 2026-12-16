@@ -8,7 +8,7 @@ import { taughtOpeningDistractors } from '../../data/opening/questionChoices.js'
 import { TextBox } from './TextBox.jsx';
 import { PageEarned } from './PageEarned.jsx';
 import { earnedPageStep } from '../story/manuscript.js';
-import { playWord, stopWord } from './sound.js';
+import { quiet, playWord, stopWord } from './sound.js';
 import { getSettings, trialOptions } from './settings.js';
 
 const ICONS = `${import.meta.env.BASE_URL}assets/opening/`;
@@ -36,12 +36,18 @@ function Box({ who, whoAr, children, onPlay }) {
 function Choice({ step, onDone }) {
   const [options] = useState(() => (step.keepOrder ? step.options : shuffled(step.options)));
   const [note, setNote] = useState(null);
+  const [missing,setMissing] = useState(false);
+  useEffect(()=>{
+    const warn=()=>setMissing(true);
+    window.addEventListener('gogo:missing-voice', warn);
+    return ()=>window.removeEventListener('gogo:missing-voice', warn);
+  },[]);
   // No option is lit until the player moves between them, so nothing looks like a hint.
   const [focus, setFocus] = useState(step.firstLit ?? -1);
   useEffect(() => { if (step.sound) playWord(step.sound, step.ar || '', step.who); return () => stopWord(); }, [step.sound, step.ar]);
   const pick = (option) => {
-    if (option.correct === false) { setNote(option.gentle || step.gentle || 'Not quite. Try again.'); return; }
-    onDone(option);
+    if (option.correct === false) { option.miss?.(); setNote(option.gentle || step.gentle || 'Not quite. Try again.'); return; }
+    onDone(missing ? { ...option, missing:true } : option);
   };
   useEffect(() => {
     const onKey = (e) => {
@@ -54,11 +60,12 @@ function Choice({ step, onDone }) {
     return () => window.removeEventListener('keydown', onKey);
   });
   return (
-    <Box who={step.who} whoAr={step.whoAr} onPlay={step.sound ? () => playWord(step.sound, step.ar || '', step.who) : null}>
+    <Box who={step.who} whoAr={step.whoAr} onPlay={step.sound && !quiet() ? () => playWord(step.sound, step.ar || '', step.who) : null}>
       {step.counter && <div className="tb-counter">{step.counter}</div>}
       {step.picture && <img className="tb-picture" src={`${ICONS}word-${step.picture}.png`} alt="" />}
       {step.lit && <div className="tb-word" lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: step.lit }} />}
       {step.ar && !step.lit && <div className="ar-line on" lang="ar">{step.ar}</div>}
+      {missing && <div className="tb-note">Recording unavailable. {step.silentWord && <bdi lang="ar">{step.silentWord}</bdi>}</div>}
       {step.en && <div className={`en-line${step.lit ? ' centred' : ''}`}>{step.en}</div>}
       <div className="choices" role="group">
         {options.map((o, i) => (
@@ -70,6 +77,7 @@ function Choice({ step, onDone }) {
           </button>
         ))}
       </div>
+      {step.hint && <button type="button" className="repeat-voice" onClick={()=>{step.onHelp?.(); setNote(step.hint);}}>Help</button>}
       {note && <div className="tb-note" role="status">{note}</div>}
     </Box>
   );
@@ -80,7 +88,7 @@ function expand(step) {
   const s = store.getState().opening;
   if (step.kind === 'lesson') {
     // See and hear, then connect the word to its picture (the see, hear, connect, practise steps).
-    const id = step.word, word = WORDS[id], modality = wordModality(s, id);
+    const id = step.word, word = WORDS[id], modality = quiet() && !s.words?.[id]?.primary ? 'read' : wordModality(s, id);
     const decoys = shuffled(taughtOpeningDistractors(s, id, 'read')).slice(0, 2);
     const token = crypto.randomUUID();
     return [
@@ -89,7 +97,7 @@ function expand(step) {
       { kind: 'run', run: () => store.dispatch(teachOpeningWord({ id, modality, at: Date.now(), context: step.context })) },
       { kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: id, en: 'Which word is this?', sound: id, ar: decoys.length ? undefined : word.ar,
         options: [{ key: id, ar: word.ar, tr: s.profile === 'reader' ? undefined : word.tr }, ...decoys.map((d) => ({ key: d, ar: WORDS[d].ar, correct: false, gentle: `That is ${WORDS[d].en}. Listen once more.` }))],
-        onPick: () => store.dispatch(answerOpeningWord({ id, modality: 'read', correct: true, assisted: true, at: Date.now(), token, context: step.context })) } },
+        onPick: () => store.dispatch(answerOpeningWord({ id, modality, correct: true, assisted: true, at: Date.now(), token, context: step.context })) } },
     ];
   }
   if (step.kind === 'letter') {
@@ -103,9 +111,9 @@ function expand(step) {
   }
   if (step.kind === 'reply') {
     const right = PHRASES[step.answer], reader = profile() === 'reader';
-    return [{ kind: 'choice', step: { who: step.prompt ? undefined : step.who, en: step.prompt, gentle: `Try ${right.ar}.`,
-      options: [{ key: step.answer, ar: right.ar, tr: reader ? undefined : right.tr },
-        ...step.wrong.map((w) => ({ key: w, ar: PHRASES[w].ar, tr: reader ? undefined : PHRASES[w].tr, correct: false, gentle: step.gentle || `Not that one. Try ${right.ar}.` }))],
+    return [{ kind: 'choice', step: { activity: 'reply.' + step.answer, who: step.prompt ? undefined : step.who, en: step.prompt, gentle: `Try ${right.ar}.`,
+      options: [{ key: step.answer, voice:step.answer, ar: right.ar, tr: reader ? undefined : right.tr },
+        ...step.wrong.map((w) => ({ key: w, voice:w, miss:step.miss, ar: PHRASES[w].ar, tr: reader ? undefined : PHRASES[w].tr, correct: false, gentle: step.gentle || `Not that one. Try ${right.ar}.` }))],
       onPick: () => store.dispatch(recordOpeningExchange({ id: step.answer, modality: 'selected', at: Date.now() })) } }];
   }
   if (step.kind === 'quiz') {
@@ -116,26 +124,28 @@ function expand(step) {
     const token = crypto.randomUUID();
     // With nothing to choose between yet, it is practice with support, not recall (Codex's rule).
     const limited = !decoys.length && !step.trial;
-    const record = (correct) => {
+    const record = (correct, missing) => {
+      // Quiet matching is reading support, never a claim of unaided listening.
+      const silent = modality === 'listen' && (quiet() || missing);
       const at = Date.now();
       if (limited) { store.dispatch(answerOpeningWord({ id, modality, correct: true, assisted: true, at, token, context: step.context || 'review' })); return; }
-      if (step.trial) store.dispatch(answerOpeningTrial({ id, correct, assisted: false, at, token, context: 'trial' }));
-      else store.dispatch(answerOpeningWord({ id, modality, correct, assisted: false, at, token, context: step.context || 'review' }));
+      if (step.trial) store.dispatch(answerOpeningTrial({ id, correct, assisted: silent, at, token, context: 'trial' }));
+      else store.dispatch(answerOpeningWord({ id, modality, correct, assisted: silent, at, token, context: step.context || 'review' }));
     };
     const read = modality === 'read';
     const option = (k, correct) => (read
       ? { key: k, ar: WORDS[k].ar, correct: true, isRight: correct }
       : { key: k, label: WORDS[k].en, picture: k, correct: true, isRight: correct });
-    return [{ kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: read ? id : undefined, sound: read ? undefined : id, ar: read ? undefined : '',
-      en: limited ? `Learn another word before practising ${word.en} from memory. Hear it once more.` : step.prompt || (read ? 'Which word is this?' : 'Listen. Which is it?'), counter: step.counter,
+    return [{ kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: read ? id : undefined, sound: read ? undefined : id, ar: !read && quiet() ? word.ar : '', silentWord: !read ? word.ar : undefined,
+      en: limited ? `Learn another word before practising ${word.en} from memory. Hear it once more.` : step.prompt || (read ? 'Which word is this?' : quiet() ? 'Which picture matches?' : 'Listen. Which is it?'), counter: step.counter,
       options: [option(id, true), ...decoys.map((d) => option(d, false))],
-      onPick: (o) => record(o.isRight),
+      onPick: (o) => record(o.isRight, o.missing),
       // The last right answer of a master's challenge: every master's page arrives here, before their closing line.
       then: (o) => [...(o.isRight ? [] : [{ kind: 'line', who: step.who, en: `That one was ${word.en}: ${word.ar}. It will come back in your reviews.` }]),
         ...(step.trial ? earnedPageStep(store.getState().opening) : [])] } }];
   }
   if (step.kind === 'say') return [{ kind: 'page', page: phrasePage(step.who, step.whoAr, step.phrase), sound: step.phrase }];
-  if (step.kind === 'line') return [{ kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.en, ar: step.ar } }];
+  if (step.kind === 'line') return [{ kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.en, ar: step.ar, sound:step.sound, tr:step.tr } }];
   if (step.kind === 'ask') {
     // A trial question: with calm trials on (Settings, the default), the way without a timer comes first and is lit.
     const calmFirst = getSettings().calmTrials && step.options?.some((o) => o.key === 'calm');
@@ -145,7 +155,7 @@ function expand(step) {
 }
 
 /** Plays one story moment: a list of steps from src/revamp/story/. */
-export function Moment({ steps, onDone }) {
+export function Moment({ steps, onDone, onTravel }) {
   const queue = useRef(null);
   if (!queue.current) queue.current = steps.flatMap(expand);
   const [index, setIndex] = useState(0);
@@ -154,13 +164,14 @@ export function Moment({ steps, onDone }) {
 
   useEffect(() => {
     if (!current) { onDone(); return; }
+    if (current.kind === 'travel') { onTravel(current); return; }
     if (current.kind === 'run') { current.run(); next(); }
     else if (current.kind === 'do') { const more = current.run?.() || []; queue.current.splice(index + 1, 0, ...more.flatMap(expand)); next(); }
     else if (current.kind === 'page') { current.run?.(); }
   }, [current, index, onDone]);
 
   const pages = useMemo(() => (current?.kind === 'page' ? [current.page] : null), [current]);
-  if (!current || current.kind === 'run' || current.kind === 'do') return null;
+  if (!current || current.kind === 'travel' || current.kind === 'run' || current.kind === 'do') return null;
   if (current.kind === 'page') return <TextBox key={index} pages={pages} onDone={next} />;
   if (current.kind === 'pageEarned') return <PageEarned key={index} id={current.page} onDone={next} />;
   return <Choice key={index} step={current.step} onDone={(option) => {

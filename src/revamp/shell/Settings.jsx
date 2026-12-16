@@ -46,7 +46,7 @@ export function SettingsScreen({ sound, onClose, over }) {
       <div className="ppanel settings" ref={ref} role="dialog" aria-label="Settings">
         <h1 className="ptitle">Settings <span className="ptitle-ar-inline" lang="ar">الْإِعْدَادَاتُ</span></h1>
         <div className="srows">
-          <Switch id="sound" label="Sound effects and ambience" note="Footsteps, doors, birds and fire. Words and voices still play. Never any music." on={!muted} onToggle={toggleSound} />
+          <Switch id="sound" label="Game sound" note="Turn off voices, footsteps and background sound to play quietly with text." on={!muted} onToggle={toggleSound} />
           <div className="srow srow-pick">
             <span className="srow-text"><span className="srow-label" id="speed-label">Text speed</span><span className="srow-note">How fast English lines appear. Arabic always comes in word by word.</span></span>
             <button type="button" className="pick" data-nav data-setting="textSpeed" aria-labelledby="speed-label speed-value" onClick={cycleSpeed}>

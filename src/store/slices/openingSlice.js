@@ -58,6 +58,12 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   rememberCaravanSurvey(state) {if(state.facts.scholarsPassed)state.facts.caravanSurveyed=true;},
   setOpeningFact(state, { payload }) {
     if (['errand', 'metMum', 'greetedFatima', 'readSign'].includes(payload)) state.facts[payload] = true;
+    const morning = {
+      promisedLoaf: 'errand', cup: 'errand', reservedLoaf: 'promisedLoaf', toldKhadija: 'reservedLoaf',
+      springVisit: 'delivered', checkedBank: 'metKhadija', askedAgain: 'delivered',
+      gaveWater: 'springFlowing', guideRetry: 'springFlowing', guideHelp: 'springFlowing', guidedSami: 'springFlowing',
+    };
+    if (Object.hasOwn(morning, payload) && state.facts[morning[payload]]) state.facts[payload] = true;
     if (payload === 'bread' && state.facts.errand) state.facts.bread = true;
     if (payload === 'delivered' && state.facts.bread) state.facts.delivered = true;
     if (payload === 'metOmarOnRoad' && state.facts.roadOpen) state.facts.metOmarOnRoad = true;
@@ -68,7 +74,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     if (payload === 'returnedRing' && state.facts.foundRing) state.facts.returnedRing = true;
     if (payload === 'channelOpen' && state.facts.askedGate) state.facts.channelOpen = true;
     // The Spring (src/revamp/story/spring.js)
-    if (payload === 'metKhadija' && state.facts.grovesPassed) state.facts.metKhadija = true;
+    if (payload === 'metKhadija' && (state.facts.grovesPassed || state.facts.springVisit)) state.facts.metKhadija = true;
     if (payload === 'springFlowing' && state.facts.metKhadija) state.facts.springFlowing = true;
     // The Souk (src/revamp/story/souk.js)
     if (payload === 'metHassanSouk' && state.facts.springPassed) state.facts.metHassanSouk = true;

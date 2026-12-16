@@ -3097,4 +3097,8 @@ Melusi wants one return trip by AirDrop, once the writing is finished. The write
 
 There was already a kitchen full of props and a story about an empty basket. Inspecting the basket told you it was full of fresh bread. You could ask Fatima for water by mistake, but by the time you reached home the cup had vanished from the story. The first job was to make what Mum said, what you could see and what you brought through the door agree.
 
-Where the story stands, the remake has begun on the existing eight-world game. The first milestone is breakfast.
+The old manuscript opening was still in the history of the game. Its lines now rise over the moonlit skyline before the fish appear. Upstairs, the stripes in the window belong to Fatima. The paving below splits. Turn down the lane to the washing and Khadija asks for a favour.
+
+On the first walk in Firefox, the traveller stopped there and saved. The next time the pond appeared it remembered the promised loaf. Asking for water at the bakery put a cup beside the tea at breakfast. The basket was empty until the bread arrived.
+
+Where the story stands, the first trip home works on a local Firefox save. The walk to the Spring is next.

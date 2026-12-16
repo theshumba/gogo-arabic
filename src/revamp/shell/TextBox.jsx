@@ -1,6 +1,6 @@
 import { useEffect, useState, useCallback } from 'react';
 import { splitFirstLetter } from './letters.js';
-import { playWord, playPage, stopWord } from './sound.js';
+import { quiet, playWord, playPage, stopWord } from './sound.js';
 import { useSettings, textTiming } from './settings.js';
 
 // Text speed from docs/FEEL-GAPS.md: Platinum offers 8, 4 or 1 frames per letter, chosen in
@@ -17,7 +17,7 @@ function WordPage({ page }) {
       <div className="tb-word-line">
         {`"${page.word.tr}"`} · {page.word.en}{name ? <> · it starts with the letter {name}</> : null}
       </div>
-      <button type="button" className="tb-play" aria-label="Hear the word"
+      <button type="button" className="tb-play" hidden={quiet()} aria-label="Hear the word"
         onPointerDown={(e) => { e.stopPropagation(); playWord(page.wordId, page.word.ar); }} />
     </>
   );
@@ -53,7 +53,7 @@ export function TextBox({ pages, onDone }) {
   useEffect(() => {
     const onKey = (event) => {
       if (['Space', 'Enter', 'KeyZ', 'Escape', 'KeyX'].includes(event.code)) { event.preventDefault(); advance(); }
-      if (event.code === 'KeyR' && page.word) playWord(page.wordId, page.word.ar);
+      if (event.code === 'KeyR') { if(page.word) playWord(page.wordId, page.word.ar); else playPage(page); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -71,6 +71,7 @@ export function TextBox({ pages, onDone }) {
               {arWords.map((w, i) => <span key={i} className={`w${reduced || i < shown ? ' on' : ''}`}>{w}</span>)}
             </div>
           )}
+          {page.sound && !quiet() && <button className="repeat-voice" aria-label="Hear again" onPointerDown={e=>{e.stopPropagation();playPage(page);}}>Hear again</button>}
           {page.tr && (reduced || shown >= arWords.length) && <div className="tr">{page.tr}</div>}
           {en && <div className="en-line">{enShown}</div>}
         </>

@@ -1,7 +1,8 @@
 import { store } from '../../store/store.js';
-import { setOpeningProfile, setOpeningFact, startOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
+import { setOpeningProfile, hearOpeningWord, setOpeningFact, startOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
 import { LETTERS, WORDS, DISTRICT, openingProgress } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
+import { washingLine, reserveLoaf, guide } from './morning.js';
 import { GROVE_STORY } from './groves.js';
 import { SPRING_STORY } from './spring.js';
 import { SOUK_STORY } from './souk.js';
@@ -125,12 +126,13 @@ function mum(o) {
       { kind: 'say', ...MUM, phrase: 'sabah' },
       { kind: 'reply', ...MUM, prompt: "Answer Mum's good morning", answer: 'sabahReply', wrong: ['shukran'], gentle: 'Mum smiles and waits. Try the morning reply.' },
       fact('metMum'),
-      { kind: 'line', ...MUM, en: "We have dates and water, but the bread basket is empty. Bring a loaf from Fatima's bakery, just along from our door." },
+      { kind: 'line', ...MUM, en: "We have dates and water, but the bread basket is empty. Bring a loaf from Fatima’s bakery. Look for the red stripes. Khadija’s still at the washing line if you have a minute." },
       fact('errand'),
     ];
   }
   if (f.delivered) return [{ kind: 'line', ...MUM, en: 'The bread is on the table. Go and see who is out in the village, Shaykh Tariq was asking for you.' }];
-  if (f.bread) return [{ kind: 'line', ...MUM, en: 'You brought the warm bread home. Breakfast is ready.' }, fact('delivered')];
+  if (f.bread) return [fact('delivered'), { kind: 'line', ...MUM, en: f.cup ? 'Warm bread and a cup of water! Pass me the cup. I’ve been standing at this fire all morning.' : 'You brought the warm bread home. Breakfast is ready.' },
+    {kind:'line',...MUM,en: f.reservedLoaf && !f.toldKhadija ? 'Go and tell Khadija about her loaf. She’s by the washing line.' : 'It’s quiet outside. I can usually hear the wheel. Ask Khadija by the washing line.' }];
   return [{ kind: 'line', ...MUM, en: "Fatima's bakery is just along from our door. Follow the smell of the oven." }];
 }
 
@@ -140,10 +142,11 @@ function breadLesson(o) {
     { kind: 'lesson', ...FATIMA, word: 'khubz', context: 'bakery', intro: 'Fatima lifts a warm loaf from the tray before she names it.' }];
   if (p === 'beginner') steps.push(...LETTERS.slice(0, 3).map((_, index) => ({ kind: 'letter', ...FATIMA, index })));
   if (p === 'reader') steps.push({ kind: 'reply', ...FATIMA, prompt: 'Thank Fatima', answer: 'shukranJazilan', wrong: ['shukran'] });
-  else steps.push({ kind: 'reply', ...FATIMA, prompt: 'Ask Fatima for bread', answer: 'wantBread', wrong: ['wantWater'],
-    gentle: 'Fatima hands you a cup of water, smiling. That is water. Ask again for bread.' });
+  steps.push({ kind: 'reply', ...FATIMA, prompt: 'Ask Fatima for bread', answer: 'wantBread', wrong: ['wantWater'],
+    miss: () => fact('cup').run(), gentle: '“Here’s your water. Keep the cup for Mum. Was there something else?”' });
   if (p !== 'reader') steps.push({ kind: 'say', ...FATIMA, phrase: 'hadhaKhubz' });
   steps.push({ kind: 'line', en: 'You take the warm loaf. Mum is waiting for it.' }, fact('bread'));
+  if(o.facts.promisedLoaf && !o.facts.reservedLoaf) steps.push(...reserveLoaf());
   return steps;
 }
 
@@ -158,6 +161,7 @@ function fatima(o) {
     ];
   }
   if (f.errand && !f.bread) return breadLesson(o);
+  if (f.bread && f.promisedLoaf && !f.reservedLoaf) return reserveLoaf();
   if (f.bread && !f.delivered) return [{ kind: 'line', ...FATIMA, en: 'Take the bread home while it is warm.' }];
   if (f.delivered) return [{ kind: 'line', ...FATIMA, en: 'Every loaf starts as flour from the sacks behind me.' }, { kind: 'lesson', ...FATIMA, word: 'daqiq', context: 'bakery', intro: 'Fatima scoops a little flour into her palm.' }];
   return null;
@@ -201,10 +205,12 @@ function hassan(o) {
 
 // Each place's people and things: return steps, or null to use the place's own line.
 const STORY = {
-  bedroom: { look: { 'writing desk': sign } },
-  downstairs: { talk: { umm: mum } },
+  bedroom: { look: { 'writing desk': sign, window: o => [
+    {kind:'line',en:o.facts.springFlowing?'Beyond the striped awning the wheel is turning again.':'Red stripes over Fatima’s door. The waterwheel below the washing line is still.'},
+    {kind:'page',page:{word:WORDS.nafidha,wordId:'nafidha'},run:()=>store.dispatch(hearOpeningWord({id:'nafidha',at:Date.now()}))}] } },
+  downstairs: { talk: { umm: mum },look:{bread:o=>o.facts.delivered?null:[{kind:'line',en:'Just crumbs in the basket. Mum is by the fire.'}]} },
   bakery: { talk: { fatima } },
-  'village-corner': { talk: { tariq, noor } },
+  'village-corner': { talk: { tariq, noor, khadija:washingLine, sami:guide },look:{wheel:o=>[{kind:'line',en:o.facts.springFlowing?'The paddles throw spray onto the bridge.':'Dry paddles. Khadija is carrying buckets up to the washing line.'}]} },
   'north-road': { talk: { omar: omarOnTheRoad, hassan }, look: { 'dropped bag': droppedBag } },
   ...GROVE_STORY,
   ...SPRING_STORY,

@@ -6,11 +6,13 @@ import { TextBox } from './shell/TextBox.jsx';
 import { Toast, PlacePlate, TouchControls } from './shell/Overlays.jsx';
 import { WordBook } from './shell/WordBook.jsx';
 import { PauseMenu } from './shell/PauseMenu.jsx';
+import { Prologue } from './shell/Prologue.jsx';
 import { Title } from './shell/Title.jsx';
 import { CreateCharacter } from './shell/CreateCharacter.jsx';
 import { SettingsScreen } from './shell/Settings.jsx';
 import { Moment } from './shell/Moment.jsx';
 import { PANELS, panelFor } from './shell/panels/index.js';
+import { nextMorning } from './story/morning.js';
 import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
 import { hearOpeningWord } from '../store/slices/openingSlice.js';
@@ -118,10 +120,19 @@ function World({ soundScape, playerRow, onQuit }) {
     if (!pages && !moment) { sc.setInset(0); return undefined; }
     const measure = () => {
       const box = document.querySelector('.revamp .tb');
-      sc.setInset(box ? window.innerHeight - box.getBoundingClientRect().top + 8 : 0);
+      sc.setInset(box ? window.innerHeight - box.getBoundingClientRect().top + (box.querySelector('.who') ? 40 : 8) : 0);
     };
-    const frame = requestAnimationFrame(measure);
-    return () => cancelAnimationFrame(frame);
+    const observer = new ResizeObserver(measure);
+    const observeBox = () => {
+      observer.disconnect();
+      const box = document.querySelector('.revamp .tb');
+      if (box) observer.observe(box);
+      measure();
+    };
+    const changes = new MutationObserver(observeBox);
+    changes.observe(mount.current.parentElement, {childList:true});
+    observeBox();
+    return () => { changes.disconnect(); observer.disconnect(); };
   });
 
   const openPanel = useCallback((name) => { scene()?.freeze(); sound.current.shot('book-open'); setPanel(name); }, []);
@@ -222,7 +233,7 @@ function World({ soundScape, playerRow, onQuit }) {
       <div className="revamp-stage" ref={mount} />
       <PlacePlate place={place} />
       <Toast toast={toast} />
-      {!pages && !moment && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady={anyHeard} />}
+      {!pages && !moment && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady />}
       {pages && <TextBox pages={pages} onDone={close} />}
       {welcome && !moment && !pages && (
         <div className="welcome" role="dialog">
@@ -230,9 +241,9 @@ function World({ soundScape, playerRow, onQuit }) {
           <div className="wb-actions"><button type="button" className="btn btn-dark" onClick={startReview}>Review first</button><button type="button" className="btn" onClick={() => setWelcome(null)}>Carry on</button></div>
         </div>
       )}
-      {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} />}
+      {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} onTravel={(door) => { close(); scene()?.leave(door); }} />}
       {panel === 'menu' && <PauseMenu items={menuItems} onPick={pick} onClose={closePanel}
-        status={place && { label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
+        status={place && { next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
       {panel === 'settings' && <SettingsScreen sound={sound.current} over onClose={() => setPanel('menu')} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
       {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} onClose={closePanel} sound={sound.current} />}
@@ -248,7 +259,7 @@ export default function RevampWorld() {
   if (!sound.current) sound.current = new SoundScape();
   const settings = useSettings();
   const opening = useSyncExternalStore(subscribe, openingState);
-  const [screen, setScreen] = useState(() => (skipTitle() ? 'world' : 'title'));
+  const [screen, setScreen] = useState(() => (skipTitle() ? 'world' : 'prologue'));
   const [look, setLook] = useState(() => readLook().id);
 
   // New game: the old journey is cleared only when the player presses Begin, so Back keeps it.
@@ -262,6 +273,7 @@ export default function RevampWorld() {
 
   return (
     <div className={`revamp${settings.largeText ? ' is-large' : ''}${settings.reducedMotion ? ' is-still' : ''}`}>
+      {screen === 'prologue' && <Prologue still={settings.reducedMotion} onFinish={toTitle} />}
       {screen === 'title' && <Title opening={opening} still={settings.reducedMotion} onContinue={() => { setLook(readLook().id); setScreen('world'); }}
         onNewGame={() => setScreen('create')} onSettings={() => setScreen('settings')} />}
       {screen === 'settings' && <SettingsScreen sound={sound.current} onClose={toTitle} />}

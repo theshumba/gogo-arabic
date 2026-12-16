@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { BUILT_PLACES, FIRST_PLACE } from '../places.js';
 import { hasSave, heardWords, wordOfTheDay, readPlace, placeLabel } from './save.js';
-import { playWord, stopWord } from './sound.js';
+import { quiet, playWord, stopWord } from './sound.js';
+import { nextMorning } from '../story/morning.js';
 import { useNavKeys } from './keys.js';
 
 const ICONS = `${import.meta.env.BASE_URL}assets/opening/`;
@@ -23,7 +24,7 @@ function WordOfTheDay({ opening }) {
       </div>
       <div className="wod-en">{word.en} · <span className="wod-tr">{`"${word.tr}"`}</span></div>
       <div className="wod-note">{met ? 'A word you have met. It changes every day.' : 'Your first word to listen to.'}</div>
-      <button type="button" className="wod-play" data-nav onClick={() => playWord(id, word.ar)}><i className="tri tri-r" /> Hear it</button>
+      <button hidden={quiet()} type="button" className="wod-play" data-nav onClick={() => playWord(id, word.ar)}><i className="tri tri-r" /> Hear it</button>
     </section>
   );
 }
@@ -75,6 +76,7 @@ export function Title({ opening, still, onContinue, onNewGame, onSettings }) {
           {saved && (
             <button type="button" className="pbtn title-btn" data-nav data-nav-first onClick={onContinue}>
               <span>Continue</span>
+              <small>{nextMorning(opening, readPlace(BUILT_PLACES, FIRST_PLACE).id)}</small>
               <small>{where ? <>{where.label}{where.labelAr && <> <bdi lang="ar">{where.labelAr}</bdi></>} · </> : null}{wordsText(words)}</small>
             </button>
           )}

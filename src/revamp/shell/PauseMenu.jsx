@@ -27,7 +27,7 @@ export function PauseMenu({ items, onPick, onClose, status }) {
           <div className="ppanel pause-status" aria-label="Right now">
             <div className="plabel">Right now</div>
             <div className="pause-place">{status.label}{status.labelAr && <span className="ar" lang="ar">{status.labelAr}</span>}</div>
-            <div className="pause-rule" />
+            <div className="pause-rule" /><p className="pause-count">{status.next}</p>
             <div className="pause-count">{status.words} {status.words === 1 ? 'word' : 'words'} met · {status.due} to review</div>
           </div>
         )}
