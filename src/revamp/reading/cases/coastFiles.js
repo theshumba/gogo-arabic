@@ -409,4 +409,143 @@ export const coastFiles = [
     ],
     extra: 'Bilal is still looking for a perfectly straight board. Ask what he needs it for.',
   },
+  {
+    id: 'hatAgain',
+    source: 'CAS-CST-16',
+    title: 'The hat in the harbour',
+    world: 'coast',
+    subject: 'الْقُبَّعَةُ فِي الْمِينَاءِ',
+    person: 'Alya',
+    place: 'delivery-quay',
+    object: 'the little bridge',
+    brief:
+      'A straw hat with a blue band floats in under the little bridge. A boy runs off looking for its owner. By the time you catch him he has told half the quay somebody is missing.',
+    scene: 'hatAgain',
+    decision:
+      'Where can a guest claim a lost thing without having to describe it in front of the whole quay?',
+    options: [
+      [
+        'Leave a covered box at the stall.',
+        'Alya takes the description before she lifts the lid. This time there is no need to run.',
+        'A little blue box sits on the crates beside the bridge. The latch is just the shape of a hat.',
+      ],
+      [
+        'Give the inn a matching tag.',
+        'Hani keeps one half of a ticket at the bridge and the other at the Water House.',
+        'A green half ticket hangs by the crates near the bridge. A white sail shows which Water House it belongs to.',
+      ],
+    ],
+    extra:
+      'Someone has already sent a messenger to the other Water House. Catch him before he sets out for the Mountain.',
+  },
+  {
+    id: 'shutIsland',
+    source: 'CAS-CST-17',
+    title: 'The island that is shut',
+    world: 'coast',
+    subject: 'الْجَزِيرَةُ الْمُغْلَقَةُ',
+    person: 'Mays',
+    place: 'travel-lane',
+    object: 'route board',
+    brief:
+      'There are seals on the landing rock. Mays has stopped visits to the island. She can tell the ticket office when the visits will start again in four words. None of them is a date.',
+    scene: 'shutIsland',
+    decision: 'How will the ticket office show the change?',
+    options: [
+      [
+        'Turn the landing tile over.',
+        'When the landing is closed, the back of the tile shows a seal resting on a rock.',
+        'There is a little silver seal on the route board. The tile can turn either way.',
+      ],
+      [
+        'Put the other crossing on the board.',
+        'Ghada runs a loop of green thread from the office to the viewing point across the water.',
+        'A short green route ends at a round lookout. It stops well short of the island.',
+      ],
+    ],
+    extra:
+      'A class is waiting in the lane with twenty drawing boards. They have a different reason to cross.',
+  },
+  {
+    id: 'quaySeat',
+    source: 'CAS-CST-18',
+    title: 'Two ends of a bench',
+    world: 'coast',
+    subject: 'طَرَفَا الْمَقْعَدِ',
+    person: 'Bashir',
+    place: 'travel-lane',
+    object: 'the first stop',
+    brief:
+      'Two people with two parcels are waiting for two other people. After an hour on the same bench they know a good deal about each other and very little about the delay.',
+    scene: 'quaySeat',
+    decision: 'What will help the next pair find each other?',
+    options: [
+      [
+        'Carve a sign at each end.',
+        'Bashir carves a leaf and a sail. You can say where to sit without knowing which way the other person is facing.',
+        'The bench at the first stop has a green leaf on one end and a blue sail on the other.',
+      ],
+      [
+        'Leave a shared parcel shelf.',
+        'The space between the seats is just the right width for two parcels side by side.',
+        'A low shelf holds two square bundles. Their cords cross in the middle.',
+      ],
+    ],
+    extra: 'The two missing people have already met. Look for a message under the bench.',
+  },
+  {
+    id: 'shyPilot',
+    source: 'CAS-CST-19',
+    title: 'Bassam and the wind',
+    world: 'coast',
+    subject: 'بَسَّامٌ وَالرِّيحُ',
+    person: 'Bassam',
+    place: 'departure-quay',
+    object: 'gangway',
+    brief:
+      'The pilot will not come out. He says it is the wind. At the top of the gangway a scrap of silk hangs perfectly still.',
+    scene: 'shyPilot',
+    decision: 'Where can Bassam try the new arrival call?',
+    options: [
+      [
+        'Put the call on a folding slate.',
+        'Bassam turns one leaf towards himself and the other towards the deck.',
+        'A small double slate rests on the mooring post. The two lines on it run in different colours.',
+      ],
+      [
+        'Hang a practice pennant.',
+        'Bassam uses the movement of a small gold pennant to choose his place to stand.',
+        'A gold pennant hangs by the mooring post. A second loop waits for the next learner.',
+      ],
+    ],
+    extra: 'Why does Bassam want to borrow a very long ribbon from the sail loft?',
+  },
+  {
+    id: 'extraName',
+    source: 'CAS-CST-20',
+    title: 'Fourteen names',
+    world: 'coast',
+    subject: 'أَرْبَعَةَ عَشَرَ اسْمًا',
+    person: 'Amira',
+    place: 'departure-office',
+    object: 'permit desk',
+    brief:
+      'Fourteen names in the book, thirteen people on the quay. The last passenger is the one who will carry the Coast’s letters to the Palace.',
+    scene: 'extraName',
+    decision: 'How should the Palace know who carried the bag?',
+    options: [
+      [
+        'Thread the travelling slip through the handle.',
+        'A little sail on the slip turns up at the Palace with the letters.',
+        'A blue cord ties a slip to the mailbag at Amira’s desk. Only the carrier signs there.',
+      ],
+      [
+        'Give the carrier a separate column.',
+        'Amira rules a line in green beside the passenger names. One hand can now sign twice without causing a search.',
+        'A green line divides the open register. The same little mark appears once on each side.',
+      ],
+    ],
+    extra:
+      'The Palace has already replied. There is someone still walking the length of the quay looking for the fourteenth person.',
+  },
 ];
