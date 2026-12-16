@@ -30,7 +30,16 @@ export function loadArt() {
 }
 
 export const headerHeight = (place) => (interior(place) ? wallHeight : 0);
-export function paintBoard(canvas, f, place, selected, assets, photo = false, walking = false) {
+export function paintBoard(
+  canvas,
+  f,
+  place,
+  selected,
+  assets,
+  photo = false,
+  walking = false,
+  lens = 'Plots'
+) {
   const [cols, rows, w, h] = spaces[place],
     header = headerHeight(place);
   canvas.width = cols * w;
@@ -40,7 +49,7 @@ export function paintBoard(canvas, f, place, selected, assets, photo = false, wa
   const clock = Object.hasOwn(lightLevels, f.light) ? f.light : 'Noon';
   if (interior(place)) drawInterior(g, f, place, clock);
   else {
-    const plot = landscape(g, f, place, assets, !photo);
+    const plot = landscape(g, f, place, assets, !photo, { lens });
     for (let i = 0; i < cols * rows; i++) {
       g.save();
       g.translate((i % cols) * w, Math.floor(i / cols) * h);

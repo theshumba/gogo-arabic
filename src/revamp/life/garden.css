@@ -1027,3 +1027,105 @@
     position: static;
   }
 }
+
+.hs-field,
+.hs-field-card {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 7px;
+}
+.hs-field .hs-scene {
+  width: min(100%, max(360px, 100dvh - 436px));
+}
+.hs-field .hs-row {
+  justify-content: center;
+}
+.hs-page .hs-field .hs-tabs {
+  gap: 4px;
+}
+.hs-page .hs-field .hs-tabs button {
+  padding-inline: 4px;
+}
+.hs-forecast {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+.hs-forecast div {
+  display: grid;
+  text-align: center;
+  padding: 4px;
+  font-size: 14px;
+  border-top: 2px solid var(--accent-dark);
+  background: var(--surface-panel-light);
+}
+.hs-forecast small {
+  font-size: 12px;
+}
+.hs-forecast div[data-rain='true'] {
+  border-top-color: var(--surface-frame);
+  color: var(--ink-on-dark);
+  background: var(--surface-frame);
+}
+.hs-field-card {
+  border-left: 3px solid var(--accent-dark);
+  padding: 8px 10px;
+  background: var(--surface-panel-light);
+  gap: 6px;
+  font-size: 14px;
+}
+.hs-field-card small {
+  font-size: 12px;
+}
+.hs-page .hs-field-card button:not([aria-pressed='true']) {
+  background: var(--surface-panel);
+}
+.hs-page .hs-field-card details[open] > * {
+  margin-block-end: 7px;
+}
+@media (max-width: 700px) {
+  .hs-field {
+    width: 100%;
+  }
+  .hs-field .hs-scene {
+    width: min(100%, max(225px, 32dvh));
+  }
+  .hs-page .hs-field .hs-tabs button {
+    padding: 3px;
+    font-size: 12px;
+    min-height: 34px;
+  }
+  .hs-forecast small {
+    font-size: 11px;
+  }
+  .hs-forecast div {
+    font-size: 12px;
+  }
+}
+
+.hs-page .hs-stove {
+  width: min(100%, 256px);
+}
+.hs-page .hs-stove-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.hs-page .hs-stove-controls button {
+  padding: 6px;
+}
+.hs-page .hs-stove-controls small {
+  display: block;
+  font-size: 12px;
+  color: inherit;
+}
+.hs-page .hs-split.hs-active-round {
+  display: block;
+  max-width: 495px;
+  margin-inline: auto;
+}
+.hs-page .hs-active-round > section:first-child {
+  display: none;
+}

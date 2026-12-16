@@ -1,7 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { playWord, quiet } from '../shell/sound.js';
-import { arabic, designFor, findPiece } from './catalog.js';
+import { foodGroup } from './nursery.js';
+import { kitchenWords, designFor, findPiece } from './catalog.js';
 import { drawPiece } from './fittings.js';
 import { entries } from './workshop.js';
 
@@ -88,7 +89,7 @@ export function Pages({ data, children, empty = 'Try another search.', size = 12
 }
 export function Arabic({ name }) {
   const [missing, mark] = useState(null);
-  const id = arabic[name],
+  const id = kitchenWords[name] || kitchenWords[foodGroup(name)],
     word = WORDS[id];
   if (!word) return null;
   return (

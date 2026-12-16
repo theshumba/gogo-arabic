@@ -1,6 +1,9 @@
+import { rowFor, extraCrop } from './cropArt.js';
+import { details, coverage } from './farmArt.js';
+import { foodGroup } from './nursery.js';
 import { tools, inks } from './pixels.js';
 import { outdoors, seedBank, sites } from './catalog.js';
-import { growth, season, flowers, livestock, ready, wildNodes } from './gardens.js';
+import { growth, inspectBed, season, flowers, livestock, ready, wildNodes } from './gardens.js';
 import { lightLevels } from './interior.js';
 const {
   ink,
@@ -55,24 +58,6 @@ const fruitColours = {
   Persimmon: rust,
   Grapefruit: inks.blush,
 };
-const cropRows = [
-  [/tomato/i, 1],
-  [/carrot/i, 2],
-  [/aubergine/i, 3],
-  [/pumpkin|squash|marrow/i, 4],
-  [/radish|turnip/i, 5],
-  [/cabbage|lettuce|kale/i, 6],
-  [/cucumber|courgette|bean|lentil|chickpea/i, 7],
-  [/watermelon/i, 8],
-  [/pepper|jalape/i, 9],
-  [/corn|maize/i, 10],
-  [/berry|currant/i, 11],
-  [/sunflower/i, 12],
-  [/onion|leek|garlic|shallot/i, 13],
-  [/potato|yam/i, 14],
-  [/beet/i, 15],
-  [/grape/i, 17],
-];
 function raw(g, assets, id, cx, bottom) {
   const [name, x, y, w, h] = sites[id];
   if (assets[name]) g.drawImage(assets[name], x, y, w, h, Math.round(cx - w / 2), bottom - h, w, h);
@@ -211,6 +196,7 @@ function hillside(t, i, day, place) {
   }
 }
 function tree(t, name, i, seasonIndex, fruiting) {
+  name = foodGroup(name);
   const { r, line, box, oval, gem, dot, shadow } = t;
   shadow(11, 40, 26, 3);
   box(21, 23, 6, 19, oak);
@@ -452,7 +438,7 @@ function wild(t, name, i, day, taken) {
     }
   }
 }
-export function landscape(g, f, place, assets, editing) {
+export function landscape(g, f, place, assets, editing, { lens, classic = false } = {}) {
   const t = tools(g);
   function plot(c, i, w, h) {
     const { r, box, dot, gem, sprig, shadow } = t;
@@ -487,6 +473,13 @@ export function landscape(g, f, place, assets, editing) {
       return;
     }
     hillside(t, i, f.day, place);
+    const state = place !== 'Wilds' ? growth(f, i, place) : null;
+    function overlay() {
+      if (!state || classic) return;
+      details(t, c, state);
+      if (editing && lens && lens !== 'Plots')
+        coverage(t, c, lens, inspectBed(f, place, i, lens, state));
+    }
     if (!c) {
       if (place === 'Wilds') return;
       if (place === 'Garden') {
@@ -497,6 +490,7 @@ export function landscape(g, f, place, assets, editing) {
         r(20, 26, 9, 1, cream);
         r(24, 22, 1, 9, cream);
       }
+      overlay();
       return;
     }
     if (c.crop) {
@@ -507,17 +501,19 @@ export function landscape(g, f, place, assets, editing) {
       }
       const seed = seedBank[c.crop],
         stage = Math.min(5, 2 + Math.floor((c.age * 3) / seed.days));
-      if (growth(f, i, place).watered) {
+      if (state?.watered) {
         r(4, 42, 40, 2, sea);
         r(11, 42, 7, 1, air);
       }
-      const row = cropRows.find(([test]) => test.test(c.crop))?.[1] ?? seed.row;
+      const row = rowFor(seed);
       if (seed.orchard && stage > 3) tree(t, c.crop, i, season(f.day), ready(c));
       else
         for (const y of [10, 25])
           for (const x of [8, 24]) {
-            if (assets.crops) g.drawImage(assets.crops, stage * 16, row * 32, 16, 16, x, y, 16, 16);
-            else sprig(x + 8, y + 15, 5);
+            if (assets.crops && row != null)
+              g.drawImage(assets.crops, stage * 16, row * 32, 16, 16, x, y, 16, 16);
+            else if (classic) sprig(x + 8, y + 15, 5);
+            else extraCrop(t, seed, x + 8, y + 15, stage);
           }
       if (c.pest) {
         box(29, 4, 12, 11, red);
@@ -545,6 +541,7 @@ export function landscape(g, f, place, assets, editing) {
         dot(12, 13, cream);
       }
     } else building(t, c.item, i, c);
+    overlay();
     if (editing && (ready(c) || c.output || (wildNodes[c.item] && c.gathered !== f.day))) {
       box(32, 4, 11, 11, leaf);
       gem(37, 9, glint);

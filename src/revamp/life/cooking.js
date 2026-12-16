@@ -1,3 +1,5 @@
+import { solvedKnobs } from './hearth.js';
+import { equivalents, portion } from './nursery.js';
 import { bonus } from '../progress/trades.js';
 import {
   recipes,
@@ -18,11 +20,16 @@ export const groceryPrices = {
   ...pantryPrices,
   ...Object.fromEntries(Object.values(seedBank).map((c) => [c.name, c.price + 3])),
 };
-export function recipeCost(crops, recipe) {
-  const missing = difference(crops, recipe.ingredients);
+export function recipeCost(crops, recipe, preferred = '', available = equivalents(crops)) {
+  const { need, swaps } = portion(
+    crops,
+    recipe.ingredients,
+    preferred,
+    preferred === 'Exact stock' ? new Map() : available
+  );
+  const missing = difference(crops, need);
   const short = missing[recipe.ingredient] || 0;
-  const charge = bill(missing, groceryPrices);
-  return { missing, short, charge };
+  return { need, swaps, missing, short, charge: bill(missing, groceryPrices) };
 }
 
 export const houseMenu = recipes.filter((r) => r.source === 'House');
@@ -33,8 +40,7 @@ export const cookbookList = [
 ];
 export const recipeTitle = (recipe) => (typeof recipe === 'string' ? recipe : recipe?.name);
 export const counterPrice = (recipe) => recipe.value + 3;
-export const isAvailable = (farm, r) =>
-  (farm.crops[r.ingredient] || 0) >= r.ingredients[r.ingredient];
+export const isAvailable = (farm, r) => !recipeCost(farm.crops, r).short;
 
 // Each cook gets the real sequence, presented as unordered cards. A missed
 // step can be corrected without taking food from the cupboard. Nothing is
@@ -74,21 +80,29 @@ export function completeRound(recipe, round) {
 export function cook(next, act) {
   const recipe = byRecipe[recipeTitle(act.recipe)];
   if (!recipe?.ingredients) return [null, 'Choose a recipe.'];
-  const { missing, short, charge } = recipeCost(next.crops, recipe);
+  const { need, missing, short, charge } = recipeCost(next.crops, recipe, act.preferred);
   if (short) return [null, 'Bring ' + short + ' more ' + recipe.ingredient + ' first.'];
   if (charge && (act.groceries === false || (!act.groceries && recipe.source !== 'Simple')))
     return [null, 'Some side ingredients are missing.'];
   if (charge > next.coins) return [null, 'Sell a harvest for pantry supplies.'];
   if (act.round && !completeRound(recipe, act.round))
     return [null, 'Complete all four kitchen steps.'];
+  if (act.stove && (act.round || !solvedKnobs(recipe, act.stove)))
+    return [null, 'Finish the three station steps.'];
   transfer(next.crops, missing);
-  transfer(next.crops, recipe.ingredients, -1);
+  transfer(next.crops, need, -1);
   next.coins -= charge;
   gain(next.dishes, recipe.name);
   next.found[recipe.name] = true;
   gain(next.prepared, recipe.name);
-  if (act.round) {
-    gain(next.mastered, recipe.name);
+  if (act.stove || act.round) {
+    if (act.stove) {
+      next.stoveBests ||= {};
+      next.stoveBests[recipe.name] = Math.min(
+        next.stoveBests[recipe.name] || Infinity,
+        act.stove.moves.length
+      );
+    } else gain(next.mastered, recipe.name);
     const scraps = 1 + bonus(act.perks?.kitchenScraps);
     next.compost += scraps;
     return [

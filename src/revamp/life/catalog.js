@@ -1,3 +1,4 @@
+import { nurseryFor } from './nursery.js';
 import { cookbook } from './cuisine.js';
 import { roomNames } from './furnishings.js';
 // Garden names include named cultivars and culinary types. Growth and prices are game rules.
@@ -85,7 +86,11 @@ export const crops = groups.flatMap(([family, row, days, methods, names], k) =>
     orchard: family === 'Orchard' || family === 'Citrus',
   }))
 );
-export const seedBank = Object.fromEntries(crops.map((c) => [c.name, c]));
+// The original seed rows retain their three historical cookbook IDs. Named
+// nursery stock shares its parent's recipes and carries its own harvest key.
+export const nursery = nurseryFor(Object.fromEntries(crops.map((c) => [c.name, c])));
+export const allSeeds = [...crops, ...nursery];
+export const seedBank = Object.fromEntries(allSeeds.map((c) => [c.name, c]));
 export const seasons = ['Spring', 'Summer', 'Autumn', 'Winter'];
 export const recipes = cookbook(crops);
 export const byRecipe = Object.fromEntries(recipes.map((r) => [r.name, r]));
@@ -164,4 +169,32 @@ export const arabic = {
   Wheat: 'qamh',
   Lentil: 'adas',
   Honey: 'asal',
+};
+export const kitchenWords = {
+  ...arabic,
+  Flour: 'daqiq',
+  Bread: 'khubz',
+  Rice: 'ruzz',
+  Tea: 'shay',
+  Salt: 'milh',
+  Sugar: 'sukkar',
+  Oil: 'zayt',
+  Coffee: 'qahwa',
+  Apple: 'tuffah',
+  'Red grape': 'inab',
+  'Green grape': 'inab',
+  'Black grape': 'inab',
+  'Muscat grape': 'inab',
+  'Concord grape': 'inab',
+  Garden: 'hadiqa',
+  Orchard: 'shajara',
+  Seed: 'badhra',
+  Harvest: 'hasad',
+  Plant: 'nabta',
+  Soil: 'turab',
+  'Garden flowers': 'zahra',
+  Water: 'maa',
+  Irrigation: 'qanaa',
+  Rain: 'matar',
+  Dry: 'jaaf',
 };

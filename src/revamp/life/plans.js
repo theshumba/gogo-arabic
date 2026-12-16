@@ -9,7 +9,8 @@ import {
 } from './catalog.js';
 import { livestock, flowers, forageAt, goods, ready } from './gardens.js';
 import { difference, tasks, covers } from './workshop.js';
-import { groceryPrices } from './cooking.js';
+import { foodGroup } from './nursery.js';
+import { groceryPrices, recipeCost } from './cooking.js';
 
 export function targetInfo(pin) {
   if (!pin || typeof pin.name !== 'string') return null;
@@ -66,7 +67,7 @@ export function sources(farm, name, amount) {
   for (const place of plots)
     for (const i of Object.keys(farm[place])) {
       const found = supplier(farm, place, +i);
-      if (found?.items.includes(name))
+      if (found?.items.some((item) => item === name || foodGroup(item) === name))
         locations.push({
           label: found.action + ' · ' + plotLabels[place] + ' ' + (+i + 1),
           to: [place, 'Collect', +i],
@@ -99,6 +100,9 @@ export function projectInfo(farm) {
   const target = targetInfo(farm.project);
   if (!target) return null;
   const cupboard = farm.project.kind === 'dish' ? farm.crops : farm.materials;
-  const missing = difference(cupboard, target.need);
+  const missing =
+    farm.project.kind === 'dish'
+      ? recipeCost(cupboard, byRecipe[target.name]).missing
+      : difference(cupboard, target.need);
   return { ...target, missing };
 }

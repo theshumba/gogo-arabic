@@ -19,10 +19,8 @@ function rgb(token) {
   }
   return palette.get(token);
 }
-export function pixels() {
-  const w = 48,
-    h = 48,
-    ink = rgb(inks.ink),
+export function pixels(w = 48, h = 48) {
+  const ink = rgb(inks.ink),
     sheet = new Uint8Array(w * h * 4);
   const history = [];
   let a = 1,
@@ -34,6 +32,8 @@ export function pixels() {
     clipped = 0;
   return {
     sheet,
+    width: w,
+    height: h,
     get clips() {
       return clipped;
     },
@@ -104,23 +104,30 @@ const chunk = (name, data) => {
   return bytes;
 };
 export function sheet(path, samples, cols = 8, scale = 3) {
-  const cell = 52 * scale,
+  const width = samples[0]?.width || 48,
+    height = samples[0]?.height || 48,
+    cell = (width + 4) * scale,
+    cellH = (height + 4) * scale,
     w = cols * cell,
-    h = Math.ceil(samples.length / cols) * cell;
+    h = Math.ceil(samples.length / cols) * cellH;
   const rows = Buffer.alloc((3 * w + 1) * h);
   for (let y = 0; y < h; y++)
     for (let x = 0; x < w; x++) {
       const col = Math.floor(x / cell),
-        row = Math.floor(y / cell);
+        row = Math.floor(y / cellH);
       const img = samples[col + row * cols]?.sheet;
       const u = Math.floor((x % cell) / scale) - 2,
-        v = Math.floor((y % cell) / scale) - 2;
+        v = Math.floor((y % cellH) / scale) - 2;
       const bg = rgb(
-        u < 0 || v < 0 || u > 47 || v > 47 ? inks.edge : (row + col) % 2 ? inks.cream : inks.linen
+        u < 0 || v < 0 || u >= width || v >= height
+          ? inks.edge
+          : (row + col) % 2
+            ? inks.cream
+            : inks.linen
       );
-      const pixel = 4 * (48 * v + u),
+      const pixel = 4 * (width * v + u),
         target = y * (3 * w + 1) + 1 + 3 * x;
-      const blend = img && u >= 0 && v >= 0 && u < 48 && v < 48 ? img[pixel + 3] / 255 : 0;
+      const blend = img && u >= 0 && v >= 0 && u < width && v < height ? img[pixel + 3] / 255 : 0;
       for (let j = 0; j < 3; j++)
         rows[target + j] = blend ? Math.round(bg[j] * (1 - blend) + blend * img[pixel + j]) : bg[j];
     }

@@ -1,6 +1,7 @@
 // Household measures and station sequences are game rules, not real kitchen
 // instructions. The first ingredient is always the harvest a player brings.
 // Recipes below specify their supporting ingredients, not random pairings.
+import { bakerAndTea, sideList } from './recipes.js';
 import { pantryPrices, entries } from './workshop.js';
 
 const techniques = {
@@ -810,13 +811,32 @@ export function cookbook(crops) {
   // Preserve both old cookbook titles and their order for saved dish counts.
   const originals = crops.flatMap((c) =>
     c.methods.map((method) => {
-      const supplies = ['Cooler', 'Compote', 'Preserve', 'Marmalade', 'Sorbet'].includes(method)
-        ? 'Sugar'
-        : ['Biscuits', 'Loaf', 'Crackers', 'Flatbread', 'Cake', 'Crumble', 'Tart'].includes(method)
-          ? 'Flour/Oil'
-          : method === 'Rice bowl' || method === 'Pilaf'
-            ? 'Rice/Oil'
-            : 'Salt/Oil';
+      // Substitute an adjacent pantry staple if the garnish would also
+      // consume a second portion of the family's main harvest.
+      const supplies = sideList[method]
+        .split('/')
+        .map((item) => {
+          if (c.name === 'Wheat' && method === 'Porridge' && item === 'Cinnamon') return 'Cardamom';
+          if (c.name === 'Lemon' && method === 'Marmalade' && item === 'Apple') return 'Ginger';
+          if (item !== c.name) return item;
+          return (
+            {
+              Onion: 'Cumin',
+              Garlic: 'Coriander',
+              Rosemary: 'Thyme',
+              Lemon: 'Orange',
+              Lime: 'Ginger',
+              Orange: 'Lemon',
+              Apple: 'Pear',
+              Mint: 'Basil',
+              Cinnamon: 'Ginger',
+              Sesame: 'Nigella',
+              Potato: 'Carrot',
+              Cumin: 'Coriander',
+            }[item] || 'Salt'
+          );
+        })
+        .join('/');
       return add(
         c.name + ' ' + method.toLowerCase(),
         legacyMethods[method],
@@ -825,5 +845,10 @@ export function cookbook(crops) {
       );
     })
   );
-  return [...originals, ...classics, ...seasons];
+  return [
+    ...originals,
+    ...classics,
+    ...seasons,
+    ...bakerAndTea.map(([name, method, line]) => add(name, method, line, 'House')),
+  ];
 }

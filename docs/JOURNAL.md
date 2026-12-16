@@ -3354,4 +3354,12 @@ Looking after the animals follows the household calendar. There is no hunger pen
 
 The guide has three hundred and sixty fish names with corresponding scientific names checked against a local copy of the FDA Seafood List. The twenty-four survey areas, sizes and catch rules belong to the game. Nobody should use those as natural history records. The phone kept the last room open on return, so the walk home can start there.
 
-Where the story stands, all of the new keeper routes are local. The public game still has the earlier field guide.
+### 355. The first tomato under glass
+
+The kitchen garden had a long list of seeds. Some were two names for the same harvest. To see what Melusi was actually getting, the gardener set the overlaps aside, counted two hundred and two other crop choices, then added two hundred and twenty-four named varieties with references. They give the player four hundred and twenty-six choices on that count. The original labels stay in the seed box so an old crop does not disappear.
+
+The vegetable under glass, the lavender by the hive and the tree in the fruit grove bring different work. The kitchen has three working stations. Bread needs the heat to rise at the right time. A press has its own rhythm. Nine hundred and thirteen dishes use the stations, across eleven kinds of puzzle. The larger collection has 2,569 different ingredient lists including simple and seasonal combinations.
+
+One of three orders each morning can be a reason to read a name on a slip, work out what will grow and serve the dish with a side. The words come from the existing book. The hand that moves the plate at the counter can also undo the sale and put the ingredients and coins back.
+
+Where the story stands, the three new stories have played on a laptop and two phone sizes after setting up earlier progress. The nursery, new keepers and team matches are ready for the same public build.

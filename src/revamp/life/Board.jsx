@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { PLAYER_LOOKS } from '../shell/looks.js';
+import { inspectBed } from './gardens.js';
 import { labels } from './farm.js';
 import { visiting } from './requests.js';
 import { MealArt } from './MealArt.jsx';
@@ -25,6 +26,7 @@ export function Board({
   peace,
   preview,
   sky,
+  lens,
 }) {
   const [assets, showArt] = useState(null);
   const callbacks = useRef({});
@@ -47,7 +49,7 @@ export function Board({
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)').matches === false;
     const legs = walking && destination !== null ? pathTo(place, index, destination) : [];
     const displayed = preview ? { ...farm, [place]: { ...farm[place], [index]: preview } } : farm;
-    paintBoard(scene, displayed, place, destination ?? index, assets, photo, walking);
+    paintBoard(scene, displayed, place, destination ?? index, assets, photo, walking, lens);
     const background = document.createElement('canvas');
     background.width = scene.width;
     background.height = scene.height;
@@ -91,6 +93,7 @@ export function Board({
     assets,
     sky,
     preview,
+    lens,
   ]);
 
   return (
@@ -105,7 +108,9 @@ export function Board({
           }}
         >
           {Array.from({ length: cols * rows }, (_, i) => {
-            const name = labels(farm[place][i]);
+            const name =
+              labels(farm[place][i]) +
+              (lens && lens !== 'Plots' ? ' · ' + inspectBed(farm, place, i, lens).advice : '');
             return (
               <button
                 key={i}

@@ -3,14 +3,14 @@ import {
   plotLabels,
   plots,
   seasons,
-  crops,
+  allSeeds as crops,
+  nursery,
   seedBank,
   sites,
   facilities,
   outdoors,
 } from './catalog.js';
 import {
-  orchardFruit,
   livestock,
   feedOptions,
   flowers,
@@ -21,6 +21,8 @@ import {
   yieldOf,
   season,
 } from './gardens.js';
+import { BedTools, FruitTree, Gate, Nectar, Rotation, SeedLabel } from './FieldTools.jsx';
+import { axisType } from './fieldwork.js';
 import { Arabic, Pages, Pick, Search, matches } from './Common.jsx';
 import { Styles } from './RoomEditor.jsx';
 import { describe } from './workshop.js';
@@ -28,13 +30,13 @@ import { describe } from './workshop.js';
 const help = {
   'Compost bin': 'Makes compost every morning. Add it to a bed to increase the harvest.',
   'Worm bed': 'Makes one compost a day. Add a spare harvest for two more.',
-  Greenhouse: 'Covers this column. Growth doubles and new pests stay out.',
-  Irrigation: 'This channel waters the whole row every day.',
-  'Shade net': 'Shelters a row from extra pests in the heat.',
+  Greenhouse: 'Sheltered beds grow twice as fast. New pests stay out.',
+  Irrigation: 'A channel gives beds a permanent water supply.',
+  'Shade net': 'Shelters plants from extra pests in the heat.',
   'Rain barrel': 'Keeps the four adjoining plots watered.',
   Hive: 'Harvest honey for cooking and beeswax for the workshop. Neighbouring crops benefit from pollination.',
   Orchard:
-    'Graft a fruit onto this tree. Collect it the next day. A hive beside it gives extra fruit in season.',
+    'Choose another fruit after harvesting. A hive beside the tree gives extra fruit in season.',
   Hen: 'Tend a hen for eggs.',
   Sheep: 'Tend sheep for wool to weave into cloth.',
   Cow: 'Tend a cow for milk. Make butter, cream, cheese or yoghurt in the workshop.',
@@ -44,6 +46,7 @@ const help = {
 };
 const fieldCategories = [
   'All',
+  'Named varieties',
   ...new Set(crops.map((c) => c.family)),
   'Farm buildings',
   'Animals',
@@ -56,6 +59,7 @@ const seeds = crops.map((c) => c.name);
 function choices(place, category, current) {
   if (!outdoors(place)) return buildings;
   if (category === 'All') return [...facilities, ...seeds];
+  if (category === 'Named varieties') return nursery.map((n) => n.name);
   if (category === 'Farm buildings') return facilities.filter((n) => !livestock[n] && !flowers[n]);
   if (category === 'Animals') return Object.keys(livestock);
   if (category === 'Flowers') return Object.keys(flowers);
@@ -65,14 +69,15 @@ function choices(place, category, current) {
     .filter((c) => (category === 'In season' ? c.season === current : c.family === category))
     .map((c) => c.name);
 }
-function Catalogue({ farm, place, act, focusName }) {
+function Catalogue({ farm, place, act, focusName, index }) {
   const [query, search] = useState(focusName || ''),
-    [group, change] = useState(defaultSection[place] || 'All');
+    [group, change] = useState(focusName ? 'All' : defaultSection[place] || 'All');
   const garden = outdoors(place);
   const items = choices(place, group, season(farm.day)).filter((n) => matches(n, query));
   return (
     <>
       <h3>{garden ? 'Plant or build' : 'Build here'}</h3>
+      {garden && <Rotation {...{ farm, place, index }} />}
       <Search
         value={query}
         set={search}
@@ -87,11 +92,7 @@ function Catalogue({ farm, place, act, focusName }) {
               return (
                 <button key={name} onClick={() => act({ type: 'put', name })}>
                   {name}
-                  {crop && (
-                    <small>
-                      {crop.days} days · {seasons[crop.season]}
-                    </small>
-                  )}
+                  {crop && <SeedLabel {...{ farm, place, index, name }} />}
                 </button>
               );
             })}
@@ -108,7 +109,8 @@ function Crop({ farm, place, index, act, cell, perks }) {
   return (
     <>
       <p>
-        {seed.orchard ? 'Orchard tree' : seed.family} · {seasons[seed.season]} bonus
+        {seed.orchard ? 'Orchard tree' : seed.family === 'Summer' ? 'Summer crops' : seed.family} ·{' '}
+        {seasons[seed.season]} bonus
       </p>
       <progress aria-label="Growth" value={Math.min(cell.age, seed.days)} max={seed.days} />
       <p>
@@ -125,6 +127,7 @@ function Crop({ farm, place, index, act, cell, perks }) {
             ? 'Remove pests and water'
             : 'Water plot'}
       </button>
+      {!ripe && <BedTools {...{ farm, place, index, cell, act }} />}
       {!ripe && (
         <button disabled={!farm.compost || cell.soil >= 3} onClick={() => act({ type: 'compost' })}>
           Add compost · {farm.compost} left
@@ -133,9 +136,9 @@ function Crop({ farm, place, index, act, cell, perks }) {
     </>
   );
 }
-function FarmBuilding({ farm, place, index, cell, act, navigate }) {
+function FarmBuilding({ farm, place, index, cell, act, navigate, change }) {
   const id = cell.item;
-  const { trough, shelter, graze, nectar } = growth(farm, index, place);
+  const { trough, shelter, graze } = growth(farm, index, place);
   const cared = cell.brushed === farm.day;
   const animal = Boolean(livestock[id]);
   const grazes = graze && id !== 'Hen';
@@ -183,17 +186,11 @@ function FarmBuilding({ farm, place, index, cell, act, navigate }) {
           )}
         </>
       )}
-      {id === 'Orchard' && !cell.output && (
-        <Pick
-          label="Graft fruit"
-          selected={cell.tree || 'Date'}
-          options={orchardFruit}
-          onChange={(name) => act({ type: 'graft', name })}
-        />
-      )}
+      {id === 'Orchard' && <FruitTree {...{ farm, place, index, cell, act }} />}
+      {axisType(id) && <Gate {...{ cell, act, change }} />}
       {id === 'Hive' && (
         <>
-          <p>{nectar ? 'Nectar · ' + nectar : 'Plant flowers or crops to attract bees.'}</p>
+          <Nectar {...{ farm, place, index, cell, act }} />
           <button disabled={cared} onClick={() => act({ type: 'brush' })}>
             {cared ? 'Tended today' : 'Tend hive for extra honey'}
           </button>
@@ -297,7 +294,7 @@ function FarmRound({ farm, place, index, navigate, harvest, act }) {
               Cook with {picked.toLowerCase()}
             </button>
           )}
-          {!farm[place][index] && seedBank[picked] && (
+          {!harvest?.batch && !farm[place][index] && seedBank[picked] && (
             <button onClick={() => act({ type: 'put', name: picked })}>Replant</button>
           )}
         </div>

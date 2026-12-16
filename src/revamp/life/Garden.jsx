@@ -24,6 +24,7 @@ import { visit, directions, neighbour } from './walk.js';
 import RoomWalk, { StepPad } from './RoomWalk.jsx';
 import { Board, WalkPanel } from './Board.jsx';
 import { RoomEditor } from './RoomEditor.jsx';
+import { FieldTools } from './FieldTools.jsx';
 import { FarmEditor } from './FarmEditor.jsx';
 import { Kitchen, Market } from './Kitchen.jsx';
 import { Project } from './Project.jsx';
@@ -132,6 +133,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const [destination, travel] = useState(null);
   const [walking, setWalking] = useState(false);
   const [zoom, magnify] = useState(false);
+  const [fieldView, changeField] = useState('Plots');
   const controls = useRef(null),
     roomEntry = useRef(null);
   const [mode, setMode] = useState('play');
@@ -171,7 +173,13 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     const [next, msg] = step(farm, { place, i: index, ...a, perks });
     notify(msg);
     if (next === farm) return false;
-    if (a.type === 'care' && cell && (ready(cell) || cell.output)) {
+    if (a.type === 'gatherField') {
+      const chosen =
+        cell && (ready(cell) || cell.output)
+          ? cell
+          : Object.values(farm[place]).find((c) => ready(c) || c.output);
+      if (chosen) noteHarvest({ place, index, name: chosen.crop || goods(chosen), batch: true });
+    } else if (a.type === 'care' && cell && (ready(cell) || cell.output)) {
       noteHarvest({ place, index, name: cell.crop || goods(cell) });
     } else if (['move', 'clear', 'put', 'day'].includes(a.type)) noteHarvest(null);
     undo(household.book);
@@ -193,6 +201,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     stopWord();
     travel(null);
     if (board) positions.current[place] = index;
+    if (tab !== place) changeField('Plots');
     if (move && !(interior(move.place) && interior(tab))) startMove(null);
     if (tab === 'Kitchen' && interior(place)) setTable({ place, i: index });
     let next = validPlot(tab, specific)
@@ -352,8 +361,18 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     section,
     focusName,
     onActivity,
+    change: changeField,
     startMove: () => startMove({ place, index }),
   };
+  const mapped = outdoors(place) && place !== 'Wilds' && !walking && !photo;
+  const mapBoard = (scene) =>
+    mapped ? (
+      <FieldTools {...props} view={fieldView}>
+        {scene}
+      </FieldTools>
+    ) : (
+      scene
+    );
   const viewKey = place + '-' + revision;
   return (
     <div className="hs-layer" role="dialog" aria-label="Homestead">
@@ -443,18 +462,21 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
                 )}
               </div>
             ) : (
-              <Board
-                {...{ farm, place, index, photo, canvas, walking, destination, arrive, peace }}
-                sky={peace && sky !== 'Local' ? sky : null}
-                row={look.row}
-                fit={fit}
-                preview={
-                  !photo && !walking && preview?.place === place && preview.index === index
-                    ? preview.cell
-                    : null
-                }
-                choose={walking ? go : choose}
-              />
+              mapBoard(
+                <Board
+                  lens={mapped ? fieldView : 'Plots'}
+                  {...{ farm, place, index, photo, canvas, walking, destination, arrive, peace }}
+                  sky={peace && sky !== 'Local' ? sky : null}
+                  row={look.row}
+                  fit={fit}
+                  preview={
+                    !photo && !walking && preview?.place === place && preview.index === index
+                      ? preview.cell
+                      : null
+                  }
+                  choose={walking ? go : choose}
+                />
+              )
             )}
             {!photo && (
               <aside key={viewKey}>

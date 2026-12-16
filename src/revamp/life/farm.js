@@ -18,8 +18,11 @@ import {
   findPiece,
   designFor,
 } from './catalog.js';
+import { tradeMeal, restoreCounter, settleHarvest } from './counter.js';
+import { nextSoil, restoreFields } from './fieldwork.js';
+import { foodGroup } from './nursery.js';
 import { guestAction, restoreVisitors, visiting } from './requests.js';
-import { layout, newGrounds, plant, advance, tend, wildNodes } from './gardens.js';
+import { layout, newGrounds, plant, advance, tend, tendField, wildNodes } from './gardens.js';
 import { newRooms, roomAction, makePiece, makeSupplies } from './rooms.js';
 import { gain, starterMaterials, entries } from './workshop.js';
 import { targetInfo } from './plans.js';
@@ -40,6 +43,9 @@ export function newFarm() {
     found: {},
     sold: 0,
     orders: 0,
+    counterServed: 0,
+    receipts: {},
+    fresh: {},
     ...newGrounds(),
     ...newRooms(),
     materials: { ...starterMaterials },
@@ -50,9 +56,11 @@ export function newFarm() {
     picked: {},
     gathered: {},
     harvested: {},
+    rotation: {},
     blossoms: {},
     prepared: {},
     mastered: {},
+    stoveBests: {},
     served: {},
     pairBests: {},
     ribbons: {},
@@ -193,6 +201,7 @@ export function normalizeFarm(raw) {
     'blossoms',
     'prepared',
     'mastered',
+    'stoveBests',
     'served',
     'stationDay',
     'moments',
@@ -204,6 +213,7 @@ export function normalizeFarm(raw) {
         ([id, n]) =>
           !Object.hasOwn(Object.prototype, id) &&
           integer(n) &&
+          (name !== 'stoveBests' || (n > 0 && n <= 40 && Object.hasOwn(byRecipe, id))) &&
           (name !== 'ribbons' || (n > 0 && n <= 3))
       )
     );
@@ -215,6 +225,8 @@ export function normalizeFarm(raw) {
   )
     delete f.lastMeal;
   restoreVisitors(f);
+  restoreFields(f);
+  restoreCounter(f);
   f.savedSets = Object.fromEntries(
     entries(f.savedSets).filter(
       ([name, yes]) => yes === true && designFor(findPiece(name)?.s)?.main
@@ -251,6 +263,7 @@ export function step(f, act) {
     grid = next[place],
     c = grid?.[i];
   const say = (msg) => {
+    settleHarvest(next);
     const pin = next.project;
     if (
       pin &&
@@ -274,15 +287,18 @@ export function step(f, act) {
     return say('Tracking supplies for ' + plan.name + '.');
   }
   if (type === 'day') return say(advance(f, next));
+  if (type === 'gatherField' || type === 'clearPests')
+    return wrap(tendField(next, { ...act, place }));
   if (type === 'water') {
     for (const area of ['Garden', 'Orchards', 'Pasture', 'Apiary']) {
       for (const bed of Object.values(next[area])) if (bed.crop) bed.wet = true;
     }
     return say('All beds watered. Rest to grow.');
   }
+  if (type === 'tradeMeal') return wrap(tradeMeal(next, act, price));
   if (type === 'order') {
     const target = Object.keys(arabic)[f.orders % Object.keys(arabic).length];
-    if (name !== target) return refuse('Try the Arabic label again.');
+    if (name !== target && foodGroup(name) !== target) return refuse('Try the Arabic label again.');
     if (!f.crops[name]) return refuse('Grow or collect this first.');
     gain(next.crops, name, -1);
     next.orders++;
@@ -402,7 +418,7 @@ export function step(f, act) {
     if (c) return refuse('Pick an empty space.');
     if (place === 'Wilds') return refuse('Leave the wild edges free.');
     if (outdoors(place)) {
-      if (Object.hasOwn(seedBank, name)) grid[i] = plant(name);
+      if (Object.hasOwn(seedBank, name)) grid[i] = plant(name, 0, nextSoil(next, place, i, name));
       else if (facilities.includes(name)) grid[i] = { item: name };
       else return refuse('Choose a seed or farm building.');
     } else {
