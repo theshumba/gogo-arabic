@@ -24,4 +24,4 @@ Only release the output of the isolated build. Keep raw drafts, teaching review,
 
 ## Working record
 
-The public December build is e3970216. Its 192 focused tests and the Firefox run covered all eight new activities. Crossing the original world gates used simulated earlier learning. No real learner timing is established. The next build starts with a portable save, routes into activities from the story, a shared household and a deeper language path. The world contributors are working separately in life, expedition and nature.
+The public December build is f5bf748d. The offline copy includes all the released maps and the registered recording set. A new offline tab reached Continue, the long table and the palace map with the network disconnected. The farm and town now share a budget and calendar. The journey copy travels between browsers with a local file. The local trade desk and additional cistern routes follow in the next build. World crossing tests use simulated earlier learning. No measured 2,200-hour route has been established.

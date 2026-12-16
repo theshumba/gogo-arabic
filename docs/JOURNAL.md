@@ -3252,4 +3252,10 @@ A grower earns a little more at harvest and a rider pays less on the road. The k
 
 The public copy is now f5bf748d. Downloading the game from the real site and reopening it in a new tab with Firefox offline reached the saved square, the reading desk, the palace map and partial audio requests. Removing the copy left the save. The desktop album includes the offline screen.
 
-Where the story stands, the trade benefits are in the local game. The trade desk itself is still being fitted out.
+### 341. Forty hands at the wheel
+
+The cisterns still have their original short routes. Crew operations adds a longer shift. Pick a leader and enough helpers for ten, twenty or forty people. Call a work party, reach the correct station, save the wheel and take a rest before the current turns. The last chamber has a sequence of its own. Timed play is optional. The other people are simulated locally.
+
+There are 120 routes, each with eight layouts and three halls. The 160 governors combine ten mechanisms, four patterns and four faults. These are combinations. The club contests cover eighteen territories. The runs and the cup can be resumed on this device.
+
+Where the story stands, the public game has offline play and the local game has the new crews. The next step is giving the people from the road a memory of what each player said.

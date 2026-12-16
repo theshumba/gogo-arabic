@@ -16,6 +16,7 @@ import {
 } from './engine.js';
 import { paint } from './draw.js';
 import './vault.css';
+import Crew from './Crew.jsx';
 const buttonMap = {
   ArrowUp: 'up',
   ArrowDown: 'down',
@@ -74,14 +75,15 @@ function Room({ game }) {
     </div>
   );
 }
-function Cistern({ onClose, sound }) {
+function Cistern({ onClose, sound, entry }) {
   const [s, set] = useState(load),
+    [crew, openCrew] = useState(() => entry === 'crew' && !s.run),
     [hold, pause] = useState(true),
     [help, show] = useState(false),
     [issue, flag] = useState(false);
   const input = useRef(),
     r = s.run,
-    active = r && !r.ended && !hold;
+    active = !crew && r && !r.ended && !hold;
   function play(move) {
     if (!active) return;
     const next = tick(s, move);
@@ -105,6 +107,7 @@ function Cistern({ onClose, sound }) {
     return () => clearInterval(id);
   }, [active, s.calm]);
   useEffect(() => {
+    if (crew) return;
     const blur = () => pause(true);
     function keydown(e) {
       if (e.key === 'Escape') {
@@ -139,12 +142,23 @@ function Cistern({ onClose, sound }) {
       window.removeEventListener('keydown', keydown);
       window.removeEventListener('blur', blur);
     };
-  }, [active, onClose]);
+  }, [active, onClose, crew]);
   function begin() {
     set(enter(s));
     pause(false);
     show(false);
   }
+  if (crew)
+    return (
+      <Crew
+        legacy={s}
+        onChange={(ops) => set((old) => ({ ...old, ops }))}
+        back={() => openCrew(false)}
+        onClose={onClose}
+        sound={sound}
+        issue={issue}
+      />
+    );
   const w = r && WORDS[r.word];
   const action = (move, label) => (
     <button type="button" disabled={!active} onClick={() => play(move)}>
@@ -160,6 +174,11 @@ function Cistern({ onClose, sound }) {
           <span>{Object.keys(s.bests).length} cleared</span>
           {r && !r.ended && (
             <button onClick={() => pause(!hold)}>{hold ? 'Resume' : 'Pause'}</button>
+          )}
+          {(!r || r.ended) && (
+            <button onClick={() => openCrew(true)}>
+              {s.ops?.active || s.ops?.cup?.race ? 'Resume crew' : 'Crew operations'}
+            </button>
           )}
           <button onClick={onClose}>Close</button>
         </header>
