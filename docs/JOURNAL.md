@@ -3702,4 +3702,10 @@ There are nineteen requests at the workbench. A softer loaf leads to a second co
 
 Muted Firefox reached four letters and two returns, including a reload with the job half written. At phone width each reading has its own space under the Arabic. There is no new recorded dialogue.
 
-Where the story stands, fifteen trade problems, two journeys, one petition and one letter cover nineteen source rows. The work passport keeps the route and the position of the tiles, never the typed draft.
+### 415. A single night
+
+Two neighbours see the light in Salwa’s window and arrive with supper and a spare spoon. “Every” got added to the invitation on the way over. A second lantern or a basket will help next time. At the weather hut a patch on the wrong heel sends the player after a missing pair of boots. Another runner is still out looking after the exchange.
+
+The woodpile, the noon bell and the terrace wall complete this section. I moved the lantern clear of the window and the rack off the flower box. Each choice now leaves a different object by its door.
+
+Where the story stands, 110 proposals have a place on the shelf. A further starter file takes the direct path to 777 exchanges. These are opportunities to respond, never elapsed time.
