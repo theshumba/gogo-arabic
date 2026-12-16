@@ -63,6 +63,7 @@ try {
         libraryMasterPassed: true,
         marketArrivalReady: true,
         marketMasterPassed: true,
+        farmVillageReady: true,
         delivered: true,
         bread: true,
       };
@@ -188,6 +189,21 @@ try {
         await btn('Deliver message');
         await page.getByText(/Delivered to Salma/).waitFor();
         await btn('All papers');
+        await find.fill('');
+        await page.getByLabel('Choose a district').selectOption('farm');
+        await find.fill('الجرّة');
+        await page.locator('[data-file="hiss"]').click();
+        await btn(/Open first/);
+        await btn(/Next note/);
+        await btn('Show meanings');
+        await page.getByText('I heard it too, but I thought it came from the window.').waitFor();
+        await page.waitForTimeout(960);
+        await shot('whistle');
+        await page.locator('[data-pick="0"]').click();
+        await box.fill('سمعت أسماء والطباخ صفيرا');
+        await btn('Deliver message');
+        await page.getByText(/Delivered to Asma/).waitFor();
+        await btn('All papers');
       }
       if (label === 'Promises') {
         await page.locator('[data-knot="HOME-1"]').click();
@@ -229,6 +245,17 @@ try {
         await shot('first-order');
       }
       if (label === 'Town square') {
+        if (!(await page.getByRole('button', { name: 'Sit and talk', exact: true }).count()))
+          await btn(/^Visit$/);
+        await btn(/^Sit and talk$/);
+        await btn('Did he recognise his own loaf?');
+        await page
+          .getByText(/show both hands to Mum/)
+          .first()
+          .waitFor();
+        await page.waitForTimeout(520);
+        await shot('rana');
+        await btn('Leave table');
         await btn(/^Walk$/);
         await page.waitForTimeout(650);
         await shot('lane');
@@ -284,6 +311,13 @@ try {
           await safe(state.run.energy < 4 ? 'wait' : state.run.combo === 2 ? 'press' : 'tap');
         assert.equal((await run()).ended, 'Restored');
         await shot('flow');
+        await page.getByText('Restored', { exact: true }).first().waitFor();
+        await btn('Choose another route');
+        await btn('Crew operations');
+        await btn('Underways');
+        await page.getByRole('button', { name: 'Enter the underways' }).waitFor();
+        await page.waitForTimeout(550);
+        await shot('waterworks');
       }
       if (label === 'Homestead') {
         await btn(/^Walk$/);
@@ -300,6 +334,27 @@ try {
         await page.waitForTimeout(470);
         await shot('joinery');
         await btn(/^Kitchen$/);
+        await page
+          .locator('.hs-prep-jump')
+          .getByRole('button', { name: /Fit a tray/ })
+          .click();
+        await btn('Show hints');
+        await page.locator('.hs-hit[data-guide="true"]').first().click();
+        await page.waitForTimeout(520);
+        await shot('pastries');
+        await btn('Back to recipe');
+        await page
+          .getByRole('button', { name: /^Resume / })
+          .first()
+          .waitFor();
+        await page
+          .locator('.hs-prep-jump')
+          .getByRole('button', { name: /Measure a drink/ })
+          .click();
+        await btn('Show hints');
+        await page.waitForTimeout(500);
+        await shot('jugs');
+        await btn('Back to recipe');
         await page.getByRole('searchbox', { name: 'Find a dish or ingredient' }).fill('Wheat loaf');
         assert.equal(await page.locator('.hs-recipes strong').first().innerText(), 'Wheat loaf');
         await page.waitForTimeout(350);

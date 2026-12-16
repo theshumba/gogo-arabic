@@ -3604,4 +3604,10 @@ Each of the ten touring cups takes the team to ten clubs. A rival notices the la
 
 The other clubs now play out their fixtures using the same game. Watch them from the stands before meeting them on the court. Earlier replays keep the old shape of the ground.
 
-Where the story stands, this is solo play. Ten district designs and ten types of crossing give one hundred mirrored plans. The spoken instructions on the page are draft text. The local game includes the first cabinet and the club itineraries.
+### 396. The morning cart comes home
+
+The public game at https://theshumba.github.io/gogo-arabic/play/?v=1f09ec78&quiet includes all twenty Farmland cases, the seasons and labelled harvest, kitchen boards and place cards, the shared notebook and the ten Underways houses. This package comes from 871f8988. The touring season is for the next sailing.
+
+A missing lesson file in the isolated workspace was restored to the build inputs. All 605 tests in the release then passed. The first public trip received a temporary 503 on the Field guide. A fresh trip reached all fourteen panels. After the download, a new tab with the network disabled reached Continue, the long table and the palace gate with simulated progress. Removing the game copy left the save intact.
+
+Where the story stands, the public offline set has 1,729 assets and 543 registered V4 clips. The case count is eighty from RETURN. Only the built game went to Pages. The current quiet link, pictures and tables are in GoGo-Arabic-December.html.

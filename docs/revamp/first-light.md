@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=d2b6612b). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=d2b6612b&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=1f09ec78). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=1f09ec78&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -29,6 +29,14 @@ Under Homestead, open Home and choose an empty square. Use Joinery to compare tw
 At the tomato stall in the provision square, ask about Rami’s stall. Work through seven questions. Mark the feet with tiles or leave a coil of cord on the post. Come back to the same street after a visit to the coffee room. The eighth paper is optional. The same story opens from The reading room under Marketplace.
 
 After Mum’s errand, open Homestead and choose Village. Step into the house and walk to the letter desk. Back outside, open Work diary, look for flour and walk to the bakery. Under Field guide, choose League and Walk with Moss. For a quiet puzzle, choose Gallery and Try the practice glass. Under Expeditions choose Quarter to see the picture at Pear Steps. Logbook has the three tables.
+
+## A day in Farmland
+
+In The reading room choose Farmland and find The jar that hisses. Asma’s first two accounts agree on the noise. Look for the difference between hearing something beside a jar and hearing it come from a jar. Complete seven replies, pick a signal and visit the preserving kitchen in the sorting yard.
+
+In Homestead, choose Kitchen. Fit a tray, turn a piece and put it down. Leave the kitchen, come back and resume it. Finish baking and take a dish to the named host. In Town square, choose Visit and Sit and talk. Keep one of the words in the margin and look for a second writer in another lane.
+
+A first restoration in Cisterns opens Crew operations. Choose Underways. Start at Copper Stairs and look for a written message from the bank. The launch takes one neighbour at a time. Save and close with a passenger aboard to come back to that crossing.
 
 ## After the last page
 
@@ -63,7 +71,7 @@ The working branch is revamp/look-and-feel. The public branch gh-pages holds onl
 - Run `node scripts/revamp/first-morning.mjs` for the spoken detour. Use the argument `phone` for the quiet touch route and `missing` for an opening with failed audio requests.
 - Run `node scripts/revamp/quiet-review.mjs` for missing word media and the separate reading record.
 - Run `node scripts/revamp/road.mjs` for the three accounts and `node scripts/revamp/folio.mjs` for four sizes of open book. These tests give the reader earlier progress.
-- Run `node scripts/revamp/reading/walk.mjs oasis` for twenty visits from Oasis room entrances. Repeat with `library` to visit the twenty Library locations and try the distinguishing vowel. Use `market` for the twenty market cases. This uses simulated prior learning. The name pad and tomato stall visits include a full case and a return. Run `node scripts/revamp/reading/after.mjs market` then `node scripts/revamp/reading/comparison.mjs` to compare the two decisions at each location.
+- Run `node scripts/revamp/reading/walk.mjs oasis` for twenty visits from Oasis room entrances. Repeat with `library` to visit the twenty Library locations and try the distinguishing vowel. Use `market` or `farm` for the twenty cases in either district. This uses simulated prior learning. The name pad and tomato stall visits include a full case and a return. Run `node scripts/revamp/reading/after.mjs market` then `node scripts/revamp/reading/comparison.mjs` to compare the two decisions at each location.
 - Run `node scripts/revamp/crossings.mjs` for the roads, Sakina, home and Suha’s first order. It simulates learning through the store and places a traveller at each gate. It cannot establish unassisted completion.
 - Run `node_modules/.bin/vitest run src/revamp --maxWorkers=1` for the remake tests. The district tests follow the old errands and check the three words in each new decision. The six trades share one simulated save.
 
