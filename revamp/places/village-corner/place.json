@@ -726,6 +726,22 @@
    "when": "!roadOpen"
   },
   {
+   "name": "timber gate",
+   "squares": [
+    [
+     15,
+     0
+    ],
+    [
+     18,
+     0
+    ]
+   ],
+   "word": "bab",
+   "text": "The outer posts still carry the old latch marks. There is room for two carts on the road now.",
+   "when": "roadOpen"
+  },
+  {
    "name": "well",
    "squares": [
     [
