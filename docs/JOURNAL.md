@@ -3796,4 +3796,10 @@ The third evening collection takes place after the Marketplace closes. Twenty-fo
 
 At phone width, showing the English beside a saved evening passage could leave too little space for even one Arabic word. The passage now gets its own line when it needs one. The conversation rooms have also grown to include all 36 mediation subjects and 48 lessons. Their second visits revisit the same idea with a different misunderstanding.
 
-Where the story stands, there are 120 conversation subjects on this branch, with 240 possible visits on one save. They are silent drafts.
+### 433. One wave or two
+
+Alya has a hat in the water and a guest from the Mountain. Basim's extra note depends on whether his summer hat stayed above the borrowed coats or the sign led him back down to the other Water House. Read the note in Arabic and ask for meanings if needed. One reply rules a hat out, another points to the inn. You can also find it after finishing, if you did the cases in the other order.
+
+All twenty Coast files have a different correspondent. The optional exercise leaves the learner clock and the saved record untouched. On a single exploring route there are 20 such notes alongside 1,127 questions and 1,127 reports. No alternate outcomes are added to those totals. Small-screen captures of the two versions are in the BlueBand comparison.
+
+Where the story stands, the last public build ends its reading room investigations in Mountain Village. The Palace is the last group waiting to be written for the cases list.

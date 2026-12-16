@@ -66,6 +66,7 @@ try {
         farmVillageReady: true,
         campWelcomeReady: true,
         mountainArrivalReady: true,
+        coastalArrivalReady: true,
         delivered: true,
         bread: true,
       };
@@ -82,6 +83,7 @@ try {
       'The long table',
       'The reading room',
       'Evening stories',
+      'Conversations',
       'Promises',
       'Wardrobe',
       'Cisterns',
@@ -239,6 +241,21 @@ try {
         await btn('Deliver message');
         await page.getByText(/Delivered to Hana/).waitFor();
         await btn('All papers');
+        await find.fill('');
+        await page.getByLabel('Choose a district').selectOption('coast');
+        await find.fill('شبكة');
+        await page.locator('[data-file="borrowedNet"]').click();
+        await btn(/Open first/);
+        await btn(/Next note/);
+        await btn('Show meanings');
+        await page.getByText(/hole in my net/).waitFor();
+        await page.waitForTimeout(910);
+        await shot('harbour-net');
+        await page.locator('[data-pick="0"]').click();
+        await box.fill('رتق يونس شبكة وبقي الثقب في شبكة ليلى');
+        await btn('Deliver message');
+        await page.getByText(/Delivered to Yunus/).waitFor();
+        await btn('All papers');
       }
       if (label === 'Evening stories') {
         await btn('Sit with Jaddah');
@@ -252,6 +269,18 @@ try {
         await page.waitForTimeout(360);
         await shot('jaddah-phone');
         await page.setViewportSize({ width: 1280, height: 780 });
+      }
+      if (label === 'Conversations') {
+        await btn('Two speakers');
+        await page
+          .locator('.tc-stack button')
+          .filter({ hasText: 'The last date in the jar' })
+          .first()
+          .click();
+        await btn('Show meaning');
+        await btn('Next word');
+        await page.waitForTimeout(600);
+        await shot('talk-date');
       }
       if (label === 'Letters') {
         await btn('Long letters');
@@ -541,7 +570,7 @@ try {
         await page.getByRole('button', { name: 'Play again' }).waitFor({ timeout: 22500 });
       }
       console.log(label, errors.slice(0, 4));
-      if (label === 'Evening stories') await btn(/^Close$/);
+      if (['Evening stories', 'Conversations'].includes(label)) await btn(/^Close$/);
       else await page.keyboard.press('Escape');
       if (label === 'Wardrobe') {
         // The reading light is a real fitting. Keep it on the disposable traveller.

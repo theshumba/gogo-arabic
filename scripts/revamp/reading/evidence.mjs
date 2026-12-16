@@ -7,6 +7,7 @@ import { canonical } from '../../../src/revamp/study/text.js';
 import { books, unlocked } from '../../../src/revamp/reading/catalogue.js';
 import { act, restoreLog, mainCount, pageAt, record } from '../../../src/revamp/reading/log.js';
 import { trayFor, orderForLetter } from '../../../src/revamp/reading/compose.js';
+import { noteFor } from '../../../src/revamp/reading/correspondents.js';
 import { targetSeconds } from '../../../src/revamp/shell/active.js';
 const dir = process.argv[2];
 if (dir) {
@@ -41,9 +42,21 @@ for (const route of ['direct', 'explorer', 'quiet']) {
     written = new Set(),
     seen = new Set();
   let clues = 0;
+  const sideNotes = new Set();
   for (const b of books) {
     const facts = { errand: true, boundManuscript: true, heardMumRoad: true, delivered: true };
     assert(unlocked(b, facts), 'Endgame route cannot reach ' + b.title);
+    if (route === 'explorer') {
+      // Only the version sent on this save, never both halves of a choice.
+      const lead = noteFor(b.id, log, facts);
+      if (lead) {
+        assert.equal(lead.order.filter((x) => x === lead.answer).length, 1);
+        assert.equal(log.files[lead.from].chosen, lead.answer);
+        const line = canonical(lead.line.ar);
+        if (!seen.has(line)) sideNotes.add(line);
+        seen.add(line);
+      }
+    }
     function go(kind, value) {
       const before = log;
       log = act(log, b.id, pageAt(log, b).f.turn, kind, value);
@@ -92,6 +105,7 @@ for (const route of ['direct', 'explorer', 'quiet']) {
     playableCases: s.cases,
     solvedClues: clues,
     replyTasks: s.sent,
+    additionalVisitorNotes: sideNotes.size,
     distinctEvidence: evidence.size,
     distinctAdditionalReports: written.size,
     evidenceWords: words(evidence),

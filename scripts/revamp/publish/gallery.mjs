@@ -29,6 +29,8 @@ const places=[
  ['painted','One small mark','Add the vowel that gives the word its meaning. The word tray has all three readings.'],
  ['returned','Two copies on a cart','A reader borrowed one book. Two came back. Find out what happened, then decide where the new book belongs.'],
  ['pottery','A crack in the cup','In the Marketplace, choose The cracked cup. Read two accounts and explain in Arabic what the porter and the potter both saw.'],
+ ['harbour-net','A knot made in red','At the Coast find Somebody else’s net. Ask Yunus which net he mended. Choose how to pair the work with its owner and visit the fisher’s house again.'],
+ ['talk-date','Who had the last date?','In Conversations open Two speakers. Make a note for a friend who missed the talk. On your return, try to give the other side of the story.'],
  ['blanket','Nobody is cold','In Mountain Village, look for One blanket short. Hana’s guests are warm for now. Who will need a blanket when it gets dark?'],
  ['jaddah','A hole in the roof','In Evening stories, sit with Jaddah. Read her story before you try to tell it back at dawn.'],
  ['jaddah-phone','Stop on a word','On a small screen you can follow the story one word at a time.'],

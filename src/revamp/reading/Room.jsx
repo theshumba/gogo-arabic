@@ -1,3 +1,5 @@
+import { Postscript } from './Postscript.jsx';
+import { noteFor } from './correspondents.js';
 import { useEffect, useLayoutEffect, useState, useRef } from 'react';
 import { useNavKeys } from '../shell/keys.js';
 import { Line } from '../thread/Reading.jsx';
@@ -347,6 +349,7 @@ export default function Room({ opening, onClose, onSection, onActivity, entry, s
   const code = reading.replace(/-(kept|extra)$/, '');
   const book = available.find((b) => b.id === code);
   const page = book && pageAt(log, book);
+  const lead = book && noteFor(book.id, log, opening.facts);
   const { f, l, phase } = page || {};
   const showKept = f?.chosen != null && (!l || reading.endsWith('-kept'));
   const showEnd =
@@ -421,7 +424,10 @@ export default function Room({ opening, onClose, onSection, onActivity, entry, s
           {showKept && reading.endsWith('-kept') ? (
             <Review page={page} back={back} />
           ) : showEnd || showKept ? (
-            <Kept page={page} back={back} choose={go} />
+            <>
+              {lead && <Postscript lead={lead} />}
+              <Kept page={page} back={back} choose={go} />
+            </>
           ) : phase === 'decision' ? (
             <RecordChoice page={page} change={change} />
           ) : (
@@ -436,6 +442,7 @@ export default function Room({ opening, onClose, onSection, onActivity, entry, s
               </div>
               <h3>{l.title}</h3>
               {f.turn === 0 && !f.open && <p>{book.brief}</p>}
+              {f.turn === 0 && !f.open && lead && <Postscript lead={lead} />}
               {phase === 'compose' ? (
                 <Compose page={page} change={change} style={mode} onStyle={style} />
               ) : phase === 'result' ? (
