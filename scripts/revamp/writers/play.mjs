@@ -8,6 +8,7 @@ import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
 import { firefox } from '../silent-firefox.mjs';
 import { key, isWriters } from '../../../src/revamp/writers/archive.js';
 import { initial, restore, view, total } from '../../../src/revamp/writers/studio.js';
+import { recallVisit, keptVisits } from '../../../src/revamp/writers/encounters.js';
 import { catalogue } from '../../../src/revamp/writers/cases.js';
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153';
 assert(['localhost', '127.0.0.1'].includes(new URL(base).hostname));
@@ -72,6 +73,7 @@ try {
       const trials = [
         ...OASIS_AND_LIBRARY,
         ...['market', 'farm', 'camp', 'mountain'].flatMap((k) => WORLDS[k].trials),
+        ...(port === 'palace' ? WORLDS.coast.trials : []),
       ];
       assert.deepEqual(await passTrials(p, trials), []);
       assert(
@@ -103,8 +105,19 @@ try {
       return Math.max(panel.scrollWidth - panel.clientWidth, sheet.scrollWidth - sheet.clientWidth);
     });
     assert(w < 2, name + ' overflow ' + w);
-    await p.waitForTimeout(480);
-    await p.screenshot({ path: join(out, name + '.png') });
+    // Allow the real per-word reveal to finish before capturing longer lines.
+    // Firefox may park animations below a scroll boundary indefinitely.
+    const end = await p.evaluate(() =>
+      Math.max(
+        0,
+        ...[...document.querySelectorAll('.wl-panel .reply-word')].flatMap((el) =>
+          el.getAnimations().map((a) => a.effect.getComputedTiming().endTime - (a.currentTime ?? 0))
+        )
+      )
+    );
+    await p.waitForTimeout(Math.min(2000, end + 160));
+    console.log('Saving', name);
+    await p.screenshot({ timeout: 4500, path: join(out, name + '.png') });
   }
   async function open(id) {
     const w = catalogue.get(id);
@@ -114,7 +127,7 @@ try {
     await p.locator('.wl-paper [data-nav-first]').first().tap();
     assert.equal((await model()).book.id, id);
   }
-  async function write({ stop = false, pic = null } = {}) {
+  async function write({ stop = false, pic = null, choice = null } = {}) {
     let v = await model();
     if (v.stage === 'remember') {
       const n = v.f.bound[v.page.recall][0];
@@ -129,9 +142,15 @@ try {
     for (const index of v.page.proof) await dot('mark', index);
     if (pic && v.page.cut) await shot(pic + '-sort');
     for (const id of v.page.cut?.order || []) await dot('set', id);
-    await dot('choice', v.i % 2);
-    await dot('choice', 1 - (v.i % 2));
-    await dot('write', v.i % 2);
+    const pick = choice ?? v.i % 2;
+    await dot('choice', pick);
+    if (v.book.form === 'visitor') {
+      const line = p.locator('[data-follow="' + pick + '"] .kt-ar').first();
+      assert.equal(await line.textContent(), v.page.answers[pick].ar);
+      if (pic) await shot(pic + '-response');
+    }
+    await dot('choice', 1 - pick);
+    await dot('write', pick);
     const compose = await model();
     await tap('Type in Arabic');
     const input = p.getByLabel('Write the chosen line');
@@ -142,6 +161,101 @@ try {
     if (stop) return;
     await dot('publish');
     assert.equal((await model()).stage, 'read');
+  }
+  async function visits() {
+    await enter('palace');
+    const stories = [...catalogue.values()].filter((w) => w.form === 'visitor');
+    await open(stories[0].id);
+    let recalls = 0;
+    const photos = {
+      'STR-LIB-08': 'readings',
+      'STR-MKT-06': 'sleeve',
+      'STR-FRM-11': 'eleven',
+      'STR-CMP-09': 'custom',
+      'STR-CST-07': 'boat-names',
+      'STR-PAL-11': 'neighbour',
+    };
+    for (const [i, w] of stories.entries()) {
+      if (i) {
+        await dot('next');
+        assert.equal((await model()).book.id, w.id);
+        if (i % 12 === 0) {
+          await p.setViewportSize(i % 36 === 0 ? phone : i % 36 === 12 ? desktop : small);
+          await shot('arrive-' + w.world);
+        }
+        await tap('Meet this visitor');
+      }
+      assert.equal(await p.locator('.wl-gloss:visible').count(), 0);
+      if (w.id === 'STR-LIB-07') {
+        await tap('Read word by word');
+        await tap('Next word');
+        assert.equal(
+          await p.locator('.kt-ar[role=status]').textContent(),
+          w.pages[0].witness.ar.split(' ').slice(0, 2).join(' ')
+        );
+        await tap('Fold reading');
+      }
+      const pic = photos[w.id];
+      if (pic) await tap('Help with Arabic');
+      await write({ pic, choice: i % 2 });
+      assert.equal(await btn('Rewrite this page').count(), 0);
+      const s = await get();
+      const revisit = recallVisit(s, w);
+      if (revisit || pic || i === stories.length - 1) {
+        await dot('performance');
+        const lines = await p.locator('[data-exchange] .kt-ar').allTextContents();
+        assert.equal(lines.length, 4);
+        assert.equal(lines[2], w.pages[0].answers[i % 2].ar);
+        await tap('Cover my lines');
+        assert.equal(await p.locator('[data-exchange] .kt-ar').count(), 2);
+        await tap('Show my lines');
+        if (pic) await shot(pic + '-exchange');
+        if (revisit) {
+          assert.equal(
+            await p.locator('[data-revisit]').getAttribute('data-revisit'),
+            revisit.previous.id
+          );
+          if (recalls % 8 === 0) {
+            await tap('Write from memory');
+            await p.getByLabel('Write from memory').fill('Private test');
+            await tap('Check against my page');
+            assert.equal(await p.locator('[data-recalled]').count(), 0);
+            assert(!JSON.stringify(await raw()).includes('Private test'));
+            const input = p.getByLabel('Write from memory');
+            await input.fill(revisit.slots[revisit.choice].ar);
+            await input.press('Enter');
+          } else {
+            await dot('memory', 1 - revisit.choice);
+            assert.equal(await p.locator('[data-recalled]').count(), 0);
+            await dot('memory', revisit.choice);
+          }
+          await p.locator('[data-recalled]').waitFor();
+          recalls++;
+        }
+        if (i < stories.length - 1)
+          await p.locator('.wl-right').getByRole('button', { name: 'Return to pages' }).tap();
+      }
+      if ((i + 1) % 12 === 0)
+        console.log(w.world, i + 1, 'visitors and', recalls, 'paired memories');
+    }
+    assert.equal(recalls, 48);
+    const s = await get();
+    assert.equal(keptVisits(s).length, 96);
+    const downloaded = p.waitForEvent('download');
+    await tap('Download all my exchanges (.txt)');
+    const txt = readFileSync(await (await downloaded).path(), 'utf8');
+    for (const w of stories) {
+      assert(txt.includes(w.title));
+      const j = s.files[w.id].bound[0][0];
+      assert(txt.includes(w.pages[0].answers[j].ar));
+    }
+    await p.getByLabel('Read visit').selectOption('STR-OAS-01');
+    await dot('performance');
+    assert.equal(await p.locator('[data-revisit]').getAttribute('data-revisit'), 'STR-MTN-03');
+    assert.deepEqual(errors, []);
+    console.log(
+      'Completed all 96 visits, branch texts, 48 paired memories, download and return with no page errors'
+    );
   }
   async function press() {
     await enter(true);
@@ -207,7 +321,8 @@ try {
     );
   }
   try {
-    if (process.env.GOGO_WRITER_PRESS === '1') await press();
+    if (process.env.GOGO_WRITER_VISIT === '1') await visits();
+    else if (process.env.GOGO_WRITER_PRESS === '1') await press();
     else {
       await enter();
       await shot('home');
@@ -324,7 +439,7 @@ try {
       );
     }
   } catch (err) {
-    await p.screenshot({ path: join(out, 'issue.png') });
+    console.error(err);
     const v = await model();
     console.log(errors, v.book.id, v.i, v.stage);
     throw err;

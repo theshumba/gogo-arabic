@@ -26,7 +26,13 @@
    <section class="status">
      <div><div class="eyebrow">Next playable update</div><b id="when"></b><div id="window"></div></div>
      <div><div class="eyebrow">Full game estimate</div><b>Months</b><div>No fixed date yet. Arabic review, recording and play time are still open.</div></div>
-     <div class="making"><div class="eyebrow">In the workshop</div><b id="now"></b><div id="note"></div></div>
+     <div class="making"><div class="eyebrow">In the workshop</div><b id="now"></b><div id="note"></div>
+       <button type="button" id="lookBack" aria-controls="harbour" aria-expanded="false" hidden>Open harbour log</button></div>
+   </section>
+   <section id="harbour" hidden aria-label="Harbour log">
+     <div class="line"><h2>Harbour log</h2><span class="eyebrow">Newest first</span></div>
+     <ol id="arrivals"></ol>
+     <button id="rollUp" type="button">Close log</button>
    </section>
    <nav aria-label="Choose a progress view">
      <button data-mode="game" aria-pressed="true">Game</button>

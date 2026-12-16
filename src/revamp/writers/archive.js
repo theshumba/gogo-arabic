@@ -5,6 +5,13 @@ const shelves = {
   PLA: [1, 20],
   PRO: [1, 20],
   'STR-OAS': [12, 1],
+  'STR-LIB': [12, 1],
+  'STR-MKT': [12, 1],
+  'STR-FRM': [12, 1],
+  'STR-CMP': [12, 1],
+  'STR-MTN': [12, 1],
+  'STR-CST': [12, 1],
+  'STR-PAL': [12, 1],
   NEW: [52, 2],
 };
 export const subjects = new Map(

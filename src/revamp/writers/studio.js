@@ -149,6 +149,13 @@ export function save(s, storage) {
 export function nextBook(s, allowed) {
   const order = works.filter((w) => allowed(w) && !ready(s, w));
   const writing = catalogue.get(s.work);
+  if (writing.form === 'visitor') {
+    const sameWorld = order.find(
+      (w) => w.form === 'visitor' && w.world === writing.world && w !== writing
+    );
+    const nextWorld = order.find((w) => w.form === 'visitor' && w !== writing);
+    if (sameWorld || nextWorld) return sameWorld || nextWorld;
+  }
   const issue = (w) => w.form === 'news' && s.files[w.id]?.bound?.length === 1;
   if (writing.form === 'news') {
     const nextIssue = order.find((w) => w.form === 'news' && w.id > writing.id);

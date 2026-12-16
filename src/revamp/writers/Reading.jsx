@@ -2,12 +2,16 @@ import { useRef, useState } from 'react';
 import { Button, Dispatch, Language } from './Writing.jsx';
 import { linesOn, partLabel } from './forms.js';
 import { issues } from './clippings.js';
+import { keptVisits, recallVisit, transcript } from './encounters.js';
+import { tokens } from './forms.js';
+import { checkText } from './studio.js';
 import { noteKey } from './studio.js';
 const paperTitles = {
   book: 'Read my bound book',
   project: 'Read the finished copy',
   news: 'Read both editions',
   play: 'Perform my play',
+  visitor: 'Read our exchange',
 };
 export const actionFor = (w) => paperTitles[w.form];
 function Play({ v, help, notes, point }) {
@@ -138,6 +142,145 @@ function Issues({ s, v, journal, act }) {
     </div>
   );
 }
+function FromMemory({ card, help, act }) {
+  const [answer, mark] = useState(null);
+  const [typing, put] = useState(false);
+  const [line, set] = useState('');
+  const [where, miss] = useState(-1);
+  if (!card) return null;
+  const { previous, question, prompt, which, slots, choice } = card;
+  const actual = slots[choice];
+  function check() {
+    const mismatch = checkText(line, tokens(actual.ar));
+    if (mismatch === -1) mark(choice);
+    miss(mismatch);
+  }
+  return (
+    <section className="wl-inset" data-revisit={previous.id}>
+      <small>Another visit · {previous.world}</small>
+      <strong>{previous.title}</strong>
+      <p>{question}</p>
+      <Language text={prompt} help={help} />
+      {answer === choice ? (
+        <div className="wl-reply" data-recalled>
+          <small>My {which === 1 ? 'last line' : 'opening'} that day</small>
+          <Language text={actual} help={help} />
+          <p>{actual.response}</p>
+          <Button onClick={() => act('open', previous.id)}>Look at that visit</Button>
+        </div>
+      ) : (
+        <>
+          <p>
+            Can you remember your {which === 1 ? 'last line' : 'opening'}? This is private practice.
+          </p>
+          {typing ? (
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                check();
+              }}
+            >
+              <input
+                lang="ar"
+                dir="rtl"
+                autoComplete="off"
+                spellCheck={false}
+                maxLength={500}
+                aria-label="Write from memory"
+                value={line}
+                onChange={(e) => {
+                  set(e.target.value);
+                  miss(-1);
+                }}
+              />
+              {where >= 0 && (
+                <p role="status">
+                  {where >= tokens(actual.ar).length
+                    ? 'You wrote a little more than the original.'
+                    : 'Check word ' + (where + 1) + ' or look back at your page.'}
+                </p>
+              )}
+              <Button onClick={check} disabled={!line.trim()}>
+                Check against my page
+              </Button>
+            </form>
+          ) : (
+            <>
+              {slots.map((a, i) => (
+                <Button key={i} data-memory={i} onClick={() => mark(i)}>
+                  <Language text={a} help={help} />
+                </Button>
+              ))}
+              {answer !== null && <small role="status">You kept the other line that day.</small>}
+            </>
+          )}
+          <div className="wl-row">
+            <Button onClick={() => put(!typing)}>
+              {typing ? 'Show both lines' : 'Write from memory'}
+            </Button>
+            <Button onClick={() => mark(choice)}>Show my line</Button>
+          </div>
+        </>
+      )}
+    </section>
+  );
+}
+function Exchange({ s, v, help, notes, act, allowed, visitors }) {
+  const { book: w, pair, selected } = v;
+  const all = keptVisits(s, allowed);
+  const other = recallVisit(s, w, allowed);
+  const note = notes[noteKey(w, 0)];
+
+  const [fold, hide] = useState(false);
+  return (
+    <>
+      <Button aria-pressed={fold} onClick={() => hide(!fold)}>
+        {fold ? 'Show my lines' : 'Cover my lines'}
+      </Button>
+      {transcript(w, pair).map(([label, line], i) => (
+        <section key={i} className={i % 2 ? 'wl-inset' : 'wl-reply'} data-exchange={i}>
+          <small>{label}</small>
+          {i % 2 && fold ? (
+            <span>Try your line from memory.</span>
+          ) : (
+            <Language text={line} help={help} />
+          )}
+        </section>
+      ))}
+      {note && (
+        <div className="wl-inset">
+          <small>My own words</small>
+          <p dir="auto" className="wl-note">
+            {note}
+          </p>
+        </div>
+      )}
+      <p>
+        {selected[0].response} {selected[1].response}
+      </p>
+      <FromMemory card={other} help={help} act={act} />
+      {all.length > 1 && (
+        <section className="wl-inset">
+          <strong>My visitors</strong>
+          <select
+            data-nav
+            value={w.id}
+            aria-label="Read visit"
+            onChange={(e) => act('open', e.target.value)}
+          >
+            {all.map((book) => (
+              <option key={book.id} value={book.id}>
+                {book.world} · {book.title}
+              </option>
+            ))}
+          </select>
+          <Button onClick={visitors}>Download all my exchanges (.txt)</Button>
+          <small>Includes your private paragraphs on these {all.length} completed visits.</small>
+        </section>
+      )}
+    </>
+  );
+}
 function PrintedWork({ v, help, notes }) {
   const [reverse, reorder] = useState(false);
   const { book: w, f } = v;
@@ -202,7 +345,13 @@ export function Reading({ point, ...props }) {
         {playing ? 'Performance' : 'Reading copy'} · {v.book.world}
       </small>
       <h3>{v.book.title}</h3>
-      {playing ? <Play {...props} point={point} /> : <PrintedWork {...props} />}
+      {playing ? (
+        <Play {...props} point={point} />
+      ) : v.book.form === 'visitor' ? (
+        <Exchange {...props} />
+      ) : (
+        <PrintedWork {...props} />
+      )}
       {v.book.form === 'news' && <Issues {...props} />}
       <div className="wl-row">
         <Button onClick={() => show(!help)}>{help ? 'Hide meaning' : 'Help with Arabic'}</Button>

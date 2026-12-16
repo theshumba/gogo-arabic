@@ -139,6 +139,25 @@ export function Earlier({ s, v, help, act }) {
     </details>
   );
 }
+function Repeat({ line }) {
+  const [n, repeat] = useState(0);
+  const words = line.ar.split(' ');
+  return (
+    <div>
+      {n > 0 && (
+        <p lang="ar" dir="rtl" className="kt-ar" role="status">
+          {words.slice(0, n).join(' ')}
+        </p>
+      )}
+      <div className="wl-row">
+        <Button onClick={() => repeat(n === words.length ? 1 : n + 1)}>
+          {n === 0 ? 'Read word by word' : n === words.length ? 'Read again' : 'Next word'}
+        </Button>
+        {n > 0 && <Button onClick={() => repeat(0)}>Fold reading</Button>}
+      </div>
+    </div>
+  );
+}
 function Margin({ s, v, act, help, show }) {
   const [tip, say] = useState('');
   const { page, draft } = v;
@@ -146,11 +165,12 @@ function Margin({ s, v, act, help, show }) {
   const count = page.proof.length;
   return (
     <>
-      <p>{page.context}</p>
+      {(!page.answers || help) && <p>{page.context}</p>}
       <Earlier s={s} v={v} help={help} act={act} />
       <div className="wl-inset">
         <strong>{page.person}</strong>
         <Language text={page.witness} help={help} />
+        {!!page.answers && <Repeat line={page.witness} />}
         <Button onClick={() => show(!help)}>{help ? 'Hide meaning' : 'Help with Arabic'}</Button>
       </div>
       <p>{page.question}</p>
@@ -251,9 +271,14 @@ function Pair({ v, act, help }) {
   const start = two ? 'Your column' : book.form === 'play' ? 'Your cue' : 'Opening line';
   return (
     <>
-      <p>{page.context}</p>
+      {(!page.answers || help) && <p>{page.context}</p>}
       <Dispatch page={page} help={help} />
-      {j === 0 ? (
+      {page.answers && !j ? (
+        <div className="wl-inset">
+          <small>{page.person}</small>
+          <Language text={page.witness} help={help} />
+        </div>
+      ) : j === 0 ? (
         <aside className="wl-margin">
           <small>{page.cut ? page.cut.heading : 'In the margin'}</small>
           <Line ar={page.proof.map((n) => tokens(page.witness.ar)[n]).join(' ')} />
@@ -263,6 +288,13 @@ function Pair({ v, act, help }) {
           <small>{start}</small>
           <Language text={selected[0]} help={help} />
           <Button onClick={() => act('rewind', 0)}>Change opening</Button>
+        </div>
+      )}
+      {page.answers && j === 1 && (
+        <div className="wl-reply" data-follow={pair[0]}>
+          <small>{page.answers[pair[0]].person} · In reply</small>
+          <Language text={page.answers[pair[0]]} help={help} />
+          <Repeat line={page.answers[pair[0]]} />
         </div>
       )}
       <strong>

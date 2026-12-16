@@ -3926,4 +3926,10 @@ A book falls open at the wrong place. Three loose pages have to fit between a se
 
 Eight longer books join the first forty. Their 32 chapters add 11,674 words of reading. On the combined shelf there are 654 places to put the binding back in order. Those return visits do not count towards the length of a story.
 
-Where the story stands, 48 books and a shorter first reading circle are ready locally. The proposed classical readings still need suitable material.
+### 459. Two visitors share a memory
+
+There are 96 visitors to the writing room. Each can answer in one of two ways. When two people have been seen, the writer can find what connects them. The combined record can be taken away on paper. A visitor’s words and a learner’s own attempt stay separate.
+
+A reader who goes away for supper can also open the harbour log and see what reached the game in the meantime. It keeps the latest eight entries and shows how many drafts have changed. The main walk only moves when a whole milestone has been reached.
+
+Where the story stands, 151 of the proposed 192 writing projects have a local adaptation. This includes 248 stages from the plan. There are still many more pages to write.

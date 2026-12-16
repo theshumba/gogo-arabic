@@ -120,3 +120,65 @@ it('retains the first editorial choice midway through cutting the draft by one t
   at('set', 0);
   expect(now().stage).toBe('choose');
 });
+it('answers a visitor in the language they used, returns to the same answer and never repeats the visit', () => {
+  open();
+  tap('Browse');
+  at('work', 'STR-OAS-01');
+  tap('Meet this visitor');
+  tap('Read word by word');
+  tap('Next word');
+  const p = now().page;
+  expect(document.querySelector('.kt-ar[role=status]').textContent).toBe(
+    p.witness.ar.split(' ').slice(0, 2).join(' ')
+  );
+  at('mark', p.proof[0]);
+  at('choice', 1);
+  expect(document.querySelector('[data-follow] .kt-ar').textContent).toEqual(p.answers[1].ar);
+  cleanup();
+  open();
+  expect(document.querySelector('[data-follow] .kt-ar').textContent).toEqual(p.answers[1].ar);
+  tap('Change opening');
+  at('choice', 0);
+  expect(document.querySelector('[data-follow] .kt-ar').textContent).toEqual(p.answers[0].ar);
+  at('choice', 1);
+  at('write', 1);
+  for (let i = 0; i < now().words.length; i++) at('tile', i);
+  tap('Check my line');
+  tap('Hand over my note');
+  tap('Read our exchange');
+  expect(document.querySelectorAll('[data-exchange] .kt-ar')).toHaveLength(4);
+  tap('Cover my lines');
+  expect(document.querySelectorAll('[data-exchange] .kt-ar')).toHaveLength(2);
+  tap('Return to pages');
+  expect(screen.queryByText('Rewrite this page')).toBeNull();
+});
+it('asks about another actual visit, keeps a typed recollection private and follows its source', () => {
+  const id = 'STR-MTN-03',
+    prior = 'STR-OAS-01';
+  const saved = {
+    v: 1,
+    work: id,
+    mode: 'read',
+    cursor: 0,
+    files: { [id]: { bound: [[0, 0]] }, [prior]: { bound: [[1, 1]] } },
+  };
+  localStorage.setItem(key, JSON.stringify(saved));
+  render(
+    <Writers opening={{ facts: { errand: true, boundManuscript: true } }} onClose={() => {}} />
+  );
+  tap('Read our exchange');
+  expect(document.querySelector('[data-revisit]').dataset.revisit).toBe(prior);
+  at('memory', 0);
+  expect(document.querySelector('[data-recalled]')).toBeNull();
+  tap('Write from memory');
+  const input = screen.getByLabelText('Write from memory');
+  fireEvent.change(input, { target: { value: 'Private practice only' } });
+  tap('Check against my page');
+  expect(localStorage.getItem(key)).toBe(JSON.stringify(saved));
+  expect(document.querySelector('[data-recalled]')).toBeNull();
+  tap('Show both lines');
+  at('memory', 1);
+  tap('Look at that visit');
+  expect(now().book.id).toBe(prior);
+  expect(now().stage).toBe('read');
+});

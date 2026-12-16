@@ -20,6 +20,7 @@ assert.equal(source.size, 220);
 assert.equal(works.length, catalogue.size);
 assert.equal(ideas.length, [...source.keys()].filter((k) => k.startsWith('KIND-')).length);
 assert.equal(jobs.length, [...source.keys()].filter((k) => k.startsWith('STEP-')).length);
+let linked = 0;
 const all = [],
   stats = {};
 for (const w of works) {
@@ -31,9 +32,19 @@ for (const w of works) {
   for (const [i, p] of w.pages.entries()) {
     const id = w.id + '/' + i;
     if (p.cut) {
+      linked++;
+      assert.equal(new Set(p.cut.order).size, p.cut.order.length);
       assert.equal(p.cut.steps.length, p.cut.order.length);
       assert(p.cut.order.every((n) => p.cut.rows[n]));
       for (const r of p.cut.rows) all.push({ id, text: r.ar });
+    }
+    if (w.form === 'visitor') {
+      assert.equal(p.answers?.length, 2, id);
+      assert.notEqual(p.answers[0].ar, p.answers[1].ar, id);
+      for (const answer of p.answers) {
+        assert(answer.en && answer.tr && answer.ar && answer.person, id);
+        all.push({ id, text: answer.ar });
+      }
     }
     assert(WORDS[p.word], id + ' ' + p.word);
     assert(p.proof.length > 0 && p.proof.every((q) => q < tokens(p.witness.ar).length), id);
@@ -49,6 +60,7 @@ for (const w of works) {
     }
   }
 }
+assert.equal(linked, Object.keys(cuts).length, 'Unattached editing task');
 assert.deepEqual(checkMechanical(all), []);
 assert.deepEqual(Object.values(checkHarakat(all)).flat(), []);
 console.log({

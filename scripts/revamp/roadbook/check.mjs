@@ -80,6 +80,19 @@ try {
     await shot('hours-' + target);
     await p.locator('[data-mode=game]').tap();
     await shot('narrow-' + target);
+    if (state.trail.length) {
+      await p.locator('#lookBack').tap();
+      assert.equal(await p.locator('#arrivals li').count(), state.trail.length + 1);
+      await p.waitForTimeout(550);
+      await shot('log-' + target);
+      assert.equal(
+        await p.locator('#arrivals strong').first().textContent(),
+        await p.locator('#now').textContent()
+      );
+      await p.locator('#rollUp').tap();
+      assert(await p.locator('#harbour').isHidden());
+      assert(await p.locator('#lookBack').evaluate((el) => document.activeElement === el));
+    }
     await p.setViewportSize({ width: 1280, height: 720 });
     await p.evaluate(() => window.scrollTo(0, 0));
     await shot('laptop-' + target);

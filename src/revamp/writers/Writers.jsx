@@ -2,6 +2,7 @@ import { useRef, useState, useLayoutEffect, useEffect } from 'react';
 import { useNavKeys } from '../shell/keys.js';
 import { useMenuPad } from '../vault/deckInput.js';
 import { canonical } from '../study/text.js';
+import { visitorsBook } from './encounters.js';
 import { newspaper } from './clippings.js';
 import { actionFor, Reading } from './Reading.jsx';
 import { Room } from './Room.jsx';
@@ -43,7 +44,11 @@ function Shelf({ s, allowed, act, mine, query, setQuery }) {
             w.id,
             w.about,
             ...(s.files[w.id]?.bound || []).flatMap((pair, j) =>
-              w.pages[j].parts.map((rows, k) => rows[pair[k]].ar)
+              [
+                ...w.pages[j].parts.map((rows, k) => rows[pair[k]].ar),
+                w.pages[j].witness.ar,
+                w.pages[j].answers?.[pair[0]].ar,
+              ].filter(Boolean)
             ),
           ]
             .join(' ')
@@ -177,7 +182,7 @@ function Open({ v, act, s, help }) {
         <strong>{page.title}</strong>
         <p>
           {w.form === 'visitor'
-            ? 'This visitor comes once. Ask for a reading or translation whenever you need it.'
+            ? 'This visitor comes once. Your first line changes the answer you receive. You can read word by word or open a translation.'
             : w.form === 'news'
               ? 'Write for the people standing here. A week later, one of them will write back.'
               : w.form === 'project'
@@ -264,7 +269,7 @@ function Kept(props) {
       {w.form !== 'visitor' && !f.draft && (
         <Button onClick={() => act('revise')}>Rewrite this page</Button>
       )}
-      {w.form !== 'visitor' && <Personal {...props} />}
+      <Personal {...props} />
       <details>
         <summary>Read the source</summary>
         <ReadingSlip {...props} />
@@ -272,17 +277,29 @@ function Kept(props) {
     </div>
   );
 }
-function download(s, notes, finished, paper) {
+function download(s, notes, finished, paper, allowed) {
   const url = URL.createObjectURL(
-    new Blob([paper ? newspaper(s, notes) : plainCopy(s, notes, finished)], {
-      type: 'text/plain;charset=utf-8',
-    })
+    new Blob(
+      [
+        paper === 'visits'
+          ? visitorsBook(s, notes, allowed)
+          : paper
+            ? newspaper(s, notes)
+            : plainCopy(s, notes, finished),
+      ],
+      {
+        type: 'text/plain;charset=utf-8',
+      }
+    )
   );
   const a = document.createElement('a');
   a.href = url;
-  a.download = paper
-    ? 'My-harbour-paper.txt'
-    : (finished ? 'Reading-copy-' : 'My-writing-') + s.work + '.txt';
+  a.download =
+    paper === 'visits'
+      ? 'My-visitors.txt'
+      : paper
+        ? 'My-harbour-paper.txt'
+        : (finished ? 'Reading-copy-' : 'My-writing-') + s.work + '.txt';
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
@@ -331,8 +348,11 @@ export default function Writers({ opening, placeId, onClose }) {
   const unsaved = works.filter((w) => w.pages.some((_, i) => notes[noteKey(w, i)]?.trim()));
   function copy(w = book, finished = false, paper = false) {
     try {
-      download({ ...s, work: w.id, mode: 'invite' }, notes, finished, paper);
-      setCopied('Text copy requested · ' + (paper ? 'Harbour paper' : w.title));
+      download({ ...s, work: w.id, mode: 'invite' }, notes, finished, paper, allowed);
+      setCopied(
+        'Text copy requested · ' +
+          (paper === 'visits' ? 'My visitors' : paper ? 'Harbour paper' : w.title)
+      );
     } catch {
       setCopied('The download did not open. Keep the room open and copy your writing by hand.');
     }
@@ -428,6 +448,7 @@ export default function Writers({ opening, placeId, onClose }) {
     copy: () => copy(),
     clean: () => copy(book, true),
     journal: () => copy(book, true, true),
+    visitors: () => copy(book, true, 'visits'),
     notes,
     point,
     edit,

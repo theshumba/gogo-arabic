@@ -50,6 +50,13 @@ for (const [i, [key, live, done, total]] of state.writing.entries()) {
       key + ' is ahead of the local catalogue'
     );
 }
+let lastStamp = Date.parse(state.stamp);
+for (const [stamp, rev, title, note, score, drafts, live] of state.trail) {
+  assert(Date.parse(stamp) < lastStamp && /^[0-9a-f]{8}$/.test(rev) && title && note);
+  assert([score, drafts, live].every((x) => Number.isInteger(x) && x >= 0));
+  assert(score <= 64 && drafts <= 1850 && live <= drafts);
+  lastStamp = Date.parse(stamp);
+}
 const all = state.steps.flatMap(([, s]) => s);
 const pieces = state.writing.map((r) => r[2]).reduce((s, n) => s + n);
 console.log(

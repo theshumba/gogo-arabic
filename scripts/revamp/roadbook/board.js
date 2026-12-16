@@ -260,6 +260,53 @@
       insert('window', 'Rough target · ' + range);
     }
   }
+  function arrivals(d) {
+    const previous = d.trail || [];
+    $('lookBack').hidden = !previous.length;
+    const sum = (j) => d.writing.reduce((a, r) => a + r[j], 0);
+    const scores = d.steps.flatMap((x) => x[1]).filter((s) => s[0] !== 'W').length;
+    const rows = [[d.stamp, d.release, d.headline, d.note, scores, sum(2), sum(1)], ...previous];
+    $('arrivals').innerHTML = rows
+      .map(([stamp, rev, title, copy, milestones, drafts, live], i) => {
+        const prior = rows[i + 1];
+        const changes = [];
+        const add = (num, word) => {
+          if (num > 0) changes.push(fmt(num) + ' ' + word + (num === 1 ? '' : 's'));
+        };
+        if (prior) {
+          if (rev !== prior[1]) changes.push('Published ' + esc(rev));
+          add(milestones - prior[4], 'game milestone');
+          add(drafts - prior[5], 'new draft');
+          if (live > prior[6]) changes.push(fmt(live - prior[6]) + ' added to play');
+        }
+        const tally = changes.length
+          ? changes.join(' · ')
+          : fmt(drafts) + ' drafts · ' + fmt(milestones) + ' milestones';
+        return (
+          '<li><time>' +
+          time(stamp, false) +
+          '</time><div><strong>' +
+          esc(title) +
+          '</strong><p>' +
+          esc(copy) +
+          '</p><small>' +
+          tally +
+          '</small></div></li>'
+        );
+      })
+      .join('');
+  }
+  const look = $('lookBack');
+  function roll(show) {
+    $('harbour').hidden = !show;
+    look.setAttribute('aria-expanded', String(show));
+    look.textContent = show ? 'Close harbour log' : 'Open harbour log';
+    if (show)
+      $('harbour').scrollIntoView({ block: 'start', behavior: still ? 'instant' : 'smooth' });
+    else look.focus();
+  }
+  look.onclick = () => roll($('harbour').hidden);
+  $('rollUp').onclick = () => roll(false);
   function present(d, manual = false) {
     if (
       !d?.stamp ||
@@ -273,6 +320,7 @@
       insert('now', d.headline);
       insert('note', d.note);
       insert('recent', d.recent);
+      arrivals(d);
       insert('version', 'Published · ' + d.release);
       $('play').href = 'https://theshumba.github.io/gogo-arabic/play/?v=' + d.release + '&quiet';
       refresh();
