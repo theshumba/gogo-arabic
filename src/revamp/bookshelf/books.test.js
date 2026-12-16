@@ -8,10 +8,8 @@ import {
   validBook,
 } from './progress.js';
 import {
-  books,
   targetWords,
   sittingCounts,
-  byId,
   wordGuide,
   available,
   arrange,
@@ -21,6 +19,9 @@ import {
   clues,
   noteWords,
 } from './catalogue.js';
+import { titles, openVolume, titleById, cardFor } from './volumes.js';
+const books = await Promise.all(titles.map(openVolume));
+const byId = new Map(books.map((t) => [t.id, t]));
 const empty = cleanBookshelf(null);
 function memory() {
   const cache = new Map();
@@ -122,7 +123,7 @@ it('checks the complete text, attached glossary, answers and evidence on every p
     expect(t.pages.length).toBeLessThanOrEqual(4095);
     expect(t.wordCount, t.id).toBeGreaterThanOrEqual(60);
     expect(t.chapters.length, t.id).toBe(sittingCounts[t.grade]);
-    if (t.grade > 0 && t.grade <= 3) {
+    if ((t.grade > 0 && t.grade <= 3) || t.id === 'SHE-4-01') {
       expect(t.shortEdition, t.id).toBe(false);
       for (const h of t.chapters)
         expect(h.lines.flatMap((l) => l.words).length, t.id).toBeGreaterThanOrEqual(
@@ -144,6 +145,14 @@ it('checks the complete text, attached glossary, answers and evidence on every p
       ).toBe(true);
     }
     for (const h of t.chapters) {
+      if (h.variant) {
+        const v = h.variant;
+        expect(v.answer).not.toBe(v.miss);
+        const restored = v.line.replace('…', v.answer);
+        good(restored, t.id);
+        good(v.miss, t.id);
+        expect(h.lines[v.at].ar, t.id).toContain(restored);
+      }
       const c = h.check;
       expect(t.pages[h.start].chapter).toBe(h);
       expect(h.lines[c.at]).toBeTruthy();
@@ -240,4 +249,34 @@ it('keeps all three foundation shelves complete and the four hidden books per gr
   const { deck } = noteWords(copy, 1, answer, miss, copy.id + 3);
   expect(deck.map((d) => d.word)).toContain('الْجَمَلَ');
   expect(deck.map((d) => d.word)).toContain('الْجَمَلُ');
+});
+
+it('uses only a title card to choose and resume a long book and can retry a failed opening', async () => {
+  const id = 'SHE-4-01';
+  const t = titleById.get(id),
+    full = byId.get(id);
+  expect(t.pages).toBeUndefined();
+  expect(t.wordCount).toBe(full.wordCount);
+  expect(full.chapters.every((h) => !!h.variant)).toBe(true);
+  const book = { last: id, marks: { [left]: [1, 0, 0, 0], [id]: [34, 0, 0, 1] } };
+  expect(arrange(titles, book, 0)[0]).toBe(t);
+  expect(available(t, {}, null, null, book)).toBe(true);
+  let calls = 0;
+  const other = cardFor([
+    t.heading,
+    t.wordCount,
+    false,
+    async () => {
+      if (++calls === 1) throw Error('no copy');
+      return t.load();
+    },
+  ]);
+  expect(calls).toBe(0);
+  await expect(openVolume(other)).rejects.toThrow('no copy');
+  const fetched = await openVolume(other);
+  expect(fetched.pages[34].pair.ar).toBe(full.pages[34].pair.ar);
+  expect(await openVolume(other)).toBe(fetched);
+  expect(calls).toBe(2);
+  await expect(openVolume({ ...t, wordCount: 1 })).rejects.toThrow('Wrong edition');
+  await expect(openVolume({ ...t, heading: 'stale' })).rejects.toThrow('Wrong volume');
 });

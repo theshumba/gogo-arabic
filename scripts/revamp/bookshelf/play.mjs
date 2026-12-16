@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { firefox } from '../silent-firefox.mjs';
 import { bookshelfKey } from '../../../src/revamp/bookshelf/progress.js';
 import { cardLabel, loosePages } from '../../../src/revamp/bookshelf/binding.js';
-import { byId } from '../../../src/revamp/bookshelf/catalogue.js';
+import { titleById as byId, openVolume } from '../../../src/revamp/bookshelf/volumes.js';
 const port = 3198,
   folder = process.env.GOGO_SHELF_PLAY || '/tmp/gogo-shelf-dec/play';
 mkdirSync(folder, { recursive: true });
@@ -120,6 +120,17 @@ try {
       if (row.test) {
         const offered = paper.locator('.ls-options button');
         await offered.first().waitFor();
+        if (h.variant) {
+          const v = h.variant;
+          if (!h.index) {
+            await tap(v.miss);
+            await paper.getByText(v.why, { exact: true }).waitFor();
+            await tap('Compare the source');
+            await shot('source-' + t.id);
+          }
+          await tap(v.answer);
+          await tap('Find the evidence');
+        }
         if (!h.index) {
           await offered.filter({ hasNotText: h.lines[h.check.at].ar }).first().tap();
           await tap('Compare pages');
@@ -144,6 +155,18 @@ try {
         } else await build(h.check.answer);
       } else {
         await paper.locator('.ls-line').waitFor();
+        if (!i && t.id === 'SHE-4-01') {
+          await tap('Read continuously');
+          await tap('Show all captions');
+          await shot('continuous-' + t.id);
+          assert.equal((await status()).marks[t.id][0], 0);
+          await tap('Page 2 · Read here');
+          await tap('My shelf');
+          await tap('Ribbons');
+          await find(t.title);
+          await paper.getByText(/Page 2 of/).waitFor();
+          await tap('Back a page');
+        }
         if (t.id === 'SHE-3-16' && h.index === 2 && row.within === 1) {
           await paper.locator('.ls-term').filter({ hasText: 'الْجَمَلِ' }).first().tap();
           await paper
@@ -170,7 +193,7 @@ try {
     circle = byId.get('CIR-01');
   try {
     if (process.env.GOGO_BOOK) {
-      const selected = byId.get(process.env.GOGO_BOOK);
+      const selected = await openVolume(byId.get(process.env.GOGO_BOOK));
       await boot(true);
       await tap(selected.isCircle ? 'Evening circle' : 'All books');
       await paper.getByRole('searchbox').fill(selected.title);

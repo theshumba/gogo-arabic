@@ -296,3 +296,16 @@
 .ls-sheet :is(li, .ls-bank p) > .ls-ar {
   display: block;
 }
+
+.ls-leaf + .ls-leaf {
+  border-top: 1px solid var(--ms-page-rule);
+  margin-top: 10px;
+}
+.ls-frame button.ls-place {
+  font-size: 0.88em;
+  border: none;
+  color: inherit;
+  text-decoration: underline;
+  box-shadow: none;
+  background: transparent;
+}

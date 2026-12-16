@@ -4004,4 +4004,10 @@ The wall in the middle of the well does not come down in a night. Jaddah starts 
 
 The first evening has two editions. The longer one has 1,200 words across 50 passages. A reader can leave a bookmark and still go back to the shorter account. The same night only counts once.
 
-Where the story stands, 216 single evenings and the first of 48 serials can be played. The shorter pages are silent drafts.
+### 472. The copyist stays up late
+
+The printed sentence no longer says quite what was on the page the copyist read. With the book open at the right spot it is possible to find the word someone changed. The night copyist has 4,931 words over eight sittings. How to get lost has eight shorter ones.
+
+For someone reading on a small phone, a whole chapter can now unroll on one screen. The ribbon remembers which page to come back to.
+
+Where the story stands, Dima has 63 titles with 161 sittings and 44,230 Arabic words. The next books can be collected from the game’s own files when the reader asks for them.

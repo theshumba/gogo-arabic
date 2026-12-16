@@ -7,7 +7,9 @@ import { loadJournal } from '../thread/journal.js';
 import { hash, canonical } from '../study/text.js';
 import { stall, width, height } from './stall.js';
 import { folio, plateWidth, plateHeight } from './folio.js';
-import { books, available, arrange, stops, nearby } from './catalogue.js';
+import Continuous from './Continuous.jsx';
+import { titles as books, openVolume } from './volumes.js';
+import { available, arrange, stops, nearby } from './catalogue.js';
 import { readBookshelf, changeMark } from './progress.js';
 import { Ar, Reading, Recall, CloseRead, Recommendation } from './Page.jsx';
 import Binding from './Binding.jsx';
@@ -105,7 +107,10 @@ function Summary({ t, mark, enter }) {
         {saved
           ? 'Read'
           : mark
-            ? 'Ribbon · ' + (t.pages[at]?.chapter.name || 'Note for the next reader')
+            ? 'Ribbon · ' +
+              (t.load
+                ? 'Leaf ' + (at + 1)
+                : t.pages[at]?.chapter.name || 'Note for the next reader')
             : t.find
               ? 'Follow the clue'
               : t.reader + ' · ' + t.wordCount + ' words'}
@@ -302,11 +307,19 @@ export default function Bookshelf({ opening, placeId, onClose }) {
   const page = session?.reading ? t.pages[session.at] : null;
   const m = book.marks[t?.id] || [0, 0, 0, 0];
   const drawer = session?.drawer;
-  const count = t?.pages.length;
+  const count = t?.pages?.length;
   const recent = m[1];
   const active = drawer ? 'find' : t?.isCircle ? 'circle' : 'offer';
   const ref = useRef(null);
+  const pending = useRef(0);
+  useEffect(
+    () => () => {
+      pending.current += 1;
+    },
+    []
+  );
   function back() {
+    pending.current += 1;
     if (session) enter(null);
     else if (section !== 'Invitation') choose('Invitation');
     else onClose();
@@ -327,6 +340,19 @@ export default function Bookshelf({ opening, placeId, onClose }) {
     return !!update;
   }
   function start(t, found = false) {
+    if (t.load) {
+      const request = ++pending.current;
+      enter({ t, waiting: true });
+      openVolume(t).then(
+        (full) => {
+          if (request === pending.current) start(full, found);
+        },
+        () => {
+          if (request === pending.current) enter({ t, waiting: true, retry: true });
+        }
+      );
+      return;
+    }
     const old = book.marks[t.id];
     look(-1);
     if (!old && t.find && !found) {
@@ -334,13 +360,16 @@ export default function Bookshelf({ opening, placeId, onClose }) {
       return;
     }
     const values = old || [0, 0, 0, 0];
-    if (!save(t.id, values)) return;
+    if (!save(t.id, values)) {
+      enter(null);
+      return;
+    }
     enter({ t, reading: !values[1], at: Math.min(values[0], t.pages.length), practice: false });
   }
-  function seek(at) {
+  function seek(at, long = session.long) {
     if (at < 0 || at > count) return;
     if (!session.practice && at > m[0] && !save(t.id, [at, 0, 0, m[3]])) return;
-    enter({ ...session, at });
+    enter({ ...session, at, long });
   }
   function finish(choice, typed) {
     const values = [count, choice, Number(typed), m[3]];
@@ -518,6 +547,20 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                   book={book}
                   enter={start}
                 />
+              ) : session.waiting ? (
+                session.retry ? (
+                  <>
+                    <p role="alert">
+                      This book hasn’t opened. Your ribbon is safe. You can try again or choose
+                      another book.
+                    </p>
+                    <button data-nav data-nav-first onClick={() => start(t)}>
+                      Try again
+                    </button>
+                  </>
+                ) : (
+                  <p role="status">Opening the book…</p>
+                )
               ) : drawer ? (
                 <Drawer {...{ t, open, look }} found={() => start(t, true)} />
               ) : session.binding ? (
@@ -541,7 +584,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                   }}
                 />
               ) : page ? (
-                <section key={t.id + session.at}>
+                <section key={t.id + session.at + (session.long ? 'long' : '')}>
                   <small>
                     {t.isCircle
                       ? 'Evening ' + (page.chapter.index + 1) + ' of ' + t.chapters.length
@@ -552,6 +595,8 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                   </small>
                   {page.test ? (
                     <CloseRead t={t} chapter={page.chapter} finish={() => seek(session.at + 1)} />
+                  ) : session.long && !session.recall ? (
+                    <Continuous {...{ t, page, seek }} />
                   ) : (
                     <>
                       {session.recall ? (
@@ -580,6 +625,11 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                           Page {page.within + 1} of {page.chapter.lines.length}
                         </small>
                       </div>
+                      {!session.recall && page.chapter.lines.length >= 5 && (
+                        <button data-nav onClick={() => seek(session.at, true)}>
+                          Read continuously
+                        </button>
+                      )}
                       {!session.recall && page.within === 0 && (
                         <small>Underlined words have a gloss. Tap one or choose Word help.</small>
                       )}

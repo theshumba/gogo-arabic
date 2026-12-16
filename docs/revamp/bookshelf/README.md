@@ -23,3 +23,9 @@ At Home, a reader follows the flour on Mum’s page to a basket, then finds a bo
 Choose Mend loose pages on a completed copy to help Dima restore three passages. The opening words and their neighbours give context. Readers can reveal the entire leaves or English captions, undo one leaf, keep the correctly placed part of a sequence, reread a restored passage, or tackle a different chapter. These are repeat readings of the same pages and add no extra words to the totals.
 
 The first circle is shorter than the proposed 700 words per evening. It has 972 Arabic words across five evenings. This draft contains no classical passages or new recordings. Any title below the proposed reading length in at least one sitting displays Short edition. The remaining titles and circles are in development.
+
+The first Grade 4 book, The night copyist, has 4,931 Arabic words over eight sittings of at least 600 words each. Compare two accounts at Salma’s desk, put the missing word back and check your reading against the original. In the last chapter a single negative changes the way an orchard receives water. Choose Read continuously on a longer chapter to unfold the remaining pages with optional captions. Choosing a numbered page reopens the paced reading at that point. Scrolling leaves the ribbon untouched.
+
+Longer books have a short catalogue card in `editions.js` and a literal local import of a complete text in `stories`. Opening checks the title, word count, length label, drawer and chapter count before moving a bookmark. A missing volume can be retried or left for later. The audit opens every local edition, including those served separately from the library screen.
+
+How to get lost is a shorter Grade 4 edition with 1,763 words across eight sittings. Rafa’s family annotate a guide whose advice keeps travellers from reaching their destination. Reconstruct a torn page, then compare your reading against the one her father brings home.

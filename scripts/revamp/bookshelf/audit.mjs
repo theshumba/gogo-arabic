@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { books, byId } from '../../../src/revamp/bookshelf/catalogue.js';
+import { titles, titleById as byId, openVolume } from '../../../src/revamp/bookshelf/volumes.js';
+const books = await Promise.all(titles.map(openVolume));
 let index = null;
 if (process.env.GOGO_SHELF_INDEX)
   index = new Map(
@@ -45,6 +46,7 @@ for (let i = 0; i <= 7; i++) {
 console.log({
   titles: books.length,
   unique: seen.size,
+  restorations: books.flatMap((t) => t.chapters.filter((h) => h.variant)).length,
   shortEditions: books.filter((t) => t.shortEdition).length,
   sittings: books.flatMap((t) => t.chapters).length,
   setsOfLoosePages: books

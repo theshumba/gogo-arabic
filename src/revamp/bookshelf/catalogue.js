@@ -85,6 +85,12 @@ export function parseBooks(text) {
             };
             chapters.push(chapter);
             break;
+          case '^':
+            check(6);
+            if (chapter.variant || chapter.check || b.split('…').length !== 2 || c === d)
+              throw Error(id + ' invalid reading');
+            chapter.variant = { ask: a, line: b, answer: c, miss: d, why: e, at: Number(f) - 1 };
+            break;
           case '!':
             check(7);
             chapter.check = {
@@ -118,7 +124,13 @@ export function parseBooks(text) {
         !chapters.length ||
         !yes ||
         !no ||
-        chapters.some((h) => !h.check || !h.lines[h.check.at]) ||
+        chapters.some(
+          (h) =>
+            !h.check ||
+            !h.lines[h.check.at] ||
+            (h.variant &&
+              !h.lines[h.variant.at]?.ar.includes(h.variant.line.replace('…', h.variant.answer)))
+        ) ||
         pages.length > lastBookPage
       )
         throw Error(id + ' missing section');
@@ -178,10 +190,9 @@ export function nearby(opening, placeId) {
   return Math.max(0, WORLDS.indexOf(worldOf(placeId)));
 }
 export function arrange(items, book, region) {
-  const last = byId.get(book.last);
   const rank = (t) => {
     const m = book.marks[t.id];
-    if (t === last && m && !m[1]) return -2;
+    if (t.id === book.last && m && !m[1]) return -2;
     if (m && !m[1]) return -1;
     if (m?.[1]) return 50;
     return (t.region === region ? 0 : 10) + (t.isCircle ? 0 : t.grade) + (t.find ? 8 : 0);

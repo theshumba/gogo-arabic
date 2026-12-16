@@ -123,10 +123,10 @@ export function Recall({ line, t, leave }) {
   );
 }
 export function CloseRead({ t, chapter, finish }) {
-  const [stage, turn] = useState('proof'),
+  const [stage, turn] = useState(chapter.variant ? 'variant' : 'proof'),
     [slip, warn] = useState(false),
     [help, show] = useState(false);
-  const { check, lines } = chapter;
+  const { check, lines, variant: v } = chapter;
   const seed = t.id + chapter.index;
   const panes = clues(chapter, seed);
   const root = useRef(null);
@@ -146,6 +146,46 @@ export function CloseRead({ t, chapter, finish }) {
   const passage = lines[check.at];
   return (
     <section ref={root} className="ls-proof">
+      {stage === 'variant' && (
+        <>
+          <small>At the copyist’s desk · Page {v.at + 1}</small>
+          <h3>{v.ask}</h3>
+          <p lang="ar" className="ls-line" dir="rtl">
+            {v.line}
+          </p>
+          <div className="ls-options">
+            {mix([v.answer, v.miss], seed + 'edition').map((word, i) => (
+              <button
+                key={word}
+                data-nav
+                data-nav-first={!i || undefined}
+                onClick={() => choose(word === v.answer, 'restored')}
+              >
+                <Ar>{word}</Ar>
+              </button>
+            ))}
+          </div>
+          {slip && <p role="status">{v.why}</p>}
+          <button data-nav aria-expanded={help} onClick={() => show(!help)}>
+            {help ? 'Close the source' : 'Compare the source'}
+          </button>
+          {help && <Reading line={lines[v.at]} t={t} />}
+        </>
+      )}
+      {stage === 'restored' && (
+        <>
+          <small>Restored · Page {v.at + 1}</small>
+          <p lang="ar" className="ls-line" dir="rtl">
+            {v.line.split('…')[0]}
+            <strong>{v.answer}</strong>
+            {v.line.split('…')[1]}
+          </p>
+          <p>{v.why}</p>
+          <button data-nav data-nav-first className="ls-next" onClick={() => turn('proof')}>
+            Find the evidence
+          </button>
+        </>
+      )}
       {stage === 'proof' && (
         <>
           <small>{t.isCircle ? 'At the table' : 'A folded corner'}</small>
