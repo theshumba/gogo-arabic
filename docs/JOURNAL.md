@@ -3664,4 +3664,8 @@ Yusra has lost her voice. She still knows how to make a roomful of children lean
 
 Firyal follows a moving address, Tamim discovers how six pieces can leave five rounds on a shelf and Rafi solves a problem for a family trying to sleep. There is one brown thread in Haniya’s wool.
 
-Where the story stands, the first hundred of the hundred and sixty returned cases have reached the game. All twenty Camp cases can be opened on foot. Every one has a private choice of two lasting changes. These are draft texts and these counts do not give a duration.
+### 407. From the kitchen to the post desk
+
+The picture book of the release now goes to the loom, past the outpost and into the sorting room. The Camp visit includes an answer in Arabic about a full cup, sent to the host.
+
+Where the story stands, these are the routes for the next edition. The published game still ends its collection of cases in Farmland.

@@ -64,6 +64,7 @@ try {
         marketArrivalReady: true,
         marketMasterPassed: true,
         farmVillageReady: true,
+        campWelcomeReady: true,
         delivered: true,
         bread: true,
       };
@@ -204,6 +205,42 @@ try {
         await btn('Deliver message');
         await page.getByText(/Delivered to Asma/).waitFor();
         await btn('All papers');
+        await find.fill('');
+        await page.getByLabel('Choose a district').selectOption('camp');
+        await find.fill('ملح في الشاي');
+        await page.locator('[data-file="saltTea"]').click();
+        await btn(/Open first/);
+        await btn(/Next note/);
+        await btn('Show meanings');
+        await page.getByText('My first cup is still full.').waitFor();
+        await page.waitForTimeout(900);
+        await shot('salt-tea');
+        await page.locator('[data-pick="0"]').click();
+        await box.fill('ما زال الفنجان الأول مملوءا');
+        await btn('Deliver message');
+        await page.getByText(/Delivered to The host/).waitFor();
+        await btn('All papers');
+      }
+      if (label === 'Letters') {
+        await btn('Long letters');
+        await btn(/^Khadija$/);
+        await page.locator('.ink-open').waitFor();
+        await page.waitForTimeout(450);
+        await shot('long-post');
+        await page.locator('.ink-open').click();
+        await btn(/Find a word/);
+        await page
+          .locator('.ink-margin')
+          .getByRole('button', { name: 'حَتَّى', exact: true })
+          .click();
+        await page
+          .getByText(/connects an action/)
+          .first()
+          .waitFor();
+        await page.waitForTimeout(450);
+        await shot('falls-post');
+        await btn(/^All letters$/);
+        await btn(/^Short letters$/);
       }
       if (label === 'Promises') {
         await page.locator('[data-knot="HOME-1"]').click();
@@ -221,6 +258,10 @@ try {
         await btn(/^Aids$/);
         await btn(/^Reading light$/);
         await shot('lamps');
+        await btn(/^Loom$/);
+        await page.locator('.wc-thread-jobs').waitFor();
+        await page.waitForTimeout(550);
+        await shot('loom');
         await btn(/^Harbour$/);
         await btn('Start commission');
         await page.locator('.wc-street').waitFor();
@@ -379,6 +420,11 @@ try {
       }
       if (label === 'Expeditions') {
         await btn('Explore on foot');
+        await btn('Beyond the outpost');
+        await page.locator('.erx .ef-country').waitFor();
+        await page.waitForTimeout(570);
+        await shot('survey');
+        await btn(/^Back to field$/);
         await page.keyboard.press('ArrowUp');
         await page.waitForTimeout(350);
         await shot('paths');

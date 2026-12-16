@@ -29,6 +29,7 @@ const places=[
  ['painted','One small mark','Add the vowel that gives the word its meaning. The word tray has all three readings.'],
  ['returned','Two copies on a cart','A reader borrowed one book. Two came back. Find out what happened, then decide where the new book belongs.'],
  ['pottery','A crack in the cup','In the Marketplace, choose The cracked cup. Read two accounts and explain in Arabic what the porter and the potter both saw.'],
+ ['salt-tea','Eleven full cups','Open Salt in the tea in Camp. Find out which word went missing before you send your message.'],
  ['whistle','By the jar or from it?','Open Farmland in The reading room. Look for The jar that hisses. Help Asma tell the cook where the whistle came from.'],
  ['Wardrobe','From the chest','The chest in the bedroom opens the wardrobe. Choose a fabric, change the stitching and try a parcel delivery. Choose Wear outfit to see it on the road.'],
  ['walking','Tend the garden','After Mum gives you the errand, open Homestead and choose Walk. Tap twice on a plot to use it.'],
@@ -37,6 +38,7 @@ const places=[
  ['pastries','A tray of pastries','Under Kitchen choose Fit a tray. You can turn a piece or lift the last one off. Leaving the kitchen saves your work.'],
  ['jugs','Pour a drink','Choose Measure a drink. Pour into the other jugs until the liquid meets every mark.'],
  ['lamps','Fit a reading light','The Aids tab in Wardrobe offers devices for seven parts of your outfit. Choose how you want the lamp to work.'],
+ ['loom','A pattern for your hem','In Wardrobe, open Loom. Read the three labels and fit the coloured threads. The maker will know you by your hem.'],
  ['quay','A commission across the water','In Wardrobe, choose Harbour. Carry goods from the counter to the right family. The short road is not always the easiest one.'],
  ['house','Choose a place for the tea table','Under Home, choose a room and walk inside. Invite someone for the day and keep a page from their visit.'],
  ['village-walk','Take a parcel down the street','In Homestead, choose Village. Walk to your neighbour, listen to the request and find the label that matches.'],
@@ -52,6 +54,7 @@ const places=[
  ['stable','An errand for the keepers','At the yard, read the slip, collect what it asks for and meet the keeper. Follow tomorrow’s news for another job.'],
  ['keeper','An outing for two','In Field guide, choose League. Ask Moss to wait by the sign before carrying on.'],
  ['projection','A seat by the glass','Open Gallery. Follow the current to focus on your own records, or try the practice glass.'],
+ ['survey','The path beyond the outpost','Enter the Field under Expeditions and look beyond the outpost. Your readings at the landmark matter again inside the vault.'],
  ['paths','Cross the islands','Open Expeditions and choose Explore on foot. Follow a path to a marker.'],
  ['port','Take an order','In Expeditions, visit Port and walk to the work yard. Find the reply someone needs and bring it back.'],
  ['quarter','A wall and a memory','Choose Quarter at a landing. Help a keeper put a picture back together or take a task to a neighbour on the back streets.'],
@@ -64,6 +67,8 @@ const places=[
  ['Careers','A shift in town','Choose a background and use the words you know to fill an order.'],
  ['workshop','The first ferry','Open Workshop in Careers. Choose a speciality, learn its tools and earn something for the wall.'],
  ['first-order','A morning shift','Walk to the next station and read the labels. A second player can join in on the same device.'],
+ ['long-post','Four replies to Khadija','Choose Long letters from the inbox. Begin at the falls or ask Sami about his hen.'],
+ ['falls-post','Khadija’s plant','Find a word in the letter, then send a reply. Khadija will pick up the thread at the place you left it.'],
  ['Letters','A stamp for the first letter','Pass the village trial. Your reply can change a later letter.']
 ];
 const link=(name,values)=>'<a download="'+name+'.csv" href="data:text/csv;charset=utf-8;base64,'+Buffer.from('\ufeff'+values).toString('base64')+'">'+name.replaceAll('-',' ')+'</a>';
