@@ -386,3 +386,6 @@
   .journey-menu .pause-status .pause-count { line-height:1.45; }
   .journey-menu .pause-list { padding:15px; }
 }
+.revamp .keep-game { font:clamp(14px,calc(15 * var(--t)),21px)/1.55 var(--font-ui); max-height:calc(100dvh - 42px); overflow:auto; touch-action:pan-y }
+.revamp .keep-game progress {width:100%;height:18px;accent-color:var(--accent-dark)}
+.revamp .settings-actions {flex-wrap:wrap}

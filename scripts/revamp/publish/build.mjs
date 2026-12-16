@@ -1,4 +1,5 @@
 import { build } from 'vite';
+import { makeOffline } from './pack.mjs';
 import { wildlifeAssets } from '../../../src/revamp/nature/assets.js';
 import react from '@vitejs/plugin-react';
 import { createHash } from 'node:crypto';
@@ -89,5 +90,6 @@ for (const name of readdirSync(join(outDir, 'assets')).filter((n) => n.endsWith(
     'Unexpected private content in ' + name
   );
 }
+makeOffline(outDir,base);
 console.log('Checked', Object.keys(clips).length, 'V4 recordings. Release directory');
 console.log(outDir);

@@ -16,6 +16,7 @@ function fixture() {
     [key('look'), 'kufi'],
     [key('place'), JSON.stringify({ id: 'bakery', position: { x: 3, y: 4, dir: 'left' } })],
     [key('post-v1'), '{"village":1}'],
+    [key('practice-v1'), '{"units":{"care":7},"seen":{"care":5}}'],
     [key('pages-seen'), '["market"]'],
     ['different-game', 'private'],
     [key('settings'), '{"largeText":true}'],
@@ -45,6 +46,7 @@ it('keeps three named copies and restores a different browser without changing i
   const next = fixture();
   next.f.set(key('post-v1'), '{"village":0}');
   next.f.set(key('look'), 'bare');
+  next.f.delete(key('practice-v1'));
   next.f.set(key('journey-pinned'), 'spring');
   const old = snapshot(freshOpeningLearning(), next.storage);
   let loaded;
@@ -59,6 +61,7 @@ it('keeps three named copies and restores a different browser without changing i
   expect(loaded.facts.errand).toBe(true);
   expect(next.f.get(key('post-v1'))).toContain('1');
   expect(next.f.get(key('look'))).toBe('kufi');
+  expect(JSON.parse(next.f.get(key('practice-v1'))).units.care).toBe(7);
   expect(next.f.has(key('journey-pinned'))).toBe(false);
   expect(next.f.get(key('sound-off'))).toBe('1');
   expect(next.f.get('different-game')).toBe('private');

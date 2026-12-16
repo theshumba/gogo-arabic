@@ -3240,4 +3240,10 @@ There is enough flour, oil and salt for a first meal. When the village mill sent
 
 There are five rooms to arrange. The workshop has 156 furniture designs and 24 things to stand on them. Ten patterns and twenty finishes give 31,200 front views. A player can tend bees, visit the ranch or walk to fourteen foraging spots. The 440 crop names include cultivars. The kitchen has 81 household dishes, 1,104 seasonal pairings and 1,320 simpler preparations. A total of 1,185 ingredient lists differ before counting the simpler dishes. A cook can hang a ribbon for the daily contest. The word game at home has no entry fee and no stakes.
 
-Where the story stands, supplies are linked to a project at home. The next connection is to let a trade remember the work you did for yourself.
+### 339. Pack the road
+
+Settings in the Pages edition now offers Offline play. A learner can keep a local copy on purpose. The installer reads the same list of pictures, voices, words and places as the public release. The first pack contained 1,689 files in thirteen bundles, just under 30 MB to download. Each bundle is checked before the new edition takes the old one’s place. A different browser still needs a journey copy to carry the learner’s progress.
+
+A damaged download was refused, cancellation left no active copy and the next download finished. We shut off the local server and opened a fresh Firefox tab with the connection off. Continue, the long table, the map at the palace gates and Mum's actual recording worked, including partial requests for audio. Removing the downloaded game left the save in place. No private browser profiles were used.
+
+Where the story stands, the offline copy is ready in the release build. The public edition at this point is 63f4faa7. The next release includes the download control and the trade links.

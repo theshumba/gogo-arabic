@@ -1,5 +1,7 @@
 import { useRef, useState } from 'react';
 import { useSettings, writeSettings, TEXT_SPEEDS, TEXT_SPEED_ORDER } from './settings.js';
+import { Offline } from '../keepsake/Offline.jsx';
+import { offlineEdition } from '../keepsake/offline.js';
 import { Shelf } from '../keepsake/Shelf.jsx';
 import { useNavKeys } from './keys.js';
 
@@ -44,6 +46,7 @@ export function SettingsScreen({ sound, onClose, over, opening, onRestore }) {
   });
   const toggleSound = () => { sound?.setMuted(!muted); setMuted(!muted); };
 
+  if (shelf==='offline') return <Offline over={over} onClose={()=>setShelf(false)}/>;
   if (shelf) return <Shelf over={over} opening={opening} onClose={()=>setShelf(false)} onRestore={onRestore}/>;
   return (
     <div className={over ? 'screen-dim' : 'screen-night'}>
@@ -60,6 +63,7 @@ export function SettingsScreen({ sound, onClose, over, opening, onRestore }) {
           <Switch id="calmTrials" label="Trials without a timer first" note="Every trial offers the calm way first. You can still choose a timer." on={settings.calmTrials} onToggle={() => writeSettings({ calmTrials: !settings.calmTrials })} />
           <Switch id="largeText" label="Larger text" note="Bigger letters in the text box, menus and word book." on={settings.largeText} onToggle={() => writeSettings({ largeText: !settings.largeText })} />
           <Switch id="reducedMotion" label="Reduce motion" note="Text appears at once. No fades, flicker or swimming fish." on={settings.reducedMotion} onToggle={() => writeSettings({ reducedMotion: !settings.reducedMotion })} />
+          {offlineEdition()&&<button type="button" data-nav className="srow" onClick={()=>setShelf('offline')}><span className="srow-text"><span className="srow-label">Offline play</span><span className="srow-note">Keep pictures, voices and the game on this device.</span></span><i className="tri tri-r" /></button>}
         </div>
         <div className="settings-actions">{opening && <button type="button" className="pbtn" data-nav onClick={()=>setShelf(true)}>Journey copies</button>}<button type="button" className="pbtn primary" data-nav onClick={onClose}>Back</button></div>
       </div>

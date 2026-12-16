@@ -18,6 +18,7 @@ export const portable = [
   'post-v1',
   'beacons-v1',
   'careers-v1',
+  'practice-v1',
   'expeditions-v1',
   'field-guide-v1',
   'homestead-v1',
@@ -132,6 +133,12 @@ function checkField(key, value) {
     valid(record(data.visited) && record(data.done) && record(data.health));
   if (key === 'beacons-v1') valid(record(data.results) && Number.isInteger(data.runner));
   if (key === 'vault-v1') valid(record(data.bests) && Number.isInteger(data.course));
+  if (key === 'practice-v1')
+    for (const values of [data.units, data.seen]) {
+      valid(
+        record(values) && Object.values(values).every((n) => Number.isSafeInteger(n) && n >= 0)
+      );
+    }
   if (key === 'careers-v1') valid(record(data.books));
 }
 export function snapshot(opening, storage = globalThis.localStorage) {
