@@ -3119,4 +3119,12 @@ The game already had written orders for six trades. Only three orders per trade 
 
 The names of the voice files were in the catalogue. The recordings themselves were missing. For now these are reading activities with help, pending language review.
 
-Where the story stands, all six trades can share a save. The Spring bank still needs a stronger path to the water.
+### 321. The dry channel
+
+A path of pale stones now turns from the herb beds towards the falls. The channels beside it fill and the beds flower. At home two small straps show above the rim of the well. The boards at the bakery door move apart as you step through.
+
+At the dry channel a traveller learning by ear was asked nothing. The game had been looking only for words taught by reading. Farther up the road, some perfectly good recordings were sitting under the names of their districts. Connecting those names brought back another 169 trial words with local audio. Others are still missing. The player can read the prompt instead. The listening record stays separate.
+
+At the farm Lubna shows you the two gates. When you get back to Hamid the garden is full. Which way does the water go now? Each of the 36 districts from the Marketplace to the Palace now ends its errand with a question drawn from the Arabic taught along the way. The pond can point you to the person you left halfway through an errand.
+
+Where the story stands, the local opening reaches Sami, and the later districts have a reason to use their words. The length of a whole journey still needs evidence from learners.

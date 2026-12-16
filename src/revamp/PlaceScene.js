@@ -62,6 +62,7 @@ export class PlaceScene extends Phaser.Scene {
     this.add.image(0, 0, `ground:${place.id}`).setOrigin(0).setDepth(-1e6);
 
     this.moving = [];
+    this.shutters = [];
     place.objects.forEach((o, index) => {
       const texture = o.canvas ? `sun:${place.id}:${index}` : `objects:${place.id}`;
       if (o.canvas && !this.textures.exists(texture)) this.textures.addCanvas(texture, o.canvas);
@@ -71,12 +72,24 @@ export class PlaceScene extends Phaser.Scene {
       const image = this.add.image(o.x, o.y, texture, `o${index}.0`).setOrigin(0).setDepth(o.depth);
       o.image = image;
       // Things that move (water, fire, cloth) cycle their frames; each starts at its own point.
-      if (rects.length > 1) this.moving.push({ image, index, count: rects.length, ms: 1000 / (o.fps || 6), t: (o.x * 7 + o.y * 13) % 997 });
+      if (o.doorX != null) this.shutters.push({ x:o.doorX, image, index });
+      else if (rects.length > 1) this.moving.push({ image, index, count: rects.length, ms: 1000 / (o.fps || 6), t: (o.x * 7 + o.y * 13) % 997 });
     });
 
     this.allPeople = place.people.map((p) => this.createPerson(p));
     this.applyFacts();
-    const start = this.arrival || place.start;
+    let start = this.arrival || place.start;
+    // A wandering neighbour may have returned to the square where a save was made.
+    // Pick the nearest free square without moving the conversation or any collision.
+    if (this.blocked(start.x,start.y,'player')) {
+      const candidates=[];
+      for(let y=0;y<place.height;y++)for(let x=0;x<place.width;x++){
+        if (!this.blocked(x,y,'player') && !this.doors.has(key(x,y)))
+          candidates.push({x,y,dir:start.dir});
+      }
+      const distance = p => Math.abs(start.x-p.x)+Math.abs(start.y-p.y);
+      start=candidates.sort((a,b)=>distance(a)-distance(b))[0] || place.start;
+    }
     this.walker = new NativeGridWalker({ ...start }, (x, y) => this.blocked(x, y, 'player'), (pos) => this.arrived(pos));
     this.player = this.add.sprite(0, 0, 'cast').setOrigin(0);
     this.drawWalker(this.player, this.walker, this.playerRow);
@@ -388,6 +401,12 @@ export class PlaceScene extends Phaser.Scene {
     const busy = this.frozen || this.leaving;
     const direction = busy ? null : this.heldDirection();
     this.walker.tick(delta, direction, Boolean(this.keys.SHIFT.isDown), () => !this.frozen && !this.leaving);
+    for(const door of this.shutters){
+      const {x,y}=this.walker.display;
+      const d=Math.abs(x-door.x)+Math.abs(y-5);
+      const frame=this.reducedMotion ? (d<1 ? 4 : 0) : Math.max(0,Math.round(4*(1-d)));
+      door.image.setFrame('o'+door.index+'.'+frame);
+    }
     if (this.pendingFace && !this.walker.motion && !this.walker.path.length && !busy) {
       const { dir, act, x, y, look } = this.pendingFace;
       if (this.walker.position.x === x && this.walker.position.y === y) {

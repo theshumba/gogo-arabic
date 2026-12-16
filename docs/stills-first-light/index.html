@@ -5,7 +5,7 @@
 </style><h1>The first morning</h1><p>GoGo Arabic · Open a picture to see the full map. <a href="http://127.0.0.1:3131/play">Play in Firefox</a></p>
 <script>
 for(const [id,label] of Object.entries({'village-corner':'The two streets',bedroom:'A glimpse of the awning',downstairs:'An empty basket',bakery:'The first batch',spring:'Behind the water','spring-cave':'The moon on the wall'})){
- document.body.insertAdjacentHTML('beforeend','<h2>'+label+'</h2><section>'+['before','after'].map(k=>{
- const file='png/'+id+'-'+k+'.png';return '<figure><figcaption>'+(k==='before'?'Old look':'New look')+'</figcaption><a href="'+file+'"><img src="'+file+'" alt="'+label+' '+k+'"></a></figure>'}).join('')+'</section>')
+ document.body.insertAdjacentHTML('beforeend','<h2>'+label+'</h2><section>'+['before','after',...(['spring','village-corner'].includes(id)?['return']:[])].map(k=>{
+ const file='png/'+id+'-'+k+'.png';return '<figure><figcaption>'+(k==='before'?'Old look':k==='return'?'When the water returns':'New look')+'</figcaption><a href="'+file+'"><img src="'+file+'" alt="'+label+' '+k+'"></a></figure>'}).join('')+'</section>')
 }
 </script></html>

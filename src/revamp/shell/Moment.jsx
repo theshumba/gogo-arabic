@@ -3,7 +3,7 @@ import { store } from '../../store/store.js';
 import { WORDS, LETTERS, wordModality } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
 import { litWord } from '../../../experiments/five/shared/learning.js';
-import { hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningLetter, recordOpeningExchange, answerOpeningTrial } from '../../store/slices/openingSlice.js';
+import { useWrittenPrompt, hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningLetter, recordOpeningExchange, answerOpeningTrial } from '../../store/slices/openingSlice.js';
 import { taughtOpeningDistractors } from '../../data/opening/questionChoices.js';
 import { TextBox } from './TextBox.jsx';
 import { PageEarned } from './PageEarned.jsx';
@@ -20,6 +20,12 @@ const profile = () => store.getState().opening?.profile || 'beginner';
 export function phrasePage(who, whoAr, id) {
   const p = PHRASES[id];
   return { who, whoAr, ar: p.ar, tr: profile() === 'reader' ? undefined : p.tr, en: profile() === 'reader' ? undefined : p.en, sound: id };
+}
+
+function Picture({id, prompt=false}) {
+  const [missing,setMissing]=useState(false);
+  if(missing)return prompt ? <div className="tb-note">{WORDS[id].en}</div> : null;
+  return <img className={prompt?'tb-picture':'choice-picture'} src={ICONS+'word-'+id+'.png'} alt="" onError={()=>setMissing(true)}/>;
 }
 
 function Box({ who, whoAr, children, onPlay }) {
@@ -64,7 +70,7 @@ function Choice({ step, onDone }) {
   },[]);
   // No option is lit until the player moves between them, so nothing looks like a hint.
   const [focus, setFocus] = useState(step.firstLit ?? -1);
-  useEffect(() => { if (step.sound) playWord(step.sound, step.ar || '', step.who); return () => stopWord(); }, [step.sound, step.ar]);
+  useEffect(() => { if (step.sound) playWord(step.sound, step.ar || step.silentWord || '', step.who); return () => stopWord(); }, [step.sound, step.ar]);
   const pick = (option) => {
     attempt?.finish();
     stopWord();
@@ -77,7 +83,7 @@ function Choice({ step, onDone }) {
       if (['ArrowRight', 'ArrowDown'].includes(e.key)) setFocus((f) => (f + 1) % options.length);
       if (['Space', 'Enter', 'KeyZ'].includes(e.code)) { e.preventDefault(); if (focus >= 0) pick(options[focus]); }
       if(e.code==='KeyR' && !e.repeat && options[focus]?.voice) preview(options[focus]);
-      else if (e.code === 'KeyR' && step.sound) playWord(step.sound, step.ar || '', step.who);
+      else if (e.code === 'KeyR' && step.sound) playWord(step.sound, step.ar || step.silentWord || '', step.who);
     };
     const release = e => {if(e.code==='KeyR')attempt?.release();};
     window.addEventListener('keyup',release);
@@ -85,9 +91,9 @@ function Choice({ step, onDone }) {
     return () => {window.removeEventListener('keydown', onKey); window.removeEventListener('keyup',release);};
   });
   return (
-    <Box who={step.who} whoAr={step.whoAr} onPlay={step.sound && !quiet() ? () => playWord(step.sound, step.ar || '', step.who) : null}>
+    <Box who={step.who} whoAr={step.whoAr} onPlay={step.sound && !quiet() ? () => playWord(step.sound, step.ar || step.silentWord || '', step.who) : null}>
       {step.counter && <div className="tb-counter">{step.counter}</div>}
-      {step.picture && <img className="tb-picture" src={`${ICONS}word-${step.picture}.png`} alt="" />}
+      {step.picture && <Picture id={step.picture} prompt/>}
       {step.lit && <div className="tb-word" lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: step.lit }} />}
       {step.ar && !step.lit && <div className="ar-line on" lang="ar" dir="rtl">{step.ar.split(/\s+/).map((word,j)=><span key={j} className="reply-word" style={{animationDelay:(j*135)+'ms'}}>{j?' ':''}{word}</span>)}</div>}
       {missing && <div className="tb-note">Recording unavailable. {step.silentWord && <bdi lang="ar">{step.silentWord}</bdi>}</div>}
@@ -97,7 +103,7 @@ function Choice({ step, onDone }) {
           <div className="answer-pair" key={o.key || o.label}>
           <button type="button" data-answer={o.key} className={`choice${i === focus ? ' on' : ''}${o.ar ? ' is-ar' : ''}`}
             onPointerDown={(e) => { e.stopPropagation(); pick(o); }} onMouseEnter={() => setFocus(i)}>
-            {o.picture && <img className="choice-picture" src={`${ICONS}word-${o.picture}.png`} alt="" />}
+            {o.picture && <Picture id={o.picture}/>}
             {o.ar ? <span lang="ar" dir="rtl">{o.ar.split(/\s+/).map((word,j)=><span key={j} className="reply-word" style={{animationDelay:(j*135)+'ms'}}>{j?' ':''}{word}</span>)}</span> : o.label}
             {o.tr && <small>{o.tr}</small>}
           </button>
@@ -122,7 +128,7 @@ function expand(step) {
   if (step.kind === 'lesson') {
     // See and hear, then connect the word to its picture (the see, hear, connect, practise steps).
     const id = step.word, word = WORDS[id], modality = quiet() && !s.words?.[id]?.primary ? 'read' : wordModality(s, id);
-    const decoys = shuffled(taughtOpeningDistractors(s, id, 'read')).slice(0, 2);
+    const decoys = shuffled(taughtOpeningDistractors(s, id, modality)).slice(0, 2);
     const token = crypto.randomUUID();
     return [
       { kind: 'page', page: { who: step.who, whoAr: step.whoAr, en: step.intro || `This is ${word.en}.`, voiceSpeaker: 'Narrator' } },
@@ -132,7 +138,7 @@ function expand(step) {
       !decoys.length
         ? {kind:'run', run:()=>store.dispatch(answerOpeningWord({id,modality,correct:true,assisted:true,at:Date.now(),token,context:step.context}))}
         : { kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: id, en: 'Which word is this?',
-        options: [{ key: id, ar: word.ar, tr: s.profile === 'reader' ? undefined : word.tr }, ...decoys.map((d) => ({ key: d, ar: WORDS[d].ar, tr: s.profile === 'reader' ? undefined : WORDS[d].tr, correct: false, gentle: `That is ${WORDS[d].en}. Try again.` }))],
+        options: [{ key: id, ar: word.ar, voice:id, tr: s.profile === 'reader' ? undefined : word.tr }, ...decoys.map((d) => ({ key: d, ar: WORDS[d].ar, voice:d, tr: s.profile === 'reader' ? undefined : WORDS[d].tr, correct: false, gentle: `That is ${WORDS[d].en}. Try again.` }))],
         onPick: () => store.dispatch(answerOpeningWord({ id, modality, correct: true, assisted: true, at: Date.now(), token, context: step.context })) } },
     ];
   }
@@ -157,23 +163,29 @@ function expand(step) {
     // (hear it, pick the picture). In a trial a wrong pick is recorded, never shamed.
     const id = step.word, word = WORDS[id], modality = s.words?.[id]?.primary || wordModality(s, id);
     const decoys = shuffled(taughtOpeningDistractors(s, id, modality)).slice(0, 2);
+    // Mixed sound settings can leave one word alone in its group. Every taught
+    // word has appeared in writing, so use a written contrast in that case.
+    const mixed = !decoys.length;
+    if(mixed)decoys.push(...shuffled(Object.keys(s.words).filter(k=>s.words[k]?.taughtAt && WORDS[k] && WORDS[k].ar!==word.ar && WORDS[k].en!==word.en)).slice(0,2));
     const token = crypto.randomUUID();
     // With nothing to choose between yet, it is practice with support, not recall (Codex's rule).
-    const limited = !decoys.length && !step.trial;
+    if (!decoys.length && !step.trial) return [
+      {kind:'page',page:{word,wordId:id}},
+      {kind:'run',run:()=>store.dispatch(answerOpeningWord({id,modality,correct:true,assisted:true,at:Date.now(),token,context:step.context||'review'}))}
+    ];
     const record = (correct, missing) => {
-      // Quiet matching is reading support, never a claim of unaided listening.
-      const silent = modality === 'listen' && (quiet() || missing);
-      const at = Date.now();
-      if (limited) { store.dispatch(answerOpeningWord({ id, modality, correct: true, assisted: true, at, token, context: step.context || 'review' })); return; }
-      if (step.trial) store.dispatch(answerOpeningTrial({ id, correct, assisted: silent, at, token, context: 'trial' }));
-      else store.dispatch(answerOpeningWord({ id, modality, correct, assisted: silent, at, token, context: step.context || 'review' }));
+      const written = modality === 'listen' && (quiet() || missing || mixed);
+      if(written)store.dispatch(useWrittenPrompt(id));
+      const answer={id,correct,assisted:!decoys.length,at:Date.now(),token};
+      if (step.trial) store.dispatch(answerOpeningTrial({ ...answer, context: 'trial' }));
+      else store.dispatch(answerOpeningWord({ ...answer, modality:written?'read':modality, context: step.context || 'review' }));
     };
-    const read = modality === 'read';
+    const read = modality === 'read' || mixed;
     const option = (k, correct) => (read
       ? { key: k, ar: WORDS[k].ar, correct: true, isRight: correct }
       : { key: k, label: WORDS[k].en, picture: k, correct: true, isRight: correct });
     return [{ kind: 'choice', step: { who: step.who, whoAr: step.whoAr, picture: read ? id : undefined, sound: read ? undefined : id, ar: !read && quiet() ? word.ar : '', silentWord: !read ? word.ar : undefined,
-      en: limited ? `Learn another word before practising ${word.en} from memory. Hear it once more.` : step.prompt || (read ? 'Which word is this?' : quiet() ? 'Which picture matches?' : 'Listen. Which is it?'), counter: step.counter,
+      en: step.prompt || (read ? 'Which word is this?' : 'Which meaning matches?'), counter: step.counter,
       options: [option(id, true), ...decoys.map((d) => option(d, false))],
       onPick: (o) => record(o.isRight, o.missing),
       // The last right answer of a master's challenge: every master's page arrives here, before their closing line.
@@ -185,7 +197,7 @@ function expand(step) {
   if (step.kind === 'ask') {
     // A trial question: with calm trials on (Settings, the default), the way without a timer comes first and is lit.
     const calmFirst = getSettings().calmTrials && step.options?.some((o) => o.key === 'calm');
-    return [{ kind: 'choice', step: { ...step, keepOrder: true, options: trialOptions(step.options, calmFirst), firstLit: calmFirst ? 0 : undefined } }];
+    return [{ kind: 'choice', step: { ...step, keepOrder: step.keepOrder ?? true, options: trialOptions(step.options, calmFirst), firstLit: calmFirst ? 0 : undefined } }];
   }
   return [step];
 }

@@ -2,6 +2,7 @@
 import { store } from '../../store/store.js';
 import { setOpeningFact } from '../../store/slices/openingSlice.js';
 import { WORDS, openingDueWords } from '../../data/opening/learning.js';
+import { districtHint } from './district.js';
 import { WORLDS } from '../atlas.js';
 import { trades, progress, workDone } from './work.js';
 import { MANUSCRIPT_PAGES } from './manuscript.js';
@@ -57,8 +58,22 @@ export function nextMorning(o, place) {
   if (next) {
     const world = WORLDS[next.n - 1];
     const district = world.districts.find((d) => !f[d.fact]);
-    if (district)
-      return world.en + ' · ' + district.en + '. Meet the teacher there for your next errand.';
+    if (district) {
+      const teachers = {
+        souk: 'Hassan',
+        scholars: 'Ibrahim',
+        caravan: 'Captain Rashid',
+        libraryEntrance: 'Huda',
+        binders: 'Rafiq',
+        catalogue: 'Dima',
+        script: 'Tasnim',
+        observatory: 'Hani',
+        archives: 'Latif',
+      };
+      const hint =
+        districtHint(district.fact, o) || 'Find ' + (teachers[district.id] || 'the teacher') + '.';
+      return world.en + ' · ' + district.en + '. ' + hint;
+    }
   }
   return next
     ? `Find ${next.who} in the ${next.short} for page ${next.n}.`

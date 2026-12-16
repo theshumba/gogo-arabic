@@ -1,3 +1,4 @@
+import { handover } from './handovers.js';
 import { store } from '../../store/store.js';
 import { setOpeningFact, startOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
 import * as slice from '../../store/slices/openingSlice.js';
@@ -42,9 +43,20 @@ function trialSteps(trialKey, who, passedLine) {
  * }
  * Returns a STORY fragment: { [place]: { talk: {...}, look: {...} } }.
  */
+const errands=new Map();
+export function districtHint(fact,o) {
+  const spec=errands.get(fact);
+  if(!spec)return null;
+  const f=o.facts || {};
+  if(!f[stepFact(spec.trial,0)])return 'Find '+spec.teacher.who+'.';
+  const next=spec.steps.find((_,i)=>!f[stepFact(spec.trial,i+1)]);
+  return next?.hint || 'Go back to '+spec.teacher.who+'.';
+}
+
 export function district(spec) {
   const { trial, teacher } = spec;
   const T = NATIVE_TRIALS[trial];
+  errands.set(T.fact,spec);
   const who = { who: teacher.who, whoAr: teacher.whoAr };
   const lesson = lessonOf(who, trial);
   const done = (o, i) => Boolean(o.facts?.[stepFact(trial, i)]);
@@ -62,7 +74,7 @@ export function district(spec) {
     if (f[T.fact]) return [{ kind: 'line', ...who, en: spec.doneLine || 'Go well.' }];
     const next = spec.steps.findIndex((_, i) => !done(o, i + 1));
     if (next >= 0) return [{ kind: 'line', ...who, en: spec.steps[next].hint || 'There is still work to do.' }];
-    if (!f[readyFact]) return [{ kind: 'line', ...who, en: spec.readyLine || 'All done, and done well. Thank you.' }, { kind: 'run', run: () => store.dispatch(slice[spec.readyAction](spec.readyPayload)) }];
+    if (!f[readyFact]) return [...handover(trial,o,who), { kind: 'line', ...who, en: spec.readyLine || 'All done, and done well. Thank you.' }, { kind: 'run', run: () => store.dispatch(slice[spec.readyAction](spec.readyPayload)) }];
     const w = o.words || {};
     const lookWords = T.words.filter((id) => spec.find?.[id]);
     const teachNow = T.words.filter((id) => w[id]?.heardAt && !w[id]?.taughtAt).slice(0, 3);
@@ -94,9 +106,12 @@ export function district(spec) {
         ...(step.end || []).map((en) => ({ kind: 'line', ...speaker, en }))];
       const opening = (step.lines || []).map((en) => (typeof en === 'string' ? { kind: 'line', ...speaker, en } : { kind: 'line', ...speaker, ...en }));
       if (!step.ask) return [...opening, ...finish];
-      const ask = () => ({ kind: 'ask', ...speaker, en: step.ask.en, keepOrder: step.ask.keepOrder,
-        options: step.ask.options.map((opt, k) => ({ key: `o${k}`, label: opt.label, ar: opt.ar, tr: opt.tr,
-          then: () => (opt.right ? finish : [{ kind: 'line', ...speaker, en: step.ask.wrong || 'Not quite. Try again.' }, ask()]) })) });
+      const ask = () => ({ kind: 'ask', ...speaker, en: step.ask.en, keepOrder: Boolean(step.ask.keepOrder),
+        options: step.ask.options.map((opt,k)=>{
+          const voice = opt.ar && Object.keys(WORDS).find(id=>WORDS[id].ar===opt.ar);
+          return {key:'o'+k,label:opt.label,ar:opt.ar,voice,tr:voice?WORDS[voice].tr:opt.tr,
+            then:()=>opt.right ? finish : [{kind:'line',...speaker,en:step.ask.wrong || 'Try again.'},ask()]};
+        }) });
       return [...opening, ask()];
     };
     if (step.talk) put(step.place, 'talk', step.talk, fn);

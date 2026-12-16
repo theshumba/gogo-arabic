@@ -55,12 +55,14 @@ function star(x, y, r, col) {
   diamond(x, y, R(r * 0.64), col);
   fill(x - r, y, r * 2 + 1, 1, col);
   fill(x, y - r, 1, 2 * r + 1, col);
-  for (let i = 1; i <= r * 0.65; i++) for (const s of [-1, 1]) for (const j of [-1, 1]) dot(x + s * i, y + j * i, col);
+  for (let i = 1; i <= r * 0.65; i++)
+    for (const s of [-1, 1]) for (const j of [-1, 1]) dot(x + s * i, y + j * i, col);
 }
 function moon(x, y, r, col) {
   for (let i = -r; i <= r; i++)
     for (let j = -r; j <= r; j++)
-      if (i * i + j * j <= r * r && (i - r * 0.39) ** 2 + (j + r * 0.25) ** 2 > (r * 0.88) ** 2) dot(x + i, y + j, col);
+      if (i * i + j * j <= r * r && (i - r * 0.39) ** 2 + (j + r * 0.25) ** 2 > (r * 0.88) ** 2)
+        dot(x + i, y + j, col);
 }
 function rim(x, y, w, h, p) {
   fill(x, y, w, h, p[0]);
@@ -151,7 +153,7 @@ function palm(x, y, s = 1) {
   oval(x + 11, y, 21, 4, '#67384550');
   for (let j = 0; j < 53; j++) {
     const a = x + R(s * (sin(j / 18) * 4 - j / 6));
-    fill(a - 4, y - j, 9, 2, dayStone[0]);
+    fill(a - 4, y - j, 9, 1, dayStone[0]);
     fill(a - 3, y - j, 6, 1, dayStone[j % 5 === 0 ? 1 : 2]);
     fill(a - 3, y - j, 2, 1, j % 5 === 0 ? dayStone[2] : dayStone[4]);
   }
@@ -171,7 +173,8 @@ function palm(x, y, s = 1) {
       fill(u, v, 3, 1, jade[k > 7 ? 4 : 5]);
     }
   }
-  for (let j = 0; j < 17; j++) fill(x + int(13) - 6, y + int(8) + 2, 2, 3, pick([copper, gold, dayStone[1]]));
+  for (let j = 0; j < 17; j++)
+    fill(x + int(13) - 6, y + int(8) + 2, 2, 3, pick([copper, gold, dayStone[1]]));
 }
 function rosette(x, y, r, c1, c2, c3) {
   diamond(x, y, r, c1);
@@ -209,7 +212,8 @@ function skyline() {
   for (let i = 0; i < 24; i++) {
     const x = int(W),
       y = 43 + int(78);
-    for (let j = 0; j < 11; j++) fill(x + int(40) - 18, y + int(8), 10 + int(43), 1 + int(2), '#ff98a12d');
+    for (let j = 0; j < 11; j++)
+      fill(x + int(40) - 18, y + int(8), 10 + int(43), 1 + int(2), '#ff98a12d');
   }
   for (let k = 0; k < 3; k++) {
     let col = ['#a44e80', '#643675', '#32255e'][k],
@@ -226,7 +230,8 @@ function skyline() {
         diamond(x + 2, y - 28, 3, col);
         fill(x - 1, y - 20, 7, 2, col);
       }
-      for (let j = 0; j < 6; j++) fill(x + int(w - 2), y + int(20), 1, 2, pick([sun, '#ed8e79', col]));
+      for (let j = 0; j < 6; j++)
+        fill(x + int(w - 2), y + int(20), 1, 2, pick([sun, '#ed8e79', col]));
       x += w - 1;
     }
   }
@@ -266,7 +271,9 @@ export function nightSky() {
         1 + int(8),
         1,
         pick(
-          A(x - 143) < 6 + int(24) ? [sun, rose[3], gold, nightStone[3]] : [nightStone[1], nightStone[2], nightStone[3]]
+          A(x - 143) < 6 + int(24)
+            ? [sun, rose[3], gold, nightStone[3]]
+            : [nightStone[1], nightStone[2], nightStone[3]]
         )
       );
     }
@@ -297,7 +304,8 @@ function facade(shop) {
   strip(2, 20, w - 6, tile);
   rim(0, 27, w, 5, p);
   fill(1, 32, w - 2, 4, '#88404756');
-  for (let i = 0; i < 85; i++) fill(5 + int(w - 11), 39 + int(36), 2 + int(3), 1, pick([p[5], p[3]]));
+  for (let i = 0; i < 85; i++)
+    fill(5 + int(w - 11), 39 + int(36), 2 + int(3), 1, pick([p[5], p[3]]));
   for (let x of [4, w - 9]) {
     rim(x, 31, 6, 45, p);
     rim(x - 1, 71, 8, 7, p);
@@ -333,13 +341,25 @@ function facade(shop) {
   }
 }
 
-export const firstPlaces = ['bedroom', 'downstairs', 'bakery', 'village-corner', 'spring', 'spring-cave'];
+export const firstPlaces = [
+  'bedroom',
+  'downstairs',
+  'bakery',
+  'village-corner',
+  'spring',
+  'spring-cave',
+];
 
 // Compose against the original map, retaining walkable squares, speech, saves and doors.
 // One drawing operation owns each new sprite's bounds, depth and animation in both viewers.
 export function dress(base) {
   if (!firstPlaces.includes(base.id)) return base;
-  const p = { ...base, people: [...base.people], objects: base.objects.map((o) => ({ ...o })), looks: [...base.looks] };
+  const p = {
+    ...base,
+    people: [...base.people],
+    objects: base.objects.map((o) => ({ ...o })),
+    looks: [...base.looks],
+  };
   const w = p.width * 16,
     h = p.height * 16;
   const add = (name, x, y, width, height, depth, draw, when, n = 1, fps = 5) => {
@@ -386,7 +406,8 @@ export function dress(base) {
       for (let i = 0; i < 72; i++) {
         for (let j = 0; j < 3; j++) fill(98 + 8 * j + i * 0.47, 39 + i, 6, 1, '#ffda822e');
       }
-      for (let x of [12, 42, 86]) for (let y of [66, 92, 116]) rosette(x, y, 4, dayStone[1], dayStone[3], sun);
+      for (let x of [12, 42, 86])
+        for (let y of [66, 92, 116]) rosette(x, y, 4, dayStone[1], dayStone[3], sun);
       rim(126, 43, 32, 4, dayStone);
       rim(126, 43, 4, 22, dayStone);
       for (let i = 0; i < 5; i++) fill(131 + i * 5, 48 + i * 2, 5, 1, sun);
@@ -514,6 +535,44 @@ export function dress(base) {
       remove(name);
       add(name, x, 16, shop ? 96 : 80, 80, 96, () => facade(shop));
     }
+    add(
+      'Sami’s sandals',
+      179,
+      126,
+      18,
+      16,
+      135,
+      () => {
+        for (let x of [5, 12]) {
+          oval(x, 9, 3, 5, dayStone[0]);
+          oval(x, 8, 2, 4, copper);
+          line(x - 2, 8, x, 6, sun);
+          line(x, 6, x + 2, 8, gold);
+          fill(x - 2, 10, 5, 1, tile[4]);
+        }
+      },
+      'gaveWater&!guidedSami'
+    );
+    for (const x of [40, 184]) {
+      add(
+        'Opening door',
+        x - 10,
+        69,
+        21,
+        23,
+        97,
+        (i) => {
+          if (i === 0) return;
+          fill(10 - i * 2, 0, 1 + i * 4, 23, ink);
+          fill(10 - i * 2, 0, 1, 22, dayStone[0]);
+          fill(10 + i * 2, 0, 1, 22, dayStone[0]);
+          fill(10 - i * 2, 22, 1 + i * 4, 1, dayStone[2]);
+        },
+        null,
+        5
+      );
+      p.objects.at(-1).doorX = (x - 8) / 16;
+    }
     add('The bread lane', 0, 0, w, h, floor, () => {
       const sand = ['#be8462', '#eeb682', '#f3c690', '#f6cd98', '#ffe5ac'];
       paving(24, 96, 177, 32, sand);
@@ -532,7 +591,7 @@ export function dress(base) {
       for (let x of [40, 184]) glow(x, 99, 38, sun, 0.23);
     });
     for (const o of p.objects.filter((o) => o.name === 'date palm')) {
-      add('Date palm', o.x - 20, o.y - 14, 72, 84, o.depth, () => palm(36, 75));
+      add('Date palm', o.x - 20, o.y - 14, 76, 84, o.depth, () => palm(36, 75));
     }
     remove('date palm');
     for (const [x, y, row, name] of [
@@ -592,6 +651,128 @@ export function dress(base) {
     });
   }
   if (p.id === 'spring') {
+    for (const o of p.objects.filter((o) => o.name === 'date palm')) {
+      add('Spring palm', o.x - 20, o.depth - 80, 80, 86, o.depth, () =>
+        palm(36, 76, o.x > 580 ? -1 : 1)
+      );
+    }
+    remove('date palm');
+    const stone = ['#9c735b', '#d7a377', '#e2b887', '#ecc491', '#f6daa8'];
+    add('The gardeners’ footpath', 512, 168, 156, 254, floor, () => {
+      paving(0, 8, 102, 16, stone);
+      paving(80, 24, 26, 48, stone);
+      paving(15, 56, 106, 24, stone);
+      paving(60, 80, 22, 80, stone);
+      paving(64, 160, 16, 88, stone);
+      for (let [x, y] of [
+        [9, 16],
+        [92, 16],
+        [92, 67],
+        [31, 67],
+        [71, 126],
+      ])
+        rosette(x, y, 6, dayStone[1], sun, tile[2]);
+      for (let j = 0; j < 120; j++) {
+        const y = int(145),
+          x = int(130);
+        if (y < 6 || (y > 80 && x > 90) || (y > 82 && x < 54))
+          fill(x, y, 2 + int(3), 1, pick([stone[2], stone[3], dayStone[2]]));
+      }
+      for (let j = 0; j < 26; j++) diamond(8 + int(80), 9 + int(13), 1, pick(rose.slice(1, 5)));
+    });
+    add('Shade for the herb table', 564, 135, 57, 88, 223, () => {
+      for (let x of [13, 39]) {
+        rim(x, 29, 5, 55, dayStone);
+        for (let y of [38, 45, 50]) fill(x, y, 5, 2, tile[3]);
+        rim(x - 1, 33, 7, 4, dayStone);
+      }
+      rim(5, 24, 48, 9, dayStone);
+      strip(6, 26, 46, tile);
+      for (let i = 0; i < 7; i++) bush(8 + i * 7, 19 + int(5), 7, 8, jade, true);
+      for (let i = 0; i < 5; i++) bush(10 + i * 9, 12 + int(3), 8, 6, jade, i % 2 === 0);
+      for (let x of [6, 50]) {
+        for (let i = 0; i < 18; i++) fill(x + int(4) - 2, 28 + i, 2, 2, pick(jade.slice(1, 5)));
+        diamond(x, 46, 2, rose[2]);
+      }
+    });
+    for (const live of [false, true]) {
+      add(
+        'Irrigation between the stones',
+        513,
+        189,
+        132,
+        49,
+        floor + 1,
+        (i) => {
+          for (const [a, b] of [
+            [0, 28],
+            [45, 60],
+            [96, 122],
+          ]) {
+            fill(a, 0, b - a, 6, dayStone[1]);
+            fill(a, 1, b - a, 4, live ? tile[2] : dayStone[2]);
+            for (let x = a + 1; x < b - 3; x += 6)
+              fill(x + (i % 3), 2 + (x % 2), 2, 1, live ? tile[5] : dayStone[3]);
+          }
+          fill(118, 0, 6, 7, dayStone[1]);
+          fill(119, 1, 4, 6, live ? tile[3] : dayStone[2]);
+          for (let y = 35; y < 48; y += 4)
+            fill(116 + int(7), y, 2, 1, live ? tile[5] : dayStone[3]);
+        },
+        live ? 'springFlowing' : '!springFlowing',
+        live ? 6 : 1
+      );
+      for (let y of [336, 384])
+        for (let x of [528, 592])
+          add(
+            'Herbs under the palms',
+            x,
+            y - 4,
+            48,
+            36,
+            y + 32,
+            () => {
+              for (let k = 0; k < 3; k++)
+                for (let j = 0; j < 4; j++)
+                  bush(
+                    6 + 12 * j,
+                    8 + k * 11,
+                    live ? 5 : 3,
+                    live ? 4 : 2,
+                    live ? jade : leaves,
+                    live && k === 1
+                  );
+            },
+            live ? 'springFlowing' : '!springFlowing'
+          );
+    }
+    for (const o of p.objects.filter((o) => o.name === 'bush')) {
+      add('Bankside flowers', o.x - 8, o.y - 9, 32, 25, o.depth, () =>
+        bush(16, 14, 12, 7, jade, true)
+      );
+    }
+    add(
+      'Reflections below the falls',
+      319,
+      98,
+      176,
+      112,
+      floor + 3,
+      (i) => {
+        for (let j = 0; j < 66; j++) {
+          const x = 6 + int(149),
+            y = int(100);
+          if (x > 98 && y < 83) continue;
+          ctx.globalAlpha = 0.22 + 0.18 * sin(((i + j) * PI) / 4);
+          fill(x + R(2 * cos(((i + j) * PI) / 4)), y, 3 + (j % 7), 1, lit);
+        }
+        ctx.globalAlpha = 1;
+      },
+      null,
+      8,
+      5
+    );
+
     add('Hanging gardens', 0, 0, w, 96, -60000, () => {
       for (let x = 0; x < w; x += 10) {
         const l = 7 + int(21);
@@ -615,7 +796,8 @@ export function dress(base) {
           for (let j = 0; j < 4; j++) fill(x, (int(75) + i * 4) % 76, 1, 4, lit);
         }
         ctx.globalAlpha = 1;
-        for (let j = 0; j < 55; j++) oval(int(44), 78 + int(5) - (i % 2), 2, 1, pick([tile[5], lit]));
+        for (let j = 0; j < 55; j++)
+          oval(int(44), 78 + int(5) - (i % 2), 2, 1, pick([tile[5], lit]));
       },
       null,
       10,

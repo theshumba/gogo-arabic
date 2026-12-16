@@ -28,6 +28,7 @@ try {
       for (const [key, q] of [
         ['before', base],
         ['after', p],
+        ...(['village-corner', 'spring'].includes(id) ? [['return', p]] : []),
       ]) {
         const poses = {
           bedroom: [4, 5],
@@ -37,7 +38,11 @@ try {
           spring: [27, 6],
           'spring-cave': [6, 7],
         };
-        const [x, y] = poses[id];
+        const restored = key === 'return';
+        const facts = restored
+          ? { bread: true, springFlowing: true, gaveWater: true, delivered: true }
+          : {};
+        const [x, y] = restored ? (id === 'spring' ? [37, 15] : [4, 12]) : poses[id];
         const actors = [...q.people, { name: 'Amal', x, y, row: 0, dir: 'up' }].map((a) => ({
           name: a.name,
           kind: 'person',
@@ -48,7 +53,11 @@ try {
           when: a.when,
         }));
         const items = [...q.objects, ...actors]
-          .filter((o) => !o.when || o.when.startsWith('!'))
+          .filter(
+            (o) =>
+              !o.when ||
+              o.when.split('&').every((k) => (k.startsWith('!') ? !facts[k.slice(1)] : facts[k]))
+          )
           .sort((a, b) => a.depth - b.depth);
         const c = document.createElement('canvas');
         c.width = ground.width;
@@ -56,11 +65,30 @@ try {
         const g = c.getContext('2d');
         g.drawImage(ground, 0, 0);
         const things = items.map((o) => {
-          const [u, v, w, h] = o.frame || o.frames[0];
-          g.drawImage(o.canvas || (o.kind === 'person' ? people : atlas), u, v, w, h, o.x, o.y, w, h);
-          return { name: o.name, kind: o.kind, x: o.x / 16, y: o.y / 16, w: w / 16, h: h / 16, note: o.when || '' };
+          const [u, v, w, h] = o.frame || o.frames[restored && o.doorX === 11 ? 4 : 0];
+          g.drawImage(
+            o.canvas || (o.kind === 'person' ? people : atlas),
+            u,
+            v,
+            w,
+            h,
+            o.x,
+            o.y,
+            w,
+            h
+          );
+          return {
+            name: o.name,
+            kind: o.kind,
+            x: o.x / 16,
+            y: o.y / 16,
+            w: w / 16,
+            h: h / 16,
+            note: o.when || '',
+          };
         });
-        for (const a of q.doors) things.push({ name: a.to, kind: a.kind, x: a.x, y: a.y, w: 1, h: 1, note: 'Exit' });
+        for (const a of q.doors)
+          things.push({ name: a.to, kind: a.kind, x: a.x, y: a.y, w: 1, h: 1, note: 'Exit' });
         const out = document.createElement('canvas');
         out.width = c.width * 4;
         out.height = c.height * 4;

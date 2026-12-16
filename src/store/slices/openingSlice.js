@@ -131,6 +131,13 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     word.taughtAt ??= at; word.primary ??= modality; word.context ??= context;
     word.modalities[modality] ??= { taughtAt: at, assisted: 0, independent: 0 };
   },
+  // A silent review uses a written prompt with English choices. Preserve the listening card.
+  useWrittenPrompt(state, {payload}) {
+    const word = state.words[payload];
+    if (!word?.taughtAt || word.primary !== 'listen') return;
+    word.modalities.read ??= { taughtAt: word.taughtAt, assisted: 0, independent: 0 };
+    word.primary = 'read';
+  },
   answerOpeningWord(state, { payload }) { applyOpeningAnswer(state, payload || {}); },
   recognizeOpeningLetter(state, { payload }) {
     const { letter, correct } = payload || {};
@@ -187,7 +194,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   },
   leaveOpeningTrial(state) { if (state.trial?.status !== 'active') state.trial = null; },
 } });
-export const { completeWorkTurn, startOpening, setOpeningPosition, setOpeningProfile, setOpeningSupport, setOpeningFact, hearOpeningWord, teachOpeningWord, answerOpeningWord,
+export const { useWrittenPrompt, completeWorkTurn, startOpening, setOpeningPosition, setOpeningProfile, setOpeningSupport, setOpeningFact, hearOpeningWord, teachOpeningWord, answerOpeningWord,
   recognizeOpeningLetter, recordOpeningExchange, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } = slice.actions;
 export const {rememberCoastalPlayerIntegration,rememberCoastalBoatyard}=slice.actions;
 export const { recordOpeningVoice } = slice.actions;

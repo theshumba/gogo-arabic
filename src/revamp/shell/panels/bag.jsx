@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { carried, bagUnlocked } from '../../bag.js';
 import { WORDS } from '../../../data/opening/learning.js';
-import { playWord } from '../sound.js';
+import { quiet, playWord } from '../sound.js';
 import './bag.css';
 
 // The bag (approved mockup "Bag"): what the player is carrying right now, each thing with its Arabic
@@ -70,7 +70,7 @@ function BagPanel({ opening, onClose, sound }) {
               </>
             ) : null}
             <div className="bag-actions">
-              {word && <button type="button" className="btn btn-dark" onClick={() => playWord(selected.word, word.ar)}>Hear it</button>}
+              {word && <button hidden={quiet()} type="button" className="btn btn-dark" onClick={() => playWord(selected.word, word.ar)}>Hear it</button>}
               <button type="button" className="btn" onClick={onClose}>Back</button>
             </div>
           </div>

@@ -12,6 +12,11 @@ import hearthManifest from '../data/opening/mountainHearthAudioModels.json' with
 import weatherManifest from '../data/opening/mountainWeatherAudioModels.json' with { type: 'json' };
 import shelterManifest from '../data/opening/mountainShelterAudioModels.json' with { type: 'json' };
 const manifest={...additionalManifest,...earlierManifest,...healerManifest,...hearthManifest,...weatherManifest,...shelterManifest,...passManifest,...coastalArrivalManifest,...coastalBoatyardManifest,...coastalPlayerIntegrationManifest};
+// Resolve district-prefixed files without matching different Arabic by filename alone.
+export function openingClip(id, ar) {
+  const row = Object.hasOwn(manifest, id) && manifest[id];
+  return row && (!ar || row.ar === ar) && /^[a-z0-9_-]+\.(m4a|wav)$/i.test(row.file) ? row.file : null;
+}
 // Canonical source clips are retained; completed v4 recordings override playback. Native pronunciation review remains pending.
 export function createOpeningAudio() {
   let destination=null;
