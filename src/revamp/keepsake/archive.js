@@ -4,6 +4,7 @@ import { WORDS, freshOpeningLearning, reuseOpeningToolWord } from '../../data/op
 import { NATIVE_TRIALS } from '../../data/oasis/districtTrials.js';
 import { restoreLog } from '../reading/storage.js';
 import { restore as readKnots } from '../thread/journal.js';
+import { isCorrespondence } from '../letters/correspondence.js';
 import { BUILT_PLACES } from '../places.js';
 
 const prefix = 'gogo-revamp:';
@@ -18,6 +19,7 @@ export const portable = [
   'journey-pinned',
   'pages-seen',
   'post-v1',
+  'correspondence-v1',
   'beacons-v1',
   'lantern-coast-v1',
   'careers-v1',
@@ -98,6 +100,7 @@ function checkField(key, value) {
     return;
   }
   valid(record(data));
+  if (key === 'correspondence-v1') valid(value.length <= 8192 && isCorrespondence(data));
   if (key === 'place') {
     const p = data.position;
     valid(

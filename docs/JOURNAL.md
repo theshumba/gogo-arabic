@@ -3622,4 +3622,8 @@ In the mirror the design is only a few pixels wide. At the loom you can see the 
 
 The twenty-four makers can recognise their own work at a harbour stall. The second side has a more difficult weave, with a different way to move the rows in each of the six neighbourhoods. A hem gives you a small skill for the journey.
 
-Where the story stands, the wardrobe has forty-eight sides and twenty-eight labels from the existing lessons. The local room worked on a small phone and with a keyboard. Controller input was simulated. Bags and mobility supports can hide some stitches.
+### 399. What goes in the postbag
+
+You can try out a sentence in private. When you send an answer, the game packs the number of the chosen reply for that letter. Your practice stays at the desk.
+
+Where the story stands, a pocket copy carries the replies and reopening an earlier journey clears newer replies. A new game leaves the sound setting alone. The sorting room itself is still being fitted out.

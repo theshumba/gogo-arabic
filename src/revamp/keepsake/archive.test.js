@@ -3,6 +3,7 @@ import { indexedDB } from 'fake-indexeddb';
 import { webcrypto } from 'node:crypto';
 import { freshOpeningLearning } from '../../data/opening/learning.js';
 import { snapshot, encode, decode, restore, details } from './archive.js';
+import { wipeSave } from '../shell/save.js';
 import { slots, keep, take } from './shelf.js';
 import reducer, { restoreJourney } from '../../store/slices/openingSlice.js';
 vi.stubGlobal('indexedDB', indexedDB);
@@ -23,6 +24,10 @@ function fixture() {
     [key('sound-off'), '1'],
   ]);
   const storage = {
+    get length() {
+      return f.size;
+    },
+    key: (i) => Array.from(f.keys())[i],
     getItem: (name) => f.get(name) ?? null,
     setItem: (n, v) => f.set(n, v),
     removeItem: (name) => f.delete(name),
@@ -115,4 +120,43 @@ it('brings a Lantern Coast crew home on the same beat and spots damaged crossing
   state.active.crew[0].pos = -1;
   storage.setItem(log, JSON.stringify(state));
   await expect(encode(snapshot(o, storage))).rejects.toThrow(/Lantern Coast/);
+});
+it('travels with sent replies only and clears later replies on an older journey', async () => {
+  const { o, storage, f } = fixture();
+  const older = snapshot(o, storage);
+  const suffix = 'correspondence-v1',
+    address = key(suffix);
+  const sent = {
+    last: 'LET-KHA-01',
+    threads: { 'LET-KHA-01': [0, 1], 'LET-SAM-02': [1, 0, 0, 1] },
+  };
+  storage.setItem(address, JSON.stringify(sent));
+  const saved = await decode(await encode(snapshot(o, storage)));
+  restore(older, saved, () => {}, storage);
+  expect(f.has(address)).toBe(false);
+  expect(JSON.parse(f.get(key('post-v1')))).toEqual({ village: 1 });
+  restore(saved, older, () => {}, storage);
+  expect(JSON.parse(f.get(address))).toEqual(sent);
+  expect(f.get(key('sound-off'))).toBe('1');
+  wipeSave(vi.fn(), storage);
+  expect(f.has(address)).toBe(false);
+  expect(f.get(key('sound-off'))).toBe('1');
+  expect(f.get('different-game')).toBe('private');
+  for (const invalid of [
+    { ...sent, draft: 'working on it' },
+    { ...sent, last: 'LET-KHA-09' },
+    ...['LET-KHA-16', 'LET-ANY-01', '__proto__'].map((k) => ({
+      last: null,
+      threads: { [k]: [1] },
+    })),
+    ...[[], [1, 1, 1, 1, 1], [2], [false], ['draft']].map((v) => ({
+      last: null,
+      threads: { 'LET-KHA-01': v },
+    })),
+  ]) {
+    storage.setItem(address, JSON.stringify(invalid));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+  storage.setItem(address, ' '.repeat(8192) + JSON.stringify(sent));
+  expect(() => snapshot(o, storage)).toThrow();
 });
