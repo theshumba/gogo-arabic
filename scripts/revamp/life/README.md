@@ -2,12 +2,13 @@
 
 | In the catalogue | Count | What the player gets |
 | --- | ---: | --- |
-| Standalone furniture | 156 | One piece per plot, including the original 26 starter designs. |
+| Earlier standalone pieces | 156 | One piece per plot, including the original 26 starter designs. |
+| Joinery studio | 5,184 | 36 models, each with 12 profiles and 12 structural bases. Each joins into one independently selectable piece in one plot. |
 | Room sets | 5,120 | A centre and two independently usable fittings occupy one plot. |
 | Parts used to build the sets | 80 centres and 80 fittings | Ten families each have eight centres. Each family uses two compatible groups of eight fittings. Several families share the same fittings. |
 | Surface choices | 10 patterns and 20 finishes | Appearance choices. These contribute zero to the furniture counts. |
 
-There are 156 standalone designs and 5,120 modular arrangements. The latter count is 10 × 8 × 8 × 8. Each arrangement has its own name, material bill and stored identity. Actions such as switching a light or opening the pantry are shared across compatible objects. Rotations, ornaments and copied plans contribute zero to both counts.
+There are 5,340 standalone designs and 5,120 modular arrangements. The latter count is 10 × 8 × 8 × 8. Each arrangement has its own name, material bill and stored identity. Actions such as switching a light or opening the pantry are shared across compatible objects. Rotations, ornaments and copied plans contribute zero to both counts.
 
 Run the following from the repository root with Node 24. Output pictures belong outside the repository.
 
@@ -15,10 +16,18 @@ Run the following from the repository root with Node 24. Output pictures belong 
 nice -n 15 node scripts/revamp/life/study.mjs /tmp/gogo-furniture-comparison.png
 nice -n 15 node scripts/revamp/life/suites.mjs /tmp/gogo-room-sets.png --turns
 nice -n 15 node scripts/revamp/life/suites.mjs /tmp/gogo-standalone.png --singles --turns
+nice -n 15 node scripts/revamp/life/joinery-proof.mjs --all
+nice -n 15 node scripts/revamp/life/joinery-study.mjs
 nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/life --maxWorkers=1
 ```
 
-The first image compares four standalone pieces with related room sets. The second samples each centre with a pair of fittings. The third shows every standalone design. The shape check uses the same 48-pixel painters as the game with one fixed pattern and finish. It reduces every front view to a binary mask of fully opaque pixels and checks for duplicates across both lists. The turns option also checks that opaque rectangles stay inside each sprite in every supported direction.
+The first image compares four standalone pieces with related room sets. The second samples each centre with a pair of fittings. The third shows all 156 earlier single pieces. The shape check uses the same 48-pixel painters as the game with one fixed pattern and finish. It reduces every front view to a binary mask of fully opaque pixels and checks for duplicates across both lists. The turns option also checks that opaque rectangles stay inside each sprite in every supported direction.
+
+The fourth compares all 5,184 new front outlines against each other and all 5,276 earlier outlines. It also exercises the turned, loaded and open states for clipping. The fifth draws the studio catalogue and sample interiors to `/tmp/houseproof/joinery`. The new pieces use procedural geometry with shared functions. They are not 5,184 hand-painted illustrations or unique behaviours. The model sets the main use. The base affects storage, movement or resting. Profile changes affect geometry, detailing and sometimes materials.
+
+In Home, select an empty plot and choose Joinery. Choose a model, shape and base to see the new furniture in the room. Compare holds the current frame while you try another. Save plan remembers a finish and direction. The Find tab searches the collection, including materials. Try a Library chair with a drawer chest, put timber in it and use Refit in studio to switch to two lockers. Reusing the old materials only charges the difference. Supplies stay with the piece in transport and return to the workshop if it is salvaged. A smaller locker requires room for those supplies. In Workshop, Joinery builds directly to storage.
+
+For a disposable phone and desktop playthrough, serve the local project using `scripts/revamp/vite.play.config.mjs` on port 3153. Run `nice -n 15 node scripts/revamp/life/studio.mjs` with that server. The muted Firefox script opens a fresh story at the errand and uses the game controls after that.
 
 To try a set, open Homestead, choose Home, tap an empty plot and choose Room sets. Pick a bed alcove and change either fitting. Use Save in My sets to remember a plan without spending materials. Craft the set, enter Walk and tap the lamp. Hold arrows or WASD to move, use E at furniture and doors, or Q and R at a set for its two fittings. Follow me zooms in.
 

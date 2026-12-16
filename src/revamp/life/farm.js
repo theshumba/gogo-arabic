@@ -18,6 +18,13 @@ import {
   findPiece,
   designFor,
 } from './catalog.js';
+import {
+  cleanJoint,
+  restorePlans,
+  studioActions,
+  studioAction,
+  fixedToFloor,
+} from './joineryStore.js';
 import { tradeMeal, restoreCounter, settleHarvest } from './counter.js';
 import { nextSoil, restoreFields } from './fieldwork.js';
 import { foodGroup } from './nursery.js';
@@ -52,6 +59,7 @@ export function newFarm() {
     projects: {},
     guestBook: {},
     savedSets: {},
+    sketchbook: {},
     packed: [],
     picked: {},
     gathered: {},
@@ -129,7 +137,7 @@ function cleanFurniture(value) {
         .slice(0, designFor(spec.s).slots)
         .map((n) => (ornaments.includes(n) ? n : ''));
   }
-  return piece;
+  return cleanJoint(piece, designFor(spec.s));
 }
 function cleanPlot(place, c) {
   if (!record(c)) return null;
@@ -224,6 +232,7 @@ export function normalizeFarm(raw) {
     !integer(f.lastMeal.day, 1)
   )
     delete f.lastMeal;
+  restorePlans(f);
   restoreVisitors(f);
   restoreFields(f);
   restoreCounter(f);
@@ -275,6 +284,7 @@ export function step(f, act) {
   };
   const refuse = (msg) => [f, msg];
   const wrap = ([ok, msg]) => (ok ? say(msg) : refuse(msg));
+  if (studioActions.includes(type)) return wrap(studioAction(next, { ...act, place }));
   if (['invite', 'delayVisit', 'host'].includes(type)) return wrap(guestAction(next, act));
   if (type === 'plan') {
     if (!act.pin) {
@@ -376,6 +386,9 @@ export function step(f, act) {
     const k = act.packed;
     if (!integer(k) || !next.packed[k]) return refuse('Select a stored piece.');
     const [piece] = next.packed.splice(k, 1);
+    if (piece.locker)
+      for (const [id, n] of entries(piece.locker))
+        if (Object.hasOwn(materialPrices, id) && integer(n, 1)) gain(next.materials, id, n);
     if (piece.crafted) gain(next.materials, 'Timber');
     return say(piece.crafted ? 'Salvaged a piece of timber.' : 'Returned the free piece.');
   }
@@ -389,6 +402,8 @@ export function step(f, act) {
     const old = act.fromPlace || place;
     if (!validPlot(old, act.from) || !next[old][act.from]) return refuse('Pick a piece to move.');
     if (old !== place && !(interior(old) && interior(place))) return refuse('Choose a room.');
+    if (interior(old) && fixedToFloor(next[old][act.from]))
+      return refuse('Release the brace before moving.');
     if (c) return refuse('Pick an empty space.');
     grid[i] = next[old][act.from];
     delete next[old][act.from];
@@ -401,6 +416,8 @@ export function step(f, act) {
     next.moments[c.item || c.crop] = f.day;
     return say('A quiet moment. The day stays the same.');
   }
+  if (interior(place) && fixedToFloor(c) && ['pack', 'rotate', 'clear'].includes(type))
+    return refuse('Release the brace first.');
   if (interior(place)) return wrap(roomAction(next, { ...act, place }));
   if (type === 'pick') {
     const fruit = c?.item === 'Date palm' ? 'Date' : c?.item === 'Fruit tree' ? 'Apple' : null;

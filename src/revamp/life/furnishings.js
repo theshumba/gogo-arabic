@@ -1,3 +1,4 @@
+import { orderAt, orderIndex } from './joinery.js';
 import { suiteAt, suiteIndex } from './suites.js';
 
 // The first 26 titles and the two finish axes are part of the original save
@@ -302,7 +303,8 @@ export const floorings = [
 ];
 // New three-piece arrangements are decoded only when selected. A household
 // never constructs the million possible recolours just to show one shelf.
-export const designFor = (s) => (Number.isInteger(s) ? designs[s] || suiteAt(s) : undefined);
+export const designFor = (s) =>
+  Number.isInteger(s) ? designs[s] || suiteAt(s) || orderAt(s) : undefined;
 export const pieceName = (s, p, f) => [designFor(s)?.shape, patterns[p], finishes[f]].join(' · ');
 export function pieceAt(s, p, f) {
   const design = designFor(s);
@@ -320,7 +322,7 @@ export function pieceAt(s, p, f) {
 export function findPiece(name) {
   if (typeof name !== 'string') return undefined;
   const [shape, pattern, finish, extra] = name.split(' · ');
-  const s = designByShape[shape]?.s ?? suiteIndex(shape),
+  const s = designByShape[shape]?.s ?? suiteIndex(shape) ?? orderIndex(shape),
     p = patterns.indexOf(pattern),
     f = finishes.indexOf(finish);
   if (s == null || p < 0 || f < 0 || extra !== undefined) return undefined;

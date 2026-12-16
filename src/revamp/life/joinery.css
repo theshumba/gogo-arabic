@@ -1,0 +1,42 @@
+.hs-page .hs-joinery {
+  min-width: 0;
+}
+.hs-page .hs-order {
+  display: flex;
+  gap: 8px;
+  min-width: 0;
+  align-items: center;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.hs-page .hs-order > canvas {
+  flex-shrink: 0;
+}
+.hs-page .hs-profiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(78px, 100%), 1fr));
+  gap: 5px;
+}
+.hs-page .hs-profiles > button {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  font-size: 13px;
+  padding: 4px;
+  overflow-wrap: anywhere;
+}
+.hs-page .hs-profiles > button[aria-pressed='true'] canvas {
+  background: var(--surface-panel-light);
+  border-radius: 6px;
+}
+.hs-page .hs-joinery .hs-refine {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+}
+.hs-page .hs-joinery .hs-refine label {
+  display: grid;
+  grid-template-columns: 85px minmax(0, 1fr);
+  align-items: center;
+}

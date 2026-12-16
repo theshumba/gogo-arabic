@@ -207,9 +207,15 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     let next = validPlot(tab, specific)
       ? specific
       : (positions.current[tab] ?? (walking && tab === 'Home' ? 0 : entryPlot(farm, tab)));
-    if (!validPlot(tab, specific) && (sub === 'Stored' || sub === 'Plant' || sub === 'Furnish'))
+    if (
+      spaces[tab] &&
+      !validPlot(tab, specific) &&
+      (sub === 'Joinery' || sub === 'Stored' || sub === 'Plant' || sub === 'Furnish')
+    )
       next = firstOpen(farm, tab) ?? next;
-    const editing = ['Stored', 'Plant', 'Meal', 'Furnish', 'Ribbons', 'Collect'].includes(sub);
+    const editing =
+      spaces[tab] &&
+      ['Joinery', 'Stored', 'Plant', 'Meal', 'Furnish', 'Ribbons', 'Collect'].includes(sub);
     if (editing) setWalking(false);
     if (sub === 'Welcome') setWalking(true);
     setMode('play');

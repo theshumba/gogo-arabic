@@ -1,3 +1,5 @@
+import { purpose } from './furnitureUse.js';
+import { JoineryStudio, JoineryControls } from './JoineryStudio.jsx';
 import { SuiteBuilder, SideActions, Refit, RememberSet } from './SuiteBuilder.jsx';
 import { useState } from 'react';
 import {
@@ -28,41 +30,6 @@ function Fabrics({ p, setP, f, setF }) {
     </>
   );
 }
-const usage = {
-  sleep: 'Sleep through to the next morning.',
-  rest: 'Settle down without advancing time.',
-  read: 'Read and hear garden words.',
-  serve: 'Serve a dish from the pantry.',
-  tea: 'Brew a drink.',
-  dress: 'Change outfit.',
-  food: 'Open the pantry.',
-  pack: 'Look through stored pieces.',
-  water: 'Water every garden plot.',
-  decorate: 'Set out a small ornament.',
-  ornament: 'Turn over Arabic and English word cards.',
-  cook: 'Prepare a meal.',
-  bake: 'Choose a bake.',
-  light: 'Switch the light on or off.',
-  journey: 'Step out into the village.',
-  palette: 'Change the colours.',
-  album: 'Open your collection record.',
-  seeds: 'Visit the kitchen beds.',
-  craft: 'Build a piece of furniture.',
-  sell: 'Take a dish to market.',
-  store: 'Check workshop materials.',
-  fruit: 'Gather fruit once a day.',
-  herb: 'Pick fresh mint.',
-  petals: 'Collect petals for dye.',
-  bees: 'Look after your hives.',
-  garden: 'Take the foraging path.',
-  ranch: 'Tend your animals.',
-};
-function purpose(design) {
-  return (
-    usage[design.use] || 'One extra item daily on the ' + design.use.toLowerCase() + ' work order.'
-  );
-}
-
 export function FurnitureShelf({ farm, act, navigate, craft = false, focusName, section }) {
   const pinned = craft ? findPiece(focusName) : undefined;
   const [query, search] = useState(pinned?.shape || (section === 'Furnish' ? focusName : ''));
@@ -165,6 +132,7 @@ export function Stored({ farm, act, unpack = false, navigate, focusName }) {
         <div className="hs-cards">
           {items.map(({ piece, k }) => (
             <PieceTile key={k} cell={piece}>
+              {piece.locker && <small>Inside · {describe(piece.locker)}</small>}
               {unpack ? (
                 <button className="hs-primary" onClick={() => act({ type: 'unpack', packed: k })}>
                   Unpack here
@@ -184,7 +152,19 @@ export function Stored({ farm, act, unpack = false, navigate, focusName }) {
     </Pages>
   );
 }
-function Occupied({ farm, place, index, cell, act, startMove, interact, action, relax, preview }) {
+function Occupied({
+  farm,
+  place,
+  index,
+  cell,
+  act,
+  startMove,
+  interact,
+  action,
+  relax,
+  preview,
+  navigate,
+}) {
   const item = findPiece(cell.item);
   const [p, setP] = useState(item?.p || 0),
     [f, setF] = useState(item?.f || 0);
@@ -223,6 +203,11 @@ function Occupied({ farm, place, index, cell, act, startMove, interact, action, 
         <button onClick={startMove}>Move</button>
         <button onClick={() => act({ type: 'pack' })}>Pack</button>
       </div>
+      {spec.plan && (
+        <JoineryControls
+          {...{ cell, farm, place, index, act, startMove, preview, navigate, relax }}
+        />
+      )}
       {spec.main && (
         <>
           <SideActions {...{ farm, place, index, interact }} />
@@ -340,7 +325,7 @@ export function Styles({ farm, place, act, section }) {
 }
 export function RoomEditor(props) {
   const { farm, place, index, section } = props;
-  const [page, set] = useState(section === 'Stored' ? 'Stored' : 'Designs');
+  const [page, set] = useState(['Stored', 'Joinery'].includes(section) ? section : 'Designs');
   const cell = farm[place][index];
   return (
     <>
@@ -372,16 +357,25 @@ export function RoomEditor(props) {
         </div>
       )}
       {cell ? (
-        <Occupied key={index + cell.item} cell={cell} {...props} />
+        <>
+          <Occupied key={index + cell.item} cell={cell} {...props} />
+          {Object.keys(farm[place]).length < 24 && (
+            <button onClick={() => props.navigate(place, 'Joinery')}>
+              Joinery studio · find space
+            </button>
+          )}
+        </>
       ) : (
         <>
           <Tabs
             label="Furnish this space"
-            options={['Designs', 'Room sets', 'Stored']}
+            options={['Designs', 'Joinery', 'Room sets', 'Stored']}
             chosen={page}
             pick={set}
           />
-          {page === 'Stored' ? (
+          {page === 'Joinery' ? (
+            <JoineryStudio {...props} />
+          ) : page === 'Stored' ? (
             <Stored {...props} unpack />
           ) : page === 'Room sets' ? (
             <SuiteBuilder {...props} />

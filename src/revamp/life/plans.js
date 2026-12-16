@@ -24,7 +24,12 @@ export function targetInfo(pin) {
       return {
         name: piece.shape,
         need: designFor(piece.s).cost,
-        to: ['Workshop', designFor(piece.s).main ? 'Room sets' : 'Furniture', null, name],
+        to: [
+          'Workshop',
+          designFor(piece.s).main ? 'Room sets' : designFor(piece.s).plan ? 'Joinery' : 'Furniture',
+          null,
+          name,
+        ],
       };
   }
   return null;

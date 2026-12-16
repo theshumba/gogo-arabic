@@ -8,6 +8,7 @@ import { spaces, interior, arabic, findPiece, byRecipe, designFor } from './cata
 import { drawWalker, doorstep, pathTo, walkFrame, restPose, neighbour } from './walk.js';
 import { ambience, headerHeight, paintBoard, loadArt } from './paint.js';
 import { RoomControls } from './RoomWalk.jsx';
+import { JoineryControls } from './JoineryStudio.jsx';
 import { SideActions } from './SuiteBuilder.jsx';
 import { Arabic, Pick } from './Common.jsx';
 
@@ -235,6 +236,14 @@ export function WalkPanel({
             : action.label}
       </button>
       <SideActions {...{ farm, place, index, interact }} disabled={busy} />
+      {design?.plan && (
+        <JoineryControls
+          key={place + index + c.item}
+          {...{ farm, place, index, busy, act, relax }}
+          cell={c}
+          walking
+        />
+      )}
       {roving && design?.slots > 0 && ['tea', 'serve'].includes(design.use) && (
         <TableService {...{ farm, place, index, busy, act, relax }} />
       )}

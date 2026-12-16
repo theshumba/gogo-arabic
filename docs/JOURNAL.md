@@ -3478,4 +3478,10 @@ The baker has one question before the ferry leaves. How do you get the bread int
 
 In the Library a pupil copied a page so well that even the ink blot was there. A visitor thanked Leen for the quiet and sat outside to read. An argument over two keys could be settled by noticing that the rule about the gate had changed. Uncle Hasan, who wanted someone to read the second half of a book, could listen to a pupil reciting the first half from memory. Finally two copies of one loan arrived on the returns cart. One was a gift.
 
-Where the story stands, all twenty Library cases have opened at their own objects in local play. Taken with the Oasis work and Mum’s papers that gives 287 messages, or 327 with the extra sheets on the same save. The workshop stories are in English with Arabic drawn from the existing lessons. No new voice or language approval has been assumed.
+### 375. The chair with two lockers
+
+At the workbench the same chair could have a drawer below the seat or stand between two lockers. One of the options was simply to keep the drawing for later. A traveller who put timber in the drawer, walked away and changed the base of the chair needed that timber to be there on the way back.
+
+The joinery studio adds thirty-six models with twelve upper structures and twelve kinds of base. The 5,184 combinations have different front outlines. They share much of the woodwork and behaviour. Counting the earlier 156 individual designs brings the catalogue to 5,340 single pieces, separate from the matching room sets.
+
+Where the story stands, a traveller at home can compare the plans, turn a piece, make it, move it, change it and stow supplies in it. Walking back to the same chair gives a word to read. Plans and stored timber travelled through a local reload on the existing household record.

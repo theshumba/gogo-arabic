@@ -1,3 +1,4 @@
+import { drawOrder } from './joineryArt.js';
 import { drawSuite } from './suiteArt.js';
 import { designFor, findPiece } from './furnishings.js';
 import { inks, tools, ornament, swatch } from './pixels.js';
@@ -55,6 +56,7 @@ export function drawPiece(g, cell) {
   const piece = findPiece(cell.item);
   if (!piece) return;
   const design = designFor(piece.s);
+  if (design.plan) return drawOrder(g, design, piece.p, piece.f, cell);
   if (design.main) return drawSuite(g, design, piece.p, piece.f, cell);
   const m = design.model,
     c = swatch(piece.f),
