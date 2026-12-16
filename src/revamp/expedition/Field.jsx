@@ -1,3 +1,5 @@
+import Errand from './ports/Errand.jsx';
+import { fieldRequest } from './ports/ledger.js';
 import { useState, useRef, useMemo, useEffect } from 'react';
 import { readSettings } from '../shell/settings.js';
 import { readLook } from '../shell/looks.js';
@@ -127,7 +129,17 @@ const actions = {
   collectCare: 'Provisions full. One sample added.',
 };
 
-export default function Field({ site, st, change, trail, go, sound, onActivity, arrivalTask }) {
+export default function Field({
+  site,
+  st,
+  change,
+  trail,
+  go,
+  sound,
+  onActivity,
+  arrivalTask,
+  openPort,
+}) {
   const board = useMemo(() => country(site), [site]);
   const world = board.world;
   const [motion, setMotion] = useState(() => standing(startPoint(board, st)));
@@ -154,7 +166,9 @@ export default function Field({ site, st, change, trail, go, sound, onActivity, 
   const findBox =
     study >= 2 &&
     (benefits.scout || Math.hypot(board.cache.x - at.x, board.cache.y - at.y) <= 2 || study === 3);
-  const target = mission(st, board, pursuit);
+  const request = fieldRequest(st, board);
+  const onOrder = manual === 'Port work';
+  const target = onOrder ? request.pin : mission(st, board, pursuit);
   const suggested = target.id === 'cache' && !findBox ? null : target;
   const otherSide = suggested && Math.sign(suggested.x - 18.5) !== Math.sign(at.x - 18.5);
   const near = at.x < 19 ? board.west : board.east;
@@ -176,6 +190,7 @@ export default function Field({ site, st, change, trail, go, sound, onActivity, 
     'Study',
     ...(survey ? ['Survey'] : []),
     ...(manual === 'Habitat' ? ['Habitat'] : []),
+    'Port work',
   ].filter((t, i, a) => a.indexOf(t) === i);
   const tab = choices.includes(manual) ? manual : hotSpot;
   const reducedMotion = useMemo(() => readSettings().reducedMotion, []);
@@ -217,7 +232,7 @@ export default function Field({ site, st, change, trail, go, sound, onActivity, 
   });
   function interact() {
     if (moving || sailing) return;
-    setTab('');
+    if (!onOrder) setTab('');
     requestAnimationFrame(() => {
       card.current?.focus({ preventScroll: true });
       card.current?.scrollIntoView({ block: 'nearest' });
@@ -235,7 +250,7 @@ export default function Field({ site, st, change, trail, go, sound, onActivity, 
       signal('bump');
       return;
     }
-    setTab('');
+    if (!onOrder || !same(p, request.pin)) setTab('');
     tell('');
     pointTo(p);
     setMotion(underway(at, list, reducedMotion ? 36 : ride ? 86 : 142, true));
@@ -275,7 +290,7 @@ export default function Field({ site, st, change, trail, go, sound, onActivity, 
     }
     tell('');
     pointTo(null);
-    setTab('');
+    if (!onOrder) setTab('');
     setMotion(
       queue.length
         ? { ...motion, path: [...queue, next] }
@@ -451,6 +466,16 @@ export default function Field({ site, st, change, trail, go, sound, onActivity, 
                 </button>
               ))}
             </div>
+            {tab === 'Port work' && (
+              <Errand
+                request={request}
+                here={here}
+                st={st}
+                walk={aim}
+                openPort={openPort}
+                apply={apply}
+              />
+            )}
             {tab === 'Story' && (
               <Story st={st} board={board} here={here} act={act} go={go} walk={aim} />
             )}
@@ -487,7 +512,7 @@ export default function Field({ site, st, change, trail, go, sound, onActivity, 
                 <small>Walk to {near.name.toLowerCase()} and ride across.</small>
               </button>
             )}
-            {((tab !== 'Story' && currentChapter) ||
+            {((tab !== 'Story' && tab !== 'Port work' && currentChapter) ||
               (tab !== 'Study' && study === 2 && here?.id === 'cache')) && (
               <button
                 className="ef-option"

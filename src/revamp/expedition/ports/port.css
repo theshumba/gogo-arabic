@@ -1,0 +1,103 @@
+.ex-atlas .ep-line bdi {
+  display: block;
+  text-align: right;
+  font: 600 24px/1.75 var(--font-ar);
+  margin-bottom: 4px;
+}
+.ex-atlas .ep-line small {
+  font-weight: normal;
+}
+.ex-atlas .ep-details {
+  margin: 14px 0;
+}
+.ex-atlas .ep-details summary {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 6px 0;
+}
+.ex-atlas .ep-details > .ex-actions {
+  padding: 6px 0;
+}
+.ep-people {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.ex-atlas .ep-people button {
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.ep-people small {
+  display: block;
+}
+.ex-atlas .ep-memo {
+  border-left: 3px solid var(--accent-dark);
+  padding: 8px 12px;
+  background: var(--surface-panel);
+}
+@media (max-width: 540px) {
+  .ep-people {
+    grid-template-columns: 1fr;
+  }
+  .ex-atlas .ep-people button {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .ex-atlas .ep-people small {
+    text-align: right;
+  }
+}
+@media (max-width: 800px) {
+  .ex-atlas .ex-heading nav {
+    width: 100%;
+    grid-template-columns: 1fr 1fr 1fr 1.4fr 1fr 1.3fr;
+  }
+}
+@media (max-width: 490px) {
+  .ex-atlas .ex-heading nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ex-atlas .ep-people {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .ex-atlas .ep-people button {
+    display: block;
+    padding: 4px;
+    font-size: 13px;
+  }
+  .ex-atlas .ep-people small {
+    text-align: left;
+  }
+}
+.ep-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+}
+.ex-atlas .ep-strip button {
+  padding: 4px;
+  font-size: 12px;
+  min-width: 0;
+}
+.ex-atlas .ep-strip .ep-filled {
+  color: var(--ink-on-dark);
+  background: var(--surface-frame-soft);
+}
+.ex-atlas .ep-strip .ep-current {
+  outline: 2px solid var(--accent-red);
+}
+.ex-atlas .ef-tabs button {
+  flex: 1 0 auto;
+  padding: 6px 8px;
+  white-space: nowrap;
+}
+@media (max-width: 810px) {
+  .ex-atlas .ef-tabs button {
+    font-size: 13px;
+    padding: 6px 4px;
+  }
+}

@@ -3302,4 +3302,10 @@ The 500 residents each have a memory and a later line. The longer family stories
 
 The walk from bed through the Oasis and into the Library ended with Huda’s trial passed. Ten taps needed another attempt. This run did not insert trial results into the save. It did move the review clock forward.
 
-Where the story stands, a villager can entertain a guest. The other side of that door, putting on a meal in your own home, is coming together.
+### 348. Room for two carts
+
+At the pear press the timber can make a passing bay. The next cart leaves enough room for the children carrying work to school. Each of the twelve groups of worlds now has a small walkable port. A glacier bend, a salt basin, an orbital rim and a market by the canal have different crossings. Each port has two work yards and a local find.
+
+Thirty-six residents have a rota. Bring back the replies from their different destinations and a resident can ask whether to share them with the apprentices or the runners. Of 300 jobs, 120 use exchanges from the course, 120 use descriptions and 60 ask for an ordered sequence. The twenty-four possible public outcomes come in pairs. The saved decision changes later visits. Field records and fares remain in the old chart save.
+
+Where the story stands, a player can take work in port as well as follow the five field stops. GoGo-Arabic-Harbours.html on the desktop includes the revised plans, play screens and the phone layout. The new written reply desk is next.

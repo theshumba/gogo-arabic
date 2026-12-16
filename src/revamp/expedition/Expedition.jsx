@@ -1,3 +1,6 @@
+import Port from './ports/Port.jsx';
+import { portMove } from './ports/ledger.js';
+import { invitation } from './ports/Errand.jsx';
 import { readPerks } from '../careers/links.js';
 import { routeMilestones, noteMilestones } from '../progress/trades.js';
 import { useState, useRef, useEffect } from 'react';
@@ -85,7 +88,7 @@ function Chart({ site, state, pick, selected, walk, aim }) {
     </div>
   );
 }
-const sections = ['Chart', 'Field', 'Post road', 'Travel', 'Logbook'];
+const sections = ['Chart', 'Field', 'Port', 'Post road', 'Travel', 'Logbook'];
 export default function Expedition({ entry, onSection, onClose, onActivity, sound, trail }) {
   const [walk, walkTo] = useState(null);
   const actions = useRef(null);
@@ -180,7 +183,12 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
     return () => window.removeEventListener('keydown', close);
   }, [onClose]);
   function change(action) {
-    const next = action.type === 'field' ? fieldMove(st, action, trail) : move(st, action, perks);
+    const next =
+      action.type === 'port'
+        ? portMove(st, action)
+        : action.type === 'field'
+          ? fieldMove(st, action, trail)
+          : move(st, action, perks);
     if (next === st) return;
     if (next.site !== st.site) {
       if (action.act === 'sail') openTask('');
@@ -268,7 +276,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                   key={b}
                   aria-pressed={page === b}
                   onClick={() => {
-                    if (b === 'Field') walkTo(null);
+                    if (b === 'Field' || b === 'Port') walkTo(null);
                     openTask('');
                     show(b);
                     setFieldArrival(false);
@@ -290,10 +298,21 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
               Your browser could not save this trip. Progress will last until this panel closes.
             </p>
           )}
+          {page === 'Port' && (
+            <Port
+              key={w.c}
+              st={st}
+              change={change}
+              go={plot}
+              onActivity={onActivity}
+              sound={sound}
+            />
+          )}
           {page === 'Field' && (
             <Field
               key={site.id}
               arrivalTask={arrivalTask}
+              openPort={() => show('Port')}
               site={site}
               st={st}
               change={change}
@@ -366,6 +385,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                     <button className="primary" onClick={() => show('Field')}>
                       Explore on foot
                     </button>
+                    <button onClick={() => show('Port')}>{invitation(w.c)}</button>
                     <button onClick={() => approach(startWalk(site, st.position))}>
                       Trace on chart
                     </button>

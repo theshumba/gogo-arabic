@@ -1,3 +1,6 @@
+import { replaceCrown } from './ports/verges.js';
+import { fieldStation, fieldHouse, streetscape } from './ports/buildings.js';
+export const regionalPaint = true;
 // Everything is drawn at 16 native pixels per square. Ground and object
 // rows are cached separately so the walker can pass behind the treetops.
 import { CAST_URL, frameRect } from '../shell/looks.js';
@@ -422,7 +425,7 @@ function foliage(ctx, world, art, x, y, rand, kind) {
     for (let j = 0; j < 4; j++) r(x + rand(5), y - rand(8), 2, 1, jewel);
   }
 }
-function landmark(ctx, obj, board, art) {
+function landmark(ctx, obj, board, art, regional) {
   const { site, world } = board;
   const x = obj.x * 16 + 8,
     y = obj.y * 16 + 14;
@@ -479,6 +482,7 @@ function landmark(ctx, obj, board, art) {
   };
   switch (obj.type) {
     case 'house': {
+      if (regional) return fieldHouse(ctx, art, world, x, y);
       r(x - 23, y - 38, 47, 38, ink);
       r(x - 22, y - 36, 44, 35, sunlight);
       r(x - 20, y - 35, 39, 32, bone);
@@ -557,6 +561,7 @@ function landmark(ctx, obj, board, art) {
       if (art.lily) ctx.drawImage(art.lily, x + 5, y - 19);
       break;
     case 'stall':
+      if (regional) return fieldStation(ctx, art, world, x, y);
       if (art.stall) {
         ctx.drawImage(art.stall, x - 24, y - 48);
         if (world.c !== 0) awning(x, y - 42);
@@ -633,7 +638,7 @@ function landmark(ctx, obj, board, art) {
   }
 }
 
-export function prepare(board, art) {
+export function prepare(board, art, regional = true) {
   const land = canvas(totalWidth, totalHeight);
   base(board, land.getContext('2d'), art);
   const layers = [];
@@ -641,10 +646,13 @@ export function prepare(board, art) {
     const line = canvas(totalWidth, 80),
       ctx = line.getContext('2d');
     ctx.translate(0, 64 - y * 16);
-    for (const obj of board.art) if (obj.y === y) landmark(ctx, obj, board, art);
+    for (const obj of board.art)
+      if (obj.y === y && !(regional && replaceCrown(board.world, obj)))
+        landmark(ctx, obj, board, art, regional);
     layers.push(line);
   }
-  return { board, land, layers, art };
+  const scene = { board, land, layers, art };
+  return regional ? streetscape(scene) : scene;
 }
 
 const horse = [
