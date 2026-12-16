@@ -1,0 +1,157 @@
+.eq-quarter .ef-card,
+.eq-quarter .ef-where {
+  overflow-wrap: anywhere;
+}
+.eq-quarter .ef-card small,
+.eq-direction small,
+.eq-guide small,
+.eq-sign small {
+  display: block;
+}
+.eq-quarter .ef-labels {
+  margin-top: 8px;
+}
+.eq-direction,
+.eq-puzzle,
+.eq-tesserae,
+.eq-verbs {
+  display: grid;
+  gap: 6px;
+}
+.eq-direction {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.eq-direction button {
+  text-align: left;
+}
+.eq-puzzle,
+.eq-sign {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.eq-sign {
+  margin: 8px 0;
+}
+.eq-sign > div,
+.eq-sign > h3 {
+  flex: 1;
+}
+.eq-tesserae,
+.eq-verbs {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.eq-tesserae {
+  gap: 1px;
+  flex: 1 0 155px;
+  max-width: 225px;
+  background: var(--surface-frame);
+}
+.ex-atlas .eq-tesserae button {
+  display: flex;
+  min-height: 42px;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  position: relative;
+}
+.eq-tesserae button:focus-visible {
+  z-index: 1;
+}
+.ex-atlas .eq-tesserae button[aria-pressed='true'],
+.ex-atlas .eq-tesserae button.eq-guide {
+  outline: 3px dashed var(--accent-light);
+  outline-offset: -4px;
+}
+.ex-atlas .eq-tesserae button[aria-pressed='true'] {
+  outline: 4px solid var(--good);
+  outline-offset: -4px;
+}
+.eq-verbs,
+.eq-sign,
+.eq-quarter .ef-keys,
+.eq-quarter .ef-labels {
+  margin: 10px 0;
+}
+.eq-verbs > div {
+  text-align: center;
+  border-bottom: 3px solid var(--surface-frame-soft);
+}
+.eq-verbs .eq-current {
+  background: var(--accent-light);
+}
+.eq-picture {
+  width: 54px;
+  height: auto;
+  image-rendering: pixelated;
+  display: block;
+}
+.eq-large {
+  width: 84px;
+}
+.eq-tesserae .eq-picture {
+  width: 100%;
+}
+.eq-quarter .ef-controls select {
+  max-width: min(100%, 17em);
+}
+.eq-quarter details summary {
+  cursor: pointer;
+}
+@media (max-width: 540px) {
+  .eq-quarter .ef-controls {
+    gap: 8px;
+  }
+  .eq-quarter .ef-controls .ex-actions {
+    gap: 4px;
+  }
+  .eq-quarter .ef-controls select {
+    width: 100%;
+    padding-inline: 4px;
+  }
+  .eq-quarter .ef-controls .ex-actions button {
+    padding-inline: 6px;
+  }
+  .eq-large {
+    width: 68px;
+  }
+  .eq-quarter .ef-token bdi {
+    font-size: 23px;
+  }
+}
+.eq-album {
+  border-block: 1px solid var(--accent-dark);
+  margin: 8px 0;
+  padding: 10px 0;
+}
+.eq-album summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+.eq-album .ex-actions,
+.eq-collection {
+  margin: 10px 0;
+}
+.eq-album .eq-collection {
+  display: grid;
+  max-height: 300px;
+  overflow: auto;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+  padding: 3px;
+}
+.eq-collection button {
+  display: grid;
+  place-items: center;
+  padding: 4px;
+}
+.eq-collection .eq-picture {
+  width: min(90%, 40px);
+}
+@media (max-width: 800px) {
+  .ex-atlas .ex-heading nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

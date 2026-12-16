@@ -1,0 +1,26 @@
+.eq-voyage .ef-country {
+  margin: 14px 0;
+  cursor: default;
+}
+.eq-voyage small,
+.eq-voyage .ef-labels,
+.eq-voyage .ex-actions {
+  margin-top: 6px;
+}
+.eq-voyage small {
+  display: block;
+}
+.eq-steering {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+.eq-steering button {
+  overflow-wrap: anywhere;
+}
+.eq-steering small {
+  font-size: 13px;
+}
+.eq-voyage .ef-label {
+  min-width: 80px;
+}

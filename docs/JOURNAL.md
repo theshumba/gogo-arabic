@@ -3520,4 +3520,10 @@ At the signal school the shade marker is on the other side of the bridge. You ca
 
 The twelve courses now lead through 84 jobs with a partner, 36 wildlife watches and a final at each station. Back in the museum, a small white frame drifts in the current. Bring it to rest over your record to study the fish you found.
 
-Where the story stands, the local Field guide has 28 signal lessons, 132 outings and 396 ribbons. The three projection rooms use the 360 existing fish records. The rivals play on this device.
+### 382. The picture at Pear Steps
+
+A keeper in Pear Steps remembers who used to send down the first pears. Part of the picture on the wall is out of place. You can put it back together, take an errand into a side street and return to hear what the keeper has to say. At Coral Steps the tide has changed and a different neighbour has a story.
+
+Each of the 300 landings now has a quarter to walk through. There are 25 pictures to mend and a memory for every landing. Four visitors can be found in the back streets. Sixty-four kinds of work vary with the weather across 1,280 sites. If you take the controls on the way there, you can put the game away halfway over the water and keep your position.
+
+Where the story stands, the local logbook offers the tables of worlds, biomes and nine ways to travel. The quarters use shared plans with local buildings and details. The roads, pictures and crossing positions belong to the same expedition save.

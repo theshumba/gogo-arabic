@@ -1,3 +1,10 @@
+import Voyage, { resume } from './routes/Voyage.jsx';
+import { voyage } from './routes/legs.js';
+import Album from './quarters/Album.jsx';
+import Quarter from './quarters/Quarter.jsx';
+import { revise, record } from './quarters/local.js';
+import { memories } from './quarters/memories.js';
+import { Tile } from './quarters/Tasks.jsx';
 import Port from './ports/Port.jsx';
 import { portMove } from './ports/ledger.js';
 import { invitation } from './ports/Errand.jsx';
@@ -15,12 +22,14 @@ import {
   transit,
   saveKey,
   travel,
+  travelDays,
+  arrivalSupplies,
   surveyed,
   countMarks,
   totalMarks,
   weatherAt,
-  csv,
 } from './routes.js';
+import { masterTable } from './quarters/catalogue.js';
 import { clusters } from './regions.js';
 import { terrain, startWalk, here, step, routeTo, advance, directions } from './walk.js';
 import { paint } from './map.js';
@@ -35,7 +44,9 @@ import { fieldMove, guides, links } from './fieldProgress.js';
 const quantity = (n, noun) => n + ' ' + noun + (n === 1 ? '' : 's');
 function download(kind) {
   const a = document.createElement('a');
-  const url = URL.createObjectURL(new Blob([csv(kind)], { type: 'text/csv;charset=utf-8' }));
+  const url = URL.createObjectURL(
+    new Blob([masterTable(kind)], { type: 'text/csv;charset=utf-8' })
+  );
   a.href = url;
   a.download = 'GoGo-' + kind + '.csv';
   a.click();
@@ -91,8 +102,14 @@ function Chart({ site, state, pick, selected, walk, aim }) {
     </div>
   );
 }
-const activities = { postcard: postMove, round: roundMove, room: insideMove, port: portMove };
-const sections = ['Chart', 'Field', 'Port', 'Post road', 'Travel', 'Logbook'];
+const activities = {
+  quarter: revise,
+  postcard: postMove,
+  round: roundMove,
+  room: insideMove,
+  port: portMove,
+};
+const sections = ['Chart', 'Field', 'Quarter', 'Port', 'Post road', 'Travel', 'Logbook'];
 export default function Expedition({ entry, onSection, onClose, onActivity, sound, trail }) {
   const [walk, walkTo] = useState(null);
   const actions = useRef(null);
@@ -101,6 +118,8 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
   const [page, show] = useState(sections.includes(entry) ? entry : 'Chart');
   useEffect(() => onSection?.(page), [page, onSection]);
   const [arriveInField, setFieldArrival] = useState(false);
+  const [piloting, pilot] = useState(false);
+  const [arriveInQuarter, setQuarterArrival] = useState(false);
   const [arrivalTask, openTask] = useState('');
   const [selected, pick] = useState(0),
     [selectedWorld, choose] = useState(siteFor(st.site).world);
@@ -188,11 +207,14 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
   }, [onClose]);
   function change(action) {
     const activity = activities[action.type];
-    const result = activity
-      ? activity(st, action)
-      : action.type === 'field'
-        ? fieldMove(st, action, trail)
-        : move(st, action, perks);
+    const result =
+      action.type === 'voyage'
+        ? voyage(st, action, perks)
+        : activity
+          ? activity(st, action)
+          : action.type === 'field'
+            ? fieldMove(st, action, trail)
+            : move(st, action, perks);
     if (result === st) return;
     const next = result.site !== st.site && result.below ? { ...result, below: null } : result;
     if (next.site !== st.site) {
@@ -231,6 +253,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
     hint(false);
   }
   function chooseSite(s) {
+    pilot(false);
     choose(s.world);
     mark(s.id);
     setMode(0);
@@ -238,18 +261,37 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
   }
   function go() {
     if (dest.id !== st.site && !change({ type: 'travel', site: dest.id, mode })) return;
+    finishTrip();
+  }
+  function finishTrip() {
+    pilot(false);
     walkTo(null);
     pick(0);
     hint(false);
     tell('');
-    show(arriveInField ? 'Field' : 'Chart');
+    show(arriveInQuarter ? 'Quarter' : arriveInField ? 'Field' : 'Chart');
+    setQuarterArrival(false);
     setFieldArrival(false);
   }
+  function resumePilot() {
+    const saved = st.pilot;
+    const site = siteFor(saved.dest);
+    if (site.id !== saved.dest) return;
+    chooseSite(site);
+    filter(String(worlds[site.world].c));
+    find('');
+    setMode(saved.mode);
+    setQuarterArrival(saved.quarter === true);
+    setFieldArrival(saved.field === true);
+    show('Travel');
+    pilot(true);
+  }
   function plot(target, task = 'Story') {
+    setQuarterArrival(task === 'Quarter');
     openTask(task);
     if (target.id === st.site) {
       walkTo(null);
-      show('Field');
+      show(task === 'Quarter' ? 'Quarter' : 'Field');
       return;
     }
     walkTo(null);
@@ -264,7 +306,16 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
     (d) =>
       (!group || String(d.c) === group) &&
       (!search ||
-        [d.name, d.type, d.resource, d.fauna, d.faction, ...d.sites.map((s) => s.name)]
+        [
+          d.name,
+          memories[d.id].name,
+          memories[d.id].host,
+          d.type,
+          d.resource,
+          d.fauna,
+          d.faction,
+          ...d.sites.map((s) => s.name),
+        ]
           .join(' ')
           .toLowerCase()
           .includes(search.toLowerCase()))
@@ -281,10 +332,12 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                   key={b}
                   aria-pressed={page === b}
                   onClick={() => {
-                    if (b === 'Field' || b === 'Port') walkTo(null);
+                    if (b === 'Field' || b === 'Quarter' || b === 'Port') walkTo(null);
                     openTask('');
                     show(b);
+                    pilot(false);
                     setFieldArrival(false);
+                    setQuarterArrival(false);
                     tell('');
                   }}
                 >
@@ -302,6 +355,15 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
             <p role="alert">
               Your browser could not save this trip. Progress will last until this panel closes.
             </p>
+          )}
+          {page === 'Quarter' && (
+            <Quarter
+              key={site.id}
+              st={st}
+              change={change}
+              go={(target) => plot(target, 'Quarter')}
+              back={() => show('Field')}
+            />
           )}
           {page === 'Port' && (
             <Port
@@ -390,6 +452,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                     <button className="primary" onClick={() => show('Field')}>
                       Explore on foot
                     </button>
+                    <button onClick={() => show('Quarter')}>Visit {memories[w.id].name}</button>
                     <button onClick={() => show('Port')}>{invitation(w.c)}</button>
                     <button onClick={() => approach(startWalk(site, st.position))}>
                       Trace on chart
@@ -514,6 +577,12 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
             <div className="ex-grid">
               <section>
                 <h3>Find a world</h3>
+                {!piloting && resume(st) && (
+                  <button className="ef-option" onClick={resumePilot}>
+                    Continue {travel[st.pilot.mode][0].toLowerCase()} to{' '}
+                    {worlds[siteFor(st.pilot.dest).world].name}
+                  </button>
+                )}
                 <div className="ex-actions">
                   <select
                     value={group}
@@ -534,7 +603,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                   <input
                     type="search"
                     aria-label="Search all worlds"
-                    placeholder="World, habitat or animal"
+                    placeholder="World, quarter, keeper or animal"
                     value={search}
                     onChange={(e) => {
                       find(e.target.value);
@@ -559,70 +628,126 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                   {!filtered.length && <p>Try a different name or animal.</p>}
                 </div>
               </section>
-              <section className="ex-side">
-                <div className="ex-kicker">{target.faction}</div>
-                <h3>{target.name}</h3>
-                <p>
-                  {target.activity} · {target.fauna} · {target.resource}
-                </p>
-                <p>
-                  {target.scale} · {target.gravity} g · {target.day} h days ·{' '}
-                  {target.population.toLocaleString('en-GB')} people · {target.climate}
-                </p>
-                <label>
-                  Biome
-                  <select value={siteId} onChange={(e) => chooseSite(siteFor(e.target.value))}>
-                    {target.sites.map((s) => (
-                      <option key={s.id} value={s.id}>
-                        {s.name} · {countMarks(surveyed(st, s))}/5
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <p>
-                  Risk {target.hazard}/5 · {target.hazardName} · {dest.humidity}% humidity
-                </p>
-                <p>{dest.mechanic}</p>
-                {siteId !== st.site && (
-                  <>
-                    <label>
-                      Travel by
-                      <select value={mode} onChange={(e) => setMode(Number(e.target.value))}>
-                        {travel.map(([name], i) => {
-                          const { cost } = transit(st, dest, i, perks);
-                          return (
-                            <option key={name} value={i}>
-                              {name} · {cost ? cost + ' fare' + (cost === 1 ? '' : 's') : 'Free'}
-                            </option>
-                          );
-                        })}
-                      </select>
-                    </label>
-                    <p>
-                      {perks.travelDiscount > 0 && (
-                        <span>Riding · save up to {perks.travelDiscount} fares. </span>
-                      )}
-                      {route.why ||
-                        (!mode
-                          ? 'Two days. Arrive with four provisions.'
-                          : 'One day. Arrive fully provisioned.')}
-                    </p>
-                  </>
-                )}
-                <button
-                  className="primary"
-                  onClick={go}
-                  disabled={siteId !== st.site && !!route.why}
-                >
-                  {siteId === st.site ? 'View current chart' : 'Go to ' + target.name}
-                </button>
-              </section>
+              {piloting && !route.why && siteId !== st.site ? (
+                <Voyage
+                  key={dest.id + '-' + mode}
+                  st={st}
+                  mode={mode}
+                  dest={dest}
+                  route={route}
+                  send={(action) =>
+                    change({ ...action, quarter: arriveInQuarter, field: arriveInField })
+                  }
+                  back={() => pilot(false)}
+                  land={finishTrip}
+                />
+              ) : (
+                <section className="ex-side">
+                  <div className="ex-kicker">{target.faction}</div>
+                  <h3>{target.name}</h3>
+                  <p>
+                    {target.activity} · {target.fauna} · {target.resource}
+                  </p>
+                  <p>
+                    {target.scale} · {target.gravity} g · {target.day} h days ·{' '}
+                    {target.population.toLocaleString('en-GB')} people · {target.climate}
+                  </p>
+                  <label>
+                    Biome
+                    <select value={siteId} onChange={(e) => chooseSite(siteFor(e.target.value))}>
+                      {target.sites.map((s) => (
+                        <option key={s.id} value={s.id}>
+                          {s.name} · {countMarks(surveyed(st, s))}/5
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <p>
+                    Risk {target.hazard}/5 · {target.hazardName} · {dest.humidity}% humidity
+                  </p>
+                  <p>{dest.mechanic}</p>
+                  <div className="eq-sign">
+                    <Tile world={target} />
+                    <div>
+                      {memories[target.id].name}
+                      <small>
+                        {memories[target.id].host} ·{' '}
+                        {record(st, target).stage === 5 ? 'Memory recovered' : 'Town quarter'}
+                      </small>
+                    </div>
+                  </div>
+                  {siteId === st.site ? (
+                    <button onClick={() => show('Quarter')}>
+                      Walk to {memories[target.id].name}
+                    </button>
+                  ) : (
+                    <button
+                      aria-pressed={arriveInQuarter}
+                      onClick={() => setQuarterArrival(!arriveInQuarter)}
+                    >
+                      {arriveInQuarter
+                        ? 'Meeting the keeper on arrival'
+                        : 'Meet the keeper on arrival'}
+                    </button>
+                  )}
+                  {siteId !== st.site && (
+                    <>
+                      <label>
+                        Travel by
+                        <select value={mode} onChange={(e) => setMode(Number(e.target.value))}>
+                          {travel.map(([name], i) => {
+                            const { cost } = transit(st, dest, i, perks);
+                            return (
+                              <option key={name} value={i}>
+                                {name} · {cost ? cost + ' fare' + (cost === 1 ? '' : 's') : 'Free'}
+                              </option>
+                            );
+                          })}
+                        </select>
+                      </label>
+                      <p>
+                        {perks.travelDiscount > 0 && (
+                          <span>Riding · save up to {perks.travelDiscount} fares. </span>
+                        )}
+                        {route.why ||
+                          travelDays(mode) +
+                            ' ' +
+                            (mode ? 'day' : 'days') +
+                            ' · Arrive with ' +
+                            arrivalSupplies(mode) +
+                            ' provisions.'}
+                      </p>
+                      <p>
+                        {weatherAt(target, dest, st.turn).weather} at departure ·{' '}
+                        {weatherAt(target, dest, st.turn + travelDays(mode)).weather} on arrival
+                      </p>
+                    </>
+                  )}
+                  <button
+                    className="primary"
+                    onClick={go}
+                    disabled={siteId !== st.site && !!route.why}
+                  >
+                    {siteId === st.site ? 'View current chart' : 'Go to ' + target.name}
+                  </button>
+                  {siteId !== st.site && !route.why && (
+                    <button className="ef-option" onClick={() => pilot(true)}>
+                      Pilot this route
+                      <small>
+                        {travel[mode][0]} · Four signals. Earn a sample on the first successful run
+                        to this world by this mode.
+                      </small>
+                    </button>
+                  )}
+                </section>
+              )}
             </div>
           )}
           {page === 'Logbook' && (
             <div className="ex-grid">
               <section>
                 <h3>Your journeys</h3>
+                <Album st={st} go={(target) => plot(target, 'Quarter')} />
                 <p>
                   {quantity(
                     new Set(Object.keys(st.visited).map((k) => siteFor(k).world)).size,
@@ -668,8 +793,8 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                   </button>
                 )}
                 <p>
-                  Each six days bring a change of season. A jump gate needs a survey or a day of
-                  rest before another use.
+                  Each six days bring a change of season. A jump gate needs two days after arrival
+                  to recharge. Rest, survey or use another route.
                 </p>
                 <p>
                   These seeded charts use fictional climates. Animal entries name real species or
@@ -678,6 +803,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                 <div className="ex-actions">
                   <button onClick={() => download('worlds')}>Worlds CSV</button>
                   <button onClick={() => download('biomes')}>Biomes CSV</button>
+                  <button onClick={() => download('routes')}>Travel CSV</button>
                 </div>
               </section>
             </div>

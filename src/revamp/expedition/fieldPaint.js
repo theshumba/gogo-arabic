@@ -706,7 +706,7 @@ const camel = [
   '         iiii iii     iiii iii  ',
 ];
 const horsePalette = { i: ink, b: oak, c: viridian, a: brass };
-function vehicle(ctx, x, y, mode, left, phase, pennant) {
+export function vehicle(ctx, x, y, mode, left, phase, pennant) {
   const { r, oval, stroke } = brush(ctx);
   ctx.save();
   ctx.translate(x, y);

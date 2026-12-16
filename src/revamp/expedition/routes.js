@@ -233,25 +233,36 @@ export function loadState() {
   }
   return initial();
 }
-export function transit(st, dest, index, perks) {
-  const w = worlds[dest.world],
-    { weather } = weatherAt(w, dest, st.turn);
-  const opts = [
+export const cooldownDays = 2;
+export const travelDays = (mode) => (mode === 0 ? 2 : 1);
+export const arrivalSupplies = (mode) => (mode === 0 ? 4 : 6);
+export function network(w) {
+  return [
     true,
     [0, 2, 6].includes(w.c),
     [1, 4].includes(w.c),
     [7, 9, 10].includes(w.c),
     w.gravity < 1,
-    weather === 'Clear',
+    true,
     [10, 11].includes(w.c),
-    st.visited[dest.id] && st.turn - st.lastJump >= 2,
-    st.ship,
+    true,
+    true,
   ];
+}
+export function transit(st, dest, index, perks) {
+  const w = worlds[dest.world],
+    { weather } = weatherAt(w, dest, st.turn);
+  const opts = network(w);
+  opts[5] = weather === 'Clear';
+  opts[7] = st.visited[dest.id] && st.turn - st.lastJump >= cooldownDays;
+  opts[8] = st.ship;
   const [name, standard, rule] = travel[index];
   const cost = Math.max(0, standard - bonus(perks?.travelDiscount));
   const why = !opts[index]
     ? index === 7 && st.visited[dest.id]
-      ? 'One more survey or caravan leg before recharging'
+      ? 'Gate recharges on day ' +
+        (st.lastJump + cooldownDays + 1) +
+        '. Rest, survey or take another route.'
       : rule
     : cost > st.fares
       ? 'Need more fares'
@@ -293,7 +304,8 @@ export function move(st, action, perks) {
     return { ...st, ship: true, samples: st.samples - 6 };
   if (action.type === 'travel') {
     const dest = byId.get(action.site);
-    if (!dest || dest.id === st.site || !travel[action.mode]) return st;
+    if (!dest || dest.id === st.site || !Number.isInteger(action.mode) || !travel[action.mode])
+      return st;
     const { why, cost } = transit(st, dest, action.mode, perks);
     if (why) return st;
     return {
@@ -301,12 +313,12 @@ export function move(st, action, perks) {
       fares: st.fares - cost,
       mountLegs:
         (Number.isSafeInteger(st.mountLegs) ? st.mountLegs : 0) + Number(action.mode === 1),
-      turn: st.turn + (action.mode === 0 ? 2 : 1),
+      turn: st.turn + travelDays(action.mode),
       site: dest.id,
       visited: { ...st.visited, [dest.id]: true },
       lastJump: action.mode === 7 ? st.turn + 1 : st.lastJump,
       position: -1,
-      supplies: action.mode === 0 ? 4 : 6,
+      supplies: arrivalSupplies(action.mode),
     };
   }
   if (action.type === 'survey') {
@@ -344,7 +356,7 @@ export function move(st, action, perks) {
   }
   return st;
 }
-export function csv(kind) {
+export function atlasRows(kind) {
   const bio = kind === 'biomes';
   const columns = bio
     ? [
@@ -417,7 +429,13 @@ export function csv(kind) {
         w.activity,
         w.seed,
       ]);
-  return [columns, ...rows]
+  return [columns, ...rows];
+}
+export function csv(kind) {
+  return stringify(atlasRows(kind));
+}
+export function stringify(rows) {
+  return rows
     .map((row) => row.map((x) => '"' + String(x).replaceAll('"', '""') + '"').join(','))
     .join('\r\n');
 }
