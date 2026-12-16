@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=094b48a5). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=094b48a5&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=efecabad). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=efecabad&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -44,13 +44,21 @@ Open Camp in the reading room and search for Salt in the tea. The host and the g
 
 At the fire in the Mountain rest house, ask why a sixth cover matters if everyone is warm. Another way in is to search for One blanket short in the reading room. After your decision, go back to the fire and look at the shelf beside the window.
 
-Pause after taking the errand and choose Evening stories. Sit with Jaddah. At dawn, answer Omar with the word pieces or type the model. Return to the downstairs window to discover a separate story about a roof. Eight such stories open from objects in the Oasis.
+Pause after taking the errand and choose Evening stories. Sit with Jaddah. At dawn, answer Omar with the word pieces or type the model. Return to the downstairs window to discover a separate story about a roof. Eight such stories open from objects in the Oasis. In the Library you can point to a line at dawn. In the Marketplace, ask what a witness actually saw and whose confidence you promised to keep.
 
 Under Careers choose Workshop apprentice and Arabic at work. The first person asks about the texture of a loaf. Find the worktop with the ribbon, assemble a reply and carry on to the cook. The request remains in the book and the picture of the order stays on its shelf.
 
 In Letters, choose Long letters. If you write back to Khadija about the plant, she can tell you about its flowers or its roots. Each of the four replies changes what follows. You can try the other reply later in practice. The portable save keeps your sent choices and leaves the words you tried out on this device.
 
 In Wardrobe, try Loom. Follow the three labels, move a row and bind the hem. In Expeditions, go to Field and choose Beyond the outpost. Keep a note of the marks near the landmark. You will want them again inside the vault.
+
+## From one person to the next
+
+In Conversations, take Two speakers and look for The last date in the jar. Rebuild the account for a friend who missed it. Try sitting in the other seat on a return visit. Your own words stay on the screen until you leave. The game cannot tell you whether free writing is correct.
+
+In The reading room, finish Packed for the sea in Mountain Village and head for The hat in the harbour on the Coast. Basim's note depends on what you left at the inn. If you did the Coast first, you can still get the note by reopening the case after your trip to the Mountain. The note is optional.
+
+In Careers, open Arabic at work to carry a request through several stops. In a hearing, listen to both sides on paper and look for the claim a witness can support.
 
 ## After the last page
 
@@ -85,7 +93,7 @@ The working branch is revamp/look-and-feel. The public branch gh-pages holds onl
 - Run `node scripts/revamp/first-morning.mjs` for the spoken detour. Use the argument `phone` for the quiet touch route and `missing` for an opening with failed audio requests.
 - Run `node scripts/revamp/quiet-review.mjs` for missing word media and the separate reading record.
 - Run `node scripts/revamp/road.mjs` for the three accounts and `node scripts/revamp/folio.mjs` for four sizes of open book. These tests give the reader earlier progress.
-- Run `node scripts/revamp/reading/walk.mjs oasis` for twenty visits from Oasis room entrances. Repeat with `library` to visit the twenty Library locations and try the distinguishing vowel. Use `market`, `farm`, `camp` or `mountain` for the twenty cases in each of those districts. This uses simulated prior learning. The name pad and tomato stall visits include a full case and a return. Run `node scripts/revamp/reading/after.mjs market` then `node scripts/revamp/reading/comparison.mjs` to compare the two decisions at each location.
+- Run `node scripts/revamp/reading/walk.mjs oasis` for twenty visits from Oasis room entrances. Repeat with `library` to visit the twenty Library locations and try the distinguishing vowel. Use `market`, `farm`, `camp`, `mountain` or `coast` for the twenty cases in each of those districts. This uses simulated prior learning. The name pad and tomato stall visits include a full case and a return. Run `node scripts/revamp/reading/after.mjs market` then `node scripts/revamp/reading/comparison.mjs` to compare the two decisions at each location.
 - Run `node scripts/revamp/crossings.mjs` for the roads, Sakina, home and Suha’s first order. It simulates learning through the store and places a traveller at each gate. It cannot establish unassisted completion.
 - Run `node_modules/.bin/vitest run src/revamp --maxWorkers=1` for the remake tests. The district tests follow the old errands and check the three words in each new decision. The six trades share one simulated save.
 

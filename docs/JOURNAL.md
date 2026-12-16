@@ -3810,4 +3810,8 @@ The workshop has the 48 petitions, including 26 hearings. A witness may have see
 
 All 64 two-speaker subjects are in the local Conversations list. The game asks for a note for somebody who was away. Each subject has another visit, this time from the other point of view. The words to compare with are a draft. One answer can be personal, but the app does not evaluate the meaning of a free sentence.
 
-Where the story stands, the local collection has 168 subjects and 336 visits. The build for the Coast contains 120 of those subjects.
+### 436. From Basim to the port
+
+Pages build efecabad came from local 7b74758a, the last checkpoint with all the petitions. It brings the complete Coast set, the 20 visiting notes, two new collections of evening stories and the first 120 subjects in Conversations. The library now lets you send 987 reports on the ordinary route. Fifteen parts of the game plus the new Conversations room open in the public game. The offline copy has 1,731 files, 32,044,259 bytes and 543 registered V4 takes. A separate offline start opened the last gate and the long table. A damaged local pack was rejected.
+
+Where the story stands, the newer set of talks, the twenty new Palace pictures and the first Palace investigations are ahead of the public game. No time estimate from the lists has been counted as a learner result.
