@@ -146,6 +146,31 @@ try {
         await page.waitForTimeout(1050);
         await shot('two-rooms');
         await btn('All papers');
+        await find.fill('');
+        await page.getByLabel('Choose a district').selectOption('library');
+        await find.fill('سجل البر');
+        await page.locator('[data-file="doorWord"]').click();
+        await btn(/Open first/);
+        await btn(/Next note/);
+        await btn('Show meanings');
+        await page.waitForTimeout(1100);
+        await shot('readings');
+        await page.locator('[data-pick="0"]').click();
+        await box.fill('هذا سجل البر');
+        await btn('Deliver message');
+        await page.getByText(/mark on ba changes/).waitFor();
+        await box.fill('هذا سجل البُر');
+        await btn('Deliver message');
+        await page.getByText(/Delivered to The painter/i).waitFor();
+        await page.waitForTimeout(650);
+        await shot('painted');
+        await btn('All papers');
+        await find.fill('The book that came back twice');
+        await page.locator('[data-file="returned"]').click();
+        await btn(/Open first/);
+        await page.waitForTimeout(700);
+        await shot('returned');
+        await btn('All papers');
       }
       if (label === 'Promises') {
         await page.locator('[data-knot="HOME-1"]').click();
@@ -158,6 +183,33 @@ try {
         await btn('I met Fatima at the oven.');
         await page.getByText(/Mum tries to put everyone/).waitFor();
         await btn('All promises');
+      }
+      if (label === 'Wardrobe') {
+        await btn(/^Aids$/);
+        await btn(/^Reading light$/);
+        await shot('lamps');
+        await btn(/^Harbour$/);
+        await btn('Start commission');
+        await page.locator('.wc-street').waitFor();
+        await page.waitForTimeout(560);
+        await shot('quay');
+        await btn(/^Pause$/);
+        await page.getByRole('button', { name: 'Resume commission' }).waitFor();
+      }
+      if (label === 'Careers') {
+        await page.locator('.cr-profile').waitFor();
+        if (await page.getByRole('button', { name: /Workshop apprentice/ }).count())
+          await btn(/Workshop apprentice/);
+        if (!(await page.locator('.ws').count())) await btn(/^Workshop$/);
+        await page.locator('.ws-picture canvas').first().waitFor();
+        await page.waitForTimeout(470);
+        await shot('workshop');
+        await btn(/Start chapter 1/);
+        await page.keyboard.press('e');
+        await page.waitForTimeout(630);
+        if (await page.getByRole('button', { name: 'Arrive now' }).count()) await btn('Arrive now');
+        await page.waitForTimeout(380);
+        await shot('first-order');
       }
       if (label === 'Town square') {
         await btn(/^Walk$/);
@@ -224,6 +276,12 @@ try {
         await btn(/^Home$/);
         await page.waitForTimeout(680);
         await shot('house');
+        if (await page.getByRole('button', { name: 'Edit layout' }).count())
+          await btn('Edit layout');
+        await btn(/^Joinery$|^Joinery studio · find space/);
+        await page.locator('.hs-joinery').first().waitFor();
+        await page.waitForTimeout(470);
+        await shot('joinery');
         await btn(/^Kitchen$/);
         await page.getByRole('searchbox', { name: 'Find a dish or ingredient' }).fill('Wheat loaf');
         assert.equal(await page.locator('.hs-recipes strong').first().innerText(), 'Wheat loaf');
@@ -253,6 +311,20 @@ try {
         await shot('stable');
       }
       if (label === 'Beacon trials') {
+        await btn(/^Lantern Coast$/);
+        await btn('Join Brass Ferries');
+        await page.getByRole('button', { name: /^Recover three packs/ }).waitFor();
+        await page.waitForTimeout(450);
+        await shot('clubs');
+        await btn(/^Recover three packs/);
+        await page.locator('.lc-course').waitFor();
+        await page.keyboard.press('KeyD');
+        await page.waitForFunction(
+          () => JSON.parse(localStorage.getItem('gogo-revamp:lantern-coast-v1'))?.active?.tick === 1
+        );
+        await page.waitForTimeout(550);
+        await shot('straits');
+        await btn('Save and leave');
         await btn('Team arena');
         await btn('Start arena');
         await page.locator('.ba-field').waitFor();
@@ -279,6 +351,14 @@ try {
       }
       console.log(label, errors.slice(0, 4));
       await page.keyboard.press('Escape');
+      if (label === 'Wardrobe') {
+        // The reading light is a real fitting. Keep it on the disposable traveller.
+        await page.getByText('Leave the fitting room?').waitFor();
+        await btn(/^Wear outfit$/);
+        await page.waitForFunction(
+          () => JSON.parse(localStorage.getItem('gogo-revamp:character-v1'))?.enabled
+        );
+      }
       await page.getByRole('dialog').first().waitFor({ state: 'hidden' });
       await page.waitForTimeout(290);
     }

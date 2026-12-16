@@ -3484,4 +3484,10 @@ At the workbench the same chair could have a drawer below the seat or stand betw
 
 The joinery studio adds thirty-six models with twelve upper structures and twelve kinds of base. The 5,184 combinations have different front outlines. They share much of the woodwork and behaviour. Counting the earlier 156 individual designs brings the catalogue to 5,340 single pieces, separate from the matching room sets.
 
-Where the story stands, a traveller at home can compare the plans, turn a piece, make it, move it, change it and stow supplies in it. Walking back to the same chair gives a word to read. Plans and stored timber travelled through a local reload on the existing household record.
+### 376. The studio goes out with the stories
+
+The reader could follow Salim into the classroom, earn a small picture above the bakery shelf and leave a crew at a landing. All three needed to survive the trip from the development game to the public one. In the first run the traveller had tried on a reading light. The wardrobe was still asking whether to wear it. The second time the traveller wore the light out to the next stop.
+
+The December release d1f5da1e brought the Library files, the harbour markets, the joinery studio, Lantern Coast and the new trade stories to the public game. The local gallery shows the rooms and the writer’s desk, with pictures taken from a separate journey. Twenty paintings for the next Marketplace stories follow the bent handle, the cracked cup and the grains falling through a seam.
+
+Where the story stands, 528 tests passed before the release. A cold offline start on the public build opened Continue, the long table and the Palace map. Its 1,727 files include 543 registered V4 recordings. There is still no measured 2,200-hour journey.

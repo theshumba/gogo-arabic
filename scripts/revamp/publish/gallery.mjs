@@ -25,9 +25,15 @@ const places=[
  ['register','Find the name pad','Type سجل الحضور to find the story of Noor’s five mornings at school.'],
  ['two-rooms','Was Noor there?','Read the two notes. Look closely at the difference between a school and a classroom. The teachers need your help.'],
  ['knot','A knot for Mum','After taking the basket, choose Promises. Read a line, give someone your word and carry their question into the next town. New Arabic here is draft text.'],
+ ['readings','One letter, three readings','Search the Library for سجل البر. Yusra and Tasnim disagree about a word on the door. Can you help the painter?'],
+ ['painted','One small mark','Add the vowel that gives the word its meaning. The word tray has all three readings.'],
+ ['returned','Two copies on a cart','A reader borrowed one book. Two came back. Find out what happened, then decide where the new book belongs.'],
  ['Wardrobe','From the chest','The chest in the bedroom opens the wardrobe. Choose a fabric, change the stitching and try a parcel delivery. Choose Wear outfit to see it on the road.'],
  ['walking','Tend the garden','After Mum gives you the errand, open Homestead and choose Walk. Tap twice on a plot to use it.'],
+ ['joinery','Build a single piece','Under Home choose Edit layout and Joinery. Change the profile and supports or keep a plan for later.'],
  ['cookbook','The brick oven','In the kitchen, find Wheat loaf. Bring the main ingredient, then try baking it by hand.'],
+ ['lamps','Fit a reading light','The Aids tab in Wardrobe offers devices for seven parts of your outfit. Choose how you want the lamp to work.'],
+ ['quay','A commission across the water','In Wardrobe, choose Harbour. Carry goods from the counter to the right family. The short road is not always the easiest one.'],
  ['house','Choose a place for the tea table','Under Home, choose a room and walk inside. Invite someone for the day and keep a page from their visit.'],
  ['Town-square','An evening in town','Meet a neighbour, bring a gift or take a photograph.'],
  ['lane','The street where they live','Walk beneath a washing line or cross the canal to a neighbour’s door. Come back after work to catch them at home.'],
@@ -41,7 +47,11 @@ const places=[
  ['chamber-2','The great wheel','Open Cisterns. Step on the Arabic sign matching the word and guard just as the water rises.'],
  ['relay','The beacon run','Take a lane, recover stamina and reach two towers first.'],
  ['arena','A side of your own','Visit Team arena in Beacon trials. Draft a team, hold the crossing and keep a replay.'],
+ ['clubs','The Lantern Coast','Four clubs, eighteen districts. Join a team for a season of service, or opt into a contest for the districts.'],
+ ['straits','A rescue call','Find the packs, carry them back to the landing and decide what to leave for the next crew.'],
  ['Careers','A shift in town','Choose a background and use the words you know to fill an order.'],
+ ['workshop','The first ferry','Open Workshop in Careers. Choose a speciality, learn its tools and earn something for the wall.'],
+ ['first-order','A morning shift','Walk to the next station and read the labels. A second player can join in on the same device.'],
  ['Letters','A stamp for the first letter','Pass the village trial. Your reply can change a later letter.']
 ];
 const link=(name,values)=>'<a download="'+name+'.csv" href="data:text/csv;charset=utf-8;base64,'+Buffer.from('\ufeff'+values).toString('base64')+'">'+name.replaceAll('-',' ')+'</a>';
