@@ -15,6 +15,8 @@ import {
   invitation,
   isDone,
   nextDoor,
+  withAudience,
+  atPalace,
 } from './play.js';
 import { castArt, paint } from './art/twilight.js';
 import * as oasis from './art/twilight.js';
@@ -23,11 +25,26 @@ import * as yard from './art/yard.js';
 import * as green from './art/green.js';
 import * as canvas from './art/canvas.js';
 import * as peaks from './art/peaks.js';
-const backdrop = { OAS: oasis, LIB: gallery, MKT: yard, FRM: green, CMP: canvas, MTN: peaks };
+import * as harbour from './art/harbour.js';
+const backdrop = {
+  OAS: oasis,
+  LIB: gallery,
+  MKT: yard,
+  FRM: green,
+  CMP: canvas,
+  MTN: peaks,
+  CST: harbour,
+};
 const inWriting = (book) =>
-  ['EVE-FRM-07', 'EVE-CMP-01', 'EVE-CMP-14', 'EVE-CMP-21', 'EVE-MTN-21', 'EVE-MTN-24'].includes(
-    book.id
-  );
+  [
+    'EVE-FRM-07',
+    'EVE-CMP-01',
+    'EVE-CMP-14',
+    'EVE-CMP-21',
+    'EVE-MTN-21',
+    'EVE-MTN-24',
+    'EVE-CST-03',
+  ].includes(book.id);
 const inSentence = (name) => name.replace(/^The /, 'the ');
 const privateNotes = (book) => book.id === 'EVE-LIB-15';
 import './dusk.css';
@@ -46,7 +63,7 @@ function Painting({ book, morning }) {
   const ref = useRef(null);
   useEffect(() => {
     const { composition, scene } = backdrop[book.world];
-    const info = composition(book.number, morning, readLook().row),
+    const info = composition(book.number, morning, readLook().row, book.listener),
       paper = scene(info);
     const canvas = ref.current;
     let live = true;
@@ -80,7 +97,7 @@ function Painting({ book, morning }) {
 }
 function Invitation({ log, visit, world, chooseWorld, earned }) {
   const [shelf, showShelf] = useState(false);
-  const book = invitation(log.files, log.current, world);
+  const book = withAudience(invitation(log.files, log.current, world), log.files);
   const file = log.files[book.id];
   const local = books.filter((b) => b.world === world);
   const done = local.filter((b) => isDone(log.files[b.id])).length;
@@ -166,7 +183,8 @@ function Invitation({ log, visit, world, chooseWorld, earned }) {
                   <Key key={b.id} onClick={() => visit(b.id)}>
                     <strong>{b.title}</strong>
                     <small>
-                      {b.teller} to {b.listener} · {progress(log.files[b.id], b)}
+                      {b.teller} to {withAudience(b, log.files).listener} ·{' '}
+                      {progress(log.files[b.id], b)}
                     </small>
                   </Key>
                 ) : (
@@ -198,7 +216,7 @@ function Words({ book }) {
     </div>
   );
 }
-function Reading({ file, book, send }) {
+function Reading({ file, book, send, palace, shelf }) {
   const [n, setN] = useState(file.page);
   const [at, step] = useState(null);
   const [meaning, show] = useState(false);
@@ -247,6 +265,14 @@ function Reading({ file, book, send }) {
                   : 'Retell to ' + inSentence(book.listener)
             : 'Next line'}
         </Key>
+
+        {book.id === 'EVE-CST-09' &&
+          n === 7 &&
+          (palace ? (
+            <Key onClick={() => send('shakir')}>Retell to Shakir</Key>
+          ) : (
+            <Key onClick={shelf}>Keep for Shakir at the Palace</Key>
+          ))}
         <Key disabled={n === 0} onClick={() => turn(-1)}>
           Previous
         </Key>
@@ -288,7 +314,9 @@ function Transcript({ book, retold = false }) {
               ? 'Your three notes'
               : inWriting(book)
                 ? 'Your letter to ' + inSentence(book.listener)
-                : 'What you told ' + book.listener
+                : book.id === 'EVE-CST-22'
+                  ? 'Your rehearsal with Hani'
+                  : 'What you told ' + book.listener
             : book.teller + '’s story'}
         </h3>
         <Key aria-pressed={meaning} onClick={() => show(!meaning)}>
@@ -647,15 +675,20 @@ function PassItOn({ book, slate, send }) {
     { right, options, note } = book.proof,
     answer = right[at],
     relay = note.path?.[at],
-    voice = relay
-      ? at === 0
-        ? { ar: book.proof.quote, en: book.pages[book.proof.page].en }
-        : note.path[at - 1]
-      : note.voices[answer],
+    slip = note.manifest?.[at],
+    voice =
+      slip ||
+      (relay
+        ? at === 0
+          ? { ar: book.proof.quote, en: book.pages[book.proof.page].en }
+          : note.path[at - 1]
+        : note.voices[answer]),
     page = relay ? book.proof.page : voice.page,
-    cards = relay
-      ? relay.choices
-      : options.map((i) => ({ ar: note.voices[i].role, en: note.voices[i].name }));
+    cards =
+      note.trays ||
+      (relay
+        ? relay.choices
+        : options.map((i) => ({ ar: note.voices[i].role, en: note.voices[i].name })));
   const [meaning, show] = useState(false),
     [source, open] = useState(false),
     [miss, mark] = useState(null),
@@ -672,7 +705,7 @@ function PassItOn({ book, slate, send }) {
       step(null);
       mark(null);
       open(false);
-      send(relay ? 'relay' : 'speaker', i);
+      send(slip ? 'file' : relay ? 'relay' : 'speaker', i);
     } else {
       mark(i);
       areas.current?.querySelector('button:not([disabled])')?.focus({ preventScroll: true });
@@ -686,11 +719,18 @@ function PassItOn({ book, slate, send }) {
   return (
     <>
       <div ref={prompt} className="ev-kicker">
-        {relay
-          ? 'Terrace call · ' + (at * 2 + 1) + ' to ' + (at * 2 + 3)
-          : 'At the fire · Account ' + (at + 1) + ' of 3'}
+        {slip
+          ? 'Quay register · Slip ' + (at + 1) + ' of ' + right.length
+          : relay
+            ? 'Terrace call · ' + (at * 2 + 1) + ' to ' + (at * 2 + 3)
+            : 'At the fire · Account ' + (at + 1) + ' of 3'}
       </div>
-      {relay ? (
+      {slip ? (
+        <p>
+          Read as the narrator. What did you witness? What did someone tell you? What is still a
+          plan?
+        </p>
+      ) : relay ? (
         <p>
           Take the call from house {at * 2 + 1} up two terraces. Change the words and keep the
           meaning.
@@ -726,7 +766,7 @@ function PassItOn({ book, slate, send }) {
       )}
       <div className="ev-cards" ref={areas}>
         {cards.map((part, k) => {
-          const i = relay ? k : options[k];
+          const i = relay || slip ? k : options[k];
           return (
             <Key key={i} first={k === 0} className="ev-end" onClick={() => choose(i)}>
               <Arabic>{part.ar}</Arabic>
@@ -757,23 +797,47 @@ function PassItOn({ book, slate, send }) {
       )}
       {at > 0 && (
         <div className="ev-before">
-          <small>{relay ? 'Passed along' : 'Already placed'}</small>
-          {relay
-            ? note.path.slice(0, at).map((v, i) => <Arabic key={i}>{v.ar}</Arabic>)
-            : right.slice(0, at).map((i) => (
-                <Arabic key={i}>
-                  {note.voices[i].role} · {note.voices[i].ar}
-                </Arabic>
-              ))}
+          <small>
+            {slip ? 'Filed in the register' : relay ? 'Passed along' : 'Already placed'}
+          </small>
+          {slip ? (
+            <Register note={note} stop={at} meaning={meaning} />
+          ) : relay ? (
+            note.path.slice(0, at).map((v, i) => <Arabic key={i}>{v.ar}</Arabic>)
+          ) : (
+            right.slice(0, at).map((i) => (
+              <Arabic key={i}>
+                {note.voices[i].role} · {note.voices[i].ar}
+              </Arabic>
+            ))
+          )}
         </div>
       )}
     </>
   );
 }
 
+function Register({ note, stop = note.manifest.length, meaning }) {
+  return note.trays.map((tray, i) => {
+    const filed = note.manifest.slice(0, stop).filter((v) => v.right === i);
+    if (!filed.length) return null;
+    return (
+      <section key={i}>
+        <Arabic className="ev-request">{tray.ar}</Arabic>
+        {meaning && <small>{tray.en}</small>}
+        {filed.map((v) => (
+          <div key={v.ar}>
+            <Arabic>{v.ar}</Arabic>
+            {meaning && <p className="ev-gloss">{v.en}</p>}
+          </div>
+        ))}
+      </section>
+    );
+  });
+}
 function Challenge(props) {
-  const { voices, path } = props.book.proof.note;
-  return voices || path ? <PassItOn {...props} /> : <Evidence {...props} />;
+  const { voices, path, manifest } = props.book.proof.note;
+  return voices || path || manifest ? <PassItOn {...props} /> : <Evidence {...props} />;
 }
 function Evidence({ book, send, slate, practice = false }) {
   const [meaning, show] = useState(false);
@@ -908,6 +972,7 @@ function Citation({ book, meaning, brief = false }) {
   const { page, quote, note } = book.proof;
   return (
     <div className="ev-before">
+      {note.manifest && !brief && <Register note={note} meaning={meaning} />}
       {note.path && !brief && (
         <>
           <small>Over seven terraces</small>
@@ -980,8 +1045,20 @@ function Goodbye({ book, send }) {
         </div>
       ) : (
         <>
-          <div className="ev-kicker">One last thing for {book.listener}</div>
-          <p>Choose your last words. {book.listener} will remember.</p>
+          {book.id === 'EVE-CST-22' ? (
+            <>
+              <div className="ev-kicker">At the kitchen window</div>
+              <p>
+                Hani has asked you to keep the cake a secret. Tell Lubaba about the label, or let
+                Hani answer her.
+              </p>
+            </>
+          ) : (
+            <>
+              <div className="ev-kicker">One last thing for {book.listener}</div>
+              <p>Choose your last words. {book.listener} will remember.</p>
+            </>
+          )}
         </>
       )}
       {book.endings.map((line, i) => (
@@ -1105,7 +1182,7 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
   const [id, setId] = useState(arrival);
   const [practice, rehearse] = useState(false);
   const current = useRef(log);
-  const book = library[id],
+  const book = practice && id === 'EVE-CST-22' ? library[id] : withAudience(library[id], log.files),
     file = log.files[id];
   function send(type, value) {
     const old = current.current,
@@ -1207,7 +1284,13 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
                     shelf={shelf}
                   />
                 ) : file.page < 8 ? (
-                  <Reading book={book} file={file} send={send} />
+                  <Reading
+                    book={book}
+                    file={file}
+                    send={send}
+                    palace={atPalace(opening, placeId)}
+                    shelf={shelf}
+                  />
                 ) : file.turn < 6 ? (
                   <Slate key={file.turn} book={book} file={file} send={send} />
                 ) : book.proof && !file.proven ? (

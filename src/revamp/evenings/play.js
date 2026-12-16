@@ -6,12 +6,26 @@ import { library, books } from './catalogue.js';
 import { worldOf, worldById, isReached } from '../atlas.js';
 import { neighbours } from './tales/neighbours.js';
 
+import { palaceButton } from './tales/coast/letters.js';
+// Only the final exchange changes. Keep each conversation stable during the retelling.
+const shakir = { ...library['EVE-CST-09'], ...palaceButton };
+const lubaba = { ...library['EVE-CST-22'], listener: 'Lubaba' };
+export function withAudience(book, files) {
+  if (!book) return book;
+  const file = files?.[book.id];
+  if (book.id === shakir.id && file?.audience === 'Shakir') return shakir;
+  if (book.id === lubaba.id && file?.ending === 0) return lubaba;
+  return book;
+}
+export const atPalace = (opening, placeId) =>
+  isReached(worldById('palace'), opening, placeId) ||
+  !!(opening?.facts?.boundManuscript || opening?.facts?.royalMasterPassed);
 export function nextDoor(id, files) {
   const pair = neighbours[id];
   if (!pair) return null;
   const other = files[pair.sibling];
   return {
-    book: library[pair.sibling],
+    book: withAudience(library[pair.sibling], files),
     clue: openTo(files, pair.sibling) ? null : eveningPlaces[pair.sibling]?.clue,
     news: isDone(other) ? pair.news[other.ending] : null,
   };
@@ -26,6 +40,7 @@ export const regions = {
   FRM: { id: 'farm', name: 'Farmland' },
   CMP: { id: 'camp', name: 'Camp' },
   MTN: { id: 'mountain', name: 'Mountain' },
+  CST: { id: 'coast', name: 'Coast' },
 };
 export function shelves(opening, placeId, files) {
   const earned = Object.keys(regions).filter((code) => {
@@ -54,8 +69,8 @@ export function progress(file, book) {
   if (isDone(file)) return 'Retold';
   if (file.page < 8) return 'Read ' + (file.page + 1) + ' of 8';
   if (file.turn < 6) return 'Retell ' + (file.turn + 1) + ' of 6';
-  if ((book?.proof?.note.voices || book?.proof?.note.path) && !file.proven)
-    return book.proof.heading + ' · ' + (file.slate.length + 1) + ' of 3';
+  if (Array.isArray(book?.proof?.right) && !file.proven)
+    return book.proof.heading + ' · ' + (file.slate.length + 1) + ' of ' + book.proof.right.length;
   return book?.proof && !file.proven ? book.proof.heading : 'Last question';
 }
 export function spoken(turn, slate) {
@@ -97,13 +112,21 @@ export function action(log, event) {
     const help = file.help | (1 << (page + turn + (file.proven ? 1 : 0)));
     return help === file.help ? log : amend({ help });
   }
+  if (page === 7 && id === 'EVE-CST-09' && type === 'shakir')
+    return amend({ page: 8, audience: 'Shakir' });
   if (page < 8) return type === 'next' ? amend({ page: page + 1 }) : log;
   if (turn === 6 && library[id].proof && !file.proven) {
     const proof = library[id].proof;
-    if (proof.note.voices || proof.note.path) {
+    if (Array.isArray(proof.right)) {
       const at = slate.length;
-      if (type !== (proof.note.path ? 'relay' : 'speaker') || value !== proof.right[at]) return log;
-      return at === 2 ? amend({ slate: '', proven: true }) : amend({ slate: slate + at });
+      if (
+        type !== (proof.note.manifest ? 'file' : proof.note.path ? 'relay' : 'speaker') ||
+        value !== proof.right[at]
+      )
+        return log;
+      return at + 1 === proof.right.length
+        ? amend({ slate: '', proven: true })
+        : amend({ slate: slate + at });
     }
     if (proof.note.sequence) {
       if (type === 'card' && typeof value === 'string' && /^[0-2]$/.test(value)) {

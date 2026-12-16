@@ -337,6 +337,62 @@ const places = [
     'Look at the folio table in Adila’s house at the Pass gate.',
     'Write to Sakina from the wall',
   ],
+  [
+    'EVE-CST-17',
+    'islets',
+    'the low hill',
+    'Find the low hill on the islets, by the rock with a hole.',
+    'Whisper to the other side',
+  ],
+  [
+    'EVE-CST-18',
+    'quay-store',
+    'manifest table',
+    'Look at the manifest table in the store just off the Arrival quay.',
+    'Find what stayed dry',
+  ],
+  [
+    'EVE-CST-19',
+    'harbour-quay',
+    'crate',
+    'Look at the crates on the Arrival quay.',
+    'Read the rules for a spoon',
+  ],
+  [
+    'EVE-CST-20',
+    'boatyard',
+    'rope',
+    'Look at the coiled rope in the boatyard.',
+    'Count Nadia’s knots',
+  ],
+  [
+    'EVE-CST-21',
+    'islets',
+    'watch shelter',
+    'Visit the open watch shelter on the islets.',
+    'Take a day off with Rafiq',
+  ],
+  [
+    'EVE-CST-22',
+    'delivery-quay',
+    'the cart',
+    'Find the hand cart on the Delivery quay.',
+    'Catch up with Hani',
+  ],
+  [
+    'EVE-CST-23',
+    'harbour-quay',
+    'the harbour',
+    'Look out across the harbour from the Arrival quay.',
+    'Visit the two lamp keepers',
+  ],
+  [
+    'EVE-CST-24',
+    'delivery-quay',
+    'railing',
+    'Look at the railing on the wet boards of the Delivery quay.',
+    'Read the highest tide mark',
+  ],
 ];
 export const eveningPlaces = Object.fromEntries(
   places.map(([entry, place, object, clue, label]) => [entry, { place, object, clue, label }])

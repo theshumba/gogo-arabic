@@ -1,3 +1,4 @@
+import { composition as harbour } from './art/harbour.js';
 import { composition as peaks } from './art/peaks.js';
 import { composition as camp } from './art/canvas.js';
 import { composition as green } from './art/green.js';
@@ -78,9 +79,15 @@ describe('Evening stories', () => {
         expect(attempt(t, wrong)).toEqual({ ok: false, message: t.repair });
       }
       for (const day of [false, true]) {
-        const c = { OAS: composition, LIB: gallery, MKT: yard, FRM: green, CMP: camp, MTN: peaks }[
-          b.world
-        ](b.number, day, 106);
+        const c = {
+          OAS: composition,
+          LIB: gallery,
+          MKT: yard,
+          FRM: green,
+          CMP: camp,
+          MTN: peaks,
+          CST: harbour,
+        }[b.world](b.number, day, 106);
         expect(c.k).toBeGreaterThanOrEqual(0);
         expect(c.seats[0].row).toEqual(106);
         if (
@@ -92,6 +99,7 @@ describe('Evening stories', () => {
             'EVE-CMP-21',
             'EVE-MTN-21',
             'EVE-MTN-24',
+            'EVE-CST-03',
           ].includes(b.id) &&
           day
         )
@@ -107,6 +115,8 @@ describe('Evening stories', () => {
         ...neighbours[b.id].news,
         ...(b.proof?.note.claims || []),
         ...(b.proof?.note.sequence || []),
+        ...(b.proof?.note.manifest || []),
+        ...(b.proof?.note.trays || []),
         ...(b.proof?.note.path || []).flatMap((p) => p.choices),
         ...(b.proof?.note.voices || []).flatMap((v) => [v, { ar: v.role, en: v.name }]),
         ...(b.proof?.note.lead ? [b.proof.note.lead] : []),
@@ -189,15 +199,17 @@ describe('Evening stories', () => {
       }
       if (b.proof) {
         expect(progress(file(log), b)).toBe(
-          b.world === 'MTN'
-            ? 'Terrace call · 1 of 3'
-            : b.world === 'CMP'
-              ? 'At the fire · 1 of 3'
-              : b.world === 'FRM'
-                ? 'Field notes'
-                : b.world === 'MKT'
-                  ? 'Witness account'
-                  : 'Find the line'
+          b.world === 'CST'
+            ? 'Quay register · 1 of 4'
+            : b.world === 'MTN'
+              ? 'Terrace call · 1 of 3'
+              : b.world === 'CMP'
+                ? 'At the fire · 1 of 3'
+                : b.world === 'FRM'
+                  ? 'Field notes'
+                  : b.world === 'MKT'
+                    ? 'Witness account'
+                    : 'Find the line'
         );
         if (b.world === 'MKT') {
           expect(b.proof.note.claims).toHaveLength(3);
@@ -225,6 +237,13 @@ describe('Evening stories', () => {
             expect(new Set(p.choices.map((o) => canonical(o.ar, false))).size).toBe(2);
             expect(p.hint).toBeTruthy();
           }
+        } else if (b.proof.note.manifest) {
+          expect(b.proof.note.manifest).toHaveLength(4);
+          expect([...new Set(b.proof.right)].sort()).toEqual([0, 1, 2]);
+          for (const p of b.proof.note.manifest) {
+            expect(b.pages[p.page]).toBeTruthy();
+            expect(p.hint).toBeTruthy();
+          }
         } else expect(b.proof.options).toContain(b.proof.right);
         expect(b.pages[b.proof.page].ar).toContain(b.proof.quote);
         const prev = log;
@@ -241,15 +260,17 @@ describe('Evening stories', () => {
           }
           for (const digit of '012') step('card', digit);
         }
-        if (b.proof.note.voices || b.proof.note.path) {
-          const emit = b.proof.note.path ? 'relay' : 'speaker';
+        if (Array.isArray(b.proof.right)) {
+          const emit = b.proof.note.manifest ? 'file' : b.proof.note.path ? 'relay' : 'speaker';
           for (const [i, n] of b.proof.right.entries()) {
             const before = log;
             step(emit, (n + 1) % (b.proof.note.path ? 2 : 3));
             step('prove', n);
             expect(log).toBe(before);
             step(emit, n);
-            expect(file(log).slate).toBe(['0', '01', ''][i]);
+            expect(file(log).slate).toBe(
+              (b.proof.note.manifest ? ['0', '01', '012', ''] : ['0', '01', ''])[i]
+            );
           }
         }
         step('prove', b.proof.right);
@@ -302,6 +323,7 @@ it('uses the actual district, prior master, earned facts or a found story on res
   expect(shelves({}, 'bedroom', {})).toEqual({ local: 'OAS', earned: ['OAS'] });
   expect(shelves({}, 'library', {}).local).toBe('OAS');
   expect(shelves({}, 'script-class', {}).local).toBe('LIB');
+  expect(shelves({}, 'harbour-quay', {}).local).toBe('CST');
   expect(shelves({}, 'mountain-arrival', {}).local).toBe('MTN');
   expect(shelves({}, 'camp-arrival', {}).local).toBe('CMP');
   expect(shelves({}, 'farm-square', {}).local).toBe('FRM');
@@ -326,4 +348,10 @@ it('uses the actual district, prior master, earned facts or a found story on res
   expect(valid(storyId(1, 'LIB'), file)).toBe(false);
   expect(valid(storyId(1, 'LIB'), { ...file, proven: true })).toBe(true);
   expect(valid(storyId(1, 'LIB'), { ...file, turn: 5, ending: null, proven: true })).toBe(false);
+});
+it('changes seats for the visitor from the Palace and for the mother at the kitchen window', () => {
+  expect(harbour(9, true, 0, 'Shakir').seats[1].row).toBe(256);
+  expect(harbour(9, true, 0, 'Salwa').seats[1].row).toBe(220);
+  expect(harbour(22, true, 0, 'Hani').seats[1].row).toBe(243);
+  expect(harbour(22, true, 0, 'Lubaba').seats[1].row).toBe(255);
 });

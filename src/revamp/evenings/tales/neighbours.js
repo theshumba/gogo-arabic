@@ -1,3 +1,4 @@
+import { returns } from './coast/returns.js';
 import { hills } from './mountain/hills.js';
 import { echoes } from './camp/echoes.js';
 import { visits } from './farm/visits.js';
@@ -101,4 +102,5 @@ export const neighbours = {
   ...paired(visits, 'FRM'),
   ...paired(echoes, 'CMP'),
   ...paired(hills, 'MTN'),
+  ...paired(returns, 'CST'),
 };

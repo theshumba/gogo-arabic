@@ -1,7 +1,15 @@
 // The save and its validator are deliberately separate from the story text.
 // Files hold small indices, never typed replies, personal names or audio.
 export const logKey = 'gogo-revamp:evenings-v1';
-export const counts = Object.freeze({ OAS: 24, LIB: 24, MKT: 24, FRM: 24, CMP: 24, MTN: 24 });
+export const counts = Object.freeze({
+  OAS: 24,
+  LIB: 24,
+  MKT: 24,
+  FRM: 24,
+  CMP: 24,
+  MTN: 24,
+  CST: 24,
+});
 export const storyId = (n, world = 'OAS') => 'EVE-' + world + '-' + String(n).padStart(2, '0');
 const natural = (x, n) => Number.isSafeInteger(x) && x >= 0 && x <= n;
 export function validId(id) {
@@ -27,7 +35,12 @@ export const asksForLine = (id) => !id?.startsWith('EVE-OAS-');
 function validStory(file, id) {
   if (!plain(file)) return false;
   const proven = asksForLine(id) && file.turn === 6 && file.proven === true;
-  if (!fields(file, proven ? { ...fresh(), proven: true } : fresh())) return false;
+
+  const alternate = id === 'EVE-CST-09' && file.page === 8 && file.audience === 'Shakir';
+  const expected = fresh();
+  if (alternate) expected.audience = 'Shakir';
+  if (proven) expected.proven = true;
+  if (!fields(file, expected)) return false;
   if (asksForLine(id) && !proven && file.ending !== null) return false;
   const { page, turn, slate, help, repair, typed, ending } = file;
   if (
@@ -46,10 +59,12 @@ function validStory(file, id) {
     return false;
   if (page < 8 && (turn || slate || repair || typed)) return false;
   if (turn === 6 && slate) {
-    // Farm notes are ordered by the reader. Camp voices and Mountain calls are credited one by one.
+    // Farm notes are ordered by the reader. Other multi-step questions keep the number reached.
     const pending = id.startsWith('EVE-FRM-')
       ? !slate.includes('3')
-      : /^EVE-(CMP|MTN)-/.test(id) && ['0', '01'].includes(slate);
+      : id.startsWith('EVE-CST-')
+        ? ['0', '01', '012'].includes(slate)
+        : /^EVE-(CMP|MTN)-/.test(id) && ['0', '01'].includes(slate);
     if (proven || !pending) return false;
   }
   return ending === null || (turn === 6 && natural(ending, 1));

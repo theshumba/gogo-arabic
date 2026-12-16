@@ -49,6 +49,13 @@ import { thaw } from './tales/mountain/thaw.js';
 import { shelter } from './tales/mountain/shelter.js';
 import { summit } from './tales/mountain/summit.js';
 import { relays } from './tales/mountain/relay.js';
+import { arrivals } from './tales/coast/arrivals.js';
+import { pilots } from './tales/coast/pilots.js';
+import { letters } from './tales/coast/letters.js';
+import { weather } from './tales/coast/weather.js';
+import { knot } from './tales/coast/knot.js';
+import { tide } from './tales/coast/tide.js';
+import { registers } from './tales/coast/register.js';
 const asides = Object.fromEntries(
   [pauses, later].flatMap((part) =>
     part.split('\n\n').map((group) => {
@@ -136,5 +143,6 @@ export const books = [
   ...readVolume('FRM', [field, canal, orchard, harvest, kin, cart], cards),
   ...readVolume('CMP', [gate, guest, shade, ridge, beyond, road], fire),
   ...readVolume('MTN', [terraces, signals, threshold, thaw, shelter, summit], relays),
+  ...readVolume('CST', [arrivals, pilots, letters, weather, knot, tide], registers),
 ];
 export const library = Object.fromEntries(books.map((book) => [book.id, book]));

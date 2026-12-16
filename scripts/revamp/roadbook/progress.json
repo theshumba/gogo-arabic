@@ -1,14 +1,14 @@
 {
-  "stamp": "2026-12-16T21:10:54Z",
+  "stamp": "2026-12-16T21:16:42Z",
   "release": "c574949e",
   "next": ["2026-12-16T21:35:00Z", "2026-12-16T22:35:00Z"],
-  "note": "Tasnim has twenty puzzles. A carpenter, a school map and a basket of drawings take you from one door to many bridges.",
+  "note": "Twenty-four Coast evenings are ready locally. File four slips after each story. Return after reaching the Palace and Shakir has a different ending.",
   "recent": "The Palace is open for cases. You can hear back from people you helped in earlier worlds.",
-  "headline": "Where did the other bridges come from?",
+  "headline": "A new register on the quay",
   "writing": [
     ["Story scenes", 2, 2, 182, "Sentences and Faris’s account. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 120, 144, 264, "One evening or one complete serial counts as a title."],
+    ["Evenings", 120, 168, 264, "One evening or one complete serial counts as a title."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
     ["Books and circles", 0, 41, 176, "A title can be a short book or several readings."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],

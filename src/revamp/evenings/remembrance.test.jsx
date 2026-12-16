@@ -2,9 +2,10 @@ import { afterEach, describe, it, expect, vi } from 'vitest';
 import { render, screen, fireEvent, cleanup } from '@testing-library/react';
 import { books } from './catalogue.js';
 import { neighbours } from './tales/neighbours.js';
-import { blank, fresh, loadLog, logKey } from './log.js';
+import { blank, fresh, loadLog, logKey, isEvenings } from './log.js';
 import Evenings from './Evenings.jsx';
 
+vi.mock('./art/harbour.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/peaks.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/canvas.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/green.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
@@ -258,4 +259,69 @@ describe('Seven terraces', () => {
     for (const v of note.path)
       expect(document.querySelector('.ev-before').textContent).toContain(v.ar);
   });
+});
+describe('Quay register', () => {
+  const hit = (name) => fireEvent.click(screen.getByRole('button', { name }));
+  function prepare(id, part) {
+    fixture([]);
+    const old = loadLog();
+    old.files[id] = { ...fresh(), ...part };
+    localStorage.setItem(logKey, JSON.stringify(old));
+    return (facts = {}) =>
+      render(<Evenings opening={{ facts }} entry={id} placeId="harbour-quay" onClose={() => {}} />);
+  }
+  it('holds the last page until the Palace and remembers Shakir on a later visit', () => {
+    const id = 'EVE-CST-09',
+      show = prepare(id, { page: 7 });
+    const view = show();
+    expect(screen.queryByText('Retell to Shakir')).toBeNull();
+    hit('Keep for Shakir at the Palace');
+    expect(loadLog().files[id].page).toBe(7);
+    view.unmount();
+    const palace = show({ coastalMasterPassed: true });
+    expect(screen.getByText('Retell to Salwa')).toBeTruthy();
+    hit('Retell to Shakir');
+    expect(loadLog().files[id].audience).toBe('Shakir');
+    palace.unmount();
+    const saved = loadLog();
+    saved.files[id] = { ...saved.files[id], turn: 6, proven: true };
+    expect(isEvenings(saved)).toBe(true);
+    localStorage.setItem(logKey, JSON.stringify(saved));
+    show();
+    hit('أَيْنَ أَرْسُمُ الْبَيْتَ ذَا الْكُمَّيْنِ؟');
+    expect(screen.getByRole('status').textContent).toContain('Palace register');
+    expect(loadLog().files[id].ending).toBe(0);
+    saved.files['EVE-CST-01'] = saved.files[id];
+    expect(isEvenings(saved)).toBe(false);
+  });
+  it.each([
+    [0, 'Lubaba'],
+    [1, 'Hani'],
+  ])(
+    'keeps the rehearsal private, files slips across a pause and sends ending %i to %s',
+    (which, who) => {
+      const id = 'EVE-CST-22',
+        show = prepare(id, { page: 8, turn: 6 }),
+        book = books.find((b) => b.id === id),
+        { note, right } = book.proof;
+      const choose = (i) => hit(note.trays[i].ar);
+      const view = show();
+      expect(document.querySelector('.ev-before [lang=ar]').textContent).toBe(note.manifest[0].ar);
+      choose((right[0] + 1) % 3);
+      expect(screen.getByRole('status').textContent).toContain(note.manifest[0].hint);
+      right.slice(0, 3).forEach(choose);
+      expect(loadLog().files[id].slate).toBe('012');
+      view.unmount();
+      show();
+      expect(document.querySelector('.ev-before [lang=ar]').textContent).toBe(note.manifest[3].ar);
+      choose(right[3]);
+      expect(loadLog().files[id].proven).toBe(true);
+      hit(book.endings[which].ar);
+      expect(screen.getByText(who)).toBeTruthy();
+      hit('Your retelling');
+      for (const slip of note.manifest)
+        expect(document.querySelector('.ev-before').textContent).toContain(slip.ar);
+      expect(loadLog().files[id].ending).toBe(which);
+    }
+  );
 });

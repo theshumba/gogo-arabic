@@ -3908,4 +3908,10 @@ A traveller waits by a door and a carpenter waits by the door. The class helps t
 
 There are now twenty patterns in the Script court. The public tour also visits the shelf, Luay’s press, Tasnim’s table and the Mountain evenings. It can follow the next edition from a local copy before anyone sees it on the road.
 
-Where the story stands, twenty puzzles are in the local school. The Arabic remains a draft.
+### 456. Four slips from the quay
+
+There are four places in the register for each of the Coast stories. Hani asks the reader what belongs in the public record. Shakir’s account can end differently for someone who has been as far as the Palace.
+
+Eight more invitations sit among the things already in the street. The place now tells the storyteller what the traveller has done, so that a later return can feel different from the first night.
+
+Where the story stands, 168 evenings have a local draft. The Coast adds 96 slips. The Palace, the return home and the serials are still to come.

@@ -37,9 +37,11 @@ export function readVolume(world, groups, notes) {
           .map((_, i) => i)
           .filter((i) => i !== page && !pages[i].ar.includes(quote));
         const note = notes[number - 1];
-        const { claims, sequence, voices, path } = note;
+        const { claims, sequence, voices, path, manifest } = note;
         const options = mix(
-          claims || sequence || voices || path ? [0, 1, 2] : [page, ...mix(pool, id).slice(0, 2)],
+          claims || sequence || voices || path || manifest
+            ? [0, 1, 2]
+            : [page, ...mix(pool, id).slice(0, 2)],
           id + ':evidence'
         );
         if (sequence && options.join('') === '012') options.reverse();
@@ -48,24 +50,28 @@ export function readVolume(world, groups, notes) {
           quote,
           goal,
           note,
-          right: path
-            ? path.map((p) => p.right)
-            : voices
-              ? mix([0, 1, 2], id + ':speaker')
-              : sequence
-                ? '012'
-                : claims
-                  ? 0
-                  : page,
-          heading: path
-            ? 'Terrace call'
-            : voices
-              ? 'At the fire'
-              : sequence
-                ? 'Field notes'
-                : claims
-                  ? 'Witness account'
-                  : 'Find the line',
+          right: manifest
+            ? manifest.map((p) => p.right)
+            : path
+              ? path.map((p) => p.right)
+              : voices
+                ? mix([0, 1, 2], id + ':speaker')
+                : sequence
+                  ? '012'
+                  : claims
+                    ? 0
+                    : page,
+          heading: manifest
+            ? 'Quay register'
+            : path
+              ? 'Terrace call'
+              : voices
+                ? 'At the fire'
+                : sequence
+                  ? 'Field notes'
+                  : claims
+                    ? 'Witness account'
+                    : 'Find the line',
           options,
         };
         const endings = rows.slice(17).map(([ar, en, reply, meaning, consequence]) => ({

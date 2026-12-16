@@ -17,6 +17,7 @@ const mode = process.argv.slice(2);
 const inLibrary = mode.includes('library') || mode.includes('all');
 const inMarket = mode.includes('market') || mode.includes('all');
 const inFarm = mode.includes('farm') || mode.includes('all');
+const inCoast = mode.includes('coast') || mode.includes('all');
 const inMountain = mode.includes('mountain') || mode.includes('all');
 const inCamp = mode.includes('camp') || mode.includes('all');
 const errors = [];
@@ -49,13 +50,14 @@ try {
   assert.deepEqual(
     await passTrials(
       page,
-      inMountain || inCamp
+      inMountain || inCamp || inCoast
         ? [
             ...OASIS_AND_LIBRARY,
             ...WORLDS.market.trials,
             ...WORLDS.farm.trials,
             ...WORLDS.camp.trials,
-            ...(inMountain ? WORLDS.mountain.trials : []),
+            ...(inMountain || inCoast ? WORLDS.mountain.trials : []),
+            ...(inCoast ? WORLDS.coast.trials : []),
           ]
         : inFarm
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
@@ -422,7 +424,10 @@ try {
     await button('Next line').focus();
     await snap(prefix + '-' + name + '-dusk');
     for (let i = 0; i < 7; i++) await press('Enter');
-    await tap(/^(Answer |Retell to |Write to )/);
+    if (id === 'EVE-CST-09') {
+      await tap('Retell to Shakir');
+      assert.equal((await log()).files[id].audience, 'Shakir');
+    } else await tap(/^(Answer |Retell to |Write to )/);
     for (const [i, t] of book.turns.entries()) {
       if (i % 2 === 0) {
         await tap('Type instead');
@@ -584,10 +589,10 @@ try {
       'Eight Camp street entries, Adil’s delivery, private account, both sides at the well, ashes and speaker recognition passed.'
     );
   }
-  if (inMountain) {
+  async function handover(world, code, cases) {
     if (await room.count()) await tap('Close');
     for (const [i, id] of Object.keys(eveningPlaces)
-      .filter((k) => k.startsWith('EVE-MTN-'))
+      .filter((k) => k.startsWith('EVE-' + code + '-'))
       .entries()) {
       await page.setViewportSize([small, phone, wide][i % 3]);
       await street(id);
@@ -598,49 +603,49 @@ try {
     await tap('In the streets');
     assert.equal(await room.locator('.ev-grid button').count(), 8);
     await tap('All');
-    await snap('mountain-shelf');
-    for (const [id, name] of [
-      ['EVE-MTN-01', 'count'],
-      ['EVE-MTN-05', 'cloud'],
-      ['EVE-MTN-20', 'bend'],
-      ['EVE-MTN-24', 'wall'],
-    ]) {
+    await snap(world + '-shelf');
+    for (const [num, name] of cases) {
+      const id = 'EVE-' + code + '-' + String(num).padStart(2, '0');
       const { proof } = library[id];
-      await morning('mountain', name, id);
+      const records = proof.note.path || proof.note.manifest;
+      await morning(world, name, id);
       const choose = (i) => room.locator('.ev-cards button').nth(i).tap();
-      await choose(1 - proof.right[0]);
+      await choose(proof.right[0] === 0 ? 1 : 0);
       await room.getByRole('status').waitFor();
-      assert((await room.getByRole('status').innerText()).includes(proof.note.path[0].hint));
-      await snap('mountain-' + name + '-hint');
+      assert((await room.getByRole('status').innerText()).includes(records[0].hint));
+      await snap(world + '-' + name + '-hint');
       await tap('Word by word');
       await tap('Next word');
       await tap('Read the source');
       await tap('Meaning');
-      await snap('mountain-' + name + '-phone');
+      await snap(world + '-' + name + '-phone');
       await page.setViewportSize(wide);
-      await snap('mountain-' + name + '-source');
+      await snap(world + '-' + name + '-source');
       await choose(proof.right[0]);
       await tap('Close');
       await open();
-      await tap(/^Continue · Terrace call/);
+      await tap(new RegExp('^Continue · ' + proof.heading));
       assert.equal((await log()).files[id].slate, '0');
       await choose(proof.right[1]);
       await page.setViewportSize(small);
-      await snap('mountain-' + name + '-return');
-      await choose(proof.right[2]);
+      await snap(world + '-' + name + '-return');
+      for (let i = 2; i < records.length; i++) {
+        assert.equal((await log()).files[id].slate, '012'.slice(0, i));
+        await choose(proof.right[i]);
+      }
       assert((await log()).files[id].proven);
       await tap('Meaning');
       await page.setViewportSize(wide);
-      await snap('mountain-' + name + '-choice');
+      await snap(world + '-' + name + '-choice');
       await page.setViewportSize(small);
-      await snap('mountain-' + name + '-choice-phone');
+      await snap(world + '-' + name + '-choice-phone');
       await page.setViewportSize(wide);
       await room.locator('.ev-end').last().tap();
       assert.equal((await log()).files[id].ending, 1);
       await tap('Meaning');
-      await snap('mountain-' + name + '-ending');
+      await snap(world + '-' + name + '-ending');
       await tap('Your retelling');
-      for (const v of proof.note.path)
+      for (const v of records)
         assert((await room.locator('.ev-before').last().innerText()).includes(v.ar));
       await tap('Another evening');
       await tap('Choose a story');
@@ -650,8 +655,27 @@ try {
     await tap(/^How to hold a pen/);
     assert.equal((await log()).current, 'EVE-LIB-04');
     await tap('Close');
+  }
+  if (inMountain) {
+    await handover('mountain', 'MTN', [
+      [1, 'count'],
+      [5, 'cloud'],
+      [20, 'bend'],
+      [24, 'wall'],
+    ]);
     console.log(
       'Eight Mountain street entries, four seven-terrace calls, a promise of privacy, weather report, letter to Sakina and saved relay passed.'
+    );
+  }
+  if (inCoast) {
+    await handover('coast', 'CST', [
+      [3, 'bread'],
+      [9, 'button'],
+      [22, 'label'],
+      [24, 'crate'],
+    ]);
+    console.log(
+      'Eight Coast street entries, four quay registers, letter home, Shakir at the Palace, Hani’s confidence and the final crate passed.'
     );
   }
   assert(isEvenings(await log()));

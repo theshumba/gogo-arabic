@@ -147,7 +147,7 @@ export class PlaceScene extends Phaser.Scene {
       for (const [k,d] of this.doors) if (d.to === 'palm-groves') this.doors.set(k,{...d,to:'village-corner',at:{x:4,y:12,dir:'up'}});
     }
     this.looks = place.looks.filter((l) => activeIn(l, facts));
-    this.looks.push(...extraEveningLooks(place));
+    this.looks.push(...extraEveningLooks(place, facts));
     for (const person of this.allPeople) person.sprite.setVisible(activeIn(person, facts));
     this.people = this.allPeople.filter((person) => activeIn(person, facts));
   }
