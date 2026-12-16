@@ -3752,7 +3752,7 @@ In the disposable release walk the evening region appeared, but the test waited 
 
 ### 423. Turn the light down on the roof
 
-Public build 094b48a5073f704f42633c9c093bc8ac8720c5db comes from the isolated 9221a1494f7d8a2cfffc414f538d304dd190be70 tree. The door at the bottom of the stairs now leads to Jaddah’s evening stories. Look at the window for the roof nobody climbs. The workbench opens 68 requests. There are 180 long letters through the Palace and 120 adapted investigations through Mountain Village. Mum’s later case is separate.
+Public build 094b48a5073f704f42633c9c093bc8ac8720c5db comes from the isolated 9221a1494f7d8a2cfffc414f538d304dd190be70 tree. Pause after taking the errand for Jaddah’s evening stories. Look at the downstairs window for the roof nobody climbs. The workbench opens 68 requests. There are 180 long letters through the Palace and 120 adapted investigations through Mountain Village. Mum’s later case is separate.
 
 All 673 checks in 132 files passed on the frozen source. The language check covered 14,012 strings and the registry still contains 543 V4 files. I changed the browser check to recognise the rooftop region, then opened all fifteen activities on both the local build and the Pages release. The opening recovered after a dropped file. A fresh live tab with the network disabled continued a saved game, reopened the desk and reached the Palace map. The download contains 1,729 files in thirteen packs, 31,691,166 bytes. Removing the copy left the journey alone.
 
@@ -3762,4 +3762,10 @@ Read the Library storyteller at night and answer six questions in the morning. O
 
 The new stories have six settings with a night and a morning for each. Eight start at objects in the Library, sixteen at the shelf. When both stories in a pair have been retold the other person’s last decision leaves a mark. The earlier Oasis pages still work. The two sets of eight street invitations, the two accounts of the camel and an interrupted reading opened in muted Firefox.
 
-Where the story stands, this makes 48 of 264 evening proposals. All are draft written readings. Afternoon journeys are optional and no clock forces the player to wait until night.
+### 425. What came in on the tide
+
+Yunus has mended the wrong net, and beautifully. The clue is a strand of blue thread in his red repair. Work out who it belonged to, pass the news to the other repairer and decide how a workshop can keep two nets apart on a wet day. A visitor on the water sees a different word on the side of a boat. The third story sends a porter back and forth through a doorway.
+
+I drew twenty small pictures around the same port. Some show the backs of the warehouses. On others the light is on the left of the channel as the player looks out to sea. The work board in the boatyard can now keep the striped sail, and the store has somewhere dry to leave a load.
+
+Where the story stands, the first five Coast investigations opened from their own objects. The reading room has 125 of the 160 proposals, plus Mum’s file.
