@@ -10,6 +10,7 @@ import { folio, plateWidth, plateHeight } from './folio.js';
 import { books, available, arrange, stops, nearby } from './catalogue.js';
 import { readBookshelf, changeMark } from './progress.js';
 import { Ar, Reading, Recall, CloseRead, Recommendation } from './Page.jsx';
+import Binding from './Binding.jsx';
 import './shelf.css';
 
 function Illustration({ t, finished, page, stage, open }) {
@@ -96,6 +97,7 @@ function Summary({ t, mark, enter }) {
     <button data-nav onClick={() => enter(t)}>
       <small>
         {t.place} · {t.isCircle ? 'Circle' : 'Grade ' + t.grade}
+        {t.shortEdition ? ' · Short edition' : ''}
         {favorite ? ' · Favourite' : ''}
       </small>
       <strong>{t.find && !mark ? 'An unmarked drawer' : t.title}</strong>
@@ -247,7 +249,7 @@ function Drawer({ t, open, look, found }) {
     </>
   );
 }
-function Bound({ t, yes, typed, reopen, another, practice }) {
+function Bound({ t, yes, typed, reopen, another, practice, bind }) {
   const result = yes ? t.yes : t.no;
   return (
     <>
@@ -271,6 +273,9 @@ function Bound({ t, yes, typed, reopen, another, practice }) {
         </button>
         <button data-nav onClick={() => reopen(true)}>
           From memory
+        </button>
+        <button data-nav onClick={bind}>
+          Mend loose pages
         </button>
       </div>
       <small>Rereading leaves your first choice in place.</small>
@@ -397,7 +402,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
         {!t ? (
           <p>Return here after Mum’s first errand.</p>
         ) : (
-          <div className={'ls-spread' + (reading ? ' ls-open' : '')}>
+          <div className={'ls-spread' + (reading || session?.binding ? ' ls-open' : '')}>
             <aside>
               <Illustration {...{ t, finished, page, open, stage: active }} />
               {(!session || drawer || !reading) && (
@@ -408,6 +413,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                   <div className="ls-booklabel">
                     <small>
                       {t.place} · {t.isCircle ? 'Circle' : 'Grade ' + t.grade}
+                      {t.shortEdition ? ' · Short edition' : ''}
                     </small>
                     <h3>{t.title}</h3>
                   </div>
@@ -484,6 +490,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                   </p>
                   <small>
                     {t.isCircle ? 'Five evenings' : 'Grade ' + t.grade} · {t.wordCount} Arabic words
+                    {t.shortEdition ? ' · Short edition' : ''}
                   </small>
                   <div className="ls-row">
                     <button data-nav data-nav-first className="ls-next" onClick={() => start(t)}>
@@ -513,12 +520,19 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                 />
               ) : drawer ? (
                 <Drawer {...{ t, open, look }} found={() => start(t, true)} />
+              ) : session.binding ? (
+                <Binding
+                  t={t}
+                  reopen={(at) => enter({ t, reading: true, at, practice: true })}
+                  close={() => enter({ ...session, binding: false })}
+                />
               ) : !reading ? (
                 <Bound
                   t={t}
                   yes={currentValues[1] === 1}
                   typed={!!currentValues[2]}
                   practice={session.practice}
+                  bind={() => enter({ ...session, binding: true })}
                   reopen={(recall) => enter({ t, reading: true, at: 0, practice: true, recall })}
                   another={() => {
                     enter(null);

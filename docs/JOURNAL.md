@@ -3920,4 +3920,10 @@ A carpenter makes a wooden house that fits in a child’s hand. His mother still
 
 The class now has forty patterns to discover. One of the exercises follows ten different objects from single samples to bundles. Another asks a brother to recognise his sister’s appointment by the one vowel the rain has spared. All the discoveries still leave something to read back in the class book.
 
-Where the story stands, there are 328 slips and 240 little pieces of writing at the table. No new recording has been made for these drafts.
+### 458. The first and last words are still there
+
+A book falls open at the wrong place. Three loose pages have to fit between a sentence that stops and another that starts halfway through. Dima keeps the first and last words visible. A reader can bring back the whole page or start again at the first break in the story.
+
+Eight longer books join the first forty. Their 32 chapters add 11,674 words of reading. On the combined shelf there are 654 places to put the binding back in order. Those return visits do not count towards the length of a story.
+
+Where the story stands, 48 books and a shorter first reading circle are ready locally. The proposed classical readings still need suitable material.

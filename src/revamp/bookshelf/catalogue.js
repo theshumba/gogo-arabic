@@ -1,12 +1,15 @@
 import { WORLDS, worldOf, isReached } from '../atlas.js';
 import { canonical, mix } from '../study/text.js';
-import { validBook } from './progress.js';
+import { validBook, lastBookPage } from './progress.js';
 import first from './stories/first.js';
 import pairs from './stories/pairs.js';
 import desk from './stories/desk.js';
 import roads from './stories/roads.js';
 import corners from './stories/corners.js';
 import village from './stories/village.js';
+import field from './stories/field.js';
+import market from './stories/market.js';
+import names from './stories/names.js';
 import circle from './stories/circle.js';
 import lastEvenings from './stories/circleTail.js';
 export const places = [
@@ -31,6 +34,8 @@ export const stops = [
   'The gallery of readings',
   'Mum’s upstairs shelf',
 ];
+export const targetWords = [700, 60, 150, 350, 600, 900, 1200, 1400];
+export const sittingCounts = [5, 1, 2, 4, 8, 12, 20, 28];
 const phrase = (ar, en) => ({ ar, en });
 const leaf = (ar, en) => ({ ar, en, words: ar.split(/\s+/) });
 export function parseBooks(text) {
@@ -112,10 +117,14 @@ export function parseBooks(text) {
         !yes ||
         !no ||
         chapters.some((h) => !h.check || !h.lines[h.check.at]) ||
-        pages.length > 255
+        pages.length > lastBookPage
       )
         throw Error(id + ' missing section');
+      const shortEdition = chapters.some(
+        (h) => h.lines.reduce((n, l) => n + l.words.length, 0) < targetWords[grade]
+      );
       return {
+        shortEdition,
         id,
         place,
         region,
@@ -143,6 +152,9 @@ export const books = [
   desk,
   roads,
   corners,
+  names,
+  market,
+  field,
   circle.trim() + '\n' + lastEvenings.trim(),
 ].flatMap(parseBooks);
 export const byId = new Map(books.map((t) => [t.id, t]));

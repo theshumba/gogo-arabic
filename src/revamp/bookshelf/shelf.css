@@ -285,3 +285,14 @@
     margin: 4px 0;
   }
 }
+
+.ls-sheet ol {
+  padding-inline-start: 1.45em;
+  margin-block: 0.4em;
+}
+.ls-sheet li + li {
+  border-top: 1px solid var(--ms-page-rule);
+}
+.ls-sheet :is(li, .ls-bank p) > .ls-ar {
+  display: block;
+}

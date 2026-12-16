@@ -10,10 +10,14 @@ The second circle opens after the Palace consultation or Sadiqa’s PAL-1 encoun
 
 ## Records
 
-The local key `gogo-revamp:bookshelf-v1` contains `{last, marks}`. Each mark is `[furthest page, recommendation, original wording, favourite]`. Only a progress index and choices are kept. No note text goes to storage. Rereading keeps the original decision. Closing midway through a draft loses the draft. The existing reading room is separate and its saves are untouched.
+The local key `gogo-revamp:bookshelf-v1` contains `{last, marks}`. Each mark is `[furthest page, recommendation, original wording, favourite]`. Each page index is between zero and 4,095. All 164 possible titles fit within the existing 8,192-byte cap at maximum progress. Only a progress index and choices are kept. No note text goes to storage. Rereading keeps the original decision. Closing midway through a draft loses the draft. The existing reading room is separate and its saves are untouched.
 
 Compare the original local List 5 index with `GOGO_SHELF_INDEX` and `node scripts/revamp/bookshelf/audit.mjs`. Counts exclude headings, questions, answers, glossary entries, menus and English. The proposed times in RETURN are estimates. The twelve classical works have no approved material in the supplied draft and stay off the playable shelf pending suitable editions, clearance and specialist review.
 
 The first two grades include 20 books each, four hidden in drawers per grade. Grade one has 1,259 Arabic words over 20 sittings of 60 to 68 words. Grade two has 6,653 Arabic words over 40 sittings of at least 150 words, with two per book. All 40 books include individual questions and model answers for each sitting. Completing any book unlocks From memory on the returned slip. Each page offers a first word as a prompt, optional extra words and an immediate way back to print without changing the original recommendation.
 
-The first circle is shorter than the proposed 700 words per evening. It has 972 Arabic words across five evenings. This draft contains no classical passages or new recordings. The other grades and circles are in development.
+The first eight grade-three books give 32 fresh sittings, each at least 350 Arabic words. Together they contain 11,674 Arabic words. In the marketplace, compare Rida’s work diary against Salma’s and the guard’s before choosing which account to recommend. In the fields, trace the rumour of a cloud changing hands from the painter to the traveller who only saw its wooden back.
+
+Choose Mend loose pages on a completed copy to help Dima restore three passages. The opening words and their neighbours give context. Readers can reveal the entire leaves or English captions, undo one leaf, keep the correctly placed part of a sequence, reread a restored passage, or tackle a different chapter. These are repeat readings of the same pages and add no extra words to the totals.
+
+The first circle is shorter than the proposed 700 words per evening. It has 972 Arabic words across five evenings. This draft contains no classical passages or new recordings. Any title below the proposed reading length in at least one sitting displays Short edition. The remaining titles and circles are in development.

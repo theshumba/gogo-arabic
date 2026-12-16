@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { firefox } from '../silent-firefox.mjs';
 import { bookshelfKey } from '../../../src/revamp/bookshelf/progress.js';
+import { cardLabel, loosePages } from '../../../src/revamp/bookshelf/binding.js';
 import { byId } from '../../../src/revamp/bookshelf/catalogue.js';
 const port = 3198,
   folder = process.env.GOGO_SHELF_PLAY || '/tmp/gogo-shelf-dec/play';
@@ -93,12 +94,12 @@ try {
         })
       );
     }, palace);
-    const button=p.getByRole('button',{name:'Menu',exact:true});
-    const item=p.getByRole('menuitem', { name: 'The long shelf', exact: true });
+    const button = p.getByRole('button', { name: 'Menu', exact: true });
+    const item = p.getByRole('menuitem', { name: 'The long shelf', exact: true });
     await button.or(item).or(panel).first().waitFor();
-    if(!await panel.isVisible() && !await item.isVisible()) await button.tap();
+    if (!(await panel.isVisible()) && !(await item.isVisible())) await button.tap();
     await item.or(panel).first().waitFor();
-    if(!await panel.isVisible()) await item.tap();
+    if (!(await panel.isVisible())) await item.tap();
     await panel.waitFor();
   }
   async function build(line) {
@@ -162,6 +163,34 @@ try {
       await build(selected.yes.model);
       assert.deepEqual((await status()).marks[selected.id], [selected.pages.length, 1, 0, 0]);
       await shot('finished-' + selected.id);
+      await tap('Mend loose pages');
+      if (selected.chapters.length > 1) {
+        await tap('Next chapter');
+        await tap('Previous chapter');
+      }
+      await tap('Whole pages');
+      await tap('Page openings');
+      await tap('Compare captions');
+      await tap('Fold captions');
+      const ch = selected.chapters[0];
+      const { order } = loosePages(selected, 0);
+      const insert = (i) => stack(cardLabel(ch.lines, order, order[i]));
+      for (const n of [0, 2, 1]) await insert(n);
+      await tap('Check the binding');
+      await paper.getByText(/The first break/).waitFor();
+      await shot('broken-' + selected.id, false);
+      await tap('Keep the right pages');
+      await p.setViewportSize(laptop);
+      await shot('binding-' + selected.id);
+      await insert(1);
+      await insert(2);
+      await tap('Check the binding');
+      await paper.getByText(/Pages restored/).waitFor();
+      await tap('Next restored page');
+      await tap('Next restored page');
+      if (ch.lines.length > 3) await tap('Another bundle');
+      await tap('Finish mending');
+      assert.deepEqual((await status()).marks[selected.id], [selected.pages.length, 1, 0, 0]);
       console.log(selected.id + ' finished', await status());
     } else {
       await boot(false);

@@ -20,7 +20,7 @@ for (const t of books) {
     const proposal = index.get(t.id);
     assert.equal(proposal?.region, t.place, t.id);
     assert.equal(proposal?.access, t.find ? 'find' : 'comes', t.id);
-    if (t.isCircle) assert.equal(t.chapters.length, proposal.units);
+    assert.equal(t.chapters.length, proposal.units, t.id);
   }
   if (t.grade === 1) assert(t.wordCount >= 60, t.id);
   for (const page of t.pages.filter((p) => p.pair)) {
@@ -35,6 +35,7 @@ for (let i = 0; i <= 7; i++) {
   console.log(i ? 'Grade ' + i : 'Circle', {
     titles: rows.length,
     sections: rows.flatMap((t) => t.chapters).length,
+    shortEditions: rows.filter((t) => t.shortEdition).length,
     passages: rows.flatMap((t) => t.pages.filter((p) => p.pair)).length,
     words: rows.reduce((n, t) => n + t.wordCount, 0),
     min: Math.min(...rows.map((t) => t.wordCount)),
@@ -44,6 +45,11 @@ for (let i = 0; i <= 7; i++) {
 console.log({
   titles: books.length,
   unique: seen.size,
+  shortEditions: books.filter((t) => t.shortEdition).length,
+  sittings: books.flatMap((t) => t.chapters).length,
+  setsOfLoosePages: books
+    .flatMap((t) => t.chapters)
+    .reduce((n, ch) => n + Math.max(0, ch.lines.length - 2), 0),
   finds: books.filter((t) => t.find).length,
   readingWords: books.reduce((n, t) => n + t.wordCount, 0),
 });

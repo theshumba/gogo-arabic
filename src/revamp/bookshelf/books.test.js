@@ -9,6 +9,8 @@ import {
 } from './progress.js';
 import {
   books,
+  targetWords,
+  sittingCounts,
   byId,
   wordGuide,
   available,
@@ -116,12 +118,15 @@ it('checks the complete text, attached glossary, answers and evidence on every p
       throw Error(id + ' check vowel marks ' + s);
   };
   for (const t of books) {
-    expect(t.pages.length).toBeLessThanOrEqual(255);
+    expect(t.pages.length).toBeLessThanOrEqual(4095);
     expect(t.wordCount, t.id).toBeGreaterThanOrEqual(60);
-    if (t.grade === 2) {
-      expect(t.chapters.length).toBe(2);
+    expect(t.chapters.length, t.id).toBe(sittingCounts[t.grade]);
+    if (t.grade > 0 && t.grade <= 3) {
+      expect(t.shortEdition, t.id).toBe(false);
       for (const h of t.chapters)
-        expect(h.lines.flatMap((l) => l.words).length, t.id).toBeGreaterThanOrEqual(150);
+        expect(h.lines.flatMap((l) => l.words).length, t.id).toBeGreaterThanOrEqual(
+          targetWords[t.grade]
+        );
     }
     if (t.isCircle) expect(t.chapters.length).toBe(5);
     else expect(!!t.find).toBe(Number(t.id.slice(-2)) > 16);
@@ -172,4 +177,25 @@ it('only checks script, word count and reuse of a printed model', () => {
     enough: true,
     copied: false,
   });
+});
+
+import { cardLabel, loosePages, excerpt } from './binding.js';
+it('makes every possible three-page repair reachable with distinct headings and no solved start', () => {
+  for (const t of books)
+    for (const h of t.chapters) {
+      const n = h.lines.length;
+      expect(n, t.id).toBeGreaterThanOrEqual(3);
+      const starts = new Set();
+      for (let run = 0; run < n - 2; run++) {
+        const { order, deck, first, last, start } = loosePages(t, h.index, run);
+        starts.add(start);
+        if (first) expect(first).toBe(h.lines[start - 1]);
+        if (last) expect(last).toBe(h.lines[start + 3]);
+        expect(deck, t.id).not.toEqual(order);
+        expect([...deck].sort((a, b) => a - b)).toEqual(order);
+        expect(new Set(order.map((i) => cardLabel(h.lines, order, i))).size, t.id).toBe(3);
+      }
+      expect(starts.size).toBe(n - 2);
+      expect(excerpt(h.lines[0], 'end')).toContain(h.lines[0].words.at(-1));
+    }
 });
