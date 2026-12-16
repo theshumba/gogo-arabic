@@ -5,10 +5,12 @@ import set_brass from './patterns/brass.js';
 import set_breath from './patterns/breath.js';
 import set_bridges from './patterns/bridges.js';
 import set_bundles from './patterns/bundles.js';
+import set_buns from './patterns/buns.js';
 import set_calendar from './patterns/calendar.js';
 import set_cloth from './patterns/cloth.js';
 import set_confession from './patterns/confession.js';
 import set_counting from './patterns/counting.js';
+import set_courier from './patterns/courier.js';
 import set_courtyard from './patterns/courtyard.js';
 import set_crossing from './patterns/crossing.js';
 import set_doorway from './patterns/doorway.js';
@@ -17,11 +19,16 @@ import set_envelopes from './patterns/envelopes.js';
 import set_ferry from './patterns/ferry.js';
 import set_gates from './patterns/gates.js';
 import set_gather from './patterns/gather.js';
+import set_guidepost from './patterns/guidepost.js';
 import set_handles from './patterns/handles.js';
+import set_hatch from './patterns/hatch.js';
 import set_helpers from './patterns/helpers.js';
 import set_homeports from './patterns/homeports.js';
 import set_implements from './patterns/implements.js';
 import set_inkstain from './patterns/inkstain.js';
+import set_jug from './patterns/jug.js';
+import set_keys from './patterns/keys.js';
+import set_listing from './patterns/listing.js';
 import set_loaves from './patterns/loaves.js';
 import set_loop from './patterns/loop.js';
 import set_marks from './patterns/marks.js';
@@ -29,6 +36,7 @@ import set_mill from './patterns/mill.js';
 import set_missing from './patterns/missing.js';
 import set_model from './patterns/model.js';
 import set_morning from './patterns/morning.js';
+import set_nabil from './patterns/nabil.js';
 import set_notices from './patterns/notices.js';
 import set_numbertail from './patterns/numbertail.js';
 import set_oddments from './patterns/oddments.js';
@@ -41,10 +49,12 @@ import set_plaques from './patterns/plaques.js';
 import set_pointing from './patterns/pointing.js';
 import set_promise from './patterns/promise.js';
 import set_register from './patterns/register.js';
+import set_regret from './patterns/regret.js';
 import set_reservations from './patterns/reservations.js';
 import set_ribbon from './patterns/ribbon.js';
 import set_rumours from './patterns/rumours.js';
 import set_sacks from './patterns/sacks.js';
+import set_sails from './patterns/sails.js';
 import set_schoolroom from './patterns/schoolroom.js';
 import set_seats from './patterns/seats.js';
 import set_signposts from './patterns/signposts.js';
@@ -56,6 +66,7 @@ import set_tower from './patterns/tower.js';
 import set_twins from './patterns/twins.js';
 import set_visitors from './patterns/visitors.js';
 import set_voices from './patterns/voices.js';
+import set_weatherbook from './patterns/weatherbook.js';
 import set_weigh from './patterns/weigh.js';
 import set_weighing from './patterns/weighing.js';
 import set_window from './patterns/window.js';
@@ -69,10 +80,12 @@ export const source = [
   ...set_breath,
   ...set_bridges,
   ...set_bundles,
+  ...set_buns,
   ...set_calendar,
   ...set_cloth,
   ...set_confession,
   ...set_counting,
+  ...set_courier,
   ...set_courtyard,
   ...set_crossing,
   ...set_doorway,
@@ -81,11 +94,16 @@ export const source = [
   ...set_ferry,
   ...set_gates,
   ...set_gather,
+  ...set_guidepost,
   ...set_handles,
+  ...set_hatch,
   ...set_helpers,
   ...set_homeports,
   ...set_implements,
   ...set_inkstain,
+  ...set_jug,
+  ...set_keys,
+  ...set_listing,
   ...set_loaves,
   ...set_loop,
   ...set_marks,
@@ -93,6 +111,7 @@ export const source = [
   ...set_missing,
   ...set_model,
   ...set_morning,
+  ...set_nabil,
   ...set_notices,
   ...set_numbertail,
   ...set_oddments,
@@ -105,10 +124,12 @@ export const source = [
   ...set_pointing,
   ...set_promise,
   ...set_register,
+  ...set_regret,
   ...set_reservations,
   ...set_ribbon,
   ...set_rumours,
   ...set_sacks,
+  ...set_sails,
   ...set_schoolroom,
   ...set_seats,
   ...set_signposts,
@@ -120,6 +141,7 @@ export const source = [
   ...set_twins,
   ...set_visitors,
   ...set_voices,
+  ...set_weatherbook,
   ...set_weigh,
   ...set_weighing,
   ...set_window,

@@ -163,6 +163,43 @@ const topics = [
     'Try naming a wish that needs two actions.',
   ],
   [80, 'cwCanMake', 'Is this about a skill, a rule or a choice?'],
+  [
+    85,
+    'bdReady fwFlourReady fwTrayReady chNearTree chWaterReady chFarWater wvReady cwLong pgaEastOpen pgaWestOpen',
+    'What makes this a whole sentence?',
+  ],
+  [86, 'dpNoDistance prNoOnions prNoRice', 'What is left on the shelf?'],
+  [
+    87,
+    'maFatigue maFootPain mhHeadache mhWorry paSevenOnly paEightAlready paCountCorrection coSix',
+    'Does the person own something, or have it with them?',
+  ],
+  [
+    88,
+    'nReadyCourt nReadyHall nSeatEmpty eState cAgree prOfferLentils prOfferPotatoes wwNotesArrived grOutcome skExplain tiCompare',
+    'Could one new letter ask the same question?',
+  ],
+  [
+    89,
+    'grInvitation grWestReason grEastReason grPortionQuestion ohWhy cTransport fzExplain tiThird tiWhereChanged skNextStep tiUse',
+    'What sort of answer would make sense?',
+  ],
+  [90, 'maCount prCount eQuantity nCount fvCount', 'What happens to the thing you are counting?'],
+  [91, 'caWhich chWhichGroup', 'Try choosing between three people with the same name.'],
+  [
+    93,
+    'fvGrowerPlan fzOrdered fzUnordered grWestFirst grAgreementWest grAgreementEast tiPauseAsk tiReturnFriend',
+    'Try moving the pause between two steps.',
+  ],
+  [94, 'miPlanCloth miReadArrival', 'Is this a direct question or a list of options?'],
+  [95, 'ohFirmReason ohSoftReason wwCertainStorm', 'Can you fit the reason into two words?'],
+  [96, 'skConditions tiStop', 'Try a plan that depends on something else.'],
+  [99, 'wwWaitNote wsWaitFixing', 'What tells you when to stop?'],
+  [
+    100,
+    'fvNext acNext wwAfterReading fzTidyQuestion grCloseWest grCloseEast tiLeave tiKeep tiSecond tiReturnGuest',
+    'Does the job come before or after?',
+  ],
 ];
 export const links = new Map();
 for (const [n, keys, prompt] of topics) {

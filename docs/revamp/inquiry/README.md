@@ -24,6 +24,8 @@ Patterns 49 to 66 follow changes in time and the speaker. Grandfather knows wher
 
 Patterns 67 to 80 move from a grower showing a child how to identify a palm to the boat office whose board puts five kinds of statement in order. Filling the board reveals only the slips filed so far. A saved lesson opens its sorted slips alongside the class book. Across eighty lessons there are 648 sorting decisions, 480 sentences to write, 10,190 words of distinct reading and 3,471 in replies.
 
+Patterns 81 to 100 include a kitchen report with six questions and a single broken jug. A porter has to find one of three men named Nabil. The clock stops in the bakery. Read the two notes on the wall to work out what to do. These bring the school to 808 sorting slips and 600 sentences, with 12,815 words in the reading lines and 4,339 in the replies.
+
 A folded corner can appear when you visit the table after a difficult word on the road or at the long table. An exact slip comes first for the same word or phrase. A nearby topic can be suggested instead. The invitation uses a learner’s saved attempts without grading them again. No claim is made about the reason for a missed answer. It clears on starting that exercise or revisiting the earlier word successfully.
 
 Each first attempt stores a single digit for any wrong answer and any explicit help, and a small number for the open turn. The school log never keeps typed prose. A journey file checks the shape and limits of the log. A second tab with an older copy must first read the current one. The existing private activity sample observes only explicit first reveals and the first uninterrupted playback. Retrying a passage cannot increase it. The activity samples are partial. They do not establish the length of a course.

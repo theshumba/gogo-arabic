@@ -3984,4 +3984,10 @@ At the mountain a book waits in a drawer. The word a reader thought meant a came
 
 All sixty books across the first three grades now have readings at their intended lengths. The circle is still a shorter edition. Across the shelf, 145 sittings contain 37,536 Arabic story words, with no extra allowance for putting pages back in order.
 
-Where the story stands, longer chapters are next. These drafts still need language review.
+### 469. When the clock stops
+
+The clock in the bakery has stopped at four. The baskets must be ready before the cart gets there, the door open after the first loaf comes out. For once there is no point asking what time it is.
+
+A blue jug leads six people to answer six different questions. A missing question leaves an answer that no one knows where to put. A porter encounters three people named Nabil in one street.
+
+Where the story stands, the school has a hundred puzzles, 808 slips and 600 sentences to make. The last twenty patterns are next.
