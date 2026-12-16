@@ -1,0 +1,2105 @@
+import{r as b,j as c}from"./index-Wxrq-_Fe.js";import{L as tt,B as Ge,M as $t,z as Kt,O as Pt,P as Le,Q as at,R as Zt,S as Ut,D as mt,t as re,C as _t,u as Qt,p as u,w as ot,b as V,d as ht,T as st,U as se,o as ye,a as ae,V as Ce,c as qe,X as de,Y as Ie,l as K,Z as ue,f as Jt,_ as Vt,H as Xt,$ as ea,y as ta,a0 as aa}from"./RevampWorld-BdgnlNj9.js";const oa=`1|The night the roof leaked|Jaddah|Omar|He slept through all the commotion. Tell him which neighbour owes the other a bucket.
+سَحَابَةٌ|saḥāba|a cloud|سَقْفٌ|saqf|a roof|دَلْوٌ|dalw|a bucket
+كَانَ عُمَرُ نَائِمًا حِينَ دَقَّ جَارَانِ بَابَنَا.|Omar was asleep when two neighbours knocked at our door.
+حَمَلَ الْأَوَّلُ دَلْوًا فَارِغَةً، وَحَمَلَ الثَّانِي دَلْوًا مَمْلُوءَةً.|The first carried an empty bucket and the second a full one.
+قَالَ الْأَوَّلُ: «أَخَذَتِ السَّحَابَةُ مَائِي!» وَقَالَ الثَّانِي: «وَأَغْرَقَتْ فِرَاشِي!»|“The cloud took my water!” said the first. “And soaked my bedding!” said the second.
+خَرَجْنَا إِلَى السَّطْحِ. كَانَ التُّرَابُ جَافًّا تَحْتَ أَقْدَامِنَا.|We went up to the roof. The dust under our feet was dry.
+وَجَدْنَا خَيْطًا مِنَ الْمَاءِ يَخْرُجُ مِنْ جَرَّةٍ مَشْقُوقَةٍ.|We found a thin stream running from a cracked jar.
+مَرَّ الْمَاءُ تَحْتَ الْجِدَارِ وَقَطَرَ مِنْ سَقْفِ الْجَارِ الثَّانِي.|The water went under the wall and dripped through the second neighbour’s ceiling.
+أَعَادَ الثَّانِي الْمَاءَ إِلَى صَاحِبِهِ، وَأَبْقَى الدَّلْوَ عِنْدَهُ.|The second neighbour gave the water back to its owner and kept his own bucket.
+وَفِي الصَّبَاحِ سَأَلَ عُمَرُ: «أَلَمْ تُمْطِرِ السَّمَاءُ بَعْدُ؟»|In the morning Omar asked, “Hasn’t it rained yet?”
+Wake him gently.|جَاءَ|جَارَانِ|فِي اللَّيْلِ|Two neighbours came in the night.|1|ثَلَاثَةُ جِيرَانٍ|There were two buckets, one in each neighbour’s hands.
+What did they think?|لَامَ|الْجَارَانِ|السَّحَابَةَ|Both neighbours blamed the cloud.|2|عُمَرَ|Omar was asleep. Nobody blamed him.
+Give the evidence.|كَانَ|التُّرَابُ|جَافًّا|The dust was dry.|2|مَبْلُولًا|Wet dust would have supported their story.
+Name the real source.|خَرَجَ|الْمَاءُ|مِنَ الْجَرَّةِ|Water escaped from the jar.|2|مِنَ السَّحَابَةِ|Look for a crack, not a cloud.
+Where did it land?|قَطَرَ|الْمَاءُ|عَلَى الْفِرَاشِ|Water dripped onto the bedding.|2|عَلَى الْبَابِ|It was the bed that got soaked.
+Settle the debt.|لِكُلِّ|جَارٍ|دَلْوُهُ|Each neighbour has his own bucket.|2|دَلْوَانِ|They returned the water, not a second bucket.
+أَيْنَ الْجَرَّةُ؟|Where is the jar?|فَوْقَ رَأْسِي!|Above my head!|Omar moves his bed. The two neighbours help him carry it.
+هَلْ سَمِعْتَ شَيْئًا؟|Did you hear anything?|سَمِعْتُ الْمَطَرَ فِي حُلُمِي.|I heard rain in my dream.|Omar puts a cup outside to settle the question next time.
+
+2|Whose cockerel is that?|Zahra|Sami|His bird crows at midnight. Give the owner a way to solve it without naming him.
+دِيكٌ|dīk|a cockerel|مِصْبَاحٌ|miṣbāḥ|a lamp|سِتَارَةٌ|sitāra|a curtain
+فِي مُنْتَصَفِ اللَّيْلِ صَاحَ دِيكٌ ثَلَاثَ مَرَّاتٍ.|At midnight a cockerel crowed three times.
+فَتَحَ سَامِي نَافِذَتَهُ. فِي يَدِهِ مِصْبَاحٌ صَغِيرٌ.|Sami opened his window with a small lamp in his hand.
+صَاحَ الدِّيكُ مَرَّةً رَابِعَةً، فَأَغْلَقَ سَامِي النَّافِذَةَ.|The cockerel crowed a fourth time, so Sami shut the window.
+عَادَ الْهُدُوءُ. فَتَحَهَا قَلِيلًا لِيَرَى أَيْنَ الدِّيكُ.|It went quiet. He opened it a little to see where the bird was.
+اِمْتَدَّ خَيْطٌ مِنَ الضَّوْءِ حَتَّى بَابِ الْقُنِّ. وَصَاحَ الدِّيكُ.|A thread of light reached the door of the henhouse. The cockerel crowed.
+سَمِعْتُ سَامِي يَهْمِسُ: «يَا دِيكِي، مَا أَطْوَلَ نَهَارَكَ!»|I heard Sami whisper, “My cockerel, what a long day you have!”
+لَمْ أَقُلْ لِأَحَدٍ مَا سَمِعْتُ. أَعْطَيْتُهُ قِطْعَةَ قُمَاشٍ.|I told nobody what I had heard. I gave him a piece of cloth.
+فِي اللَّيْلَةِ التَّالِيَةِ أَضَاءَ الْمِصْبَاحُ، وَنَامَ الْحَيُّ كُلُّهُ.|The next night the lamp was lit and the whole neighbourhood slept.
+Mention a bird without claiming it belongs to him.|سَمِعْتُ|صَوْتَ|دِيكٍ|I heard a cockerel.|2|دِيكِكَ|“Your cockerel” gives the owner away.
+When was it?|كَانَ|ذَلِكَ|عِنْدَ مُنْتَصَفِ اللَّيْلِ|That was at midnight.|2|عِنْدَ الْفَجْرِ|At dawn it would hardly be a mystery.
+Describe the open window.|وَصَلَ|الضَّوْءُ|إِلَى الْقُنِّ|The light reached the henhouse.|1|الْمَاءُ|A thread of light ran across the yard.
+What followed?|صَاحَ|الدِّيكُ|مِنْ جَدِيدٍ|The cockerel crowed again.|1|دِيكُكَ|Keep the owner out of it.
+Describe the gift.|أَعْطَتْكَ|زَهْرَاءُ|قِطْعَةَ قُمَاشٍ|Zahra gave you some cloth.|2|مِصْبَاحًا|The lamp was already in his hand.
+Leave him his dignity.|مَا أَجْمَلَ|هَذِهِ|السِّتَارَةَ|What a lovely curtain!|2|الدَّجَاجَةَ|Praise his solution, not his poultry.
+مَنْ خَاطَهَا؟|Who sewed it?|أَنَا، وَالْغُرْزَةُ الْأُولَى لِأُمِّي.|I did. Mum made the first stitch.|Sami offers you the next scrap for your window.
+هَلْ نِمْتَ جَيِّدًا؟|Did you sleep well?|نَعَمْ، حَتَّى طُلُوعِ الْفَجْرِ.|Yes, until dawn.|At breakfast Sami delivers his verdict with a very quiet crow.
+
+3|The summer the spring stopped|Jaddah|Khadija|She knows the summer by heart. Give her the one detail she missed.
+عَيْنٌ|ʿayn|a spring|ظِلٌّ|ẓill|shade|أَثَرٌ|athar|a trace
+قَالَتْ جَدَّتِي: «حِينَ جَفَّتِ الْعَيْنُ حَمَلْنَا الْمَاءَ مِنَ الْبِئْرِ.»|Grandmother said, “When the spring dried up we carried water from the well.”
+قَاطَعَتْهَا خَدِيجَةُ: «أَعْرِفُ، ثَلَاثَ جِرَارٍ لِكُلِّ بَيْتٍ.»|Khadija interrupted. “I know. Three jars to each house.”
+ضَحِكَتْ جَدَّتِي وَسَأَلَتْهَا عَنِ الْجَرَّةِ الرَّابِعَةِ.|Grandmother laughed and asked her about the fourth jar.
+لَمْ يَكُنْ فِيهَا مَاءٌ. كَانَتْ مَقْلُوبَةً عِنْدَ الصَّخْرَةِ.|It held no water. It was upside down by the rock.
+كُلَّ صَبَاحٍ كُنْتُ أَرْفَعُهَا وَأَرْسُمُ دَائِرَةً حَوْلَ أَثَرِهَا.|Every morning I lifted it and drew a circle around its mark.
+ذَاتَ يَوْمٍ بَقِيَ التُّرَابُ رَطْبًا فِي الظِّلِّ تَحْتَهَا.|One day the soil stayed damp in the shade underneath it.
+فِي الْغَدِ اتَّسَعَتِ الدَّائِرَةُ. وَفِي الْيَوْمِ الثَّالِثِ عَادَ الْمَاءُ.|The next day the circle widened. On the third day the water returned.
+سَأَلَتْ خَدِيجَةُ: «وَمَنْ قَلَبَ الْجَرَّةَ؟» قَالَتْ جَدَّتِي: «أَنْتِ!»|“Who turned the jar over?” asked Khadija. “You did!” said Grandmother.
+Start with the part she knows.|حَمَلْتُمْ|ثَلَاثَ جِرَارٍ|لِكُلِّ بَيْتٍ|You carried three jars per house.|1|أَرْبَعَ جِرَارٍ|The extra one stayed by the rock.
+What was unusual?|كَانَتِ|الْجَرَّةُ الرَّابِعَةُ|فَارِغَةً|The fourth jar was empty.|2|مَمْلُوءَةً|It cast shade rather than carrying water.
+Where was it?|وَجَدَتْهَا|جَدَّتِي|عِنْدَ الصَّخْرَةِ|Grandmother found it by the rock.|2|فِي الْبَيْتِ|The fourth jar was outside.
+Give the smallest clue.|كَانَ|التُّرَابُ|رَطْبًا|The soil was damp.|2|حَارًّا|She felt moisture under the jar.
+Then the change.|اِتَّسَعَتِ|الدَّائِرَةُ|فِي الْغَدِ|The circle widened the next day.|0|صَغُرَتِ|A growing patch came before the flow.
+Return her own memory.|أَنْتِ|قَلَبْتِ|الْجَرَّةَ|You turned the jar over.|1|كَسَرْتِ|She turned it over intact.
+لِمَاذَا قَلَبْتِهَا؟|Why did you turn it over?|لِأَجْلِ ضِفْدَعٍ صَغِيرٍ.|For a little frog.|Khadija draws a frog-sized patch of shade beside her planting plan.
+هَلْ تَذْكُرِينَ الْآنَ؟|Do you remember now?|أَذْكُرُ الطِّينَ بَيْنَ أَصَابِعِي.|I remember the mud between my fingers.|Khadija puts her hand on the damp soil and waits before standing.
+
+4|How Nabil learned stones|Nabil|Sami|Sami wants to start tomorrow. Tell him about the year of sore thumbs without putting him off.
+حَجَرٌ|ḥajar|a stone|إِبْهَامٌ|ibhām|a thumb|حَصَاةٌ|ḥaṣāh|a pebble
+وَضَعَ نَبِيلٌ حَصَاةً عَلَى كَفِّهِ وَقَالَ: «هَذِهِ مُعَلِّمَتِي.»|Nabil set a pebble on his palm. “This is my teacher.”
+أَرَادَ وَهُوَ صَغِيرٌ أَنْ يَكْتُبَ اسْمَهُ عَلَى حَجَرٍ.|As a child he wanted to write his name on a stone.
+كَانَ كُلَّمَا حَاوَلَ أَنْ يَنْقُشَ حَرْفًا أَصَابَ إِبْهَامَهُ.|Every time he tried to carve a letter, he caught his thumb.
+مَضَتْ سَنَةٌ وَلَمْ يُكْمِلْ حَرْفَ النُّونِ.|A year passed and he had yet to finish the letter nūn.
+جَلَسَ يَوْمًا يُقَلِّبُ الْحَصَاةَ بَيْنَ أَصَابِعِهِ.|One day he sat turning the pebble between his fingers.
+رَأَى فِيهَا خَطًّا مُقَوَّسًا وَفَوْقَهُ نُقْطَةً سَوْدَاءَ.|He saw a curved line with a black dot above it.
+مَسَحَ التُّرَابَ عَنْهَا فَظَهَرَتِ النُّونُ كَامِلَةً.|He brushed the dust away. There was a complete nūn.
+قَالَ: «مُنْذُ ذَلِكَ الْيَوْمِ أَقْرَأُ الْحَجَرَ قَبْلَ أَنْ أَكْتُبَ عَلَيْهِ.»|“Since that day I read the stone before I write on it.”
+Start with the ambition.|أَرَادَ|نَبِيلٌ|أَنْ يَكْتُبَ اسْمَهُ|Nabil wanted to write his name.|2|أَنْ يَبْنِيَ بَيْتًا|He wanted a name, not a house.
+Be honest about the difficulty.|كَانَ|إِبْهَامُهُ|يُؤْلِمُهُ|His thumb hurt.|1|رَأْسُهُ|It was his thumb, not his head.
+How long did that last?|مَضَتْ|سَنَةٌ|كَامِلَةٌ|A whole year passed.|1|لَيْلَةٌ|A single night would make it sound too easy.
+What should Sami look for?|وَجَدَ|خَطًّا|مُقَوَّسًا|He found a curved line.|2|مُسْتَقِيمًا|A straight line would give a different letter.
+Where was the dot?|كَانَتِ|النُّقْطَةُ|فَوْقَ الْخَطِّ|The dot was above the line.|2|تَحْتَ الْخَطِّ|A dot below would make a different letter.
+Give him a gentle first step.|لِنَنْظُرْ|إِلَى الْحَجَرِ|أَوَّلًا|Let us look at the stone first.|2|أَخِيرًا|Nabil now begins by looking.
+هَلْ نَبْدَأُ غَدًا؟|Shall we start tomorrow?|لَقَدْ بَدَأْتُ الْآنَ.|I have already started.|Sami shows you a tiny letter between the white bands of his first pebble.
+أَيْنَ حَصَاتُكَ؟|Where is your pebble?|فِي جَيْبِي مَعَ أَخَوَاتِهَا.|In my pocket with its sisters.|Sami empties a small alphabet onto your mat.`,ha=`5|A wedding seen from above|Layla|Maryam|Maryam stitched the dress. Explain why three guests described three different dresses.
+ثَوْبٌ|thawb|a dress|خَيْطٌ|khayṭ|a thread|تَطْرِيزٌ|taṭrīz|embroidery
+جَلَسَتْ لَيْلَى وَصَاحِبَتَاهَا عَلَى السَّطْحِ لِيَرَيْنَ مَوْكِبَ الْعُرْسِ.|Layla sat on the roof with two friends to see the wedding procession.
+مَرَّتِ الْعَرُوسُ تَحْتَ شُبَّاكٍ أَزْرَقَ. قَالَتْ لَيْلَى: «ثَوْبُهَا أَزْرَقُ.»|The bride passed under a blue window. “Her dress is blue,” said Layla.
+وَعِنْدَ بَابِ الْخَيَّاطَةِ صَاحَتْ نُورٌ: «بَلْ هُوَ أَخْضَرُ!»|At the seamstress’s door Noor cried, “It is green!”
+قَالَتْ زَهْرَاءُ: «أَنَا أَرَى زُهُورًا بَيْضَاءَ عَلَى قُمَاشٍ أَبْيَضَ.»|Zahra said, “I see white flowers on white cloth.”
+فِي الصَّبَاحِ حَمَلَتْ مَرْيَمُ قِطْعَةً مِمَّا بَقِيَ مِنَ الثَّوْبِ.|In the morning Maryam brought a cutting left over from the dress.
+وَضَعَتْهَا تَحْتَ الزُّجَاجِ الْمُلَوَّنِ ثُمَّ نَقَلَتْهَا إِلَى الشَّمْسِ.|She put it under the coloured glass, then moved it into the sun.
+تَغَيَّرَ اللَّوْنُ ثَلَاثَ مَرَّاتٍ وَلَمْ تَتَغَيَّرِ الزُّهُورُ.|The colour changed three times. The flowers stayed the same.
+سَأَلَتْ مَرْيَمُ: «أَلَمْ تَرَ وَاحِدَةٌ مِنْكُنَّ تَطْرِيزَ الْأَكْمَامِ؟»|“Didn’t any of you see the embroidery on the sleeves?” asked Maryam.
+Put the witnesses in place.|جَلَسَتِ|الْبَنَاتُ|عَلَى السَّطْحِ|The girls sat on the roof.|2|فِي السُّوقِ|They were looking down from a roof.
+What colour did Layla see?|رَأَتْ|لَيْلَى|ثَوْبًا أَزْرَقَ|Layla saw a blue dress.|2|ثَوْبًا أَخْضَرَ|Green was Noor’s colour.
+Whose view was green?|رَأَتْ|نُورٌ|لَوْنًا أَخْضَرَ|Noor saw green.|1|زَهْرَاءُ|Zahra saw white, not green.
+What detail did Zahra catch?|لَاحَظَتْ|زَهْرَاءُ|الزُّهُورَ الْبَيْضَاءَ|Zahra noticed the white flowers.|2|الْأَكْمَامَ|Maryam still has a question about the sleeves.
+Explain the colours.|تَغَيَّرَ|لَوْنُ الضَّوْءِ|تَحْتَ الزُّجَاجِ|The colour of the light changed under the glass.|1|عَدَدُ الزُّهُورِ|The number of flowers stayed the same.
+Give Maryam her due.|خِطْتِ|ثَوْبًا|وَاحِدًا|You sewed one dress.|1|ثَلَاثَةَ أَثْوَابٍ|The three colours came from one dress.
+أَرِينِي الْأَكْمَامَ.|Show me the sleeves.|فِي كُلِّ كُمٍّ سَبْعُ زَهَرَاتٍ.|Seven flowers on each sleeve.|Maryam counts the petals on the last scrap with you.
+مَا لَوْنُ الْخَيْطِ؟|What colour is the thread?|أَبْيَضُ، مِثْلُ الْقُمَاشِ.|White, like the cloth.|Maryam tilts the cloth so you can see the little shadows the stitches cast.
+
+6|The burglar|Jaddah|Zahra|Zahra guesses endings. Keep the visitor’s identity for the very last line.
+لِصٌّ|liṣṣ|a thief|أَثَرٌ|athar|a track|دَقِيقٌ|daqīq|flour
+وَضَعَتْ جَدَّتِي رَغِيفَيْنِ عَلَى حَافَّةِ النَّافِذَةِ لِيَبْرُدَا.|Grandmother set two loaves on the windowsill to cool.
+وَلَمَّا عَادَتْ لَمْ تَجِدْ إِلَّا رَغِيفًا وَاحِدًا.|When she came back there was just one.
+أَغْلَقَتِ الْبَابَ وَاخْتَبَأَتْ خَلْفَ السِّتَارَةِ.|She shut the door and hid behind the curtain.
+سَمِعَتْ خَطْوَتَيْنِ، ثُمَّ سَكَتَ كُلُّ شَيْءٍ.|She heard two steps, then everything went quiet.
+تَحَرَّكَ طَرَفُ السِّتَارَةِ. وَبَدَأَ يَقْصُرُ شَيْئًا فَشَيْئًا.|The end of the curtain moved. Little by little it grew shorter.
+خَرَجَتْ جَدَّتِي فَلَمْ تَجِدْ إِلَّا آثَارًا صَغِيرَةً فِي الدَّقِيقِ.|Grandmother came out and found only tiny tracks in the flour.
+تَبِعَتِ الْآثَارَ حَتَّى رَأَتْ طَرَفَ السِّتَارَةِ يَخْتَفِي خَلْفَ الْبَابِ.|She followed them until she saw the hem disappearing behind the door.
+كَانَتْ مَاعِزَتُهَا تَمْضَغُ الْقُمَاشَ وَتَنْظُرُ إِلَى الرَّغِيفِ الثَّانِي.|Her own goat was chewing the cloth and looking at the second loaf.
+Begin with the place, not a suspect.|كَانَ|الرَّغِيفَانِ|عِنْدَ النَّافِذَةِ|The two loaves were by the window.|1|الْمَاعِزُ|Naming the goats gives the ending away.
+What went missing first?|اِخْتَفَى|رَغِيفٌ|وَاحِدٌ|One loaf vanished.|1|سِتَارٌ|The curtain came later.
+Keep her guessing with a sound.|سَمِعَتْ|جَدَّتِي|خَطْوَتَيْنِ|Grandmother heard two steps.|2|صَوْتَ مَاعِزَةٍ|She heard steps. A bleat would give it away.
+What got shorter?|أَخَذَتِ|السِّتَارَةُ|تَقْصُرُ|The curtain began to get shorter.|2|تَطُولُ|The hem was getting shorter, not longer.
+Leave one final clue.|بَقِيَتْ|آثَارٌ|فِي الدَّقِيقِ|Tracks remained in the flour.|1|مَاعِزَةٌ|Let Zahra have one more guess.
+Now reveal the visitor.|كَانَتِ|اللِّصَّةُ|مَاعِزَةً|The thief was a goat.|2|دَجَاجَةً|A hen might take crumbs, but this visitor chewed cloth.
+هَلْ عَرَفْتِهَا؟|Did you guess?|ظَنَنْتُهَا فَأْرَةً!|I thought it was a mouse!|Zahra asks for another story and folds her sleeve well out of reach.
+وَالرَّغِيفُ الثَّانِي؟|And the second loaf?|أَكَلَتْهُ الْجَدَّةُ طَبْعًا.|Grandmother ate it, of course.|Zahra finally gets an ending right.
+
+7|A story about a horse|Captain Rashid|Safiya|The captain always stops at the same place in his tale. Safiya wants to know whether he got any further this time.
+فَرَسٌ|faras|a horse|خَيْمَةٌ|khayma|a tent|خُطْوَةٌ|khuṭwa|a step
+كُلَّ عَامٍ يَبْدَأُ رَشِيدٌ حِكَايَتَهُ عَنِ الْفَرَسِ السَّرِيعَةِ.|Every year Rashid begins his story about the swift mare.
+وَكُلَّ عَامٍ تَقِفُ الْفَرَسُ عِنْدَ خَيْمَةِ صَفِيَّةَ.|Every year the mare stops at Safiya’s tent.
+يَقُولُ رَشِيدٌ: «لَا وَقْتَ عِنْدِي لِلْوُقُوفِ.» ثُمَّ يَسْكُتُ.|“I have no time to stop,” says Rashid. Then he falls silent.
+هَذِهِ الْمَرَّةَ سَأَلَهُ سَامِي: «وَكَمْ دَامَ السُّكُوتُ؟»|This time Sami asked, “How long did the silence last?”
+فَكَّرَ رَشِيدٌ وَقَالَ: «حَتَّى شَرِبَتِ الْفَرَسُ مِنَ الْحَوْضِ.»|Rashid thought. “Until the mare had drunk from the trough.”
+ثُمَّ تَقَدَّمَتْ خُطْوَةً وَاحِدَةً، فَصَفَّقْنَا جَمِيعًا.|Then she took one step forward. We all clapped.
+قَالَ رَشِيدٌ: «وَلَكِنَّهَا عَادَتْ خُطْوَةً إِلَى الْوَرَاءِ.»|“But then she took a step back,” said Rashid.
+كَانَ فِي الْحَوْضِ تَمْرَةٌ وَاحِدَةٌ لَمْ تَرَهَا مِنْ قَبْلُ.|There was one date in the trough she had missed.
+Start where the tale usually stops.|وَقَفَتِ|الْفَرَسُ|عِنْدَ خَيْمَتِكِ|The mare stopped at your tent.|2|عِنْدَ الْبَابِ|It always happens outside Safiya’s tent.
+Who got Rashid talking again?|طَرَحَ|سَامِي|سُؤَالًا|Sami asked a question.|1|رَشِيدٌ|Rashid was the one who had gone quiet.
+How long was the pause?|سَكَتَ|حَتَّى شَرِبَتِ|الْفَرَسُ|He fell silent until the mare drank.|1|حَتَّى نَامَتِ|She drank rather than slept.
+Give her the good news.|تَقَدَّمَتِ|الْفَرَسُ|خُطْوَةً|The mare went a step forward.|2|مِيلًا|One step, hardly a mile.
+Then the correction.|ثُمَّ|رَجَعَتْ|خُطْوَةً|Then she went a step back.|1|تَقَدَّمَتْ|That second step undid the first.
+What brought her back?|رَأَتْ|تَمْرَةً|فِي الْحَوْضِ|She saw a date in the trough.|2|فِي الْخَيْمَةِ|The missed date sat in the water.
+إِذَنْ لَمْ تَتَقَدَّمْ!|So she made no progress!|بَلْ تَقَدَّمَتِ الْحِكَايَةُ.|But the story did.|Safiya lays two date stones end to end to measure this year’s progress.
+مَنْ وَضَعَ التَّمْرَةَ؟|Who put the date there?|رُبَّمَا سَقَطَتْ مِنَ النَّخْلَةِ.|Perhaps it fell from the palm.|Safiya glances at the nearest palm, a very long way off.
+
+8|How Noor got her name|Mum|Noor|Noor has been told another version. Say whose memory this is without declaring hers wrong.
+نُورٌ|nūr|light|فَجْرٌ|fajr|dawn|ذِكْرَى|dhikrā|a memory
+قَالَتْ نُورٌ إِنَّ أَبَاهَا رَأَى ضَوْءَ الْفَجْرِ يَوْمَ وِلَادَتِهَا.|Noor said her father saw the light of dawn on the day she was born.
+وَقَالَتْ أُمِّي: «كُنْتُ هُنَاكَ، وَكَانَ اللَّيْلُ فِي أَوَّلِهِ.»|Mum said, “I was there and the night had just begun.”
+اِنْطَفَأَ الْمِصْبَاحُ، فَطَلَبَتْ أُمُّ الطِّفْلَةِ قَلِيلًا مِنَ النُّورِ.|The lamp went out and the baby’s mother asked for a little light.
+حَمَلْتُ إِلَيْهَا الطِّفْلَةَ وَلَمْ أَفْهَمْ مَا أَرَادَتْ.|I brought her the baby. I had not understood what she wanted.
+ضَحِكَتْ وَقَالَتْ: «نَعَمْ، هَذَا هُوَ النُّورُ الَّذِي أُرِيدُهُ.»|She laughed. “Yes, this is the light I want.”
+وَعِنْدَ الْفَجْرِ دَخَلَ الْأَبُ وَالطِّفْلَةُ نَائِمَةٌ.|At dawn the father came in while the baby was sleeping.
+قَالَ: «مَا أَجْمَلَ هَذَا النُّورَ!» فَظَنَنَّا أَنَّهُ يَعْنِي الطِّفْلَةَ.|“What lovely light!” he said. We thought he meant the baby.
+وَلَمْ نَسْأَلْهُ قَطُّ عَمَّا كَانَ يَنْظُرُ إِلَيْهِ.|And we never asked what he had been looking at.
+Say whose version you heard.|سَمِعْتُ|هَذِهِ الْحِكَايَةَ|مِنْ أُمِّي|I heard this story from Mum.|2|مِنْ أَبِيكِ|Noor has her father’s version already.
+What went out?|اِنْطَفَأَ|الْمِصْبَاحُ|لَيْلًا|The lamp went out at night.|2|ظُهْرًا|It was the beginning of the night.
+Keep her mother’s double meaning.|طَلَبَتْ|أُمُّكِ|قَلِيلًا مِنَ النُّورِ|Your mother asked for a little light.|2|قَلِيلًا مِنَ الْمَاءِ|Water would not explain the name.
+Who arrived at daybreak?|دَخَلَ|أَبُوكِ|عِنْدَ الْفَجْرِ|Your father came in at dawn.|2|عِنْدَ الْغُرُوبِ|Sunrise, not sunset.
+Distinguish the guess from a fact.|ظَنُّوا|أَنَّهُ|يَعْنِيكِ|They thought he meant you.|0|عَرَفُوا|They thought it. Nobody checked.
+Leave room for her account.|لَعَلَّهُ|كَانَ يَنْظُرُ|إِلَى الْفَجْرِ|Perhaps he was looking at the dawn.|0|بِالتَّأْكِيدِ|Nobody can say for sure where he looked.
+هَلْ نَسْأَلُهُ؟|Shall we ask him?|أَخَافُ أَنْ يَقُولَ إِنَّهُ نَسِيَ.|I am afraid he will say he forgot.|Noor writes down both memories before breakfast.
+لَكِ حِكَايَتَانِ.|You have two stories.|وَاسْمٌ وَاحِدٌ يَسَعُهُمَا.|And one name big enough for both.|Noor draws a lamp on one side of her slate and a sunrise on the other.`,sa=`9|The man who sold the moon|Shaykh Tariq|Hassan|Hassan wants a price. Explain what was sold and where every coin went.
+قَمَرٌ|qamar|a moon|قَصْعَةٌ|qaṣʿa|a basin|ثَمَنٌ|thaman|a price
+مَلَأَ رَجُلٌ قَصْعَةً مِنْ نُحَاسٍ بِالْمَاءِ وَوَضَعَهَا فِي الْفِنَاءِ.|A man filled a copper basin with water and set it in the courtyard.
+رَأَى ابْنُ عَمِّهِ صُورَةَ الْقَمَرِ فِي الْمَاءِ، فَقَالَ: «بِكَمْ هَذَا؟»|His cousin saw the reflection of the moon in the water. “How much for this?”
+قَالَ الرَّجُلُ مَازِحًا: «الْقَمَرُ بِدِرْهَمٍ، وَالْقَصْعَةُ بِدِرْهَمَيْنِ.»|The man joked, “One dirham for the moon, two for the basin.”
+أَخْرَجَ ابْنُ عَمِّهِ ثَلَاثَةَ دَرَاهِمَ مِنْ جَيْبِهِ.|His cousin took three dirhams from his pocket.
+فَأَسْرَعَ الرَّجُلُ فَرَدَّ دِرْهَمًا وَأَشَارَ إِلَى السَّمَاءِ.|The man quickly returned one dirham and pointed at the sky.
+قَالَ: «لَا أَمْلِكُ الْقَمَرَ، وَلَكِنَّ الْقَصْعَةَ لِي.»|“I do not own the moon. The basin is mine, though.”
+قَالَ ابْنُ عَمِّهِ: «أَعْرِفُ. الدِّرْهَمُ الثَّالِثُ لِمَنْ يَحْمِلُهَا.»|“I know,” said his cousin. “The third dirham is for whoever carries it.”
+وَهَكَذَا حَمَلَ الرَّجُلُ الْقَصْعَةَ حَتَّى آخِرِ الشَّارِعِ.|And so the man carried the basin to the end of the street.
+Describe the goods.|كَانَتِ|الْقَصْعَةُ|مِنْ نُحَاسٍ|The basin was copper.|2|مِنْ ذَهَبٍ|A gold basin would be rather dear.
+What shone in it?|ظَهَرَتْ|صُورَةُ الْقَمَرِ|فِي الْمَاءِ|The moon’s reflection appeared in the water.|1|صُورَةُ الشَّمْسِ|This was after dark.
+Which price was a joke?|كَانَ|ثَمَنُ الْقَمَرِ|مَزْحَةً|The price of the moon was a joke.|1|ثَمَنُ الْقَصْعَةِ|The basin really was for sale.
+Give the actual sale price.|بَاعَ|الْقَصْعَةَ|بِدِرْهَمَيْنِ|He sold the basin for two dirhams.|2|بِثَلَاثَةِ دَرَاهِمَ|Separate the price from delivery.
+What was the third coin for?|الدِّرْهَمُ الثَّالِثُ|أُجْرَةُ|الْحَمْلِ|The third dirham was the carrying fee.|2|الْمَاءِ|Nobody charged for the water.
+Who earned it?|حَمَلَ|الْبَائِعُ|الْقَصْعَةَ|The seller carried the basin.|1|الْمُشْتَرِي|The cousin paid the seller to carry it.
+بِكَمْ تَحْمِلُهَا أَنْتَ؟|What would you charge to carry it?|هَلْ فِيهَا مَاءٌ؟|Is it full of water?|Hassan weighs the question with both hands.
+هَلْ بَقِيَ الْقَمَرُ فِيهَا؟|Did the moon stay in it?|حَتَّى أَوَّلِ مُنْعَطَفٍ!|Until the first corner!|Hassan tips his cup to demonstrate the disappearing moon.
+
+10|The last lamp|Zahra|Yasmin|Yasmin walks home late. Tell her how the lamp helps without exposing a neighbour’s private worry.
+مِصْبَاحٌ|miṣbāḥ|a lamp|دَرَجَةٌ|daraja|a step|سِرٌّ|sirr|a secret
+أَطْفَأَ أَهْلُ الْحَيِّ مَصَابِيحَهُمْ إِلَّا أَهْلَ بَيْتٍ وَاحِدٍ.|Every household put out its lamps except one.
+بَقِيَ ضَوْءٌ صَغِيرٌ فِي نَافِذَةٍ قَرِيبَةٍ مِنَ الْأَرْضِ.|A small light remained in a window close to the ground.
+ظَنَّ النَّاسُ أَنَّ صَاحِبَةَ الْبَيْتِ تَقْرَأُ حَتَّى الصَّبَاحِ.|People thought the householder read until morning.
+قَالَتْ لِي سِرًّا: «أَخَافُ إِذَا تَأَخَّرَ أَخِي فِي الْعَوْدَةِ.»|She confided in me. “I worry when my brother is late home.”
+ثُمَّ طَلَبَتْ مِنِّي أَلَّا أُخْبِرَ أَحَدًا بِخَوْفِهَا.|Then she asked me to keep her worry to myself.
+أَمَّا مَا رَأَيْتُهُ بِنَفْسِي فَلِي أَنْ أَقُولَهُ.|I can tell you what I saw for myself.
+عِنْدَ الْمُنْعَطَفِ دَرَجَةٌ مَكْسُورَةٌ، وَالضَّوْءُ يَقَعُ عَلَيْهَا مُبَاشَرَةً.|There is a broken step at the bend. The light falls directly on it.
+وَكُلَّمَا عَبَرَ أَحَدٌ تِلْكَ الدَّرَجَةَ قَالَ: «شُكْرًا.»|Everyone who crosses that step says, “Thank you.”
+Start with a public fact.|بَقِيَ|مِصْبَاحٌ|وَاحِدٌ|One lamp stayed lit.|1|أَخٌ|The brother is part of the confidence.
+Which window?|كَانَتِ|النَّافِذَةُ|مُنْخَفِضَةً|The window was low.|2|عَالِيَةً|It was close to the ground.
+Name the bend.|عِنْدَ|الْمُنْعَطَفِ|دَرَجَةٌ|There is a step at the bend.|1|الْبِئْرِ|There was no well beside this step.
+What should Yasmin notice?|هَذِهِ|الدَّرَجَةُ|مَكْسُورَةٌ|This step is broken.|1|النَّافِذَةُ|The window is intact.
+What does the lamp do?|يُضِيءُ|الْمِصْبَاحُ|الدَّرَجَةَ|The lamp lights the step.|2|الْكِتَابَ|Reading was only a rumour.
+Stop before the private part.|هَذَا|مَا|رَأَيْتُهُ|That is what I saw.|2|أَخَافُهُ|Say what was seen. Leave fear out of it.
+هَلْ نُصْلِحُ الدَّرَجَةَ؟|Shall we mend the step?|سَأُخْبِرُ الْبَنَّاءَ صَبَاحًا.|I will tell the builder in the morning.|Yasmin adds a bend and a broken step to her morning list.
+هَلْ نَشْكُرُهَا؟|Shall we thank her?|سَأَتْرُكُ لَهَا زَيْتًا.|I will leave her some oil.|A little bottle appears by the low window with no name attached.
+
+11|The smell before rain|Maryam|Rashida|Rashida makes soap. Give her five impressions, then tell her which one cannot go in a bar.
+رَائِحَةٌ|rāʾiḥa|a smell|صَابُونٌ|ṣābūn|soap|اِنْتِظَارٌ|intiẓār|waiting
+سَأَلَتْ رَشِيدَةُ خَمْسَةَ أَشْخَاصٍ عَنْ رَائِحَةِ الْهَوَاءِ قَبْلَ الْمَطَرِ.|Rashida asked five people what the air smelt like before rain.
+قَالَ عُمَرُ: «تُرَابٌ دَافِئٌ تَحْتَ النَّخْلِ.»|“Warm earth beneath the palms,” said Omar.
+وَقَالَتْ خَدِيجَةُ: «وَرَقُ النَّعْنَاعِ بَيْنَ الْأَصَابِعِ.»|“Mint leaves between your fingers,” said Khadija.
+قَالَتْ فَاطِمَةُ: «خُبْزٌ خَرَجَ لِتَوِّهِ مِنَ الْفُرْنِ.»|“Bread just out of the oven,” said Fatima.
+وَقُلْتُ أَنَا: «قُمَاشٌ قَطَنِيٌّ جَفَّ فِي الشَّمْسِ.»|I said, “Cotton cloth dried in the sun.”
+أَمَّا سَامِي فَقَالَ: «رَائِحَةُ الْاِنْتِظَارِ.»|Sami said, “The smell of waiting.”
+حَاوَلَتْ رَشِيدَةُ أَنْ تَجْمَعَ الرَّوَائِحَ فِي قِطْعَةِ صَابُونٍ وَاحِدَةٍ.|Rashida tried to gather the smells into a single bar of soap.
+سَأَلَهَا سَامِي: «مَتَى تَجْهَزُ؟» فَضَحِكَتْ وَقَالَتْ: «الْآنَ فَهِمْتُ.»|“When will it be ready?” asked Sami. She laughed. “Now I understand.”
+Start in the grove.|ذَكَرَ|عُمَرُ|التُّرَابَ الدَّافِئَ|Omar mentioned warm earth.|2|الْخُبْزَ الدَّافِئَ|The baker was thinking of bread.
+Bring in the spring.|ذَكَرَتْ|خَدِيجَةُ|النَّعْنَاعَ|Khadija mentioned mint.|2|الْقُطْنَ|The cloth belonged to Maryam’s answer.
+And the bakery?|وَصَفَتْ|فَاطِمَةُ|رَائِحَةَ الْخُبْزِ|Fatima described the smell of bread.|1|مَرْيَمُ|Maryam thought of a different warm thing.
+What had dried in the sun?|تَذَكَّرَتْ|مَرْيَمُ|الْقُمَاشَ|Maryam remembered the cloth.|2|التُّرَابَ|Earth was Omar’s answer.
+Whose answer was different?|قَالَ|سَامِي|«الْاِنْتِظَارُ»|Sami said “waiting”.|2|«الْمَطَرُ»|Think of the time just before the rain.
+Give her the joke.|كَيْفَ|نَضَعُ الْاِنْتِظَارَ|فِي الصَّابُونِ|How can we put waiting into soap?|2|فِي الْخُبْزِ|Rashida makes soap.
+مَتَى يَجْهَزُ الصَّابُونُ؟|When will the soap be ready?|بَعْدَ قَلِيلٍ!|After a little wait!|Rashida puts an empty place on the shelf for the fifth scent.
+مَا اسْمُهُ؟|What will you call it?|قَبْلَ الْمَطَرِ بِقَلِيلٍ.|Just before the rain.|Rashida leaves space on the wrapper for a single drop.
+
+12|Fatima's worst loaf|Fatima|Suha|Suha enjoys a baking disaster. Tell her whose mistake it was and what Fatima did next.
+رَغِيفٌ|raghīf|a loaf|مِلْحٌ|milḥ|salt|عَجِينٌ|ʿajīn|dough
+قَالَتْ فَاطِمَةُ: «أَسْوَأُ رَغِيفٍ خَبَزْتُهُ كَانَ أَجْمَلَ الْأَرْغِفَةِ شَكْلًا.»|Fatima said, “My worst loaf was the prettiest of them all.”
+كَانَ مُسْتَدِيرًا كَالْقَمَرِ، وَعَلَيْهِ سَبْعُ حَبَّاتٍ مِنَ السِّمْسِمِ.|It was round as the moon with seven sesame seeds on it.
+تَذَوَّقْتُهُ فَشَرِبْتُ كُوبَيْنِ مِنَ الْمَاءِ.|I tasted it and drank two cups of water.
+وَضَعْتُ الْمِلْحَ مَرَّتَيْنِ وَنَسِيتُ أَنْ أَضَعَ الْعَلَامَةَ عَلَى الْوِعَاءِ.|I added salt twice and forgot to mark the bowl.
+قَالَ الصَّبِيُّ: «أَنَا غَسَلْتُ الْوِعَاءَ.» قُلْتُ: «وَأَنَا مَلَّحْتُ الْعَجِينَ.»|The boy said, “I washed the bowl.” I said, “And I salted the dough.”
+رَدَدْتُ الدَّرَاهِمَ إِلَى أَصْحَابِهَا وَخَبَزْتُ مِنْ جَدِيدٍ.|I gave everyone their money back and baked again.
+وَأَبْقَيْتُ الرَّغِيفَ الْمَالِحَ عَلَى الرَّفِّ إِلَى الْمَسَاءِ.|I kept the salty loaf on the shelf until evening.
+كُلَّمَا مَدَدْتُ يَدِي إِلَى الْمِلْحِ رَأَيْتُ الْقَمَرَ يَرَاقِبُنِي.|Whenever I reached for the salt, I saw the moon watching me.
+Give the loaf its due.|كَانَ|الرَّغِيفُ|جَمِيلًا|The loaf looked beautiful.|2|قَبِيحًا|It looked lovely and tasted dreadful.
+How salty was it?|شَرِبَتْ|فَاطِمَةُ|كُوبَيْنِ مِنَ الْمَاءِ|Fatima drank two cups of water.|2|كُوبًا وَاحِدًا|She needed two.
+Name the mistake.|أَضَافَتِ|الْمِلْحَ|مَرَّتَيْنِ|She added salt twice.|1|السِّمْسِمَ|There were seven sesame seeds, but they were innocent.
+Clear the helper.|غَسَلَ|الصَّبِيُّ|الْوِعَاءَ|The boy washed the bowl.|0|مَلَّحَ|Fatima herself added the salt.
+What happened to the money?|رَدَّتْ|فَاطِمَةُ|الدَّرَاهِمَ|Fatima gave the money back.|0|أَخَذَتْ|She returned it to her customers.
+Do not skip the repair.|خَبَزَتْ|فَاطِمَةُ|مِنْ جَدِيدٍ|Fatima baked again.|2|فِي الْغَدِ|The second batch was ready that day.
+هَلْ تَضْحَكِينَ؟|Are you laughing?|عَلَى نَفْسِي. فَعَلْتُ ذَلِكَ ثَلَاثَ مَرَّاتٍ.|At myself. I did it three times.|Suha turns over her own mixing bowl to show you a little salt mark.
+وَأَنْتِ يَا سُهَى؟|And you, Suha?|أَنَا نَسِيتُ الْمِلْحَ تَمَامًا.|I forgot the salt altogether.|Suha thinks the two bakers might do well to share a kitchen.`,ra=`13|Two brothers and one door|Khadija|Omar|Omar is about to share a wall. Explain the brothers’ quarrel before he orders a door.
+جِدَارٌ|jidār|a wall|مِفْتَاحٌ|miftāḥ|a key|عَتَبَةٌ|ʿataba|a threshold
+بَنَى أَخَوَانِ بَيْتًا. بَنَى الْكَبِيرُ نِصْفَهُ الشَّرْقِيَّ وَالصَّغِيرُ نِصْفَهُ الْغَرْبِيَّ.|Two brothers built a house. The elder built the eastern half and the younger the western.
+وَفِي الْجِدَارِ الْمُشْتَرَكِ تَرَكَا مَكَانًا لِبَابٍ وَاحِدٍ.|In the shared wall they left room for one door.
+قَالَ الْكَبِيرُ: «لِيَ الْمِفْتَاحُ، فَأَنَا دَفَعْتُ ثَمَنَ الْخَشَبِ.»|“The key is mine,” said the elder. “I paid for the wood.”
+وَقَالَ الصَّغِيرُ: «وَأَنَا دَفَعْتُ ثَمَنَ الْقُفْلِ.»|“And I paid for the lock,” said the younger.
+مَرَّ شَهْرٌ وَالْبَابُ عِنْدَ النَّجَّارِ. لَمْ يَتَّفِقَا عَلَى الْمِفْتَاحِ.|A month passed with the door at the carpenter’s. They could not agree about the key.
+وَكَانَا يَجْلِسَانِ كُلَّ مَسَاءٍ عَلَى الْعَتَبَةِ لِيَبْحَثَا الْأَمْرَ.|Every evening they sat on the threshold to discuss it.
+لَمَّا وَصَلَ النَّجَّارُ أَخِيرًا قَالَا مَعًا: «أَيْنَ نَجْلِسُ إِذَنْ؟»|When the carpenter finally arrived they asked together, “Where will we sit then?”
+صَنَعَ لَهُمَا مِنَ الْبَابِ مَقْعَدًا، وَعَلَّقَا الْمِفْتَاحَ فَوْقَهُ.|He made them a bench out of the door, and they hung the key above it.
+What did each build?|بَنَى|كُلُّ أَخٍ|نِصْفَ الْبَيْتِ|Each brother built half the house.|2|بَيْتًا كَامِلًا|It was one house.
+Who paid for the wood?|دَفَعَ|الْكَبِيرُ|ثَمَنَ الْخَشَبِ|The elder paid for the wood.|1|الصَّغِيرُ|The younger bought the lock.
+What caused the argument?|اِخْتَلَفَا|عَلَى|الْمِفْتَاحِ|They disagreed about the key.|2|الْجِدَارِ|They already shared the wall.
+How long did it take?|بَقِيَ|الْبَابُ عِنْدَ النَّجَّارِ|شَهْرًا|The door stayed at the carpenter’s for a month.|2|سَنَةً|A month of evenings was enough.
+What had become precious?|جَلَسَا|عَلَى الْعَتَبَةِ|كُلَّ مَسَاءٍ|They sat on the threshold every evening.|1|عَلَى السَّطْحِ|Their favourite spot was where the door would stand.
+What did the carpenter deliver?|صَنَعَ|لَهُمَا|مَقْعَدًا|He made them a bench.|2|مِفْتَاحَيْنِ|Two keys would still have meant losing the seat.
+هَلْ طَلَبْتَ الْبَابَ؟|Have you ordered the door?|طَلَبْتُ مَقْعَدًا لِثَلَاثَةٍ.|I ordered a seat for three.|Omar leaves space between the neighbours for a guest.
+وَأَيْنَ الْمِفْتَاحُ؟|Where is the key?|سَأَسْأَلُ جَارِي أَوَّلًا.|I will ask my neighbour first.|Omar shuts his account book and goes next door.
+
+14|Frogs|Sami|Ibrahim|Ibrahim wants a written account. Describe the chorus without making any animal noises.
+ضِفْدَعٌ|ḍifdaʿ|a frog|بِرْكَةٌ|birka|a pool|صَمْتٌ|ṣamt|silence
+جَلَسْنَا عِنْدَ الْبِرْكَةِ نَعُدُّ الضَّفَادِعَ بِأَصْوَاتِهَا.|We sat beside the pool counting frogs by their calls.
+سَمِعْنَا صَوْتًا قَصِيرًا عَنِ الْيَمِينِ، ثُمَّ صَوْتًا طَوِيلًا عَنِ الْيَسَارِ.|We heard a short call on the right, then a long one on the left.
+قَلَّدَتْ لَيْلَى الصَّوْتَ الْقَصِيرَ، فَأَجَابَهَا الصَّوْتُ الطَّوِيلُ.|Layla copied the short call and the long one answered.
+قَلَّدْتُ أَنَا الصَّوْتَ الطَّوِيلَ، فَأَجَابَتْنِي لَيْلَى.|I copied the long call. Layla answered me.
+وَجَاءَ رَدٌّ ثَالِثٌ مِنْ خَلْفِ الصَّخْرَةِ.|A third reply came from behind the rock.
+كَتَبَ إِبْرَاهِيمُ فِي دَفْتَرِهِ: «ثَلَاثَةُ ضَفَادِعَ.»|In his notebook Ibrahim wrote, “Three frogs.”
+نَهَضَتْ جَدَّتِي مِنْ خَلْفِ الصَّخْرَةِ وَنَفَضَتِ الرَّمْلَ عَنْ ثَوْبِهَا.|Grandmother stood up behind the rock and brushed the sand off her dress.
+شَطَبَ إِبْرَاهِيمُ الْعَدَدَ وَكَتَبَ: «تَحْتَاجُ الْبِرْكَةُ إِلَى قَلِيلٍ مِنَ الصَّمْتِ.»|Ibrahim crossed out the number and wrote, “The pool needs a little silence.”
+Where did you count?|جَلَسَ|الْأَطْفَالُ|عِنْدَ الْبِرْكَةِ|The children sat by the pool.|2|عِنْدَ الْفُرْنِ|Frogs were calling from the pool.
+Describe the first sound.|جَاءَ|صَوْتٌ قَصِيرٌ|مِنَ الْيَمِينِ|A short sound came from the right.|1|صَوْتٌ طَوِيلٌ|The longer sound came second.
+Describe the answer.|جَاءَ|صَوْتٌ طَوِيلٌ|مِنَ الْيَسَارِ|A long sound came from the left.|2|مِنَ الْيَمِينِ|The second call came from the other side.
+Who joined in first?|قَلَّدَتْ|لَيْلَى|الصَّوْتَ الْقَصِيرَ|Layla copied the short sound.|2|الصَّوْتَ الطَّوِيلَ|Sami copied the long one.
+Who was behind the rock?|كَانَتْ|جَدَّتِي|خَلْفَ الصَّخْرَةِ|Grandmother was behind the rock.|1|لَيْلَى|Layla stayed beside the pool.
+What is safe to write?|لَا نَعْرِفُ|عَدَدَ|الضَّفَادِعِ|We do not know the number of frogs.|0|نَعْرِفُ|People joined in, so the count is uncertain.
+هَلْ نَعُدُّهَا غَدًا؟|Shall we count them tomorrow?|نَعَمْ، بَعْدَ أَنْ تَنَامَ الْجَدَّةُ.|Yes, once Grandmother is asleep.|Ibrahim marks a much later time for the next count.
+هَلْ تَفْتَحُ دَفْتَرَكَ؟|Will you open your notebook?|سَأَتْرُكُ خَانَةَ الْعَدَدِ فَارِغَةً.|I will leave the number box empty.|For once Ibrahim is very pleased with a blank space.
+
+15|Somebody dreamed of the sea|Safiya|Adil|Safiya has never seen the sea. Tell the courier what she imagined, then separate the surprise from the mistake.
+بَحْرٌ|baḥr|a sea|مَوْجَةٌ|mawja|a wave|مِلْحٌ|milḥ|salt
+قَالَتْ صَفِيَّةُ: «حَلَمْتُ بِالْبَحْرِ، وَأَنَا لَمْ أَرَهُ قَطُّ.»|Safiya said, “I dreamt of the sea, though I have never seen it.”
+رَأَيْتُ مَاءً لَا أَرَى لَهُ شَاطِئًا آخَرَ.|I saw water with no other shore in sight.
+تَقَدَّمَتْ مَوْجَةٌ نَحْوَ قَدَمَيَّ ثُمَّ رَجَعَتْ بِسُرْعَةٍ.|A wave came towards my feet and slipped back quickly.
+تَرَكَتْ عَلَى الرَّمْلِ خَطًّا مِنَ الزَّبَدِ الْأَبْيَضِ.|It left a line of white foam on the sand.
+ذُقْتُ طَعْمَ الْمِلْحِ، فَتَذَكَّرْتُ خُبْزَ فَاطِمَةَ.|I tasted salt and remembered Fatima’s bread.
+وَعِنْدَ الْغُرُوبِ جَاءَ رَجُلٌ يَحْمِلُ مِفْتَاحًا طَوِيلًا.|At sunset a man came carrying a long key.
+أَغْلَقَ بَابَ الْبَحْرِ، فَتَوَقَّفَتِ الْأَمْوَاجُ.|He locked the sea gate and the waves stopped.
+فِي الصَّبَاحِ سَأَلَتْنِي: «مَنْ يَفْتَحُ الْبَابَ لِلصَّيَّادِينَ؟»|In the morning she asked me, “Who opens the gate for the fishermen?”
+Give Adil the source.|رَأَتْ|صَفِيَّةُ الْبَحْرَ|فِي مَنَامِهَا|Safiya saw the sea in a dream.|2|فِي رِحْلَتِهَا|She had never travelled there.
+What could she not see?|لَمْ تَرَ|الشَّاطِئَ|الْآخَرَ|She could not see the opposite shore.|1|الزَّبَدَ|She saw white foam.
+How did the water move?|تَقَدَّمَتِ|الْمَوْجَةُ|ثُمَّ رَجَعَتْ|The wave came forward, then went back.|2|ثُمَّ جَمَدَتْ|It went back without freezing.
+What taste did she get right?|كَانَ|الطَّعْمُ|مَالِحًا|The taste was salty.|2|حُلْوًا|She thought of a salty loaf.
+Introduce the unlikely visitor.|جَاءَ|رَجُلٌ|بِمِفْتَاحٍ|A man arrived with a key.|2|بِشَبَكَةٍ|A fishing net would hardly be surprising.
+Leave the question to the traveller.|هَلْ|لِلْبَحْرِ|بَابٌ|Does the sea have a door?|1|لِلْبَيْتِ|A house does, but what about the sea?
+مَا الَّذِي أَصَابَتْ فِيهِ؟|What did she get right?|حَتَّى خَطَّ الزَّبَدِ!|Even the line of foam!|Adil draws its curling edge on the back of his route sheet.
+وَمَتَى يَنَامُ الْبَحْرُ؟|When does the sea sleep?|لَمْ أَسْمَعْهُ يَسْكُتُ قَطُّ.|I have never heard it go quiet.|Adil promises Safiya a letter written beside the water after dark.
+
+16|What the stars are called here|Captain Rashid|Suhayb|The road and the village use different nicknames. Give Suhayb the shapes before the names.
+نَجْمٌ|najm|a star|إِبْرَةٌ|ibra|a needle|صَفٌّ|ṣaff|a row
+أَشَارَ رَشِيدٌ إِلَى ثَلَاثَةِ نُجُومٍ مُتَقَارِبَةٍ فِي صَفٍّ وَاحِدٍ.|Rashid pointed to three stars close together in a row.
+قَالَ: «نُسَمِّيهَا فِي قَافِلَتِنَا الْقَافِلَةَ الصَّغِيرَةَ.»|“In our caravan we call them the Little Caravan.”
+ضَحِكَتْ مَرْيَمُ وَقَالَتْ: «هَذِهِ غُرَزِي الثَّلَاثُ.»|Maryam laughed. “Those are my Three Stitches.”
+وَأَشَارَتْ إِلَى نَجْمٍ وَحِيدٍ فَوْقَهَا: «وَتِلْكَ إِبْرَتِي.»|She pointed to a lone star above them. “And that is my needle.”
+قَالَ رَشِيدٌ: «هَذَا عِنْدَنَا دَلِيلُ الْقَافِلَةِ.»|Rashid said, “For us that is the caravan guide.”
+طَلَبَ سَامِي مِنْهُمَا أَنْ يَرْسُمَا مَا يَرَيَانِ فِي الرَّمْلِ.|Sami asked them to draw what they saw in the sand.
+رَسَمَ كُلٌّ مِنْهُمَا ثَلَاثَ نِقَاطٍ وَنُقْطَةً فَوْقَهَا.|Each drew three dots and one dot above them.
+مَسَحَ سَامِي الرَّسْمَيْنِ وَقَالَ: «وَأَنَا أُسَمِّيهَا أَصَابِعَ يَدِي إِلَّا وَاحِدَةً.»|Sami rubbed out both drawings. “I call them all my fingers but one.”
+Give the number in the row.|فِي الصَّفِّ|ثَلَاثَةُ|نُجُومٍ|There are three stars in the row.|1|أَرْبَعَةُ|The fourth is outside the row.
+Locate the single star.|نَجْمٌ|وَاحِدٌ|فَوْقَهَا|One star is above them.|2|تَحْتَهَا|The fourth dot goes above.
+Start with the road nickname.|سَمَّاهَا|رَشِيدٌ|الْقَافِلَةَ الصَّغِيرَةَ|Rashid called them the Little Caravan.|1|سَامِي|Sami counted his fingers.
+Give the village nickname.|سَمَّتْهَا|مَرْيَمُ|الْغُرَزَ الثَّلَاثَ|Maryam called them the Three Stitches.|2|الْقَافِلَةَ الصَّغِيرَةَ|She was thinking of sewing.
+What did Maryam call the guide?|الدَّلِيلُ|عِنْدَ مَرْيَمَ|إِبْرَةٌ|For Maryam the guide is a needle.|2|مِقَصٌّ|A needle goes with her stitches.
+Settle the disagreement.|تَشَابَهَ|الرَّسْمَانِ|فِي الرَّمْلِ|The drawings in the sand looked alike.|0|اِخْتَلَفَ|The names differed, but the dots matched.
+مَاذَا تُسَمِّيهَا أَنْتَ؟|What do you call them?|ثَلَاثَةَ أَصْدِقَاءَ وَدَلِيلًا.|Three friends and a guide.|Suhayb draws the four dots again and gives each one a place in the caravan.
+أَنَسْأَلُ سَامِي عَنْ خَامِسٍ؟|Shall we ask Sami for a fifth?|إِنَّهُ يَبْحَثُ عَنْهُ مُنْذُ الْمَسَاءِ.|He has been looking for it all evening.|Sami holds up his open hand and waits for the sky to catch up.`,na=`17|The roof with nobody on it|Jaddah|Husna|Husna bought the empty house. Pass on the old neighbours’ way of keeping in touch.
+سَطْحٌ|saṭḥ|a rooftop|شُبَّاكٌ|shubbāk|a window|مِنْشَفَةٌ|minshafa|a towel
+مِنْ شُبَّاكِنَا السُّفْلِيِّ نَرَى سَطْحًا لَا يَصْعَدُ إِلَيْهِ أَحَدٌ.|From our downstairs window we see a roof nobody visits.
+كَانَتْ تَصْعَدُ إِلَيْهِ أُخْتَانِ عِنْدَ الْمَسَاءِ.|Two sisters used to go up there in the evening.
+تَحْكِي الْكُبْرَى أَخْبَارَ الْيَوْمِ، وَتُصَحِّحُ الصُّغْرَى الْأَعْدَادَ.|The elder told the day’s news. The younger corrected the numbers.
+وَإِذَا مَرِضَتْ إِحْدَاهُمَا عَلَّقَتِ الْأُخْرَى مِنْشَفَةً بَيْضَاءَ عَلَى الْحَبْلِ.|If one fell ill, the other hung a white towel on the line.
+فَنَحْمِلُ إِلَيْهِمَا الْحَسَاءَ، وَنَسْمَعُ الْأَخْبَارَ عِنْدَ الْبَابِ.|Then we took them soup and heard the news at the door.
+اِنْتَقَلَتَا إِلَى بَيْتٍ صَغِيرٍ قُرْبَ الْبَسَاتِينِ بِلَا دَرَجٍ.|They moved to a little house without stairs near the groves.
+أَمْسِ عَلَّقَتْ حُسْنَى مِنْشَفَةً بَيْضَاءَ لِتَجِفَّ.|Yesterday Husna hung a white towel out to dry.
+فَوَصَلَتْ إِلَيْهَا تِسْعُ قُدُورٍ مِنَ الْحَسَاءِ. عَفْوًا، ثَمَانٍ.|Nine pots of soup arrived at her house. Sorry, eight.
+Explain who lived there.|سَكَنَتْ|هُنَا|أُخْتَانِ|Two sisters lived here.|2|ثَلَاثُ أَخَوَاتٍ|There were two voices on the roof.
+Who gave the news?|رَوَتِ|الْكُبْرَى|أَخْبَارَ الْيَوْمِ|The elder told the day’s news.|1|الصُّغْرَى|The younger checked her numbers.
+What was the sign?|عَلَّقَتْ|إِحْدَاهُمَا|مِنْشَفَةً بَيْضَاءَ|One of them hung a white towel.|2|مِنْشَفَةً حَمْرَاءَ|The towel matched Husna’s laundry.
+What did it mean?|كَانَتْ|إِحْدَاهُمَا|مَرِيضَةً|One of them was ill.|2|مُسَافِرَةً|Soup was for someone at home.
+Where are they now?|تَسْكُنَانِ|قُرْبَ|الْبَسَاتِينِ|They live near the groves.|2|الْمِينَاءِ|The sisters stayed close to the palms.
+Correct the soup count.|وَصَلَتْ|ثَمَانِي قُدُورٍ|مِنَ الْحَسَاءِ|Eight pots of soup arrived.|1|تِسْعُ قُدُورٍ|Remember the younger sister’s habit of correcting a number.
+هَلْ تَحْتَاجِينَ إِلَى مُسَاعَدَةٍ؟|Do you need help?|نَعَمْ، فِي أَكْلِ الْحَسَاءِ!|Yes, eating the soup!|Husna sends you to fetch eight bowls.
+هَلْ نَزُورُهُمَا؟|Shall we visit them?|نَأْخُذُ لَهُمَا قِدْرَيْنِ.|We will take them two pots.|Husna marks two lids and leaves the rest to the neighbours.
+
+18|The quarrel that stopped|Hassan|Maryam|Maryam wants the first word after a whole season of silence. Keep it exactly as it was.
+خَيْطٌ|khayṭ|a thread|عُقْدَةٌ|ʿuqda|a knot|مَعًا|maʿan|together
+لَمْ تَتَكَلَّمِ الْجَارَتَانِ مُنْذُ الرَّبِيعِ.|Since spring two neighbours had not spoken to each other.
+سَأَلْتُهُمَا عَنْ سَبَبِ الْخِلَافِ فَحَصَلْتُ عَلَى سَبَبَيْنِ مُخْتَلِفَيْنِ.|I asked why they had fallen out and got two different reasons.
+جَاءَتَا إِلَى غُرْفَةِ النَّسْجِ فِي سَاعَةٍ وَاحِدَةٍ.|They came to the weaving room at the same time.
+تَعَلَّقَ طَرَفُ خَيْطٍ أَحْمَرَ بِكُمِّ الْأُولَى، وَطَرَفُهُ الْآخَرُ بِكُمِّ الثَّانِيَةِ.|One end of a red thread caught on the first woman’s sleeve, the other end on the second’s.
+شَدَّتْ كُلُّ وَاحِدَةٍ مِنْهُمَا الْخَيْطَ فَضَاقَتِ الْعُقْدَةُ.|Each pulled on the thread. The knot grew tighter.
+قَالَتِ الْأُولَى: «مَعًا.» فَاقْتَرَبَتَا خُطْوَةً وَاحِدَةً.|The first said, “Together.” They each came a step closer.
+فَكَّتِ الثَّانِيَةُ الْعُقْدَةَ، وَلَمْ تُفْلِتْ يَدَ جَارَتِهَا.|The second undid the knot and kept hold of her neighbour’s hand.
+سَأَلَتْنِي مَرْيَمُ: «أَيَّتُهُمَا اعْتَذَرَتْ أَوَّلًا؟» لَمْ أَسْمَعِ اعْتِذَارًا.|Maryam asked, “Who apologised first?” I heard no apology.
+How long had they been silent?|لَمْ|تَتَكَلَّمَا|مُنْذُ الرَّبِيعِ|They had not spoken since spring.|2|مُنْذُ أَمْسِ|It had been much longer than a day.
+Where did they meet?|اِلْتَقَتَا|فِي غُرْفَةِ|النَّسْجِ|They met in the weaving room.|2|الطَّعَامِ|They were among threads, not plates.
+What joined the sleeves?|تَعَلَّقَ|خَيْطٌ أَحْمَرُ|بِالْكُمَّيْنِ|A red thread caught on the two sleeves.|1|خَيْطٌ أَبْيَضُ|The thread was red.
+What made the trouble worse?|ضَاقَتِ|الْعُقْدَةُ|حِينَ شَدَّتَا الْخَيْطَ|The knot tightened when they pulled.|0|اِنْفَكَّتِ|Pulling made it tighter.
+Give the exact word.|قَالَتِ|الْأُولَى|«مَعًا»|The first said “Together”.|2|«عَفْوًا»|Hassan did not hear an apology.
+What happened to their hands?|أَمْسَكَتِ|الثَّانِيَةُ|بِيَدِ جَارَتِهَا|The second held her neighbour’s hand.|2|بِالْمِقَصِّ|They did not cut the thread.
+هَلْ تَعْرِفِينَ السَّبَبَ؟|Do you know why they quarrelled?|أَعْرِفُ سَبَبًا ثَالِثًا.|I know a third reason.|Maryam quietly winds the spare red thread back onto its reel.
+مَا مَعْنَى «مَعًا» هُنَا؟|What did “together” mean here?|لَا تَشُدَّ إِحْدَاكُمَا وَحْدَهَا.|Neither of you should pull on your own.|Maryam leaves two loose ends for the next pair of weavers.
+
+19|The baby who would not sleep|Yasmin|the baby’s father|His neighbours offered six remedies. Tell him what you actually saw, without passing on advice.
+طِفْلٌ|ṭifl|a baby|نَصِيحَةٌ|naṣīḥa|advice|هُدُوءٌ|hudūʾ|quiet
+بَكَى طِفْلٌ فِي الْبَيْتِ الْمُجَاوِرِ فَفُتِحَتْ سِتُّ نَوَافِذَ.|A baby cried next door. Six windows opened.
+مِنَ الْأُولَى جَاءَ صَوْتٌ يَطْلُبُ الضَّوْءَ، وَمِنَ الثَّانِيَةِ صَوْتٌ يَطْلُبُ الظَّلَامَ.|One voice called for light, the second for darkness.
+وَاقْتَرَحَ جَارٌ حِكَايَةً طَوِيلَةً، وَجَارٌ آخَرُ حِكَايَةً قَصِيرَةً.|One neighbour suggested a long story, another a short one.
+أَرَادَ الْخَامِسُ أَنْ يَعُدَّ النُّجُومَ وَالسَّادِسُ أَنْ يَعُدَّ النَّخْلَ.|The fifth wanted to count stars, the sixth to count palms.
+فَتَحَ الْأَبُ الدُّرْجَ لِيَبْحَثَ عَنْ قَلَمٍ يُسَجِّلُ بِهِ النَّصَائِحَ.|The father opened a drawer to look for a pencil to write down the advice.
+لَمْ يَجِدْهُ. سَأَلَ الْجِيرَانَ: «مَنْ عِنْدَهُ قَلَمٌ؟»|He could not find it. “Who has a pencil?” he asked his neighbours.
+غَابَتِ الرُّؤُوسُ السِّتَّةُ فِي لَحْظَةٍ وَاحِدَةٍ، وَسَادَ الْهُدُوءُ.|All six heads disappeared at once. There was silence.
+عَادَتْ سِتَّةُ أَقْلَامٍ إِلَى النَّوَافِذِ، وَكَانَ الطِّفْلُ قَدْ نَامَ.|Six pencils appeared at the windows. The baby had fallen asleep.
+Count the windows.|فُتِحَتْ|سِتُّ|نَوَافِذَ|Six windows opened.|1|سَبْعُ|One per neighbour.
+Which two things were to be counted?|ذَكَرُوا|النُّجُومَ|وَالنَّخْلَ|They mentioned the stars and palms.|2|وَالْأَقْلَامَ|The pencils came later.
+What did the father need?|كُنْتَ|تَبْحَثُ عَنْ|قَلَمٍ|You were looking for a pencil.|2|كِتَابٍ|He wanted to write.
+Where did the neighbours go?|ذَهَبُوا|لِيَبْحَثُوا عَنْ|أَقْلَامٍ|They went looking for pencils.|2|نُجُومٍ|They left the windows to help.
+What did you notice then?|سَادَ|الْهُدُوءُ|فِي الْحَيِّ|The neighbourhood went quiet.|1|الضَّجِيجُ|All six voices stopped at once.
+When did the baby sleep?|نَامَ|الطِّفْلُ|قَبْلَ عَوْدَتِهِمْ|The baby fell asleep before they returned.|2|بَعْدَ عَوْدَتِهِمْ|The baby was already asleep when the pencils arrived.
+أَيْنَ الْقَلَمُ الْأَوَّلُ؟|Where was the first pencil?|خَلْفَ أُذُنِي.|Behind my ear.|The father raises the pencil. His shoulders shake in silence.
+هَلْ كَتَبْتَ شَيْئًا؟|Did you write anything?|نَعَمْ. كَتَبْتُ كَلِمَةً وَاحِدَةً.|Yes. I wrote a single word.|Inside the drawer is a small note asking for quiet.
+
+20|One cat, six names|Sami|Rima|Rima thinks the cat is hers. Show how you recognised it without pretending to know who owns it.
+قِطٌّ|qiṭṭ|a cat|ذَيْلٌ|dhayl|a tail|بُقْعَةٌ|buqʿa|a spot
+عِنْدَ بَابِ الْخَانِ نَادَتْ رِيمَا قِطًّا أَبْيَضَ بِاسْمِ «ثَلْجٍ».|At the inn Rima called a white cat “Snow”.
+شَرِبَ مِنْ مَاءِ الضُّيُوفِ وَرَفَعَ ذَيْلًا أَسْوَدَ.|It drank from the guests’ water and raised a black tail.
+عِنْدَ الْفُرْنِ سَمِعْتُ فَاطِمَةَ تُنَادِيهِ: «يَا دَقِيقُ!»|At the oven I heard Fatima calling it “Flour”.
+وَسَمَّاهُ عُمَرُ «تَمْرًا» وَسَمَّتْهُ لَيْلَى «حَلِيبًا».|Omar called it “Dates” and Layla called it “Milk”.
+وَكَانَ عِنْدَ حَسَنٍ «عَسَلًا» وَعِنْدَ جَدَّتِي «سُكَّرًا».|At Hassan’s it was “Honey” and at Grandmother’s “Sugar”.
+تَبِعْتُهُ مِنْ بَابٍ إِلَى بَابٍ. لَهُ بُقْعَةٌ بَيْضَاءُ فِي طَرَفِ ذَيْلِهِ الْأَسْوَدِ.|I followed it from door to door. A white spot tipped its black tail.
+وَتَحْتَ كُلِّ نَافِذَةٍ وَجَدْتُ طَبَقًا صَغِيرًا.|Under every window I found a little dish.
+فَلَمَّا نَادَيْتُهُ «يَا قِطُّ» لَمْ يَلْتَفِتْ إِلَيَّ.|But when I called “Cat!” it did not look round.
+Begin at Rima’s inn.|شَرِبَ|الْقِطُّ|مِنْ مَاءِ الضُّيُوفِ|The cat drank the guests’ water.|2|مِنَ الْبِئْرِ|Rima saw it by the water for guests.
+Give one of its other names.|سَمَّتْهُ|فَاطِمَةُ|دَقِيقًا|Fatima called it Flour.|2|سُكَّرًا|Sugar was Grandmother’s name for it.
+How many names were there?|لَهُ|سِتَّةُ|أَسْمَاءٍ|It has six names.|1|سَبْعَةُ|It ignored the seventh call.
+Describe the tail.|ذَيْلُهُ|أَسْوَدُ|وَطَرَفُهُ أَبْيَضُ|Its tail is black with a white tip.|1|أَبْيَضُ|Only the tip is white.
+Give the evidence for meals.|تَحْتَ|كُلِّ نَافِذَةٍ|طَبَقٌ|Under every window there is a dish.|2|قِطٌّ|The same cat visited the different dishes.
+Keep ownership open.|لَا أَعْرِفُ|مَنْ|صَاحِبُهُ|I do not know who its owner is.|0|أَعْرِفُ|A white tail tip identifies the cat, not its owner.
+مَا اسْمُهُ عِنْدَكِ؟|What do you call it?|عِنْدِي اسْمٌ سَابِعٌ. ضَيْفٌ.|I have a seventh name. Guest.|Rima sets a separate water dish below the window.
+هَلْ سَتَسْأَلِينَهُ؟|Will you ask it?|سَأَنْتَظِرُ حَتَّى يَفْرُغَ مِنَ الْغَدَاءِ.|I will wait until it finishes lunch.|Rima leaves the guest register open and watches the inkwell.`,ia=`21|The night with no wind|Noor|Layla|Layla thinks she was the most frightened person there. Remind her what changed after she spoke.
+رِيحٌ|rīḥ|wind|سُكُونٌ|sukūn|stillness|شَجَاعَةٌ|shajāʿa|courage
+لَمْ تَتَحَرَّكْ وَرَقَةٌ وَاحِدَةٌ فِي النَّخْلَةِ الْعَتِيقَةِ تِلْكَ اللَّيْلَةَ.|Not a single leaf moved on the old palm that night.
+كَانَ الْحَرُّ شَدِيدًا فَخَرَجْنَا إِلَى الْبُسْتَانِ نَنْتَظِرُ الرِّيحَ.|It was very hot. We went out to the grove to wait for the wind.
+سَأَلَ سَامِي: «مِمَّ تَخَافُونَ؟» فَلَمْ يُجِبْ أَحَدٌ.|“What frightens you?” asked Sami. Nobody answered.
+قَالَتْ لَيْلَى بِصَوْتٍ خَافِتٍ: «أَخَافُ أَنْ أَحْكِيَ أَمَامَ النَّاسِ فَأَنْسَى الْكَلِمَاتِ.»|Layla spoke quietly. “I am afraid I will forget the words when I tell a story in front of people.”
+قَالَ عُمَرُ: «وَأَنَا أَخَافُ أَنْ أَنْسَى الْأَعْدَادَ.»|“And I am afraid I will forget the numbers,” said Omar.
+وَقُلْتُ أَنَا: «أَخَافُ أَنْ أَكُونَ أَوَّلَ مَنْ يَتَكَلَّمُ.»|I said, “I am afraid to be the first to speak.”
+عِنْدَئِذٍ تَكَلَّمَ كُلُّ مَنْ فِي الْبُسْتَانِ، حَتَّى سَامِي.|Then everyone in the grove spoke, even Sami.
+وَلَمَّا عَادَتِ الرِّيحُ لَمْ يَسْمَعْهَا أَحَدٌ مِنْ كَثْرَةِ الْكَلَامِ.|When the wind returned, nobody heard it over all the talking.
+Remind her how still it was.|سَكَنَتِ|الرِّيحُ|تِلْكَ اللَّيْلَةَ|The wind fell still that night.|0|اِشْتَدَّتِ|The palm leaves were still.
+Who asked the question?|سَأَلَ|سَامِي|عَنِ الْخَوْفِ|Sami asked about fear.|2|عَنِ الْحَرِّ|The heat brought them outside. Fear was the question.
+Who answered first?|كُنْتِ|أَوَّلَ|مَنْ أَجَابَ|You were the first to answer.|1|آخِرَ|Everybody else was silent.
+Remember Omar’s worry.|خَافَ|عُمَرُ|أَنْ يَنْسَى الْأَعْدَادَ|Omar feared forgetting the numbers.|2|أَنْ يَنْسَى الْكَلِمَاتِ|Words were Layla’s worry.
+Whose silence did she break?|تَكَلَّمَ|الْجَمِيعُ|بَعْدَكِ|Everyone spoke after you.|2|قَبْلَكِ|Layla made it easier to speak.
+Explain why that mattered.|كَانَ|فِي جَوَابِكِ|شَجَاعَةٌ|There was courage in your answer.|2|خَطَأٌ|There was no wrong feeling to admit.
+هَلْ نَحْكِي مَعًا؟|Shall we tell a story together?|سَأَقُولُ الْجُمْلَةَ الْأُولَى.|I will say the first sentence.|Layla turns the book over and starts with the ending.
+أَنَبْدَأُ بِكَلِمَةٍ؟|Shall we begin with a word?|نَعَمْ، وَكَلِمَتِي هِيَ الرِّيحُ.|Yes. My word is wind.|Layla waves a palm leaf until the breeze reaches you.
+
+22|Somebody in the date store|Jaddah|Husna|The door stayed locked. Tell Husna how the traveller got inside and who left the floor clean.
+مَخْزَنٌ|makhzan|a storehouse|صُنْدُوقٌ|ṣundūq|a crate|مِكْنَسَةٌ|miknasa|a broom
+أَغْلَقَتْ حُسْنَى مَخْزَنَ التَّمْرِ بِيَدِهَا وَوَضَعَتِ الْمِفْتَاحَ فِي جَيْبِهَا.|Husna locked the date store herself and put the key in her pocket.
+فِي الصَّبَاحِ وَجَدَتْ فِرَاشًا مَطْوِيًّا بَيْنَ صُنْدُوقَيْنِ.|In the morning she found folded bedding between two crates.
+كَانَتِ الْأَرْضُ نَظِيفَةً وَالْمِكْنَسَةُ فِي غَيْرِ مَكَانِهَا.|The floor was clean and the broom was out of place.
+عَلَى الصُّنْدُوقِ وَرَقَةٌ صَغِيرَةٌ كُتِبَ عَلَيْهَا: «شُكْرًا عَلَى الْمَبِيتِ.»|On a crate was a little note. “Thank you for the night’s lodging.”
+تَذَكَّرَتْ جَدَّتِي رَجُلًا سَاعَدَهُمْ فِي حَمْلِ الصَّنَادِيقِ قَبْلَ الْمَغْرِبِ.|Grandmother remembered a man who had helped carry the crates before sunset.
+جَلَسَ لِيَسْتَرِيحَ خَلْفَ الصَّفِّ الْأَخِيرِ فَغَلَبَهُ النَّوْمُ.|He sat down to rest behind the last row and fell fast asleep.
+وَفِي الصَّبَاحِ فَتَحَ عُمَرُ الْبَابَ لِيُدْخِلَ أَوَّلَ سَلَّةٍ فَخَرَجَ الرَّجُلُ.|In the morning Omar opened the door for the first basket and the man walked out.
+قَالَ عُمَرُ: «ظَنَنْتُهُ الْعَامِلَ الْجَدِيدَ. لَمْ أَرَ الْمَخْزَنَ أَنْظَفَ مِنْهُ الْيَوْمَ.»|“I thought he was the new worker,” said Omar. “I have never seen the store so clean.”
+Account for the key.|بَقِيَ|الْمِفْتَاحُ|فِي جَيْبِكِ|The key stayed in your pocket.|2|فِي الْبَابِ|Husna kept her key.
+When did the man enter?|دَخَلَ|الرَّجُلُ|قَبْلَ الْمَغْرِبِ|The man came in before sunset.|2|بَعْدَ الْإِغْلَاقِ|He was already inside when the store closed.
+Why was he there?|سَاعَدَ|فِي حَمْلِ|الصَّنَادِيقِ|He helped carry the crates.|2|الْفُرُشِ|The bedding was discovered later.
+Why did nobody notice?|نَامَ|خَلْفَ|الصَّفِّ الْأَخِيرِ|He slept behind the last row.|1|أَمَامَ|The crates hid him from view.
+What did he leave behind?|تَرَكَ|وَرَقَةَ شُكْرٍ|وَأَرْضًا نَظِيفَةً|He left a thank-you note and a clean floor.|2|وَبَابًا مَكْسُورًا|The door still worked perfectly.
+How did he leave?|خَرَجَ|حِينَ فَتَحَ عُمَرُ|الْبَابَ|He left when Omar opened the door.|2|النَّافِذَةَ|Omar was carrying a basket through the door.
+هَلْ وَجَدْتِ الْمِكْنَسَةَ؟|Did you find the broom?|نَعَمْ، نَظِيفَةً هِيَ أَيْضًا.|Yes, and it was clean too.|Husna gives the broom a proper hook by the last row.
+مَاذَا نَكْتُبُ لَهُ؟|What shall we write to him?|شُكْرًا عَلَى النَّظَافَةِ.|Thank you for the cleaning.|Husna pins her reply beside his note in case he comes back.
+
+23|Counting in her sleep|Zahra|Husna|Husna gets a different number every night. Explain the moving jar without accusing a sleepy counter.
+جَرَّةٌ|jarra|a jar|رَفٌّ|raff|a shelf|عَدَدٌ|ʿadad|a number
+تَعُدُّ حُسْنَى الْجِرَارَ فِي كُوخِ عُمَرَ كُلَّ مَسَاءٍ.|Husna counts the jars in Omar’s hut every evening.
+تَبْدَأُ مِنَ الْبَابِ وَتَنْتَهِي عِنْدَ النَّافِذَةِ. عَشْرُ جِرَارٍ.|She starts at the door and ends at the window. Ten jars.
+وَفِي نَوْمِهَا تَعُدُّهَا مَرَّةً أُخْرَى. تِسْعٌ، ثُمَّ إِحْدَى عَشْرَةَ.|In her sleep she counts them again. Nine, then eleven.
+سَهِرْتُ لِأَرَى مَا يَحْدُثُ. أَخَذَ عُمَرُ جَرَّةً لِيَمْلَأَهَا.|I stayed up to see what happened. Omar took out a jar to fill it.
+قَالَتْ حُسْنَى وَهِيَ نَائِمَةٌ: «تِسْعٌ.»|“Nine,” said Husna in her sleep.
+أَعَادَ عُمَرُ الْجَرَّةَ وَوَضَعَ إِلَى جَانِبِهَا إِبْرِيقًا صَغِيرًا.|Omar returned the jar and put a little jug beside it.
+قَالَتْ حُسْنَى: «إِحْدَى عَشْرَةَ.» كَانَتْ تَعُدُّ أَصْوَاتَ الْأَوَانِي عَلَى الرَّفِّ.|“Eleven,” said Husna. She was counting the sounds of vessels on the shelf.
+فِي الصَّبَاحِ وُجِدَتْ عَشْرُ جِرَارٍ وَإِبْرِيقٌ لَيْسَ لَهُ رَقْمٌ.|In the morning there were ten jars and a jug without a number.
+Start with her daytime count.|عَدَدْتِ|عَشْرَ|جِرَارٍ|You counted ten jars.|1|تِسْعَ|The first count was before Omar went out.
+What left the hut?|أَخَذَ|عُمَرُ|جَرَّةً وَاحِدَةً|Omar took one jar.|2|جَرَّتَيْنِ|Only one left the room.
+Then how many remained?|بَقِيَتْ|تِسْعُ|جِرَارٍ|Nine jars were left.|1|ثَمَانِي|Subtract one from ten.
+What came back with the jar?|وَضَعَ|إِبْرِيقًا|بِجَانِبِهَا|He put a jug beside it.|1|جَرَّةً أُخْرَى|The second vessel was a jug.
+How was she counting?|سَمِعْتِ|أَصْوَاتَ|الْأَوَانِي|You heard the sounds of the vessels.|0|رَأَيْتِ|She was asleep and heard them.
+Leave her with an exact count.|هُنَا|عَشْرُ جِرَارٍ|وَإِبْرِيقٌ|Here are ten jars and a jug.|2|وَإِبْرِيقَانِ|One extra sound meant one jug.
+هَلْ نَضَعُ لَهُ رَقْمًا؟|Shall we give it a number?|نُسَمِّيهِ جَارَ الْعَاشِرَةِ.|We will call it the tenth jar’s neighbour.|Husna ties a little ribbon around the jug.
+أَيْنَ نَضَعُ الْإِبْرِيقَ؟|Where shall we put the jug?|عَلَى قِطْعَةِ قُمَاشٍ.|On a piece of cloth.|The jug lands silently. Husna lets out a long breath.
+
+24|The evening before the caravan|Mum|Layla|Layla hates goodbyes. Give her the neighbours’ messages without using that word.
+طَرِيقٌ|ṭarīq|a road|عَوْدَةٌ|ʿawda|a return|غَدًا|ghadan|tomorrow
+فِي الْمَسَاءِ اجْتَمَعَ الْجِيرَانُ عِنْدَ خَيْمَةِ صَفِيَّةَ.|In the evening the neighbours gathered at Safiya’s tent.
+كَانَتْ لَيْلَى سَتُسَافِرُ مَعَ الْقَافِلَةِ عِنْدَ الْفَجْرِ.|Layla was leaving with the caravan at dawn.
+قَالَتْ: «أَكْرَهُ الْوَدَاعَ.» فَسَكَتَ الْجَمِيعُ قَلِيلًا.|“I hate goodbyes,” she said. Everyone fell silent for a while.
+ثُمَّ قَالَتْ فَاطِمَةُ: «سَأُبْقِي لَكِ مَكَانًا قُرْبَ الْفُرْنِ.»|Then Fatima said, “I will keep you a place by the oven.”
+وَقَالَ عُمَرُ: «تَرَكْتُ لَكِ صَفْحَةً فَارِغَةً فِي دَفْتَرِي.»|“I have left you a blank page in my notebook,” said Omar.
+وَقَالَ سَامِي: «لَمْ نُكْمِلْ حِكَايَةَ الْفَرَسِ بَعْدُ.»|“We have not finished the story of the mare yet,” said Sami.
+أَمَّا صَفِيَّةُ فَطَوَتْ نِصْفَ الْحَصِيرِ وَتَرَكَتِ النِّصْفَ الْآخَرَ مَبْسُوطًا.|Safiya rolled up half the mat and left the other half spread out.
+جَلَسَتْ لَيْلَى عَلَيْهِ وَقَالَتْ: «عِنْدَمَا أَعُودُ سَأَبْدَأُ مِنْ هُنَا.»|Layla sat there. “When I return, this is where I will start.”
+Remind her where you gathered.|اِجْتَمَعْنَا|عِنْدَ|خَيْمَةِ صَفِيَّةَ|We met at Safiya’s tent.|2|بَابِ الْفُرْنِ|The oven was in a promise, not the meeting place.
+Pass on the baker’s promise.|سَتَحْفَظُ|فَاطِمَةُ|مَكَانَكِ|Fatima will keep your place.|2|دَفْتَرَكِ|Omar had a notebook.
+What is waiting in the notebook?|تَرَكَ|عُمَرُ|صَفْحَةً فَارِغَةً|Omar left a blank page.|2|رِسَالَةً طَوِيلَةً|He left room for her story.
+What does Sami want to finish?|تَنْتَظِرُكِ|حِكَايَةُ|الْفَرَسِ|The story of the mare awaits you.|2|الْقِطِّ|The horse’s story is still unfinished.
+What is left open?|بَقِيَ|نِصْفُ الْحَصِيرِ|مَبْسُوطًا|Half the mat stayed spread out.|2|مَطْوِيًّا|This is the half where Layla sat.
+Say it without a goodbye.|سَنَبْدَأُ|مِنْ هُنَا|عِنْدَ عَوْدَتِكِ|We will start here when you return.|2|عِنْدَ رَحِيلِكِ|Layla would rather talk about coming back.
+إِلَى أَيْنَ نَمْشِي؟|How far shall we walk?|إِلَى أَوَّلِ ظِلٍّ فِي الطَّرِيقِ.|To the first patch of shade on the road.|Layla counts your two shadows as the first patch of shade.
+مَاذَا نَكْتُبُ فِي الصَّفْحَةِ؟|What shall we write on the page?|نَتْرُكُهَا لِلْعَوْدَةِ.|Let us save it for the return.|Layla puts one date stone between the pages to keep the place.`,da=`1
+1|فَتَحْتُ الْبَابَ قَلِيلًا فَدَخَلَتْ دَلْوٌ قَبْلَ أَنْ يَدْخُلَ صَاحِبُهَا. ثُمَّ ظَهَرَتْ دَلْوٌ أُخْرَى.|I opened the door a crack. A bucket came in before its owner. Then another bucket appeared.
+3|نَظَرْتُ مِنَ النَّافِذَةِ فَلَمْ أَرَ فِي السَّمَاءِ إِلَّا سَحَابَةً صَغِيرَةً، تَسِيرُ فِي هُدُوءٍ نَحْوَ الْجَبَلِ.|I looked out of the window. A single small cloud was drifting quietly towards the mountain.
+5|كَانَ الْجَارُ الْأَوَّلُ قَدْ مَلَأَهَا عِنْدَ الْمَغْرِبِ. وَكَانَ يَعْرِفُ مِقْدَارَ مَا فِيهَا بِالدَّلْوِ.|The first neighbour had filled it at sunset. He knew just how many buckets it held.
+7|قَاسَا الْمَاءَ مَرَّتَيْنِ. وَفِي الْمَرَّةِ الثَّانِيَةِ نَقَصَ قَلِيلًا، لِأَنَّنِي كُنْتُ قَدْ سَقَيْتُ بِهِ نَعْنَاعَتِي.|They measured the water twice. There was a little less the second time. I had watered my mint.
+
+2
+1|كَانَ أَهْلُ الْحَيِّ يَعْرِفُونَ صَوْتَ الدِّيكِ، وَكَانَ كُلُّ وَاحِدٍ مِنْهُمْ يَنْتَظِرُ أَنْ يَتَكَلَّمَ صَاحِبُهُ.|Everyone in the neighbourhood knew the cockerel’s voice. Each person was waiting for its owner to speak up.
+3|تَنَفَّسَ جَارُنَا الصُّعَدَاءَ، وَوَضَعَ رَأْسَهُ عَلَى الْوِسَادَةِ. وَحَسِبْتُ أَنَّ الْقِصَّةَ انْتَهَتْ.|Our neighbour sighed with relief and put his head on his pillow. I thought that was the end of it.
+5|عَرَفْتُ الْآنَ لِمَاذَا كَانَ يَصِيحُ ثَلَاثَ مَرَّاتٍ. كَانَ سَامِي يَقُومُ ثَلَاثَ مَرَّاتٍ لِيَشْرَبَ.|Now I knew why he crowed three times. Sami got up three times for a drink.
+7|قُلْتُ لَهُ: «هَذِهِ زِيَادَةٌ مِنْ سِتَارَةِ أُخْتِي، وَنَافِذَتُكَ أَصْغَرُ مِنْ نَافِذَتِهَا بِقَلِيلٍ.»|I told him, “This is left over from my sister’s curtain. Your window is a little smaller than hers.”
+
+3
+1|«وَكَانَ الطَّرِيقُ إِلَى الْبِئْرِ قَصِيرًا وَنَحْنُ ذَاهِبُونَ، طَوِيلًا وَنَحْنُ عَائِدُونَ.» وَمَدَّتْ يَدَيْهَا كَأَنَّهَا تَحْمِلُ جَرَّةً.|“The road to the well was short on the way there and long on the way back.” She held out her hands as if carrying a jar.
+3|سَكَتَتْ خَدِيجَةُ. قَالَتْ بَعْدَ قَلِيلٍ: «لَوْ كَانَتْ لَنَا جَرَّةٌ رَابِعَةٌ لَسَقَيْنَا بِهَا الشَّجَرَ.»|Khadija fell silent. Then she said, “If we’d had a fourth jar, we’d have watered the trees with it.”
+5|«وَمَاذَا كُنْتِ تَنْتَظِرِينَ؟» سَأَلَتْ خَدِيجَةُ. قَالَتْ جَدَّتِي: «أَنْ يَخْرُجَ شَيْءٌ مِنْ تَحْتِهَا.»|“What were you waiting for?” Khadija asked. “For something to come out from underneath it,” Grandmother said.
+7|وَقَبْلَ أَنْ نَمْلَأَ أَوَّلَ جَرَّةٍ وَجَدْنَا ضِفْدَعًا صَغِيرًا قَدْ سَبَقَنَا إِلَى الْعَيْنِ.|Before we could fill the first jar, we found that a little frog had beaten us to the spring.
+
+4
+1|«لَا تَضْحَكُوا. هَذِهِ مُعَلِّمَةٌ صَبُورَةٌ. أَسْأَلُهَا السُّؤَالَ نَفْسَهُ عَشْرَ مَرَّاتٍ فَلَا تَغْضَبُ.»|“Don’t laugh. This teacher is patient. I ask the same question ten times and she never gets angry.”
+3|كَانَ يَقُولُ لِأُمِّهِ إِنَّهُ سَيَكْتُبُ لَهَا اسْمَهَا أَوَّلًا. وَكَانَ اسْمُهَا أَقْصَرَ مِنِ اسْمِهِ.|He used to tell his mother he would write her name first. Her name was shorter than his.
+5|رَآهُ جَارُهُ فَسَأَلَهُ: «هَلْ تَعِبْتَ؟» قَالَ نَبِيلٌ: «لَا. وَلَكِنِّي أَظُنُّ أَنَّ إِبْهَامِي تَعِبَ.»|“Are you tired?” asked a neighbour who saw him. “No,” said Nabil, “but I think my thumb is.”
+7|«وَأَيْنَ بَقِيَّةُ الْاِسْمِ؟» سَأَلَ سَامِي. فَتَحَ نَبِيلٌ كَفَّهُ الْأُخْرَى، وَفِيهَا ثَلَاثُ حَصَيَاتٍ.|“Where’s the rest of the name?” Sami asked. Nabil opened his other hand. In it were three pebbles.
+
+5
+1|كَانَتْ مَرْيَمُ قَدْ طَلَبَتْ مِنْهُنَّ أَنْ يَنْظُرْنَ جَيِّدًا، لِأَنَّهَا تَعِبَتْ فِي خِيَاطَةِ الثَّوْبِ.|Maryam had asked them to look closely. She had worked hard sewing the dress.
+3|مَدَّتْ لَيْلَى عُنُقَهَا لِتَرَى. كَانَتِ الْعَرُوسُ قَدْ خَرَجَتْ مِنْ تَحْتِ النَّافِذَةِ وَبَلَغَتْ آخِرَ الزُّقَاقِ.|Layla craned her neck to see. The bride had passed out from under the window and reached the end of the lane.
+5|«هَاتُوا لِي لَوْنًا رَابِعًا،» قَالَتْ، «وَسَأُرِيكُمْ أَرْبَعَةَ أَثْوَابٍ مِنْ هَذِهِ الْقِطْعَةِ.»|“Bring me a fourth colour,” she said, “and I’ll show you four dresses in this cutting.”
+7|قَرَّبَتْ زَهْرَاءُ الْقِطْعَةَ مِنَ الْمِصْبَاحِ. قَالَتْ: «لَوْ زِدْتِ زَهْرَةً هُنَا لَصَارَتْ حَدِيقَةً.»|Zahra held the scrap up to the lamp. “One more flower here and it would be a garden.”
+
+6
+1|كَانَ أَحَدُهُمَا لِلْعَشَاءِ وَالْآخَرُ لِلصَّبَاحِ. وَقَدْ صَنَعَتْ فِي رَغِيفِ الصَّبَاحِ حُفْرَةً صَغِيرَةً لِلْعَسَلِ.|One was for supper, the other for the morning. She had made a little hollow in the morning loaf for honey.
+3|قَالَتْ فِي نَفْسِهَا: «مَنْ أَخَذَ الْعَشَاءَ سَيَرْجِعُ قَبْلَ الصَّبَاحِ لِيَأْخُذَ الْفَطُورَ.»|She thought, “Whoever took supper will come back before morning for breakfast.”
+5|وَكُلَّمَا رَفَعَتْ جَدَّتِي طَرَفَ السِّتَارَةِ سَمِعَتْ حَفِيفًا خَفِيفًا، كَحَفِيفِ الْوَرَقِ الْيَابِسِ.|Each time Grandmother lifted the hem she heard a faint rustle, like dry leaves.
+7|بَقِيَتْ عَلَى الْقُمَاشِ حَبَّةُ سِمْسِمٍ. وَكَانَ فِي يَدِ جَدَّتِي بَقِيَّةُ السِّتَارَةِ.|A sesame seed clung to the cloth. Grandmother still held what was left of the curtain.
+
+7
+1|يَقُولُ إِنَّهَا تَسْبِقُ الرِّيحَ، وَإِنَّ رَاكِبَهَا يَصِلُ إِلَى الْقَرْيَةِ قَبْلَ أَنْ يَجِفَّ حِبْرُ رِسَالَتِهِ.|He says she outruns the wind. Her rider reaches the village before the ink on his letter dries.
+3|وَكُنَّا نَعْرِفُ أَنَّنَا إِذَا سَأَلْنَاهُ عَنِ الطَّرِيقِ عَادَ إِلَى أَوَّلِ الْحِكَايَةِ.|We knew that if we asked about the road he would go back to the beginning of the story.
+5|فَنَظَرْنَا إِلَى سَامِي. لَمْ يَقُلْ شَيْئًا. ظَلَّ يَنْظُرُ إِلَى رَشِيدٍ كَأَنَّهُ مَا زَالَ يَنْتَظِرُ الْجَوَابَ.|We looked at Sami. He said nothing. He kept looking at Rashid as though he was still waiting for an answer.
+7|قُلْنَا: «أَفِي الْخَيْمَةِ شَيْءٌ نَسِيَتْهُ؟» هَزَّ رَشِيدٌ رَأْسَهُ وَنَظَرَ إِلَى حَوْضِ الْمَاءِ.|“Did she forget something in the tent?” we asked. Rashid shook his head and looked at the trough.
+
+8
+1|«وَأَوَّلُ مَا قَالَهُ حِينَ رَآنِي هُوَ اسْمِي.» هَكَذَا كَانَ أَبُوهَا يَحْكِي لَهَا.|“The very first thing he said when he saw me was my name.” That was how her father told it to her.
+3|وَكُنْتُ يَوْمَئِذٍ صَغِيرَةً لَا أَعْرِفُ أَيْنَ تَضَعُ أُمُّهَا الزَّيْتَ. فَنَظَرْتُ حَوْلِي فِي الظَّلَامِ.|I was young then and didn’t know where her mother kept the oil. I looked around me in the dark.
+5|وَبَقِيتُ إِلَى جَانِبِهَا أَحْمِلُ الصَّغِيرَةَ حَتَّى نَامَتْ. لَمْ يَكُنْ لَهَا اسْمٌ بَعْدُ.|I stayed beside her holding the little girl until she fell asleep. She had no name yet.
+7|كَانَ وَجْهُهُ نَحْوَ النَّافِذَةِ، وَكَانَتِ الصَّغِيرَةُ بَيْنَهُ وَبَيْنَ النَّافِذَةِ.|He was facing the window. The baby was between him and the window.
+
+9
+1|وَقَفَ عَلَى بَابِ دَارِهِ يُنَادِي: «مَنْ يَشْتَرِي؟» وَلَمْ يَقُلْ مَا الَّذِي يَبِيعُهُ.|He stood in his doorway calling, “Who’s buying?” He never said what he was selling.
+3|سَأَلَهُ ابْنُ عَمِّهِ: «وَهَلْ يَبْقَى فِيهَا إِلَى الصَّبَاحِ؟» فَضَحِكَ الرَّجُلُ حَتَّى مَالَتِ الْقَصْعَةُ.|“Will it stay in there until morning?” his cousin asked. The man laughed so hard the bowl tipped.
+5|«اُنْظُرْ، هُوَ فِي مَكَانِهِ. وَإِذَا صَبَبْتُ الْمَاءَ عَلَى الْأَرْضِ لَنْ يَسْقُطَ مِنَ السَّمَاءِ.»|“Look, it’s still in its place. Even if I pour the water out, it won’t fall from the sky.”
+7|ثُمَّ جَلَسَ ابْنُ عَمِّهِ تَحْتَ النَّخْلَةِ وَقَالَ: «أَنَا أَنْتَظِرُ هُنَا حَتَّى تَجِدَ لِي مَنْ يَحْمِلُهَا.»|His cousin sat under the palm. “I’ll wait here until you find someone to carry it for me.”
+
+10
+1|كَانَ الزُّقَاقُ يَضِيقُ بَعْدَ آخِرِ بَيْتٍ، ثُمَّ يَدُورُ حَوْلَ جِدَارٍ قَدِيمٍ.|The lane narrowed after the last house and then curved round an old wall.
+3|مَرَرْتُ ذَاتَ مَسَاءٍ بِبَابِهَا فَوَجَدْتُهَا تَمْسَحُ زُجَاجَ الْمِصْبَاحِ بِطَرَفِ ثَوْبِهَا.|One evening I passed her door and found her wiping the lamp glass with the hem of her dress.
+5|قُلْتُ لَهَا: «لَكِ ذَلِكَ.» وَحِينَ سَأَلَتْنِي يَاسَمِينُ عَنِ النَّافِذَةِ تَذَكَّرْتُ وَعْدِي.|“You have my word,” I said. When Yasmin asked me about the window, I remembered my promise.
+7|وَقَفْتُ هُنَاكَ لَحْظَةً. مَرَّتْ سَيِّدَةٌ تَحْمِلُ طَبَقًا كَبِيرًا، فَرَفَعَتْ قَدَمَهَا فِي الْوَقْتِ الْمُنَاسِبِ.|I stood there for a moment. A woman carrying a large platter came by and lifted her foot just in time.
+
+11
+1|وَضَعَتْ أَمَامَهَا خَمْسَ قِطَعٍ مِنَ الْوَرَقِ، وَكَتَبَتْ عَلَى كُلِّ قِطْعَةٍ اسْمًا.|She laid out five pieces of paper and wrote a name on each.
+3|وَقَطَفَتْ وَرَقَةً وَاحِدَةً فَدَعَكَتْهَا بَيْنَ يَدَيْهَا، ثُمَّ مَدَّتْ يَدَيْهَا إِلَى رَشِيدَةَ.|She picked one leaf, rubbed it between her hands and held them out to Rashida.
+5|كَتَبَتْ رَشِيدَةُ الْكَلِمَاتِ الْأَرْبَعَ. بَقِيَتِ الْوَرَقَةُ الْخَامِسَةُ بَيْضَاءَ، وَبَقِيَ سَامِي يَشُمُّ الْهَوَاءَ.|Rashida wrote down the four answers. The fifth piece of paper stayed blank while Sami kept sniffing the air.
+7|وَفِي كُلِّ صَبَاحٍ كَانَ سَامِي يَقِفُ عِنْدَ بَابِهَا وَيَنْظُرُ إِلَى الرَّفِّ الْفَارِغِ.|Every morning Sami stood at her door looking at the empty shelf.
+
+12
+1|«بِعْتُ أَرْبَعَةَ أَرْغِفَةٍ مِنَ الدُّفْعَةِ نَفْسِهَا. وَخَبَّأْتُ أَجْمَلَهَا لِنَفْسِي. هَذِهِ هِيَ الْحَقِيقَةُ.»|“I sold four loaves from that batch and kept the prettiest one for myself. That’s the truth.”
+3|وَبَيْنَمَا أَنَا أَشْرَبُ رَأَيْتُ أَرْبَعَةَ أَشْخَاصٍ عِنْدَ الْبَابِ. فِي يَدِ كُلِّ وَاحِدٍ مِنْهُمْ رَغِيفٌ نَاقِصٌ لُقْمَةً.|As I drank I saw four people at the door. Each held a loaf with one bite missing.
+5|وَأَشَرْتُ إِلَى الْمَكَانِ الَّذِي أَضَعُ فِيهِ عَادَةً حَبَّةَ سِمْسِمٍ لِأَتَذَكَّرَ. كَانَ فَارِغًا.|I pointed to the place where I usually put a sesame seed to remind myself. It was empty.
+7|لَمْ يَطْلُبْ أَحَدٌ أَنْ يَشْتَرِيَهُ. وَلَكِنَّ أَرْبَعَةَ أَشْخَاصٍ مَرُّوا بَعْدَ الظُّهْرِ لِيَرَوْهُ.|Nobody asked to buy it. Four people did come back that afternoon to look at it.`,la=`13
+1|وَكَانَ لِكُلِّ وَاحِدٍ مِنْهُمَا بَابٌ يَخْرُجُ مِنْهُ إِلَى الطَّرِيقِ. أَمَّا الطَّرِيقُ بَيْنَهُمَا فَكَانَ طَوِيلًا.|Each had his own door to the street. But the street took a long way round from one brother to the other.
+3|وَأَخْرَجَ مِنْ جَيْبِهِ وَرَقَةً عَلَيْهَا ثَمَنُ كُلِّ لَوْحٍ، وَوَضَعَهَا بَيْنَهُمَا.|He drew a slip of paper from his pocket with the price of each plank and set it between them.
+5|وَلَمْ يَكُنْ لِلنَّجَّارِ إِلَّا مِفْتَاحٌ وَاحِدٌ. وَكُلَّمَا عَرَضَ عَلَيْهِمَا مِفْتَاحًا ثَانِيًا قَالَا: «وَمَنْ يَدْفَعُ ثَمَنَهُ؟»|The carpenter had just one key. Whenever he offered a second one, both brothers asked, “And who will pay for it?”
+7|نَظَرَ النَّجَّارُ إِلَى الْعَتَبَةِ. كَانَ فِي أَحَدِ طَرَفَيْهَا إِبْرِيقٌ وَفِي الطَّرَفِ الْآخَرِ كُوبَانِ.|The carpenter looked at the threshold. A jug stood at one end and two cups at the other.
+
+14
+1|قَالَ إِبْرَاهِيمُ: «أَنَا أَكْتُبُ، وَأَنْتُمْ تَعُدُّونَ. وَلَا حَاجَةَ بِنَا إِلَى تَقْلِيدِ الْأَصْوَاتِ.»|Ibrahim said, “I’ll write and you count. There’s no need for any of us to copy the sounds.”
+3|رَفَعَ إِبْرَاهِيمُ قَلَمَهُ عَنِ الدَّفْتَرِ وَسَأَلَ لَيْلَى: «هَلْ كَانَ هَذَا أَنْتِ؟» فَأَشَارَتْ إِلَى الْمَاءِ.|Ibrahim raised his pencil from his notebook. “Was that you?” he asked Layla. She pointed at the water.
+5|كُنْتُ أَعْرِفُ أَنَّهُ لَيْسَ صَوْتَ لَيْلَى، لِأَنَّ لَيْلَى كَانَتْ تَضْحَكُ وَتَضْرِبُ الْأَرْضَ بِيَدِهَا.|I knew it couldn’t be Layla. She was laughing and slapping the ground.
+7|قَالَتْ: «مَتَى نَبْدَأُ الْعَدَّ؟ لَقَدْ تَعِبْتُ مِنَ الْجُلُوسِ هُنَا وَأَنَا أُجِيبُكُمْ.»|“When do we start counting?” she asked. “I’m tired of sitting here answering you all.”
+
+15
+1|سَأَلْتُهَا: «وَكَيْفَ عَرَفْتِ أَنَّهُ الْبَحْرُ؟» قَالَتْ: «لِأَنَّنِي وَقَفْتُ عَلَى الرَّمْلِ وَتَعِبْتُ مِنَ النَّظَرِ.»|“How did you know it was the sea?” I asked. “Because I stood on the sand until I tired of looking.”
+3|خَطَوْتُ خُطْوَةً إِلَى الْأَمَامِ. فَرَجَعَتْ هِيَ أَيْضًا، وَلَكِنَّهَا وَصَلَتْ هَذِهِ الْمَرَّةَ إِلَى رُكْبَتَيَّ.|I took one step forward. The wave came back too, but this time it reached my knees.
+5|ثُمَّ قُلْتُ لِنَفْسِي: كَمْ بَائِعًا لِلْمِلْحِ يَحْتَاجُ إِلَيْهِ هَذَا الْمَاءُ كُلُّهُ؟|Then I thought, how many salt merchants does all this water need?
+7|فَجَلَسْتُ أَنْتَظِرُ أَنْ يَضَعَ الْمِفْتَاحَ تَحْتَ حَجَرٍ. وَلَكِنَّهُ وَضَعَهُ فِي جَيْبِهِ وَمَضَى.|I sat waiting for him to put the key under a stone. Instead he slipped it into his pocket and walked away.
+
+16
+1|وَقَالَ لِسَامِي: «إِذَا رَأَيْتَهَا فِي طَرِيقِكَ فَاذْكُرْنَا، لَوْ كُنَّا بَعِيدِينَ عَنْكَ.»|“If you see them on your journey, think of us, even if we’re far away,” he told Sami.
+3|وَمَدَّتْ إِصْبَعَهَا مِنْ نَجْمٍ إِلَى آخَرَ، كَأَنَّهَا تَسْحَبُ خَيْطًا طَوِيلًا فِي السَّمَاءِ.|Her finger moved from star to star as if she were drawing a long thread through the sky.
+5|نَظَرَ سَامِي إِلَى السَّمَاءِ ثُمَّ إِلَيْهِمَا. قَالَ: «أَمَامِي إِبْرَةٌ وَدَلِيلٌ، وَلَا أَرَى إِلَّا نَجْمًا وَاحِدًا.»|Sami looked up at the sky, then at them. “I’ve got a needle and a guide in front of me and all I see is one star.”
+7|وَضَعَ سَامِي أَرْبَعَةَ أَصَابِعَ عَلَى النِّقَاطِ، وَوَضَعَ إِبْهَامَهُ تَحْتَ رَاحَةِ يَدِهِ.|Sami put four fingers on the dots and tucked his thumb under his palm.
+
+17
+1|كُلَّمَا فَتَحْتُ النَّافِذَةَ فِي الْمَسَاءِ رَفَعْتُ يَدِي لِأُحَيِّيَ مَنْ هُنَاكَ. وَأَنْسَى أَنَّ الدَّارَ خَالِيَةٌ.|Every evening when I open the window, I lift my hand to greet the people up there. I forget the house is empty.
+3|تَقُولُ الْكُبْرَى: «وَصَلَتْ عَشْرُ قَوَافِلَ.» فَتَقُولُ الصُّغْرَى: «بَلْ قَافِلَةٌ وَاحِدَةٌ فِيهَا عَشَرَةُ جِمَالٍ.»|“Ten caravans arrived,” the elder would say. “One caravan with ten camels,” the younger would reply.
+5|وَمَرَّةً قَالَتِ الْكُبْرَى: «شَكَرْنَا كُلَّ الْجِيرَانِ.» فَقَالَتِ الصُّغْرَى: «بَقِيَ بَيْتٌ وَاحِدٌ.» وَكَانَ بَيْتَنَا.|Once the elder said, “We’ve thanked all the neighbours.” The younger said, “There’s one house left.” It was ours.
+7|رَأَيْتُ الْمِنْشَفَةَ مِنَ النَّافِذَةِ. وَقَبْلَ أَنْ أَتَذَكَّرَ مَنْ يَسْكُنُ هُنَاكَ كَانَ الْحَسَاءُ عَلَى النَّارِ.|I saw the towel from the window. Before I remembered who lived there now, I already had the soup on the stove.
+
+18
+1|إِذَا أَرَادَتْ إِحْدَاهُمَا شَيْئًا مِنَ الْأُخْرَى ذَهَبَتْ إِلَى مَرْيَمَ وَقَالَتْ لَهَا: «هَلْ تَقُولِينَ لِجَارَتِي؟»|When one of them needed something from the other, she would go to Maryam and say, “Would you tell my neighbour?”
+3|وَكَانَتْ مَرْيَمُ قَدْ خَرَجَتْ لِتَشْتَرِيَ خَيْطًا أَزْرَقَ. فَلَمْ تَجِدَا مَنْ يَنْقُلُ الْكَلَامَ.|Maryam had gone out to buy blue thread. There was nobody to carry messages between them.
+5|مَدَدْتُ يَدِي إِلَى الْخَيْطِ، فَأَشَارَتَا إِلَيَّ أَنْ أَتْرُكَهُ. تَرَكْتُهُ وَتَرَاجَعْتُ خُطْوَةً.|I reached for the thread. They both gestured for me to leave it. I let go and took a step back.
+7|عَادَتْ مَرْيَمُ فَوَجَدَتْهُمَا تَجْلِسَانِ جَنْبًا إِلَى جَنْبٍ، وَالْخَيْطُ الْأَحْمَرُ بَيْنَهُمَا عَلَى الْأَرْضِ.|Maryam came back to find them sitting side by side, the red thread lying between them on the floor.
+
+19
+1|وَكُنْتُ أُطِلُّ مِنَ السَّابِعَةِ. لَمْ يَسْأَلْنِي أَحَدٌ عَنْ رَأْيِي، وَلِهَذَا أَسْتَطِيعُ أَنْ أَحْكِيَ مَا جَرَى.|I was looking out from a seventh. Nobody asked for my opinion, which is why I can tell you what happened.
+3|وَبَدَأَ كُلُّ وَاحِدٍ مِنْهُمَا يَحْكِي حِكَايَتَهُ. كَانَتَا تَبْدَآنِ بِجُمْلَةٍ وَاحِدَةٍ: «كَانَ يَا مَا كَانَ.»|They each started telling their story. Both began with the same sentence. “Once upon a time.”
+5|كَانَ الدُّرْجُ يَفْتَحُ بِصُعُوبَةٍ. وَحِينَ فُتِحَ أَخِيرًا وَجَدَ فِيهِ أَوْرَاقًا كَثِيرَةً وَمِبْرَاةً صَغِيرَةً.|The drawer was stiff. When it finally opened, he found lots of paper and a little pencil sharpener.
+7|وَلِأَوَّلِ مَرَّةٍ سَمِعْتُ صَوْتَ تَقَلُّبِ الْوَرَقِ فِي يَدِ الْأَبِ. ثُمَّ وَضَعَ الْوَرَقَ عَلَى الْمِنْضَدَةِ.|For the first time I could hear the rustle of paper in the father’s hand. Then he put it down on the table.
+
+20
+1|حَرَّكَ طَرَفَ ذَيْلِهِ مَرَّةً وَاحِدَةً. فَقَالَتْ رِيمَا: «هَكَذَا أَعْرِفُ أَنَّهُ يَعْرِفُ اسْمَهُ.»|He flicked the tip of his tail once. “That’s how I know he recognises his name,” Rima said.
+3|وَحَرَّكَ طَرَفَ ذَيْلِهِ مَرَّةً وَاحِدَةً هُنَاكَ أَيْضًا. قُلْتُ لِفَاطِمَةَ: «أَلَهُ اسْمٌ آخَرُ؟» قَالَتْ: «مُسْتَحِيلٌ.»|He flicked the tip of his tail once there too. “Does he have another name?” I asked Fatima. “Impossible,” she said.
+5|كُلُّ وَاحِدٍ مِنْهُمْ وَصَفَ لِي عَادَةً عَجِيبَةً فِي قِطِّهِ. قَبْلَ أَنْ يَبْدَأَ الْوَصْفَ كُنْتُ أُحَرِّكُ إِصْبَعِي مَرَّةً وَاحِدَةً.|Each told me about a curious habit their cat had. Before they could begin describing it, I would flick my finger once.
+7|كَانَ يَلْعَقُ الطَّبَقَ، ثُمَّ يَجْلِسُ كَأَنَّهُ يَنْتَظِرُ مِنِّي أَنْ أَقُولَ شَيْئًا.|He would lick the dish and sit down as if he expected me to say something.
+
+21
+1|وَضَعَتْ لَيْلَى وَرَقَةً مِنْ دَفْتَرِهَا عَلَى حَجَرٍ. قَالَتْ: «إِذَا طَارَتْ هَذِهِ الْوَرَقَةُ عُدْنَا إِلَى الْبَيْتِ.»|Layla set a sheet from her notebook on a stone. “When this sheet blows away, we’ll go home.”
+3|سَمِعْتُ عُمَرَ يَعُدُّ شَيْئًا فِي سِرِّهِ. وَرَأَيْتُ لَيْلَى تُقَلِّبُ صَفَحَاتِ الدَّفْتَرِ مِنْ آخِرِهِ إِلَى أَوَّلِهِ.|I could hear Omar counting something under his breath. Layla was turning the pages of her notebook from back to front.
+5|فَسَأَلَتْهُ لَيْلَى: «حَتَّى وَأَنْتَ تَبِيعُ التَّمْرَ؟» قَالَ: «خُصُوصًا وَأَنَا أَبِيعُ التَّمْرَ.»|“Even when you’re selling dates?” Layla asked. “Especially when I’m selling dates,” he said.
+7|وَرَسَمَتْ لَيْلَى فِي أَوَّلِ صَفْحَةٍ مِنْ دَفْتَرِهَا نَخْلَةً. ثُمَّ قَالَتْ لَنَا: «أَبْدَأُ.»|Layla drew a palm tree on the first page of her notebook. Then she spoke. “I begin.”
+
+22
+1|وَفِي الطَّرِيقِ إِلَى الْبَيْتِ عَادَتْ خُطْوَتَيْنِ وَشَدَّتِ الْبَابَ بِيَدِهَا لِتَتَأَكَّدَ مِنَ الْقُفْلِ.|On her way home she doubled back two steps and pulled the door by hand to check the lock.
+3|كَانَتْ حُسْنَى تَضَعُهَا دَائِمًا عَنْ يَمِينِ الْبَابِ. وَقَدْ بَقِيَ خَطٌّ فِي الْغُبَارِ عَلَى الْجِدَارِ يَدُلُّ عَلَى مَكَانِهَا.|Husna always kept it on the right of the door. A line in the dust on the wall still showed its place.
+5|قَالَتْ: «كَانَ عَلَى كَتِفِهِ فِرَاشٌ صَغِيرٌ، وَكَانَ يَسْأَلُ عَنِ الطَّرِيقِ إِلَى الْخَانِ.»|“He had a small bedroll over his shoulder,” she said. “He was asking for the way to the inn.”
+7|سَأَلَتْهُ حُسْنَى: «وَلِمَ لَمْ تَسْأَلْهُ عَنِ اسْمِهِ؟» فَنَظَرَ عُمَرُ إِلَى الْأَرْضِ النَّظِيفَةِ.|“Why didn’t you ask his name?” Husna asked. Omar looked down at the clean floor.
+
+23
+1|تَعْرِفُ كُلَّ جَرَّةٍ مِنْ لَوْنِهَا. وَإِذَا أُطْفِئَ الْمِصْبَاحُ عَرَفَتْهَا مِنَ الصَّوْتِ الَّذِي تُحْدِثُهُ عَلَى الْخَشَبِ.|She knows each jar by its colour. When the lamp goes out, she knows each by the sound it makes on the wood.
+3|فِي الصَّبَاحِ سَأَلَتْنِي: «هَلْ يَأْتِي أَحَدٌ فِي اللَّيْلِ لِيَبِيعَ عُمَرَ جَرَّةً ثُمَّ يَنْدَمُ؟»|In the morning she asked me, “Does somebody come at night to sell Omar a jar and then change their mind?”
+5|وَحِينَ عَادَ عُمَرُ سَمِعْتُهَا تَقُولُ: «عَشْرٌ.» وَظَنَنْتُ أَنَّنِي أَسْتَطِيعُ أَنْ أَنَامَ الْآنَ.|When Omar came back, I heard her say “Ten.” I thought I could finally go to sleep.
+7|وَضَعْتُ قِطْعَةً مِنَ الْقُمَاشِ عَلَى الرَّفِّ، ثُمَّ رَفَعْتُ الْإِبْرِيقَ وَأَعَدْتُهُ بِرِفْقٍ. لَمْ تَقُلْ شَيْئًا.|I laid a scrap of cloth on the shelf, lifted the jug and gently replaced it. She said nothing.
+
+24
+1|أَحْضَرَ كُلُّ وَاحِدٍ شَيْئًا صَغِيرًا لِلطَّرِيقِ. وَجَاءَ سَامِي بِيَدَيْنِ فَارِغَتَيْنِ فَجَلَسَ قُرْبَ لَيْلَى.|Everyone had brought something small for the road. Sami came empty-handed and sat beside Layla.
+3|وَسَمِعْنَا صَوْتَ تَمْرَةٍ تَسْقُطُ فِي الصَّحْنِ. فَرَفَعَتْ فَاطِمَةُ الصَّحْنَ وَقَرَّبَتْهُ مِنْ لَيْلَى.|We heard a date drop onto the plate. Fatima picked up the plate and held it out to Layla.
+5|وَسَأَلَتْهُ: «لِأَيِّ شَيْءٍ؟» فَقَالَ: «لِأَسْمَاءِ الْأَشْجَارِ الَّتِي لَا تَنْبُتُ عِنْدَنَا.»|“What for?” she asked. “For the names of trees that don’t grow here,” he said.
+7|قَالَتْ لَيْلَى لِسَامِي: «لَا تَدَعِ الْفَرَسَ تَبْتَعِدُ كَثِيرًا فِي غِيَابِي.» قَالَ: «هَذَا أَسْهَلُ وَعْدٍ أَقْطَعُهُ.»|“Don’t let the mare go too far while I’m away,” Layla told Sami. “That’s the easiest promise I’ve ever made,” he replied.`,ca=`1
+هَلْ جَاءَ أَحَدٌ وَأَنَا نَائِمٌ؟|Did anyone come while I was asleep?
+وَمَا ذَنْبُ السَّحَابَةِ فِي هَذَا؟|And what did the cloud do wrong?
+أَلَمْ يَبْتَلَّ التُّرَابُ؟|Didn’t the dust get wet?
+فَمِنْ أَيْنَ جَاءَ الْمَاءُ؟|Then where did the water come from?
+عَلَى أَيِّ شَيْءٍ قَطَرَ؟|What did it drip onto?
+لِمَنْ نُعِيدُ الدَّلْوَ؟|Who should get the bucket back?
+
+2
+هَلْ كَانَ فِي الزُّقَاقِ ضَجِيجٌ؟|Was there a commotion in the lane?
+أَحِينَ طَلَعَتِ الشَّمْسُ؟|At sunrise?
+وَمَاذَا فَعَلَ ضَوْءُ النَّافِذَةِ؟|What did the light from the window do?
+هَلْ هَدَأَ بَعْدَ ذَلِكَ؟|Did he settle down after that?
+وَمَاذَا فِي يَدِي الْآنَ؟|And what am I holding now?
+بَيْنِي وَبَيْنَ النَّافِذَةِ سِرٌّ. مَا رَأْيُكُمْ فِيهِ؟|The window and I have a secret. What do you think of it?
+
+3
+أَعْرِفُهَا! كَمْ جَرَّةً حَمَلْنَا؟|I know this one! How many jars did we carry?
+وَمَا خَبَرُ الرَّابِعَةِ؟|And the fourth?
+أَيْنَ وَجَدَتْهَا الْجَدَّةُ؟|Where did Grandmother find it?
+أَلَمْ تَكُنِ الْأَرْضُ جَافَّةً؟|Wasn’t the ground dry?
+وَمَا الَّذِي تَغَيَّرَ فِي يَوْمٍ وَاحِدٍ؟|What changed in a single day?
+لَحْظَةً! مَنْ قَلَبَ الْجَرَّةَ؟|Wait! Who turned the jar over?
+
+4
+هَلْ بَدَأَ بِاسْمِي أَمْ بِاسْمِهِ؟|Did he begin with my name or his?
+لِمَ أَخْفَى يَدَهُ؟|Why did he hide his hand?
+يَوْمٌ أَمْ يَوْمَانِ؟|A day or two?
+كَيْفَ بَدَأَ الْحَرْفُ؟|How did the letter begin?
+وَأَيْنَ النُّقْطَةُ؟|And where was the dot?
+مِنْ أَيْنَ نَبْدَأُ غَدًا؟|Where shall we start tomorrow?
+
+5
+مِنْ أَيْنَ رَأَيْنَ الْعَرُوسَ؟|Where did they see the bride from?
+وَمَاذَا رَأَتْ لَيْلَى؟|And what did Layla see?
+مَنْ ذَكَرَ اللَّوْنَ الْأَخْضَرَ؟|Who mentioned green?
+هَلْ رَأَتْ زَهْرَاءُ شَيْئًا آخَرَ؟|Did Zahra see anything else?
+أَكَانَ اللَّوْنُ فِي الْقُمَاشِ؟|Was the colour in the cloth?
+فَكَمْ ثَوْبًا خِطْتُ أَنَا؟|So how many dresses did I sew?
+
+6
+لَا، لَا! أَيْنَ تَبْدَأُ الْحِكَايَةُ؟|No, no! Where does the story begin?
+أَخَذَ اللِّصُّ الرَّغِيفَيْنِ مَعًا؟|Did the thief take both loaves at once?
+هَلْ سَمِعَتِ الْجَدَّةُ شَيْئًا؟|Did Grandmother hear anything?
+وَمَا شَأْنُ السِّتَارَةِ؟|And what about the curtain?
+بَقِيَتْ لِي مُحَاوَلَةٌ. هَلْ هُنَاكَ أَثَرٌ؟|I’ve got one guess left. Were there any traces?
+اِسْتَسْلَمْتُ. مَنْ فَعَلَ ذَلِكَ؟|I give up. Who did it?
+
+7
+أَيْنَ وَقَفَتْ هَذِهِ الْمَرَّةَ؟|Where did she stop this time?
+مَنْ سَأَلَ رَشِيدًا عَنْهَا؟|Who asked Rashid about her?
+أَطَالَ السُّكُوتَ كَعَادَتِهِ؟|Did he pause for ages as usual?
+هَلْ تَقَدَّمَتْ أَخِيرًا؟|Did she finally move forward?
+وَكَمْ قَطَعَتْ بَعْدَ ذَلِكَ؟|And how far did she get after that?
+مَا الَّذِي أَعَادَهَا إِلَيَّ؟|What brought her back to me?
+
+8
+مِمَّنْ جَاءَتْ هَذِهِ الْحِكَايَةُ؟|Who told this version of the story?
+مَاذَا حَدَثَ فِي اللَّيْلِ؟|What happened in the night?
+مَاذَا طَلَبَتْ أُمِّي؟|What did my mother ask for?
+وَمَنْ دَخَلَ بَعْدَ ذَلِكَ؟|Who came in after that?
+أَكَانَ أَبِي يَعْنِينِي أَنَا؟|Did my father mean me?
+وَإِنْ لَمْ يَكُنْ يَنْظُرُ إِلَيَّ؟|And if he wasn’t looking at me?
+
+9
+مِمَّ صُنِعَتِ الْقَصْعَةُ؟|What was the bowl made of?
+وَأَيْنَ كَانَ الْقَمَرُ؟|And where was the moon?
+أَلِلْقَمَرِ ثَمَنٌ؟|Can you put a price on the moon?
+حَسَنًا، بِكَمْ بَاعَهَا؟|Very well. What did he sell it for?
+أَلَمْ يَأْخُذْ ثَلَاثَةَ دَرَاهِمَ؟|Didn’t he take three dirhams?
+مَنْ حَمَلَهَا إِلَى آخِرِ الشَّارِعِ؟|Who carried it to the end of the street?
+
+10
+هَلْ بَقِيَ فِي الزُّقَاقِ ضَوْءٌ؟|Was there any light left in the lane?
+أَفِي النَّافِذَةِ الْعَالِيَةِ؟|In the high window?
+مَاذَا عِنْدَ الْمُنْعَطَفِ؟|What’s at the bend?
+أَفِي الدَّرَجَةِ عَيْبٌ؟|Is there something wrong with the step?
+وَمَا فَائِدَةُ الْمِصْبَاحِ هُنَا؟|How does the lamp help there?
+هَلْ مِنْ شَيْءٍ آخَرَ؟|Is there anything else?
+
+11
+مَاذَا قَالَ صَاحِبُ النَّخْلِ؟|What did the palm grower say?
+وَخَدِيجَةُ عِنْدَ الْعَيْنِ؟|And Khadija by the spring?
+هَلْ قَالَتْ فَاطِمَةُ شَيْئًا؟|Did Fatima say anything?
+مَاذَا تَذَكَّرَتْ مَرْيَمُ؟|What did Maryam remember?
+بَقِيَ وَاحِدٌ. مَا جَوَابُهُ؟|There’s one left. What was his answer?
+أَلَا تَصْلُحُ هَذِهِ الرَّائِحَةُ؟|Wouldn’t that scent work?
+
+12
+هَلْ كَانَ قَبِيحًا إِلَى هَذَا الْحَدِّ؟|Did it look that bad?
+مَاذَا فَعَلَتْ بَعْدَ أَوَّلِ لُقْمَةٍ؟|What did she do after the first bite?
+مَا الَّذِي زَادَ فِي الْعَجِينِ؟|What was there too much of in the dough?
+أَفَلَمْ يُخْطِئِ الصَّبِيُّ؟|Didn’t the boy make a mistake?
+مَاذَا فَعَلَتْ بِثَمَنِ الْخُبْزِ؟|What did she do with the money for the bread?
+وَهَلِ انْتَهَتِ الْقِصَّةُ هُنَا؟|And did the story end there?
+
+13
+هَلْ بَنَيَا بَيْتَيْنِ؟|Did they build two houses?
+مَنْ دَفَعَ لِلنَّجَّارِ ثَمَنَ الْخَشَبِ؟|Who paid the carpenter for the wood?
+أَعَلَى الْمَالِ اخْتَلَفَا؟|Did they argue about money?
+كَمْ بَقِيَ الْبَابُ عِنْدَهُ؟|How long did he keep the door?
+وَمَاذَا كَانَا يَفْعَلَانِ فِي الْمَسَاءِ؟|What did they do in the evenings?
+وَبِمَ جَاءَ النَّجَّارُ أَخِيرًا؟|What did the carpenter finally bring?
+
+14
+أَيْنَ جَلَسَ الْأَطْفَالُ؟|Where did the children sit?
+كَيْفَ كَانَ الصَّوْتُ الْأَوَّلُ؟|What was the first sound like?
+وَمِنْ أَيْنَ جَاءَ الْجَوَابُ؟|Which way did the reply come from?
+مَنْ بَدَأَ التَّقْلِيدَ؟|Who started copying the sounds?
+مَنْ كَانَ وَرَاءَ الصَّخْرَةِ؟|Who was behind the rock?
+فَأَيَّ عَدَدٍ أَكْتُبُ؟|Then what number shall I write down?
+
+15
+مَتَى رَأَتْ صَفِيَّةُ الْبَحْرَ؟|When did Safiya see the sea?
+أَرَأَتِ الشَّاطِئَ الْآخَرَ؟|Could she see the other shore?
+كَيْفَ وَصَفَتِ الْمَوْجَةَ؟|How did she describe the wave?
+هَلْ أَصَابَتْ فِي وَصْفِ الطَّعْمِ؟|Was she right about the taste?
+وَمَنْ جَاءَ عِنْدَ الْمَسَاءِ؟|Who came in the evening?
+أَيُّ جُزْءٍ مِنْ حُلُمِهَا يُحَيِّرُكُمْ؟|Which part of her dream puzzles you all?
+
+16
+كَمْ نَجْمًا فِي الصَّفِّ؟|How many stars are in the row?
+وَمَاذَا فَوْقَ الصَّفِّ؟|And above that row?
+مَاذَا سَمَّاهَا صَاحِبُ الْقَافِلَةِ؟|What did the caravan leader call them?
+وَمَاذَا سَمَّتْهَا مَرْيَمُ؟|What did Maryam call them?
+وَأَيْنَ ذَهَبَ الدَّلِيلُ؟|What became of the guide?
+فَهَلْ نَظَرَا إِلَى نُجُومٍ مُخْتَلِفَةٍ؟|Were they looking at different stars?
+
+17
+مَنْ كَانَ يَسْكُنُ بَيْتِي؟|Who used to live in my house?
+مَنْ كَانَ يَرْوِي أَخْبَارَ الْحَيِّ؟|Who used to tell the neighbourhood news?
+وَكَيْفَ عَرَفَ الْجِيرَانُ أَنَّ شَيْئًا حَدَثَ؟|How did the neighbours know something had happened?
+مَا مَعْنَى تِلْكَ الْعَلَامَةِ؟|What did that sign mean?
+أَيْنَ تَسْكُنَانِ الْآنَ؟|Where do they live now?
+وَصَلَتْ قِدْرَانِ، أَلَيْسَ كَذَلِكَ؟|Two pots arrived, didn’t they?
+
+18
+مَتَى تَوَقَّفَ الْكَلَامُ بَيْنَهُمَا؟|When did they stop speaking?
+أَيْنَ الْتَقَتَا؟|Where did they meet?
+وَمَا الَّذِي جَمَعَ بَيْنَهُمَا؟|What connected them?
+لِمَ لَمْ تَشُدَّ كُلُّ وَاحِدَةٍ طَرَفًا؟|Why didn’t each pull one end?
+مَا أَوَّلُ كَلِمَةٍ نَطَقَتْ بِهَا إِحْدَاهُمَا؟|What was the very first word one of them said?
+وَكَيْفَ أَجَابَتِ الثَّانِيَةُ؟|How did the other one answer?
+
+19
+كَمْ نَافِذَةً فُتِحَتْ؟|How many windows opened?
+مَاذَا أَرَادُوا أَنْ يَعُدُّوا؟|What did they want to count?
+وَأَنَا، عَمَّ كُنْتُ أَبْحَثُ؟|And I, what was I looking for?
+لِمَ غَابُوا دَفْعَةً وَاحِدَةً؟|Why did they all disappear at once?
+مَاذَا حَدَثَ فِي غِيَابِهِمْ؟|What happened while they were gone?
+مَتَى نَامَ ابْنِي؟|When did my son fall asleep?
+
+20
+مَاذَا فَعَلَ قِطِّي عِنْدَ النَّافِذَةِ؟|What was my cat doing at the window?
+بِمَ تُنَادِيهِ الْخَبَّازَةُ؟|What does the baker call him?
+كَمِ اسْمًا لَهُ إِذَنْ؟|How many names does he have then?
+وَكَيْفَ نَعْرِفُ أَنَّهُ هُوَ؟|How do we know it’s the same one?
+أَيَأْكُلُ فِي كُلِّ بَيْتٍ أَيْضًا؟|Does he eat at every house too?
+أَلَيْسَ هَذَا قِطِّي أَنَا؟|Isn’t this my own cat?
+
+21
+لِمَ لَمْ يَنَمْ أَحَدٌ؟|Why did nobody sleep?
+مَنْ بَدَأَ الْحَدِيثَ عَنِ الْخَوْفِ؟|Who brought up fear?
+مَنْ أَجَابَ أَوَّلًا؟|Who answered first?
+هَلْ يَخَافُ عُمَرُ أَيْضًا؟|Does Omar get scared too?
+مَنْ تَكَلَّمَ بَعْدِي؟|Who spoke after me?
+وَمَا الْجَمِيلُ فِي قَوْلِي إِنِّي أَخَافُ؟|What’s so good about saying I’m afraid?
+
+22
+هَلْ أَخَذَ أَحَدٌ مِفْتَاحِي؟|Did anyone take my key?
+مَتَى دَخَلَ إِذَنْ؟|When did he get in then?
+مَاذَا كَانَ يَفْعَلُ عِنْدَنَا؟|What was he doing here?
+كَيْفَ خَفِيَ عَلَيَّ وَأَنَا أُغْلِقُ الْبَابَ؟|How did I miss him when I locked up?
+مَاذَا تَرَكَ لِي؟|What did he leave me?
+وَكَيْفَ خَرَجَ مِنْ بَابٍ مُغْلَقٍ؟|How did he get out through a locked door?
+
+23
+كَمْ جَرَّةً عَدَدْتُ فِي النَّهَارِ؟|How many jars did I count in the daytime?
+مَاذَا أَخَذَ عُمَرُ؟|What did Omar take?
+فَكَمْ جَرَّةً بَقِيَتْ هُنَا؟|So how many jars were left here?
+مَاذَا وَضَعَ بِجَانِبِ الْجَرَّةِ؟|What did he put beside the jar?
+عَلَى أَيِّ شَيْءٍ اِعْتَمَدْتُ فِي الْعَدِّ؟|What was I relying on to count?
+وَالْآنَ مَاذَا فِي الْكُوخِ؟|And now what’s in the hut?
+
+24
+أَيْنَ اجْتَمَعْنَا آخِرَ مَرَّةٍ؟|Where did we last gather?
+مَا وَعْدُ فَاطِمَةَ لِي؟|What did Fatima promise me?
+وَمَا الَّذِي تَرَكَهُ عُمَرُ فِي الدَّفْتَرِ؟|What did Omar leave in his notebook?
+أَيَّةُ حِكَايَةٍ لَمْ تَنْتَهِ بَعْدُ؟|Which story hasn’t finished yet?
+هَلْ طَوَوْا الْحَصِيرَ كُلَّهُ؟|Did they roll up the whole mat?
+وَإِذَا عُدْتُ إِلَيْكُمْ؟|And when I come back to you all?`;function ft(e,o,t){return o.flatMap(a=>a.trim().split(`
+
+`).map(s=>{const h=s.split(`
+`).map(v=>v.split("|"));if(h.length!==19)throw Error("Incomplete evening in "+e+" "+h[0][0]);const[[n,r,i,l,d],w]=h,m=Number(n),p=tt(m,e),g=[0,3,6].map(v=>({ar:w[v],read:w[v+1],en:w[v+2]})),f=h.slice(2,10).map(([v,y])=>({ar:v,en:y})),H=h.slice(10,16).map(([v,y,I,F,Ee,Bt,Et,Ct,zt],Gt)=>({question:{ar:v,en:y},ar:[I,F,Ee].join(" "),en:Bt,choices:[I,F,Ee,Ct],swap:Number(Et),repair:zt,order:Ge(["0","1","2","3"],p+":"+Gt)})),[L,T,k]=h[16],S=Number(L)-1,U=f.map((v,y)=>y).filter(v=>v!==S&&!f[v].ar.includes(T)),E=t[m-1],R=E.claims,_={page:S,quote:T,goal:k,note:E,right:R?0:S,heading:R?"Witness account":"Find the line",options:Ge(R?[0,1,2]:[S,...Ge(U,p).slice(0,2)],p+":evidence")},Q=h.slice(17).map(([v,y,I,F,Ee])=>({ar:v,en:y,reply:I,meaning:F,consequence:Ee}));return{world:e,id:p,number:m,title:r,teller:i,listener:l,aim:d,words:g,pages:f,turns:H,proof:_,endings:Q}}))}const wa=`أَيْنَ نَقَلَ الْكَاتِبُ الرِّحْلَةَ إِلَى جُزْءٍ آخَرَ؟|وَعَدَنَا بِجَزِيرَةٍ، ثُمَّ أَحَالَنَا إِلَى كِتَابٍ آخَرَ.|He promised us an island and then referred us to another book.
+كَيْفَ عَرَفَ مَازِنٌ النِّهَايَةَ دُونَ أَنْ يَقْرَأَ كَلِمَةً أُخْرَى؟|كَانَ الْجَوَابُ فِي الرَّسْمِ. وَالرَّسْمُ فِي الْهَامِشِ.|The answer was in the drawing, and the drawing was in the margin.
+مَا الدَّلِيلُ عَلَى أَنَّ التَّعْلِيقَ مِنْ سَنَةِ النَّسْخِ؟|نَعْرِفُ عُمْرَ النُّكْتَةِ مِنْ تَارِيخِهَا.|We know the age of the joke from its date.
+مَا الَّذِي يَدُلُّ عَلَى أَنَّ حَامِدًا أَرَادَ مُوَاصَلَةَ الْكِتَابَةِ؟|مَنْ يَطْلُبُ وَرَقَةً أُخْرَى لَمْ يَفْرُغْ بَعْدُ.|Someone asking for another sheet hasn’t finished.
+مَتَى سَمِعَ رَفِيقٌ أَوَّلَ مَا دَلَّهُ عَلَى حَالِ الْحِبْرِ؟|سَمِعَ الطَّرْقَ قَبْلَ أَنْ يَعْرِفَ سَبَبَهُ.|He heard the tapping before he knew the cause.
+أَيْنَ نَقْرَأُ أَنَّ الْجِيرَانَ مَهَّدُوا الطَّرِيقَ؟|بَدَأَ الطَّرِيقُ بِاتِّفَاقٍ بَيْنَ جَارَيْنِ.|The road began with an agreement between neighbours.
+أَيْنَ طُبِعَ الِاسْمُ الثَّانِي؟|كَانَ أَحَدُ الِاسْمَيْنِ فِي الدَّاخِلِ وَالْآخَرُ عَلَى الْغِلَافِ.|One name was inside, the other on the cover.
+لِمَ كَانَ رَفْعُ الْيَدِ مُفِيدًا؟|مِنْ بَعِيدٍ يَرَى بَاسِلٌ الْيَدَ وَلَا يَسْمَعُ الْجَوَابَ.|From a distance Basil can see the hand but can’t hear the reply.
+أَيُّ حَرَكَةٍ دَلَّتْ دِيمَا عَلَى مَكَانِ الْبَحْثِ؟|لَمْ يَبْحَثْ فَوْقَ الرَّفِّ. بَحَثَ تَحْتَهُ.|He searched below the shelf instead of above it.
+أَيْنَ نَسْمَعُ مَا يَدُلُّ عَلَى ثِقَةِ الْمَرْأَةِ بِالصَّبِيِّ؟|عَرَفَتْ أَنَّهُ سَيَقْرَأُ الْكَلِمَةَ إِذَا أَمْهَلَتْهُ.|She knew he would read the word if she gave him time.
+أَيْنَ كَانَتْ قَدَمُ فَرَحَ حِينَ قَالَتْ «وَاحِدٌ»؟|بَدَأَتْ قَبْلَ الدَّرَجَةِ الْأُولَى.|She began before the first stair.
+مَا الَّذِي بَقِيَ بَعْدَ نُزُولِ الْمَاءِ؟|تَمَاسَكَتِ الْأَلْيَافُ. هَذِهِ بِدَايَةُ الْوَرَقَةِ.|The fibres held together. That’s the beginning of the sheet.
+أَيُّ سَطْرٍ كَتَبَهُ مَنْ حَمَلَ الْكِتَابَ؟|نَعْرِفُ مَا فَعَلَهُ الْكَاتِبُ وَلَا نَعْرِفُ اسْمَهُ.|We know what the writer did. We don’t know the name.
+مَا السَّبَبُ الَّذِي ذَكَرَتْهُ لَيْلَى لِسَمَاعِ النِّهَايَةِ أَوَّلًا؟|إِذَا اطْمَأَنَّتْ إِلَى النِّهَايَةِ تَفَرَّغَتْ لِلرِّحْلَةِ.|Once reassured about the ending she can give the journey her full attention.
+أَيُّ عِبَارَةٍ تَحْصُرُ الْعَدَدَ فِي بَابٍ وَاحِدٍ؟|لَوْ حَذَفْتُ كَلِمَةَ «هَذَا» لَضَاعَ جُزْءٌ مِنَ الْخَبَرِ.|If I removed the word “this”, a part of the report would be lost.
+أَيْنَ جَمَعَ إِلْيَاسُ السُّؤَالَيْنِ فِي عِبَارَةٍ وَاحِدَةٍ؟|الْخِلَافُ فِي السُّؤَالِ قَبْلَ أَنْ يَكُونَ فِي الْجَوَابِ.|The difference begins with the question, before the answer.
+أَيُّ سَطْرٍ يُبَيِّنُ لِمَ يَبْقَى شَخْصَانِ إِلَى هَذِهِ السَّاعَةِ؟|أَحَدُهُمَا يَقْرَأُ، وَالْآخَرُ يَبْحَثُ فِي الصُّنْدُوقِ.|One reads and the other searches the box.
+مَتَى تَرَكُوا الْكُتُبَ وَعَادُوا إِلَى الْمَائِدَةِ؟|ذَاقَتْ كُلُّ وَاحِدَةٍ مَا فِي قَدَحِهَا. هُنَا بَدَأَ الْجَوَابُ.|Each tasted what was in her own cup. That’s where the answer began.
+مَاذَا أَضَافَ هِشَامٌ إِلَى الرَّسْمِ صَبَاحًا؟|رَسَمَ نَفْسَهُ فِي الْمَكَانِ الَّذِي نَسِيَهُ هَانِي.|He drew himself in the spot that Hani had forgotten.
+كَيْفَ دَلَّتِ الْوَرَقَةُ الْقَدِيمَةُ عَبِيرَ عَلَى طَيِّ الْجَدِيدَةِ؟|بَقِيَتِ الثَّنَايَا فِي مَوَاضِعِهَا. هَذَا مَا احْتَاجَتْ إِلَيْهِ.|The folds remained in place. That was what she needed.
+أَيْنَ كَتَبَ بَاسِمٌ اعْتِرَافَهُ لِيَقْرَأَهُ الْمَارَّةُ؟|كَتَبَهُ عَلَى لَافِتَةِ الدُّكَّانِ. لَمْ يَبْقَ سِرًّا.|He wrote it on the stall sign. His secret was out.
+مَتَى عَرَفَ الْكَاتِبُ أَيَّ حِمَارٍ وَجَدَ التَّاجِرُ؟|ذَكَرَ الْكَاتِبُ لَوْنَ الشَّرِيطِ قَبْلَ أَنْ يَصِفَهُ التَّاجِرُ.|The scribe mentioned the colour of the ribbon before the merchant could describe it.
+مَتَى غَيَّرَتِ الطِّفْلَةُ طَرِيقَتَهَا فِي الْمُشَارَكَةِ؟|فِي الْمَرَّةِ الثَّانِيَةِ طَلَبَتِ الْإِذْنَ قَبْلَ أَنْ تَتَكَلَّمَ.|The second time she asked permission before speaking.
+كَيْفَ تَسْتَطِيعُ الضَّيْفَةُ أَنْ تَجْلِسَ طُولَ الصَّبَاحِ؟|تَقَاسَمَ الثَّلَاثَةُ عَمَلَ رِيمَا فِيمَا بَيْنَهُمْ.|The three shared Rima’s work between them.`.split(`
+`).map(e=>{const[o,t,a]=e.split("|");return{question:o,ar:t,en:a}}),ua=`1|The worst book I ever finished|Leen|Basim|Basim sold three copies. Tell him what made all three readers finish the same awful book.
+مُقَدِّمَةٌ|muqaddima|an introduction|فَصْلٌ|faṣl|a chapter|نِهَايَةٌ|nihāya|an ending
+وَضَعَتْ لِينُ عَلَى الْمِنْضَدَةِ ثَلَاثَ نُسَخٍ مِنْ كِتَابٍ وَاحِدٍ. كَانَتِ الْأَغْلِفَةُ جَدِيدَةً.|Leen laid three copies of one book on the table. The covers were new.
+قَالَتْ: «أَمَّا اسْمُهُ فَلَنْ أَقُولَهُ. اشْتَرَيْتُهُ لِأَنَّ بَاسِمًا قَالَ لِي إِنَّ نِهَايَتَهُ عَجِيبَةٌ.»|“I won’t tell you its name. I bought it because Basim told me its ending was astonishing.”
+قَرَأْتُ الْمُقَدِّمَةَ، وَفِيهَا أَنَّ الْبَطَلَ سَيَصِلُ إِلَى جَزِيرَةٍ لَا يَعْرِفُهَا أَحَدٌ.|I read the introduction. It said the hero would reach an island nobody knew.
+فِي الْفَصْلِ الْأَوَّلِ اشْتَرَى حَبْلًا. وَفِي الثَّانِي قَاسَهُ. وَفِي الثَّالِثِ قَاسَهُ مَرَّةً أُخْرَى.|In chapter one he bought a rope. In chapter two he measured it. In chapter three he measured it again.
+وَصَلْتُ إِلَى الْفَصْلِ الْعِشْرِينَ وَلَمْ يَصِلْ هُوَ إِلَى الْمِينَاءِ بَعْدُ.|I reached chapter twenty. He had yet to reach the harbour.
+وَفِي آخِرِ صَفْحَةٍ وَجَدْتُ خَطًّا صَغِيرًا تَحْتَ السَّطْرِ الْأَخِيرِ: «تَبْدَأُ الرِّحْلَةُ فِي الْجُزْءِ الثَّانِي.»|On the last page I found small print below the final line. “The journey begins in volume two.”
+أَعَرْتُ نُسْخَتِي لِجَارَتِي. فَأَخْرَجَتْ نُسْخَتَهَا وَنُسْخَةَ أُخْتِهَا. وَعَدَهُمَا بَاسِمٌ بِالنِّهَايَةِ نَفْسِهَا.|I offered to lend my copy to a neighbour. She produced her copy and her sister’s. Basim had promised them both the same ending.
+قَالَتْ لِينُ: «لَقَدْ صَدَقَ. قَرَأْنَا كِتَابًا كَامِلًا عَنْ حَبْلٍ. أَلَيْسَ هَذَا عَجِيبًا؟»|“He told the truth,” Leen said. “We read a whole book about a rope. Isn’t that astonishing?”
+كَمْ نُسْخَةً بِعْتُ؟|How many copies did I sell?|بِعْتَ|ثَلَاثَ|نُسَخٍ|You sold three copies.|1|عَشْرَ|One for Leen and one for each sister.
+مَا الَّذِي وَعَدْتُهُنَّ بِهِ؟|What did I promise them?|وَعَدْتَهُنَّ|بِنِهَايَةٍ|عَجِيبَةٍ|You promised them an astonishing ending.|2|حَزِينَةٍ|Basim never said it would be sad.
+إِلَى أَيْنَ كَانَ سَيَذْهَبُ الْبَطَلُ؟|Where was the hero supposed to go?|أَرَادَ|أَنْ يَصِلَ|إِلَى جَزِيرَةٍ|He wanted to reach an island.|2|إِلَى مَكْتَبَةٍ|The book is here. The hero wanted to go overseas.
+وَمَاذَا فَعَلَ بَدَلًا مِنْ ذَلِكَ؟|What did he do instead?|قَاسَ|الْحَبْلَ|مَرَّتَيْنِ|He measured the rope twice.|1|السَّفِينَةَ|There was no ship to measure yet.
+وَمَتَى أَبْحَرَ؟|When did he set sail?|لَمْ|يُبْحِرْ|فِي هَذَا الْجُزْءِ|He didn’t sail in this volume.|1|يَقِسْ|He did plenty of measuring.
+فَلِمَ أَتْمَمْنَ الْكِتَابَ؟|Then why did they finish it?|اِنْتَظَرْنَ|تِلْكَ|النِّهَايَةَ|They were waiting for that ending.|2|السَّفِينَةَ|They were waiting for Basim’s promise.
+6|تَبْدَأُ الرِّحْلَةُ|Which words put the voyage in another volume?
+هَلْ وَصَلَ الْجُزْءُ الثَّانِي؟|Has the second volume arrived?|نَعَمْ. اِسْمُهُ «الْعُقْدَةُ».|Yes. It’s called The Knot.|Basim ties a short piece of string around the two volumes.
+مَا طُولُ الْحَبْلِ؟|How long is the rope?|لَا أَعْرِفُ. لَمْ أُتِمَّ الْكِتَابَ.|I don’t know. I never finished the book.|Basim turns back to chapter two and borrows Leen’s ruler.
+
+2|He fell asleep in the story|Mazin|Nadim|Nadim thinks a sleeping reader misses everything. Show him how Mazin found the rest of the tale.
+نَوْمٌ|nawm|sleep|صَوْتٌ|ṣawt|a voice|بَقِيَّةٌ|baqiyya|the rest
+قَرَأَ مَازِنٌ لَنَا حِكَايَةَ رَجُلٍ يَبْحَثُ عَنْ نَعْلِهِ فِي السُّوقِ. كَانَ النَّهَارُ طَوِيلًا.|Mazin read us a tale about a man looking for his sandal in the market. It had been a long day.
+وَصَلَ إِلَى قَوْلِ الرَّجُلِ: «وَجَدْتُ الْيُمْنَى فَأَيْنَ...» ثُمَّ وَضَعَ رَأْسَهُ عَلَى ذِرَاعِهِ.|He got as far as “I’ve found the right one. Where is…” and rested his head on his arm.
+أَخَذَتْ رُبَى الْكِتَابَ مِنْ يَدِهِ. وَسَمِعْنَا بَعْدَ لَحْظَةٍ صَوْتَ تَنَفُّسِهِ الْمُنْتَظِمِ.|Ruba took the book from his hand. A moment later we heard his steady breathing.
+قَرَأَتْ رُبَى بَقِيَّةَ الْحِكَايَةِ. وَجَدَ الرَّجُلُ نَعْلَهُ الْيُسْرَى فِي سَلَّةِ بَائِعِ الْبَصَلِ.|Ruba read the rest. The man found his left sandal in the onion seller’s basket.
+بَعْدَ ذَلِكَ أَعَادَتِ الْكِتَابَ إِلَى يَدِ مَازِنٍ مَفْتُوحًا عِنْدَ السَّطْرِ الَّذِي تَوَقَّفَ فِيهِ.|Then she put the book back in Mazin’s hand, open at the line where he’d stopped.
+اِسْتَيْقَظَ وَقَالَ: «الْيُسْرَى؟» فَضَحِكْنَا. قَالَ: «لَا بَأْسَ. أَعْرِفُ أَنَّهَا فِي سَلَّةِ الْبَصَلِ.»|He woke and said, “The left one?” We laughed. “Never mind. I know it’s in the onion basket.”
+اِعْتَرَضَ نَدِيمٌ: «لَا يَقْرَأُ النَّائِمُ!» قَالَ مَازِنٌ: «صَحِيحٌ. وَلَكِنِّي حِينَ اسْتَيْقَظْتُ رَأَيْتُ شَيْئًا.»|“A sleeping man can’t read!” Nadim objected. “True,” said Mazin. “But when I woke up I saw something.”
+كَانَتْ رُبَى تَرْسُمُ فِي الْهَامِشِ سَلَّةً وَفِيهَا ثَلَاثُ بَصَلَاتٍ وَنَعْلٌ.|Ruba was drawing a basket in the margin. In it were three onions and a sandal.
+مَنْ بَدَأَ الْقِرَاءَةَ؟|Who started reading?|بَدَأَ|مَازِنٌ|الْحِكَايَةَ|Mazin began the story.|1|نَدِيمٌ|Nadim raised an objection later.
+عِنْدَ أَيِّ كَلِمَةٍ نَامَ؟|At which word did he fall asleep?|نَامَ|عِنْدَ|«فَأَيْنَ»|He fell asleep at “Where is”.|2|«الْيُسْرَى»|The missing word came after the nap.
+مَنْ أَتَمَّ الْحِكَايَةَ؟|Who finished the story?|قَرَأَتْ|رُبَى|الْبَقِيَّةَ|Ruba read the rest.|1|لِينُ|It was the same person who drew the basket.
+هَلْ قَلَبَ الصَّفْحَةَ؟|Did he turn the page?|بَقِيَتِ|الصَّفْحَةُ|مَفْتُوحَةً|The page stayed open.|2|مُغْلَقَةً|Ruba left it open at the same place.
+فَمَاذَا رَأَى؟|Then what did he see?|رَأَى|رَسْمًا|فِي الْهَامِشِ|He saw a drawing in the margin.|1|جَوَابًا مَكْتُوبًا|There were pictures instead of a written answer.
+أَقَرَأَ وَهُوَ نَائِمٌ؟|Did he read in his sleep?|عَرَفَ النِّهَايَةَ|بَعْدَ|الْاِسْتِيقَاظِ|He learnt the ending after waking.|1|قَبْلَ|The drawing was there when he woke.
+8|تَرْسُمُ فِي الْهَامِشِ|Which page explains why Mazin didn’t need to read another word?
+فَهَلْ تُعَدُّ هَذِهِ قِرَاءَةً؟|Does that count as reading?|قِرَاءَةُ صُورَةٍ، نَعَمْ.|Reading a picture, yes.|Nadim writes a new entry for pictures in his catalogue.
+أَيْنَ نَعْلُكَ يَا نَدِيمُ؟|Where’s your sandal, Nadim?|مَكَانَهَا. لَمْ أَنَمْ بَعْدُ.|Where it belongs. I haven’t slept yet.|Nadim puts both feet firmly under his chair.
+
+3|A joke in a margin|Amir|Farah|Amir found a joke after ninety years. Let Farah hear the rule before the exception.
+هَامِشٌ|hāmish|a margin|قَاعِدَةٌ|qāʿida|a rule|اِسْتِثْنَاءٌ|istithnāʾ|an exception
+عَثَرَ أَمِيرٌ عَلَى كِتَابٍ صَغِيرٍ عَنْ آدَابِ الْقِرَاءَةِ. قَدْ مَضَتْ تِسْعُونَ سَنَةً عَلَى نَسْخِهِ.|Amir came across a small book on reading etiquette. Ninety years had passed since it was copied.
+كَانَ عَلَى غِلَافِهِ مِنَ الدَّاخِلِ جَدْوَلٌ بِأَسْمَاءِ الْقُرَّاءِ. وَقَدْ مَلَؤُوا ثَلَاثَ صَفَحَاتٍ.|Inside the cover was a list of readers. Their names filled three pages.
+فِي وَسَطِ الْكِتَابِ قَاعِدَةٌ كُتِبَتْ بِحِبْرٍ أَحْمَرَ، وَتَحْتَهَا خَطَّانِ أَسْوَدَانِ.|In the middle of the book a rule was written in red ink, with two black lines beneath.
+«لَا تَكْتُبْ فِي هَامِشِ كِتَابٍ اسْتَعَرْتَهُ.»|“Never write in the margin of a borrowed book.”
+وَعَلَى طَرَفِ الصَّفْحَةِ لَصِقَتْ قِطْعَةُ وَرَقٍ. رَفَعَهَا أَمِيرٌ قَلِيلًا فَظَهَرَ تَحْتَهَا خَطٌّ دَقِيقٌ.|A scrap of paper had stuck to the edge of the page. Amir lifted it slightly. Tiny handwriting appeared underneath.
+كَتَبَ أَحَدُهُمْ: «أُوَافِقُ.» وَكَتَبَ آخَرُ: «وَأَنَا أَيْضًا.»|Somebody had written “I agree.” Another had added “So do I.”
+وَفِي أَسْفَلِ الْهَامِشِ ثَلَاثَةُ أَسْمَاءٍ وَتَارِيخٌ يُوَافِقُ تَارِيخَ النَّسْخِ.|At the foot of the margin were three names and a date matching the date of copying.
+سَأَلْتُ عَنِ الثَّالِثِ. قَالَ أَمِيرٌ: «صَاحِبُ الْقَاعِدَةِ. كَتَبَ: أَحْسَنْتُمَا!»|I asked about the third. “The author of the rule,” Amir said. “He wrote, Well done, both of you!”
+مَا عُمْرُ الْكِتَابِ؟|How old is the book?|مَضَتْ|تِسْعُونَ سَنَةً|عَلَى نَسْخِهِ|It was copied ninety years ago.|1|تِسْعُ سَنَوَاتٍ|The date is nine decades ago.
+بِأَيِّ لَوْنٍ كُتِبَتِ الْقَاعِدَةُ؟|What colour was the rule?|كُتِبَتْ|بِحِبْرٍ|أَحْمَرَ|It was written in red ink.|2|أَسْوَدَ|The two lines beneath were black.
+مَاذَا مَنَعَتِ الْقَاعِدَةُ؟|What did the rule forbid?|مَنَعَتِ|الْكِتَابَةَ|فِي الْهَامِشِ|It forbade writing in the margin.|2|فِي الدَّفْتَرِ|The reader’s own notebook is fine.
+وَمَا رَأْيُ الْقَارِئِ الْأَوَّلِ؟|What did the first reader think?|كَتَبَ|الْأَوَّلُ|«أُوَافِقُ»|The first wrote “I agree.”|2|«أَعْتَرِضُ»|He agreed, in writing.
+وَهَلْ وَافَقَهُ الثَّانِي؟|Did the second reader agree with him?|كَتَبَ|الثَّانِي|«وَأَنَا أَيْضًا»|The second wrote “So do I.”|1|الْمُؤَلِّفُ|Save the author for the end.
+وَمَاذَا فَعَلَ صَاحِبُ الْقَاعِدَةِ؟|What did the author of the rule do?|كَتَبَ|فِي الْهَامِشِ|«أَحْسَنْتُمَا»|He wrote “Well done, both of you” in the margin.|1|فِي الْفِهْرِسِ|He broke his own rule.
+7|تَارِيخٌ يُوَافِقُ تَارِيخَ النَّسْخِ|What dates the comments to the year of the copy?
+هَلْ تُوَافِقِينَ؟|Do you agree?|أُوَافِقُ. وَلَنْ أَكْتُبَ ذَلِكَ.|I agree. I won’t put it in writing.|Farah laughs into her sleeve as she closes the book.
+أَيْنَ نَضَعُ التَّعْلِيقَ؟|Where shall we put a comment?|هُنَا، عَلَى وَرَقَتِي أَنَا!|Here, on my own paper!|Farah laughs and slips a loose sheet inside the cover.
+
+4|How to hold a pen|Yusra|Hamid|Five scribes offer five answers. Help Hamid find out which one fits his hand.
+قَلَمٌ|qalam|a pen|يَدٌ|yad|a hand|قَبْضَةٌ|qabḍa|a grip
+جَلَسَ حَامِدٌ بَيْنَ خَمْسَةٍ مِنَ النُّسَّاخِ. قَالَ: «غَدًا أَكْتُبُ أَوَّلَ رِسَالَةٍ لِي. كَيْفَ أُمْسِكُ الْقَلَمَ؟»|Hamid sat among five scribes. “Tomorrow I’m writing my first letter. How do I hold the pen?”
+قَالَ الْأَوَّلُ: «قَرِيبًا مِنْ رَأْسِهِ.» وَقَالَ الثَّانِي: «بَعِيدًا عَنْهُ، حَتَّى تَرَى مَا تَكْتُبُ.»|“Close to the tip,” said the first. “Far from it,” said the second, “so you can see what you write.”
+رَفَعَ الثَّالِثُ قَلَمَهُ مُسْتَقِيمًا. وَأَمَالَ الرَّابِعُ قَلَمَهُ حَتَّى كَادَ يَلْمَسُ الطَّاوِلَةَ.|The third held his pen upright. The fourth tilted his until it almost touched the table.
+وَقَالَ الْخَامِسُ: «بِيَدِكَ الْأُخْرَى.» وَكَانَ يَكْتُبُ بِيَدِهِ الْيُسْرَى.|“With your other hand,” said the fifth. He was writing with his left hand.
+أَخَذَ حَامِدٌ وَرَقَةً وَقَسَمَهَا خَمْسَةَ أَقْسَامٍ. كَتَبَ اسْمَهُ فِي كُلِّ قِسْمٍ مَرَّةً.|Hamid divided a sheet into five parts. He wrote his name once in each part.
+نَظَرَ إِلَى الْأَسْمَاءِ. لَمْ يَسْتَطِعْ أَنْ يَقْرَأَ ثَلَاثَةً مِنْهَا، وَتَشَابَهَ الْاِسْمَانِ الْآخَرَانِ.|He looked at his names. Three were illegible. The other two looked alike.
+قُلْتُ لَهُ: «هَلْ تَسْتَطِيعُ أَنْ تَكْتُبَ رِسَالَةً كَامِلَةً بِهَاتَيْنِ الطَّرِيقَتَيْنِ؟» فَجَرَّبَ.|“Could you write a whole letter both ways?” I asked. He tried.
+فِي آخِرِ الرِّسَالَةِ الْأُولَى فَرَكَ أَصَابِعَهُ. وَفِي آخِرِ الثَّانِيَةِ طَلَبَ وَرَقَةً أُخْرَى.|At the end of the first letter he rubbed his fingers. At the end of the second he asked for another sheet.
+كَمْ رَأْيًا سَمِعْتُ؟|How many opinions did I hear?|سَمِعْتَ|خَمْسَةَ|آرَاءٍ|You heard five opinions.|1|ثَلَاثَةَ|Five scribes all disagreed.
+مَا الْخِلَافُ الْأَوَّلُ؟|What was the first disagreement?|اِخْتَلَفَا|عَلَى مَكَانِ|الْقَبْضَةِ|They disagreed about where to grip.|2|الْوَرَقَةِ|The paper hadn’t appeared yet.
+وَمَا خَبَرُ الْخَامِسِ؟|And the fifth scribe?|كَتَبَ|بِيَدِهِ|الْيُسْرَى|He wrote with his left hand.|2|الْيُمْنَى|He used the other hand.
+كَمِ اسْمًا قَرَأْتُ؟|How many names could I read?|قَرَأْتَ|اسْمَيْنِ|فَقَطْ|You read just two names.|1|ثَلَاثَةَ أَسْمَاءٍ|Three were unreadable.
+مَاذَا فَعَلْتُ بَعْدَ الرِّسَالَةِ الْأُولَى؟|What did I do after the first letter?|فَرَكْتَ|أَصَابِعَكَ|بِيَدِكَ|You rubbed your fingers with your hand.|0|رَفَعْتَ|Your fingers were sore.
+وَأَيَّتُهُمَا أُجَرِّبُ غَدًا؟|Which should I try tomorrow?|جَرِّبِ|الطَّرِيقَةَ|الثَّانِيَةَ|Try the second method.|2|الْأُولَى|You wanted to carry on writing after the second.
+8|طَلَبَ وَرَقَةً أُخْرَى|Where do you see a sign that Hamid could keep going?
+إِلَى مَنْ سَتَكْتُبُ؟|Who will you write to?|إِلَى أَصْحَابِ الْآرَاءِ الْخَمْسَةِ.|To the people with the five opinions.|Hamid draws five little hands on the envelope.
+هَلْ بَقِيَ حِبْرٌ؟|Is there any ink left?|نَعَمْ، عَلَى أَصَابِعِي.|Yes, on my fingers.|Hamid shows you the hand he hardly used. Even that one is blue.`,ma=`5|The day the ink froze|Rafiq|Nasma|Nasma sold nothing that day. Tell her how the quiet room managed without a single written note.
+حِبْرٌ|ḥibr|ink|بَرْدٌ|bard|cold|إِشَارَةٌ|ishāra|a sign
+وَصَلَ رَفِيقٌ مُبَكِّرًا إِلَى قَاعَةِ الْقِرَاءَةِ، وَكَانَ الْبَرْدُ شَدِيدًا حَتَّى إِنَّ الْمَاءَ تَجَمَّدَ فِي الْحَوْضِ.|Rafiq arrived early at the reading hall. It was so cold the water in the pool had frozen.
+مَدَّ قَلَمَهُ إِلَى الْمِحْبَرَةِ فَسَمِعَ صَوْتًا خَفِيفًا، كَأَنَّهُ يَطْرُقُ بَابًا صَغِيرًا.|He dipped his pen in the inkwell. There was a soft tap, as if he were knocking on a tiny door.
+حَاوَلَ مَرَّةً أُخْرَى. كَانَ الْحِبْرُ قَدْ تَجَمَّدَ أَيْضًا. وَفِي هَذِهِ الْقَاعَةِ لَا يَتَكَلَّمُ أَحَدٌ.|He tried again. The ink had frozen too. And nobody speaks in this hall.
+أَرَادَتْ لِينُ مُعْجَمًا. فَأَشَارَتْ إِلَى أَكْبَرِ كِتَابٍ عَلَى الرَّفِّ. فَأَعْطَاهَا بَاسِلٌ أَطْلَسًا.|Leen wanted a dictionary. She pointed to the biggest book on the shelf. Basil handed her an atlas.
+فَتَحَتْهُ عِنْدَ خَرِيطَةِ الْبِلَادِ، وَوَضَعَتْ إِصْبَعَهَا عَلَى كَلِمَةٍ لَمْ تَفْهَمْهَا.|She opened it to a map of the country and put her finger on a word she didn’t understand.
+رَفَعَ بَاسِلٌ كَتِفَيْهِ. رَفَعَتْ لِينُ كَتِفَيْهَا. فَجَاءَ بِالْمُعْجَمِ.|Basil shrugged. So did Leen. He fetched the dictionary.
+وَحِينَ ذَابَ الْحِبْرُ عِنْدَ الظُّهْرِ كَانَ كُلُّ وَاحِدٍ يَقْرَأُ الْكِتَابَ الَّذِي أَرَادَهُ.|By the time the ink thawed at noon, everyone was reading the book they wanted.
+وَحْدَهُ رَفِيقٌ بَقِيَ عِنْدَ الْمِحْبَرَةِ. كَانَ يُحَاوِلُ أَنْ يَطْلُبَ بِالْإِشَارَةِ كِتَابًا عَنِ الْإِشَارَاتِ.|Only Rafiq was left by the inkwell. He was trying to ask in signs for a book about signs.
+لِمَ لَمْ يَشْتَرِ أَحَدٌ وَرَقًا؟|Why didn’t anyone buy paper?|تَجَمَّدَ|الْحِبْرُ|مِنَ الْبَرْدِ|The ink froze in the cold.|1|الْوَرَقُ|The pen tapped the ink.
+أَمَا كَانَ فِي وُسْعِهِمُ الْكَلَامُ؟|Couldn’t they just speak?|لَا يَتَكَلَّمُونَ|فِي|الْقَاعَةِ|They don’t speak in the hall.|2|السُّوقِ|The quiet rule belongs to the reading hall.
+مَاذَا طَلَبَتْ لِينُ؟|What did Leen ask for?|أَرَادَتْ|لِينُ|مُعْجَمًا|Leen wanted a dictionary.|2|أَطْلَسًا|The atlas came by mistake.
+بِمَ جَاءَ بَاسِلٌ أَوَّلًا؟|What did Basil fetch first?|جَاءَ|بِكِتَابٍ|فِيهِ خَرَائِطُ|He brought a book of maps.|2|فِيهِ قَصَائِدُ|She opened a map of the country.
+كَيْفَ أَوْضَحَتْ مَا تُرِيدُ؟|How did she make herself clear?|أَشَارَتْ|إِلَى|كَلِمَةٍ|She pointed to a word.|2|مِحْبَرَةٍ|She needed to look up a word.
+وَمَاذَا أَرَادَ رَفِيقٌ؟|And what did Rafiq want?|طَلَبَ|كِتَابًا|عَنِ الْإِشَارَاتِ|He asked for a book about signs.|2|عَنِ الْبَرْدِ|He wanted to learn the method he was using.
+2|كَأَنَّهُ يَطْرُقُ بَابًا صَغِيرًا|Where is the first audible clue about the ink?
+هَلْ تَبِيعِينَ ذَلِكَ الْكِتَابَ؟|Do you sell that book?|لَا، وَلَكِنِّي أَبِيعُ الْوَرَقَ لِمَنْ يَرْسُمُهُ.|No, but I sell the paper to its illustrator.|Nasma leaves the illustrator a note with no words on it.
+مَتَى عَادَ الْبَيْعُ؟|When did customers come back?|فِي الْغَدِ. جَاءَ رَفِيقٌ يَطْلُبُ مِحْبَرَةً.|The next day. Rafiq came in for an inkwell.|Nasma wraps the inkwell in a tiny woollen scarf.
+
+6|The mistake that became a road|Hani|Hisham|The map and the road agree today. Tell Hisham which came first, then leave a note for Siham.
+خَرِيطَةٌ|kharīṭa|a map|مَمَرٌّ|mamarr|a passage|خَطَأٌ|khaṭaʾ|a mistake
+لِهَانِي خَرِيطَتَانِ لِلْمَدِينَةِ، بَيْنَهُمَا عِشْرُونَ سَنَةً. فِي كُلٍّ مِنْهُمَا مَمَرٌّ ضَيِّقٌ خَلْفَ الْمَكْتَبَةِ.|Hani has two maps of the city, twenty years apart. Both show a narrow passage behind the library.
+حِينَ رَسَمَ صَاحِبُ الْخَرِيطَةِ الْأُولَى ذَلِكَ الْخَطَّ كَانَ فِي الْمَكَانِ جِدَارٌ لَا بَابَ فِيهِ.|When the maker of the first map drew that line, a wall with no door stood there.
+وَصَلَ أَوَّلُ مُسَافِرٍ إِلَى الْجِدَارِ، ثُمَّ عَادَ إِلَى الدُّكَّانِ وَطَلَبَ خَرِيطَةً أُخْرَى.|The first traveller reached the wall, went back to the shop and asked for another map.
+وَصَلَ الثَّانِي فَطَرَقَ بَابَ الْجَارِ. وَصَلَ الثَّالِثُ وَفِي يَدِهِ رِسَالَةٌ إِلَى صَاحِبِ الْجِدَارِ.|The second knocked next door. The third arrived carrying a letter for the owner of the wall.
+وَبَعْدَ عَامٍ كَانَ الْجَارُ يَفْتَحُ بَابَهُ كُلَّ صَبَاحٍ وَيَقُولُ: «الطَّرِيقُ مِنْ هُنَا!»|A year later the neighbour opened his door every morning and called, “This way!”
+صَارَ النَّاسُ يَمُرُّونَ فِي فِنَائِهِ. وَقَدْ تَعِبَ مِنْ نَقْلِ مَقْعَدِهِ كُلَّمَا جَاءَ أَحَدٌ.|People began crossing his courtyard. He got tired of moving his chair each time somebody came.
+فَاتَّفَقَ مَعَ صَاحِبِ الْجِدَارِ عَلَى فَتْحِ مَمَرٍّ بَيْنَ الدَّارَيْنِ. وَعَادَ الْمَقْعَدُ إِلَى مَكَانِهِ.|He agreed with the owner of the wall to open a passage between the houses. The chair went back where it belonged.
+وَكَتَبَ رَاسِمُ الْخَرِيطَةِ الثَّانِيَةِ تَحْتَهَا: «لَمْ يَتَغَيَّرْ شَيْءٌ.»|Beneath the second map its maker wrote, “Nothing has changed.”
+كَمْ سَنَةً بَيْنَ الْخَرِيطَتَيْنِ؟|How many years separate the maps?|بَيْنَهُمَا|عِشْرُونَ|سَنَةً|Twenty years separate them.|1|ثَلَاثُونَ|Ten fewer years separate them.
+مَاذَا سَبَقَ الْمَمَرَّ؟|What came before the passage?|سَبَقَهُ|الْخَطُّ|عَلَى الْخَرِيطَةِ|The line on the map came first.|1|الْبَابُ|There was no door there yet.
+لِمَاذَا عَادَ الْمُسَافِرُ؟|Why did the traveller turn back?|وَجَدَ|جِدَارًا|بِلَا بَابٍ|He found a wall without a door.|1|بَيْتًا|It was the wall that blocked the way.
+مِنْ أَيْنَ مَرَّ النَّاسُ بَعْدَ ذَلِكَ؟|Where did the people go after that?|مَرُّوا|فِي|فِنَاءِ الْجَارِ|They crossed the neighbour’s courtyard.|2|قَاعَةِ الْقِرَاءَةِ|The neighbour kept moving his chair.
+مَنْ فَتَحَ الطَّرِيقَ؟|Who opened the route?|اِتَّفَقَ|صَاحِبَا الدَّارَيْنِ|عَلَى فَتْحِهِ|The two householders agreed to open it.|1|الْمُسَافِرَانِ|The travellers asked for help.
+فَهَلْ تَغَيَّرَتِ الْخَرِيطَةُ؟|So did the map change?|تَغَيَّرَ|الطَّرِيقُ|وَحْدَهُ|Only the road changed.|1|الْخَطُّ|The same line appears on both maps.
+7|فَتْحِ مَمَرٍّ بَيْنَ الدَّارَيْنِ|Which line shows the neighbours made it possible?
+مَاذَا نَكْتُبُ لِسِهَامَ؟|What shall we write to Siham?|اِبْحَثِي عَنِ الْمَقْعَدِ.|Look for the chair.|Hisham marks the chair beside the passage in his own copy.
+هَلْ نُصَحِّحُ الْخَرِيطَةَ الْأُولَى؟|Should we correct the first map?|نُضِيفُ التَّارِيخَ فَقَطْ.|We’ll just add the date.|Hisham leaves Siham a map with the opening date of the passage.
+
+7|Two words for one thing|Hana|both readers|The two readers have disagreed all week. Bring them one object they can both point to.
+مُعْجَمٌ|muʿjam|a dictionary|قَامُوسٌ|qāmūs|a dictionary|غِلَافٌ|ghilāf|a cover
+سَمِعْتُ سَحَرَ تَقُولُ لِنَدِيمٍ: «نَحْتَاجُ فِي هَذِهِ الْقَاعَةِ إِلَى مُعْجَمٍ.»|I heard Sahar say to Nadim, “We need a muʿjam in this room.”
+قَالَ نَدِيمٌ: «بَلْ نَحْتَاجُ إِلَى قَامُوسٍ. سَيَفْهَمُ الْقُرَّاءُ كَلِمَاتِهِمْ بِسُرْعَةٍ.»|“No,” said Nadim, “we need a qāmūs. Readers will understand their words quickly.”
+وَفِي كُلِّ يَوْمٍ كَانَ كُلٌّ مِنْهُمَا يَأْتِي بِسَبَبٍ جَدِيدٍ لِشِرَاءِ كِتَابِهِ أَوَّلًا.|Every day each brought a fresh reason to buy their book first.
+قَالَتْ سَحَرُ: «يَجِبُ أَنْ يَكُونَ فِيهِ مِثَالٌ لِكُلِّ كَلِمَةٍ.» كَتَبَ نَدِيمٌ: «مِثَالَانِ.»|Sahar said, “It should have an example for each word.” Nadim wrote down “Two examples”.
+وَفِي نِهَايَةِ الْأُسْبُوعِ أَرْسَلَ كُلٌّ مِنْهُمَا إِلَى بَاسِمٍ وَرَقَةً فِيهَا طَلَبُهُ.|At the end of the week each sent Basim a slip with an order.
+جَاءَ بَاسِمٌ بِكِتَابٍ وَاحِدٍ. عَلَى الْغِلَافِ كُتِبَ «قَامُوسٌ»، وَعَلَى الصَّفْحَةِ الْأُولَى «مُعْجَمٌ».|Basim came with one book. The cover said “qāmūs”. The first page said “muʿjam”.
+فَتَحَتْ سَحَرُ الْكِتَابَ عِنْدَ كَلِمَةِ «مِثَالٍ». وَجَدَتْ تَحْتَهَا جُمْلَتَيْنِ.|Sahar opened the book at the word “example”. Underneath she found two sentences.
+سَأَلَهُمَا بَاسِمٌ: «هَلْ أَحْمِلُ الْكِتَابَ الثَّانِيَ؟» قَالَا مَعًا: «لِمَاذَا؟»|“Shall I bring the second book?” Basim asked. “Why?” they said together.
+مَاذَا طَلَبَتْ سَحَرُ؟|What did Sahar ask for?|طَلَبَتْ|سَحَرُ|مُعْجَمًا|Sahar asked for a muʿjam.|2|أَطْلَسًا|She wanted help with words.
+وَنَدِيمٌ؟|And Nadim?|اِخْتَارَ|نَدِيمٌ|كَلِمَةَ «قَامُوسٍ»|Nadim chose the word qāmūs.|1|بَاسِمٌ|Basim received the order.
+كَمْ طَلَبًا وَصَلَ إِلَى الدُّكَّانِ؟|How many orders reached the shop?|وَصَلَ|طَلَبَانِ|إِلَى بَاسِمٍ|Two orders reached Basim.|1|طَلَبٌ وَاحِدٌ|One slip from each reader.
+وَكَمْ كِتَابًا وَصَلَ إِلَيْنَا؟|How many books reached us?|وَصَلَ|كِتَابٌ|وَاحِدٌ|One book arrived.|2|ثَانٍ|They declined the second book.
+أَيْنَ وَجَدْنَا الْكَلِمَتَيْنِ؟|Where did we find both words?|وَجَدْتُمَاهُمَا|فِي|الْكِتَابِ نَفْسِهِ|You found them in the same book.|2|رِسَالَتَيْنِ|The cover and first page settled it.
+وَمَاذَا يَعْنِي هَذَا؟|What does this mean?|اِتَّفَقْتُمَا|عَلَى|الْكِتَابِ|You agreed on the book.|2|الْاِسْمِ|Their names for it were different.
+6|وَعَلَى الصَّفْحَةِ الْأُولَى «مُعْجَمٌ»|Where is the second name printed?
+أَيَّ اسْمٍ نَكْتُبُ؟|Which name shall we write?|نَكْتُبُهُمَا مَعًا.|We’ll write them both.|The readers hand you two labels for the same shelf.
+وَأَيُّكُمَا يَبْدَأُ؟|Which of you goes first?|نَقْرَأُ مِنَ الْجَانِبَيْنِ.|We’ll read from either side.|They turn their chairs until they both face the book.
+
+8|Basil's other job|Leen|Nadim|Nadim wants Basil to lower his voice. Explain which habit he brought down from the tower.
+بُرْجٌ|burj|a tower|وَقْتٌ|waqt|time|هَمْسٌ|hams|a whisper
+قَالَتْ لِينُ إِنَّ بَاسِلًا يَسْتَطِيعُ أَنْ يَقُولَ «هُدُوءٌ» فَيَسْمَعَهُ كُلُّ مَنْ فِي السَّاحَةِ.|Leen says Basil can say “Quiet” and be heard by everyone in the courtyard.
+فِي أَوَّلِ أُسْبُوعٍ لَهُ فِي الْمَكْتَبَةِ سَأَلَهُ نَدِيمٌ عَنِ الْوَقْتِ. فَوَقَفَ بَاسِلٌ.|During Basil’s first week in the library, Nadim asked him the time. Basil stood up.
+فَتَحَ النَّافِذَةَ وَأَخَذَ نَفَسًا عَمِيقًا. أَسْرَعَتْ لِينُ وَوَضَعَتْ أَمَامَهُ وَرَقَةً.|He opened the window and took a deep breath. Leen hurried over and laid a sheet of paper before him.
+كَتَبَ عَلَيْهَا بِخَطٍّ مَلَأَ الصَّفْحَةَ كُلَّهَا: «الظُّهْرُ.»|In letters filling the entire sheet he wrote “Noon”.
+كَانَ قَبْلَ ذَلِكَ يَصْعَدُ بُرْجَ السُّوقِ كُلَّ يَوْمٍ لِيُعْلِنَ الْوَقْتَ لِلتُّجَّارِ.|He used to climb the market tower every day to announce the time to the traders.
+وَمِنْ فَوْقِ الْبُرْجِ كَانَ يَنْظُرُ إِلَى آخِرِ دُكَّانٍ. فَإِذَا رَفَعَ صَاحِبُهُ يَدَهُ سَكَتَ.|From the tower he watched the last shop. When its owner raised a hand, Basil stopped calling.
+وَفِي الْقَاعَةِ كَانَ يَنْظُرُ إِلَى آخِرِ مَقْعَدٍ. وَبَقِيَ الْمَقْعَدُ فَارِغًا إِلَى يَوْمِ أَمْسِ.|In the reading hall he watched the last seat. It remained empty until yesterday.
+جَلَسَ فِيهِ نَدِيمٌ وَرَفَعَ يَدَهُ. فَهَمَسَ بَاسِلٌ لِأَوَّلِ مَرَّةٍ: «شُكْرًا.»|Nadim sat there and raised his hand. For the first time Basil whispered “Thank you”.
+عَمَّ سَأَلْتُهُ؟|What did I ask him about?|سَأَلْتَهُ|عَنِ|الْوَقْتِ|You asked him about the time.|2|الْكِتَابِ|It was almost noon.
+لِمَ فَتَحَ النَّافِذَةَ؟|Why did he open the window?|أَرَادَ|أَنْ يُعْلِنَ|الْوَقْتَ|He wanted to announce the time.|1|أَنْ يَنْسَى|He wanted everyone to hear.
+وَمَاذَا كَتَبَ؟|What did he write?|كَتَبَ|كَلِمَةَ|«الظُّهْرِ»|He wrote “noon”.|2|«الْفَجْرِ»|The sun was high.
+أَيْنَ عَمِلَ مِنْ قَبْلُ؟|Where did he work before?|عَمِلَ|فَوْقَ|بُرْجِ السُّوقِ|He worked on the market tower.|1|تَحْتَ|He climbed up to call.
+مَا الْعَلَامَةُ الَّتِي انْتَظَرَهَا؟|What sign was he waiting for?|اِنْتَظَرَ|يَدًا|مَرْفُوعَةً|He waited for a raised hand.|2|مَكْتُوبَةً|The distant shopkeeper raised a hand.
+فَمَاذَا حَدَثَ أَمْسِ؟|So what happened yesterday?|هَمَسَ|بَاسِلٌ|أَخِيرًا|Basil finally whispered.|0|صَاحَ|Nadim gave the sign and Basil lowered his voice.
+6|فَإِذَا رَفَعَ صَاحِبُهُ يَدَهُ سَكَتَ|What made a hand in the air so useful?
+هَلْ سَمِعْتَهُ؟|Did you hear him?|سَمِعْتُهُ أَنَا وَحْدِي.|Only I heard him.|Nadim sits a little closer the next morning.
+هَلْ نَضَعُ عَلَامَةً هُنَا؟|Shall we put a sign here?|نَعَمْ، عَلَى آخِرِ مَقْعَدٍ.|Yes, on the last seat.|Nadim draws an open hand and pins it to the back of the seat.`,fa=`9|The blue one|Dima|Rafiq|The binder thinks a new cover will solve the problem. Tell him exactly which blue the visitor meant.
+أَزْرَقُ|azraq|blue|خَيْطٌ|khayṭ|a thread|عَلَامَةٌ|ʿalāma|a marker
+طَلَبَ زَائِرٌ مِنْ دِيمَا كِتَابًا قَرَأَهُ فِي صِغَرِهِ. لَمْ يَذْكُرِ اسْمَهُ وَلَا اسْمَ صَاحِبِهِ.|A visitor asked Dima for a book he had read as a child. He remembered neither its name nor its author’s.
+«مَاذَا تَذْكُرُ مِنْهُ؟» قَالَ: «كَانَ أَزْرَقَ. وَكُنْتُ أَعُودُ إِلَيْهِ كُلَّ خَمِيسٍ.»|“What do you remember about it?” “It was blue. I used to come back to it every Thursday.”
+أَخْرَجَتْ دِيمَا سَبْعَةَ كُتُبٍ زَرْقَاءَ. نَظَرَ إِلَيْهَا مِنْ بَعِيدٍ وَهَزَّ رَأْسَهُ.|Dima brought out seven blue books. He looked at them from a distance and shook his head.
+سَأَلَتْهُ: «أَكُنْتَ تَرَاهُ وَأَنْتَ وَاقِفٌ أَمْ جَالِسٌ؟» فَجَلَسَ عَلَى الْأَرْضِ.|“Did you see it standing up or sitting down?” she asked. He sat on the floor.
+وَمَدَّ يَدَهُ تَحْتَ الرَّفِّ الْأَوَّلِ. قَالَ: «كَانَ الطَّرَفُ الْأَزْرَقُ يَصِلُ إِلَى هُنَا.»|He reached under the lowest shelf. “The blue end used to hang down to here.”
+تَذَكَّرَتْ دِيمَا خَيْطًا أَزْرَقَ كَانَ الْأَطْفَالُ يَضَعُونَهُ عِنْدَ آخِرِ صَفْحَةٍ قَرَؤُوهَا.|Dima remembered a blue thread the children would place at the last page they had read.
+فِي دَفْتَرِ يَوْمِ الْخَمِيسِ وَجَدَتِ الْعُنْوَانَ. أَحْضَرَتْ كِتَابًا لَهُ غِلَافٌ بُنِّيٌّ.|She found the title in the Thursday register. She brought a book with a brown cover.
+فَتَحَهُ الرَّجُلُ فَظَهَرَ طَرَفُ الْخَيْطِ. قَالَ: «سَأُتِمُّ هَذِهِ الصَّفْحَةَ الْيَوْمَ.»|He opened it and the end of the thread appeared. “I’ll finish this page today.”
+هَلْ عَرَفَ الزَّائِرُ الْعُنْوَانَ؟|Did the visitor know the title?|لَمْ|يَذْكُرِ|الْعُنْوَانَ|He couldn’t recall the title.|1|يَطْلُبِ|He was looking for a book whose name he had forgotten.
+كَمْ كِتَابًا عَرَضَتْ دِيمَا؟|How many books did Dima show him?|عَرَضَتْ|سَبْعَةَ|كُتُبٍ|She showed him seven books.|1|تِسْعَةَ|All seven covers were blue.
+أَيْنَ جَلَسَ؟|Where did he sit?|جَلَسَ|عَلَى|الْأَرْضِ|He sat on the floor.|2|الْمَقْعَدِ|He went down to a child’s height.
+أَيَّ يَوْمٍ ذَكَرَ؟|Which day did he mention?|ذَكَرَ|يَوْمَ|الْخَمِيسِ|He mentioned Thursday.|2|السَّبْتِ|Dima had a Thursday register.
+مَا لَوْنُ الْغِلَافِ إِذَنْ؟|So what colour was the cover?|كَانَ|الْغِلَافُ|بُنِّيًّا|The cover was brown.|2|أَزْرَقَ|The blue part hung down below the shelf.
+مَاذَا أَحْتَاجُ لِإِصْلَاحِهِ؟|What will I need to mend it?|اِحْفَظْ|ذَلِكَ|الْخَيْطَ الْأَزْرَقَ|Keep that blue thread.|2|الْغِلَافَ الْأَزْرَقَ|A new cover won’t help him find his place.
+5|مَدَّ يَدَهُ تَحْتَ الرَّفِّ الْأَوَّلِ|Which movement showed Dima where to look?
+هَلْ نَقْطَعُ الطَّرَفَ الطَّوِيلَ؟|Should we trim the long end?|بَلْ نَزِيدُهُ قَلِيلًا.|Let’s make it a little longer instead.|Rafiq sits on the floor to judge how far the thread should hang.
+أَيْنَ نَضَعُهُ بَعْدَ ذَلِكَ؟|Where should it go afterwards?|فِي يَدِ الزَّائِرِ.|In the visitor’s hand.|Rafiq waits for the reader to turn the page himself.
+
+10|A letter read to the wrong person|Adil|Mazin|Mazin wants to interrupt. Save the woman’s reply until he knows why she kept listening.
+رِسَالَةٌ|risāla|a letter|اِسْمٌ|ism|a name|خَاتِمَةٌ|khātima|a closing
+قَالَ عَادِلٌ: «عِنْدَنَا فِي آخِرِ الطَّرِيقِ اِمْرَأَتَانِ اسْمُ كُلِّ وَاحِدَةٍ مِنْهُمَا سَلْمَى.»|“At the end of our road,” Adil said, “two women are both called Salma.”
+جَاءَ صَبِيٌّ بِرِسَالَةٍ مَفْتُوحَةٍ. كَانَ قَدْ تَعَلَّمَ الْقِرَاءَةَ وَوَعَدَ أَخَاهُ أَنْ يَقْرَأَهَا لِسَلْمَى.|A boy came carrying an open letter. He had learnt to read and promised his brother to read it to Salma.
+وَقَفَ عِنْدَ الْبَابِ الْأَوَّلِ. وَجَلَسَتْ سَلْمَى عَلَى عَتَبَتِهَا تَسْمَعُ.|He stopped at the first door. Salma sat on the threshold to listen.
+«يَا خَالَتِي، لَقَدْ وَصَلَ قُمَاشُكِ الْأَخْضَرُ.» لَمْ تَكُنْ لِهَذِهِ الْمَرْأَةِ أُخْتٌ وَلَا قُمَاشٌ أَخْضَرُ.|“Dear Aunt, your green cloth has arrived.” This woman had neither a sister nor any green cloth.
+تَوَقَّفَ الصَّبِيُّ عِنْدَ كَلِمَةٍ طَوِيلَةٍ. اِنْتَظَرَتْهُ حَتَّى قَرَأَهَا، ثُمَّ قَرَأَ الْخَاتِمَةَ.|The boy stopped at a long word. She waited until he had read it. Then he read the closing.
+سَأَلَتْهُ: «أَهَذِهِ أَوَّلُ رِسَالَةٍ تَقْرَؤُهَا؟» قَالَ: «نَعَمْ. هَلْ أَخْطَأْتُ فِي كَلِمَةٍ؟»|“Is this the first letter you’ve read?” she asked. “Yes. Did I get a word wrong?”
+قَالَتْ: «أَخْطَأْتَ فِي الْبَابِ فَقَطْ. خَالَتُكَ تَسْكُنُ هُنَاكَ.» وَأَشَارَتْ إِلَى الْبَابِ الثَّانِي.|“Only the door was wrong. Your aunt lives there.” She pointed to the second door.
+وَسَمِعْتُهَا تَقُولُ لِجَارَتِهَا: «دَعِيهِ يَقْرَأْ إِلَى آخِرِ السَّطْرِ. سَيَصِلُ إِلَى الْكَلِمَةِ الطَّوِيلَةِ بِنَفْسِهِ.»|I heard her tell her neighbour, “Let him read to the end of the line. He’ll get through the long word himself.”
+أَكَانَ الْاِسْمُ خَطَأً؟|Was the name wrong?|كَانَ|الْاِسْمُ|صَحِيحًا|The name was right.|2|خَطَأً|Both women were called Salma.
+مَنْ كَانَ يَقْرَأُ؟|Who was reading?|قَرَأَ|صَبِيٌّ|لِسَلْمَى|A boy read to Salma.|1|عَادِلٌ|Adil watched and listened.
+مَاذَا وَصَلَ؟|What had arrived?|وَصَلَ|قُمَاشٌ|أَخْضَرُ|Green cloth arrived.|2|أَحْمَرُ|The aunt’s order was green.
+أَمَا قَاطَعَتْهُ؟|Didn’t she interrupt?|اِنْتَظَرَتْ|حَتَّى|الْخَاتِمَةِ|She waited until the closing.|2|الصَّبَاحِ|She listened until the letter ended.
+أَكَانَ يَقْرَأُ لِأَوَّلِ مَرَّةٍ؟|Was he reading for the first time?|كَانَتْ|أُولَى|رَسَائِلِهِ|It was his first letter.|1|آخِرَ|He soon had another reading ahead of him.
+وَأَيْنَ كَانَ الْخَطَأُ؟|Where was the mistake?|أَخْطَأَ|فِي|الْبَابِ|He went to the wrong door.|2|الْكَلِمَةِ|The long word came out right.
+8|سَيَصِلُ إِلَى الْكَلِمَةِ الطَّوِيلَةِ بِنَفْسِهِ|Where do you hear the woman’s faith in the boy?
+كَمْ مَرَّةً أَرَدْتَ أَنْ تُقَاطِعَنِي؟|How often did you want to interrupt me?|مُنْذُ السَّطْرِ الْأَوَّلِ!|Ever since the first line!|Mazin releases both hands from under his knees.
+أَتَقْرَأُ لِي رِسَالَتَكَ؟|Will you read me your letter?|إِلَى آخِرِ السَّطْرِ؟|To the end of the line?|Mazin chooses the chair on the threshold.
+
+11|Why Farah counts the stairs|Farah|Abir|Abir gets the same number in both directions. Show her exactly where Farah starts.
+دَرَجَةٌ|daraja|a step|بَسْطَةٌ|basṭa|a landing|عَدَدٌ|ʿadad|a count
+تَصْعَدُ فَرَحُ دَرَجَ الدَّارِ كُلَّ صَبَاحٍ وَتَعُدُّ الدَّرَجَاتِ بِصَوْتٍ مَسْمُوعٍ.|Every morning Farah climbs the stairs, counting the steps aloud.
+حِينَ تَصِلُ إِلَى الْبَسْطَةِ تَقُولُ: «إِحْدَى عَشْرَةَ.» وَحِينَ تَنْزِلُ تَجِدُ عَشْرًا فَقَطْ.|At the landing she says “Eleven.” Coming down she finds only ten.
+نَزَلَتْ عَبِيرُ مَعَهَا وَصَعِدَتْ. وَكَتَبَتْ فِي دَفْتَرِهَا: «عَشْرٌ فِي الْحَالَتَيْنِ.»|Abir went down and up with her and wrote, “Ten both ways.”
+فِي الْيَوْمِ التَّالِي تَبِعْتُ فَرَحَ مِنَ السُّوقِ. كَانَتْ تَحْمِلُ سَلَّةً ثَقِيلَةً فَوَضَعَتْهَا أَمَامَ الْبَابِ.|The next day I followed Farah from the market. She was carrying a heavy basket and set it down in front of the door.
+رَفَعَتْ قَدَمَهَا فَوْقَ عَتَبَةِ الْبَابِ وَقَالَتْ: «وَاحِدَةٌ.» ثُمَّ أَخَذَتِ السَّلَّةَ وَبَدَأَتِ الصُّعُودَ.|She lifted her foot over the threshold and said “One.” Then she took her basket and began to climb.
+وَحِينَ نَزَلَتْ كَانَتِ السَّلَّةُ فَارِغَةً. تَوَقَّفَتْ عِنْدَ الْبَابِ مِنَ الدَّاخِلِ.|When she came down the basket was empty. She stopped at the door, still inside.
+قُلْتُ لَهَا: «بَقِيَتْ لَكِ وَاحِدَةٌ.» فَنَظَرَتْ إِلَى قَدَمَيْهَا وَضَحِكَتْ.|“One left to go,” I told her. She looked down at her feet and laughed.
+مُنْذُ ذَلِكَ الْيَوْمِ تَبْدَأُ فَرَحُ الْعَدَّ عِنْدَ الْبَابِ وَتَقُولُ: «هَذِهِ لِلسَّلَّةِ.»|Ever since, Farah starts counting at the door and says, “This one is for the basket.”
+مَاذَا تَقُولُ فَرَحُ عِنْدَ الْبَسْطَةِ؟|What does Farah say at the landing?|تَقُولُ|«إِحْدَى|عَشْرَةَ»|She says “Eleven.”|0|تَكْتُبُ|Farah counts out loud.
+وَكَمْ عَدَدْتُ أَنَا؟|And how many did I count?|عَدَدْتِ|عَشْرَ|دَرَجَاتٍ|You counted ten steps.|1|تِسْعَ|It was ten in both directions.
+مَاذَا حَمَلَتْ عِنْدَ الْعَوْدَةِ؟|What did Farah carry home?|حَمَلَتْ|سَلَّةً|ثَقِيلَةً|She carried a heavy basket.|2|فَارِغَةً|It was empty later.
+أَيْنَ بَدَأَتِ الْعَدَّ؟|Where did she start counting?|بَدَأَتْ|عِنْدَ|الْعَتَبَةِ|She started at the threshold.|2|الْبَسْطَةِ|The landing is at the top.
+وَأَيْنَ تَوَقَّفَتْ عِنْدَ النُّزُولِ؟|Where did she stop on the way down?|تَوَقَّفَتْ|دَاخِلَ|الْبَيْتِ|She stopped inside the house.|1|خَارِجَ|She stopped before crossing the threshold.
+مَا الَّذِي زَادَ إِذَنْ؟|So what was extra?|عَدَّتْ|عَتَبَةَ|الْبَابِ|She counted the threshold.|1|مِقْبَضَ|The extra step was under her foot.
+5|فَوْقَ عَتَبَةِ الْبَابِ|Where was Farah’s foot when she said one?
+هَلْ تَحْمِلِينَ السَّلَّةَ؟|Will you carry the basket?|نَعَمْ، وَأَنْتِ تَعُدِّينَ يَا فَرَحُ.|Yes, while you count, Farah.|Abir lets Farah lead the way up.
+هَلْ نَضَعُ رَقْمًا هُنَا؟|Shall we put a number here?|صِفْرٌ. مِنْ هُنَا نَبْدَأُ.|Zero. We start here.|Abir draws a little circle beside the door.
+
+12|Paper that was once a shirt|Nasma|Salwa|Nasma kept a button from an old shirt. Explain the order of events so Salwa can label the samples.
+قَمِيصٌ|qamīṣ|a shirt|أَلْيَافٌ|alyāf|fibres|إِطَارٌ|iṭār|a frame
+وَضَعَتْ نَسْمَةُ زِرًّا أَبْيَضَ فَوْقَ وَرَقَةٍ. قَالَتْ: «كَانَ هَذَا الزِّرُّ يَوْمًا مَخِيطًا فِي هَذِهِ الْوَرَقَةِ.»|Nasma laid a white button on a sheet of paper. “This button used to be sewn to this very sheet.”
+كَانَ لِأَبِيهَا قَمِيصٌ قُطْنِيٌّ قَدِيمٌ. كُلَّمَا تَمَزَّقَ مَوْضِعٌ مِنْهُ رَقَعَتْهُ.|Her father had an old cotton shirt. Whenever it tore she patched it.
+فَلَمَّا لَمْ يَبْقَ لِلرُّقَعِ مَكَانٌ، نَزَعَتِ الْأَزْرَارَ وَغَسَلَتِ الْقَمِيصَ وَقَطَّعَتْهُ.|When there was no more room for patches, she removed the buttons, washed the shirt and cut it up.
+تَرَكَتِ الْقِطَعَ فِي الْمَاءِ. وَمَعَ الضَّرْبِ صَارَتْ خُيُوطُ الْقُطْنِ أَلْيَافًا دَقِيقَةً.|She soaked the pieces. As she beat the cotton threads they separated into fine fibres.
+حَرَّكَتِ الْأَلْيَافَ فِي الْحَوْضِ وَرَفَعَتْهَا بِإِطَارٍ عَلَيْهِ شَبَكَةٌ رَقِيقَةٌ.|She stirred the fibres in a vat and lifted them out on a frame with a fine mesh.
+تَسَاقَطَ الْمَاءُ وَبَقِيَتْ طَبَقَةٌ رَقِيقَةٌ. نَقَلَتْهَا إِلَى قِطْعَةِ قُمَاشٍ وَضَغَطَتْهَا.|Water dripped away, leaving a thin layer. She transferred it to a cloth and pressed it.
+وَبَعْدَ أَنْ جَفَّتِ الْوَرَقَةُ كَتَبَتْ عَلَيْهَا رِسَالَةً إِلَى أَبِيهَا.|When the sheet was dry she wrote a letter to her father on it.
+رَدَّ عَلَيْهَا بِسَطْرٍ وَاحِدٍ: «أَرْسِلِي الْأَكْمَامَ أَيْضًا. عِنْدِي كَلَامٌ كَثِيرٌ.»|His reply was one line. “Send the sleeves too. I’ve got a lot to say.”
+مِمَّ صُنِعَ الْقَمِيصُ؟|What was the shirt made of?|صُنِعَ|مِنَ|الْقُطْنِ|It was made of cotton.|2|الصُّوفِ|The shirt had cotton threads.
+مَاذَا نَزَعَتْ نَسْمَةُ أَوَّلًا؟|What did Nasma take off first?|نَزَعَتْ|نَسْمَةُ|الْأَزْرَارَ|Nasma removed the buttons.|2|الْأَكْمَامَ|The button on the paper was the first clue.
+أَيْنَ تَرَكَتِ الْقِطَعَ؟|Where did she leave the pieces?|تَرَكَتْهَا|فِي|الْمَاءِ|She left them in water.|2|الشَّمْسِ|The soaking came first.
+بِمَ رَفَعَتِ الْأَلْيَافَ؟|What lifted the fibres?|رَفَعَتْهَا|بِإِطَارٍ|عَلَيْهِ شَبَكَةٌ|She used a frame with a mesh.|1|بِقَلَمٍ|The pen came later.
+مَتَى كَتَبَتِ الرِّسَالَةَ؟|When did she write the letter?|كَتَبَتْهَا|بَعْدَ|جَفَافِ الْوَرَقَةِ|She wrote it after the paper dried.|1|قَبْلَ|Dry paper could take the ink.
+مَاذَا طَلَبَ أَبُوهَا؟|What did her father ask for?|طَلَبَ|الْأَكْمَامَ|أَيْضًا|He asked for the sleeves too.|1|الْأَزْرَارَ|He needed more space to write.
+6|تَسَاقَطَ الْمَاءُ وَبَقِيَتْ طَبَقَةٌ رَقِيقَةٌ|Where can Salwa see what remained when the water drained?
+أَيْنَ نَضَعُ الزِّرَّ؟|Where shall we put the button?|بِجَانِبِ الرِّسَالَةِ.|Beside the letter.|Salwa stitches a buttonhole in the sample cloth.
+مَا اسْمُ هَذِهِ الْوَرَقَةِ؟|What shall we call this sheet?|كُمُّ الْقَمِيصِ الْأَيْمَنُ.|The right sleeve.|Salwa leaves room for the left sleeve on the next shelf.`,pa=`13|The book that smells of smoke|Abir|Muna|Muna needs a label for a rescued book. Distinguish marks you can see from the story you imagine.
+دُخَانٌ|dukhān|smoke|أَثَرٌ|athar|a trace|دَلِيلٌ|dalīl|evidence
+وَضَعَتْ عَبِيرُ كِتَابًا عَلَى قِطْعَةِ قُمَاشٍ نَظِيفَةٍ. وَصَلَتْ إِلَيَّ رَائِحَةُ الدُّخَانِ قَبْلَ أَنْ أَقْتَرِبَ.|Abir laid a book on a clean cloth. I could smell smoke even before I came close.
+فِي طَرَفِ الْغِلَافِ بُقْعَةٌ سَوْدَاءُ، وَفِي وَسَطِ الصَّفْحَةِ الْأُولَى أَثَرُ كَفٍّ صَغِيرَةٍ.|A black stain marked the edge of the cover. A little handprint lay in the middle of the first page.
+وَوَجَدْنَا بَيْنَ الصَّفَحَاتِ قَلِيلًا مِنَ الدَّقِيقِ. فَقُلْتُ: «لَعَلَّ الْكِتَابَ كَانَ فِي مَخْبَزٍ.»|We found a little flour between the pages. “Perhaps the book was in a bakery,” I said.
+أَخَذَتْ عَبِيرُ قَلَمَهَا. قَالَتْ: «هَلْ أَكْتُبُ أَنَّ الْمَخْبَزَ احْتَرَقَ؟» فَتَرَدَّدْتُ.|Abir picked up her pen. “Shall I write that the bakery burned down?” I hesitated.
+فِي الْجَيْبِ الصَّغِيرِ دَاخِلَ الْغِلَافِ وَرَقَةٌ: «حَمَلْتُهُ إِلَى الْخَارِجِ قَبْلَ أَنْ يَصِلَ الْمَاءُ إِلَى الرَّفِّ.»|In the little pocket inside the cover was a note. “I carried it out before the water reached the shelf.”
+لَا اسْمَ عَلَى الْوَرَقَةِ، وَلَا تَارِيخَ. وَقَدْ يَكُونُ الْمَاءُ مِنَ الْمَطَرِ أَوْ مِنْ جَرَّةٍ مَكْسُورَةٍ.|No name or date appeared on the note. The water might have come from rain or a broken jar.
+قَالَتْ عَبِيرُ: «هَاتُوا لِي الْأَشْيَاءَ الَّتِي نَعْرِفُهَا.» فَوَضَعْتُ الْوَرَقَةَ إِلَى جَانِبِ الْكِتَابِ.|“Bring me the things we know,” Abir said. I set the note beside the book.
+قَسَمَتِ الْبِطَاقَةَ قِسْمَيْنِ. عَلَى الْيَمِينِ كَتَبَتْ «مَا وَجَدْنَاهُ»، وَعَلَى الْيَسَارِ «مَا نَسْأَلُ عَنْهُ».|She divided the label in two. On the right she wrote “What we found”. On the left, “What we wonder about”.
+مَا الرَّائِحَةُ؟|What’s that smell?|هَذِهِ|رَائِحَةُ|الدُّخَانِ|It’s the smell of smoke.|2|الْمَطَرِ|Rain is a possibility, not the smell.
+مَاذَا عَلَى الْغِلَافِ؟|What’s on the cover?|عَلَيْهِ|بُقْعَةٌ|سَوْدَاءُ|There’s a black stain on it.|2|خَضْرَاءُ|Look at the edge of the cover.
+هَلْ وُجِدَ شَيْءٌ بَيْنَ الصَّفَحَاتِ؟|Was anything found between the pages?|وَجَدْنَا|قَلِيلًا مِنَ|الدَّقِيقِ|We found some flour.|2|الْمِلْحِ|That was what suggested a bakery.
+فَهَلْ كَانَ الْكِتَابُ فِي مَخْبَزٍ؟|So was it in a bakery?|هَذَا|ظَنٌّ|فَقَطْ|That’s only a guess.|1|يَقِينٌ|A little flour cannot prove where the book was.
+مَاذَا ذَكَرَتِ الْوَرَقَةُ؟|What did the note mention?|ذَكَرَتِ|الْمَاءَ|وَالرَّفَّ|It mentioned water and a shelf.|1|النَّارَ|The smell came from the book. The note mentions water.
+أَنَكْتُبُ اسْمَ مَنْ حَمَلَهُ؟|Should we write down who carried it?|لَا نَعْرِفُ|اسْمَ|مَنْ حَمَلَهُ|We don’t know who carried it.|0|نَعْرِفُ|The note is unsigned.
+5|حَمَلْتُهُ إِلَى الْخَارِجِ|Which line comes from the person who carried the book?
+أَيْنَ نَضَعُ الْمَخْبَزَ؟|Where shall we put the bakery?|تَحْتَ الْأَسْئِلَةِ.|Under the questions.|Muna leaves room for a baker to add a note.
+وَالْكَفُّ الصَّغِيرَةُ؟|And the little hand?|نَرْسُمُ أَثَرَهَا كَمَا هُوَ.|We’ll trace the print as it is.|Muna traces the mark without guessing who left it.
+
+14|Who reads the last page first?|Ruba|Layla|Layla likes the ending first. Ruba will read anything you write to her. Give both sides a fair hearing.
+بِدَايَةٌ|bidāya|a beginning|مُفَاجَأَةٌ|mufājaʾa|a surprise|فَرِيقٌ|farīq|a side
+جَلَسْنَا عِنْدَ بَابِ غُرْفَةِ الشَّايِ. بَقِيَ الْكِتَابُ خَارِجَ الْبَابِ، وَدَخَلَتِ الْحِكَايَةُ مَعَنَا.|We sat at the tea-room door. The book stayed outside. The story came in with us.
+قَالَتْ لِينُ: «فِي أَوَّلِ الْحِكَايَةِ سَافَرَتْ فَتَاةٌ مَعَ أُخْتِهَا.» فَسَأَلَتْ لَيْلَى: «هَلْ عَادَتَا مَعًا؟»|“At the beginning a girl and her sister went on a journey,” Leen said. “Did they come home together?” Layla asked.
+قَالَتْ لِينُ: «إِذَا قُلْتُ لَكِ الْآنَ ذَهَبَتِ الْمُفَاجَأَةُ.» وَوَضَعَتْ كُوبَهَا عَنْ يَمِينِ الصِّينِيَّةِ.|“If I tell you now, there goes the surprise,” said Leen. She set her cup on the right of the tray.
+وَضَعَتْ لَيْلَى كُوبَهَا عَنِ الْيَسَارِ. «إِذَا عَرَفْتُ أَنَّهُمَا عَادَتَا أَسْتَطِيعُ أَنْ أَسْمَعَ الرِّحْلَةَ بِهُدُوءٍ.»|Layla put hers on the left. “If I know they made it home, I can listen to the journey in peace.”
+وَبَعْدَ قَلِيلٍ صَارَ عَنْ كُلِّ جَانِبٍ أَرْبَعَةُ أَكْوَابٍ. وَبَقِيَ كُوبُ رِيمَا فِي الْوَسَطِ.|Before long there were four cups on either side. Rima’s cup remained in the middle.
+سَأَلْنَاهَا: «مَعَ أَيِّ فَرِيقٍ أَنْتِ؟» قَالَتْ: «أَتَيْتُ بِالشَّايِ فَفَاتَتْنِي الْبِدَايَةُ.»|“Whose side are you on?” we asked. “I brought the tea and missed the beginning,” she said.
+فَأَعَادَتْ لِينُ الْجُمْلَةَ الْأُولَى. وَقَبْلَ أَنْ تَسْأَلَ لَيْلَى شَيْئًا قَالَتْ رِيمَا: «أَعَادَتَا مَعًا؟»|Leen repeated her first sentence. Before Layla could speak, Rima asked, “Did they come home together?”
+وَفِي صَمْتٍ دَفَعَتْ لَيْلَى كُوبَ رِيمَا إِلَى جَانِبِ كُوبِهَا.|Without a word Layla slid Rima’s cup next to her own.
+أَيْنَ تَرَكْنَا الْكِتَابَ؟|Where did we leave the book?|تَرَكْنَاهُ|خَارِجَ|الْغُرْفَةِ|We left it outside the room.|1|دَاخِلَ|The story alone went in.
+مَاذَا أَرَادَتْ لِينُ أَنْ تَحْفَظَ؟|What did Leen want to preserve?|أَرَادَتْ|أَنْ تَحْفَظَ|الْمُفَاجَأَةَ|She wanted to keep the surprise.|2|السِّرَّ|She meant to tell us eventually.
+وَلِمَ أَسْأَلُ عَنِ النِّهَايَةِ؟|Why do I ask for the ending?|تُرِيدِينَ|أَنْ تَسْمَعِي|بِهُدُوءٍ|You want to listen in peace.|2|بِسُرْعَةٍ|Layla has time for a story if she knows the ending.
+كَمْ كُوبًا عِنْدَ لِينٍ؟|How many cups were on Leen’s side?|كَانَ|عِنْدَهَا|أَرْبَعَةُ أَكْوَابٍ|She had four cups on her side.|2|خَمْسَةُ أَكْوَابٍ|The fifth cup moved the other way.
+مَا الَّذِي فَاتَ رِيمَا؟|What did Rima miss?|فَاتَتْهَا|بِدَايَةُ|الْحِكَايَةِ|She missed the beginning.|1|نِهَايَةُ|Nobody had told the ending.
+فَمَعَ مَنْ كَانَتْ؟|Whose side was she on?|سَأَلَتْ|سُؤَالَكِ|نَفْسَهُ|She asked the very same question as you.|1|سُؤَالَ لِينٍ|Layla and Rima both wanted to know who came home.
+4|أَسْتَطِيعُ أَنْ أَسْمَعَ الرِّحْلَةَ بِهُدُوءٍ|What reason did Layla give for wanting the ending?
+أَعَادَتَا مَعًا؟|Did they come home together?|نَعَمْ. هَذِهِ نِهَايَتِي أَنَا.|Yes. That’s my ending.|Layla offers to tell the middle while Leen is out fetching the book.
+مَا نَصِيبُ لِينٍ؟|What about Leen?|لَهَا أَنْ تَخْتَارَ الْبِدَايَةَ.|She can choose the beginning.|Layla keeps a place beside her on the step for Leen.
+
+15|Latif on the subject of camels|Latif|your notebook|Keep three points private. Write down the author, the count and its limits before hearing Ilyas.
+سِجِلٌّ|sijill|a register|شَاهِدٌ|shāhid|a witness|دُخُولٌ|dukhūl|entry
+أَغْلَقَ لَطِيفٌ بَابَ دَارِ الْمَحْفُوظَاتِ وَأَخْرَجَ سِجِلًّا ثَقِيلًا مِنْ دُرْجٍ سُفْلِيٍّ.|Latif closed the archive door and took a heavy register from a bottom drawer.
+«لَا تَنْقُلُوا عَنِّي شَيْئًا الْيَوْمَ. أُرِيدُ أَنْ تَسْمَعُوا الطَّرَفَ الْآخَرَ أَوَّلًا.»|“Tell nobody what I say today. First I want you to hear the other side.”
+فَتَحَ السِّجِلَّ عِنْدَ صَفْحَةٍ عَلَيْهَا خَتْمُ الْبَوَّابِ. كَانَتْ فِي الْهَامِشِ ثَلَاثَةُ رُسُومٍ صَغِيرَةٍ لِجِمَالٍ.|He opened a page bearing the gatekeeper’s seal. Three little drawings of camels filled the margin.
+قَرَأَ: «دَخَلَتْ مِنْ هَذَا الْبَابِ ثَلَاثَةُ جِمَالٍ قَبْلَ غُرُوبِ الشَّمْسِ.»|He read, “Three camels entered through this gate before sunset.”
+تَحْتَ السَّطْرِ كَتَبَ شَخْصٌ آخَرُ: «كَانَ فِي الْقَافِلَةِ ثَلَاثُونَ جَمَلًا.» وَلَمْ يُوَقِّعْ.|Below it another person had written “There were thirty camels in the caravan.” There was no signature.
+قَالَ لَطِيفٌ: «لِلْأَوَّلِ خَتْمٌ وَبَابٌ وَوَقْتٌ. أَمَّا الثَّانِي فَعِنْدَهُ عَدَدٌ فَقَطْ.»|“The first has a seal, a gate and a time,” Latif said. “The second has only a number.”
+سَأَلْتُهُ: «أَكَانَ فِي الْقَافِلَةِ ثَلَاثَةٌ فَقَطْ؟» فَأَغْلَقَ السِّجِلَّ وَقَالَ: «لَمْ أَقُلْ هَذَا.»|“Were there just three in the caravan?” I asked. He closed the register. “I didn’t say that.”
+وَلَمَّا سَأَلْتُ عَنِ الرُّسُومِ غَطَّى الْهَامِشَ بِكَفِّهِ. «هَذِهِ لَيْسَتْ مِنَ السِّجِلِّ.»|When I asked about the drawings he covered the margin with his hand. “These aren’t part of the register.”
+١. مَنْ وَضَعَ الْخَتْمَ؟|First point. Whose seal?|وَضَعَ|الْبَوَّابُ|خَتْمَهُ|The gatekeeper placed his seal.|1|لَطِيفٌ|Latif opened the register.
+وَمَنْ وَقَّعَ السَّطْرَ الثَّانِيَ؟|Who signed the second line?|لَا|تَوْقِيعَ|تَحْتَهُ|There’s no signature below it.|1|عَدَدَ|The number was there. The author was missing.
+٢. كَمْ جَمَلًا دَخَلَ؟|Second point. How many entered?|دَخَلَتْ|ثَلَاثَةُ|جِمَالٍ|Three camels entered.|1|أَرْبَعَةُ|The gatekeeper counted three.
+مَتَى حَدَثَ ذَلِكَ؟|When did that happen?|دَخَلَتْ|قَبْلَ|الْغُرُوبِ|They entered before sunset.|1|بَعْدَ|The seal refers to the earlier time.
+٣. مَا حُدُودُ الْخَبَرِ؟|Third point. What are the limits of the report?|ذَكَرَ|بَابًا|وَاحِدًا|It mentioned one gate.|2|ثَانِيًا|Only this gate is named.
+هَلْ نَعْرِفُ الْعَدَدَ الْكُلِّيَّ؟|Do we know the total?|لَا نَعْرِفُ|عَدَدَ جِمَالِ|الْقَافِلَةِ|We don’t know how many camels were in the caravan.|0|نَعْرِفُ|The whole caravan is a different question.
+4|مِنْ هَذَا الْبَابِ|Which phrase limits the count to a particular gate?
+أَطْوِي الصَّفْحَةَ.|I fold over the page.|ثَلَاثَةٌ عِنْدَ الْبَابِ. وَالْبَقِيَّةُ؟|Three at the gate. And the rest?|The folded corner covers the pencilled camels.
+أُبْقِي سَطْرًا فَارِغًا.|I leave a blank line.|هُنَا مَكَانٌ لِقَوْلِ إِلْيَاسَ.|There is room here for Ilyas’s account.|Your notebook stays closed until the other evening.
+
+16|Ilyas on the subject of camels|Ilyas|Leen|Leen wants the disagreement, not a verdict. Show her the difference between counting arrivals and counting the caravan.
+قَافِلَةٌ|qāfila|a caravan|بَوَّابَةٌ|bawwāba|a gateway|فَرْقٌ|farq|a difference
+لَمْ يَكُنْ لَطِيفٌ فِي السَّاحَةِ حِينَ فَتَحَ إِلْيَاسُ دَفْتَرَهُ. رَأَيْتُ فِي الْهَامِشِ جَمَلًا صَغِيرًا.|Latif was absent when Ilyas opened his notebook in the courtyard. I noticed a little camel in the margin.
+قَالَ إِلْيَاسُ: «سَأَلْتُ لَطِيفًا عَنِ الْقَافِلَةِ فَأَجَابَنِي عَنِ الْبَوَّابَةِ.»|“I asked Latif about the caravan,” Ilyas said, “and he answered me about the gate.”
+«أَعْرِفُ خَبَرَ الْجِمَالِ الثَّلَاثَةِ. أُصَدِّقُ الْبَوَّابَ. وَلَكِنْ مَاذَا كَانَ خَلْفَ التَّلِّ؟»|“I know about the three camels. I believe the gatekeeper. But what lay beyond the hill?”
+رَسَمَ تَلًّا وَبَابًا. وَضَعَ ثَلَاثَ حَصَيَاتٍ عِنْدَ الْبَابِ وَبَقِيَتْ يَدُهُ الْأُخْرَى مُغْلَقَةً.|He drew a hill and a gate. He put three pebbles at the gate and kept his other hand closed.
+«هَلْ فِي يَدِي حَصَاةٌ وَاحِدَةٌ أَمْ عَشْرٌ أَمْ لَا شَيْءَ؟» قُلْتُ: «لَا أَدْرِي.»|“Does my hand hold one pebble, ten or nothing?” “I don’t know,” I replied.
+قَالَ: «وَهَذَا هُوَ الْجَوَابُ الَّذِي أَطْلُبُهُ. لَا أَقُولُ إِنَّ عَدَدَ الْجِمَالِ ثَلَاثُونَ.»|“That’s the answer I wanted. I’m not saying there were thirty camels.”
+«أُرِيدُ أَنْ نَكْتُبَ تَحْتَ خَبَرِ الْبَوَّابِ سُؤَالًا عَنِ الْبَاقِينَ.»|“I want us to write a question about the rest beneath the gatekeeper’s report.”
+ثُمَّ فَتَحَ يَدَهُ. كَانَ فِيهَا قَلَمٌ صَغِيرٌ. وَقَبْلَ أَنْ يُغْلِقَ الدَّفْتَرَ رَسَمَ جَمَلًا ثَانِيًا.|He opened his hand. Inside was a little pencil. He drew a second camel before closing the notebook.
+عَمَّ سَأَلَ إِلْيَاسُ؟|What did Ilyas ask about?|سَأَلَ|عَنِ|الْقَافِلَةِ|He asked about the caravan.|2|الْبَابِ|The gate was Latif’s subject.
+وَعَمَّ أَجَابَ لَطِيفٌ؟|What did Latif answer about?|أَجَابَ|عَنِ|الْبَوَّابَةِ|He answered about the gate.|2|التَّلِّ|Ilyas drew the hill later.
+هَلْ شَكَّ إِلْيَاسُ فِي الْبَوَّابِ؟|Did Ilyas doubt the gatekeeper?|صَدَّقَ|إِلْيَاسُ|الْبَوَّابَ|Ilyas believed the gatekeeper.|0|كَذَّبَ|They agree on the arrivals.
+مَا مَعْنَى الْيَدِ الْمُغْلَقَةِ؟|What did the closed hand mean?|لَا نَعْرِفُ|مَا|خَلْفَ التَّلِّ|We don’t know what was beyond the hill.|0|نَعْرِفُ|He kept his hand closed to show uncertainty.
+هَلْ قَالَ إِنَّهَا ثَلَاثُونَ؟|Did he say there were thirty?|لَمْ يَقُلْ|إِنَّهَا|ثَلَاثُونَ|He didn’t claim there were thirty.|0|قَالَ|Ilyas refused to give a total.
+مَاذَا يُرِيدُ أَنْ يُضِيفَ؟|What does he want to add?|يُرِيدُ|أَنْ يُضِيفَ|سُؤَالًا|He wants to add a question.|2|عَدَدًا|A question leaves the answer open.
+2|سَأَلْتُ لَطِيفًا عَنِ الْقَافِلَةِ|Where does Ilyas put the two different questions side by side?
+هَلْ نَكْتُبُ السُّؤَالَ؟|Shall we write the question?|عَلَى وَرَقَةٍ مُنْفَصِلَةٍ.|On a separate sheet.|Leen leaves a question inside the cover without touching the original page.
+أَيُّهُمَا يَرْسُمُ الْجِمَالَ؟|Which one draws the camels?|لَدَيَّ سُؤَالٌ ثَانٍ. أَيُّهُمَا بَدَأَ؟|Here’s another question. Who started it?|Leen turns back through the registers looking for the oldest drawing.`,ga=`17|The voice in the wall|Amir|Huda|Huda wants to know what the reader behind the shelves reads every night. Bring the beginning and the end.
+رَفٌّ|raff|a shelf|مَفْقُودٌ|mafqūd|lost|صَاحِبٌ|ṣāḥib|an owner
+قَالَ أَمِيرٌ: «كُنْتُ أُرَتِّبُ الْكُتُبَ لَيْلًا، فَسَمِعْتُ مِنْ وَرَاءِ الرَّفِّ صَوْتًا يَقُولُ: مِلْعَقَةٌ صَغِيرَةٌ.»|“I was putting the books in order at night,” Amir said, “when a voice behind the shelf said, ‘One small spoon.’”
+وَبَعْدَ قَلِيلٍ قَالَ الصَّوْتُ: «خَيْطٌ أَزْرَقُ. خَاتَمٌ مِنْ نُحَاسٍ.» ثُمَّ سَكَتَ.|A little later the voice said, “Blue thread. A copper ring.” Then it stopped.
+وَفِي اللَّيْلَةِ الثَّانِيَةِ عَادَ إِلَى الْمِلْعَقَةِ، وَتَرَكَ الْخَيْطَ، وَأَضَافَ مِفْتَاحًا.|The second evening the reader went back to the spoon, skipped the thread and added a key.
+دُرْتُ حَوْلَ الْجِدَارِ. كَانَ فِي غُرْفَةِ الْحَارِسِ رَجُلٌ يَقْرَأُ لِامْرَأَةٍ تُرَتِّبُ صُنْدُوقًا.|I went around the wall. In the guard’s room a man was reading to a woman sorting a box.
+قُلْتُ: «أَيْنَ الْخَيْطُ؟» قَالَتْ: «أَخَذَتْهُ صَاحِبَتُهُ هَذَا الصَّبَاحَ. أَمِنْكَ ضَاعَ شَيْءٌ؟»|“Where’s the thread?” I asked. “Its owner collected it this morning. Have you lost something?”
+أَرَتْنِي دَفْتَرَ الْمَفْقُودَاتِ. عِنْدَ الْإِغْلَاقِ يُقَارِنَانِ مَا فِيهِ بِمَا فِي الصُّنْدُوقِ.|She showed me the lost property register. At closing time they compare what’s in it with what’s in the box.
+قُلْتُ: «مَا ضَاعَ مِنِّي شَيْءٌ.» خَرَجْتُ وَمَدَدْتُ يَدِي إِلَى جَيْبِي لِأَفْتَحَ بَابَ بَيْتِي.|“I haven’t lost anything,” I said. I went out and reached into my pocket to unlock my door.
+وَفِي اللَّيْلَةِ الثَّالِثَةِ سَمِعْتُ ذِكْرَ الْمِلْعَقَةِ وَالْخَاتَمِ فَقَطْ. أَمَّا الْمِفْتَاحُ فَفِي جَيْبِي.|The third night I heard only the spoon and the ring mentioned. The key was in my pocket.
+مِنْ أَيْنَ جَاءَ الصَّوْتُ؟|Where did the voice come from?|مِنْ|غُرْفَةِ|الْحَارِسِ|From the guard’s room.|2|النَّسْخِ|Amir went around the wall to check.
+بِأَيِّ شَيْءٍ بَدَأَ الْقَارِئُ؟|What did the reader begin with?|بَدَأَ|بِمِلْعَقَةٍ|صَغِيرَةٍ|He began with a small spoon.|1|بِوَرَقَةٍ|It was something for eating.
+مِنْ أَيِّ دَفْتَرٍ قَرَأَ؟|Which register did he read from?|قَرَأَ|دَفْتَرَ|الْمَفْقُودَاتِ|He read the lost property register.|2|الزُّوَّارِ|He read objects, not people’s names.
+أَمَامَ مَنْ قَرَأَ؟|Who was there as he read?|قَرَأَ|لِامْرَأَةٍ|تُرَتِّبُ الصُّنْدُوقَ|He read to a woman sorting the box.|2|تَكْتُبُ رِسَالَةً|She checked what was inside.
+لِمَ تَرَكَ الْخَيْطَ؟|Why did he skip the thread?|أَخَذَتْهُ|صَاحِبَتُهُ|صَبَاحًا|Its owner collected it in the morning.|2|لَيْلًا|The owner came before the evening reading.
+وَلِمَنْ كَانَ الْمِفْتَاحُ؟|And whose key was it?|كَانَ|الْمِفْتَاحُ|لِأَمِيرٍ|The key was Amir’s.|2|لِلْحَارِسِ|Who put it in his pocket at last?
+6|يُقَارِنَانِ|Which passage explains why two people stay so late?
+هَلْ فَقَدْتِ مِلْعَقَةً؟|Have you lost a spoon?|نَعَمْ، وَعَلَيْهَا حَرْفُ الْهَاءِ.|Yes, with the letter hāʾ on it.|Huda walks around the wall. That night the list begins with the ring.
+كَيْفَ نُعِيدُ الْخَاتَمَ؟|How can we return the ring?|نَسْأَلُ مَنْ فَقَدَهُ عَنْ لَوْنِهِ.|We ask whoever lost it what colour it is.|Huda posts a notice about a ring. She leaves out the word copper.
+
+18|A question nobody could look up|Hana|Sahar|Sahar has found a whole shelf on salt. Give her your view on a single grain and explain why.
+مِلْحٌ|milḥ|salt|حَبَّةٌ|ḥabba|one grain|حَسَاءٌ|ḥasāʾ|soup
+جَاءَتْ هَنَاءُ بِقَدَحَيْنِ مِنَ الْحَسَاءِ. وَضَعَتْ بَيْنَهُمَا حَبَّةً مِنَ الْمِلْحِ عَلَى وَرَقَةٍ سَوْدَاءَ.|Hana brought two cups of soup. Between them she put a grain of salt on black paper.
+قَالَتْ: «أَيُّ الْقَدَحَيْنِ أَحَقُّ بِهَذِهِ الْحَبَّةِ؟» خَرَجَتْ سَحَرُ لِتَبْحَثَ عَنْ كِتَابٍ عَنِ الْمِلْحِ.|“Which cup has more right to this grain?” she asked. Sahar went outside to find a book on salt.
+عَرَفْنَا مِنْهُ كَيْفَ يُجْمَعُ الْمِلْحُ، وَكَمْ كَانَ ثَمَنُهُ، وَأَيْنَ تَمُرُّ قَوَافِلُهُ.|From it we learnt how salt is gathered, what it used to cost and where its caravans travel.
+فِي كِتَابِ الطَّبْخِ وَجَدْنَا: «أَضِفْ مِنَ الْمِلْحِ مَا تُحِبُّ.» قَالَتْ سَحَرُ: «وَمَنْ أَنَا هُنَا؟»|In a cookbook we found “Add as much salt as you like.” “Who am I in this sentence?” Sahar asked.
+قَالَتْ هَنَاءُ: «هَذَا لِي وَذَاكَ لَكِ. أَنَا أُحِبُّ الْمِلْحَ. وَأَنْتِ؟» قَالَتْ: «قَلِيلًا.»|“This one’s mine and that one’s yours,” Hana said. “I like salt. And you?” “A little.”
+عُدْنَا إِلَى الْمَائِدَةِ وَذَاقَتْ كُلُّ وَاحِدَةٍ مِنْ قَدَحِهَا. قَالَتْ هَنَاءُ: «كَفَانِي.» وَمَدَّتْ سَحَرُ يَدَهَا إِلَى الْوَرَقَةِ.|Back at the table, each tried her own cup. “I’ve enough,” said Hana. Sahar reached for the paper.
+قُلْتُ: «عَجَبًا! أَتَطْلُبُ الْمِلْحَ مَنْ تُحِبُّ مِنْهُ الْقَلِيلَ؟» قَالَتْ: «ذُقْ مِنْ هُنَا.»|“How odd! Is the one who likes less salt asking for it?” I asked. “Try this one,” she said.
+كَانَ قَدَحُهَا بِلَا مِلْحٍ. فِي الْمَطْبَخِ قِدْرَانِ، وَلَمْ يَذْكُرْ كِتَابٌ وَاحِدٌ هَذَا.|Hers had no salt. There were two pots in the kitchen. Not one book mentioned that.
+عَمَّ سَأَلَتْ هَنَاءُ؟|What did Hana ask about?|سَأَلَتْ|عَنْ حَبَّةٍ|مِنَ الْمِلْحِ|She asked about a grain of salt.|2|مِنَ الْقَمْحِ|It was a seasoning.
+مَاذَا عَرَفْنَا مِنَ الْكِتَابِ الْأَوَّلِ؟|What did we learn from the first book?|عَرَفْنَا|طَرِيقَ|الْقَوَافِلِ|We learnt the caravan route.|2|الْمَطْبَخِ|This one was about the salt trade.
+وَلِمَنْ تَرَكَ كِتَابُ الطَّبْخِ الْأَمْرَ؟|Whom did the cookbook leave it up to?|تَرَكَ|الْأَمْرَ|لِلْقَارِئِ|It left it up to the reader.|2|لِلتَّاجِرِ|The instruction said “as you like”.
+أَيَّتُنَا تُحِبُّ الْمِلْحَ أَكْثَرَ؟|Which of us likes salt more?|هَنَاءُ|تُحِبُّهُ|أَكْثَرَ|Hana likes it more.|0|سَحَرُ|Separate taste from need.
+كَمْ قِدْرًا فِي الْمَطْبَخِ؟|How many pots were in the kitchen?|فِي الْمَطْبَخِ|قِدْرَانِ|اثْنَانِ|There were two pots in the kitchen.|1|قَدَحَانِ|The cups were on the table.
+فَمَنْ أَحَقُّ بِالْحَبَّةِ فِي رَأْيِكَ؟|So who deserves the grain in your view?|أَنْتِ،|لِأَنَّ حَسَاءَكِ|بِلَا مِلْحٍ|You, because your soup has no salt.|2|شَدِيدُ الْمُلُوحَةِ|Which cup had none at all?
+6|ذَاقَتْ|When did they leave the books and go back to the table?
+لِنَسْأَلْ أَوَّلًا مَنْ سَيَأْكُلُ.|Let’s ask the person eating first.|وَلْنَدَعْ لَهُ الْمِلْحَ.|And leave the salt for that person.|Sahar sets a tiny spoon beside the salt at each place.
+لِنَكْتُبْ عَلَى كُلِّ قِدْرٍ مَا فِيهَا.|Let’s label each pot with what’s in it.|سَأَكْتُبُ عَلَى هَذِهِ «بِلَا مِلْحٍ».|I’ll write “unsalted” on this one.|The next cook brings a third pot with a neatly written question mark.
+
+19|The night Hisham stayed on the roof|Hisham|Hani|Hani has the key. Let him work out why his careful search missed the one person left upstairs.
+سَطْحٌ|saṭḥ|a roof|مِفْتَاحٌ|miftāḥ|a key|سُلَّمٌ|sullam|a staircase
+رَسَمَ هِشَامٌ لِي بَابًا، وَرَسَمَ فَوْقَهُ سُلَّمًا. قَالَ: «هَذَا مَا نَسِيَهُ هَانِي.»|Hisham drew a door for me and a stair above it. “This is what Hani forgot.”
+فِي آخِرِ اللَّيْلِ جَمَعْتُ أَوْرَاقِي وَصَعِدْتُ لِأَرَى مَكَانَ الْقَمَرِ مِنْ فَوْقِ الْغُرْفَةِ الصَّغِيرَةِ.|Late at night I gathered my papers and went up to see the position of the moon from above the little room.
+أَمَّا هَانِي فَدَارَ عَلَى السَّطْحِ. عَدَّ الْكَرَاسِيَّ، وَرَدَّ كُلَّ كُرْسِيٍّ إِلَى مَكَانِهِ.|Hani went around the roof. He counted the chairs and put each one back where it belonged.
+وَجَدَ مِعْطَفِي فَحَمَلَهُ لِي. وَجَدَ مِصْبَاحِي فَحَمَلَهُ أَيْضًا. ثُمَّ أَقْفَلَ الْبَابَ وَنَزَلَ.|He found my coat and took it for me. He found my lamp and took that too. Then he locked the door and went down.
+نَسِيتُ أَنَّ الْبَابَ يُقْفَلُ. وَلَمَّا نَزَلْتُ مِنْ فَوْقِ الْغُرْفَةِ كَانَ هَانِي قَدْ عَادَ إِلَى بَيْتِهِ.|I forgot the door gets locked. By the time I came down from the top of the little room Hani had gone home.
+قَضَيْتُ اللَّيْلَ أَرْسُمُ الْقَمَرَ. وَعِنْدَ الْفَجْرِ رَسَمْتُ الْبَابَ وَالسُّلَّمَ وَكُرْسِيًّا خَالِيًا.|I spent the night drawing the moon. At dawn I drew the door and the stair and an empty chair.
+فَتَحَ هَانِي الْبَابَ صَبَاحًا وَمَعَهُ مِعْطَفِي وَمِصْبَاحِي. قَالَ: «هَلْ نَسِيتُ شَيْئًا؟»|Hani opened the door in the morning with my coat and lamp. “Did I forget anything?”
+أَضَفْتُ إِلَى الرَّسْمِ رَجُلًا فَوْقَ الْغُرْفَةِ. قُلْتُ: «وَاحِدًا فَقَطْ.»|I added a man on top of the little room to my drawing. “Just one.”
+أَيْنَ كَانَ هِشَامٌ؟|Where was Hisham?|كَانَ|فَوْقَ|الْغُرْفَةِ الصَّغِيرَةِ|He was on top of the little room.|1|دَاخِلَ|There was another stair.
+مَاذَا كَانَ يُرَاقِبُ؟|What was he watching?|كَانَ|يُرَاقِبُ|الْقَمَرَ|He was watching the moon.|2|الْبَابَ|He forgot about the door.
+مَاذَا عَدَدْتُ أَنَا؟|What did I count?|عَدَدْتَ|الْكَرَاسِيَّ|عَلَى السَّطْحِ|You counted the chairs on the roof.|1|الزُّوَّارَ|People were missing from the count.
+مَاذَا حَمَلْتُ مَعِي؟|What did I carry away?|حَمَلْتَ|مِعْطَفَهُ|وَمِصْبَاحَهُ|You carried his coat and lamp.|2|وَأَوْرَاقَهُ|He had his papers for drawing.
+وَمَا الَّذِي نَسِيَهُ هُوَ؟|What did he forget himself?|نَسِيَ|أَنَّ الْبَابَ|يُقْفَلُ|He forgot the door gets locked.|2|مَفْتُوحٌ|You had turned the key.
+وَأَنَا، مَنْ نَسِيتُ؟|And whom did I forget?|نَسِيتَ|صَاحِبَ|الْمِعْطَفِ|You forgot the owner of the coat.|2|الْمِفْتَاحِ|The person who held the key was you.
+8|رَجُلًا فَوْقَ|Which part of the drawing did he add in the morning?
+لِنَضَعْ جَرَسًا عِنْدَ السُّلَّمِ.|Let’s put a bell beside the stair.|سَأَقْرَعُهُ قَبْلَ أَنْ أَنْزِلَ.|I’ll ring it before I go down.|Hani waits for Hisham to answer the bell before closing up.
+اِصْعَدْ مَعَهُ مَرَّةً.|Go up with him once.|سَآخُذُ مِعْطَفِي أَيْضًا.|I’ll take my coat too.|The morning drawing now has two chairs above the little room.
+
+20|Mending an empty page|Abir|Rafiq|Rafiq has plenty of new paper. Explain why Abir spent a week saving an old blank sheet.
+وَرَقَةٌ|waraqa|a sheet|ثَنْيَةٌ|thanya|a fold|قَالَبٌ|qālab|a pattern
+جَاءَتْ عَبِيرُ بِوَرَقَةٍ مُمَزَّقَةٍ. قَالَتْ: «اِبْحَثْ عَنْ كَلِمَةٍ وَاحِدَةٍ.» قَلَبْتُهَا مَرَّتَيْنِ فَمَا وَجَدْتُ حَرْفًا.|Abir brought a torn sheet. “Look for a single word.” I turned it over twice and found not one letter.
+قَالَتْ: «قَضَيْتُ أُسْبُوعًا أَجْمَعُ قِطَعَهَا. وَفِي كُلِّ يَوْمٍ كَانَ رَفِيقٌ يُحْضِرُ لِي وَرَقَةً جَدِيدَةً.»|“I spent a week bringing the pieces together. Every day Rafiq brought me a fresh sheet.”
+وَضَعَتْهَا تَحْتَ ضَوْءِ الْمِصْبَاحِ. ظَهَرَتْ فِيهَا ثَنَايَا طَوِيلَةٌ وَقَصِيرَةٌ وَأَرْبَعَةُ ثُقُوبٍ.|She put it under the lamplight. Long and short folds appeared in it and four holes.
+قَالَتْ: «وَجَدْتُهَا فِي صُنْدُوقِ أَبِي. كَانَ يَصْنَعُ أَغْلِفَةً لِدَفَاتِرِ الصِّغَارِ مِنْ وَرَقَةٍ وَاحِدَةٍ.»|“I found it in my father’s box. He used to make covers for children’s notebooks out of a single sheet.”
+أَخَذَتْ وَرَقَةً مِنْ وَرَقِ رَفِيقٍ. وَضَعَتْهَا تَحْتَ الْقَدِيمَةِ وَنَقَلَتْ إِلَيْهَا مَوَاضِعَ الثَّنَايَا.|She took one of Rafiq’s sheets, slipped it under the old one and marked the positions of the folds on it.
+طَوَتْهَا، فَصَارَ لَهَا جَيْبَانِ. وَضَعَتْ فِي أَحَدِهِمَا دَفْتَرِي وَفِي الْآخَرِ أَوْرَاقِي.|She folded it. Now it had two pockets. She tucked my notebook in one and my papers in the other.
+مَرَّرَتْ خَيْطًا فِي الثُّقُوبِ وَرَبَطَتْهُ. قُلْتُ: «وَمَنْ عَلَّمَكِ هَذَا؟» قَالَتْ: «الْوَرَقَةُ.»|She threaded the holes and tied the string. “Who taught you this?” I asked. “The sheet.”
+فِي آخِرِ النَّهَارِ رَأَيْتُ عَلَى الرَّفِّ سَبْعَةَ أَغْلِفَةٍ جَدِيدَةٍ. وَفِي الصُّنْدُوقِ قَالَبٌ وَاحِدٌ.|At the end of the day I saw seven new covers on the shelf. And in the box, one pattern.
+كَمْ يَوْمًا عَمِلَتْ عَبِيرُ؟|How many days did Abir work?|عَمِلَتْ|سَبْعَةَ|أَيَّامٍ|She worked for seven days.|1|ثَلَاثَةَ|A whole week.
+مَا الَّذِي كُتِبَ عَلَى الْوَرَقَةِ؟|What was written on the sheet?|لَمْ|يُكْتَبْ عَلَيْهَا|شَيْءٌ|Nothing was written on it.|2|اِسْمُهَا|Neither side had a single letter.
+فَمَاذَا رَأَتْ فِي الضَّوْءِ؟|So what did she see in the light?|رَأَتْ|ثَنَايَا|وَثُقُوبًا|She saw folds and holes.|2|وَحُرُوفًا|Look for marks made without a pen.
+مَنْ صَنَعَ الْقَالَبَ؟|Who made the pattern?|صَنَعَهُ|أَبُو|عَبِيرَ|Abir’s father made it.|1|أَخُو|It came from her father’s box.
+وَمَاذَا صَنَعَتْ بِوَرَقِي؟|What did she make out of my paper?|صَنَعَتْ|أَغْلِفَةً|لِلدَّفَاتِرِ|She made notebook covers.|1|صَفَحَاتٍ|She made something that wraps around a book.
+فَلِمَ حَفِظَتِ الْقَدِيمَةَ؟|Why keep the old sheet, then?|لِتَحْفَظَ|طَرِيقَةَ|أَبِيهَا|To preserve her father’s method.|1|كِتَابَةَ|It was a lesson without words.
+5|مَوَاضِعَ الثَّنَايَا|Which line shows how the old sheet guided the new one?
+هَلْ تَتَعَلَّمُ الطَّيَّ مِنْهَا؟|Will you learn to fold from her?|سَآخُذُ مَعِي وَرَقَةً ثَامِنَةً.|I’ll take an eighth sheet with me.|Rafiq makes the next cover himself. The pockets end up on the outside.
+لِنَضَعِ الْقَالَبَ فِي غِلَافٍ.|Let’s put the pattern in a cover.|أَعْرِفُ مَنْ يَصْنَعُهُ.|I know who can make it.|Abir’s smallest cover goes back into her father’s box around the old sheet.`,ya=`21|The bookseller's confession|Basim|Ruba|Ruba wants a recommendation. Find something true to tell her about the book Basim sells most often.
+نُسْخَةٌ|nuskha|a copy|زَبُونٌ|zabūn|a customer|فِهْرِسٌ|fihris|a contents list
+قَلَبَ بَاسِمٌ لَافِتَةَ الدُّكَّانِ إِلَى جِهَةِ «مُغْلَقٌ». وَقَالَ لِي: «أَتَعْرِفُ كِتَابَ الْحَبْلِ؟»|Basim turned his stall sign to “Closed”. “You know the book about the rope?” he asked.
+قُلْتُ: «أَيَعْرِفُ أَحَدٌ هُنَا كِتَابًا غَيْرَهُ؟» قَالَ: «بِعْتُ مِنْهُ هَذَا الشَّهْرَ أَرْبَعِينَ نُسْخَةً.»|“Does anyone here know any other book?” I said. “I’ve sold forty copies this month,” he replied.
+«وَكُلَّمَا سَأَلَنِي زَبُونٌ عَنْ كِتَابٍ قُلْتُ: خُذْ هَذَا. وَالْحَقُّ أَنِّي لَمْ أُتِمَّهُ قَطُّ.»|“Whenever a customer asks me for a book I say, ‘Take this one.’ The truth is I’ve never finished it.”
+فَتَحَ نُسْخَتَهُ. كَانَ فِي أَوَّلِهَا فِهْرِسٌ عِنْدَ كُلِّ عُنْوَانٍ فِيهِ اِسْمٌ بِقَلَمِ الرَّصَاصِ.|He opened his copy. At the front was a contents list with a name pencilled beside each heading.
+قَالَ: «قَرَأْتُ الْفَصْلَ الْأَوَّلَ. فَلَمَّا بَلَغْتُ الثَّانِي جَاءَ نَجَّارٌ فَقَرَأَهُ لِي وَبَيَّنَ لِي الْخَطَأَ فِي الْقِيَاسِ.»|“I read the first chapter. Just as I got to the second, a carpenter came by, read it to me and showed me the error in the measurement.”
+وَعِنْدَ الثَّالِثِ رَسَمَ لِي بَحَّارٌ عُقْدَةً. وَعِنْدَ الرَّابِعِ جَاءَتْ خَيَّاطَةٌ مَعَهَا خَيْطٌ.|At the third a sailor drew me a knot. At the fourth a seamstress brought a piece of thread.
+قُلْتُ: «وَالْفَصْلُ الْأَخِيرُ؟» قَالَ: «سَمِعْتُهُ مِنْ ثَلَاثِ جَارَاتٍ فِي صَبَاحٍ وَاحِدٍ.»|“And the last chapter?” I asked. “I heard it from three neighbours in a single morning.”
+قَلَبَ اللَّافِتَةَ وَكَتَبَ: «كِتَابٌ قَرَأْتُ مِنْهُ فَصْلًا. وَقَرَأَ لِي الْحَيُّ مَا بَقِيَ.»|He turned the sign around and wrote, “A book I read one chapter of. The neighbourhood read me the rest.”
+أَيُّ كِتَابٍ يَبِيعُهُ كَثِيرًا؟|Which book does he sell so often?|يَبِيعُ|كِتَابَ|الْحَبْلِ|He sells the book about the rope.|2|الْخِيَاطَةِ|The seamstress came later.
+كَمْ نُسْخَةً بَاعَ هَذَا الشَّهْرَ؟|How many copies did he sell this month?|بَاعَ|أَرْبَعِينَ|نُسْخَةً|He sold forty copies.|1|عِشْرِينَ|He sold twice twenty.
+كَمْ فَصْلًا قَرَأَ بِنَفْسِهِ؟|How many chapters did he read himself?|قَرَأَ|فَصْلًا|وَاحِدًا|He read one chapter.|1|كِتَابًا|Other readers took over.
+مَا هَذِهِ الْأَسْمَاءُ فِي الْفِهْرِسِ؟|Whose are the names in the contents list?|هَذِهِ|أَسْمَاءُ|الْقُرَّاءِ|These are the readers’ names.|2|الْمُؤَلِّفِينَ|The visitors each took a turn.
+مَنْ وَجَدَ خَطَأً؟|Who spotted an error?|وَجَدَ|النَّجَّارُ|خَطَأً|The carpenter spotted an error.|1|الْبَحَّارُ|The reader of chapter two checked a measurement.
+هَلْ يَعْرِفُ النِّهَايَةَ؟|Does he know the ending?|سَمِعَهَا|مِنْ ثَلَاثِ|جَارَاتٍ|He heard it from three neighbours.|2|خَيَّاطَاتٍ|The person who brought the thread came alone.
+8|قَرَأَ لِي الْحَيُّ|Where did Basim write his confession for passers-by to read?
+هَلْ تُرِيدِينَ سَمَاعَ الْفَصْلِ الْأَوَّلِ؟|Would you like to hear the first chapter?|أُرِيدُ أَنْ أَسْمَعَهُ مِنْ بَاسِمٍ.|I want to hear it from Basim.|Ruba pulls a chair up to the stall. For once Basim does the reading.
+اِسْأَلِي النَّجَّارَ عَنِ الْقِيَاسِ.|Ask the carpenter about the measurement.|سَآخُذُ مَعِي هَذَا الْحَبْلَ.|I’ll take this rope with me.|Ruba returns with two lengths of rope. Basim hangs them beside the sign.
+
+22|What one dot cost|Tasnim|Salim|Salim often forgets the dots. Show him how an extra one cost a man his donkey for a day.
+نُقْطَةٌ|nuqṭa|a dot|حِمَارٌ|ḥimār|a donkey|خِمَارٌ|khimār|a head covering
+كَتَبَتْ تَسْنِيمُ عَلَى اللَّوْحِ «حِمَارٌ». ثُمَّ أَضَافَتْ نُقْطَةً فَوْقَ الْحَاءِ فَصَارَتِ الْكَلِمَةُ «خِمَارٌ».|Tasnim wrote “donkey” on the board. Then she added one dot above the first letter and the word became “head covering”.
+قَالَتْ: «فَقَدَ رَجُلٌ حِمَارَهُ فِي السُّوقِ. كَانَ رَمَادِيَّ اللَّوْنِ وَفِي عُنُقِهِ شَرِيطٌ أَزْرَقُ.»|“A man lost his donkey in the market,” she said. “It was grey with a blue ribbon around its neck.”
+ذَهَبَ إِلَى الْكَاتِبِ وَقَالَ: «اُكْتُبْ لِي إِعْلَانًا.» وَصَفَ لَهُ اللَّوْنَ وَالشَّرِيطَ وَرَجَعَ إِلَى بَيْتِهِ.|He went to the scribe and said, “Write me a notice.” He described the colour and the ribbon and went home.
+نَقَطَ الْكَاتِبُ الْحَاءَ سَهْوًا. وَعَلَّقَ عِنْدَ الْبَابِ: «ضَاعَ خِمَارٌ رَمَادِيٌّ فِيهِ شَرِيطٌ أَزْرَقُ.»|By mistake the scribe put a dot above the first letter. At the gate he posted “Lost, a grey head covering with a blue ribbon”.
+أَحْضَرَ النَّاسُ ثَلَاثَةَ أَخْمِرَةٍ. وَكَانَ الْحِمَارُ عِنْدَ بَائِعِ الْقُمَاشِ يَأْكُلُ التِّبْنَ.|People brought three head coverings. The donkey was at the cloth seller’s eating straw.
+وَفِي الْغَدِ جَاءَ بَائِعُ الْقُمَاشِ يَطْلُبُ مِنَ الْكَاتِبِ إِعْلَانًا آخَرَ. قَالَ: «وَجَدْتُ حِمَارًا رَمَادِيًّا.»|Next day the cloth seller came to ask the scribe for another notice. “I’ve found a grey donkey.”
+سَأَلَهُ الْكَاتِبُ: «وَفِي عُنُقِهِ شَرِيطٌ أَزْرَقُ؟» قَالَ: «نَعَمْ. أَتَعْرِفُ صَاحِبَهُ؟»|“With a blue ribbon around its neck?” the scribe asked. “Yes. Do you know its owner?”
+أَخَذَ الْكَاتِبُ الْإِعْلَانَ الْأَوَّلَ وَمَحَا نُقْطَةً. قَالَ: «سَأُعِيدُ إِلَيْهِ حِمَارَهُ وَثَمَنَ الْإِعْلَانِ.»|The scribe took the first notice and rubbed out a dot. “I’ll give him back his donkey and the price of the notice.”
+مَا الَّذِي ضَاعَ فِي السُّوقِ؟|What went missing at the market?|ضَاعَ|حِمَارٌ|رَمَادِيٌّ|A grey donkey went missing.|1|خِمَارٌ|Read the owner’s description before the scribe wrote it.
+وَمَاذَا كَتَبَ الْكَاتِبُ؟|What did the scribe write?|كَتَبَ|«ضَاعَ|خِمَارٌ»|He wrote “A head covering is lost”.|2|حِمَارٌ»|This time read the public notice.
+أَيْنَ وَضَعَ النُّقْطَةَ؟|Where did he put the dot?|وَضَعَهَا|فَوْقَ|الْحَاءِ|He put it above the letter ḥāʾ.|1|تَحْتَ|Look at the first letter of خِمَارٌ.
+كَمْ خِمَارًا جَاءَ النَّاسُ بِهِ؟|How many head coverings did people bring?|أَحْضَرُوا|ثَلَاثَةَ|أَخْمِرَةٍ|They brought three head coverings.|1|سَبْعَةَ|Fewer than four.
+وَعِنْدَ مَنْ كَانَ الْحِمَارُ؟|And who had the donkey?|عِنْدَ|بَائِعِ|الْقُمَاشِ|The cloth seller had it.|2|التِّبْنِ|Straw was what the animal ate.
+مَاذَا أَعَادَ الْكَاتِبُ مَعَ الْحِمَارِ؟|What did the scribe return with the donkey?|أَعَادَ|ثَمَنَ|الْإِعْلَانِ|He returned the cost of the notice.|2|الشَّرِيطِ|He refunded the writing fee.
+7|وَفِي عُنُقِهِ|When did the scribe recognise the lost animal?
+اِقْرَأْ إِعْلَانَكَ قَبْلَ أَنْ تُعَلِّقَهُ.|Read your notice before you post it.|سَأَقْرَؤُهُ لِصَاحِبِهِ أَيْضًا.|I’ll read it to the owner too.|Salim reads his next notice twice, once on each side of the desk.
+مَا الَّذِي تَحْتَ الْخَاءِ؟|What is under the letter khāʾ?|حَاءٌ إِذَا رَفَعْتُ النُّقْطَةَ.|A ḥāʾ if I lift the dot.|Salim makes a paper dot. The class takes turns moving it between letters.
+
+23|The child who corrected the teacher|Salim|Wafa|Wafa has heard two accounts of one lesson. Explain how the child could be both right and rude.
+مِثَالٌ|mithāl|an example|دَوْرٌ|dawr|a turn|مُقَاطَعَةٌ|muqāṭaʿa|an interruption
+قَالَ سَلِيمٌ: «كَتَبَ الْمُعَلِّمُ عَلَى اللَّوْحِ: فِي الْحَدِيقَةِ ثَلَاثَةُ نَخَلَاتٍ. ثُمَّ أَعْطَى الطِّفْلَ الْجَدِيدَ الْقَلَمَ.»|Salim said, “The teacher wrote on the board, ‘There are three palm trees in the garden,’ with the wrong form of ‘three’. Then he gave the new boy the pen.”
+قَالَ لَهُ: «هَذَا مِثَالُ الْيَوْمِ. هَلْ تَرَى فِيهِ مَا نُغَيِّرُهُ؟» فَتَقَدَّمَ الطِّفْلُ خُطْوَةً.|“This is today’s example,” he said. “Do you see anything we ought to change?” The boy took a step forward.
+سَبَقَتْهُ طِفْلَةٌ مِنَ الصَّفِّ الْأَخِيرِ. أَخَذَتِ الْقَلَمَ مِنْ يَدِهِ وَمَحَتِ التَّاءَ مِنْ «ثَلَاثَةُ».|A girl from the back row got there first. She took the pen from his hand and rubbed out the tāʾ in “three”.
+وَقَرَأَتْ: «فِي الْحَدِيقَةِ ثَلَاثُ نَخَلَاتٍ.» قَالَ الْمُعَلِّمُ: «صَحِيحٌ. أَعِيدِي الْقَلَمَ إِلَيْهِ.»|She read the corrected line, “There are three palm trees in the garden.” The teacher said, “Correct. Give him back the pen.”
+عَادَتْ إِلَى مَكَانِهَا. وَبَقِيَ الطِّفْلُ أَمَامَ اللَّوْحِ. قَالَ: «لَمْ يَبْقَ لِي خَطَأٌ أُصَحِّحُهُ.»|She went back to her place. The boy stayed at the board. “There’s no mistake left for me to correct.”
+طَلَبَتِ الطِّفْلَةُ الْإِذْنَ فِي الْكَلَامِ. قَالَتْ لَهُ: «آسِفَةٌ. أَخَذْتُ دَوْرَكَ. أَأَكْتُبُ لَكَ مِثَالًا آخَرَ؟»|The girl asked permission to speak. “I’m sorry. I took your turn. Shall I write another example for you?”
+قَالَ: «لَا. أَمْلِي عَلَيَّ وَأَنَا أَكْتُبُ.» فَقَالَتْ: «فِي الْحَدِيقَةِ ثَلَاثَةُ أَوْلَادٍ.»|“No. Dictate it to me and I’ll write.” So she said, “There are three boys in the garden.”
+كَتَبَ الْجُمْلَةَ صَحِيحَةً. ثُمَّ أَضَافَ: «وَكُلُّ وَلَدٍ يَنْتَظِرُ دَوْرَهُ.»|He wrote the sentence correctly. Then he added, “And each boy waits for his turn.”
+لِمَنْ كَانَ الدَّوْرُ؟|Whose turn was it?|كَانَ الدَّوْرُ|لِلطِّفْلِ|الْجَدِيدِ|It was the new boy’s turn.|1|لِلْمُعَلِّمِ|The teacher had handed over the pen.
+مِنْ أَيْنَ جَاءَتِ الطِّفْلَةُ؟|Where did the girl come from?|جَاءَتْ|مِنَ الصَّفِّ|الْأَخِيرِ|She came from the back row.|2|الْأَوَّلِ|She crossed the room to get there.
+مَا الْعِبَارَةُ الصَّحِيحَةُ؟|What is the correct phrase?|فِي الْحَدِيقَةِ|ثَلَاثُ|نَخَلَاتٍ|There are three palm trees in the garden.|1|ثَلَاثَةُ|Use the form without the final tāʾ for palm trees.
+أَفِي الْجَوَابِ أَخْطَأَتْ؟|Was her answer wrong?|لَا،|جَوَابُهَا|صَحِيحٌ|No, her answer was correct.|2|خَاطِئٌ|The teacher accepted the correction.
+فَلِمَ اعْتَذَرَتْ؟|Then why did she apologise?|لِأَنَّهَا|أَخَذَتْ|دَوْرَهُ|Because she took his turn.|2|دَفْتَرَهُ|He had no mistake left to correct.
+وَمَنْ كَتَبَ الْمِثَالَ الثَّانِيَ؟|And who wrote the second example?|كَتَبَهُ|الطِّفْلُ|بِنَفْسِهِ|The boy wrote it himself.|1|الْمُعَلِّمُ|She dictated. Her classmate wrote.
+6|طَلَبَتِ الطِّفْلَةُ الْإِذْنَ|Which passage shows that she changed how she joined in?
+أَعْطِي كُلَّ طِفْلٍ وَقْتَهُ.|Give each child time.|سَأَنْتَظِرُ حَتَّى يَضَعَ الْقَلَمَ.|I’ll wait until the child puts the pen down.|Wafa leaves the pen on the board ledge for whoever has the next turn.
+دَعِي الطِّفْلَيْنِ يَعْمَلَانِ مَعًا.|Let the two children work together.|يَكْتُبُ أَحَدُهُمَا وَيَقْرَأُ الْآخَرُ.|One writes and the other reads.|The new boy dictates tomorrow’s example. This time he chooses four palm trees.
+
+24|What the tea room will not discuss|Ruba|Rima|Everyone changes the subject at the tea room. Give Rima a guess that accounts for three interruptions and one empty cup.
+مَوْضُوعٌ|mawḍūʿ|a subject|فِنْجَانٌ|finjān|a cup|ضَيْفَةٌ|ḍayfa|a guest
+قَالَتْ رُبَى: «فِي غُرْفَةِ الشَّايِ نَتَحَدَّثُ عَنْ كُلِّ شَيْءٍ. جَرِّبْ أَنْ تَسْأَلَ عَنْ يَوْمِ الْخَمِيسِ.»|“In the tea room we talk about everything,” Ruba said. “Try asking about Thursday.”
+سَأَلْتُ عَادِلًا: «مَنْ يَأْتِي يَوْمَ الْخَمِيسِ؟» فَقَالَ: «هَلْ وَصَلَتْ رِسَالَتُكَ؟» وَلَمْ أَكْتُبْ رِسَالَةً.|“Who’s coming on Thursday?” I asked Adil. “Has your letter arrived?” he said. I hadn’t written one.
+وَسَأَلْتُ لَيْلَى: «مَاذَا نَأْكُلُ يَوْمَ الْخَمِيسِ؟» فَقَالَتْ: «أَمَا سَمِعْتَ آخِرَ الْحِكَايَةِ؟» وَبَدَأَتْ مِنَ النِّهَايَةِ.|“What are we eating on Thursday?” I asked Layla. “Haven’t you heard the end of the story?” she said, and started at the end.
+وَقُلْتُ لِبَاسِلٍ: «يَوْمَ الْخَمِيسِ…» فَخَفَضَ صَوْتَهُ وَسَأَلَنِي عَنِ الطَّقْسِ. هُنَا عَرَفْتُ أَنَّ فِي الْأَمْرِ سِرًّا.|“On Thursday…” I said to Basil. He lowered his voice and asked me about the weather. Then I knew there was a secret.
+كَانَ عَلَى الْمَائِدَةِ فِنْجَانٌ فَارِغٌ. كُلَّمَا أَرَادَتْ رِيمَا أَنْ تَرْفَعَهُ نَقَلَهُ أَحَدُهُمْ إِلَى مَكَانٍ آخَرَ.|There was an empty cup on the table. Each time Rima tried to clear it someone moved it to another place.
+عِنْدَ الْإِغْلَاقِ رَأَيْتُ عَادِلًا يَغْسِلُ الْفَنَاجِينَ وَلَيْلَى تَمْسَحُ الْمَائِدَةَ وَبَاسِلًا يَتَعَلَّمُ صَبَّ الشَّايِ.|At closing time I saw Adil washing cups, Layla wiping the table and Basil learning how to pour tea.
+وَفِي صَبَاحِ الْخَمِيسِ وَجَدْتُ الْفِنْجَانَ أَمَامَ كُرْسِيٍّ لَمْ تَجْلِسْ عَلَيْهِ رِيمَا قَطُّ.|On Thursday morning I found the cup in front of a chair Rima had never sat on.
+تَحْتَ الْفِنْجَانِ وَرَقَةٌ صَغِيرَةٌ فِيهَا كَلِمَةٌ وَاحِدَةٌ: «ضَيْفَتُنَا». وَوَقَفَ الثَّلَاثَةُ خَلْفَ الْمِنْضَدَةِ.|Under the cup was a little slip with a single word, “Our guest”. The three stood behind the counter.
+عَنْ أَيِّ يَوْمٍ سَأَلْتَ؟|Which day did you ask about?|سَأَلْتُ|عَنْ يَوْمِ|الْخَمِيسِ|I asked about Thursday.|2|السَّبْتِ|The cup was ready on Thursday morning.
+وَإِلَى أَيِّ مَوْضُوعٍ اِنْتَقَلَ عَادِلٌ؟|What subject did Adil switch to?|اِنْتَقَلَ|إِلَى مَوْضُوعِ|الرِّسَالَةِ|He switched to the subject of a letter.|2|الطَّقْسِ|The courier asked about a delivery.
+مَا الَّذِي أَثَارَ شَكَّكَ؟|What made you suspicious?|خَفَضَ|بَاسِلٌ|صَوْتَهُ|Basil lowered his voice.|0|رَفَعَ|Basil is usually very loud.
+لِمَ نَقَلُوا الْفِنْجَانَ؟|Why did they move the cup?|لِئَلَّا|تَرْفَعِيهِ|عَنِ الْمَائِدَةِ|So you wouldn’t clear it from the table.|1|تَكْسِرِيهِ|Rima wanted to tidy up.
+مَاذَا تَعَلَّمَ بَاسِلٌ؟|What did Basil learn?|تَعَلَّمَ|صَبَّ|الشَّايِ|He learnt to pour tea.|1|زِرَاعَةَ|Think of what he did behind the counter.
+فَمَنْ ضَيْفَتُهُمْ فِي ظَنِّكَ؟|Who do you think their guest is, then?|أَظُنُّ|أَنَّكِ|ضَيْفَتُهُمُ الْيَوْمَ|I think you are their guest today.|2|مُعَلِّمَتُهُمُ الْيَوْمَ|For once someone else is doing Rima’s work.
+6|يَغْسِلُ الْفَنَاجِينَ|Which scene explains how the guest can sit down for a whole morning?
+تَفَضَّلِي. أَنَا أَغْسِلُ فِنْجَانَكِ.|Have a seat. I’ll wash your cup.|إِذَنْ سَأَطْلُبُ فِنْجَانًا ثَانِيًا.|In that case I’ll ask for a second one.|Rima stays until the tea is cold. Adil teaches you where the cups go.
+هَلْ تُرِيدِينَ سَمَاعَ حِكَايَةٍ؟|Would you like to hear a story?|نَعَمْ. وَهَذِهِ الْمَرَّةَ مِنَ الْبِدَايَةِ.|Yes. From the beginning this time.|Layla moves over to make room for Rima and asks you to begin.`,ka=`1|A riddle with two right answers|Razan|Sabir|The lamp stops in front of you. Bring Sabir the whole riddle before you tell him what the two tradespeople said.
+لُغْزٌ|lughz|a riddle|طَبْشُورٌ|ṭabshūr|chalk|أَثَرٌ|athar|a trace
+أَطْفَأَتْ رَزَانُ مَصَابِيحَ الْغُرْفَةِ إِلَّا وَاحِدًا، وَوَضَعَتْهُ فِي وَسَطِ الْحَلْقَةِ. هَمَسَتْ: «لُغْزٌ جَدِيدٌ.»|Razan put out all the lamps in the room but one. She set it in the middle of the circle and whispered, “A new riddle.”
+«أَبْدَأُ طَوِيلًا وَأَنْتَهِي قَصِيرًا. أَيْنَمَا مَرَرْتُ تَرَكْتُ خَطًّا. وَآخِرُ عَمَلِي أَنْ أَخْتَفِيَ.»|“I start long and end short. Wherever I pass I leave a line. My last job is to disappear.”
+أَخَذَتْ هُدَى الْمِصْبَاحَ وَهَمَسَتْ: «الْخَيْطُ.» وَأَخْرَجَتْ مِنْ جَيْبِهَا بَكَرَةً وَإِبْرَةً.|Huda took the lamp and whispered, “Thread.” From her pocket she produced a reel and a needle.
+خَاطَتْ طَرَفَ وِسَادَةٍ. شَدَّتِ الْخَيْطَ حَتَّى اخْتَفَى فِي الثَّوْبِ، وَبَقِيَ خَطٌّ دَقِيقٌ.|She stitched the edge of a cushion. She pulled the thread until it disappeared into the cloth, leaving a fine line.
+أَخَذَ النَّجَّارُ الْمِصْبَاحَ مِنْهَا. قَالَ: «الطَّبْشُورُ.» وَرَسَمَ عَلَى لَوْحٍ خَطًّا أَبْيَضَ حَتَّى نَفِدَ مَا فِي يَدِهِ.|The carpenter took the lamp from her. “Chalk,” he said, drawing a white line on a board until he’d used up what was in his hand.
+دَفَعَ كُلُّ وَاحِدٍ مِنْهُمَا الْمِصْبَاحَ إِلَى الْآخَرِ. قَالَتْ رَزَانُ: «مَا شَأْنُكُمَا؟»|Each of them pushed the lamp towards the other. “What’s the matter with you two?” Razan asked.
+هَمَسَتْ هُدَى: «صَاحِبُ الْجَوَابِ الصَّحِيحِ يَأْتِي بِلُغْزِ الْغَدِ.» فَهَمْتُ لِمَ كَانَ كُلٌّ مِنْهُمَا يُصِرُّ عَلَى أَنَّ صَاحِبَهُ أَصَابَ.|“Whoever gets it right brings tomorrow’s riddle,” Huda whispered. Now I understood why each insisted the other was right.
+أَعَادَتْ رَزَانُ الْمِصْبَاحَ إِلَى الْوَسَطِ. وَتَرَكَتْ لِي وَرَقَةً وَقَلَمَ رَصَاصٍ قَصِيرًا جِدًّا.|Razan put the lamp back in the middle. She left me a sheet of paper and a very short pencil.
+كَيْفَ يَبْدَأُ اللُّغْزُ؟|How does the riddle begin?|أَبْدَأُ|طَوِيلًا وَأَنْتَهِي|قَصِيرًا|I start long and end short.|2|ثَقِيلًا|It changes in length.
+أَيَّ أَثَرٍ يَتْرُكُ؟|What trace does it leave?|يَتْرُكُ|خَطًّا|حَيْثُ يَمُرُّ|It leaves a line wherever it goes.|1|ثُقْبًا|Think of what both answers leave behind.
+وَمَا آخِرُ عَمَلِهِ؟|What is its last job?|آخِرُ عَمَلِهِ|أَنْ|يَخْتَفِيَ|Its last job is to disappear.|2|يَطُولَ|It starts out long.
+بِمَ أَجَابَتْ هُدَى؟|What was Huda’s answer?|أَجَابَتْ|هُدَى|بِالْخَيْطِ|Huda answered with thread.|2|بِالطَّبْشُورِ|She stitched a cushion.
+وَمَاذَا اِخْتَارَ النَّجَّارُ؟|And what did the carpenter choose?|اِخْتَارَ|النَّجَّارُ|الطَّبْشُورَ|The carpenter chose chalk.|2|الْخَشَبَ|What did he draw with?
+لِمَ لَمْ يَفْرَحْ أَحَدٌ بِالْفَوْزِ؟|Why was nobody glad to win?|عَلَى الْفَائِزِ|أَنْ يَأْتِيَ|بِلُغْزٍ آخَرَ|The winner has to bring another riddle.|2|بِمِصْبَاحٍ آخَرَ|The lamp stays in the room.
+8|قَلَمَ رَصَاصٍ قَصِيرًا|What can you say about what Razan left behind?
+هَلْ عِنْدَكَ جَوَابٌ ثَالِثٌ؟|Have you a third answer?|الْقَلَمُ الَّذِي فِي يَدِكَ. أَعْطِنِي وَرَقَتَكَ.|The pencil in your hand. Give me your paper.|Sabir writes tomorrow’s riddle so small that all three sit close to read it.
+وَلَوْ قُلْتَ «الْقَلَمُ»؟|What if you said “the pencil”?|لَقُلْتَ لِي: هَاتِ لُغْزَ الْغَدِ.|You’d say, “Bring tomorrow’s riddle.”|Sabir brings three halves of riddles. Huda sews two of them together.
+
+2|The loudest man, whispering|The caller|Razan’s niece|A promise to keep. Pass on what you learnt about being heard without naming the man who taught you.
+نِدَاءٌ|nidāʾ|a call|هَمْسٌ|hams|a whisper|مُنَادٍ|munādin|a caller
+لَمَّا خَرَجَ النَّاسُ مِنْ غُرْفَةِ رَزَانَ بَقِيَ رَجُلٌ عِنْدَ الْجِدَارِ. قَالَ لِي هَمْسًا: «لَا تَقُلْ لِأَحَدٍ إِنِّي هُنَا.»|When the others had left Razan’s room one man stayed by the wall. “Don’t tell anyone I’m here,” he whispered.
+«كُنْتُ صَبِيًّا صَغِيرًا حِينَ طَلَبَ مِنِّي أَبِي أَنْ أُنَادِيَ عَلَى التِّينِ. صِحْتُ حَتَّى بَحَّ صَوْتِي.»|“I was a little boy when my father asked me to call out that we had figs for sale. I shouted until I was hoarse.”
+جَاءَتْنِي اِمْرَأَةٌ فَقَالَتْ: «بِكَمِ الطِّينُ؟» قُلْتُ لَهَا: «تِينٌ، تِينٌ!» فَقَالَتْ: «وَمَنْ سَمِعَ التَّاءَ؟»|A woman came over and asked, “How much is the clay?” “Figs! Figs!” I said. “Who could hear the first letter?” she asked.
+أَخَذَنِي أَبِي إِلَى آخِرِ السُّوقِ وَأَمَرَنِي أَنْ أَسْتَمِعَ. مَا سَمِعْتُ إِلَّا آخِرَ كُلِّ كَلِمَةٍ.|My father took me to the far end of the market and told me to listen. I could only hear the end of each word.
+قَالَ: «دَعِ النَّاسَ يُتِمُّونَ كَلَامَهُمْ.» اِنْتَظَرْتُ. وَفِي السُّكُوتِ الْقَصِيرِ بَيْنَ نِدَاءَيْنِ قُلْتُ: «تِينٌ!»|“Let people finish what they’re saying.” I waited. In the brief silence between two calls I said, “Figs!”
+رَفَعَتْ تِلْكَ الْمَرْأَةُ سَلَّتَهَا مِنْ بَعِيدٍ. وَحِينَ جَاءَتْ قَالَتْ: «هَذِهِ الْمَرَّةَ سَمِعْتُ التَّاءَ.»|From far away the woman lifted her basket. When she reached us she said, “This time I heard the tāʾ.”
+سَأَلْتُهُ: «وَهَلْ مَا زِلْتَ تَنْتَظِرُ؟» قَالَ: «فِي كُلِّ مَرَّةٍ.» وَأَشَارَ إِلَى الْبَابِ.|“Do you still wait?” I asked. “Every time,” he replied, pointing to the door.
+كَانَتْ طِفْلَةٌ تَنْتَظِرُ عِنْدَهُ. فَلَمَّا سَكَتْنَا هَمَسَتْ: «أَبَقِيَتْ تِينَةٌ؟»|A little girl was waiting there. When we fell silent she whispered, “Is there a fig left?”
+هَلْ تَحْكِي لِي مَا سَمِعْتَ؟|Will you tell me what you heard?|أَحْكِي لَكِ|الْحِكَايَةَ|بِلَا أَسْمَاءٍ|I’ll tell you the story without names.|2|بِكُلِّ الْأَسْمَاءِ|Remember your promise.
+مَاذَا كَانَ الصَّبِيُّ يَبِيعُ؟|What was the boy selling?|كَانَ|يَبِيعُ|التِّينَ|He was selling figs.|2|الطِّينَ|The first sound is ت.
+وَمَاذَا سَمِعَتِ الْمَرْأَةُ؟|And what did the woman hear?|سَمِعَتِ|الْمَرْأَةُ|الطِّينَ|The woman heard “clay”.|2|التِّينَ|At first she heard ط.
+أَيْنَ وَقَفَ لِيَسْتَمِعَ؟|Where did he stand to listen?|وَقَفَ|فِي آخِرِ|السُّوقِ|He stood at the far end of the market.|2|الْغُرْفَةِ|His father walked him away from the stall.
+مَتَى نَادَى مَرَّةً أُخْرَى؟|When did he call again?|نَادَى|بَيْنَ|نِدَاءَيْنِ|He called between two calls.|1|قَبْلَ|He waited for a gap.
+فَهَلْ سَمِعَتِ التَّاءَ؟|Did she hear the tāʾ then?|سَمِعَتْهَا|مِنْ|بَعِيدٍ|She heard it from far away.|2|قَرِيبٍ|She raised her basket at the other end.
+5|بَيْنَ نِدَاءَيْنِ|Which lesson can you pass on without breaking the promise?
+هَلْ تُجَرِّبِينَ الْآنَ؟|Would you like to try now?|سَأَنْتَظِرُ حَتَّى تَسْكُتَ.|I’ll wait for you to stop talking.|You put down the lamp. A very clear request for a fig travels across the room.
+مَا الَّذِي سَمِعْتِهِ عِنْدَ الْبَابِ؟|What did you hear at the door?|سَمِعْتُ التَّاءَ. أَمَّا الِاسْمُ فَلَا أُرِيدُهُ.|I heard the tāʾ. As for the name, I don’t want it.|Razan’s niece writes two letters in the dust and hands you the one remaining fig.
+
+3|A bargain that both sides lost|Hala|Adnan|Adnan remembers getting twice as much wood for one coin. Bring him the other half of the bargain.
+صَفْقَةٌ|ṣafqa|a deal|لَوْحٌ|lawḥ|a plank|أُجْرَةٌ|ujra|a fee
+قَالَتْ هَالَةُ: «أَرَادَ عَدْنَانُ لَوْحًا لِرَفٍّ جَدِيدٍ. وَكَانَ عِنْدَ النَّجَّارِ لَوْحَانِ يُرِيدُ أَنْ يَتَخَلَّصَ مِنْهُمَا.»|“Adnan wanted a plank for a new shelf,” Hala said. “The carpenter had two planks he wanted to be rid of.”
+قَالَ النَّجَّارُ: «خُذْهُمَا بِدِرْهَمٍ وَاحِدٍ. أَحْتَاجُ إِلَى الْمَكَانِ قَبْلَ الْمَسَاءِ.»|“Take both for one dirham,” the carpenter said. “I need the space before evening.”
+قَالَ عَدْنَانُ: «وَأَنْتَ تَحْمِلُهُمَا إِلَيَّ.» فَقَالَ النَّجَّارُ: «وَأَنْتَ تَرُدُّ إِلَيَّ الْعَرَبَةَ.» وَشَهِدْتُ عَلَى ذَلِكَ.|“And you bring them to my place,” said Adnan. “And you bring me back the cart,” said the carpenter. I witnessed the agreement.
+طَلَبَ صَاحِبُ الْعَرَبَةِ دِرْهَمَيْنِ لِلذَّهَابِ. دَفَعَهُمَا النَّجَّارُ. وَطَلَبَ دِرْهَمَيْنِ لِلْعَوْدَةِ. دَفَعَهُمَا عَدْنَانُ.|The carter asked two dirhams for the outward trip. The carpenter paid. He asked two for the return. Adnan paid.
+وَعِنْدَ الْبَابِ قَاسَ عَدْنَانُ الْحَائِطَ. كَانَ أَقْصَرَ مِنْ أَحَدِ اللَّوْحَيْنِ بِشِبْرٍ.|At his door Adnan measured the wall. It was a handspan shorter than one of the planks.
+قَالَ: «مَاذَا أَفْعَلُ بِالثَّانِي؟» قَالَ النَّجَّارُ: «ضَعْهُ فِي دُكَّانِي حَتَّى تَحْتَاجَ إِلَيْهِ.»|“What shall I do with the other?” “Keep it at my shop until you need it,” the carpenter replied.
+فَعَادَتِ الْعَرَبَةُ وَعَلَيْهَا لَوْحٌ. وَبَقِيَ عِنْدَ عَدْنَانَ لَوْحٌ وَاحِدٌ ثَمَنُهُ دِرْهَمٌ وَأُجْرَةُ نَقْلِهِ دِرْهَمَانِ.|So the cart went back with one plank. Adnan had one plank priced at one dirham with two dirhams in transport.
+وَفِي الْمَسَاءِ سَأَلَنِي النَّجَّارُ: «أَتَعْرِفِينَ أَحَدًا عِنْدَهُ مَكَانٌ لِلَوْحٍ؟»|That evening the carpenter asked me, “Do you know anyone with room for a plank?”
+مَاذَا طَلَبْتُ فِي الْبِدَايَةِ؟|What did I ask for at first?|طَلَبْتَ|لَوْحًا|وَاحِدًا|You asked for one plank.|1|رَفًّا|You had to make your own shelf.
+كَمْ لَوْحًا اِشْتَرَيْتُ؟|How many planks did I buy?|اِشْتَرَيْتَ|لَوْحَيْنِ|بِدِرْهَمٍ|You bought two planks for one dirham.|2|بِدِرْهَمَيْنِ|The price was for the pair.
+مَنْ شَهِدَ عَلَى الصَّفْقَةِ؟|Who witnessed the deal?|شَهِدَتْ|عَلَيْهَا|هَالَةُ|Hala witnessed it.|2|إِيمَانُ|The woman at the shared counter was there.
+مَنْ دَفَعَ أُجْرَةَ الذَّهَابِ؟|Who paid for the outward journey?|دَفَعَهَا|النَّجَّارُ|وَحْدَهُ|The carpenter paid it alone.|1|عَدْنَانُ|He’d promised to bring the wood.
+وَكَمْ دَفَعْتُ أَنَا لِلْعَوْدَةِ؟|How much did I pay for the return?|دَفَعْتَ|دِرْهَمَيْنِ|لِلْعَوْدَةِ|You paid two dirhams for the return.|1|دِرْهَمًا|The two trips cost the same.
+وَمَاذَا بَقِيَ لِلنَّجَّارِ؟|What did the carpenter have left?|بَقِيَ|لَدَيْهِ|لَوْحٌ|He was left with a plank.|2|رَفٌّ|You left the extra wood in his shop.
+4|دِرْهَمَيْنِ لِلْعَوْدَةِ|How much did Adnan actually pay altogether?
+أُرِيكَ حِسَابَ هَالَةَ؟|Shall I show you Hala’s account?|أَرِنِي السَّطْرَ الَّذِي نَسِيتُهُ.|Show me the line I forgot.|Adnan writes the cost of returning the cart under the price of the wood.
+أَتَذْكُرُ اللَّوْحَ الثَّانِيَ؟|Do you remember the second plank?|الْآنَ تَذَكَّرْتُ. هُوَ عِنْدَ النَّجَّارِ.|Now I remember. It’s at the carpenter’s.|Adnan walks back to fetch it. He leaves the cart at home.
+
+4|The sack that travelled by itself|Nawal|Qasim|Nine people were sure a sack belonged to somebody else. Trace the route for Qasim without losing the first person.
+كِيسٌ|kīs|a sack|حَمَّالٌ|ḥammāl|a porter|خَتْمٌ|khatm|a seal
+وَضَعَتْ نَوَالُ أَمَامِي كِيسًا صَغِيرًا فِيهِ تِسْعُ بِطَاقَاتٍ مُعَلَّقَةٌ بِخَيْطٍ وَاحِدٍ.|Nawal put down a small sack with nine tags hanging from one string.
+قَالَتْ: «خَرَجَ مِنْ مَكْتَبِ قَاسِمٍ عِنْدَ الْفَجْرِ. دَفَعَهُ إِلَى الْحَمَّالِ لِأَنَّ عَلَيْهِ رَسْمَ عَرَبَةٍ.»|“It left Qasim’s office at dawn,” she said. “He handed it to the porter because it had a cart drawn on it.”
+ظَنَّ الْحَمَّالُ أَنَّهُ لِلسَّائِقِ. وَوَجَدَ السَّائِقُ فِيهِ حَبَّةَ قَمْحٍ فَحَمَلَهُ إِلَى الطَّحَّانِ.|The porter thought it was the driver’s. The driver found a grain of wheat inside and took it to the miller.
+قَرَأَ الطَّحَّانُ كَلِمَةَ «خُبْزٍ» فَأَرْسَلَهُ إِلَى الْخَبَّازِ. وَرَأَى الْخَبَّازُ بُقْعَةَ زَيْتٍ فَأَعْطَاهُ لِلْبَقَّالِ.|The miller read “bread” and sent it to the baker. The baker saw a spot of oil and gave it to the grocer.
+تَعَرَّفَ الْبَقَّالُ عَلَى خَيْطِ الْخَيَّاطَةِ. وَعَرَفَتِ الْخَيَّاطَةُ خَطَّ الْكَاتِبِ. وَعَرَفَ الْكَاتِبُ خَتْمِي.|The grocer recognised the seamstress’s thread. The seamstress recognised the clerk’s writing. The clerk recognised my seal.
+كُنْتُ التَّاسِعَةَ. وَعَلَى ظَهْرِ الْبِطَاقَةِ الْأُولَى وَجَدْتُ خَطَّ قَاسِمٍ. فَرَدَدْتُ الْكِيسَ إِلَيْهِ.|I was the ninth. On the back of the first tag I found Qasim’s writing. So I returned the sack to him.
+قَالَ: «هَذَا هُوَ الْكِيسُ الَّذِي أَرْسَلْتُهُ لِيَجْمَعُوا فِيهِ بِطَاقَاتِ التَّسْلِيمِ. أَيْنَ الْبِطَاقَاتُ؟»|“That’s the sack I sent them to collect the delivery tags in. Where are the tags?” he asked.
+فَكَكْتُ الْخَيْطَ وَوَضَعْتُ التِّسْعَ فِي الْكِيسِ. قُلْتُ: «ظَلَّتْ طُولَ النَّهَارِ فِي الْخَارِجِ.»|I undid the string and put all nine into the sack. “They spent the whole day on the outside,” I said.
+مَنْ بَدَأَ الرِّحْلَةَ؟|Who began the journey?|أَنْتَ|يَا|قَاسِمُ|You did, Qasim.|2|حَمَّالُ|The sack left the office first.
+مَنْ أَخَذَهُ بَعْدَ الْحَمَّالِ؟|Who took it after the porter?|أَخَذَهُ|السَّائِقُ|بَعْدَهُ|The driver took it next.|1|الطَّحَّانُ|The miller saw it after the driver.
+لِمَ أَرْسَلَهُ الطَّحَّانُ إِلَى الْخَبَّازِ؟|Why did the miller send it to the baker?|قَرَأَ|كَلِمَةَ|«خُبْزٍ»|He read the word “bread”.|2|«زَيْتٍ»|The baker noticed oil afterwards.
+مَنْ عَرَفَ خَيْطَ الْخَيَّاطَةِ؟|Who recognised the seamstress’s thread?|عَرَفَهُ|الْبَقَّالُ|فِي دُكَّانِهِ|The grocer did in his shop.|1|الْكَاتِبُ|The clerk recognised the seal.
+وَمَنْ كَانَ آخِرَ مَنْ حَمَلَهُ؟|Who was the last to carry it?|حَمَلَتْهُ|نَوَالُ|إِلَيْكَ|Nawal carried it to you.|1|الْخَيَّاطَةُ|The last person had used her seal.
+أَيْنَ كَانَتِ الْبِطَاقَاتُ؟|Where were the tags?|كَانَتْ|عَلَى خَيْطٍ|خَارِجَ الْكِيسِ|They were on a string outside the sack.|2|دَاخِلَ الْكِيسِ|Nawal put them inside at the end.
+6|كُنْتُ التَّاسِعَةَ|How many people carried it before it came back?
+اُكْتُبْ عَلَيْهِ «لِلْبِطَاقَاتِ».|Write “For tags” on it.|سَأَكْتُبُهَا عَلَى الْكِيسِ نَفْسِهِ.|I’ll write it on the sack itself.|Qasim inks the word directly on the cloth. There’s no tenth tag.
+هَلْ أَحْمِلُهُ لَكَ غَدًا؟|Shall I carry it for you tomorrow?|سَلِّمْ هَذِهِ الْبِطَاقَاتِ وَاتْرُكْ لِيَ الْكِيسَ.|Deliver these tags and leave me the sack.|The next morning the nine tags make the journey in reverse.`,ba=`5|What cooks eat|Sanaa|Suha|Sanaa and Suha both eat bread and an onion standing up. Tell Suha what happened to the place Sanaa set for herself.
+بَصَلَةٌ|baṣala|an onion|وَجْبَةٌ|wajba|a meal|مَقْعَدٌ|miqʿad|a seat
+فِي الْمَطْبَخِ الْمُشْتَرَكِ كَانَتْ سَنَاءُ تُقَطِّعُ بَصَلَةً فَوْقَ رَغِيفٍ. أَمَّا الْمَائِدَةُ فَعَلَيْهَا أَرْبَعَةُ أَلْوَانٍ مِنَ الطَّعَامِ.|In the shared kitchen Sanaa was cutting an onion over a loaf. On the table were four kinds of food.
+قُلْتُ: «أَهَذَا عَشَاؤُكِ؟» قَالَتْ: «مَا دُمْتُ وَاقِفَةً فَهَذَا عَشَائِي. جَرَّبْتُ الْجُلُوسَ أَمْسِ.»|“Is that your supper?” I asked. “As long as I’m standing, this is my supper. Yesterday I tried sitting down.”
+وَضَعْتُ طَبَقًا لِنَفْسِي بَيْنَ طَبَقَيْنِ، وَسَحَبْتُ مَقْعَدًا. دَخَلَ حَمَّالٌ وَمَعَهُ أُمُّهُ.|I put down a plate for myself between two others and pulled up a seat. A porter came in with his mother.
+قُلْتُ: «تَفَضَّلِي يَا خَالَةُ.» وَجِئْتُ بِمَقْعَدٍ ثَانٍ. فَدَخَلَ مُعَلِّمٌ مَعَهُ تِلْمِيذَانِ.|“Have a seat, Auntie,” I said. I brought a second seat. In walked a teacher with two pupils.
+وَضَعْتُ لَهُمَا مَقْعَدَيْنِ وَوَقَفْتُ عِنْدَ الْقِدْرِ. وَبَعْدَ سَاعَةٍ لَمْ يَبْقَ لِي إِلَّا الرَّغِيفُ وَالْبَصَلَةُ.|I put out two seats for them and stood by the pot. An hour later only the loaf and the onion were left for me.
+وَالْيَوْمَ جَاءَتْ أُمُّ الْحَمَّالِ قَبْلَ النَّاسِ. أَحْضَرَتْ مَقْعَدًا عَلَيْهِ اِسْمِي، وَجَلَسَتْ عَلَيْهِ.|Today the porter’s mother came before everybody else. She brought a seat with my name on it and sat on it.
+قُلْتُ لَهَا: «أَهَذَا لِي أَمْ لَكِ؟» فَقَالَتْ: «لَكِ. أَنَا أَحْرُسُهُ إِلَى أَنْ تَجْلِسِي.»|“Is that for me or for you?” I asked. “For you. I’m guarding it until you sit down.”
+وَقَبْلَ أَنْ تُتِمَّ سَنَاءُ حِكَايَتَهَا قَامَتِ الْمَرْأَةُ وَأَخَذَتْ مِنْهَا الْمِغْرَفَةَ. جَلَسَتْ سَنَاءُ وَطَلَبَتْ نِصْفَ بَصَلَةٍ أُخْرَى.|Before Sanaa could finish the story, the woman got up and took the ladle from her. Sanaa sat and asked for another half onion.
+مَاذَا تَأْكُلُ سَنَاءُ وَهِيَ وَاقِفَةٌ؟|What does Sanaa eat standing up?|تَأْكُلُ|خُبْزًا|وَبَصَلًا|She eats bread and onion.|2|وَتِينًا|She was cutting something over the loaf.
+مَتَى حَاوَلَتِ الْجُلُوسَ؟|When did she try to sit?|حَاوَلَتِ|الْجُلُوسَ|أَمْسِ|She tried to sit yesterday.|2|مُنْذُ شَهْرٍ|It was just the day before.
+مَنْ أَخَذَ مَقْعَدَهَا أَوَّلًا؟|Who took her seat first?|أَخَذَتْهُ|أُمُّ|الْحَمَّالِ|The porter’s mother took it.|2|الْمُعَلِّمِ|She came with her son before the teacher arrived.
+كَيْفَ عَرَفَتْ مَقْعَدَهَا الْيَوْمَ؟|How did she recognise her seat today?|رَأَتْ|اِسْمَهَا|عَلَيْهِ|She saw her name on it.|1|طَبَقَهَا|It was something written.
+لِمَ جَلَسَتْ عَلَيْهِ الْمَرْأَةُ؟|Why did the woman sit on it?|جَلَسَتْ|لِتَحْرُسَ|الْمَقْعَدَ|She sat to guard the seat.|1|لِتَبِيعَ|She wanted to keep it free for Sanaa.
+مَاذَا أَخَذَتْ مِنْ سَنَاءَ؟|What did she take from Sanaa?|أَخَذَتْ|مِنْهَا|الْمِغْرَفَةَ|She took the ladle from her.|2|الْبَصَلَةَ|She took over serving.
+8|جَلَسَتْ سَنَاءُ|Which part of the supper really changed?
+أَأَحْرُسُ مَقْعَدَكِ غَدًا؟|Shall I guard your seat tomorrow?|خُذِ الْمِغْرَفَةَ الْآنَ.|Take the ladle now.|Suha sits down with her bread before the next customer arrives.
+أَتُحِبِّينَ الْبَصَلَ أَنْتِ أَيْضًا؟|Do you like onion too?|نَعَمْ. وَأُحِبُّ أَنْ آكُلَهُ جَالِسَةً.|Yes. And I like to eat it sitting down.|A second seat goes beside Sanaa’s. Two halves of one onion sit on a plate between them.
+
+6|Thirty years at one counter|Hala|Lutfi|Hala remembers customers by their hands. Give Lutfi three occasions to recognise his own.
+يَدٌ|yad|a hand|عَادَةٌ|ʿāda|a habit|نَقْدٌ|naqd|cash
+قَالَتْ هَالَةُ: «ثَلَاثُونَ سَنَةً وَأَنَا أَعْمَلُ عِنْدَ هَذَا الشُّبَّاكِ. تَأْتِينِي مِنْهُ أَيْدٍ صَغِيرَةٌ ثُمَّ تَكْبُرُ.»|“I’ve worked at this window for thirty years,” Hala said. “Small hands come through it and grow.”
+فِي السَّنَةِ الْأُولَى ظَهَرَتْ يَدٌ فِيهَا دِرْهَمٌ. وَقَبْلَ أَنْ تُسَلِّمَنِي إِيَّاهُ قَلَبَتْهُ ثَلَاثَ مَرَّاتٍ.|In the first year a hand appeared with one dirham in it. Before giving it to me it turned it over three times.
+كَانَ الصَّبِيُّ يَشْتَرِي أَوَّلَ دَفْتَرٍ لَهُ. سَأَلْتُهُ: «لِمَ تَقْلِبُهُ؟» قَالَ: «لِأَتَذَكَّرَ مَا دَفَعْتُ.»|The boy was buying his first notebook. “Why turn it over?” I asked. “To remember what I paid.”
+بَعْدَ عَشْرِ سَنَوَاتٍ جَاءَتْنِي يَدٌ عَلَيْهَا حِبْرٌ. أَعْطَتْنِي بِطَاقَةً بَعْدَ أَنْ قَلَبَتْهَا ثَلَاثَ مَرَّاتٍ.|Ten years later an inky hand gave me a card after turning it over three times.
+قُلْتُ: «كَيْفَ حَالُ دَفْتَرِكَ؟» سَكَتَ صَاحِبُ الْيَدِ ثُمَّ قَالَ: «اِمْتَلَأَ. صِرْتُ أَكْتُبُ لِلنَّاسِ.»|“How’s your notebook?” I asked. Its owner was silent. “Full. I write for people now.”
+وَالْيَوْمَ جَاءَ رَجُلٌ وَمَعَهُ طِفْلَةٌ. أَرَادَ لَهَا دَفْتَرًا. قُلْتُ لِلطِّفْلَةِ: «اُنْظُرِي إِلَى يَدِ أَبِيكِ.»|Today a man came with a little girl and wanted a notebook for her. “Watch your father’s hand,” I told her.
+قَلَبَ الدِّرْهَمَ مَرَّةً وَمَرَّتَيْنِ. أَمْسَكَتِ الطِّفْلَةُ بِيَدِهِ قَبْلَ الثَّالِثَةِ وَقَالَتْ: «اِحْتَفِظْ بِهِ.»|He turned the coin once, twice. The girl caught his hand before the third turn. “Keep it.”
+ثُمَّ أَخْرَجَتْ دِرْهَمَهَا وَقَلَبَتْهُ ثَلَاثَ مَرَّاتٍ. فَقُلْتُ: «أَهْلًا بِعَائِلَةِ لُطْفِي.»|Then she brought out her own dirham and turned it over three times. “Welcome to Lutfi’s family,” I said.
+مُنْذُ مَتَى تَعْمَلُ هَالَةُ هُنَا؟|How long has Hala worked here?|مُنْذُ|ثَلَاثِينَ|سَنَةً|For thirty years.|1|عِشْرِينَ|Three decades at one window.
+مَاذَا اِشْتَرَيْتُ صَغِيرًا؟|What did I buy as a boy?|اِشْتَرَيْتَ|أَوَّلَ|دَفْتَرٍ لَكَ|You bought your first notebook.|2|قَلَمٍ لَكَ|It filled up with writing.
+أَيُّ يَدٍ كَانَتْ يَدِي؟|Which hand was mine?|الْيَدُ|الَّتِي تَقْلِبُ|الدِّرْهَمَ|The hand that turns over the dirham.|2|الشُّبَّاكَ|It was how you remembered spending.
+وَمَاذَا نَاوَلْتُهَا بَعْدَ عَشْرِ سَنَوَاتٍ؟|What did I pass her ten years later?|نَاوَلْتَهَا|بِطَاقَةً|بِيَدٍ عَلَيْهَا حِبْرٌ|You passed her a card with an inky hand.|1|مِسْطَرَةً|The same gesture with something you had written.
+كَمْ مَرَّةً قَلَبْتُ الدِّرْهَمَ الْيَوْمَ؟|How many times did I turn the coin today?|قَلَبْتَهُ|مَرَّتَيْنِ|فَقَطْ|You turned it just twice.|1|ثَلَاثَ مَرَّاتٍ|Someone stopped you before the third.
+وَمَنْ دَفَعَ ثَمَنَ الدَّفْتَرِ؟|Who paid for the notebook?|دَفَعَتْ|اِبْنَتُكَ|ثَمَنَهُ|Your daughter paid for it.|1|هَالَةُ|Your coin stayed with you.
+8|دِرْهَمَهَا|Which detail shows the child has learnt the habit?
+هَلْ عَلَّمْتَهَا هَذِهِ الْعَادَةَ؟|Did you teach her that habit?|لَا. لَعَلَّهَا كَانَتْ تُرَاقِبُ يَدِي.|No. Perhaps she was watching my hand.|Lutfi’s daughter turns her first notebook over three times before opening it.
+مَاذَا كَتَبْتَ فِي أَوَّلِ دَفْتَرٍ؟|What did you write in your first notebook?|«دَفَعْتُ دِرْهَمًا».|“I paid one dirham.”|Lutfi brings the old notebook back to the counter. Hala adds the date.
+
+7|A very small forgery|Fadila|Rim|Rim keeps a tiny signature in a drawer. Explain why she keeps it and why she would never use it.
+تَوْقِيعٌ|tawqīʿ|a signature|إِذْنٌ|idhn|permission|دُرْجٌ|durj|a drawer
+أَخْرَجَتْ فَضِيلَةُ مِنْ دُرْجِ رِيمٍ وَرَقَةً صَغِيرَةً عَلَيْهَا كَلِمَةٌ وَاحِدَةٌ بِخَطٍّ كَبِيرٍ: «أُمِّي».|Fadila took a little paper from Rim’s drawer. One word in large writing filled it. “Mum.”
+قَالَتْ: «جَاءَنَا صَبِيٌّ يَطْلُبُ مِفْتَاحَ الدُّكَّانِ لِأُمِّهِ. قُلْتُ لَهُ: نَحْتَاجُ إِلَى تَوْقِيعِهَا.»|“A boy came asking for the shop key for his mother,” she said. “We need her signature, I told him.”
+اِسْتَدَارَ نَحْوَ الْجِدَارِ، ثُمَّ عَادَ بَعْدَ لَحْظَةٍ وَالْوَرَقَةُ فِي يَدِهِ. قَالَ: «وَقَّعَتْ.»|He turned towards the wall. A moment later he came back with the paper in his hand. “She signed.”
+سَأَلَتْهُ رِيمٌ: «أَيْنَ هِيَ؟» قَالَ: «فِي الدُّكَّانِ.» قَالَتْ: «وَكَيْفَ دَخَلَتْ وَالْمِفْتَاحُ هُنَا؟»|“Where is she?” Rim asked. “In the shop.” “How did she get in when the key’s here?”
+وَضَعَ الْقَلَمَ عَلَى الطَّاوِلَةِ وَقَالَ: «أَنَا كَتَبْتُهَا. أُرِيدُ أَنْ أَضَعَ فِي الدُّكَّانِ شَيْئًا قَبْلَ أَنْ تَأْتِيَ.»|He laid down the pen. “I wrote it. I want to put something in the shop before she comes.”
+فَتَحَ سَلَّتَهُ. فِيهَا لَافِتَةٌ خَشَبِيَّةٌ كَتَبَ عَلَيْهَا «دُكَّانُ أُمِّي». وَكَانَ الْخَطُّ نَفْسَهُ.|He opened his basket. Inside was a wooden sign reading “Mum’s Shop”. The writing was the same.
+قَالَتْ رِيمٌ: «لَا أُسَلِّمُكَ الْمِفْتَاحَ. وَلَكِنْ يُمْكِنُكَ أَنْ تَنْتَظِرَ هُنَا وَتُقَدِّمَ لَهَا هَدِيَّتَكَ.»|“I can’t give you the key,” Rim said. “But you can wait here and give her your present.”
+عِنْدَمَا جَاءَتْ أُمُّهُ أَخْبَرَهَا بِكُلِّ شَيْءٍ. أَخَذَتِ اللَّافِتَةَ وَوَقَّعَتْ بِاسْمِهَا. وَوَهَبَ الصَّبِيُّ رِيمًا الْكَلِمَةَ الَّتِي تَعَلَّمَ كِتَابَتَهَا أَوَّلًا.|When his mother came he told her everything. She took the sign and signed her own name. The boy gave Rim the first word he had learnt to write.
+مَا الْكَلِمَةُ الَّتِي فِي دُرْجِي؟|Which word is in my drawer?|فِيهِ|كَلِمَةُ|«أُمِّي»|It holds the word “Mum”.|2|«دُكَّانِي»|On the paper there was only one word.
+مَاذَا طَلَبَ الصَّبِيُّ؟|What did the boy ask for?|طَلَبَ|مِفْتَاحَ|الدُّكَّانِ|He asked for the shop key.|2|الْبَيْتِ|The sign was for his mother’s workplace.
+مَنْ كَتَبَ الْكَلِمَةَ؟|Who wrote the word?|كَتَبَهَا|الصَّبِيُّ|بِنَفْسِهِ|The boy wrote it himself.|1|الْحَارِسُ|He admitted it when he set down the pen.
+لِمَ لَمْ أُعْطِهِ الْمِفْتَاحَ؟|Why didn’t I give him the key?|لِأَنَّهُ|لَمْ يَأْتِ|بِإِذْنِهَا|Because he hadn’t brought her permission.|2|بِهَدِيَّتِهَا|He had brought the gift in his basket.
+مَاذَا أَعْطَى أُمَّهُ؟|What did he give his mother?|أَعْطَاهَا|لَافِتَةً|خَشَبِيَّةً|He gave her a wooden sign.|1|سَلَّةً|It had two words on it.
+فَلِمَ حَفِظْتُ الْوَرَقَةَ؟|Why keep the paper then?|لِأَنَّهَا|أَوَّلُ كَلِمَةٍ|تَعَلَّمَ كِتَابَتَهَا|Because it was the first word he learnt to write.|1|آخِرُ كَلِمَةٍ|His writing was just beginning.
+8|وَوَقَّعَتْ بِاسْمِهَا|Which signature was the mother’s?
+أَيْنَ نَحْفَظُ الْوَرَقَةَ؟|Where shall we keep the paper?|مَعَ الْهَدَايَا فِي دُرْجِي.|With the presents in my drawer.|Rim slips it beside a pressed leaf, well away from the contracts.
+هَلْ عَادَ الصَّبِيُّ؟|Did the boy come back?|نَعَمْ، وَكَتَبَ لِيَ اسْمَهُ هَذِهِ الْمَرَّةَ.|Yes. This time he wrote his own name for me.|Rim has two samples of the same handwriting now.
+
+8|The yard when it is empty|Suhayl|Usama|Usama only knows the full yard. Take him through three noises after closing and leave him to recognise the last.
+سَاحَةٌ|sāḥa|a yard|صَرِيرٌ|ṣarīr|a creak|صَدًى|ṣadā|an echo
+قَالَ لِي سُهَيْلٌ: «هَلْ سَمِعْتَ السَّاحَةَ فَارِغَةً؟» قُلْتُ: «وَمَا الَّذِي يُسْمَعُ فِيهَا؟» قَالَ: «تَعَالَ بَعْدَ الْإِغْلَاقِ.»|“Have you heard the yard empty?” Suhayl asked. “What’s there to hear?” “Come after closing.”
+جَلَسْنَا عَلَى عَتَبَةِ الْمَخْزَنِ. سَمِعْتُ صَرِيرًا طَوِيلًا. قُلْتُ: «عَرَبَةٌ مُتَأَخِّرَةٌ.» هَزَّ سُهَيْلٌ رَأْسَهُ.|We sat on the warehouse step. I heard a long creak. “A late cart,” I said. Suhayl shook his head.
+أَشَارَ إِلَى كِفَّتَيِ الْمِيزَانِ. كَانَتِ الرِّيحُ تَرْفَعُ إِحْدَاهُمَا وَتَخْفِضُ الْأُخْرَى.|He pointed to the two pans of the scales. The wind was raising one and lowering the other.
+ثُمَّ سَمِعْتُ طَرْقًا سَرِيعًا عِنْدَ الْبَابِ. قُلْتُ: «زَائِرٌ.» قَالَ سُهَيْلٌ: «لَا تَفْتَحْ. سَيَعُودُ.»|Then I heard a rapid tapping at the gate. “A visitor.” “Don’t open it,” Suhayl said. “He’ll be back.”
+عَادَتِ الرِّيحُ فَضَرَبَ طَرَفُ اللَّافِتَةِ الْبَابَ ثَلَاثَ مَرَّاتٍ. قُلْتُ: «عَرَفْتُ الزَّائِرَ.»|The wind came back. The edge of the sign hit the gate three times. “I know the visitor now.”
+وَسَمِعْتُ خُطُوَاتٍ ثَقِيلَةً. قُلْتُ: «هَذِهِ الرِّيحُ أَيْضًا.» فَقَالَ سُهَيْلٌ: «اِنْتَظِرْ.»|I heard heavy footsteps. “That’s the wind too.” “Wait,” Suhayl said.
+ثَلَاثُ خُطُوَاتٍ وَوَقْفَةٌ. ثُمَّ ثَلَاثٌ وَوَقْفَةٌ. عِنْدَ كُلِّ بَابٍ يَتَوَقَّفُ صَاحِبُ الْخُطُوَاتِ وَيَجُرُّ الْمِزْلَاجَ.|Three steps and a pause. Then three and a pause. At every door the walker stopped and pulled the bolt.
+مَرَّ بِالْمَخْزَنِ وَلَمْ يَرَنَا. قَالَ سُهَيْلٌ: «هُوَ الْوَحِيدُ الَّذِي لَمْ يَسْمَعْ هَذِهِ الْخُطُوَاتِ مِنْ بَعِيدٍ.»|He went past the warehouse without seeing us. “He’s the only one who’s never heard those footsteps from a distance,” Suhayl said.
+مَعَ مَنْ جَلَسْتَ؟|Who sat with you?|جَلَسْتُ|مَعَ|سُهَيْلٍ|I sat with Suhayl.|2|قَاسِمٍ|The man at the warehouse invited me.
+مَا أَوَّلُ صَوْتٍ سَمِعْتَهُ؟|What did you hear first?|سَمِعْتُ|صَرِيرَ|الْمِيزَانِ|I heard the scales creak.|2|الْعَرَبَةِ|A cart was the first guess.
+وَمَا الَّذِي طَرَقَ الْبَابَ؟|What tapped the gate?|طَرَقَتْهُ|حَافَّةُ|اللَّافِتَةِ|The edge of the sign tapped it.|2|الْعَرَبَةِ|The sign swung in the wind.
+هَلْ سَكَتَتِ السَّاحَةُ حِينَ سَكَنَتِ الرِّيحُ؟|Was the yard silent when the wind died down?|لَا،|سَمِعْتُ|خُطُوَاتٍ|No, I heard footsteps.|2|نِدَاءً|There was nobody selling in the yard.
+كَمْ خُطْوَةً بَيْنَ وَقْفَتَيْنِ؟|How many steps between pauses?|بَيْنَهُمَا|ثَلَاثُ|خُطُوَاتٍ|There were three steps between them.|1|سِتُّ|Count one pause to the next.
+وَمَاذَا فَعَلَ عِنْدَ كُلِّ بَابٍ؟|And what did he do at each door?|وَقَفَ|وَجَرَّ|الْمِزْلَاجَ|He stopped and pulled the bolt.|2|الْعَرَبَةَ|He checked each door.
+7|عِنْدَ كُلِّ بَابٍ|What could you tell from your place on the step?
+أَتَعْرِفُ صَاحِبَ الْخُطُوَاتِ؟|Do you recognise those footsteps?|أَعْرِفُ حِذَاءَهُ. أَنَا أَلْبَسُهُ الْآنَ.|I know his shoes. I’m wearing them now.|Usama walks three paces and stops. From the warehouse Suhayl taps three times.
+هَلْ تَسْمَعُهَا مِنْ بَعِيدٍ؟|Can you hear them from a distance?|إِذَا أَعَرْتُكَ حِذَائِي.|If I lend you my shoes.|Usama lends you the shoes. He sits down to hear the yard empty for the first time.`,va=`9|A debt of one fig|Layla|Salma the trader|Salma remembers owing a fig. Tell her why Layla has brought a basket but will take only one.
+تِينَةٌ|tīna|a fig|دَيْنٌ|dayn|a debt|نِصْفٌ|niṣf|a half
+وَقَفَتْ لَيْلَى فِي بَابِ السُّوقِ وَمَعَهَا سَلَّةٌ كَبِيرَةٌ. قَالَتْ: «جِئْتُ لِآخُذَ تِينَةً وَاحِدَةً.»|Layla stood in the market gate carrying a large basket. “I’ve come to collect one fig.”
+قُلْتُ: «أَكُلُّ هَذِهِ السَّلَّةِ لِتِينَةٍ؟» قَالَتْ: «اِنْتَظِرْ حَتَّى تَرَى كَمْ شَخْصًا سَيَأْتِي.»|“All that basket for one fig?” “Wait and see how many people turn up.”
+فِي الْأُسْبُوعِ الْمَاضِي أَعْطَيْتُ سَلْمَى تِينَةً. قَالَتْ: «أَرُدُّ لَكِ مِثْلَهَا يَوْمَ السُّوقِ.» ثُمَّ قَسَمَتْهَا نِصْفَيْنِ.|Last week I gave Salma a fig. “I’ll give you one just like it on market day,” she said. Then she cut it in half.
+أَعْطَتْ نِصْفًا لِبَشِيرٍ. سَأَلَ: «لِمَنْ هَذِهِ؟» قَالَتْ: «لِلَيْلَى.» قَالَ: «إِذَنْ عَلَيَّ أَنْ أَرُدَّهَا إِلَيْهَا.»|She gave half to Bashir. “Whose is this?” “Layla’s.” “Then I must give it back to her.”
+وَقَسَمَ بَشِيرٌ نَصِيبَهُ. وَقَسَمَتْ سَلْمَى نَصِيبَهَا أَيْضًا. وَفِي آخِرِ النَّهَارِ صَارَ نِصْفُ السَّاحَةِ مَدِينًا لِي بِتِينَةٍ.|Bashir divided his share. Salma divided hers too. By the end of the day half the yard owed me a fig.
+جَاءُوا الْيَوْمَ وَفِي يَدِ كُلِّ وَاحِدٍ مِنْهُمْ تِينَةٌ. فَقَالَتْ لَيْلَى: «لِيَ الْأُولَى فَقَطْ. ضَعُوا الْبَاقِيَ فِي السَّلَّةِ.»|They arrived today with a fig apiece. “Only the first is mine,” Layla said. “Put the rest into the basket.”
+حَمَلَتِ السَّلَّةَ إِلَى الْحَمَّالِينَ عِنْدَ الْبَابِ. قَالَتْ: «هَذِهِ لَكُمْ.» فَسَأَلَ أَحَدُهُمْ: «وَلِمَنْ نَرُدُّهَا؟»|She took the basket to the porters at the gate. “These are for you.” “And who should we return them to?” one asked.
+أَمْسَكَتْ لَيْلَى بِمِقْبَضِ السَّلَّةِ. قَالَتْ: «رُدُّوا لِي هَذَا فَقَطْ، وَدَعُوا التِّينَ لِحَالِهِ.»|Layla took hold of the basket handle. “Just give me this back and leave the figs alone.”
+مِمَّنْ أَخَذْتُ التِّينَةَ؟|Who gave me the fig?|أَخَذْتِهَا|مِنْ|لَيْلَى|You got it from Layla.|2|سَنَاءَ|The one with the basket.
+مَتَى وَعَدْتُهَا بِالرَّدِّ؟|When did I promise to pay her back?|وَعَدْتِهَا|بِالرَّدِّ|يَوْمَ السُّوقِ|You promised to pay her back on market day.|2|لَيْلًا|She came to the gate on the appointed day.
+لِمَنْ أَعْطَيْتُ نِصْفَهَا؟|Who got half from me?|أَعْطَيْتِ|بَشِيرًا|نِصْفَهَا|You gave Bashir half.|1|قَاسِمًا|Think of the grocer.
+وَكَيْفَ كَثُرَ الدَّيْنُ؟|How did the debt grow?|تَقَاسَمَ|النَّاسُ|التِّينَةَ|People shared the fig.|2|السَّلَّةَ|Every smaller share brought another promise.
+كَمْ تِينَةً لِلَيْلَى؟|How many figs belong to Layla?|لَهَا|تِينَةٌ|وَاحِدَةٌ|She is owed one fig.|1|سَلَّةٌ|How many did she give you?
+وَلِمَنْ ذَهَبَ الْبَاقِي؟|Who got the rest?|ذَهَبَ|إِلَى|الْحَمَّالِينَ|It went to the porters.|2|الْخَبَّازِينَ|They were at the gate.
+8|رُدُّوا لِي هَذَا فَقَطْ|What, if anything, must the porters give back?
+هَلْ وَفَيْتِ بِوَعْدِكِ؟|Did you keep your promise?|نَعَمْ. تِينَتِي كَانَتِ الْأُولَى.|Yes. Mine was the first fig.|Salma uncurls the one finger she was holding up to remind herself.
+مَاذَا نَفْعَلُ بِالتِّينَةِ الْأَخِيرَةِ؟|What shall we do with the last fig?|نَقْسِمُهَا. هَذِهِ الْمَرَّةَ هَدِيَّةٌ.|Split it. This time it’s a gift.|Two halves go to the gate with no promises attached.
+
+10|The inspector who could not say no|Firas|Iman|Iman has asked about a stack of kind letters. Explain why the merchants stopped opening them.
+مُفَتِّشٌ|mufattish|an inspector|مُوَافَقَةٌ|muwāfaqa|approval|تَأْجِيلٌ|taʾjīl|a delay
+كَانَ فِي السُّوقِ مُفَتِّشٌ لَا يُحِبُّ أَنْ يَقُولَ «لَا». قَالَ فِرَاسٌ: «كُنَّا نَعْرِفُ مَوْعِدَ زِيَارَتِهِ مِنْ كَثْرَةِ الْوَرَقِ عِنْدَ الْبَابِ.»|The market once had an inspector who disliked saying no. “We could tell when he was due,” Firas said, “from the amount of paper by the door.”
+قَالَ لَهُ بَائِعُ الْعَسَلِ: «أَأَضَعُ جِرَارِي فِي الشَّمْسِ؟» قَالَ: «نَعَمْ، وَمَا أَجْمَلَ لَوْنَهَا!»|“May I put my jars in the sun?” asked the honey seller. “Yes. What a lovely colour they are!”
+وَسَأَلَهُ بَائِعُ الْقُمَاشِ: «أَأَمُدُّ مِظَلَّتِي فَوْقَ الْجِرَارِ؟» قَالَ: «نَعَمْ، وَمَا أَلْطَفَ الظِّلَّ!»|“May I stretch my awning over the jars?” asked the cloth seller. “Yes. How pleasant the shade!”
+فِي الْمَسَاءِ كَتَبَ لِصَاحِبِ الْعَسَلِ: «يَسُرُّنِي أَنْ أَرَى جِرَارَكَ غَدًا فِي مَكَانٍ آخَرَ.»|That evening he wrote to the honey seller, “I should be delighted to see your jars in another spot tomorrow.”
+وَكَتَبَ لِصَاحِبِ الْقُمَاشِ: «مَا رَأْيُكَ فِي أَنْ نُؤَجِّلَ أَمْرَ الْمِظَلَّةِ إِلَى الشِّتَاءِ؟»|To the cloth seller he wrote, “What would you think of putting off the awning until winter?”
+وَبَعْدَ شَهْرٍ صَارَ كُلُّ بَائِعٍ يَرُدُّ الرِّسَالَةَ مُغْلَقَةً. كَانَ يَعْرِفُ أَنَّ فِيهَا «لَا» طَوِيلَةً.|After a month every trader was returning the letters unopened. Each knew there was a very long “no” inside.
+فَجَاءَ الْمُفَتِّشُ إِلَى السُّوقِ يَسْأَلُ: «أَتُرِيدُونَ أَنْ أَتْرُكَ الْكِتَابَةَ إِلَيْكُمْ؟» قَالُوا جَمِيعًا: «نَعَمْ.»|The inspector came to market. “Would you like me to stop writing to you?” “Yes,” they all said.
+وَفِي الْمَسَاءِ وَصَلَتْهُ رِسَالَةٌ مِنَ الْبَاعَةِ. فِيهَا: «نَعَمْ. نَعْنِي نَعَمْ.»|That evening he received a letter from the traders. “Yes. We mean yes.”
+بِمَ أَجَابَ الْمُفَتِّشُ فِي النَّهَارِ؟|What did the inspector say by day?|قَالَ|«نَعَمْ»|لِلْجَمِيعِ|He said yes to everyone.|1|«لَا»|He disliked refusing in person.
+مَنْ أَرَادَ الشَّمْسَ؟|Who wanted the sun?|أَرَادَهَا|بَائِعُ|الْعَسَلِ|The honey seller wanted it.|2|الْقُمَاشِ|He wanted his jars on display.
+وَمَنْ أَرَادَ الظِّلَّ؟|Who wanted the shade?|أَرَادَهُ|بَائِعُ|الْقُمَاشِ|The cloth seller wanted it.|2|الْعَسَلِ|He had an awning.
+مَتَى غَيَّرَ الْمُفَتِّشُ رَأْيَهُ؟|When did the inspector change his mind?|غَيَّرَهُ|فِي|الْمَسَاءِ|He changed it in the evening.|2|الصَّبَاحِ|That was when he took out his paper.
+مَا مَعْنَى رَسَائِلِهِ؟|What did his letters mean?|مَعْنَاهَا|فِي كَلِمَةٍ|«لَا»|In a word they meant no.|2|«نَعَمْ»|The letters undid the daytime promises.
+مَنْ كَتَبَ الرِّسَالَةَ الْأَخِيرَةَ؟|Who wrote the last letter?|كَتَبَهَا|الْبَاعَةُ|لِلْمُفَتِّشِ|The traders wrote it to the inspector.|0|قَرَأَهَا|This time the inspector received the message.
+8|نَعْنِي نَعَمْ|What did the traders agree to in the end?
+هَلْ تَقُولِينَ «لَا» بِسُهُولَةٍ؟|Is it easy for you to say no?|لَا. هَا قَدْ قُلْتُهَا.|No. There, I’ve said it.|Iman sets down her pen. She gives the next decision at the counter.
+مَاذَا نَكْتُبُ إِذَا لَمْ نَعْرِفْ؟|What should we write if we don’t know?|نَكْتُبُ «سَنَسْأَلُ». وَنَسْأَلُ.|We write “We’ll ask.” Then we ask.|Iman keeps a sheet for questions beside the one for decisions.
+
+11|One good nail|Idris|The customer|The customer bought forty nails. Tell him why the first took a whole day and bring him the one he can take home.
+مِسْمَارٌ|mismār|a nail|عَيِّنَةٌ|ʿayyina|a sample|مِقْدَارٌ|miqdār|a measure
+أَخْرَجَ إِدْرِيسُ مِنْ صُنْدُوقٍ صَغِيرٍ مِسْمَارًا وَضَعَهُ عَلَى قِطْعَةٍ مِنَ الْقُمَاشِ. قَالَ: «عَمِلْتُ فِي هَذَا يَوْمًا كَامِلًا.»|Idris took a nail from a little box and laid it on a piece of cloth. “I worked on this one for a whole day.”
+طَلَبَ زَبُونٌ أَرْبَعِينَ مِسْمَارًا لِأَرْبَعِينَ دُرْجًا فِي مَكْتَبِهِ. أَرَادَ أَنْ يُعَلِّقَ عَلَى كُلِّ وَاحِدٍ بِطَاقَةً.|A customer ordered forty nails for forty drawers in his office. He wanted to hang a card on each one.
+جَاءَنِي بِدُرْجٍ وَاحِدٍ وَبِطَاقَةٍ وَاحِدَةٍ. صَنَعْتُ مِسْمَارًا فَسَقَطَتِ الْبِطَاقَةُ مِنْهُ كُلَّمَا فَتَحْتُ الدُّرْجَ.|He brought me one drawer and one card. I made a nail and the card fell off every time I opened the drawer.
+وَصَنَعْتُ ثَانِيًا فَثَبَتَتِ الْبِطَاقَةُ. لَكِنِّي لَمْ أَسْتَطِعْ أَنْ أَرْفَعَهَا لِأَقْرَأَ مَا عَلَى ظَهْرِهَا.|I made another. The card stayed on. But I couldn’t lift it to read what was on the back.
+عِنْدَ الْمَسَاءِ صَنَعْتُ هَذَا. فَتَحْتُ الدُّرْجَ وَأَغْلَقْتُهُ، وَقَلَبْتُ الْبِطَاقَةَ. وَفِي الْغَدِ صَنَعْتُ تِسْعَةً وَثَلَاثِينَ مِثْلَهُ.|At dusk I made this one. I opened the drawer and closed it and turned over the card. The next day I made thirty-nine just like it.
+سَأَلْتُهُ: «وَمَا الَّذِي عَلَى ظَهْرِ الْبِطَاقَةِ؟» قَالَ: «هَذَا مَا حَيَّرَنِي. كَانَ ظَهْرُهَا فَارِغًا.»|“What was on the back of the card?” I asked. “That’s what puzzled me. It was blank.”
+فَتَحَ الصُّنْدُوقَ مَرَّةً أُخْرَى. فِيهِ بِطَاقَةٌ أَرْسَلَهَا الزَّبُونُ هَذَا الصَّبَاحَ. عَلَيْهَا «الدُّرْجُ الْأَوَّلُ».|He opened the box again. In it was a card the customer had sent that morning. On it, “First drawer”.
+قَلَبْتُهَا. عَلَى ظَهْرِهَا: «اُطْلُبْ مِنْ إِدْرِيسَ أَرْبَعِينَ مِسْمَارًا آخَرَ.»|I turned it over. On the back, “Order another forty nails from Idris.”
+لِكَمْ دُرْجٍ طَلَبْتُ الْمَسَامِيرَ؟|How many drawers did I order the nails for?|طَلَبْتَهَا|لِأَرْبَعِينَ|دُرْجًا|You ordered them for forty drawers.|1|لِثَلَاثِينَ|One for each of forty cards.
+مَاذَا حَدَثَ لِلْبِطَاقَةِ أَوَّلًا؟|What happened to the card at first?|سَقَطَتْ|عِنْدَ فَتْحِ|الدُّرْجِ|It fell when he opened the drawer.|0|ثَبَتَتْ|Only the second sample held it.
+وَلِمَ رَفَضَ الثَّانِيَ؟|Why did he reject the second one?|لَمْ يَسْتَطِعْ|أَنْ يَقْلِبَ|الْبِطَاقَةَ|He couldn’t turn the card over.|2|الدُّرْجَ|He wanted to read the back.
+مَتَى نَجَحَ؟|When did he succeed?|نَجَحَ|عِنْدَ|الْمَسَاءِ|He succeeded at dusk.|2|الْفَجْرِ|It took the whole day.
+كَمْ مِسْمَارًا صَنَعَ فِي الْغَدِ؟|How many nails did he make next day?|صَنَعَ|تِسْعَةً وَثَلَاثِينَ|مِسْمَارًا|He made thirty-nine nails.|1|أَرْبَعِينَ|The sample was part of the order.
+أَيْنَ وَجَدَ طَلَبِي الْآخَرَ؟|Where did he find my other order?|كَانَ طَلَبُكَ|عَلَى ظَهْرِ|الْبِطَاقَةِ الْجَدِيدَةِ|Your order was on the back of the new card.|2|الْبِطَاقَةِ الْقَدِيمَةِ|The first one was blank on the back.
+5|تِسْعَةً وَثَلَاثِينَ مِثْلَهُ|Which order is ready to collect?
+خُذِ الْعَيِّنَةَ مَعَ الْبَاقِي.|Take the sample with the others.|سَأَعْرِفُهَا مِنْ قِطْعَةِ الْقُمَاشِ.|I’ll recognise it by the cloth.|The customer hangs the sample on the first drawer and puts the cloth inside.
+أَتَتْرُكُ لَهُ الْعَيِّنَةَ لِيَوْمٍ آخَرَ؟|Will you leave the sample with him for one more day?|نَعَمْ، فَالطَّلَبُ الثَّانِي مِثْلُ الْأَوَّلِ.|Yes. The second order is just like the first.|Idris keeps the cloth out until the next batch is ready.
+
+12|Whose joke was it first?|Safwan|Walid|Four people remember telling this joke first. Choose a version for Walid and let him hear the pause.
+نُكْتَةٌ|nukta|a joke|سُكُوتٌ|sukūt|a silence|فَاتُورَةٌ|fātūra|a bill
+قَالَ صَفْوَانُ: «جَاءَ رَجُلٌ إِلَى بَائِعِ الْقَهْوَةِ فَقَالَ: أَتَعْرِفُ مَا أُرِيدُ؟ قَالَ: نَعَمْ. قَالَ: إِذَنْ لَا حَاجَةَ لِي إِلَى الْكَلَامِ.»|“A man came to the coffee seller,” Safwan said. “‘Do you know what I want?’ ‘Yes.’ ‘Then there’s no need for me to speak.’”
+وَسَكَتَ صَفْوَانُ. اِنْتَظَرْتُهُ قَلِيلًا. قَالَ: «هَذِهِ نُكْتَتِي. لِمَ لَمْ تَضْحَكْ؟»|Safwan went quiet. I waited a while. “That’s my joke. Why didn’t you laugh?”
+قَالَتْ خَوْلَةُ: «أَنَا حَكَيْتُهَا لَهُ. وَفِي آخِرِهَا يَأْتِي الْبَائِعُ بِفِنْجَانٍ فَارِغٍ.»|“I told it to him,” Khawla said. “At the end the seller brings an empty cup.”
+وَقَالَ عُثْمَانُ: «أَخَذَتْهَا مِنِّي. وَفِي آخِرِهَا يَسْأَلُ الرَّجُلُ: وَأَيْنَ الْقَهْوَةُ؟»|“She got it from me,” Othman said. “At the end the man asks, ‘Where’s the coffee?’”
+وَقَالَتْ مَيْسُونُ: «كُنْتُ أَحْكِيهَا قَبْلَ أَنْ أَفْتَحَ هَذَا الدُّكَّانَ. وَفِيهَا فَاتُورَةٌ.»|“I was telling it before I opened this shop,” Maysun said. “And there’s a bill.”
+وَضَعَتْ أَمَامِي فِنْجَانًا فَارِغًا وَفَاتُورَةً. قُلْتُ: «وَأَيْنَ الْقَهْوَةُ؟» فَرَفَعَتْ يَدَهَا تَطْلُبُ السُّكُوتَ.|She set an empty cup and a bill in front of me. “Where’s the coffee?” I asked. She held up a hand for silence.
+اِنْتَظَرَتْ حَتَّى مَدَدْتُ يَدِي إِلَى الْفَاتُورَةِ. ثُمَّ قَالَتْ: «أَتَعْرِفُ طَعْمَهَا؟» قُلْتُ: «نَعَمْ.»|She waited until I reached for the bill. Then she said, “Do you know what it tastes like?” “Yes.”
+قَالَتْ: «إِذَنْ لَا حَاجَةَ لَكَ إِلَى الْقَهْوَةِ.» فَضَحِكَ صَفْوَانُ قَبْلِي.|“Then there’s no need for you to have coffee.” Safwan laughed before I did.
+كَمْ شَخْصًا قَالَ «نُكْتَتِي»؟|How many people claimed the joke?|قَالَهَا|أَرْبَعَةُ|أَشْخَاصٍ|Four people claimed it.|1|سِتَّةُ|Count Safwan, Khawla, Othman and Maysun.
+بِمَ بَدَأَ الرَّجُلُ؟|How did the man start?|قَالَ|«أَتَعْرِفُ|مَا أُرِيدُ؟»|He said “Do you know what I want?”|2|مَا أَبِيعُ؟»|He was the customer.
+مَاذَا جَاءَ بِهِ الْبَائِعُ؟|What did the seller bring?|جَاءَ|بِفِنْجَانٍ|فَارِغٍ|An empty cup.|2|مَمْلُوءٍ|Khawla supplied this part.
+وَمَاذَا أَضَافَتْ مَيْسُونُ؟|What did Maysun add?|أَضَافَتْ|فَاتُورَةً|مَعَ الْفِنْجَانِ|She added a bill with the cup.|1|مِلْعَقَةً|It was a request for payment.
+مَتَى تَكَلَّمَتْ بَعْدَ السُّكُوتِ؟|When did she break the silence?|حِينَ مَدَدْتُ|يَدِي إِلَى|الْفَاتُورَةِ|When I reached for the bill.|2|الْفِنْجَانِ|She waited for me to reach for the paper.
+وَكَيْفَ أَنْهَتْهَا؟|And how did she finish it?|تَعْرِفُ طَعْمَهَا،|فَلَا حَاجَةَ لَكَ|إِلَى الْقَهْوَةِ|You know the taste, so you don’t need coffee.|2|إِلَى الْكَلَامِ|The first version stopped at talking.
+8|فَضَحِكَ صَفْوَانُ قَبْلِي|Which claim about the joke could a witness support?
+وَأَنْتَ، أَتَعْرِفُ ثَمَنَهَا؟|And you, do you know the price?|نَعَمْ. إِذَنْ لَا حَاجَةَ لِي إِلَى الدَّفْعِ.|Yes. Then there’s no need for me to pay.|Walid takes his own empty cup back to the counter. Maysun adds his line to the joke.
+لِمَنْ نَنْسِبُ النُّكْتَةَ؟|Who shall we credit with the joke?|لِلْفِنْجَانِ. كَانَ هُنَا قَبْلَنَا جَمِيعًا.|The cup. It was here before any of us.|A single empty cup gets its own place in the story circle.`,Ta=`13|He came back to say thank you|Huda the mender|Zainab|Zainab thinks nobody ever comes back just to say thank you. Bring her the date, the evidence and the reason for the delay.
+شُكْرٌ|shukr|thanks|رُقْعَةٌ|ruqʿa|a patch|بِطَانَةٌ|biṭāna|a lining
+قَالَتْ هُدَى: «قَالَتْ لِي زَيْنَبُ إِنَّ مَنْ يَعُودُ إِلَى الدُّكَّانِ بَعْدَ الدَّفْعِ يَعُودُ لِيَشْكُوَ. أَنَا أَعْرِفُ رَجُلًا وَاحِدًا عَادَ لِيَشْكُرَنِي.»|“Zainab told me that anyone who comes back to the shop after paying comes back to complain,” Huda said. “I know one man who came back to thank me.”
+كَانَ ذَلِكَ قَبْلَ إِحْدَى عَشْرَةَ سَنَةً، فِي أَوَّلِ يَوْمٍ فَتَحْتُ فِيهِ دُكَّانِي هُنَا.|It was eleven years ago, the first day I opened my shop here.
+دَخَلَ رَجُلٌ يَحْمِلُ مِعْطَفًا قَدِيمًا. فَبَسَطْتُ قِطْعَةَ قُمَاشٍ وَسَأَلْتُهُ: «أَيْنَ الثَّقْبُ؟»|A man came in carrying an old coat. I spread out a piece of cloth and asked, “Where’s the hole?”
+قَالَ: «لَا ثَقْبَ فِيهِ. أَرَدْتُ أَنْ أُرِيَكِ هَذِهِ الرُّقْعَةَ.» وَقَلَبَ الْبِطَانَةَ فَعَرَفْتُ خَيْطِي الْأَخْضَرَ.|“There’s no hole. I wanted to show you this patch.” He turned out the lining. I recognised my green thread.
+كُنْتُ قَدْ أَصْلَحْتُهُ لَهُ فِي قَرْيَتِي قَبْلَ ذَلِكَ بِعَشْرِ سَنَوَاتٍ. وَكَانَ أَوَّلَ مِعْطَفٍ أَصْلَحْتُهُ وَحْدِي.|I’d mended it for him in my village ten years earlier. It was the first coat I ever mended on my own.
+قَالَ: «قُلْتِ لِي يَوْمَئِذٍ إِنَّ هَذِهِ الرُّقْعَةَ تَبْقَى عَشْرَ سَنَوَاتٍ. وَقَدْ بَقِيَتْ. شُكْرًا لَكِ.»|“That day you told me this patch would last ten years. It has. Thank you.”
+سَأَلْتُهُ: «وَكَيْفَ وَجَدْتَنِي هُنَا؟» قَالَ: «سَأَلْتُ عَنْكِ كُلَّ سَنَةٍ. وَفِي هَذِهِ السَّنَةِ اِحْتَجْتُ إِلَى الْجَوَابِ.»|“How did you find me here?” I asked. “I asked about you every year. This year I needed the answer.”
+ثُمَّ أَرَتْنِي هُدَى دَفْتَرَ ذَلِكَ الْيَوْمِ. كَتَبَتْ فِيهِ: «أَوَّلُ زَبُونٍ. لَمْ أَكْسِبْ مِنْهُ شَيْئًا. أَحْسَنُ أَيَّامِي.»|Then Huda showed me the entry for that day. “First customer. I earnt nothing from him. My best day.”
+مَتَى عَادَ الرَّجُلُ؟|When did he come back?|عَادَ قَبْلَ|إِحْدَى عَشْرَةَ|سَنَةً|He came back eleven years ago.|1|ثَلَاثِينَ|It was eleven years since opening day.
+لِمَ ظَنَّتْ هُدَى أَنَّهُ جَاءَ؟|Why did Huda think he had come?|ظَنَّتْهُ|يُرِيدُ إِصْلَاحَ|مِعْطَفِهِ|She thought he wanted his coat mended.|2|حِذَائِهِ|She saw him carrying an old coat.
+بِمَ عَرَفَتْ عَمَلَهَا؟|How did she know it was her work?|عَرَفَتْهُ|مِنَ الْخَيْطِ|الْأَخْضَرِ|She recognised the green thread.|2|الْأَزْرَقِ|Its colour was like a leaf.
+أَيْنَ أَصْلَحَتْهُ؟|Where had she mended it?|أَصْلَحَتْهُ|فِي|قَرْيَتِهَا|She mended it in her village.|2|هَذَا الدُّكَّانِ|It was before she worked here.
+لِمَ اِنْتَظَرَ عَشْرَ سَنَوَاتٍ؟|Why wait ten years?|لِيَرَى|كَمْ تَبْقَى|الرُّقْعَةُ|To see how long the patch would last.|2|الْقَرْيَةُ|He was checking Huda’s prediction.
+فَمَاذَا اِشْتَرَى حِينَ عَادَ؟|Then what did he buy when he returned?|لَمْ يَشْتَرِ|شَيْئًا،|بَلْ شَكَرَهَا|He bought nothing and thanked her.|2|بَلْ شَكَاهَا|Read how Huda remembered her best day.
+8|لَمْ أَكْسِبْ مِنْهُ شَيْئًا|Which record belongs in Zainab’s counter book?
+أَتَكْتُبِينَ الشُّكْرَ فِي دَفْتَرِكِ؟|Do you write down thanks in your book?|مِنَ الْيَوْمِ. هَلْ أَكْتُبُ شُكْرِي لَكَ؟|From today. Shall I write down my thanks to you?|Zainab rules a narrow column along the side of the page.
+هَلْ تَسْأَلِينَ هُدَى عَنِ الرُّقْعَةِ؟|Will you ask Huda about the patch?|سَأَسْأَلُهَا عَنِ الرَّجُلِ. أَعَادَ مَرَّةً أُخْرَى؟|I’ll ask her about the man. Did he come back again?|Zainab brings her own coat to the textile room and asks for green thread.
+
+14|The price of a secret|Maysun|Safwan|A seller offers a secret for one coin. Tell Safwan what happened before anybody could pay.
+سِرٌّ|sirr|a secret|بِضَاعَةٌ|biḍāʿa|goods|ثَمَنٌ|thaman|a price
+مَدَّ رَجُلٌ حَصِيرًا عِنْدَ بَابِ الْمَقْهَى وَجَلَسَ عَلَيْهِ وَحْدَهُ. قَالَتْ مَيْسُونُ: «قُلْتُ لَهُ: أَيْنَ الْبِضَاعَةُ؟»|A man spread a mat by the coffee house door and sat on it alone. “Where are your goods?” Maysun asked him.
+أَشَارَ إِلَى صَدْرِهِ وَقَالَ: «هُنَا. سِرٌّ وَاحِدٌ بِدِرْهَمٍ وَاحِدٍ.»|He pointed to his chest. “Here. One secret for one dirham.”
+سَأَلَهُ أَوَّلُ زَبُونٍ: «أَعَنِ السُّوقِ هُوَ؟» قَالَ: «نَعَمْ.» وَسَأَلَهُ الثَّانِي: «أَعَنْ هَذَا الصَّفِّ؟» قَالَ: «نَعَمْ.»|“Is it about the market?” the first customer asked. “Yes.” “About this row?” the second asked. “Yes.”
+قَالَ الثَّالِثُ: «عَنْ دُكَّانٍ جَدِيدٍ؟» قَالَ: «نَعَمْ. وَلَنْ أُجِيبَ عَنْ سُؤَالٍ آخَرَ.»|“About a new shop?” asked a third. “Yes. And I won’t answer another question.”
+فِي ذَلِكَ الصَّفِّ دُكَّانٌ وَاحِدٌ مُغْلَقٌ. وَقَدْ وَقَفَ أَمَامَهُ رَجُلٌ يَحْمِلُ رُزْمَةً كَبِيرَةً.|Only one shop in that row was shut. A man stood in front of it carrying a large bundle.
+فَتَحَ الرَّجُلُ الرُّزْمَةَ وَرَفَعَ لَافِتَةً كُتِبَ عَلَيْهَا «مَخْبَزٌ». وَتَحْتَهَا: «نَفْتَحُ غَدًا.»|The man unwrapped his bundle and raised a sign. “Bakery.” And underneath, “Opening tomorrow.”
+طَوَى بَائِعُ السِّرِّ حَصِيرَهُ. قُلْتُ: «أَكَانَ هَذَا سِرَّكَ؟» قَالَ: «لَا. كَانَ سِرِّي مَوْعِدَ الِافْتِتَاحِ.»|The seller of the secret rolled up his mat. “Was that your secret?” I asked. “No. My secret was the opening date.”
+قُلْتُ: «فَعُدْ غَدًا.» قَالَ: «لِأَبِيعَ مَاذَا؟» قُلْتُ: «الْحَصِيرَ. أَنَا أَشْتَرِيهِ.»|“Come back tomorrow.” “To sell what?” “The mat. I’ll buy it.”
+أَيْنَ جَلَسَ الرَّجُلُ؟|Where did the man sit?|جَلَسَ|عِنْدَ بَابِ|الْمَقْهَى|By the coffee house door.|2|الْمَخْبَزِ|He spoke with Maysun.
+كَمْ طَلَبَ ثَمَنًا لِلسِّرِّ؟|What price did he ask for the secret?|طَلَبَ|دِرْهَمًا|وَاحِدًا|He asked one dirham.|1|رَغِيفًا|He wanted a coin.
+عَنْ كَمْ سُؤَالٍ أَجَابَ؟|How many questions did he answer?|أَجَابَ عَنْ|ثَلَاثَةِ|أَسْئِلَةٍ|He answered three questions.|1|عَشَرَةِ|Each of three customers asked once.
+مَا السِّرُّ بِالضَّبْطِ؟|What exactly was the secret?|كَانَ السِّرُّ|مَوْعِدَ|الِافْتِتَاحِ|The secret was the opening date.|2|الْإِغْلَاقِ|It was a new shop.
+مَا الَّذِي كَشَفَهُ؟|What gave it away?|كَشَفَتْهُ|لَافِتَةُ|الْمَخْبَزِ|The bakery sign gave it away.|2|الْمَقْهَى|Look at the second line on the new sign.
+وَمَاذَا أَرَادَتْ مَيْسُونُ أَنْ تَشْتَرِيَ؟|What did Maysun want to buy?|أَرَادَتْ|أَنْ تَشْتَرِيَ|الْحَصِيرَ|She wanted to buy the mat.|2|السِّرَّ|It was what he sat on.
+6|نَفْتَحُ غَدًا|What can a witness say about the sale?
+مَا ثَمَنُ السِّرِّ الْآنَ؟|What’s the secret worth now?|لَا شَيْءَ. وَغَدًا يَصِيرُ خَبَرَ الْأَمْسِ.|Nothing. Tomorrow it’ll be yesterday’s news.|Safwan saves the second line of the sign for tomorrow’s riddle.
+أَتَعْرِفُ ثَمَنَ الْحَصِيرِ؟|Do you know what the mat costs?|أَعْرِفُ. وَلَكِنَّهُ سِرٌّ.|I do. But it’s a secret.|Safwan starts to unroll a mat. Maysun steps on the end of it.
+
+15|A shop full of left shoes|Lutfi|Huda the mender|The shoemaker lined up twenty left shoes. Explain what he hoped to save and who saved the day.
+حِذَاءٌ|ḥidhāʾ|a shoe|زَوْجٌ|zawj|a pair|يَسَارٌ|yasār|the left
+فَتَحَ الْإِسْكَافِيُّ حَانُوتَهُ الْجَدِيدَ وَعَلَى الرُّفُوفِ عِشْرُونَ حِذَاءً لِلْقَدَمِ الْيُسْرَى. قَالَ لُطْفِي: «أَنَا عَدَدْتُهَا.»|The shoemaker opened his new shop with twenty left shoes on the shelves. “I counted them,” Lutfi said.
+قَالَ لِي: «حَانُوتِي صَغِيرٌ. إِنْ عَرَضْتُ الْأَزْوَاجَ لَمْ يَرَ النَّاسُ إِلَّا عَشَرَةَ أَلْوَانٍ.»|“My shop is small,” he told me. “If I put the pairs on display people will see just ten colours.”
+وَضَعَ النِّصْفَ الْآخَرَ فِي صُنْدُوقٍ عِنْدَ أَخِيهِ عَبْرَ السَّاحَةِ. قَالَ: «يَخْتَارُ الزَّبُونُ وَأَذْهَبُ أَنَا فَأَجِيءُ بِالثَّانِي.»|He put the other half in a box at his brother’s across the yard. “The customer chooses and I fetch the other shoe.”
+وَاخْتَارَ أَوَّلُ زَبُونٍ حِذَاءً أَحْمَرَ. وَفِي غَيْبَةِ الْإِسْكَافِيِّ دَخَلَ خَمْسَةٌ وَاخْتَارَ كُلُّ وَاحِدٍ لَوْنًا.|The first customer chose a red shoe. While the shoemaker was out five more people came in and each chose a colour.
+عَادَ إِلَى الصُّنْدُوقِ خَمْسَ مَرَّاتٍ. وَكُلَّمَا عَادَ وَجَدَ زَبُونًا جَدِيدًا. قَالَ: «سَيَبْلَى حِذَائِي قَبْلَ أَنْ أَبِيعَ هَذِهِ الْأَحْذِيَةَ.»|He made five trips back to the box. Each time he returned he found another customer. “I’ll wear my shoes out before I sell these.”
+وَمَرَّتْ حَمَّالَةٌ تَحْمِلُ صُنْدُوقًا عَلَى ظَهْرِهَا فَسَأَلَتْهُ: «كَمْ مَرَّةً عَبَرْتَ السَّاحَةَ؟»|A porter carrying a box on her back came past. “How many times have you crossed the yard?” she asked.
+عَدَّ رِحْلَاتِهِ فَلَمَّا بَلَغَ عَشْرًا سَأَلَتْهُ: «وَكَمْ مَرَّةً عَبَرَ الصُّنْدُوقُ؟»|He counted his journeys. When he got to ten she asked, “How many times has the box crossed?”
+دَفَعَ لَهَا أُجْرَةَ رِحْلَةٍ وَاحِدَةٍ. فَجَاءَتْ بِالصُّنْدُوقِ وَوَضَعَتْهُ تَحْتَ الرَّفِّ. وَجَلَسَ هُوَ عَلَيْهِ.|He paid her for a single trip. She brought the box and put it under the shelf. He sat on it.
+أَيُّ الْأَحْذِيَةِ عَرَضَ؟|Which shoes did he display?|عَرَضَ أَحْذِيَةَ|الْقَدَمِ|الْيُسْرَى|He displayed the left shoes.|2|الْيُمْنَى|The right shoes were in a box.
+لِمَ فَعَلَ ذَلِكَ؟|Why do that?|لِيَعْرِضَ|عِشْرِينَ|لَوْنًا|To show twenty colours.|1|عَشَرَةَ|He could show ten with complete pairs.
+أَيْنَ كَانَتِ الْأُخْرَى؟|Where were the others?|فِي صُنْدُوقٍ|عِنْدَ|أَخِيهِ|In a box at his brother’s.|2|جَارِهِ|He left them with family.
+مَاذَا خَشِيَ أَنْ يَبْلَى؟|What was he worried about wearing out?|خَشِيَ|عَلَى|حِذَائِهِ|He was worried about his own shoes.|2|صُنْدُوقِهِ|He had to keep walking.
+مَنْ أَنْقَذَهُ؟|Who rescued him?|سَاعَدَتْهُ|حَمَّالَةٌ|مَارَّةٌ|A passing porter helped him.|1|خَيَّاطَةٌ|She carried boxes for a living.
+أَيْنَ جَلَسَ فِي النِّهَايَةِ؟|Where did he finally sit?|جَلَسَ|عَلَى|الصُّنْدُوقِ|He sat on the box.|2|الرَّفِّ|It had just come across the yard.
+8|أُجْرَةَ رِحْلَةٍ وَاحِدَةٍ|What service did he pay for?
+هَلْ تَحْتَاجُ حَمَّالَتُنَا إِلَى حِذَاءٍ؟|Does our porter need shoes?|تَحْتَاجُ إِلَى زَوْجٍ. سَأَذْكُرُ لَهُ ذَلِكَ.|She needs a pair. I’ll remind him.|Huda collects both shoes before the porter finishes her round.
+وَمَاذَا تَضَعِينَ تَحْتَ رَفِّكِ؟|What do you keep under your shelf?|صُنْدُوقًا فِيهِ جَمِيعُ الْجَوَارِبِ الْيُمْنَى.|A box of all the right socks.|Lutfi arrives to find Huda sitting on a box, sorting socks in pairs.
+
+16|The question about the scales|Iman|Iman|Iman has one question she can only ask after closing. Work it out with her and keep her confidence.
+كِفَّةٌ|kiffa|a scale pan|ثِقَلٌ|thiqal|weight|فَرْقٌ|farq|a difference
+أَغْلَقَتْ إِيمَانُ بَابَ دَارِ الْوَزْنِ وَأَبْقَتْ مِصْبَاحًا عِنْدَ الْمِيزَانِ. قَالَتْ: «هَلْ لِي أَنْ أَسْأَلَكَ شَيْئًا بَيْنِي وَبَيْنَكَ؟»|Iman closed the weigh house and left a lamp by the scales. “Can I ask you something in confidence?”
+وَضَعَتْ كِيسَيْنِ فِي كِفَّتَيِ الْمِيزَانِ. قَالَتْ: «هَذَا قَمْحٌ لِامْرَأَةٍ. وَهَذَا قَمْحِي. أَيُّهُمَا أَثْقَلُ؟»|She put a sack on each pan. “This wheat belongs to a woman. This one is mine. Which is heavier?”
+اِسْتَوَتِ الْكِفَّتَانِ. قُلْتُ: «هُمَا سَوَاءٌ.» قَالَتْ: «تَقُولُ هِيَ إِنَّ كِيسِي أَثْقَلُ. وَأَظُنُّهَا صَادِقَةً.»|The pans balanced. “They’re equal,” I said. “She says my sack is heavier. I think she’s telling the truth.”
+أَفْرَغَتِ الْقَمْحَ فِي وِعَاءَيْنِ، وَأَعَادَتِ الْكِيسَيْنِ فَارِغَيْنِ إِلَى الْمِيزَانِ. هَبَطَتْ كِفَّةُ الْمَرْأَةِ.|She poured the wheat into two bowls and put the empty sacks back on the scales. The woman’s side went down.
+قَالَتْ: «أُمُّهَا أَصْلَحَتْ كِيسَهَا مَرَّاتٍ. وَفِي قَاعِهِ ثَلَاثُ طَبَقَاتٍ مِنَ الْقُمَاشِ.»|“Her mother has mended her sack many times. There are three layers of cloth in the bottom.”
+قُلْتُ: «هِيَ تَقْصِدُ الْقَمْحَ. أَمَّا أَنَا فَوَزَنْتُ الْقَمْحَ وَالْقُمَاشَ مَعًا.» فَجَمَعَتْ إِيمَانُ الْقَمْحَ مِنْ جَدِيدٍ.|“She means the wheat. I weighed the wheat and cloth together.” Iman gathered up the wheat again.
+قَالَتْ: «وَسُؤَالِي هُوَ هَذَا. مُنْذُ مَتَى وَأَنَا أَبِيعُهَا قُمَاشَهَا مَعَ الْقَمْحِ؟»|“And this is my question. How long have I been selling her own cloth back to her with the wheat?”
+فَتَحَتْ دَفْتَرَهَا. فِي كُلِّ سَطْرٍ وَزْنٌ وَاحِدٌ. وَبِجَانِبِهِ مَكَانٌ يَتَّسِعُ لِعَدَدٍ آخَرَ.|She opened her register. On each line was one weight. Beside it was room for another number.
+مَنْ يَعْرِفُ سُؤَالِي؟|Who knows my question?|بَقِيَ السُّؤَالُ|بَيْنِي|وَبَيْنَكِ|The question stays between us.|2|وَبَيْنَ الْبَاعَةِ|Keep Iman’s confidence.
+كَيْفَ كَانَتِ الْكِفَّتَانِ أَوَّلًا؟|How were the pans at first?|كَانَتَا|فِي الْبِدَايَةِ|مُتَسَاوِيَتَيْنِ|At first they were equal.|2|مُخْتَلِفَتَيْنِ|Both sacks still held wheat.
+مَاذَا وَزَنَّا بَعْدَ ذَلِكَ؟|What did we weigh next?|وَزَنَّا|الْكِيسَيْنِ|فَارِغَيْنِ|We weighed the sacks empty.|1|الْوِعَاءَيْنِ|The bowls held the grain.
+أَيُّ الْكِيسَيْنِ أَثْقَلُ وَهُوَ فَارِغٌ؟|Which sack was heavier empty?|كِيسُهَا|أَثْقَلُ|مِنْ كِيسِكِ|Hers was heavier than yours.|1|أَخَفُّ|Its pan went down.
+فَأَيُّنَا أَخَذَتْ قَمْحًا أَقَلَّ؟|Then which of us had less wheat?|أَخَذَتِ|الْمَرْأَةُ|قَمْحًا أَقَلَّ|The woman had less wheat.|2|قَمْحًا أَكْثَرَ|More of her total weight was cloth.
+وَمُنْذُ مَتَى؟|And for how long?|لَا نَعْرِفُ|مِنْ هَذَا|الدَّفْتَرِ|We can’t tell from this register.|0|نَعْرِفُ|There is no separate entry for the sack.
+8|فِي كُلِّ سَطْرٍ وَزْنٌ وَاحِدٌ|Which new entry would let Iman separate the cloth and the grain?
+اِبْدَئِي بِرَدِّ فَرْقِ الْيَوْمِ.|Start by giving her today’s difference back.|سَأَذْهَبُ إِلَيْهَا بِنَفْسِي.|I’ll go to her myself.|Iman puts the missing wheat into a small bowl and carries it across the yard.
+اِسْأَلِيهَا مَتَى أَصْلَحَتْ أُمُّهَا الْكِيسَ.|Ask when her mother mended the sack.|سَأُعِيدُ لَهَا قَمْحَهَا وَأَسْأَلُهَا.|I’ll return her wheat and ask her.|Iman draws three small squares, one for each mend, ready for the woman’s account.`,Ia=`17|The cushion by the wall|Razan|The caller|Razan keeps the corner free each evening. Tell the caller who used to sit there. Give him room to decide where to sit.
+وِسَادَةٌ|wisāda|a cushion|جِدَارٌ|jidār|a wall|حَلْقَةٌ|ḥalqa|a circle
+أَخَذْتُ وِسَادَةً مِنْ عِنْدِ الْجِدَارِ لِأُتِمَّ بِهَا الْحَلْقَةَ. قَالَتْ رَزَانُ بِصَوْتٍ خَافِتٍ: «دَعْهَا هُنَاكَ.»|I picked up a cushion by the wall to complete the circle. “Leave it there,” Razan said quietly.
+«كَانَ يَجْلِسُ عَلَيْهَا رَجُلٌ مُسِنٌّ يَأْتِي قَبْلَ النَّاسِ وَيَخْرُجُ بَعْدَهُمْ. مَا أَجَابَ عَنْ لُغْزٍ قَطُّ.»|“An old man used to sit on it. He arrived before everyone and left after them. He never answered a single riddle.”
+فِي كُلِّ لَيْلَةٍ كَانَ يَسْأَلُ الطِّفْلَ الْجَالِسَ إِلَى جَانِبِهِ: «مَا جَوَابُكَ؟» فَيَهْمِسُ الطِّفْلُ إِلَيْهِ.|Every evening he would ask the child next to him, “What’s your answer?” The child would whisper to him.
+وَإِذَا قَالَ الطِّفْلُ: «لَا أَعْرِفُ» قَالَ الشَّيْخُ: «وَأَنَا أَيْضًا. فَلْنَنْتَظِرْ مَعًا.»|If the child said “I don’t know”, the old man said, “Nor do I. Let’s wait together.”
+قُلْتُ لِرَزَانَ: «وَهَلْ كَانَ يَعْرِفُ؟» قَالَتْ: «كَانَ هُوَ الَّذِي يَكْتُبُ لِيَ الْأَلْغَازَ.»|“Did he know?” I asked Razan. “He was the one who wrote the riddles for me.”
+وَلَمَّا رَحَلَ إِلَى قَرْيَتِهِ تَرَكَ الْوِسَادَةَ هُنَا. قَالَ: «اِحْفَظِيهَا لِمَنْ يَنْتَظِرُ مَعَ غَيْرِهِ.»|When he went back to his village he left the cushion here. “Keep it for someone who will wait with someone else.”
+مُنْذُ أُسْبُوعٍ يَجْلِسُ عَلَيْهَا رَجُلٌ آخَرُ. أَمْسِ تَأَخَّرَ صَبِيٌّ عَنِ الْجَوَابِ وَهَمَّ أَنْ يَخْرُجَ.|For a week now another man has been sitting on it. Yesterday a boy couldn’t answer in time and was about to go out.
+فَسَمِعْتُ مِنْ عِنْدِ الْجِدَارِ صَوْتًا أَعْرِفُهُ مِنَ السُّوقِ. وَلَكِنَّهُ كَانَ يَهْمِسُ: «فَلْنَنْتَظِرْ مَعًا.»|Then I heard a voice from the wall that I recognised from the market. But it was whispering, “Let’s wait together.”
+أَيْنَ وَجَدْتَ الْوِسَادَةَ؟|Where did you find the cushion?|وَجَدْتُهَا|عِنْدَ|الْجِدَارِ|I found it by the wall.|2|الْبَابِ|The door is where you sit if you get too loud.
+مَنْ جَلَسَ هُنَا قَبْلِي؟|Who sat here before me?|جَلَسَ هُنَا|رَجُلٌ|مُسِنٌّ|An old man sat here.|2|صَغِيرٌ|Children sat beside him.
+أَكَانَ يُجِيبُ عَنِ الْأَلْغَازِ؟|Did he answer the riddles?|لَمْ يُجِبْ|عَنْ لُغْزٍ|قَطُّ|He never answered a riddle.|0|لَمْ يَسْأَلْ|He asked the children for their answers.
+فَمِنْ أَيْنَ عَرَفَ الْأَجْوِبَةَ؟|Then how did he know the answers?|كَانَ|يَكْتُبُ|الْأَلْغَازَ|He wrote the riddles.|2|الْحِسَابَ|He supplied Razan with questions.
+وَلِمَنْ تَرَكَ الْوِسَادَةَ؟|Who did he leave the cushion for?|لِمَنْ|يَنْتَظِرُ|مَعَ غَيْرِهِ|For someone who waits with another person.|1|يَتَسَابَقُ|There’s no rush to answer here.
+أَذَكَرَتْ رَزَانُ اسْمِي؟|Did Razan mention my name?|لَمْ تَذْكُرْ|اِسْمَكَ|لِي|She didn’t mention your name to me.|0|ذَكَرَتْ|She recognised a voice and kept the name private.
+6|لِمَنْ يَنْتَظِرُ مَعَ غَيْرِهِ|Which words would leave the seat open to him without pressure?
+أَأَضَعُ إِلَى جَانِبِكَ وِسَادَةً؟|Shall I put a cushion beside you?|نَعَمْ، صَغِيرَةً مِنْ فَضْلِكَ.|Yes. A small one, please.|The boy returns before the lamp is lit. He has a riddle of his own.
+أَنَنْتَظِرُ مَعًا؟|Shall we wait together?|هَلْ يُمْكِنُ أَنْ نَنْتَظِرَ ثَلَاثَتُنَا؟|Can the three of us wait together?|The caller shifts the cushion along until all three backs touch the wall.
+
+18|The same cup every year|Maysun|Salma the potter|Every spring a woman buys the same cup. The potter fears the handles break. Let her see what happens on the shelf.
+كُوبٌ|kūb|a cup|مِقْبَضٌ|miqbaḍ|a handle|رَبِيعٌ|rabīʿ|spring
+قَالَتْ مَيْسُونُ: «جَاءَتِ الْمَرْأَةُ هَذَا الرَّبِيعَ تَطْلُبُ كُوبًا أَزْرَقَ لَهُ مِقْبَضٌ أَبْيَضُ. وَهَذِهِ هِيَ السَّنَةُ السَّابِعَةُ.»|“The woman came this spring for a blue cup with a white handle,” Maysun said. “This makes seven years.”
+فِي كُلِّ مَرَّةٍ تَعْرِضُ عَلَيْهَا سَلْمَى كُوبًا أَقْوَى مِنَ السَّابِقِ. فَتُجِيبُ: «أُرِيدُ وَاحِدًا مِثْلَهُ تَمَامًا.»|Each time Salma offers her a stronger cup than the last. “I want one exactly like it,” she replies.
+سَأَلَتْنِي سَلْمَى: «أَتَنْكَسِرُ الْمَقَابِضُ عِنْدَهَا أَمْ يَتَشَقَّقُ الْفَخَّارُ؟ أَنْتِ جَارَتُهَا. سَلِيهَا.»|“Do the handles break at her house or does the pottery crack?” Salma asked me. “You live next door. Ask her.”
+طَرَقْتُ بَابَهَا. دَعَتْنِي إِلَى الْفِنَاءِ. عَلَى رَفٍّ وَاحِدٍ سَبْعَةُ أَكْوَابٍ سَلِيمَةٍ، وَفِي كُلِّ كُوبٍ حَفْنَةٌ مِنَ التُّرَابِ.|I knocked and she invited me into the courtyard. On one shelf were seven unbroken cups, each holding a handful of earth.
+فِي الْأَوَّلِ بَذْرَةُ لَيْمُونٍ وَفِي الثَّانِي بَذْرَةُ رُمَّانٍ. وَعَلَى كُلِّ مِقْبَضٍ خَيْطٌ فِيهِ بِطَاقَةٌ.|In the first was a lemon seed, in the second a pomegranate seed. A string with a tag was tied to each handle.
+قَرَأْتُ عَلَى الْبِطَاقَاتِ أَسْمَاءَ سَبْعِ بَنَاتٍ. قَالَتْ: «أُعَلِّمُهُنَّ الزِّرَاعَةَ. تَنْضَمُّ إِلَيْنَا كُلَّ رَبِيعٍ تِلْمِيذَةٌ.»|I read the names of seven girls. “I teach gardening,” she said. “Each spring another pupil joins us.”
+سَأَلْتُهَا: «وَلِمَ تَتَشَابَهُ الْأَكْوَابُ؟» فَضَحِكَتْ وَقَالَتْ: «لِتَقْرَأَ كُلُّ وَاحِدَةٍ اِسْمَهَا قَبْلَ أَنْ تَسْقِيَ.»|“Why do the cups all look alike?” She laughed. “So each girl has to read her name before watering.”
+ثُمَّ أَعْطَتْنِي بِطَاقَةً ثَامِنَةً. عَلَيْهَا اِسْمُ سَلْمَى. «هَلْ تُرِيدُ أَنْ تُعَلِّمَهُنَّ صُنْعَ الْأَكْوَابِ؟»|Then she gave me an eighth tag. It bore Salma’s name. “Would she like to teach them how to make cups?”
+أَيَّ كُوبٍ طَلَبَتْ؟|Which cup did she ask for?|طَلَبَتْ كُوبًا|أَزْرَقَ|بِمِقْبَضٍ أَبْيَضَ|She asked for a blue cup with a white handle.|1|أَخْضَرَ|It was the colour of a clear sky.
+كَمْ كُوبًا سَلِيمًا رَأَتْ مَيْسُونُ؟|How many intact cups did Maysun see?|رَأَتْ|سَبْعَةَ|أَكْوَابٍ|She saw seven cups.|1|ثَلَاثَةَ|All the cups from seven years were there.
+مَاذَا وَجَدَتْ فِيهَا؟|What did she find inside them?|وَجَدَتْ|تُرَابًا|وَبُذُورًا|She found earth and seeds.|2|وَحَلِيبًا|The lesson was in gardening.
+وَمَا الَّذِي عَلَى الْمَقَابِضِ؟|And what’s on the handles?|عَلَيْهَا|بِطَاقَاتٌ|بِالْأَسْمَاءِ|They have name tags.|2|بِالْأَسْعَارِ|The cups had already been paid for.
+لِمَ تُرِيدُهَا مُتَشَابِهَةً؟|Why does she want them alike?|لِتَقْرَأَ|كُلُّ بِنْتٍ|اِسْمَهَا|So each girl will read her name.|2|دَرْسَهَا|The tag tells each girl which cup to water.
+وَلِمَنْ هَذِهِ الْبِطَاقَةُ الْأَخِيرَةُ؟|Who is this last tag for?|هِيَ|لَكِ|يَا سَلْمَى|It’s for you, Salma.|1|لِي|The potter is invited to teach.
+7|لِتَقْرَأَ كُلُّ وَاحِدَةٍ|What comes before watering each morning?
+أَتَذْهَبِينَ إِلَيْهِنَّ؟|Will you go and visit them?|سَآخُذُ مَعِي طِينًا يَكْفِي لِلْجَمِيعِ.|I’ll take enough clay for everyone.|Seven pairs of hands make seven slightly different blue cups.
+مَا الَّذِي سَتَزْرَعِينَهُ أَنْتِ؟|What will you plant yourself?|نَعْنَاعًا لِمَيْسُونَ.|Mint for Maysun.|An eighth cup appears beside the coffee pot and the tag says Salma.
+
+19|A lamp for the driver|Mazhar|Suhayl|Mazhar needs light at one corner of the yard. Tell Suhayl where to hang the lamp and leave the reason with Mazhar.
+زَاوِيَةٌ|zāwiya|a corner|مِصْبَاحٌ|miṣbāḥ|a lamp|ظِلٌّ|ẓill|a shadow
+طَلَبَ مِنِّي مَظْهَرٌ أَنْ أَرْكَبَ مَعَهُ فِي آخِرِ رِحْلَةٍ. لَمْ يَكُنْ فِي الْعَرَبَةِ إِلَّا صُنْدُوقٌ فَارِغٌ.|Mazhar asked me to ride with him on the last trip. There was nothing in the cart but an empty box.
+دَخَلْنَا السَّاحَةَ مِنَ الْبَابِ الْغَرْبِيِّ. وَعِنْدَ الْبِئْرِ أَدَارَ الْعَرَبَةَ إِلَى الْيَمِينِ مَعَ أَنَّ الْمَخْزَنَ عَلَى يَسَارِنَا.|We entered the yard through the west gate. At the well he turned right even though the warehouse was on our left.
+دُرْنَا حَوْلَ السَّاحَةِ كُلِّهَا. سَأَلْتُهُ: «أَمَا كَانَ الطَّرِيقُ الْآخَرُ أَقْصَرَ؟» قَالَ: «بَلَى. فِي النَّهَارِ.»|We went all around the yard. “Wasn’t the other way shorter?” I asked. “Yes. In daylight.”
+أَشَارَ إِلَى الزَّاوِيَةِ بَيْنَ الْبِئْرِ وَالْمَخْزَنِ. تَدَلَّى مِنْ خُطَّافٍ حَبْلٌ طَوِيلٌ، وَتَحَرَّكَ ظِلُّهُ عَلَى الْجِدَارِ.|He pointed to the corner between the well and the warehouse. A long rope hung from a hook and its shadow moved across the wall.
+قَالَ: «أَعْرِفُ أَنَّهُ حَبْلٌ. أَنَا عَلَّقْتُهُ هُنَاكَ. وَمَعَ ذَلِكَ أَخَافُ كُلَّمَا تَحَرَّكَ ظِلُّهُ.»|“I know it’s a rope. I hung it there myself. And yet I’m afraid every time its shadow moves.”
+«مَا رَأْيُكَ فِي مِصْبَاحٍ هُنَا؟» قُلْتُ: «سَأَطْلُبُهُ مِنْ سُهَيْلٍ.» قَالَ: «صِفْ لَهُ الْمَكَانَ فَقَطْ.»|“How about a lamp here?” “I’ll ask Suhayl.” “Just describe the spot,” he said.
+أَوْقَفْنَا الْعَرَبَةَ عِنْدَ الْبِئْرِ. وَرَفَعْتُ مِصْبَاحَنَا إِلَى الْخُطَّافِ الثَّانِي فَوْقَ الصُّنْدُوقِ الْأَزْرَقِ.|We stopped at the well. I held our lamp up to the second hook above the blue box.
+فَأَشَارَ مَظْهَرٌ بِيَدِهِ إِلَى الْيَسَارِ. وَلِلْمَرَّةِ الْأُولَى وَصَلْنَا إِلَى الْمَخْزَنِ قَبْلَ الْعَرَبَةِ الْأُخْرَى.|Mazhar pointed left. For the first time we reached the warehouse before the other cart.
+مِنْ أَيِّ بَابٍ دَخَلْتُمَا؟|Which gate did you come through?|دَخَلْنَا|مِنَ الْبَابِ|الْغَرْبِيِّ|We came through the west gate.|2|الشَّرْقِيِّ|The side where the sun sets.
+عِنْدَ أَيِّ شَيْءٍ دُرْتُمَا؟|What was beside you when you turned?|دُرْنَا|عِنْدَ|الْبِئْرِ|We turned by the well.|2|الْمَقْهَى|The place to draw water.
+أَيْنَ الطَّرِيقُ الْقَصِيرُ؟|Which way is the short route?|عَلَى|يَسَارِ|الدَّاخِلِ|On the left as you enter.|1|يَمِينِ|It goes straight to the warehouse.
+أَيْنَ أُعَلِّقُ الْمِصْبَاحَ؟|Where should I hang the lamp?|بَيْنَ|الْبِئْرِ|وَالْمَخْزَنِ|Between the well and the warehouse.|2|وَالْبَابِ|Light the short route.
+عَلَى أَيِّ خُطَّافٍ؟|On which hook?|عَلَى الْخُطَّافِ|الثَّانِي|فَوْقَ الصُّنْدُوقِ|On the second hook above the box.|1|الْأَوَّلِ|The first hook holds the rope.
+مَا لَوْنُ الصُّنْدُوقِ؟|What colour is the box?|لَوْنُهُ|هُوَ|الْأَزْرَقُ|It’s blue.|2|الْأَحْمَرُ|Look at the place where the lamp was tested.
+7|الْخُطَّافِ الثَّانِي|What can you tell Suhayl without betraying Mazhar’s trust?
+هَلْ نُجَرِّبُهُ اللَّيْلَةَ؟|Shall we try it out tonight?|سَأَنْتَظِرُ عِنْدَ الْبِئْرِ.|I’ll wait at the well.|Suhayl lifts the lamp. The last cart turns left before he can wave.
+مَا رَأْيُكَ فِي مِصْبَاحٍ عِنْدَ الْبَابِ أَيْضًا؟|How about a lamp by the gate too?|يَسْتَفِيدُ مِنْهُ كُلُّ مَنْ يَدْخُلُ.|Everyone coming in will benefit.|Suhayl marks two places on his plan. No driver’s name appears on it.
+
+20|The night of two announcers|Safwan|Khawla|Two callers read different halves of the programme. Reunite the times and events before Khawla sets out.
+بَرْنَامَجٌ|barnāmaj|a programme|مَوْعِدٌ|mawʿid|a time|عَمُودٌ|ʿamūd|a column
+وَضَعَ صَفْوَانُ عَلَى الطَّاوِلَةِ نِصْفَيْ وَرَقَةٍ. قَالَ: «كَانَ هَذَا بَرْنَامَجَ اللَّيْلَةِ. وَكَانَ عِنْدَنَا مُنَادِيَانِ.»|Safwan laid two halves of a sheet on the table. “This was tonight’s programme. We had two announcers.”
+قَالَ الْأَوَّلُ: «أَتَوَلَّى النِّصْفَ الْأَوَّلَ.» وَقَالَ الثَّانِي: «وَأَنَا أَتَوَلَّى الْبَاقِيَ.» فَشَقَّا الْوَرَقَةَ مِنْ أَعْلَاهَا إِلَى أَسْفَلِهَا.|“I’ll take the first half,” said one. “I’ll take the rest,” said the other. They split the page from top to bottom.
+وَقَفَ أَحَدُهُمَا عِنْدَ الْبَابِ وَنَادَى: «عِنْدَ الْغُرُوبِ! بَعْدَ الْعَشَاءِ! قَبْلَ الْإِغْلَاقِ!»|One stood at the gate and called, “At sunset! After supper! Before closing!”
+وَوَقَفَ الْآخَرُ عِنْدَ الْمَقْهَى وَنَادَى: «سُوقُ الْفَخَّارِ! حَلْقَةُ الْأَلْغَازِ! خُرُوجُ الْعَرَبَةِ!»|The other stood at the coffee house and called, “Pottery market! Riddle circle! Cart departure!”
+فَجَاءَ حَمَّالٌ إِلَى غُرْفَةِ رَزَانَ مَعَهُ جَرَّةٌ. وَجَلَسَتْ سَلْمَى فِي الْعَرَبَةِ تَنْتَظِرُ اللُّغْزَ.|So a porter came to Razan’s room carrying a jar. Salma sat down in the cart waiting for the riddle.
+جَمَعْتُ الْوَرَقَتَيْنِ. كَانَ فِي الْعَمُودِ الْأَيْمَنِ الْمَوَاعِيدُ، وَفِي الْأَيْسَرِ مَا يَحْدُثُ فِي كُلِّ مَوْعِدٍ.|I put the two pieces together. The times were in the right column. What was on at each time was on the left.
+أَوْقَفْتُ الرَّجُلَيْنِ جَنْبًا إِلَى جَنْبٍ. قُلْتُ لِلْأَوَّلِ: «اِقْرَأْ سَطْرًا وَاحِدًا ثُمَّ اسْكُتْ حَتَّى يُتِمَّهُ صَاحِبُكَ.»|I stood the two men side by side. “Read one line,” I told the first, “and wait for your friend to finish it.”
+فَنَادَيَا ثَلَاثَ مَرَّاتٍ مَعًا. وَحِينَ سَأَلَتْهُمَا سَلْمَى عَنِ الْأُجْرَةِ قَالَا مَعًا: «أُجْرَتَانِ!»|They made three joint announcements. When Salma asked about their fee they said together, “Two fees!”
+كَيْفَ قَسَمَا الْوَرَقَةَ؟|How did they divide the sheet?|قَسَمَاهَا|مِنْ أَعْلَى|إِلَى أَسْفَلَ|They split it from top to bottom.|1|مِنَ الْيَمِينِ|They separated the two columns.
+مَاذَا كَانَ فِي الْعَمُودِ الْأَيْمَنِ؟|What was in the right column?|كَانَتْ فِيهِ|مَوَاعِيدُ|اللَّيْلَةِ|Tonight’s times were there.|1|أُجُورُ|The fees came later.
+مَا الَّذِي يَبْدَأُ عِنْدَ الْغُرُوبِ؟|What opens at sunset?|تَبْدَأُ|سُوقُ|الْفَخَّارِ|The pottery market opens.|2|التِّينِ|Think of the jar.
+وَمَتَى أَذْهَبُ إِلَى حَلْقَةِ الْأَلْغَازِ؟|When shall I go to the riddle circle?|اِذْهَبِي|بَعْدَ|الْعَشَاءِ|Go after supper.|1|قَبْلَ|Listen for the second announcement.
+مَتَى تَخْرُجُ الْعَرَبَةُ؟|When does the cart leave?|تَخْرُجُ|قَبْلَ|الْإِغْلَاقِ|It leaves before closing.|1|بَعْدَ|The last departure is still within opening time.
+وَكَيْفَ أَصْلَحَ صَفْوَانُ الْأَمْرَ؟|How did Safwan put it right?|أَوْقَفَهُمَا|جَنْبًا|إِلَى جَنْبٍ|He stood them side by side.|0|أَرْسَلَهُمَا|They stayed and made a joint announcement.
+6|فِي الْعَمُودِ الْأَيْمَنِ الْمَوَاعِيدُ|Which two halves should Khawla read as one?
+أَتَذْهَبِينَ إِلَى السُّوقِ أَوَّلًا؟|Will you go to the market first?|نَعَمْ، أُعِيدُ الْجَرَّةَ إِلَى صَاحِبَتِهَا.|Yes. I’ll return the jar to its owner.|The empty jar comes back to the riddle circle as tomorrow’s first clue.
+هَلْ نَجْلِسُ مَعَ سَلْمَى؟|Shall we sit with Salma?|فِي الْحَلْقَةِ هَذِهِ الْمَرَّةَ.|In the circle this time.|Khawla saves Salma a cushion and hands the driver a copy of the full programme.`,Wa=`21|What Othman's coat knows|Othman|Huda the mender|Huda can mend three pockets. Describe what each holds and explain why one has to stay as it is.
+جَيْبٌ|jayb|a pocket|دِرْزٌ|dirz|a seam|حَصَاةٌ|ḥaṣāh|a pebble
+قَالَ عُثْمَانُ: «فِي مِعْطَفِي أَرْبَعَةُ جُيُوبٍ. إِذَا نَسِيتُ أَيْنَ كُنْتُ مَدَدْتُ يَدِي إِلَى أَحَدِهَا.»|“My coat has four pockets,” Othman said. “When I forget where I’ve been I reach into one of them.”
+أَخْرَجَ مِنَ الْجَيْبِ الْأَيْمَنِ حَصَاةً بَيْضَاءَ. «هَذِهِ مِنَ الْجَبَلِ. بِهَا قُلْتُ لِصَدِيقِي إِنِّي وَصَلْتُ.»|He took a white pebble from the right pocket. “This is from the Mountain. It told my friend I’d arrived.”
+«كُنَّا نَضَعُهَا عَلَى عَتَبَةِ الْبَابِ إِذَا وَصَلْنَا لَيْلًا حَتَّى لَا نُوقِظَ أَحَدًا.»|“If we arrived at night we left it on the doorstep so we wouldn’t wake anyone.”
+وَمِنَ الْجَيْبِ الْأَيْسَرِ أَخْرَجَ زِرًّا أَزْرَقَ. «هَذَا مِنَ السَّاحِلِ. أَعْطَانِيهِ خَيَّاطٌ وَقَالَ لِي: اِشْتَرِ لَهُ قَمِيصًا.»|From the left pocket he brought out a blue button. “This came from the Coast. A tailor gave it to me and said, ‘Buy it a shirt.’”
+وَمِنَ الْجَيْبِ الْأَعْلَى أَخْرَجَ تَذْكِرَةً قَدِيمَةً. «وَهَذِهِ لِرِحْلَةٍ فَاتَتْنِي. فِي اِنْتِظَارِ الْعَرَبَةِ التَّالِيَةِ تَعَرَّفْتُ عَلَى وَلِيدٍ.»|From the upper pocket he took an old ticket. “I missed this trip. I met Walid while waiting for the next cart.”
+قُلْتُ: «وَالْجَيْبُ الدَّاخِلِيُّ؟» مَدَّ يَدَهُ فِيهِ فَخَرَجَتْ مِنْ أَسْفَلِ الْمِعْطَفِ. كَانَ مَفْتُوحًا مِنْ تَحْتُ.|“And the inside pocket?” He put his hand in and it came out at the bottom of his coat. It was open underneath.
+قَالَ: «خَاطَتْهُ اِبْنَتِي وَهِيَ صَغِيرَةٌ. كَانَتْ تَقِفُ إِلَى جَانِبِي وَتَمُدُّ يَدَهَا مِنْ تَحْتُ فَأُمْسِكُهَا.»|“My daughter sewed it when she was little. She would stand beside me and reach up from below so I could hold her hand.”
+أَعَادَ الْحَصَاةَ وَالزِّرَّ وَالتَّذْكِرَةَ. ثُمَّ قَالَ: «إِنْ سَأَلَتْكَ هُدَى عَمَّا نَسِيتُ فِي الدَّاخِلِ فَقُلْ لَهَا: لَمْ أَنْسَ شَيْئًا.»|He put back the pebble, the button and the ticket. Then he said, “If Huda asks what I forgot inside, tell her I haven’t forgotten anything.”
+كَمْ جَيْبًا فِي الْمِعْطَفِ؟|How many pockets are there?|فِيهِ|أَرْبَعَةُ|جُيُوبٍ|There are four pockets.|1|ثَلَاثَةُ|Count the one on the inside too.
+مَاذَا فِي الْأَيْمَنِ؟|What’s in the right one?|فِيهِ|حَصَاةٌ|بَيْضَاءُ|There’s a white pebble.|1|بِطَاقَةٌ|It came from the Mountain.
+وَفِي الْأَيْسَرِ؟|And the left one?|فِيهِ|زِرٌّ|أَزْرَقُ|It holds a blue button.|1|خَيْطٌ|A tailor told him to buy it a shirt.
+مَاذَا وَجَدْتَ فِي الْأَعْلَى؟|What did you find in the top one?|وَجَدْتُ|تَذْكِرَةً|قَدِيمَةً|I found an old ticket.|1|رِسَالَةً|He kept it from the cart he missed.
+أَيَّ جَيْبٍ أَتْرُكُ؟|Which pocket shall I leave alone?|اُتْرُكِي|الْجَيْبَ|الدَّاخِلِيَّ|Leave the inside pocket.|2|الْأَيْمَنَ|The one that opens underneath.
+وَمَنْ خَاطَهُ؟|And who sewed it?|خَاطَتْهُ|اِبْنَتُهُ|وَهِيَ صَغِيرَةٌ|His daughter sewed it when she was little.|1|أُمُّهُ|A child could reach it from below.
+7|وَتَمُدُّ يَدَهَا|What instruction matters to the mender?
+دَعِي الْفَتْحَةَ عَلَى حَالِهَا.|Leave the opening as it is.|سَأَخِيطُ مَا حَوْلَهَا فَقَطْ.|I’ll sew only around it.|Huda returns a coat with three firm seams and a gap just big enough for a hand.
+هَلْ رَأَيْتِ جَيْبًا مِثْلَهُ؟|Have you seen a pocket like it before?|نَعَمْ. جَاءَتْنِي اِبْنَتُهُ أَمْسِ بِمِعْطَفِهَا.|Yes. His daughter brought me her coat yesterday.|Huda lays two coats side by side. On the newer one the opening is a little lower.
+
+22|The rope seller's daughter|The rope seller’s daughter|The rope seller’s daughter|She has never travelled. Use the lengths of rope she sold to show her one road, then let her correct your map.
+حَبْلٌ|ḥabl|a rope|ذِرَاعٌ|dhirāʿ|a cubit|مُنْعَطَفٌ|munʿaṭaf|a bend
+قَالَتْ لِيَ ابْنَةُ بَائِعِ الْحِبَالِ: «لَمْ أُغَادِرْ هَذِهِ السُّوقَ قَطُّ. أَتَعْرِفُ الطَّرِيقَ إِلَى الْوَاحَةِ؟»|The rope seller’s daughter said, “I’ve never left this market. Do you know the road to the Oasis?”
+قُلْتُ: «أَعْرِفُهُ.» فَمَدَّتْ حَبْلًا عَلَى الْأَرْضِ وَأَعْطَتْنِي طَرَفَهُ. «أَرِنِي.»|“I know it,” I said. She laid a rope out along the ground and gave me one end. “Show me.”
+جَعَلْتُ بَابَ السُّوقِ عِنْدَ قَدَمِهَا وَثَنَيْتُ الْحَبْلَ نَحْوَ كَوْمَةِ الرَّمْلِ. قُلْتُ: «هُنَا أَوَّلُ مُنْعَطَفٍ.»|I put the market gate by her foot and bent the rope towards the heap of sand. “Here’s the first bend.”
+وَضَعْتُ حَجَرَيْنِ عِنْدَ الْبِئْرِ. قَالَتْ: «هَذِهِ عَمِيقَةٌ. بِعْتُ صَاحِبَهَا حَبْلًا طُولُهُ عِشْرُونَ ذِرَاعًا.»|I placed two stones at the well. “That one’s deep. I sold its keeper a rope twenty cubits long,” she said.
+وَعَقَدْتُ عُقْدَةً عِنْدَ خَيْمَةِ صَفِيَّةَ. قَالَتْ: «تَحْتَاجُ إِلَى عُقْدَتَيْنِ. اِشْتَرَتْ حَبْلَيْنِ لِخَيْمَتَيْنِ.»|I tied a knot at Safiya’s tent. “You need two knots. She bought two ropes for two tents.”
+قُلْتُ: «مَا رَأَيْتُ إِلَّا وَاحِدَةً.» أَخَذَتْ مِنِّي الْحَبْلَ وَعَقَدَتْ عُقْدَةً صَغِيرَةً وَرَاءَ الْكَبِيرَةِ.|“I only saw one,” I said. She took the rope and tied a little knot behind the big one.
+وَعِنْدَ الْمَسَاءِ وَصَلَتْ صَفِيَّةُ. سَأَلْتُهَا عَنِ الْخَيْمَةِ الثَّانِيَةِ. قَالَتْ: «هِيَ لِلْأَمْتِعَةِ، خَلْفَ خَيْمَتِي.»|At dusk Safiya arrived. I asked her about the second tent. “It’s for luggage, behind mine.”
+نَظَرْتُ إِلَى الْعُقْدَتَيْنِ. قَالَتِ الْفَتَاةُ: «أَكْمِلْ. لَمْ نَصِلْ بَعْدُ إِلَى النَّخِيلِ.»|I looked at the two knots. “Go on,” the young woman said. “We haven’t reached the palms yet.”
+مِنْ أَيْنَ نَبْدَأُ؟|Where do we start?|نَبْدَأُ|مِنْ بَابِ|السُّوقِ|We begin at the market gate.|2|الْوَاحَةِ|Start beside her stall.
+إِلَى أَيْنَ نَمِيلُ أَوَّلًا؟|Which way do we turn first?|نَمِيلُ|نَحْوَ|الرَّمْلِ|We turn towards the sand.|2|النَّخِيلِ|The palms are farther on.
+مَاذَا يَدُلُّ عَلَى الْبِئْرِ؟|What marks the well?|يَدُلُّ عَلَيْهَا|هَذَانِ|الْحَجَرَانِ|These two stones mark it.|2|الْحَبْلَانِ|You put them down beside the bend.
+مَاذَا تَعْنِي الْعُقْدَةُ الْكَبِيرَةُ؟|What does the big knot mean?|هَذِهِ|خَيْمَةُ|صَفِيَّةَ|This is Safiya’s tent.|2|لَيْلَى|The caravan traveller arrived at dusk.
+وَالصَّغِيرَةُ؟|And the little one?|هَذِهِ|خَيْمَةُ|الْأَمْتِعَةِ|This is the luggage tent.|2|الضُّيُوفِ|Safiya stores her things there.
+وَإِلَى أَيْنَ بَعْدَ الْخَيْمَتَيْنِ؟|Where next after the two tents?|نُوَاصِلُ السَّيْرَ|إِلَى|النَّخِيلِ|We keep going towards the palms.|2|الْبِئْرِ|The well is already behind you.
+7|خَلْفَ خَيْمَتِي|Which detail did the traveller herself confirm?
+أَتُرِيدِينَ أَنْ نَعُودَ الْآنَ؟|Shall we go back now?|نَعَمْ. هَذِهِ الْمَرَّةَ أَنَا أَدُلُّكَ.|Yes. I’ll show you the way this time.|She lays a second rope homeward, stopping at both tents.
+مَاذَا نَضَعُ عِنْدَ النَّخِيلِ؟|What shall we put beside the palms?|تَمْرَةً. وَاحِدَةً لِكُلِّ مَنْ يَصِلُ.|A date. One for each person who arrives.|By closing time there are two date stones at the far end of the rope.
+
+23|The cart that came before its letter|Nawal|Duha|Duha can guess what is in a cart from the sound. Give her the wrong guesses in order before the right message arrives.
+حُمُولَةٌ|ḥumūla|a load|تَخْمِينٌ|takhmīn|a guess|إِعَادَةٌ|iʿāda|a return
+وَصَلَتْ عَرَبَةٌ إِلَى الْمَخْزَنِ وَلَمْ تَصِلْ رِسَالَتُهَا. قَالَتْ نَوَالُ: «سَأَلْنَا السَّائِقَ لِمَنْ هِيَ. قَالَ: سَلُوا الرِّسَالَةَ.»|A cart reached the warehouse without its letter. “We asked the driver who it was for,” Nawal said. “‘Ask the letter,’ he said.”
+أَذِنَ لَنَا أَنْ نُنْزِلَ الْحُمُولَةَ. أَنْزَلْنَا أَوَّلًا سِتَّةَ مَقَاعِدَ قَصِيرَةً. قَالَ سُهَيْلٌ: «مَدْرَسَةٌ لِلصِّغَارِ.»|He gave us permission to unload. First we took down six low seats. “A school for little children,” Suhayl said.
+ثُمَّ أَنْزَلْنَا سِتَّ قُدُورٍ صَغِيرَةٍ. قَالَتْ سَنَاءُ: «بَلْ مَطْبَخٌ جَدِيدٌ. وَالْمَقَاعِدُ لِلطُّهَاةِ.»|Then we brought down six little pots. “A new kitchen,” Sanaa said. “The seats are for the cooks.”
+وَوَجَدْنَا تَحْتَ الْقُدُورِ سِتَّ مَرَايَا. قَالَ السَّائِقُ: «لَعَلَّهُ دُكَّانُ حَلَّاقٍ كَبِيرٌ.»|Beneath the pots we found six mirrors. “Perhaps a large barber’s shop,” the driver said.
+وَحِينَ وَضَعْنَا الْأَشْيَاءَ فِي صُفُوفٍ مُتَسَاوِيَةٍ ظَهَرَتْ عَلَى كُلِّ قِطْعَةٍ عَلَامَةٌ صَغِيرَةٌ مِنْ تَحْتُ.|When we arranged the objects in equal rows we noticed a small mark underneath each one.
+عَلَى الْمَقَاعِدِ خَتْمُ الْمَدْرَسَةِ. وَعَلَى الْقُدُورِ خَتْمُ الْمَطْبَخِ. وَعَلَى الْمَرَايَا اِسْمُ الْحَلَّاقِ.|On the seats was the school seal. On the pots, the kitchen seal. On the mirrors, the barber’s name.
+وَصَلَتِ الرِّسَالَةُ: «اِنْتَهَى الْمَعْرِضُ. أَعِيدُوا كُلَّ شَيْءٍ إِلَى صَاحِبِهِ.»|The letter came. “The exhibition is over. Please return everything to its owner.”
+قَالَ سُهَيْلٌ: «إِذَنْ أَصَبْنَا جَمِيعًا.» قُلْتُ: «وَأَخْطَأْنَا جَمِيعًا فِي شَيْءٍ وَاحِدٍ. حَسِبْنَاهَا ذَاهِبَةً وَهِيَ عَائِدَةٌ.»|“We all got it right, then,” Suhayl said. “And all got one thing wrong,” I replied. “We thought the goods were going out. They were coming back.”
+أَيُّهُمَا وَصَلَ أَوَّلًا؟|Which reached you first?|وَصَلَتِ الْعَرَبَةُ|قَبْلَ|الرِّسَالَةِ|The cart arrived before the letter.|1|بَعْدَ|They had to guess while they waited.
+مَاذَا ظَنَّ سُهَيْلٌ؟|What did Suhayl think?|ظَنَّ الْمَقَاعِدَ|لِمَدْرَسَةِ|الصِّغَارِ|He thought the seats were for a children’s school.|2|الطُّهَاةِ|He guessed before they saw the pots.
+مَا تَخْمِينُ سَنَاءَ؟|What was Sanaa’s guess?|ظَنَّتْهَا|لِمَطْبَخٍ|جَدِيدٍ|She thought it was for a new kitchen.|1|لِمَخْزَنٍ|The cook recognised the pots.
+وَمَنْ ذَكَرَ الْحَلَّاقَ؟|Who mentioned the barber?|ذَكَرَهُ|السَّائِقُ|عِنْدَ رُؤْيَةِ الْمَرَايَا|The driver did when he saw the mirrors.|1|الْمُعَلِّمُ|The man who had told them to ask the letter.
+مِنْ أَيْنَ عَادَتِ الْحُمُولَةُ؟|Where had the goods come back from?|عَادَتْ|مِنَ|الْمَعْرِضِ|They came back from the exhibition.|2|الْمَطْبَخِ|All three owners had lent things to one event.
+إِلَى مَنْ نُعِيدُهَا؟|Who gets them back?|نُعِيدُ كُلَّ قِطْعَةٍ|إِلَى|صَاحِبِهَا|Each item goes back to its owner.|2|السَّائِقِ|Follow the marks underneath.
+6|عَلَى الْقُدُورِ خَتْمُ الْمَطْبَخِ|Which instruction should Duha give for the second load?
+اِبْدَئِي بِالْمَقَاعِدِ.|Start with the seats.|جَيِّدٌ. أَحْتَاجُ إِلَى مَكَانٍ أَجْلِسُ فِيهِ.|Good. I need somewhere to sit.|Duha sits for one minute before the six seats go back to school.
+اِقْلِبِي الرِّسَالَةَ أَيْضًا.|Turn the letter over too.|تَحْتَهَا خَتْمُ الْمَعْرِضِ.|It has the exhibition seal underneath.|Duha sends the letter back to the exhibition, with a receipt for eighteen things.
+
+24|Closing time|Maysun|Razan|The last cup, the last cart, the last cushion. Tell Razan the one thing she does every night without noticing.
+إِغْلَاقٌ|ighlāq|closing|عَتَبَةٌ|ʿataba|a threshold|مَارٌّ|mārr|a passer-by
+سَأَلَتْنِي مَيْسُونُ: «مَا آخِرُ شَيْءٍ تَفْعَلُهُ حِينَ تَخْرُجُ مِنَ السُّوقِ؟» قُلْتُ: «لَا أَدْرِي. وَأَنْتِ؟»|“What’s the last thing you do when you leave the market?” Maysun asked me. “I don’t know. And you?”
+قَلَبَتْ فِنْجَانًا عَلَى صَحْنِهِ. «هَذَا. إِذَا رَأَى أَحَدٌ فِنْجَانًا فَارِغًا طَلَبَ قَهْوَةً أُخْرَى.»|She turned a cup upside down on its saucer. “This. If anyone sees an empty cup they order more coffee.”
+وَخَرَجْنَا نَتْبَعُ صَفْوَانَ. أَطْفَأَ الْمَصَابِيحَ وَاحِدًا وَاحِدًا وَتَرَكَ مِصْبَاحَ الْبَابِ.|We went out and followed Safwan. He extinguished the lamps one by one and left the one at the gate.
+وَأَنْزَلَ مَظْهَرٌ مِنَ الْعَرَبَةِ صُنْدُوقًا صَغِيرًا وَقَلَبَهُ عِنْدَ الْعَجَلَةِ. صَارَ دَرَجَةً لِآخِرِ رَاكِبٍ.|Mazhar took a small box from his cart and turned it over by the wheel. It made a step for the last passenger.
+أَمَّا رَزَانُ فَجَمَعَتِ الْوَسَائِدَ وَأَغْلَقَتِ النَّافِذَةَ. قُلْتُ: «عَرَفْتُ. النَّافِذَةُ آخِرُ شَيْءٍ.»|Razan collected the cushions and shut the window. “I know,” I said. “The window’s the last thing.”
+قَالَتْ مَيْسُونُ: «اِنْتَظِرْ.» عَادَتْ رَزَانُ فَأَخَذَتْ وِسَادَةً مِنْ فَوْقِ الْكَوْمَةِ وَتَرَكَتْهَا عِنْدَ الْعَتَبَةِ.|“Wait,” Maysun said. Razan came back, took one cushion off the pile and left it beside the threshold.
+بَعْدَ أَنْ مَضَتْ، جَلَسَ عَلَيْهَا رَجُلٌ فَاتَتْهُ الْعَرَبَةُ. قَالَتْ مَيْسُونُ: «رَجُلٌ آخَرُ كُلَّ لَيْلَةٍ، وَالْوِسَادَةُ نَفْسُهَا.»|Once she’d gone, a man who had missed his cart sat down on it. “A different man each night,” Maysun said. “The same cushion.”
+عِنْدَ الْبَابِ اِلْتَفَتُّ إِلَى الْوَرَاءِ. قَالَتْ مَيْسُونُ: «وَهَذَا آخِرُ شَيْءٍ تَفْعَلُهُ أَنْتَ. تَنْظُرُ لِتَرَى مَنْ بَقِيَ.»|At the gate I turned around. “And that’s the last thing you do,” Maysun said. “You look back to see who’s left.”
+مَنْ قَلَبَ الْفِنْجَانَ؟|Who turned the cup upside down?|قَلَبَتْهُ|مَيْسُونُ|عَلَى صَحْنِهِ|Maysun turned it over on its saucer.|1|خَوْلَةُ|The coffee seller was closing up.
+أَيَّ مِصْبَاحٍ تَرَكَ صَفْوَانُ؟|Which lamp did Safwan leave on?|تَرَكَ|مِصْبَاحَ|الْبَابِ|The lamp at the gate.|2|الْمَقْهَى|People leaving needed to see.
+مَا دَرَجَةُ الْعَرَبَةِ؟|What was the step for the cart?|هِيَ|صُنْدُوقٌ|مَقْلُوبٌ|An upturned box.|1|فِنْجَانٌ|The last passenger could step on it.
+أَلَيْسَ إِغْلَاقُ النَّافِذَةِ آخِرَ مَا أَفْعَلُ؟|Isn’t closing the window the last thing I do?|عُدْتِ|بَعْدَ|ذَلِكَ|You went back after that.|1|قَبْلَ|Maysun made me wait.
+وَمَاذَا فَعَلْتُ؟|And what did I do?|تَرَكْتِ|وِسَادَةً|عِنْدَ الْعَتَبَةِ|You left a cushion by the threshold.|1|تَذْكِرَةً|Somebody needed to sit.
+مَنْ جَلَسَ عَلَيْهَا؟|Who sat on it?|رَجُلٌ|فَاتَتْهُ|الْعَرَبَةُ|A man who missed the cart.|2|الْقَهْوَةُ|The last cart had left.
+6|وَتَرَكَتْهَا عِنْدَ الْعَتَبَةِ|Which action did you see Razan do yourself?
+هَلْ تَعْرِفِينَ مَنْ سَيَجْلِسُ هُنَا غَدًا؟|Do you know who will sit here tomorrow?|لَا. وَلِذَلِكَ أَتْرُكُهَا.|No. That’s why I leave it.|Razan brings out a second cushion. You stay with the man until his next cart.
+وَمَاذَا أَفْعَلُ أَنَا عِنْدَ الْبَابِ؟|What do I do at the gate?|تَلْتَفِتُ. وَنَحْنُ نَرْفَعُ أَيْدِيَنَا لَكَ.|You turn around. And we wave to you.|At the gate you turn around once more. This time the whole yard waves.`,Sa=`مَاذَا تَقُولُ عَمَّا تَرَكَتْهُ رَزَانُ؟|تُرِكَ لَنَا الْقَلَمُ. أَمَّا مَعْنَاهُ فَنَحْنُ نُخَمِّنُهُ.|The pencil was left for us. Its meaning is our guess.
+تَرَكَتْ قَلَمًا قَصِيرًا وَلَمْ تَقُلْ إِنَّهُ الْجَوَابُ.|She left a short pencil and didn’t call it the answer.
+قَالَتْ إِنَّ الْقَلَمَ هُوَ الْجَوَابُ الْوَحِيدُ.|She said the pencil was the only answer.
+أَعْطَتِ النَّجَّارَ الْقَلَمَ لِيَكْتُبَ اللُّغْزَ.|She gave the carpenter the pencil to write the riddle.
+
+مَاذَا تُعَلِّمُ الطِّفْلَةَ دُونَ أَنْ تُخْلِفَ وَعْدَكَ؟|لَا يَحْتَاجُ الدَّرْسُ إِلَى اسْمِ صَاحِبِهِ وَلَا إِلَى مَكَانِهِ.|The lesson can travel without its owner’s name or whereabouts.
+اِنْتَظِرِي السُّكُوتَ الْقَصِيرَ ثُمَّ نَادِي.|Wait for the brief silence and then call.
+اِذْهَبِي إِلَى صَاحِبِ الصَّوْتِ الْعَالِي عِنْدَ الْجِدَارِ.|Go to the man with the loud voice beside the wall.
+نَادِي مَعَ الْجَمِيعِ لِيَعْلُوَ صَوْتُكِ.|Call with everyone else so your voice gets louder.
+
+كَمْ دَفَعَ عَدْنَانُ فِي الْحَقِيقَةِ؟|أَضَفْنَا أُجْرَةَ الْعَوْدَةِ إِلَى الثَّمَنِ. أُجْرَةُ الذَّهَابِ عَلَى النَّجَّارِ.|We added the return fare to the price. The carpenter covered the outward journey.
+دَفَعَ ثَلَاثَةَ دَرَاهِمَ بَيْنَ ثَمَنٍ وَأُجْرَةٍ.|He paid three dirhams in price and transport.
+دَفَعَ دِرْهَمًا وَلَمْ يَدْفَعْ شَيْئًا لِلنَّقْلِ.|He paid one dirham and nothing for transport.
+دَفَعَ خَمْسَةَ دَرَاهِمَ لِأَنَّهُ دَفَعَ أُجْرَةَ الرِّحْلَتَيْنِ.|He paid five dirhams because he paid for both trips.
+
+كَمْ شَخْصًا حَمَلَ الْكِيسَ قَبْلَ عَوْدَتِهِ؟|عَدَدْنَا قَاسِمًا حِينَ أَرْسَلَهُ. لَا نَعُدُّهُ مَرَّتَيْنِ.|We counted Qasim when he sent it. We don’t count him twice.
+حَمَلَهُ تِسْعَةٌ مِنْ قَاسِمٍ إِلَى نَوَالَ.|Nine people carried it, from Qasim to Nawal.
+حَمَلَهُ عَشَرَةٌ لِأَنَّ قَاسِمًا أَخَذَهُ مِنْ جَدِيدٍ.|Ten carried it because Qasim took it again.
+حَمَلَهُ ثَمَانِيَةٌ وَأَوَّلُهُمُ الْحَمَّالُ.|Eight carried it, beginning with the porter.
+
+مَا الَّذِي تَغَيَّرَ فِي عَشَاءِ سَنَاءَ؟|مَا زَالَتْ تُحِبُّ الْبَصَلَ. وَجَدَتِ الْوَقْتَ لِتَجْلِسَ.|She still likes onions. She found time to sit.
+جَلَسَتْ وَطَلَبَتْ مَزِيدًا مِنَ الْبَصَلِ.|She sat down and asked for more onion.
+جَلَسَتْ وَتَرَكَتِ الْبَصَلَ لِلضُّيُوفِ.|She sat down and left the onion for the guests.
+وَقَفَتْ تُقَدِّمُ الطَّعَامَ لِأُمِّ الْحَمَّالِ.|She remained standing to serve the porter’s mother.
+
+كَيْفَ عَرَفْنَا أَنَّ الطِّفْلَةَ تَعَلَّمَتِ الْعَادَةَ؟|أَوْقَفَتْ يَدَ أَبِيهَا ثُمَّ أَتَمَّتِ الْحَرَكَةَ بِيَدِهَا.|She stopped her father’s hand and made the full gesture with her own.
+قَلَبَتْ دِرْهَمَهَا ثَلَاثَ مَرَّاتٍ قَبْلَ الدَّفْعِ.|She turned her own dirham over three times before paying.
+قَلَبَتْ دِرْهَمَ أَبِيهَا مَرَّةً وَاحِدَةً.|She turned her father’s dirham over once.
+قَالَتْ لَنَا إِنَّهَا تَحْفَظُ ثَمَنَ الدَّفْتَرِ.|She told us she knew the price of the notebook.
+
+أَيُّ تَوْقِيعٍ كَانَ لِلْأُمِّ؟|تَحْمِلُ الْوَرَقَةُ خَطَّ الصَّبِيِّ. لَا تَحْمِلُ إِذْنَ أُمِّهِ.|The paper carries the boy’s writing. It does not carry his mother’s permission.
+وَقَّعَتِ الْأُمُّ بِنَفْسِهَا حِينَ وَصَلَتْ.|The mother signed in person when she arrived.
+وَقَّعَتْ قَبْلَ أَنْ يَخْرُجَ الصَّبِيُّ مِنَ الْبَيْتِ.|She signed before the boy left home.
+وَقَّعَتْ عَلَى اللَّافِتَةِ بِكَلِمَةِ «أُمِّي».|She signed the wooden sign with “Mum”.
+
+مَاذَا عَرَفْتَ مِنْ مَكَانِكَ عَلَى الْعَتَبَةِ؟|عَرَفْنَا مَا يَفْعَلُهُ الرَّجُلُ. نَتْرُكُ لِأُسَامَةَ أَنْ يَعْرِفَهُ.|We know what the man does. We’ll let Usama recognise him.
+سَمِعْتُ خُطُوَاتٍ تَتَوَقَّفُ عِنْدَ كُلِّ بَابٍ.|I heard footsteps stop at each door.
+رَأَيْتُ الرَّجُلَ يَرْكَبُ الْعَرَبَةَ عِنْدَ الْبَابِ.|I saw the man board a cart at the gate.
+قَالَ لِيَ الرَّجُلُ إِنَّهُ حَارِسُ السَّاحَةِ.|The man told me that he was the yard guard.
+
+مَاذَا عَلَى الْحَمَّالِينَ أَنْ يَرُدُّوا؟|وَفَتْ سَلْمَى بِالْوَعْدِ. أَمَّا مَا فِي السَّلَّةِ فَهَدِيَّةٌ.|Salma kept the promise. The contents of the basket are a gift.
+يَرُدُّونَ السَّلَّةَ فَارِغَةً.|They return the empty basket.
+يَرُدُّونَ نِصْفَ التِّينِ مَعَ السَّلَّةِ.|They return half the figs with the basket.
+عَلَى كُلِّ وَاحِدٍ مِنْهُمْ تِينَةٌ غَدًا.|Each of them owes a fig tomorrow.
+
+عَلَى مَاذَا وَافَقَ الْبَاعَةُ أَخِيرًا؟|كَانَ سُؤَالُهُ عَنِ الرَّسَائِلِ وَحْدَهَا.|His question was only about the letters.
+طَلَبُوا أَنْ يَتَوَقَّفَ عَنِ الْكِتَابَةِ إِلَيْهِمْ.|They asked him to stop writing to them.
+طَلَبُوا أَنْ يَتَوَقَّفَ عَنْ زِيَارَتِهِمْ.|They asked him to stop visiting.
+طَلَبُوا رِسَالَةً أَقْصَرَ فِي كُلِّ مَسَاءٍ.|They requested a shorter letter every evening.
+
+أَيُّ طَلَبٍ صَارَ جَاهِزًا؟|الْعَيِّنَةُ وَتِسْعَةٌ وَثَلَاثُونَ مِثْلُهَا تُتِمُّ الطَّلَبَ الْأَوَّلَ.|The sample and thirty-nine like it complete the first order.
+جَهَزَتِ الْأَرْبَعُونَ الْأُولَى فَقَطْ.|Only the first forty are ready.
+جَهَزَتِ الثَّمَانُونَ كُلُّهَا.|All eighty are ready.
+يَنْقُصُ الطَّلَبَ الْأَوَّلَ مِسْمَارٌ وَاحِدٌ.|The first order is one nail short.
+
+مَاذَا يَسْتَطِيعُ الشَّاهِدُ أَنْ يَقُولَ عَنِ النُّكْتَةِ؟|نَعْرِفُ مَنْ أَضْحَكَ صَفْوَانَ وَلَا نَعْرِفُ مَنْ بَدَأَ الْحِكَايَةَ.|We know who made Safwan laugh. We don’t know who started the story.
+ضَحِكَ صَفْوَانُ مِنْ نِهَايَةِ مَيْسُونَ.|Safwan laughed at Maysun’s ending.
+ثَبَتَ أَنَّ مَيْسُونَ أَوَّلُ مَنْ حَكَى النُّكْتَةَ.|It was proved that Maysun told it first.
+أَجْمَعُوا عَلَى أَنَّهَا نُكْتَةُ عُثْمَانَ.|They agreed that it was Othman’s joke.
+
+مَا الَّذِي نَكْتُبُهُ فِي دَفْتَرِ زَيْنَبَ؟|عَادَ لِيَشْكُرَهَا. لَمْ تَكُنْ هُنَاكَ صَفْقَةٌ جَدِيدَةٌ.|He came back to thank her. There was no new transaction.
+جَاءَ زَبُونٌ قَدِيمٌ وَلَمْ يَشْتَرِ شَيْئًا.|An old customer came in and bought nothing.
+دَفَعَ الرَّجُلُ ثَمَنَ رُقْعَةٍ جَدِيدَةٍ.|The man paid for a new patch.
+اِشْتَكَى الرَّجُلُ مِنْ خَيْطٍ أَخْضَرَ.|The man complained about green thread.
+
+مَاذَا يَقُولُ شَاهِدٌ عَنْ هَذَا الْبَيْعِ؟|عَرَضَتْ مَيْسُونُ أَنْ تَشْتَرِيَ الْحَصِيرَ. لَمْ نَسْمَعْ جَوَابَهُ.|Maysun offered to buy the mat. We didn’t hear his reply.
+لَمْ يُبَعِ السِّرُّ. وَسَمِعْنَا عَرْضًا لِشِرَاءِ الْحَصِيرِ.|The secret went unsold. We heard an offer for the mat.
+بَاعَ الرَّجُلُ الْحَصِيرَ بِدِرْهَمٍ.|The man sold the mat for a dirham.
+دَفَعَ أَحَدُ الزَّبَائِنِ ثَمَنَ السِّرِّ.|One customer paid for the secret.
+
+مَا الْعَمَلُ الَّذِي دَفَعَ أُجْرَتَهُ؟|اِحْتَاجَ الصُّنْدُوقُ إِلَى رِحْلَةٍ وَاحِدَةٍ.|The box needed a single journey.
+دَفَعَ لِحَمْلِ الصُّنْدُوقِ إِلَى حَانُوتِهِ.|He paid to have the box brought to his shop.
+دَفَعَ لِحَمْلِ كُلِّ حِذَاءٍ عَلَى حِدَةٍ.|He paid to have each shoe carried separately.
+دَفَعَ لِيُعِيدَ الْأَحْذِيَةَ إِلَى أَخِيهِ.|He paid to return the shoes to his brother.
+
+مَاذَا تُضِيفُ إِيمَانُ إِلَى السِّجِلِّ لِتَفْصِلَ الْقَمْحَ عَنِ الْقُمَاشِ؟|نَطْرَحُ وَزْنَ الْكِيسِ الْفَارِغِ مِنَ الْوَزْنِ الْكُلِّيِّ.|We subtract the weight of the empty sack from the total.
+وَزْنَ الْكِيسِ وَهُوَ فَارِغٌ.|The weight of the sack when empty.
+عَدَدَ طَبَقَاتِ الْقُمَاشِ فَقَطْ.|Just the number of layers of cloth.
+وَزْنَ الْكِيسِ مَعَ الْقَمْحِ مَرَّةً ثَانِيَةً.|The weight of the sack with the wheat a second time.
+
+كَيْفَ تَعْرِضُ عَلَيْهِ الْمَكَانَ دُونَ أَنْ تُحْرِجَهُ؟|الْوِسَادَةُ لِمَنْ يَخْتَارُ هَذَا الدَّوْرَ.|The cushion is for whoever chooses this role.
+هَذَا الْمَكَانُ لَكَ إِنْ أَحْبَبْتَ أَنْ تَنْتَظِرَ مَعَنَا.|You’re welcome to this seat if you’d like to wait with us.
+رَزَانُ تَأْمُرُكَ أَنْ تَجْلِسَ هُنَا كُلَّ لَيْلَةٍ.|Razan orders you to sit here every evening.
+سَأُخْبِرُ السُّوقَ كُلَّهَا بِمَكَانِكَ.|I’ll tell the whole market where you sit.
+
+مَاذَا تَفْعَلُ التِّلْمِيذَةُ قَبْلَ السَّقْيِ كُلَّ صَبَاحٍ؟|لَا يَكْفِي اللَّوْنُ لِمَعْرِفَةِ الْكُوبِ.|Colour alone won’t identify the cup.
+تَقْرَأُ الْبِطَاقَةَ وَتَبْحَثُ عَنِ اسْمِهَا.|She reads the tag and looks for her name.
+تَخْتَارُ الْكُوبَ الْوَحِيدَ ذَا الْمِقْبَضِ الْأَبْيَضِ.|She chooses the only cup with a white handle.
+تَسْأَلُ سَلْمَى عَنْ ثَمَنِ الْكُوبِ.|She asks Salma how much the cup costs.
+
+مَاذَا تَقُولُ لِسُهَيْلٍ وَتَحْفَظُ سِرَّ مَظْهَرٍ؟|أَعْطَيْنَاهُ الْمَكَانَ الَّذِي جَرَّبْنَاهُ فَقَطْ.|We gave him only the location that we tried.
+عَلِّقْهُ فَوْقَ الصُّنْدُوقِ الْأَزْرَقِ عَلَى الْخُطَّافِ الثَّانِي.|Hang it above the blue box on the second hook.
+ضَعْهُ هُنَا فَإِنَّ السَّائِقَ يَخَافُ الظِّلَّ.|Put it here because the driver fears the shadow.
+ضَعْهُ فِي أَوَّلِ السَّاحَةِ عِنْدَ الْبَابِ الْغَرْبِيِّ.|Put it at the entrance to the yard by the west gate.
+
+أَيَّ نِصْفَيْنِ تَقْرَأُ خَوْلَةُ مَعًا؟|قَرَأْنَا السَّطْرَ الثَّانِيَ مِنْ كِلَا الْعَمُودَيْنِ.|We read the second line of both columns.
+بَعْدَ الْعَشَاءِ حَلْقَةُ الْأَلْغَازِ.|After supper, the riddle circle.
+عِنْدَ الْغُرُوبِ خُرُوجُ الْعَرَبَةِ.|At sunset, the cart departs.
+قَبْلَ الْإِغْلَاقِ سُوقُ الْفَخَّارِ.|Before closing, the pottery market.
+
+مَا الْوَصِيَّةُ الْمُهِمَّةُ لِهُدَى؟|الْفَتْحَةُ مَقْصُودَةٌ. مِنْهَا وَصَلَتْ يَدُ الطِّفْلَةِ إِلَى أَبِيهَا.|The opening is deliberate. It let the child reach her father’s hand.
+دَعِي الْجَيْبَ الدَّاخِلِيَّ مَفْتُوحًا مِنْ تَحْتُ.|Leave the inside pocket open underneath.
+أَغْلِقِي الْجَيْبَ الدَّاخِلِيَّ قَبْلَ أَنْ يَضِيعَ شَيْءٌ.|Close the inside pocket before anything is lost.
+اُنْقُلِي الْجَيْبَ الدَّاخِلِيَّ إِلَى الْأَعْلَى.|Move the inside pocket higher up.
+
+أَيَّ خَبَرٍ أَكَّدَتْهُ الْمُسَافِرَةُ بِنَفْسِهَا؟|عَرَفَتِ الْفَتَاةُ الْعَدَدَ مِنَ الْحِبَالِ. وَذَكَرَتْ صَفِيَّةُ الْمَكَانَ وَالسَّبَبَ.|The young woman worked out the number from the ropes. Safiya gave the location and reason.
+خَلْفَ خَيْمَتِهَا خَيْمَةٌ لِلْأَمْتِعَةِ.|Behind her tent is a tent for luggage.
+أَمَامَ خَيْمَتِهَا خَيْمَةٌ لِلضُّيُوفِ.|In front of her tent is a tent for guests.
+طُولُ حَبْلِ خَيْمَتِهَا عِشْرُونَ ذِرَاعًا.|Her tent rope is twenty cubits long.
+
+مَاذَا تَقُولُ ضُحَى لِحَامِلِ الدُّفْعَةِ الثَّانِيَةِ؟|الْقُدُورُ هِيَ الَّتِي نَزَلَتْ بَعْدَ الْمَقَاعِدِ. عَلَيْهَا خَتْمُ الْمَطْبَخِ.|The pots came down after the seats. They bear the kitchen seal.
+أَعِدِ الْقُدُورَ إِلَى الْمَطْبَخِ.|Return the pots to the kitchen.
+أَعِدِ الْمَرَايَا إِلَى الْمَدْرَسَةِ.|Return the mirrors to the school.
+أَعِدِ الْمَقَاعِدَ إِلَى الْحَلَّاقِ.|Return the seats to the barber.
+
+أَيَّ عَمَلٍ رَأَيْتَ رَزَانَ تَقُومُ بِهِ بِنَفْسِهَا؟|رَأَيْنَا الْوِسَادَةَ. أَمَّا مَنْ سَيَجْلِسُ عَلَيْهَا فَلَا نَعْرِفُهُ مُقَدَّمًا.|We saw the cushion. We can’t know in advance who will sit there.
+تَرَكَتْ وِسَادَةً قُرْبَ الْبَابِ ثُمَّ مَضَتْ.|She left a cushion by the door and went away.
+جَلَسَتْ تَنْتَظِرُ رَجُلًا تَعْرِفُهُ عِنْدَ الْبَابِ.|She sat to wait by the door for a man she knew.
+نَادَتِ الرَّاكِبَ الْأَخِيرَ بِاسْمِهِ.|She called the last passenger by name.`,Ha=`Razan left everyone guessing, even at the end.|Who was holding the pencil after the carpenter put the lamp down?
+He specifically asked you to keep his place by the wall a secret.|When several voices overlapped the first sound disappeared.
+The carter collected a fee on the way back.|Check which of the two men paid for the outward journey.
+Is there a tenth person or a second visit to the first one?|Include the sender. He carried it to the porter.
+Sanaa asked for half of something more.|The visitor took the ladle out of Sanaa’s hand.
+Which coin was still in the father’s hand?|Hala watched what the girl did. She never said she’d memorised a price.
+The child later explained who had written the word.|The wooden sign was a gift. Its inscription came from the boy.
+The cart was a guess you made on hearing a creak.|You never spoke to the walker.
+What did Layla take hold of at the end?|If they each owe a fig, has anything changed?
+He asked about a particular part of his work.|They wanted the evening reversals to stop.
+The message on the back was a fresh request.|Include the sample on the cloth.
+Laughing at a joke doesn’t tell you who wrote it.|All four claimed it. Who conceded?
+There wasn’t a hole left to mend.|He wore that thread for ten years and thanked her.
+The price was for the secret. The mat has no agreed price yet.|The sign gave the opening date away.
+She moved all the remaining shoes together.|Which of the two brothers ended up sitting on the box?
+Cloth can vary in weight. Knowing the number of layers won’t give you that weight.|Which measurement is already on the page?
+The old man left an invitation. It’s the caller’s choice.|The caller wants to keep his quiet place private.
+What’s special about the handles when the cups stand side by side?|Salma was invited to teach a different lesson.
+The driver asked you to describe the place only.|The gate is where they entered. Light the spot where they tried their lamp.
+The cart was on the last line of the second column.|Match the first event to the first time.
+Something very important used to pass through that opening.|Could a small child reach the pocket if it moved higher?
+Safiya told you what the extra tent held.|The long rope was sold to the keeper of the well.
+Check which object carried the school’s mark.|Read the name beneath each mirror and look for the kitchen seal.
+Razan had already gone by the time the passenger sat down.|Razan quietly left a place. There was no call.`.split(`
+`).map(e=>e.split("|")),ja=Sa.split(`
+
+`).map((e,o)=>{const[t,...a]=e.split(`
+`),[s,h,n]=t.split("|");return{question:s,ar:h,en:n,repairs:Ha[o],claims:a.map(r=>{const[i,l]=r.split("|");return{ar:i,en:l}})}}),Aa=Object.fromEntries([da,la].flatMap(e=>e.split(`
+
+`).map(o=>{const[t,...a]=o.split(`
+`);return[t,Object.fromEntries(a.map(s=>{const[h,n,r]=s.split("|");return[h,{ar:n,en:r}]}))]}))),xa=Object.fromEntries(ca.split(`
+
+`).map(e=>{const[o,...t]=e.split(`
+`);return[o,t.map(a=>{const[s,h]=a.split("|");return{ar:s,en:h}})]}));function Na(e){const[o,t,...a]=e.split(`
+`),[s,h,n,r,i]=o.split("|"),l=tt(Number(s)),d=t.split("|"),w=[0,3,6].map(f=>{const[H,L,T]=d.slice(f,f+3);return{ar:H,read:L,en:T}}),m=a.slice(0,8).map((f,H)=>{const[L,T]=f.split("|"),k=Aa[s][H+1];return k?{ar:L+" "+k.ar,en:T+" "+k.en}:{ar:L,en:T}}),p=a.slice(8,14).map((f,H)=>{const[L,T,k,S,U,E,R,_]=f.split("|"),Q=[T,k,S],v=[...Q,R],y=Ge(["0","1","2","3"],l+":"+H);return{task:L,question:xa[s][H],ar:Q.join(" "),en:U,choices:v,order:y,swap:Number(E),repair:_}}),g=a.slice(14).map(f=>{const[H,L,T,k,S]=f.split("|");return{ar:H,en:L,reply:T,meaning:k,consequence:S}});return{world:"OAS",id:l,number:Number(s),title:h,teller:n,listener:r,aim:i,words:w,pages:m,turns:p,endings:g}}const Ma=[oa,ha,sa,ra,na,ia].flatMap(e=>e.trim().split(`
+
+`).map(Na)),Re=[...Ma,...ft("LIB",[ua,ma,fa,pa,ga,ya],wa),...ft("MKT",[ka,ba,va,Ta,Ia,Wa],ja)],te=Object.fromEntries(Re.map(e=>[e.id,e])),La=`1|12
+أَخَذَ وَلِيدٌ قَلَمَ صَابِرٍ الْقَصِيرَ وَكَتَبَ بِهِ النِّهَايَةَ تَحْتَ الْفَاتُورَةِ.|Walid takes Sabir’s short pencil and writes the punchline at the foot of the bill.
+طَلَبَ وَلِيدٌ مِنْ هُدَى أَنْ تَخِيطَ نِصْفَ نُكْتَتِهِ بِنِصْفِ نُكْتَةِ مَيْسُونَ.|Walid asks Huda to stitch half his joke to half of Maysun’s.
+حَمَلَ صَابِرٌ فَاتُورَةَ وَلِيدٍ إِلَى الْحَلْقَةِ. «مَا الَّذِي نَدْفَعُ ثَمَنَهُ وَلَا نَشْرَبُهُ؟»|Sabir brings Walid’s bill into the circle. “What do we pay for and never drink?”
+نَقَلَتْ رَزَانُ الْمِصْبَاحَ إِلَى جَانِبِ الْفِنْجَانِ. هَلْ عَلَى الْفِنْجَانِ أَنْ يَأْتِيَ بِلُغْزٍ أَيْضًا؟|Razan sets the lamp beside the cup. Does the cup have to bring a riddle too?
+
+2|17
+وَصَلَ طَلَبُ التِّينِ إِلَى الْجِدَارِ. رَفَعَ الْمُنَادِي سَلَّةً صَغِيرَةً فِي صَمْتٍ.|The request for figs reaches the wall. The caller lifts a small basket in silence.
+رَسَمَ الصَّبِيُّ نُقْطَتَيْنِ فَوْقَ الْحَرْفِ الَّذِي تَرَكَتْهُ الطِّفْلَةُ. هَذِهِ تَاءٌ.|The boy draws two dots over the letter the girl left behind. This is a tāʾ.
+رَأَتِ الطِّفْلَةُ الْوِسَادَةَ الصَّغِيرَةَ. قَالَتْ: «سَأَجْلِسُ هُنَا حَتَّى يَنْتَهِيَ النِّدَاءُ.»|The girl spots the little cushion. “I’ll sit here until the call ends.”
+رَسَمَتِ الطِّفْلَةُ ثَلَاثَ تِينَاتٍ فِي التُّرَابِ. وَرَسَمَتْ تَحْتَهَا وِسَادَةً طَوِيلَةً.|The girl draws three figs in the dust and a long cushion underneath.
+
+3|15
+حَسَبَتْ هُدَى أُجْرَةَ الْحَمَّالَةِ قَبْلَ أَنْ تَسْأَلَ عَنْ ثَمَنِ الْحِذَاءِ، كَمَا تَعَلَّمَتْ مِنْ عَدْنَانَ.|As she learnt from Adnan, Huda works out the porter’s fee before asking about the price of the shoes.
+عَادَ عَدْنَانُ مَاشِيًا مَعَ اللَّوْحِ. وَعِنْدَ دُكَّانِ الْإِسْكَافِيِّ تَوَقَّفَ لِيُرِيَهُ حِذَاءَهُ.|Adnan walks back with the plank. He stops to show the shoemaker his shoes.
+جَاءَتِ الْحَمَّالَةُ بِحِذَائِهَا الْجَدِيدِ تَعْرِضُ عَلَى عَدْنَانَ نَقْلَ اللَّوْحَيْنِ مَعًا.|In her new shoes the porter offers to carry both planks for Adnan in one trip.
+وَضَعَ النَّجَّارُ رَفًّا فَوْقَ صُنْدُوقِ الْجَوَارِبِ. هَذِهِ الْمَرَّةَ قَاسَ الْمَكَانَ أَوَّلًا.|The carpenter puts a shelf above the sock box. This time he measures the space first.
+
+4|23
+كَتَبَ قَاسِمٌ عَلَى ظَهْرِ الْكِيسِ: «وَلِإِيصَالَاتِ الْمَعْرِضِ أَيْضًا».|On the back of the sack Qasim writes “And for exhibition receipts too”.
+فِي طَرِيقِ الْعَوْدَةِ وَجَدَتْ نَوَالُ بِطَاقَةَ الْحَلَّاقِ مَعَ بِطَاقَةِ الْخَبَّازِ. نَظَرَتْ تَحْتَ كُلِّ وَاحِدَةٍ.|On the way back Nawal finds the barber’s tag with the baker’s. She checks the back of each.
+جَلَسَتْ ضُحَى عَلَى الْمَقْعَدِ تَعُدُّ بِطَاقَاتِ نَوَالَ. وَجَدَتْ تِسْعًا، وَعَدَّتْهَا مَرَّةً أُخْرَى.|Sitting on the seat, Duha counts Nawal’s tags. She finds nine and counts them once more.
+سَأَلَ قَاسِمٌ: «ثَمَانِيَ عَشْرَةَ قِطْعَةً فِي إِيصَالٍ وَاحِدٍ؟ لِمَ لَمْ أُفَكِّرْ فِي هَذَا؟»|“Eighteen things on one receipt?” Qasim asks. “Why didn’t I think of that?”
+
+5|24
+بَعْدَ إِغْلَاقِ الْمَطْبَخِ حَمَلَتْ سُهَى الْمِغْرَفَةَ إِلَى مَيْسُونَ. «مَنْ يَحْرُسُ مَقْعَدَكِ أَنْتِ؟»|After closing the kitchen Suha takes the ladle to Maysun. “Who guards your seat?”
+قَلَبَتْ مَيْسُونُ صَحْنَ الْبَصَلَةِ أَيْضًا. فَجَاءَتْ سَنَاءُ بِصَحْنٍ آخَرَ.|Maysun turns the onion plate upside down too. Sanaa brings another plate.
+عِنْدَ الْعَتَبَةِ وَجَدَتْ سُهَى وِسَادَتَيْنِ فَجَاءَتْ بِرَغِيفَيْنِ.|Suha finds two cushions at the threshold and brings two loaves.
+اِلْتَفَتَّ عِنْدَ الْبَابِ. كَانَتْ سَنَاءُ تُلَوِّحُ لَكَ بِمِغْرَفَتِهَا.|You turn at the gate. Sanaa waves to you with her ladle.
+
+6|7
+سَأَلَتِ الطِّفْلَةُ رِيمًا هَلْ تَقْلِبُ الْوَرَقَةَ ثَلَاثَ مَرَّاتٍ قَبْلَ أَنْ تَكْتُبَ اِسْمَهَا.|The girl asks Rim if she should turn the page over three times before writing her name.
+قَرَأَ الصَّبِيُّ أَوَّلَ سَطْرٍ فِي دَفْتَرِ لُطْفِي وَكَتَبَ فِي دَفْتَرِهِ: «أَهْدَيْتُ أُمِّي لَافِتَةً.»|The boy reads the first line in Lutfi’s book. He writes in his own, “I gave Mum a sign.”
+أَعْطَتْ رِيمٌ ابْنَةَ لُطْفِي وَرَقَةَ شَجَرٍ لِتَحْفَظَهَا بَيْنَ صَفَحَاتِ دَفْتَرِهَا.|Rim gives Lutfi’s daughter a leaf to press between the pages of her notebook.
+قَارَنَ لُطْفِي الْخَطَّيْنِ. «أَعْرِفُ هَذِهِ الْيَدَ. هِيَ الَّتِي كَتَبَتْ لَافِتَةَ الدُّكَّانِ.»|Lutfi compares the two samples. “I know this hand. It wrote the shop sign.”
+
+8|19
+جَرَّبَ سُهَيْلٌ أَنْ يَطْرُقَ ثَلَاثًا تَحْتَ الْمِصْبَاحِ. جَاءَهُ الْجَوَابُ مِنَ الْبَابِ الْغَرْبِيِّ.|Suhayl tries tapping three times under the lamp. The answer comes from the west gate.
+رَأَى سُهَيْلٌ حِذَاءَ أُسَامَةَ فِي ضَوْءِ الْمِصْبَاحِ. أَمَّا الَّذِي يَلْبَسُهُ فَشَخْصٌ آخَرُ.|Suhayl sees Usama’s shoes in the lamplight. Someone else is wearing them.
+لَمْ يَسْمَعْ أُسَامَةُ صَرِيرَ الْعَرَبَةِ حَوْلَ السَّاحَةِ. سَلَكَتِ الطَّرِيقَ الْقَصِيرَ.|Usama never hears the cart creaking around the yard. It took the short way.
+مِنَ الْمِصْبَاحِ الْأَوَّلِ إِلَى الثَّانِي عَدَّ أُسَامَةُ خُطُوَاتِهِ. ثَلَاثُ خُطُوَاتٍ وَوَقْفَةٌ.|Usama counts his steps between the two lamps. Three steps and a pause.
+
+9|18
+تَسْأَلُ سَلْمَى الصَّانِعَةُ سَلْمَى التَّاجِرَةَ: «أَتُرِيدِينَ كُوبًا لِبُذُورِ التِّينِ؟»|Salma the potter asks Salma the trader, “Would you like a cup for fig seeds?”
+قَسَمَتِ الْمُعَلِّمَةُ التِّينَةَ بَيْنَ تِلْمِيذَتَيْنِ. قَالَتَا مَعًا: «هَدِيَّةٌ؟»|The teacher divides the fig between two girls. Together they ask, “A gift?”
+وَضَعَتِ التِّلْمِيذَاتُ الْأَكْوَابَ السَّبْعَةَ فِي سَلَّةِ لَيْلَى. هَذَا مَا كَانَتِ السَّلَّةُ تَتَّسِعُ لَهُ.|The pupils put all seven cups in Layla’s basket. They just fit.
+وَضَعَتْ سَلْمَى التَّاجِرَةُ تِينَةً عِنْدَ كُوبِ النَّعْنَاعِ. «لَيْسَ هَذَا كُوبِي. اِسْمِي مِثْلُ اسْمِهَا.»|Salma the trader places a fig by the mint cup. “That isn’t my cup. We have the same name.”
+
+10|14
+سَأَلَ صَفْوَانُ إِيمَانَ: «أَتَشْتَرِينَ سِرًّا؟» قَالَتْ: «لَا.» وَانْتَهَى الْبَيْعُ قَبْلَ الْمَسَاءِ.|“Will you buy a secret?” Safwan asks Iman. “No.” The transaction ends before evening.
+فِي وَرَقَةِ الْأَسْئِلَةِ كَتَبَتْ إِيمَانُ: «مَتَى يَفْتَحُ الْمَخْبَزُ؟» ثُمَّ رَفَعَتْ رَأْسَهَا وَقَرَأَتِ الْجَوَابَ.|On the question sheet Iman writes, “When does the bakery open?” Then she looks up and reads the answer.
+قَرَأَ الْمُفَتِّشُ سَطْرَ صَفْوَانَ الثَّانِيَ وَطَلَبَ مِنْهُ أَنْ يَكْتُبَ الرَّسَائِلَ مَعَهُ.|The inspector reads Safwan’s second line and asks him to help with the letters.
+وَجَدَتْ إِيمَانُ رِسَالَةً تَحْتَ طَرَفِ الْحَصِيرِ. دَفَعَتْهَا إِلَى صَاحِبِهَا مِنْ غَيْرِ أَنْ تَفْتَحَهَا.|Iman finds a letter under the edge of the mat. She hands it back unopened.
+
+11|13
+فِي الدُّرْجِ الْأَوَّلِ وَجَدَتْ زَيْنَبُ قِطْعَةَ الْقُمَاشِ. عَلَيْهَا كَلِمَةُ «شُكْرًا» بِخَيْطٍ أَخْضَرَ.|In the first drawer Zainab finds the cloth with “Thank you” sewn in green thread.
+سَمِعَتْ زَيْنَبُ أَنَّ الْعَيِّنَةَ بَقِيَتْ عِنْدَ إِدْرِيسَ فَجَاءَتْ تَسْأَلُهُ كَمْ سَنَةً يَضْمَنُهَا.|Zainab hears that Idris kept the sample. She comes to ask how many years he’ll stand by it.
+كَتَبَ الزَّبُونُ فِي عَمُودِ الشُّكْرِ أَرْبَعِينَ خَطًّا صَغِيرًا. لِكُلِّ دُرْجٍ خَطٌّ.|The customer draws forty little strokes in the column of thanks, one for each drawer.
+حَمَلَ إِدْرِيسُ إِلَى هُدَى قِطْعَةَ الْقُمَاشِ. أَرَادَ لَهَا خَيْطًا يَبْقَى عَشْرَ سَنَوَاتٍ.|Idris brings Huda the cloth. He wants thread that will last ten years.
+
+16|21
+رَأَى عُثْمَانُ الْوِعَاءَ الصَّغِيرَ فَأَخْرَجَ مِنْ جَيْبِهِ حَفْنَةَ قَمْحٍ. لِلْجَيْبِ حِكَايَةٌ أُخْرَى.|Seeing the little bowl, Othman pulls a handful of wheat out of his pocket. Another story for the pocket.
+رَسَمَتْ هُدَى أَرْبَعَةَ مُرَبَّعَاتٍ لِلْجُيُوبِ. تَرَكَتِ الرَّابِعَ مَفْتُوحًا مِنْ تَحْتُ.|Huda draws four squares for the pockets. She leaves the fourth one open underneath.
+سَأَلَتْ إِيمَانُ هُدَى عَنْ وَزْنِ الْخَيْطِ الَّذِي دَارَ حَوْلَ الْجَيْبِ.|Iman asks Huda how much the thread around the pocket weighs.
+وَزَنَتْ إِيمَانُ الْمِعْطَفَيْنِ. ثُمَّ طَلَبَتْ مِنْ عُثْمَانَ أَنْ يُخْرِجَ الْحَصَاةَ أَوَّلًا.|Iman weighs the two coats. Then she asks Othman to take the pebble out first.
+
+20|22
+أَضَافَتِ الْفَتَاةُ عُقْدَةً عِنْدَ سُوقِ الْفَخَّارِ لِتَعْرِفَ خَوْلَةُ أَيْنَ تَرُدُّ الْجَرَّةَ.|The young woman adds a knot at the pottery market so Khawla knows where to return the jar.
+أَخَذَ السَّائِقُ نُسْخَةَ الْبَرْنَامَجِ وَرَبَطَهَا بِأَوَّلِ الْحَبْلِ عِنْدَ بَابِ السُّوقِ.|The driver ties his programme to the start of the rope at the market gate.
+عَلَى حَبْلِ الْعَوْدَةِ رَبَطَتْ خَوْلَةُ وَقْتَ خُرُوجِ الْعَرَبَةِ بِمَكَانِهَا.|On the return rope Khawla ties the departure time to the place where the cart waits.
+أَخَذَتْ خَوْلَةُ نَوَاتَيِ التَّمْرِ. وَضَعَتْ وَاحِدَةً عَلَى كُلِّ نِصْفٍ مِنْ وَرَقَةِ الْبَرْنَامَجِ.|Khawla uses the two date stones as weights, one on each half of the programme.`,Ra=`1|21
+فَكَّتْ رُبَى الْخَيْطَ عَنِ الْجُزْأَيْنِ وَوَضَعَتْهُ عِنْدَ الْفَصْلِ الَّذِي قَرَأَهُ بَاسِمٌ.|Ruba unties the two volumes and lays the string at the chapter Basim read.
+اِسْتَعَارَ النَّجَّارُ مِسْطَرَةَ لِينٍ مِنْ بَاسِمٍ. هُوَ أَيْضًا وَجَدَ خَطَأً فِي الْقِيَاسِ.|The carpenter borrows Leen’s ruler from Basim. He too finds a mistake in the measurement.
+لَمَّا سَمِعَتْ لِينُ بَاسِمًا يَقْرَأُ لِرُبَى جَلَسَتْ وَفَتَحَتِ الْجُزْءَ الثَّانِيَ.|Hearing Basim read to Ruba, Leen sits down and opens the second volume.
+وَقَفَتْ لِينُ أَمَامَ الْحَبْلَيْنِ. قَالَتْ: «هَذَا الْفَصْلُ الثَّانِي وَذَاكَ الثَّالِثُ.»|Leen stops in front of the two ropes. “Here’s chapter two. There’s chapter three.”
+
+2|17
+فَتَحَتْ هُدَى بَابًا لِلصُّوَرِ فِي دَفْتَرِهَا أَيْضًا. أَوَّلُ صُورَةٍ لِمِلْعَقَةٍ.|Huda opens a section for pictures in her register too. The first picture is a spoon.
+وَجَدَ نَدِيمٌ تَحْتَ كُرْسِيِّهِ قَلَمًا فَحَمَلَهُ إِلَى غُرْفَةِ الْحَارِسِ.|Nadim finds a pen under his chair and takes it to the guard’s room.
+رَسَمَ نَدِيمٌ مِلْعَقَةَ هُدَى وَكَتَبَ تَحْتَهَا «عَادَتْ».|Nadim draws Huda’s spoon and writes “Returned” underneath it.
+طَلَبَتْ هُدَى مِنْ مَازِنٍ أَلَّا يَرْسُمَ الْخَاتَمَ حَتَّى يَصِفَهُ صَاحِبُهُ.|Huda asks Mazin to leave the ring out of the drawing until its owner describes it.
+
+3|23
+سَمِعَتْ وَفَاءُ ضَحِكَةَ فَرَحَ فَسَأَلَتْهَا بَعْدَ الدَّرْسِ عَنِ النُّكْتَةِ.|Wafa hears Farah laugh and asks her about the joke after class.
+عَلَى وَرَقَةِ فَرَحَ كَتَبَ الصِّغَارُ تَصْحِيحَاتِهِمْ بِالدَّوْرِ.|On Farah’s loose sheet the children write their corrections in turn.
+تَرَكَتْ فَرَحُ لِلصِّغَارِ قَلَمًا عِنْدَ الْهَامِشِ. مَنْ يَكْتُبُ النُّكْتَةَ التَّالِيَةَ؟|Farah leaves a pen for the children beside the margin. Who will write the next joke?
+فِي الْهَامِشِ أَرْبَعُ نَخَلَاتٍ الْيَوْمَ. وَتَحْتَ كُلِّ نَخْلَةٍ طِفْلٌ يَنْتَظِرُ دَوْرَهُ.|Four palms stand in the margin today. Under each one a child awaits a turn.
+
+4|22
+أَضَافَ سَلِيمٌ نُقْطَةً إِلَى كُلِّ يَدٍ رَسَمَهَا حَامِدٌ. صَارَ فِي كُلِّ يَدٍ بَذْرَةٌ.|Salim adds a dot to each hand Hamid drew. Now each hand holds a seed.
+رَأَى سَلِيمٌ الْحِبْرَ عَلَى يَدِ حَامِدٍ فَنَقَلَ الْإِعْلَانَ إِلَى الطَّرَفِ الْآخَرِ مِنَ الْمِنْضَدَةِ.|Seeing ink on Hamid’s hand, Salim moves the notice to the far end of the desk.
+قَرَأَ حَامِدٌ مَا كَتَبَ لِسَلِيمٍ. وَقَرَأَهُ سَلِيمٌ لَهُ مَرَّةً أُخْرَى.|Hamid reads his line to Salim. Salim reads it back to him.
+حَرَّكَ حَامِدٌ نُقْطَةَ الْوَرَقِ بِكُلِّ إِصْبَعٍ مَرَّةً. لَمْ يَتَّسِخْ شَيْءٌ.|Hamid moves the paper dot once with each finger. Nothing gets stained.
+
+5|12
+جَاءَ الرَّسَّامُ بِرِسَالَةِ نَسْمَةَ الْخَالِيَةِ. قَالَ: «أَهَذِهِ قِطْعَةٌ مِنَ الْقَمِيصِ أَيْضًا؟»|The illustrator brings Nasma’s blank note. “Was this part of the shirt too?”
+تَرَكَتْ سَلْوَى قِطْعَةَ صُوفٍ جَانِبًا لِدَوَاةِ الشِّتَاءِ الْمُقْبِلِ.|Salwa sets a piece of wool aside for next winter’s inkwell.
+أَدْخَلَتْ نَسْمَةُ الزِّرَّ فِي عُرْوَةِ سَلْوَى وَأَغْلَقَتْ بِهِ كِيسَ الْأَقْلَامِ.|Nasma slips the button through Salwa’s buttonhole and fastens the pen bag with it.
+وَضَعَتْ نَسْمَةُ الدَّوَاةَ فِي مَكَانِ الْكُمِّ حَتَّى يَعُودَ الدِّفْءُ.|Nasma sets the inkwell in the sleeve’s place until the warm weather returns.
+
+6|19
+وَضَعَ هَانِي عَلَى خَرِيطَتِهِ كُرْسِيًّا آخَرَ عِنْدَ بَابِ السَّطْحِ. هُنَا يَنْتَظِرُ هِشَامًا.|Hani puts another chair on his map by the roof door. That’s where he waits for Hisham.
+أَضَافَ هَانِي إِلَى خَرِيطَةِ سِهَامَ سَاعَةَ إِغْلَاقِ بَابِ السَّطْحِ.|Hani adds the closing time of the roof door to Siham’s map.
+سَمِعَ هِشَامٌ الْجَرَسَ مِنَ الْمَمَرِّ الْجَدِيدِ. رَسَمَ خَطًّا مِنْ هُنَاكَ إِلَى السَّطْحِ.|Hisham hears the bell from the new passage. He draws a line from there to the roof.
+وَمِنَ الْكُرْسِيَّيْنِ فَوْقَ الْغُرْفَةِ رَأَى هَانِي وَهِشَامٌ الطَّرِيقَ كُلَّهُ.|From the two chairs above the little room Hani and Hisham see the whole road.
+
+7|18
+أَخَذَتْ سَحَرُ بِطَاقَتَيْنِ لِلْقِدْرَيْنِ. هَذِهِ الْمَرَّةَ يَخْتَلِفُ مَا فِي الدَّاخِلِ.|Sahar takes two labels for the pots. This time the contents really are different.
+دَارَ الْقَارِئَانِ بِكُرْسِيَّيْهِمَا مَرَّةً أُخْرَى. الْآنَ أَمَامَهُمَا قَدَحَانِ مِنَ الْحَسَاءِ.|The readers turn their chairs again. Now there are two cups of soup in front of them.
+وَضَعَتْ سَحَرُ مِلْعَقَتَهَا الصَّغِيرَةَ عِنْدَ كَلِمَةِ «مِلْحٍ». لَمْ يَخْتَلِفَا فِي مَعْنَاهَا.|Sahar lays her little spoon beside the word “salt”. They agree on what it means.
+نَقَلَ نَدِيمٌ عَلَامَةَ الِاسْتِفْهَامِ مِنَ الْقِدْرِ الثَّالِثَةِ إِلَى بِطَاقَةِ الرَّفِّ.|Nadim copies the question mark from the third pot onto the shelf label.
+
+8|11
+جَلَسَ نَدِيمٌ قُرْبَ الدَّرَجِ. فَسَمِعَ فَرَحَ تَعُدُّ مِنَ الْعَتَبَةِ.|Nadim sits near the stairs. He hears Farah counting from the threshold.
+رَفَعَتْ فَرَحُ يَدَهَا مِثْلَ يَدِ نَدِيمٍ الْمَرْسُومَةِ. تَوَقَّفَ الْعَدُّ عِنْدَ الْبَابِ.|Farah raises her hand like the one in Nadim’s drawing. The count stops at the door.
+تَبِعَ بَاسِلٌ فَرَحَ إِلَى أَعْلَى الدَّرَجِ. هَذِهِ الْمَرَّةَ تَوَلَّتْ هِيَ النِّدَاءَ.|Basil follows Farah to the top of the stair. This time she does the calling.
+وَقَفَ بَاسِلٌ عِنْدَ دَائِرَةِ عَبِيرَ. مِنْ هُنَا يَسْمَعُهُ نَدِيمٌ إِذَا هَمَسَ.|Basil stands by Abir’s circle. From here Nadim can hear even a whisper.
+
+9|20
+مِنْ مَكَانِهِ عَلَى الْأَرْضِ رَأَى رَفِيقٌ جَيْبًا صَغِيرًا فِي أَسْفَلِ الْغِلَافِ.|From his place on the floor Rafiq sees a little pocket at the bottom of the cover.
+قَلَبَ الْقَارِئُ الْوَرَقَةَ بِنَفْسِهِ. فَوَجَدَ قَالَبَ عَبِيرَ تَحْتَهَا.|The reader turns the sheet himself. Abir’s pattern is underneath.
+وَضَعَ رَفِيقٌ خَيْطًا أَزْرَقَ فِي الْجَيْبِ الْخَارِجِيِّ. يُمْكِنُ لِلصِّغَارِ أَنْ يَرَوْهُ مِنْ بَعِيدٍ.|Rafiq puts blue thread in the outside pocket. Children can see it from a distance.
+طَلَبَتْ دِيمَا مِنْ عَبِيرَ غِلَافًا صَغِيرًا لِبِطَاقَةِ الْكِتَابِ الْأَزْرَقِ.|Dima asks Abir for a little cover for the blue book’s card.
+
+10|14
+لَمْ يَضَعْ مَازِنٌ يَدَيْهِ تَحْتَ رُكْبَتَيْهِ هَذِهِ الْمَرَّةَ. رَفَعَ يَدًا يَطْلُبُ النِّهَايَةَ.|Mazin no longer sits on his hands. He raises one to ask for the ending.
+تَقَاسَمَتْ لَيْلَى وَمَازِنٌ عَتَبَةَ الْبَابِ. لِكُلٍّ مِنْهُمَا نِصْفُ حِكَايَةٍ.|Layla and Mazin share the threshold. Each has half a story.
+حَكَتْ لَيْلَى لِمَازِنٍ وَسَطَ الْحِكَايَةِ. فَانْتَظَرَ حَتَّى عَادَتْ لِينُ لِيَسْمَعَ الْبِدَايَةَ.|Layla tells Mazin the middle. He waits for Leen to come back to hear the beginning.
+جَلَسَ عَادِلٌ قُرْبَ لِينٍ عِنْدَ الْبَابِ. قَرَأَتْ لَهُ رِسَالَةً مِنْ أَوَّلِهَا إِلَى آخِرِهَا.|Adil sits near Leen at the door. She reads him a letter from start to finish.
+
+13|24
+جَاءَ الْخَبَّازُ لِيَكْتُبَ مَلْحُوظَتَهُ. وَمَعَهُ خُبْزٌ لِضَيْفَةِ الْخَمِيسِ.|The baker comes to write his note, bringing bread for Thursday’s guest.
+رَسَمَتْ مُنَى أَثَرَ الْفِنْجَانِ عَلَى الْمَائِدَةِ. ثُمَّ جَلَسَتْ تَنْتَظِرُ صَاحِبَتَهُ.|Muna traces the cup mark on the table. Then she sits and waits for its owner.
+عَلَى كُلِّ فِنْجَانٍ حَلْقَةٌ بُنِّيَّةٌ. أَضَافَتْ مُنَى الشَّايَ إِلَى قَائِمَةِ الِاحْتِمَالَاتِ.|Each cup has a brown ring. Muna adds tea to her list of possibilities.
+قَالَتْ رِيمَا لِمُنَى: «اِبْدَئِي بِمَا تَعْرِفِينَ.» فَبَدَأَتْ بِرَائِحَةِ الدُّخَانِ.|“Start with what you know,” Rima tells Muna. She starts with the smell of smoke.
+
+15|16
+فَتَحْتُ الطَّرَفَ الْمَطْوِيَّ. تَحْتَهُ جِمَالٌ تَعْبُرُ الْبَابَ، وَفِي الْهَامِشِ مَكَانٌ لِمَا بَقِيَ.|I unfold the corner. There are camels passing through the gate and space in the margin for the rest.
+فَتَحْتُ دَفْتَرِي بَعْدَ سَمَاعِ إِلْيَاسَ. وَضَعْتُ تَحْتَ كَلِمَةِ «الْبَابِ» خَطًّا.|After hearing Ilyas I open my notebook. I underline “the gate”.
+أَضَفْتُ إِلَى نُقَاطِي الثَّلَاثِ سُؤَالَ لِينٍ. بَقِيَتِ الصَّفْحَةُ الْقَدِيمَةُ كَمَا هِيَ.|I add Leen’s question to my three points. The old page remains untouched.
+فِي دَفْتَرِي رَسَمْتُ بَابَيْنِ. وَتَرَكْتُ تَحْتَهُمَا مَكَانًا لِتَارِيخِ أَقْدَمِ رَسْمٍ.|I draw two gates in my notebook. I leave space below for the date of the oldest drawing.`,Oa=`1|13
+قَاسَ عُمَرُ طُولَ الْمَقْعَدِ. كَانَ يَسَعُ الْجَارَيْنِ اللَّذَيْنِ حَمَلَا فِرَاشَهُ.|Omar measured the bench. It would fit the two neighbours who had carried his bed.
+وَضَعَ عُمَرُ كُوبَهُ عَلَى الْجِدَارِ. قَالَ: «سَنَعْرِفُ إِذَا أَمْطَرَتِ السَّمَاءُ.»|Omar put his cup on the wall. “We’ll know if it rains.”
+تَرَكَ عُمَرُ عَلَى الْمَقْعَدِ مَكَانًا لِلضَّيْفِ. جَلَسَ فِيهِ صَاحِبُ الدَّلْوِ.|Omar kept a place on the bench for a guest. The man with the bucket took it.
+وَجَدَ عُمَرُ دَفْتَرَهُ عِنْدَ جَارِهِ. فِي الصَّفْحَةِ الْأَخِيرَةِ رَسْمُ سَحَابَةٍ.|Omar found his notebook next door. On its last page someone had drawn a cloud.
+
+2|6
+وَصَلَتْ قِطْعَةُ الْقُمَاشِ الَّتِي وَعَدَ بِهَا سَامِي. صَارَتْ طَرَفًا لِسِتَارَةِ الْجَدَّةِ.|The scrap Sami promised arrived. It became the new hem of Grandmother’s curtain.
+سَمِعَتْ زَهْرَاءُ صِيَاحًا خَافِتًا وَضَحِكَتْ: «أَعْرِفُ أَنَّهُ سَامِي هَذِهِ الْمَرَّةَ.»|Zahra heard a quiet crow and laughed. “I know it’s Sami this time.”
+رَأَى سَامِي كُمَّ زَهْرَاءَ الْمَطْوِيَّ فَرَفَعَ سِتَارَتَهُ قَلِيلًا عَنِ الْأَرْضِ.|Sami saw Zahra’s rolled-up sleeve and lifted his curtain a little off the ground.
+عِنْدَ الْفَجْرِ طَرَقَ سَامِي بَابَ الْجَدَّةِ. كَانَ يَحْمِلُ رَغِيفًا لِلْفَطُورِ.|At dawn Sami knocked on Grandmother’s door. He had brought her a loaf for breakfast.
+
+3|14
+رَسَمَ إِبْرَاهِيمُ فِي دَفْتَرِهِ بُقْعَةَ الظِّلِّ الَّتِي رَسَمَتْهَا خَدِيجَةُ لِلضِّفْدَعِ.|Ibrahim copied Khadija’s little patch of frog shade into his notebook.
+وَضَعَ إِبْرَاهِيمُ يَدَهُ عَلَى التُّرَابِ كَمَا فَعَلَتْ خَدِيجَةُ. وَانْتَظَرَ.|Ibrahim rested his hand on the earth as Khadija had done. He waited.
+جَاءَ إِبْرَاهِيمُ بَعْدَ أَنْ نَامَتِ الْجَدَّةُ. وَجَدَ خَدِيجَةَ عِنْدَ الصَّخْرَةِ.|Ibrahim came after Grandmother had fallen asleep. He found Khadija by the rock.
+أَشَارَتْ خَدِيجَةُ إِلَى خَانَةِ الْعَدَدِ الْفَارِغَةِ وَقَالَتْ: «أَحْسَنْتَ.»|Khadija pointed to the empty box for the count. “Well done.”
+
+4|16
+صَارَتْ حَصَاةُ سَامِي ذَاتُ الْخُطُوطِ الْبَيْضَاءِ دَلِيلَ الْقَافِلَةِ فِي الرَّمْلِ.|Sami’s pebble with its white bands became the caravan guide in the sand.
+كَوَّنَ سَامِي مِنْ حَصَيَاتِهِ كَلِمَةَ «نَجْمٌ» وَتَرَكَ مَكَانًا لِلنُّقْطَتَيْنِ.|Sami spelt “star” with his pebbles, leaving room for the two dots.
+نَقَلَ سَامِي نِقَاطَ سُهَيْبٍ الْأَرْبَعَ إِلَى حَجَرٍ مُسَطَّحٍ.|Sami copied Suhayb’s four dots onto a flat stone.
+بَسَطَ سَامِي كَفَّهُ. وَضَعَ حَصَاةً عَلَى كُلِّ إِصْبَعٍ إِلَّا الْإِبْهَامَ.|Sami opened his hand and put a pebble on each finger except the thumb.
+
+5|18
+خَاطَتْ مَرْيَمُ زَهْرَةً صَغِيرَةً لِكُلِّ جَارَةٍ مِنْ بَقِيَّةِ الثَّوْبِ.|Maryam made each neighbour a little flower out of the wedding scraps.
+مَالَتْ مَرْيَمُ بِالْقُمَاشِ فَظَهَرَ ظِلُّ الْخَيْطِ الْأَحْمَرِ عَلَى الْأَبْيَضِ.|Maryam tilted the cloth. The red thread cast a shadow on the white.
+أَخْرَجَتْ مَرْيَمُ بَكَرَةَ الْخَيْطِ الْأَحْمَرِ وَأَضَافَتْ زَهْرَةً إِلَى الْقِطْعَةِ.|Maryam brought out the reel of red thread and added a flower to the cutting.
+أَمْسَكَتِ الْجَارَتَانِ طَرَفَيِ الْخَيْطِ. تَعَلَّمَتَا مِنْ مَرْيَمَ غُرْزَةً جَدِيدَةً.|The neighbours took the two loose ends. Maryam taught them a new stitch.
+
+7|24
+وَجَدَتْ لَيْلَى نَوَاتَيِ التَّمْرِ عِنْدَ الْخَيْمَةِ وَأَضَافَتْ إِلَيْهِمَا نَوَاةً ثَالِثَةً.|Layla found the two date stones at the tent and added a third.
+نَظَرَتْ لَيْلَى إِلَى النَّخْلَةِ الْبَعِيدَةِ وَقَالَتْ: «تَمْرَةٌ تُسَافِرُ أَبْعَدَ مِنَ الْفَرَسِ!»|Layla looked at the distant palm. “A date that travels further than the mare!”
+قَاسَتْ صَفِيَّةُ ظِلَّيْنِ عِنْدَ الْخَيْمَةِ. كَانَا أَطْوَلَ مِنْ رِحْلَةِ الْفَرَسِ.|Safiya measured the two shadows at the tent. They were longer than the mare’s journey.
+فَتَحَتْ صَفِيَّةُ دَفْتَرَ لَيْلَى عِنْدَ نَوَاةِ التَّمْرِ. كَتَبَتْ: «خُطْوَةٌ وَاحِدَةٌ.»|Safiya opened Layla’s notebook at the date stone and wrote “One step”.
+
+8|21
+قَرَأَتْ نُورٌ لِلَيْلَى مَا كَتَبَتْهُ عَنْ لَيْلَةِ وِلَادَتِهَا. قَرَأَتِ الْحِكَايَتَيْنِ مَعًا.|Noor read Layla what she had written about the night she was born. She read both stories.
+رَسَمَتْ لَيْلَى رِيشَةً بَيْنَ مِصْبَاحِ نُورٍ وَشَمْسِهَا. قَالَتْ: «هَذِهِ لِلرِّيحِ.»|Layla drew a feather between Noor’s lamp and her sun. “That’s for the wind.”
+قَالَتْ لَيْلَى الْجُمْلَةَ الْأُولَى. تَابَعَتْ نُورٌ الْقِرَاءَةَ مِنْ حَيْثُ وَقَفَتْ.|Layla spoke the first sentence. Noor picked up where she left off.
+كَتَبَتْ نُورٌ كَلِمَةَ «الرِّيحِ» عَلَى وَرَقَةِ النَّخْلِ.|Noor wrote the word “wind” on the palm leaf.
+
+9|17
+سَأَلَ حَسَنٌ: «مَا أُجْرَةُ حَمْلِ ثَمَانِي قُدُورٍ مِنَ الْحَسَاءِ؟» فَضَحِكَتْ حُسْنَى.|“What’s the charge for carrying eight pots of soup?” Hassan asked. Husna laughed.
+رَأَتْ حُسْنَى الْقَمَرَ فِي الْحَسَاءِ. حَمَلَتِ الْقِدْرَ بِبُطْءٍ عِنْدَ الْمُنْعَطَفِ.|Husna saw the moon in the soup. She carried the pot slowly round the bend.
+وَضَعَ حَسَنٌ الْأَوْعِيَةَ الثَّمَانِيَةَ تَحْتَ السَّمَاءِ. «ثَمَانِيَةُ أَقْمَارٍ بِلَا ثَمَنٍ!»|Hassan set the eight bowls out under the sky. “Eight moons for free!”
+حَمَلَ حَسَنٌ الْقِدْرَيْنِ إِلَى الْأُخْتَيْنِ وَلَمْ يَطْلُبْ دِرْهَمًا.|Hassan carried both pots to the sisters without asking for a dirham.
+
+10|19
+مَرَّ الْأَبُ بِالدَّرَجَةِ فَوَجَدَ الْبَنَّاءَ عِنْدَهَا. طَلَبَ مِنْهُ أَنْ يَنْتَظِرَ حَتَّى يَسْتَيْقِظَ الطِّفْلُ.|The father found the builder at the step. He asked him to wait until the baby woke up.
+رَأَى الْأَبُ زُجَاجَةَ الزَّيْتِ عِنْدَ النَّافِذَةِ. وَضَعَ إِلَى جَانِبِهَا قَلَمًا.|The father noticed the bottle of oil at the window. He laid a pencil beside it.
+فِي ضَوْءِ الْمِصْبَاحِ رَأَتْ يَاسَمِينُ قَلَمًا آخَرَ خَلْفَ أُذُنِ الْأَبِ.|In the lamplight Yasmin noticed another pencil behind the father’s ear.
+قَرَأَتْ يَاسَمِينُ وَرَقَةَ الْأَبِ وَمَرَّتْ تَحْتَ النَّافِذَةِ بِهُدُوءٍ.|Yasmin read the father’s note and passed quietly under the window.
+
+11|20
+وَجَدَتْ رَشِيدَةُ الْقِطَّ نَائِمًا فِي الْمَكَانِ الْفَارِغِ عَلَى الرَّفِّ.|Rashida found the cat asleep in the gap on her shelf.
+تَرَكَ الْقِطُّ أَثَرَ قَدَمِهِ حَيْثُ أَرَادَتْ رَشِيدَةُ أَنْ تَرْسُمَ قَطْرَةً.|The cat left a paw print where Rashida meant to draw a raindrop.
+وَجَدَتْ رَشِيدَةُ وَرَقَةَ نَعْنَاعٍ فِي طَبَقِ الْمَاءِ الْجَدِيدِ.|Rashida found a mint leaf floating in the new water dish.
+فَتَحَتْ رَشِيدَةُ سِجِلَّ الضُّيُوفِ. وَجَدَتْ فِيهِ سِتَّةَ أَسْمَاءٍ وَأَثَرَ قَدَمٍ وَاحِدَةٍ.|Rashida opened the guest register. Six names and a single paw print.
+
+12|15
+رَسَمَ عَادِلٌ عَلَامَةَ الْمِلْحِ عَلَى خَرِيطَتِهِ عِنْدَ الْبَحْرِ، كَمَا فَعَلَتْ سُهَى بِوِعَائِهَا.|Adil put a salt mark beside the sea on his map, just like Suha’s mark on her bowl.
+قَالَ عَادِلٌ: «إِذَا اجْتَمَعَتِ الْخَبَّازَتَانِ تَرَكْنَا لِلْبَحْرِ مِلْحَهُ.»|“If the two bakers work together,” Adil said, “we can leave the sea its salt.”
+رَأَتْ سُهَى رَسْمَ الْمَوْجَةِ عَلَى وَرَقَةِ عَادِلٍ فَصَنَعَتْ رَغِيفًا مِثْلَهَا.|Suha saw the drawing of a wave on Adil’s route sheet and made a loaf in its shape.
+أَرْسَلَتْ سُهَى رَغِيفًا صَغِيرًا مَعَ رِسَالَةِ عَادِلٍ إِلَى صَفِيَّةَ. بِلَا مِلْحٍ.|Suha sent a little loaf with Adil’s letter to Safiya. No salt.
+
+22|23
+وَضَعَتْ حُسْنَى الْإِبْرِيقَ تَحْتَ خُطَّافِ الْمِكْنَسَةِ بَعِيدًا عَنِ الْجِرَارِ.|Husna put the jug under the broom hook, well away from the jars.
+كَتَبَتْ حُسْنَى خَلْفَ رِسَالَةِ الشُّكْرِ: «عَشْرُ جِرَارٍ وَإِبْرِيقٌ.»|On the back of the thank-you note Husna wrote “Ten jars and one jug”.
+وَفِي الصَّبَاحِ وَجَدَتْ حُسْنَى شَرِيطًا مِثْلَ شَرِيطِ الْإِبْرِيقِ عَلَى مِقْبَضِ الْمِكْنَسَةِ.|In the morning Husna found a ribbon just like the jug’s on the handle of the broom.
+وَضَعَتْ حُسْنَى قِطْعَةَ قُمَاشٍ تَحْتَ الْمِكْنَسَةِ أَيْضًا. سَكَتَ الْمَخْزَنُ كُلُّهُ.|Husna slipped a piece of cloth under the broom as well. The whole store fell quiet.`;function Qe(e,o){return Object.fromEntries(e.split(`
+
+`).flatMap(t=>{const[a,...s]=t.split(`
+`),[h,n]=a.split("|").map(i=>tt(Number(i),o)),r=s.map(i=>{const[l,d]=i.split("|");return{ar:l,en:d}});return[[h,{sibling:n,news:r.slice(2)}],[n,{sibling:h,news:r.slice(0,2)}]]}))}const qa={...Qe(Oa,"OAS"),...Qe(Ra,"LIB"),...Qe(La,"MKT")};function Da(e,o){const t=qa[e];if(!t)return null;const a=o[t.sibling];return{book:te[t.sibling],clue:ge(o,t.sibling)?null:Le[t.sibling]?.clue,news:$(a)?t.news[a.ending]:null}}const ge=(e,o)=>at(o)&&(!Le[o]||!!e[o]),$=e=>e?.ending!=null,ve={OAS:{id:"oasis",name:"Oasis"},LIB:{id:"library",name:"Library"},MKT:{id:"market",name:"Marketplace"}};function Fa(e,o,t){const a=Object.keys(ve).filter(s=>{const h=$t(ve[s].id);return Kt(h,e,o)||e?.facts?.[h.master.fact]||e?.facts?.boundManuscript||Object.keys(t).some(n=>te[n]?.world===s)});return{earned:a,local:a.find(s=>ve[s].id===Pt(o)?.id)}}function Ya(e,o,t=te[o]?.world||"OAS"){const a=Re.filter(s=>s.world===t&&ge(e,s.id));return a.find(s=>s.id===o&&!$(e[s.id]))||a.find(s=>e[s.id]&&!$(e[s.id]))||a.find(s=>!$(e[s.id]))||a.find(s=>s.id===o)||a[0]}function pt(e,o){return e?$(e)?"Retold":e.page<8?"Read "+(e.page+1)+" of 8":e.turn<6?"Retell "+(e.turn+1)+" of 6":o?.proof&&!e.proven?o.proof.heading:"Last question":"New"}function vt(e,o){return[...o].map(t=>e.choices[t]).join(" ")}function Tt(e,o,t){const a=t??vt(e,o),s=Ut(a,e.ar);return s==="exact"||s==="letters"?{ok:!0,result:s}:(" "+mt(a,!1)+" ").includes(" "+mt(e.choices[3],!1)+" ")?{ok:!1,message:e.repair}:{ok:!1,message:t==null?"You have the right pieces. Try the order in the notebook.":"This differs from the notebook. Show its line to compare the words."}}function Je(e,o){const{type:t,value:a}=o,s=t==="visit"||t==="street",h=s?a:e.current;if(!at(h)||!ge(e.files,h)&&t!=="street")return e;const n=e.files[h]||Zt(),{turn:r,page:i,slate:l}=n,d=w=>({...e,rev:e.rev+1,current:h,files:{...e.files,[h]:{...n,...w}}});if(s)return e.current===h?e:d({});if($(n))return e;if(t==="help"){const w=n.help|1<<i+r+(n.proven?1:0);return w===n.help?e:d({help:w})}return i<8?t==="next"?d({page:i+1}):e:r===6&&te[h].proof&&!n.proven?t==="prove"&&a===te[h].proof.right?d({proven:!0}):e:r===6?t==="end"&&(a===0||a===1)?d({ending:a}):e:t==="undo"&&l?d({slate:l.slice(0,-1)}):t==="tile"&&l.length<3&&typeof a=="string"&&/^[0-3]$/.test(a)&&!l.includes(a)?d({slate:l+a}):t==="answer"&&(typeof a=="string"||a==null&&l.length===3)?Tt(te[h].turns[r],l,a).ok?d({turn:r+1,slate:"",typed:n.typed|(a==null?0:1<<r)}):d({slate:"",repair:n.repair|1<<r}):e}const x=u.ink,It={sky:["#141835","#282557","#3e3581","#704c89","#ae6476","#f08b57","#ffc166"],dunes:["#764163","#573362","#382753"],brick:["#271932","#4b2542","#7d3e50","#c56b50","#ffbf68"],wall:["#372047","#723451","#a54e58","#d68161","#ffd78f"],palm:["#161931","#173348","#1e5753","#328474","#75a858"],pool:["#1c2950","#14466b","#267f93","#5cdddb","#d1ffeb"]},Wt={sky:["#318ac0","#44abcd","#70c9d5","#98dbd9","#c7e5cd","#ffde98","#fff3bc"],dunes:["#e9a071","#cf785a","#a25650"],brick:["#52223b","#853345","#c45642","#ea8952","#ffcc73"],wall:["#783c3b","#ad573b","#d4804d","#efad65","#ffe29f"],palm:re.olive,pool:re.lagoon},We=re.plum,X=re.brick,C=re.azure,ee=re.olive,Ba=["roof","falls","loom","oven","gate","orchard"],Ea=[X,re.lagoon,We,ee,C,re.pine],St=["roof","orchard","falls","gate","loom","gate","gate","roof","falls","roof","loom","oven","gate","falls","roof","roof","roof","loom","oven","orchard","roof","orchard","orchard","gate"],Ca=[9,19,10,19,12,11,23,6,4,8,15,66,9,17,28,21,142,12,87,27,5,142,142,5],za=[7,11,7,24,5,7,20,1,3,11,12,2,10,19,23,20,7,4,8,19,6,7,11,1],Fe=(e,o,t,a)=>{for(let s=a;s>0;s-=3)e.oval(o,t,s,Math.max(1,Math.floor(s*.85)),u.straw,.07)};function fe(e,o,t,a){const{r:s,gem:h,d:n}=e;Fe(e,o,t,20),s(o-3,t-5,7,11,x),s(o-2,t-4,5,9,u.straw),h(o,t,2,u.ivory),s(o-4,t-5,9,2,a[1]),s(o-4,t+4,9,2,a[1]),s(o-2,t-7,5,2,a[2]),n(o,t-8,u.gilt)}function gt(e,o,t,a,s){const{r:h,l:n,rand:r}=e,i=w=>Math.round(5*Math.sin(w/a*2.4));for(let w=0;w<a;w++){const m=o+i(w);h(m-3,t-w,7,1,s[0]),h(m-2,t-w,4,1,w%5<2?u.timber:u.walnut),h(m-2,t-w,1,1,u.oak)}const l=o+i(a),d=t-a;for(let w=-3;w<=3;w++)for(let m=0;m<25;m++){const p=l+Math.round(w*m*.45),g=d+Math.floor(m*m/28)-m+Math.floor(Math.abs(w)*m*.27)-2;n(p,g,p+Math.sign(w),g+5,s[0]),n(p,g-1,p,g+2,s[1+(w+5)%2]),h(p,g-2,1,1,s[3]),m%3===1&&h(p+1,g+2,1,2+r(5),s[1])}for(let w of[-6,6])e.oval(l+w,d+5,3,5,u.walnut),e.oval(l+w,d+4,2,4,u.cedar),h(l+w-1,d+2,2,2,u.straw)}function Ht(e,o,t,a){const{r:s,d:h,oval:n,rand:r}=e;for(let d=0;d<7;d++){const w=d*9;if(s(0,w,352,9,a.sky[d]),d)for(let m=0;m<110;m++)s(r(352),w+r(4)-1,r(5)+1,1,a.sky[d-1],.78)}if(!t)for(let d=0;d<70;d++){const w=r(351),m=r(44);h(w,m,u.mist),d%9===0&&(s(w-1,m,3,1,u.gilt),s(w,m-1,1,3,u.ivory))}const i=[215,195,105,195,154,168][o],l=o===1?34:21;Fe(e,i,l,26),n(i,l,11,11,t?u.gilt:u.ivory),t||(n(i-5,l-5,2,3,u.straw,.44),n(i+3,l+2,3,2,u.straw,.33));for(let d=0;d<8;d++){const w=r(342),m=15+r(25),p=24+r(36);s(w-4,m,p,1,u.frost,.45),s(w+11,m-2,p*.55,2,u.frost,.3)}for(let d=0;d<3;d++)for(let w=0;w<352;w++){const m=44+d*8+Math.round(Math.sin(w*.053+d+o)*6+Math.sin(w*.031+o*d)*4);s(w,m,1,80-m,a.dunes[d]),d===1&&h(w,m,u.gilt,.45)}}function jt(e,o,t,a){const{r:s,d:h,rand:n}=e;for(let r=-3;r<352;){const i=18+n(16),l=41+n(21),d=a.brick;s(r,l,i,81-l,d[0]),s(r+1,l+1,i-3,80-l,d[2]),s(r+i-6,l,6,81-l,d[1]),s(r-1,l,i+1,2,d[4]),n(3)===1&&ht(e,r+Math.floor(i*.42),l,8,t?C:We,a.wall);for(let w=0;w<3;w++){const m=r+4+w*6;m>=r+i-6||(s(m,l+5,4,7,d[0]),!t&&n(5)&&s(m+1,l+6,2,5,u.straw),h(m,l+11,d[3]),s(m,l+15,3,2,d[1]))}r+=i}for(let r of[20,79+o*6,235+o*15,337])s(r,49,2,31,a.palm[0]),st(e,r,48,a.palm)}function $e(e,o){const{r:t,d:a,rand:s}=e;t(0,69,352,24,o.wall[1]),t(0,70,352,21,o.wall[2]),t(0,70,352,6,o.wall[1]),t(0,68,352,3,o.wall[4]);for(let h=3;h<352;h+=15)t(h,78,7,10,o.wall[1]),t(h+1,78,5,9,o.wall[0]),t(h+1,82,5,2,o.wall[2]),a(h+1,87,o.wall[3]),t(h+8,67,1,4,o.wall[2]),t(h-2,69,5,1,u.ivory,.7);for(let h=0;h<40;h++)a(s(352),73+s(14),o.wall[3],.7)}function Ga(e,o,t,a){const{r:s,d:h,rand:n}=e;s(0,91,352,53,t.wall[2]);for(let r=91;r<144;r+=8)for(let i=r%16<8?-8:0;i<352;i+=16)s(i,r,16,1,t.wall[1]),s(i,r+1,1,7,t.wall[1]),s(i+1,r+1,15,6,t.wall[3],.36),s(i+1,r+1,9,1,t.wall[3]),h(i+2+n(12),r+n(6),t.wall[4],.36);s(0,91,352,6,x,.28),s(0,91,352,2,x,.48),se(e,106,99,140,39,a,o%2?X:C);for(let r of[100,252])s(r-2,103,5,25,t.wall[0]),s(r-1,103,3,25,u.straw),s(r,105,1,21,a[2])}function Ke(e,o,t,a){const{r:s,d:h}=e;s(o-7,20,15,79,x);for(let n=0;n<4;n++)s(o-6+n,21,13-3*n,75,t.wall[1+n]);for(let n of[20,84,94])s(o-10,n,21,6,x),s(o-9,n+1,19,4,a[1]),s(o-8,n+1,17,1,a[4]),s(o-7,n+3,15,1,a[2]),h(o-1,n+2,u.ivory)}function Ne(e,o,t,a,s,h,n){const{r,d:i,rand:l}=e;r(o,t,a,s,h.wall[0]),r(o+2,t+2,a-4,s-4,h.wall[2]),r(o+5,t+3,a-12,s-7,h.wall[3]);for(let d=0;d<70;d++){const w=o+l(a-10)+3,m=t+l(s-4);r(w,m,3+l(4),2,h.wall[1],.25),i(w,m,h.wall[4])}V(e,o,t+4,a,n,X),r(o,t+s-6,a,3,h.wall[1])}function be(e,o,t,a,s){const{r:h,d:n,oval:r}=e;r(o,t,15,15,a.wall[0]),h(o-15,t,31,29,a.wall[0]),r(o,t-1,12,12,s[4]),h(o-12,t,25,27,s[4]),r(o,t,10,11,x),h(o-10,t,21,25,x);for(let i=-8;i<=8;i+=4){for(let l=0;l<4;l++)h(o+i,t-3+l*7,3,6,l===2?s[2]:a.brick[3]);n(o+i,t+1,u.ivory)}h(o-18,t+25,37,4,u.walnut),h(o-18,t+25,37,1,u.straw),h(o-3,t-12,7,5,s[2]),e.gem(o,t-10,2,u.ivory)}function $a(e,o){const{r:t,l:a,oval:s,d:h,rand:n}=e;for(let r of[-1,1])for(let i=0;i<6;i++){const l=176+r*(95+i*15),d=25+n(24);t(l-12,d,25,70,o.brick[1]),t(l-11,d-1,19,70,o.brick[2]),t(l-9,d-1,7,63,o.brick[3]);for(let w=0;w<4;w++)t(l-9,d+w*3,19,1,o.wall[4],.42)}t(0,64,352,27,o.pool[1]),t(0,65,352,22,o.pool[2]);for(let r=0;r<90;r++)t(n(350),65+n(24),6+n(12),1,o.pool[n(5)]);for(let[r,i]of[[64,19],[273,27],[300,8]]){for(let l=0;l<i;l++){const d=27+n(4);a(r+l,d,r+l-2,72,o.pool[2+n(3)]),t(r+l,d,1,2,u.frost),h(r+l,71,u.ivory)}s(r+i/2,72,i,3,o.pool[4]),s(r+i/2+3,73,i-5,2,o.pool[2])}for(let r=0;r<12;r++){const i=n(350),l=74+n(16);s(i,l,7,2,ee[1]),s(i,l-1,6,2,ee[3]),r%4===0&&e.gem(i,l-4,3,u.blush)}}function At(e,o,t,a){const{r:s,oval:h}=e;h(o,t,11,2,x,.5),h(o,t-7,9,8,a[0]),h(o,t-7,8,7,a[1]),h(o-1,t-7,6,7,a[2]),s(o-5,t-18,11,7,a[0]),s(o-3,t-16,6,6,a[2]),s(o-6,t-19,13,2,a[4]),s(o-8,t-7,17,2,a[3])}function ce(e,o,t,a,s){const{r:h,d:n,gem:r}=e;h(o,t,s,10,a[0]),h(o+1,t,s-2,8,a[2]),h(o+1,t+1,s-3,2,a[3]);for(let i=o+5;i<o+s-1;i+=8)r(i,t+4,3,a[0]),n(i,t+4,a[4])}function pe(e,o,t,a){const{r:s,d:h,oval:n,rand:r}=e;n(o,t,16,3,x,.45),s(o-12,t-9,24,9,u.walnut),s(o-10,t-10,20,8,u.cedar);for(let i=-10;i<10;i+=3)s(o+i,t-8,2,6,u.oak);if(n(o,t-10,13,4,u.straw),n(o,t-10,11,3,u.walnut),a)for(let i=0;i<14;i++){const l=o-8+r(16),d=t-17+r(7);n(l,d,3,3,u.walnut),n(l,d-1,2,2,i%2?u.timber:u.cedar),h(l-1,d-2,u.gilt)}else for(let i of[-6,0,6])n(o+i,t-13,5,6,u.cedar),n(o+i,t-14,4,5,u.straw),s(o+i-2,t-16,5,1,u.ivory),s(o+i-2,t-13,5,1,u.oak)}function Me(e,o,t){const{r:a,oval:s}=e;s(o,t,19,4,x,.46);for(let h of[o-15,o+11])a(h,t-13,5,14,u.walnut),a(h+1,t-10,2,9,u.cedar);a(o-19,t-20,38,14,x),a(o-18,t-19,36,11,u.oak),a(o-17,t-19,34,2,u.straw),a(o-18,t-10,36,3,u.cedar)}function ze(e,o,t,a,s){const{r:h,oval:n,gem:r}=e;n(o,t,17,3,u.ink,.34),h(o-14,t-18,28,18,x),h(o-13,t-17,26,15,a[2]),h(o-13,t-17,26,5,a[3]);for(let i of[-8,6])h(o+i,t-17,3,15,u.walnut),h(o+i,t-17,1,14,u.gilt);r(o,t-7,4,s[1]),r(o,t-7,2,s[4])}function Ka(e,o,t,a){const{r:s,oval:h,l:n,gem:r,d:i,rand:l}=e;switch(o){case 0:$e(e,t),Ne(e,-4,8,85,84,t,a),be(e,33,37,t,a),Ke(e,80,t,a),ae(e,289,34,62,Ce),ae(e,334,37,61,Ce),qe(e,275,19,77,22,31,a,C,0),n(86,23,112,34,u.walnut),n(112,34,153,29,u.walnut),n(153,29,181,16,u.walnut);for(let d=0;d<9;d++){const w=98+d*9,m=34-Math.round(((w-119)/17)**2);s(w,m,1,6,u.straw),r(w,m+7,2,d%2?u.gilt:C[3])}fe(e,319,62,ye),s(319,38,1,18,u.timber);break;case 1:$a(e,t);for(const d of[22,329])gt(e,d,103,70,t.palm);for(const d of[111,241])Ke(e,d,t,a),s(d-12,18,25,4,u.walnut),s(d-12,18,25,2,u.gilt);for(let d=0;d<4;d++)s(96,11+d*3,160,4,[t.brick[1],t.brick[3],t.wall[4],t.wall[1]][d]);for(let d of[134,220])s(d,23,1,20,u.walnut),fe(e,d,47,a);break;case 2:$e(e,t),Ne(e,242,6,110,88,t,a),be(e,294,35,t,a),ae(e,18,15,84,Ce),ae(e,222,13,86,Ce),n(18,19,222,19,u.walnut),s(16,18,209,2,u.oak);for(let d=0;d<6;d++){const w=26+d*30;if(d===2||d===3)continue;const m=[a,X,C,ee][d%4],p=33+l(18);se(e,w,19,24,p,m,C),s(w+3,20,18,2,m[4])}fe(e,220,49,a),fe(e,259,69,a);break;case 3:Ne(e,0,0,352,93,t,a),be(e,47,37,t,a),be(e,300,37,t,a),h(170,59,49,45,t.brick[0]),s(121,59,99,34,t.brick[0]),h(170,60,46,43,t.wall[4]),s(124,59,93,32,t.wall[4]),h(170,62,42,39,t.brick[2]),s(128,59,85,30,t.brick[2]);for(let d=-3;d<=3;d++){const w=d*Math.PI/8;n(170+43*Math.sin(w),60-40*Math.cos(w),170+48*Math.sin(w),60-45*Math.cos(w),t.brick[0])}h(170,69,30,25,x),s(140,69,61,18,x),Fe(e,170,73,34);for(let d=-5;d<=5;d++){const w=170+d*4,m=l(13)+4;s(w,83-m,4,m,u.blush),s(w+1,87-m,3,m-4,u.straw),i(w,80-m,u.ivory)}s(135,83,71,4,t.brick[0]),s(135,84,71,2,u.oak);for(let d of[90,246]){s(d,18,2,22,x),fe(e,d,44,ye),s(d-19,77,38,14,u.walnut),s(d-19,77,38,7,u.cedar),s(d-17,77,34,2,u.straw);for(let w=0;w<4;w++)h(d+w*8-11,77,6,4,u.timber),h(d+w*8-11,76,5,3,u.gilt)}break;case 4:for(const d of[0,248]){Ne(e,d,20,104,79,t,a),ht(e,d+52,20,18,a,t.wall);for(let w=0;w<3;w++)be(e,d+17+w*35,53,t,a);Ke(e,d<200?105:246,t,a)}for(let d=0;d<38;d++){const w=53+d,m=5+Math.round(d*d*.038),p=176+Math.round(7*Math.sin(d*.18));s(p-m,w,2*m,1,t.wall[3]),s(p-m+2,w,2*m-3,1,t.wall[4]),s(p-1-m,w,2,1,t.wall[1]),s(p+m,w,2,1,t.wall[1]),s(p+l(m+1)-m*.5,w,2,1,t.wall[1],.43)}for(let d=0;d<24;d++)s(122+l(104),87,1,6,t.brick[2]);break;case 5:$e(e,t);for(let d of[12,63,102,256,329])gt(e,d,93,39+l(33),t.palm);for(let d of[154,201])s(d,66,2,26,t.wall[0]),fe(e,d+1,65,t.wall);break}switch(o){case 0:Me(e,38,118),ce(e,26,93,We,25),ce(e,27,87,a,22),s(296,91,29,23,u.walnut),s(297,92,27,15,u.cedar),s(297,93,27,2,u.straw);for(let d=0;d<3;d++)At(e,300+d*9,99+d*6,d%2?C:a);break;case 1:for(let d of[42,309])for(let w=0;w<4;w++){const m=110+l(10),p=d+l(19)-10;h(p,m,7,4,x),h(p,m-2,7,4,t.brick[3]);for(let g=0;g<9;g++)n(p,m-1,p-11+l(22),m-9-l(14),t.palm[1+g%3]);r(p,m-15,3,X[3]),i(p,m-15,u.ivory)}break;case 2:Me(e,44,124),Me(e,284,119);for(let d=0;d<4;d++)de(e,29+7*d,100,[ee,X,C,a][d]),n(31+d*7,103,68,116+d,[u.straw,u.blush,u.sky,u.ivory][d]);ce(e,271,93,ee,26),ce(e,269,87,C,25),ce(e,86,120,X,16);break;case 3:pe(e,48,119,!1),pe(e,80,114,!1),Me(e,301,119),s(290,90,18,16,u.walnut),s(292,88,14,15,u.oak),s(292,95,14,2,u.gilt),h(299,88,9,4,u.walnut),h(299,87,8,3,u.ivory);break;case 4:ze(e,48,109,X,C),ze(e,76,108,ee,X),ze(e,59,116,C,ee),ze(e,280,111,We,ee),pe(e,311,118,!0);break;case 5:pe(e,38,117,!0),pe(e,68,113,!0),pe(e,297,123,!0);for(let d=0;d<8;d++){let w=67+l(26),m=118+l(12);h(w,m,3,2,u.walnut),i(w,m-1,u.gilt)}break}for(let d of[129,195])ce(e,d,112,a,27),ce(e,d+1,106,o%2?X:ee,23)}function Pa(e,o,t){const{r:a,d:s,l:h,oval:n,gem:r}=e;n(176,121,24,4,x,.55);for(let l of[162,188])a(l,113,3,9,u.walnut);a(158,101,36,15,x),a(159,102,34,13,u.cedar),a(160,102,32,9,u.oak),a(160,102,32,1,u.straw),a(161,112,29,2,u.walnut);for(let l of[160,191])s(l,107,u.ivory);const i=o-1;if([4,9,17].includes(i))de(e,170,99,We),de(e,178,98,i===9?C:X);else if([0,2,7,8,13,14,20].includes(i))n(176,105,9,4,x),n(176,104,8,4,u.straw),n(176,103,7,3,C[2]),i===8&&n(177,102,2,2,u.ivory),(i===2||i===13)&&h(171,97,179,106,ee[2]);else if([5,10,11,15,19,21,22].includes(i))for(let l=0;l<3;l++){const d=168+l*8;n(d,105,5,3,u.cedar),n(d,104,4,3,i===10?ee[3]:u.straw),a(d-2,103,4,1,u.ivory)}else Ie(e,171,100,t?C:X);t&&i===4&&r(183,103,2,u.gilt)}function Za(e,o,t=0){const a=e-1,s=[{role:"Traveller",x:143,y:119,row:t,dir:"right"},{role:o?"Listener":"Teller",x:208,y:119,row:(o?Ca:za)[a],dir:"left"}],h=Ba.indexOf(St[a]);return{book:e,morning:o,seats:s,k:h}}function Ua(e){const o=ot({id:"evening"+e.book},"oasis");return o.layer("Horizon",0,0,352,144,0,t=>{const{k:a,morning:s}=e,h=s?Wt:It,n=Ea[a];Ht(t,a,s,h),a!==3&&a!==4&&jt(t,a,s,h),Ga(t,a,h,n),Ka(t,a,h,n),Pa(t,e.book,s),s||(t.r(0,0,352,144,We[0],.16),Fe(t,170,108,23))}),o.extras[0].canvas}async function xt(){const e=new Image;return e.src=_t,await e.decode(),e}function Ve(e,o,t,a){const s=e.getContext("2d");s.imageSmoothingEnabled=!1,s.drawImage(o,0,0);for(const h of a){const n=Qt(h.row,h.dir,0);s.fillStyle=u.shade,s.fillRect(h.x-6,h.y-2,12,3),t&&s.drawImage(t,n.x,n.y,16,24,h.x-8,h.y-24,16,24)}}const rt={pottery:At,basket:pe,sky:Ht,houses:jt,roll:ce,light:fe,glow:Fe,stool:Me,wall:Ne,windowBox:be,parapet:$e,pier:Ke,sunlight:Wt,twilight:It},_a=Object.freeze(Object.defineProperty({__proto__:null,castArt:xt,composition:Za,motifs:St,paint:Ve,scene:Ua,sitting:rt},Symbol.toStringTag,{value:"Module"})),{ink:D,shade:Pe,oak:P,walnut:A,cedar:Se,gilt:j,ivory:J}=u,{plum:Ue,indigo:nt,brick:G,pine:Ze,lagoon:Te,azure:_e}=re,{sky:Qa,houses:Ja,roll:yt,light:De,glow:Va,stool:ke,parapet:it,twilight:Xa,sunlight:eo}=rt,Xe=[nt,Ue,Ze,_e,G,Te],to={...Xa,sky:["#0c1534","#171e54","#202870","#323e96","#5d61ab","#ae79ac","#ed9c8f"],wall:["#211f37","#463255","#936577","#cc8e75","#ffc97d"],brick:["#17162e","#34305b","#61436b","#aa6a7a","#f6b084"]},ao={...eo,sky:["#175294","#2672b0","#479cc0","#67c7cf","#afe7db","#ffebae","#ffe8b8"],wall:["#48243c","#8f4862","#c7795e","#edab79","#ffda88"],brick:["#302141","#813e48","#bd624e","#eda56f","#ffe1a3"]};function oo({r:e,d:o},t,a,s){e(t-6,0,14,a+2,D);for(let h=0;h<4;h++)e(t-5+h,0,12-h*3,a,s[1+h]);for(let h of[a-11,a-4,26]){e(t-9,h,19,6,D),e(t-8,h+1,17,3,s[1]),e(t-7,h+1,15,1,j);for(let n=-5;n<=5;n+=5)o(t+n,h+3,s[4])}}function et(e,o,t,a,s,h,n){const{r,d:i}=e;r(t,0,s,a,o.wall[1]),r(t,1,s,a-3,o.wall[2]);for(let l=0;l<s;l++){const d=Math.abs((l-s/2)/(s/2)),w=Math.round((h-a)*(1-Math.sqrt(1-d*d)));r(t+l,a-2,1,w+1,o.wall[2]),r(t+l,a+w-3,1,7,D),r(t+l,a+w-2,1,4,l%9<3?n[2]:n[1]),i(t+l,a+w+1,j)}for(const l of[t,t+s])oo(e,l,94,o.wall);V(e,t-4,2,s+7,n,G),e.gem(t+s/2,a,5,n[0]),e.gem(t+s/2,a,3,j),i(t+s/2,a,J)}function Nt(e,o,t,a,s,h){const{r:n,rand:r,d:i}=e,l=18*s+10;n(o+1,t+3,a+3,l,Pe,.45),n(o,t,a,l,D),n(o+1,t+1,a-2,l-2,A),n(o+4,t+2,a-8,l-7,D);for(let d=0;d<s;d++){const w=t+19+d*18;for(let m=o+5;m<o+a-7;){const p=Xe[r(Xe.length)],g=7+r(8),f=2+r(3);if(m+f>=o+a-3)break;n(m,w-g,f,g,p[1]),n(m,w-g,f-1,g-1,p[2]),n(m,w-g+1,1,g-3,p[3]),n(m,w-3,f-1,1,j),r(3)&&i(m,w-g+2,J),m+=f}n(o+2,w,a-4,2,Se),n(o+2,w,a-4,1,P)}V(e,o-1,t-1,a+2,h,G);for(let d of[o+1,o+a-4])n(d,t+6,3,l-7,Se),n(d,t+7,1,l-9,P),i(d,t+l-3,j)}function dt({r:e,d:o},t,a,s){e(t-1,a+2,18,9,D),e(t,a,16,10,s[1]);for(const h of[0,8])e(t+h,a,7,8,J),e(t+h+1,a+2,5,1,P),e(t+h+1,a+4,h?3:5,1,A),o(t+h+3,a+6,s[2]);e(t+9,a+6,1,6,u.red)}function ho(e,o,t){const{r:a,l:s}=e;for(let h=0;h<5;h++){const n=o-h*3,r=t+h*5;a(n,r,32+h*6,7,D),a(n+1,r,30+h*6,3,P),a(n+1,r+3,30+h*6,3,A),a(n+1,r+1,30+h*6,1,j)}for(let h of[1,-1]){for(let n=-1;n<3;n++)s(o+16+h*17+n,t-13,o+16+h*32+n,t+17,n===0?j:A);a(o+15+h*32,t+17,4,12,A)}}function so(e,o,t,a){const{r:s,d:h,rand:n}=e;s(0,90,352,54,t.wall[1]);for(let r=91;r<144;r+=9)for(let i=r%2?-10:0;i<352;i+=20)s(i,r,19,8,t.wall[2]),s(i+1,r+1,17,6,t.wall[3],.4),s(i,r,14,1,t.wall[4],.67),h(i+2+n(14),r+n(5),t.wall[4],.55),a%2&&s(i+3,r+6,10,1,t.wall[1],.42);if(s(0,90,352,7,Pe,.36),a===4)for(let r=0;r<352;r+=10)e.gem(r,135,5,o[0]),e.gem(r,135,3,o[2]),h(r,135,j);se(e,a===3?83:102,97,a===3?185:149,a===4?32:42,o,a===5?G:Te)}function ro(e,o,t,a,s){const{r:h,rand:n,d:r}=e;h(o,t+34,a,3,Pe,.41);for(let i of[o+3,o+a-6])h(i,t,4,37,D),h(i+1,t,1,35,P);for(let i=0;i<2;i++){const l=t+5+i*14;h(o,l,a,4,A),h(o+1,l,a-2,1,P);for(let d=o+7;d<o+a-10;d+=12){const w=8+n(4);h(d,l+2,10,w+2,Pe,.44),h(d,l,10,w+1,j),h(d,l,9,w,J),h(d+3,l-1,3,4,s[1]),r(d+4,l,j),n(2)&&h(d+2,l+4,6,1,u.straw)}}}function lt({r:e,l:o,d:t},a,s){e(a,s,6,5,D),e(a+1,s+1,4,3,nt[2]),t(a+1,s+1,_e[4]),o(a+3,s,a+9,s-10,A),o(a+5,s-4,a+10,s-10,j)}function no(e,o,t){const{r:a,d:s}=e;a(o,t,46,5,D),a(o+2,t+1,41,2,P);for(const h of[o+3,o+38])a(h,t-43,5,44,A),a(h+1,t-42,2,40,Se);a(o,t-42,46,6,A),a(o+1,t-41,44,2,P);for(let h=0;h<11;h++)a(o+20,t-52+h*3,7,3,D),a(o+20,t-51+h*3,7,2,h%2?u.straw:Se);a(o+7,t-50,32,3,A),a(o+8,t-50,30,1,j),a(o+10,t-20,26,7,D),a(o+11,t-19,24,5,P);for(let h=0;h<3;h++)a(o+12,t-12+h*4,22,4,G[1]),a(o+13,t-11+h*4,19,2,J),s(o+14,t-11+h*4,P)}function io(e,o,t){const{r:a,l:s}=e;a(0,0,352,90,o.wall[2]),a(0,0,352,14,o.wall[1]);for(let h of[8,75,211,278])Nt(e,h,9,61,4,t);for(let h of[0,35]){const n=155+h;e.oval(n,36,14,19,t[0]),a(n-14,36,29,37,t[0]),e.oval(n,37,11,16,o.sky[3]),a(n-11,37,23,33,o.sky[4]);for(let r=-9;r<=9;r+=6)a(n+r,29,2,41,t[1]);a(n-11,40,23,2,t[1]),a(n-11,55,23,2,t[1]),a(n-14,70,29,3,j)}V(e,139,5,66,t,G),De(e,173,48,t);for(let h of[245,259])for(let n=-1;n<2;n++)s(h+n,41,h+n+19,98,n===0?P:D);for(let h=0;h<7;h++)a(246+Math.round(h*2.5),47+h*7,12,2,u.straw);ke(e,53,119),dt(e,39,97,G),lt(e,61,98)}function lo(e,o,t){const{r:a,l:s,d:h,oval:n}=e;it(e,o),et(e,o,25,15,132,57,t),et(e,o,157,15,169,57,t);for(let r of[72,107,234,271])a(r,15,1,r%2?25:15,A),De(e,r,r%2?40:30,t);for(let r of[-1,1]){const i=r<0?33:318;for(let l=0;l<14;l++)st(e,i-10+l*2,72+l%3,Ze);a(i-20,74,38,18,A),a(i-18,77,34,12,G[2]),V(e,i-18,77,34,Ue,G)}n(258,78,35,9,A),n(258,76,33,8,j),n(258,75,29,6,Te[2]);for(let r=-3;r<=3;r++)for(let i=0;i<19;i++)h(258+i*r/3,58+i*i/20,i%3?_e[4]:J);a(256,57,5,17,u.straw),a(256,54,5,7,Te[2]),n(258,58,11,3,j),n(258,57,10,2,Te[2]),ke(e,61,122);for(let r of[47,54,61,68])a(r,100,5,7,D),a(r+1,101,3,5,G[2]),a(r,100,5,1,j);s(62,97,64,91,J,.6)}function co(e,o,t){it(e,o);for(let a of[10,227]){for(let s of[a+6,a+101])e.r(s,27,4,66,A),e.r(s+1,32,1,58,P);qe(e,a,11,112,27,47,t,K,1),ro(e,a+3,51,107,t)}no(e,153,90),ke(e,307,126),de(e,299,103,G),ue(e,309,112,t)}function wo(e,o,t){const{r:a,d:s,l:h}=e;a(0,0,352,91,o.wall[2]),V(e,0,1,352,t,G),a(27,13,151,68,D),a(29,15,147,64,j),a(31,17,143,60,Ze[0]);for(let n=0;n<4;n++){for(let r=35;r<168;r+=6)a(r,32+n*12,4,1,Ze[1]);for(let r=0;r<5;r++){const i=r*25+42,l=28+n*12;a(i,l,16,2,J),h(i,l,i-2,l-4,J),h(i+15,l,i+16,l-4,J);for(let d=0;d<n;d++)s(i+8+d*3,l-5,u.straw)}}a(23,80,156,5,A),a(31,79,13,2,J);for(let n of[212,291])Nt(e,n-8,23,64,3,Te);for(let n of[185,280])De(e,n,33,t);for(let n of[39,310])ke(e,n,119),lt(e,n-9,100),Ie(e,n+1,100,t)}function uo(e,o,t){const{r:a,d:s,l:h,oval:n}=e;it(e,o);for(let i=0;i<2;i++){const l=i?282:67,d=i?86:107,w=i?27:39;for(let p of[-1,1])for(let g=0;g<5;g++)h(l+g-2,d-33,l+g+p*19,d,g%2?P:A);const m=d-43;if(i){for(let p=0;p<360;p++){const g=p*Math.PI/180;for(let f of[w,w-1,w-2])s(l+Math.sin(g)*f,m+Math.cos(g)*f,f===w?A:j);s(l+Math.sin(g)*r(g),m+Math.cos(g)*w,Se)}n(l,m,7,7,A),n(l,m,5,5,j),h(l-w-5,m+10,l+w+5,m-10,J)}else{for(let p=0;p<=58;p++){const g=3+Math.floor(p/10),f=d-19-Math.floor(p*.7);a(l-21+p,f-g,1,g*2,D),a(l-21+p,f-g+1,1,g*2-2,p%12<3?P:t[1]),s(l-21+p,f-g+2,j)}a(l+37,d-68,4,17,A),a(l+38,d-66,2,12,_e[4])}}function r(i){return 8+Math.cos(i)*6}ke(e,293,126),dt(e,279,105,t),ue(e,301,113,Ue)}function mo(e,o,t){const{r:a,d:s}=e;et(e,o,84,15,184,67,t),a(0,0,80,92,o.wall[1]),a(277,0,76,92,o.wall[1]);for(const h of[5,283]){for(let n=0;n<3;n++)for(let r=0;r<5;r++){const i=14+r*15,l=h+n*21;a(l,i,21,15,D),a(l+1,i+1,19,13,A),a(l+2,i+1,16,10,Se),a(l+2,i+1,16,2,j),a(l+6,i+3,8,4,J),a(l+8,i+8,4,2,A),s(l+9,i+8,j)}V(e,h-2,6,68,t,Ue)}ho(e,161,60),De(e,101,47,t),De(e,252,47,t),ke(e,38,120),ue(e,21,108,t),ue(e,32,107,G),Ie(e,42,101,t)}const fo=[io,lo,co,wo,uo,mo],po=[0,1,5,3,3,5,0,4,0,1,5,2,2,1,5,5,0,1,4,2,0,3,3,1],go=[29,30,42,46,32,48,39,29,37,28,55,34,56,31,53,57,42,39,54,56,26,43,44,31],yo=[26,40,55,44,34,54,41,40,32,30,56,36,35,5,null,29,25,41,48,32,31,44,45,27];function ko(e,o,t=0){const a=e-1,s=(o?yo:go)[a],h=[{role:"Traveller",x:143,y:119,row:t,dir:"right"}];return s!=null&&h.push({role:o?"Listener":"Teller",x:208,y:119,row:s,dir:"left"}),e===7&&o&&h.push({role:"Second reader",x:240,y:119,row:40,dir:"left"}),{book:e,morning:o,seats:h,k:po[a]}}function bo(e){const{k:o,morning:t,book:a}=e,s=ot({id:"library-evening"+a},"library");return s.layer("Under the arches",0,0,352,144,0,h=>{const n=t?ao:to,r=Xe[o];Qa(h,o,t,n),Ja(h,o,t,n),so(h,r,n,o),fo[o](h,n,r);for(const i of a===7&&t?[129,195,227]:[129,195])yt(h,i,112,r,27),yt(h,i+1,106,G,23);if(ke(h,176,121),o===1)for(let i of[166,181])h.r(i,99,6,7,A),h.r(i+1,99,4,6,G[2]),h.r(i,99,6,1,j);else dt(h,166,98,r),lt(h,185,100);t||(h.r(0,0,352,144,nt[0],.14),Va(h,170,108,23))}),s.extras[0].canvas}const vo=Object.freeze(Object.defineProperty({__proto__:null,composition:ko,scene:bo},Symbol.toStringTag,{value:"Module"})),{ink:B,shade:Mt,oak:oe,walnut:Z,timber:kt,cedar:To,gilt:Y,ivory:Ye}=u,{pine:z,lagoon:O,brick:N,plum:he,indigo:q,mulberry:me,olive:Oe}=re,{sky:Io,houses:Wo,roll:ne,light:ct,glow:wt,stool:xe,parapet:So,wall:Be,windowBox:Lt,twilight:Ho,sunlight:jo,pottery:ie,basket:we}=rt,Ao={...Ho,sky:["#24133a","#412058","#763572","#b64967","#e67845","#ffb54c","#ffdd85"],wall:["#301837","#60273d","#a54b44","#da7f4a","#ffbb65"],brick:["#31183a","#68304a","#a85049","#e78649","#ffe486"]},xo={...jo,sky:["#1b769b","#3091b8","#68caca","#a4e7d3","#ffe9a7","#ffe6a0","#ffeea4"],wall:["#5d2938","#954444","#dc6545","#fba254","#ffda86"],brick:["#3f2542","#823950","#cf5f48","#f49150","#ffcd77"]},Rt=[me,O,z,N,he,q];function No(e,o,t){const{r:a,d:s,rand:h}=e;a(0,90,352,54,o.wall[2]);for(let r=90;r<145;r+=6)for(let i=0-r%12;i<352;i+=13)a(i,r,12,5,o.wall[3],.5),h(5)||(a(i,r,11,1,o.wall[4]),s(i+3,r+1,o.wall[4]));for(let r=0;r<18;r++)a(0,90+r,352,1,Mt,(18-r)/45);const n=Rt[t];if(t)if(t===4)se(e,118,95,47,40,n,Oe),se(e,188,95,47,40,n,Oe);else if(t===3)for(let r of[142,208])e.oval(r,114,25,13,B),e.oval(r,113,24,12,K[2]),e.oval(r,113,21,10,n[2]),e.oval(r,113,17,8,z[2]);else if(t===5){se(e,68,92,216,46,n,K);for(let r of[77,250]){a(r,97,20,36,n[1]);for(let i=1;i<=3;i++)e.gem(r+10,91+i*12,6,N[2]),e.gem(r+10,91+i*12,3,K[3])}}else se(e,104,97,147,35,n,t===1?me:z);else{for(let r=0;r<12;r++)e.oval(176,115,105-r*3,26-r,[B,n[2],K[2],n[0],n[3],n[1],n[0],n[3],n[1],n[2],n[0],n[1]][r]);for(let r=0;r<22;r++){const i=r*Math.PI/11,l=176+Math.round(90*Math.cos(i)),d=115+Math.round(21*Math.sin(i));e.gem(l,d,3,z[1]),s(l,d,Ye)}}}function He(e,o,t,a,s,h){const{r:n,d:r}=e,i=o+a/2;for(let l=0;l<a;l++){const d=Math.abs(o+l-i)/(a*.5),w=Math.round(t+d*d*s*.46);n(o+l,w,1,t+s-w,B),n(o+l,w+1,1,4,l%9>3?h[3]:h[2]),n(o+l,w+5,1,3,h[0])}for(const l of[o,o+a-5])n(l,t+s*.45|0,5,Math.floor(s*.55),h[1]),n(l+1,t+s*.45|0,1,Math.floor(s*.55),h[3]),r(l,t+s-2,h[4])}function bt(e,o,t,a,s){const{oval:h,l:n,d:r}=e;for(let i=a;i>a-4;i--)h(o,t,i,i,i===a?B:i===a-1?s[3]:i===a-2?s[1]:Z);for(let i=0;i<8;i++){const l=i*Math.PI/4,d=Math.round((a-3)*Math.cos(l)),w=Math.round((a-3)*Math.sin(l));n(o,t,o+d,t+w,s[2]),r(o+d,t+w,Y)}h(o,t,3,3,B),h(o,t,2,2,Y),r(o+1,t,u.red)}function Mo(e,o,t,a){const{r:s,oval:h,l:n}=e;h(o+26,t,44,4,B,.45);for(let r of[9,44])bt(e,o+r,t-14,10,a);for(let r=0;r<4;r++)ne(e,o+5+r*4,t-30-r*7,[he,O,N,K][r],42-r*7);for(let r=0;r<3;r++)n(o,t-23+r,o-34,t-7+r,r===0?Y:Z),s(o+56,t-26+r,6,2,a[2]);s(o,t-28,56,15,B);for(let r=0;r<3;r++)s(o+1,t-27+r*4,54,3,a[1]),s(o+2,t-27+r*4,52,1,a[3]);for(let r of[2,14,37,50])s(o+r,t-33,4,19,B),s(o+r+1,t-31,2,16,oe);for(let r of[8,45])bt(e,o+r,t-9,10,ye)}function je(e,o,t,a,s){const{r:h,d:n,l:r}=e;h(o,t,1,a,B);for(let i=0;i<a;i+=3)n(o,t+i,Y);for(let i of[-1,1])r(o,t+a-5,o+5*i,t+a,Y);ct(e,o,t+a+6,s)}function Lo(e,o,t){const{r:a,oval:s}=e;Be(e,-3,-12,358,105,o,t);for(let h of[16,268]){He(e,h,11,67,70,z),a(h+9,47,48,25,z[1]);for(let n=0;n<(h===16?4:2);n++)ne(e,h+11,77-n*11,n%2?he:z,43);wt(e,h+33,39,18),je(e,h+33,1,34,he)}for(let h of[92,222])se(e,h,16,38,61,q,K),V(e,h-3,11,44,t,N);He(e,138,3,76,86,t);for(let h=0;h<6;h++)a(149,41+h*5,53,2,Z),a(150+h*10,40,2,35,To);for(let h of[-1,0,1])je(e,176+h*19,6,h?19:36,O);a(136,79,80,10,Z),a(137,78,78,2,oe),V(e,138,81,77,t,q);for(let h=0;h<3;h++)ne(e,70+h*30,91,h%2?O:N,28);ne(e,221,91,N,28),ne(e,276,91,O,28);for(let h of[43,308])xe(e,h,121),ie(e,h-4,105,z),s(h+11,101,5,2,Y)}function Ro(e,o,t){const{r:a,d:s,l:h,oval:n}=e;n(o,t,37,3,Mt,.56),a(o-15,t-8,31,9,B),a(o-12,t-6,25,4,kt),a(o-13,t-8,27,2,Y),a(o-3,t-51,7,43,Z),a(o-1,t-49,2,40,Y);for(let r=-2;r<=2;r++)h(o-34,t-45+r,o+34,t-49+r,r===-1?Y:Z);n(o,t-47,4,4,Z),n(o,t-47,2,2,Ye);for(const r of[1,-1]){const i=o+r*31,l=t-19-2*r;for(let d of[-11,0,11])h(i,l-27,i+d,l,Y);n(i,l+1,13,4,B),n(i,l,12,3,oe),a(i-12,l-2,25,1,Y),r===1?(a(i-4,l-8,9,7,kt),a(i-3,l-9,5,2,Y),s(i-1,l-5,Y)):ue(e,i-3,l-3,O)}}function Oo(e,o,t){const{r:a}=e;Be(e,0,-3,352,95,o,z);for(let s of[34,259])Lt(e,s,28,o,z),se(e,s+40,21,26,40,me,K);He(e,101,6,150,79,t);for(let s of[107,239])ae(e,s,33,51,ye);Ro(e,176,81),a(0,70,104,17,Z),a(248,70,104,17,Z);for(let s of[0,248]){a(s,68,104,4,oe),V(e,s,75,104,q,t);for(let h=0;h<3;h++)ue(e,s+32+13*h,66,h%2?he:z);Ie(e,s+70,66,t)}for(let s of[82,270])je(e,s,0,22,q);we(e,46,118,!0),ie(e,72,111,he),xe(e,309,112),Ie(e,298,90,t),de(e,319,93,me)}function qo(e,o,t){const{r:a}=e;for(let s of[-10,258])Be(e,s,21,105,79,o,q),He(e,s+16,29,74,68,q),ht(e,s+51,22,23,q,ye),je(e,s+50,34,22,t);Jt(e,82,30,189,17,t,O);for(let s of[103,236])ae(e,s,66,32,ye),ct(e,s,66,q),a(s-2,67,4,1,Ye);Mo(e,266,108,t),we(e,73,122,!0),we(e,49,116,!1),ie(e,32,123,me)}function Do(e,o,t){const{r:a,oval:s,d:h}=e;Be(e,-3,31,358,61,o,t);for(let n of[26,244]){ae(e,n,22,74),ae(e,n+83,22,74);for(let r of[46,70,94]){a(n,r,88,6,B),a(n+1,r,86,2,oe);for(let i=0;i<3;i++)ie(e,n+17+24*i,r-1,[q,N,z][(i+r)%3])}qe(e,n-13,11,112,15,6,q,K,1)}s(176,77,49,42,B),s(176,76,48,39,o.wall[1]),s(170,74,41,36,o.wall[3]),a(127,73,98,20,o.wall[2]),a(157,28,38,11,Z),a(159,30,34,6,o.wall[3]),V(e,155,26,42,N,K);for(let n of[46,56,66,76,86]){const r=Math.round(Math.sqrt(1-((n-75)/40)**2)*43);a(176-r,n,r*2,1,o.wall[1],.57);for(let i=176-r+6;i<176+r-2;i+=10)h(i,n+2,o.wall[4])}He(e,152,56,48,38,ye),s(176,89,16,4,N[1]),s(176,87,12,3,N[3]),wt(e,176,85,18),xe(e,56,119),ie(e,55,102,t),de(e,70,101,me),ie(e,290,110,me),we(e,310,123,!1)}function Fo(e,o,t){const{r:a,d:s,l:h,oval:n}=e;Be(e,-4,-8,360,102,o,O);for(const r of[86,144,202]){He(e,r,4,52,70,O);for(let i=0;i<4;i++)a(r+8+i*11,33,6,24,z[1]);je(e,r+26,14,13,t)}for(const r of[4,272]){Lt(e,r+8,18,o,q),a(r,44,77,5,Z),a(r+1,44,75,2,oe);for(let i=0;i<3;i++){const l=r+7+i*24;h(l+5,48,l+5,60,Y);for(let d of[-3,0,3])a(l+d+5,56,1,9,Oe[2]),n(l+4+d,62,2,4,i===2?N[2]:Oe[1]),s(l+3+d,60,i===2?N[3]:Oe[3])}}for(let r of[0,269])V(e,r,-1,84,q,K);a(0,74,352,16,Z),a(0,73,352,3,oe),V(e,0,78,352,O,t);for(let r of[36,105,253,329])ie(e,r,74,r%2?N:t);for(let r of[135,211])we(e,r,74,r<170);n(176,68,18,11,B),n(174,66,16,10,Z),a(161,68,27,2,Y),a(152,59,49,6,B),a(158,59,37,2,Y),a(162,62,22,2,oe);for(let r=0;r<3;r++)for(let i=0;i<15;i++)s(171+r*5+Math.round(1.5*Math.sin(i*.55+r)),57-i,Ye,.8-i*.04);we(e,32,116,!0),ie(e,57,109,N),we(e,74,124,!0),xe(e,293,118),ue(e,282,96,q),st(e,320,98,z),ie(e,320,115,O)}function Yo(e,o,t){const{r:a,d:s}=e;for(let h of[6,253]){ae(e,h,25,73),ae(e,h+88,25,73);for(let n=0;n<3;n++)se(e,h+2+n*28,39,27,n===1?53:42,[he,N,O][n],K);qe(e,h-8,18,106,22,10,t,K,2)}for(let h of[105,230])ae(e,h,38,57),je(e,h+6,35,22,O);qe(e,77,10,193,29,9,N,K,1);for(let h=0;h<7;h++){const n=131+h*13;a(n,74,8,7,t[0]),a(n+1,74,6,6,h%2?O[1]:z[2]),s(n+1,75,Ye)}a(121,80,108,8,Z),a(120,80,110,3,oe);for(let h=0;h<3;h++)ne(e,42,110-h*8,[he,N,q][h],45-2*h),ne(e,264,102-h*8,[N,O,he][h],50-2*h);xe(e,300,123),ue(e,287,101,t),de(e,310,101,q),we(e,27,119,!1),de(e,35,127,me)}const Bo=[Lo,Oo,qo,Do,Fo,Yo],Eo=[0,0,1,2,4,1,1,2,4,1,3,0,5,2,5,1,0,3,2,2,5,5,2,0],Co=[85,87,79,61,69,79,94,98,5,77,74,83,75,84,72,60,85,84,96,83,88,86,61,84],zo=[93,19,80,59,66,72,97,63,62,60,71,87,81,83,75,60,87,73,98,86,75,86,70,85];function Go(e,o,t=0){const a=e-1;return{book:e,morning:o,k:Eo[a],seats:[{role:"Traveller",x:143,y:119,row:t,dir:"right"},{role:o?"Listener":"Teller",x:208,y:119,row:(o?zo:Co)[a],dir:"left"}]}}function $o(e){const{k:o,morning:t,book:a}=e,s=ot({id:"market-evening"+a},"market");return s.layer("Last stall",0,0,352,144,0,h=>{const n=t?xo:Ao,r=Rt[o];Io(h,o,t,n),Wo(h,o,t,n),So(h,n),No(h,n,o),Bo[o](h,n,r);for(let i of[129,195])ne(h,i,112,r,27),ne(h,i+1,106,o===3?O:N,23);xe(h,176,121),o===0?ct(h,176,99,he):o===1||o===2?Ie(h,168,98,r):o===5?de(h,172,100,O):o===4?(h.oval(172,102,7,3,B),h.oval(172,101,7,3,u.straw),h.oval(184,102,3,3,he[2]),h.r(184,96,1,4,u.leaf)):(h.r(168,98,6,7,r[0]),h.r(169,99,4,5,oe),h.r(180,98,6,7,r[0]),h.r(181,99,4,5,oe)),t||(h.r(0,0,352,144,q[0],.13),wt(h,175,107,23))}),s.extras[0].canvas}const Ko=Object.freeze(Object.defineProperty({__proto__:null,composition:Go,scene:$o},Symbol.toStringTag,{value:"Module"})),Po={OAS:_a,LIB:vo,MKT:Ko},Ae=e=>e.replace(/^The /,"the "),le=e=>e.id==="EVE-LIB-15",M=({children:e,...o})=>c.jsx("div",{dir:"rtl",lang:"ar",...o,children:e}),W=({children:e,first:o,...t})=>c.jsx("button",{type:"button","data-nav":"","data-nav-first":o?"":void 0,...t,children:e});function Ot({book:e,morning:o}){const t=b.useRef(null);return b.useEffect(()=>{const{composition:a,scene:s}=Po[e.world],h=a(e.number,o,ta().row),n=s(h),r=t.current;let i=!0;return Ve(r,n,null,h.seats),xt().then(l=>{i&&Ve(r,n,l,h.seats)}).catch(()=>{}),()=>{i=!1}},[e,o]),c.jsx("canvas",{ref:t,width:"352",height:"144",role:"img","aria-label":o?le(e)?"A morning alone with the register":"Sitting with "+e.listener+" in the morning":"An evening with "+e.teller+" in the "+ve[e.world].name})}function Zo({log:e,visit:o,world:t,chooseWorld:a,earned:s}){const[h,n]=b.useState(!1),r=Ya(e.files,e.current,t),i=e.files[r.id],l=Re.filter(f=>f.world===t),d=l.filter(f=>$(e.files[f.id])).length,w=$(i)&&l.find(f=>!ge(e.files,f.id)),[m,p]=b.useState("All"),g=l.filter(f=>m==="All"||(m==="Retold"?$(e.files[f.id]):m==="In the streets"?Le[f.id]:ge(e.files,f.id)&&!$(e.files[f.id])));return c.jsxs(c.Fragment,{children:[c.jsx(Ot,{book:r,morning:i?.page===8}),c.jsxs("section",{className:"ev-paper",children:[c.jsxs("div",{className:"ev-kicker",children:[ve[t].name," · ",d," of ",l.length," retold"]}),c.jsx("h2",{children:r.title}),c.jsx("p",{children:le(r)?"Latif tells the story. Keep the morning for your own notes.":r.teller===r.listener?r.teller+" tells the story. Come back with an answer in the morning.":r.teller+" tells the story. In the morning, tell it to "+Ae(r.listener)+"."}),c.jsx("p",{children:r.aim}),w&&c.jsxs("p",{children:["Another story is waiting. ",Le[w.id].clue]}),c.jsxs("div",{className:"ev-actions",children:[c.jsx(W,{first:!0,className:"ev-primary",onClick:()=>o(r.id),children:i?$(i)?"Read again":"Continue · "+pt(i,r):"Sit with "+Ae(r.teller)}),c.jsx(W,{"aria-expanded":h,onClick:()=>n(!h),children:h?"Close the shelf":"Choose a story"})]}),h&&c.jsxs("div",{className:"ev-shelf",children:[s.length>1&&c.jsx("div",{className:"ev-actions",role:"group","aria-label":"Reached worlds",children:s.map(f=>c.jsxs(W,{"aria-pressed":f===t,onClick:()=>{a(f),p("All")},children:[ve[f].name," ·"," ",Re.filter(H=>H.world===f&&$(e.files[H.id])).length,"/",Re.filter(H=>H.world===f).length]},f))}),c.jsx("div",{className:"ev-actions",children:["All","Unfinished","In the streets","Retold"].map(f=>c.jsx(W,{"aria-pressed":m===f,onClick:()=>p(f),children:f},f))}),!g.length&&c.jsx("p",{children:"No stories here yet."}),c.jsx("div",{className:"ev-grid",children:g.map(f=>ge(e.files,f.id)?c.jsxs(W,{onClick:()=>o(f.id),children:[c.jsx("strong",{children:f.title}),c.jsxs("small",{children:[f.teller," to ",f.listener," · ",pt(e.files[f.id],f)]})]},f.id):c.jsxs("article",{children:[c.jsx("strong",{children:f.title}),c.jsx("small",{children:Le[f.id].clue})]},f.id))})]})]})]})}function qt({book:e}){return c.jsx("div",{className:"ev-words",children:e.words.map(o=>c.jsxs("div",{children:[c.jsx(M,{children:o.ar}),c.jsxs("small",{children:[o.read," · ",o.en]})]},o.ar))})}function Uo({file:e,book:o,send:t}){const[a,s]=b.useState(e.page),[h,n]=b.useState(null),[r,i]=b.useState(!1),[l,d]=b.useState(!1),w=o.pages[a],m=w.ar.split(" ");function p(g){g>0&&e.page===a&&t("next"),s(Math.min(7,a+g)),n(null),i(!1)}return c.jsxs(c.Fragment,{children:[c.jsxs("div",{className:"ev-kicker",children:[o.teller," · ",a+1," of 8"]}),c.jsx(M,{className:"ev-read","aria-live":"polite",children:m.map((g,f)=>c.jsxs("span",{children:[f?" ":"",h===f?c.jsx("mark",{children:g}):g]},f))}),r&&c.jsx("p",{className:"ev-gloss",children:w.en}),h!==null&&c.jsxs("div",{className:"ev-feature",role:"status",children:[c.jsx("span",{lang:"ar",dir:"rtl",children:m[h]}),c.jsxs("small",{children:["Word ",h+1," of ",m.length]})]}),c.jsxs("div",{className:"ev-actions",children:[c.jsx(W,{first:!0,className:"ev-primary",onClick:()=>p(1),children:a===7?le(o)?"Open your notebook":o.teller===o.listener?"Answer "+Ae(o.listener):"Retell to "+Ae(o.listener):"Next line"}),c.jsx(W,{disabled:a===0,onClick:()=>p(-1),children:"Previous"}),c.jsx(W,{"aria-pressed":r,onClick:()=>{!r&&a===e.page&&t("help"),i(!r)},children:"Meaning"})]}),c.jsxs("div",{className:"ev-actions",children:[c.jsx(W,{onClick:()=>n(h===null?0:h+1===m.length?null:h+1),children:h===null?"Word by word":h+1===m.length?"Whole line":"Next word"}),h!==null&&c.jsx(W,{disabled:!h,onClick:()=>n(h-1),children:"Previous word"}),c.jsx(W,{"aria-expanded":l,onClick:()=>d(!l),children:"Three words"})]}),l&&c.jsx(qt,{book:o})]})}function ut({book:e,retold:o=!1}){const[t,a]=b.useState(!1);return c.jsxs("section",{className:"ev-script",children:[c.jsxs("div",{className:"ev-actions",children:[c.jsx("h3",{children:o?le(e)?"Your three notes":"What you told "+e.listener:e.teller+"’s story"}),c.jsx(W,{"aria-pressed":t,onClick:()=>a(!t),children:"Show English"})]}),(o?e.turns:e.pages).map(s=>c.jsxs("div",{children:[o&&c.jsxs(c.Fragment,{children:[c.jsx(M,{children:s.question.ar}),t&&c.jsx("p",{className:"ev-gloss",children:s.question.en})]}),c.jsx(M,{children:s.ar}),t&&c.jsx("p",{className:"ev-gloss",children:s.en})]},s.ar)),o&&e.proof&&c.jsx(Yt,{book:e,meaning:t}),c.jsx(qt,{book:e})]})}function Dt({book:e,file:o,send:t,practice:a}){const[s,h]=b.useState(!1),[n,r]=b.useState(""),[i,l]=b.useState(!1),[d,w]=b.useState(!1),[m,p]=b.useState(""),[g,f]=b.useState(!1),[H,L]=b.useState(null),{turn:T,slate:k}=o,S=e.turns[T],U=S.question.ar.split(" "),E=b.useRef(null),R=b.useRef(null);b.useEffect(()=>{s?E.current.focus():a&&R.current.querySelector("button:not([disabled])")?.focus()},[s,a]);function _(){requestAnimationFrame(()=>{R.current?.querySelector("button:not([disabled])")?.focus({preventScroll:!0})})}function Q(){const y=s?n:void 0,I=Tt(S,k,y);t("answer",y),I.ok||(p(I.message),s?E.current?.focus():_())}const v=s?n.trim().length>0:k.length===3;return c.jsxs(c.Fragment,{children:[c.jsxs("div",{className:"ev-kicker",children:[a?"Practice":"Morning"," ·"," ",le(e)?"Private note "+(Math.floor(T/2)+1)+" of 3":e.listener," ","· ",T+1," of 6"]}),c.jsx(M,{"aria-live":"polite",className:"ev-request",children:U.map((y,I)=>c.jsxs("span",{children:[I?" ":"",I===H?c.jsx("mark",{children:y}):y]},I))}),i&&c.jsx("p",{className:"ev-gloss",children:S.question.en}),S.task&&c.jsx("p",{children:S.task}),i&&c.jsxs("p",{className:"ev-gloss",children:["Your reply · ",S.en]}),d&&c.jsxs("div",{className:"ev-feature",children:[c.jsx("small",{children:"Notebook"}),c.jsx(M,{children:S.ar})]}),m&&c.jsx("p",{className:"ev-message",role:"status",children:m}),s?c.jsx(c.Fragment,{children:c.jsxs("label",{children:["Write the notebook line. Vowels are optional.",c.jsx("input",{ref:E,lang:"ar",dir:"rtl",value:n,autoCorrect:"off",autoComplete:"off",spellCheck:!1,maxLength:190,onChange:y=>r(y.target.value),onKeyDown:y=>{y.key==="Enter"&&!y.repeat&&!y.nativeEvent.isComposing&&v&&(y.preventDefault(),Q())}})]})}):c.jsxs(c.Fragment,{children:[c.jsxs("div",{className:"ev-slate","aria-live":"polite",children:[c.jsxs("small",{children:[k.length," / 3"]}),k?c.jsx(M,{children:vt(S,k)}):c.jsx("span",{children:"Pick three pieces in order."})]}),c.jsx("div",{ref:R,className:"ev-pieces",dir:"rtl",children:S.order.map((y,I)=>c.jsx(W,{lang:"ar",first:k.length<3&&I===S.order.findIndex(F=>!k.includes(F)),disabled:k.includes(y)||k.length===3,"aria-pressed":k.includes(y),onClick:()=>{t("tile",y),k.length===2?requestAnimationFrame(()=>R.current?.nextElementSibling?.querySelector("button")?.focus({preventScroll:!0})):_()},children:S.choices[y]},y))})]}),c.jsxs("div",{className:"ev-actions",children:[c.jsx(W,{first:k.length===3,className:"ev-primary",disabled:!v,onClick:Q,children:le(e)?"Keep this line":e.teller===e.listener?"Answer "+Ae(e.listener):"Tell "+Ae(e.listener)}),!s&&c.jsx(W,{disabled:!k,onClick:()=>{t("undo"),_()},children:"Undo"}),c.jsx(W,{onClick:()=>h(!s),children:s?"Use pieces":"Type instead"})]}),c.jsxs("div",{className:"ev-actions",children:[c.jsx(W,{"aria-pressed":i,onClick:()=>{i||t("help"),l(!i)},children:"Meaning"}),c.jsx(W,{onClick:()=>L(H===null?0:H+1===U.length?null:H+1),children:H===null?"Word by word":H+1===U.length?"Whole question":"Next word"}),c.jsx(W,{"aria-pressed":d,onClick:()=>{d||t("help"),w(!d)},children:"Notebook line"}),c.jsx(W,{"aria-expanded":g,onClick:()=>{g||t("help"),f(!g)},children:"Read the story"})]}),g&&c.jsxs(c.Fragment,{children:[c.jsx("p",{children:e.aim}),T>0&&c.jsxs("div",{className:"ev-before",children:[c.jsx("small",{children:"Last line"}),c.jsx(M,{children:e.turns[T-1].ar})]}),c.jsx(ut,{book:e})]})]})}function Ft({book:e,send:o,practice:t=!1}){const[a,s]=b.useState(!1),[h,n]=b.useState(!1),[r,i]=b.useState(null),[l,d]=b.useState(null),{goal:w,page:m,quote:p,options:g,note:f,right:H,heading:L}=e.proof,{claims:T}=f,k=T||e.pages,[S,U]=b.useState(!1),E=f.question.split(" "),R=b.useRef(null),_=b.useRef(null),Q=(y,I)=>{y||o("help"),I(!y)};b.useEffect(()=>{t&&R.current?.closest(".ev-paper")?.querySelector("[data-nav-first]")?.focus()},[t]);function v(y){if(y===H){o("prove",y);return}i(y),_.current?.querySelector("button")?.focus(),R.current?.scrollIntoView?.({block:"start"})}return c.jsxs(c.Fragment,{children:[c.jsxs("div",{ref:R,className:"ev-kicker",children:[L," · ",e.teller,"’s story"]}),c.jsx("p",{children:T?"Choose what you can fairly say. "+e.aim:"Choose the line that answers the question."}),c.jsx(M,{"aria-live":"polite",className:"ev-request",children:E.map((y,I)=>c.jsxs("span",{children:[I?" ":"",I===l?c.jsx("mark",{children:y}):y]},I))}),a&&c.jsx("p",{className:"ev-gloss",children:w}),c.jsxs("div",{ref:_,className:"ev-actions",children:[c.jsx(W,{"aria-pressed":a,onClick:()=>Q(a,s),children:"Meaning"}),c.jsx(W,{"aria-pressed":h,onClick:()=>Q(h,n),children:"Key words"}),T&&c.jsx(W,{"aria-expanded":S,onClick:()=>Q(S,U),children:"Read the source"}),c.jsx(W,{onClick:()=>d(l===null?0:l===E.length-1?null:l+1),children:l===null?"Word by word":l===E.length-1?"Whole question":"Next word"})]}),h&&c.jsxs("div",{className:"ev-feature",children:[c.jsx("small",{children:"Look for"}),c.jsx(M,{children:p})]}),S&&c.jsxs("section",{className:"ev-before",children:[c.jsxs("small",{children:["Line ",m+1," · ",e.teller]}),c.jsx(M,{children:e.pages[m].ar}),a&&c.jsx("p",{className:"ev-gloss",children:e.pages[m].en})]}),r!==null&&c.jsx("p",{role:"status",className:"ev-message",children:T?"Reconsider report "+(g.indexOf(r)+1)+". "+f.repairs[r-1]:c.jsxs(c.Fragment,{children:["Line ",r+1," gives another detail."," ",h?"Try the line with these words.":"Try again or look for the key words."]})}),g.map((y,I)=>c.jsxs(W,{first:!I,className:"ev-end",onClick:()=>v(y),children:[c.jsx("small",{children:T?"Report "+(I+1):"Line "+(y+1)}),c.jsx(M,{children:k[y].ar}),a&&c.jsx("small",{children:k[y].en})]},y))]})}function Yt({book:e,meaning:o}){const{page:t,quote:a,note:s}=e.proof;return c.jsxs("div",{className:"ev-before",children:[s.claims&&c.jsxs(c.Fragment,{children:[c.jsx("small",{children:"Your account"}),c.jsx(M,{children:s.claims[0].ar}),o&&c.jsx("p",{className:"ev-gloss",children:s.claims[0].en})]}),c.jsxs("small",{children:["Marked in your notebook · Line ",t+1]}),c.jsx(M,{children:a}),o&&c.jsx("p",{className:"ev-gloss",children:e.pages[t].en}),c.jsx(M,{children:s.ar}),o&&c.jsx("p",{className:"ev-gloss",children:s.en})]})}function _o({book:e,send:o}){const[t,a]=b.useState(!1),[s,h]=b.useState(!1);return c.jsxs(c.Fragment,{children:[e.proof&&c.jsx(Yt,{book:e,meaning:t}),le(e)?c.jsx("div",{className:"ev-kicker",children:"One last entry. Choose how to leave the page."}):c.jsxs(c.Fragment,{children:[c.jsxs("div",{className:"ev-kicker",children:["One last thing for ",e.listener]}),c.jsxs("p",{children:["Choose your last words. ",e.listener," will remember."]})]}),e.endings.map((n,r)=>c.jsxs(W,{first:!r,className:"ev-end",onClick:()=>o("end",r),children:[c.jsx(M,{children:n.ar}),t&&c.jsx("small",{children:n.en})]},n.ar)),c.jsxs("div",{className:"ev-actions",children:[c.jsx(W,{"aria-pressed":t,onClick:()=>{t||o("help"),a(!t)},children:"Meaning"}),c.jsx(W,{"aria-expanded":s,onClick:()=>h(!s),children:"Your retelling"})]}),s&&c.jsx(ut,{book:e,retold:!0})]})}function Qo({book:e,file:o,practice:t,shelf:a,pair:s,visit:h}){const[n,r]=b.useState(!1),[i,l]=b.useState(""),d=e.endings[o.ending];return c.jsxs(c.Fragment,{children:[c.jsx("div",{className:"ev-kicker",children:"You"}),c.jsx(M,{children:d.ar}),n&&c.jsx("p",{className:"ev-gloss",children:d.en}),c.jsx("div",{className:"ev-kicker",children:le(e)?"In your notebook":e.listener}),c.jsx(M,{children:d.reply}),n&&c.jsx("p",{className:"ev-gloss",children:d.meaning}),c.jsx("p",{role:"status",children:d.consequence}),c.jsxs("div",{className:"ev-actions",children:[c.jsx(W,{first:!0,className:"ev-primary",onClick:a,children:"Another evening"}),c.jsx(W,{"aria-pressed":n,onClick:()=>r(!n),children:"Meaning"}),c.jsx(W,{onClick:t,children:"Practise retelling"})]}),c.jsx("div",{className:"ev-actions",children:["Read the story","Your retelling"].map(w=>c.jsx(W,{"aria-expanded":i===w,onClick:()=>l(i===w?"":w),children:w},w))}),i&&c.jsx(ut,{book:e,retold:i==="Your retelling"},i),s&&c.jsxs("aside",{className:"ev-script",children:[s.news?c.jsxs(c.Fragment,{children:[c.jsx("small",{children:le(s.book)?"From your private notes":"Since you told "+s.book.listener}),c.jsx(M,{children:s.news.ar}),n&&c.jsx("p",{className:"ev-gloss",children:s.news.en})]}):c.jsx("small",{children:"Finish the other half of this pair to see what changes in both stories."}),s.clue?c.jsx("p",{children:s.clue}):c.jsx("div",{className:"ev-actions",children:c.jsxs(W,{onClick:()=>h(s.book.id),children:[s.news?"Revisit":"Next door"," · ",s.book.title]})})]})]})}function Jo({book:e,finish:o}){const[t,a]=b.useState(()=>Je(aa(),{type:"street",value:e.id})),s={...t.files[e.id],page:8},h=(n,r)=>{const i=Je({...t,files:{[e.id]:s}},{type:n,value:r});i.files[e.id].turn===6&&(!e.proof||i.files[e.id].proven)?o():a(i)};return s.turn===6?c.jsx(Ft,{book:e,send:h,practice:!0}):c.jsx(c.Fragment,{children:c.jsx(Dt,{book:e,file:s,send:h,practice:!0},s.turn)})}function eh({opening:e,placeId:o,entry:t,onClose:a,onSection:s}){const h=b.useRef(null),[n,r]=b.useState(()=>Vt()),{earned:i,local:l}=Fa(e,o,n.files),[d]=b.useState(()=>at(t)&&i.includes(te[t].world)?t:null),[w,m]=b.useState(()=>te[d]?.world||l||te[n.current]?.world||"OAS"),[p,g]=b.useState(d),[f,H]=b.useState(!1),L=b.useRef(n),T=te[p],k=n.files[p];function S(v,y){const I=L.current,F=Je(I,{type:v,value:y});F!==I&&((I.locked||!ea(F,I))&&(F.locked=!0),L.current=F,r(F))}b.useEffect(()=>{d&&S("street",d)},[d]);function U(v){v&&!ge(L.current.files,v)||(H(!1),v&&(m(te[v].world),S("visit",v)),g(v),s?.(v||void 0))}const E=()=>U(null),R=f?()=>H(!1):T?E:a;Xt(h,{onBack:R,onKey:(v,y)=>{if(v.key==="Tab"){const I=Array.from(h.current.querySelectorAll("button:enabled,input:enabled")),F=I.indexOf(document.activeElement);return(F<0||(v.shiftKey?F===0:F===I.length-1))&&(v.preventDefault(),(v.shiftKey?I.at(-1):I[0])?.focus()),!0}if(y?.closest(".ev-pieces")&&["ArrowRight","ArrowLeft"].includes(v.code)){v.preventDefault();const I=Array.from(y.parentElement.querySelectorAll("button:enabled"));return I[(I.indexOf(y)+(v.code==="ArrowLeft"?1:-1)+I.length)%I.length]?.focus(),!0}}});const _=T?f?"practice":$(k)?"memory":k?.page<8?"read":"tell":"shelf",Q=_==="tell"?k?.proven?7:k?.turn:null;return b.useEffect(()=>{h.current.scrollTop=0,h.current.querySelector("[data-nav-first]")?.focus({preventScroll:!0})},[p,_,Q]),c.jsx("div",{ref:h,className:"ev-room",role:"region","aria-label":"Evening stories",children:c.jsxs("div",{className:"ev-bound",children:[c.jsxs("header",{children:[c.jsx(W,{onClick:R,children:f?"Leave practice":T?"Stories":"Back to game"}),c.jsx("h2",{children:T?T.title:"Evening stories"}),T&&c.jsx(W,{onClick:a,children:"Close"})]}),n.locked&&c.jsx("p",{className:"ev-message",role:"alert",children:"This notebook has changed or cannot be saved. Your earlier copy is safe. Progress here lasts until you close the stories."}),T?k&&c.jsxs(c.Fragment,{children:[c.jsx(Ot,{book:T,morning:k.page===8}),c.jsx("section",{className:"ev-paper",children:f?c.jsx(Jo,{book:T,finish:()=>H(!1)}):$(k)?c.jsx(Qo,{pair:Da(p,n.files),visit:U,book:T,file:k,practice:()=>H(!0),shelf:E}):k.page<8?c.jsx(Uo,{book:T,file:k,send:S}):k.turn<6?c.jsx(Dt,{book:T,file:k,send:S},k.turn):T.proof&&!k.proven?c.jsx(Ft,{book:T,send:S}):c.jsx(_o,{book:T,send:S})},p)]}):c.jsx(Zo,{log:n,visit:U,world:w,chooseWorld:m,earned:i})]})})}export{eh as default};
