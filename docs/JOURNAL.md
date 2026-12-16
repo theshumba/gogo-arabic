@@ -3186,4 +3186,10 @@ Melusi had the link, but he had asked for a world. He wanted work to carry on un
 
 There was a practical obstacle. The garden had its own day, the town had a different day and money earned on one street could not be spent on the next. Everything depended on a browser remembering it. A long journey deserved a way to carry that progress safely.
 
-Where the story stands, the live release is intact. The next work joins the separate activities and protects the journey when a player changes device.
+### 331. Take it with you
+
+A learner with a year of work on one machine should not have to begin again on another. Settings now holds three spaces for copies. A file can carry the journey from one device to the next without including the old game or an account. The shelves stay on the device. Before changing journeys, the game keeps the previous one within reach.
+
+The first test froze the clock that the shelf itself needed to finish writing. Running the storage call on its normal clock let the copy finish. In two fresh Firefox profiles, a promise at the washing line left a laptop and was still waiting on a phone after a reload. A broken file left the journey alone.
+
+Where the story stands, the shelf works locally. The next step is to let the places people visit lead naturally to what they can do there.

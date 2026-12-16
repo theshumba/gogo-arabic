@@ -8,7 +8,7 @@ import { firefox } from 'playwright';
 import path from 'node:path';
 
 const BASE = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
-const OUT = path.resolve('docs/stills-revamp/png');
+const OUT = path.resolve(process.env.GOGO_SHOTS || 'docs/stills-revamp/png');
 const problems = [];
 let retries = 0;
 let lastPrice = null;

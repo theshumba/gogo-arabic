@@ -8,6 +8,10 @@ import { retainOpeningTrialHistory } from '../../data/opening/trialHistory.js';
 const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(), reducers: {
   startOpening(state) { state.started = true; },
   // New game in the rebuilt game (/play): back to a fresh opening, nothing kept.
+  // The shelf verifies structure, trial contents and checksum before dispatch.
+  restoreJourney(state,{payload}) {
+    if(payload?.version === 1 && payload.facts && payload.words && Array.isArray(payload.attempts)) return payload;
+  },
   resetOpening() { return freshOpeningLearning(); },
   importOriginalOpening(state, { payload }) {
     const next = importOpeningExperiment(payload.text, payload.variant, payload.at);
@@ -208,7 +212,7 @@ export const { shelveOpeningTrial, useWrittenPrompt, completeWorkTurn, startOpen
   recognizeOpeningLetter, recordOpeningExchange, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } = slice.actions;
 export const {rememberCoastalPlayerIntegration,rememberCoastalBoatyard}=slice.actions;
 export const { recordOpeningVoice } = slice.actions;
-export const { resetOpening } = slice.actions;
+export const { resetOpening, restoreJourney } = slice.actions;
 export const { recordOpeningRequest } = slice.actions;
 export const { importOriginalOpening, restoreBeforeOpeningImport } = slice.actions;
 export default (state, action) => slice.reducer(reuseOpeningToolWord(state), action);

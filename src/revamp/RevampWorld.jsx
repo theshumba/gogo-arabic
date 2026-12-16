@@ -17,7 +17,8 @@ import { supperProgress } from './story/supper.js';
 import { nextMorning } from './story/morning.js';
 import { storyFor } from './story/opening.js';
 import { store } from '../store/store.js';
-import { hearOpeningWord } from '../store/slices/openingSlice.js';
+import { clearSeenPages } from './story/manuscript.js';
+import { restoreJourney, hearOpeningWord } from '../store/slices/openingSlice.js';
 import { WORDS, openingDueWords } from '../data/opening/learning.js';
 import { SoundScape } from './sound/SoundScape.js';
 import { readPlace as readSavedPlace, writePlace, wipeSave, SEEN_KEY } from './shell/save.js';
@@ -259,7 +260,7 @@ function World({ soundScape, playerRow, onQuit }) {
       {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} onTravel={(door) => { close(); scene()?.leave(door); }} />}
       {panel === 'menu' && <PauseMenu items={menuItems} onPick={pick} onClose={closePanel}
         status={place && { supper:opening.facts?.delivered?supperProgress(opening.facts):null, next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
-      {panel === 'settings' && <SettingsScreen sound={sound.current} over onClose={() => setPanel('menu')} />}
+      {panel === 'settings' && <SettingsScreen opening={opening} sound={sound.current} over onClose={() => setPanel('menu')} />}
       {panel === 'words' && <WordBook words={words} onClose={closePanel} />}
       {OpenPanel && <OpenPanel opening={opening} placeId={placeId.current} onTravel={door=>{closePanel();scene()?.leave(door)}} onClose={closePanel} sound={sound.current} />}
     </>
@@ -279,6 +280,7 @@ export default function RevampWorld() {
 
   // New game: the old journey is cleared only when the player presses Begin, so Back keeps it.
   const begin = useCallback((id) => {
+    clearSeenPages();
     wipeSave(store.dispatch);
     writeLook(id);
     setLook(id);
@@ -291,7 +293,8 @@ export default function RevampWorld() {
       {screen === 'prologue' && <Prologue still={settings.reducedMotion} onFinish={toTitle} />}
       {screen === 'title' && <Title opening={opening} still={settings.reducedMotion} onContinue={() => { setLook(readLook().id); setScreen('world'); }}
         onNewGame={() => setScreen('create')} onSettings={() => setScreen('settings')} />}
-      {screen === 'settings' && <SettingsScreen sound={sound.current} onClose={toTitle} />}
+      {screen === 'settings' && <SettingsScreen opening={opening} sound={sound.current} onClose={toTitle}
+        onRestore={(saved)=>{ clearSeenPages(); store.dispatch(restoreJourney(saved)); setLook(readLook().id); toTitle(); }} />}
       {screen === 'create' && <CreateCharacter initial={look} still={settings.reducedMotion} onDone={begin} onBack={toTitle} />}
       {screen === 'world' && <World soundScape={sound.current} playerRow={lookById(look).row} onQuit={toTitle} />}
     </div>

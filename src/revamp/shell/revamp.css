@@ -358,3 +358,16 @@
   .revamp .journey-menu { flex-direction:column;align-items:stretch; }
   .journey-menu .pause-list,.journey-menu .pause-status {width:100%}
 }
+
+.journey-shelf { font:calc(16 * var(--t))/1.5 var(--font-ui); color:var(--ink); }
+.journey-shelf .srow-text { margin-right:auto; }
+.journey-shelf .srow-note { font-size:calc(14 * var(--t)); }
+.settings .settings-actions { gap:12px; flex-wrap:wrap; }
+.journey-shelf .srow {gap:8px;flex-wrap:wrap}
+.journey-shelf .pbtn {min-height:44px;padding:6px 12px}
+@media(max-width:640px){
+ .revamp .settings {padding:16px}
+ .journey-shelf .srow-text{width:100%}
+ .settings .settings-actions .pbtn{min-width:100px;flex-grow:1}
+ .journey-shelf .srow {padding-inline:0}
+}

@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import { useSettings, writeSettings, TEXT_SPEEDS, TEXT_SPEED_ORDER } from './settings.js';
+import { Shelf } from '../keepsake/Shelf.jsx';
 import { useNavKeys } from './keys.js';
 
 function Switch({ id, label, note, on, onToggle }) {
@@ -12,7 +13,8 @@ function Switch({ id, label, note, on, onToggle }) {
 }
 
 /** Settings (approved mockup), only the ones that really change the game. */
-export function SettingsScreen({ sound, onClose, over }) {
+export function SettingsScreen({ sound, onClose, over, opening, onRestore }) {
+  const [shelf, setShelf] = useState(false);
   const ref = useRef(null);
   const settings = useSettings();
   const [muted, setMuted] = useState(Boolean(sound?.muted));
@@ -30,6 +32,7 @@ export function SettingsScreen({ sound, onClose, over }) {
     else setSpeed(1);
   };
   useNavKeys(ref, {
+    active: !shelf,
     onBack: onClose,
     axis: 'vertical',
     onKey: (e, el) => {
@@ -41,6 +44,7 @@ export function SettingsScreen({ sound, onClose, over }) {
   });
   const toggleSound = () => { sound?.setMuted(!muted); setMuted(!muted); };
 
+  if (shelf) return <Shelf over={over} opening={opening} onClose={()=>setShelf(false)} onRestore={onRestore}/>;
   return (
     <div className={over ? 'screen-dim' : 'screen-night'}>
       <div className="ppanel settings" ref={ref} role="dialog" aria-label="Settings">
@@ -57,7 +61,7 @@ export function SettingsScreen({ sound, onClose, over }) {
           <Switch id="largeText" label="Larger text" note="Bigger letters in the text box, menus and word book." on={settings.largeText} onToggle={() => writeSettings({ largeText: !settings.largeText })} />
           <Switch id="reducedMotion" label="Reduce motion" note="Text appears at once. No fades, flicker or swimming fish." on={settings.reducedMotion} onToggle={() => writeSettings({ reducedMotion: !settings.reducedMotion })} />
         </div>
-        <div className="settings-actions"><button type="button" className="pbtn primary" data-nav onClick={onClose}>Back</button></div>
+        <div className="settings-actions">{opening && <button type="button" className="pbtn" data-nav onClick={()=>setShelf(true)}>Journey copies</button>}<button type="button" className="pbtn primary" data-nav onClick={onClose}>Back</button></div>
       </div>
     </div>
   );

@@ -10,7 +10,7 @@ import { passTrials } from './trial-fixture.mjs';
 import { WORLDS, OASIS_AND_LIBRARY } from './worlds.mjs';
 
 const BASE = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
-const OUT = path.resolve('docs/stills-revamp/png');
+const OUT = path.resolve(process.env.GOGO_SHOTS || 'docs/stills-revamp/png');
 const name = process.argv[2];
 const world = WORLDS[name];
 if (!world?.errands) { console.log(`usage: node scripts/revamp/play-world.mjs <${Object.keys(WORLDS).filter((k) => WORLDS[k].errands).join('|')}>`); process.exit(2); }

@@ -46,6 +46,7 @@ export function manuscriptSlots(opening) {
 // this visit still remembers them so a page never arrives twice in one sitting.
 const SEEN_KEY = 'gogo-revamp:pages-seen';
 const seenNow = new Set();
+export const clearSeenPages = () => seenNow.clear();
 function readSeen() {
   try { return new Set([...JSON.parse(localStorage.getItem(SEEN_KEY) || '[]'), ...seenNow]); } catch { return new Set(seenNow); }
 }
