@@ -1,7 +1,7 @@
 {
  "id": "village-corner",
- "label": "The village outside your house",
- "labelAr": null,
+ "label": "Your village",
+ "labelAr": "قَرْيَتِي",
  "width": 30,
  "height": 19,
  "squarePx": 16,
