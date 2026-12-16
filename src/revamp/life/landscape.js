@@ -1,3 +1,4 @@
+import { workingField } from './workingField.js';
 import { rowFor, extraCrop } from './cropArt.js';
 import { details, coverage } from './farmArt.js';
 import { foodGroup } from './nursery.js';
@@ -438,7 +439,16 @@ function wild(t, name, i, day, taken) {
     }
   }
 }
-export function landscape(g, f, place, assets, editing, { lens, classic = false } = {}) {
+export function landscape(
+  g,
+  f,
+  place,
+  assets,
+  editing,
+  { lens, classic = false, previous = false } = {}
+) {
+  if (outdoors(place) && place !== 'Wilds' && !classic && !previous)
+    return workingField(g, f, place, assets, editing, lens);
   const t = tools(g);
   function plot(c, i, w, h) {
     const { r, box, dot, gem, sprig, shadow } = t;

@@ -1,6 +1,8 @@
 // No wall clock. The parent household can advance all beds with a single
 // pure day transition, regardless of which room is on screen.
 import { markFresh } from './counter.js';
+import { alreadyCut, climate, daysGrowth, honeySeason, soilBonus } from './seasonWork.js';
+import { notePicking, cropGrade, produceGrade, jarLabel } from './pickings.js';
 import { goalMet } from './nursery.js';
 import {
   adjacent,
@@ -188,6 +190,7 @@ export function growth(f, i, place = 'Garden') {
   const pollinated = near('Hive', local);
   return {
     ...flow,
+    ...climate(f, place, i, weather(f.day), season(f.day)),
     bloom,
     watered,
     shaded,
@@ -195,7 +198,7 @@ export function growth(f, i, place = 'Garden') {
     pollinated,
     shelter: near('Shelter'),
     trough: near('Water trough'),
-    graze: near('Pasture grass', local),
+    graze: near('Pasture grass', (j) => local(j) && !alreadyCut(f, place, j)),
   };
 }
 export function goods(c) {
@@ -211,11 +214,15 @@ export function advance(f, next) {
     for (const [k, b] of Object.entries(next[place])) {
       if (b.crop && !ready(b)) {
         const state = growth(f, +k, place);
-        const { protectedBed, watered, pollinated } = state;
+        const { watered, pollinated } = state;
         const rain = weather(f.day) === 'Rain';
         if (!watered) dry++;
         else if (!b.pest) {
-          b.age += protectedBed ? 2 : 1;
+          b.age += daysGrowth(state);
+          if (soilBonus(b, state, season(f.day))) {
+            b.soil++;
+            b.topsoil = true;
+          }
           grew++;
           if (pollinated) b.pollinated = true;
           if (goalMet(seedBank[b.crop], b, state, rain)) b.bonus = true;
@@ -224,6 +231,10 @@ export function advance(f, next) {
         if (b.pest) bugs++;
         if (b.mulch) b.storedWater = Boolean(b.wet || rain || state.irrigated);
         b.wet = false;
+      } else if (b.item === 'Rain barrel' && weather(f.day) === 'Rain') {
+        b.charge = Math.min(3, (b.charge || 0) + 1);
+      } else if (b.item === 'Irrigation') {
+        delete b.cross;
       } else if (b.item === 'Compost bin' || b.item === 'Worm bed') {
         next.compost += b.item === 'Worm bed' && b.loaded ? 3 : 1;
         b.loaded = false;
@@ -237,13 +248,23 @@ export function advance(f, next) {
           partnerAt(f[place], +k),
           weather(f.day) === 'Rain'
         );
-        b.output = Math.min(5, (b.output || 0) + add);
-        goodsReady++;
+        const before = b.output || 0;
+        if (b.thin) {
+          b.output = 1;
+          b.selected = true;
+          next.compost += Math.max(0, add - 1);
+          delete b.thin;
+        } else if (!b.selected) {
+          b.output = Math.min(5, before + add);
+          if (b.trellis && partnerAt(f[place], +k) && b.output > before) b.paired = true;
+        }
+        if (b.output > before) goodsReady++;
       } else if (b.item === 'Hive') {
         const { nectar } = growth(f, +k, place);
         if (nectar) {
           const bonus = b.brushed === f.day || (weather(f.day) === 'Breeze' && season(f.day) !== 3);
-          if (addHoney(b, nectar, bonus ? 2 : 1)) goodsReady++;
+          const seasonal = b.flower === nectar && nectar === honeySeason[season(f.day)];
+          if (addHoney(b, nectar, (bonus ? 2 : 1) + Number(seasonal))) goodsReady++;
         }
       } else if (livestock[b.item]) {
         const { graze, shelter, trough } = growth(f, +k, place);
@@ -252,13 +273,22 @@ export function advance(f, next) {
         const cared = fed && washed && shelter && trough;
         b.bond = Math.max(0, Math.min(10, (b.bond || 0) + (cared ? 2 : fed ? 1 : -1)));
         if (fed) {
-          b.output = Math.min(6, (b.output || 0) + 1 + (cared && b.bond >= 4 ? 1 : 0));
-          goodsReady++;
+          const before = b.output || 0;
+          b.output = Math.min(
+            6,
+            before + 1 + Number(cared && b.bond >= 4) + Number(cared && b.boost === true)
+          );
+          if (b.output > before) {
+            goodsReady++;
+            if (cared) b.careLot = true;
+          }
         }
         b.fed = false;
+        delete b.boost;
       }
     }
   next.day++;
+  delete next.mown;
   next.fresh = {};
   next.receipts = {};
   const count = (n, singular, plural) => n + ' ' + (n === 1 ? singular : plural);
@@ -286,7 +316,10 @@ export function tend(next, act, c) {
     if (!source || source.taken) return no('Leave this patch until tomorrow.');
     transfer(next[source.bag], source.reward);
     if (source.bag === 'crops')
-      for (const [name, n] of Object.entries(source.reward)) markFresh(next, name, n);
+      for (const [name, n] of Object.entries(source.reward)) {
+        markFresh(next, name, n);
+        notePicking(next, name, n, place, i, 'Foraged');
+      }
     c.gathered = day;
     next.gathered[c.item] = (next.gathered[c.item] || 0) + 1;
     return ok('Gathered ' + describe(source.reward) + '.');
@@ -303,7 +336,7 @@ export function tend(next, act, c) {
     return ok('Richer soil increases your harvest.');
   }
   if (type === 'graft' && c.item === 'Orchard') {
-    if (c.output) return no('Collect the ripe fruit first.');
+    if (c.output || c.thin) return no('Collect the ripe fruit first.');
     if (!orchardFruit.includes(name)) return no('Choose a fruit.');
     c.tree = name;
     return ok('Grafted ' + name + '. Pick fruit tomorrow.');
@@ -352,6 +385,14 @@ export function tend(next, act, c) {
       gain(next.crops, c.crop, amount);
       gain(next.harvested, c.crop, amount);
       markFresh(next, c.crop, amount);
+      notePicking(
+        next,
+        c.crop,
+        amount,
+        place,
+        i,
+        cropGrade(c, seedBank[c.crop].season === season(day))
+      );
       if (seedBank[c.crop].orchard) {
         c.age = 1;
         c.wet = false;
@@ -375,9 +416,15 @@ export function tend(next, act, c) {
         const origin = c.nectar || 'Wildflower';
         const lots = c.lots || { [origin]: n };
         transfer(next.blossoms, lots);
+        for (const [origin, count] of Object.entries(lots))
+          notePicking(next, item, count, place, i, jarLabel(origin), origin);
         delete c.lots;
         return ok('Collected honey · ' + describe(lots) + ' and ' + Math.ceil(n / 2) + ' beeswax.');
       }
+      notePicking(next, item, n, place, i, produceGrade(c));
+      delete c.careLot;
+      delete c.selected;
+      delete c.paired;
       return ok('Collected ' + n + ' × ' + item + '.');
     }
     if (livestock[c.item]) {

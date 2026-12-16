@@ -1,5 +1,6 @@
 import { useMemo, useRef, useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
+import { RoomBuyer } from './FarmRounds.jsx';
 import { atAddress, annexActions } from './annex.js';
 import { visit } from './walk.js';
 import { arabic, findPiece } from './catalog.js';
@@ -308,6 +309,14 @@ export default function AddressVisit(props) {
           </div>
           {walking ? (
             <>
+              <RoomBuyer
+                farm={farm}
+                plan={plan}
+                host={data.host}
+                act={act}
+                busy={busy}
+                chosen={props.batch}
+              />
               <Shelter
                 {...{ data, book, talk, act, busy, index }}
                 walkTo={(i) => controls.current?.visit(i)}

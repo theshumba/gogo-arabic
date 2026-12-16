@@ -35,6 +35,9 @@ import {
 import { insideAction, restoreRooms, returnRoom } from './annex.js';
 import { streets } from './streetMap.js';
 import { tradeMeal, restoreCounter, settleHarvest } from './counter.js';
+import { seasonAction, seasonActions, restoreSeason } from './seasonWork.js';
+import { sellToHost, restoreFieldSales } from './dayMarket.js';
+import { settlePickings } from './pickings.js';
 import { nextSoil, restoreFields } from './fieldwork.js';
 import { foodGroup } from './nursery.js';
 import { guestAction, restoreVisitors, visiting } from './requests.js';
@@ -249,6 +252,9 @@ export function normalizeFarm(raw) {
   restoreRooms(f, cleanFurniture, cleanStyle);
   restoreVisitors(f);
   restoreFields(f);
+  restoreSeason(f);
+  settlePickings(f);
+  restoreFieldSales(f);
   restoreCounter(f);
   f.savedSets = Object.fromEntries(
     entries(f.savedSets).filter(
@@ -287,6 +293,7 @@ export function step(f, act) {
     c = grid?.[i];
   const say = (msg) => {
     settleHarvest(next);
+    settlePickings(next);
     if (next.parcel && !parcelAt(next)) delete next.parcel;
     const pin = next.project;
     if (
@@ -299,6 +306,14 @@ export function step(f, act) {
   };
   const refuse = (msg) => [f, msg];
   const wrap = ([ok, msg]) => (ok ? say(msg) : refuse(msg));
+  if (seasonActions.includes(type))
+    return validPlot(place, i)
+      ? wrap(seasonAction(next, { ...act, place }))
+      : refuse('Choose a field.');
+  if (type === 'hostSale')
+    return validPlot(place, i)
+      ? wrap(sellToHost(next, { ...act, place }, price))
+      : refuse('Choose an address.');
   if (type === 'inside') return wrap(insideAction(next, { ...act, place }));
   if (streetActions.includes(type)) return wrap(streetAction(next, { ...act, place }));
   if (studioActions.includes(type)) return wrap(studioAction(next, { ...act, place }));

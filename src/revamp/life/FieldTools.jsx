@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { bedReading, Morning } from './FarmRounds.jsx';
+import { daysGrowth } from './seasonWork.js';
 import { seedBank, seasons } from './catalog.js';
 import {
   weather,
@@ -15,12 +17,23 @@ import { careNotes, foodGroup } from './nursery.js';
 import { Arabic, Tabs, Pick, Search, matches } from './Common.jsx';
 import { describe } from './workshop.js';
 
-export function FieldTools({ farm, place, view, change, navigate, act, children }) {
+export function FieldTools({
+  farm,
+  place,
+  view,
+  change,
+  navigate,
+  act,
+  children,
+  enterDoor,
+  harvest,
+}) {
   const { active, ripe, danger, affected } = fieldSummary(farm, place, view);
   const day = farm.day;
   return (
     <section className="hs-field">
       {children}
+      <Morning {...{ farm, place, navigate, enterDoor, harvest }} />
       <Tabs label="Plot map" chosen={view} options={lenses} pick={change} />
       {view === 'Plots' ? (
         <div className="hs-forecast" aria-label="Weather forecast">
@@ -109,10 +122,14 @@ export function BedTools({ farm, place, index, cell, act }) {
   const seed = seedBank[cell.crop];
   const state = growth(farm, index, place);
   const report = inspectBed(farm, place, index, 'Pests', state);
-  const progress = state.protectedBed ? 2 : 1;
+  const progress = daysGrowth(state);
   const potential = Math.max(1, Math.ceil((seed.days - cell.age) / progress));
   return (
     <div className="hs-field-card">
+      {state.guard && (
+        <small>{state.guard} next door deters pests while the flowers stay uncut.</small>
+      )}
+      {bedReading({ cell, state, farm }) && <small>{bedReading({ cell, state, farm })}</small>}
       {seed.goal && (
         <strong>{cell.bonus ? 'Extra harvest earned' : careNotes[seed.goal] + ' for +1'}</strong>
       )}
@@ -163,10 +180,14 @@ export function FruitTree({ farm, place, index, cell, act }) {
   const other = partnerAt(farm[place], index);
   const state = growth(farm, index, place);
   const seed = seedBank[name];
-  const amount = Math.min(
-    5 - (cell.output || 0),
-    orchardYield(cell, state, seed, season(farm.day), other, weather(farm.day) === 'Rain')
-  );
+  const amount = cell.selected
+    ? 0
+    : cell.thin
+      ? 1
+      : Math.min(
+          5 - (cell.output || 0),
+          orchardYield(cell, state, seed, season(farm.day), other, weather(farm.day) === 'Rain')
+        );
   const [query, search] = useState('');
   const options = orchardFruit.filter((n) => matches(n, query));
   const [wanted, pick] = useState(name);
@@ -199,7 +220,7 @@ export function FruitTree({ farm, place, index, cell, act }) {
           </button>
         </>
       )}
-      {!cell.output && (
+      {!cell.output && !cell.thin && (
         <details>
           <summary>Change fruit · {orchardFruit.length} choices</summary>
           <Search value={query} set={search} placeholder="Find an orchard fruit" />

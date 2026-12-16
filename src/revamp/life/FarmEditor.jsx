@@ -22,6 +22,7 @@ import {
   season,
 } from './gardens.js';
 import { BedTools, FruitTree, Gate, Nectar, Rotation, SeedLabel } from './FieldTools.jsx';
+import { SeasonStation, SeedPicture } from './FarmRounds.jsx';
 import { axisType } from './fieldwork.js';
 import { Arabic, Pages, Pick, Search, matches } from './Common.jsx';
 import { Styles } from './RoomEditor.jsx';
@@ -91,6 +92,7 @@ function Catalogue({ farm, place, act, focusName, index }) {
               const crop = seedBank[name];
               return (
                 <button key={name} onClick={() => act({ type: 'put', name })}>
+                  {crop && <SeedPicture name={name} />}
                   {name}
                   {crop && <SeedLabel {...{ farm, place, index, name }} />}
                 </button>
@@ -154,6 +156,7 @@ function FarmBuilding({ farm, place, index, cell, act, navigate, change }) {
           Collect {goods(cell)} × {cell.output}
         </button>
       )}
+      <SeasonStation {...{ farm, place, index, cell, act }} />
       {animal && (
         <>
           <p>

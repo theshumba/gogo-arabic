@@ -197,6 +197,8 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
       if (chosen) noteHarvest({ place, index, name: chosen.crop || goods(chosen), batch: true });
     } else if (a.type === 'care' && cell && (ready(cell) || cell.output)) {
       noteHarvest({ place, index, name: cell.crop || goods(cell) });
+    } else if (a.type === 'singleLot') {
+      noteHarvest({ place, index, name: 'Honey' });
     } else if (['move', 'clear', 'put', 'day'].includes(a.type)) noteHarvest(null);
     undo(household.book);
     household.change('farm', next);
@@ -210,7 +212,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     household.change('town', speak({ ...town, id: person.id }));
     notify('Spoke to ' + person.name + '. The visit also counts in Town square.');
   }
-  function enterDoor(area, site) {
+  function enterDoor(area, site, batch = null) {
     const d = planFor(farm, area, site);
     if (!d) return;
     stopWord();
@@ -218,7 +220,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     setPlace(area);
     select(site);
     const address = area + ':' + site + ':' + d.item;
-    setDoor({ area, site, item: d.item, address, startAt: positions.current[address] ?? 8 });
+    setDoor({ area, site, batch, item: d.item, address, startAt: positions.current[address] ?? 8 });
     rememberDoor(null);
     setWalking(true);
     setMode('play');
@@ -445,7 +447,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const mapped = outdoors(place) && place !== 'Wilds' && !walking && !photo;
   const mapBoard = (scene) =>
     mapped ? (
-      <FieldTools {...props} view={fieldView}>
+      <FieldTools {...props} enterDoor={enterDoor} view={fieldView}>
         {scene}
       </FieldTools>
     ) : (
@@ -516,6 +518,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
         {inside ? (
           <AddressVisit
             key={viewKey}
+            batch={door.batch}
             startAt={door.startAt}
             remember={(i) => {
               positions.current[door.address] = i;

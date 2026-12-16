@@ -1129,3 +1129,25 @@
 .hs-page .hs-active-round > section:first-child {
   display: none;
 }
+
+.hs-page .hs-basket .hs-row > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.hs-basket :is(small, strong) {
+  display: block;
+}
+.hs-page .hs-basket label {
+  grid-template-columns: auto minmax(0, 1fr);
+}
+.hs-page .hs-round-card {
+  grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+}
+.hs-page .hs-round-card :is(strong, p) {
+  grid-column: 1 / -1;
+}
+@media (min-width: 701px) {
+  .hs-field:has(.hs-basket, .hs-round-card) .hs-scene {
+    width: min(100%, max(245px, 100dvh - 605px));
+  }
+}

@@ -14,6 +14,10 @@ export function watering(grid, i) {
     shade = false,
     barrel = false;
   for (const [k, b] of Object.entries(grid)) {
+    if (b.item === 'Irrigation' && b.cross) {
+      if (line(+k, i, 'column')) column = true;
+      if (line(+k, i, 'row')) row = true;
+    }
     if (b.item === 'Irrigation' && line(+k, i, b.axis)) {
       if (b.axis === 'column') column = true;
       else row = true;
@@ -75,7 +79,7 @@ export function addHoney(c, origin, amount) {
   return n;
 }
 export function pestRisk(b, i, day, state) {
-  if (state.protectedBed || b.screen) return false;
+  if (state.protectedBed || b.screen || state.guard) return false;
   return (day + i) % 9 === 0 || (!state.shaded && (day + i) % 3 === 0);
 }
 // One fruiting branch can be trained across the frame. A different variety

@@ -68,3 +68,22 @@ nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/life/annex.test.js
 ```
 
 For the disposable playthrough, run `nice -n 15 node scripts/revamp/life/addresses-play.mjs` with the muted Firefox slot and the studio preview server on port 3153.
+
+# A morning on the farm
+
+Homestead opens on Kitchen beds. Morning round lists the plots that need attention on all four fields. Press any job to go to it. Harvest basket follows the latest 120 lots left in this household's pantry. Each label belongs to a real picked quantity and disappears as the pantry runs down. Buying more at a shop does not add a picking.
+
+Start a named tomato on plot 9. It sits in reach of the channel and glasshouse. On the next rainy day, fit the night blanket for faster growth and let a rain barrel fill. Use stored rain to run a channel in two directions for a single rest. Compost travels along the selected line. It never goes onto a bed twice on the same day through the channels. Uncut lavender and herb borders protect adjacent crops from new pests. A crop can earn a seasonal soil improvement once. Spring favours pulses, summer favours mulch, autumn favours a compost station next door and winter favours glass.
+
+In the grove, choose between thinning and letting all the fruit set. One selected fruit stays on the tree until picked. The surplus from that first rest becomes compost. In the bee garden, leave the chosen flower uncut, choose a matching seasonal nectar for an extra comb and jar different flowers separately. Wax is based on the change in remaining combs so splitting a harvest cannot multiply the wax. At the ranch, cut grass for stored hay or leave it for grazing. Grain and carrot make a mix. Groom animals at a shelter and feed the mix for an extra yield if a trough is available. All timings and feed portions are game rules.
+
+Take one tomato from Harvest basket to the named buyer. The label help uses the existing word records. An incorrect label keeps your food. The matching label sells one portion at the price shown. Each type of shop buys one sample each household day. A market is a fallback for any produce. These visits leave story and language scores alone.
+
+The original plant drawings, the licensed crop atlas, and the existing ranch animal sprites all use the 16px grid. Crop families and varieties share art. Only the named crop records, never colours or growth frames, count as crops. The seasonal comparisons show the previous and new boards with the same plantings. Summer examples add staged output, tending and a resting patch.
+
+```sh
+GOGO_ESTATE_PROOF=/tmp/houseproof/working nice -n 15 node scripts/revamp/life/working-study.mjs
+nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/life/seasons.test.js --maxWorkers=1
+```
+
+With the muted Firefox slot and dedicated preview on 3153, run `nice -n 15 node scripts/revamp/life/season-play.mjs`.

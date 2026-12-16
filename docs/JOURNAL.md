@@ -3556,4 +3556,10 @@ Khadija first used the word for behind at the spring. Much later on the farm the
 
 There is more work in the next field. The birds fear a coat that Dawud wants back. Now the player can lend the field a different coat, yellow patch and all, or hang three bright strips on the post.
 
-Where the story stands, the first five cases at the farm can be opened at their own objects and each decision leaves a trace. All twenty pictures have been drawn. The new readings are drafts.
+### 388. Whose honey is that?
+
+In the bee garden a jar now keeps the flower that fed the bees. When the clover crop is ready, you can take one jar to a working neighbour. In the village you can match a tomato label, try again if the first label was wrong and see which harvest left your basket.
+
+The orchard changes through four seasons. The kitchen beds, hives and grazing each have work of their own. A morning round points to places where your attention will make a difference. The animals are the same ones Melusi wanted to keep.
+
+Where the story stands, crop names, quality, place and day travel with up to 120 recent lots still in the pantry. Other stock stays usable. The work is in the local game.
