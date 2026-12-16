@@ -3814,4 +3814,8 @@ All 64 two-speaker subjects are in the local Conversations list. The game asks f
 
 Pages build efecabad came from local 7b74758a, the last checkpoint with all the petitions. It brings the complete Coast set, the 20 visiting notes, two new collections of evening stories and the first 120 subjects in Conversations. The library now lets you send 987 reports on the ordinary route. Fifteen parts of the game plus the new Conversations room open in the public game. The offline copy has 1,731 files, 32,044,259 bytes and 543 registered V4 takes. A separate offline start opened the last gate and the long table. A damaged local pack was rejected.
 
-Where the story stands, the newer set of talks, the twenty new Palace pictures and the first Palace investigations are ahead of the public game. No time estimate from the lists has been counted as a learner result.
+### 437. The little star on the footrest
+
+Sadiqa's new visitor chose the door step so her feet would touch the ground. A drawing made before the council chair arrived explains what went missing. The first five Palace files also involve two sisters, a spreading stain, two people who are both first and a misnamed family painting. The seat fits beside the door clear of the ladder. The other changes stay on a desk, on the dry edge by the fountain, beside the register and at the bottom of a frame.
+
+Where the story stands, 145 of the 160 listed cases are on the branch alongside the seven letters for Mum. The Palace pictures share their colours with the manuscript but they have their own courtyard light.

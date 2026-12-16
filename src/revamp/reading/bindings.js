@@ -1,3 +1,4 @@
+import { palaceFiles } from './cases/palaceFiles.js';
 import { coastFiles } from './cases/coastFiles.js';
 import { mountainFiles } from './cases/mountainFiles.js';
 import { campFiles } from './cases/campFiles.js';
@@ -31,6 +32,7 @@ export const records = [
   ...campFiles,
   ...mountainFiles,
   ...coastFiles,
+  ...palaceFiles,
 ];
 export const books = [...first, ...records.map(docket)];
 export const index = new Map(books.map((b) => [b.id, b]));
