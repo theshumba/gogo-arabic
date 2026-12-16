@@ -262,7 +262,9 @@ export function Compose({ page, change, style, onStyle }) {
           />
           <div className="rr-row">
             <small>
-              {l.distinction ? 'Mark the person in the verb.' : 'Short vowels are optional.'}
+              {l.distinction
+                ? l.distinction.prompt || 'Mark the person in the verb.'
+                : 'Short vowels are optional.'}
             </small>
             <Button flat onClick={() => toggle(!keys)}>
               {keys ? 'Hide keys' : 'Arabic keys'}

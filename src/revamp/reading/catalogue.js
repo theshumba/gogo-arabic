@@ -1,3 +1,4 @@
+import { library3 } from './cases/library3.js';
 import { library2 } from './cases/library2.js';
 import { library1 } from './cases/library1.js';
 import { roadCases } from './cases/roadCases.js';
@@ -7,7 +8,15 @@ import { oven } from './cases/oven.js';
 import { investigation } from './paper.js';
 import { first, records as cases, books as records } from './bindings.js';
 export { unlocked, area } from './bindings.js';
-const texts = { ...oven, ...stalls, ...register, ...roadCases, ...library1, ...library2 };
+const texts = {
+  ...oven,
+  ...stalls,
+  ...register,
+  ...roadCases,
+  ...library1,
+  ...library2,
+  ...library3,
+};
 export const books = [...first, ...cases.map((c) => investigation(c, texts[c.id]))];
 export const index = new Map(books.map((b) => [b.id, b]));
 // Every signal that can restore a paper on Continue must have a real text.

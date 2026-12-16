@@ -30,12 +30,16 @@ export function match(answer, expected) {
   return 'letters';
 }
 export function resultFor(l, answer) {
-  const entries = [l.report.ar, ...(l.forms || [])].map((text) => match(answer, text));
+  const models = [l.report.ar, ...(l.forms || [])];
+  const entries = models.map((text) => match(answer, text));
   const result = ['exact', 'letters', 'empty', 'marks', 'words'].find((r) => entries.includes(r));
   if (l.distinction && result === 'letters') {
-    const i = canonical(l.report.ar).split(' ').indexOf(canonical(l.distinction.word));
-    const ending = Array.from(canonical(l.distinction.word)).at(-1);
-    if (!canonical(answer).split(' ')[i]?.endsWith(ending)) return 'distinction';
+    const { word, at = -1 } = l.distinction;
+    const pos = canonical(models[entries.indexOf(result)]).split(' ').indexOf(canonical(word));
+    const expected = letters(word).at(at)?.[1];
+    const actual = letters(canonical(answer).split(' ')[pos] || '').at(at)?.[1];
+    if (!expected || !actual || ![...expected].every((mark) => actual.includes(mark)))
+      return 'distinction';
   }
   return result;
 }

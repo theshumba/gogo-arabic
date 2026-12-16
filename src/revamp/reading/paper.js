@@ -1,3 +1,4 @@
+import { vowels } from './cases/vowels.js';
 import { mix } from '../study/text.js';
 // Original written adaptations, pending language review. No line here licenses
 // a recording. An instruction after the bar always belongs to the whole line.
@@ -104,7 +105,7 @@ export function investigation(
       const [message, meaning, ...alternates] = report.split('|');
       if (!meaning || alternates.some((form) => !form.trim()))
         throw Error(source + ' report ' + (i + 1));
-      return letter(
+      const entry = letter(
         twist,
         name,
         to,
@@ -119,6 +120,8 @@ export function investigation(
         end,
         alternates
       );
+      const distinction = vowels[source]?.[i];
+      return distinction ? { ...entry, distinction } : entry;
     });
   if (sheets.length !== 8) throw Error(source + ' needs its eighth document');
   return file(id, world, title, subject, scene, brief, sheets, decision, options, {

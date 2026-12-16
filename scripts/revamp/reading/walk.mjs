@@ -144,6 +144,26 @@ try {
         await snap('teachers');
         await one('Close').tap();
         await visit(b, true);
+      } else if (b.id === 'doorWord') {
+        await one(/Open first/).tap();
+        await one(/^Next note/).tap();
+        await one('Show meanings').tap();
+        await snap('three-meanings');
+        await page.locator('[data-pick="1"]').tap();
+        await page.locator('.rr-mistake').waitFor();
+        await page.locator('[data-pick="0"]').tap();
+        const textbox = page.getByRole('textbox', { name: 'Your message' });
+        await textbox.fill('هذا سجل البر');
+        await one('Deliver message').tap();
+        const help = page.locator('.rr-mistake');
+        await help.waitFor();
+        assert.match(await help.innerText(), /mark on ba/i);
+        await snap('missing-vowel');
+        await textbox.fill('هذا سجل البُر');
+        await one('Deliver message').tap();
+        await one('Next message').waitFor();
+        await snap('right-vowel');
+        await one('Next message').tap();
       } else {
         await one(/Open first/).tap();
         await one(/^Next note/).waitFor();

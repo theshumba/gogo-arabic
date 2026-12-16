@@ -233,3 +233,20 @@ it('keeps each choice on its own street, including when the save is taken home',
     });
   }
 });
+
+it('asks for the internal vowel that distinguishes grain, land and kindness', () => {
+  const casebook = books.find((b) => b.id === 'doorWord');
+  const first = casebook.letters[0],
+    road = casebook.letters[4];
+  expect(resultFor(first, 'هذا سجل البر')).toBe('distinction');
+  expect(resultFor(first, 'هذا سجل البرِّ')).toBe('distinction');
+  expect(resultFor(first, 'هذا سجل البِر')).toBe('marks');
+  expect(resultFor(first, 'هذا سجل البُر')).toBe('letters');
+  expect(resultFor(road, 'وصل القمح عن طريق البَر')).toBe('letters');
+  expect(resultFor(road, 'وصل القمح عن طريق البُر')).toBe('marks');
+  for (const line of [first, road]) {
+    const words = trayFor(line).filter((w) => canonical(w, false) === 'البر');
+    expect(words.length).toBe(3);
+    expect(new Set(words).size).toBe(3);
+  }
+});

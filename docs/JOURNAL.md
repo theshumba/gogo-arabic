@@ -3456,4 +3456,10 @@ The lesson by the door at the Library used to ask a reader to be quiet. Now a bo
 
 A parcel mattered in much the same way. A word on a label told Amal what to carry. At the harbour six markets joined twenty-four counters into a district. A home greeting could get a story out of a family before the work began. The weaving yard, the fountain and the other four stops each had a different task. On the way out, the worn stones on a short turn offered a choice between a quick route and an easier one.
 
-Where the story stands, the fitting bench has seventy separate drawings and eight sorts of active effect. A device can be maintained and improved without putting a cost on accessibility. A local journey completed the six workshops, including a return to an unfinished order. Controller input was simulated. The later paving and greeting changes have yet to make that full journey.
+### 371. The curve over the letter
+
+On the door of the records room was a word with three readings. A reader who remembered the old gifts could make it kindness. A clerk expecting sacks of wheat would put a small curve over the letter ba. Later, on the road, the same letters had to mean dry land. In most messages the game accepts a line without its vowel marks. Here the painter had to know which word the reader meant. The word tray now carries the other readings beside the one the painter needs.
+
+A timing question on the roof, a parcel for two houses with the same name and three endings to an unfinished story led to Rima’s tea table. A cup had taken a worker’s name off the pay register. To put it back, the reader had to discover who took the key, how long the second shift was and what the four on the slip actually measured. A receipt deep in an apron could prevent a second payment.
+
+Where the story stands, all fifteen Library papers open at their own objects in the local game. A quiet journey through the vowel room tried the wrong reading, sent a message without the crucial mark, supplied just that mark and got through to the next note. These written scenes still need language review.
