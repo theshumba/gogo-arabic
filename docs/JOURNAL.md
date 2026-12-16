@@ -3866,4 +3866,10 @@ A guest arrives after everybody has sat down. A player who helps him find the ri
 
 These are the first seventeen subjects from the eighth list. The writing room remembers the parts the player chose, even across a journey copy. A paragraph in their own words goes only into a copy they choose to download. It never goes into a game save.
 
-Where the story stands, the writing room has 64 of the 792 proposed steps. The Arabic is a draft and the time to write it is still unknown.
+### 449. What came back through the letter box
+
+A choice made far away can turn up on a postcard. The player can now settle a case in all eight worlds. In the Palace, another person has heard what that player asked at the harbour. There are forty chances for a message to travel this way. Only one version of each can come back.
+
+The public game reached c574949e. A fresh visit with the network turned off recovered the journey, the long table and the palace gate from 1,731 stored files. The journey can stay when the download goes. The walk through the public build now returns to All papers before leaving a finished file.
+
+Where the story stands, the public game has 160 cases and Mum’s file, 120 evenings, 248 subjects of conversation and 256 requests at work. The long shelf and the writing press are still local.

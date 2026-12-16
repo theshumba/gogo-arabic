@@ -277,6 +277,7 @@ try {
         await page.getByText('The garden is empty').first().waitFor();
         await page.waitForTimeout(350);
         await shot('late-invite');
+        await btn('All papers');
       }
       if (label === 'Evening stories') {
         await btn('Sit with Jaddah');
