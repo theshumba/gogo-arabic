@@ -3382,4 +3382,10 @@ Opening the first sky had been waiting on the whole walking engine, the kitchens
 
 The next build starts the same sky with a script of about 215 kilobytes. It fetches the walking game under the opening and the larger activities as they are needed. The complete offline download still includes them all. A traveller can back out while a room opens. A failed transfer has a way back and a retry. The save checks for a paper and the memories left by it have their own small record, independent of the longer writing.
 
-Where the story stands, these are file sizes in a local build. The earlier game is still live. The two new tests cover a slow arrival, leaving, reopening and an interrupted transfer.
+### 359. At arm’s length
+
+One customer had been right to ask what was in the jar. At street scale Hassan’s stall could show a shelf of honey. It could not show a stone on one pan of his little scales. The next sixteen Oasis cases got closer. Six loaves fit on each shelf. A wet sandal has lost its partner. A chalkboard carries five crossings in a row beside an account that says the pupil came every day.
+
+The earlier picture of the soap and the new plates went side by side before they joined the reading room’s drawing tools. Each mark on the paper means one message has actually gone. The wax tells which ending was kept, never which answer to choose.
+
+Where the story stands, the sixteen pictures have a place in the reading room. Their letters still have to reach the desk.

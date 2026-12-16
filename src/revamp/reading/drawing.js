@@ -1,3 +1,4 @@
+import { plates, drawEvidence } from '../art/files/oasis.js';
 // Original 192 x 64 linocut for the top of a file. Everything sits on one
 // of three ground lines. Keep the graphic separate from the answer order.
 const palette = {
@@ -34,6 +35,7 @@ const palette = {
   paper: '#fff3d5',
 };
 export function drawFile(paint, scene = 'ladder', turn = 0, chosen = null) {
+  if (Object.prototype.hasOwnProperty.call(plates,scene)) return drawEvidence(paint, scene, null, turn, chosen);
   const R = (x, y, w, h, c) => paint(x | 0, y | 0, w | 0, h | 0, palette[c]);
   const L = (x, y, dx, dy, n, c, w = 1, h = 1) => {
     for (let i = 0; i < n; i++) R(x + i * dx, y + i * dy, w, h, c);
