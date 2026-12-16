@@ -3226,4 +3226,12 @@ A freight order names the cargo in Arabic. Choose the buoy, mind the stream and 
 
 At the beacons the new Team arena runs alongside the relay. Draft a side, rule out a rival, decide whether to hold or take a crossing and keep enough stamina to help a teammate. Seasons, saved matches and local replays work without another player. The 200 athletes have different combinations of four skills from 18 moves and a role passive. The 100 courses share a three lane pitch. Everything runs against local opponents.
 
-Where the story stands, both trips keep their progress on the existing journey. The seasonal route and arena rules passed 28 focused checks. No account or server is involved.
+### 337. A year away
+
+Coming back to a list of a hundred late words can wait. If you have left home once and been away at least six hours, Mum keeps a place beside the basket. Carry on goes straight back to the same square. A saved activity or an unfinished trial goes first. You can always find The way home in the menu.
+
+Fatima offers a few words you actually learned, from your first days, about a month before you left and the last thing you practised. Adil gets a detail wrong and you can put him right. He remembers it himself if you would rather listen. Hassan knows who took the other half. The thread shows the promises in this save. A year away in two disposable profiles left the review record and the place intact.
+
+Mum’s good morning is the original V4 clip matched to her own words. Switching away from the game quiets the speech and scenery. A microphone recording and the private replay stop too. The Firefox playthroughs now route their own sound to silence even when the Mac is playing something else. They still read actual playback and failure events.
+
+Where the story stands, the new build has an entrance back from a long break. The road still needs the longer promises in RETURN and a way to pack the whole game to take offline.

@@ -4,6 +4,8 @@ import {join} from 'node:path';
 import {homedir} from 'node:os';
 import {csv} from '../../../src/revamp/expedition/routes.js';
 import {chart} from '../../../src/revamp/beacons/match.js';
+const release=process.env.GOGO_BUILD||'';
+if (!/^[a-f0-9]{7,40}$/.test(release)) throw new Error('Set GOGO_BUILD to the published game revision.');
 const dest=join(homedir(),'Desktop','GoGo-Arabic-December.html');
 const img=path=>'data:image/png;base64,'+readFileSync(path+'.png').toString('base64');
 const compare=[
@@ -13,13 +15,18 @@ const compare=[
 ];
 const places=[
  ['room','Wake up','Take the stairs and speak to Mum. Leave the knot for Sakina or inspect it at home.'],
+ ['long-table','Sit at the long table','Choose your own starting point. Listen, read or put the letters back in their places.'],
+ ['The-way-home','When you come back','Mum has kept a place for you. Follow the knots in the basket or correct Adil’s memory.'],
  ['walking','Tend the garden','After Mum gives you the errand, open Homestead and choose Walk. Tap twice on a plot to use it.'],
  ['Town-square','An evening in town','Meet a neighbour, bring a gift or take a photograph.'],
+ ['shop','A shop of your own','On the Town square screen choose My shop. Set out a tray and help the customer find the right label.'],
  ['Field-guide','By the water','Pick a fishing spot. Change the bait and keep a record of your finds.'],
+ ['wildlife','Three signs in the grass','Follow a real animal’s tracks. Keep a picture or help a ranger on the trail.'],
  ['paddock','The reed house','Under Field guide, choose Paddock. Refresh the pool and feed the ducks.'],
  ['paths','Cross the islands','Open Expeditions and choose Explore on foot. Follow a path to a marker.'],
  ['chamber-2','The great wheel','Open Cisterns. Step on the Arabic sign matching the word and guard just as the water rises.'],
  ['relay','The beacon run','Take a lane, recover stamina and reach two towers first.'],
+ ['arena','A side of your own','Visit Team arena in Beacon trials. Draft a team, hold the crossing and keep a replay.'],
  ['Careers','A shift in town','Choose a background and use the words you know to fill an order.'],
  ['Letters','A stamp for the first letter','Pass the village trial. Your reply can change a later letter.']
 ];
@@ -39,7 +46,7 @@ p{color:var(--soft);margin:.25em 0 1em}section{scroll-margin-top:115px}
 dialog{background:var(--night);border:0;max-width:98vw;max-height:98vh;padding:6px}dialog img{max-height:86vh;object-fit:contain;cursor:zoom-out}dialog::backdrop{background:var(--night)}dialog button{float:right;margin-bottom:8px}
 @media(max-width:640px){nav{gap:10px}nav strong{display:none}nav a:first-of-type{margin:0}main{gap:20px}}
 </style>
-<nav><strong>GoGo Arabic · December</strong><a href="#places">Places</a><a href="#light">Old and new</a><a class="play" href="https://theshumba.github.io/gogo-arabic/play/?v=e3970216">Play</a></nav>
+<nav><strong>GoGo Arabic · December</strong><a href="#places">Places</a><a href="#light">Old and new</a><a class="play" href="https://theshumba.github.io/gogo-arabic/play/?v=${release.slice(0,8)}">Play</a></nav>
 <section id="places"><h1>The empty basket</h1><p>Choose a picture to see it at full size. These are Firefox captures from a disposable save. Later screens use simulated progress.</p>
 <main>${places.map(([file,title,text])=>'<figure><img loading="lazy" tabindex="0" alt="'+title+'" src="'+img('/tmp/gogo-release-'+file)+'"><figcaption><h3>'+title+'</h3><p>'+text+'</p></figcaption></figure>').join('')}</main></section>
 <footer>Download the game tables ${link('300-worlds',csv('worlds'))} ${link('1280-biomes',csv('biomes'))} ${link('24-types',chart.map(r=>r.join(',')).join('\n'))}</footer>

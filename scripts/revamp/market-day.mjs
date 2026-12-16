@@ -1,5 +1,5 @@
 // A shopkeeper's first day. No account or real profile.
-import { firefox } from 'playwright';
+import { firefox } from './silent-firefox.mjs';
 import { mkdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
 const root = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131/play';

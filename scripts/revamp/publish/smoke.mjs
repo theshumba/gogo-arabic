@@ -1,6 +1,6 @@
 // A fresh Firefox context, never a player's save. Pass the release directory or --live.
 import { enter, initial, tick, warning } from '../../../src/revamp/vault/engine.js';
-import { firefox } from 'playwright';
+import { firefox } from '../silent-firefox.mjs';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import assert from 'node:assert/strict';
@@ -70,6 +70,7 @@ try {
     await page.locator('canvas').first().waitFor();
     await page.waitForTimeout(900);
     for (const label of [
+      'The way home',
       'The long table',
       'Cisterns',
       'Homestead',
@@ -152,7 +153,7 @@ try {
       if (label === 'Homestead') {
         await btn(/^Walk$/);
         await page.keyboard.press('ArrowRight');
-        await page.waitForTimeout(350);
+        await page.getByText(/Kitchen beds · Plot 3/).waitFor();
         await shot('walking');
       }
       if (label === 'Expeditions') {
@@ -172,6 +173,14 @@ try {
         await shot('paddock');
       }
       if (label === 'Beacon trials') {
+        await btn('Team arena');
+        await btn('Start arena');
+        await page.locator('.ba-field').waitFor();
+        await page.waitForTimeout(520);
+        await shot('arena');
+        await btn('Leave arena');
+        await btn('End match');
+        await btn(/^Beacon trials$/);
         await btn('Type chart');
         assert.equal(await page.locator('.relay-table tr').count(), 25);
         await btn(/^Back$/);

@@ -4,7 +4,7 @@
 // through the north gate and meet Omar at the standing stones.
 // The store is only read, never written, so this tests the promise: that a player can finish.
 // Run with the dev server up:  npx vite --port 3131  then  node scripts/revamp/play-opening.mjs
-import { firefox } from 'playwright';
+import { firefox } from './silent-firefox.mjs';
 import path from 'node:path';
 
 const BASE = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';

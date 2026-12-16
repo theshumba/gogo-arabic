@@ -1,5 +1,5 @@
 // Verify the player can change from listening to reading without gaining listening credit.
-import { firefox } from 'playwright';
+import { firefox } from './silent-firefox.mjs';
 import assert from 'node:assert/strict';
 const local = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
 const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale': '0.0' } });

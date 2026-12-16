@@ -1,5 +1,5 @@
 // Firefox on two disposable devices. Only game-generated files in memory.
-import { firefox } from 'playwright';
+import { firefox } from './silent-firefox.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const browser = await firefox.launch({ firefoxUserPrefs: { 'media.volume_scale': '0.0' } });

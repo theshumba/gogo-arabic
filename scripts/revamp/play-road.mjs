@@ -2,7 +2,7 @@
 // change, walk through the north gate, talk to Omar at the stones and try the road beyond.
 // Run with the dev server up:  npx vite --port 3131  then  node scripts/revamp/play-road.mjs
 // Screens go to docs/stills-revamp/png/play-road-*.png.
-import { firefox } from 'playwright';
+import { firefox } from './silent-firefox.mjs';
 import path from 'node:path';
 
 const BASE = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';

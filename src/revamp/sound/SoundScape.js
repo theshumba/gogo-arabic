@@ -27,13 +27,19 @@ export class SoundScape {
     this.loops = new Map();
     this.muted = false;
     try { this.muted = localStorage.getItem(MUTE_KEY) === '1'; } catch { /* default on */ }
+    this.background = false;
     Howler.mute(this.muted);
   }
 
   setMuted(muted) {
     this.muted = muted;
-    Howler.mute(muted);
+    Howler.mute(muted || this.background);
     try { localStorage.setItem(MUTE_KEY, muted ? '1' : '0'); } catch { /* not remembered */ }
+  }
+
+  setBackground(value) {
+    this.background = value;
+    Howler.mute(this.muted || value);
   }
 
   shot(name) {

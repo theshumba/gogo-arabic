@@ -54,7 +54,7 @@ export const stops = [
   ['chancery-court', "the runner's horse", 'nature', 'Visit the paddocks'],
   ['palace-gate', 'petition board', 'work', 'See who needs a hand'],
 ];
-const destinations = new Set(stops.map((s) => s[2]));
+const destinations = new Set(['homecoming', ...stops.map((s) => s[2])]);
 export function stopAt(place, object) {
   const row = stops.find(([p, o]) => place === p && object === o);
   if (!row) return undefined;

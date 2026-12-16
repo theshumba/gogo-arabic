@@ -11,11 +11,13 @@ function OwnVoice({ stopModel }) {
   const [live, set] = useState(false);
   const [url, change] = useState('');
   const [error, show] = useState('');
+  const replay = useRef(null);
   const device = useRef(null),
     source = useRef(null),
     mounted = useRef(false),
     pending = useRef(false);
   const cancel = () => {
+    replay.current?.pause();
     if (device.current?.state === 'recording') device.current.stop();
     device.current?.stream.getTracks().forEach((t) => t.stop());
   };
@@ -26,11 +28,13 @@ function OwnVoice({ stopModel }) {
     };
     document.addEventListener('visibilitychange', hidden);
     window.addEventListener('pagehide', cancel);
+    window.addEventListener('blur', cancel);
     return () => {
       mounted.current = false;
       cancel();
       document.removeEventListener('visibilitychange', hidden);
       window.removeEventListener('pagehide', cancel);
+      window.removeEventListener('blur', cancel);
       if (source.current) URL.revokeObjectURL(source.current);
     };
   }, []);
@@ -89,7 +93,7 @@ function OwnVoice({ stopModel }) {
         <button className="pbtn" onClick={live ? cancel : start}>
           {live ? 'Stop recording' : url ? 'Try recording again' : 'Record my reply'}
         </button>
-        {url && <audio src={url} controls onPlay={stopModel} />}
+        {url && <audio ref={replay} src={url} controls onPlay={stopModel} />}
       </div>
       {error && <p role="status">{error}</p>}
     </div>

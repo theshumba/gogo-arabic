@@ -4,7 +4,7 @@
 // through doors, pass each trial, take the master's challenge, then visit every place in the world and
 // tap every person and every thing to look at. Anything that cannot be reached or says nothing is a problem.
 // Run with the dev server up:  npx vite --port 3131  then  node scripts/revamp/play-world.mjs mountain
-import { firefox } from 'playwright';
+import { firefox } from './silent-firefox.mjs';
 import path from 'node:path';
 import { passTrials } from './trial-fixture.mjs';
 import { WORLDS, OASIS_AND_LIBRARY } from './worlds.mjs';

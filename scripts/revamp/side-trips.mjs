@@ -1,5 +1,5 @@
 // Firefox. Begin from an earned village save next to the pond. Visit, leave and resume through the controls.
-import { firefox } from 'playwright';
+import { firefox } from './silent-firefox.mjs';
 import assert from 'node:assert/strict';
 const root = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131/play';
 const out = process.env.GOGO_SHOTS || '/tmp/gogo-world';

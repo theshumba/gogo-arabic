@@ -2,6 +2,12 @@ import { generatedLine, generatedReplacement } from '../../services/elevenV4Audi
 
 const BASE = import.meta.env.BASE_URL;
 
+let background = false;
+export function speechInBackground(value) {
+  background = value;
+  if (value) stopWord();
+}
+
 let current = null;
 let generation = 0;
 export function quiet() {
@@ -14,7 +20,7 @@ export function quiet() {
 
 async function playFiles(files, token, track) {
   for (const file of files) {
-    if (token !== generation) return false;
+    if (background || token !== generation) return false;
     const audio = new Audio(file);
     current = audio;
     if (track) {
@@ -53,7 +59,7 @@ export function voiceFor(id, ar, speaker) {
 
 export async function playWord(id, ar, speaker, track) {
   stopWord();
-  if (quiet()) return false;
+  if (background || quiet()) return false;
   const token = generation;
   // Voice release policy: no development synthesiser or unregistered file fallback.
   const generated = voiceFor(id, ar, speaker);
@@ -64,7 +70,7 @@ export async function playWord(id, ar, speaker, track) {
 }
 
 export async function playPage(page) {
-  if (page.word || quiet()) return;
+  if (page.word || background || quiet()) return;
   const language = page.ar ? 'ar' : 'en';
   const text = page.ar || page.en;
   const clip = generatedLine(page.voiceSpeaker || page.who, language, text);

@@ -1,5 +1,5 @@
 // Run against localhost Vite. Every browser and save is disposable.
-import { firefox } from 'playwright';
+import { firefox } from './silent-firefox.mjs';
 import assert from 'node:assert/strict';
 import { mkdirSync } from 'node:fs';
 const out = process.env.GOGO_SHOTS || '/tmp/gogo-first-morning';

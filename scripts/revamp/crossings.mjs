@@ -1,5 +1,5 @@
 // Simulate earlier learning on one disposable save. Actually walk through each gate in Firefox.
-import { firefox } from 'playwright';
+import { firefox } from './silent-firefox.mjs';
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { WORLDS, OASIS_AND_LIBRARY } from './worlds.mjs';

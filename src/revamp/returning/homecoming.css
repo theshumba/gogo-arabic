@@ -1,0 +1,115 @@
+.door-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 24;
+  display: grid;
+  place-items: center;
+  touch-action: pan-y;
+  background: var(--surface-dim);
+  padding: 13px;
+}
+.door-veil .door-leaf {
+  width: min(570px, 100%);
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: auto;
+  overscroll-behavior: contain;
+  max-height: calc(100dvh - 30px);
+  padding: clamp(14px, 3vw, 26px);
+  font: clamp(15px, calc(16 * var(--t)), 22px)/1.45 var(--font-ui);
+}
+.door-leaf p {
+  margin: 10px 0;
+}
+.door-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.door-heading h2 {
+  font: inherit;
+  font-size: 1.35em;
+  margin: 0;
+}
+.door-heading img,
+.door-knots img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+.door-prompt {
+  padding: 12px 16px;
+  background: var(--surface-panel-light);
+  border-block: 2px solid var(--accent-dark);
+  margin-block: 14px;
+}
+.door-prompt p {
+  margin: 0;
+}
+.door-reading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.door-ar {
+  font: clamp(27px, calc(30 * var(--t)), 42px)/1.6 var(--font-ar);
+}
+.door-leaf button {
+  font: inherit;
+  cursor: pointer;
+  min-height: 44px;
+}
+.door-choice,
+.door-answers {
+  display: grid;
+  gap: 12px;
+  margin: 15px 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.door-leaf .pbtn {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 9px 12px 13px;
+  white-space: normal;
+}
+.door-choice .pbtn:first-child,
+.door-answers .pbtn:last-child,
+.door-choice .pbtn:last-child:nth-child(even) {
+  grid-column: 1/-1;
+}
+.door-answers {
+  grid-template-columns: repeat(auto-fit, minmax(min(126px, 100%), 1fr));
+}
+.door-leaf .door-hear {
+  color: var(--accent-dark);
+  font-size: 0.93em;
+  background: none;
+  text-decoration: underline;
+  border: 0;
+}
+.door-leaf button:is(:focus-visible, :hover) {
+  outline: 2px solid var(--accent-dark);
+  outline-offset: 3px;
+}
+.door-knots {
+  list-style: none;
+  padding: 0 0 0 12px;
+  border-left: 3px dotted var(--accent-dark);
+}
+.door-knots li {
+  display: flex;
+  align-items: start;
+  gap: 11px;
+}
+.door-knots p {
+  margin: 2px 0 17px;
+}
+@media (max-width: 365px) {
+  .door-choice {
+    grid-template-columns: 1fr;
+  }
+}

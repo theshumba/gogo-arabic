@@ -14,6 +14,7 @@ import { Moment } from './shell/Moment.jsx';
 import { PANELS, panelFor } from './shell/panels/index.js';
 import { loadTrailBonuses } from './nature/companion.js';
 import { stopAt, tripAvailable, rememberTrip, lastTrip } from './story/activities.js';
+import { readyForHome } from './returning/road.js';
 import { resumeTrial } from './story/resume.js';
 import { supperProgress } from './story/supper.js';
 import { nextMorning } from './story/morning.js';
@@ -27,10 +28,9 @@ import { SoundScape } from './sound/SoundScape.js';
 import { readPlace as readSavedPlace, writePlace, wipeSave, SEEN_KEY } from './shell/save.js';
 import { readLook, writeLook, lookById } from './shell/looks.js';
 import { useSettings, getSettings } from './shell/settings.js';
-import { stopWord } from './shell/sound.js';
+import { speechInBackground, stopWord } from './shell/sound.js';
 import './shell/revamp.css';
 
-const AWAY_MS = 6 * 60 * 60 * 1000;
 const readPlace = () => readSavedPlace(BUILT_PLACES, FIRST_PLACE);
 
 // Where the opening ends: the ways on into the rest of the Oasis, which are rebuilt next.
@@ -72,7 +72,6 @@ function World({ soundScape, playerRow, onQuit }) {
   const [panel, setPanel] = useState(null);
   const panelStack = useRef([]);
   const [entry, setEntry] = useState();
-  const [welcome, setWelcome] = useState(null);
   const due = openingDueWords(store.getState().opening || { words: {} });
   const words = useSyncExternalStore(subscribe, openingWords);
   const opening = useSyncExternalStore(subscribe, openingState);
@@ -117,7 +116,7 @@ function World({ soundScape, playerRow, onQuit }) {
   // Review cards (approved still 14): due words, asked the way they were learned.
   const startReview = useCallback(() => {
     const ids = openingDueWords(store.getState().opening).slice(0, 10);
-    setPanel(null); setWelcome(null);
+    setPanel(null);
     if (!ids.length) return;
     scene()?.freeze();
     setMoment({ steps: ids.map((id, i) => ({ kind: 'quiz', word: id, counter: `${i + 1} / ${ids.length}`, prompt: undefined })).concat([{ kind: 'line', en: 'Reviewed. These words come back just before you would forget them.' }]), at: Date.now() });
@@ -164,7 +163,6 @@ function World({ soundScape, playerRow, onQuit }) {
     }
     setEntry(target);
     rememberTrip(id,undefined,target,panelStack.current);
-    setWelcome(null);
     openPanel(id);
   }, [pages, panel, openPanel, entry]);
   const onSection = useCallback((name) => {
@@ -225,7 +223,6 @@ function World({ soundScape, playerRow, onQuit }) {
         const steps=resumeTrial(store.getState().opening?.trial);
         if(steps.length){
           scene()?.freeze();
-          setWelcome(null);
           rememberTrip(null);
           setMoment({steps,at:Date.now()});
           return;
@@ -233,23 +230,25 @@ function World({ soundScape, playerRow, onQuit }) {
         const previous = lastTrip(openingState(), panelFor);
         if (previous) {
           scene()?.freeze();
-          setWelcome(null);
           panelStack.current = previous.stack;
           setEntry(previous.entry);
           setPanel(previous.id);
+        } else if (readyForHome(openingState(),lastSeen,Date.now())) {
+          scene()?.freeze();
+          setPanel('homecoming');
         }
       },
       moved: (e) => writePlace(e.detail.id, e.detail.position),
     };
     Object.entries(listeners).forEach(([type, fn]) => events.addEventListener(type, fn));
     const saved = readPlace();
-    // Welcome back (approved still 15): after a long break, one small panel with what is waiting.
-    try {
-      const last = Number(localStorage.getItem(SEEN_KEY) || 0);
-      const waiting = openingDueWords(store.getState().opening || { words: {} }).length;
-      if (last && Date.now() - last > AWAY_MS && waiting) setWelcome({ waiting });
-      localStorage.setItem(SEEN_KEY, String(Date.now()));
-    } catch { /* first visit or storage blocked */ }
+    let lastSeen = 0;
+    try { lastSeen = Number(localStorage.getItem(SEEN_KEY) || 0); } catch { /* no history */ }
+    const rememberVisit = () => {
+      try { localStorage.setItem(SEEN_KEY, String(Date.now())); } catch { /* private visit */ }
+    };
+    window.addEventListener('pagehide', rememberVisit);
+    rememberVisit();
     const { reducedMotion } = getSettings();
     game.current = new Phaser.Game({
       type: Phaser.AUTO, parent: mount.current, backgroundColor: '#0e0a12', pixelArt: true, roundPixels: true,
@@ -272,6 +271,8 @@ function World({ soundScape, playerRow, onQuit }) {
     if (import.meta.env.DEV) window.__gogoRevamp = { scene: () => game.current?.scene.getScene('PlaceScene'), store };
     game.current.scene.add('PlaceScene', PlaceScene, true, { placeId: saved.id, position: saved.position, bus: events, playerRow, reducedMotion });
     return () => {
+      window.removeEventListener('pagehide', rememberVisit);
+      rememberVisit();
       unfollow();
       Object.entries(listeners).forEach(([type, fn]) => events.removeEventListener(type, fn));
       placeSound.stopAll();
@@ -309,12 +310,6 @@ function World({ soundScape, playerRow, onQuit }) {
       <Toast toast={toast} />
       {!pages && !moment && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady />}
       {pages && <TextBox pages={pages} onDone={close} onTrip={visit} />}
-      {welcome && !moment && !pages && !panel && (
-        <div className="welcome" role="dialog">
-          <p>Welcome back. {welcome.waiting} {welcome.waiting === 1 ? 'word is' : 'words are'} ready to review.</p>
-          <div className="wb-actions"><button type="button" className="btn btn-dark" onClick={startReview}>Review first</button><button type="button" className="btn" onClick={() => setWelcome(null)}>Carry on</button></div>
-        </div>
-      )}
       {moment && <Moment key={moment.at} steps={moment.steps} onDone={close} onTravel={followDoor} />}
       {panel === 'menu' && <PauseMenu items={menuItems} onPick={pick} onClose={closePanel}
         status={place && { supper:opening.facts?.delivered?supperProgress(opening.facts):null, next: nextMorning(opening,placeId.current), label: place.label, labelAr: place.labelAr, words: heard, due: due.length }} />}
@@ -344,6 +339,28 @@ export default function RevampWorld() {
     writeLook(id);
     setLook(id);
     setScreen('world');
+  }, []);
+  // The device preference remains unchanged when a player switches apps.
+  useEffect(() => {
+    const scape = sound.current;
+    const active = () => {
+      scape.setBackground(document.hidden);
+      speechInBackground(document.hidden);
+    };
+    const away = () => {
+      scape.setBackground(true);
+      speechInBackground(true);
+    };
+    active();
+    window.addEventListener('blur', away);
+    window.addEventListener('focus', active);
+    document.addEventListener('visibilitychange', active);
+    return () => {
+      window.removeEventListener('blur', away);
+      window.removeEventListener('focus', active);
+      document.removeEventListener('visibilitychange', active);
+      away();
+    };
   }, []);
   const toTitle = useCallback(() => setScreen('title'), []);
 
