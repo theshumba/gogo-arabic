@@ -19,6 +19,7 @@ export const portable = [
   'pages-seen',
   'post-v1',
   'beacons-v1',
+  'lantern-coast-v1',
   'careers-v1',
   'practice-v1',
   'expeditions-v1',
@@ -134,6 +135,16 @@ function checkField(key, value) {
   if (key === 'expeditions-v1')
     valid(record(data.visited) && record(data.done) && record(data.health));
   if (key === 'beacons-v1') valid(record(data.results) && Number.isInteger(data.runner));
+  if (key === 'lantern-coast-v1')
+    valid(
+      data.version === 1 &&
+        data.clubJoined === true &&
+        list(data.areas) &&
+        data.areas.length === 18 &&
+        list(data.picks) &&
+        data.picks.length === 5 &&
+        (data.active === null || record(data.active))
+    );
   if (key === 'journal-v1') readKnots(data);
   if (key === 'library-v1') restoreLog(data);
   if (key === 'vault-v1') valid(record(data.bests) && Number.isInteger(data.course));
@@ -186,8 +197,20 @@ async function digest(body) {
   const bytes = await crypto.subtle.digest('SHA-256', data);
   return Array.from(new Uint8Array(bytes), (x) => x.toString(16).padStart(2, '0')).join('');
 }
+// Keep the tactical simulation out of a beginner’s title screen. A coast
+// file still needs its full rules checked before it can replace another save.
+async function checkCrossing({ fields }) {
+  const raw = fields['lantern-coast-v1'];
+  if (raw == null) return;
+  const { readCoast } = await import('../beacons/straits/logbook.js');
+  valid(
+    !readCoast(0, 1, { getItem: () => raw }).failed,
+    'The Lantern Coast log is incomplete. Choose another journey file.'
+  );
+}
 export async function encode(save) {
   verify(save);
+  await checkCrossing(save);
   const body = JSON.stringify(save);
   const content = JSON.stringify({ journey: save, checksum: await digest(body) });
   valid(new TextEncoder().encode(content).length <= maxBytes, 'This save is too large to move.');
@@ -207,6 +230,7 @@ export async function decode(content) {
     parsed.checksum === (await digest(JSON.stringify(parsed.journey))),
     'The file changed or was damaged. Please use another copy.'
   );
+  await checkCrossing(save);
   return save;
 }
 function replaceFields(fields, storage) {

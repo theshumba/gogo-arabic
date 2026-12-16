@@ -95,3 +95,24 @@ it('recovers earlier fields if a storage quota is reached half way through loadi
   expect(dispatch).not.toHaveBeenCalled();
   expect(f).toEqual(expected);
 });
+it('brings a Lantern Coast crew home on the same beat and spots damaged crossing records', async () => {
+  const { register, join, launch } = await import('../beacons/straits/council.js');
+  const { advanceRun } = await import('../beacons/straits/contest.js');
+  const { saveCoast, readCoast, key: log } = await import('../beacons/straits/logbook.js');
+  const { o, storage } = fixture();
+  const state = launch(join(register(9, 3), 0, true), 'aid');
+  state.active = advanceRun(state.active, { guide: true });
+  expect(state.active.tick).toBeGreaterThan(0);
+  expect(saveCoast(state, storage)).toBe(true);
+  const original = snapshot(o, storage);
+  const next = fixture();
+  const before = snapshot(next.o, next.storage);
+  const archive = await decode(await encode(original));
+  restore(archive, before, () => {}, next.storage);
+  expect(readCoast(2, 1, next.storage)).toEqual({ state, failed: false });
+  restore(before, archive, () => {}, next.storage);
+  expect(next.f.has(log)).toBe(false);
+  state.active.crew[0].pos = -1;
+  storage.setItem(log, JSON.stringify(state));
+  await expect(encode(snapshot(o, storage))).rejects.toThrow(/Lantern Coast/);
+});

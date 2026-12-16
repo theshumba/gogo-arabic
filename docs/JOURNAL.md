@@ -3468,4 +3468,8 @@ It was possible to take a ferry out to a post and come back without asking what 
 
 Four clubs contest the eighteen districts. The council can ask for a season of service and leave competition for territory switched off. A captain can take a small crew on a rescue, enter the cup with seven other crews, or see how quickly one person can make the rounds. The other fixtures in the cup are simulated locally. Nobody needs an account.
 
-Where the story stands, the three crossings and the eighteen deliveries have been played locally in quiet Firefox. The radio draws from existing vowelled words, with the combinations still awaiting language review. The club journal, letters and the season all belong to the same private save.
+### 373. Take the crossing with you
+
+The Lantern Coast log was separate from the old races. That helped somebody who wanted to go back to a familiar trial, but it also meant a traveller carrying a copy of the journey to another browser would leave their crew behind. The shelf now packs both records. The full rules of the crossing are loaded when the traveller moves a coastal log, so an ordinary trip to the bakery need not load the competition.
+
+Where the story stands, a local file moved a crew mid-run, kept its position and could be replaced by an earlier journey without a coastal log. A copy with a runner outside the course was refused. Sound choices remain on the device.
