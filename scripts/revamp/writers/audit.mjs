@@ -1,7 +1,11 @@
 // Local review of topic IDs, numbers of pages and draft Arabic. This does
 // not import any part of the proposed writing into the game.
 import assert from 'node:assert/strict';
+import { requests } from '../../../src/revamp/writers/returnNotes.js';
+import { eveningSlips } from '../../../src/revamp/writers/memorySlips.js';
+import { dirname, join } from 'node:path';
 import { readFileSync } from 'node:fs';
+import { proofs } from '../../../src/revamp/writers/proofs.js';
 import { WORDS } from '../../../src/data/opening/learning.js';
 import { cuts } from '../../../src/revamp/writers/cuts.js';
 import { works, catalogue } from '../../../src/revamp/writers/cases.js';
@@ -17,10 +21,20 @@ const source = new Map(
   })
 );
 assert.equal(source.size, 220);
+const story = readFileSync(join(dirname(path), '11-List-1-story.tsv'), 'utf8')
+  .split(/\r?\n/u)
+  .filter((row) => row.startsWith('MUM-'))
+  .map((row) => row.split('\t').slice(0, 2));
+assert.equal(story.length, 48);
+assert.deepEqual(
+  eveningSlips.map((r) => [r.id, r.world]),
+  story
+);
 assert.equal(works.length, catalogue.size);
 assert.equal(ideas.length, [...source.keys()].filter((k) => k.startsWith('KIND-')).length);
 assert.equal(jobs.length, [...source.keys()].filter((k) => k.startsWith('STEP-')).length);
-let linked = 0;
+let linked = 0,
+  liveProofs = 0;
 const all = [],
   stats = {};
 for (const w of works) {
@@ -29,6 +43,41 @@ for (const w of works) {
   assert.equal(item.world, w.world, w.id);
   assert.equal(item.n, w.pages.length, w.id);
   stats[w.form] = (stats[w.form] || 0) + w.pages.length;
+  if (w.form === 'project') {
+    const r = requests[w.id];
+    assert(r, w.id);
+    assert.equal(r.rows.length, 2);
+    for (const [page] of [...r.options, r.from]) assert(w.finalPages.includes(page + 1), w.id);
+    for (const item of r.rows) {
+      assert(
+        r.options[item.answer] &&
+          item.clue &&
+          item.reaction &&
+          item.question.ar &&
+          item.question.tr &&
+          item.question.en,
+        w.id
+      );
+      all.push({ id: w.id, text: item.question.ar });
+    }
+  }
+  if (w.form === 'project' && w.id !== 'PRO-01') {
+    assert.equal(w.finalPages[0], 18);
+    assert.equal(w.finalPages.at(-1), 17);
+    assert(!w.finalPages.includes(7));
+    for (const a of [0, 1])
+      for (const b of [0, 1]) {
+        const page = proofs(
+          w,
+          w.pages[18],
+          w.pages.map(() => [a, b]),
+          18
+        );
+        assert(page.cut.sample);
+        assert.equal(new Set(page.cut.rows.map((r) => r.ar)).size, 4);
+      }
+    liveProofs++;
+  }
   for (const [i, p] of w.pages.entries()) {
     const id = w.id + '/' + i;
     if (p.cut) {
@@ -67,7 +116,10 @@ console.log({
   subjects: works.length,
   steps: stats,
   available: Object.values(stats).reduce((x, y) => x + y, 0),
-  additionalTasks: Object.keys(cuts).length,
+  additionalTasks: Object.keys(cuts).length + liveProofs,
+  liveProofs,
+  readerQuestions: Object.keys(requests).length * 2,
+  eveningSlips: eveningSlips.length,
   planned: [...source.values()].reduce((a, b) => a + b.n, 0),
   draftLines: all.length,
   different: new Set(all.map((q) => q.text)).size,

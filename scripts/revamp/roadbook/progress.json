@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-16T22:46:22Z",
+  "stamp": "2026-12-16T22:48:50Z",
   "release": "9ce08193",
   "next": ["2026-12-16T23:05:00Z", "2026-12-17T00:35:00Z"],
-  "note": "Dima has a book with eight long chapters and a shorter story about getting lost. Keep the pages separate or read a chapter straight through, with a ribbon to mark the spot.",
+  "note": "All twelve projects are in the writing room. Follow the thread of one of Mum’s 48 memories, choose a line to keep and make a paragraph of your own. There are seven more plays to bring across.",
   "recent": "Choose The long shelf or Writing room after Mum’s first errand. Meet Tasnim at the lesson board. Follow the new evening stories in Mountain and on the Coast.",
-  "headline": "A night copying by hand",
+  "headline": "A letter from Mum",
   "writing": [
     ["Story scenes", 2, 2, 182, "Sentences and Faris’s account. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -13,17 +13,17 @@
     ["Books and circles", 49, 63, 176, "Sixty-two books, including a short edition, and one short circle built. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
-    ["Writing projects", 151, 174, 192, "Books, visitors, issues, commissions and plays."],
+    ["Writing projects", 151, 185, 192, "Books, visitors, issues, commissions and plays."],
     ["Inquiries", 40, 120, 192, "Language patterns, hearings and six-part investigations."]
   ],
   "trail": [
+    ["2026-12-16T22:46:22Z", "9ce08193", "A night copying by hand", "Dima has a book with eight long chapters and a shorter story about getting lost. Keep the pages separate or read a chapter straight through, with a ribbon to mark the spot.", 35, 1420, 1254],
     ["2026-12-16T22:46:01Z", "9ce08193", "Twenty-four nights at one well", "Jaddah’s first serial remembers a choice from every night. At six-night intervals, put the story together again. The longer first night has a bookmark of its own.", 35, 1418, 1254],
     ["2026-12-16T22:44:28Z", "9ce08193", "The printer’s last page", "All 120 school puzzles are in the local build. The last story begins with the vowel marks hidden. Bring them back if needed and find the one thing left off the packing list. Hearings and long investigations are still to come.", 35, 1417, 1254],
     ["2026-12-16T22:28:18Z", "9ce08193", "A baker with a stopped clock", "The cart is coming and the first loaf has only just gone in. Two notes tell you what to do next. At Tasnim’s desk you can now open 100 language puzzles, including the six questions about a jug.", 35, 1397, 1254],
     ["2026-12-16T22:20:52Z", "9ce08193", "A hidden book at the mountain", "All sixty books in the first three reading grades have reached their intended reading lengths. Dima also has a shorter reading circle. Open a drawer to look for one of her hidden books.", 35, 1377, 1254],
     ["2026-12-16T22:19:14Z", "9ce08193", "Twenty-four evenings after you get home", "All 216 individual evening stories have short playable drafts. Return with the bound book to find Home’s letters and little things that have changed around the house. The longer serials are next.", 35, 1370, 1254],
-    ["2026-12-16T22:13:14Z", "9ce08193", "Five spaces on the harbour board", "Put the notices in order. A rule, advice and permission each need a different place. Open any finished puzzle to reread the slips you sorted, with their meanings.", 35, 1346, 1254],
-    ["2026-12-16T22:00:54Z", "9ce08193", "The ribbon that came up short", "A tailor keeps a measuring ribbon that gives the wrong answer. Find the three red stitches and who put them there. Tasnim now has 66 puzzles with 396 sentences to write.", 35, 1332, 1254]
+    ["2026-12-16T22:13:14Z", "9ce08193", "Five spaces on the harbour board", "Put the notices in order. A rule, advice and permission each need a different place. Open any finished puzzle to reread the slips you sorted, with their meanings.", 35, 1346, 1254]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "steps": [

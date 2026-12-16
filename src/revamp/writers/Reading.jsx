@@ -1,10 +1,12 @@
 import { useRef, useState } from 'react';
-import { Button, Dispatch, Language } from './Writing.jsx';
+import { Button, Dispatch, Language, MemoryMargin } from './Writing.jsx';
 import { homeShelf, pairPages, firstPages } from './bindings.js';
 import { linesOn, partLabel, ideas } from './forms.js';
 import { issues } from './clippings.js';
 import { keptVisits, recallVisit, transcript } from './encounters.js';
+import { wordInventory, roleName } from './proofs.js';
 import { tokens } from './forms.js';
+import { readerQuestion } from './returnNotes.js';
 import { checkText } from './studio.js';
 import { noteKey } from './studio.js';
 const paperTitles = {
@@ -17,17 +19,27 @@ const paperTitles = {
 export const actionFor = (w) => paperTitles[w.form];
 function Play({ v, help, notes, point }) {
   const [cue, reveal] = useState(0);
-  const [tryIt, ask] = useState(false);
+  const [part, ask] = useState(-1);
   const [miss, say] = useState(false);
   const [answer, cast] = useState(false);
   const { book: w, f } = v;
   const index = Math.floor(cue / 2),
     line = cue % 2;
-  const p = w.pages[index],
-    pair = f.bound[index];
+  const scenes = w.finalPages || w.pages.map((_, i) => i + 1);
+  const no = scenes[index],
+    p = w.pages[no - 1],
+    pair = f.bound[no - 1];
+  const roles = w.voices || ['The cue', 'The answer'];
+  const who = roleName(w, no, line) || roles[line];
+  const tryIt = roles[part] === who;
+  function take(k) {
+    ask(part === k ? -1 : k);
+    cast(false);
+    say(false);
+  }
   const speaker = linesOn(p, pair)[line];
-  const privateLine = notes[noteKey(w, index)];
-  const end = cue === 2 * w.pages.length - 1;
+  const privateLine = notes[noteKey(w, no - 1)];
+  const end = cue === 2 * scenes.length - 1;
   const first = useRef(null);
   function move(next) {
     const i = Math.floor(next / 2);
@@ -43,19 +55,21 @@ function Play({ v, help, notes, point }) {
         Scene {index + 1} · {p.title}
       </strong>
       <div className="wl-row">
-        <Button
-          aria-pressed={tryIt}
-          onClick={() => {
-            ask(!tryIt);
-            say(false);
-          }}
-        >
-          {tryIt ? 'Let the actors speak' : 'Take the second part'}
-        </Button>
+        {[0, 1].map((k) => (
+          <Button key={k} aria-pressed={part === k} data-take={k} onClick={() => take(k)}>
+            {part === k
+              ? 'Let the actors speak'
+              : w.voices
+                ? 'Play ' + roles[k].toLowerCase()
+                : k
+                  ? 'Take the second part'
+                  : 'Take the first part'}
+          </Button>
+        ))}
       </div>
       {line === 1 && (
         <div className="wl-inset">
-          <small>The cue</small>
+          <small>{roleName(w, no, 0) || 'The cue'}</small>
           <Language text={linesOn(p, pair)[0]} help={help} />
           {privateLine && (
             <p className="wl-note" dir="auto">
@@ -64,11 +78,17 @@ function Play({ v, help, notes, point }) {
           )}
         </div>
       )}
-      {line === 1 && tryIt && !answer ? (
+      {tryIt && !answer ? (
         <>
-          <p>Give the reply you kept in rehearsal.</p>
-          {p.parts[1].map((row, k) => (
-            <Button key={k} data-actor={k} onClick={() => (k === pair[1] ? cast(true) : say(true))}>
+          <p>
+            {who} · {line ? 'Give the reply' : 'Start with the line'} you kept in rehearsal.
+          </p>
+          {p.parts[line].map((row, k) => (
+            <Button
+              key={k}
+              data-actor={k}
+              onClick={() => (k === pair[line] ? cast(true) : say(true))}
+            >
               <Language text={row} help={help} />
             </Button>
           ))}
@@ -81,11 +101,11 @@ function Play({ v, help, notes, point }) {
         </>
       ) : (
         <>
-          <small>{line ? 'The answer' : 'The cue'}</small>
+          <small>{who}</small>
           <Language text={speaker} help={help} />
           <div className="wl-reply">{speaker.response}</div>
           {end ? (
-            <strong>Curtain · All {w.pages.length} scenes performed</strong>
+            <strong>Curtain · All {scenes.length} scenes performed</strong>
           ) : (
             <Button first main data-cue={cue} onClick={() => move(cue + 1)}>
               {line ? 'Next scene' : 'Give the answer'}
@@ -101,9 +121,9 @@ function Play({ v, help, notes, point }) {
           value={index}
           onChange={(e) => move(Number(e.target.value) * 2)}
         >
-          {w.pages.map((p, j) => (
+          {scenes.map((n, j) => (
             <option value={j} key={j}>
-              {j + 1}. {p.title}
+              {j + 1}. {w.pages[n - 1].title}
             </option>
           ))}
         </select>
@@ -364,6 +384,131 @@ function LoosePages({ s, v, allowed, help, gather, act }) {
     </details>
   );
 }
+function Drafts({ v, help }) {
+  const { book: w, f } = v;
+  return (
+    <details data-opening-proof>
+      <summary>How my opening changed</summary>
+      {[6, 17].map((i, k) => (
+        <section className={k ? 'wl-reply' : 'wl-inset'} key={i}>
+          <small>
+            {k ? 'Reading copy' : 'First attempt'} · {w.pages[i].title}
+          </small>
+          {linesOn(w.pages[i], f.bound[i]).map((a, j) => (
+            <div key={j}>
+              <Language text={a} help={help} />
+              <small>{a.response}</small>
+            </div>
+          ))}
+        </section>
+      ))}
+    </details>
+  );
+}
+function ReaderReply({ v, help, act }) {
+  const [chosen, pick] = useState(null);
+  const [typing, type] = useState(false);
+  const [attempt, write] = useState('');
+  const [miss, say] = useState(false);
+  const r = readerQuestion(v.book, v.f.bound);
+  if (!r) return null;
+  const answer = r.choices[r.answer];
+  const done = chosen === r.answer;
+  return (
+    <details className="wl-inset" data-reader-question>
+      <summary>{r.person} has a question</summary>
+      <small>Your closing page</small>
+      <Language text={r.echo} help={help} />
+      <div className="wl-reply">
+        <small>{r.person}</small>
+        <Language text={r.question} help={help} />
+      </div>
+      {done ? (
+        <div data-answer-given role="status" className="wl-paper">
+          <Language text={answer} help={help} />
+          <p>{r.reaction}</p>
+          <Button
+            onClick={() => {
+              pick(null);
+              write('');
+              say(false);
+            }}
+          >
+            Try it again
+          </Button>
+          <Button onClick={() => act('read', 16)}>Revisit my ending</Button>
+        </div>
+      ) : (
+        <>
+          <strong>Answer with a line from your book.</strong>
+          <small role="status">
+            {miss || chosen !== null ? r.clue : 'Your answer stays in this room.'}
+          </small>
+          <Button aria-pressed={typing} onClick={() => type(!typing)}>
+            {typing ? 'Look at my lines' : 'Write from memory'}
+          </Button>
+          {typing ? (
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (checkText(attempt, tokens(answer.ar)) === -1) pick(r.answer);
+                else say(true);
+              }}
+            >
+              <label>
+                My line
+                <input
+                  type="text"
+                  autoComplete="off"
+                  spellCheck={false}
+                  dir="rtl"
+                  lang="ar"
+                  maxLength={320}
+                  value={attempt}
+                  onChange={(e) => {
+                    write(e.target.value);
+                    say(false);
+                  }}
+                />
+              </label>
+              {miss && (
+                <small role="status">
+                  Try the words as they appear in your book. You can leave off the vowel marks.
+                </small>
+              )}
+              <Button type="submit">Answer the reader</Button>
+            </form>
+          ) : (
+            r.choices.map((row, i) => (
+              <Button key={row.ar} data-cite={i} onClick={() => pick(i)}>
+                <Language text={row} help={help} />
+              </Button>
+            ))
+          )}
+        </>
+      )}
+    </details>
+  );
+}
+function ReadingWords({ v }) {
+  const inventory = wordInventory(v.book, v.f.bound);
+  return (
+    <details className="wl-inset" data-pebbles={inventory.size}>
+      <summary>{inventory.size} of 20 word forms · Show my counters</summary>
+      <p>
+        Count the guided story on its own. The endings change who owns the book. See how often each
+        form appears.
+      </p>
+      <div lang="ar" dir="rtl" className="kt-ar">
+        {[...inventory].map(([word, n]) => (
+          <span style={{ display: 'inline-block', marginInlineEnd: '.7em' }} key={word}>
+            {word} <small>×{n}</small>
+          </span>
+        ))}
+      </div>
+    </details>
+  );
+}
 function PrintedWork({ v, help, notes, reverse, reorder, ...props }) {
   const { book: w, f } = v;
   const cut = w.finalPages;
@@ -389,6 +534,10 @@ function PrintedWork({ v, help, notes, reverse, reorder, ...props }) {
           Contents.
         </p>
       )}
+      {w.finalPages && <Drafts v={v} help={help} />}
+      {w.form === 'project' && <ReaderReply v={v} help={help} act={props.act} />}
+      {w.id === 'PRO-08' && <ReadingWords v={v} />}
+      {w.id === 'PRO-12' && <MemoryMargin v={v} notes={notes} help={help} edit={props.edit} full />}
       {order.map((j) => {
         const p = w.pages[j],
           row = linesOn(p, f.bound[j]),
@@ -410,12 +559,14 @@ function PrintedWork({ v, help, notes, reverse, reorder, ...props }) {
               />
             ) : (
               <>
+                {w.voices && <small data-voice>{roleName(w, j + 1, 0)}</small>}
                 <Language text={row[0]} help={help} />
                 {extra && (
                   <p className="wl-note" dir="auto">
                     {extra}
                   </p>
                 )}
+                {w.voices && <small data-voice>{roleName(w, j + 1, 1)}</small>}
                 <Language text={row[1]} help={help} />
               </>
             )}
@@ -428,13 +579,30 @@ function PrintedWork({ v, help, notes, reverse, reorder, ...props }) {
 export function Reading({ point, ...props }) {
   const { v, show, help } = props;
   const [reverse, reorder] = useState(false);
-  const playing = v.book.form === 'play';
+  const [onStage, perform] = useState(false);
+  const canPerform = v.book.form === 'project' && !!v.book.voices;
+  const playing = v.book.form === 'play' || (canPerform && onStage);
   return (
     <div className="wl-paper" data-finished={v.book.form}>
       <small>
         {playing ? 'Performance' : 'Reading copy'} · {v.book.world}
       </small>
       <h3>{v.book.title}</h3>
+      {canPerform && (
+        <Button
+          data-short-play
+          onClick={() => {
+            point(0);
+            perform(!onStage);
+          }}
+        >
+          {onStage
+            ? 'Back to the reading copy'
+            : v.book.id === 'PRO-08'
+              ? 'Read with a partner'
+              : 'Perform in the square'}
+        </Button>
+      )}
       {playing ? (
         <Play {...props} point={point} />
       ) : v.book.form === 'visitor' ? (

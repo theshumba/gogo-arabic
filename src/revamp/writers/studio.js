@@ -4,6 +4,7 @@ import { proofCount } from './cuts.js';
 import { WORLDS, isReached } from '../atlas.js';
 import { canonical, mix } from '../study/text.js';
 import { catalogue, works } from './cases.js';
+import { proofs } from './proofs.js';
 import { firstPages } from './bindings.js';
 import { printedLines } from './clippings.js';
 import { tokens, linesOn, partLabel } from './forms.js';
@@ -26,8 +27,10 @@ export function openTo(w, opening, placeId) {
   const f = opening.facts;
   if (w.id === 'BOK-01') return true;
   if (w.form === 'book') return !!(f.bindersPassed || f.libraryMasterPassed || f.boundManuscript);
-  if (w.id === 'PRO-12') return !!f.boundManuscript;
+  if (w.id === 'PRO-12') return !!(f.boundManuscript && f.heardMumRoad);
   const destination = place(w);
+  if (w.requires && !f.boundManuscript && !f[w.requires] && !f[destination?.master.fact])
+    return false;
   return (
     !!destination &&
     !!(isReached(destination, opening, placeId) || f[destination.master.fact] || f.boundManuscript)
@@ -57,7 +60,7 @@ function consistent(tiles, words) {
 // The critic insists both parts of this player's review are repeated.
 // A revision of that review will also change the two recall targets.
 function pageAt(w, bound, i) {
-  const page = w.pages[i];
+  const page = proofs(w, w.pages[i], bound, i);
   if (w.id !== 'NEW-46' || i !== 1 || !bound[0]) return page;
   const [good, bad] = bound[0];
   const [praise, criticism] = w.pages[0].parts;

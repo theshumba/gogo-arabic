@@ -1,6 +1,7 @@
 import { it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { render, cleanup, fireEvent, screen } from '@testing-library/react';
 import Writers from './Writers.jsx';
+import { eveningSlips } from './memorySlips.js';
 import { read, view, key } from './studio.js';
 import { writeSettings, reloadSettings } from '../shell/settings.js';
 vi.mock('./Room.jsx', () => ({ Room: () => null }));
@@ -93,6 +94,62 @@ it('recasts the second actor using the player’s own rehearsal through a whole 
   expect(now().i).toBe(19);
   tap('Return to pages');
   expect(screen.queryByText(/All 20 scenes performed/)).toBeNull();
+});
+it('can play either part of the short street play and see only ten selected scenes', () => {
+  const id = 'PRO-11',
+    book = {
+      v: 1,
+      work: id,
+      mode: 'read',
+      cursor: 19,
+      files: { [id]: { bound: Array.from({ length: 20 }, () => [0, 1]) } },
+    };
+  localStorage.setItem(key, JSON.stringify(book));
+  render(
+    <Writers opening={{ facts: { errand: true, boundManuscript: true } }} onClose={() => {}} />
+  );
+  tap('Read the finished copy');
+  tap('Perform in the square');
+  expect(screen.getByLabelText('Choose scene').options).toHaveLength(10);
+  tap('Play the caller');
+  at('actor', 1);
+  expect(screen.getByText(/That line was in the first draft/)).toBeTruthy();
+  at('actor', 0);
+  tap('Play the porter');
+  at('cue', 0);
+  at('actor', 1);
+  at('cue', 1);
+  tap('Back to the reading copy');
+  expect(screen.queryByLabelText('Choose scene')).toBeNull();
+  expect(read().state).toEqual(book);
+});
+it('quotes a memory without putting prose in saved progress and warns on close', () => {
+  const id = 'PRO-12',
+    book = {
+      v: 1,
+      work: id,
+      mode: 'read',
+      cursor: 19,
+      files: { [id]: { bound: Array.from({ length: 20 }, () => [0, 1]) } },
+    };
+  localStorage.setItem(key, JSON.stringify(book));
+  const close = vi.fn();
+  render(
+    <Writers
+      opening={{ facts: { errand: true, boundManuscript: true, heardMumRoad: true } }}
+      onClose={close}
+    />
+  );
+  tap('Read the finished copy');
+  fireEvent.click(screen.getByText('Mum’s 48 evenings'));
+  fireEvent.change(screen.getByLabelText('Choose a bundle'), { target: { value: '7' } });
+  tap('Earlier');
+  at('memory', 'MUM-PAL-6');
+  expect(screen.getByText('«' + eveningSlips.at(-1).ar + '»', { selector: 'p' })).toBeTruthy();
+  expect(read().state).toEqual(book);
+  tap('Close');
+  expect(close).not.toHaveBeenCalled();
+  tap('Stay in the room');
 });
 it('retains the first editorial choice midway through cutting the draft by one third', () => {
   const id = 'PRO-01';

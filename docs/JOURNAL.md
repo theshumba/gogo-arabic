@@ -4014,4 +4014,10 @@ For someone reading on a small phone, a whole chapter can now unroll on one scre
 
 An evening story can last one night or twenty-four. The little harbour now follows both lists. A whole serial needs a full set of nights before it moves Amal along the writing route. The library’s longer books are opened from their individual files as well.
 
-Where the story stands, the harbour shows 1,420 adapted subjects, including the first complete run at the well and both books in the new section of the library.
+### 474. Mum’s chair
+
+A letter in the writing room has forty-eight memories to choose from. Look for one to take to the desk. Start with a sentence from it and see what it brings back. There is a copy to take home, with the player’s writing kept out of the shared save.
+
+Twelve projects have twenty steps apiece, with two short performances and questions for a reader.
+
+Where the story stands, 185 of the 192 works are in the writing room. Seven plays remain.

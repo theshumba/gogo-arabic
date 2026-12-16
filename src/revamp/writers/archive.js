@@ -3,7 +3,7 @@ export const key = 'gogo-revamp:writers-v1';
 const shelves = {
   BOK: [24, 8],
   PLA: [1, 20],
-  PRO: [1, 20],
+  PRO: [12, 20],
   'STR-OAS': [12, 1],
   'STR-LIB': [12, 1],
   'STR-MKT': [12, 1],

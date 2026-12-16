@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { roleName } from './proofs.js';
 import { clipping } from './clippings.js';
 import { Line } from '../thread/Reading.jsx';
 import { WORDS } from '../../data/opening/learning.js';
@@ -242,6 +243,20 @@ function SortCopy({ v, act, help }) {
           </Button>
         )
       )}
+      {c.sample && (
+        <details data-press-slips>
+          <summary>Read my saved pages</summary>
+          {c.sample.map((item, index) => (
+            <div className="wl-inset" key={index}>
+              <small>
+                {index === 3 ? 'First draft · ' : ''}
+                {item.title}
+              </small>
+              <Language text={item.text} help={help} />
+            </div>
+          ))}
+        </details>
+      )}
       {v.book.id === 'NEW-46' && v.recall && (
         <details>
           <summary>Look back at my first review</summary>
@@ -268,7 +283,9 @@ function Pair({ v, act, help }) {
   const { pair, page, selected, book, i } = v,
     j = pair.length;
   const two = book.form === 'book' && i === 6;
-  const start = two ? 'Your column' : book.form === 'play' ? 'Your cue' : 'Opening line';
+  const start =
+    roleName(book, i + 1, 0) ||
+    (two ? 'Your column' : book.form === 'play' ? 'Your cue' : 'Opening line');
   return (
     <>
       {(!page.answers || help) && <p>{page.context}</p>}
@@ -298,13 +315,14 @@ function Pair({ v, act, help }) {
         </div>
       )}
       <strong>
-        {j
-          ? two
-            ? 'Their column'
-            : book.form === 'play'
-              ? 'Your reply'
-              : 'Choose the last line'
-          : start}
+        {roleName(book, i + 1, j) ||
+          (j
+            ? two
+              ? 'Their column'
+              : book.form === 'play'
+                ? 'Your reply'
+                : 'Choose the last line'
+            : start)}
       </strong>
       {page.parts[j].map((a, index) => (
         <Button key={index} data-choice={index} first={!index} onClick={() => act('choose', index)}>
@@ -438,6 +456,7 @@ export function Printed({ v, help, note }) {
       <section>
         <Dispatch page={v.page} help={help} />
         {two && <strong>My account</strong>}
+        {roleName(book, i + 1, 0) && <small>{roleName(book, i + 1, 0)}</small>}
         <Language text={selected[0]} help={help} />
       </section>
       {note && (
@@ -447,17 +466,95 @@ export function Printed({ v, help, note }) {
       )}
       <section>
         {two && <strong>Their account</strong>}
+        {roleName(book, i + 1, 1) && <small>{roleName(book, i + 1, 1)}</small>}
         <Language text={selected[1]} help={help} />
       </section>
     </div>
   );
 }
-export function Personal({ v, notes, edit, copy }) {
+export function MemoryMargin({ v, notes, edit, help, full = false }) {
+  const w = v.book;
+  const [bundle, pick] = useState(0);
+  const [at, turn] = useState(0);
+  const pages = w.pages.flatMap((p, i) => (p.cut?.memory ? [i] : []));
+  const i = full ? pages[bundle] : v.i;
+  const key = noteKey(w, i);
+  const { world, rows } = w.pages[i].cut;
+  const slip = rows[at];
+  const quote = '«' + slip.ar + '»';
+  const saved = notes[key] || '';
+  const already = saved.includes(quote);
+  const value = saved + (saved && !saved.endsWith('\n') ? '\n' : '') + quote;
+  const room = value.length <= 8000;
+  function choose(n) {
+    pick(n);
+    turn(0);
+  }
+  return (
+    <details className="wl-inset" data-evenings>
+      <summary>{full ? 'Mum’s 48 evenings' : 'Mum’s six evenings · ' + world}</summary>
+      {full && (
+        <label>
+          Bundle
+          <select
+            data-nav
+            aria-label="Choose a bundle"
+            value={bundle}
+            onChange={(e) => choose(Number(e.target.value))}
+          >
+            {pages.map((j, k) => (
+              <option key={j} value={k}>
+                {w.pages[j].cut.world}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
+      <small>
+        From Mum · {world} · {at + 1} of 6
+      </small>
+      <Language text={slip} help={help} />
+      <div className="wl-row">
+        <Button onClick={() => turn((at + 5) % 6)}>Earlier</Button>
+        <Button onClick={() => turn((at + 1) % 6)}>Another evening</Button>
+        {full && <Button onClick={() => choose((bundle + 1) % pages.length)}>Next place</Button>}
+      </div>
+      <p>
+        You can quote Mum on “{w.pages[i].title}”. This adds the Arabic to your personal paragraph.
+        Download a copy to keep it when you leave.
+      </p>
+      <Button data-memory={slip.id} disabled={!room || already} onClick={() => edit(key, value)}>
+        {already
+          ? 'In my paragraph'
+          : room
+            ? 'Add this memory to my page'
+            : 'No room left in this paragraph'}
+      </Button>
+      {full && saved && (
+        <details>
+          <summary>Edit the paragraph</summary>
+          <textarea
+            value={saved}
+            dir="auto"
+            spellCheck={false}
+            autoComplete="off"
+            maxLength={8000}
+            rows="4"
+            aria-label="Edit this memory"
+            onChange={(e) => edit(key, e.target.value)}
+          />
+        </details>
+      )}
+    </details>
+  );
+}
+export function Personal({ v, notes, edit, copy, help }) {
   const key = noteKey(v.book, v.i);
   const shown = notes[key] || '';
   const [open, set] = useState(!!shown);
   return (
     <section className="wl-personal">
+      {v.page.cut?.memory && <MemoryMargin {...{ v, notes, edit, help }} />}
       <Button aria-expanded={open} onClick={() => set(!open)}>
         {open ? 'Fold my writing' : shown ? 'Edit my writing' : 'Add my own words'}
       </Button>

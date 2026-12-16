@@ -26,7 +26,7 @@ import {
 } from './studio.js';
 import './writers.css';
 
-function Shelf({ s, allowed, act, mine, query, setQuery }) {
+function Shelf({ s, allowed, act, mine, query, setQuery, returnHome }) {
   const [page, turn] = useState(0);
   const q = canonical(query.search.toLowerCase(), false);
   const filtered = works.filter((w) => allowed(w) && (!mine || started(s, w)));
@@ -133,6 +133,14 @@ function Shelf({ s, allowed, act, mine, query, setQuery }) {
           </span>
         </Button>
       ))}
+      {returnHome &&
+        !mine &&
+        (!query.kind || query.kind === 'project') &&
+        (!query.area || query.area === 'Home') && (
+          <p>
+            For one last commission, take your bound manuscript home and talk to Mum in the kitchen.
+          </p>
+        )}
       {shown.length === 0 && (
         <p>{filtered.length ? 'Nothing matches here.' : 'Your first page will appear here.'}</p>
       )}
@@ -563,6 +571,7 @@ export default function Writers({ opening, placeId, onClose }) {
                 {...props}
                 key={s.mode}
                 mine={s.mode === 'owned'}
+                returnHome={!!(opening?.facts?.boundManuscript && !opening?.facts?.heardMumRoad)}
                 query={query}
                 setQuery={setQuery}
               />

@@ -1,5 +1,5 @@
 // Quiet, disposable and local. The only seeded facts are a delivered errand
-// and fixture trials through Mountain to reach the Coast. The whole manuscript is made in the UI.
+// and the trial fixture up to the chosen desk. The final home project also sets the bound book and Mum's account. Every page is written in the UI.
 import assert from 'node:assert/strict';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -7,9 +7,12 @@ import { passTrials } from '../trial-fixture.mjs';
 import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
 import { firefox } from '../silent-firefox.mjs';
 import { key, isWriters } from '../../../src/revamp/writers/archive.js';
-import { initial, restore, view, total } from '../../../src/revamp/writers/studio.js';
+import { initial, restore, view, total, plainCopy } from '../../../src/revamp/writers/studio.js';
 import { pairPages } from '../../../src/revamp/writers/bindings.js';
 import { recallVisit, keptVisits } from '../../../src/revamp/writers/encounters.js';
+import { readerQuestion } from '../../../src/revamp/writers/returnNotes.js';
+import { roleName } from '../../../src/revamp/writers/proofs.js';
+import { eveningSlips } from '../../../src/revamp/writers/memorySlips.js';
 import { catalogue } from '../../../src/revamp/writers/cases.js';
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153';
 assert(['localhost', '127.0.0.1'].includes(new URL(base).hostname));
@@ -74,9 +77,16 @@ try {
       const trials = [
         ...OASIS_AND_LIBRARY,
         ...['market', 'farm', 'camp', 'mountain'].flatMap((k) => WORLDS[k].trials),
-        ...(port === 'palace' ? WORLDS.coast.trials : []),
+        ...(['palace', 'home', 'council'].includes(port) ? WORLDS.coast.trials : []),
+        ...(['home', 'council'].includes(port) ? WORLDS.palace.trials : []),
       ];
       assert.deepEqual(await passTrials(p, trials), []);
+      if (port === 'home')
+        await p.evaluate(async () => {
+          const { setOpeningFact } = await import('/src/store/slices/openingSlice.js');
+          window.__gogoRevamp.store.dispatch(setOpeningFact('boundManuscript'));
+          window.__gogoRevamp.store.dispatch(setOpeningFact('heardMumRoad'));
+        });
       assert(
         await p.evaluate(
           () => window.__gogoRevamp.store.getState().opening.facts.mountainMasterPassed
@@ -162,6 +172,152 @@ try {
     if (stop) return;
     await dot('publish');
     assert.equal((await model()).stage, 'read');
+  }
+  async function revisit(w, s) {
+    const folder = s.files[w.id];
+    const r = readerQuestion(w, folder.bound);
+    const box = p.locator('[data-reader-question]');
+    await box.locator('summary').tap();
+    assert.equal(await box.locator('.kt-ar').first().textContent(), r.echo.ar);
+    await dot('cite', (r.answer + 1) % 3);
+    assert.equal(await box.locator('[data-answer-given]').count(), 0);
+    if (w.id === 'PRO-03' || w.id === 'PRO-10') {
+      await tap('Write from memory');
+      const field = box.getByLabel('My line');
+      await field.fill('كتبت');
+      await field.press('Enter');
+      assert.equal(await box.locator('[data-answer-given]').count(), 0);
+      await field.fill(r.choices[r.answer].ar.replace(/[\u064b-\u0652\u0670]/gu, ''));
+      await field.press('Enter');
+    } else await dot('cite', r.answer);
+    assert.equal(
+      await box.locator('[data-answer-given] .kt-ar').textContent(),
+      r.choices[r.answer].ar
+    );
+    await box.locator('summary').tap();
+    if (w.voices) {
+      await dot('short-play');
+      const take = w.id === 'PRO-08' ? 0 : 1;
+      await dot('take', take);
+      for (let j = 0; j < w.finalPages.length * 2; j++) {
+        const page = w.finalPages[Math.floor(j / 2)];
+        const line = j % 2,
+          actor = roleName(w, page, line),
+          idx = folder.bound[page - 1][line];
+        assert.equal(await p.getByLabel('Choose scene').inputValue(), String(Math.floor(j / 2)));
+        if (w.voices[take] === actor) {
+          await dot('actor', 1 - idx);
+          assert(await p.getByText(/That line was in the first draft/).count());
+          if (w.id === 'PRO-11' && j === 1) await shot('the-chair');
+          await dot('actor', idx);
+        }
+        assert.equal(
+          await p.locator('.wl-paper .kt-ar').last().textContent(),
+          w.pages[page - 1].parts[line][idx].ar
+        );
+        if (j + 1 < w.finalPages.length * 2) await dot('cue', j);
+      }
+      assert.equal(
+        await p.getByText('Curtain · All ' + w.finalPages.length + ' scenes performed').count(),
+        1
+      );
+      await tap('Back to the reading copy');
+    }
+    if (w.id === 'PRO-12') {
+      const box = p.locator('[data-evenings]');
+      await box.locator('summary').first().tap();
+      for (let i = 0; i < 8; i++) {
+        await box.getByLabel('Choose a bundle').selectOption(String(i));
+        for (let j = 0; j < 6; j++) {
+          const item = eveningSlips[i * 6 + j];
+          assert.equal(await box.locator('.kt-ar').first().textContent(), item.ar);
+          assert.equal(await box.locator('[data-memory]').getAttribute('data-memory'), item.id);
+          await tap('Another evening');
+        }
+      }
+      await box.getByLabel('Choose a bundle').selectOption('6');
+      for (let k = 0; k < 3; k++) await tap('Another evening');
+      await dot('memory', 'MUM-CST-4');
+      assert.equal(await box.locator('[data-memory]').isDisabled(), true);
+      await shot('mums-letter');
+      assert.deepEqual(await get(), s);
+      const pending = p.waitForEvent('download');
+      await tap('Download reading copy (.txt)');
+      const printed = readFileSync(await (await pending).path(), 'utf8');
+      assert.equal(
+        printed,
+        plainCopy(
+          s,
+          { 'PRO-12/14': '«' + eveningSlips.find((r) => r.id === 'MUM-CST-4').ar + '»' },
+          true
+        )
+      );
+      await box.getByText('Edit the paragraph').tap();
+      await box.getByLabel('Edit this memory').fill('');
+    }
+    assert.deepEqual(await get(), s);
+  }
+  async function projectChecks() {
+    const projects = [...catalogue.values()].filter((w) => w.form === 'project');
+    const all = projects.some((w) => w.id === 'PRO-12');
+    await enter(all ? 'home' : 'council');
+    await open(projects[0].id);
+    for (const [i, w] of projects.entries()) {
+      if (i) {
+        await p.setViewportSize([small, phone, desktop][i % 3]);
+        await dot('next');
+        assert.equal((await model()).book.id, w.id);
+        await tap('Take the commission');
+      }
+      for (let j = 0; j < 20; j++) {
+        if (j) await dot('next');
+        const pic =
+          ([0, 8, 11].includes(i) && j === 12) ||
+          (i === 1 && j === 18) ||
+          (i === 5 && j === 4) ||
+          (i === 7 && j === 7);
+        await write({ pic: pic ? 'project-' + (i + 1) + '-' + (j + 1) : null });
+        if (j === 18 && i) assert.equal((await model()).page.cut.sample.length, 4);
+      }
+      await dot('performance');
+      const contents = await p
+        .locator('[data-leaf]')
+        .evaluateAll((rows) => rows.map((row) => Number(row.dataset.leaf) + 1));
+      assert.deepEqual(contents, w.finalPages);
+      if (w.voices) assert.equal(await p.locator('[data-voice]').count(), 2 * w.finalPages.length);
+      if (w.id === 'PRO-08') {
+        const box = p.locator('[data-pebbles]');
+        assert(Number(await box.getAttribute('data-pebbles')) <= 20);
+        await box.locator('summary').tap();
+        await shot('word-counters');
+        await box.locator('summary').tap();
+      }
+      await p.locator('[data-opening-proof] summary').tap();
+      const s = await get();
+      const work = s.files[w.id].bound;
+      const copies = await p.locator('[data-opening-proof] .kt-ar').allTextContents();
+      assert.deepEqual(
+        copies,
+        [6, 17].flatMap((j) => work[j].map((which, k) => w.pages[j].parts[k][which].ar))
+      );
+      if ([1, 3, 5, 7, 11].includes(i)) await shot('opening-' + (i + 1));
+      const pending = p.waitForEvent('download');
+      await tap('Download reading copy (.txt)');
+      const printed = readFileSync(await (await pending).path(), 'utf8');
+      assert.equal(printed, plainCopy(s, {}, true));
+      assert(!printed.includes(copies[0]));
+      await p.locator('[data-opening-proof] summary').tap();
+      await revisit(w, s);
+      await p.locator('.wl-right').getByRole('button', { name: 'Return to pages' }).tap();
+      console.log(w.id, 'printed and delivered');
+    }
+    assert.deepEqual(errors, []);
+    console.log(
+      projects.length,
+      'commissions,',
+      projects.length * 20,
+      'steps, reader replies, corrected openings, proof, partner reading, square performance, Mum’s evenings and clean downloads passed'
+    );
   }
   async function books() {
     await enter(true);
@@ -384,7 +540,8 @@ try {
     );
   }
   try {
-    if (process.env.GOGO_WRITER_BOOK === '1') await books();
+    if (process.env.GOGO_WRITER_PROJECT === '1') await projectChecks();
+    else if (process.env.GOGO_WRITER_BOOK === '1') await books();
     else if (process.env.GOGO_WRITER_VISIT === '1') await visits();
     else if (process.env.GOGO_WRITER_PRESS === '1') await press();
     else {
