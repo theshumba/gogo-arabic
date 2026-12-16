@@ -3234,4 +3234,10 @@ Fatima offers a few words you actually learned, from your first days, about a mo
 
 Mum’s good morning is the original V4 clip matched to her own words. Switching away from the game quiets the speech and scenery. A microphone recording and the private replay stop too. The Firefox playthroughs now route their own sound to silence even when the Mac is playing something else. They still read actual playback and failure events.
 
-Where the story stands, the new build has an entrance back from a long break. The road still needs the longer promises in RETURN and a way to pack the whole game to take offline.
+### 338. Flour already in the cupboard
+
+There is enough flour, oil and salt for a first meal. When the village mill sent two more sacks to a new household the morning count was five. The shop check was still expecting two. We now count the delivery against the actual starting supply. The sale, a mistaken label, the mill order, delivery, visit home and return to the stall all worked on phone and desktop.
+
+There are five rooms to arrange. The workshop has 156 furniture designs and 24 things to stand on them. Ten patterns and twenty finishes give 31,200 front views. A player can tend bees, visit the ranch or walk to fourteen foraging spots. The 440 crop names include cultivars. The kitchen has 81 household dishes, 1,104 seasonal pairings and 1,320 simpler preparations. A total of 1,185 ingredient lists differ before counting the simpler dishes. A cook can hang a ribbon for the daily contest. The word game at home has no entry fee and no stakes.
+
+Where the story stands, supplies are linked to a project at home. The next connection is to let a trade remember the work you did for yourself.

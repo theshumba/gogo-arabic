@@ -1,6 +1,7 @@
 import { expect, it } from 'vitest';
 import { neighbour, pathTo, doorstep, walkFrame, visit } from './walk.js';
 import { newFarm, step, loadFarm, saveFarm } from './farm.js';
+import { headerHeight } from './paint.js';
 import { spaces, arabic } from './catalog.js';
 import { WORDS } from '../../data/opening/learning.js';
 
@@ -22,7 +23,12 @@ it('walks every board without wrapping rows or clipping the character', () => {
             throw Error('Broken path');
           x += leg.dx;
           y += leg.dy;
-          if (x < 8 || x > cols * w - 8 || y < 24 || y > rows * h + (place === 'Home' ? 35 : 0))
+          if (
+            x < 8 ||
+            x > cols * w - 8 ||
+            y < headerHeight(place) + 24 ||
+            y > rows * h + headerHeight(place) - 2
+          )
             throw Error('Off board');
         }
         expect({ x, y }).toEqual(doorstep(place, to));

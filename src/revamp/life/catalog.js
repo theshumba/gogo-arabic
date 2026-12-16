@@ -1,5 +1,5 @@
-import {cookbook} from './cuisine.js';
-import {roomNames} from './furnishings.js';
+import { cookbook } from './cuisine.js';
+import { roomNames } from './furnishings.js';
 // Garden names include named cultivars and culinary types. Growth and prices are game rules.
 const groups = [
   [
@@ -88,16 +88,22 @@ export const crops = groups.flatMap(([family, row, days, methods, names], k) =>
 export const seedBank = Object.fromEntries(crops.map((c) => [c.name, c]));
 export const seasons = ['Spring', 'Summer', 'Autumn', 'Winter'];
 export const recipes = cookbook(crops);
-export const byRecipe = Object.fromEntries(recipes.map(r=>[r.name,r]));
+export const byRecipe = Object.fromEntries(recipes.map((r) => [r.name, r]));
 export * from './furnishings.js';
-export {materialPrices, pantryPrices} from './workshop.js';
+export { materialPrices, pantryPrices } from './workshop.js';
 export const fields = ['Garden', 'Home', 'Village', 'Town'];
-export const plots=['Garden','Orchards','Apiary','Pasture','Wilds'];
-export const plotLabels={Garden:'Kitchen beds',Orchards:'Fruit grove',Apiary:'Bee garden',Pasture:'Ranch',Wilds:'Foraging path'};
-export const outdoors=place=>plots.includes(place);
+export const plots = ['Garden', 'Orchards', 'Apiary', 'Pasture', 'Wilds'];
+export const plotLabels = {
+  Garden: 'Kitchen beds',
+  Orchards: 'Fruit grove',
+  Apiary: 'Bee garden',
+  Pasture: 'Ranch',
+  Wilds: 'Foraging path',
+};
+export const outdoors = (place) => plots.includes(place);
 export const spaces = {
-  ...Object.fromEntries(plots.map(place=>[place,[5,4,48,52]])),
-  ...Object.fromEntries(roomNames.map(place=>[place,[6,4,48,56]])),
+  ...Object.fromEntries(plots.map((place) => [place, [5, 4, 48, 52]])),
+  ...Object.fromEntries(roomNames.map((place) => [place, [6, 4, 48, 56]])),
   Village: [4, 3, 96, 96],
   Town: [5, 4, 96, 96],
 };
@@ -135,8 +141,18 @@ export const facilities = [
   'Irrigation',
   'Greenhouse',
   'Compost bin',
-  'Garden flowers','Rose bed','Sunflowers','Lavender border','Clover patch',
-  'Water trough','Shelter','Pasture grass','Worm bed','Rain barrel','Shade net','Herb border',
+  'Garden flowers',
+  'Rose bed',
+  'Sunflowers',
+  'Lavender border',
+  'Clover patch',
+  'Water trough',
+  'Shelter',
+  'Pasture grass',
+  'Worm bed',
+  'Rain barrel',
+  'Shade net',
+  'Herb border',
 ];
 export const arabic = {
   Carrot: 'jazar',

@@ -1,0 +1,560 @@
+import { useState } from 'react';
+import { cuisines, sequence } from './cuisine.js';
+import {
+  cookbookList,
+  recipeCost,
+  kitchenRound,
+  tryCard,
+  isAvailable,
+  completeRound,
+  counterPrice,
+  groceryPrices,
+  servingPlaces,
+} from './cooking.js';
+import { recipes, byRecipe, pantryPrices, seedBank, arabic } from './catalog.js';
+import { price } from './farm.js';
+import { entries, describe, covers } from './workshop.js';
+import { Arabic, Search, Pick, Tabs, Quantities, Pages, matches } from './Common.jsx';
+import { Pin } from './Project.jsx';
+import { MealArt } from './MealArt.jsx';
+
+const shelves = ['Cookbook', 'Pantry', 'Serve', 'Cook-off'];
+const filters = ['With main ingredient', 'Ready now', 'Favourites', 'New dishes', 'All recipes'];
+const shopping = ['Supplies', 'Crops', 'All groceries'];
+
+function Round({ recipe, finish, cancel, allowed, charge }) {
+  const [state, update] = useState(() => kitchenRound(recipe));
+  const done = completeRound(recipe, state);
+  const [show, help] = useState(false);
+  return (
+    <>
+      <MealArt recipe={recipe} stage={state.done.length} />
+      <div>
+        <small>
+          Kitchen round · {state.done.length} / {state.order.length}
+        </small>
+        <h3>{recipe.name}</h3>
+      </div>
+      <p>Choose the cooking steps in order. Your ingredients stay on the shelf until you finish.</p>
+      <progress aria-label="Cooking progress" value={state.done.length} max={state.order.length} />
+      {state.done.length > 0 && <p>{state.done.join(' · ')}</p>}
+      {!done && (
+        <div className="hs-recipes">
+          {state.options.map((card) => (
+            <button
+              key={card}
+              disabled={state.done.includes(card)}
+              onClick={() => update(tryCard(state, card))}
+            >
+              {card}
+            </button>
+          ))}
+        </div>
+      )}
+      <p role="status">
+        {state.hint ||
+          (done
+            ? 'Ready. Keep the scraps for compost.'
+            : show
+              ? 'Next · ' + state.order[state.done.length]
+              : 'Which step comes next?')}
+      </p>
+      <div className="hs-row">
+        {done ? (
+          <button className="hs-primary" disabled={!allowed} onClick={() => finish(state)}>
+            Finish dish{charge ? ' · ' + charge + ' coins' : ''}
+          </button>
+        ) : (
+          <button aria-pressed={show} onClick={() => help(!show)}>
+            {show ? 'Hide clue' : 'Show clue'}
+          </button>
+        )}
+        <button onClick={cancel}>Back to recipe</button>
+      </div>
+    </>
+  );
+}
+
+function RecipeCard({ farm, act, recipe, navigate, served }) {
+  const [round, play] = useState(false);
+  const [auto, setAuto] = useState(true);
+  const { short, charge, missing } = recipeCost(farm.crops, recipe);
+  const payable = charge === 0 || (auto && charge <= farm.coins);
+  const allowed = !short && payable;
+  const favourite = Boolean(farm.bookmarks[recipe.name]);
+  const finish = (game) => {
+    if (!allowed) return;
+    if (act({ type: 'cook', recipe, groceries: auto, round: game })) {
+      play(false);
+      served(recipe);
+    }
+  };
+  if (round)
+    return (
+      <Round
+        charge={charge}
+        recipe={recipe}
+        finish={finish}
+        cancel={() => play(false)}
+        allowed={allowed}
+      />
+    );
+  return (
+    <>
+      <div className="hs-feature hs-row">
+        <MealArt recipe={recipe} />
+        <div>
+          <small>
+            {recipe.source} · {recipe.method}
+          </small>
+          <h3>{recipe.name}</h3>
+          <p>
+            {farm.mastered[recipe.name]
+              ? 'Kitchen round complete'
+              : farm.found[recipe.name]
+                ? 'Cooked before'
+                : 'New to your kitchen'}
+          </p>
+          <button onClick={() => act({ type: 'bookmark', name: recipe.name })}>
+            {favourite ? 'Remove favourite' : 'Save favourite'}
+          </button>
+        </div>
+      </div>
+      <Arabic name={recipe.ingredient} />
+      <Quantities need={recipe.ingredients} stock={farm.crops} />
+      {charge > 0 && <Pin {...{ farm, act }} kind="dish" name={recipe.name} />}
+      <p>{sequence(recipe.method).join(' · ')}</p>
+      {short > 0 ? (
+        <p>
+          Bring {short} more {recipe.ingredient.toLowerCase()} to start.
+        </p>
+      ) : charge > 0 ? (
+        <div className="hs-form">
+          <button aria-pressed={auto} onClick={() => setAuto(!auto)}>
+            Buy missing sides · {charge} coins · {auto ? 'On' : 'Off'}
+          </button>
+          <small>
+            {describe(missing)}
+            {charge > farm.coins ? ' · Sell a harvest first.' : ''}
+          </small>
+        </div>
+      ) : (
+        <p>You have every ingredient.</p>
+      )}
+      <div className="hs-row">
+        {allowed ? (
+          <>
+            <button className="hs-primary" onClick={() => play(true)}>
+              Play kitchen round
+            </button>
+            <button onClick={() => finish(null)}>
+              Make now{charge ? ' · ' + charge + ' coins' : ''}
+            </button>
+          </>
+        ) : (
+          <>
+            <button onClick={() => navigate('Market', 'Buy', null, Object.keys(missing)[0])}>
+              Find groceries
+            </button>
+            {seedBank[Object.keys(missing)[0]] && (
+              <button onClick={() => navigate('Garden', 'Plant', null, Object.keys(missing)[0])}>
+                Grow it
+              </button>
+            )}
+          </>
+        )}
+      </div>
+    </>
+  );
+}
+
+function Cookbook({ farm, act, section, navigate, serve, focusName }) {
+  const [query, search] = useState(focusName || '');
+  const [filter, setFilter] = useState(
+    focusName || cuisines.includes(section) ? 'All recipes' : filters[0]
+  );
+  const [category, setCategory] = useState(cuisines.includes(section) ? section : 'All stations');
+  const [source, setSource] = useState('Whole book');
+  const [chosen, pick] = useState(byRecipe[focusName] || null);
+  const [finished, finish] = useState(null);
+  const filtered = cookbookList.filter((r) => {
+    if (category !== 'All stations' && r.category !== category) return false;
+    if (source !== 'Whole book' && source !== r.source) return false;
+    if (filter === filters[0] && !isAvailable(farm, r)) return false;
+    if (filter === filters[1] && !covers(farm.crops, r.ingredients)) return false;
+    if (filter === filters[2] && !farm.bookmarks[r.name]) return false;
+    if (filter === filters[3] && farm.found[r.name]) return false;
+    return !query || matches([r.name, ...Object.keys(r.ingredients)].join(' '), query);
+  });
+  const rank = (r) => {
+    const { charge } = recipeCost(farm.crops, r);
+    return charge === 0 ? 0 : charge > farm.coins ? 3 : r.source === 'House' ? 1 : 2;
+  };
+  const list =
+    filter === filters[0]
+      ? filtered
+          .map((r) => [r, rank(r)])
+          .sort((a, b) => a[1] - b[1])
+          .map(([r]) => r)
+      : filtered;
+  const selected = chosen && list.includes(chosen) ? chosen : list[0];
+  return (
+    <div className="hs-split hs-book">
+      <section className="hs-form">
+        <Search
+          value={query}
+          set={(q) => {
+            search(q);
+            if (q) setFilter('All recipes');
+            finish(null);
+          }}
+          placeholder="Find a dish or ingredient"
+        />
+        <div className="hs-two">
+          <select
+            aria-label="Cookbook filter"
+            value={filter}
+            onChange={(e) => {
+              setFilter(e.target.value);
+              finish(null);
+            }}
+          >
+            {filters.map((f) => (
+              <option key={f}>{f}</option>
+            ))}
+          </select>
+          <select
+            aria-label="Kitchen station"
+            value={category}
+            onChange={(e) => {
+              setCategory(e.target.value);
+              finish(null);
+            }}
+          >
+            {['All stations', ...cuisines].map((f) => (
+              <option key={f}>{f}</option>
+            ))}
+          </select>
+        </div>
+        <Pick
+          label="Recipe book"
+          options={['Whole book', 'House', 'Seasonal', 'Simple']}
+          selected={source}
+          onChange={(v) => {
+            setSource(v);
+            finish(null);
+          }}
+        />
+        <Pages data={list} size={8} empty="Try All recipes, or search for a crop.">
+          {(items) => (
+            <div className="hs-recipes">
+              {items.map((r) => (
+                <button
+                  key={r.name}
+                  aria-pressed={r === selected && !finished}
+                  onClick={() => {
+                    pick(r);
+                    finish(null);
+                  }}
+                >
+                  <strong>{r.name}</strong>
+                  <small>
+                    {r.category} ·{' '}
+                    {covers(farm.crops, r.ingredients)
+                      ? 'Ready'
+                      : isAvailable(farm, r)
+                        ? 'Needs sides'
+                        : 'Need ' + r.ingredient}
+                  </small>
+                </button>
+              ))}
+            </div>
+          )}
+        </Pages>
+        <p>
+          {Object.keys(farm.found).length} / {recipes.length} discoveries ·{' '}
+          {Object.keys(farm.mastered).length} kitchen rounds
+        </p>
+      </section>
+      <section className="hs-ticket hs-form">
+        {finished && farm.dishes[finished.name] ? (
+          <>
+            <MealArt recipe={finished} />
+            <h3>{finished.name}</h3>
+            <p>On the shelf · {farm.dishes[finished.name]}</p>
+            <div className="hs-row">
+              <button className="hs-primary" onClick={() => serve(finished.name)}>
+                Serve or sell
+              </button>
+              <button onClick={() => finish(null)}>Keep cooking</button>
+            </div>
+          </>
+        ) : selected ? (
+          <RecipeCard
+            key={selected.name}
+            {...{ farm, act, navigate }}
+            recipe={selected}
+            served={finish}
+          />
+        ) : (
+          <>
+            <h3>Cook from your harvest</h3>
+            <p>Bring the first ingredient. The shop can supply the others.</p>
+            <button onClick={() => navigate('Garden')}>Visit the garden</button>
+          </>
+        )}
+      </section>
+    </div>
+  );
+}
+
+function Pantry({ farm, act, navigate, cook }) {
+  const [query, search] = useState('');
+  const rows = entries(farm.crops).filter(([name]) => matches(name, query));
+  return (
+    <>
+      <div className="hs-row">
+        <Search value={query} set={search} placeholder="Search the pantry" />
+        <button onClick={() => navigate('Market', 'Buy')}>Buy groceries</button>
+        <button onClick={() => navigate('Workshop')}>Mill, churn and dry</button>
+      </div>
+      <Pages
+        data={rows}
+        size={9}
+        empty="No matching ingredients. Bring a harvest or visit the market."
+      >
+        {(data) => (
+          <div className="hs-stock">
+            {data.map(([name, n]) => (
+              <div key={name}>
+                <strong>
+                  {name} × {n}
+                </strong>
+                <Arabic name={name} />
+                <div className="hs-row">
+                  {name === 'Wool' ? (
+                    <button onClick={() => navigate('Workshop', 'Loom')}>Weave</button>
+                  ) : (
+                    <button onClick={() => cook(name)}>Find dishes</button>
+                  )}
+                  <button onClick={() => act({ type: 'sell', name })}>
+                    Sell · {price(farm, name)}
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+      </Pages>
+    </>
+  );
+}
+function Serve({ farm, act, chosen, cook, navigate, table }) {
+  const [target, pick] = useState(0);
+  const tables = servingPlaces(farm, table),
+    spot = tables[target] || tables[0];
+  const setTable = (name) => {
+    if (act({ type: 'serve', name, table: spot })) navigate(spot.place, 'Meal', spot.i, name);
+  };
+  const [query, search] = useState('');
+  const stock = Object.keys(farm.dishes)
+    .filter((n) => byRecipe[n] && matches(n, query))
+    .sort((a, b) => (a === chosen ? -1 : b === chosen ? 1 : 0));
+  return (
+    <>
+      <div className="hs-row">
+        <Search value={query} set={search} placeholder="Find a prepared dish" />
+        <button onClick={() => cook('')}>Make another dish</button>
+      </div>
+      {tables.length ? (
+        <Pick
+          numeric
+          label="Serve at"
+          options={tables.map((t) => t.label)}
+          selected={target}
+          onChange={pick}
+        />
+      ) : (
+        <button onClick={() => navigate('Home', 'Furnish', null, 'Dining table')}>
+          Place a dining table
+        </button>
+      )}
+      {farm.lastMeal && (
+        <p>
+          Last meal · {farm.lastMeal.name} · Day {farm.lastMeal.day}
+        </p>
+      )}
+      <Pages data={stock} size={6} empty="Your serving shelf is empty. Prepare a dish first.">
+        {(data) => (
+          <div className="hs-stock">
+            {data.map((name) => (
+              <div key={name}>
+                <MealArt recipe={byRecipe[name]} />
+                <strong>
+                  {name} × {farm.dishes[name]}
+                </strong>
+                <div className="hs-row">
+                  <button disabled={!spot} onClick={() => setTable(name)}>
+                    Serve
+                  </button>
+                  <button onClick={() => act({ type: 'sell', name, recipe: byRecipe[name] })}>
+                    Sell · {counterPrice(byRecipe[name])}
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+      </Pages>
+    </>
+  );
+}
+export function Kitchen(props) {
+  const { section, focusName } = props;
+  const [page, open] = useState(shelves.includes(section) ? section : 'Cookbook');
+  const [item, choose] = useState(focusName || '');
+  const to = (page, name) => {
+    open(page);
+    choose(name);
+  };
+  return (
+    <>
+      <Tabs
+        label="Kitchen"
+        options={shelves}
+        chosen={page}
+        pick={(p) => (p === 'Cook-off' ? props.navigate('Games', 'Cook-off') : to(p, ''))}
+      />
+      {page === 'Cookbook' ? (
+        <Cookbook {...props} focusName={item} serve={(n) => to('Serve', n)} />
+      ) : page === 'Pantry' ? (
+        <Pantry {...props} cook={(n) => to('Cookbook', n)} />
+      ) : (
+        <Serve {...props} chosen={item} cook={(n) => to('Cookbook', n)} />
+      )}
+    </>
+  );
+}
+
+function Buy({ farm, act, focusName }) {
+  const [query, search] = useState(focusName || '');
+  const [shelf, open] = useState(focusName ? shopping[2] : shopping[0]);
+  const [qty, setQty] = useState('1');
+  const lines = entries(groceryPrices).filter(
+    ([name]) =>
+      (shelf === shopping[2] || (shelf === shopping[0] ? pantryPrices[name] : seedBank[name])) &&
+      matches(name, query)
+  );
+  return (
+    <>
+      <div className="hs-row">
+        <Search
+          value={query}
+          set={(q) => {
+            search(q);
+            if (q) open(shopping[2]);
+          }}
+          placeholder="Search groceries"
+        />
+        <Pick label="Shelf" selected={shelf} options={shopping} onChange={open} />
+        <Pick label="Quantity" selected={qty} options={['1', '2', '3', '5']} onChange={setQty} />
+      </div>
+      <Pages data={lines} size={9}>
+        {(data) => (
+          <div className="hs-stock">
+            {data.map(([name, cost]) => (
+              <div key={name}>
+                <strong>
+                  {name} · {farm.crops[name] || 0} at home
+                </strong>
+                <Arabic name={name} />
+                <button
+                  disabled={farm.coins < cost * +qty}
+                  onClick={() => act({ type: 'buy', name, quantity: +qty })}
+                >
+                  Buy {qty} · {cost * +qty} coins
+                </button>
+              </div>
+            ))}
+          </div>
+        )}
+      </Pages>
+    </>
+  );
+}
+function Sell({ farm, act }) {
+  const [hint, show] = useState(false),
+    [query, search] = useState('');
+  const ids = Object.keys(arabic),
+    target = ids[farm.orders % ids.length];
+  const lines = entries({ ...farm.dishes, ...farm.crops }).filter(([name]) => matches(name, query));
+  return (
+    <>
+      <div className="hs-row">
+        <strong>Order · 12 coins</strong>
+        <Arabic name={target} />
+        <button onClick={() => show(!hint)}>{hint ? 'Hide hint' : 'Hint'}</button>
+        <Search value={query} set={search} placeholder="Find stock" />
+      </div>
+      {hint && (
+        <p>
+          {target}.{' '}
+          {target === 'Honey'
+            ? 'Keep a hive near flowers.'
+            : target === 'Date'
+              ? 'Collect dates from an orchard.'
+              : 'Plant it in the garden.'}
+        </p>
+      )}
+      <p>Match the order or sell another harvest. Your household shares the proceeds.</p>
+      <Pages data={lines} size={9} empty="No matching stock. Check the pantry.">
+        {(data) => (
+          <div className="hs-stock">
+            {data.map(([name, count]) => {
+              const recipe = byRecipe[name];
+              return (
+                <div key={name}>
+                  <strong>
+                    {name} × {count}
+                  </strong>
+                  <div className="hs-row">
+                    <button onClick={() => act({ type: 'sell', name, recipe })}>
+                      Sell · {recipe ? counterPrice(recipe) : price(farm, name)}
+                    </button>
+                    {arabic[name] && (
+                      <button
+                        onClick={() => {
+                          show(false);
+                          act({ type: 'order', name });
+                        }}
+                      >
+                        Deliver
+                      </button>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </Pages>
+    </>
+  );
+}
+export function Market(props) {
+  const { section, onActivity } = props;
+  const [page, pick] = useState(section === 'Buy' ? 'Buy' : 'Sell');
+  return (
+    <>
+      <div className="hs-row hs-sides">
+        <Tabs label="Market counter" options={['Sell', 'Buy']} chosen={page} pick={pick} />
+        {onActivity && (
+          <button className="hs-primary" onClick={() => onActivity('town')}>
+            Visit Town square
+          </button>
+        )}
+      </div>
+      {page === 'Buy' ? <Buy {...props} /> : <Sell {...props} />}
+    </>
+  );
+}

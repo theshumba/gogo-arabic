@@ -80,7 +80,8 @@ try {
       await p.getByText('Village share exchange').waitFor();
       await btn('Next day');
       const morning = await book();
-      assert.equal(morning.farm.crops.Flour, 2);
+      assert.equal(before.farm.crops.Flour, 3);
+      assert.equal(morning.farm.crops.Flour, before.farm.crops.Flour + 2);
       assert.equal(morning.coins, before.coins);
       assert.equal(morning.farm.day, 2);
       assert.equal(morning.town.day, 1);

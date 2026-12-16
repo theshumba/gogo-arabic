@@ -1,4 +1,6 @@
-import { spaces, seedBank } from './catalog.js';
+import { spaces, seedBank, findPiece, designs, interior, outdoors, wallHeight } from './catalog.js';
+import { flowers, livestock, forageAt, growth } from './gardens.js';
+import { describe } from './workshop.js';
 import { ready, yieldOf } from './farm.js';
 import { frameRect } from '../shell/looks.js';
 
@@ -27,7 +29,7 @@ export function doorstep(place, i) {
   const [cols, , w, h] = spaces[place];
   return {
     x: ((i % cols) + 0.5) * w,
-    y: (place === 'Home' ? 35 : 0) + (1 + Math.floor(i / cols)) * h - (w === 96 ? 6 : 2),
+    y: (interior(place) ? wallHeight : 0) + (1 + Math.floor(i / cols)) * h - (w === 96 ? 6 : 2),
   };
 }
 export function pathTo(place, from, to) {
@@ -40,7 +42,7 @@ export function pathTo(place, from, to) {
     if (tx === x && ty === y) return;
     const dir = tx < x ? 'left' : tx > x ? 'right' : ty > y ? 'down' : 'up';
     const distance = Math.abs(tx - x) + Math.abs(ty - y);
-    legs.push({ x, y, dx: tx - x, dy: ty - y, dir, duration: (distance / w) * 215 });
+    legs.push({ x, y, dx: tx - x, dy: ty - y, dir, duration: (distance / 16) * (8000 / 60) });
     x = tx;
     y = ty;
   };
@@ -85,7 +87,8 @@ const stops = {
   House: 'Home',
   Farmhouse: 'Home',
   'Garden hut': 'Garden',
-  Stable: 'Garden',
+  Stable: 'Pasture',
+  'Tool shed': 'Workshop',
   Market: 'Market',
   'Fruit stall': 'Market',
   'Honey stall': 'Market',
@@ -96,20 +99,51 @@ const stops = {
   Bakery: 'Kitchen',
   'Farm kitchen': 'Kitchen',
 };
+const routes = {
+  sleep: { label: 'Rest until tomorrow', action: { type: 'day' } },
+  rest: { label: 'Settle in', relax: true },
+  read: { label: 'Read a garden word', read: true },
+  dress: { label: 'Try on clothes', dress: true },
+  food: { label: 'Check the pantry', tab: 'Kitchen', section: 'Pantry' },
+  serve: { label: 'Set the table', tab: 'Kitchen', section: 'Serve' },
+  tea: { label: 'Prepare a drink', tab: 'Kitchen', section: 'Drinks' },
+  cook: { label: 'Open cookbook', tab: 'Kitchen', section: 'Cookbook' },
+  bake: { label: 'Choose a bake', tab: 'Kitchen', section: 'Bakery' },
+  water: { label: 'Water all beds', action: { type: 'water' } },
+  pack: { label: 'See stored furniture', tab: 'Workshop', section: 'Stored' },
+  craft: { label: 'Make furniture', tab: 'Workshop', section: 'Furniture' },
+  sell: { label: 'Visit the market', tab: 'Market' },
+  journey: { label: 'Visit village', tab: 'Village' },
+  album: { label: 'Open collections', tab: 'Workshop', section: 'Collections' },
+  seeds: { label: 'Tend kitchen beds', tab: 'Garden' },
+  garden: { label: 'Follow the foraging path', tab: 'Wilds' },
+  ranch: { label: 'Visit the ranch', tab: 'Pasture' },
+  bees: { label: 'Visit the bee garden', tab: 'Apiary' },
+  store: { label: 'Check materials', tab: 'Workshop', section: 'Materials' },
+  palette: { label: 'Choose a finish', edit: true },
+  decorate: { label: 'Decorate the top', edit: true },
+  ornament: { label: 'Play word pairs', tab: 'Games', section: 'Word pairs' },
+};
 export function visit(farm, place, index) {
   const c = farm[place][index];
   const edit = { label: 'Edit this plot', edit: true };
+  if (place === 'Wilds') {
+    const source = forageAt(c, farm.day);
+    if (!source) return { label: 'Take a quiet break', relax: true };
+    return source.taken
+      ? { label: 'Gathered today', disabled: true, note: 'Come back tomorrow.' }
+      : { label: 'Gather ' + describe(source.reward), action: { type: 'forage' } };
+  }
   if (!c)
     return {
       ...edit,
-      label:
-        place === 'Garden'
+      label: interior(place)
+        ? 'Furnish here'
+        : outdoors(place)
           ? 'Plant or build here'
-          : place === 'Home'
-            ? 'Furnish here'
-            : 'Build here',
+          : 'Build here',
     };
-  if (c.crop) {
+  if (c.crop)
     return {
       label: ready(c)
         ? 'Harvest ' + yieldOf(c, farm.day)
@@ -119,37 +153,60 @@ export function visit(farm, place, index) {
       action: { type: 'care' },
       note: ready(c) ? 'Ready to pick' : seedBank[c.crop].days - c.age + ' growth left',
     };
-  }
   if (c.output) return { label: 'Collect × ' + c.output, action: { type: 'care' } };
   const id = c.item;
-  if (['Cow', 'Sheep', 'Hen'].includes(id)) {
-    return c.fed
-      ? { ...edit, note: 'Fed today. Come back tomorrow.' }
-      : { label: 'Feed 1 wheat', action: { type: 'care' } };
+  if (livestock[id]) {
+    if (!c.fed && !(id !== 'Hen' && growth(farm, index, place).graze))
+      return { label: 'Feed 1 wheat', action: { type: 'care' } };
+    return c.brushed !== farm.day
+      ? { label: 'Groom', action: { type: 'brush' } }
+      : { ...edit, note: 'Fed and groomed today.' };
   }
-  if (['Well', 'Fountain', 'Irrigation'].includes(id))
-    return { label: 'Water all beds', action: { type: 'water' } };
+  if (['Well', 'Fountain', 'Irrigation', 'Rain barrel'].includes(id)) return routes.water;
+  if (id === 'Hive' && c.brushed !== farm.day)
+    return { label: 'Tend the hive', action: { type: 'brush' } };
+  if (flowers[id] && c.gathered !== farm.day)
+    return { label: 'Gather petals', action: { type: 'snip' } };
   if (stops[id]) return { label: 'Visit ' + stops[id], tab: stops[id] };
   if (['Date palm', 'Fruit tree'].includes(id)) {
     const name = id === 'Date palm' ? 'Date' : 'Apple';
-    if (farm.picked?.[name] === farm.day)
-      return { ...edit, note: 'Picked today. Fresh fruit tomorrow.' };
-    return { label: 'Pick one ' + name.toLowerCase(), action: { type: 'pick' } };
+    return farm.picked[name] === farm.day
+      ? { ...edit, note: 'Picked today. Fresh fruit tomorrow.' }
+      : { label: 'Pick one ' + name.toLowerCase(), action: { type: 'pick' } };
   }
-  if (
-    /^(Bed|Low bed|Daybed|Hammock|Window seat|Couch|Armchair|Bench|Cushion|Ottoman|Chair|Stool) ·/.test(
-      id
-    )
-  )
-    return { label: 'Rest until tomorrow', action: { type: 'day' } };
-  if (/^(Dining table|Tea table) ·/.test(id)) return { label: 'Prepare a meal', tab: 'Kitchen' };
-  if (/^(Bookcase|Desk|Shelves) ·/.test(id)) return { label: 'Read a garden word', read: true };
-  if (/^(Cupboard|Chest|Cabinet|Sideboard) ·/.test(id))
-    return { label: 'Check the pantry', tab: 'Kitchen' };
-  if (/^Plant stand ·/.test(id)) return { label: 'Water all beds', action: { type: 'water' } };
-  if (id === 'Weaving room' || id === 'Laundry' || /^(Dresser|Wardrobe|Screen) ·/.test(id))
-    return { label: 'Try on clothes', dress: true };
-  if (['Orchard', 'Hive', 'Compost bin', 'Greenhouse'].includes(id))
-    return { label: 'Rest until tomorrow', action: { type: 'day' } };
-  return edit;
+  if (id === 'Weaving room' || id === 'Laundry') return routes.dress;
+  if (['Orchard', 'Hive', 'Compost bin', 'Greenhouse', 'Worm bed'].includes(id))
+    return routes.sleep;
+  const piece = findPiece(id);
+  if (!piece) return edit;
+  const { use } = designs[piece.s];
+  if (use === 'light')
+    return { label: c.off ? 'Light up' : 'Put out light', action: { type: 'switch' } };
+  if (['herb', 'fruit', 'petals'].includes(use))
+    return { label: 'Gather ' + use, action: { type: 'trim' } };
+  if (routes[use]) return routes[use];
+  return { label: 'Work at the ' + use.toLowerCase(), tab: 'Workshop', section: use };
+}
+
+// Front-facing resting pose. The pillow covers the lower part of the
+// sprite under a quilt. Seat cushions take the same 16 px figure as a walk.
+export function restPose(canvas, art, row, place, index, cell) {
+  const piece = findPiece(cell?.item);
+  if (!piece || !art.people) return false;
+  const { group, use, model } = designs[piece.s];
+  if (!['sleep', 'rest'].includes(use)) return false;
+  const g = canvas.getContext('2d');
+  const frame = frameRect(row, 'down', 0);
+  const { x, y } = doorstep(place, index);
+  g.save();
+  g.translate(x, y - 30);
+  if (group === 'Beds' || group === 'Textiles') g.rotate(((cell.turn || 0) * Math.PI) / 2);
+  if (use === 'sleep') {
+    g.drawImage(art.people, frame.x, frame.y, 16, 12, -8, -15, 16, 12);
+  } else {
+    const top = model === 'hammock' ? -14 : group === 'Textiles' ? -10 : -9;
+    g.drawImage(art.people, frame.x, frame.y, 16, 21, -8, top, 16, 21);
+  }
+  g.restore();
+  return true;
 }
