@@ -5,6 +5,7 @@ import { passTrials } from '../trial-fixture.mjs';
 import { OASIS_AND_LIBRARY, WORLDS } from '../worlds.mjs';
 import { docket, readMatter } from '../../../src/revamp/inquiry/docket.js';
 import { currentTurn } from '../../../src/revamp/inquiry/testimony.js';
+import { exhibit } from '../../../src/revamp/inquiry/models.js';
 import { canonical } from '../../../src/revamp/study/text.js';
 import { deskKey, isInquiry } from '../../../src/revamp/inquiry/progress.js';
 import { mkdirSync } from 'node:fs';
@@ -73,16 +74,16 @@ try {
     );
     await p.waitForFunction(() => !window.__gogoRevamp.scene().frozen);
     await p.evaluate(() => {
-      window.__gogoRevamp.scene().scene.restart({ placeId: 'consultation-court' });
+      window.__gogoRevamp.scene().scene.restart({ placeId: 'small-council' });
     });
     await p.waitForFunction(() => {
       const s = window.__gogoRevamp.scene();
-      return s?.place?.id === 'consultation-court' && s.walker && !s.leaving && !s.frozen;
+      return s?.place?.id === 'small-council' && s.walker && !s.leaving && !s.frozen;
     });
     await p.waitForTimeout(500);
     await p.evaluate(() => {
       const s = window.__gogoRevamp.scene();
-      s.tap(...s.looks.find((o) => o.name === 'the session notice').squares[0]);
+      s.tap(...s.looks.find((o) => o.name === 'Sadiqa’s table').squares[0]);
     });
     await p.locator('.tb').waitFor({ timeout: 35000 });
     for (let i = 0; i < 6 && !(await p.locator('.tb-trip').count()); i++) {
@@ -126,6 +127,24 @@ try {
         if (at > 0 && i === 0 && !slot) assert((await panel.textContent()).includes(carry.after));
         if (t.kind === 'choose') {
           const pick = (index + n) % 2;
+          const item = exhibit(id, n);
+          if (item) {
+            const board = panel.locator('[data-workbench]');
+            await board.waitFor();
+            const view = () => board.locator('canvas').evaluate((c) => c.toDataURL());
+            const before = await view();
+            await btn('Show Sadiqa').tap();
+            await board.locator('.rr-mistake').waitFor();
+            await board.locator('.iq-diagram').tap();
+            assert.notEqual(before, await view());
+            await btn(item.moves[item.answer]).tap();
+            await btn('See the meaning').tap();
+            await fits();
+            await shot(id + '-mat-' + n);
+            await btn('Show Sadiqa').tap();
+            await btn('Take this to the sitting').tap();
+            await btn('Back to the model').waitFor();
+          }
           assert(await task.locator('button.primary').isDisabled());
           await task.locator('.iq-options button').nth(pick).click();
           if (manual && n === 0) await shot(id + '-finding');

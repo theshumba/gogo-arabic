@@ -1,3 +1,4 @@
+import { deskLooks } from './inquiry/table.js';
 import { extraEveningLooks } from './story/rooftops.js';
 import { dressedWithMemories, updateMemories } from './art/memories/index.js';
 import { refreshWardrobe, wardrobeFrame } from './character/world.js';
@@ -148,6 +149,7 @@ export class PlaceScene extends Phaser.Scene {
     }
     this.looks = place.looks.filter((l) => activeIn(l, facts));
     this.looks.push(...extraEveningLooks(place, facts));
+    this.looks.push(...deskLooks(place, this.looks));
     for (const person of this.allPeople) person.sprite.setVisible(activeIn(person, facts));
     this.people = this.allPeople.filter((person) => activeIn(person, facts));
   }

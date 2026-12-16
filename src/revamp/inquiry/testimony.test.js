@@ -86,7 +86,7 @@ it('guards the seats and honours petitions already delivered at work', () => {
   expect(courtOpen(f, 'palace-gate', petitions(storage))).toBe(true);
   expect(courtOpen(end, 'bedroom', 0)).toBe(true);
   expect(courtOpen({ facts: { palaceArrivalPassed: true } }, 'palace-gate', 0)).toBe(true);
-  expect(stopAt('consultation-court', 'the session notice').entry).toBe('court');
+  expect(stopAt('small-council', 'Sadiqa’s table').entry).toBe('court');
   expect(knownPlace('Oasis', f)).toBe(true);
   expect(knownPlace('Coast', f)).toBe(false);
   expect(knownPlace('Coast', f, 'harbour-quay')).toBe(true);

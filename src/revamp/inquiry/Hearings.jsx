@@ -8,6 +8,8 @@ import { Line } from '../thread/Reading.jsx';
 import { Writer, useMoment, Fold } from './Work.jsx';
 import { response } from './catalogue.js';
 import { Scene } from './Scene.jsx';
+import { Model } from './Model.jsx';
+import { exhibit } from './models.js';
 
 const roomFor = (court) => (court ? 'court' : 'grove');
 const recordName = (court) => (court ? 'Both sittings' : 'All six steps');
@@ -284,6 +286,7 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
   const [mistake, hint] = useState('');
   const [visible, reveal] = useState(false);
   const [seen, accept] = useState(false);
+  const [returned, leaveTable] = useState(false);
   const [pick, change] = useState(null);
   const focus = useRef(null);
   const moment = useMoment('desk-' + book.id + '-' + at, !review && !file.now && reading);
@@ -301,6 +304,15 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
   };
   const title = book.court ? 'Sitting' : 'Visit';
   const nod = (choosing || (!i && slot > 0)) && !seen && !review;
+  const item = choosing && !nod && exhibit(book.id, n);
+  if (item && !returned)
+    return (
+      <Focus node={focus} rev="object">
+        <div className="iq-work" data-current={at}>
+          <Model item={item} id={book.id} part={n} finish={() => leaveTable(true)} />
+        </div>
+      </Focus>
+    );
   const status = nod ? 'reply' : visible ? 'page' : 'front';
   return (
     <Focus node={focus} rev={status}>
@@ -358,10 +370,15 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
                     : 'What will you tell the person who asked?'
                   : 'What will you take forward?'}
               </p>
+              {item && (
+                <Button flat onClick={() => leaveTable(false)}>
+                  Back to the model
+                </Button>
+              )}
               <Fold label="Compare the three accounts">
                 <ReadBack part={part} inkOnly />
               </Fold>
-              <div className={reading ? 'iq-options iq-quotes' : 'iq-options'}>
+              <div className="iq-options">
                 {part.ways.map((w, j) => (
                   <Button first={!j} key={j} aria-pressed={pick === j} onClick={() => change(j)}>
                     <Line ar={w.ar} />
@@ -392,7 +409,7 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
                         </Fold>
                       </div>
                       <small>Pick the words that tell you.</small>
-                      <div className={reading ? 'iq-options iq-quotes' : 'iq-options'}>
+                      <div className="iq-options iq-quotes">
                         {options.map((value, j) => (
                           <Button key={value} first={j === 0} onClick={() => answer(value)}>
                             <bdi className="kt-ar" lang="ar" dir="rtl">

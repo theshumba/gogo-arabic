@@ -4056,4 +4056,12 @@ Write a play in twenty scenes. Take either part and ask the prompter for a first
 
 All eight plays are open. With the personal books, newspaper, visitors and commissions the writing room now has 192 subjects and 792 guided steps. A local copy can include a private paragraph. The game keeps the chosen lines without personal additions.
 
-Where the story stands, the harbour marker has moved to the thirty-sixth of sixty-four milestones. The writing room is in the local game and awaits the next crossing.
+### 481. Can you see the bowl?
+
+If the cart is in the lane Sahar can still see both dishes. Push it a little further and a whole piece of the morning disappears. A second model on the mat shows exactly what the old man did and did not write in his record.
+
+For Idris, move the light across the mint and line up three holes in an old board. For Rim, look for a ribbon of batter and fit both names between the printer’s rails. Each picture can be read in words as well.
+
+The notice outside already belongs to Afaf’s One bell and two doors. Sadiqa now offers her own place at the table beside her in the small council room.
+
+Where the story stands, all six models work with touch or the ordinary controls. A learner can always take the written route through a sitting.

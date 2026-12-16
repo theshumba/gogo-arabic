@@ -1,3 +1,4 @@
+import { deskLooks } from '../inquiry/table.js';
 import { books as reading } from '../reading/bindings.js';
 import { eveningPlaces, extraEveningLooks } from './rooftops.js';
 import { expect, test } from 'vitest';
@@ -9,9 +10,11 @@ test('side trips start at real objects with a description or a word', () => {
   const conflicts = [];
   for (const [place, name, id] of stops) {
     const p = JSON.parse(readFileSync('public/revamp/places/' + place + '/place.json'));
-    const object = [...p.looks, ...extraEveningLooks(p, { boundManuscript: true })].find(
-      (o) => o.name === name
-    );
+    const object = [
+      ...p.looks,
+      ...deskLooks(p),
+      ...extraEveningLooks(p, { boundManuscript: true }),
+    ].find((o) => o.name === name);
     expect(!!(object?.text || object?.word), place + ' ' + name).toBe(true);
     expect(stopAt(place, name).id).toBe(id);
     expect(panelFor(id)?.Panel).toBeTruthy();

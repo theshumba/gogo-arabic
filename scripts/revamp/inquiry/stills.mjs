@@ -1,3 +1,4 @@
+import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
 import { createRequire } from 'node:module';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -80,5 +81,16 @@ sheet('bread', 'Shares for three households', 180, 48, (plot, _paste, _actor, ta
 sheet('sun', 'Morning dials', 240, 48, (plot, _paste, _actor, take) => {
   for (let i = 0; i < 4; i++) drawChoice(plot, 'PAT-048', i, take, i * 60);
 });
+for (const id of ['HRG-01', 'HRG-02', 'HRG-03']) {
+  for (let part = 0; part < 2; part++)
+    for (let stage = 0; stage < 3; stage++) {
+      sheet(
+        id + '-' + part + '-' + stage,
+        'On Sadiqa’s table',
+        ...size,
+        (plot, _paste, _actor, take) => stillEvidence(plot, id, part, stage, take)
+      );
+    }
+}
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);
