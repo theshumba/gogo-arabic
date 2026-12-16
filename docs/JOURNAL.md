@@ -3780,4 +3780,8 @@ Basma's lunch goes missing in one beakful. The clerk needs the difference betwee
 
 The meeting place on the islets has a hole through which you can see a pole. Usama needs to know which side of the rock you were on. Taha has wet mail and sealed envelopes. The clerk has counted a cat. A sound barrel comes back to the wrong store and a bent plank fits a different job. The wooden tally sits clear of the ladder and the marker on the pole has a hole cut through it.
 
-Where the story stands, fifteen Coast cases are on the branch. The list has 25 more across the Coast and the Palace.
+### 429. The other seat
+
+Conversations now opens from the same menu as the reading room. Start on a road you have earned. Pass a message between two speakers or explain it to a friend who missed the talk. In the Palace you can try the ring of cushions and take the other position on your second visit, or help a pupil with a lesson. The first 76 subjects have 152 visits. The wording is draft. Each visit records only a few choices, never your own text. Comparison with the model is for you to judge.
+
+Where the story stands, this branch also has 114 workshop requests, 48 evenings and 135 of the listed cases in local commits. Nothing has changed the measured time gap.
