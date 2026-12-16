@@ -3574,4 +3574,10 @@ The jar maker is still on a dry landing when the crew opens the lock. In Copper 
 
 Ten houses in the Underways have three rooms apiece. The crew can stop to answer 30 messages from shore and take a rescue run on either tide. One last choice leaves trained apprentices or an extra crossing for the next visit.
 
-Where the story stands, the crew is simulated. A save with forty on the team reached the first rescue and the end of the three rooms in Firefox. The rest of the starting arrangements were solved in the game rules. Controller input was simulated, sound was off and the new Arabic is draft.
+### 391. The apple, the onion field and the apprentice
+
+A teacher and an apprentice both remember a nod. To one it meant that Nuh had understood. To the other it meant that he could hear. Giving him the two pieces of wood does more than repeating the lesson.
+
+A lunch for twelve, a bee tree, a newly quiet mill and two carts with different wheel widths have their own people and places. The kitchen keeps a map or a row of counters, clear of the water jar.
+
+Where the story stands, the five street invitations lead to forty draft problems. Seventy-five returned cases are open in the local game. In the direct route through these and the family papers, 532 requests for reports are available. None of that is a claim about time spent.
