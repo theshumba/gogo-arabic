@@ -1,3 +1,4 @@
+import { lensCount } from './circuit/lensBenefit.js';
 import { poleEffects } from './beds.js';
 import Survey from './Survey.jsx';
 import { useState, useRef, useEffect } from 'react';
@@ -171,6 +172,9 @@ export default function Outing({ state: s, save, sound, go }) {
                 ? 'Looking for ' + SPECIES[s.target][0] + '.'
                 : 'Cast a baited net. Every fish goes straight back.')}
       </div>
+      {!round && mode === 'fish' && lensCount(s, preview.id) >= 3 && (
+        <small>Gallery lens · one extra ring mark here, up to 21.</small>
+      )}
       {round && calm && (
         <label>
           Net position{' '}

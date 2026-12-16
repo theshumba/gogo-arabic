@@ -1,3 +1,4 @@
+import { Family } from './circuit/Lesson.jsx';
 import { penOn } from './calendar.js';
 import { toDate } from '../town/town.js';
 import { select as selectPartner } from './keeperJobs.js';
@@ -381,6 +382,9 @@ export default function Ranch({ state: s, save, house, go, advanceDay }) {
           Trails to open their pastures.
         </p>
       </details>
+      {house && status && (
+        <Family s={s} save={save} go={go} p={p} kind={kind} a={current} day={house.book.town.day} />
+      )}
       <p role="status" className="fg-caption">
         {note || 'Care for the whole group, then complete the seasonal job.'}
       </p>

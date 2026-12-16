@@ -3514,4 +3514,10 @@ The buyer chose a colour in the window. The dyer kept a sample in an envelope. A
 
 Something else happened in the same room. Inside the hem of a new blanket was a name. Undo the seam, follow the name home and the last stitch can become a lesson for the maker’s daughter. The little card and the green cloth can both stay in the room.
 
-Where the story stands, ten marketplace cases are playable locally, with fifty of the returned cases in all. Each of these ten leaves a visible trace. Arabic here is still in writing and awaiting review.
+### 381. Puddle waits in the shade
+
+At the signal school the shade marker is on the other side of the bridge. You can send Puddle ahead to it, have your companion wait and then call them back. The signal belongs to the particular animal you taught. You have to look after them before taking on another lesson.
+
+The twelve courses now lead through 84 jobs with a partner, 36 wildlife watches and a final at each station. Back in the museum, a small white frame drifts in the current. Bring it to rest over your record to study the fish you found.
+
+Where the story stands, the local Field guide has 28 signal lessons, 132 outings and 396 ribbons. The three projection rooms use the 360 existing fish records. The rivals play on this device.

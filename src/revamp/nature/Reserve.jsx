@@ -11,6 +11,8 @@ import Museum from './Museum.jsx';
 import Sanctuary from './Sanctuary.jsx';
 import './wildlife.css';
 import Yard from './Yard.jsx';
+import Gallery from './circuit/Gallery.jsx';
+import Circuit from './circuit/Circuit.jsx';
 import { align } from './calendar.js';
 import { useHousehold } from '../household/useHousehold.js';
 import { nextDay } from '../town/town.js';
@@ -23,6 +25,8 @@ const screens = {
   Paddock: Ranch,
   Yard,
   Trials: Yard,
+  League: Circuit,
+  Gallery,
 };
 export default function Reserve({ onClose, sound, entry, onSection }) {
   const house = useHousehold();
@@ -40,6 +44,8 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
         museum: 'Museum',
         yard: 'Yard',
         fieldTrials: 'Trials',
+        league: 'League',
+        gallery: 'Gallery',
       })[entry] ?? 'Shore'
   );
   const [lost, setLost] = useState(false);
@@ -56,6 +62,8 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
         Museum: 'museum',
         Yard: 'yard',
         Trials: 'fieldTrials',
+        League: 'league',
+        Gallery: 'gallery',
         Sanctuary: 'sanctuary',
       }[next]
     );
@@ -88,11 +96,13 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
     <section className="fg" role="dialog" aria-modal="true" aria-label="Field guide">
       <div
         className={
-          tab === 'Trails'
-            ? 'fg-book fg-wide'
-            : tab === 'Yard' || tab === 'Trials'
-              ? 'fg-book fg-yard'
-              : 'fg-book'
+          tab === 'League' || tab === 'Gallery'
+            ? 'fg-book fg-circuit'
+            : tab === 'Trails'
+              ? 'fg-book fg-wide'
+              : tab === 'Yard' || tab === 'Trials'
+                ? 'fg-book fg-yard'
+                : 'fg-book'
         }
         ref={container}
       >

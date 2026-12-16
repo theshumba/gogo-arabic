@@ -1,3 +1,4 @@
+import { lensCount } from './circuit/lensBenefit.js';
 import { licensed } from './benefits.js';
 import { bonus } from '../progress/trades.js';
 import { SPECIES } from './catalogue.js';
@@ -139,6 +140,7 @@ export function encounter(s, bug = false) {
         (bug ? Math.min(bloom, 2) : s.bait === 0 ? 2 : 0) +
         (prime ? 2 : 0) +
         Number(s.reserve.exhibits.length >= 3) +
+        Number(!bug && lensCount(s, id) >= 3) +
         (pet.trait === 'Watchful' ? 2 : 0) -
         (water <= 1 ? 2 : 0) -
         (cup?.tight ?? 0)

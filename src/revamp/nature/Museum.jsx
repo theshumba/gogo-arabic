@@ -141,6 +141,7 @@ function Aquarium({ s, save, go }) {
       <div className="fg-row">
         <strong>Mirror aquarium · {tank.length}/6</strong>
         <SwitchTank s={s} save={save} />
+        <button onClick={() => go('Gallery')}>Projection room</button>
       </div>
       <Water state={s} still={reducedMotion} display highlight={chosen} />
       {chosen != null ? (
