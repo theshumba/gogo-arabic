@@ -1,3 +1,4 @@
+import { market2 } from './cases/market2.js';
 import { market1 } from './cases/market1.js';
 import { library4 } from './cases/library4.js';
 import { library3 } from './cases/library3.js';
@@ -20,6 +21,7 @@ const texts = {
   ...library3,
   ...library4,
   ...market1,
+  ...market2,
 };
 export const books = [...first, ...cases.map((c) => investigation(c, texts[c.id]))];
 export const index = new Map(books.map((b) => [b.id, b]));

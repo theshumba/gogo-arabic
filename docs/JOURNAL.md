@@ -3508,4 +3508,10 @@ Rami keeps moving his stall because the edge of the shade moves too. Mark its fe
 
 The grain store, the coffee room, the metalworker and the shared kitchen remember their own decisions as well. The letters only tell you about them once. The evidence stays in the room.
 
-Where the story stands, five market cases have two visible endings apiece. Forty-five of the 160 cases from the return can be opened through the streets in the local game. The new lines are reading drafts.
+### 380. The green in the window
+
+The buyer chose a colour in the window. The dyer kept a sample in an envelope. A month in the sun had changed one of them. In Huda’s room the two greens can hang on one hook, or you can put them on the cutting table and run a white strip between them.
+
+Something else happened in the same room. Inside the hem of a new blanket was a name. Undo the seam, follow the name home and the last stitch can become a lesson for the maker’s daughter. The little card and the green cloth can both stay in the room.
+
+Where the story stands, ten marketplace cases are playable locally, with fifty of the returned cases in all. Each of these ten leaves a visible trace. Arabic here is still in writing and awaiting review.

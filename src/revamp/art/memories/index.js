@@ -1,39 +1,48 @@
+import market2 from './market2.js';
 import { workbench } from '../craft/pixel.js';
 import { books, unlocked } from '../../reading/bindings.js';
 import { loadLog } from '../../reading/storage.js';
 import { shopMarks } from './market.js';
 
-export const alterations = { ...shopMarks };
-const sites = new Map();
-for (const book of books) {
-  if (!Object.hasOwn(alterations, book.id)) continue;
-  if (!sites.has(book.place)) sites.set(book.place, []);
-  sites.get(book.place).push(book);
-}
-
-// Both outcomes occupy stable texture slots on every visit. Nothing here
-// contributes a walking square, an extra interaction or a new save field.
-const art = new Map();
-export function dressedWithMemories(place) {
-  const stories = sites.get(place.id);
-  if (!stories) return place;
-  if (!art.has(place.id)) {
-    const w = workbench(place, stories[0].world);
-    for (const b of stories)
-      for (const [i, [name, anchor, x, y, width, height, draw, adjust = 2, light]] of alterations[
-        b.id
-      ].entries()) {
-        const o = place.objects.find((a) => a.name === anchor);
-        if (!o) throw Error('The site for ' + b.id + ' has moved');
-        w.layer(name, o.x + x, o.y + y, width, height, o.depth + adjust, draw, o);
-        w.extras.at(-1).caseId = b.id;
-        w.extras.at(-1).chosen = i;
-        if (light) w.extras.at(-1).lightAt = light;
-      }
-    art.set(place.id, w.extras);
+export const alterations = { ...shopMarks, ...market2 };
+// Preview an entire new group from the same drawing routine without making
+// any change to what a player sees on entry.
+export function makePainter(alterations) {
+  const sites = new Map();
+  for (const book of books) {
+    if (!Object.hasOwn(alterations, book.id)) continue;
+    if (!sites.has(book.place)) sites.set(book.place, []);
+    sites.get(book.place).push(book);
   }
-  return { ...place, objects: place.objects.concat(art.get(place.id).map((o) => ({ ...o }))) };
+
+  // Both outcomes occupy stable texture slots on every visit. Nothing here
+  // contributes a walking square, an extra interaction or a new save field.
+  const art = new Map();
+  function dressedWithMemories(place) {
+    const stories = sites.get(place.id);
+    if (!stories) return place;
+    if (!art.has(place.id)) {
+      const w = workbench(place, stories[0].world);
+      for (const b of stories)
+        for (const [i, [name, anchor, x, y, width, height, draw, adjust = 2, light]] of alterations[
+          b.id
+        ].entries()) {
+          const o = place.objects.find((a) => a.name === anchor);
+          if (!o) throw Error('The site for ' + b.id + ' has moved');
+          w.layer(name, o.x + x, o.y + y, width, height, o.depth + adjust, draw, o);
+          w.extras.at(-1).caseId = b.id;
+          w.extras.at(-1).chosen = i;
+          if (light) w.extras.at(-1).lightAt = light;
+        }
+      art.set(place.id, w.extras);
+    }
+    return { ...place, objects: place.objects.concat(art.get(place.id).map((o) => ({ ...o }))) };
+  }
+  return { sites, dressedWithMemories };
 }
+const { sites, dressedWithMemories } = makePainter(alterations);
+export { dressedWithMemories };
+
 export function updateMemories(place, facts, activeIn, storage) {
   const items = sites.get(place?.id);
   if (!items) return;

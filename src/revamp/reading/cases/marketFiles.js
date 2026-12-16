@@ -134,4 +134,140 @@ export const marketFiles = [
     ],
     extra: 'A runner arrives from the kitchen asking for a bell.',
   },
+  {
+    id: 'change',
+    source: 'CAS-MKT-06',
+    title: 'Change for a large coin',
+    world: 'market',
+    subject: 'فِكَّةٌ لِقِطْعَةٍ كَبِيرَةٍ',
+    person: 'Adnan',
+    place: 'exchange-house',
+    object: 'coins',
+    brief:
+      'A traveller is trying to buy a place on the departing coach. Every drawer Adnan opens contains the wrong coins.',
+    scene: 'change',
+    decision: 'What should Adnan leave for tomorrow’s first traveller?',
+    options: [
+      [
+        'Put together a roll of small coins.',
+        'Adnan ties the first roll with blue thread.',
+        'A blue roll waits under the lip of the counter.',
+      ],
+      [
+        'Set a place for the coach clerk.',
+        'The clerk puts his receipt pad on Adnan’s table.',
+        'The coach clerk still takes exact fares here before the gates open.',
+      ],
+    ],
+    extra:
+      'A woman has brought a purse full of small coins. Does Adnan still need to open his roll?',
+  },
+  {
+    id: 'hem',
+    source: 'CAS-MKT-07',
+    title: 'A name in the hem',
+    world: 'market',
+    subject: 'اِسْمٌ فِي طَرَفِ الْغِطَاءِ',
+    person: 'Huda',
+    place: 'textile-room',
+    object: 'needle',
+    brief:
+      'Huda unpicks a new blanket to shorten it. A name comes out on a narrow strip of older cloth.',
+    scene: 'hem',
+    decision: 'What should Huda keep from the strip once she has permission?',
+    options: [
+      [
+        'Frame the first stitch and the last.',
+        'Two small windows in a card show how the edging was made.',
+        'Huda still teaches the two stitches from the little card.',
+      ],
+      [
+        'Wrap it around the sample roll.',
+        'Huda tucks the name inside the roll.',
+        'New strips of edging hang from the old band.',
+      ],
+    ],
+    extra: 'Somebody recognises the stitching but reads a different name.',
+  },
+  {
+    id: 'cart',
+    source: 'CAS-MKT-08',
+    title: 'A cart across the gate',
+    world: 'market',
+    subject: 'عَرَبَةٌ عِنْدَ الْبَوَّابَةِ',
+    person: 'Suhayl',
+    place: 'council-court',
+    object: 'cart',
+    brief:
+      'The queue stretches round the council court. Nobody seems able to wake the driver at the gate.',
+    scene: 'cart',
+    decision: 'How should Suhayl keep a space for resting drivers?',
+    options: [
+      [
+        'Set up a shaded bench beside the wall.',
+        'The driver helps Suhayl carry over the first plank.',
+        'In the shade beside the gate a wooden bench is warm from use.',
+      ],
+      [
+        'Mark a waiting bay for carts.',
+        'Two short rails show the line to pull up to.',
+        'Carts park between the rails. A porter can walk straight through the gate.',
+      ],
+    ],
+    extra: 'The bench is full before breakfast and a new cart needs somewhere to wait.',
+  },
+  {
+    id: 'greens',
+    source: 'CAS-MKT-09',
+    title: 'Two greens',
+    world: 'market',
+    subject: 'دَرَجَتَانِ مِنَ اللَّوْنِ الْأَخْضَرِ',
+    person: 'Huda',
+    place: 'textile-room',
+    object: 'cloth',
+    brief:
+      'The cloth and the sample both say green. Stand by Huda’s window and they are as different as a mint leaf and an olive.',
+    scene: 'greens',
+    decision: 'How will the next buyer see both colours?',
+    options: [
+      [
+        'Hang the samples from the same hook.',
+        'Huda stitches a hanging loop through each corner.',
+        'Two green squares turn together in the draught.',
+      ],
+      [
+        'Put a white strip between them.',
+        'The dyer cuts a scrap of plain cotton.',
+        'The white strip keeps the two greens apart on the counter.',
+      ],
+    ],
+    extra: 'Someone wants the colour of a leaf after rain.',
+  },
+  {
+    id: 'partners',
+    source: 'CAS-MKT-10',
+    title: 'Two names on one order',
+    world: 'market',
+    subject: 'اِسْمَانِ عَلَى طَلَبٍ وَاحِدٍ',
+    person: 'Nawal',
+    place: 'order-desk',
+    object: 'requests',
+    brief:
+      'Two people come to collect a single screen from Nawal. Each has a receipt in their own name. They have never met.',
+    scene: 'partners',
+    decision: 'How should the order desk record work shared by two neighbours?',
+    options: [
+      [
+        'Keep both slips under one brass clip.',
+        'Nawal puts the slips face to face with the numbers showing.',
+        'A brass clip still holds the two receipts together.',
+      ],
+      [
+        'Fold one sheet into two doors.',
+        'The two owners each sign a flap.',
+        'A folded paper screen sits on the desk as the pattern for joint orders.',
+      ],
+    ],
+    extra: 'The next shared commission has three owners and no room for another flap.',
+  },
 ];

@@ -2,14 +2,13 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { resolve } from 'node:path';
 import { books } from '../../../src/revamp/reading/bindings.js';
-import { alterations } from '../../../src/revamp/art/memories/index.js';
 
 const prefix = process.env.GOGO_SHOTS || '/tmp/gogo-world/decisions';
 const dest = resolve(homedir(), 'Desktop', 'GoGo-Arabic-Returns.html');
 const enc = (s) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 const proof = (id, k) => resolve(prefix, id + '-' + k + '.png');
 const groups = books
-  .filter((b) => alterations[b.id] && existsSync(proof(b.id, 'before')))
+  .filter((b) => ['before', 'first', 'second'].every((k) => existsSync(proof(b.id, k))))
   .map((b) => {
     const views = ['before', 'first', 'second'].map((k, i) => {
       const text = i ? b.options[i - 1][0] : 'Before';

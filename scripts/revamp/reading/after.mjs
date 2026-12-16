@@ -5,6 +5,11 @@ import { resolve } from 'node:path';
 import assert from 'node:assert/strict';
 import { books } from '../../../src/revamp/reading/bindings.js';
 import { alterations } from '../../../src/revamp/art/memories/index.js';
+const study = process.env.GOGO_STUDY || '';
+if (study && !/^[a-z0-9]+$/i.test(study)) throw Error('Expected the name of a local study');
+const available = study
+  ? (await import('../../../src/revamp/art/memories/' + study + '.js')).default
+  : alterations;
 const root = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
 const out = process.env.GOGO_SHOTS || '/tmp/gogo-world/decisions';
 mkdirSync(out, { recursive: true });
@@ -16,13 +21,16 @@ try {
   const page = await browser.newPage();
   await page.goto(root + '/revamp/places/bedroom/ground.png');
   for (const b of books.filter(
-    (b) => alterations[b.id] && (!ids.length || ids.includes(b.id) || ids.includes(b.world))
+    (b) => available[b.id] && (!ids.length || ids.includes(b.id) || ids.includes(b.world))
   )) {
     const scenes = await page.evaluate(
-      async ({ id, place }) => {
+      async ({ id, place, study }) => {
         const { dress } = await import('/src/revamp/art/firstLight.js');
         const { craft } = await import('/src/revamp/art/craft/index.js');
-        const { dressedWithMemories } = await import('/src/revamp/art/memories/index.js');
+        const view = await import('/src/revamp/art/memories/index.js');
+        const { dressedWithMemories } = study
+          ? view.makePainter((await import('/src/revamp/art/memories/' + study + '.js')).default)
+          : view;
         const prefix = '/revamp/places/' + place + '/';
         const p = dressedWithMemories(
           craft(dress(await (await fetch(prefix + 'place.json')).json()))
@@ -107,7 +115,7 @@ try {
         }
         return scenes;
       },
-      { id: b.id, place: b.place }
+      { id: b.id, place: b.place, study }
     );
     assert.equal(new Set(scenes.map((o) => o.data)).size, 3, b.id + ' does not change');
     for (const [n, { data, ...meta }] of scenes.entries()) {
