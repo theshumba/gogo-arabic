@@ -3668,4 +3668,8 @@ Firyal follows a moving address, Tamim discovers how six pieces can leave five r
 
 The picture book of the release now goes to the loom, past the outpost and into the sorting room. The Camp visit includes an answer in Arabic about a full cup, sent to the host.
 
-Where the story stands, these are the routes for the next edition. The published game still ends its collection of cases in Farmland.
+### 408. The sand in a library book
+
+Huda has three observations about a book of camels that came back late. By the time she reaches the sand you may already know where it has been. Mazin’s exchange moves from the words he wrote to the words his mother actually read.
+
+Where the story stands, another thirty exchanges are on the local desk. The first two districts now have sixty between them. Their two hundred and forty turns are writing opportunities, independent of any recording.

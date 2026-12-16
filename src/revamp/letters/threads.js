@@ -2,7 +2,11 @@ import kha from './mail/kha.js';
 
 import sam from './mail/sam.js';
 
-const mail = { kha, sam };
+import hud from './mail/hud.js';
+
+import maz from './mail/maz.js';
+
+const mail = { maz, hud, kha, sam };
 const addresses = [
   ['kha', 'Khadija', 'Oasis', 0],
   ['sam', 'Sami', 'Oasis', 0],
