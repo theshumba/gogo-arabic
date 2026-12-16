@@ -35,6 +35,8 @@ import { terrain, startWalk, here, step, routeTo, advance, directions } from './
 import { paint } from './map.js';
 import './expedition.css';
 import Field from './Field.jsx';
+import { Collection } from './ranges/Collection.jsx';
+import { rangeMove } from './ranges/log.js';
 import { postMove } from './editions/trails.js';
 import { roundMove } from './rounds/day.js';
 import { insideMove } from './inside/visit.js';
@@ -103,6 +105,7 @@ function Chart({ site, state, pick, selected, walk, aim }) {
   );
 }
 const activities = {
+  range: rangeMove,
   quarter: revise,
   postcard: postMove,
   round: roundMove,
@@ -216,7 +219,10 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
             ? fieldMove(st, action, trail)
             : move(st, action, perks);
     if (result === st) return;
-    const next = result.site !== st.site && result.below ? { ...result, below: null } : result;
+    const next =
+      result.site !== st.site && (result.below || result.backcountry)
+        ? { ...result, below: null, backcountry: null }
+        : result;
     if (next.site !== st.site) {
       if (action.act === 'sail') openTask('');
       chooseSite(siteFor(next.site));
@@ -747,6 +753,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
             <div className="ex-grid">
               <section>
                 <h3>Your journeys</h3>
+                <Collection st={st} go={(target) => plot(target, '')} />
                 <Album st={st} go={(target) => plot(target, 'Quarter')} />
                 <p>
                   {quantity(

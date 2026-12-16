@@ -1,0 +1,112 @@
+.erx .ex-kicker {
+  color: var(--field-leaf);
+  font-weight: bold;
+}
+.erx fieldset {
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.erx-strip {
+  background: var(--surface-panel);
+  padding: 7px 10px;
+  margin: 9px 0;
+  border-inline-start: 4px solid var(--accent-dark);
+}
+.erx [lang='ar'] {
+  font: 600 22px/1.7 var(--font-ar);
+}
+.ex-atlas .erx-strip p {
+  margin: 0;
+}
+.erx summary {
+  font-weight: bold;
+  padding: 6px 0;
+  cursor: pointer;
+}
+.erx-book {
+  border-top: 2px dotted var(--accent-dark);
+  padding-top: 4px;
+  margin-top: 16px;
+}
+.erx-strip details,
+.erx-book {
+  font-size: 14px;
+}
+.erx-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  margin: 10px 0;
+}
+.ex-atlas .erx-grid button {
+  padding: 5px 3px;
+  min-height: 45px;
+  line-height: 1.2;
+  touch-action: manipulation;
+}
+.erx-grid button small {
+  display: block;
+}
+.erx-corners {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.erx button.primary[aria-pressed='true'] {
+  outline: 2px solid var(--accent-dark);
+  outline-offset: 1px;
+}
+.erx-match {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+  gap: 9px;
+}
+.erx-match b {
+  display: inline-block;
+  width: 1.5em;
+  text-align: center;
+}
+.erx-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.erx-numbers [aria-current] {
+  background: var(--accent-light);
+  padding: 0 5px;
+}
+@media (max-width: 810px) {
+  .erx .ef-controls {
+    margin-top: 10px;
+  }
+  .erx .ex-side {
+    scroll-margin: 12px;
+  }
+  .erx .ef-caption h3 {
+    font-size: 19px;
+  }
+  .erx [lang='ar'] {
+    font-size: 20px;
+  }
+}
+.erx-specimen {
+  width: 96px;
+  height: 96px;
+  image-rendering: pixelated;
+  flex-shrink: 0;
+  display: block;
+}
+.erx-entry {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 10px 0;
+}
+.erx-entry > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.erx-book select {
+  width: 100%;
+}

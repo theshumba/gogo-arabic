@@ -49,3 +49,25 @@ nice -n 15 node_modules/.bin/vitest run src/revamp/expedition --maxWorkers=1
 ```
 
 For the isolated desktop and phone journey use the local muted Firefox wrapper via `scripts/revamp/expedition/quarter-play.mjs` with `GOGO_BASE_URL` set to a local Vite play server. `scripts/revamp/expedition/quarters.mjs` produces native art studies, enlargements and placements under /tmp/gogo-quarters. Use a single disposable browser slot for either script.
+
+## Beyond the outpost
+
+Open **Field** and walk to **Outpost**, then choose **Beyond the outpost**. The keeper starts a survey in the current biome. At the landmark, read the two colours in order. Use **Read in English** to unfold a translation. Pale score lines distinguish the colours. **Walk to** follows the same paths the player walks by hand. On foot use the arrows or WASD. Press E to inspect a mark or press a plate. Tap the ground, a building or a named action on a phone. The standard field controller shortcuts remain available.
+
+At the working terrace, solve the local instrument using the floor plates. Keys 1 to 9 follow the square from top left. **Guide me** offers the next move from the current position. Undo backs out of a blocked path. At the excavation, read a row, a column and a tool. Select a square, then choose Brush, Sieve or Trace. A successful dig costs one provision, or two in difficult weather. Wrong guesses cost nothing. The last layer has crew support.
+
+After two finds, look for paired stones at the arcade. They reveal a vault. Its two seals refer to the actual colour readings and tools recorded in the field book. Raise the path for immediate fares and safe crossings or shelter the seedlings for better habitat and an extra sample when filing. Let at least one expedition day pass, then inspect the landmark. A third layer opens. Report what changed at the outpost.
+
+Each of the next four seasons has one optional job on the beds behind the landmark. Read the direction and carry out two tasks in order. A completed job leaves a gold stitch, spends a provision, helps the habitat and earns a fare and one sample. The site’s peak season adds a second sample. Seasonal jobs do not pay twice.
+
+**Logbook → Survey walks** shows unfinished work, illustrated finds and a route back through Travel. Returning to a site resumes its own choices and readings. The existing portable journey save includes the optional `ranges` records, keyed by site ID, and `backcountry`, the active site ID. Terrace orders replay from the first local survey day. A position on a bridge that closes during travel falls back to the trail outpost. Existing field locations, interiors, quarter visits, charts and CSVs are unchanged.
+
+### What is drawn and what is generated
+
+The 64 family entries in `ranges/families.js` give each family a landmark, purpose, second-layer discovery, interpretation and return observation. The 64 studies in `ranges/cabinet.js` share materials and drawing techniques. The first and last finds are regional. The six stops use native 16-pixel terrain, original drawings, the existing faceless player and keeper sprites, and twelve regional path plans. A site seed positions them on a 60 by 40 map with shores, ridges, paths and bridges. All 1,280 walks are generated from these plans. The game does not contain 1,280 individually painted maps.
+
+Eight instrument models use different controls and win conditions. Site variants can change the requested final basin level, linked plots, mirror rotation, weight count, mandatory trail stop, opening current, target shelving and number reading direction. The first survey day fixes the local puzzle. Weather continues to affect travel, work and access. Arabic in these field clues is a draft for language review.
+
+For a disposable local playthrough use the same local server and silent Firefox rule as above. Run `scripts/revamp/expedition/range-play.mjs` for the keyboard and touch route or `scripts/revamp/expedition/ranges.mjs` for the old and new views and `things.json` in /tmp/gogo-ranges.
+
+To check one continuous in-memory record across all 1,280 site IDs, run `nice -n 15 node scripts/revamp/expedition/survey-circuit.mjs`. It supplies an arrival at each site, runs all six survey stops including the next-day return, alternates the two restoration choices and completes one seasonal task per site. This simulation skips the travel interface and reads no existing save.

@@ -3652,4 +3652,10 @@ There is a road with two names, a copy made from one side of the sheet and an ol
 
 Sami’s first letter has two words in it. Answer him and his hen gets into the conversation. He can put his name under the drawing or above it. One way it ends up with a hen sitting on it.
 
-Where the story stands, two writers in Oasis have thirty letters to start. Each has four turns and a small optional question about the Arabic. A reader can go back and try another reply without changing the letter that went out.
+### 405. The terrace beyond the outpost
+
+The first two readings at the oak will matter again when you reach the vault. You carry water across the terrace, uncover two layers of the dig and decide how to use one crew’s time. The keeper can tell you what changed on another day.
+
+A field book keeps your place if you leave halfway through. Each of sixty-four kinds of country has a second find to draw. There are four seasonal jobs on the beds behind the landmark.
+
+Where the story stands, a single simulated expedition reached all six stops, the return visit and one seasonal job at each of 1,280 sites. The simulation supplies arrivals. It does not time a journey or a person’s Arabic. The first orchard walk also ran in Firefox, including reopening it on a phone.

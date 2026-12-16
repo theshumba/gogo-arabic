@@ -15,6 +15,7 @@ import { job } from './habitats.js';
 import Shipping from './Shipping.jsx';
 import './field.css';
 import Inside from './inside/Inside.jsx';
+import Beyond from './ranges/Beyond.jsx';
 import { ticket } from './inside/visit.js';
 import { lanes } from './rounds/lane.js';
 import { dressLanes } from './rounds/courtyard.js';
@@ -191,7 +192,8 @@ export default function Field({
     here = pinAt(board, at, study >= 2);
   const survey = Number.isInteger(here?.id);
   const inside = ticket(st);
-  const outdoors = !inside;
+  const openTrail = !inside && st.backcountry === site.id;
+  const outdoors = !inside && !openTrail;
   useEffect(() => (outdoors ? connectFieldPad(focus.current) : undefined), [outdoors]);
   const dock = here?.id === 'west' || here?.id === 'east';
   const currentChapter =
@@ -277,7 +279,7 @@ export default function Field({
     return () => clearTimeout(timer);
   }, [motion, moving]);
   useEffect(() => {
-    if (inside) return;
+    if (!outdoors) return;
     if (!moving || (motion.auto && !motion.vehicle && motion.path.length % 6 === 0)) {
       const last = st.field?.location;
       if (last?.site !== site.id || !same(last, at)) act('arrive', onFoot(at.x, at.y));
@@ -375,7 +377,7 @@ export default function Field({
     setTab(pursuit || (study === 1 || study === 2 ? 'Study' : 'Story'));
   }
   useEffect(() => {
-    if (sailing || inside) return;
+    if (sailing || !outdoors) return;
     function onKey(event) {
       if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest?.('select,input'))
         return;
@@ -408,6 +410,7 @@ export default function Field({
     }
     return next;
   }
+  if (openTrail) return <Beyond st={st} change={change} />;
   if (inside) return <Inside st={st} change={indoors} onActivity={onActivity} />;
   return (
     <div className="ef-world" ref={focus} tabIndex={-1}>
@@ -496,6 +499,30 @@ export default function Field({
                 </div>
               </div>
             </div>
+            {!moving && here?.id !== 0 && here?.id !== 'inn' && (
+              <div className="ex-actions">
+                <button className="ex-link" onClick={() => aim(board.pins[0])}>
+                  Walk to the outpost survey trail
+                </button>
+              </div>
+            )}
+            {!moving && here?.id === 0 && (
+              <div className="ex-actions">
+                <button
+                  onClick={() => {
+                    stopWord();
+                    change({ type: 'range', site: site.id, act: 'enter' });
+                  }}
+                >
+                  {st.ranges?.[site.id] ? 'Resume beyond the outpost' : 'Beyond the outpost'}
+                </button>
+                <small>
+                  {st.ranges?.[site.id]?.cared
+                    ? 'Survey filed'
+                    : 'Open country · excavation · hidden vault'}
+                </small>
+              </div>
+            )}
             {!moving && survey && (
               <div className="ex-actions er-door">
                 <button
