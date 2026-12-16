@@ -35,7 +35,8 @@ for (const r of requests) {
         ...r.check.options.filter((q) => typeof q !== 'string'),
       ]
     : [];
-  for (const l of [...dialogue(r), ...extra]) all.push({ id: r.id, text: l.ar });
+  for (const l of [...dialogue(r), ...(r.closings || []), ...extra])
+    all.push({ id: r.id, text: l.ar });
 }
 assert.equal(Object.keys(checks).length, checksInUse);
 assert.deepEqual(checkMechanical(all), []);
@@ -55,6 +56,8 @@ console.log({
   hidden: found,
   checks: checksInUse,
   dialogue: requests.length * 10,
+  closings: requests.reduce((n, r) => n + (r.closings?.length || 0), 0),
+  hearings: requests.filter((r) => r.check?.further).length,
   allDrafts: all.length,
   distinctDrafts: new Set(all.map((q) => q.text)).size,
 });

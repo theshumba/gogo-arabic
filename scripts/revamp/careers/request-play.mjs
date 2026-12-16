@@ -376,6 +376,35 @@ try {
     assert.equal((await model()).request.id, destination);
     await p.locator('.rq-station').first().waitFor();
     assert.equal((await model()).committed, 17);
+    await tap('All requests');
+    await p.getByLabel('Request group').selectOption('Letters');
+    await p.getByLabel('Find a request').fill('The empty hook');
+    await press('brief', 'SCR-OAS-01');
+    await travel();
+    await press('question', 1);
+    await tap(/Prepare at/);
+    await travel();
+    const letter = (await model()).branch.write;
+    for (let i = 0; i < wordsOf(letter).length; i++) await press('tile', i);
+    await tap('Fold reply');
+    await travel();
+    await press('closing', 0);
+    await press('closing', 0);
+    assert.equal((await model()).entry.closing, undefined);
+    await press('closing', 1);
+    await enter();
+    await travel();
+    await shot('postscript', '.ws-paper');
+    assert.equal((await model()).entry.closing, 1);
+    await tap('Edit reply');
+    await travel();
+    await tap('Fold reply');
+    await travel();
+    await press('closing', 0);
+    await tap('Send to Salim');
+    await shot('posted', '.ws-paper');
+    assert.equal((await model()).entry.closing, 0);
+    assert.equal((await model()).committed, 18);
     await p.setViewportSize(desktop);
     await tap('All requests');
     await p.getByLabel('Request group').selectOption('Answered');
@@ -390,7 +419,7 @@ try {
     assert.equal((await state()).career, 0);
     assert.deepEqual(errors, []);
     console.log(
-      '17 sent, 2 recalled, 2 memories, 3 hearings, linked work, ambiguous vowels, quiet, typing, tiles, keyboard, controller, touch, three reloads, 320/390/1366, no page errors'
+      '18 sent, one closing edited, 2 recalled, 2 memories, 3 hearings, linked work, ambiguous vowels, quiet, typing, tiles, keyboard, controller, touch, four reloads, 320/390/1366, no page errors'
     );
   } catch (err) {
     await p.screenshot({ path: join(out, 'issue.png') });

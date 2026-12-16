@@ -171,6 +171,8 @@ function readRecord(raw, r) {
     if (!selected(raw.choice)) return null;
     item.choice = raw.choice;
   }
+  if (raw.step >= WRITE && selected(raw.closing) && r.closings?.[raw.closing])
+    item.closing = raw.closing;
   if (raw.step === WRITE) {
     if (r.check)
       item.progress = knownIndex(raw.progress, r.check.sequence.length + 1) ? raw.progress : 0;
@@ -296,10 +298,18 @@ export function requestAction(state, command) {
           value === undefined ? e.cards : typeof value === 'string' ? value : null
         ).ok
       )
-        return advance({ step: SEND, choice: e.choice });
+        return advance({
+          step: SEND,
+          choice: e.choice,
+          ...(selected(e.closing) ? { closing: e.closing } : {}),
+        });
       break;
     }
     case SEND:
+      if (op === 'closeLine' && r.closings) {
+        if (selected(value) && r.closings[value]) return advance({ ...e, closing: value });
+        if (value === null) return advance({ step: SEND, choice: e.choice });
+      }
       if (op === 'post') return advance({ ...e, step: DONE }, pay(state, r, branch));
       if (op === 'edit')
         return advance({
@@ -353,6 +363,7 @@ export function matchingRequest(r, entry, query) {
         }
         if (!between(r, entry)) lines.push(p.write);
       }
+      if (entry.step >= SEND && r.closings) lines.push(...r.closings);
       if (entry.step >= DONE) lines.push(p.reply);
       if (entry.step >= RECALL) lines.push(r.echo.speech);
       if (entry.step === CLOSED) for (const v of r.paths) lines.push(v.answer, v.write, v.reply);

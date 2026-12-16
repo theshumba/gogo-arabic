@@ -89,6 +89,7 @@ it('exposes two distinct questions and commissions with complete draft readings'
     expect(r.paths[0].benefit).not.toBe(r.paths[1].benefit);
     for (const x of [
       ...dialogue(r),
+      ...(r.closings || []),
       ...(r.check
         ? [
             r.check.speech,
@@ -336,7 +337,7 @@ it('reveals the later part of a hearing only when the previous answer has been r
   expect(search(third).found).toEqual(third);
   expect(s.books).toEqual({});
 });
-it('connects every journey and petition across places and never offers a folded note by its title', () => {
+it('connects every request across places and never offers a folded note by its title', () => {
   const byId = requestsById;
   const covered = new Set();
   for (const [a, b] of pairs) {
@@ -353,5 +354,33 @@ it('connects every journey and petition across places and never offers a folded 
     expect(visible({ [b]: { step: CLOSED, choice: 0 } })).toBe(false);
     if (next.source) expect(visible({ [b]: { step: FIND } })).toBe(false);
   }
-  expect(requests.filter((r) => r.family !== 'Letters' && !covered.has(r.id))).toEqual([]);
+  expect(requests.filter((r) => !covered.has(r.id))).toEqual([]);
+});
+it('keeps just the selected closing through editing, posting, second visits and safe reloads', () => {
+  for (const r of requests.filter((r) => r.family === 'Letters')) {
+    expect(r.closings, r.id).toHaveLength(2);
+    expect(r.closings[0].ar).not.toEqual(r.closings[1].ar);
+    let write = move(move(open(start(), r), 'ask', 1), 'plan');
+    for (const i of r.check?.sequence || []) write = move(write, 'mark', i);
+
+    let send = move(write, 'write', r.paths[1].write.ar);
+    expect(move(send, 'closeLine', 3)).toBe(send);
+    expect(move(write, 'closeLine', 0)).toBe(write);
+    expect(requestView(saved(send)).entry.closing).toBeUndefined();
+    expect(requestView(saved(move(send, 'post'))).entry.closing).toBeUndefined();
+    send = saved(move(send, 'closeLine', 1));
+    const edit = saved(move(send, 'edit'));
+    expect(requestView(edit).entry.closing).toBe(1);
+    expect(requestView(saved(move(edit, 'write'))).entry.closing).toBe(1);
+    send = saved(move(send, 'closeLine', null));
+    expect(requestView(send).entry.closing).toBeUndefined();
+    const finished = saved(move(move(send, 'closeLine', 0), 'post'));
+    expect(move(finished, 'closeLine', 1)).toBe(finished);
+    const closed = saved(move(move(finished, 'visit'), 'recall', r.echo.question));
+    expect(requestView(closed).entry.closing).toBe(0);
+    expect(JSON.stringify(closed)).not.toContain(r.closings[0].ar);
+    expect(closed.books).toEqual(
+      move(move(move(send, 'post'), 'visit'), 'recall', r.echo.question).books
+    );
+  }
 });

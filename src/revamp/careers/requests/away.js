@@ -296,6 +296,18 @@ export const away = [
       ),
       1,
       'The kind of tree belongs in the empty column. Its location is already on the plan.'
-    )
+    ),
+    [
+      line(
+        'أَرْجُو أَنْ تَكْتُبُوا إِلَيَّ.',
+        'Arjū an taktubū ilayy.',
+        'I hope you’ll write back.'
+      ),
+      line(
+        'لَا أَزَالُ أَذْكُرُ ظِلَّهَا.',
+        'Lā azālu adhkuru ẓillahā.',
+        'I still remember its shade.'
+      ),
+    ]
   ),
 ];

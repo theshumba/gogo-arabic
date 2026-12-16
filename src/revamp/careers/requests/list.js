@@ -21,6 +21,14 @@ import { campCouncil } from './campCouncil.js';
 import { mountainCouncil } from './mountainCouncil.js';
 import { coastCouncil } from './coastCouncil.js';
 import { palaceCouncil } from './palaceCouncil.js';
+import { oasisPost } from './oasisPost.js';
+import { libraryPost } from './libraryPost.js';
+import { marketPost } from './marketPost.js';
+import { farmPost } from './farmPost.js';
+import { campPost } from './campPost.js';
+import { mountainPost } from './mountainPost.js';
+import { coastPost } from './coastPost.js';
+import { palacePost } from './palacePost.js';
 import { bakery } from './bakery.js';
 import { first } from './first.js';
 import { found } from './found.js';
@@ -53,6 +61,14 @@ export const requests = [
   ...mountainCouncil,
   ...coastCouncil,
   ...palaceCouncil,
+  ...oasisPost,
+  ...libraryPost,
+  ...marketPost,
+  ...farmPost,
+  ...campPost,
+  ...mountainPost,
+  ...coastPost,
+  ...palacePost,
   ...bakery,
 ].map((q) => (checks[q.id] ? { ...q, check: checks[q.id] } : q));
 export const requestsById = new Map(requests.map((q) => [q.id, q]));

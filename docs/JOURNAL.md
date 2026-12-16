@@ -3830,4 +3830,8 @@ The first time you hear Dalia, she has one word to offer. By the end she wants t
 
 Visitors in the kitchen are enjoying the soup and asking for more pepper. In the council room Afaf has just discovered that the guard meant a longer cord when she thought he meant a longer ring. Two flags in different shapes, or one wooden clapper and one brass bell, now appear over the notice. A gardener gets a day off. A little girl wins a place to read with her sister. An upside-down ship goes into a teacher’s collection.
 
-Where the story stands, the Palace has ten of its twenty cases. With Mum’s letters there are 1,057 reports on the main route through the collection.
+### 441. The empty hook
+
+A family wants Salim to come home. You can add a question about when he will be back or tell him he is missed. A boy wants to draw his chair on the page. The last line can still change until the letter goes in the post.
+
+Where the story stands, all 256 requests from the work list have a place, including 48 hidden finds. The last 96 are letters with a choice of endings. The workshops have 116 further tasks, 26 hearings and now a link from every request to a different world. The Arabic still needs language review.

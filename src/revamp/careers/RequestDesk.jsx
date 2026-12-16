@@ -131,6 +131,7 @@ function PinnedNote({ r, e, again, reason }) {
           <>
             <Speech line={cue} />
             {reason && <Speech line={branch.write} who="You wrote" />}
+            {r.closings?.[e.closing] && <Speech line={r.closings[e.closing]} who="You added" />}
             <button onClick={() => guess(null)}>Read again</button>
           </>
         )}
@@ -805,10 +806,35 @@ function Composer({ r, entry, branch, send, help }) {
     </>
   );
 }
-function Dispatch({ r, branch, send, help }) {
+function Closing({ r, entry, send, help }) {
+  const options = r.closings;
+  if (!options) return null;
+  return (
+    <div className="cr-stack">
+      <strong>Add a closing line · Optional</strong>
+      <small>
+        Choose one line or send the letter as it is. You can lift a line before sending.
+      </small>
+      {options.map((option, index) => (
+        <button
+          key={index}
+          data-closing={index}
+          className="rq-reply"
+          aria-pressed={entry.closing === index}
+          onClick={() => send('closeLine', entry.closing === index ? null : index)}
+        >
+          {entry.closing === index && <strong>Added · Lift line</strong>}
+          <Speech line={option} help={help} />
+        </button>
+      ))}
+    </div>
+  );
+}
+function Dispatch({ r, branch, send, help, entry }) {
   return (
     <>
       <Speech line={branch.write} who={'For ' + r.client} help={help} />
+      <Closing {...{ r, entry, send, help }} />
       <RouteNote {...{ branch, r }} />
       <p>Sending keeps this choice and earns 2 career XP. At rank cap, extra XP pays in tokens.</p>
       <button className="cr-primary" data-first onClick={() => send('post')}>
@@ -848,7 +874,7 @@ function Recall({ r, send, help }) {
     </>
   );
 }
-function Receipt({ r, branch, step, send, state }) {
+function Receipt({ r, branch, step, send, state, entry }) {
   const next = nextRequest(state),
     more = next && next.id !== r.id;
   const closed = step === CLOSED;
@@ -866,6 +892,9 @@ function Receipt({ r, branch, step, send, state }) {
       )}
       <Speech line={branch.reply} who={r.client} />
       <p className="rq-kept">{branch.kept}</p>
+      {r.closings?.[entry.closing] && (
+        <Speech line={r.closings[entry.closing]} who="Your closing line" />
+      )}
       <small>
         Find the note again · {jobs[r.job].title} / {stationNames[branch.station]}
         {closed && ' · ' + again + ' / ' + stationNames[r.echo.station]}
@@ -891,6 +920,7 @@ function Receipt({ r, branch, step, send, state }) {
       <details>
         <summary>Your written reply</summary>
         <Speech line={branch.write} />
+        {r.closings?.[entry.closing] && <Speech line={r.closings[entry.closing]} />}
       </details>
       {closed && (
         <details>

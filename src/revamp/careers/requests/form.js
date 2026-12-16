@@ -22,7 +22,8 @@ export function request(
   speech,
   left,
   right,
-  echo
+  echo,
+  closings
 ) {
   const family = { WRK: 'Trades', SCR: 'Letters', JOU: 'Journeys', PET: 'Petitions' }[
     id.split('-')[0]
@@ -41,6 +42,7 @@ export function request(
     paths: [left, right],
     echo,
     family,
+    ...(closings ? { closings } : {}),
   };
 }
 export function dialogue(r) {

@@ -5,6 +5,260 @@ import { ASK, DONE } from './desk.js';
 // make two customers the same person. No customer in a sealed note is named.
 export const pairs = [
   [
+    'SCR-PAL-02',
+    'SCR-PAL-03',
+    'Bashir wrote twice in a day. What was his decision at noon, and what changed three hours later?',
+  ],
+  [
+    'SCR-PAL-07',
+    'SCR-PAL-08',
+    'Rima has a small chance to offer one applicant and a final answer for the other. Which words make the difference clear?',
+  ],
+  [
+    'SCR-OAS-01',
+    'SCR-CMP-10',
+    'An empty place can say how much someone is missed. What was missing when you last sat down to write?',
+  ],
+  [
+    'SCR-OAS-02',
+    'SCR-MTN-04',
+    'How do you bring up something painful with someone who matters to you?',
+  ],
+  ['SCR-OAS-03', 'SCR-MKT-02', 'A reminder can open the way for a customer to return.'],
+  [
+    'SCR-OAS-04',
+    'SCR-CST-10',
+    'What else might you learn by asking one more question after the word “fine”?',
+  ],
+  [
+    'SCR-OAS-05',
+    'SCR-FRM-07',
+    'Think back to a letter about an animal. What does its next keeper need to know?',
+  ],
+  [
+    'SCR-OAS-06',
+    'SCR-FRM-11',
+    'Can the people who receive an invitation tell exactly what’s being asked of them?',
+  ],
+  [
+    'SCR-OAS-07',
+    'SCR-CMP-12',
+    'You have helped someone apologise before. What was the hardest thing to admit?',
+  ],
+  [
+    'SCR-OAS-09',
+    'SCR-PAL-08',
+    'Kind words can make a refusal easier to hear. Which words still make the answer certain?',
+  ],
+  [
+    'SCR-OAS-10',
+    'SCR-MTN-06',
+    'Ask about something that belongs to you while leaving room for a genuine mistake.',
+  ],
+  [
+    'SCR-OAS-11',
+    'SCR-MTN-03',
+    'You can tell someone about a difficulty without leaving them to imagine the worst.',
+  ],
+  [
+    'SCR-OAS-12',
+    'SCR-CST-11',
+    'One writer has a reader but no message. The other has a message but no idea who will read it. How can either begin?',
+  ],
+  [
+    'SCR-LIB-01',
+    'SCR-MTN-02',
+    'A long list can leave out the reason that matters most. Which question helped someone say it?',
+  ],
+  [
+    'SCR-LIB-02',
+    'SCR-CMP-08',
+    'Honest praise can leave room for the next thing a student needs to learn.',
+  ],
+  [
+    'SCR-LIB-03',
+    'SCR-PAL-05',
+    'A specific example can make praise sound sincere. What detail did the writer notice?',
+  ],
+  [
+    'SCR-LIB-04',
+    'SCR-FRM-12',
+    'Saying thank you may still matter years after the kindness itself.',
+  ],
+  ['SCR-LIB-05', 'SCR-MKT-12', 'What small detail might help a job applicant stand out?'],
+  [
+    'SCR-LIB-06',
+    'SCR-CST-03',
+    'A tiny mark or a hidden object might be the one detail an owner recognises.',
+  ],
+  [
+    'SCR-LIB-07',
+    'SCR-PAL-03',
+    'A second letter follows the first. What can still be changed once the first one has arrived?',
+  ],
+  [
+    'SCR-LIB-08',
+    'SCR-MKT-05',
+    'When writing a reference, separate something you have actually seen from something you have heard.',
+  ],
+  [
+    'SCR-LIB-09',
+    'SCR-MTN-11',
+    'When several people want a line on the same page, who speaks first?',
+  ],
+  [
+    'SCR-LIB-10',
+    'SCR-PAL-11',
+    'A single sentence has to mean the same thing to several different readers.',
+  ],
+  [
+    'SCR-LIB-11',
+    'SCR-CMP-02',
+    'An animal might be easier to recognise by a familiar detail or sound than by its name.',
+  ],
+  [
+    'SCR-LIB-12',
+    'SCR-PAL-12',
+    'A letter can carry a question across many years. What detail makes the memory feel immediate?',
+  ],
+  [
+    'SCR-MKT-03',
+    'SCR-PAL-07',
+    'A possible opportunity is only useful if the reader understands its limits.',
+  ],
+  [
+    'SCR-MKT-04',
+    'SCR-PAL-02',
+    'Two people are ending a long working relationship. How does each say goodbye?',
+  ],
+  [
+    'SCR-MKT-06',
+    'SCR-CMP-09',
+    'A letter can bring two people together. What will help them find each other?',
+  ],
+  [
+    'SCR-MKT-07',
+    'SCR-MTN-07',
+    'Why might the arrival of spring matter to someone making plans in winter?',
+  ],
+  [
+    'SCR-MKT-08',
+    'SCR-CST-06',
+    'Getting to the right place depends on a direction that both people understand.',
+  ],
+  [
+    'SCR-MKT-10',
+    'SCR-PAL-01',
+    'Think of another writer with a long speech and a short request hidden inside it.',
+  ],
+  [
+    'SCR-MKT-11',
+    'SCR-FRM-05',
+    'You’ve turned someone else’s exact words into a letter before. How can the writer check your work?',
+  ],
+  [
+    'SCR-FRM-01',
+    'SCR-CMP-03',
+    'A disagreement between neighbours needs a next step that both can take.',
+  ],
+  [
+    'SCR-FRM-02',
+    'SCR-CST-08',
+    'A report can describe what went wrong and what survived in the same breath.',
+  ],
+  [
+    'SCR-FRM-03',
+    'SCR-CST-07',
+    'A promise is easier to trust if the person making it has already taken a first step.',
+  ],
+  ['SCR-FRM-04', 'SCR-MTN-08', 'How can someone offer a place and still set a clear condition?'],
+  [
+    'SCR-FRM-06',
+    'SCR-PAL-06',
+    'A parent worries about a young person at work. This time, who is writing to whom?',
+  ],
+  [
+    'SCR-FRM-08',
+    'SCR-CST-09',
+    'A short line from a family member can stop a much longer wait for news.',
+  ],
+  [
+    'SCR-FRM-09',
+    'SCR-CST-10',
+    '“Fine” might mean very different things. Which question helped you find out more?',
+  ],
+  [
+    'SCR-FRM-10',
+    'SCR-CST-01',
+    'How did you leave room on a single sheet for several members of a family?',
+  ],
+  [
+    'SCR-FRM-12',
+    'SCR-CMP-04',
+    'An ordinary welcome left a lasting impression. How did the guest choose to say thank you?',
+  ],
+  [
+    'SCR-CMP-01',
+    'SCR-PAL-04',
+    'Both writers want to stay where they are without offending someone offering a new place.',
+  ],
+  [
+    'SCR-CMP-05',
+    'SCR-PAL-09',
+    'A shared detail can speak to one person even when everyone can read the letter.',
+  ],
+  [
+    'SCR-CMP-06',
+    'SCR-CST-04',
+    'Some things are hard to measure in coins. What did you put on paper instead?',
+  ],
+  [
+    'SCR-CMP-07',
+    'SCR-MTN-01',
+    'How can someone picture a taste or a texture when they have never experienced it?',
+  ],
+  [
+    'SCR-CMP-11',
+    'SCR-PAL-10',
+    'The writer must say the words aloud later. What would help them remember where to start?',
+  ],
+  [
+    'SCR-MTN-05',
+    'SCR-FRM-06',
+    'Worry about someone’s plans can sit alongside a practical sign of support.',
+  ],
+  [
+    'SCR-MTN-09',
+    'SCR-PAL-12',
+    'Someone remembers a small kindness after many years. What detail survived?',
+  ],
+  [
+    'SCR-MTN-10',
+    'SCR-CST-02',
+    'When someone has to wait for your return, who can help them in the meantime?',
+  ],
+  [
+    'SCR-MTN-12',
+    'SCR-PAL-05',
+    'A story or a taste can stand in for a name when you want to find someone again.',
+  ],
+  [
+    'SCR-CST-05',
+    'SCR-PAL-05',
+    'On one side of a bowl of soup is the person who made it. What does the other person want to say?',
+  ],
+  ['SCR-CST-12', 'SCR-OAS-06', 'Who does the host hope will be at the table when the door opens?'],
+  [
+    'SCR-MKT-01',
+    'SCR-MTN-04',
+    'How did you ask a friend to put something right without hurting the friendship?',
+  ],
+  [
+    'SCR-MKT-09',
+    'SCR-OAS-04',
+    'A writer repeats the same claim. Which small everyday details might tell the reader more?',
+  ],
+  [
     'PET-CST-2',
     'PET-MKT-3',
     'Space on a quay and space in a yard both depend on who needs to pass through and when.',
