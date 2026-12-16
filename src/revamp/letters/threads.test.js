@@ -34,6 +34,14 @@ it('has 15 letters per released writer with vowelled text, captions and distinct
     expect(new Set(w.stories.map((t) => t.title)).size).toBe(15);
   }
   for (const t of stories) {
+    expect(t.question, t.id).toBeTruthy();
+    expect(t.reason, t.id).toBeTruthy();
+    expect(
+      incoming(t, [])
+        .ar.replace(/[\p{P}]/gu, '')
+        .split(/\s+/u),
+      t.id
+    ).toContain(t.target);
     const check = (lines) => {
       if (
         lines.some(

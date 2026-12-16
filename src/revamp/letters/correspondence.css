@@ -206,3 +206,12 @@
     margin-left: 5px;
   }
 }
+.ink-margin {
+  margin-top: 10px;
+}
+.ink-margin .ink-tiles [aria-pressed='true'] {
+  background: var(--p-gold);
+}
+.ink-margin b {
+  font: 600 23px/1.65 var(--font-ar);
+}

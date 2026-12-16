@@ -1,6 +1,8 @@
 import kha from './mail/kha.js';
 
-const mail = { kha };
+import sam from './mail/sam.js';
+
+const mail = { kha, sam };
 const addresses = [
   ['kha', 'Khadija', 'Oasis', 0],
   ['sam', 'Sami', 'Oasis', 0],
@@ -26,7 +28,8 @@ function parse(code, raw = '') {
     .split(/\n\s*\n/)
     .map((block, n) => {
       const id = 'LET-' + code.toUpperCase() + '-' + String(n + 1).padStart(2, '0');
-      const [title, ...notes] = block.split('\n').map((s) => s.trim());
+      const [heading, ...notes] = block.split('\n').map((s) => s.trim());
+      const [title, target, question, reason] = heading.split('|');
       const turns = notes.slice(0, 4).map((text) => {
         const [ar, en, a, b, c, d] = text.split('|');
         const lines = ar.split('~').map((s, i) => pair(s, en.split('~')[i]));
@@ -36,6 +39,9 @@ function parse(code, raw = '') {
       return {
         id,
         title,
+        target,
+        question,
+        reason,
         turns,
         ending: [pair(a, b), pair(c, d)],
         bonus: notes.slice(5).map((text) => pair(...text.slice(1).split('|'))),

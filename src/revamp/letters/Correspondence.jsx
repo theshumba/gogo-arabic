@@ -309,6 +309,62 @@ function Compose({ options, pick, post, rehearsal, back }) {
   );
 }
 
+function Margin({ story }) {
+  const [shown, show] = useState(false);
+  const [attempt, chooseWord] = useState('');
+  const found = attempt === story.target;
+  const words = [
+    ...new Set(
+      incoming(story, [])
+        .ar.replace(/[\p{P}]/gu, '')
+        .split(/\s+/u)
+    ),
+  ];
+  return (
+    <div className="ink-margin">
+      <button data-nav aria-expanded={shown} onClick={() => show(!shown)}>
+        {shown ? 'Fold note' : 'Find a word · Grammar'}
+      </button>
+      {shown && (
+        <>
+          <p>{story.question}</p>
+          <div dir="rtl" className="ink-tiles">
+            {words.map((w, i) => (
+              <button
+                key={i}
+                lang="ar"
+                data-nav
+                aria-pressed={attempt === w}
+                onClick={() => chooseWord(w)}
+              >
+                {w}
+              </button>
+            ))}
+          </div>
+          <p role="status">
+            {found ? (
+              <>
+                <b dir="rtl" lang="ar">
+                  {story.target}
+                </b>{' '}
+                · {story.reason}
+              </>
+            ) : attempt ? (
+              'Try another word.'
+            ) : (
+              'Pick a word from the first letter.'
+            )}
+          </p>
+          {!found && (
+            <button data-nav onClick={() => chooseWord(story.target)}>
+              Show me
+            </button>
+          )}
+        </>
+      )}
+    </div>
+  );
+}
 function Turn({ story, trail, post, rehearsal }) {
   const [read, pass] = useState(false);
   const [guess, tryIt] = useState('');
@@ -322,6 +378,7 @@ function Turn({ story, trail, post, rehearsal }) {
   return (
     <div ref={ref}>
       <Sheet line={line} caption={read} />
+      {!trail.length && pick === null && <Margin story={story} />}
       {pick !== null ? (
         <Compose {...{ options, pick, post, rehearsal }} back={() => plan(null)} />
       ) : (
@@ -552,7 +609,8 @@ export function Correspondence({ mail, leave, onClose }) {
               </>
             ) : finished ? (
               <>
-                <Sheet line={incoming(story, trail)} />
+                <Sheet key={story.id + trail.join('')} line={incoming(story, trail)} />
+                <Margin key={story.id} story={story} />
                 {story.bonus.map((line, k) => (
                   <section className="ink-extra" key={k}>
                     <h3>Inside the envelope</h3>

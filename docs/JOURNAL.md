@@ -3648,4 +3648,8 @@ Nine cups of coffee have come and gone. The guest has learnt the right words but
 
 There is a road with two names, a copy made from one side of the sheet and an old family pattern that has turned up on a stranger’s bag.
 
-Where the story stands, fifteen Camp stories open on foot and in the reading room. On returning to the fire you can see the tray or the lids. The two choices cost the guest nothing.
+### 404. The feather on the page
+
+Sami’s first letter has two words in it. Answer him and his hen gets into the conversation. He can put his name under the drawing or above it. One way it ends up with a hen sitting on it.
+
+Where the story stands, two writers in Oasis have thirty letters to start. Each has four turns and a small optional question about the Arabic. A reader can go back and try another reply without changing the letter that went out.
