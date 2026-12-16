@@ -123,7 +123,7 @@ it('checks the complete text, attached glossary, answers and evidence on every p
     expect(t.pages.length).toBeLessThanOrEqual(4095);
     expect(t.wordCount, t.id).toBeGreaterThanOrEqual(60);
     expect(t.chapters.length, t.id).toBe(sittingCounts[t.grade]);
-    if ((t.grade > 0 && t.grade <= 3) || ['SHE-4-01', 'SHE-4-04'].includes(t.id)) {
+    if ((t.grade > 0 && t.grade <= 3) || ['SHE-4-01', 'SHE-4-04', 'SHE-4-06'].includes(t.id)) {
       expect(t.shortEdition, t.id).toBe(false);
       for (const h of t.chapters)
         expect(h.lines.flatMap((l) => l.words).length, t.id).toBeGreaterThanOrEqual(

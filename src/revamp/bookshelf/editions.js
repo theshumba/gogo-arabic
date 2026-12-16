@@ -32,4 +32,16 @@ export const editions = [
     true,
     () => import('./stories/light.js'),
   ],
+  [
+    'SHE-4-06|Farmland|A year on the canal|سَنَةٌ عَلَى الْقَنَاةِ|Hana|Palm|Lay the months side by side. For a year our neighbours tried to follow a single line of blue thread all the way to the end of the water. Can you find it?',
+    4871,
+    false,
+    () => import('./stories/canal.js'),
+  ],
+  [
+    'SHE-4-07|Farmland|Stolen shade|الظِّلُّ الْمَسْرُوقُ|Basma|Palm|Draw a line down your page. Put everything we found at the tree on one side. Save the other side for the things that went missing.',
+    1512,
+    true,
+    () => import('./stories/shade.js'),
+  ],
 ];

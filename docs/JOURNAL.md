@@ -4064,4 +4064,8 @@ For Idris, move the light across the mint and line up three holes in an old boar
 
 The notice outside already belongs to Afaf’s One bell and two doors. Sadiqa now offers her own place at the table beside her in the small council room.
 
-Where the story stands, all six models work with touch or the ordinary controls. A learner can always take the written route through a sitting.
+### 482. How to steal the shade from a tree
+
+Hana brings a roll of blue thread into the fields. Follow it down the canal across a whole year. Eight sittings, 4,871 words of original Arabic. Beside her book Basma has drawn a line down the middle of a page. On one side write what turned up at the tree, on the other what went missing. Her eight shorter sittings have 1,512 words.
+
+Where the story stands, 67 books and a circle locally, 201 sittings and 58,685 words of draft Arabic. The two Farmland readings are waiting for the next public boat.
