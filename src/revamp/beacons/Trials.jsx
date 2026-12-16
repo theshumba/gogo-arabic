@@ -23,6 +23,9 @@ import {
 import { WORDS } from '../../data/opening/learning.js';
 import './trials.css';
 import Arena from './Arena.jsx';
+import { whenOpened } from '../shell/WhenOpened.jsx';
+
+const Lantern = whenOpened('Lantern Coast', () => import('./straits/Lantern.jsx'));
 
 const saveKey = 'gogo-revamp:beacons-v1';
 const root = import.meta.env.BASE_URL + 'assets/opening/';
@@ -119,6 +122,7 @@ function Picker({ label, options, value, set }) {
 }
 export default function Trials({ onClose, sound, entry }) {
   const [s, set] = useState(read),
+    [coast, dock] = useState(false),
     [arena, enter] = useState(() => entry === 'arena' && !s.game),
     [paused, pause] = useState(true),
     [detail, open] = useState(false),
@@ -161,7 +165,7 @@ export default function Trials({ onClose, sound, entry }) {
     return () => clearTimeout(id);
   }, [g, timed, paused, s.mode, detail]);
   useEffect(() => {
-    if (arena) return;
+    if (arena || coast) return;
     function key(e) {
       if (e.code === 'Escape') {
         if (detail) open(false);
@@ -196,11 +200,20 @@ export default function Trials({ onClose, sound, entry }) {
       window.removeEventListener('blur', blur);
       cancelAnimationFrame(id);
     };
-  }, [onClose, detail, running, arena]);
+  }, [onClose, detail, running, arena, coast]);
   const begin = () => {
     set(start(s));
     pause(false);
   };
+  if (coast)
+    return (
+      <Lantern
+        leader={s.runner}
+        size={s.size === 5 ? 5 : 3}
+        onClose={onClose}
+        back={() => dock(false)}
+      />
+    );
   if (arena)
     return (
       <Arena
@@ -220,6 +233,11 @@ export default function Trials({ onClose, sound, entry }) {
           {!detail && !g && (
             <button className="ba-link" onClick={() => enter(true)}>
               {s.arena?.active ? 'Resume arena' : 'Team arena'}
+            </button>
+          )}
+          {!detail && !g && (
+            <button className="ba-link" onClick={() => dock(true)}>
+              Lantern Coast
             </button>
           )}
           <button onClick={() => open(!detail)}>{detail ? 'Back' : 'Type chart'}</button>

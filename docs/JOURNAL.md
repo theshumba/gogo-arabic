@@ -3462,4 +3462,10 @@ On the door of the records room was a word with three readings. A reader who rem
 
 A timing question on the roof, a parcel for two houses with the same name and three endings to an unfinished story led to Rima’s tea table. A cup had taken a worker’s name off the pay register. To put it back, the reader had to discover who took the key, how long the second shift was and what the four on the slip actually measured. A receipt deep in an apron could prevent a second payment.
 
-Where the story stands, all fifteen Library papers open at their own objects in the local game. A quiet journey through the vowel room tried the wrong reading, sent a message without the crucial mark, supplied just that mark and got through to the next note. These written scenes still need language review.
+### 372. The ferryman’s second passenger
+
+It was possible to take a ferry out to a post and come back without asking what the people there needed. On Lantern Coast the next passenger was a letter. An instruction about a coloured flag could send the maintenance crew to the right landing. Eighteen stewards now remember where those instructions went. A save made on a crossing keeps the traveller on the crossing.
+
+Four clubs contest the eighteen districts. The council can ask for a season of service and leave competition for territory switched off. A captain can take a small crew on a rescue, enter the cup with seven other crews, or see how quickly one person can make the rounds. The other fixtures in the cup are simulated locally. Nobody needs an account.
+
+Where the story stands, the three crossings and the eighteen deliveries have been played locally in quiet Firefox. The radio draws from existing vowelled words, with the combinations still awaiting language review. The club journal, letters and the season all belong to the same private save.
