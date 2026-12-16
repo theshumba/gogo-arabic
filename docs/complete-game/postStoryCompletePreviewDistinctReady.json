@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "kind": "post-story-distinct-source-ready",
+  "sourceOnly": true,
+  "sourceReady": true,
+  "ownedFiles": [
+    {
+      "file": "scripts/postStoryCompletePreviewDistinctMaterialize.mjs",
+      "sha256": "ae4087266ee6c32247df9a56f700909e49bec202756383e137dcb79bec4cb52d",
+      "bytes": 19121
+    },
+    {
+      "file": "scripts/postStoryCompletePreviewSuccessorProof.mjs",
+      "sha256": "0c138ca98f57c3fc7721ea954be9241c6780866862d1683228a478dffa72be79",
+      "bytes": 12488
+    },
+    {
+      "file": "docs/complete-game/postStoryCompletePreviewDistinct.md",
+      "sha256": "5dc404d041863c3d4e2660ed661c2efbdc2f97a36b236abffc2e2903bd148ac3",
+      "bytes": 3718
+    }
+  ],
+  "privateFiles": [
+    {
+      "file": ".local/postStoryCompletePreview/distinct-source/source-delta-plan.json",
+      "sha256": "3c22df4a799b80d5a723e3dd545e94cf1d81b0b43cc56a1352da20a3f1f7581d",
+      "bytes": 28343
+    },
+    {
+      "file": ".local/postStoryCompletePreview/distinct-source/merchantsIslandCarry.js",
+      "sha256": "8c164ac9599e0d3931d9b4878a318b6f3e2adb7b40e085213e7ab8dce4e8b7aa",
+      "bytes": 3151
+    },
+    {
+      "file": ".local/postStoryCompletePreview/successor-proof/proof.json",
+      "sha256": "dcf1da5f9c2e9817aa3c5d2429c44fac238eee1faca520ce65c565b8d6917d3c",
+      "bytes": 9318
+    },
+    {
+      "file": ".local/postStoryCompletePreview/successor-proof/runtime.mjs",
+      "sha256": "3260e722b61e0b0de09636505b122f3918aea653112ca8f10302fdfd13e8fa6e",
+      "bytes": 3148600
+    },
+    {
+      "file": ".local/postStoryCompletePreview/successor-proof/tool-receipt.json",
+      "sha256": "1ddde3a474163857bf6d51176a38444e8042d61c9a58dfa4a810204999cc9b86",
+      "bytes": 1094
+    }
+  ],
+  "functionalReady": {
+    "file": ".local/postStoryCompletePreview/functional/ready.json",
+    "sha256": "2c1c765f24ebe10da7c3fdebfeb379b1186939a9d079491ca77e7acef42e7928"
+  },
+  "baseOverlay": {
+    "file": ".local/postStoryCompletePreview/functional/overlay.json",
+    "sha256": "c02434d594e67c7f546c20851a8a9c8eebfbe9e77bc3fcfba03271c874fa2a3e"
+  },
+  "castOverlay": {
+    "file": ".local/postStoryDistinctCast/cast-overlay.json",
+    "sha256": "feabc6cf335ede01f5606b194a88ca4ba0cbf89e45c97e6576213abd42d46360"
+  },
+  "materializer": {
+    "file": "scripts/postStoryCompletePreviewDistinctMaterialize.mjs",
+    "sha256": "ae4087266ee6c32247df9a56f700909e49bec202756383e137dcb79bec4cb52d",
+    "output": ".local/postStoryCompletePreview/distinct/overlay.json",
+    "strictProductReserveBytes": 1610612736,
+    "admissionOutputAllowanceBytes": 4194304
+  },
+  "typedRefusalCases": 19,
+  "normalCargoWorkVariants": 2,
+  "actualSourceCargoFrameContacts": 32,
+  "sourceRowsAfterMaterialization": 935,
+  "originalFourExact": true,
+  "materializerExecutedInWorkerSourceInterval": false,
+  "castPlaceholdersRemain84UntilMaterialized": true,
+  "distinctFinishedCharacterAcceptance": false,
+  "actualApplication": false,
+  "actualProductBuild": false,
+  "actualBrowser": false,
+  "actualInstalled": false,
+  "actualPlayed": false,
+  "nativeHumanAcceptance": false,
+  "qualifiedAcceptance": false,
+  "rightsAcceptance": false,
+  "ownerAcceptance": false,
+  "sourceIntervalClosed": true
+}

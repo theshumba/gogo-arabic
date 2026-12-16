@@ -1,0 +1,24 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {pin,ref,physical,stable} from './campaignCompletePreviewCore.mjs';
+
+assert.equal(process.argv.length,4,'Supply the corrected seventh native preparation path and exact hash');
+const nativePreparation={path:process.argv[2],sha256:process.argv[3]};
+assert(nativePreparation.path.startsWith('.local/campaignCompleteNextNative/preparations/'));
+const native=JSON.parse(await pin(nativePreparation));
+const parentRequest={path:'.local/campaignCompleteNextProduct/request-v1/build-request.json',sha256:'919cf825aa687458a3047d02de4ea1406ab82c6ea735b7ddb5b1fdb8e8d90958'};
+const browserLayer={path:'.local/campaignCompleteCourtyard/browser-shared-v1/layer-overlay.json',sha256:'60f52c151385d6740cec4b23ceee0e0b8e21699c94383da1ccd8c8b9fc130221'};
+const browserSuccessor={path:'.local/campaignCompleteCourtyard/browser-shared-v1/source-successor.json',sha256:'4c57272ed5e085951b51040a6e2adfbdf9256c27f1476edc92a648e3e0ffdc3a'};
+const parent=JSON.parse(await pin(parentRequest)),entry=JSON.parse(await pin(parent.entryDescriptor));
+await pin(browserLayer);await pin(browserSuccessor);await pin(native.layer);await pin(native.bootstrap);
+assert.equal(native.maps,384);assert.equal(native.castRows,422);assert.equal(native.origin,'http://127.0.0.1:3252');
+assert.equal(native.allSixPredecessorIndexStableDigests.length,6);
+assert.equal(native.actualWorkerCompiled,false);
+const layers=[...parent.layers,browserLayer,native.layer];
+for(const layer of layers)await pin(layer);
+const write=async(file,value)=>{await fs.mkdir(path.dirname(physical(file)),{recursive:true});await fs.writeFile(physical(file),stable(value),{flag:'wx'});return ref(file);};
+const directory='.local/campaignCompleteNextProduct/request-smaller-v2';
+const entryDescriptor=await write(directory+'/entry-descriptor.json',{...entry,parentFinalEntry:parent.entryDescriptor,courtyardBrowserSuccessor:browserSuccessor,finalNativePreparation:nativePreparation,effectiveFinalLayers:layers,nativeGate:{...entry.nativeGate,sourceLayer:native.layer,effectiveSource:native.bootstrap},constructor:await ref('scripts/campaignCompleteNextProductSmallerRequest.mjs'),finalMetadataComposition:{actualChildPID:process.pid,atUTC:new Date().toISOString(),sourceOnly:true,method:'Exact oversized core source graph with shared browser validation and corrected seventh native source'},actualProductCompiled:false,testsRun:false,browserLaunches:0,published:false});
+const request=await write(directory+'/build-request.json',{...parent,parentRequest,previousCoreBuild:{path:'.local/campaignCompletePlayableProduct/builds/complete384-courtyard-v9-20261013T0140Z/core-product.json',sha256:'957c40293ec1afa4d677d7773533d26d9bab0bbc731b7ce58c9d00c723df8110'},entryDescriptor,layers,outputDirectory:'.local/campaignCompletePlayableProduct/builds/complete384-courtyard-v10-20261013T0150Z',courtyardBrowserSuccessor:browserSuccessor,previousNativePreparation:parent.finalNativePreparation,finalNativePreparation:nativePreparation,finalNativeSourceCohort:native.sourceCohort,finalNativeIndexStableSHA256:native.indexSHA256,testsRun:false,browserRuns:false,published:false});
+console.log(JSON.stringify({request,entryDescriptor,layers:layers.length,actualProductCompiled:false,published:false}));

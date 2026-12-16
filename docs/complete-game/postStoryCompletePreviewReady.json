@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "kind": "post-story-complete-private-source-ready",
+  "sourceOnly": true,
+  "sourceReady": true,
+  "ownedFiles": [
+    {
+      "file": "scripts/postStoryCompletePreviewCompose.mjs",
+      "sha256": "b551659c53733a4f064beacbe50e80eee58076bd5fd82931f5b4f75337df5f87",
+      "bytes": 43471
+    },
+    {
+      "file": "scripts/postStoryCompletePreviewProof.mjs",
+      "sha256": "40b59c924a5db9be1de931deb292ac404545f4602365eb335c4abfa95aa8926e",
+      "bytes": 17832
+    },
+    {
+      "file": "scripts/postStoryCompletePreviewMaterialize.mjs",
+      "sha256": "b8a5c4468676b6b39a09ba6b01166dbd4240e3792adec6da215f2d5229e9cb39",
+      "bytes": 8183
+    },
+    {
+      "file": "docs/complete-game/postStoryCompletePreview.md",
+      "sha256": "a3966a96445a910376975a1ba2b6c946f08db082e1c73059c86e3aaf50255804",
+      "bytes": 4401
+    }
+  ],
+  "privateFiles": [
+    {
+      "file": ".local/postStoryCompletePreview/source-overlay.json",
+      "sha256": "36aa576f29aa865838993ca19c43d04adba4c1cc314f5b828d75e4d148a4963a",
+      "bytes": 723351
+    },
+    {
+      "file": ".local/postStoryCompletePreview/source-inventory.json",
+      "sha256": "c0816e0ff4d5d754352858d5d83eea8d01e65ca7464df67ed2d0c703b77e5382",
+      "bytes": 201652
+    },
+    {
+      "file": ".local/postStoryCompletePreview/source-receipt.json",
+      "sha256": "748f73c24f11cc0b126cfe5840401cbad6d13f92ac90ec85bca17aec9c44050f",
+      "bytes": 1006
+    },
+    {
+      "file": ".local/postStoryCompletePreview/proof/source-proof.json",
+      "sha256": "ff7ddda41a99245b7bb3ca5990d8d30338e2a5550ae9039949d4cfa1d2aefd89",
+      "bytes": 3158
+    },
+    {
+      "file": ".local/postStoryCompletePreview/proof/placements.json",
+      "sha256": "d5cd60c0abad3984e821c49b7d180256516842ca4e59214f85bca3ec31580847",
+      "bytes": 5640071
+    }
+  ],
+  "sourceRows": 923,
+  "sourcePasses": 19,
+  "maps": 380,
+  "postStoryMaps": 80,
+  "castRows": 382,
+  "postStoryCastRoles": 96,
+  "castPlaceholderRoles": 84,
+  "existingOriginalCastRoles": 12,
+  "audioFiles": 1120,
+  "existingMediaFiles": 1627,
+  "existingMediaBytes": 174747141,
+  "baseProposalSHA256": "429f6549e17dca808184100c7faaa38089b0dc09f69e46549bb13aa8cd3c58c0",
+  "materializer": "scripts/postStoryCompletePreviewMaterialize.mjs",
+  "materializerParserExit": 0,
+  "materializerExecuted": false,
+  "generatedGrounds": false,
+  "generatedAtlas": false,
+  "actualApplication": false,
+  "actualBuild": false,
+  "actualBrowser": false,
+  "actualPlayed": false,
+  "qualifiedAcceptance": false,
+  "nativeHumanAcceptance": false,
+  "rightsAcceptance": false,
+  "ownerAcceptance": false,
+  "pendingDistinctSuccessorExcluded": true,
+  "sourceIntervalClosed": true
+}

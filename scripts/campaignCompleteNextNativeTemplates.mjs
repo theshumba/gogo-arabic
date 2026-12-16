@@ -1,0 +1,13 @@
+export const extensionSource=()=>`import recipe from '../data/pocket/campaignCompleteNextNativeRecipe.json' with {type:'json'};
+export const NEXT_NATIVE_SOURCE=recipe.sourceCohort,NEXT_NATIVE_INDEX=recipe.indexSHA256;
+export function extendCampaignCompleteNextNative(parent){if(parent.sourceCohort!==recipe.parentSourceCohort)throw Error('Exact sixth native source required');const sourceHashes={...parent.sourceHashes};for(const [key,p]of Object.entries(recipe.sourceHashPatches)){if((sourceHashes[key]??null)!==p.beforeSHA256)throw Error('Next Native predecessor changed');sourceHashes[key]=p.afterSHA256;}return{...parent,id:recipe.id,sourceCohort:recipe.sourceCohort,sourceHashes,packs:Object.fromEntries(Object.entries(parent.packs).map(([id,p])=>[id,{...p,sourceCohort:recipe.sourceCohort,version:recipe.packVersions[id]}])),courtyardCampaign:recipe.courtyardCampaign};}
+export function restoreCampaignCompleteNextNativeParent(raw){const sourceHashes={...raw.sourceHashes};for(const [key,p]of Object.entries(recipe.sourceHashPatches)){if(p.beforeSHA256===null)delete sourceHashes[key];else sourceHashes[key]=p.beforeSHA256;}const parent={...raw,id:recipe.parentID,sourceCohort:recipe.parentSourceCohort,sourceHashes,packs:Object.fromEntries(Object.entries(raw.packs).map(([id,p])=>[id,{...p,sourceCohort:recipe.parentSourceCohort,version:recipe.parentPackVersions[id]}]))};delete parent.courtyardCampaign;return parent;}
+`;
+export const bindingSource=()=>`import {worldContentPacksSHA,worldContentPacksStableJSON as stable} from './worldContentPacksManifest.js';
+import * as sixth from './campaignCompleteNextNativeSixth.js';
+import {NEXT_NATIVE_SOURCE as SOURCE,NEXT_NATIVE_INDEX as INDEX,restoreCampaignCompleteNextNativeParent} from './campaignCompleteNextNativeIndex.js';
+export {SOURCE,INDEX};
+export async function validate(raw){if(raw?.schema!==1||raw.sourceCohort!==SOURCE||Object.keys(raw.maps||{}).length!==384||raw.atlas?.rows?.length!==422||raw.atlas?.pages?.length!==4||await worldContentPacksSHA(new TextEncoder().encode(stable(raw)))!==INDEX||await worldContentPacksSHA(new TextEncoder().encode(stable(raw.sourceHashes)))!==SOURCE)throw Error('Exact seventh native Courtyard source required');await sixth.validate(restoreCampaignCompleteNextNativeParent(raw));for(const pack of Object.values(raw.packs))await sixth.verifyManifest(pack,pack.version);return raw;}
+export const canEnter=sixth.canEnter,verifyManifest=sixth.verifyManifest;
+export function revision(state,demo){const nativeParentRevision=sixth.revision(state,demo),leaf=state.courtyardCampaign;if(leaf&&leaf.mode!==(demo?'demo':'normal'))throw Error('The actual courtyard mode changed');return stable({nativeParentRevision,courtyardCampaign:leaf});}
+`;

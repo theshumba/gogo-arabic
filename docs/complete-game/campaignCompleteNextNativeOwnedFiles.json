@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    "scripts/campaignCompleteNextNativeCore.mjs",
+    "scripts/campaignCompleteNextNativeTemplates.mjs",
+    "scripts/campaignCompleteNextNativePrepare.mjs",
+    "scripts/campaignCompleteNextNativeCorrect.mjs",
+    "scripts/campaignCompleteNextNativeBind.mjs",
+    "scripts/campaignCompleteNextNativeSeal.mjs",
+    "docs/complete-game/campaignCompleteNextNativeOwnedFiles.json",
+    "docs/complete-game/campaignCompleteNextNativeHandoff.md"
+  ]
+}

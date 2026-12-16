@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "kind": "post-story-functional-source-ready",
+  "sourceOnly": true,
+  "sourceReady": true,
+  "ownedFiles": [
+    {
+      "file": "scripts/postStoryCompletePreviewFunctionalPrepare.mjs",
+      "sha256": "3783a58094c74a2ed6fbbde4970dc9e85ee690678b5d438467fad899cca9d69d",
+      "bytes": 3663
+    },
+    {
+      "file": "scripts/postStoryCompletePreviewFunctionalProof.mjs",
+      "sha256": "1c52731e9a9a784d8e4421e06930c104445e6c9d26e72e0f08c00cf0f8565342",
+      "bytes": 14457
+    },
+    {
+      "file": "docs/complete-game/postStoryCompletePreviewFunctional.md",
+      "sha256": "67896e485ff0d524a3c1d5e11d7d7d52e4a0edf5b48d6136d99ddc3a64ff2348",
+      "bytes": 2494
+    }
+  ],
+  "privateFiles": [
+    {
+      "file": ".local/postStoryCompletePreview/functional/overlay.json",
+      "sha256": "c02434d594e67c7f546c20851a8a9c8eebfbe9e77bc3fcfba03271c874fa2a3e",
+      "bytes": 754099
+    },
+    {
+      "file": ".local/postStoryCompletePreview/functional/source-delta.json",
+      "sha256": "2e17b7f04b0b91c5c2c14f19cc165e87445419ed09b1c5ecc85c2b7502a341dc",
+      "bytes": 4688
+    },
+    {
+      "file": ".local/postStoryCompletePreview/functional/proof.json",
+      "sha256": "cdfba5c62e579be47e421e05f9fea1b81de7d3a954b811d8403998adbed1b307",
+      "bytes": 38340
+    },
+    {
+      "file": ".local/postStoryCompletePreview/functional/proof-runtime.mjs",
+      "sha256": "da607108679033ea60746b07a908879620ad6a28bbb1bfd5b313d60e3138a03b",
+      "bytes": 6470364
+    },
+    {
+      "file": ".local/postStoryCompletePreview/functional/tool-receipt.json",
+      "sha256": "240ef3b2b0d7e721034cc5d9a2ca555a7b2b95f1eaa22ef6870d611eac8a85da",
+      "bytes": 490
+    }
+  ],
+  "pinnedSourceDelta": [
+    {
+      "file": "src/data/oasis/postStoryCompletePreviewRuntime.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/postStoryCompletePreviewRuntime.js",
+      "beforeSHA256": "208e6a26878f10579bc62c8dc17e7afdb059675c3ff5608373089b18092cc81a",
+      "afterSHA256": "354526546fc837d6fdab9a5f6cac84f86cc6acd3fe369874d14daeee674bd2df"
+    },
+    {
+      "file": "src/data/oasis/damascusScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/damascusScene.js",
+      "beforeSHA256": "846ce1153b897c411c533dd7b7208cc2080480682c28a6512f0ccce48ecf712c",
+      "afterSHA256": "846ce1153b897c411c533dd7b7208cc2080480682c28a6512f0ccce48ecf712c"
+    },
+    {
+      "file": "src/data/oasis/cairoScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/cairoScene.js",
+      "beforeSHA256": "0fe8b25cc1dab6e89dfb80e4a28937ea4d939c955d4ae957e997807a206b1440",
+      "afterSHA256": "0fe8b25cc1dab6e89dfb80e4a28937ea4d939c955d4ae957e997807a206b1440"
+    },
+    {
+      "file": "src/data/oasis/fezScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/fezScene.js",
+      "beforeSHA256": "0b41fb624ece56a3e6113f5a0ecde1d18572fb7b465680558a0277d6b39ae6ad",
+      "afterSHA256": "0b41fb624ece56a3e6113f5a0ecde1d18572fb7b465680558a0277d6b39ae6ad"
+    },
+    {
+      "file": "src/data/oasis/samarkandScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/samarkandScene.js",
+      "beforeSHA256": "cfcdc97371f959a3d96ceab573ed0eb8119642b8a13189e8bfe0b00a3b71b218",
+      "afterSHA256": "cfcdc97371f959a3d96ceab573ed0eb8119642b8a13189e8bfe0b00a3b71b218"
+    },
+    {
+      "file": "src/data/oasis/granadaScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/granadaScene.js",
+      "beforeSHA256": "3cdaba2b8b6bd4babf2a2e264da667fd0aa322e6910fe659a8c0256876c678fa",
+      "afterSHA256": "3cdaba2b8b6bd4babf2a2e264da667fd0aa322e6910fe659a8c0256876c678fa"
+    },
+    {
+      "file": "src/data/oasis/starOasisScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/starOasisScene.js",
+      "beforeSHA256": "a9e6e44d57c87fbd740ce87dd097437313ca71cf464c09435844423e4a2e7cd9",
+      "afterSHA256": "a9e6e44d57c87fbd740ce87dd097437313ca71cf464c09435844423e4a2e7cd9"
+    },
+    {
+      "file": "src/data/oasis/mountainOfWordsScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/mountainOfWordsScene.js",
+      "beforeSHA256": "3591fed1aabb309bfe8305ebfea07316cfa8b8712cdd20b641396b80ce0e84e1",
+      "afterSHA256": "3591fed1aabb309bfe8305ebfea07316cfa8b8712cdd20b641396b80ce0e84e1"
+    },
+    {
+      "file": "src/data/oasis/forestOfTalesScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/forestOfTalesScene.js",
+      "beforeSHA256": "878e4e62194eeb0a7cf5d71afbaea574ae80ed0025a20bb5d90f2f33953ecd99",
+      "afterSHA256": "878e4e62194eeb0a7cf5d71afbaea574ae80ed0025a20bb5d90f2f33953ecd99"
+    },
+    {
+      "file": "src/data/oasis/desertOfSilenceScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/desertOfSilenceScene.js",
+      "beforeSHA256": "ca3789a2a2e42c810fe068c063348fbf53a6b493739b2b271378a290dce52ed1",
+      "afterSHA256": "ca3789a2a2e42c810fe068c063348fbf53a6b493739b2b271378a290dce52ed1"
+    },
+    {
+      "file": "src/data/oasis/merchantsIslandScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/merchantsIslandScene.js",
+      "beforeSHA256": "c36b4ae30985d4db6c375e6dc1497d66738faf78d2f3162c3a3b12023749f714",
+      "afterSHA256": "c36b4ae30985d4db6c375e6dc1497d66738faf78d2f3162c3a3b12023749f714"
+    },
+    {
+      "file": "src/data/oasis/fortressOfMemoryScene.js",
+      "candidate": ".local/postStoryCompletePreview/functional/source/src/data/oasis/fortressOfMemoryScene.js",
+      "beforeSHA256": "53785fe7443eebb64d85c2aa88712b1be785a6f14bc6f858c4ed9084209c04e9",
+      "afterSHA256": "53785fe7443eebb64d85c2aa88712b1be785a6f14bc6f858c4ed9084209c04e9"
+    }
+  ],
+  "normalWorkDestinations": 16,
+  "seaCommands": 129,
+  "gardenCommands": 102,
+  "groundPNGDimensions": 80,
+  "sourceRows": 934,
+  "sourceFixturesExplicitlyUnearned": true,
+  "actualApplication": false,
+  "actualProductBuild": false,
+  "actualBrowser": false,
+  "actualPlayed": false,
+  "nativeHumanAcceptance": false,
+  "qualifiedAcceptance": false,
+  "rightsAcceptance": false,
+  "ownerAcceptance": false,
+  "castPlaceholderRoles": 84,
+  "sourceIntervalClosed": true
+}
