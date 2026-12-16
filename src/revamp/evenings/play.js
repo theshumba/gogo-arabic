@@ -1,0 +1,99 @@
+import { compareWritten, canonical } from '../study/text.js';
+import { eveningPlaces } from '../story/rooftops.js';
+import { fresh, validId } from './log.js';
+import { library, books } from './catalogue.js';
+
+import { neighbours } from './tales/neighbours.js';
+
+export function nextDoor(id, files) {
+  const pair = neighbours[id];
+  if (!pair) return null;
+  const other = files[pair.sibling];
+  return {
+    book: library[pair.sibling],
+    clue: openTo(files, pair.sibling) ? null : eveningPlaces[pair.sibling]?.clue,
+    news: isDone(other) ? pair.news[other.ending] : null,
+  };
+}
+
+export const openTo = (files, id) => validId(id) && (!eveningPlaces[id] || !!files[id]);
+export const isDone = (file) => file?.ending != null;
+export function invitation(files, current) {
+  const free = books.filter((b) => openTo(files, b.id));
+  return (
+    free.find((b) => b.id === current && !isDone(files[b.id])) ||
+    free.find((b) => files[b.id] && !isDone(files[b.id])) ||
+    free.find((b) => !isDone(files[b.id])) ||
+    library[current] ||
+    free[0]
+  );
+}
+export function progress(file) {
+  if (!file) return 'New';
+  if (isDone(file)) return 'Retold';
+  if (file.page < 8) return 'Read ' + (file.page + 1) + ' of 8';
+  if (file.turn < 6) return 'Retell ' + (file.turn + 1) + ' of 6';
+  return 'Last question';
+}
+export function spoken(turn, slate) {
+  return [...slate].map((i) => turn.choices[i]).join(' ');
+}
+// This compares a particular line from the notebook, not arbitrary Arabic speech.
+// Keep typed content entirely out of the event log, the archive and the save.
+export function attempt(turn, slate, typed) {
+  const answer = typed ?? spoken(turn, slate);
+  const result = compareWritten(answer, turn.ar);
+  if (result === 'exact' || result === 'letters') return { ok: true, result };
+  const words = ' ' + canonical(answer, false) + ' ';
+  if (words.includes(' ' + canonical(turn.choices[3], false) + ' '))
+    return { ok: false, message: turn.repair };
+  return {
+    ok: false,
+    message:
+      typed == null
+        ? 'You have the right pieces. Try the order in the notebook.'
+        : 'This differs from the notebook. Show its line to compare the words.',
+  };
+}
+export function action(log, event) {
+  const { type, value } = event;
+  const arriving = type === 'visit' || type === 'street';
+  const id = arriving ? value : log.current;
+  if (!validId(id) || (!openTo(log.files, id) && type !== 'street')) return log;
+  const file = log.files[id] || fresh();
+  const { turn, page, slate } = file;
+  const amend = (changes) => ({
+    ...log,
+    rev: log.rev + 1,
+    current: id,
+    files: { ...log.files, [id]: { ...file, ...changes } },
+  });
+  if (arriving) return log.current === id ? log : amend({});
+  if (isDone(file)) return log;
+  if (type === 'help') {
+    const help = file.help | (1 << (page + turn));
+    return help === file.help ? log : amend({ help });
+  }
+  if (page < 8) return type === 'next' ? amend({ page: page + 1 }) : log;
+  if (turn === 6)
+    return type === 'end' && (value === 0 || value === 1) ? amend({ ending: value }) : log;
+  if (type === 'undo' && slate) return amend({ slate: slate.slice(0, -1) });
+  if (
+    type === 'tile' &&
+    slate.length < 3 &&
+    typeof value === 'string' &&
+    /^[0-3]$/.test(value) &&
+    !slate.includes(value)
+  )
+    return amend({ slate: slate + value });
+  if (type === 'answer' && (typeof value === 'string' || (value == null && slate.length === 3))) {
+    if (attempt(library[id].turns[turn], slate, value).ok)
+      return amend({
+        turn: turn + 1,
+        slate: '',
+        typed: file.typed | (value == null ? 0 : 1 << turn),
+      });
+    return amend({ slate: '', repair: file.repair | (1 << turn) });
+  }
+  return log;
+}

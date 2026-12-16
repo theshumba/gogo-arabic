@@ -3714,4 +3714,10 @@ A blank part of a drawing makes the reader ask Siham who has been there. Latifa 
 
 The written language check now treats each field of a story and each separate possible reply to a letter as its own line. This catches a missing vowel or stray character even where the surrounding English is longer. It cannot certify grammar or natural speech.
 
-Where the story stands, 135 long letters are available from nine writers. There are 21 longer enclosures. This counts one exchange per problem, however many paths can be followed.
+### 417. One roof, two neighbours
+
+Jaddah remembers a bucket and a second knock at the door. After eight pages under the stars the light changes. Omar has six questions about what happened. Offer the final question yourself. The first ending stays put, even if you practise later. Another story remembers what you chose.
+
+Evening stories opens after the errand. Sixteen Oasis stories are on the shelf and eight more open by looking around, from the downstairs window to Safiya’s tent. The last trip marker remembers the actual story when it starts in the street. Silent Firefox reached those eight invitations and took Jaddah from the first knock to the next morning.
+
+Where the story stands, this is 24 of 264 proposed nights, including twelve paired memories. There are neither new recordings nor study hours attached to the drafts.

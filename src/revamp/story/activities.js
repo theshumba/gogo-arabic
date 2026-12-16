@@ -1,5 +1,7 @@
+import { eveningInvitations } from './rooftops.js';
 // Optional side trips. Story actions always have first refusal on the same object.
 export const stops = [
+  ...eveningInvitations,
   ['downstairs', 'shelf', 'reading', 'Open the reading room'],
   ['date-store', 'storage jars', 'reading', 'Ask about the ladder'],
   ['courier-desk', 'paper', 'reading', 'Read the messages'],
@@ -65,7 +67,7 @@ export function stopAt(place, object) {
   const row = stops.find(([p, o]) => place === p && object === o);
   if (!row) return undefined;
   const [, , id, label] = row;
-  let entry;
+  let entry = row[4];
   if (id === 'reading' && object === 'storage jars') entry = 'ladder';
   if (id === 'homestead')
     entry = object === 'bed' ? 'home' : object === 'hearth' ? 'kitchen' : 'garden';

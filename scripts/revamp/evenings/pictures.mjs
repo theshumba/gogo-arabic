@@ -1,0 +1,122 @@
+// A local comparison of the exported street and its evening gathering.
+import { firefox } from '../silent-firefox.mjs';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const host = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3187';
+assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
+const out = '/tmp/gogo-evenings';
+fs.mkdirSync(out, { recursive: true });
+const places = [
+  'village-corner',
+  'spring',
+  'weaver-room',
+  'bakery',
+  'north-road',
+  'palm-groves',
+].map((id) => JSON.parse(fs.readFileSync('public/revamp/places/' + id + '/place.json', 'utf8')));
+const browser = await firefox.launch();
+try {
+  const page = await browser.newPage();
+  await page.goto(host + '/revamp/places/bedroom/ground.png');
+  const { screens, images } = await page.evaluate(async (places) => {
+    const { composition, scene, castArt, paint } =
+      await import('/src/revamp/evenings/art/twilight.js');
+    const people = await castArt(),
+      screens = {},
+      images = {};
+    const make = (w = 352, h = 144) => {
+      const c = document.createElement('canvas');
+      c.width = w;
+      c.height = h;
+      c.getContext('2d').imageSmoothingEnabled = false;
+      return c;
+    };
+    function save(c, name, label, things, zoom = 4, camera = [0, 0]) {
+      const full = make(c.width * zoom, c.height * zoom);
+      full.getContext('2d').drawImage(c, 0, 0, full.width, full.height);
+      images[name] = full.toDataURL().split(',')[1];
+      screens[name] = { label, things, zoom, squarePx: 16, camera };
+    }
+    const night = make(716, 904),
+      compare = make(716, 904);
+    for (const [k, place] of places.entries()) {
+      const book = [1, 3, 5, 12, 7, 20][k];
+      for (const day of [false, true]) {
+        const info = composition(book, day),
+          art = scene(info),
+          sheet = make();
+        paint(sheet, art, people, info.seats);
+        const things = info.seats.map((p) => ({
+          name: p.role,
+          kind: 'person',
+          x: (p.x - 8) / 16,
+          y: (p.y - 24) / 16,
+          w: 1,
+          h: 1.5,
+          note: 'Cast row ' + p.row,
+        }));
+        things.push({
+          name: 'Low table',
+          kind: 'table',
+          x: 158 / 16,
+          y: 101 / 16,
+          w: 36 / 16,
+          h: 21 / 16,
+          note: 'Shared by the two speakers',
+        });
+        save(
+          sheet,
+          (day ? 'morning-' : 'evening-') + book + '.png',
+          place.label + ' · ' + (day ? 'Morning' : 'Evening'),
+          things
+        );
+        night.getContext('2d').drawImage(sheet, day ? 364 : 0, k * 152);
+        if (!day) compare.getContext('2d').drawImage(sheet, 364, k * 152);
+      }
+      const load = async (name) => {
+        const im = new Image();
+        im.src = '/revamp/places/' + place.id + '/' + name + '.png';
+        await im.decode();
+        return im;
+      };
+      const field = await load('ground'),
+        atlas = await load('objects');
+      const world = make(place.width * 16, place.height * 16),
+        g = world.getContext('2d');
+      g.drawImage(field, 0, 0);
+      const things = [];
+      for (const o of [...place.objects].sort((a, b) => a.depth - b.depth)) {
+        const [x, y, w, h] = o.frame;
+        g.drawImage(atlas, x, y, w, h, o.x, o.y, w, h);
+        things.push({
+          name: o.name,
+          kind: o.kind,
+          x: o.x / 16,
+          y: o.y / 16,
+          w: w / 16,
+          h: h / 16,
+          note: 'Exported frame',
+        });
+      }
+      const focal = place.people[0];
+      const crop = (n, w, v) =>
+        n < w ? Math.floor((n - w) / 2) : Math.max(0, Math.min(n - w, v * 16 - Math.floor(w / 2)));
+      const x = crop(world.width, 352, focal.x),
+        y = crop(world.height, 144, focal.y);
+      const c = make(),
+        ctx = c.getContext('2d');
+      ctx.drawImage(world, -x, -y);
+      compare.getContext('2d').drawImage(c, 0, k * 152);
+      save(c, 'before-' + book + '.png', place.label + ' · exported map', things, 2, [x, y]);
+    }
+    for (const [name, sheet] of Object.entries({ night, compare }))
+      images[name + '.png'] = sheet.toDataURL().split(',')[1];
+    return { screens, images };
+  }, places);
+  for (const [name, base64] of Object.entries(images))
+    fs.writeFileSync(out + '/' + name, Buffer.from(base64, 'base64'));
+  fs.writeFileSync(out + '/things.json', JSON.stringify({ screens }, null, 2));
+  console.log('Saved ' + Object.keys(images).length + ' pictures to ' + out);
+} finally {
+  await browser.close();
+}

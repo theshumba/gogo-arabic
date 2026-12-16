@@ -1,0 +1,83 @@
+// Manuscripts use fixed rows so the author's punctuation remains part of the line.
+// A wrong strip is deliberately plausible. Its index tells us which idea to revisit.
+import { roof } from './tales/roof.js';
+import { cloth } from './tales/cloth.js';
+import { bread } from './tales/bread.js';
+import { wall } from './tales/wall.js';
+import { windows } from './tales/windows.js';
+import { leaving } from './tales/leaving.js';
+import { pauses } from './tales/pauses.js';
+import { later } from './tales/pausesTwo.js';
+import { questions } from './tales/questions.js';
+import { storyId } from './log.js';
+import { mix } from '../study/text.js';
+
+const asides = Object.fromEntries(
+  [pauses, later].flatMap((part) =>
+    part.split('\n\n').map((group) => {
+      const [number, ...lines] = group.split('\n');
+      return [
+        number,
+        Object.fromEntries(
+          lines.map((text) => {
+            const [page, ar, en] = text.split('|');
+            return [page, { ar, en }];
+          })
+        ),
+      ];
+    })
+  )
+);
+const prompts = Object.fromEntries(
+  questions.split('\n\n').map((group) => {
+    const [number, ...lines] = group.split('\n');
+    return [
+      number,
+      lines.map((text) => {
+        const [ar, en] = text.split('|');
+        return { ar, en };
+      }),
+    ];
+  })
+);
+function manuscript(source) {
+  const [heading, glossary, ...lines] = source.split('\n');
+  const [number, title, teller, listener, aim] = heading.split('|');
+  const id = storyId(Number(number));
+  const terms = glossary.split('|');
+  const words = [0, 3, 6].map((i) => {
+    const [ar, read, en] = terms.slice(i, i + 3);
+    return { ar, read, en };
+  });
+  const pages = lines.slice(0, 8).map((line, i) => {
+    const [ar, en] = line.split('|'),
+      extra = asides[number][i + 1];
+    return extra ? { ar: ar + ' ' + extra.ar, en: en + ' ' + extra.en } : { ar, en };
+  });
+  const turns = lines.slice(8, 14).map((line, i) => {
+    const [task, a, b, c, en, swap, slip, repair] = line.split('|');
+    const answer = [a, b, c];
+    const choices = [...answer, slip];
+    const order = mix(['0', '1', '2', '3'], id + ':' + i);
+    return {
+      task,
+      question: prompts[number][i],
+      ar: answer.join(' '),
+      en,
+      choices,
+      order,
+      swap: Number(swap),
+      repair,
+    };
+  });
+  const endings = lines.slice(14).map((line) => {
+    const [ar, en, reply, meaning, consequence] = line.split('|');
+    return { ar, en, reply, meaning, consequence };
+  });
+  return { id, number: Number(number), title, teller, listener, aim, words, pages, turns, endings };
+}
+
+export const books = [roof, cloth, bread, wall, windows, leaving].flatMap((group) =>
+  group.trim().split('\n\n').map(manuscript)
+);
+export const library = Object.fromEntries(books.map((book) => [book.id, book]));

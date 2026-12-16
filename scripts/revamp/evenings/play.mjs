@@ -1,0 +1,227 @@
+// A new, silent Firefox profile. Set up the existing Oasis trials, then use
+// real street navigation, focus, touches and typing throughout the story.
+import { firefox } from '../silent-firefox.mjs';
+import { passTrials } from '../trial-fixture.mjs';
+import { OASIS_AND_LIBRARY } from '../worlds.mjs';
+import { books, library } from '../../../src/revamp/evenings/catalogue.js';
+import { isEvenings, logKey } from '../../../src/revamp/evenings/log.js';
+import { eveningPlaces } from '../../../src/revamp/story/rooftops.js';
+import { canonical } from '../../../src/revamp/study/text.js';
+import { mkdir } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const host = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3187';
+assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
+const out = '/tmp/gogo-evenings/';
+await mkdir(out, { recursive: true });
+const errors = [];
+const browser = await firefox.launch();
+let page;
+try {
+  page = await browser.newPage({
+    viewport: { width: 1280, height: 920 },
+    hasTouch: true,
+    reducedMotion: 'reduce',
+  });
+  page.setDefaultTimeout(12000);
+  await page.addInitScript(() => localStorage.setItem('gogo-revamp:sound-off', '1'));
+  await page.route('**/*', (r) =>
+    new URL(r.request().url()).origin === new URL(host).origin &&
+    r.request().resourceType() !== 'media'
+      ? r.continue()
+      : r.abort()
+  );
+  page.on('request', (r) => {
+    if (r.url().includes('/voices/')) errors.push('Voice requested');
+  });
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.clock.install();
+  await page.goto(host + '/play?quiet&skip-title', {
+    waitUntil: 'domcontentloaded',
+    timeout: 45000,
+  });
+  await page.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 45000 });
+  assert.deepEqual(await passTrials(page, OASIS_AND_LIBRARY.slice(0, 7)), []);
+  const room = page.locator('.ev-room');
+  const button = (name) =>
+    room.getByRole('button', { name, exact: typeof name === 'string' }).first();
+  const tap = (name) => button(name).tap();
+  const press = (name) => page.keyboard.press(name);
+  const log = () => page.evaluate((k) => JSON.parse(localStorage.getItem(k)), logKey);
+  const phone = { width: 360, height: 800 },
+    wide = { width: 1280, height: 920 },
+    small = { width: 320, height: 665 };
+  const snap = async (name) => {
+    await room.locator('canvas').waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    const overflow = await room.evaluate((el) => el.scrollWidth - el.clientWidth);
+    assert(overflow <= 1, name + ' overflow ' + overflow);
+    await page.screenshot({ path: out + 'live-' + name + '.png' });
+  };
+  const open = async () => {
+    await page.waitForFunction(() => !window.__gogoRevamp.scene()?.frozen);
+    await press('Escape');
+    await page.getByRole('menuitem', { name: 'Evening stories', exact: true }).click();
+    await room.waitFor();
+  };
+  const street = async (id) => {
+    const { place, object, label } = eveningPlaces[id];
+    await page.waitForFunction(() => !window.__gogoRevamp.scene()?.frozen);
+    if ((await page.evaluate(() => window.__gogoRevamp.scene().placeId)) !== place) {
+      await page.evaluate(
+        (id) => window.__gogoRevamp.scene().scene.restart({ placeId: id }) && null,
+        place
+      );
+      await page.waitForFunction((id) => {
+        const s = window.__gogoRevamp.scene();
+        return s?.place?.id === id && s.walker && !s.leaving && !s.frozen;
+      }, place);
+    }
+    await page.waitForTimeout(400);
+    const dest = await page.evaluate((name) => {
+      const s = window.__gogoRevamp.scene(),
+        item = s.looks.find((q) => q.name === name);
+      if (!item) throw Error('Missing site ' + s.placeId + ' ' + name);
+      const own = item.squares.filter(
+        ([x, y]) => s.looks.find((q) => q.squares.some(([a, b]) => a === x && b === y)) === item
+      );
+      const square =
+        own.find(
+          ([x, y]) =>
+            !s.doors.has(x + ',' + y) &&
+            [
+              [1, 0],
+              [-1, 0],
+              [0, 1],
+              [0, -1],
+            ].some(
+              ([a, b]) => !s.blocked(x + a, y + b, 'player') && !s.doors.has(x + a + ',' + (y + b))
+            )
+        ) ||
+        own[0] ||
+        item.squares[0];
+      s.tap(...square);
+      return square;
+    }, object);
+    console.log(id, place, object, dest);
+    const box = page.locator('.revamp .tb');
+    await box.waitFor();
+    const trip = page.locator('.tb-trip');
+    for (let j = 0; j < 6 && !(await trip.count()) && (await box.count()); j++) {
+      await press('Space');
+      await page.waitForTimeout(155);
+    }
+    assert((await trip.count()) > 0, id + ' missing invitation');
+    assert((await trip.innerText()).includes(label));
+    const fits = await trip.evaluate((t) => {
+      const r = t.getBoundingClientRect();
+      return [r.left, r.right - innerWidth, r.bottom - innerHeight, t.scrollWidth - t.clientWidth];
+    });
+    assert(fits[0] >= -1 && fits.slice(1).every((n) => n < 2), id + ' street button ' + fits);
+    await page.screenshot({ path: out + 'street-' + id + '.png' });
+    await trip.tap();
+    await room.getByRole('heading', { name: library[id].title, exact: true }).waitFor();
+    await room.locator('.ev-read').waitFor();
+    assert.equal((await log()).current, id);
+    await snap(id);
+    await tap('Close');
+  };
+  const mode = process.argv.slice(2);
+  if (!mode.length || mode.includes('story')) {
+    await open();
+    await button('Sit with Jaddah').waitFor();
+    await snap('invitation');
+    await tap('Choose a story');
+    await tap('In the streets');
+    assert.equal(await room.locator('.ev-grid article').count(), 8);
+    await snap('find');
+    await tap('Sit with Jaddah');
+    await tap('Meaning');
+    await snap('opening');
+    await page.setViewportSize(phone);
+    await tap('Word by word');
+    await tap('Next word');
+    await snap('words');
+    await tap('Next line');
+    await tap('Previous');
+    await tap('Next line');
+    for (let i = 0; i < 6; i++) await press('Enter');
+    await tap('Retell to Omar');
+    const book = books[0],
+      turn = book.turns[0];
+    await tap('Meaning');
+    await snap('dawn-phone');
+    await page.setViewportSize(wide);
+    const picks = async (t, s) => {
+      for (const k of s) await tap(t.choices[k]);
+    };
+    await picks(turn, '032');
+    await tap('Tell Omar');
+    assert.equal((await log()).files[book.id].repair, 1);
+    await snap('repair');
+    await tap('Notebook line');
+    await picks(turn, '01');
+    await tap('Undo');
+    await tap(turn.choices[1]);
+    await tap('Close');
+    await open();
+    await tap(/^Continue/);
+    assert.equal((await log()).files[book.id].slate, '01');
+    await tap(turn.choices[2]);
+    await snap('dawn');
+    await tap('Tell Omar');
+    for (const [i, t] of book.turns.entries()) {
+      if (i === 0) continue;
+      if (i === 2) {
+        await tap('Type instead');
+        await room.getByRole('textbox').fill(canonical(t.ar, false));
+        await press('Enter');
+      } else {
+        await picks(t, '012');
+        await tap('Tell Omar');
+      }
+      assert.equal((await log()).files[book.id].turn, i + 1);
+    }
+    await tap('Meaning');
+    await snap('choice');
+    await room.locator('.ev-end').nth(1).tap();
+    await tap('Meaning');
+    await snap('ending');
+    const r = (await log()).files[book.id];
+    assert.equal(r.ending, 1);
+    assert.equal(r.typed, 4);
+    await tap('Practise retelling');
+    await picks(turn, '012');
+    await tap('Tell Omar');
+    await press('Escape');
+    await button('Another evening').waitFor();
+    assert.deepEqual((await log()).files[book.id], r);
+    await tap('Another evening');
+    await tap('Choose a story');
+    await tap(/^The burglar/);
+    await page.setViewportSize(small);
+    await snap('burglar');
+    await tap('Close');
+    console.log('Two sittings, word stepping, repair, tiles, typed, ending and practice reached');
+  }
+  if (!mode.length || mode.includes('streets')) {
+    for (const [i, id] of Object.keys(eveningPlaces).entries()) {
+      await page.setViewportSize([small, phone, wide][i % 3]);
+      await street(id);
+    }
+    await open();
+    await tap('Choose a story');
+    await tap('In the streets');
+    assert.equal(await room.locator('.ev-grid button').count(), 8);
+    await tap(/^One cat, six names/);
+    assert.equal((await log()).current, books[19].id);
+    console.log('All eight street entries reopened from the shelf.');
+  }
+  assert(isEvenings(await log()));
+  assert.deepEqual(errors, []);
+} catch (e) {
+  console.error(errors);
+  if (page) await page.screenshot({ path: out + 'issue.png' }).catch(() => {});
+  throw e;
+} finally {
+  await browser.close();
+}

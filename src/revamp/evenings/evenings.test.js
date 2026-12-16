@@ -1,0 +1,202 @@
+import { describe, it, expect } from 'vitest';
+import {
+  harakatOf,
+  mechanicalFaults,
+  placementFaults,
+  arabicWords,
+} from '../../../scripts/revamp/check-arabic.mjs';
+import { canonical } from '../study/text.js';
+import { eveningPlaces } from '../story/rooftops.js';
+import { stopAt } from '../story/activities.js';
+import { neighbours } from './tales/neighbours.js';
+import { books, library } from './catalogue.js';
+import { blank, counts, fresh, isEvenings, loadLog, logKey, saveLog, storyId } from './log.js';
+import { action, attempt, invitation, openTo, progress, spoken, nextDoor } from './play.js';
+import { composition } from './art/twilight.js';
+
+const record = () => {
+  let data = null;
+  return {
+    getItem: (key) => (key === logKey ? data : null),
+    setItem(key, value) {
+      if (key === logKey) data = value;
+    },
+  };
+};
+const act = (log, type, value) => action(log, { type, value });
+const file = (log) => log.files[log.current];
+describe('Oasis evenings', () => {
+  it('follows the list of 16 invitations and 8 street finds with no early locks on other stories', () => {
+    expect(books.map((b) => b.id)).toEqual(
+      Array.from({ length: counts.OAS }, (_, i) => storyId(i + 1))
+    );
+    expect(books).toHaveLength(24);
+    expect(new Set(books.map((b) => b.title)).size).toBe(books.length);
+    expect(invitation({}, null)).toEqual(books[0]);
+    for (const b of books) {
+      expect(openTo({}, b.id)).toBe(b.number <= 16);
+      if (b.number <= 16) continue;
+      const { place, object, clue } = eveningPlaces[b.id];
+      expect(clue).toBeTruthy();
+      expect(stopAt(place, object)).toMatchObject({ id: 'evenings', entry: b.id });
+      const log = blank();
+      expect(act(log, 'visit', b.id)).toBe(log);
+      const found = act(log, 'street', b.id);
+      expect(openTo(found.files, b.id)).toBe(true);
+      expect(isEvenings(found)).toBe(true);
+      expect(act(found, 'street', b.id)).toBe(found);
+      expect(invitation(found.files, b.id)).toEqual(b);
+    }
+  });
+  it('contains a complete speaker-specific manuscript for each story', () => {
+    for (const b of books) {
+      expect(Object.values(library[b.id]).every(Boolean)).toBe(true);
+      expect(b.words).toHaveLength(3);
+      expect(b.pages).toHaveLength(8);
+      expect(b.turns).toHaveLength(6);
+      expect(b.endings).toHaveLength(2);
+      expect(new Set(b.endings.map((e) => e.consequence)).size).toBe(2);
+      for (const t of b.turns) {
+        expect(t.question.ar).toMatch(/؟$/);
+        expect(Object.values(t.question).every(Boolean)).toBe(true);
+        expect(t.task && t.repair && t.en).toBeTruthy();
+        expect([...t.order].sort().join('')).toBe('0123');
+        expect(new Set(t.choices).size).toBe(4);
+        expect([0, 1, 2]).toContain(t.swap);
+        expect(spoken(t, '012')).toBe(t.ar);
+        expect(attempt(t, '012')).toEqual({ ok: true, result: 'exact' });
+        expect(attempt(t, '', ' ' + canonical(t.ar, false) + ' .').ok).toBe(true);
+        const wrong = '012'.replace(String(t.swap), '3');
+        expect(attempt(t, wrong)).toEqual({ ok: false, message: t.repair });
+      }
+      for (const day of [false, true]) {
+        const c = composition(b.number, day, 106);
+        expect(c.k).toBeGreaterThanOrEqual(0);
+        expect(c.seats[0].row).toEqual(106);
+        expect(c.seats[1].row).toBeGreaterThan(0);
+      }
+    }
+  });
+  it('checks all shown Arabic fields including decoys and replies for marks and punctuation', () => {
+    const errors = [];
+    for (const b of books) {
+      for (const line of [
+        ...neighbours[b.id].news,
+        ...b.pages,
+        ...b.words,
+        ...b.endings,
+        ...b.turns,
+        ...b.turns.map((t) => t.question),
+      ]) {
+        expect(line.en).toBeTruthy();
+        for (const ar of [line.ar, ...(line.choices || []), ...(line.reply ? [line.reply] : [])]) {
+          expect(ar).toBeTruthy();
+          const issues = mechanicalFaults(ar);
+          if (issues.length) errors.push([b.id, ar, issues]);
+          const words = arabicWords(ar);
+          if (!words.length) errors.push([b.id, ar]);
+          for (const word of words) {
+            const faults = placementFaults(word),
+              status = harakatOf(word).status;
+            if (faults.length || status !== 'ok') errors.push([b.id, word, status, faults]);
+          }
+        }
+      }
+    }
+    expect(errors).toEqual([]);
+  });
+  it('carries a decision back and forth between each pair without unlocking street finds early', () => {
+    for (const book of books) {
+      const pair = nextDoor(book.id, {});
+      expect(pair.news).toBeNull();
+      expect(!!pair.clue).toBe(pair.book.number > 16);
+      expect(nextDoor(pair.book.id, {}).book.id).toBe(book.id);
+      const news = [0, 1].map((ending) =>
+        nextDoor(book.id, { [pair.book.id]: { ...fresh(), page: 8, turn: 6, ending } })
+      );
+      expect(news[0].news.ar).not.toEqual(news[1].news.ar);
+      expect(news[0].clue).toBeNull();
+    }
+  });
+  it('preserves every choice and all partial answers over a full journey', () => {
+    const store = record();
+    let log = loadLog(store);
+    const step = (type, value) => {
+      const next = act(log, type, value);
+      if (next !== log) {
+        if (!saveLog(next, log, store)) throw Error('Save failed at ' + log.current + ' ' + type);
+        log = loadLog(store);
+      }
+    };
+    for (const b of books) {
+      step(eveningPlaces[b.id] ? 'street' : 'visit', b.id);
+      expect(progress(file(log))).toBe('Read 1 of 8');
+      step('end', 1);
+      step('tile', '0');
+      step('answer', b.turns[0].ar);
+      expect(file(log)).toEqual(fresh());
+      for (let p = 0; p < 8; p++) {
+        step('help');
+        step('next');
+      }
+      for (let t = 0; t < 6; t++) {
+        step('help');
+        step('tile', '0');
+        step('tile', '0');
+        expect(file(log).slate).toBe('0');
+        step('undo');
+        step('tile', '3');
+        step('tile', '1');
+        step('tile', '0');
+        step('answer');
+        expect(file(log).turn).toBe(t);
+        expect(file(log).slate).toBe('');
+        if (t % 2) step('answer', canonical(b.turns[t].ar, false));
+        else {
+          for (const d of '012') step('tile', d);
+          step('answer');
+        }
+        expect(file(log).turn).toBe(t + 1);
+      }
+      expect(progress(file(log))).toBe('Last question');
+      step('end', b.number % 2);
+      step('end', (b.number + 1) % 2);
+      expect(file(log)).toEqual({
+        page: 8,
+        turn: 6,
+        slate: '',
+        ending: b.number % 2,
+        typed: 42,
+        repair: 63,
+        help: 16383,
+      });
+      expect(progress(file(log))).toBe('Retold');
+    }
+    expect(Object.keys(log.files)).toHaveLength(24);
+    expect(isEvenings(log)).toBe(true);
+    expect(JSON.stringify(log)).not.toMatch(/[ء-ي]/u);
+  });
+  it('does not overwrite a changed or invalid journal', () => {
+    const store = record();
+    const log = blank(),
+      next = act(log, 'visit', books[0].id);
+    expect(saveLog(next, log, store)).toBe(true);
+    expect(saveLog(act(log, 'visit', books[1].id), log, store)).toBe(false);
+    expect(loadLog(store)).toEqual(next);
+    const invalid = (change) => ({ ...next, files: { [next.current]: { ...fresh(), ...change } } });
+    for (const change of [
+      { page: 9 },
+      { slate: '0' },
+      { typed: 1 },
+      { ending: 1 },
+      { page: 8, slate: '00' },
+      { page: 8, slate: '4' },
+      { text: 'x' },
+    ])
+      expect(isEvenings(invalid(change))).toBe(false);
+    store.setItem(logKey, 'damaged');
+    expect(loadLog(store).locked).toBe(true);
+    expect(saveLog(next, log, store)).toBe(false);
+    expect(store.getItem(logKey)).toBe('damaged');
+  });
+});
