@@ -142,9 +142,13 @@ export function Stored({ farm, act, unpack = false, navigate, focusName }) {
                   Find an empty space
                 </button>
               )}
-              <button onClick={() => act({ type: 'discardPack', packed: k })}>
-                {piece.crafted ? 'Salvage 1 timber' : 'Return'}
-              </button>
+              {piece.loan ? (
+                <small>Kept in this room</small>
+              ) : (
+                <button onClick={() => act({ type: 'discardPack', packed: k })}>
+                  {piece.crafted ? 'Salvage 1 timber' : 'Return'}
+                </button>
+              )}
             </PieceTile>
           ))}
         </div>

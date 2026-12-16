@@ -1,3 +1,4 @@
+import { returnRoom } from './annex.js';
 import { extraRounds } from './neighbourRounds.js';
 import { neighbours } from '../town/town.js';
 import { spaces } from './catalog.js';
@@ -371,9 +372,10 @@ export function streetAction(next, { place, i, type, key, value, name, packed })
   }
   if (type === 'rebuild') {
     if (!landmarks.includes(name) || name === c.item) return stop('Choose a different site.');
+    returnRoom(next, c);
     c.item = name;
     if (!parcelAt(next)) delete next.parcel;
-    return done(name + ' is open. The garden and porch are still here.');
+    return done(name + ' is open. The garden and porch stay. Your indoor furniture is in storage.');
   }
   if (type === 'adopt') {
     if (value === null) {

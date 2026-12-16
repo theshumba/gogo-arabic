@@ -3,6 +3,8 @@ import { readCharacter } from '../character/profile.js';
 import { readPerks } from '../careers/links.js';
 import { useHousehold } from '../household/useHousehold.js';
 import { visit as speak } from '../town/town.js';
+import AddressVisit from './AddressVisit.jsx';
+import { planFor } from './annex.js';
 import { streets } from './streetMap.js';
 import { parcelAt } from './streetWork.js';
 import StreetCanvas from './StreetCanvas.jsx';
@@ -138,6 +140,8 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const [destination, travel] = useState(null);
   const [walking, setWalking] = useState(false);
   const [zoom, magnify] = useState(false);
+  const [door, setDoor] = useState(null);
+  const [returnTo, rememberDoor] = useState(null);
   const [streetTab, showTab] = useState('Visit');
   const [viewAll, showMap] = useState(false);
   const [fieldView, changeField] = useState('Plots');
@@ -172,6 +176,10 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const board = Boolean(spaces[place]);
   const roving = walking && interior(place);
   const street = streets(place);
+  const room = door?.area === place && door?.site === index && planFor(farm, place, index);
+  const inside = room && room.item === door.item ? room : null;
+  const previousRoom =
+    returnTo && planFor(farm, returnTo.area, returnTo.site)?.item === returnTo.item;
   const photo = mode !== 'play',
     peace = mode === 'quiet';
   const action = board ? visit(farm, place, index, perks) : null;
@@ -202,6 +210,26 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     household.change('town', speak({ ...town, id: person.id }));
     notify('Spoke to ' + person.name + '. The visit also counts in Town square.');
   }
+  function enterDoor(area, site) {
+    const d = planFor(farm, area, site);
+    if (!d) return;
+    stopWord();
+    if (board) positions.current[place] = index;
+    setPlace(area);
+    select(site);
+    const address = area + ':' + site + ':' + d.item;
+    setDoor({ area, site, item: d.item, address, startAt: positions.current[address] ?? 8 });
+    rememberDoor(null);
+    setWalking(true);
+    setMode('play');
+    travel(null);
+    read(null);
+    refresh((n) => n + 1);
+    startMove(null);
+    setPreview(null);
+    notify('Choose a piece to use it. The middle door leads back outside.');
+    if (scroller.current) scroller.current.scrollTop = 0;
+  }
   function goTo(i) {
     if (move || !walking) choose(i);
     else controls.current?.go(i);
@@ -214,7 +242,8 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
       else showTab('Visit');
       return;
     }
-    if (!cell || action.edit) showTab('Design');
+    if (planFor(farm, place, i)) enterDoor(place, i);
+    else if (!cell || action.edit) showTab('Design');
     else interact();
   }
   function rewind() {
@@ -228,6 +257,9 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   }
   function navigate(tab, sub = null, specific = null, focus = '') {
     if (!tabs.includes(tab) && !spaces[tab]) return;
+    if (inside && tab !== place) rememberDoor(door);
+    if (streets(tab)) rememberDoor(null);
+    setDoor(null);
     stopWord();
     travel(null);
     if (board) positions.current[place] = index;
@@ -378,11 +410,12 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
       else if (busy) {
         controls.current?.stop();
         travel(null);
-      } else onClose();
+      } else if (inside) navigate(place, 'Door', index);
+      else onClose();
     };
     window.addEventListener('keydown', key);
     return () => window.removeEventListener('keydown', key);
-  }, [photo, move, busy, onClose]);
+  });
   useEffect(() => () => stopWord(), []);
   function capture() {
     const link = document.createElement('a');
@@ -424,13 +457,13 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
       <div
         className={
           'hs-page ppanel' +
-          (street ? ' hs-streets' : '') +
-          (photo ? ' hs-photo' : roving || street ? ' hs-walk' : '')
+          (inside ? ' hs-address' : street ? ' hs-streets' : '') +
+          (photo ? ' hs-photo' : (inside ? walking : roving || street) ? ' hs-walk' : '')
         }
         ref={scroller}
       >
         <header>
-          <h2>{peace ? 'A quiet moment' : photo ? title(place) : 'Homestead'}</h2>
+          <h2>{peace ? 'A quiet moment' : photo ? inside?.title || title(place) : 'Homestead'}</h2>
           <span>
             Day {farm.day} · {seasons[season(farm.day)]} · {weather(farm.day)}
           </span>
@@ -465,6 +498,11 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
                 </button>
               ))}
             </nav>
+            {previousRoom && !inside && (
+              <button className="hs-return" onClick={() => enterDoor(returnTo.area, returnTo.site)}>
+                Back inside · {returnTo.item} · {returnTo.area} {returnTo.site + 1}
+              </button>
+            )}
             {farm.project && <Project {...props} />}
             {(interior(place) || outdoors(place)) && (
               <SectionPicker
@@ -475,7 +513,34 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
             )}
           </>
         )}
-        {board ? (
+        {inside ? (
+          <AddressVisit
+            key={viewKey}
+            startAt={door.startAt}
+            remember={(i) => {
+              positions.current[door.address] = i;
+            }}
+            {...props}
+            {...{
+              walking,
+              setWalking,
+              destination,
+              travel,
+              zoom,
+              magnify,
+              controls,
+              canvas,
+              photo,
+              peace,
+              talk,
+              look,
+              fit,
+              notify,
+              scroller,
+            }}
+            book={household.book}
+          />
+        ) : board ? (
           <div className="hs-content">
             {street ? (
               <StreetCanvas
@@ -607,7 +672,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
                   <StreetPanel
                     {...props}
                     book={household.book}
-                    {...{ walking, busy, goTo, destination, streetTab, showTab, talk }}
+                    {...{ walking, busy, goTo, destination, streetTab, showTab, talk, enterDoor }}
                   />
                 ) : walking ? (
                   <WalkPanel
@@ -657,14 +722,16 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
           <div className="hs-form hs-photo-tools">
             {peace && (
               <>
-                <p>{title(place)} · Set the light without moving the day forward.</p>
+                <p>
+                  {inside?.title || title(place)} · Set the light without moving the day forward.
+                </p>
                 <Tabs
                   label="Light"
                   chosen={farm.light || 'Noon'}
                   options={['Dawn', 'Noon', 'Dusk', 'Night']}
                   pick={(name) => act({ type: 'pause', name })}
                 />
-                {!interior(place) && (
+                {!interior(place) && !inside && (
                   <Pick
                     label="Weather preview"
                     options={['Local', 'Clear', 'Breeze', 'Mist', 'Rain']}

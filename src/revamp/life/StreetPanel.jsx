@@ -26,9 +26,10 @@ import {
   kitPiece,
   outsideKit,
 } from './streetWork.js';
+import { helpBook } from './annex.js';
 import './streets.css';
 
-function Vocabulary({ id }) {
+export function Vocabulary({ id }) {
   const [failed, mark] = useState(null),
     w = WORDS[id];
   if (!w) return null;
@@ -173,7 +174,7 @@ function Buildings({ act, b }) {
     <div className="hs-form">
       <p>
         {b.cell
-          ? 'Rebuild here. The porch, border and resident can stay.'
+          ? 'Rebuild here. Your indoor furniture returns to storage. The porch, border and resident stay.'
           : 'Choose a building, a tree or a public well. You can move it later.'}
       </p>
       <Search value={query} set={type} placeholder="Find a building or tree" />
@@ -417,6 +418,83 @@ function People({ b, act, book, talk, onActivity }) {
     </div>
   );
 }
+function RoomDirectory({ farm, place, index, navigate, goTo, enterDoor, walking }) {
+  const [active, choose] = useState('');
+  const [query, filter] = useState('');
+  const [opened, setOpen] = useState(false);
+  const directory = helpBook(farm, place, index);
+  const seen = directory.filter((r) => r.completed > 0).length;
+  const entries = directory.filter(({ plan, door, words }) =>
+    matches(
+      [
+        plan.item,
+        plan.title,
+        plan.reward,
+        door?.place,
+        door?.host.name,
+        ...words.flatMap((w) => [WORDS[w].ar, WORDS[w].tr, WORDS[w].en]),
+      ].join(' '),
+      query
+    )
+  );
+  const selected =
+    entries.find((r) => r.plan.item === active) ||
+    entries.find((r) => r.door?.place === place && r.door.i === index) ||
+    entries[0];
+  const { door, plan, completed, progress, words } = selected || {};
+  const local = door?.place === place;
+  const here = local && door.i === index;
+  return (
+    <details onToggle={(e) => setOpen(e.currentTarget.open)}>
+      <summary>
+        Work diary · {seen}/{directory.length} rooms helped
+      </summary>
+      {opened && (
+        <div className="hs-form">
+          <small>
+            Finish three stops in a day for a supply. Matching buildings share the same job.
+          </small>
+          <Search value={query} set={filter} placeholder="Find a room, supply or learned word" />
+          {!selected ? (
+            <p>No matching rooms. Try another search.</p>
+          ) : (
+            <>
+              <Pick
+                label="Today's work"
+                numeric
+                selected={entries.indexOf(selected)}
+                options={entries.map(({ plan: p }) => p.item + ' · ' + p.reward)}
+                onChange={(i) => choose(entries[i].plan.item)}
+              />
+              <strong>
+                {plan.title} · {progress}/3 today
+              </strong>
+              <p>{progress === 3 ? plan.thanks : plan.note}</p>
+              {door ? (
+                <button
+                  onClick={() => {
+                    if (here) enterDoor(place, index);
+                    else if (local) goTo(door.i);
+                    else navigate(door.place, 'Door', door.i);
+                  }}
+                >
+                  {here ? 'Go inside' : local && walking ? 'Walk over' : 'Visit'} · {door.host.name}{' '}
+                  · {door.place} {door.i + 1}
+                </button>
+              ) : (
+                <small>Place a {plan.item.toLowerCase()} on a free plot to open this room.</small>
+              )}
+              {completed > 0 && <small>Shifts completed · {completed}</small>}
+              {words.map((w) => (
+                <Vocabulary id={w} key={w} />
+              ))}
+            </>
+          )}
+        </div>
+      )}
+    </details>
+  );
+}
 export default function StreetPanel(props) {
   const {
     place,
@@ -470,6 +548,11 @@ export default function StreetPanel(props) {
             <>
               <Vocabulary id={homeWord(b.id)} />
               <div className="hs-row">
+                {b.host && (
+                  <button className="hs-primary" onClick={() => props.enterDoor(place, index)}>
+                    Enter {b.id.toLowerCase()}
+                  </button>
+                )}
                 {cell && !action.edit && (
                   <button className="hs-primary" disabled={action.disabled} onClick={interact}>
                     {action.label}
@@ -504,6 +587,7 @@ export default function StreetPanel(props) {
                 )}
               </div>
               {action.note && <small>{action.note}</small>}
+              <RoomDirectory {...props} />
               {b.host && !order && <Route {...props} order={order} />}
               {cell && !cell.porch && (
                 <button onClick={() => showTab('Porch')}>Add a hammock or furniture</button>

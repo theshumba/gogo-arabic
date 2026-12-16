@@ -3532,4 +3532,10 @@ Bashir kept reaching for the oil. The visitor who had lost his voice meant the s
 
 In the next court Salma could tell where the painted line on a cup ended and the crack began. There was no proof of who broke it. Her decision was what to do with the cup. Look up at the top window and you can see the mint growing in it, or the two pieces she kept for the apprentices.
 
-Where the story stands, fifteen of the twenty marketplace cases have their own street entrances and visible endings locally. The five latest stories also include the size of a handful, the unpaid supper and a basket for twenty eggs.
+### 384. Take the flour home
+
+The street used to take you as far as a bakery door. Inside is a cooling room with a tray one loaf short. A neighbour at the table may want a meal. When you head back out, your diary remembers the label and where you found the flour.
+
+The house, market, farmhouse and weaving room each have their own arrangement of work. Move a piece next to another and a stocked counter can appear between them. Turn it and the counter comes apart. Two bakers may share an errand but each keeps a separate cupboard.
+
+Where the story stands, twenty room types have sixty places to help with work. All 32 addresses can keep their own fittings. The daily work belongs to the type of room. Your exact step inside stays with you while Homestead is open.

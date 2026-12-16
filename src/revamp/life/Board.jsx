@@ -142,10 +142,10 @@ export function Board({
   );
 }
 
-function TableService({ farm, place, index, busy, act, relax }) {
+function TableService({ farm, place, index, busy, act, relax, navigate }) {
   const [selection, choose] = useState('');
   const meal = farm.lastMeal;
-  const visitor = visiting(farm, place);
+  const visitor = farm.privateGuest || visiting(farm, place);
   if (meal?.day === farm.day && meal.place === place && meal.i === index && byRecipe[meal.name]) {
     return (
       <div className="hs-row hs-feature">
@@ -165,7 +165,12 @@ function TableService({ farm, place, index, busy, act, relax }) {
     );
   }
   const stock = Object.keys(farm.dishes).filter((name) => byRecipe[name] && farm.dishes[name]);
-  if (!stock.length) return null;
+  if (!stock.length)
+    return farm.privateGuest ? (
+      <button disabled={busy} onClick={() => navigate('Kitchen')}>
+        Cook for {visitor.guest.name}
+      </button>
+    ) : null;
   const name = stock.includes(selection) ? selection : stock[0];
   return (
     <div className="hs-ticket hs-form">
@@ -195,6 +200,7 @@ export function WalkPanel({
   roving,
   controls,
   canReset,
+  navigate,
   relax,
 }) {
   const busy = destination !== null;
@@ -245,7 +251,7 @@ export function WalkPanel({
         />
       )}
       {roving && design?.slots > 0 && ['tea', 'serve'].includes(design.use) && (
-        <TableService {...{ farm, place, index, busy, act, relax }} />
+        <TableService {...{ farm, place, index, busy, act, relax, navigate }} />
       )}
       {action.read && readIndex != null && (
         <div className="hs-row">
@@ -255,7 +261,7 @@ export function WalkPanel({
       )}
       {roving ? (
         <>
-          <RoomControls {...{ place, controls, busy }} />
+          <RoomControls {...{ farm, place, controls, busy }} />
           <p>
             Tap a plot to walk there. Hold arrows or WASD to move freely. E uses furniture or opens
             a nearby door.{design?.main && ' Q and R use the left and right fittings.'}

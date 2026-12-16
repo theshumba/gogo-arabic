@@ -1,0 +1,32 @@
+.hs-address .hs-word {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.hs-address :is(.hs-word, .hs-word-choices) bdi {
+  font: 700 24px/1.55 var(--font-ar);
+}
+.hs-address .hs-word-choices button {
+  flex: 1;
+  min-width: 0;
+  padding-inline: 2px;
+}
+.hs-page .hs-return {
+  align-self: flex-start;
+  border-color: var(--accent-dark);
+}
+.hs-page.hs-address .hs-row.hs-sides {
+  justify-content: space-between;
+}
+.hs-address .hs-stage {
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  .hs-page.hs-address .hs-stage .hs-scene {
+    width: min(100%, 38dvh);
+  }
+  .hs-page.hs-address footer {
+    z-index: 3;
+  }
+}

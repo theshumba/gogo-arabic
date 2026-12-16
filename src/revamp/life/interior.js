@@ -1,4 +1,5 @@
 import { inks, tools, ornament, swatch } from './pixels.js';
+import { textile } from './annexTiles.js';
 import { byRecipe } from './catalog.js';
 import { drawPiece } from './fittings.js';
 import { supports } from './suites.js';
@@ -237,6 +238,7 @@ export function drawInterior(g, farm, place, lightMode, { walking = false, layer
     }
     for (let k = 0; k < 6; k++)
       wallArt(t, k * dx + dx / 2, wallPieces[style.hang[k]], style, lightMode, farm.ribbons);
+    if (farm.privateRoom && farm.textile) textile(t, farm.privateRoom, dx, dy);
     const meal = farm.lastMeal;
     const recipe = meal?.day === farm.day && meal.place === place && byRecipe[meal.name];
     const setting =

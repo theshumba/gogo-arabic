@@ -32,6 +32,7 @@ import {
   returnPorch,
   parcelAt,
 } from './streetWork.js';
+import { insideAction, restoreRooms, returnRoom } from './annex.js';
 import { streets } from './streetMap.js';
 import { tradeMeal, restoreCounter, settleHarvest } from './counter.js';
 import { nextSoil, restoreFields } from './fieldwork.js';
@@ -69,6 +70,7 @@ export function newFarm() {
     savedSets: {},
     sketchbook: {},
     roundBook: {},
+    roomNotes: {},
     blooms: {},
     packed: [],
     picked: {},
@@ -244,6 +246,7 @@ export function normalizeFarm(raw) {
     delete f.lastMeal;
   restorePlans(f);
   restoreStreets(f, cleanFurniture);
+  restoreRooms(f, cleanFurniture, cleanStyle);
   restoreVisitors(f);
   restoreFields(f);
   restoreCounter(f);
@@ -296,6 +299,7 @@ export function step(f, act) {
   };
   const refuse = (msg) => [f, msg];
   const wrap = ([ok, msg]) => (ok ? say(msg) : refuse(msg));
+  if (type === 'inside') return wrap(insideAction(next, { ...act, place }));
   if (streetActions.includes(type)) return wrap(streetAction(next, { ...act, place }));
   if (studioActions.includes(type)) return wrap(studioAction(next, { ...act, place }));
   if (['invite', 'delayVisit', 'host'].includes(type)) return wrap(guestAction(next, act));
@@ -442,7 +446,10 @@ export function step(f, act) {
   }
   if (type === 'clear') {
     if (place === 'Wilds' || wildNodes[c?.item]) return refuse('Keep the path intact.');
-    if (streets(place)) returnPorch(next, c);
+    if (streets(place)) {
+      returnPorch(next, c);
+      returnRoom(next, c);
+    }
     delete grid[i];
     return say('Space cleared.');
   }

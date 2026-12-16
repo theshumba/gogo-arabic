@@ -1,12 +1,12 @@
 # Homestead furniture counts
 
-| In the catalogue | Count | What the player gets |
-| --- | ---: | --- |
-| Earlier standalone pieces | 156 | One piece per plot, including the original 26 starter designs. |
-| Joinery studio | 5,184 | 36 models, each with 12 profiles and 12 structural bases. Each joins into one independently selectable piece in one plot. |
-| Room sets | 5,120 | A centre and two independently usable fittings occupy one plot. |
-| Parts used to build the sets | 80 centres and 80 fittings | Ten families each have eight centres. Each family uses two compatible groups of eight fittings. Several families share the same fittings. |
-| Surface choices | 10 patterns and 20 finishes | Appearance choices. These contribute zero to the furniture counts. |
+| In the catalogue             |                       Count | What the player gets                                                                                                                      |
+| ---------------------------- | --------------------------: | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Earlier standalone pieces    |                         156 | One piece per plot, including the original 26 starter designs.                                                                            |
+| Joinery studio               |                       5,184 | 36 models, each with 12 profiles and 12 structural bases. Each joins into one independently selectable piece in one plot.                 |
+| Room sets                    |                       5,120 | A centre and two independently usable fittings occupy one plot.                                                                           |
+| Parts used to build the sets |  80 centres and 80 fittings | Ten families each have eight centres. Each family uses two compatible groups of eight fittings. Several families share the same fittings. |
+| Surface choices              | 10 patterns and 20 finishes | Appearance choices. These contribute zero to the furniture counts.                                                                        |
 
 There are 5,340 standalone designs and 5,120 modular arrangements. The latter count is 10 × 8 × 8 × 8. Each arrangement has its own name, material bill and stored identity. Actions such as switching a light or opening the pantry are shared across compatible objects. Rotations, ornaments and copied plans contribute zero to both counts.
 
@@ -49,3 +49,22 @@ nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/life/streets.test.
 ```
 
 A separate, disposable Firefox run uses the same preview server as the studio. Run `nice -n 15 node scripts/revamp/life/streets-play.mjs` only when it is free.
+
+# Inside a street address
+
+Go to Homestead, Village, Enter house. Read the note, walk to the letter desk and pick the matching tag. Show the word reveals the existing Arabic, transliteration and English. Each of the 20 site types has its own 24-plot layout, three work stops and one supply reward per household day. Two bakeries have individual furniture and share one bakery shift. A tree or fountain opens its nearby shelter. Rest begins a new shift. The work diary on the street keeps the words found in earlier shifts, even if a building is later replaced. It can find a supply, an address or an earlier word.
+
+Enter a building to meet the same host as on its doorstep. The centre door returns to that plot. A side door leads to a related household activity. There is a shortcut back after visiting the kitchen or home. Position within a room is remembered while Homestead is open. A table can take a dish from the household pantry. The host then walks over to join you.
+
+Choose Edit layout to rearrange a room. Runners, wall colours, floors and furnishings belong to that one address. On foot, adjacent original fittings can form a single counter or a group of seats. The counters are scenic connections and do not count as extra furniture designs. Moving one side breaks the connection. Put it back to relink it, or choose Separate counters to keep an aisle open. Packing an original fitting puts it in the local cupboard. A job will point you to that fitting even if it was moved.
+
+Moving a building preserves its whole room. Replacing the site, clearing it or restoring the original room returns your own pieces to storage with their contents and returns any materials stored in borrowed fittings to the workshop. Restoring the layout preserves the work diary. The household's undo restores both the room and the stock.
+
+From the repository root, generate the offline studies and run the layout and save checks with the following commands.
+
+```sh
+GOGO_ESTATE_PROOF=/tmp/houseproof/annex-groups nice -n 15 node scripts/revamp/life/annex-study.mjs
+nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/life/annex.test.js --maxWorkers=1
+```
+
+For the disposable playthrough, run `nice -n 15 node scripts/revamp/life/addresses-play.mjs` with the muted Firefox slot and the studio preview server on port 3153.

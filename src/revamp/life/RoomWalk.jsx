@@ -50,7 +50,7 @@ export default function RoomWalk(props) {
     entry.current = null;
     rover.current = createRover(born, clear);
     snapshot.current = roomLayers(farm, place);
-    const guest = visiting(farm, place);
+    const guest = farm.privateGuest || visiting(farm, place);
     if (!guest) {
       visitor.current = null;
     } else {
@@ -160,7 +160,7 @@ export default function RoomWalk(props) {
     }
     function activate(part) {
       if (photo || live.current.destination != null) return;
-      const door = doors(place).find((d) => cur.near(d));
+      const door = (farm.privateExits || doors(place)).find((d) => cur.near(d));
       if (!part && door) through(door);
       else visit(live.current.index, part || 'main');
     }
@@ -236,7 +236,11 @@ export default function RoomWalk(props) {
         width={roomWidth / scale}
         height={roomHeight / scale}
         role="img"
-        aria-label={'Walking in the ' + roomLabels[place].toLowerCase()}
+        aria-label={
+          farm.privateTitle
+            ? 'Walking in ' + farm.privateTitle.toLowerCase()
+            : 'Walking in the ' + roomLabels[place].toLowerCase()
+        }
       />
       {!photo && (
         <div
@@ -244,7 +248,7 @@ export default function RoomWalk(props) {
           ref={map}
           style={{ width: scale * 100 + '%', height: scale * 100 + '%' }}
         >
-          {doors(place).map((door) => (
+          {(farm.privateExits || doors(place)).map((door) => (
             <button
               className="hs-door"
               key={door.to}
@@ -280,12 +284,12 @@ export default function RoomWalk(props) {
   );
 }
 
-export function RoomControls({ place, controls, busy }) {
+export function RoomControls({ place, controls, busy, farm }) {
   return (
     <div className="hs-room-controls">
       <strong>Doorways</strong>
       <div className="hs-open-doors">
-        {doors(place).map((door) => (
+        {(farm?.privateExits || doors(place)).map((door) => (
           <button key={door.to} disabled={busy} onClick={() => controls.current?.through(door)}>
             {door.title}
           </button>

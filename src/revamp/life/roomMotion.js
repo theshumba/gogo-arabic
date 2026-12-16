@@ -65,7 +65,13 @@ export function footprint(cell) {
   let width = d.main ? 27 : narrow.has(d.model) || d.group === 'Lighting' ? 9 : bed ? 18 : 21;
   if (side) width = d.main ? 20 : bed ? 22 : 13;
   if (d.plan) width = orderBounds(d, cell.turn).w / 2 + 3;
-  return { left: 32 - width, right: 32 + width, top: bed ? 14 : d.main ? 19 : 25, bottom: 51 };
+  const centre = 32 + (cell.shift || 0);
+  return {
+    left: cell.railLeft ? 0 : centre - width,
+    right: cell.railRight ? 64 : centre + width,
+    top: bed ? 14 : d.main ? 19 : 25,
+    bottom: 51,
+  };
 }
 export function fieldFor(room) {
   const bounds = Array.from({ length: cols * rows }, (_, i) => footprint(room[i]));
