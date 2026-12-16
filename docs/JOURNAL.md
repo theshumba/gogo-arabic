@@ -3294,4 +3294,12 @@ Fatima can give you bread in her own recorded voice. The instruction at the fall
 
 The local desk on the desktop brings together the 146 questions, the 492 proposals and the 543 takes. The nineteen most pressing decisions are in reading-and-listening.md. The distance card keeps its bookmark, with a changed vowel and no sound until it can be heard and reviewed. That leaves 451 recorded entries on the long table. The files were compared without audible playback. There is no claim of a listening review.
 
-Where the story stands, a neighbour has lent out a ladder and three doors are closed. This is the first piece of the longer Arabic work.
+### 347. Indigo at dusk
+
+A baker who was selling a loaf at noon has a front door and a different story to tell at home. There are twenty addresses on each of twenty-five lanes. The paving and the bridges give the streets different routes. The morning, noon and evening shifts advance with the household. A reception room opens when somebody is home. A neighbour can offer a lesson at work and leave a mark by the door.
+
+The 500 residents each have a memory and a later line. The longer family stories have four chapters each. There are 25 local improvements with two possible ways to help, 30 craft conversations, 32 landmarks and 35 words to find. The original square remains. These are English scenes with written Arabic prompts. The street and market share the household save. The album is GoGo-Arabic-Around-Town.html.
+
+The walk from bed through the Oasis and into the Library ended with Huda’s trial passed. Ten taps needed another attempt. This run did not insert trial results into the save. It did move the review clock forward.
+
+Where the story stands, a villager can entertain a guest. The other side of that door, putting on a meal in your own home, is coming together.

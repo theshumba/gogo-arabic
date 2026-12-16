@@ -1,0 +1,156 @@
+.ts .ts-wide {
+  width: min(1240px, 100%);
+  max-width: calc(100vw - 12px);
+  height: min(94dvh, 990px);
+}
+.ts .ts-wide nav {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+.ts .ts-wide nav button {
+  padding-inline: 4px;
+}
+.ts .ts-walk {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(302px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.ts .ts-walk > * {
+  min-width: 0;
+}
+.ts .ts-walk select {
+  width: 100%;
+  display: block;
+  text-overflow: ellipsis;
+}
+.ts .ts-map {
+  touch-action: manipulation;
+  outline: 2px solid var(--surface-frame);
+  cursor: pointer;
+}
+.ts .ts-wayfinding {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  margin-bottom: 10px;
+}
+.ts .ts-panel {
+  background: var(--p-parch-light);
+  padding: 10px;
+  border: 2px solid var(--surface-frame-soft);
+  margin-block: 10px;
+  overflow-wrap: anywhere;
+}
+.ts .ts-panel small {
+  margin-block: 3px;
+}
+.ts .ts-panel .ts-rule {
+  margin-bottom: 8px;
+}
+.ts .ts-term {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  vertical-align: middle;
+}
+.ts .ts-term bdi {
+  line-height: 1.5;
+}
+.ts .ts-go {
+  background: var(--accent-light);
+  color: var(--ink);
+  font-weight: bold;
+  width: 100%;
+  margin-bottom: 8px;
+}
+.ts .ts-season {
+  display: grid;
+  gap: 4px;
+  grid-template-columns: 72px repeat(7, minmax(0, 1fr));
+  align-items: center;
+  margin-block: 6px;
+}
+.ts .ts-season button {
+  padding-inline: 1px;
+}
+.ts .ts-season button[aria-current='date'] {
+  outline: 3px solid var(--accent-red);
+}
+.ts progress {
+  accent-color: var(--accent-dark);
+  width: 100%;
+  height: 14px;
+}
+.ts .ts-actions {
+  justify-content: start;
+}
+.ts .ts-wide button {
+  touch-action: manipulation;
+}
+@media (max-width: 940px) {
+  .ts .ts-wide {
+    width: min(680px, 100%);
+  }
+  .ts .ts-wide nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .ts .ts-walk {
+    display: block;
+  }
+  .ts .ts-walk > div + div {
+    margin-top: 12px;
+  }
+}
+@media (max-width: 540px) {
+  .ts .ts-wide nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ts .ts-wide nav button {
+    font-size: 13px;
+  }
+  .ts .ts-season {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+  .ts .ts-season small {
+    grid-column: 1/-1;
+  }
+}
+
+.ts .ts-book {
+  min-width: 0;
+  max-width: calc(100vw - 12px);
+}
+.ts .ts-book button {
+  overflow-wrap: anywhere;
+}
+.ts .ts-actions :is(button, span) {
+  max-width: 100%;
+}
+.ts .ts-walk p {
+  overflow-wrap: anywhere;
+}
+.ts .ts-walk > div:first-child {
+  position: sticky;
+  top: 0;
+}
+.ts .ts-go:is(:hover, :focus-visible) {
+  outline: 3px solid var(--accent-dark);
+}
+.ts .ts-panel .ts-rule:last-child {
+  border-bottom: 0;
+}
+@media (max-width: 940px), (max-height: 610px) {
+  .ts .ts-walk > div:first-child {
+    position: static;
+  }
+}
+@media (max-width: 400px) {
+  .ts .ts-wide nav button {
+    font-size: 12px;
+    padding-inline: 2px;
+  }
+  .ts .ts-wide nav {
+    gap: 5px;
+  }
+}

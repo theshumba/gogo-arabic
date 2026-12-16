@@ -21,6 +21,9 @@ import {
 import Street from './Street.jsx';
 import Pairs from './Pairs.jsx';
 import './town.css';
+import Walk from './Walk.jsx';
+import { Pin, Birthday, Post, Invitation, Project, FamilyBook, selectStreet } from './Journal.jsx';
+import { links, bond, give, recollection, savedPins, stage, mailDue } from './society.js';
 
 function Label({ i }) {
   const word = WORDS[wares[i]];
@@ -38,6 +41,7 @@ function Directory({ s, update, go }) {
   const [q, search] = useState('');
   const [filter, setFilter] = useState('This lane');
   const p = neighbours[s.id];
+  const pins = new Set(savedPins(s));
   const visible = neighbours.filter((n) => {
     if (
       q &&
@@ -51,7 +55,15 @@ function Directory({ s, update, go }) {
       case 'Birthdays':
         return n.birthday === s.day % 28;
       case 'Met':
-        return !!s.friends[n.id];
+        return Number.isInteger(s.friends[n.id]?.talk);
+      case 'Pinned':
+        return pins.has(n.id);
+      case 'Open requests':
+        return ['carry', 'tomorrow'].includes(stage(s, n.id));
+      case 'New replies':
+        return mailDue(s, n.id) || stage(s, n.id) === 'reply';
+      case 'Friends':
+        return s.friends[n.id]?.points >= 5;
       default:
         return true;
     }
@@ -75,7 +87,16 @@ function Directory({ s, update, go }) {
           ))}
         </select>
         <select aria-label="Show" value={filter} onChange={(e) => setFilter(e.target.value)}>
-          {['This lane', 'All', 'Birthdays', 'Met'].map((a) => (
+          {[
+            'This lane',
+            'All',
+            'Birthdays',
+            'Met',
+            'Pinned',
+            'Open requests',
+            'New replies',
+            'Friends',
+          ].map((a) => (
             <option key={a}>{a}</option>
           ))}
         </select>
@@ -139,7 +160,17 @@ function Visit({ s, update, go }) {
         <strong>
           {lanes[p.lane]} Lane · {here}
         </strong>
-        <button onClick={() => go('Photo')}>Photo mode</button>
+        <div className="ts-actions">
+          <button
+            onClick={() => {
+              update(selectStreet(s, p.id));
+              go('Walk');
+            }}
+          >
+            Walk this lane
+          </button>
+          <button onClick={() => go('Photo')}>Photo mode</button>
+        </div>
       </div>
       <Street
         s={s}
@@ -176,7 +207,7 @@ function Visit({ s, update, go }) {
           (given
             ? '“I set your gift by the door so I wouldn’t forget to take it home.”'
             : met
-              ? '“I’ll see you again tomorrow.”'
+              ? '“' + recollection(s, p.id) + '”'
               : points > 0
                 ? '“Come in! I was hoping to see you again.”'
                 : 'Say hello. Tap another neighbour in the street to visit them.')}
@@ -189,7 +220,7 @@ function Visit({ s, update, go }) {
             say(
               '“' +
                 (info.gift != null && !given ? 'I remember what you brought me. ' : '') +
-                p.line +
+                recollection(s, p.id) +
                 '”'
             );
           }}
@@ -197,9 +228,12 @@ function Visit({ s, update, go }) {
           {met ? 'Spoken today' : 'Say hello'}
         </button>
         <span>
-          {points >= 12 ? 'Close friend' : points >= 5 ? 'Friend' : 'Neighbour'} · {points}/20
+          {bond(s, p.id)} · {points}/20
         </span>
+        <Pin s={s} id={p.id} update={update} />
       </div>
+      <Project s={s} id={p.id} update={update} go={go} />
+      <Birthday s={s} id={p.id} update={update} />
       <p>
         Favourite gift · <Label i={p.like} /> · {s.inventory[p.like]} in bag
       </p>
@@ -208,7 +242,7 @@ function Visit({ s, update, go }) {
           disabled={given}
           onClick={() => {
             if (!s.inventory[p.like]) return go('Market');
-            update(visit(s, true));
+            update(give(s));
             say('“You remembered my favourite. Thank you!”');
           }}
         >
@@ -219,6 +253,13 @@ function Visit({ s, update, go }) {
         </span>
       </div>
       <small>{times.map((t, i) => t + ' · ' + spots[place(p.id, s.day, i)]).join(' / ')}</small>
+      <Invitation s={s} id={p.id} update={update} go={go} />
+      {Number.isInteger(info.talk) && (
+        <details>
+          <summary>{p.name.split(' ')[1]} family story</summary>
+          <FamilyBook s={s} update={update} go={go} single />
+        </details>
+      )}
       <details>
         <summary>Decorate {lanes[p.lane]} Lane</summary>
         <div className="ts-row">
@@ -385,13 +426,29 @@ function Fair({ s, update }) {
   );
 }
 
-const tabs = { Visit, Neighbours: Directory, Market, Fair, 'My shop': Counter, Exchange };
+const tabs = {
+  Visit,
+  Walk,
+  Neighbours: Directory,
+  Post,
+  Market,
+  Fair,
+  'My shop': Counter,
+  Exchange,
+};
 export default function Town({ onClose, sound, onActivity, entry, onSection }) {
   const house = useHousehold(),
     s = house.book.town;
   const [tab, change] = useState(() => (Object.hasOwn(tabs, entry) ? entry : 'Visit'));
   const book = useRef(null);
   const Current = tabs[tab];
+  const post = links(s);
+  const count = post.reply.length + post.letters.length;
+  const pageKey = [
+    s.day,
+    tab,
+    tab === 'Walk' ? s.period + '/' + neighbours[s.id].lane : tab === 'Visit' ? s.id : '',
+  ].join('-');
   function update(next) {
     house.change('town', next);
   }
@@ -410,7 +467,7 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
   }, [onClose]);
   return (
     <section role="dialog" aria-modal="true" aria-label="Town square" className="ts">
-      <div className="ts-book" ref={book}>
+      <div className={'ts-book' + (tab === 'Walk' ? ' ts-wide' : '')} ref={book}>
         <header className="ts-row">
           <h2>Town square</h2>
           <button onClick={onClose}>Back to game</button>
@@ -449,13 +506,22 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
             </div>
             <nav>
               {Object.keys(tabs).map((t) => (
-                <button key={t} aria-pressed={tab === t} onClick={() => go(t)}>
+                <button
+                  key={t}
+                  aria-label={t}
+                  aria-pressed={tab === t}
+                  onClick={() => {
+                    if (t === 'Walk' && tab !== 'Walk') update(selectStreet(s, s.id));
+                    go(t);
+                  }}
+                >
                   {t}
+                  {t === 'Post' && count > 0 ? ' · ' + count : ''}
                 </button>
               ))}
             </nav>
             <Current
-              key={s.day + '-' + tab}
+              key={pageKey}
               s={s}
               update={update}
               go={go}
