@@ -1,3 +1,4 @@
+import { orders } from './dispatches.js';
 import { clusters, families } from './regions.js';
 
 export const saveKey = 'gogo-revamp:expeditions-v1';
@@ -174,7 +175,17 @@ export function chart(s) {
   return positions.map(([x, y], i) => {
     const m = mix(s.seed + i),
       t = i + 5 * (m % 2);
-    const [title, question, answers] = tasks[t],
+    // Keep Amber Vale’s opening chart intact. The other charts rotate
+    // independently through each landmark’s orders, one per site.
+    const deck = orders[i],
+      ordinal = worlds[s.world].sites.findIndex((entry) => entry.id === s.id);
+    const card =
+      s.id === '0.0'
+        ? tasks[t]
+        : s.id === '1.0'
+          ? tasks[i + 5 * (1 - (mix(sites[0].seed + i) % 2))]
+          : deck[(mix(worlds[s.world].seed + 43 * i) + Math.max(0, ordinal)) % deck.length];
+    const [title, question, answers] = card,
       right = answers[0],
       options = answers.slice();
     options.sort((a, b) => mix(m + answers.indexOf(a)) - mix(m + answers.indexOf(b)));

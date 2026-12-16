@@ -20,6 +20,9 @@ import { clusters } from './regions.js';
 import { terrain, startWalk, here, step, routeTo, advance, directions } from './walk.js';
 import { paint } from './map.js';
 import './expedition.css';
+import Field from './Field.jsx';
+import { Chronicle } from './FieldCards.jsx';
+import { fieldMove, guides, links } from './fieldProgress.js';
 
 const quantity = (n, noun) => n + ' ' + noun + (n === 1 ? '' : 's');
 function download(kind) {
@@ -80,11 +83,15 @@ function Chart({ site, state, pick, selected, walk, aim }) {
     </div>
   );
 }
-export default function Expedition({ onClose }) {
+const sections = ['Chart', 'Field', 'Post road', 'Travel', 'Logbook'];
+export default function Expedition({ entry, onSection, onClose, onActivity, sound, trail }) {
   const [walk, walkTo] = useState(null);
   const actions = useRef(null);
   const [st, set] = useState(loadState);
-  const [page, show] = useState('Chart');
+  const [page, show] = useState(sections.includes(entry) ? entry : 'Chart');
+  useEffect(() => onSection?.(page), [page, onSection]);
+  const [arriveInField, setFieldArrival] = useState(false);
+  const [arrivalTask, openTask] = useState('');
   const [selected, pick] = useState(0),
     [selectedWorld, choose] = useState(siteFor(st.site).world);
   const [search, find] = useState(''),
@@ -170,8 +177,16 @@ export default function Expedition({ onClose }) {
     return () => window.removeEventListener('keydown', close);
   }, [onClose]);
   function change(action) {
-    const next = move(st, action);
+    const next = action.type === 'field' ? fieldMove(st, action, trail) : move(st, action);
     if (next === st) return;
+    if (next.site !== st.site) {
+      if (action.act === 'sail') openTask('');
+      chooseSite(siteFor(next.site));
+      filter(String(worlds[siteFor(next.site).world].c));
+      find('');
+      walkTo(null);
+      pick(0);
+    }
     set(next);
     try {
       localStorage.setItem(saveKey, JSON.stringify(next));
@@ -210,7 +225,23 @@ export default function Expedition({ onClose }) {
     pick(0);
     hint(false);
     tell('');
-    show('Chart');
+    show(arriveInField ? 'Field' : 'Chart');
+    setFieldArrival(false);
+  }
+  function plot(target, task = 'Story') {
+    openTask(task);
+    if (target.id === st.site) {
+      walkTo(null);
+      show('Field');
+      return;
+    }
+    walkTo(null);
+    chooseSite(target);
+    filter(String(worlds[target.world].c));
+    find('');
+    setFieldArrival(true);
+    show('Travel');
+    panel.current?.querySelector('.ex-scroll')?.scrollTo(0, 0);
   }
   const filtered = worlds.filter(
     (d) =>
@@ -221,7 +252,6 @@ export default function Expedition({ onClose }) {
           .toLowerCase()
           .includes(search.toLowerCase()))
   );
-  const buttons = ['Chart', 'Travel', 'Logbook'];
   return (
     <div className="ex-atlas" role="dialog" aria-label="Expeditions" tabIndex={-1} ref={panel}>
       <div className="ex-scroll">
@@ -229,12 +259,15 @@ export default function Expedition({ onClose }) {
           <div className="ex-heading">
             <h2>Expeditions</h2>
             <nav>
-              {buttons.map((b) => (
+              {sections.map((b) => (
                 <button
                   key={b}
                   aria-pressed={page === b}
                   onClick={() => {
+                    if (b === 'Field') walkTo(null);
+                    openTask('');
                     show(b);
+                    setFieldArrival(false);
                     tell('');
                   }}
                 >
@@ -253,6 +286,20 @@ export default function Expedition({ onClose }) {
               Your browser could not save this trip. Progress will last until this panel closes.
             </p>
           )}
+          {page === 'Field' && (
+            <Field
+              key={site.id}
+              arrivalTask={arrivalTask}
+              site={site}
+              st={st}
+              change={change}
+              go={plot}
+              onActivity={onActivity}
+              sound={sound}
+              trail={trail}
+            />
+          )}
+          {page === 'Post road' && <Chronicle st={st} go={plot} />}
           {page === 'Chart' && (
             <div className="ex-grid">
               <section>
@@ -311,12 +358,14 @@ export default function Expedition({ onClose }) {
                     </div>
                   </div>
                 ) : (
-                  <button
-                    className="primary"
-                    onClick={() => approach(startWalk(site, st.position))}
-                  >
-                    Explore on foot
-                  </button>
+                  <div className="ex-actions">
+                    <button className="primary" onClick={() => show('Field')}>
+                      Explore on foot
+                    </button>
+                    <button onClick={() => approach(startWalk(site, st.position))}>
+                      Trace on chart
+                    </button>
+                  </div>
                 )}
                 <p>
                   {marks}/5 mapped · Habitat {ecology}/5 · {w.fauna} · {w.flora}
@@ -403,6 +452,11 @@ export default function Expedition({ onClose }) {
                       >
                         Rest a day
                       </button>
+                      {isDone && onActivity && (
+                        <button onClick={() => onActivity(guides[point.i])}>
+                          Open {links[point.i]}
+                        </button>
+                      )}
                       {isDone && (!walk || marks === 5) && (
                         <button
                           className="primary"

@@ -1,0 +1,466 @@
+.ef-world {
+  --field-lake: var(--surface-koi);
+  --field-reef: var(--surface-frame-soft);
+  --field-red: var(--accent-red);
+  --field-blue: #265486;
+  --field-leaf: var(--good);
+  --field-yellow: var(--accent-light);
+  display: grid;
+  grid-template-columns: minmax(0, 704px) minmax(315px, 1fr);
+  gap: 20px;
+  padding: 18px;
+  outline: none;
+}
+.ef-land,
+.ef-card {
+  min-width: 0;
+}
+.ef-land {
+  align-self: start;
+}
+.ef-country {
+  width: 100%;
+  height: auto;
+  display: block;
+  image-rendering: pixelated;
+  cursor: crosshair;
+  background: var(--surface-night);
+  box-shadow: 0 0 0 3px var(--surface-frame);
+  touch-action: manipulation;
+}
+.ef-caption,
+.ef-controls,
+.ef-tabs,
+.ef-labels,
+.ef-keys,
+.ef-level,
+.ef-compass,
+.ef-helm {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.ef-caption {
+  justify-content: space-between;
+  margin: 0 0 12px;
+}
+.ef-caption small {
+  text-align: right;
+  max-width: 48%;
+}
+.ef-card {
+  padding: 14px;
+  overflow-wrap: anywhere;
+}
+.ef-card hr,
+.ef-companion {
+  border: 0;
+  border-top: 2px dotted var(--accent-dark);
+  margin: 14px 0;
+}
+.ef-companion {
+  padding-top: 10px;
+  font-size: 13px;
+}
+.ef-tabs {
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.ef-tabs button {
+  flex: 1;
+}
+.ef-controls {
+  gap: 18px;
+  margin-top: 18px;
+}
+.ef-controls .ex-pad {
+  flex-shrink: 0;
+}
+.ef-controls > div:last-child {
+  min-width: 0;
+  flex: 1;
+}
+.ef-where {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+.ef-controls select {
+  min-width: 0;
+}
+.ex-atlas .ef-hint {
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin-top: 10px;
+}
+.ex-atlas button.ef-option {
+  display: block;
+  text-align: left;
+  width: 100%;
+  background: var(--surface-panel);
+  margin-top: 10px;
+}
+.ef-option small {
+  display: block;
+  margin-top: 4px;
+}
+.ef-keys,
+.ef-labels {
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+.ef-keys > div,
+.ef-labels > div {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 70px;
+  gap: 3px;
+  align-items: center;
+  min-width: 0;
+}
+.ex-atlas .ef-label {
+  width: 100%;
+  padding: 5px;
+  flex: 1;
+}
+.ef-token {
+  display: grid;
+  gap: 3px;
+  justify-items: center;
+  overflow-wrap: anywhere;
+}
+.ef-token bdi {
+  font: 600 26px/1.65 var(--font-ar);
+  overflow-wrap: normal;
+}
+.ef-token small,
+.ef-token strong {
+  font-size: 13px;
+}
+.ex-atlas .ef-labels .ex-link,
+.ex-atlas .ef-keys .ex-link {
+  min-height: 30px;
+  padding: 2px 8px;
+}
+.ef-space {
+  margin-top: 12px;
+}
+.ef-level {
+  background: var(--surface-panel-shade);
+  padding: 5px;
+  margin: 8px 0 12px;
+  gap: 3px;
+}
+.ef-level i {
+  flex: 1;
+  text-align: center;
+  font-style: normal;
+  line-height: 38px;
+  background: var(--surface-panel-light);
+}
+.ef-level .ef-full {
+  color: var(--ink-on-dark);
+  background: var(--field-blue);
+}
+.ef-compass {
+  justify-content: center;
+  margin: 8px auto 14px;
+  gap: 14px;
+  text-align: center;
+}
+.ef-compass b {
+  background: var(--surface-frame);
+  color: var(--ink-title);
+  display: grid;
+  place-items: center;
+  border-radius: 100%;
+  width: 68px;
+  height: 68px;
+  font: 36px/1 sans-serif;
+  box-shadow: 0 0 0 3px var(--accent);
+}
+.ef-compass small {
+  display: block;
+  margin-top: 7px;
+}
+.ef-flags,
+.ef-chart-grid,
+.ef-sea {
+  display: grid;
+  gap: 5px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 8px 0;
+}
+.ef-chart-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.ex-atlas button.ef-flag {
+  color: var(--ink-on-dark);
+  font: 18px/1 sans-serif;
+  border: 3px solid transparent;
+}
+.ex-atlas .ef-flags .ef-colour-0 {
+  background: var(--field-red);
+}
+.ex-atlas .ef-flags .ef-colour-1 {
+  background: var(--field-leaf);
+}
+.ex-atlas .ef-flags .ef-colour-2 {
+  background: var(--field-blue);
+}
+.ex-atlas .ef-flags .ef-colour-3 {
+  background: var(--field-yellow);
+  color: var(--ink);
+}
+.ex-atlas button.ef-flag[aria-pressed='true'] {
+  border-color: var(--ink-on-dark);
+  outline: 2px solid var(--ink);
+}
+.ex-atlas .ef-sea {
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 1px;
+  border: 3px solid var(--surface-frame);
+  background: var(--field-lake);
+}
+.ex-atlas .ef-sea button {
+  min-height: 30px;
+  aspect-ratio: 1/1;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 100%;
+  color: var(--ink-on-dark);
+  background: var(--field-blue);
+  border: none;
+  opacity: 1;
+}
+.ex-atlas .ef-sea button:enabled {
+  outline: 2px dashed var(--ink-on-dark);
+  outline-offset: -3px;
+}
+.ex-atlas .ef-sea button:enabled:hover {
+  color: var(--ink);
+  background: var(--accent-light);
+}
+.ex-atlas .ef-sea .ef-reef {
+  background: var(--field-reef);
+}
+.ex-atlas .ef-sea .ef-buoy {
+  background: var(--field-red);
+}
+.ex-atlas .ef-sea .ef-boat {
+  color: var(--ink);
+  background: var(--accent);
+}
+.ex-atlas .ef-sea .ef-pier {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--surface-frame),
+    var(--surface-frame) 3px,
+    var(--accent-dark) 3px,
+    var(--accent-dark) 5px
+  );
+}
+.ef-helm {
+  justify-content: center;
+}
+.ex-atlas .ef-helm button {
+  flex: 1;
+  font: 20px/1 sans-serif;
+  touch-action: manipulation;
+}
+@media (max-width: 950px) {
+  .ef-world {
+    padding: 12px;
+    gap: 14px;
+    grid-template-columns: minmax(0, 1fr) minmax(296px, 0.75fr);
+  }
+  .ef-controls {
+    gap: 10px;
+  }
+  .ef-world .ex-pad {
+    grid-template-columns: repeat(3, 40px);
+  }
+  .ef-world .ex-pad button {
+    min-height: 40px;
+  }
+}
+@media (max-width: 810px) {
+  .ef-world {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ef-world .ef-controls .ex-actions {
+    gap: 4px;
+  }
+  .ef-controls button,
+  .ef-controls select {
+    font-size: 13px;
+    padding: 6px;
+  }
+  .ef-caption {
+    margin-bottom: 8px;
+  }
+  .ef-card {
+    padding: 11px;
+  }
+  .ef-where {
+    font-size: 13px;
+  }
+  .ex-atlas .ef-hint {
+    font-size: 13px;
+  }
+}
+@media (max-width: 800px) {
+  .ex-heading nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.3fr 1fr 1.1fr;
+    gap: 3px;
+  }
+  .ex-atlas nav button {
+    min-width: 0;
+    padding: 5px 1px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .ex-atlas .ex-line {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+  .ef-land .ex-actions small {
+    font-size: 12px;
+  }
+}
+@media (max-width: 370px) {
+  .ex-atlas nav button {
+    font-size: 11px;
+  }
+  .ef-controls {
+    flex-wrap: wrap;
+  }
+  .ef-controls > div:last-child {
+    min-width: 115px;
+  }
+  .ef-card {
+    padding: 9px;
+  }
+}
+@media (min-width: 811px) and (max-height: 890px) {
+  .ex-scroll {
+    padding: 1vh 2vw;
+  }
+  .ef-world {
+    padding: 12px 18px;
+  }
+  .ef-caption h3 {
+    font-size: 24px;
+  }
+  .ef-caption {
+    margin-bottom: 6px;
+  }
+  .ef-controls {
+    margin-top: 10px;
+  }
+  .ex-atlas .ef-hint {
+    margin: 5px 0;
+  }
+  .ex-heading {
+    padding: 7px 12px;
+  }
+}
+.ef-card details summary {
+  cursor: pointer;
+  text-decoration: underline;
+}
+.ef-puzzle,
+.ef-lamps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  width: min(216px, calc(100% - 45px));
+  margin: 16px auto;
+}
+.ef-puzzle button {
+  position: relative;
+  padding: 0;
+  aspect-ratio: 1;
+  background: var(--surface-panel-shade);
+  touch-action: manipulation;
+  font: 24px/1 sans-serif;
+}
+.ef-puzzle svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ef-puzzle button.ef-wet {
+  color: var(--field-blue);
+  background: var(--surface-panel-light);
+}
+.ef-puzzle button[aria-pressed='true'] {
+  background: var(--field-leaf);
+  color: var(--ink-on-dark);
+}
+.ef-in,
+.ef-out {
+  position: absolute;
+  top: calc(50% - 14px);
+  font: 700 23px/1 sans-serif;
+}
+.ef-in {
+  right: 102%;
+  color: var(--field-blue);
+}
+.ef-out {
+  left: 102%;
+  color: var(--field-leaf);
+}
+.ef-lamps i {
+  display: block;
+  height: 10px;
+  margin: 2px auto;
+  background: var(--surface-frame-soft);
+}
+.ef-lamps .ef-lit {
+  background: var(--accent);
+}
+.ef-sort > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.ef-sort button {
+  padding: 3px 5px;
+}
+.ef-sort bdi {
+  font-size: 22px;
+}
+.ef-card button.ef-suggest {
+  outline: 3px solid var(--field-red);
+  outline-offset: 1px;
+  z-index: 1;
+}
+.ef-world .color_green {
+  --flag: var(--field-leaf);
+}
+.ef-world .color_blue {
+  --flag: var(--field-blue);
+}
+.ef-world .color_red {
+  --flag: var(--accent-red);
+}
+.ef-plan {
+  border: 2px solid var(--surface-frame);
+  margin-top: 8px;
+  width: 100%;
+  max-height: 165px;
+  background: var(--surface-frame-soft);
+}
+.ex-atlas button.ef-pennant {
+  border-left: 12px solid var(--flag);
+}
+.ef-pennant span {
+  display: block;
+}
+.ef-pennant bdi {
+  font: 600 21px/1.4 var(--font-ar);
+}

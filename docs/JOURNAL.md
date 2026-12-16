@@ -3220,4 +3220,10 @@ The long table brings back 65 sets of passages from the original Arabic game. To
 
 A visit to the dry channel turned up a lost choice. Fatima had taught bread with a recording and Khadija introduced below on paper. Both had appeared in writing, so the learner can now compare them on paper. The written comparison cannot earn a listening result. The walk through the spring, the return with water and the directions to Sami worked in disposable Firefox play. The desk kept a place through a reload on desktop and touch.
 
-Where the story stands, the table has four ways to practise and a separate clock for a first reading hold, one playback and connected typing. The next return home needs a gentler welcome than a count of overdue words.
+### 336. Take the parcel to the striped pier
+
+A freight order names the cargo in Arabic. Choose the buoy, mind the stream and bring the right order in. The boat stays where you left it through a reload. Each cluster has a new story with a choice of endings. There are twelve stories, 24 endings and 64 pages. The 1,280 habitat fields use variations on two banks, with four instruments, seasonal work and a post road. The 6,400 stops draw on 160 prompts using 270 words. These are reused encounters.
+
+At the beacons the new Team arena runs alongside the relay. Draft a side, rule out a rival, decide whether to hold or take a crossing and keep enough stamina to help a teammate. Seasons, saved matches and local replays work without another player. The 200 athletes have different combinations of four skills from 18 moves and a role passive. The 100 courses share a three lane pitch. Everything runs against local opponents.
+
+Where the story stands, both trips keep their progress on the existing journey. The seasonal route and arena rules passed 28 focused checks. No account or server is involved.

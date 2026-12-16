@@ -22,11 +22,12 @@ import {
 } from './match.js';
 import { WORDS } from '../../data/opening/learning.js';
 import './trials.css';
+import Arena from './Arena.jsx';
 
 const saveKey = 'gogo-revamp:beacons-v1';
 const root = import.meta.env.BASE_URL + 'assets/opening/';
 const roads = ['North', 'Middle', 'South'];
-const signs = ['shamal', 'wasat', 'janub'];
+const signs = ['shamal', 'maabar', 'janub'];
 const inputMap = { Digit1: 0, Digit2: 1, Digit3: 2, Digit4: 3, ArrowUp: 4, ArrowDown: 5 };
 function read() {
   try {
@@ -116,8 +117,9 @@ function Picker({ label, options, value, set }) {
     </label>
   );
 }
-export default function Trials({ onClose, sound }) {
+export default function Trials({ onClose, sound, entry }) {
   const [s, set] = useState(read),
+    [arena, enter] = useState(() => entry === 'arena' && !s.game),
     [paused, pause] = useState(true),
     [detail, open] = useState(false),
     [failed, warn] = useState(false);
@@ -159,6 +161,7 @@ export default function Trials({ onClose, sound }) {
     return () => clearTimeout(id);
   }, [g, timed, paused, s.mode, detail]);
   useEffect(() => {
+    if (arena) return;
     function key(e) {
       if (e.code === 'Escape') {
         if (detail) open(false);
@@ -193,16 +196,32 @@ export default function Trials({ onClose, sound }) {
       window.removeEventListener('blur', blur);
       cancelAnimationFrame(id);
     };
-  }, [onClose, detail, running]);
+  }, [onClose, detail, running, arena]);
   const begin = () => {
     set(start(s));
     pause(false);
   };
+  if (arena)
+    return (
+      <Arena
+        relay={s}
+        update={update}
+        onClose={onClose}
+        back={() => enter(false)}
+        sound={sound}
+        failed={failed}
+      />
+    );
   return (
     <section role="dialog" aria-label="Beacon trials" className="relay">
       <div className="relay-card">
         <header>
           <b>Beacon trials</b>
+          {!detail && !g && (
+            <button className="ba-link" onClick={() => enter(true)}>
+              {s.arena?.active ? 'Resume arena' : 'Team arena'}
+            </button>
+          )}
           <button onClick={() => open(!detail)}>{detail ? 'Back' : 'Type chart'}</button>
           <button onClick={onClose}>Close</button>
         </header>
