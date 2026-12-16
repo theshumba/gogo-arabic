@@ -3626,4 +3626,10 @@ The twenty-four makers can recognise their own work at a harbour stall. The seco
 
 You can try out a sentence in private. When you send an answer, the game packs the number of the chosen reply for that letter. Your practice stays at the desk.
 
-Where the story stands, a pocket copy carries the replies and reopening an earlier journey clears newer replies. A new game leaves the sound setting alone. The sorting room itself is still being fitted out.
+### 400. Seven stars are enough
+
+A small boy thinks he has been asked to count the sky. Siham has to tell him where to start and when to stop. The next child will find either seven points of light through the paper or a line of beads you can follow with a finger.
+
+Suhayr chooses a spot for her tent, Suad finds out who has the waterskin and a baker and a weaver make something together. The tea is still full when it comes back to the tray. One missing word explains the salt.
+
+Where the story stands, ninety of the returned cases open from the world. There are ten in Camp, each with a choice you can see on the way back. The reports are written drafts.

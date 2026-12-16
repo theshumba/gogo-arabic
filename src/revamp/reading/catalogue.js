@@ -1,3 +1,4 @@
+import { camp2 } from './cases/camp2.js';
 import { camp1 } from './cases/camp1.js';
 import { farm4 } from './cases/farm4.js';
 import { farm3 } from './cases/farm3.js';
@@ -36,6 +37,7 @@ const texts = {
   ...farm3,
   ...farm4,
   ...camp1,
+  ...camp2,
 };
 export const books = [...first, ...cases.map((c) => investigation(c, texts[c.id]))];
 export const index = new Map(books.map((b) => [b.id, b]));
