@@ -1,8 +1,8 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=55cdbd3f). Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=e520fc3d). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=e520fc3d&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
-After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. Open Letters after the village trial. No side activity is needed for a manuscript page.
+After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
 Open [the game](http://127.0.0.1:3131/play) and [the comparisons](http://127.0.0.1:3131/docs/stills-first-light/index.html) in a fresh Firefox profile. If the server has stopped, run `node_modules/.bin/vite --host 127.0.0.1 --port 3131` in the project folder. To recreate the local pictures with that server running, use `node docs/stills-first-light/build.mjs`.
 

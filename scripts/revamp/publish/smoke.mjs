@@ -72,6 +72,7 @@ try {
     for (const label of [
       'The way home',
       'The long table',
+      'The reading room',
       'Promises',
       'Wardrobe',
       'Cisterns',
@@ -98,6 +99,25 @@ try {
         await shot('long-table');
         await btn('Put away');
       }
+      if (label === 'The reading room') {
+        await page.locator('[data-file="ladder"]').click();
+        await btn(/Open first/);
+        await btn(/Next note/);
+        await btn(/Next note/);
+        await page.waitForTimeout(1300);
+        await shot('case-notes');
+        await page.locator('[data-pick="0"]').click();
+        const box = page.getByRole('textbox', { name: 'Your message' });
+        await box.focus();
+        await page.keyboard.insertText('حمل');
+        await page.keyboard.press('Space');
+        await page.keyboard.insertText('رجلان السلم إلى السوق');
+        await btn('Deliver message');
+        await page.getByText('Delivered to Omar').waitFor();
+        await page.waitForTimeout(600);
+        await shot('letter');
+        await btn('All papers');
+      }
       if (label === 'Promises') {
         await page.locator('[data-knot="HOME-1"]').click();
         await btn('Read the line');
@@ -111,6 +131,9 @@ try {
         await btn('All promises');
       }
       if (label === 'Town square') {
+        await btn(/^Walk$/);
+        await page.waitForTimeout(650);
+        await shot('lane');
         await btn('My shop');
         await page.getByLabel('Stock from home').selectOption('crops/Carrot');
         await btn(/Fill tray/);
@@ -169,12 +192,18 @@ try {
         await page.keyboard.press('ArrowRight');
         await page.getByText(/Kitchen beds · Plot 3/).waitFor();
         await shot('walking');
+        await btn(/^Home$/);
+        await page.waitForTimeout(680);
+        await shot('house');
       }
       if (label === 'Expeditions') {
         await btn('Explore on foot');
         await page.keyboard.press('ArrowUp');
         await page.waitForTimeout(350);
         await shot('paths');
+        await btn(/^Port$/);
+        await page.waitForTimeout(580);
+        await shot('port');
       }
       if (label === 'Field guide') {
         await btn('Trails');

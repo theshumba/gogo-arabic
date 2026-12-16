@@ -3322,4 +3322,10 @@ A desk without a seat was a small obstacle to hospitality. A visitor can now sit
 
 There are five rooms to walk through and 28 possible visitors. The workshop has 156 separate designs. A further 80 centres and 80 shared fittings make 5,120 different sets with two usable sides each. Comparing only the outlines, without finishes or rotations, caught similar standalone designs. All 5,276 front silhouettes are now distinct. A set still shares its parts with other sets.
 
-Where the story stands, the player can arrange a room, move between rooms, use what is there and have somebody over. GoGo-Arabic-Your-Home.html shows the spaces and the people using them.
+### 351. Take a copy on the road
+
+The public game at e520fc3d carries the messages, rooms, lanes and ports. Its quiet link leaves the normal sound setting as it was. A fresh browser kept a copy, went offline, closed the tab and came back to the saved game. Both the long table and the Palace loaded without the network. Clearing the download left the save alone. The Desktop gallery shows this version.
+
+A different problem on foot showed up when the player stood on flowers and faced a passing neighbour. The final tap could start a conversation even though it had landed on the flowers. On the working branch a deliberate tap keeps the object, while pressing the ordinary action key still speaks to the person. Somebody walking up to Amal finishes the last step before turning to speak.
+
+Where the story stands, the public game runs solo. The next work here is following a request as it moves between houses and districts, and keeping the reading room useful beyond the first shelf.

@@ -32,6 +32,20 @@ await page.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { t
 const scene = (fn, arg) => page.evaluate(([f, a]) => new Function('sc', 'a', `return (${f})(sc, a)`)(window.__gogoRevamp.scene(), a), [fn.toString(), arg]);
 const state = () => page.evaluate(() => window.__gogoRevamp.store.getState().opening);
 const placeId = () => scene((sc) => sc.placeId);
+const noteRetry = async (label, xy) => {
+  retries += 1;
+  const status = await scene((sc, id) => {
+    const { x, y } = sc.walker.position;
+    const target = sc.people.find(p => p.id === id)?.walker.position;
+    return {
+      place: sc.placeId, position: [x, y], left: sc.walker.path.length,
+      frozen: sc.frozen, leaving: sc.leaving, target: target && [target.x, target.y],
+      pending: sc.pendingFace?.person?.id || sc.pendingFace?.look?.name || sc.pendingStand?.look?.name,
+    };
+  }, label);
+  console.log('Second tap', label, xy, JSON.stringify(status));
+};
+
 const WORDS = await page.evaluate(async () => {
   const { WORDS: W } = await import('/src/data/opening/learning.js');
   return Object.fromEntries(Object.entries(W).map(([k, v]) => [k, { ar: v.ar, en: v.en }]));
@@ -65,7 +79,7 @@ async function answer() {
 async function tapAndAnswer(x, y, what) {
   await scene((sc, a) => sc.tap(a[0], a[1]), [x, y]);
   let opened = await page.waitForSelector('.revamp .tb', { timeout: 12000 }).then(() => true, () => false);
-  if (!opened) { retries += 1; await scene((sc, a) => sc.tap(a[0], a[1]), [x, y]); opened = await page.waitForSelector('.revamp .tb', { timeout: 25000 }).then(() => true, () => false); }
+  if (!opened) { await noteRetry(what, [x, y]); await scene((sc, a) => sc.tap(a[0], a[1]), [x, y]); opened = await page.waitForSelector('.revamp .tb', { timeout: 25000 }).then(() => true, () => false); }
   if (!opened) {
     const st = await scene((sc) => JSON.stringify({ pos: sc.walker.position, frozen: sc.frozen, place: sc.placeId }));
     problems.push(`nothing happened at ${what} (${x},${y}) ${st}`); return '';
@@ -90,7 +104,7 @@ async function talk(id) {
       await page.waitForTimeout(350);
       return first;
     }
-    retries += 1;
+    await noteRetry(id, at);
   }
   return '';
 }
@@ -127,7 +141,7 @@ async function step(to) {
   const arrived = (ms) => page.waitForFunction((t) => window.__gogoRevamp.scene()?.placeId === t && window.__gogoRevamp.scene()?.walker && !window.__gogoRevamp.scene()?.leaving, to, { timeout: ms }).then(() => true, () => false);
   await scene((sc, a) => sc.tap(a[0], a[1]), d);
   if (!(await arrived(25000))) {
-    retries += 1;
+    await noteRetry(to, d);
     while (await page.$('.revamp .tb')) { await page.keyboard.press('Space'); await page.waitForTimeout(250); }
     await scene((sc, a) => sc.tap(a[0], a[1]), d);
     if (!(await arrived(30000))) { problems.push(`could not walk to ${to} from ${await placeId()}`); return false; }

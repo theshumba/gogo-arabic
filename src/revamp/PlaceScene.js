@@ -317,7 +317,7 @@ export class PlaceScene extends Phaser.Scene {
     this.pendingFace = null;
     this.tapTarget = this.walker.walkTo({ x, y }, this.place.width, this.place.height, this.passingDoor({ x, y })) ? { x, y } : null;
     // Something you stand on (flowers, shade, the road): walk onto it, then look at it.
-    if (this.tapTarget && thing?.walkable) this.pendingStand = { x, y };
+    if (this.tapTarget && thing?.walkable) this.pendingStand = { x, y, look: thing };
   }
 
   // Light: the whole place is tinted by the hour; lamps, ovens and fires glow when it is dark.
@@ -422,7 +422,10 @@ export class PlaceScene extends Phaser.Scene {
       const frame=this.reducedMotion ? (d<1 ? 4 : 0) : Math.max(0,Math.round(4*(1-d)));
       door.image.setFrame('o'+door.index+'.'+frame);
     }
-    if (this.pendingFace && !this.walker.motion && !this.walker.path.length && !busy) {
+    // A neighbour may be halfway into the spot next to us. Let them finish
+    // their step before the conversation turns them to face the player.
+    if (this.pendingFace && !this.pendingFace.person?.walker?.motion &&
+        !this.walker.motion && !this.walker.path.length && !busy) {
       const { dir, act, x, y, look } = this.pendingFace;
       if (this.walker.position.x === x && this.walker.position.y === y) {
         this.walker.position.dir = dir;
@@ -433,9 +436,12 @@ export class PlaceScene extends Phaser.Scene {
     }
     if (this.queuedTap && !this.walker.motion && !busy) { const { x, y } = this.queuedTap; this.tap(x, y); }
     if (this.pendingStand && !this.walker.motion && !this.walker.path.length && !busy) {
-      const { x, y } = this.pendingStand;
+      const { x, y, look } = this.pendingStand;
       this.pendingStand = null;
-      if (this.walker.position.x === x && this.walker.position.y === y) this.interact();
+      // An explicit tap on flowers is still a request for flowers when a
+      // neighbour happens to be standing on the far side of the patch.
+      if (this.walker.position.x === x && this.walker.position.y === y &&
+          !this.leaving && !this.frozen && this.looks.includes(look)) this.emit('look', look);
     }
     for (const person of this.people) {
       if (this.frozen) person.walker.tick(delta); else this.wander(person, delta);
@@ -462,6 +468,7 @@ export class PlaceScene extends Phaser.Scene {
   freeze() {
     this.frozen = true;
     this.walker.path = [];
+    this.pendingStand = this.pendingFace = this.queuedTap = this.tapTarget = null;
     // Phaser captures Space, WASD and the arrows globally. A letter, a
     // shop search or a native select needs those keys while the world rests.
     this.input.keyboard.disableGlobalCapture();
