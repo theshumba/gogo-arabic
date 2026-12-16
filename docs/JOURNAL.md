@@ -3340,4 +3340,10 @@ At the last gate a guard wants to know about the first morning. Faris can ask th
 
 The Arabic checker used to mistake a row of keyboard keys for a word and count deliberately incomplete practice answers among the lessons. The keys now stand alone. Paired manuscripts are read one Arabic field at a time. An error inside an Arabic field still shows up.
 
-Where the story stands, the three conversations run in the places where their people live. New dialogue is written for review. The existing voices used here are listed in reading-and-listening.md. The game’s public version is still e520fc3d.
+### 353. Two people at one keyboard
+
+Melusi wanted competitive games and then set online play aside. A table at home still has two sides. At practice, two people can now play the same match on one keyboard or share the screen. A single player can face a team that picks its own captain, rules out two opponents and changes the shape of the draft.
+
+The two hundred captains have individual histories and named plays. Their moves draw from common rules. One hundred pitches share four illustrations. The new clues at the signal desk, the huddle, the league table and the match replay all work offline. A saved match can be picked up again. On a narrow phone the pitch fits and the lower controls still take a scroll.
+
+Where the story stands, the team game and the three stories are in the local build. The whole Camp route has played through with a tap on each person and object and no missed first tap.

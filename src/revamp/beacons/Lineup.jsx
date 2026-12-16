@@ -1,3 +1,6 @@
+import { FormationDesk, Signature } from './circuit/Handbook.jsx';
+import { advantage, bonusValue, secondSeat } from './circuit/rules.js';
+import { HouseRules, Venue } from './circuit/HouseRules.jsx';
 import { useState } from 'react';
 import {
   athletes,
@@ -8,7 +11,6 @@ import {
   pick,
   sideCount,
   styles,
-  tactics,
   teamColours,
 } from './athletes.js';
 import { matchConfig, seasonGames, standing } from './scoreboard.js';
@@ -28,7 +30,7 @@ export function Head({ id }) {
     </span>
   );
 }
-export function Skills({ id }) {
+export function Skills({ id, trade = true }) {
   const a = athletes[id];
   return (
     <div className="ba-guide">
@@ -48,6 +50,11 @@ export function Skills({ id }) {
       <p>
         <b>{a.passive[0]}</b> · {a.passive[1]}
       </p>
+      {trade && (
+        <p>
+          <b>{advantage[a.job][0]}</b> · {advantage[a.job][1]}
+        </p>
+      )}
     </div>
   );
 }
@@ -66,6 +73,7 @@ export function Bio({ id }) {
       </div>
       <p>{a.line}</p>
       <p>{a.history}</p>
+      <Signature id={id} />
       <Skills id={id} />
     </div>
   );
@@ -261,6 +269,7 @@ export function Lobby({ league, course, change, show, start, calmDefault }) {
         <span>
           {standing(league.ranking)} · {league.ranking} rating
         </span>
+        <button onClick={() => show('book')}>Captain book</button>
         <button onClick={() => show('table')}>Standings</button>
         <button onClick={() => show('tapes')}>Replays · {league.results.length}</button>
       </div>
@@ -293,12 +302,13 @@ export function Lobby({ league, course, change, show, start, calmDefault }) {
               </select>
             </label>
           )}
+          <Venue cfg={cfg} />
           <small>
             {courses[cfg.course].weather} · {weatherRule[courses[cfg.course].weather]}
           </small>
           <p>
-            Light a tower by staying in its ring. Your colour scores while it stays lit. The double
-            lane changes every 30 beats.
+            Stand in a beacon ring to light it. A lit beacon scores every four beats. The
+            highlighted lane pays ×{bonusValue({ config: cfg })} and changes every 30 beats.
           </p>
           <div className="ba-modes">
             {modes.map(([id, label]) => (
@@ -308,6 +318,8 @@ export function Lobby({ league, course, change, show, start, calmDefault }) {
             ))}
           </div>
           <p>{modes.find(([id]) => id === d.format)[2]}</p>
+          <HouseRules cfg={cfg} save={save} />
+          <FormationDesk cfg={cfg} save={save} />
           <label>
             Opposition
             <select
@@ -335,24 +347,6 @@ export function Lobby({ league, course, change, show, start, calmDefault }) {
                 </select>
               </label>
               <small>{badges[d.badge].detail}</small>
-              {d.format !== 'open' && (
-                <>
-                  <label>
-                    Team plan
-                    <select
-                      value={d.tactic ?? 0}
-                      onChange={(e) => save({ tactic: Number(e.target.value) })}
-                    >
-                      {tactics.map(([name], i) => (
-                        <option key={name} value={i}>
-                          {name}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                  <small>{tactics[d.tactic]?.[1] ?? tactics[0][1]}</small>
-                </>
-              )}
             </>
           )}
           <div className="ba-line">
@@ -370,7 +364,7 @@ export function Lobby({ league, course, change, show, start, calmDefault }) {
           </div>
           <small>
             {d.calm
-              ? 'Each order advances four beats. There is no timer.'
+              ? 'Lane orders run for four beats. Each step key runs for one. No timer.'
               : 'Live play lasts 48 seconds. Pause any time.'}
           </small>
           {cfg.ranked && (
@@ -387,7 +381,14 @@ export function Lobby({ league, course, change, show, start, calmDefault }) {
           <div className="ba-line">
             <strong>{cfg.watching ? 'On the field' : 'Your team runs in gold'}</strong>
             <button onClick={() => show('draft')}>Draft and bans</button>
+            <button className="ba-main" onClick={() => show('rivals')}>
+              {cfg.signed ? 'Redraft with rivals' : 'Draft with rivals'}
+            </button>
           </div>
+          {cfg.signed && <p>Rival draft locked for this pitch.</p>}
+          {secondSeat(cfg) >= 0 && (
+            <p>Player 2 · {athletes[cfg.picks[secondSeat(cfg)]].name} · I J K L and 7 8 9 0</p>
+          )}
           <Uniforms config={cfg} active={spot} choose={focus} />
           <div className="ba-line">
             <b>{runner.name}</b>
@@ -396,6 +397,7 @@ export function Lobby({ league, course, change, show, start, calmDefault }) {
             </small>
           </div>
           <p>{runner.history}</p>
+          <Signature id={runner.id} />
           <Skills id={runner.id} />
         </section>
       </div>

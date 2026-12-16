@@ -1,3 +1,9 @@
+import { Yearbook } from './circuit/Almanac.jsx';
+import { pick } from './athletes.js';
+import { annotate } from './circuit/history.js';
+import { secondSeat } from './circuit/rules.js';
+import { partnerStep, partnerSkill, queueOrder } from './circuit/controls.js';
+import RivalDraft from './circuit/RivalDraft.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { useSettings } from '../shell/settings.js';
 import { inPlay } from './arena.js';
@@ -39,6 +45,7 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
   const latest = useRef(init),
     queue = useRef({}),
     held = useRef(null),
+    heldTwo = useRef(null),
     buttons = useRef(null);
   const shell = useRef(null);
   const live = active && !calm && !paused && !locked;
@@ -52,6 +59,7 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
   }
   function show(next) {
     held.current = null;
+    heldTwo.current = null;
     queue.current = {};
     lock(false);
     go(next);
@@ -87,34 +95,59 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
   }
   function send(command) {
     if (!active) return;
-    if (command.buy != null) {
+    if (
+      command.buy != null ||
+      command.two_buy != null ||
+      command.code != null ||
+      command.two_code != null ||
+      command.decode ||
+      command.shape != null ||
+      command.two_shape != null
+    ) {
       advance(command, 1);
       return;
     }
     if (paused || locked) return;
     if (calm) {
-      advance(command, command.step != null ? 1 : 4);
+      advance(
+        command,
+        command.step != null ||
+          command.two_step != null ||
+          (secondSeat(game.config) >= 0 && Object.keys(command).length)
+          ? 1
+          : 4
+      );
       return;
     }
-    if (command.skill != null) queue.current.skill = command.skill;
-    else
-      queue.current = {
-        ...command,
-        ...(queue.current.skill != null ? { skill: queue.current.skill } : {}),
-      };
+    queue.current = queueOrder(queue.current, command);
   }
   function stop(value) {
     held.current = null;
+    heldTwo.current = null;
     queue.current = {};
     pause(value);
   }
   function next() {
     if (!active || !live) return;
-    const input = held.current == null ? queue.current : { ...queue.current, step: held.current };
+    const input = { ...queue.current };
+    if (held.current != null) Object.assign(input, { step: held.current });
+    if (heldTwo.current != null) Object.assign(input, { two_step: heldTwo.current });
     queue.current = {};
     advance(input, 1);
   }
-  buttons.current = { send, stop, next, paused, active, locked, calm, page, back, show };
+  buttons.current = {
+    playerTwo: game && secondSeat(game.config) >= 0,
+    send,
+    stop,
+    next,
+    paused,
+    active,
+    locked,
+    calm,
+    page,
+    back,
+    show,
+  };
   useEffect(() => {
     if (!live) return;
     const id = setInterval(() => buttons.current.next(), frameLength / speed);
@@ -147,7 +180,15 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
         return;
       }
       if (cur.paused) return;
-      if (e.code in controls) {
+      if (cur.playerTwo && e.code in partnerStep) {
+        e.preventDefault();
+        if (e.repeat) return;
+        if (!cur.calm) heldTwo.current = partnerStep[e.code];
+        cur.send({ two_step: partnerStep[e.code] });
+      } else if (cur.playerTwo && e.code in partnerSkill) {
+        e.preventDefault();
+        if (!e.repeat) cur.send({ two_skill: partnerSkill[e.code] });
+      } else if (e.code in controls) {
         e.preventDefault();
         if (!e.repeat) cur.send({ skill: controls[e.code] });
       } else if (e.code in direction) {
@@ -162,6 +203,7 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
     }
     function release(e) {
       if (direction[e.code] === held.current) held.current = null;
+      if (partnerStep[e.code] === heldTwo.current) heldTwo.current = null;
     }
     window.addEventListener('keydown', key);
     window.addEventListener('keyup', release);
@@ -231,14 +273,34 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
             start={start}
             calmDefault={calmTrials}
           />
+        ) : page === 'rivals' ? (
+          <RivalDraft
+            league={league}
+            course={relay.course}
+            change={change}
+            back={() => show('lobby')}
+          />
         ) : page === 'draft' ? (
           <Draft league={league} course={relay.course} change={change} back={() => show('lobby')} />
+        ) : page === 'book' ? (
+          <Yearbook
+            league={league}
+            change={(id) => {
+              change({ ...league, draft: pick(league.draft, 0, id) });
+              show('lobby');
+            }}
+            back={() => show('lobby')}
+          />
         ) : page === 'table' ? (
           <Table league={league} />
         ) : page === 'tapes' ? (
-          <Replays league={league} watch={watch} />
+          <Replays league={league} watch={watch} change={change} />
         ) : page === 'replay' ? (
-          <Review entry={league.results[tape]} back={() => show('tapes')} />
+          <Review
+            entry={tape < 0 ? league.saved : league.results[tape]}
+            saveMark={(...values) => change(annotate(league, tape, ...values))}
+            back={() => show('tapes')}
+          />
         ) : page === 'result' ? (
           <EndCard
             g={game}
@@ -273,6 +335,7 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
               });
               queue.current = {};
               held.current = null;
+              heldTwo.current = null;
             }}
             leave={() => {
               commit({ league: leave(league), game: null });

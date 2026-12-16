@@ -1,3 +1,7 @@
+import { Signature, Huddle } from './circuit/Handbook.jsx';
+import { FixtureEvent, Signal, RunnerLog, Receipt } from './circuit/FieldOffice.jsx';
+import { budget, secondSeat, bonusValue, trade } from './circuit/rules.js';
+import { costOf } from './circuit/circuit.js';
 import { useEffect, useRef, useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { store } from '../../store/store.js';
@@ -151,7 +155,8 @@ function Scores({ g }) {
     </div>
   );
 }
-function Markets({ p, send, back }) {
+function Markets({ g, p, send, back }) {
+  const { start, interval, market } = budget(g.config);
   return (
     <>
       <div className="ba-line">
@@ -159,9 +164,17 @@ function Markets({ p, send, back }) {
         <button onClick={back}>Back to pitch</button>
       </div>
       <p>
-        Pick up to two items. Both teams pay the same prices. Everyone starts with 25 tokens and
-        earns five every 18 beats. A new match resets the kit.
+        {athletes[p.id].name} · Pick up to two items. Start with {start} tokens and earn five every{' '}
+        {interval} beats. A new match resets kit and tokens.
+        {p.earnings && (
+          <>
+            {' '}
+            Springs pay five tokens, markets {market + (g.weather === 'Dust storm' ? 5 : 0)},
+            lighting a beacon pays five and a field event pays ten. Trade and role bonuses apply.
+          </>
+        )}
       </p>
+      <Receipt g={g} p={p} />
       <div className="ba-stock">
         {kit.map((item, i) => (
           <section className="ba-line" key={item.name}>
@@ -174,7 +187,7 @@ function Markets({ p, send, back }) {
               disabled={!canBuy(p, i)}
               onClick={() => send({ buy: i })}
             >
-              {p.bag.includes(i) ? 'Equipped' : item.price + ' tokens'}
+              {p.bag.includes(i) ? 'Equipped' : costOf(p, i) + ' tokens'}
             </button>
           </section>
         ))}
@@ -200,7 +213,7 @@ function Tactical({ g, send, p, call, setCall }) {
             >
               <strong>
                 {l.name}
-                {i === g.hot ? ' ×2' : ''}
+                {i === g.hot ? ' ×' + bonusValue(g) : ''}
               </strong>
               <span className="ba-lang" dir="rtl" lang="ar">
                 {WORDS[l.word].ar}
@@ -217,7 +230,7 @@ function Tactical({ g, send, p, call, setCall }) {
         })}
       </div>
       <div className="ba-line">
-        {g.config.format !== 'open' && (
+        {g.config.format !== 'open' && p.slot === 0 && (
           <label>
             <input type="checkbox" checked={call} onChange={(e) => setCall(e.target.checked)} />{' '}
             Call a teammate
@@ -229,8 +242,7 @@ function Tactical({ g, send, p, call, setCall }) {
   );
 }
 
-function ActionBar({ g, send }) {
-  const p = g.people[0];
+function ActionBar({ g, send, p }) {
   const [detail, pick] = useState(0);
   const a = athletes[p.id];
   return (
@@ -255,7 +267,7 @@ function ActionBar({ g, send }) {
             }}
           >
             <strong>
-              {i + 1} · {s.name}
+              {p === g.people[0] ? i + 1 : (i + 7) % 10} · {s.name}
             </strong>
             <small>{p.cd[i] ? 'Ready in ' + p.cd[i] : s.cost ? s.cost + ' stamina' : 'Free'}</small>
           </button>
@@ -265,7 +277,7 @@ function ActionBar({ g, send }) {
     </>
   );
 }
-function Supplies({ g, send }) {
+function Supplies({ g, send, p }) {
   return (
     <div className="ba-camps">
       {camps.map((c, i) => (
@@ -275,10 +287,11 @@ function Supplies({ g, send }) {
             {g.stock[i]
               ? 'Refills in ' + g.stock[i]
               : c.type === 'spring'
-                ? 'Sprint · +4 stamina'
-                : g.weather === 'Dust storm'
-                  ? '25 tokens'
-                  : '20 tokens'}
+                ? 'Sprint · +' + (g.meet && trade(p) === 'Gardener' ? 6 : 4) + ' stamina'
+                : budget(g.config).market +
+                  (g.weather === 'Dust storm' ? 5 : 0) +
+                  (athletes[p.id].role === 2 ? 10 : 0) +
+                  ' tokens'}
           </small>
         </button>
       ))}
@@ -294,13 +307,14 @@ function Tips({ g }) {
         the bar and steals a rival’s lead.
       </p>
       <p>
-        Light a tower for three points. It scores again every four beats while lit. The ×2 lane
-        switches every 30 beats and the running surfaces change with it. The largest score after 180
-        beats wins.
+        Light a tower for three points. It scores again every four beats while lit. The ×
+        {bonusValue(g)} lane switches every 30 beats and the running surfaces change with it. The
+        largest score after 180 beats wins.
       </p>
       <p>
-        A spring usually gives five tokens, four stamina and a sprint. A market gives 20 tokens.
-        Both refill after 40 beats. Visit either on your way to a lane to keep running afterwards.
+        A spring usually gives five tokens, four stamina and a sprint. A market gives{' '}
+        {budget(g.config).market} tokens before bonuses. Both refill after 40 beats. Visit either on
+        your way to a lane to keep running afterwards.
       </p>
       <p>
         Call a teammate and use a lane button to bring the nearest teammate for 24 beats. Arrows or
@@ -313,7 +327,19 @@ function Tips({ g }) {
       <p>
         {g.weather} · {weatherRule[g.weather]}
       </p>
-      <Skills id={g.people[0].id} />
+      {g.meet && (
+        <p>
+          Red gates close a single tile, turn yellow and move every ten beats. Collect field marks
+          between the white posts. Read an Arabic signal for a boost, or walk across a blue diamond.
+        </p>
+      )}
+      {secondSeat(g.config) >= 0 && (
+        <p>
+          Player 2 has a numbered marker. Move with I J K L and call skills with 7 8 9 0. Use the
+          player selectors to access either runner’s shop, signals and lane orders.
+        </p>
+      )}
+      <Skills id={g.people[0].id} trade={!!g.meet} />
     </>
   );
 }
@@ -357,11 +383,14 @@ export function TeamStats({ game: g, aim, select }) {
     </div>
   );
 }
-export function ScoreView({ game, aim, select, playing, speed = 1 }) {
+export function ScoreView({ game, aim, select, playing, speed = 1, trace = null }) {
   return (
     <>
       <Scores g={game} />
-      <Pitch game={game} aim={aim} select={select} animate={playing} speed={speed} />
+      <div className="ba-screen">
+        <Pitch game={game} aim={aim} select={select} animate={playing} speed={speed} />
+        {trace}
+      </div>
       <div className="ba-line">
         <b>Following {athletes[game.people[aim].id].name}</b>
         <small>
@@ -387,8 +416,17 @@ export default function Live({
 }) {
   const [call, setCall] = useState(false),
     [panel, open] = useState('play');
+  const [two, setTwo] = useState(false);
   const viewer = g.config.watching,
-    p = g.people[viewer ? aim : 0];
+    second = secondSeat(g.config),
+    actor = viewer ? aim : two ? second : 0,
+    p = g.people[actor];
+  function issue(command) {
+    if (!two) return send(command);
+    const order = {};
+    for (const [k, v] of Object.entries(command)) order[k === 'decode' ? k : 'two_' + k] = v;
+    send(order);
+  }
   const word = p.cue;
   useEffect(() => {
     // Escape from a sub-menu returns to a paused pitch.
@@ -404,15 +442,17 @@ export default function Live({
   }, [panel, lock]);
   const lane = siteAt(p.pos);
   const next = g.feed[0];
-  const expiry = g.order?.expires - g.tick;
+  const request = g.meet ? g.meet.call?.[p.team] : g.order;
+  const expiry = request?.expires - g.tick;
   const lastChange = g.tick >= 150;
-  const partner = expiry > 0 ? g.people[g.order.slot] : null;
+  const partner =
+    expiry > 0 ? g.people.find((q) => q.team === p.team && q.slot === request.slot) : null;
   function order(command) {
     if (command.lane != null && call) {
       command.rally = true;
       setCall(false);
     }
-    send(command);
+    issue(command);
   }
   function openPanel(key) {
     open(key);
@@ -424,7 +464,9 @@ export default function Live({
     lock(false);
     pause(false);
   }
-  if (panel === 'buy') return <Markets p={p} send={send} back={back} />;
+  if (panel === 'huddle') return <Huddle g={g} p={p} send={issue} back={back} />;
+  if (panel === 'signal') return <Signal g={g} p={p} send={issue} back={back} />;
+  if (panel === 'buy') return <Markets g={g} p={p} send={issue} back={back} />;
   if (panel === 'help' || panel === 'stats')
     return (
       <>
@@ -437,6 +479,7 @@ export default function Live({
         ) : (
           <>
             <TeamStats game={g} aim={aim} select={select} />
+            <RunnerLog g={g} p={g.people[aim]} />
             <Events g={g} />
           </>
         )}
@@ -464,12 +507,35 @@ export default function Live({
         <section>
           <Pitch
             game={g}
-            aim={viewer ? aim : 0}
+            aim={actor}
             select={viewer ? select : null}
             send={order}
             animate={!calm && !paused}
             speed={speed}
           />
+          {second >= 0 && (
+            <div className="ba-line">
+              <button
+                aria-pressed={!two}
+                onClick={() => {
+                  setTwo(false);
+                  setCall(false);
+                }}
+              >
+                P1 · WASD · 1 2 3 4
+              </button>
+              <button
+                aria-pressed={two}
+                onClick={() => {
+                  setTwo(true);
+                  setCall(false);
+                }}
+              >
+                P2 · IJKL · 7 8 9 0
+              </button>
+            </div>
+          )}
+          {g.meet && <Signature id={p.id} player={p} />}
           <div className="ba-line ba-call">
             <Word id={word} />
             <Hear id={word} />
@@ -479,12 +545,17 @@ export default function Live({
             {g.weather} · {weatherRule[g.weather]}{' '}
             {lastChange
               ? 'Final stretch'
-              : 'Next ×2 · ' + lanes[(g.hot + 1) % 3].name + ' in ' + (30 - (g.tick % 30))}
+              : 'Next ×' +
+                bonusValue(g) +
+                ' · ' +
+                lanes[(g.hot + 1) % 3].name +
+                ' in ' +
+                (30 - (g.tick % 30))}
             {partner &&
               ' · ' +
                 athletes[partner.id].name +
                 ' at ' +
-                lanes[g.order.lane].name +
+                lanes[request.lane].name +
                 ' for ' +
                 expiry}
           </small>
@@ -510,6 +581,15 @@ export default function Live({
           </div>
         </section>
         <section>
+          {g.meet && (
+            <FixtureEvent
+              g={g}
+              p={p}
+              send={viewer ? null : order}
+              disabled={paused}
+              signal={viewer ? null : () => openPanel('signal')}
+            />
+          )}
           {viewer ? (
             <>
               <div className="ba-line">
@@ -522,13 +602,16 @@ export default function Live({
           ) : (
             <fieldset disabled={paused} className="ba-fieldset">
               <Tactical g={g} p={p} send={order} call={call} setCall={setCall} />
-              <ActionBar g={g} send={order} />
-              <Supplies g={g} send={order} />
+              <ActionBar g={g} p={p} send={order} />
+              <Supplies g={g} p={p} send={order} />
             </fieldset>
           )}
         </section>
       </div>
       <div className="ba-line">
+        {!viewer && g.meet?.plans && (
+          <button onClick={() => openPanel('huddle')}>Team huddle</button>
+        )}
         <button onClick={() => openPanel('help')}>How to play</button>
         <button onClick={() => openPanel('stats')}>Match log</button>
         <button onClick={() => openPanel('leave')}>Leave arena</button>

@@ -1,3 +1,6 @@
+import { paintStadium } from './circuit/stadium.js';
+import { secondSeat, bonusValue } from './circuit/rules.js';
+
 import { lanes, camps, bases, palms, xy, plots, cols, rows, square, streams } from './court.js';
 
 const files = 'people palm flower flower2 evening-lantern-post date-basket spring-lily'.split(' ');
@@ -202,11 +205,12 @@ function field(art, season) {
 export function paint(canvas, art, s, frame = 0, t = 1, selected = 0) {
   const g = canvas.getContext('2d');
   g.imageSmoothingEnabled = false;
-  g.drawImage(field(art, s.season), 0, 0);
+  if (s.meet) paintStadium(g, s, frame, selected);
+  else g.drawImage(field(art, s.season), 0, 0);
   const { box, disc, edge, sprite } = brushes(g, art);
   const layers = [];
   const layer = (depth, fn) => layers.push([depth, fn]);
-  for (const [x, y] of palms) layer(0, () => sprite('palm', x * 16 - 16, y * 16 - 40));
+  if (!s.meet) for (const [x, y] of palms) layer(0, () => sprite('palm', x * 16 - 16, y * 16 - 40));
   for (const [a, b] of streams)
     for (let i = 0; i < 3; i++)
       box(16 * a + 3 + ((i * 11 + frame) % 38), b * 16 + 5 + i * 3, 4, 1, 'foam');
@@ -249,7 +253,7 @@ export function paint(canvas, art, s, frame = 0, t = 1, selected = 0) {
   }
   for (const [i, tower] of s.towers.entries()) {
     const side = tower.owner,
-      lit = i === s.hot;
+      lit = i === s.hot && bonusValue(s) > 1;
     const [x, y] = point(lanes[i].cell);
     for (const p of plots[i]) {
       const [a, b] = point(p);
@@ -287,7 +291,7 @@ export function paint(canvas, art, s, frame = 0, t = 1, selected = 0) {
         box(x + 6, y - 27, 1, 4, 'ink');
         box(x + 9, y - 27, 4, 1, 'ink');
         box(x + 11, y - 26, 2, 1, 'ink');
-        box(x + 9, y - 25, 2, 1, 'ink');
+        box(x + (bonusValue(s) === 3 ? 11 : 9), y - 25, 2, 1, 'ink');
         box(x + 9, y - 24, 4, 1, 'ink');
       }
       if (side != null) {
@@ -321,7 +325,8 @@ export function paint(canvas, art, s, frame = 0, t = 1, selected = 0) {
     const u = fast ? (t < 0.5 ? t * 2 : t * 2 - 1) : t;
     const x = Math.round(sx + (ex - sx) * u),
       y = Math.round(sy + (ey - sy) * u);
-    const active = i === selected;
+    const second = i === secondSeat(s.config);
+    const active = i === selected || second || (i === 0 && secondSeat(s.config) >= 0);
     const moving = (ex !== sx || ey !== sy) && t < 1;
     const step = moving ? [1, 2, 3, 0][Math.floor(u * 4)] : 0;
     layer(active ? 300 : y + 15, () => {
@@ -343,6 +348,17 @@ export function paint(canvas, art, s, frame = 0, t = 1, selected = 0) {
         for (let n = 0; n < 6; n++) box(x + 2 + n, yy + n, 12 - 2 * n, 1, 'ink');
         for (let n = 0; n < 4; n++) box(x + 4 + n, yy + 1 + n, 8 - 2 * n, 1, 'sail');
         box(x + 6, yy + 1, 4, 2, tint(p.team));
+        if (second) {
+          edge(x + 3, yy - 4, 10, 10, 'ink');
+          for (const [x0, y0, w] of [
+            [6, -2, 4],
+            [9, -1, 1],
+            [6, 0, 4],
+            [6, 1, 1],
+            [6, 2, 4],
+          ])
+            box(x + x0, yy + y0, w, 1, 'sail');
+        }
       }
     });
   }

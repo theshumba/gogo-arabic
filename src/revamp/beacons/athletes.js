@@ -1,3 +1,4 @@
+import { notebooks } from './circuit/notebooks.js';
 import { runners, roles, elements } from './match.js';
 import { lanes } from './court.js';
 
@@ -17,13 +18,13 @@ export const kit = [
 ];
 export const badges = [
   { name: 'Early start', detail: 'Sprint free for the first three beats.' },
-  { name: 'Team colours', detail: 'Two extra strength in the double lane.' },
+  { name: 'Team colours', detail: 'Two extra strength in the highlighted lane.' },
   { name: 'Reserve', detail: 'Two extra stamina at the start and a higher capacity.' },
 ];
 export const tactics = [
   ['Read the field', 'Teammates choose where to help.'],
   ['Hold lanes', 'Teammates keep to their starting lanes.'],
-  ['Follow the double', 'Two teammates chase the lane worth double.'],
+  ['Follow the highlight', 'Two teammates chase the highlighted lane.'],
   ['Collect supplies', 'Teammates stop at a nearby spring or market.'],
 ];
 const skill = (name, cost, cd, word, detail, fx) => ({ name, cost, cd, word, detail, fx });
@@ -121,24 +122,6 @@ const finishes = [
   ),
 ];
 // Three independent choices and a role finish yield 40 distinct line-ups per role.
-const starts = [
-  'Started racing on the delivery round before the market opened.',
-  'Learned the short way home while carrying hot bread.',
-  'Spent a summer timing the last ferry from the tower steps.',
-  'First joined as a substitute with borrowed shoes.',
-  'Kept the score for two seasons before joining the team.',
-  'Ran a children’s relay in the square every Friday.',
-  'Practised turns along the canal after closing the shop.',
-  'Found a faded team sash in the back of a cupboard.',
-  'Won a place after a rain delay left the squad one runner short.',
-  'Mapped the field in chalk behind the workshop.',
-];
-const goals = [
-  'Wants to win on the same side as a younger cousin.',
-  'Keeps a notebook of every final crossing.',
-  'Still wears the first medal on a shoelace.',
-  'Always runs a warm-up lap in the opposite direction.',
-];
 export const athletes = runners.map((n) => {
   const v = Math.floor(n.id / 5),
     role = n.role;
@@ -153,7 +136,7 @@ export const athletes = runners.map((n) => {
     title: roles[role],
     type: elements[n.element],
     laneName: lanes[(v + role) % 3].name,
-    history: n.story.split('. ')[0] + '. ' + starts[v % 10] + ' ' + goals[Math.floor(v / 10)],
+    history: n.story.split('. ')[0] + '. ' + notebooks[n.id],
     skills: line,
     passive: passives[role],
   };

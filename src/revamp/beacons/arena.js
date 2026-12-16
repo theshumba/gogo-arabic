@@ -1,3 +1,29 @@
+import { preparePlans, runAssignment, setPlay, shopping, skillChoice } from './circuit/tactics.js';
+import { startPlays, preparePlays, checkPlay, half } from './circuit/captains.js';
+import {
+  setup,
+  copyMeet,
+  grant,
+  special,
+  answer,
+  income,
+  contact,
+  timeTrial,
+  localSeat,
+  secondInput,
+  openPeriod,
+  diversion,
+  costOf,
+} from './circuit/circuit.js';
+import {
+  budget,
+  trade,
+  eventFor,
+  validRules,
+  bonusValue,
+  gateMap,
+  secondSeat,
+} from './circuit/rules.js';
 // One tick is one 16-pixel step. A full match can be recovered from its draft
 // and a small list of orders. A spectator plays through the same simulation.
 import { courses, scale } from './match.js';
@@ -40,7 +66,12 @@ export const ceiling = maxEnergy;
 export const laneType = (g, i) =>
   (courses[g.config.course].terrain[i] + g.season * 3 + lit(g) * 5) % 24;
 export function openCourt(config) {
-  if (!legal(config) || !Number.isInteger(config.course) || !courses[config.course])
+  if (
+    !validRules(config) ||
+    !legal(config) ||
+    !Number.isInteger(config.course) ||
+    !courses[config.course]
+  )
     throw new Error('Invalid fixture');
   const n = sideCount(config.format),
     starts = startCells(config.format);
@@ -76,7 +107,7 @@ export function openCourt(config) {
       assists: 0,
     };
   });
-  return {
+  const g = setup({
     config,
     tick: 0,
     weather: courses[config.course].weather,
@@ -89,12 +120,20 @@ export function openCourt(config) {
     order: null,
     feed: [],
     result: null,
-  };
+  });
+  if (g.meet) {
+    for (const p of g.people) startPlays(p);
+    preparePlans(g);
+    const other = secondSeat(g.config);
+    if (other >= 0) g.people[other].goal = lanes[g.people[other].home].cell;
+  }
+  return g;
 }
 
 function clone(g) {
   return {
     ...g,
+    ...copyMeet(g),
     towers: g.towers.map((t) => ({ ...t })),
     score: [...g.score],
     stock: [...g.stock],
@@ -109,15 +148,17 @@ export function canBuy(p, index) {
   return (
     Number.isInteger(index) &&
     kit[index] &&
-    p.coins >= kit[index].price &&
+    p.coins >= costOf(p, index) &&
     p.bag.length < 2 &&
     !has(p, index)
   );
 }
 function buy(p, index) {
   if (!canBuy(p, index)) return;
+  const paid = costOf(p, index);
+  p.coins -= paid;
+  if (p.earnings) p.spending += paid;
   p.bag = [...p.bag, index];
-  p.coins -= kit[index].price;
 }
 export function canUse(p, index) {
   const move = athletes[p.id].skills[index];
@@ -131,6 +172,7 @@ function power(g, p, index) {
   p.cd[index] = Math.max(5, move.cd - (a.role === 3 ? 2 : 0) - (has(p, 3) ? 3 : 0));
   p.stamina -= move.cost;
   p.calls++;
+  if (g.meet) p.skillPlayed = index;
   const crew = fx.share ? near(g, p, fx.share) : [p];
   for (const friend of crew) {
     if (fx.sprint)
@@ -145,10 +187,11 @@ function power(g, p, index) {
     }
     if (fx.reset != null) friend.cd[fx.reset] = 0;
     if (fx.refresh) friend.cd = [0, 0, 0, p.cd[3]];
-    if (fx.coins) friend.coins += fx.coins;
+    if (fx.coins) income(friend, 'skills', fx.coins);
     friend.flash = 5;
   }
   p.assists += crew.length - 1;
+  special(g, p, index, fill);
   if (fx.restock) {
     const empty = camps
       .map((c, i) => [i, g.stock[i] ? distance(p.pos, c.cell) : Infinity])
@@ -164,9 +207,13 @@ function collect(g, p) {
   if (i < 0 || g.stock[i]) return;
   const spring = camps[i].type === 'spring';
   const extra = athletes[p.id].role === 2 ? 10 : 0;
-  p.coins += extra + (spring ? 5 : g.weather === 'Dust storm' ? 25 : 20);
+  income(
+    p,
+    'camps',
+    extra + (spring ? 5 : budget(g.config).market + (g.weather === 'Dust storm' ? 5 : 0))
+  );
   if (spring) {
-    fill(p, 4);
+    fill(p, g.meet && trade(p) === 'Gardener' ? 6 : 4);
     p.sprint = Math.max(p.sprint, 5);
   }
   if (has(p, 4)) fill(p, 3);
@@ -189,6 +236,7 @@ export function strength(g, p, i) {
   return (
     surface +
     anchor +
+    (g.meet && trade(p) === 'Dyer' && g.hot === i ? 2 : 0) +
     company +
     (p.badge === 1 && g.hot === i ? 2 : 0) +
     (has(p, 2) ? 2 : 0) +
@@ -221,22 +269,32 @@ function capture(g, i) {
     if (t.progress >= 100 && t.owner !== team) {
       t.owner = team;
       g.score[team] += 3;
+      if (g.meet) g.meet.lights[team][i] += 3;
       for (const p of group.filter((o) => o.team === team)) {
         p.captures++;
-        p.coins += 5;
+        income(p, 'beacons', 5);
+        if (g.meet && trade(p) === 'Potter') fill(p, 1);
         p.flash = 5;
       }
       announce(g, sideName(g, team) + ' lit ' + lanes[i].name + ' · +3', 'flag');
     }
   }
-  if (t.owner != null && (g.tick + 1) % 4 === 0) g.score[t.owner] += i === g.hot ? 2 : 1;
+  if (t.owner != null && (g.tick + 1) % 4 === 0) {
+    const points = i === g.hot ? bonusValue(g) : 1;
+    g.score[t.owner] += points;
+    if (g.meet) g.meet.lights[t.owner][i] += points;
+  }
 }
 
-function botGoal(g, p, index) {
+function botGoal(g, p, index, event) {
   const open = g.config.format === 'open';
   const diff = g.config.difficulty;
-  const called = p.team === 0 && g.order?.expires > g.tick && g.order.slot === p.slot;
-  if (called) return lanes[g.order.lane].cell;
+  const instruction = g.meet ? g.meet.call?.[p.team] : p.team === 0 ? g.order : null;
+  const called = instruction?.expires > g.tick && instruction.slot === p.slot;
+  if (called) return lanes[instruction.lane].cell;
+  const next = diversion(g, p, event);
+  if (next != null) return next;
+  if (g.meet) return runAssignment(g, p, index, strength);
   const tactic = p.team === 0 && !open ? g.config.tactic : 0;
   if (tactic === 1) return lanes[p.home].cell;
   if (tactic === 2 && p.slot <= 2) return lanes[g.hot].cell;
@@ -280,14 +338,19 @@ function botGoal(g, p, index) {
   }
   return lanes[target].cell;
 }
-function bot(g, p, i) {
+function bot(g, p, i, event) {
   const diff = g.config.difficulty;
   const lane = siteAt(p.pos);
   if (p.bag.length < 2 && g.tick % 6 === i % 6) {
     const plan = [(p.id + 1) % 5, (p.id + 3) % 5];
-    buy(p, plan[p.bag.length]);
+    buy(p, g.meet ? shopping(g, p) : plan[p.bag.length]);
   }
-  p.goal = botGoal(g, p, i);
+  p.goal = botGoal(g, p, i, event);
+  if (g.meet) {
+    const skill = skillChoice(g, p, i, canUse);
+    if (skill !== -1) power(g, p, skill);
+    return;
+  }
   if ((g.tick + i) % (diff === 0 ? 9 : diff === 1 ? 4 : 2) !== 0) return;
   if (p.stamina <= 1 && canUse(p, 2)) power(g, p, 2);
   else if (lane >= 0 && p.goal === lanes[lane].cell) {
@@ -295,18 +358,19 @@ function bot(g, p, i) {
     else if (!p.power) power(g, p, 1);
   } else if (!p.sprint) power(g, p, 0);
 }
-function move(g, p, i, occupied) {
+function move(g, p, i, occupied, event, gates) {
   const from = p.pos,
     lane = targetLane(p.goal);
   const dest = lane >= 0 ? alternateTile(lane, from, occupied, i) : p.goal;
   if (from === dest || dest == null) return;
-  occupied.delete(from);
+  if (!gates.includes(from)) occupied.delete(from);
   const next = stepToward(from, dest, occupied, g.tick + i, lane);
   if (from !== next) {
     p.dir = { 1: 2, '-1': 1, [cols]: 0, [-cols]: 3 }[next - from];
     p.pos = next;
     p.moves++;
     collect(g, p);
+    contact(g, p, event, announce, fill);
     if (p.pos === p.goal) {
       const stopped = camps.some((c) => c.cell === p.goal);
       p.goal = stopped && p.resume != null ? p.resume : null;
@@ -315,20 +379,26 @@ function move(g, p, i, occupied) {
   }
   occupied.add(p.pos);
 }
-function order(g, command) {
-  const p = g.people[0];
+function order(g, command, actor = 0) {
+  const p = g.people[actor];
+  answer(g, p, command, announce, fill);
+  setPlay(g, p, command, announce);
   if (canBuy(p, command.buy)) buy(p, command.buy);
   if (Number.isInteger(command.lane) && lanes[command.lane]) {
     p.goal = lanes[command.lane].cell;
     p.cue = lanes[command.lane].word;
     p.resume = null;
-    if (g.config.format !== 'open' && command.rally) {
-      const allies = g.people.filter((o) => o.team === 0 && o !== p);
+    if (p.slot === 0 && g.config.format !== 'open' && command.rally) {
+      const allies = g.people.filter(
+        (o) => o.team === p.team && o !== p && !localSeat(g, g.people.indexOf(o))
+      );
       const others = allies.filter((o) => siteAt(o.pos) !== command.lane);
       const help = (others.length ? others : allies).sort(
         (a, b) => distance(a.pos, p.goal) - distance(b.pos, p.goal)
       )[0];
-      g.order = { slot: help.slot, lane: command.lane, expires: g.tick + 24 };
+      const request = { slot: help.slot, lane: command.lane, expires: g.tick + 24 };
+      if (p.team === 0) g.order = request;
+      if (g.meet) g.meet.call = { ...g.meet.call, [p.team]: request };
       announce(
         g,
         athletes[help.id].name + ' joins you at ' + lanes[command.lane].name + '.',
@@ -358,36 +428,56 @@ function order(g, command) {
 export function tick(before, command = {}) {
   if (!inPlay(before)) return before;
   const g = clone(before);
+  openPeriod(g);
+  const event = eventFor(g),
+    gates = gateMap(g).map((gate) => gate.cell);
   g.hot = (g.config.seed + lit(g)) % 3;
   g.stock = g.stock.map((n) => Math.max(0, n - 1));
   for (const p of g.people) {
+    if (g.meet) preparePlays(g, p);
     p.prev = p.pos;
     p.via = null;
-    if (g.tick % 18 === 17) p.coins += 5;
+    grant(g, p, fill);
     if ((g.tick + 1) % ((has(p, 1) ? 6 : 8) - (g.weather === 'Blizzard' ? 2 : 0)) === 0) fill(p, 1);
   }
-  if (!g.config.watching) order(g, command);
-  for (const [i, p] of g.people.entries()) if (i > 0 || g.config.watching) bot(g, p, i);
-  const occupied = new Set(g.people.map((p) => p.pos));
+  if (!g.config.watching) {
+    order(g, command);
+    const seat = secondSeat(g.config);
+    if (seat >= 0) order(g, secondInput(command), seat);
+  }
+  for (const [i, p] of g.people.entries()) if (!localSeat(g, i)) bot(g, p, i, event);
+  const occupied = new Set([...g.people.map((p) => p.pos), ...gates]);
   for (let n = 0; n < g.people.length; n++) {
     const i = (g.tick + n) % g.people.length;
     const p = g.people[i];
-    move(g, p, i, occupied);
+    contact(g, p, event, announce, fill);
+    move(g, p, i, occupied, event, gates);
     if (p.sprint && p.goal != null && p.pos !== p.prev) {
       p.via = p.pos;
-      move(g, p, i, occupied);
+      move(g, p, i, occupied, event, gates);
     }
   }
+  timeTrial(g, event, announce);
   for (let i = 0; i < 3; i++) capture(g, i);
   for (const p of g.people) {
     p.cd = p.cd.map((n) => Math.max(0, n - 1));
     p.flash = Math.max(0, p.flash - 1);
+    if (g.meet) p.sprinted = p.sprint > 0;
     p.sprint = Math.max(0, p.sprint - 1);
     p.boost = Math.max(0, p.boost - 1);
     if (!p.boost) p.power = 0;
   }
+  if (g.meet)
+    for (const [i, p] of g.people.entries()) checkPlay(g, p, before.people[i], fill, announce);
   g.tick++;
-  if (inPlay(g)) g.hot = (g.config.seed + lit(g)) % 3;
+  if (g.meet && g.tick === half) for (const p of g.people) preparePlays(g, p);
+  openPeriod(g);
+  if (inPlay(g)) {
+    g.hot = (g.config.seed + lit(g)) % 3;
+    preparePlans(g, (game, note, kind) => {
+      game.feed = [{ at: game.tick, note, kind }, ...game.feed].slice(0, 8);
+    });
+  }
   if (!inPlay(g)) {
     const top = Math.max(...g.score);
     const winners = g.score.map((n, i) => (n === top ? i : null)).filter((i) => i != null);

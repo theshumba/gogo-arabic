@@ -1,3 +1,7 @@
+import { readBook, resultsBook } from './circuit/almanac.js';
+import { validNote, weekRecord, validWeek } from './circuit/history.js';
+import { standardise, validRules } from './circuit/rules.js';
+import { signedDraft } from './circuit/draft.js';
 import { openCourt, replay, tick, inPlay } from './arena.js';
 import { athletes, settings, legal, editDraft, autofill, sideCount } from './athletes.js';
 import { gameLength } from './court.js';
@@ -17,12 +21,15 @@ export const newLeague = (runner = 0) => ({
   week: 0,
   table: [],
   previous: [],
+  saved: null,
+  book: {},
   results: [],
   kudos: {},
   favourites: [],
 });
 const validFixture = (f) =>
   legal(f?.config) &&
+  validRules(f.config) &&
   Number.isInteger(f.config.course) &&
   !!courses[f.config.course] &&
   Number.isInteger(f.config.season) &&
@@ -46,7 +53,7 @@ const validFixture = (f) =>
 export function readLeague(data, runner = 0) {
   const blank = newLeague(runner);
   if (!legal(data?.draft)) return blank;
-  const state = { ...blank, ...data };
+  const state = { ...blank, ...data, book: readBook(data.book) };
   if (!validFixture(state.active) || state.active.tick >= gameLength) state.active = null;
   if (!Array.isArray(state.results)) state.results = [];
   if (!state.kudos || typeof state.kudos !== 'object' || Array.isArray(state.kudos))
@@ -56,17 +63,24 @@ export function readLeague(data, runner = 0) {
       ([id, count]) => athletes[Number(id)] && Number.isInteger(count) && count > 0
     )
   );
-  state.results = state.results
-    .filter(
-      (r) =>
-        validFixture(r) &&
-        r.tick === gameLength &&
-        Array.isArray(r.score) &&
-        r.score.every(Number.isInteger) &&
-        r.result &&
-        (r.result.winner == null || Number.isInteger(r.result.winner))
+  function restoreTape(r) {
+    if (
+      !validFixture(r) ||
+      r.tick !== gameLength ||
+      !Array.isArray(r.score) ||
+      r.score.length !== r.config.picks.length / sideCount(r.config.format) ||
+      !r.score.every(Number.isInteger) ||
+      !r.result ||
+      (r.result.winner != null && !Number.isInteger(r.result.winner))
     )
-    .slice(0, 5);
+      return null;
+    const notes = Array.isArray(r.notes)
+      ? r.notes.filter((m) => validNote(m) && r.config.picks.includes(m.id)).slice(0, 8)
+      : [];
+    return { ...r, notes };
+  }
+  state.results = state.results.map(restoreTape).filter(Boolean).slice(0, 5);
+  state.saved = restoreTape(state.saved);
   if (
     !Number.isInteger(state.ranking) ||
     !Number.isInteger(state.played) ||
@@ -96,6 +110,10 @@ export function readLeague(data, runner = 0) {
     !Array.isArray(state.favourites)
   )
     return blank;
+  state.previous = state.previous.slice(0, 8).map((row) => ({
+    ...row,
+    log: Array.isArray(row.log) ? row.log.slice(0, 6).map((r) => (validWeek(r) ? r : null)) : [],
+  }));
   return state;
 }
 export const standing = (rating) =>
@@ -120,12 +138,14 @@ export function matchConfig(league, course = 0) {
   const ranked = d.ranked && !d.watching;
   const seed = ranked ? league.year * seasonGames + league.week : d.seed;
   const index = ranked ? (seed * 17 + 3) % courses.length : courses[d.route] ? d.route : course;
-  const fixed = { ...d, ranked, seed, course: index, season: league.year % 4 };
+  const fixed = standardise({ ...d, ranked, seed, course: index, season: league.year % 4 });
+  fixed.signed = signedDraft(fixed, d.slate);
+  fixed.slate = undefined;
   if (!ranked) return fixed;
   const limit = sideCount(d.format);
   // The opponent fills its own side. Both teams have identical buying power.
   const difficulty = Math.min(2, Math.max(1, Math.floor(league.ranking / 550)));
-  const pins = autofill(d.format, d.picks.slice(0, limit), d.bans, seed);
+  const pins = fixed.signed ? d.picks : autofill(d.format, d.picks.slice(0, limit), d.bans, seed);
   return { ...fixed, picks: pins, difficulty, opponent: club(league.year, league.week) };
 }
 export function begin(league, course) {
@@ -138,7 +158,7 @@ export function resume(active) {
   if (!validFixture(active)) return null;
   return active.tick > 0 ? replay(active, active.tick).at(-1) : openCourt(active.config);
 }
-function ladder(league, points) {
+function ladder(league, points, record) {
   const index = league.year * seasonGames + league.week;
   // Round-robin wheel. The seventh round is played during the human team's bye.
   const rivalPoints = (i, week) => {
@@ -154,13 +174,19 @@ function ladder(league, points) {
     { length: 6 },
     (_, i) => rivalPoints(i, league.week) + (league.week === 5 ? rivalPoints(i, 6) : 0)
   );
-  const table = [...league.table, { points, others }];
+  const table = [...league.table, { ...record, points, others }];
   const ranking = Math.max(650, league.ranking + (points === 3 ? 25 : points === 1 ? 4 : -12));
   const week = league.week + 1;
   if (week < seasonGames) return { ...league, week, table, ranking };
   const closing = { ...league, week, table, ranking };
   const previous = [
-    { year: league.year, place: rankOf(closing), rating: ranking, table: standings(closing) },
+    {
+      year: league.year,
+      place: rankOf(closing),
+      rating: ranking,
+      table: standings(closing),
+      log: table,
+    },
     ...league.previous,
   ].slice(0, 8);
   return { ...closing, year: league.year + 1, week: 0, table: [], previous };
@@ -171,8 +197,12 @@ function finish(league, g, fixture) {
   const entry = { ...fixture, score: g.score, result: g.result };
   const record = { ...league, active: null, results: [entry, ...league.results].slice(0, 5) };
   if (g.config.watching) return record;
-  const tally = { ...record, played: league.played + 1, won: league.won + Number(won) };
-  return g.config.ranked ? ladder(tally, points) : tally;
+  const tally = {
+    ...resultsBook(record, g),
+    played: league.played + 1,
+    won: league.won + Number(won),
+  };
+  return g.config.ranked ? ladder(tally, points, weekRecord(g, g.config, points)) : tally;
 }
 export function progress(league, g, command = {}, steps = 1) {
   const f = league.active;
@@ -190,7 +220,7 @@ export function leave(league) {
   if (!league.active) return league;
   const left = { ...league, active: null };
   if (!league.active.config.ranked) return left;
-  return ladder({ ...left, played: left.played + 1 }, 0);
+  return ladder({ ...left, played: left.played + 1 }, 0, weekRecord(null, league.active.config, 0));
 }
 export function commend(league, seat, label) {
   const record = league.results[0];

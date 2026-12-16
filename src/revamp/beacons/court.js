@@ -76,7 +76,7 @@ export const startCells = (format) =>
 const paths = new Map();
 export function routeMap(to) {
   if (paths.has(to)) return paths.get(to);
-  const q = walkable.has(to) ? [to] : neighbours(to);
+  const q = walkable.has(to) ? [to] : [...neighbours(to)];
   const field = new Map(q.map((p) => [p, 0]));
   for (const cell of q)
     for (const next of neighbours(cell)) {

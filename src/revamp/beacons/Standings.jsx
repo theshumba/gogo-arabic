@@ -1,3 +1,7 @@
+import Practice from './circuit/Practice.jsx';
+import { Analysis } from './circuit/Almanac.jsx';
+import { Broadcast, FixtureList, Track } from './circuit/Broadcast.jsx';
+import { RunnerLog } from './circuit/FieldOffice.jsx';
 import { useMemo, useState, useEffect } from 'react';
 import { replay, seasons } from './arena.js';
 import { athletes, teamColours, modes } from './athletes.js';
@@ -53,10 +57,18 @@ export function Table({ league: l }) {
                 .join(' · ')
             : 'Choose Ranked to begin a season.'}
         </p>
+        <FixtureList year={l.year} log={l.table} />
         {l.previous.map((entry) => (
-          <div className="ba-line" key={entry.year}>
-            Season {entry.year + 1} · Place {entry.place} · {entry.rating} rating
-          </div>
+          <details className="ba-box" key={entry.year}>
+            <summary>
+              Season {entry.year + 1} · Place {entry.place} · {entry.rating} rating
+            </summary>
+            {entry.log?.length ? (
+              <FixtureList year={entry.year} log={entry.log} />
+            ) : (
+              <p>Only the final ranking was recorded for this season.</p>
+            )}
+          </details>
         ))}
         <h3>Commendations</h3>
         {!top.length ? (
@@ -75,12 +87,21 @@ export function Table({ league: l }) {
   );
 }
 
-export function Review({ entry: e, back }) {
-  const frames = useMemo(() => replay(e), [e]),
+export function Review({ entry: e, back, saveMark }) {
+  const frames = useMemo(
+      () => replay({ config: e.config, orders: e.orders }),
+      [e.config, e.orders]
+    ),
     [at, set] = useState(0),
     [playing, play] = useState(false),
     [aim, select] = useState(0),
-    [speed, change] = useState(1);
+    [speed, change] = useState(1),
+    [track, toggle] = useState(false);
+  function jump(beat, follow) {
+    play(false);
+    set(beat);
+    if (follow >= 0) select(follow);
+  }
   const g = frames[at];
   useEffect(() => {
     if (!playing) return;
@@ -101,7 +122,14 @@ export function Review({ entry: e, back }) {
       </div>
       <div className="ba-field">
         <div>
-          <ScoreView game={g} aim={aim} select={select} playing={playing} speed={speed} />
+          <ScoreView
+            game={g}
+            aim={aim}
+            select={select}
+            playing={playing}
+            speed={speed}
+            trace={track ? <Track frames={frames} aim={aim} at={at} /> : null}
+          />
           <input
             type="range"
             className="ba-scrub"
@@ -123,7 +151,7 @@ export function Review({ entry: e, back }) {
             >
               {playing ? 'Pause replay' : 'Play replay'}
             </button>
-            <button onClick={() => change(speed === 4 ? 1 : speed * 2)}>Speed ×{speed}</button>
+            <button onClick={() => change(speed === 4 ? 0.25 : speed * 2)}>Speed ×{speed}</button>
             <button
               onClick={() => {
                 play(false);
@@ -134,22 +162,46 @@ export function Review({ entry: e, back }) {
             </button>
           </div>
           <p>{g.feed[0]?.note || 'Drag the slider to any point in the match.'}</p>
+          <Broadcast
+            frames={frames}
+            entry={e}
+            at={at}
+            aim={aim}
+            jump={jump}
+            track={track}
+            toggle={toggle}
+            saveMark={(...values) => {
+              play(false);
+              saveMark(...values);
+            }}
+          />
         </div>
         <div>
           <h3>
             {outcome(e)} · {e.score.join(' / ')}
           </h3>
           <TeamStats game={g} aim={aim} select={select} />
+          <RunnerLog g={g} p={g.people[aim]} />
+          {g.meet && <Practice g={frames.at(-1)} seat={aim} key={aim} />}
         </div>
       </div>
     </>
   );
 }
-export function Replays({ league, watch }) {
+export function Replays({ league, watch, change }) {
   return (
     <>
       <h3>Last five matches</h3>
       <p>Choose a replay, then select a runner to follow. Replays never affect your record.</p>
+      {league.saved && (
+        <div className="ba-line ba-position">
+          <strong>
+            Kept · {courses[league.saved.config.course].name} · {league.saved.score.join(' / ')}
+          </strong>
+          <button onClick={() => watch(-1)}>Play kept match</button>
+        </div>
+      )}
+      <p>Keep one match beyond the last five. Keeping another replaces it.</p>
       {!league.results.length && <p>Play a match or watch a practice game to start the archive.</p>}
       {league.results.map((e, i) => (
         <div key={i} className="ba-line ba-position">
@@ -162,7 +214,10 @@ export function Replays({ league, watch }) {
               {e.config.ranked ? 'Ranked' : e.config.watching ? 'Watched' : 'Practice'}
             </small>
           </span>
-          <button onClick={() => watch(i)}>Replay {i + 1}</button>
+          <div className="ba-line">
+            <button onClick={() => change({ ...league, saved: e })}>Keep match {i + 1}</button>
+            <button onClick={() => watch(i)}>Replay {i + 1}</button>
+          </div>
         </div>
       ))}
     </>
@@ -199,6 +254,7 @@ export function EndCard({ g, league, change, watch, again, back }) {
       <div className="ba-field">
         <section>
           <ScoreView game={g} aim={seat} select={pick} playing={false} />
+          <RunnerLog g={g} p={g.people[seat]} />
           <p>Choose a runner to thank. This stays on this device.</p>
           {r.commend ? (
             <p role="status">
@@ -219,7 +275,11 @@ export function EndCard({ g, league, change, watch, again, back }) {
             </div>
           )}
         </section>
-        <TeamStats game={g} aim={seat} select={pick} />
+        <section>
+          <TeamStats game={g} aim={seat} select={pick} />
+          <Analysis g={g} p={g.people[seat]} />
+          {g.meet && <Practice g={g} seat={0} />}
+        </section>
       </div>
     </>
   );
