@@ -67,6 +67,7 @@ function Evening({ tale, book, file, meaning, label, send, open }) {
   const [earlier, move] = useState(null),
     i = earlier ?? file.step;
   const clue = kept(tale, file, file.marks.length - 1);
+  const predict = tale.Forecast && i === 1 && file.step === 1;
   return (
     <>
       <div className="ev-kicker">
@@ -74,20 +75,24 @@ function Evening({ tale, book, file, meaning, label, send, open }) {
       </div>
       {i === 0 && clue && <Bookmark choice={clue} meaning={meaning} />}
       <ReadingAid key={i} line={book.pages[i]} meaning={meaning} label={label}>
-        <Key
-          first
-          className="ev-primary"
-          onClick={() => {
-            if (i === file.step) {
-              move(null);
-              send('read');
-            } else move(i + 1);
-          }}
-        >
-          {i < 2 ? 'Next page' : 'Where were we?'}
-        </Key>
+        {!predict && (
+          <Key
+            first
+            className="ev-primary"
+            onClick={() => {
+              if (i === file.step) {
+                move(null);
+                send('read');
+              } else move(i + 1);
+            }}
+          >
+            {i < 2 ? 'Next page' : 'Where were we?'}
+          </Key>
+        )}
         {i > 0 && <Key onClick={() => move(i - 1)}>Previous</Key>}
       </ReadingAid>
+      {predict && <tale.Forecast send={send} meaning={meaning} />}
+      {tale.Receipt && i === 2 && <tale.Receipt file={file} book={book} meaning={meaning} />}
       {tale.pilot && book.number === 1 && (
         <Key onClick={() => open('long')}>Read the extended first night</Key>
       )}
@@ -197,7 +202,7 @@ function Respond({ tale, book, file, meaning, label, send, typed, setTyped }) {
               <Lines line={passage} meaning={meaning} />
               {step.evidence && (
                 <Trace evidence={step.evidence} meaning={meaning}>
-                  In the extended reading
+                  {step.traceLabel ?? 'In the extended reading'}
                 </Trace>
               )}
             </div>
@@ -400,6 +405,7 @@ function Review({ tale, file, n, meaning, label, open }) {
         Night {book.number} · {book.title}
       </div>
       <Bookmark choice={kept(tale, file, n)} meaning={meaning} />
+      {tale.Receipt && <tale.Receipt file={file} book={book} meaning={meaning} />}
       <div className="ev-actions">
         {['Reading', 'Replies', ...(book.recap ? ['Summary'] : [])].map((name, i) => (
           <Key key={name} first={i === 0} aria-pressed={what === name} onClick={() => set(name)}>
@@ -533,7 +539,7 @@ export default function Serial({ tale, title, log, commit, onClose, leave, Paint
     (view === 'overview' && n === 24);
   const step =
     view === 'matching'
-      ? (file.packed ?? 0)
+      ? (file.packed ?? file.written ?? 0)
       : view === 'long'
         ? file.long
         : view === 'play'
@@ -629,7 +635,7 @@ export default function Serial({ tale, title, log, commit, onClose, leave, Paint
           ) : view === 'long' ? (
             <LongBook {...props} />
           ) : file.step < 3 ? (
-            <Evening {...props} />
+            <Evening key={file.step} {...props} />
           ) : file.step < 12 || recapDue(file) ? (
             <Respond {...props} key={step} typed={typed} setTyped={setTyped} />
           ) : (

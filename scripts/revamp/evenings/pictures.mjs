@@ -8,6 +8,17 @@ const route = process.env.GOGO_STUDY || 'oasis';
 const out = '/tmp/gogo-evenings' + (route === 'oasis' ? '' : '/' + route);
 fs.mkdirSync(out, { recursive: true });
 const studies = {
+  slate: [
+    [
+      'village-corner',
+      'weavers-court',
+      'observatory-roof',
+      'souk-bakery',
+      'archive-hall',
+      'library-court',
+    ],
+    [1, 6, 11, 16, 18, 24],
+  ],
   caravan: [
     ['caravan-road', 'camp-arrival', 'spring', 'mountain-arrival', 'departure-quay', 'souk'],
     [1, 5, 9, 13, 17, 24],
@@ -87,27 +98,29 @@ try {
       const base = await import('/src/revamp/evenings/art/twilight.js');
       const { castArt, paint } = base;
       const { composition, scene } =
-        route === 'caravan'
-          ? await import('/src/revamp/evenings/art/caravan.js')
-          : route === 'well'
-            ? await import('/src/revamp/evenings/art/well.js')
-            : route === 'home'
-              ? await import('/src/revamp/evenings/art/return.js')
-              : route === 'palace'
-                ? await import('/src/revamp/evenings/art/court.js')
-                : route === 'coast'
-                  ? await import('/src/revamp/evenings/art/harbour.js')
-                  : route === 'mountain'
-                    ? await import('/src/revamp/evenings/art/peaks.js')
-                    : route === 'camp'
-                      ? await import('/src/revamp/evenings/art/canvas.js')
-                      : route === 'farm'
-                        ? await import('/src/revamp/evenings/art/green.js')
-                        : route === 'market'
-                          ? await import('/src/revamp/evenings/art/yard.js')
-                          : route === 'library'
-                            ? await import('/src/revamp/evenings/art/gallery.js')
-                            : base;
+        route === 'slate'
+          ? await import('/src/revamp/evenings/art/slate.js')
+          : route === 'caravan'
+            ? await import('/src/revamp/evenings/art/caravan.js')
+            : route === 'well'
+              ? await import('/src/revamp/evenings/art/well.js')
+              : route === 'home'
+                ? await import('/src/revamp/evenings/art/return.js')
+                : route === 'palace'
+                  ? await import('/src/revamp/evenings/art/court.js')
+                  : route === 'coast'
+                    ? await import('/src/revamp/evenings/art/harbour.js')
+                    : route === 'mountain'
+                      ? await import('/src/revamp/evenings/art/peaks.js')
+                      : route === 'camp'
+                        ? await import('/src/revamp/evenings/art/canvas.js')
+                        : route === 'farm'
+                          ? await import('/src/revamp/evenings/art/green.js')
+                          : route === 'market'
+                            ? await import('/src/revamp/evenings/art/yard.js')
+                            : route === 'library'
+                              ? await import('/src/revamp/evenings/art/gallery.js')
+                              : base;
       const people = await castArt(),
         screens = {},
         images = {};

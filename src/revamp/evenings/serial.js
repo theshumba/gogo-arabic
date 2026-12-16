@@ -1,5 +1,5 @@
 import { mix, compareWritten, canonical } from '../study/text.js';
-import { firstEpisode, recapDue, WELL, longPages } from './serialLog.js';
+import { firstEpisode, recapDue, WELL, longPages, SLATE } from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
 // and avoid long runs of a single position among the nine questions.
 const orders = mix(
@@ -90,6 +90,12 @@ export function seriesEvent(log, event, series, id = WELL) {
   const n = file.marks.length,
     episode = series[n];
   if (!episode) return log;
+  // The buyer chooses once, before the price appears. A different prediction
+  // is just as valid and advances to exactly the same evidence on page three.
+  if (id === SLATE && file.step === 1) {
+    if (type !== 'quote' || !Number.isInteger(value) || value < 0 || value > 3) return log;
+    return amend({ step: 2, quotes: (file.quotes ?? '') + value });
+  }
   if (file.step < 3) return type === 'read' ? right() : log;
   if (file.step < 12) {
     if (type !== 'reply' || typeof value !== 'string') return log;

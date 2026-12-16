@@ -9,7 +9,12 @@ import { eveningPlaces } from '../../../src/revamp/story/rooftops.js';
 import { well, pilot } from '../../../src/revamp/evenings/tales/well/index.js';
 import { caravan } from '../../../src/revamp/evenings/tales/caravan/index.js';
 import { nextMatch, letters } from '../../../src/revamp/evenings/tales/caravan/matching.js';
-import { CARAVAN, WELL } from '../../../src/revamp/evenings/serialLog.js';
+import { slate } from '../../../src/revamp/evenings/tales/slate/index.js';
+import {
+  nextLine,
+  pages as lettersFromStall,
+} from '../../../src/revamp/evenings/tales/slate/desk.js';
+import { CARAVAN, WELL, SLATE } from '../../../src/revamp/evenings/serialLog.js';
 import { canonical } from '../../../src/revamp/study/text.js';
 import { mkdir } from 'node:fs/promises';
 import assert from 'node:assert/strict';
@@ -18,6 +23,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
 const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
+const inSlate = mode.includes('slate') || mode.includes('all');
 const inCaravan = mode.includes('caravan') || mode.includes('all');
 const inWell = mode.includes('well') || mode.includes('all');
 const inLibrary = mode.includes('library') || mode.includes('all');
@@ -982,6 +988,148 @@ try {
     if (inWell) assert.equal((await log()).series[WELL].marks.length, 24);
     console.log(
       'All 24 journeys, four letters, final roster, typed answer, return slip and bundle restores passed.'
+    );
+  }
+  if (inSlate) {
+    await page.setViewportSize(wide);
+    const state = async () => (await log()).series[SLATE];
+    const title = /^The boy who sold questions/;
+    const cards = room.locator('.ev-cards button');
+    const stall = async () => {
+      await open();
+      if (await button('Stories').count()) await tap('Stories');
+      if (!(await button(title).count())) {
+        await tap('Choose a story');
+        if (await button(/^Oasis ·/).count()) await tap(/^Oasis ·/);
+        if (!(await button(title).count())) {
+          await room
+            .locator('.ev-grid button')
+            .filter({ hasText: 'The man who sold the moon' })
+            .tap();
+          await tap('Stories');
+        }
+      }
+      await tap(title);
+    };
+    await stall();
+    await tap('How the boy sets his prices');
+    await snap('slate-rules');
+    await tap('Close the price book');
+    await tap('Start night 1');
+    let guesses = '';
+    for (const b of slate) {
+      const n = b.number;
+      if (n === 2) await page.setViewportSize(small);
+      if (n === 3) await page.setViewportSize(wide);
+      if (n === 11) await page.setViewportSize({ width: 960, height: 540 });
+      if (n === 12) await page.setViewportSize(wide);
+      if ([1, 6, 11, 16, 18, 24].includes(n)) await snap('slate-night-' + n);
+      await tap('Next page');
+      const quote = n === 1 ? 3 : b.tag;
+      guesses += quote;
+      if (n === 1) {
+        await tap('Meaning');
+        await tap('Previous');
+        await tap('Next page');
+        await tap('Word by word');
+        await tap('Next word');
+        await snap('slate-price');
+        await tap('Close');
+        await stall();
+        assert.equal((await state()).quotes, undefined);
+        await tap(/^Continue night 1 /);
+      }
+      if (n === 2) await snap('slate-price-small');
+      assert.equal(await room.getByText(b.why.ar, { exact: true }).count(), 0);
+      await tap([/^For yourself /, /^One fact /, /^Compare /, /^Test /][quote]);
+      assert.equal((await state()).quotes, guesses);
+      if (n === 1) {
+        await tap('Previous');
+        assert.equal(await room.getByRole('group', { name: 'Your prediction' }).count(), 0);
+        await tap('Next page');
+        await tap('Meaning');
+        await snap('slate-receipt');
+      }
+      if (n === 7) {
+        await tap('Close');
+        await stall();
+        await tap(/^Price book/);
+        await tap('Earlier price');
+        await tap('Meaning');
+        await snap('slate-book');
+        await tap('Later price');
+        await tap('Close the price book');
+        await tap(/^Continue night 7 /);
+        assert.equal((await state()).quotes, guesses);
+      }
+      await tap('Where were we?');
+      for (const [i, q] of b.questions.entries()) {
+        const pick = q.choices.findIndex((c) => c.ar === q.answer);
+        if (n === 2 && i === 5) {
+          await tap('Shaykh Tariq’s words');
+          await tap('Why this price');
+          await snap('slate-reason');
+        }
+        if (n === 4 && i === 8) {
+          await cards.nth(1 - pick).tap();
+          await tap('Shaykh Tariq’s words');
+          await tap('Advice from the stall');
+          await snap('slate-clue');
+          await tap('Type instead');
+          await room.getByRole('textbox').fill(canonical(q.answer, false));
+          await press('Enter');
+          continue;
+        }
+        if (n === 5 && i === 0) await tap('Choose instead');
+        await cards.nth(pick).tap();
+      }
+      if (b.recap) {
+        assert.equal((await state()).step, 12);
+        for (const row of b.recap) await cards.filter({ hasText: row.ar }).tap();
+      }
+      await cards.nth(n % 2).tap();
+      assert.equal((await state()).marks.length, n);
+      if (n === 24) await tap('All 24 nights');
+      if (b.recap) {
+        await tap(/^Writing desk/);
+        for (let j = 0; j < 18; j++) {
+          const next = nextLine(await state());
+          const choices = room.locator('.ev-grid button');
+          if (n === 6 && j === 1) {
+            await choices.nth(next.choices.findIndex((c) => c.ar !== next.answer)).tap();
+            await tap('The question you chose');
+            await snap('slate-hint');
+            await tap('Close');
+            await stall();
+            await tap(/^Writing desk/);
+            assert.equal((await state()).written, 1);
+          }
+          if (n === 12 && j === 2) {
+            await page.setViewportSize(phone);
+            await tap('Meaning');
+            await snap('slate-desk-phone');
+            await page.setViewportSize(wide);
+          }
+          await choices.nth(next.choices.findIndex((c) => c.ar === next.answer)).tap();
+        }
+        await room.getByText(lettersFromStall[n / 6 - 1].ar, { exact: true }).waitFor();
+        if (n === 24) await snap('slate-letters');
+        await tap('Back to the stall');
+        console.log('Predicted ' + n + ' prices and wrote ' + n + ' questions at the stall.');
+      }
+      if (n < 24) await tap('Start night ' + (n + 1));
+    }
+    assert.equal((await state()).written, 72);
+    assert.equal((await state()).corrections, 1);
+    await tap(/^Price book · 23 of 24 matched/);
+    await snap('slate-end');
+    await tap('Return to the last night');
+    await tap('Summary');
+    await tap('Close');
+    if (inWell) assert.equal((await log()).series[WELL].marks.length, 24);
+    if (inCaravan) assert.equal((await log()).series[CARAVAN].packed, 48);
+    console.log(
+      'Completed all 24 nights, 216 replies, four summaries, saved guesses, writing desk and four letters.'
     );
   }
   assert(isEvenings(await log()));

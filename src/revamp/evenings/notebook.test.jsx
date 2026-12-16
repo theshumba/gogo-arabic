@@ -2,10 +2,12 @@ import { afterEach, describe, it, expect, vi } from 'vitest';
 import { act, render, screen, fireEvent, cleanup } from '@testing-library/react';
 import Evenings from './Evenings.jsx';
 import { blank, loadLog, logKey } from './log.js';
-import { firstEpisode, WELL, CARAVAN } from './serialLog.js';
+import { firstEpisode, WELL, CARAVAN, SLATE } from './serialLog.js';
 import { well, pilot } from './tales/well/index.js';
 import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
+import { slate } from './tales/slate/index.js';
+import { nextLine, pages } from './tales/slate/desk.js';
 import { canonical } from '../study/text.js';
 
 vi.mock('./art/twilight.js', async (importOriginal) => ({
@@ -16,6 +18,7 @@ vi.mock('./art/twilight.js', async (importOriginal) => ({
   castArt: async () => null,
 }));
 vi.mock('./art/caravan.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
+vi.mock('./art/slate.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/well.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 
 afterEach(() => {
@@ -210,5 +213,67 @@ describe('the folded notebook', () => {
     click('Read letters from home');
     expect(screen.getByText(letters[0].ar)).toBeTruthy();
     expect(status().long).toBe(20);
+  });
+
+  it('captures the first price guess before showing the answer, even with previous pages and a restore', async () => {
+    fixture({ long: 20 });
+    const first = show({ opening: { facts: { errand: true, roadOpen: true } } });
+    click(/^The boy who sold questions/);
+    await act(async () => vi.dynamicImportSettled());
+    click('How the boy sets his prices');
+    expect(screen.queryByText(slate[0].why.ar)).toBeNull();
+    click('Close the price book');
+    click('Start night 1');
+    click('Next page');
+    expect(screen.getByRole('group', { name: 'Your prediction' })).toBeTruthy();
+    expect(screen.queryByText(slate[0].why.ar)).toBeNull();
+    click('Previous');
+    click('Next page');
+    click(/^Test /);
+    expect(screen.getByText(slate[0].why.ar)).toBeTruthy();
+    click('Previous');
+    expect(screen.queryByRole('group', { name: 'Your prediction' })).toBeNull();
+    first.unmount();
+    show({ entry: SLATE });
+    click(/^Price book · 0 of 1 matched/);
+    expect(screen.getByText(slate[0].sale.ar)).toBeTruthy();
+    expect(screen.queryByText(slate[1].sale.ar)).toBeNull();
+    click(/^Continue night 1/);
+    expect(screen.getByText('In the story')).toBeTruthy();
+    expect(loadLog().series[SLATE]).toMatchObject({ quotes: '3', step: 2 });
+    click('Where were we?');
+    for (const q of slate[0].questions) click(q.answer);
+    click(slate[0].keepsakes[1].ar);
+    expect(screen.getByText(slate[0].keepsakes[1].after)).toBeTruthy();
+    expect(status().long).toBe(20);
+  });
+  it('returns to a half-written line, then delivers a letter for six genuine questions', async () => {
+    fixture({ long: 22 });
+    const initial = loadLog();
+    initial.series[SLATE] = { ...firstEpisode(), marks: '100110', quotes: '123310' };
+    localStorage.setItem(logKey, JSON.stringify(initial));
+    const first = show({ entry: SLATE });
+    await act(async () => vi.dynamicImportSettled());
+    const next = () => nextLine(loadLog().series[SLATE]);
+    click(/^Writing desk/);
+    click('The question you chose');
+    expect(screen.getByText(next().book.visitor.model.ar)).toBeTruthy();
+    click(next().choices.find((s) => s.ar !== next().answer).ar);
+    expect(screen.getByRole('status').textContent).toContain('piece');
+    click(next().answer);
+    first.unmount();
+    show({ entry: SLATE });
+    click(/^Writing desk/);
+    expect(next().unit).toBe(1);
+    for (let j = 1; j < 18; j++) {
+      expect(screen.queryByText(pages[0].ar)).toBeNull();
+      click(next().answer);
+    }
+    expect(screen.getByText(pages[0].ar)).toBeTruthy();
+    expect(screen.queryByText(pages[1].ar)).toBeNull();
+    click('Back to the stall');
+    click('Letters at your desk');
+    expect(screen.getByText(pages[0].ar)).toBeTruthy();
+    expect(status().long).toBe(22);
   });
 });

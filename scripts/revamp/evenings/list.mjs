@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { books } from '../../../src/revamp/evenings/catalogue.js';
-import { WELL, CARAVAN } from '../../../src/revamp/evenings/serialLog.js';
+import { WELL, CARAVAN, SLATE } from '../../../src/revamp/evenings/serialLog.js';
 import { serials } from '../../../src/revamp/evenings/tales/serials.js';
 import { pilot } from '../../../src/revamp/evenings/tales/well/index.js';
 import { regions } from '../../../src/revamp/evenings/play.js';
@@ -48,7 +48,11 @@ console.log(books.length + ' of ' + planned + ' single-evening drafts present.')
 
 const plannedSerials = entries.filter((row) => row[0].startsWith('SER-')).length;
 const length = (rows) => rows.reduce((n, row) => n + row.ar.trim().split(/\s+/u).length, 0);
-const titles = { [WELL]: 'The well with two owners', [CARAVAN]: 'The caravan that went home' };
+const titles = {
+  [SLATE]: 'The boy who sold questions',
+  [WELL]: 'The well with two owners',
+  [CARAVAN]: 'The caravan that went home',
+};
 console.log(
   Object.keys(serials).length + ' of ' + plannedSerials + ' planned serials in short form.'
 );

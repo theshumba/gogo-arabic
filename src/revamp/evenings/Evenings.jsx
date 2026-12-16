@@ -61,7 +61,7 @@ import './dusk.css';
 
 import { Arabic, Key } from './Leaf.jsx';
 import { whenOpened } from '../shell/WhenOpened.jsx';
-import { canAskJaddah, canAskRashid, WELL, CARAVAN } from './serialLog.js';
+import { canAskJaddah, canAskRashid, canAskTariq, WELL, CARAVAN, SLATE } from './serialLog.js';
 
 const longTales = [
   {
@@ -77,6 +77,13 @@ const longTales = [
     ready: canAskRashid,
     hint: 'Meet Captain Rashid on Caravan Road or sit with him for A story about a horse.',
     load: () => import('./Caravan.jsx'),
+  },
+  {
+    id: SLATE,
+    title: 'The boy who sold questions',
+    ready: canAskTariq,
+    hint: 'Open the road with Shaykh Tariq or sit with him for The man who sold the moon.',
+    load: () => import('./Slate.jsx'),
   },
 ].map((t) => ({ ...t, Screen: whenOpened(t.title, t.load) }));
 function Painting({ book, morning, artwork }) {

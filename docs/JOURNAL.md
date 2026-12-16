@@ -4068,4 +4068,8 @@ The notice outside already belongs to Afaf’s One bell and two doors. Sadiqa no
 
 Hana brings a roll of blue thread into the fields. Follow it down the canal across a whole year. Eight sittings, 4,871 words of original Arabic. Beside her book Basma has drawn a line down the middle of a page. On one side write what turned up at the tree, on the other what went missing. Her eight shorter sittings have 1,512 words.
 
-Where the story stands, 67 books and a circle locally, 201 sittings and 58,685 words of draft Arabic. The two Farmland readings are waiting for the next public boat.
+### 483. The boy who sold questions
+
+At Tariq’s stall a fact costs one date. Keep the price you worked out, find what the visitor actually needed, then put the question to them in Arabic. Nothing leaves your purse. The desk remembers which question you chose and offers three parts to put together for each of the twenty-four visitors. A new letter comes after six complete questions.
+
+Where the story stands, three serials and 216 individual evenings locally. The three serials played through as one run with 648 replies and twelve summaries. These are compact original editions, not evidence of the proposed hours.

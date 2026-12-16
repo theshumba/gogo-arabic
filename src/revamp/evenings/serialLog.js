@@ -1,5 +1,6 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const SLATE = 'SER-OAS-3';
 export const CARAVAN = 'SER-OAS-2';
 export const WELL = 'SER-OAS-1';
 export const longPages = 50;
@@ -9,7 +10,12 @@ function validEpisodeState(file, id) {
   if (!file || typeof file !== 'object' || Array.isArray(file)) return false;
   const { marks, step, summary, long, corrections } = file;
   if (
-    Object.keys(file).length !== (Object.hasOwn(file, 'packed') ? 6 : 5) ||
+    Object.keys(file).some(
+      (k) =>
+        !Object.hasOwn(firstEpisode(), k) &&
+        !(id === SLATE && ['quotes', 'written'].includes(k)) &&
+        !(id === CARAVAN && k === 'packed')
+    ) ||
     !Object.keys(firstEpisode()).every((k) => Object.hasOwn(file, k)) ||
     typeof marks !== 'string' ||
     !/^[01]{0,24}$/.test(marks) ||
@@ -24,6 +30,19 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === SLATE) {
+    const expected = marks.length + Number(step >= 2);
+    if (
+      Object.hasOwn(file, 'quotes')
+        ? typeof file.quotes !== 'string' ||
+          file.quotes.length !== expected ||
+          !/^[0-3]{0,24}$/.test(file.quotes)
+        : expected !== 0
+    )
+      return false;
+    if (Object.hasOwn(file, 'written') && !indexed(file.written, Math.floor(marks.length / 6) * 18))
+      return false;
+  }
   // At every sixth ending a five-part recap comes before the keepsake.
   if (summary && (step !== 12 || marks.length % 6 !== 5)) return false;
   return marks.length < 24 || step === 0;
@@ -31,7 +50,7 @@ function validEpisodeState(file, id) {
 export function validSeries(series) {
   if (!series || typeof series !== 'object' || Array.isArray(series)) return false;
   return Object.entries(series).every(
-    ([id, file]) => (id === WELL || id === CARAVAN) && validEpisodeState(file, id)
+    ([id, file]) => (id === WELL || id === CARAVAN || id === SLATE) && validEpisodeState(file, id)
   );
 }
 export function canAskJaddah(opening, log) {
@@ -57,3 +76,14 @@ export function canAskRashid(opening, log) {
 }
 export const recapDue = (file) =>
   file.step === 12 && file.marks.length % 6 === 5 && file.summary < 5;
+
+export function canAskTariq(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[SLATE] ||
+    log.files?.['EVE-OAS-09'] ||
+    f?.roadOpen ||
+    f?.caravanPassed ||
+    f?.boundManuscript
+  );
+}
