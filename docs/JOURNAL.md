@@ -3153,4 +3153,10 @@ There were now two loaves in the kitchen, if Amal thought to look. She could lif
 
 The game kept its registered V4 voices. The old stand-ins fell silent. A missing voice could take a learner to reading, but could earn them nothing for listening.
 
-Where the story stands, the first knot can reach the last room. Most of the district words still need their voices.
+### 326. A front door on the web
+
+Melusi asked to play it away from the development machine. A separate release went up on GitHub Pages. It took the places, artwork, sounds and 543 checked recordings it could use. The private writing stayed on the Mac. A fresh visitor met the koi, reached the bedroom and could return after leaving.
+
+Outside the story there was a little house to furnish, a garden to tend, a field guide with three hundred real fish and a chart with three hundred destinations. The chart had twelve clusters and twenty variations on each of sixty-four kinds of country. Travelling meant paying a fare, reading a clue and deciding what to take or leave behind. It did not turn those places into another three hundred streets.
+
+Where the story stands, the preview is live. After Mum gives the errand, the menu opens onto the new places. The townsfolk and their trades are still arriving.

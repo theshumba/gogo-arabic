@@ -1,0 +1,441 @@
+import { useState, useRef, useEffect } from 'react';
+import { WORDS } from '../../data/opening/learning.js';
+import {
+  chart,
+  worlds,
+  siteFor,
+  loadState,
+  move,
+  effort,
+  transit,
+  saveKey,
+  travel,
+  surveyed,
+  countMarks,
+  totalMarks,
+  weatherAt,
+  csv,
+} from './routes.js';
+import { clusters } from './regions.js';
+import { paint } from './map.js';
+import './expedition.css';
+
+const quantity = (n, noun) => n + ' ' + noun + (n === 1 ? '' : 's');
+function download(kind) {
+  const a = document.createElement('a');
+  const url = URL.createObjectURL(new Blob([csv(kind)], { type: 'text/csv;charset=utf-8' }));
+  a.href = url;
+  a.download = 'GoGo-' + kind + '.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
+}
+
+function Chart({ site, state, pick, selected }) {
+  const ref = useRef(null);
+  useEffect(() => paint(ref.current, site, state), [site, state]);
+  const mask = surveyed(state, site);
+  return (
+    <div className="ex-chart">
+      <canvas ref={ref} width={320} height={192} aria-label={'Chart of ' + site.name} />
+      {chart(site).map((p) => (
+        <button
+          key={p.i}
+          className="ex-pin"
+          aria-pressed={selected === p.i}
+          style={{ left: (p.x + 0.5) * 5 + '%', top: ((p.y + 0.5) * 100) / 12 + '%' }}
+          onClick={() => pick(p.i)}
+        >
+          {mask & (1 << p.i) ? '✓ ' : ''}
+          {p.kind}
+        </button>
+      ))}
+    </div>
+  );
+}
+export default function Expedition({ onClose }) {
+  const [st, set] = useState(loadState);
+  const [page, show] = useState('Chart');
+  const [selected, pick] = useState(0),
+    [selectedWorld, choose] = useState(siteFor(st.site).world);
+  const [search, find] = useState(''),
+    [group, filter] = useState(String(worlds[selectedWorld].c));
+  const [siteId, mark] = useState(st.site),
+    [mode, setMode] = useState(0),
+    [note, tell] = useState('');
+  const [collect, gather] = useState(true),
+    [help, hint] = useState(false);
+  const [saved, save] = useState(true);
+  const site = siteFor(st.site),
+    w = worlds[site.world],
+    mask = surveyed(st, site),
+    marks = countMarks(mask);
+  const dest = siteFor(siteId),
+    route = transit(st, dest, mode),
+    target = worlds[selectedWorld],
+    point = chart(site)[selected];
+  const forecast = weatherAt(w, site, st.turn),
+    cost = effort(st, point),
+    ecology = st.health[w.id] ?? 3;
+  const isDone = Boolean(mask & (1 << point.i));
+  const panel = useRef(null);
+  useEffect(() => {
+    panel.current?.focus();
+    const close = (e) => {
+      if (e.code === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', close);
+    return () => window.removeEventListener('keydown', close);
+  }, [onClose]);
+  function change(action) {
+    const next = move(st, action);
+    if (next === st) return;
+    set(next);
+    try {
+      localStorage.setItem(saveKey, JSON.stringify(next));
+      save(true);
+    } catch {
+      save(false);
+    }
+    return next;
+  }
+  function answer(id) {
+    if (id !== point.right) {
+      tell('That means ' + WORDS[id].en + '. Try another word.');
+      return;
+    }
+    const next = change({ type: 'survey', index: point.i, answer: id, collect });
+    if (!next) return;
+    const gained = next.samples - st.samples;
+    tell(
+      point.kind +
+        ' mapped. ' +
+        (gained
+          ? 'Collected ' + quantity(gained, 'sample') + ' of ' + w.resource + '.'
+          : 'Left the habitat intact. Earned a fare.')
+    );
+    hint(false);
+  }
+  function chooseSite(s) {
+    choose(s.world);
+    mark(s.id);
+    setMode(0);
+    tell('');
+  }
+  function go() {
+    if (dest.id !== st.site && !change({ type: 'travel', site: dest.id, mode })) return;
+    pick(0);
+    hint(false);
+    tell('');
+    show('Chart');
+  }
+  const filtered = worlds.filter(
+    (d) =>
+      (!group || String(d.c) === group) &&
+      (!search ||
+        [d.name, d.type, d.resource, d.fauna, d.faction, ...d.sites.map((s) => s.name)]
+          .join(' ')
+          .toLowerCase()
+          .includes(search.toLowerCase()))
+  );
+  const buttons = ['Chart', 'Travel', 'Logbook'];
+  return (
+    <div className="ex-atlas" role="dialog" aria-label="Expeditions" tabIndex={-1} ref={panel}>
+      <div className="ex-scroll">
+        <div className="ex-paper">
+          <div className="ex-heading">
+            <h2>Expeditions</h2>
+            <nav>
+              {buttons.map((b) => (
+                <button
+                  key={b}
+                  aria-pressed={page === b}
+                  onClick={() => {
+                    show(b);
+                    tell('');
+                  }}
+                >
+                  {b}
+                </button>
+              ))}
+            </nav>
+            <button onClick={onClose}>Back to story</button>
+          </div>
+          <div className="ex-line">
+            Day {st.turn + 1} · {forecast.season} · {st.supplies}/6 provisions ·{' '}
+            {quantity(st.fares, 'fare')} · {quantity(st.samples, 'sample')}
+          </div>
+          {!saved && (
+            <p role="alert">
+              Your browser could not save this trip. Progress will last until this panel closes.
+            </p>
+          )}
+          {page === 'Chart' && (
+            <div className="ex-grid">
+              <section>
+                <div className="ex-kicker">
+                  {w.cluster} · {w.activity}
+                </div>
+                <h3>{w.name}</h3>
+                <p>
+                  {site.name} · {forecast.temperature} °C · {forecast.weather} · {forecast.event}
+                </p>
+                <Chart
+                  state={st}
+                  site={site}
+                  selected={selected}
+                  pick={(i) => {
+                    pick(i);
+                    tell('');
+                    hint(false);
+                  }}
+                />
+                <p>
+                  {marks}/5 mapped · Habitat {ecology}/5 · {w.fauna} · {w.flora}
+                </p>
+                <p>{site.mechanic}</p>
+              </section>
+              <section className="ex-side">
+                <div className="ex-kicker">
+                  {point.kind} · {cost} provisions
+                </div>
+                <h3>{point.title}</h3>
+                {isDone ? (
+                  <p>
+                    {marks === 5
+                      ? 'The whole chart is complete. Choose Travel to start a fresh route.'
+                      : 'Already mapped. Choose another landmark on the chart.'}
+                  </p>
+                ) : selected === 4 && marks < 3 ? (
+                  <p>Map three other landmarks to reveal the vault. You still need {3 - marks}.</p>
+                ) : cost > st.supplies ? (
+                  <p>Rest to replenish your provisions before setting out.</p>
+                ) : (
+                  <>
+                    <p>{point.question}</p>
+                    <div className="ex-actions">
+                      {point.options.map((id) => (
+                        <button className="ex-word" key={id} onClick={() => answer(id)}>
+                          <bdi dir="rtl" lang="ar">
+                            {WORDS[id].ar}
+                          </bdi>
+                          <small>{WORDS[id].tr}</small>
+                          {help && <small>{WORDS[id].en}</small>}
+                        </button>
+                      ))}
+                    </div>
+                    <button className="ex-link" onClick={() => hint(!help)}>
+                      {help ? 'Hide meanings' : 'Show meanings'}
+                    </button>
+                    <p>After a correct answer</p>
+                    <div className="ex-actions">
+                      <button
+                        disabled={ecology <= 1}
+                        aria-pressed={collect && ecology > 1}
+                        onClick={() => gather(true)}
+                      >
+                        Take a sample
+                      </button>
+                      <button aria-pressed={!collect || ecology <= 1} onClick={() => gather(false)}>
+                        Protect for a fare
+                      </button>
+                    </div>
+                    {ecology <= 1 && <p>The habitat needs time to recover. Samples are paused.</p>}
+                  </>
+                )}
+                <p role="status">{note}</p>
+                <div className="ex-actions">
+                  <button
+                    onClick={() => {
+                      change({ type: 'rest' });
+                      tell('Rested one day. Provisions full.');
+                    }}
+                  >
+                    Rest a day
+                  </button>
+                  {isDone && (
+                    <button
+                      className="primary"
+                      onClick={() => {
+                        if (marks === 5) show('Travel');
+                        else pick(chart(site).find((p) => !(mask & (1 << p.i))).i);
+                        tell('');
+                      }}
+                    >
+                      {marks === 5 ? 'Travel' : 'Next landmark'}
+                    </button>
+                  )}
+                </div>
+              </section>
+            </div>
+          )}
+          {page === 'Travel' && (
+            <div className="ex-grid">
+              <section>
+                <h3>Find a world</h3>
+                <div className="ex-actions">
+                  <select
+                    value={group}
+                    aria-label="Cluster"
+                    onChange={(e) => {
+                      filter(e.target.value);
+                      find('');
+                      chooseSite(worlds[Number(e.target.value) * 25].sites[0]);
+                    }}
+                  >
+                    <option value="">All clusters</option>
+                    {clusters.map(([name], i) => (
+                      <option value={i} key={name}>
+                        {name}
+                      </option>
+                    ))}
+                  </select>
+                  <input
+                    type="search"
+                    aria-label="Search all worlds"
+                    placeholder="World, habitat or animal"
+                    value={search}
+                    onChange={(e) => {
+                      find(e.target.value);
+                      filter('');
+                    }}
+                  />
+                </div>
+                <p>
+                  {filtered.length} of 300 worlds · {target.cluster}
+                </p>
+                <div className="ex-list">
+                  {filtered.map((d) => (
+                    <button
+                      key={d.id}
+                      aria-pressed={target === d}
+                      onClick={() => chooseSite(d.sites[0])}
+                    >
+                      <span>{d.name}</span>
+                      <small>{d.type}</small>
+                    </button>
+                  ))}
+                  {!filtered.length && <p>Try a different name or animal.</p>}
+                </div>
+              </section>
+              <section className="ex-side">
+                <div className="ex-kicker">{target.faction}</div>
+                <h3>{target.name}</h3>
+                <p>
+                  {target.activity} · {target.fauna} · {target.resource}
+                </p>
+                <p>
+                  {target.scale} · {target.gravity} g · {target.day} h days ·{' '}
+                  {target.population.toLocaleString('en-GB')} people · {target.climate}
+                </p>
+                <label>
+                  Biome
+                  <select value={siteId} onChange={(e) => chooseSite(siteFor(e.target.value))}>
+                    {target.sites.map((s) => (
+                      <option key={s.id} value={s.id}>
+                        {s.name} · {countMarks(surveyed(st, s))}/5
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <p>
+                  Risk {target.hazard}/5 · {target.hazardName} · {dest.humidity}% humidity
+                </p>
+                <p>{dest.mechanic}</p>
+                {siteId !== st.site && (
+                  <>
+                    <label>
+                      Travel by
+                      <select value={mode} onChange={(e) => setMode(Number(e.target.value))}>
+                        {travel.map(([name, cost], i) => (
+                          <option key={name} value={i}>
+                            {name} · {cost ? cost + ' fare' + (cost === 1 ? '' : 's') : 'Free'}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    <p>
+                      {route.why ||
+                        (!mode
+                          ? 'Two days. Arrive with four provisions.'
+                          : 'One day. Arrive fully provisioned.')}
+                    </p>
+                  </>
+                )}
+                <button
+                  className="primary"
+                  onClick={go}
+                  disabled={siteId !== st.site && !!route.why}
+                >
+                  {siteId === st.site ? 'View current chart' : 'Go to ' + target.name}
+                </button>
+              </section>
+            </div>
+          )}
+          {page === 'Logbook' && (
+            <div className="ex-grid">
+              <section>
+                <h3>Your journeys</h3>
+                <p>
+                  {quantity(
+                    new Set(Object.keys(st.visited).map((k) => siteFor(k).world)).size,
+                    'world'
+                  )}{' '}
+                  · {quantity(Object.keys(st.visited).length, 'site')} ·{' '}
+                  {quantity(totalMarks(st), 'landmark')}
+                </p>
+                <div className="ex-list">
+                  {Object.keys(st.visited)
+                    .reverse()
+                    .map((id) => {
+                      const s = siteFor(id);
+                      return (
+                        <button
+                          key={id}
+                          onClick={() => {
+                            chooseSite(s);
+                            filter(String(worlds[s.world].c));
+                            find('');
+                            show('Travel');
+                          }}
+                        >
+                          {worlds[s.world].name}
+                          <small>
+                            {s.name} · {countMarks(surveyed(st, s))}/5
+                          </small>
+                        </button>
+                      );
+                    })}
+                </div>
+              </section>
+              <section className="ex-side">
+                <h3>{st.ship ? 'Ship launched' : 'The shipyard'}</h3>
+                <p>
+                  {st.ship
+                    ? 'Your ship can travel anywhere for free in one day. Select it under Travel.'
+                    : 'Collect six samples to build your own ship. Protect a habitat to restore its condition and earn a fare.'}
+                </p>
+                {!st.ship && (
+                  <button disabled={st.samples < 6} onClick={() => change({ type: 'build' })}>
+                    Build ship · 6 samples
+                  </button>
+                )}
+                <p>
+                  Each six days bring a change of season. A jump gate needs a survey or a day of
+                  rest before another use.
+                </p>
+                <p>
+                  These seeded charts use fictional climates. Animal entries name real species or
+                  groups, including those kept in sheltered stations.
+                </p>
+                <div className="ex-actions">
+                  <button onClick={() => download('worlds')}>Worlds CSV</button>
+                  <button onClick={() => download('biomes')}>Biomes CSV</button>
+                </div>
+              </section>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
